@@ -156,7 +156,13 @@ npm test
 npm run test:e2e
 # Installation complète et restauration dans des projets Docker temporaires :
 npm run test:docker
+# Quatre dossiers fictifs, imports et trames Word sans appel IA :
+npm run test:metier
+npx playwright test tests/e2e/qualification.spec.ts
+npm run qualification:prepare
 ```
+
+Le [guide de qualification métier](docs/qualification-metier.md) fournit quatre dossiers fictifs (recherche, analyse, comparaison, acte), sept pièces et des grilles de relecture. Le kit est généré dans `test-results/qualification-kit/` ; le copier ailleurs avant de l’annoter. Les essais réels OpenAI, Anthropic et Mistral sont différés ; les résultats techniques ne valident pas la qualité juridique des réponses.
 
 Les tests des parcours métier couvrent les fiches invalides, le choix et l’ordre des pièces A/B, la validation du plan, la conservation des fiches, les trames sans IA et les tableaux Word. Les tests navigateur couvrent aussi les formulaires sur mobile et le parcours de comparaison temporaire avec réponses IA simulées.
 

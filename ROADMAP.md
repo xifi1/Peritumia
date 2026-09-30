@@ -22,6 +22,8 @@ Cette feuille de route reprend les besoins exprimés et l’état vérifié du d
 - [x] Citations vers les pages/blocs extraits, références indisponibles signalées, analyses partielles signalées.
 - [x] Historique, aperçu, téléchargement Word et restauration ; protection contre les sauvegardes obsolètes.
 - [x] Travaux du dossier regroupés, recherchables et filtrables.
+- [x] Quatre dossiers fictifs et sept pièces pour qualifier recherche, analyse, comparaison et acte ; contrôles techniques sans IA et grilles de relecture (`docs/qualification-metier.md`).
+- [ ] Campagne réelle OpenAI, Anthropic et Mistral : différée à la demande de l’utilisateur, sans appel ni dépense IA pour le moment.
 - [ ] Essais représentatifs relus par un professionnel du droit français.
 
 Les modèles sont des supports de rédaction ; les références applicables sont recherchées et vérifiées au moment du travail.

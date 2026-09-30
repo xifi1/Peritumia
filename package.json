@@ -12,7 +12,9 @@
     "test:e2e": "playwright test",
     "test:site": "playwright test --config playwright.site.config.ts",
     "office:setup": "node scripts/setup-euro-office.mjs",
-    "test:docker": "./scripts/test-installation.sh"
+    "test:docker": "./scripts/test-installation.sh",
+    "qualification:prepare": "node scripts/prepare-qualification.mjs",
+    "test:metier": "tsx --test tests/qualification.test.ts"
   },
   "keywords": [],
   "author": "",
