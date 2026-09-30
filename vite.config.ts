@@ -1,13 +1,67 @@
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
+// Reject private URLs before Vite's SPA fallback, even when the file is absent.
+// fs.deny below also enforces the rule on resolved filesystem/module paths.
+const privateFiles: Plugin = {
+  name: "peritumia-private-files",
+  configureServer(server) {
+    server.middlewares.use((req, res, next) => {
+      let path: string;
+      try {
+        path = decodeURIComponent(
+          new URL(req.url || "/", "http://localhost").pathname,
+        ).replaceAll("\\", "/");
+      } catch {
+        res.writeHead(400);
+        res.end();
+        return;
+      }
+      if (
+        /(?:^|\/)(?:\.data|\.codex|\.git|server|test-results|playwright-report)(?:\/|$)/i.test(
+          path,
+        ) ||
+        /(?:^|\/)(?:\.env(?:\.[^/]*)?|\.npmrc|\.yarnrc\.yml)$/.test(path) ||
+        /\.(?:sqlite(?:-[^/]*)?|db(?:-[^/]*)?|key|pem|crt|p12|pfx|cer|der|log)$/i.test(
+          path,
+        )
+      ) {
+        res.writeHead(403, {
+          "Content-Type": "text/plain; charset=utf-8",
+          "Cache-Control": "no-store",
+        });
+        res.end("Accès interdit.");
+        return;
+      }
+      next();
+    });
+  },
+};
 export default defineConfig({
-  plugins: [react()],
+  plugins: [privateFiles, react()],
   server: {
     port: 5173,
     strictPort: true,
+    fs: {
+      strict: true,
+      deny: [
+        "**/.env",
+        "**/.env.*",
+        "**/.git/**",
+        "**/.codex/**",
+        "**/.data/**",
+        "**/*.{sqlite,sqlite-*,db,db-*,key,pem,crt,p12,pfx,cer,der}",
+        "**/.npmrc",
+        "**/.yarnrc.yml",
+        "**/server/**",
+        "**/test-results/**",
+        "**/playwright-report/**",
+        "**/*.log",
+      ],
+    },
     proxy: {
-      "/api": "http://127.0.0.1:3001",
-      "/office-bridge": "http://127.0.0.1:3001",
+      "/api": process.env.PERITUMIA_API_URL || "http://127.0.0.1:3001",
+      "/office-bridge":
+        process.env.PERITUMIA_API_URL || "http://127.0.0.1:3001",
     },
   },
   build: { chunkSizeWarningLimit: 850 },

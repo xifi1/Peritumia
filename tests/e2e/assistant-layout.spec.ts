@@ -1,4 +1,4 @@
-import { test, expect, type Page } from "@playwright/test";
+import { test, expect, type Page } from "./fixtures";
 
 async function fitsViewport(page: Page) {
   const layout = await page.evaluate(() => {
@@ -36,7 +36,7 @@ async function fitsViewport(page: Page) {
 test("Atelier : saisie visible et défilement contenu sur ordinateur et mobile", async ({
   page,
 }) => {
-  await page.goto("/");
+  await page.goto("/app");
   await page
     .getByRole("button", { name: "Assistant juridique", exact: true })
     .click();
@@ -135,7 +135,7 @@ test("Fiche longue, pièces et erreur : aucune commande repoussée sous l’écr
       },
     }),
   );
-  await page.goto("/");
+  await page.goto("/app");
   await page
     .getByRole("complementary", { name: "Navigation de l’espace de travail" })
     .hover();

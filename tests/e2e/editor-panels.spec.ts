@@ -1,10 +1,10 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
 
 test("Navigation réduite : survol, clavier et menu mobile", async ({
   page,
 }) => {
-  await page.goto("/");
+  await page.goto("/app");
   const sidebar = page.getByRole("complementary", {
     name: "Navigation de l’espace de travail",
   });
@@ -53,7 +53,7 @@ test("Euro-Office : masquer l’assistant agrandit le document sans réinitialis
     })
   ).json();
   try {
-    await page.goto("/");
+    await page.goto("/app");
     await page
       .getByRole("button", { name: "Mes documents", exact: true })
       .click();

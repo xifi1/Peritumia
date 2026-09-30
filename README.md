@@ -1,6 +1,6 @@
 # Peritumia
 
-Première version de test locale d’un espace de travail IA pour les professionnels du droit français.
+Première version de test locale d’un espace de travail IA pour les professionnels du droit français, destiné à une diffusion open source et à l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu ; les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
 
 ## Lancer
 
@@ -12,14 +12,20 @@ npm run office:setup
 npm run dev
 ```
 
-Ouvrir **http://127.0.0.1:5173**. L’API écoute exclusivement sur `127.0.0.1:3001`.
+Ouvrir **http://127.0.0.1:5173** pour la landing page, puis **Ouvrir l’application**, ou accéder directement à **http://127.0.0.1:5173/app**. L’API écoute exclusivement sur `127.0.0.1:3001`.
 
 Pour exécuter la version compilée : `npm run build`, puis `npm start` et ouvrir `http://127.0.0.1:3001`.
 
+## Landing page
+
+La page `/` présente la plateforme, les usages, les fournisseurs IA et les conditions du pilote. L’espace de travail reste accessible à `/app`, y compris après rechargement. La landing page ne charge aucune donnée de dossier et n’appelle pas l’API. Elle comprend un menu mobile, des onglets accessibles au clavier, une FAQ et les thèmes clair/sombre selon les préférences du système.
+
+Les captures du produit sont générées avec `node scripts/capture-landing.mjs` lorsque le serveur de développement est lancé. Ce script intercepte toutes les requêtes API et utilise un espace vide, sans lire ni publier les données locales. Les références visuelles et la provenance des assets sont décrites dans `docs/design/landing.md`.
+
 ## Essayer
 
-1. Dans **Sources juridiques**, faire une recherche Openlegi. Aucune clé IA n’est nécessaire.
-2. Dans **Paramètres → Connexions IA**, choisir OpenAI, Anthropic ou Mistral ; ajouter une clé personnelle ou de l’espace local ; utiliser **Tester et lister les modèles**, puis sélectionner un modèle de texte compatible avec les appels d’outils.
+1. Créer un compte à `/app` (individuel ou cabinet). Dans **Paramètres → Données & Openlegi**, ajouter sa propre connexion MCP (URL et token, ou fichier JSON), puis **Tester et enregistrer**. Dans **Sources juridiques**, lancer une recherche avec l’accès de cet espace. Aucune clé IA n’est nécessaire.
+2. Dans **Paramètres → Connexions IA**, choisir OpenAI, Anthropic ou Mistral ; ajouter une clé de votre espace personnel ou du cabinet ; utiliser **Tester et lister les modèles**, puis sélectionner un modèle de texte compatible avec les appels d’outils.
 3. Ouvrir **Modèles juridiques**, choisir un modèle, renseigner la fiche et sélectionner les pièces. Les six outils libres restent disponibles.
 4. Choisir un premier projet direct ou un plan à valider, puis **Préparer avec l’IA** et envoyer la demande depuis l’assistant. En mode guidé, utiliser le bouton de validation après la proposition du plan. **Créer une trame Word** ouvre une structure à compléter sans consommer d’API IA.
 5. Ouvrir une réponse dans l’éditeur Euro-Office, modifier, **Enregistrer**, exporter en `.docx` ou en PDF.
@@ -32,13 +38,26 @@ Pour exécuter la version compilée : `npm run build`, puis `npm start` et ouvri
 - Dossiers, pièces extraites, conversations conservées et documents dans une base SQLite locale. Les travaux du dossier se recherchent par titre/type et se filtrent entre documents et analyses/recherches.
 - Citations de pièces au format `[nom du fichier, p. 2]` cliquables vers la page ou le bloc extrait. Les réponses nouvelles conservent les identifiants des pièces ; les références inconnues, ambiguës ou supprimées sont signalées. Les liens localisent le texte, sans certifier l’interprétation du modèle.
 - Historique des documents accessible dans la barre de l’éditeur : aperçu du texte, téléchargement Word d’une version et restauration avec confirmation. Une restauration crée une nouvelle version, conserve les précédentes et garde le dossier actuel. Les versions Word enregistrées préservent le DOCX natif. Les documents antérieurs à cette fonctionnalité commencent leur historique au prochain enregistrement, avec archivage de l’état précédent. Les modifications non enregistrées ne sont pas des versions.
-- Connexion réelle au MCP Openlegi par Streamable HTTP, avec repli SSE ; recherche directe et appels d’outils par l’IA. Sources Légifrance consultables, étapes de recherche visibles et limite de six cycles d’outils par demande.
+- Connexion au MCP Openlegi, saisie ou importée en JSON, chiffrée par espace et révocable depuis les paramètres. Streamable HTTP avec repli SSE ; recherche directe et appels d’outils par l’IA. Sources Légifrance consultables, étapes de recherche visibles et limite de six cycles d’outils par demande.
 - Adaptateurs OpenAI Responses (`store: false`), Anthropic Messages, Mistral Chat Completions. Erreurs et réponses interrompues signalées.
-- Clés IA personnelles en mémoire serveur, session par cookie HttpOnly/SameSite ; expiration après quatre heures d’inactivité. Clés de l’espace local en mémoire jusqu’à l’arrêt du serveur. Aucun secret n’est stocké dans localStorage. Le fournisseur et le nom du modèle peuvent y être conservés.
+- Comptes individuels et cabinets, invitations par lien, rôles administrateur/éditeur/lecteur. Clés IA et connexion Openlegi propres à chaque espace, chiffrées côté serveur. Aucun secret dans localStorage ; seuls le fournisseur et le nom du modèle peuvent y être conservés.
 - Sessions temporaires : pas de sauvegarde de la conversation ni des nouveaux imports. L’éditeur peut explicitement enregistrer un document issu d’une session temporaire.
 - Import PDF, DOCX, TXT, Markdown. Extraction des PDF page par page ; OCR local français/anglais des pages sans texte. 20 Mo et 150 pages maximum par fichier, import séquentiel.
 - Éditeur Euro-Office intégré en français : mise en page Word, tableaux, commentaires, suivi des modifications, export DOCX/PDF. Assistant sur une sélection ou le document, avec insertion explicite à la fin. Les anciens brouillons HTML sont convertis à l’ouverture ; les fichiers DOCX sont ensuite conservés dans leur format natif.
 - Interface adaptée aux ordinateurs et mobiles, polices hébergées localement.
+
+## Comptes et cabinets
+
+- À `/app`, créer un compte individuel ou un cabinet. Chaque compte possède aussi un espace personnel privé. Le premier compte reprend les anciennes données du pilote dans cet espace personnel ; une sauvegarde SQLite est créée avant la migration, dans `.data/before-accounts-*.sqlite`.
+- **Paramètres → Compte & équipe** : changer d’espace, créer un cabinet, modifier son mot de passe ou se déconnecter. Enregistrer le document avant de changer d’espace.
+- L’administrateur crée une invitation pour une adresse e-mail et un rôle, puis copie le lien. Le destinataire l’ouvre dans un autre profil de navigateur, crée son compte ou se connecte et accepte. Le lien expire après 7 jours et ne s’utilise qu’une fois ; il peut être révoqué.
+- L’administrateur gère les membres et les connexions. L’éditeur crée et modifie les travaux accessibles. Le lecteur consulte et exporte sans modifier. Le dernier administrateur ne peut pas être retiré ou rétrogradé.
+- Un dossier privé reste visible par son créateur ; un dossier partagé est accessible aux membres du cabinet. Les pièces, documents, versions et conversations héritent du dossier. Sans dossier, un travail reste privé à son créateur. Les administrateurs n’accèdent pas automatiquement aux dossiers privés des autres membres.
+- Les mots de passe sont hachés avec scrypt et un sel aléatoire. Les sessions utilisent un cookie HttpOnly/SameSite et expirent après 4 h d’inactivité ou au redémarrage. La déconnexion, le changement de mot de passe, la révocation et les changements de rôle invalident les accès concernés, y compris les capacités Euro-Office. Une page ouverte vérifie périodiquement son identité.
+- Le serveur choisit les accès IA/Openlegi selon l’espace de la session : clés personnelles dans l’espace individuel, clés du cabinet pour tous ses membres. Aucune clé personnelle de repli dans un cabinet, aucun secret transmis aux membres.
+- Sauvegarder **ensemble** la base SQLite et `.data/credentials.key` (permissions 0600). La clé locale de chiffrement doit rester privée et être conservée pour restaurer les connexions. Ne jamais versionner `.data/`. Perdre cette clé rend les accès enregistrés illisibles. Ce chiffrement ne protège pas contre un accès complet à la machine hôte.
+
+Les tests automatisés couvrent plusieurs comptes/rôles, les invitations, les accès par identifiant direct, les exports, la révocation d’Euro-Office, le changement de mot de passe et la persistance chiffrée après redémarrage. Les fournisseurs IA et MCP y sont simulés.
 
 ## Euro-Office
 
@@ -60,13 +79,22 @@ Documentation : [installation officielle Euro-Office](https://euro-office.github
 
 ## Openlegi
 
-Copier `.env.example` vers `.env`, puis définir `OPENLEGI_URL` et éventuellement `OPENLEGI_TOKEN`. Ces fichiers sont ignorés par Git.
+Un compte individuel fournit **sa propre connexion** ; dans un cabinet, **un administrateur configure la connexion commune** dans **Paramètres → Données & Openlegi** :
 
-Si la connexion est déjà configurée dans Codex sur cette machine, `node scripts/setup-openlegi.mjs` copie uniquement la configuration Openlegi dans `.data/openlegi.json`, sans afficher les identifiants. Ce fichier privé est ignoré par Git ; il peut contenir un secret MCP, distinct des clés IA temporaires.
+1. Saisir l’URL du serveur MCP et, si nécessaire, le token personnel. Le champ token utilise une authentification Bearer ; pour d’autres en-têtes, importer une configuration JSON.
+2. Ou importer un fichier JSON contenant `{ "url": "https://votre-serveur.example/mcp", "headers": { "Authorization": "Bearer VOTRE_TOKEN" } }`. Les enveloppes `mcpServers` et `mcp_servers`, ainsi que `http_headers`, sont également acceptées. Le fichier doit identifier une seule connexion Openlegi. Les commandes locales et variables d’environnement ne sont pas exécutées ni résolues.
+3. Cliquer sur **Tester et enregistrer**. La connexion n’est adoptée qu’après une initialisation réussie et la découverte d’outils compatibles. Une configuration invalide conserve la connexion précédente.
+4. Utiliser **Vérifier la connexion** ou **Supprimer ma connexion** pour gérer cet accès.
+
+L’URL et les en-têtes sont chiffrés dans SQLite avec AES-256-GCM, comme les clés IA. Ils ne sont jamais renvoyés par l’API de statut ni ajoutés aux requêtes IA. Les champs sont vidés après validation. La connexion appartient à l’espace actif et reste configurée après déconnexion ou redémarrage. Les membres d’un cabinet utilisent sa connexion ; leurs accès personnels ne servent jamais de repli. Seuls les administrateurs peuvent remplacer ou supprimer les accès du cabinet.
+
+HTTPS est requis, sauf pour un serveur sur la boucle locale. Les redirections HTTP sont refusées et les adresses d’échange SSE doivent rester sur l’origine configurée. Aucun accès Openlegi n’est fourni automatiquement. Les anciennes variables `OPENLEGI_URL` / `OPENLEGI_TOKEN` et le fichier privé `.data/openlegi.json` **ne sont plus lus** ; les éventuels fichiers locaux existants sont laissés intacts. L’ancien script de copie automatique de la configuration Codex est supprimé.
+
+L’absence de connexion dans l’espace actif désactive la recherche directe. Les autres demandes IA restent possibles sans outils Openlegi ; l’assistant reçoit alors une instruction explicite de ne pas présenter les références comme vérifiées via Openlegi.
 
 ## Données et limites du pilote
 
-Ce pilote est **mono-utilisateur, sans authentification**, limité à la boucle locale et ne doit pas être exposé sur Internet. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Les données SQLite ne sont pas chiffrées au repos ; leur dossier utilise des permissions locales restrictives. Le chiffrement disque relève de la machine hôte.
+Ce pilote dispose de comptes authentifiés et d’espaces isolés, mais reste limité à la boucle locale. Les essais se font avec plusieurs profils de navigateur sur la même installation. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Les documents SQLite ne sont pas chiffrés au repos ; les clés IA et identifiants Openlegi le sont. Le dossier de données utilise des permissions locales restrictives. Le chiffrement disque relève de la machine hôte.
 
 Les pièces importées sont traitées en mémoire puis abandonnées : seul le texte extrait et ses métadonnées sont conservés. Les documents rédigés et explicitement enregistrés dans Euro-Office sont, eux, conservés en DOCX dans SQLite avec un aperçu HTML. Garder les originaux ailleurs. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; les PDF contenant à la fois du texte et des images ne bénéficient pas d’une reconnaissance complète des images. Les caches OCR ne contiennent que les modèles de langue.
 
@@ -74,14 +102,18 @@ L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-del
 
 Les demandes, l’historique de conversation et les extraits sélectionnés sont transmis au fournisseur IA choisi ; les requêtes juridiques sont transmises à Openlegi. Le mode temporaire concerne la conservation par Peritumia, sans promesse sur la politique de conservation des fournisseurs. Le processus peut encore attendre une réponse distante après une annulation côté navigateur ; aucune nouvelle étape n’est lancée après détection de la déconnexion.
 
-L’hébergement français, l’authentification, l’isolation entre organisations, les invitations et permissions administrateur/éditeur/lecteur, le coffre de clés d’équipe, la collaboration simultanée et la facturation Stripe **ne sont pas activés**. Les écrans Équipe et Abonnement présentent explicitement cette limite. Les tarifs n’ont pas été inventés et aucun paiement n’est possible dans le pilote.
+L’hébergement français, HTTPS pour l’accès distant, la récupération de mot de passe par e-mail, la vérification des adresses e-mail et la collaboration simultanée restent à préparer. Les invitations sont des liens à transmettre manuellement, sans envoi d’e-mail. La publication open source et l’auto-hébergement sont suivis dans `ROADMAP.md`.
+
+## Isolation et audit des accès
+
+SQLite ne dispose pas de RLS native dans cette application : les politiques sont appliquées côté serveur. Le [rapport d’audit](docs/security/access-control.md) décrit les droits, les corrections, les tests et les limites. Le serveur de développement refuse désormais l’accès direct aux données privées, y compris via les imports Vite.
 
 ## Vérification
 
 ```sh
 npm run build
 npm test
-# Avec npm run dev déjà lancé :
+# Les tests démarrent leur propre API et interface, ports 3411 / 5175 :
 npm run test:e2e
 ```
 
@@ -89,9 +121,9 @@ Les tests des parcours métier couvrent les fiches invalides, le choix et l’or
 
 Les tests unitaires incluent un vrai PDF numérique et un vrai PDF scanné traité par OCR, la sélection partielle de contexte et les formats d’appels d’outils des trois fournisseurs (réponses simulées, sans consommation API).
 
-Un test d’intégration démarre une API isolée et vérifie le cycle complet de conversation, la conservation normale, l’absence de conservation temporaire et l’absence de clé sur disque. Le fournisseur y est explicitement simulé. Les tests navigateur vérifient les dossiers, imports, la saisie dans le véritable serveur Euro-Office, l’assistance sur le document et une sélection, l’insertion d’une réponse simulée, les téléchargements DOCX/PDF, la persistance après rechargement, la reprise après navigation, le mobile et les protections d’origine. Euro-Office doit être démarré pour ces tests. Ils créent et suppriment leurs propres données.
+Un test d’intégration démarre une API isolée et vérifie le cycle complet de conversation, la conservation normale, l’absence de conservation temporaire et l’absence de clé en clair sur disque. Le fournisseur y est explicitement simulé. Les tests navigateur vérifient les dossiers, imports, la saisie dans le véritable serveur Euro-Office, l’assistance sur le document et une sélection, l’insertion d’une réponse simulée, les téléchargements DOCX/PDF, la persistance après rechargement, la reprise après navigation, le mobile et les protections d’origine. Euro-Office doit être démarré pour ces tests. Ils utilisent une base temporaire et leurs propres comptes, sans modifier les données de votre installation.
 
-La recherche Openlegi a été testée en direct sur cette machine. La génération IA réelle reste à tester avec les clés de l’utilisateur. Playwright utilise Chrome sur macOS ; définir `PLAYWRIGHT_CHROME` ou installer Chromium et adapter la configuration sur un autre système.
+Les connexions personnelles Openlegi sont testées avec un serveur MCP simulé : isolation de deux comptes, import, remplacement, recherche et appels IA, suppression, annulation, erreurs et absence de reprise de la configuration globale. Aucun token réel n’est utilisé par ces tests. La génération IA réelle reste à tester avec les clés de l’utilisateur. Playwright utilise Chrome sur macOS ; définir `PLAYWRIGHT_CHROME` ou installer Chromium et adapter la configuration sur un autre système.
 
 ## Structure
 

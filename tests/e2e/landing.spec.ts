@@ -1,0 +1,162 @@
+import { test, expect } from "@playwright/test";
+
+test("Landing : présentation sans données privées, onglets et accès au pilote", async ({
+  page,
+}) => {
+  const errors: string[] = [];
+  const apiRequests: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  page.on("request", (request) => {
+    if (new URL(request.url()).pathname.startsWith("/api/"))
+      apiRequests.push(request.url());
+  });
+  await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "Votre expertise,une nouvelle dimension.",
+  );
+  await page.evaluate(() => document.fonts.ready);
+  for (const width of [320, 390, 768, 1024, 1440]) {
+    await page.setViewportSize({ width, height: width < 768 ? 844 : 900 });
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await expect(page.locator(".lp-hero-aside .lp-button")).toBeInViewport();
+  }
+  await page.screenshot({
+    path: "test-results/landing-light-desktop.png",
+    fullPage: true,
+  });
+  await page.getByRole("link", { name: "La plateforme", exact: true }).click();
+  await expect(
+    page.getByRole("heading", { name: "Tout le fil de votre travail." }),
+  ).toBeInViewport();
+  await page.getByRole("tab", { name: "Analyser", exact: true }).click();
+  await expect(page.getByRole("tabpanel")).toContainText(
+    "Faites parler vos pièces.",
+  );
+  await page
+    .getByRole("tab", { name: "Analyser", exact: true })
+    .press("ArrowRight");
+  await expect(
+    page.getByRole("tab", { name: "Rédiger", exact: true }),
+  ).toBeFocused();
+  await expect(page.getByRole("tabpanel")).toContainText(
+    "Du premier plan à l’acte.",
+  );
+  await page.getByRole("tab", { name: "Rédiger", exact: true }).press("Home");
+  await expect(
+    page.getByRole("tab", { name: "Rechercher", exact: true }),
+  ).toHaveAttribute("aria-selected", "true");
+  await page
+    .getByText("Comment sont traités les documents ?", { exact: true })
+    .click();
+  await expect(page.locator("details[open]")).toContainText(
+    "Euro-Office conserve toutefois son propre cache",
+  );
+  expect(apiRequests).toEqual([]);
+  expect(errors).toEqual([]);
+  await page
+    .locator(".lp-start")
+    .getByRole("link", { name: "Ouvrir l’application" })
+    .click();
+  await expect(page).toHaveURL(/\/app$/);
+  await expect(page.getByRole("heading", { name: "Bienvenue" })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "Bienvenue" })).toBeVisible();
+});
+
+test("Landing mobile : menu, retour, thèmes et images sans débordement", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("/");
+  await expect(
+    page.getByRole("navigation", { name: "Navigation du site" }),
+  ).toBeHidden();
+  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  await expect(
+    page.getByRole("navigation", { name: "Navigation du site" }),
+  ).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(
+    page.getByRole("button", { name: "Ouvrir le menu" }),
+  ).toBeFocused();
+  await expect(
+    page.getByRole("navigation", { name: "Navigation du site" }),
+  ).toBeHidden();
+  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  await page
+    .getByRole("link", { name: "Questions fréquentes", exact: true })
+    .click();
+  await expect(
+    page.getByRole("navigation", { name: "Navigation du site" }),
+  ).toBeHidden();
+  await expect(
+    page.getByRole("heading", { name: "Quelques précisions." }),
+  ).toBeInViewport();
+  await page
+    .getByText("Puis-je utiliser Peritumia dès maintenant ?", { exact: true })
+    .click();
+  await expect(page.locator("details[open]")).toContainText(
+    "pilote local, en mode test",
+  );
+  await page.goto("/");
+  await page.evaluate(() => document.fonts.ready);
+  await page.screenshot({
+    path: "test-results/landing-light-mobile.png",
+    fullPage: true,
+  });
+  const light = await page
+    .locator(".lp")
+    .evaluate((el) => getComputedStyle(el).backgroundColor);
+  await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+  expect(
+    await page
+      .locator(".lp")
+      .evaluate((el) => getComputedStyle(el).backgroundColor),
+  ).not.toBe(light);
+  await page.screenshot({
+    path: "test-results/landing-dark-mobile.png",
+    fullPage: true,
+  });
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.screenshot({
+    path: "test-results/landing-dark-desktop.png",
+    fullPage: true,
+  });
+  await page.locator(".lp-tour-image").scrollIntoViewIfNeeded();
+  await expect
+    .poll(() =>
+      page
+        .locator(".lp img")
+        .evaluateAll((imgs) =>
+          imgs.every(
+            (image) =>
+              (image as HTMLImageElement).complete &&
+              (image as HTMLImageElement).naturalWidth > 0,
+          ),
+        ),
+    )
+    .toBe(true);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  await page
+    .getByRole("navigation")
+    .getByRole("link", { name: "Ouvrir l’application" })
+    .click();
+  await expect(page).toHaveURL(/\/app$/);
+  await expect(page.getByRole("heading", { name: "Bienvenue" })).toBeVisible();
+  await page.goBack();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(
+    "une nouvelle dimension.",
+  );
+});

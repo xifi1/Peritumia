@@ -1,3 +1,4 @@
+import { currentAccess } from "./access";
 import { randomUUID, createHash } from "node:crypto";
 import type { Draft, DraftVersion } from "../src/types";
 import { DatabaseSync } from "node:sqlite";
@@ -6,7 +7,7 @@ import { resolve } from "node:path";
 export const dataDir = resolve(process.env.DATA_DIR || ".data");
 mkdirSync(dataDir, { recursive: true, mode: 0o700 });
 chmodSync(dataDir, 0o700);
-const db = new DatabaseSync(resolve(dataDir, "peritumia.sqlite"));
+export const db = new DatabaseSync(resolve(dataDir, "peritumia.sqlite"));
 chmodSync(resolve(dataDir, "peritumia.sqlite"), 0o600);
 db.exec(
   "PRAGMA foreign_keys=ON; CREATE TABLE IF NOT EXISTS records (kind TEXT NOT NULL, id TEXT PRIMARY KEY, data TEXT NOT NULL)",
@@ -14,34 +15,147 @@ db.exec(
 db.exec(
   "CREATE INDEX IF NOT EXISTS draft_versions_document ON records(json_extract(data, '$.draftId')) WHERE kind='draftVersions'",
 );
-export function list<T>(kind: string): T[] {
+// Preserve the local pilot before introducing ownership; its rows stay inaccessible
+// until the first account claims them into its personal workspace.
+if (
+  !(db.prepare("PRAGMA table_info(records)").all() as any[]).some(
+    (c) => c.name === "workspace_id",
+  )
+) {
+  if (Number(db.prepare("SELECT count(*) AS n FROM records").get()!.n)) {
+    const backup = resolve(dataDir, `before-accounts-${Date.now()}.sqlite`);
+    db.exec(`VACUUM INTO '${backup.replaceAll("'", "''")}'`);
+    chmodSync(backup, 0o600);
+  }
+  db.exec(
+    "ALTER TABLE records ADD COLUMN workspace_id TEXT; ALTER TABLE records ADD COLUMN owner_id TEXT; CREATE INDEX IF NOT EXISTS records_workspace ON records(workspace_id,kind)",
+  );
+}
+const recordKinds = new Set([
+  "matters",
+  "pieces",
+  "drafts",
+  "conversations",
+  "office",
+  "draftVersions",
+]);
+function requireKind(kind: string) {
+  if (!recordKinds.has(kind))
+    throw Object.assign(new Error("Type de ressource non autorisé."), {
+      status: 400,
+    });
+}
+function row(kind: string, id: string) {
+  const access = currentAccess();
+  requireKind(kind);
   return db
-    .prepare("SELECT data FROM records WHERE kind = ? ORDER BY rowid DESC")
-    .all(kind)
-    .map((r) => JSON.parse(String(r.data)));
+    .prepare(
+      "SELECT id,data,owner_id,workspace_id FROM records WHERE workspace_id=? AND kind=? AND id=?",
+    )
+    .get(access.workspaceId, kind, id);
+}
+function visible(kind: string, record: ReturnType<typeof row>): boolean {
+  const access = currentAccess();
+  if (!record || record.workspace_id !== access.workspaceId) return false;
+  const data = JSON.parse(String(record.data));
+  if (kind === "matters")
+    return data.visibility === "team" || record.owner_id === access.userId;
+  if (kind === "office")
+    return visible(
+      "drafts",
+      row("drafts", String(record.id).replace(/^office:/, "")),
+    );
+  if (kind === "draftVersions")
+    return visible("drafts", row("drafts", data.draftId));
+  if (data.matterId) return visible("matters", row("matters", data.matterId));
+  return record.owner_id === access.userId;
+}
+export function list<T>(kind: string): T[] {
+  const access = currentAccess();
+  requireKind(kind);
+  return db
+    .prepare(
+      "SELECT id,data,owner_id,workspace_id FROM records WHERE kind=? AND workspace_id=? ORDER BY rowid DESC",
+    )
+    .all(kind, access.workspaceId)
+    .filter((r) => visible(kind, r))
+    .map((r) => ({ ...JSON.parse(String(r.data)), ownerId: r.owner_id }));
 }
 export function get<T>(kind: string, id: string): T | undefined {
-  const r = db
-    .prepare("SELECT data FROM records WHERE kind = ? AND id = ?")
+  const r = row(kind, id);
+  return visible(kind, r)
+    ? { ...JSON.parse(String(r!.data)), ownerId: r!.owner_id }
+    : undefined;
+}
+export function recordExists(kind: string, id: string) {
+  currentAccess();
+  requireKind(kind);
+  // A boolean existence check prevents a caller from claiming a foreign UUID as a new draft.
+  return !!db
+    .prepare("SELECT 1 FROM records WHERE kind=? AND id=?")
     .get(kind, id);
-  return r ? JSON.parse(String(r.data)) : undefined;
 }
 export function put(kind: string, data: { id: string }) {
+  const access = currentAccess(true);
+  requireKind(kind);
+  const old = db
+    .prepare(
+      "SELECT id,kind,data,owner_id,workspace_id FROM records WHERE id=?",
+    )
+    .get(data.id);
+  if (old && (old.kind !== kind || !visible(kind, old)))
+    throw Object.assign(new Error("Élément introuvable."), { status: 404 });
+  const target = (data as any).matterId;
+  if (target && !get("matters", target))
+    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+  if (kind === "draftVersions" || kind === "office") {
+    const parentId =
+      kind === "office"
+        ? data.id.replace(/^office:/, "")
+        : (data as any).draftId;
+    const parent =
+      typeof parentId === "string" ? get<Draft>("drafts", parentId) : undefined;
+    if (!parent)
+      throw Object.assign(new Error("Document introuvable."), { status: 404 });
+    if (
+      kind === "office" &&
+      (data.id !== `office:${parent.id}` || target !== parent.matterId)
+    )
+      throw Object.assign(new Error("Document incohérent."), { status: 400 });
+    if (
+      kind === "draftVersions" &&
+      ((data as any).draft?.id !== parent.id ||
+        (old && JSON.parse(String(old.data)).draftId !== parent.id))
+    )
+      throw Object.assign(new Error("Version incohérente."), { status: 400 });
+  }
+  const owner = old?.owner_id || access.userId;
   db.prepare(
-    "INSERT INTO records (kind,id,data) VALUES (?,?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data WHERE records.kind=excluded.kind",
-  ).run(kind, data.id, JSON.stringify(data));
+    "INSERT INTO records(kind,id,data,workspace_id,owner_id) VALUES(?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data WHERE records.workspace_id=excluded.workspace_id AND records.kind=excluded.kind",
+  ).run(
+    kind,
+    data.id,
+    JSON.stringify({ ...data, ownerId: owner }),
+    access.workspaceId,
+    owner,
+  );
   return data;
 }
 export function remove(kind: string, id: string) {
-  if (kind === "drafts")
+  const access = currentAccess(true);
+  if (!get(kind, id))
+    throw Object.assign(new Error("Élément introuvable."), { status: 404 });
+  if (kind === "drafts") {
     db.prepare(
-      "DELETE FROM records WHERE kind='draftVersions' AND json_extract(data, '$.draftId')=?",
-    ).run(id);
-  if (kind === "drafts")
-    db.prepare("DELETE FROM records WHERE kind='office' AND id=?").run(
-      `office:${id}`,
-    );
-  db.prepare("DELETE FROM records WHERE kind=? AND id=?").run(kind, id);
+      "DELETE FROM records WHERE workspace_id=? AND kind='draftVersions' AND json_extract(data, '$.draftId')=?",
+    ).run(access.workspaceId, id);
+    db.prepare(
+      "DELETE FROM records WHERE workspace_id=? AND kind='office' AND id=?",
+    ).run(access.workspaceId, `office:${id}`);
+  }
+  db.prepare(
+    "DELETE FROM records WHERE workspace_id=? AND kind=? AND id=?",
+  ).run(access.workspaceId, kind, id);
 }
 type StoredVersion = DraftVersion & {
   draft: Draft;
@@ -49,14 +163,15 @@ type StoredVersion = DraftVersion & {
   fingerprint: string;
 };
 export function draftVersions(draftId: string): DraftVersion[] {
+  if (!get("drafts", draftId)) return [];
   return db
     .prepare(
       `SELECT id, json_extract(data, '$.number') AS number,
     json_extract(data, '$.createdAt') AS createdAt, json_extract(data, '$.title') AS title,
     json_extract(data, '$.restoredFrom') AS restoredFrom FROM records
-    WHERE kind='draftVersions' AND json_extract(data, '$.draftId')=? ORDER BY rowid DESC`,
+    WHERE workspace_id=? AND kind='draftVersions' AND json_extract(data, '$.draftId')=? ORDER BY rowid DESC`,
     )
-    .all(draftId)
+    .all(currentAccess().workspaceId, draftId)
     .map((row) => ({
       id: String(row.id),
       draftId,
@@ -107,7 +222,8 @@ function writeDraft(draft: Draft, base64?: string, restoredFrom?: string) {
       base64,
       matterId: draft.matterId,
     } as { id: string });
-  else remove("office", `office:${draft.id}`);
+  else if (get("office", `office:${draft.id}`))
+    remove("office", `office:${draft.id}`);
   snapshot(draft, base64, restoredFrom);
 }
 export function saveDraft(draft: Draft, buffer?: Buffer) {
@@ -156,15 +272,18 @@ export function restoreDraftVersion(
   }
 }
 export function deleteMatter(id: string) {
+  const access = currentAccess(true);
+  if (!get("matters", id))
+    throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
   db.exec("BEGIN");
   try {
     db.prepare(
-      "DELETE FROM records WHERE kind='draftVersions' AND json_extract(data, '$.draftId') IN (SELECT id FROM records WHERE kind='drafts' AND json_extract(data, '$.matterId')=?)",
-    ).run(id);
+      "DELETE FROM records WHERE workspace_id=? AND kind='draftVersions' AND json_extract(data, '$.draftId') IN (SELECT id FROM records WHERE kind='drafts' AND workspace_id=? AND json_extract(data, '$.matterId')=?)",
+    ).run(access.workspaceId, access.workspaceId, id);
     for (const kind of ["pieces", "drafts", "conversations", "office"])
       db.prepare(
-        "DELETE FROM records WHERE kind=? AND json_extract(data, '$.matterId')=?",
-      ).run(kind, id);
+        "DELETE FROM records WHERE workspace_id=? AND kind=? AND json_extract(data, '$.matterId')=?",
+      ).run(access.workspaceId, kind, id);
     remove("matters", id);
     db.exec("COMMIT");
   } catch (e) {

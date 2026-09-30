@@ -1,3 +1,7 @@
+import "./styles.css";
+import AccountSettings from "./AccountSettings";
+import type { Identity } from "./types";
+import OpenlegiSettings from "./OpenlegiSettings";
 import PieceViewer from "./PieceViewer";
 import DocumentHistory from "./DocumentHistory";
 import MatterWorkList from "./MatterWorkList";
@@ -41,7 +45,6 @@ import {
   LockSimple,
   Users,
   Key,
-  CreditCard,
   CheckCircle,
   WarningCircle,
   Trash,
@@ -157,7 +160,17 @@ const getPreference = (key: string, fallback: string) => {
     return fallback;
   }
 };
-export default function App() {
+export default function App({
+  identity,
+  onIdentityChange,
+  onLogout,
+}: {
+  identity: Identity;
+  onIdentityChange: (v: Identity) => void;
+  onLogout: () => Promise<void>;
+}) {
+  const readOnly = identity.workspace.role === "reader";
+  const canManage = identity.workspace.role === "admin";
   const [page, setPage] = useState<Page>("home");
   const [state, setState] = useState<State>(empty);
   const [status, setStatus] = useState<Status>();
@@ -176,7 +189,7 @@ export default function App() {
     getPreference("pt.provider", "openai") as Provider,
   );
   const [model, setModel] = useState(getPreference("pt.model.openai", ""));
-  const [scope, setScope] = useState<"personal" | "team">("personal");
+  const scope = identity.workspace.kind === "team" ? "team" : "personal";
   const [busy, setBusy] = useState("");
   const [uploading, setUploading] = useState(false);
   const [notice, setNotice] = useState("");
@@ -227,9 +240,6 @@ export default function App() {
   }
   useEffect(() => {
     Promise.all([refresh(), refreshStatus()]).catch((e) => setError(e.message));
-    api("/openlegi/connect", {})
-      .then(() => refreshStatus())
-      .catch(() => {});
     return () => abort.current?.abort();
   }, []);
   useEffect(() => {
@@ -257,11 +267,23 @@ export default function App() {
     } catch {}
   }, [provider]);
   function navigate(p: Page) {
+    if (readOnly && (p === "assistant" || p === "templates")) {
+      setNotice(
+        "Votre rôle permet la consultation des dossiers et documents partagés.",
+      );
+      return;
+    }
     setPage(p);
     setMobile(false);
     setError("");
   }
   function newSession(t = tasks[0], mid = "") {
+    if (readOnly) {
+      setNotice(
+        "Votre rôle permet la consultation des dossiers et documents partagés.",
+      );
+      return;
+    }
     if (busy) {
       setNotice("Terminez ou arrêtez la demande en cours.");
       return;
@@ -339,7 +361,7 @@ export default function App() {
     fresh = false,
     override?: WorkflowRun,
   ) {
-    if (!text.trim() || busy) return;
+    if (readOnly || !text.trim() || busy) return;
     if (!status?.keys[provider]?.[scope] || !model) {
       setNotice(
         "Ajoutez votre clé API et choisissez un modèle pour commencer.",
@@ -437,7 +459,7 @@ export default function App() {
     fileInput.current?.click();
   }
   async function handleUpload(files: FileList | null) {
-    if (!files?.length) return;
+    if (readOnly || !files?.length) return;
     setUploading(true);
     setError("");
     const target = { ...uploadTarget.current };
@@ -463,6 +485,10 @@ export default function App() {
     mid = "",
     temporaryDraft = temporary,
   ) {
+    if (readOnly) {
+      setNotice("Votre rôle ne permet pas de créer un document.");
+      return false;
+    }
     if (
       dirty &&
       !window.confirm(
@@ -564,7 +590,7 @@ export default function App() {
       await api("/keys", { provider, key: keyInput, scope });
       setKeyInput("");
       await refreshStatus();
-      setNotice("Clé conservée uniquement en mémoire pour cette session.");
+      setNotice("Clé enregistrée et chiffrée pour cet espace.");
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -588,7 +614,7 @@ export default function App() {
   }
   async function searchSources(e: FormEvent) {
     e.preventDefault();
-    if (!sourceQuery.trim()) return;
+    if (!sourceQuery.trim() || !status?.openlegi.configured) return;
     setSearching(true);
     setError("");
     try {
@@ -604,6 +630,7 @@ export default function App() {
       setError((e as Error).message);
     } finally {
       setSearching(false);
+      await refreshStatus().catch(() => {});
     }
   }
   const currentMatter = state.matters.find((m) => m.id === selectedMatter);
@@ -634,6 +661,7 @@ export default function App() {
         >
           <textarea
             aria-label="Votre demande juridique"
+            disabled={readOnly}
             placeholder={
               home
                 ? "Posez votre question juridique ou décrivez votre besoin…"
@@ -677,7 +705,7 @@ export default function App() {
                 title="Joindre des pièces"
                 aria-label="Joindre des pièces"
                 className="icon-button"
-                disabled={uploading || !!busy}
+                disabled={readOnly || uploading || !!busy}
                 onClick={() => importFiles(matterId, temporary, true)}
               >
                 <Paperclip size={21} />
@@ -721,7 +749,7 @@ export default function App() {
                 <button
                   className="send-button"
                   aria-label="Envoyer la demande"
-                  disabled={!prompt.trim() || uploading}
+                  disabled={readOnly || !prompt.trim() || uploading}
                 >
                   <ArrowUp size={21} />
                 </button>
@@ -762,14 +790,22 @@ export default function App() {
         <div className="workspace-label">
           <span className="workspace-avatar">P</span>
           <div>
-            Espace personnel<small>Environnement de test</small>
+            {identity.workspace.name}
+            <small>
+              {scope === "team" ? "Cabinet" : "Individuel"} ·{" "}
+              {readOnly
+                ? "Lecture seule"
+                : canManage
+                  ? "Administrateur"
+                  : "Éditeur"}
+            </small>
           </div>
         </div>
         <button
           className="new-work"
           aria-label="Nouveau travail"
           title="Nouveau travail"
-          disabled={!!busy}
+          disabled={readOnly || !!busy}
           onClick={() => newSession()}
         >
           <Plus size={18} />
@@ -835,13 +871,21 @@ export default function App() {
             <GearSix size={19} />
             <span className="nav-text">Paramètres</span>
           </button>
-          <div className="profile">
+          <button
+            className="profile account-profile"
+            aria-label="Mon compte"
+            onClick={() => {
+              setSettingsTab("team");
+              navigate("settings");
+            }}
+          >
             <div className="profile-avatar">P</div>
             <div>
-              Mon espace<small>Version de test locale</small>
+              {identity.user.name}
+              <small>{identity.user.email}</small>
             </div>
             <span className="test-badge">TEST</span>
-          </div>
+          </button>
         </div>
       </aside>
       <main
@@ -878,6 +922,12 @@ export default function App() {
             </span>
           </div>
         </header>
+        {readOnly && (
+          <div className="read-only-notice">
+            Lecture seule · Vous pouvez consulter et exporter les documents
+            partagés du cabinet.
+          </div>
+        )}
         {notice && (
           <div className="toast" role="status">
             <CheckCircle size={19} />
@@ -1024,6 +1074,7 @@ export default function App() {
                     </div>
                     <button
                       aria-label="Créer mon premier dossier"
+                      disabled={readOnly}
                       onClick={() => setModal("matter")}
                     >
                       <Plus size={19} />
@@ -1051,7 +1102,9 @@ export default function App() {
                 <small>
                   {status?.openlegi.connected
                     ? `${status.openlegi.tools} outils Openlegi disponibles`
-                    : "Connexion Openlegi à vérifier"}
+                    : status?.openlegi.configured
+                      ? "Connexion Openlegi à vérifier"
+                      : "Ajoutez votre connexion Openlegi"}
                 </small>
               </section>
             </div>
@@ -1347,6 +1400,7 @@ export default function App() {
               </div>
               <button
                 className="primary"
+                disabled={readOnly}
                 onClick={() =>
                   currentMatter
                     ? newSession(tasks[0], currentMatter.id)
@@ -1383,6 +1437,7 @@ export default function App() {
                     action={
                       <button
                         className="primary"
+                        disabled={readOnly}
                         onClick={() => setModal("matter")}
                       >
                         <Plus size={16} />
@@ -1453,13 +1508,12 @@ export default function App() {
                     <LockSimple size={16} />
                     {currentMatter.visibility === "private"
                       ? "Privé"
-                      : "Partage équipe prévu"}
+                      : "Partagé avec le cabinet"}
                   </span>
-                  <span>
-                    Stockage local · accès mono-utilisateur pour ce pilote
-                  </span>
+                  <span>Accès limité aux membres autorisés de cet espace</span>
                   <button
                     className="danger-text"
+                    disabled={readOnly}
                     onClick={() =>
                       setDeleting({
                         kind: "matters",
@@ -1476,7 +1530,7 @@ export default function App() {
                   <h2>Pièces du dossier</h2>
                   <button
                     className="secondary"
-                    disabled={uploading}
+                    disabled={readOnly || uploading}
                     onClick={() => importFiles(currentMatter.id, false, false)}
                   >
                     <Paperclip size={16} />
@@ -1501,6 +1555,7 @@ export default function App() {
                         <button
                           className="icon-button"
                           aria-label={`Supprimer ${p.name}`}
+                          disabled={readOnly}
                           onClick={() =>
                             setDeleting({
                               kind: "pieces",
@@ -1524,7 +1579,7 @@ export default function App() {
                       </p>
                       <button
                         className="text-button"
-                        disabled={uploading}
+                        disabled={readOnly || uploading}
                         onClick={() =>
                           importFiles(currentMatter.id, false, false)
                         }
@@ -1562,7 +1617,11 @@ export default function App() {
                 <h1>Mes documents</h1>
                 <p>Rédigez, affinez et exportez vos projets.</p>
               </div>
-              <button className="primary" onClick={() => void createDraft()}>
+              <button
+                className="primary"
+                disabled={readOnly}
+                onClick={() => void createDraft()}
+              >
                 <Plus size={17} />
                 Nouveau document
               </button>
@@ -1612,6 +1671,7 @@ export default function App() {
                       <button
                         className="icon-button"
                         aria-label={`Supprimer ${d.title}`}
+                        disabled={readOnly}
                         onClick={() =>
                           setDeleting({
                             kind: "drafts",
@@ -1633,6 +1693,7 @@ export default function App() {
                 action={
                   <button
                     className="primary"
+                    disabled={readOnly}
                     onClick={() => void createDraft()}
                   >
                     <PenNib size={17} />
@@ -1657,6 +1718,7 @@ export default function App() {
             </div>
             <Suspense fallback={<Busy text="Ouverture de l’éditeur…" />}>
               <Editor
+                readOnly={readOnly}
                 key={`${draft.id}:${editorRevision}`}
                 onHistory={() => setHistoryDraft(draft)}
                 historyAvailable={state.drafts.some((d) => d.id === draft.id)}
@@ -1692,9 +1754,31 @@ export default function App() {
                 <span />
                 {status?.openlegi.connected
                   ? "Openlegi connecté"
-                  : "Connexion à vérifier"}
+                  : status?.openlegi.configured
+                    ? "Connexion à vérifier"
+                    : "Connexion personnelle requise"}
               </span>
             </div>
+            {!status?.openlegi.configured && (
+              <div className="sources-connection-prompt">
+                <div>
+                  <h2>Connectez votre compte Openlegi</h2>
+                  <p>
+                    Chaque utilisateur ajoute sa propre connexion MCP. Aucun
+                    accès partagé n’est fourni par Peritumia.
+                  </p>
+                </div>
+                <button
+                  className="primary"
+                  onClick={() => {
+                    setSettingsTab("data");
+                    navigate("settings");
+                  }}
+                >
+                  Configurer Openlegi
+                </button>
+              </div>
+            )}
             <form className="source-search" onSubmit={searchSources}>
               <div className="source-filters">
                 <label>
@@ -1746,7 +1830,11 @@ export default function App() {
                 />
                 <button
                   className="primary"
-                  disabled={searching || !sourceQuery.trim()}
+                  disabled={
+                    searching ||
+                    !sourceQuery.trim() ||
+                    !status?.openlegi.configured
+                  }
                 >
                   Rechercher
                   <ArrowRight size={16} />
@@ -1796,8 +1884,7 @@ export default function App() {
               {[
                 { id: "ai", name: "Connexions IA", icon: Key },
                 { id: "data", name: "Données & Openlegi", icon: ShieldCheck },
-                { id: "team", name: "Équipe", icon: Users },
-                { id: "billing", name: "Abonnement", icon: CreditCard },
+                { id: "team", name: "Compte & équipe", icon: Users },
               ].map((t) => (
                 <button
                   key={t.id}
@@ -1814,9 +1901,9 @@ export default function App() {
                 <div className="settings-intro">
                   <h2>Votre IA, sans intermédiaire.</h2>
                   <p>
-                    Les demandes sont envoyées au fournisseur choisi avec votre
-                    propre clé API. La consommation est facturée par ce
-                    fournisseur.
+                    Les demandes sont envoyées au fournisseur choisi avec la clé
+                    de votre espace personnel ou celle de votre cabinet. La
+                    consommation est facturée par ce fournisseur.
                   </p>
                 </div>
                 <div className="provider-grid">
@@ -1849,49 +1936,47 @@ export default function App() {
                 </div>
                 <section className="settings-panel">
                   <h3>Connexion {names[provider]}</h3>
-                  <div className="form-grid">
-                    <label>
-                      Utiliser une clé
-                      <select
-                        value={scope}
-                        onChange={(e) =>
-                          setScope(e.target.value as "personal" | "team")
-                        }
-                      >
-                        <option value="personal">Personnelle</option>
-                        <option value="team">De l’espace de test</option>
-                      </select>
-                    </label>
-                    <label>
-                      Clé API
-                      <input
-                        autoComplete="off"
-                        type="password"
-                        placeholder={
-                          keyConfigured
-                            ? "Une clé est configurée · saisir pour remplacer"
-                            : "Saisissez votre clé API"
-                        }
-                        value={keyInput}
-                        onChange={(e) => setKeyInput(e.target.value)}
-                      />
-                    </label>
-                  </div>
-                  <p className="field-help">
-                    <LockSimple size={14} />
-                    La clé reste en mémoire serveur. Elle n’est ni enregistrée
-                    dans le navigateur, ni écrite sur disque. La clé personnelle
-                    expire après 4 h d’inactivité ; les clés de l’espace
-                    disparaissent à l’arrêt du serveur.
+                  <p>
+                    {scope === "team"
+                      ? "Connexion partagée avec tous les membres du cabinet."
+                      : "Connexion propre à votre espace personnel."}
                   </p>
+                  {canManage ? (
+                    <>
+                      <label>
+                        Clé API
+                        <input
+                          autoComplete="off"
+                          type="password"
+                          placeholder={
+                            keyConfigured
+                              ? "Une clé est configurée · saisir pour remplacer"
+                              : "Saisissez votre clé API"
+                          }
+                          value={keyInput}
+                          onChange={(e) => setKeyInput(e.target.value)}
+                        />
+                      </label>
+                      <p className="field-help">
+                        <LockSimple size={14} /> La clé est chiffrée sur le
+                        serveur. Elle n’est jamais renvoyée au navigateur.
+                      </p>
+                    </>
+                  ) : (
+                    <p className="field-help">
+                      Les accès sont gérés par l’administrateur du cabinet.
+                    </p>
+                  )}
                   <div className="button-row">
-                    <button
-                      className="primary"
-                      disabled={!keyInput.trim() || settingsBusy}
-                      onClick={() => void saveKey()}
-                    >
-                      Enregistrer pour la session
-                    </button>
+                    {canManage && (
+                      <button
+                        className="primary"
+                        disabled={!keyInput.trim() || settingsBusy}
+                        onClick={() => void saveKey()}
+                      >
+                        Enregistrer la clé
+                      </button>
+                    )}
                     <button
                       className="secondary"
                       disabled={!keyConfigured || settingsBusy}
@@ -1899,11 +1984,11 @@ export default function App() {
                     >
                       Tester et lister les modèles
                     </button>
-                    {keyConfigured && (
+                    {canManage && keyConfigured && (
                       <button
                         className="danger-text"
                         onClick={() => {
-                          api("/keys", { provider, scope, key: "" })
+                          api("/keys", { provider, key: "" })
                             .then(() => refreshStatus())
                             .catch((e) => setError(e.message));
                         }}
@@ -1950,42 +2035,17 @@ export default function App() {
             )}
             {settingsTab === "data" && (
               <>
-                <section className="settings-panel">
-                  <h2>Openlegi</h2>
-                  <p>
-                    Le serveur MCP fournit les sources juridiques utilisées pour
-                    la recherche et les réponses de l’assistant.
-                  </p>
-                  <div className="connection-row">
-                    <BookOpen size={27} />
-                    <div>
-                      <strong>
-                        {status?.openlegi.connected
-                          ? "Connexion établie"
-                          : status?.openlegi.configured
-                            ? "Configuration détectée"
-                            : "À configurer"}
-                      </strong>
-                      <small>
-                        {status?.openlegi.tools || 0} outils disponibles
-                      </small>
-                    </div>
-                    <button
-                      className="secondary"
-                      onClick={() => {
-                        setSettingsBusy(true);
-                        api("/openlegi/connect", {})
-                          .then(() => refreshStatus())
-                          .then(() => setNotice("Connexion Openlegi vérifiée."))
-                          .catch((e) => setError(e.message))
-                          .finally(() => setSettingsBusy(false));
-                      }}
-                      disabled={settingsBusy}
-                    >
-                      Vérifier la connexion
-                    </button>
-                  </div>
-                </section>
+                <OpenlegiSettings
+                  canManage={canManage}
+                  team={scope === "team"}
+                  status={status?.openlegi}
+                  onChange={(openlegi) => {
+                    setStatus((current) =>
+                      current ? { ...current, openlegi } : current,
+                    );
+                    setSourceResult(undefined);
+                  }}
+                />
                 <section className="settings-panel">
                   <h2>Conservation et confidentialité</h2>
                   <div className="data-facts">
@@ -1993,8 +2053,8 @@ export default function App() {
                       <Buildings size={23} />
                       <strong>Sur cette machine</strong>
                       <p>
-                        Le pilote est local. L’hébergement en France sera mis en
-                        place avant l’ouverture du service.
+                        Le pilote fonctionne sur votre machine. Vous choisissez
+                        l’infrastructure de votre installation.
                       </p>
                     </div>
                     <div>
@@ -2026,73 +2086,11 @@ export default function App() {
               </>
             )}
             {settingsTab === "team" && (
-              <section className="settings-panel">
-                <span className="planned-badge">PROCHAINE ÉTAPE</span>
-                <h2>Un espace pour votre équipe</h2>
-                <p>
-                  Ce pilote fonctionne avec un utilisateur local. Les
-                  invitations, l’authentification et les droits d’accès seront
-                  activés avant les essais à plusieurs.
-                </p>
-                <div className="role-list">
-                  {[
-                    [
-                      "Administrateur",
-                      "Gère les membres, les connexions et la facturation.",
-                    ],
-                    [
-                      "Éditeur",
-                      "Travaille sur les dossiers auxquels il a accès.",
-                    ],
-                    [
-                      "Lecteur",
-                      "Consulte les dossiers partagés sans les modifier.",
-                    ],
-                  ].map(([r, d]) => (
-                    <div key={r}>
-                      <Users size={19} />
-                      <strong>{r}</strong>
-                      <p>{d}</p>
-                    </div>
-                  ))}
-                </div>
-                <p className="field-help">
-                  Le choix « équipe » d’un dossier prépare son organisation ; il
-                  n’active pas de partage réseau dans cette version.
-                </p>
-              </section>
-            )}
-            {settingsTab === "billing" && (
-              <section className="settings-panel">
-                <span className="planned-badge">
-                  MODE TEST · AUCUN PAIEMENT
-                </span>
-                <h2>Une offre adaptée à votre pratique</h2>
-                <p>
-                  La facturation Stripe sera activée après définition des tarifs
-                  et connexion d’un compte de test.
-                </p>
-                <div className="plan-grid">
-                  <div>
-                    <span>INDÉPENDANT</span>
-                    <h3>Une pratique individuelle</h3>
-                    <p>Un utilisateur, ses dossiers et ses connexions IA.</p>
-                    <strong>Tarif à définir</strong>
-                  </div>
-                  <div>
-                    <span>CABINET & ENTREPRISE</span>
-                    <h3>Un espace collectif</h3>
-                    <p>
-                      Des utilisateurs inclus et des sièges supplémentaires.
-                    </p>
-                    <strong>Tarif à définir</strong>
-                  </div>
-                </div>
-                <p className="field-help">
-                  La consommation des API d’IA reste facturée directement par
-                  OpenAI, Anthropic ou Mistral.
-                </p>
-              </section>
+              <AccountSettings
+                identity={identity}
+                onIdentityChange={onIdentityChange}
+                onLogout={onLogout}
+              />
             )}
           </div>
         )}
@@ -2145,7 +2143,9 @@ export default function App() {
                 Organisation prévue
                 <select name="visibility">
                   <option value="private">Privé</option>
-                  <option value="team">Équipe (à venir)</option>
+                  {scope === "team" && (
+                    <option value="team">Partagé avec le cabinet</option>
+                  )}
                 </select>
               </label>
             </div>
@@ -2206,7 +2206,7 @@ export default function App() {
             )}
             <button
               className="secondary"
-              disabled={uploading}
+              disabled={readOnly || uploading}
               onClick={() => importFiles(matterId, temporary, true)}
             >
               <Paperclip size={16} />
@@ -2230,6 +2230,7 @@ export default function App() {
       )}
       {historyDraft && (
         <DocumentHistory
+          readOnly={readOnly}
           draft={historyDraft}
           dirty={dirty && draft?.id === historyDraft.id}
           onClose={() => setHistoryDraft(undefined)}

@@ -1,124 +1,3 @@
-/* Peritumia — editorial legal workspace.
-   Harvey references from Mobbin: near-black navigation, neutral work surfaces,
-   expressive serif headings and compact, typographic product controls. */
-:root {
-  font-family: "DM Sans", Arial, sans-serif;
-  color: #232321;
-  background: #faf9f6;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  font-size: 14px;
-  --ink: #232321;
-  --muted: #73736c;
-  --line: #e1dfd8;
-  --line-strong: #c9c6bc;
-  --surface: #faf9f6;
-  --paper: #fff;
-  --soft: #f1f0eb;
-  --sidebar: #191918;
-  --sidebar-width: 238px;
-  --serif: "Libre Caslon Display", Georgia, serif;
-  --radius: 5px;
-}
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-}
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
-button,
-input,
-textarea,
-select,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
-button {
-  border: 0;
-  background: none;
-  cursor: pointer;
-  color: inherit;
-  transition:
-    background-color 140ms,
-    border-color 140ms,
-    color 140ms;
-}
-button:disabled {
-  cursor: not-allowed;
-  opacity: 0.45;
-}
-button:focus-visible,
-a:focus-visible {
-  outline: 2px solid #8b7854;
-  outline-offset: 4px;
-}
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible {
-  outline: 2px solid #8b7854;
-  outline-offset: 2px;
-}
-a {
-  color: inherit;
-  text-underline-offset: 3px;
-}
-input,
-select,
-textarea {
-  color: var(--ink);
-  border: 1px solid var(--line);
-  background: var(--paper);
-  border-radius: var(--radius);
-  padding: 11px 13px;
-  min-width: 0;
-}
-input::placeholder,
-textarea::placeholder {
-  color: #8a8982;
-  opacity: 1;
-}
-textarea {
-  resize: vertical;
-}
-h1,
-h2,
-h3,
-p {
-  margin: 0;
-}
-h1 {
-  font: 400 46px/1.08 var(--serif);
-  letter-spacing: -0.9px;
-}
-h2 {
-  font-size: 19px;
-  font-weight: 500;
-  letter-spacing: -0.35px;
-}
-h3 {
-  font-size: 15px;
-  font-weight: 500;
-}
-p {
-  line-height: 1.65;
-}
-small {
-  font-size: 11px;
-}
-svg {
-  flex-shrink: 0;
-}
-::selection {
-  background: #e0dacb;
-  color: #1b1b19;
-}
 .grow {
   flex: 1;
 }
@@ -1880,43 +1759,6 @@ label select {
   border-radius: 3px;
   margin-bottom: 20px;
 }
-.plan-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
-  border: 1px solid #e0d1b4;
-  margin-top: 28px;
-  border-radius: 4px;
-  overflow: hidden;
-}
-.plan-grid > div {
-  padding: 29px;
-  background: #f8f3e9;
-}
-.plan-grid > div + div {
-  border-left: 1px solid #e0d1b4;
-}
-.plan-grid span {
-  font-size: 9px;
-  letter-spacing: 0.9px;
-  color: #a08458;
-}
-.plan-grid h3 {
-  font: 27px/1.2 var(--serif);
-  margin: 17px 0;
-  color: #806039;
-}
-.plan-grid p {
-  font-size: 12px;
-  color: #99805a;
-}
-.plan-grid strong {
-  display: block;
-  font-size: 12px;
-  font-weight: 400;
-  margin-top: 27px;
-  color: #a5906b;
-}
 
 /* Writing desk */
 .editor-page {
@@ -2341,7 +2183,6 @@ label select {
 .writing-assistant > p,
 .data-facts p,
 .role-list p,
-.plan-grid p,
 .modal-form > p,
 .piece-view pre {
   color: #777066;
@@ -2360,7 +2201,6 @@ label select {
 .writing-assistant h3,
 .data-facts strong,
 .role-list strong,
-.plan-grid h3,
 .modal > header h2,
 .empty h3 {
   color: #38342d;
@@ -2411,12 +2251,9 @@ label select {
   color: #7d7260;
 }
 .connection-row,
-.plan-grid > div,
 .writing-assistant {
   background: #f5f2eb;
 }
-.plan-grid,
-.plan-grid > div + div,
 .connection-row,
 .writing-assistant {
   border-color: #dfd7c9;
@@ -2638,12 +2475,6 @@ label select {
   }
   .role-list p {
     width: 100%;
-  }
-  .plan-grid > div {
-    padding: 23px;
-  }
-  .plan-grid h3 {
-    font-size: 24px;
   }
   .document-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3174,19 +3005,6 @@ label select {
   }
   .connection-row .secondary {
     font-size: 11px;
-  }
-  .plan-grid {
-    grid-template-columns: 1fr;
-  }
-  .plan-grid > div + div {
-    border-left: 0;
-    border-top: 1px solid #dfd7c9;
-  }
-  .plan-grid > div {
-    padding: 25px;
-  }
-  .plan-grid h3 {
-    font-size: 28px;
   }
   .assistant-page {
     padding: 25px 19px 0;
@@ -4307,4 +4125,26 @@ label select {
     width: 100%;
     margin-left: 32px;
   }
+}
+
+/* Personal Openlegi connection: secrets never prefilled from the server. */
+.openlegi-settings fieldset { border: 0; padding: 0; margin: 22px 0; min-width: 0; display: grid; gap: 18px; }
+.openlegi-settings legend { font-weight: 500; margin-bottom: 20px; }
+.openlegi-settings label:not(.openlegi-import-button) { display: grid; gap: 8px; font-size: 13px; }
+.openlegi-settings input { width: 100%; }
+.openlegi-form-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.openlegi-import-button { position: relative; cursor: pointer; overflow: hidden; }
+.openlegi-import-button input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.openlegi-import-button:focus-within { outline: 2px solid #8b7854; outline-offset: 3px; }
+.openlegi-import-ready { background: var(--soft); padding: 18px; border-radius: var(--radius); }
+.openlegi-import-ready p { margin: 10px 0 16px; font-size: 13px; }
+.openlegi-form-error { margin: 18px 0 !important; color: #923c2b !important; overflow-wrap: anywhere; }
+.openlegi-form-notice { margin: 18px 0 !important; color: #3c633d !important; }
+.openlegi-settings > .field-help { margin-top: 22px; }
+.sources-connection-prompt { margin: 25px 0; padding: 24px; background: var(--soft); border: 1px solid var(--line); display: flex; gap: 25px; align-items: center; justify-content: space-between; }
+.sources-connection-prompt p { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.sources-connection-prompt .primary { flex-shrink: 0; }
+@media (max-width: 767px) {
+  .sources-connection-prompt { align-items: flex-start; flex-direction: column; padding: 18px; }
+  .openlegi-form-actions { align-items: stretch; flex-direction: column; }
 }

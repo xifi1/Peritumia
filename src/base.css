@@ -1,0 +1,121 @@
+/* Peritumia — editorial legal workspace.
+   Harvey references from Mobbin: near-black navigation, neutral work surfaces,
+   expressive serif headings and compact, typographic product controls. */
+:root {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #232321;
+  background: #faf9f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-size: 14px;
+  --ink: #232321;
+  --muted: #73736c;
+  --line: #e1dfd8;
+  --line-strong: #c9c6bc;
+  --surface: #faf9f6;
+  --paper: #fff;
+  --soft: #f1f0eb;
+  --sidebar: #191918;
+  --sidebar-width: 238px;
+  --serif: "Libre Caslon Display", Georgia, serif;
+  --radius: 5px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button,
+input,
+textarea,
+select,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+  transition:
+    background-color 140ms,
+    border-color 140ms,
+    color 140ms;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #8b7854;
+  outline-offset: 4px;
+}
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #8b7854;
+  outline-offset: 2px;
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+input,
+select,
+textarea {
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 11px 13px;
+  min-width: 0;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #8a8982;
+  opacity: 1;
+}
+textarea {
+  resize: vertical;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font: 400 46px/1.08 var(--serif);
+  letter-spacing: -0.9px;
+}
+h2 {
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: -0.35px;
+}
+h3 {
+  font-size: 15px;
+  font-weight: 500;
+}
+p {
+  line-height: 1.65;
+}
+small {
+  font-size: 11px;
+}
+svg {
+  flex-shrink: 0;
+}
+::selection {
+  background: #e0dacb;
+  color: #1b1b19;
+}

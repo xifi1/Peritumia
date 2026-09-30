@@ -1,4 +1,5 @@
 import express from "express";
+import { currentAccess, runWithAccess, type Access } from "./access";
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { randomUUID, randomBytes } from "node:crypto";
@@ -19,6 +20,7 @@ import {
 import mammoth from "mammoth";
 import {
   dataDir,
+  recordExists,
   get,
   put,
   saveOfficeDraft,
@@ -43,6 +45,10 @@ const draftSchema = z.object({
   updatedAt: z.string(),
 });
 type OfficeSession = {
+  access: Access;
+  mapKey: string;
+  readOnly: boolean;
+  head?: string;
   id: string;
   draftId: string;
   key: string;
@@ -61,7 +67,7 @@ setInterval(() => {
   for (const [id, s] of sessions)
     if (s.expires < Date.now()) {
       sessions.delete(id);
-      if (latest.get(s.draftId) === id) latest.delete(s.draftId);
+      if (latest.get(s.mapKey) === id) latest.delete(s.mapKey);
     }
 }, 60000).unref();
 const failure = (text: string, status = 400) =>
@@ -78,10 +84,27 @@ function session(id: string) {
   const s = sessions.get(id);
   if (!s || s.expires < Date.now())
     throw failure("La session Euro-Office a expiré. Rouvrez le document.", 410);
+  if (!s.access.validate()) {
+    sessions.delete(id);
+    throw failure("Vos droits sur cette session ont changé.", 410);
+  }
   s.expires = Date.now() + 4 * 3600000;
   return s;
 }
 
+function ownedSession(id: string, write = false) {
+  const access = currentAccess(write),
+    s = session(id);
+  if (
+    s.access.sessionId !== access.sessionId ||
+    s.access.workspaceId !== access.workspaceId
+  )
+    throw failure("Session introuvable.", 404);
+  if (write && s.readOnly) throw failure("Document en lecture seule.", 403);
+  if (!s.temporary && !get("drafts", s.draftId))
+    throw failure("Document introuvable.", 404);
+  return s;
+}
 // Existing drafts contain basic HTML. Convert it once; subsequent editing preserves the original DOCX binary.
 export async function htmlToWord(html: string) {
   const dom = parseDocument(html);
@@ -186,7 +209,7 @@ export async function htmlToWord(html: string) {
 }
 
 // URLs returned by the editor are untrusted input. Only its own cache is downloadable, without redirects.
-export function officeDownloadUrl(value: string, base: string) {
+export function officeDownloadUrl(value: string, base: string, key: string) {
   const u = new URL(value);
   const b = new URL(base);
   if (
@@ -196,11 +219,28 @@ export function officeDownloadUrl(value: string, base: string) {
     !u.pathname.startsWith("/cache/files/")
   )
     throw failure("Adresse de document Euro-Office non autorisée.");
+  const path = decodeURIComponent(u.pathname);
+  const folder = path.match(/^\/cache\/files\/(?:data\/)?([^/]+)\//)?.[1];
+  if (
+    !folder ||
+    !new RegExp(`^${key}(?:_[0-9]+)?$`).test(folder) ||
+    /%2f|%5c|%25/i.test(u.pathname) ||
+    path.includes("\\") ||
+    path.split("/").some((part) => part === "." || part === "..")
+  )
+    throw failure(
+      "Ce fichier n’appartient pas à cette session Euro-Office.",
+      403,
+    );
   return u;
 }
-async function download(value: string, format: "docx" | "pdf" = "docx") {
+async function download(
+  s: OfficeSession,
+  value: string,
+  format: "docx" | "pdf" = "docx",
+) {
   const c = configured();
-  const url = officeDownloadUrl(value, c.url);
+  const url = officeDownloadUrl(value, c.url, s.key);
   const response = await fetch(url, {
     redirect: "error",
     signal: AbortSignal.timeout(30000),
@@ -224,16 +264,26 @@ async function download(value: string, format: "docx" | "pdf" = "docx") {
   return buffer;
 }
 async function persist(s: OfficeSession, draft: Draft, buffer: Buffer) {
+  currentAccess(true);
+  if (s.readOnly || !s.access.validate())
+    throw failure("Enregistrement non autorisé.", 403);
   if (draft.id !== s.draftId) throw failure("Document incohérent.");
   if (draft.matterId && !get("matters", draft.matterId))
     throw failure("Dossier introuvable.", 404);
   if (!s.temporary && !get("drafts", s.draftId))
     throw failure("Ce document a été supprimé.", 410);
   const { value: html } = await mammoth.convertToHtml({ buffer });
-  if (sessions.get(s.id) !== s || latest.get(s.draftId) !== s.id)
+  if (sessions.get(s.id) !== s || latest.get(s.mapKey) !== s.id)
     throw failure("Cette session a été remplacée. Rouvrez le document.", 410);
+  currentAccess(true);
+  if (draftVersions(s.draftId)[0]?.id !== s.head)
+    throw failure(
+      "Ce document a été enregistré par une autre session. Rouvrez-le avant de poursuivre.",
+      409,
+    );
   const saved = { ...draft, html, updatedAt: new Date().toISOString() };
   saveOfficeDraft(saved, buffer);
+  s.head = draftVersions(saved.id)[0]?.id;
   s.buffer = buffer;
   s.temporary = false;
   s.revision++;
@@ -255,14 +305,15 @@ officeApi.get("/status", async (_req, res) => {
   res.json({ configured: !!cfg, ready, url: cfg?.url });
 });
 officeApi.post("/sessions", async (req, res) => {
+  const access = currentAccess();
   const c = configured();
   const { draft, origin } = z
     .object({ draft: draftSchema, origin: z.string().url() })
     .parse(req.body);
   if (
     ![
-      "http://127.0.0.1:5173",
-      "http://localhost:5173",
+      `http://127.0.0.1:${process.env.WEB_PORT || 5173}`,
+      `http://localhost:${process.env.WEB_PORT || 5173}`,
       `http://127.0.0.1:${process.env.PORT || 3001}`,
       `http://localhost:${process.env.PORT || 3001}`,
     ].includes(origin)
@@ -284,19 +335,40 @@ officeApi.post("/sessions", async (req, res) => {
     );
   }
   const stored = get<Draft>("drafts", draft.id);
-  let s = sessions.get(latest.get(draft.id) || "");
-  if (!s || s.closed || s.expires < Date.now()) {
-    let pending = creating.get(draft.id);
+  if (!stored && recordExists("drafts", draft.id))
+    throw failure("Document introuvable.", 404);
+  if (!stored) currentAccess(true);
+  if (draft.matterId && !get("matters", draft.matterId))
+    throw failure("Dossier introuvable.", 404);
+  const mapKey = `${access.sessionId}:${draft.id}`;
+  let s = sessions.get(latest.get(mapKey) || "");
+  if (
+    !s ||
+    !s.access.validate() ||
+    s.closed ||
+    s.expires < Date.now() ||
+    s.head !== draftVersions(draft.id)[0]?.id
+  ) {
+    let pending = creating.get(mapKey);
     if (!pending) {
       pending = (async () => {
         const epoch = epochs.get(draft.id) ?? 0;
+        const head = draftVersions(draft.id)[0]?.id;
         const binary = get<{ base64: string }>("office", `office:${draft.id}`);
         const buffer = binary
           ? Buffer.from(binary.base64, "base64")
           : await htmlToWord(stored?.html || draft.html);
-        if ((epochs.get(draft.id) ?? 0) !== epoch)
+        if (
+          (epochs.get(draft.id) ?? 0) !== epoch ||
+          head !== draftVersions(draft.id)[0]?.id
+        )
           throw failure("Le document a changé. Rouvrez-le.", 409);
+        currentAccess();
         const created: OfficeSession = {
+          access,
+          mapKey,
+          readOnly: access.role === "reader",
+          head,
           id: randomUUID(),
           draftId: draft.id,
           key: randomUUID(),
@@ -308,17 +380,18 @@ officeApi.post("/sessions", async (req, res) => {
           closed: false,
         };
         sessions.set(created.id, created);
-        latest.set(draft.id, created.id);
+        latest.set(mapKey, created.id);
         return created;
       })();
-      creating.set(draft.id, pending);
+      creating.set(mapKey, pending);
     }
     try {
       s = await pending;
     } finally {
-      if (creating.get(draft.id) === pending) creating.delete(draft.id);
+      if (creating.get(mapKey) === pending) creating.delete(mapKey);
     }
   }
+  ownedSession(s.id);
   const path = `/office-bridge/${s.id}/${s.capability}`;
   const config = {
     documentType: "word",
@@ -331,20 +404,20 @@ officeApi.post("/sessions", async (req, res) => {
       title: `${draft.title}.docx`,
       url: `${c.callbackBase}${path}/document.docx`,
       permissions: {
-        edit: true,
+        edit: !s.readOnly,
         download: true,
         print: true,
-        review: true,
-        comment: true,
+        review: !s.readOnly,
+        comment: !s.readOnly,
         chat: false,
       },
     },
     editorConfig: {
-      mode: "edit",
+      mode: s.readOnly ? "view" : "edit",
       lang: "fr",
       region: "fr-FR",
       callbackUrl: `${c.callbackBase}${path}/callback`,
-      user: { id: "peritumia-local", name: "Utilisateur Peritumia" },
+      user: { id: access.userId, name: "Membre Peritumia" },
       customization: {
         forcesave: true,
         autosave: true,
@@ -377,19 +450,20 @@ officeApi.post("/sessions", async (req, res) => {
   });
 });
 officeApi.post("/sessions/:id/save", async (req, res) => {
-  const s = session(String(req.params.id));
+  const s = ownedSession(String(req.params.id), true);
   const b = z
     .object({ draft: draftSchema, url: z.string().url() })
     .parse(req.body);
-  const saved = await persist(s, b.draft, await download(b.url));
+  const saved = await persist(s, b.draft, await download(s, b.url));
   res.json(saved);
 });
 officeApi.post("/sessions/:id/export", async (req, res) => {
-  session(String(req.params.id));
+  const s = ownedSession(String(req.params.id));
   const b = z
     .object({ url: z.string().url(), format: z.enum(["docx", "pdf"]) })
     .parse(req.body);
-  const buffer = await download(b.url, b.format);
+  const buffer = await download(s, b.url, b.format);
+  ownedSession(String(req.params.id));
   res
     .type(
       b.format === "pdf"
@@ -399,7 +473,7 @@ officeApi.post("/sessions/:id/export", async (req, res) => {
     .send(buffer);
 });
 officeApi.get("/sessions/:id/state", (req, res) => {
-  const s = session(String(req.params.id));
+  const s = ownedSession(String(req.params.id));
   res.json({
     revision: s.revision,
     draft: s.temporary ? null : get("drafts", s.draftId),
@@ -407,13 +481,24 @@ officeApi.get("/sessions/:id/state", (req, res) => {
 });
 export function invalidateOffice(draftId: string) {
   epochs.set(draftId, (epochs.get(draftId) ?? 0) + 1);
-  creating.delete(draftId);
+  for (const [key] of creating)
+    if (key.endsWith(`:${draftId}`)) creating.delete(key);
   for (const [id, s] of sessions)
-    if (s.draftId === draftId) sessions.delete(id);
-  latest.delete(draftId);
+    if (s.draftId === draftId) {
+      sessions.delete(id);
+      latest.delete(s.mapKey);
+    }
 }
 officeApi.post("/drafts/:id/discard", (req, res) => {
-  invalidateOffice(z.string().uuid().parse(req.params.id));
+  const a = currentAccess(true),
+    id = z.string().uuid().parse(req.params.id);
+  if (recordExists("drafts", id) && !get("drafts", id))
+    throw failure("Document introuvable.", 404);
+  for (const [sid, s] of sessions)
+    if (s.draftId === id && s.access.sessionId === a.sessionId) {
+      sessions.delete(sid);
+      latest.delete(s.mapKey);
+    }
   res.json({ ok: true });
 });
 
@@ -447,9 +532,12 @@ officeApi.get("/drafts/:id/versions/:versionId/docx", async (req, res) => {
   const buffer = version.base64
     ? Buffer.from(version.base64, "base64")
     : await htmlToWord(version.draft.html);
+  if (!getDraftVersion(id, version.id))
+    throw failure("Version introuvable.", 404);
   res.attachment(`version-${version.number}.docx`).send(buffer);
 });
 officeApi.post("/drafts/:id/versions/:versionId/restore", (req, res) => {
+  currentAccess(true);
   const id = z.string().uuid().parse(req.params.id);
   const versionId = z.string().uuid().parse(req.params.versionId);
   const { expectedHead } = z
@@ -471,7 +559,11 @@ officeBridge.use("/:id/:capability", (req, res, next) => {
     res.setHeader("Referrer-Policy", "no-referrer");
     res.setHeader("X-Content-Type-Options", "nosniff");
     res.setHeader("Access-Control-Allow-Origin", configured().url);
-    next();
+    runWithAccess(s.access, () => {
+      if (!s.temporary && !get("drafts", s.draftId))
+        throw failure("Document introuvable.", 410);
+      next();
+    });
   } catch {
     res.sendStatus(410);
   }
@@ -498,7 +590,10 @@ officeBridge.post(
       if (data.key !== s.key || typeof data.status !== "number")
         return void res.status(403).json({ error: 1 });
       if ([2, 6].includes(data.status)) {
-        const buffer = await download(data.url);
+        currentAccess(true);
+        if (s.readOnly) throw failure("Document en lecture seule.", 403);
+        const buffer = await download(s, data.url);
+        currentAccess(true);
         // Closing an editor only updates its in-memory snapshot. Native Save (type 1) explicitly persists existing drafts.
         s.buffer = buffer;
         if (data.status === 6 && data.forcesavetype === 1 && !s.temporary) {

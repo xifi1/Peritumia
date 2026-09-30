@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures";
 import PDFDocument from "pdfkit";
 import mammoth from "mammoth";
 import { readFile } from "node:fs/promises";
@@ -95,7 +95,7 @@ test("Dossier : recherche des travaux, versions Word, restauration et citations 
       state.conversations.push(c);
       await route.fulfill({ response, json: state });
     });
-    await page.goto("/");
+    await page.goto("/app");
     const openMatter = async () => {
       await page
         .getByRole("button", { name: "Mes dossiers", exact: true })

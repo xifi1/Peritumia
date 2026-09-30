@@ -10,11 +10,13 @@ const date = (value: string) =>
   }).format(new Date(value));
 export default function DocumentHistory({
   draft,
+  readOnly = false,
   dirty,
   onClose,
   onRestored,
 }: {
   draft: Draft;
+  readOnly?: boolean;
   dirty: boolean;
   onClose: () => void;
   onRestored: (draft: Draft) => void;
@@ -232,6 +234,7 @@ export default function DocumentHistory({
           <button
             className="primary"
             disabled={
+              readOnly ||
               !!working ||
               preview?.id !== selected ||
               selected === versions[0]?.id

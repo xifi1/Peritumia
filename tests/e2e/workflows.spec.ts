@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
 
 test("Bibliothèque mobile : filtres, fiche requise et trame Word sans IA", async ({
@@ -13,7 +13,7 @@ test("Bibliothèque mobile : filtres, fiche requise et trame Word sans IA", asyn
     chatCalls++;
   });
   try {
-    await page.goto("/");
+    await page.goto("/app");
     await page
       .getByRole("button", { name: "Modèles juridiques", exact: true })
       .click();
@@ -101,7 +101,7 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
         }) + "\n",
     });
   });
-  await page.goto("/");
+  await page.goto("/app");
   await page
     .getByRole("button", { name: "Modèles juridiques", exact: true })
     .click();

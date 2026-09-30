@@ -197,3 +197,93 @@ test("Openlegi : autorisations des outils revérifiées après reconnexion", asy
     assert.equal(counts.calls, 1);
   });
 });
+
+test("Openlegi SSE : en-têtes personnels transmis sur le flux et les messages", async () => {
+  let stream: ServerResponse | undefined;
+  const seen: string[] = [];
+  const server = createServer(async (request, response) => {
+    seen.push(String(request.headers.authorization));
+    if (request.url === "/sse" && request.method === "GET") {
+      stream = response;
+      response.writeHead(200, {
+        "content-type": "text/event-stream",
+        "cache-control": "no-cache",
+        connection: "keep-alive",
+      });
+      response.write("event: endpoint\ndata: /messages\n\n");
+      return;
+    }
+    if (request.url !== "/messages" || request.method !== "POST") {
+      response.writeHead(405).end();
+      return;
+    }
+    const chunks = [];
+    for await (const chunk of request) chunks.push(chunk);
+    const msg = JSON.parse(Buffer.concat(chunks).toString());
+    response.writeHead(202).end();
+    if (msg.id === undefined) return;
+    const result =
+      msg.method === "initialize"
+        ? {
+            protocolVersion: msg.params.protocolVersion,
+            capabilities: { tools: {} },
+            serverInfo: { name: "test-sse", version: "1" },
+          }
+        : msg.method === "tools/list"
+          ? {
+              tools: [
+                { name: "rechercher_code", inputSchema: { type: "object" } },
+              ],
+            }
+          : { content: [{ type: "text", text: "Résultat SSE personnel" }] };
+    stream!.write(
+      `event: message\ndata: ${JSON.stringify({ jsonrpc: "2.0", id: msg.id, result })}\n\n`,
+    );
+  });
+  await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+  const client = createMcpConnection(
+    `http://127.0.0.1:${(server.address() as { port: number }).port}/sse`,
+    { authorization: "Bearer sse-personal-test" },
+  );
+  try {
+    assert.equal((await client.getTools()).length, 1);
+    assert.equal(
+      await client.callTool("rechercher_code", {}),
+      "Résultat SSE personnel",
+    );
+    assert.ok(seen.length >= 5);
+    assert.ok(seen.every((header) => header === "Bearer sse-personal-test"));
+  } finally {
+    await client.close();
+    server.closeAllConnections();
+    await new Promise<void>((resolve) => server.close(() => resolve()));
+  }
+});
+
+test("Openlegi : un flux SSE sans endpoint expire au lieu de bloquer l’import", async () => {
+  let opened = false;
+  const server = createServer((request, response) => {
+    if (request.method !== "GET") {
+      response.writeHead(405).end();
+      return;
+    }
+    opened = true;
+    response.writeHead(200, { "content-type": "text/event-stream" });
+    response.write(": stream deliberately missing an endpoint\n\n");
+  });
+  await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+  const client = createMcpConnection(
+    `http://127.0.0.1:${(server.address() as { port: number }).port}/sse`,
+    {},
+    { connectTimeoutMs: 100 },
+  );
+  try {
+    await assert.rejects(client.getTools(), /Connexion Openlegi impossible/);
+    assert.equal(opened, true);
+    assert.equal(client.status().connected, false);
+  } finally {
+    await client.close();
+    server.closeAllConnections();
+    await new Promise<void>((resolve) => server.close(() => resolve()));
+  }
+});

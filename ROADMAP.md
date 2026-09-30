@@ -1,12 +1,12 @@
 # Feuille de route Peritumia
 
-Cette feuille de route reprend les besoins exprimés et l’état vérifié du dépôt au 30 septembre 2026. Priorité confirmée par l’utilisateur : fonctions métier, modèles, rédaction et analyse juridique. Les lots suivants restent à planifier.
+Cette feuille de route reprend les besoins exprimés et l’état vérifié du dépôt au 30 septembre 2026. Priorité confirmée par l’utilisateur : fonctions métier, modèles, rédaction et analyse juridique. Orientation confirmée : diffusion open source et auto-hébergement, sans abonnement à Peritumia. Les lots suivants restent à planifier.
 
 ## 1. Pilote local — réalisé
 
 - [x] Interface en français, inspirée de la direction graphique Harvey.
 - [x] Six parcours de travail juridique et dossiers clients.
-- [x] Openlegi MCP : recherche et consultation des sources.
+- [x] Openlegi MCP : connexion par espace individuel ou cabinet, saisie/import JSON, recherche, suppression et stockage chiffré.
 - [x] Connexions OpenAI, Anthropic et Mistral avec les clés de l’utilisateur.
 - [x] Import de pièces, extraction et OCR local.
 - [x] Conversations conservées ou temporaires.
@@ -30,13 +30,13 @@ Les modèles sont des supports de rédaction ; les références applicables sont
 
 Objectif : permettre les essais de plusieurs utilisateurs avec une séparation effective de leurs données.
 
-- [ ] Comptes, connexion, déconnexion, expiration et révocation des sessions.
-- [ ] Espaces individuels et espaces de cabinet ; reprise des données du pilote.
-- [ ] Invitations et rôles administrateur, éditeur et lecteur.
-- [ ] Accès aux dossiers privés et aux dossiers partagés contrôlé côté serveur.
-- [ ] Isolation des pièces, conversations, documents, exports et sessions Euro-Office.
-- [ ] Clés personnelles séparées par utilisateur ; clés d’équipe séparées par espace.
-- [ ] Tests avec deux espaces et plusieurs rôles, notamment accès direct par identifiant, export et révocation.
+- [x] Comptes, connexion, déconnexion, expiration et révocation des sessions.
+- [x] Espaces individuels et espaces de cabinet ; reprise des données du pilote.
+- [x] Invitations et rôles administrateur, éditeur et lecteur.
+- [x] Accès aux dossiers privés et aux dossiers partagés contrôlé côté serveur.
+- [x] Isolation des pièces, conversations, documents, exports et sessions Euro-Office.
+- [x] Clés IA et connexion Openlegi par compte individuel ou par cabinet, administrées pour ses membres, sans repli personnel.
+- [x] Tests avec deux espaces et plusieurs rôles, notamment accès direct par identifiant, export et révocation.
 
 Critère de fin : un utilisateur ne peut ni consulter ni modifier les données d’un autre espace ; un lecteur ne peut pas modifier un dossier partagé, y compris via l’API et l’éditeur.
 
@@ -47,24 +47,26 @@ Critère de fin : un utilisateur ne peut ni consulter ni modifier les données d
 - [ ] HTTPS, gestion des secrets, sauvegarde et restauration vérifiée.
 - [ ] Politique de conservation couvrant également les caches Euro-Office.
 - [ ] Supervision et journaux sans clés API ni contenu confidentiel inutile.
+- [ ] Vérification des adresses e-mail et récupération de compte pour un service distant.
 - [ ] Essais à distance après validation de l’isolation et des accès.
 
 Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La localisation du serveur ne détermine pas à elle seule le traitement des données par les fournisseurs IA.
 
-## 5. Commercialisation — Stripe en mode test
+## 5. Préparation de la diffusion open source
 
-- [ ] Définition des offres individuel / cabinet, tarifs et règles de sièges.
-- [ ] Compte Stripe de test, souscriptions et portail client.
-- [ ] Webhooks vérifiés et traitement des événements répétés.
-- [ ] Droits d’accès liés à l’abonnement ; essais, résiliation et échecs de paiement.
-- [ ] Parcours complet vérifié sans paiement réel.
+- [ ] Confirmer la licence du projet et ajouter le fichier de licence correspondant (le manifeste déclare actuellement ISC).
+- [ ] Vérifier les licences des dépendances et les conditions de distribution d’Euro-Office ; conserver les mentions requises.
+- [ ] Documenter l’auto-hébergement, la configuration et les mises à jour.
+- [ ] Ajouter un guide de contribution et une procédure de signalement des vulnérabilités.
+- [ ] Préparer des exemples de configuration sans secrets ni données de dossiers.
+- [ ] Vérifier le contenu et l’historique du dépôt avant publication publique.
 
-Décisions à prendre : tarifs, durée d’essai et traitement des sièges supplémentaires. Les consommations IA restent facturées par le fournisseur de l’utilisateur.
+Les accès aux fournisseurs IA et aux autres services externes restent soumis à leurs propres conditions et coûts. L’auto-hébergement implique les coûts de l’infrastructure choisie.
 
-## 6. Préparation de l’ouverture commerciale
+## 6. Publication et retours de la communauté
 
 - [ ] Retour des utilisateurs pilotes et corrections prioritaires.
-- [ ] Revue des accès, des dépendances et des conditions de distribution d’Euro-Office.
-- [ ] Documentation d’exploitation, restauration et support.
-- [ ] Documents contractuels et informations de confidentialité validés.
-- [ ] Validation explicite de l’ouverture et du passage des paiements en mode réel.
+- [ ] Revue des accès et de l’isolation avant toute utilisation à plusieurs.
+- [ ] Documentation d’exploitation, sauvegarde, restauration et dépannage.
+- [ ] Informations de confidentialité et description des flux vers les services externes.
+- [ ] Première version publique documentée, notes de version et suivi des contributions.

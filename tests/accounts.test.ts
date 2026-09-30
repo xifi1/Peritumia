@@ -1,0 +1,810 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { spawn, type ChildProcess } from "node:child_process";
+import {
+  existsSync,
+  mkdtempSync,
+  rmSync,
+  readFileSync,
+  readdirSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { randomUUID } from "node:crypto";
+import { createServer } from "node:http";
+import { Document, Packer, Paragraph } from "docx";
+import { DatabaseSync } from "node:sqlite";
+import { mockOpenlegi } from "./helpers/mock-openlegi";
+const delay = (ms: number) => new Promise((r) => setTimeout(r, ms));
+test(
+  "Comptes et cabinets : isolation, invitations, rôles, connexions partagées, révocation et persistance",
+  { timeout: 45000 },
+  async () => {
+    const dir = mkdtempSync(join(tmpdir(), "peritumia-accounts-"));
+    const port = 3408,
+      base = `http://127.0.0.1:${port}`;
+    const pass = "accounts-test-password-123";
+    const clockPath = join(dir, "test-clock");
+    writeFileSync(clockPath, "0");
+    const mock = await mockOpenlegi();
+    mock.labels.set("personal-test-token", "Individuel");
+    mock.labels.set("cabinet-test-token", "Cabinet");
+    const word = await Packer.toBuffer(
+      new Document({
+        sections: [{ children: [new Paragraph("Document de test")] }],
+      }),
+    );
+    let downloads = 0;
+    const office = createServer((req, res) => {
+      if (req.url === "/healthcheck") res.end("true");
+      else {
+        downloads++;
+        res.end(word);
+      }
+    });
+    await new Promise<void>((r) => office.listen(0, "127.0.0.1", r));
+    writeFileSync(
+      join(dir, "euro-office.json"),
+      JSON.stringify({
+        url: `http://127.0.0.1:${(office.address() as any).port}`,
+        callbackBase: base,
+        jwtSecret: "account-office-test-secret",
+      }),
+    );
+    // Existing pilot data must migrate to the first user's personal space, not their cabinet.
+    const legacyId = randomUUID();
+    const seed = new DatabaseSync(join(dir, "peritumia.sqlite"));
+    seed.exec(
+      "CREATE TABLE records(kind TEXT NOT NULL,id TEXT PRIMARY KEY,data TEXT NOT NULL)",
+    );
+    seed.prepare("INSERT INTO records VALUES(?,?,?)").run(
+      "drafts",
+      legacyId,
+      JSON.stringify({
+        id: legacyId,
+        title: "Legacy confidential",
+        html: "<p>Legacy</p>",
+        matterId: "",
+        updatedAt: new Date().toISOString(),
+      }),
+    );
+    seed.close();
+    let child: ChildProcess;
+    type Client = { cookie?: string };
+    const a: Client = {},
+      b: Client = {},
+      reader: Client = {},
+      outside: Client = {};
+    async function request(
+      c: Client,
+      path: string,
+      body?: unknown,
+      method = body === undefined ? "GET" : "POST",
+    ) {
+      const response = await fetch(`${base}/api${path}`, {
+        method,
+        headers: {
+          "x-peritumia-client": "local",
+          "Content-Type": "application/json",
+          ...(c.cookie ? { Cookie: c.cookie } : {}),
+        },
+        body: body === undefined ? undefined : JSON.stringify(body),
+      });
+      const cookie = response.headers.get("set-cookie");
+      if (cookie) c.cookie = cookie.split(";")[0];
+      const text = await response.text();
+      let data: any;
+      try {
+        data = JSON.parse(text);
+      } catch {
+        data = text;
+      }
+      return { status: response.status, data, text };
+    }
+    async function start() {
+      child = spawn(
+        process.execPath,
+        [
+          "--import",
+          "tsx",
+          "--import",
+          "./tests/mock-provider.ts",
+          "--import",
+          "./tests/mock-clock.ts",
+          "--import",
+          "./tests/hold-async.ts",
+          "server/index.ts",
+        ],
+        {
+          env: {
+            ...process.env,
+            DATA_DIR: dir,
+            TEST_CLOCK: clockPath,
+            PORT: String(port),
+          },
+          stdio: "ignore",
+        },
+      );
+      for (let i = 0; i < 100; i++) {
+        try {
+          if ((await request({}, "/auth/me")).status === 401) return;
+        } catch {}
+        await delay(50);
+      }
+      throw Error("API not ready");
+    }
+    async function stop() {
+      if (child?.exitCode === null) {
+        child.kill();
+        await new Promise((r) => child.once("exit", r));
+      }
+    }
+    const signup = async (c: Client, email: string, extra = {}) => {
+      const r = await request(c, "/auth/register", {
+        name: email.split("@")[0],
+        email,
+        password: pass,
+        ...extra,
+      });
+      assert.equal(r.status, 201, r.text);
+      return r.data;
+    };
+    async function paused(kind: string) {
+      for (let i = 0; i < 200; i++) {
+        if (existsSync(join(dir, `paused-${kind}`))) return;
+        await delay(10);
+      }
+      assert.fail(`Async ${kind} not paused`);
+    }
+    const state = async (c: Client) => (await request(c, "/state")).data;
+    const switchTo = async (c: Client, id: string) => {
+      const r = await request(c, "/account/workspace", { workspaceId: id });
+      assert.equal(r.status, 200, r.text);
+      return r.data;
+    };
+    try {
+      await start();
+      assert.equal((await request({}, "/state")).status, 401);
+      assert.equal(
+        (await request({}, "/keys", { provider: "openai", key: "bad" })).status,
+        401,
+      );
+      let admin = await signup(a, "admin@example.test", {
+        kind: "team",
+        workspaceName: "Cabinet A",
+      });
+      const team = admin.workspace.id,
+        personal = admin.workspaces.find(
+          (w: any) => w.kind === "individual",
+        ).id;
+      assert.equal((await state(a)).drafts.length, 0);
+      assert.ok(readdirSync(dir).some((n) => n.startsWith("before-accounts-")));
+      await switchTo(a, personal);
+      assert.equal((await state(a)).drafts[0].id, legacyId);
+      await request(a, "/keys", {
+        provider: "openai",
+        key: "personal-test-key",
+        scope: "team",
+      });
+      assert.equal(
+        (await request(a, "/status")).data.keys.openai.personal,
+        true,
+      );
+      await request(a, "/openlegi/config", {
+        url: mock.url,
+        token: "personal-test-token",
+      });
+      await switchTo(a, team);
+      assert.equal((await request(a, "/status")).data.keys.openai.team, false);
+      assert.equal(
+        (await request(a, "/status")).data.openlegi.configured,
+        false,
+      );
+      assert.equal(
+        (await request(a, "/models", { provider: "openai", scope: "personal" }))
+          .status,
+        400,
+        "No fallback to personal key",
+      );
+      let inv = await request(a, "/account/invitations", {
+        email: "editor@example.test",
+        role: "editor",
+      });
+      assert.equal(inv.status, 201);
+      const token = inv.data.token;
+      const bob = await signup(b, "editor@example.test", { invitation: token });
+      assert.equal(bob.workspace.id, team);
+      assert.equal(
+        (await request(b, "/account/invitations/accept", { token })).status,
+        404,
+        "Single use invitation",
+      );
+      inv = await request(a, "/account/invitations", {
+        email: "reader@example.test",
+        role: "reader",
+      });
+      const viewer = await signup(reader, "reader@example.test", {
+        invitation: inv.data.token,
+      });
+      const other = await signup(outside, "outsider@example.test");
+      inv = await request(a, "/account/invitations", {
+        email: "not-you@example.test",
+        role: "editor",
+      });
+      assert.equal(
+        (
+          await request(outside, "/account/invitations/accept", {
+            token: inv.data.token,
+          })
+        ).status,
+        403,
+      );
+      await request(
+        a,
+        `/account/invitations/${inv.data.id}`,
+        undefined,
+        "DELETE",
+      );
+      assert.equal(
+        (await request({}, `/auth/invitation/${inv.data.token}`)).status,
+        404,
+      );
+      inv = await request(a, "/account/invitations", {
+        email: "expired@example.test",
+        role: "editor",
+      });
+      const direct = new DatabaseSync(join(dir, "peritumia.sqlite"));
+      direct
+        .prepare("UPDATE invitations SET expires=0 WHERE id=?")
+        .run(inv.data.id);
+      direct.close();
+      assert.equal(
+        (await request({}, `/auth/invitation/${inv.data.token}`)).status,
+        404,
+      );
+      for (const c of [b, reader]) {
+        assert.equal(
+          (
+            await request(c, "/keys", {
+              provider: "openai",
+              key: "overwritten",
+              scope: "personal",
+            })
+          ).status,
+          403,
+        );
+        assert.equal(
+          (
+            await request(c, "/openlegi/config", {
+              url: mock.url,
+              token: "personal-test-token",
+            })
+          ).status,
+          403,
+        );
+        assert.equal(
+          (await request(c, "/openlegi/config", undefined, "DELETE")).status,
+          403,
+        );
+        assert.equal(
+          (
+            await request(c, "/account/invitations", {
+              email: "x@example.test",
+              role: "admin",
+            })
+          ).status,
+          403,
+        );
+      }
+      await request(a, "/keys", {
+        provider: "openai",
+        key: "cabinet-test-key",
+      });
+      await request(a, "/openlegi/config", {
+        url: mock.url,
+        token: "cabinet-test-token",
+      });
+      for (const c of [a, b, reader]) {
+        const status = (await request(c, "/status")).data;
+        assert.equal(status.credentialScope, "team");
+        assert.equal(status.keys.openai.team, true);
+        assert.equal(status.keys.openai.personal, false);
+        assert.equal(
+          (
+            await request(c, "/models", {
+              provider: "openai",
+              scope: "personal",
+            })
+          ).data.models[0].id,
+          "test-cabinet-model",
+        );
+        assert.match(
+          (await request(c, "/openlegi/search", { query: "contrat" })).text,
+          /Cabinet/,
+        );
+        assert.ok(!JSON.stringify(status).includes("cabinet-test-token"));
+      }
+      assert.equal(
+        (await request(outside, "/status")).data.openlegi.configured,
+        false,
+      );
+      const chat = {
+        provider: "openai",
+        scope: "personal",
+        model: "personal-openlegi-test",
+        task: "Recherche",
+        guided: false,
+        matterId: "",
+        pieceIds: [],
+        temporaryPieces: [],
+        messages: [{ role: "user", content: "question" }],
+        temporary: false,
+      };
+      assert.match(
+        (await request(b, "/chat", chat)).text,
+        /Source simulée du Cabinet/,
+        "Forged personal scope still uses cabinet MCP",
+      );
+      const shared = (
+        await request(a, "/matters", {
+          title: "Partagé",
+          client: "Client",
+          area: "Civil",
+          visibility: "team",
+        })
+      ).data;
+      const privateMatter = (
+        await request(a, "/matters", {
+          title: "Privé",
+          client: "Client",
+          area: "Civil",
+          visibility: "private",
+        })
+      ).data;
+      assert.deepEqual(
+        (await state(b)).matters.map((m: any) => m.id),
+        [shared.id],
+      );
+      assert.equal((await state(outside)).matters.length, 0);
+      const draft = (
+        await request(b, "/drafts", {
+          title: "Cabinet document",
+          html: "<p>Shared text</p>",
+          matterId: shared.id,
+        })
+      ).data;
+      const loose = (
+        await request(b, "/drafts", {
+          title: "Personal work within team",
+          html: "<p>Private</p>",
+          matterId: "",
+        })
+      ).data;
+      const form = new FormData();
+      form.append("file", new Blob(["Test piece"]), "proof.txt");
+      form.append("matterId", shared.id);
+      const piece = await (
+        await fetch(`${base}/api/import`, {
+          method: "POST",
+          headers: { "x-peritumia-client": "local", Cookie: b.cookie! },
+          body: form,
+        })
+      ).json();
+      assert.ok(piece.id);
+      assert.equal((await state(reader)).drafts[0].id, draft.id);
+      assert.equal(
+        (await state(a)).drafts.some((d: any) => d.id === loose.id),
+        false,
+      );
+      assert.equal(
+        (
+          await request(b, "/drafts", {
+            title: "Forbidden",
+            html: "",
+            matterId: privateMatter.id,
+          })
+        ).status,
+        404,
+      );
+      const versions = (
+        await request(reader, `/office/drafts/${draft.id}/versions`)
+      ).data;
+      assert.equal(versions.length, 1);
+      const download = await request(
+        reader,
+        `/office/drafts/${draft.id}/versions/${versions[0].id}/docx`,
+      );
+      assert.equal(download.status, 200);
+      for (const path of [
+        `/office/drafts/${draft.id}/versions`,
+        `/office/drafts/${draft.id}/versions/${versions[0].id}`,
+        `/office/drafts/${draft.id}/versions/${versions[0].id}/docx`,
+      ])
+        assert.equal((await request(outside, path)).status, 404, path);
+      assert.equal(
+        (await request(outside, "/drafts", { ...draft, html: "hijacked" }))
+          .status,
+        404,
+      );
+      assert.equal(
+        (await request(outside, `/drafts/${draft.id}`, undefined, "DELETE"))
+          .status,
+        404,
+      );
+      assert.equal(
+        (await request(outside, `/matters/${shared.id}`, undefined, "DELETE"))
+          .status,
+        404,
+      );
+      assert.equal(
+        (await request(outside, "/chat", { ...chat, pieceIds: [piece.id] }))
+          .status,
+        404,
+      );
+      for (const [path, body, method] of [
+        ["/drafts", { ...draft, html: "forbidden" }, "POST"],
+        [
+          "/matters",
+          { title: "Forbidden", client: "Client", area: "Civil" },
+          "POST",
+        ],
+        [`/drafts/${draft.id}`, undefined, "DELETE"],
+        [`/pieces/${piece.id}`, undefined, "DELETE"],
+        [`/matters/${shared.id}`, undefined, "DELETE"],
+        [
+          `/office/drafts/${draft.id}/versions/${versions[0].id}/restore`,
+          { expectedHead: versions[0].id },
+          "POST",
+        ],
+      ] as const)
+        assert.equal(
+          (await request(reader, path, body, method)).status,
+          403,
+          path,
+        );
+      // A membership revocation during HTML-to-DOCX conversion must suppress the response.
+      writeFileSync(join(dir, "hold-docx"), "1");
+      const inFlightVersion = request(
+        reader,
+        `/office/drafts/${draft.id}/versions/${versions[0].id}/docx`,
+      );
+      await paused("docx");
+      await request(
+        a,
+        `/account/members/${viewer.user.id}`,
+        { role: "editor" },
+        "PATCH",
+      );
+      writeFileSync(join(dir, "release-docx"), "1");
+      assert.equal(
+        (await inFlightVersion).status,
+        401,
+        "Recheck permissions before returning converted document",
+      );
+      await request(
+        a,
+        `/account/members/${viewer.user.id}`,
+        { role: "reader" },
+        "PATCH",
+      );
+      const editorSession = (
+        await request(b, "/office/sessions", { draft, origin: base })
+      ).data;
+      assert.ok(editorSession.sessionId);
+      assert.equal(editorSession.config.editorConfig.mode, "edit");
+      const viewSession = (
+        await request(reader, "/office/sessions", { draft, origin: base })
+      ).data;
+      assert.equal(viewSession.config.editorConfig.mode, "view");
+      assert.equal(viewSession.config.document.permissions.edit, false);
+      assert.equal(
+        (
+          await request(
+            reader,
+            `/office/sessions/${viewSession.sessionId}/save`,
+            { draft, url: "http://example.test" },
+          )
+        ).status,
+        403,
+      );
+      assert.equal(
+        (
+          await request(
+            outside,
+            `/office/sessions/${editorSession.sessionId}/state`,
+          )
+        ).status,
+        404,
+      );
+      assert.equal(
+        (await request(outside, "/office/sessions", { draft, origin: base }))
+          .status,
+        404,
+      );
+      assert.equal(
+        (await fetch(editorSession.config.document.url)).status,
+        200,
+      );
+      const ownDraft = (
+        await request(outside, "/drafts", {
+          title: "Other space",
+          matterId: "",
+          html: "<p>Own text</p>",
+        })
+      ).data;
+      const ownOffice = (
+        await request(outside, "/office/sessions", {
+          draft: ownDraft,
+          origin: base,
+        })
+      ).data;
+      const cacheBase = `http://127.0.0.1:${(office.address() as any).port}/cache/files/data/`;
+      const before = downloads;
+      for (const suffix of [
+        editorSession.config.document.key + "_1/test.docx",
+        ownOffice.config.document.key + "X/test.docx",
+        ownOffice.config.document.key + "_1/%2f..%2fother/test.docx",
+        ownOffice.config.document.key + "_1/%252e%252e/test.docx",
+      ]) {
+        assert.equal(
+          (
+            await request(
+              outside,
+              `/office/sessions/${ownOffice.sessionId}/export`,
+              { url: cacheBase + suffix, format: "docx" },
+            )
+          ).status,
+          403,
+          "Export only the authorized session cache",
+        );
+      }
+      assert.equal(
+        (
+          await request(
+            outside,
+            `/office/sessions/${ownOffice.sessionId}/save`,
+            {
+              draft: ownDraft,
+              url:
+                cacheBase + editorSession.config.document.key + "_1/test.docx",
+            },
+          )
+        ).status,
+        403,
+      );
+      assert.equal(
+        downloads,
+        before,
+        "Foreign cache URLs rejected before network access",
+      );
+      assert.equal(
+        (
+          await request(
+            outside,
+            `/office/sessions/${ownOffice.sessionId}/export`,
+            {
+              url: cacheBase + ownOffice.config.document.key + "_1/test.docx",
+              format: "docx",
+            },
+          )
+        ).status,
+        200,
+      );
+      // Same document, distinct sessions: an old editor cannot overwrite a newer save.
+      const competing = (
+        await request(a, "/office/sessions", { draft, origin: base })
+      ).data;
+      assert.equal(
+        (
+          await request(b, `/office/sessions/${editorSession.sessionId}/save`, {
+            draft,
+            url: cacheBase + editorSession.config.document.key + "_1/test.docx",
+          })
+        ).status,
+        200,
+      );
+      assert.equal(
+        (
+          await request(a, `/office/sessions/${competing.sessionId}/save`, {
+            draft,
+            url: cacheBase + competing.config.document.key + "_1/test.docx",
+          })
+        ).status,
+        409,
+      );
+      await request(
+        a,
+        `/account/members/${bob.user.id}`,
+        { role: "reader" },
+        "PATCH",
+      );
+      await request(
+        a,
+        `/account/members/${bob.user.id}`,
+        { role: "editor" },
+        "PATCH",
+      );
+      assert.equal(
+        (await fetch(editorSession.config.document.url)).status,
+        410,
+        "Role change revokes office capability",
+      );
+      await request(
+        a,
+        `/account/members/${bob.user.id}`,
+        { role: "reader" },
+        "PATCH",
+      );
+      const downgraded = (
+        await request(b, "/office/sessions", { draft, origin: base })
+      ).data;
+      assert.equal(downgraded.config.editorConfig.mode, "view");
+      assert.notEqual(downgraded.sessionId, editorSession.sessionId);
+      await request(a, `/account/members/${bob.user.id}`, undefined, "DELETE");
+      assert.equal((await request(b, "/state")).status, 401);
+      assert.equal((await fetch(downgraded.config.document.url)).status, 410);
+      assert.equal(
+        (
+          await request(
+            a,
+            `/account/members/${admin.user.id}`,
+            { role: "reader" },
+            "PATCH",
+          )
+        ).status,
+        400,
+        "Last admin preserved",
+      );
+      assert.equal(
+        (
+          await request(
+            a,
+            `/account/members/${admin.user.id}`,
+            undefined,
+            "DELETE",
+          )
+        ).status,
+        400,
+      );
+      const second: Client = {};
+      assert.equal(
+        (
+          await request(second, "/auth/login", {
+            email: "admin@example.test",
+            password: pass,
+          })
+        ).status,
+        200,
+      );
+      const replay = { cookie: second.cookie };
+      await request(second, "/auth/logout", {});
+      assert.equal((await request(replay, "/state")).status, 401);
+      await request(second, "/auth/login", {
+        email: "admin@example.test",
+        password: pass,
+      });
+      writeFileSync(join(dir, "hold-kdf"), "1");
+      const racingLogin = request({}, "/auth/login", {
+        email: "admin@example.test",
+        password: pass,
+      });
+      await paused("kdf");
+      await request(a, "/account/password", {
+        currentPassword: pass,
+        password: pass + "-new",
+      });
+      writeFileSync(join(dir, "release-kdf"), "1");
+      assert.equal(
+        (await racingLogin).status,
+        401,
+        "Old password cannot create a new session after a password change",
+      );
+      assert.equal((await request(second, "/state")).status, 401);
+      assert.equal(
+        (
+          await request({}, "/auth/login", {
+            email: "admin@example.test",
+            password: pass,
+          })
+        ).status,
+        401,
+      );
+      // Disconnect while validation is pending must not resurrect credentials.
+      mock.holdNextList();
+      const pending = request(a, "/openlegi/config", {
+        url: mock.url,
+        token: "personal-test-token",
+      });
+      for (let i = 0; i < 100 && !mock.heldCount(); i++) await delay(10);
+      assert.ok(
+        mock.heldCount(),
+        !mock.heldCount() ? (await pending).text : "",
+      );
+      await request(a, "/openlegi/config", undefined, "DELETE");
+      mock.release();
+      assert.equal((await pending).status, 409);
+      assert.equal(
+        (await request(a, "/status")).data.openlegi.configured,
+        false,
+      );
+      await request(a, "/openlegi/config", {
+        url: mock.url,
+        token: "cabinet-test-token",
+      });
+      await stop();
+      await start();
+      assert.equal(
+        (await request(a, "/state")).status,
+        401,
+        "Restart revokes sessions",
+      );
+      assert.equal(
+        (
+          await request(a, "/auth/login", {
+            email: "admin@example.test",
+            password: pass + "-new",
+          })
+        ).status,
+        200,
+      );
+      assert.equal((await request(a, "/status")).data.keys.openai.team, true);
+      assert.match(
+        (await request(a, "/openlegi/search", { query: "contrat" })).text,
+        /Cabinet/,
+        "Encrypted MCP survives restart",
+      );
+      await switchTo(a, personal);
+      assert.equal((await state(a)).drafts[0].id, legacyId);
+      assert.match(
+        (await request(a, "/openlegi/search", { query: "contrat" })).text,
+        /Individuel/,
+      );
+      assert.equal(
+        (
+          await request(outside, "/auth/login", {
+            email: "outsider@example.test",
+            password: pass,
+          })
+        ).status,
+        200,
+      );
+      assert.equal(
+        (await request(outside, "/account/workspace", { workspaceId: team }))
+          .status,
+        404,
+      );
+      writeFileSync(clockPath, String(4 * 3600000 + 1));
+      assert.equal(
+        (await request(a, "/state")).status,
+        401,
+        "Inactivity expires session",
+      );
+      writeFileSync(clockPath, "0");
+      const sql = new DatabaseSync(join(dir, "peritumia.sqlite"));
+      const user = sql.prepare("SELECT password FROM users LIMIT 1").get();
+      assert.ok(user && !String(user.password).includes(pass));
+      sql.close();
+      for (const name of readdirSync(dir)) {
+        const bytes = readFileSync(join(dir, name));
+        for (const value of [
+          pass,
+          "personal-test-key",
+          "cabinet-test-key",
+          "personal-test-token",
+          "cabinet-test-token",
+        ])
+          assert.ok(
+            !bytes.includes(Buffer.from(value)),
+            `${name} contains plaintext credential`,
+          );
+      }
+    } finally {
+      mock.release();
+      await stop();
+      await mock.close();
+      await new Promise<void>((r) => office.close(() => r()));
+      rmSync(dir, { recursive: true, force: true });
+    }
+  },
+);

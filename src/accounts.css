@@ -1,0 +1,141 @@
+.auth-screen {
+  min-height: 100dvh;
+  background: #f8f7f3;
+  color: #292823;
+  padding: clamp(24px, 5vw, 72px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.auth-brand {
+  font:
+    46px "Libre Caslon Display",
+    serif;
+  color: inherit;
+  text-decoration: none;
+}
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  background: #fffefa;
+  border: 1px solid #dedbd1;
+  padding: clamp(24px, 4vw, 44px);
+}
+.auth-card h1 {
+  font-size: 42px;
+  margin: 14px 0;
+}
+.auth-card form,
+.account-settings form {
+  display: grid;
+  gap: 16px;
+}
+.auth-card p {
+  line-height: 1.65;
+}
+.auth-card input,
+.auth-card select {
+  width: 100%;
+}
+.auth-card button {
+  margin-top: 12px;
+}
+.auth-card .primary {
+  width: 100%;
+}
+.text-button {
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  color: inherit;
+  padding: 10px 0;
+  cursor: pointer;
+}
+.account-error {
+  color: #9a3535;
+  background: #fff1ed;
+  padding: 12px 16px;
+  border: 1px solid #eac9c0;
+}
+.account-settings {
+  display: grid;
+  gap: 24px;
+  max-width: 980px;
+}
+.account-settings .settings-panel {
+  margin: 0;
+}
+.account-settings fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+.account-settings form {
+  max-width: 650px;
+}
+.account-member {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border, #ddd9cd);
+}
+.account-member > div:first-child,
+.account-member > span:first-child {
+  flex: 1;
+  min-width: 160px;
+  overflow-wrap: anywhere;
+}
+.account-member small {
+  display: block;
+  color: var(--muted, #777);
+  margin-top: 4px;
+}
+.account-member select {
+  width: auto;
+  max-width: 100%;
+}
+.invitation-link {
+  margin: 20px 0;
+  padding: 18px;
+  background: var(--surface, #f5f3ed);
+}
+.profile.account-profile {
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  background: none;
+  border: 0;
+  color: inherit;
+}
+.workspace-label div {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.read-only-notice {
+  padding: 9px 24px;
+  background: #eeeae0;
+  font-size: 13px;
+}
+.auth-card label,
+.account-settings label {
+  display: grid;
+  gap: 8px;
+}
+.auth-card .eyebrow {
+  letter-spacing: 0.12em;
+  font-size: 11px;
+}
+@media (max-width: 600px) {
+  .auth-screen {
+    padding: 20px;
+  }
+  .auth-card h1 {
+    font-size: 34px;
+  }
+}

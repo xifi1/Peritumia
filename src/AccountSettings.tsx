@@ -1,0 +1,333 @@
+import { useEffect, useState, type FormEvent } from "react";
+import { api } from "./api";
+import type { Identity, Role } from "./types";
+const roles: Record<Role, string> = {
+  admin: "Administrateur",
+  editor: "Éditeur",
+  reader: "Lecteur",
+};
+type Member = { id: string; name: string; email: string; role: Role };
+type Invitation = { id: string; email: string; role: Role; expires: number };
+export default function AccountSettings({
+  identity,
+  onIdentityChange,
+  onLogout,
+}: {
+  identity: Identity;
+  onIdentityChange: (v: Identity) => void;
+  onLogout: () => Promise<void>;
+}) {
+  const [data, setData] = useState<{
+    members: Member[];
+    invitations: Invitation[];
+  }>({ members: [], invitations: [] });
+  const [error, setError] = useState("");
+  const [notice, setNotice] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [link, setLink] = useState("");
+  const admin = identity.workspace.role === "admin",
+    team = identity.workspace.kind === "team";
+  const refresh = async () => setData(await api("/account/members"));
+  useEffect(() => {
+    void refresh().catch((e) => setError(e.message));
+  }, [identity.workspace.id]);
+  async function act(work: () => Promise<void>) {
+    setBusy(true);
+    setError("");
+    setNotice("");
+    try {
+      await work();
+    } catch (e: any) {
+      setError(e.message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  function form(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    return Object.fromEntries(new FormData(event.currentTarget));
+  }
+  return (
+    <div className="account-settings">
+      {error && (
+        <p role="alert" className="account-error">
+          {error}
+        </p>
+      )}
+      {notice && <p role="status">{notice}</p>}
+      <section className="settings-panel">
+        <h2>Mon compte</h2>
+        <p>
+          <strong>{identity.user.name}</strong> · {identity.user.email}
+        </p>
+        <label>
+          Espace actif
+          <select
+            disabled={busy}
+            value={identity.workspace.id}
+            onChange={(e) =>
+              void act(async () =>
+                onIdentityChange(
+                  await api("/account/workspace", {
+                    workspaceId: e.target.value,
+                  }),
+                ),
+              )
+            }
+          >
+            {identity.workspaces.map((w) => (
+              <option key={w.id} value={w.id}>
+                {w.name} · {roles[w.role]}
+              </option>
+            ))}
+          </select>
+        </label>
+        <p>
+          {team
+            ? "Les connexions IA et Openlegi sont celles du cabinet. Elles sont administrées pour tous ses membres."
+            : "Cet espace utilise exclusivement vos propres clés API et votre connexion Openlegi."}
+        </p>
+        <p className="field-help">
+          Changer d’espace ferme le document ouvert. Enregistrez vos
+          modifications au préalable.
+        </p>
+        <button
+          className="secondary"
+          disabled={busy}
+          onClick={() => void act(onLogout)}
+        >
+          Se déconnecter
+        </button>
+      </section>
+      {team && (
+        <section className="settings-panel">
+          <h2>{identity.workspace.name}</h2>
+          <p>
+            Les dossiers partagés sont visibles par tous les membres. Les
+            dossiers privés et travaux sans dossier restent personnels.
+          </p>
+          <div className="account-members">
+            {data.members.map((m) => (
+              <div className="account-member" key={m.id}>
+                <div>
+                  <strong>
+                    {m.name}
+                    {m.id === identity.user.id ? " (vous)" : ""}
+                  </strong>
+                  <small>{m.email}</small>
+                </div>
+                {admin ? (
+                  <>
+                    <select
+                      aria-label={`Rôle de ${m.name}`}
+                      value={m.role}
+                      disabled={busy}
+                      onChange={(e) =>
+                        void act(async () => {
+                          await api(
+                            `/account/members/${m.id}`,
+                            { role: e.target.value },
+                            "PATCH",
+                          );
+                          await refresh();
+                          onIdentityChange(await api("/auth/me"));
+                        })
+                      }
+                    >
+                      {Object.entries(roles).map(([v, l]) => (
+                        <option key={v} value={v}>
+                          {l}
+                        </option>
+                      ))}
+                    </select>
+                    <button
+                      className="danger-text"
+                      disabled={busy}
+                      onClick={() => {
+                        if (confirm(`Retirer ${m.name} du cabinet ?`))
+                          void act(async () => {
+                            await api(
+                              `/account/members/${m.id}`,
+                              undefined,
+                              "DELETE",
+                            );
+                            await refresh();
+                            onIdentityChange(await api("/auth/me"));
+                          });
+                      }}
+                    >
+                      Retirer
+                    </button>
+                  </>
+                ) : (
+                  <span>{roles[m.role]}</span>
+                )}
+              </div>
+            ))}
+          </div>
+          <p className="field-help">
+            Administrateur : membres et connexions. Éditeur : création et
+            modification. Lecteur : consultation et export.
+          </p>
+          {admin && (
+            <>
+              <h3>Inviter un membre</h3>
+              <form
+                onSubmit={(e) => {
+                  const b = form(e);
+                  void act(async () => {
+                    const i = await api("/account/invitations", b);
+                    setLink(
+                      `${location.origin}/app?invitation=${encodeURIComponent(i.token)}`,
+                    );
+                    await refresh();
+                  });
+                }}
+              >
+                <fieldset disabled={busy}>
+                  <div className="form-grid">
+                    <label>
+                      E-mail du membre
+                      <input type="email" name="email" required />
+                    </label>
+                    <label>
+                      Rôle
+                      <select name="role" defaultValue="editor">
+                        {Object.entries(roles).map(([v, l]) => (
+                          <option key={v} value={v}>
+                            {l}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  </div>
+                  <button className="primary">
+                    Créer le lien d’invitation
+                  </button>
+                </fieldset>
+              </form>
+              {link && (
+                <div className="invitation-link">
+                  <label>
+                    Lien d’invitation
+                    <input
+                      readOnly
+                      value={link}
+                      onFocus={(e) => e.target.select()}
+                    />
+                  </label>
+                  <button
+                    className="secondary"
+                    onClick={() =>
+                      void act(async () => {
+                        await navigator.clipboard.writeText(link);
+                        setNotice("Lien copié.");
+                      })
+                    }
+                  >
+                    Copier le lien
+                  </button>
+                  <p className="field-help">
+                    À transmettre au membre. Valable 7 jours, une seule
+                    utilisation, pour cette adresse e-mail.
+                  </p>
+                </div>
+              )}
+              {data.invitations.map((i) => (
+                <div className="account-member" key={i.id}>
+                  <span>
+                    {i.email} · {roles[i.role]}
+                    <small>
+                      Expire le{" "}
+                      {new Date(i.expires).toLocaleDateString("fr-FR")}
+                    </small>
+                  </span>
+                  <button
+                    className="danger-text"
+                    disabled={busy}
+                    onClick={() =>
+                      void act(async () => {
+                        await api(
+                          `/account/invitations/${i.id}`,
+                          undefined,
+                          "DELETE",
+                        );
+                        setLink("");
+                        await refresh();
+                      })
+                    }
+                  >
+                    Révoquer l’invitation
+                  </button>
+                </div>
+              ))}
+            </>
+          )}
+        </section>
+      )}
+      <section className="settings-panel">
+        <h2>Créer un cabinet</h2>
+        <p>
+          Un nouvel espace avec ses propres dossiers, membres et connexions.
+          Votre espace personnel est conservé.
+        </p>
+        <form
+          onSubmit={(e) => {
+            const b = form(e);
+            void act(async () =>
+              onIdentityChange(await api("/account/teams", b)),
+            );
+          }}
+        >
+          <label>
+            Nom du nouveau cabinet
+            <input name="name" required maxLength={120} />
+          </label>
+          <button className="secondary" disabled={busy}>
+            Créer le cabinet
+          </button>
+        </form>
+      </section>
+      <section className="settings-panel">
+        <h2>Changer mon mot de passe</h2>
+        <form
+          onSubmit={(e) => {
+            const b = form(e),
+              element = e.currentTarget;
+            void act(async () => {
+              onIdentityChange(await api("/account/password", b));
+              element.reset();
+              setNotice(
+                "Mot de passe modifié. Vos autres sessions ont été déconnectées.",
+              );
+            });
+          }}
+        >
+          <label>
+            Mot de passe actuel
+            <input
+              type="password"
+              name="currentPassword"
+              autoComplete="current-password"
+              required
+            />
+          </label>
+          <label>
+            Nouveau mot de passe
+            <input
+              type="password"
+              name="password"
+              autoComplete="new-password"
+              required
+              minLength={12}
+              maxLength={128}
+            />
+          </label>
+          <button className="secondary" disabled={busy}>
+            Modifier le mot de passe
+          </button>
+        </form>
+      </section>
+    </div>
+  );
+}

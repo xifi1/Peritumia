@@ -33,13 +33,13 @@ test(
       slowStarted = resolve;
     });
     const documentServer = createServer((req, res) => {
-      if (req.url === "/cache/files/slow.docx") {
+      if (req.url?.endsWith("/slow.docx")) {
         releaseSlow = () => res.end(buffer);
         slowStarted?.();
         return;
       }
       if (req.url === "/healthcheck") return void res.end("true");
-      if (req.url === "/cache/files/test.docx") {
+      if (req.url?.endsWith("/test.docx")) {
         downloads++;
         return void res.end(buffer);
       }
@@ -69,10 +69,12 @@ test(
       },
     );
     const base = "http://127.0.0.1:3403";
+    let cookie = "";
     const request = (path: string, data?: unknown, method?: string) =>
       fetch(base + "/api" + path, {
         method: method || (data ? "POST" : "GET"),
         headers: {
+          Cookie: cookie,
           "x-peritumia-client": "local",
           "Content-Type": "application/json",
         },
@@ -82,10 +84,16 @@ test(
     try {
       for (let i = 0; i < 100; i++) {
         try {
-          if ((await request("/status")).ok) break;
+          if ((await request("/auth/me")).status === 401) break;
         } catch {}
         await new Promise((r) => setTimeout(r, 70));
       }
+      const registration = await request("/auth/register", {
+        name: "Office",
+        email: "office@example.test",
+        password: "test-password-office-123",
+      });
+      cookie = registration.headers.get("set-cookie")!.split(";")[0];
       const draft = await (
         await request("/drafts", {
           title: "Migration",
@@ -132,13 +140,13 @@ test(
       const saved = await (
         await request(`/office/sessions/${opened.sessionId}/save`, {
           draft: { ...draft, title: "Document Word" },
-          url: "http://127.0.0.1:3410/cache/files/test.docx",
+          url: `http://127.0.0.1:3410/cache/files/data/${opened.config.document.key}_1/test.docx`,
         })
       ).json();
       assert.match(saved.html, /Texte réellement enregistré/);
       await request(`/office/sessions/${opened.sessionId}/save`, {
         draft: saved,
-        url: "http://127.0.0.1:3410/cache/files/test.docx",
+        url: `http://127.0.0.1:3410/cache/files/data/${opened.config.document.key}_1/test.docx`,
       });
       assert.equal(
         (await (await request(`/office/drafts/${draft.id}/versions`)).json())
@@ -176,7 +184,7 @@ test(
       assert.match(preview.text, /Titre initial/);
       const saving = request(`/office/sessions/${reopened.sessionId}/save`, {
         draft: saved,
-        url: "http://127.0.0.1:3410/cache/files/slow.docx",
+        url: `http://127.0.0.1:3410/cache/files/data/${reopened.config.document.key}_1/slow.docx`,
       });
       await started;
       const restoredResponse = await request(
@@ -247,7 +255,7 @@ test(
         key: temp.config.document.key,
         status: 6,
         forcesavetype: 1,
-        url: "http://127.0.0.1:3410/cache/files/test.docx",
+        url: `http://127.0.0.1:3410/cache/files/data/${temp.config.document.key}_1/test.docx`,
       };
       const cb = await fetch(temp.config.editorConfig.callbackUrl, {
         method: "POST",
@@ -297,7 +305,7 @@ test(
       ).json();
       await request(`/office/sessions/${nativeSession.sessionId}/save`, {
         draft: { ...nativeRestored, matterId: newMatter.id },
-        url: data.url,
+        url: `http://127.0.0.1:3410/cache/files/data/${nativeSession.config.document.key}_1/test.docx`,
       });
       const movedVersions = await (
         await request(`/office/drafts/${draft.id}/versions`)

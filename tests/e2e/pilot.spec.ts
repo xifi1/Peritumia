@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "./fixtures";
 import mammoth from "mammoth";
 import { readFile } from "node:fs/promises";
 const headers = { "x-peritumia-client": "local" };
@@ -36,7 +36,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   try {
-    await page.goto("/");
+    await page.goto("/app");
     await expect(
       page.getByRole("heading", {
         name: "Votre expertise, augmentée.",
@@ -240,7 +240,7 @@ test("IA non configurée: indication honnête, et interface mobile utilisable", 
   page,
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
+  await page.goto("/app");
   await page
     .getByLabel("Votre demande juridique")
     .fill("Préparer une synthèse.");
@@ -266,7 +266,7 @@ test("IA non configurée: indication honnête, et interface mobile utilisable", 
   ).toBeVisible();
   await page.screenshot({ path: ".data/mobile-test.png", fullPage: true });
 });
-test("Les clés restent en mémoire serveur et ne sont jamais renvoyées", async ({
+test("Les clés sont configurées par compte et ne sont jamais renvoyées", async ({
   request,
 }) => {
   await request.get("/api/status", { headers });

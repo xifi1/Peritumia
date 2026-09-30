@@ -1,0 +1,33 @@
+# Landing page Peritumia
+
+## Direction
+
+Page éditoriale pour les professionnels du droit français, dans la continuité de l’identité de l’application : Libre Caslon Display, DM Sans, monochrome chaud, contrastes nets et mouvement discret. Inspiration de la composition Harvey, contenu et réalisation propres à Peritumia. Aucun logo client, témoignage, résultat chiffré ou garantie de conformité inventé.
+
+Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/2e23b7a5-3438-48b3-ae2c-0b8e468e15a5 (Harvey, hero avec grand titre à gauche, texte/action à droite et aperçu produit en dessous).
+
+## Navigation et contenu
+
+- `/` : landing page sans appel API ni chargement des dossiers.
+- `/app` : pilote existant, importé à la demande ; liens natifs pour préserver retour navigateur et rechargement.
+- Les onglets présentent les usages réels ; les images sont des captures du produit, pas une démonstration IA interactive.
+- Menu mobile avec fermeture au clic et Échap, onglets navigables aux flèches/Début/Fin, FAQ native `details`, lien d’évitement.
+- Thèmes clair et sombre selon le système ; transitions supprimées en mode mouvement réduit.
+- Le pilote local et la nécessité de relecture sont précisés dans la FAQ. Le modèle open source et l’auto-hébergement sont présentés, avec les coûts éventuels des fournisseurs externes.
+
+## Assets
+
+- `public/landing/workspace.jpg`, `research.jpg`, `analysis.jpg`, `templates.jpg` : véritables captures de l’interface, générées par `node scripts/capture-landing.mjs` depuis `/app`. Toutes les requêtes API sont interceptées : état vide et statut fictif non connecté ; aucune donnée locale ni clé ne sont lues. Pas de requête IA.
+- `public/landing/architecture.jpg` : image originale générée avec l’outil intégré `image_gen` le 30 septembre 2026, puis encodée en JPEG source et en WebP pour le web. Image décorative (`alt=""`), sans prétendre représenter un bâtiment ou une institution spécifique.
+- Chaque JPEG dispose de variantes WebP en 720 px et en taille native, produites par `node scripts/optimize-landing.mjs`. La page utilise `srcset` pour éviter le téléchargement des grands fichiers sur mobile.
+- Polices servies localement depuis les dépendances existantes. Aucun chargement d’asset depuis Mobbin ou un CDN en production.
+
+Prompt du visuel architectural :
+
+> Use case: photorealistic-natural. Create an original editorial architectural photograph for the French legal AI product Peritumia, a sober premium legal technology website. Wide horizontal composition 1536x1024. A close, abstract study of pale Parisian limestone architecture: monumental fluted columns at right edge and rhythmic receding colonnade, strong oblique late-afternoon sunlight crossing a quiet stone floor, deep charcoal shadows, subtle natural grain. Cropped architectural detail, no recognizable landmark, no people, no justice statue, no scales, no lettering, no logos, no UI. Restrained nearly monochromatic warm gray palette, no orange or golden glow. Tactile natural stone, rigorous geometry and editorial photographic realism. Useful as a panoramic crop behind a product screenshot with architecture visible around edges; keep central area low-detail. This image should feel contemplative, authoritative and sophisticated.
+
+## Vérification
+
+`tests/e2e/landing.spec.ts` couvre les largeurs 320, 390, 768, 1024 et 1440 px, les CTA, le menu mobile, les thèmes, les onglets clavier, la FAQ, le chargement des images, l’absence d’appels API sur la landing et l’accès/rechargement de `/app`.
+
+Validation du 30 septembre 2026 : compilation TypeScript/Vite réussie ; 13 parcours navigateur passent (dont 2 pour la landing et 11 pour le pilote). Inspection des captures en clair/sombre et sur mobile. Audit Lighthouse mobile sur la version compilée locale : performance 97, accessibilité 100, bonnes pratiques 100, SEO 100 ; LCP 2,3 s, CLS 0,032. Ces mesures locales ne constituent pas une garantie de performance en hébergement distant.

@@ -1,3 +1,4 @@
+import type { OpenlegiStatus } from "../shared/openlegi";
 import type { WorkflowRun } from "../shared/workflows";
 export type Provider = "openai" | "anthropic" | "mistral";
 export type Matter = {
@@ -67,7 +68,22 @@ export type State = {
   conversations: Conversation[];
 };
 export type Status = {
-  openlegi: { configured: boolean; connected: boolean; tools: number };
+  credentialScope: "personal" | "team";
+  canManageCredentials: boolean;
+  openlegi: OpenlegiStatus;
   keys: Record<Provider, { personal: boolean; team: boolean }>;
   localOnly: boolean;
+};
+
+export type Role = "admin" | "editor" | "reader";
+export type Workspace = {
+  id: string;
+  name: string;
+  kind: "individual" | "team";
+  role: Role;
+};
+export type Identity = {
+  user: { id: string; name: string; email: string };
+  workspace: Workspace;
+  workspaces: Workspace[];
 };

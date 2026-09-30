@@ -16,7 +16,14 @@ export async function api<T = any>(
       "Le serveur Peritumia ne répond pas. Réessayez dans quelques instants.",
     );
   });
-  if (!response.ok) throw new Error(result.error || "La demande a échoué.");
+  if (!response.ok) {
+    if (response.status === 401 && !path.startsWith("/auth/"))
+      window.dispatchEvent(new Event("peritumia-auth-expired"));
+    throw Object.assign(new Error(result.error || "La demande a échoué."), {
+      status: response.status,
+      firstAccount: result.firstAccount,
+    });
+  }
   return result;
 }
 export async function uploadPiece(

@@ -5,7 +5,7 @@ import { mkdtempSync, rmSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 test(
-  "Conversation complète: sauvegarde normale, aucune sauvegarde temporaire, clé absente du disque",
+  "Conversation complète: sauvegarde normale, aucune sauvegarde temporaire, clé absente en clair du disque",
   { timeout: 30000 },
   async () => {
     const dir = mkdtempSync(join(tmpdir(), "peritumia-privacy-"));
@@ -44,9 +44,8 @@ test(
       let ready = false;
       for (let i = 0; i < 100; i++) {
         try {
-          const r = await request("/status");
-          if (r.ok) {
-            headers.Cookie = r.headers.get("set-cookie")!.split(";")[0];
+          const r = await request("/auth/me");
+          if (r.status === 401) {
             ready = true;
             break;
           }
@@ -54,6 +53,12 @@ test(
         await new Promise((r) => setTimeout(r, 60));
       }
       assert.ok(ready, "Isolated API starts");
+      const registration = await request("/auth/register", {
+        name: "Privacy",
+        email: "privacy@example.test",
+        password: "test-password-private-123",
+      });
+      headers.Cookie = registration.headers.get("set-cookie")!.split(";")[0];
       const fakeKey = "test-private-key-not-for-real-api";
       await request("/keys", {
         provider: "openai",

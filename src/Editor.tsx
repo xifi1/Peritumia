@@ -51,6 +51,7 @@ function loadOffice(url: string) {
 
 export default function Editor({
   draft,
+  readOnly = false,
   matters,
   onChange,
   onSaved,
@@ -61,6 +62,7 @@ export default function Editor({
   historyAvailable,
 }: {
   draft: Draft;
+  readOnly?: boolean;
   matters: Matter[];
   onChange: (d: Draft) => void;
   onSaved: (d: Draft) => void;
@@ -316,13 +318,13 @@ export default function Editor({
           <input
             aria-label="Titre du document"
             value={draft.title}
-            disabled={!!working}
+            disabled={readOnly || !!working}
             onChange={(e) => onChange({ ...draft, title: e.target.value })}
           />
           <select
             aria-label="Dossier du document"
             value={draft.matterId}
-            disabled={!!working}
+            disabled={readOnly || !!working}
             onChange={(e) => onChange({ ...draft, matterId: e.target.value })}
           >
             <option value="">Sans dossier</option>
@@ -383,7 +385,7 @@ export default function Editor({
           </button>
           <button
             className="save"
-            disabled={!ready || !!working || !draft.title.trim()}
+            disabled={readOnly || !ready || !!working || !draft.title.trim()}
             onClick={() => requestDownload("save")}
           >
             <FloppyDisk />
@@ -457,7 +459,7 @@ export default function Editor({
             <Markdown text={answer} />
             <button
               className="secondary"
-              disabled={!bridgeReady || !!working}
+              disabled={readOnly || !bridgeReady || !!working}
               onClick={async () => {
                 try {
                   setError("");
@@ -491,7 +493,11 @@ export default function Editor({
           <button
             className="primary"
             disabled={
-              !!busy || !!working || !instruction.trim() || !bridgeReady
+              readOnly ||
+              !!busy ||
+              !!working ||
+              !instruction.trim() ||
+              !bridgeReady
             }
           >
             <ArrowUp size={16} />
