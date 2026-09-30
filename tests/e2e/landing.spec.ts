@@ -13,7 +13,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   await page.emulateMedia({ colorScheme: "light", reducedMotion: "reduce" });
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    "Votre expertise,une nouvelle dimension.",
+    "L’IA juridique,dans votre environnement.",
   );
   await page.evaluate(() => document.fonts.ready);
   for (const width of [320, 390, 768, 1024, 1440]) {
@@ -29,6 +29,26 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     path: "test-results/landing-light-desktop.png",
     fullPage: true,
   });
+  await page
+    .locator(".lp-hero-aside")
+    .getByRole("link", { name: "Préparer l’installation" })
+    .click();
+  await expect(page).toHaveURL(/#installation$/);
+  await expect(
+    page.getByRole("heading", { name: "Installez votre espace de travail." }),
+  ).toBeInViewport();
+  await expect(
+    page.getByRole("complementary", { name: "Disponibilité du code" }),
+  ).toContainText("Le dépôt est encore privé");
+  await expect(
+    page.getByRole("link", { name: "Dépôt GitHub (accès requis)" }),
+  ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
+  await expect(
+    page.getByRole("link", { name: "Guide du dépôt (accès requis)" }),
+  ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
+  await expect(page.getByLabel("Commandes d’installation")).toContainText(
+    "npm run office:setup",
+  );
   await page.getByRole("link", { name: "La plateforme", exact: true }).click();
   await expect(
     page.getByRole("heading", { name: "Tout le fil de votre travail." }),
@@ -88,6 +108,15 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
   await expect(
     page.getByRole("navigation", { name: "Navigation du site" }),
   ).toBeHidden();
+  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  await page
+    .getByRole("navigation")
+    .getByRole("link", { name: "Installation", exact: true })
+    .click();
+  await expect(page.getByRole("navigation")).toBeHidden();
+  await expect(
+    page.getByRole("heading", { name: "Installez votre espace de travail." }),
+  ).toBeInViewport();
   await page.getByRole("button", { name: "Ouvrir le menu" }).click();
   await page
     .getByRole("link", { name: "Questions fréquentes", exact: true })
@@ -157,6 +186,6 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
   await expect(page.getByRole("heading", { name: "Bienvenue" })).toBeVisible();
   await page.goBack();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "une nouvelle dimension.",
+    "dans votre environnement.",
   );
 });

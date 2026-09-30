@@ -18,7 +18,7 @@ Pour exécuter la version compilée : `npm run build`, puis `npm start` et ouvri
 
 ## Landing page
 
-La page `/` présente la plateforme, les usages, les fournisseurs IA et les conditions du pilote. L’espace de travail reste accessible à `/app`, y compris après rechargement. La landing page ne charge aucune donnée de dossier et n’appelle pas l’API. Elle comprend un menu mobile, des onglets accessibles au clavier, une FAQ et les thèmes clair/sombre selon les préférences du système.
+La page `/` présente le projet open source à installer dans son propre environnement, les usages, les fournisseurs IA et les conditions du pilote. Son action principale mène aux prérequis et aux étapes d’installation locale ; les liens vers le dépôt et son guide précisent que l’accès est encore restreint, en attendant la publication du code et de sa licence. L’espace de travail reste accessible à `/app`, y compris après rechargement. La landing page ne charge aucune donnée de dossier et n’appelle pas l’API. Elle comprend un menu mobile, des onglets accessibles au clavier, une FAQ et les thèmes clair/sombre selon les préférences du système.
 
 Les captures du produit sont générées avec `node scripts/capture-landing.mjs` lorsque le serveur de développement est lancé. Ce script intercepte toutes les requêtes API et utilise un espace vide, sans lire ni publier les données locales. Les références visuelles et la provenance des assets sont décrites dans `docs/design/landing.md`.
 

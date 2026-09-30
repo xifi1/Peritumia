@@ -135,6 +135,88 @@
   color: var(--lp-muted);
   margin-bottom: 27px;
 }
+.lp-hero-note {
+  display: block;
+  margin-top: 16px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--lp-muted);
+}
+.lp-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  text-decoration: underline !important;
+  text-underline-offset: 4px;
+}
+.lp-text-link svg {
+  flex-shrink: 0;
+}
+.lp-install-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 70px;
+  align-items: start;
+}
+.lp-install .lp-eyebrow {
+  margin-bottom: 22px;
+}
+.lp-release-note {
+  border-left: 1px solid var(--lp-line);
+  padding-left: 28px;
+}
+.lp-release-note h3 {
+  font-size: 17px;
+}
+.lp-release-note p,
+.lp-install-steps p {
+  color: var(--lp-muted);
+  font-size: 14px;
+  margin: 16px 0;
+}
+.lp-install-steps {
+  list-style: none;
+  margin: 55px 0 30px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 38px;
+}
+.lp-install-steps li {
+  border-top: 1px solid var(--lp-line);
+  padding-top: 20px;
+  min-width: 0;
+}
+.lp-step-number {
+  display: block;
+  font-size: 12px;
+  color: var(--lp-muted);
+  margin-bottom: 24px;
+}
+.lp-install pre {
+  background: var(--lp-tint);
+  border: 1px solid var(--lp-line);
+  border-radius: 3px;
+  padding: 16px;
+  font-size: 13px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.lp-install-address code {
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+.lp-install-limit {
+  color: var(--lp-muted);
+  font-size: 12px;
+  max-width: 750px;
+}
+.lp-start .lp-installed {
+  font-size: 13px;
+  margin-bottom: 0;
+}
 .lp-showcase {
   position: relative;
   height: clamp(350px, 43vw, 670px);
@@ -491,6 +573,7 @@
     gap: 30px;
   }
   .lp-approach,
+  .lp-install-heading,
   .lp-faq {
     gap: 45px;
   }
@@ -611,6 +694,14 @@
   .lp-approach {
     grid-template-columns: 1fr;
     gap: 45px;
+  }
+  .lp-install-heading,
+  .lp-install-steps {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .lp-install-steps {
+    margin-top: 36px;
   }
   .lp-approach-heading > p:last-child {
     font-size: 15px;

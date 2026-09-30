@@ -12,6 +12,8 @@ import {
 } from "@phosphor-icons/react";
 import "./landing.css";
 
+const repositoryUrl = "https://github.com/xifi1/Peritumia";
+
 const uses = [
   {
     label: "Rechercher",
@@ -59,7 +61,7 @@ const uses = [
 const questions = [
   [
     "Quel est le modèle de Peritumia ?",
-    "Peritumia sera distribué en open source pour vous permettre de l’installer sur votre propre infrastructure. Aucun abonnement à Peritumia n’est prévu. Les coûts éventuels d’hébergement et des services externes, notamment les API IA, restent distincts.",
+    "Peritumia est un projet destiné à être distribué en open source et installé dans votre propre environnement. Le dépôt est encore privé : la publication du code et de sa licence est en préparation. Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les services externes restent à votre charge.",
   ],
   [
     "À qui s’adresse Peritumia ?",
@@ -67,7 +69,7 @@ const questions = [
   ],
   [
     "Faut-il un abonnement à une IA ?",
-    "Le pilote utilise votre propre clé API OpenAI, Anthropic ou Mistral. Un abonnement à une application de chat ne fournit pas nécessairement un accès API. Les consommations sont facturées directement par le fournisseur choisi. La recherche Openlegi nécessite votre propre connexion MCP, mais pas de clé IA. La création de trames Word ne nécessite aucune clé IA.",
+    "Un compte individuel utilise ses propres clés API et sa connexion Openlegi. Dans un cabinet, un administrateur configure les accès communs pour les membres. Les fournisseurs IA compatibles sont OpenAI, Anthropic et Mistral. Un abonnement à une application de chat ne fournit pas nécessairement un accès API. Les consommations sont facturées directement par le fournisseur choisi. La recherche Openlegi nécessite votre propre connexion MCP, mais pas de clé IA. La création de trames Word ne nécessite aucune clé IA.",
   ],
   [
     "Comment sont traités les documents ?",
@@ -75,7 +77,7 @@ const questions = [
   ],
   [
     "Puis-je utiliser Peritumia dès maintenant ?",
-    "Oui, cette installation donne accès au pilote local, en mode test. La publication open source, la documentation d’auto-hébergement et l’accès distant font partie des prochaines étapes. Les comptes individuels et les cabinets peuvent être testés localement.",
+    "Cette installation donne accès au pilote local, en mode test. Si vous avez accès au dépôt, vous pouvez aussi l’installer sur votre machine avec Node.js 24 ou supérieur et Docker. Les comptes individuels et les cabinets se testent sur la même installation. L’accès distant sécurisé reste à préparer avant une utilisation en réseau.",
   ],
   [
     "Les réponses peuvent-elles être utilisées telles quelles ?",
@@ -207,7 +209,7 @@ export default function Landing() {
           onClick={() => setMenuOpen(false)}
         >
           <a href="#fonctionnalites">La plateforme</a>
-          <a href="#approche">Notre approche</a>
+          <a href="#installation">Installation</a>
           <a href="#questions">Questions fréquentes</a>
           <a href="/app" className="lp-button lp-nav-cta">
             Ouvrir l’application <ArrowUpRight size={17} aria-hidden="true" />
@@ -218,21 +220,25 @@ export default function Landing() {
       <main id="contenu">
         <section className="lp-hero" aria-labelledby="hero-title">
           <div className="lp-hero-text">
-            <p className="lp-eyebrow">L’IA pour le droit français</p>
+            <p className="lp-eyebrow">Droit français · Projet open source</p>
             <h1 id="hero-title">
-              Votre expertise,
+              L’IA juridique,
               <br />
-              une nouvelle dimension.
+              dans votre environnement.
             </h1>
             <div className="lp-hero-aside">
               <p>
-                Recherchez, analysez et rédigez dans un même espace. Votre
-                pratique juridique, avec l’IA de votre choix.
+                Un espace de travail à installer chez vous pour rechercher,
+                analyser et rédiger. Votre infrastructure, vos accès, l’IA de
+                votre choix.
               </p>
-              <a href="/app" className="lp-button">
-                Ouvrir l’application{" "}
+              <a href="#installation" className="lp-button">
+                Préparer l’installation{" "}
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
+              <span className="lp-hero-note">
+                Pilote local · Publication du code en préparation
+              </span>
             </div>
           </div>
           <div className="lp-showcase">
@@ -284,37 +290,41 @@ export default function Landing() {
           aria-labelledby="approach-title"
         >
           <div className="lp-approach-heading">
-            <p className="lp-eyebrow">Votre méthode reste la référence</p>
+            <p className="lp-eyebrow">Un outil dans votre environnement</p>
             <h2 id="approach-title">
-              L’intelligence artificielle.
+              Votre pratique.
               <br />
-              Le discernement humain.
+              Votre installation.
             </h2>
             <p>
-              Peritumia prépare le terrain. Vous choisissez les sources,
-              orientez le raisonnement et validez chaque document.
+              Peritumia se construit comme un projet open source à héberger
+              soi-même. Vous choisissez l’environnement et les services qui
+              accompagnent votre travail.
             </p>
           </div>
           <div className="lp-principles">
             <article>
-              <h3>Le contexte avant la réponse.</h3>
+              <h3>Vos dossiers sur votre machine.</h3>
               <p>
-                Rassemblez les pièces utiles, précisez les faits et définissez
-                l’objectif. Le travail commence par votre dossier.
+                Les dossiers et documents enregistrés restent dans la base de
+                votre installation. Vous en assurez l’hébergement et les
+                sauvegardes.
               </p>
             </article>
             <article>
-              <h3>Des références à examiner.</h3>
+              <h3>Vos propres connexions.</h3>
               <p>
-                Consultez les sources juridiques et retrouvez les passages cités
-                dans vos pièces pour vérifier chaque argument.
+                Reliez votre fournisseur IA et votre accès MCP Openlegi. Les
+                demandes et extraits utiles sont transmis aux services choisis
+                lors de leur utilisation.
               </p>
             </article>
             <article>
-              <h3>La version finale vous appartient.</h3>
+              <h3>Seul ou au sein d’un cabinet.</h3>
               <p>
-                Révisez dans Euro-Office, retrouvez vos versions précédentes et
-                exportez le document au format Word ou PDF.
+                Un compte individuel utilise ses propres accès. Dans un cabinet,
+                l’administrateur configure les clés IA et la connexion Openlegi
+                communes à ses membres.
               </p>
             </article>
           </div>
@@ -326,8 +336,8 @@ export default function Landing() {
         >
           <h2 id="providers-title">Votre IA. Votre choix.</h2>
           <p className="lp-intro">
-            Connectez votre clé API et utilisez le fournisseur qui convient à
-            votre pratique.
+            Connectez les clés de votre espace individuel ou de votre cabinet.
+            Choisissez le fournisseur qui convient à votre pratique.
           </p>
           <ul aria-label="Fournisseurs IA compatibles">
             <li>OpenAI</li>
@@ -335,8 +345,90 @@ export default function Landing() {
             <li>Mistral</li>
           </ul>
           <p className="lp-provider-note">
-            Les consommations IA sont facturées directement par votre
-            fournisseur.
+            Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les
+            consommations des services externes restent à votre charge.
+          </p>
+        </section>
+
+        <section
+          className="lp-section lp-install"
+          id="installation"
+          aria-labelledby="install-title"
+        >
+          <div className="lp-install-heading">
+            <div>
+              <p className="lp-eyebrow">Prendre en main le projet</p>
+              <h2 id="install-title">Installez votre espace de travail.</h2>
+              <p className="lp-intro">
+                Le pilote fonctionne sur votre machine. Prévoyez Node.js 24 ou
+                supérieur, Docker et Docker Compose, avec 4 Go de RAM pour
+                Docker et au moins 10 Go d’espace libre.
+              </p>
+            </div>
+            <aside
+              className="lp-release-note"
+              aria-label="Disponibilité du code"
+            >
+              <h3>Publication en préparation</h3>
+              <p>
+                Le dépôt est encore privé. Les étapes ci-dessous s’adressent aux
+                personnes qui y ont accès, en attendant la publication du code
+                et de sa licence.
+              </p>
+              <a className="lp-text-link" href={repositoryUrl}>
+                Dépôt GitHub (accès requis)
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
+            </aside>
+          </div>
+          <ol className="lp-install-steps">
+            <li>
+              <span className="lp-step-number" aria-hidden="true">
+                01
+              </span>
+              <h3>Récupérez le projet.</h3>
+              <p>
+                Clonez le dépôt ou téléchargez ses sources. Ouvrez un terminal
+                dans le dossier Peritumia.
+              </p>
+              <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
+                Guide du dépôt (accès requis)
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
+            </li>
+            <li>
+              <span className="lp-step-number" aria-hidden="true">
+                02
+              </span>
+              <h3>Démarrez le pilote.</h3>
+              <p>
+                Installez les dépendances, lancez Euro-Office, puis Peritumia.
+              </p>
+              <pre aria-label="Commandes d’installation">
+                <code>{`npm install
+npm run office:setup
+npm run dev`}</code>
+              </pre>
+              <p className="lp-install-address">
+                Ouvrez ensuite <code>http://127.0.0.1:5173</code>.
+              </p>
+            </li>
+            <li>
+              <span className="lp-step-number" aria-hidden="true">
+                03
+              </span>
+              <h3>Connectez vos services.</h3>
+              <p>
+                Créez votre compte individuel ou votre cabinet. Dans les
+                paramètres, ajoutez les clés IA et la connexion Openlegi de cet
+                espace, puis commencez votre premier dossier.
+              </p>
+            </li>
+          </ol>
+          <p className="lp-install-limit">
+            Version de test locale. L’accès distant sécurisé reste à préparer
+            avant une utilisation en réseau. Le guide précise la configuration
+            d’Euro-Office selon votre environnement Docker.
           </p>
         </section>
 
@@ -361,23 +453,29 @@ export default function Landing() {
 
         <section className="lp-section lp-start" aria-labelledby="start-title">
           <h2 id="start-title">
-            Votre prochain dossier
+            Votre environnement.
             <br />
-            commence ici.
+            Votre prochain dossier.
           </h2>
-          <p>Découvrez Peritumia dans le pilote local.</p>
-          <a href="/app" className="lp-button">
-            Ouvrir l’application <ArrowRight size={18} aria-hidden="true" />
+          <p>Préparez votre installation et configurez vos propres services.</p>
+          <a href="#installation" className="lp-button">
+            Préparer l’installation <ArrowRight size={18} aria-hidden="true" />
           </a>
+          <p className="lp-installed">
+            Déjà sur votre installation ?{" "}
+            <a className="lp-text-link" href="/app">
+              Ouvrir l’application
+            </a>
+          </p>
         </section>
       </main>
 
       <footer className="lp-footer">
         <div className="lp-footer-meta">
           <p>© {new Date().getFullYear()} Peritumia</p>
-          <p>Droit français. Version de test locale.</p>
+          <p>Projet open source · Installation locale</p>
           <a href="#questions">
-            À propos du pilote <ArrowUpRight size={15} aria-hidden="true" />
+            À propos du projet <ArrowUpRight size={15} aria-hidden="true" />
           </a>
         </div>
         <span className="lp-footer-brand" aria-hidden="true">
