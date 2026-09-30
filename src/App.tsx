@@ -1,6 +1,7 @@
 import "./styles.css";
 import AccountSettings from "./AccountSettings";
-import type { Identity } from "./types";
+import Onboarding from "./Onboarding";
+import type { Identity, OnboardingProgress } from "./types";
 import OpenlegiSettings from "./OpenlegiSettings";
 import PieceViewer from "./PieceViewer";
 import DocumentHistory from "./DocumentHistory";
@@ -75,6 +76,7 @@ import { markdownHtml } from "./markdown";
 const Editor = lazy(() => import("./Editor"));
 
 type Page =
+  | "setup"
   | "templates"
   | "home"
   | "assistant"
@@ -172,6 +174,7 @@ export default function App({
   const readOnly = identity.workspace.role === "reader";
   const canManage = identity.workspace.role === "admin";
   const [page, setPage] = useState<Page>("home");
+  const [onboarding, setOnboarding] = useState<OnboardingProgress>();
   const [state, setState] = useState<State>(empty);
   const [status, setStatus] = useState<Status>();
   const [workflow, setWorkflow] = useState<WorkflowRun>();
@@ -239,8 +242,21 @@ export default function App({
     setStatus(await api<Status>("/status"));
   }
   useEffect(() => {
+    let alive = true;
+    void api<OnboardingProgress>("/account/onboarding")
+      .then((progress) => {
+        if (!alive) return;
+        setOnboarding(progress);
+        if (progress.status === "active") setPage("setup");
+      })
+      .catch((e) => {
+        if (alive) setError(e.message);
+      });
     Promise.all([refresh(), refreshStatus()]).catch((e) => setError(e.message));
-    return () => abort.current?.abort();
+    return () => {
+      alive = false;
+      abort.current?.abort();
+    };
   }, []);
   useEffect(() => {
     if (!notice) return;
@@ -266,6 +282,26 @@ export default function App({
       localStorage.setItem("pt.provider", provider);
     } catch {}
   }, [provider]);
+  async function resumeSetup() {
+    if (dirty) {
+      setNotice(
+        "Enregistrez le document ouvert avant de reprendre la configuration.",
+      );
+      return;
+    }
+    try {
+      const saved = await api<OnboardingProgress>("/account/onboarding");
+      setOnboarding(
+        await api<OnboardingProgress>("/account/onboarding", {
+          step: saved.step,
+          status: "active",
+        }),
+      );
+      navigate("setup");
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  }
   function navigate(p: Page) {
     if (readOnly && (p === "assistant" || p === "templates")) {
       setNotice(
@@ -640,6 +676,7 @@ export default function App({
   ];
   const workflowTemplate = workflow && findWorkflow(workflow.templateId);
   const pageTitles: Record<Page, string> = {
+    setup: "Premiers pas",
     home: "Vue d’ensemble",
     templates: "Modèles juridiques",
     assistant: workflowTemplate?.title || task.title,
@@ -650,6 +687,136 @@ export default function App({
     editor: "Atelier de rédaction",
   };
   const keyConfigured = status?.keys[provider]?.[scope];
+  const aiSettings = (
+    <>
+      <div className="settings-intro">
+        <h2>Votre IA, sans intermédiaire.</h2>
+        <p>
+          Les demandes sont envoyées au fournisseur choisi avec la clé de votre
+          espace personnel ou celle de votre cabinet. La consommation est
+          facturée par ce fournisseur.
+        </p>
+      </div>
+      <div className="provider-grid">
+        {(Object.keys(names) as Provider[]).map((p) => (
+          <button
+            className={`provider-card ${provider === p ? "selected" : ""}`}
+            key={p}
+            onClick={() => setProvider(p)}
+          >
+            <span className={`provider-monogram ${p}`}>
+              {p === "openai" ? (
+                <Sparkle size={24} />
+              ) : p === "anthropic" ? (
+                "A"
+              ) : (
+                "M"
+              )}
+            </span>
+            <strong>{names[p]}</strong>
+            <span>
+              {status?.keys[p]?.personal || status?.keys[p]?.team
+                ? "Clé configurée"
+                : "À connecter"}
+            </span>
+            {provider === p && <CheckCircle size={19} weight="fill" />}
+          </button>
+        ))}
+      </div>
+      <section className="settings-panel">
+        <h3>Connexion {names[provider]}</h3>
+        <p>
+          {scope === "team"
+            ? "Connexion partagée avec tous les membres du cabinet."
+            : "Connexion propre à votre espace personnel."}
+        </p>
+        {canManage ? (
+          <>
+            <label>
+              Clé API
+              <input
+                autoComplete="off"
+                type="password"
+                placeholder={
+                  keyConfigured
+                    ? "Une clé est configurée · saisir pour remplacer"
+                    : "Saisissez votre clé API"
+                }
+                value={keyInput}
+                onChange={(e) => setKeyInput(e.target.value)}
+              />
+            </label>
+            <p className="field-help">
+              <LockSimple size={14} /> La clé est chiffrée sur le serveur. Elle
+              n’est jamais renvoyée au navigateur.
+            </p>
+          </>
+        ) : (
+          <p className="field-help">
+            Les accès sont gérés par l’administrateur du cabinet.
+          </p>
+        )}
+        <div className="button-row">
+          {canManage && (
+            <button
+              className="primary"
+              disabled={!keyInput.trim() || settingsBusy}
+              onClick={() => void saveKey()}
+            >
+              Enregistrer la clé
+            </button>
+          )}
+          <button
+            className="secondary"
+            disabled={!keyConfigured || settingsBusy}
+            onClick={() => void fetchModels()}
+          >
+            Tester et lister les modèles
+          </button>
+          {canManage && keyConfigured && (
+            <button
+              className="danger-text"
+              onClick={() => {
+                api("/keys", { provider, key: "" })
+                  .then(() => refreshStatus())
+                  .catch((e) => setError(e.message));
+              }}
+            >
+              Retirer la clé
+            </button>
+          )}
+        </div>
+        <hr />
+        <label>
+          Modèle de texte
+          <input
+            list="available-models"
+            placeholder="Choisissez ou saisissez l’identifiant du modèle"
+            value={model}
+            onChange={(e) => {
+              setModel(e.target.value);
+              try {
+                localStorage.setItem(`pt.model.${provider}`, e.target.value);
+              } catch {}
+            }}
+          />
+          <datalist id="available-models">
+            {models.map((m) => (
+              <option value={m.id} key={m.id}>
+                {m.name}
+              </option>
+            ))}
+          </datalist>
+        </label>
+        <p className="field-help">
+          Le modèle choisi doit prendre en charge le texte et les appels
+          d’outils. Utilisez « Tester et lister les modèles » pour consulter
+          ceux de votre compte.
+        </p>
+        {settingsBusy && <Busy text="Vérification de la connexion…" />}
+      </section>
+    </>
+  );
   function composer(home = false) {
     return (
       <div className={`composer ${home ? "home-composer" : ""}`}>
@@ -958,6 +1125,29 @@ export default function App({
             <Busy text="Extraction du document en cours. Les scans peuvent demander plusieurs minutes…" />
           </div>
         )}
+        {page === "setup" && onboarding && (
+          <Onboarding
+            identity={identity}
+            progress={onboarding}
+            onProgress={setOnboarding}
+            onIdentityChange={onIdentityChange}
+            status={status}
+            aiPanel={aiSettings}
+            connectionBusy={settingsBusy}
+            onOpenlegiChange={(openlegi) =>
+              setStatus((old) => (old ? { ...old, openlegi } : old))
+            }
+            onClose={() => navigate("home")}
+            onDocument={(document) => {
+              setDraft(document);
+              setDirty(false);
+              setTemporary(false);
+              setEditorAnswer("");
+              void refresh().catch((e) => setError(e.message));
+              navigate("editor");
+            }}
+          />
+        )}
         {page === "home" && (
           <div className="home-content">
             <div className="home-intro">
@@ -980,6 +1170,20 @@ export default function App({
                 </span>
               </div>
             </div>
+            {onboarding?.status !== "completed" && (
+              <div className="setup-invitation">
+                <div>
+                  <strong>Bienvenue dans votre espace</strong>
+                  <p>Connectez vos services et créez votre premier document.</p>
+                </div>
+                <button
+                  className="secondary"
+                  onClick={() => void resumeSetup()}
+                >
+                  Reprendre la configuration
+                </button>
+              </div>
+            )}
             {composer(true)}
             <div className="composer-caption">
               <ShieldCheck size={14} />
@@ -1878,6 +2082,12 @@ export default function App({
                 <span className="eyebrow">VOTRE ESPACE, VOS CHOIX</span>
                 <h1>Paramètres</h1>
                 <p>Connectez vos services et adaptez votre environnement.</p>
+                <button
+                  className="secondary"
+                  onClick={() => void resumeSetup()}
+                >
+                  Assistant de configuration
+                </button>
               </div>
             </div>
             <div className="settings-tabs">
@@ -1896,143 +2106,7 @@ export default function App({
                 </button>
               ))}
             </div>
-            {settingsTab === "ai" && (
-              <>
-                <div className="settings-intro">
-                  <h2>Votre IA, sans intermédiaire.</h2>
-                  <p>
-                    Les demandes sont envoyées au fournisseur choisi avec la clé
-                    de votre espace personnel ou celle de votre cabinet. La
-                    consommation est facturée par ce fournisseur.
-                  </p>
-                </div>
-                <div className="provider-grid">
-                  {(Object.keys(names) as Provider[]).map((p) => (
-                    <button
-                      className={`provider-card ${provider === p ? "selected" : ""}`}
-                      key={p}
-                      onClick={() => setProvider(p)}
-                    >
-                      <span className={`provider-monogram ${p}`}>
-                        {p === "openai" ? (
-                          <Sparkle size={24} />
-                        ) : p === "anthropic" ? (
-                          "A"
-                        ) : (
-                          "M"
-                        )}
-                      </span>
-                      <strong>{names[p]}</strong>
-                      <span>
-                        {status?.keys[p]?.personal || status?.keys[p]?.team
-                          ? "Clé configurée"
-                          : "À connecter"}
-                      </span>
-                      {provider === p && (
-                        <CheckCircle size={19} weight="fill" />
-                      )}
-                    </button>
-                  ))}
-                </div>
-                <section className="settings-panel">
-                  <h3>Connexion {names[provider]}</h3>
-                  <p>
-                    {scope === "team"
-                      ? "Connexion partagée avec tous les membres du cabinet."
-                      : "Connexion propre à votre espace personnel."}
-                  </p>
-                  {canManage ? (
-                    <>
-                      <label>
-                        Clé API
-                        <input
-                          autoComplete="off"
-                          type="password"
-                          placeholder={
-                            keyConfigured
-                              ? "Une clé est configurée · saisir pour remplacer"
-                              : "Saisissez votre clé API"
-                          }
-                          value={keyInput}
-                          onChange={(e) => setKeyInput(e.target.value)}
-                        />
-                      </label>
-                      <p className="field-help">
-                        <LockSimple size={14} /> La clé est chiffrée sur le
-                        serveur. Elle n’est jamais renvoyée au navigateur.
-                      </p>
-                    </>
-                  ) : (
-                    <p className="field-help">
-                      Les accès sont gérés par l’administrateur du cabinet.
-                    </p>
-                  )}
-                  <div className="button-row">
-                    {canManage && (
-                      <button
-                        className="primary"
-                        disabled={!keyInput.trim() || settingsBusy}
-                        onClick={() => void saveKey()}
-                      >
-                        Enregistrer la clé
-                      </button>
-                    )}
-                    <button
-                      className="secondary"
-                      disabled={!keyConfigured || settingsBusy}
-                      onClick={() => void fetchModels()}
-                    >
-                      Tester et lister les modèles
-                    </button>
-                    {canManage && keyConfigured && (
-                      <button
-                        className="danger-text"
-                        onClick={() => {
-                          api("/keys", { provider, key: "" })
-                            .then(() => refreshStatus())
-                            .catch((e) => setError(e.message));
-                        }}
-                      >
-                        Retirer la clé
-                      </button>
-                    )}
-                  </div>
-                  <hr />
-                  <label>
-                    Modèle de texte
-                    <input
-                      list="available-models"
-                      placeholder="Choisissez ou saisissez l’identifiant du modèle"
-                      value={model}
-                      onChange={(e) => {
-                        setModel(e.target.value);
-                        try {
-                          localStorage.setItem(
-                            `pt.model.${provider}`,
-                            e.target.value,
-                          );
-                        } catch {}
-                      }}
-                    />
-                    <datalist id="available-models">
-                      {models.map((m) => (
-                        <option value={m.id} key={m.id}>
-                          {m.name}
-                        </option>
-                      ))}
-                    </datalist>
-                  </label>
-                  <p className="field-help">
-                    Le modèle choisi doit prendre en charge le texte et les
-                    appels d’outils. Utilisez « Tester et lister les modèles »
-                    pour consulter ceux de votre compte.
-                  </p>
-                  {settingsBusy && (
-                    <Busy text="Vérification de la connexion…" />
-                  )}
-                </section>
-              </>
-            )}
+            {settingsTab === "ai" && aiSettings}
             {settingsTab === "data" && (
               <>
                 <OpenlegiSettings

@@ -41,6 +41,7 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
       .getByLabel("Nom du cabinet", { exact: true })
       .fill("Cabinet de test");
     await page.getByRole("button", { name: "Créer mon compte" }).click();
+    await page.getByRole("button", { name: "Reprendre plus tard" }).click();
     await expect(
       page.getByRole("heading", { name: "Votre expertise, augmentée." }),
     ).toBeVisible();
@@ -86,6 +87,7 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     await member.getByLabel("Nom complet").fill("Alex Lecteur");
     await member.getByLabel("Mot de passe", { exact: true }).fill(password);
     await member.getByRole("button", { name: "Créer mon compte" }).click();
+    await member.getByRole("button", { name: "Reprendre plus tard" }).click();
     await expect(
       member.getByText("Lecture seule · Vous pouvez consulter", {
         exact: false,

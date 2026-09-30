@@ -45,6 +45,14 @@ test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration av
   ).toBe(201);
   expect(
     (
+      await api.post("/api/account/onboarding", {
+        headers,
+        data: { step: 0, status: "deferred" },
+      })
+    ).ok(),
+  ).toBeTruthy();
+  expect(
+    (
       await api.get("/api/state", {
         headers: { ...headers, Origin: "https://untrusted.example" },
       })

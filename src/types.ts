@@ -76,6 +76,10 @@ export type Status = {
 };
 
 export type Role = "admin" | "editor" | "reader";
+export type OnboardingProgress = {
+  step: number;
+  status: "active" | "deferred" | "completed";
+};
 export type Workspace = {
   id: string;
   name: string;

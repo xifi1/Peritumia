@@ -178,9 +178,42 @@ test(
         personal = admin.workspaces.find(
           (w: any) => w.kind === "individual",
         ).id;
+      assert.equal((await request({}, "/account/onboarding")).status, 401);
+      assert.deepEqual((await request(a, "/account/onboarding")).data, {
+        step: 0,
+        status: "active",
+      });
+      assert.equal(
+        (
+          await request(a, "/account/onboarding", {
+            step: 3,
+            status: "deferred",
+          })
+        ).status,
+        200,
+      );
+      assert.equal(
+        (await request(a, "/account/onboarding", { step: 8, status: "active" }))
+          .status,
+        400,
+      );
+      assert.equal(
+        (
+          await request(a, "/account/onboarding", {
+            step: 1,
+            status: "active",
+            workspaceId: personal,
+          })
+        ).status,
+        400,
+      );
       assert.equal((await state(a)).drafts.length, 0);
       assert.ok(readdirSync(dir).some((n) => n.startsWith("before-accounts-")));
       await switchTo(a, personal);
+      assert.deepEqual((await request(a, "/account/onboarding")).data, {
+        step: 0,
+        status: "active",
+      });
       assert.equal((await state(a)).drafts[0].id, legacyId);
       await request(a, "/keys", {
         provider: "openai",
@@ -226,6 +259,23 @@ test(
       });
       const viewer = await signup(reader, "reader@example.test", {
         invitation: inv.data.token,
+      });
+      assert.equal(
+        (
+          await request(reader, "/account/onboarding", {
+            step: 4,
+            status: "completed",
+          })
+        ).status,
+        200,
+      );
+      assert.deepEqual((await request(a, "/account/onboarding")).data, {
+        step: 3,
+        status: "deferred",
+      });
+      assert.deepEqual((await request(b, "/account/onboarding")).data, {
+        step: 0,
+        status: "active",
       });
       const other = await signup(outside, "outsider@example.test");
       inv = await request(a, "/account/invitations", {
@@ -749,6 +799,10 @@ test(
         200,
       );
       assert.equal((await request(a, "/status")).data.keys.openai.team, true);
+      assert.deepEqual((await request(a, "/account/onboarding")).data, {
+        step: 3,
+        status: "deferred",
+      });
       assert.match(
         (await request(a, "/openlegi/search", { query: "contrat" })).text,
         /Cabinet/,

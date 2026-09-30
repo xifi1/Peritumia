@@ -63,6 +63,8 @@ La prévisualisation Vite ne reproduit pas les redirections Vercel. Après dépl
 
 ## Essayer
 
+À la première ouverture de chaque espace, l’assistant **Vos premiers pas** guide le choix individuel/cabinet, les connexions IA et Openlegi, la vérification d’Euro-Office et la création d’une trame sans IA. La progression est conservée par utilisateur et espace. Il peut être différé ou rouvert depuis les paramètres : [guide des premiers pas](docs/premiers-pas.md).
+
 1. Créer un compte à `/app` (individuel ou cabinet). Dans **Paramètres → Données & Openlegi**, ajouter sa propre connexion MCP (URL et token, ou fichier JSON), puis **Tester et enregistrer**. Dans **Sources juridiques**, lancer une recherche avec l’accès de cet espace. Aucune clé IA n’est nécessaire.
 2. Dans **Paramètres → Connexions IA**, choisir OpenAI, Anthropic ou Mistral ; ajouter une clé de votre espace personnel ou du cabinet ; utiliser **Tester et lister les modèles**, puis sélectionner un modèle de texte compatible avec les appels d’outils.
 3. Ouvrir **Modèles juridiques**, choisir un modèle, renseigner la fiche et sélectionner les pièces. Les six outils libres restent disponibles.

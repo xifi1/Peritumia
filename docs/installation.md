@@ -24,9 +24,11 @@ La première commande crée `.env.docker` (permissions `0600`) avec un secret JW
 Ouvrez **http://127.0.0.1:8090/app**. Euro-Office est accessible au navigateur sur le port **8091** ; il communique avec l’application via le réseau Compose. Aucune adaptation `host.lima.internal` ou `host.docker.internal` n’est nécessaire.
 
 1. Créez votre compte individuel ou votre cabinet. Aucun compte ni mot de passe n’est préinstallé.
-2. Dans **Paramètres → Connexions IA**, configurez un fournisseur et votre clé, puis testez la connexion et choisissez un modèle.
-3. Dans **Paramètres → Données & Openlegi**, importez ou saisissez votre connexion, puis testez-la.
-4. Créez un document, saisissez une phrase, cliquez sur **Enregistrer**, puis exportez en Word et en PDF.
+2. L’assistant **Vos premiers pas** s’ouvre : confirmez l’espace individuel ou le cabinet, puis configurez votre IA et choisissez un modèle.
+3. Importez ou saisissez votre connexion Openlegi, puis lancez la vérification d’Euro-Office.
+4. Créez votre premier document depuis l’assistant, saisissez une phrase, cliquez sur **Enregistrer**, puis exportez en Word et en PDF.
+
+Les connexions peuvent être configurées plus tard. La trame initiale ne nécessite aucun appel IA. **Reprendre plus tard** conserve votre étape ; **Paramètres → Assistant de configuration** permet de rouvrir le parcours. Consultez le [guide des premiers pas](premiers-pas.md) pour les droits des cabinets et les limites des vérifications.
 
 Dans un cabinet, un administrateur configure les accès communs pour ses membres ; dans l’espace individuel, chacun configure les siens. Les secrets ne sont jamais fournis par le dépôt.
 

@@ -33,6 +33,7 @@ Les modèles sont des supports de rédaction ; les références applicables sont
 Objectif : permettre les essais de plusieurs utilisateurs avec une séparation effective de leurs données.
 
 - [x] Comptes, connexion, déconnexion, expiration et révocation des sessions.
+- [x] Assistant de première utilisation en cinq étapes, reprise par utilisateur/espace, connexions selon le rôle, contrôle Euro-Office et premier document sans IA.
 - [x] Espaces individuels et espaces de cabinet ; reprise des données du pilote.
 - [x] Invitations et rôles administrateur, éditeur et lecteur.
 - [x] Accès aux dossiers privés et aux dossiers partagés contrôlé côté serveur.

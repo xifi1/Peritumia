@@ -3,6 +3,7 @@ import { randomUUID } from "node:crypto";
 export async function register(
   request: APIRequestContext,
   options: Record<string, unknown> = {},
+  startOnboarding = false,
 ) {
   const data = {
     name: "Compte test",
@@ -15,6 +16,13 @@ export async function register(
     data,
   });
   expect(response.status(), await response.text()).toBe(201);
+  if (!startOnboarding) {
+    const deferred = await request.post("/api/account/onboarding", {
+      headers: { "x-peritumia-client": "local" },
+      data: { step: 0, status: "deferred" },
+    });
+    expect(deferred.ok()).toBeTruthy();
+  }
   return { ...data, identity: await response.json() };
 }
 export const test = base.extend<{

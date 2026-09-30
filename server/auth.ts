@@ -34,6 +34,13 @@ db.exec(`CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,email TEXT UNIQUE 
 CREATE TABLE IF NOT EXISTS workspaces(id TEXT PRIMARY KEY,name TEXT NOT NULL,kind TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS memberships(user_id TEXT NOT NULL REFERENCES users(id),workspace_id TEXT NOT NULL REFERENCES workspaces(id),role TEXT NOT NULL,PRIMARY KEY(user_id,workspace_id));
 CREATE TABLE IF NOT EXISTS invitations(id TEXT PRIMARY KEY,workspace_id TEXT NOT NULL REFERENCES workspaces(id),email TEXT NOT NULL,role TEXT NOT NULL,token_hash TEXT UNIQUE NOT NULL,expires INTEGER NOT NULL);`);
+db.exec(`CREATE TABLE IF NOT EXISTS onboarding(
+  user_id TEXT NOT NULL REFERENCES users(id),
+  workspace_id TEXT NOT NULL REFERENCES workspaces(id),
+  step INTEGER NOT NULL DEFAULT 0,
+  status TEXT NOT NULL DEFAULT 'active',
+  PRIMARY KEY(user_id,workspace_id)
+);`);
 type LoginSession = { userId: string; workspaceId: string; seen: number };
 const sessions = new Map<string, LoginSession>();
 const attempts = new Map<string, { count: number; until: number }>();
@@ -277,6 +284,32 @@ export const requireAuth: express.RequestHandler = (req, res, next) => {
   runWithAccess(access, next);
 };
 export const accountApi = express.Router();
+accountApi.get("/onboarding", (_req, res) => {
+  const a = currentAccess();
+  res.json(
+    db
+      .prepare(
+        "SELECT step,status FROM onboarding WHERE user_id=? AND workspace_id=?",
+      )
+      .get(a.userId, a.workspaceId) || { step: 0, status: "active" },
+  );
+});
+accountApi.post("/onboarding", (req, res) => {
+  // A personal preference, including for readers; never changes workspace rights.
+  const a = currentAccess();
+  const b = z
+    .object({
+      step: z.number().int().min(0).max(4),
+      status: z.enum(["active", "deferred", "completed"]),
+    })
+    .strict()
+    .parse(req.body);
+  db.prepare(
+    `INSERT INTO onboarding(user_id,workspace_id,step,status) VALUES(?,?,?,?)
+    ON CONFLICT(user_id,workspace_id) DO UPDATE SET step=excluded.step,status=excluded.status`,
+  ).run(a.userId, a.workspaceId, b.step, b.status);
+  res.json(b);
+});
 accountApi.post("/workspace", (req, res) => {
   const access = currentAccess(),
     id = z.string().uuid().parse(req.body.workspaceId);
