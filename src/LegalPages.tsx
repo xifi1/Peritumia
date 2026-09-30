@@ -1,0 +1,283 @@
+import { useEffect, type ReactNode } from "react";
+import { ArrowLeft } from "@phosphor-icons/react";
+import SiteFooter from "./SiteFooter";
+import "./landing.css";
+import "./legal.css";
+import licenseText from "../LICENSE?raw";
+
+const pages: Record<string, { title: string; content: ReactNode }> = {
+  "/mentions-legales": {
+    title: "Mentions légales",
+    content: (
+      <>
+        <section>
+          <h2>Éditeur du site</h2>
+          <p>
+            Ce site est édité à titre personnel par Mert Ozgur, particulier,
+            également directeur de la publication.
+          </p>
+          <p>
+            Contact :{" "}
+            <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>.
+          </p>
+        </section>
+        <section>
+          <h2>Objet du site</h2>
+          <p>
+            Peritumia présente un projet d’espace de travail assisté par
+            intelligence artificielle pour les professionnels du droit français,
+            à installer dans leur propre environnement. Le site public ne
+            propose ni création de compte ni dépôt de documents juridiques.
+          </p>
+        </section>
+        <section>
+          <h2>Hébergement du site public</h2>
+          <p>
+            Vercel Inc.
+            <br />
+            440 N Barranca Avenue #4133
+            <br />
+            Covina, CA 91723, États-Unis.
+          </p>
+          <p>
+            <a href="https://vercel.com/legal/privacy-notice#contact-us">
+              Coordonnées publiées par Vercel
+            </a>{" "}
+            · <a href="https://vercel.com/help">Contacter l’hébergeur</a>.
+          </p>
+        </section>
+        <section>
+          <h2>Propriété intellectuelle</h2>
+          <p>
+            Les conditions de réutilisation du code sont précisées sur la page{" "}
+            <a href="/licence">Licence open source</a>. Les composants tiers
+            conservent leurs licences et mentions propres. La présentation du
+            projet ne transfère aucun droit sur les marques ou contenus
+            appartenant à des tiers.
+          </p>
+        </section>
+        <section>
+          <h2>Informations juridiques et logiciel</h2>
+          <p>
+            Les présentations et exemples décrivent les fonctionnalités du
+            pilote. Ils ne constituent pas une consultation juridique
+            personnalisée. Les résultats produits par l’IA doivent être relus et
+            leurs sources vérifiées avant toute utilisation professionnelle.
+          </p>
+        </section>
+      </>
+    ),
+  },
+  "/confidentialite": {
+    title: "Confidentialité",
+    content: (
+      <>
+        <section>
+          <h2>Périmètre de cette page</h2>
+          <p>
+            Mert Ozgur est responsable des traitements décrits sur cette page,
+            qui concerne le site public Peritumia hébergé sur Vercel. Pour toute
+            question ou demande relative à vos données :{" "}
+            <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>.
+          </p>
+          <p>
+            Le site ne comporte pas de formulaire de connexion, de newsletter ou
+            d’import de documents. Vos dossiers, clés API et accès Openlegi ne
+            sont pas demandés sur ce site.
+          </p>
+        </section>
+        <section>
+          <h2>Hébergement et navigation</h2>
+          <p>
+            Pour servir les pages et protéger son infrastructure, Vercel traite
+            des informations techniques liées aux requêtes, notamment l’adresse
+            IP et les caractéristiques du navigateur. Vercel est établi aux
+            États-Unis et utilise une infrastructure internationale.
+          </p>
+          <p>
+            Les conditions de traitement et de transfert sont décrites dans l’
+            <a href="https://vercel.com/legal/dpa">
+              accord de traitement des données de Vercel
+            </a>
+            . Le fonctionnement et la sécurité du site répondent à l’intérêt
+            légitime de l’éditeur de rendre le projet accessible et de prévenir
+            les abus.
+          </p>
+        </section>
+        <section>
+          <h2>Mesure d’audience</h2>
+          <p>
+            Le site public utilise Vercel Web Analytics pour mesurer sa
+            fréquentation : pages consultées, provenance des visites et
+            informations générales sur le navigateur et l’appareil. Aucun
+            événement portant sur un dossier juridique n’est configuré.
+          </p>
+          <p>
+            Selon Vercel, cet outil identifie les visites à partir d’une
+            empreinte de la requête, sans cookie tiers ; l’identifiant de
+            session est abandonné après 24 heures. Ce délai ne correspond pas à
+            la durée de conservation de toutes les statistiques.
+          </p>
+          <p>
+            <a href="https://vercel.com/docs/analytics/privacy-policy">
+              Fonctionnement et confidentialité de Vercel Web Analytics
+            </a>
+            .
+          </p>
+          <p>
+            La mesure d’audience vise à comprendre l’utilisation du site et à
+            améliorer sa présentation. La qualification de ce traitement et les
+            conditions d’une éventuelle exemption de consentement restent à
+            valider ; l’absence de cookies ne suffit pas à établir cette
+            exemption.
+          </p>
+        </section>
+        <section>
+          <h2>Contact et conservation</h2>
+          <p>
+            Si vous écrivez à l’éditeur, votre adresse e-mail et le contenu de
+            votre message servent à traiter votre demande, sur le fondement de
+            l’intérêt légitime à répondre aux sollicitations relatives au
+            projet. Ces échanges ne sont pas utilisés pour une prospection
+            commerciale.
+          </p>
+          <p>
+            Les durées précises de conservation des échanges, des journaux
+            d’hébergement et des statistiques restent à confirmer. Le délai de
+            24 heures annoncé pour l’identifiant Analytics ne doit pas être
+            interprété comme une suppression de l’ensemble des données.
+          </p>
+        </section>
+        <section>
+          <h2>Votre installation de Peritumia</h2>
+          <p>
+            Les versions locales ne chargent pas Vercel Analytics. La personne
+            ou l’organisation qui exploite une installation gère ses comptes,
+            ses données et ses sauvegardes. Les demandes IA et les extraits
+            utiles sont transmis au fournisseur configuré ; les recherches
+            juridiques sont transmises à Openlegi.
+          </p>
+          <p>
+            La politique de cette installation et celles des fournisseurs
+            choisis doivent être consultées pour ces traitements, distincts du
+            site de présentation.
+          </p>
+        </section>
+        <section>
+          <h2>Vos droits</h2>
+          <p>
+            Selon le traitement et les conditions applicables, vous pouvez
+            demander l’accès, la rectification, l’effacement ou la limitation du
+            traitement de vos données, ou exercer un droit d’opposition.
+            Adressez votre demande à{" "}
+            <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>.
+          </p>
+          <p>
+            Vous pouvez également adresser une réclamation à la{" "}
+            <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>. Ne transmettez
+            pas de document juridique confidentiel dans un ticket public GitHub.
+          </p>
+        </section>
+      </>
+    ),
+  },
+  "/licence": {
+    title: "Licence open source",
+    content: (
+      <>
+        <section>
+          <h2>Une licence permissive : ISC</h2>
+          <p>
+            Le code original de Peritumia est proposé sous licence ISC,
+            copyright © 2026 Mert Ozgur. Vous pouvez l’utiliser, le copier, le
+            modifier et le distribuer, y compris à des fins commerciales, en
+            conservant la mention de copyright et le texte de permission.
+          </p>
+          <p>
+            Le logiciel est fourni en l’état, selon les exclusions de garantie
+            et de responsabilité énoncées dans la licence, dans les limites
+            autorisées par le droit applicable. Le texte ci-dessous est celui du
+            fichier LICENSE du dépôt.
+          </p>
+          <pre className="lp-license-text">{licenseText}</pre>
+        </section>
+        <section>
+          <h2>Dépendances et composants tiers</h2>
+          <p>
+            Les dépendances et bibliothèques conservent leurs licences
+            respectives. Euro-Office est un composant distinct ; les conditions
+            de sa distribution et de ses composants doivent être examinées pour
+            chaque installation ou redistribution.
+          </p>
+          <p>
+            Les mentions du script d’intégration bureautique, notamment sa
+            notice AGPL, sont conservées dans le dépôt. La revue des licences
+            des composants tiers reste en cours.
+          </p>
+        </section>
+        <section>
+          <h2>Services externes</h2>
+          <p>
+            La licence du code ne fournit pas d’accès à OpenAI, Anthropic,
+            Mistral ou Openlegi. Vous configurez vos propres accès et restez
+            soumis aux conditions des services que vous choisissez.
+          </p>
+        </section>
+        <section>
+          <h2>Code et documentation</h2>
+          <p>
+            Le{" "}
+            <a href="https://github.com/xifi1/Peritumia">
+              dépôt Peritumia sur GitHub
+            </a>{" "}
+            est actuellement privé. Son accès nécessite une autorisation en
+            attendant sa publication.
+          </p>
+        </section>
+      </>
+    ),
+  },
+};
+
+export function getLegalPage(path: string) {
+  return pages[path.replace(/\/$/, "")];
+}
+
+export default function LegalPages({
+  page,
+}: {
+  page: NonNullable<ReturnType<typeof getLegalPage>>;
+}) {
+  useEffect(() => {
+    document.title = `${page.title} | Peritumia`;
+  }, [page.title]);
+  return (
+    <div className="lp lp-legal">
+      <a className="lp-skip" href="#contenu">
+        Aller au contenu
+      </a>
+      <header className="lp-header">
+        <a className="lp-wordmark" href="/" aria-label="Peritumia, accueil">
+          Peritumia
+        </a>
+        <a className="lp-text-link" href="/">
+          <ArrowLeft size={16} aria-hidden="true" />
+          Retour au site
+        </a>
+      </header>
+      <main className="lp-legal-main" id="contenu">
+        <p className="lp-eyebrow">Informations sur le projet</p>
+        <h1>{page.title}</h1>
+        <p className="lp-legal-date">Mise à jour : 30 septembre 2026</p>
+        {page.title === "Confidentialité" && (
+          <p className="lp-legal-notice">
+            Notice en cours de finalisation : les durées de conservation et le
+            régime applicable à la mesure d’audience restent à confirmer.
+          </p>
+        )}
+        <div className="lp-legal-content">{page.content}</div>
+      </main>
+      <SiteFooter />
+    </div>
+  );
+}

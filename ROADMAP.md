@@ -54,7 +54,7 @@ Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La
 
 ## 5. Préparation de la diffusion open source
 
-- [ ] Confirmer la licence du projet et ajouter le fichier de licence correspondant (le manifeste déclare actuellement ISC).
+- [x] Licence ISC confirmée pour le code original ; fichier `LICENSE` ajouté (Mert Ozgur, 2026).
 - [ ] Vérifier les licences des dépendances et les conditions de distribution d’Euro-Office ; conserver les mentions requises.
 - [ ] Documenter l’auto-hébergement, la configuration et les mises à jour.
 - [ ] Ajouter un guide de contribution et une procédure de signalement des vulnérabilités.

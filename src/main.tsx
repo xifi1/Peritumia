@@ -3,6 +3,8 @@ import ReactDOM from "react-dom/client";
 import { lazy, Suspense } from "react";
 import { Analytics } from "@vercel/analytics/react";
 import Landing from "./Landing";
+import LegalPages, { getLegalPage } from "./LegalPages";
+const legalPage = getLegalPage(window.location.pathname);
 // The public build contains no account or workspace bundle and calls no API.
 const App =
   import.meta.env.MODE === "public-site" ? null : lazy(() => import("./Auth"));
@@ -25,6 +27,8 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
       >
         <App />
       </Suspense>
+    ) : legalPage ? (
+      <LegalPages page={legalPage} />
     ) : (
       <Landing />
     )}
