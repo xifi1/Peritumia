@@ -7,6 +7,8 @@ import {
   ArrowClockwise,
   FilePdf,
   Quotes,
+  SidebarSimple,
+  ClockCounterClockwise,
 } from "@phosphor-icons/react";
 import type { Draft, Matter } from "./types";
 import { api } from "./api";
@@ -55,6 +57,8 @@ export default function Editor({
   onAsk,
   busy,
   answer,
+  onHistory,
+  historyAvailable,
 }: {
   draft: Draft;
   matters: Matter[];
@@ -63,7 +67,23 @@ export default function Editor({
   onAsk: (question: string, text: string) => void;
   busy: string;
   answer: string;
+  onHistory: () => void;
+  historyAvailable: boolean;
 }) {
+  const [assistantHidden, setAssistantHidden] = useState(() => {
+    try {
+      return localStorage.getItem("pt.editor.assistantHidden") === "true";
+    } catch {
+      return false;
+    }
+  });
+  function toggleAssistant() {
+    const next = !assistantHidden;
+    setAssistantHidden(next);
+    try {
+      localStorage.setItem("pt.editor.assistantHidden", String(next));
+    } catch {}
+  }
   const [instruction, setInstruction] = useState("");
   const [selection, setSelection] = useState("");
   const [loading, setLoading] = useState(true);
@@ -288,7 +308,9 @@ export default function Editor({
     }
   }
   return (
-    <div className="editor-layout euro-office-layout">
+    <div
+      className={`editor-layout euro-office-layout ${assistantHidden ? "assistant-hidden" : ""}`}
+    >
       <section className="editor-main">
         <div className="document-meta">
           <input
@@ -316,6 +338,33 @@ export default function Editor({
             Euro-Office <span>•</span> Document Word
           </span>
           <div className="grow" />
+          <button
+            className="assistant-toggle"
+            aria-label={
+              assistantHidden
+                ? "Afficher l’assistant de rédaction"
+                : "Masquer l’assistant de rédaction"
+            }
+            title={
+              assistantHidden
+                ? "Afficher l’assistant de rédaction"
+                : "Masquer l’assistant de rédaction"
+            }
+            aria-expanded={!assistantHidden}
+            aria-controls="writing-assistant"
+            onClick={toggleAssistant}
+          >
+            <SidebarSimple style={{ transform: "rotate(180deg)" }} />
+            <span>Assistant</span>
+          </button>
+          <button
+            title="Historique du document"
+            aria-label="Historique du document"
+            disabled={!historyAvailable || !!working}
+            onClick={onHistory}
+          >
+            <ClockCounterClockwise />
+          </button>
           <button
             title="Exporter en Word"
             aria-label="Exporter en Word"
@@ -370,7 +419,12 @@ export default function Editor({
           <span>Projet à relire · Enregistrer pour conserver</span>
         </div>
       </section>
-      <aside className="writing-assistant">
+      <aside
+        id="writing-assistant"
+        aria-label="Assistant de rédaction"
+        className="writing-assistant"
+        hidden={assistantHidden}
+      >
         <h3>
           <Sparkle size={20} />
           Assistant de rédaction

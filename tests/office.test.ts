@@ -1,3 +1,4 @@
+import { DatabaseSync } from "node:sqlite";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
@@ -26,7 +27,17 @@ test(
       }),
     );
     let downloads = 0;
+    let releaseSlow: (() => void) | undefined;
+    let slowStarted: (() => void) | undefined;
+    const started = new Promise<void>((resolve) => {
+      slowStarted = resolve;
+    });
     const documentServer = createServer((req, res) => {
+      if (req.url === "/cache/files/slow.docx") {
+        releaseSlow = () => res.end(buffer);
+        slowStarted?.();
+        return;
+      }
       if (req.url === "/healthcheck") return void res.end("true");
       if (req.url === "/cache/files/test.docx") {
         downloads++;
@@ -125,6 +136,16 @@ test(
         })
       ).json();
       assert.match(saved.html, /Texte réellement enregistré/);
+      await request(`/office/sessions/${opened.sessionId}/save`, {
+        draft: saved,
+        url: "http://127.0.0.1:3410/cache/files/test.docx",
+      });
+      assert.equal(
+        (await (await request(`/office/drafts/${draft.id}/versions`)).json())
+          .length,
+        2,
+        "Unchanged saves do not create duplicate versions",
+      );
       await callback({ key: doc.document.key, status: 4 });
       const reopened = await (
         await request("/office/sessions", { draft: saved, origin: base })
@@ -133,6 +154,91 @@ test(
         await (await fetch(reopened.config.document.url)).arrayBuffer(),
       );
       assert.deepEqual(actual, buffer, "DOCX is preserved byte for byte");
+      const versions = await (
+        await request(`/office/drafts/${draft.id}/versions`)
+      ).json();
+      assert.equal(versions.length, 2);
+      assert.equal(versions[0].number, 2);
+      assert.equal(versions[0].base64, undefined);
+      assert.equal(versions[0].draft, undefined);
+      const oldVersion = versions[1];
+      const versionDocx = Buffer.from(
+        await (
+          await request(
+            `/office/drafts/${draft.id}/versions/${versions[0].id}/docx`,
+          )
+        ).arrayBuffer(),
+      );
+      assert.deepEqual(versionDocx, buffer);
+      const preview = await (
+        await request(`/office/drafts/${draft.id}/versions/${oldVersion.id}`)
+      ).json();
+      assert.match(preview.text, /Titre initial/);
+      const saving = request(`/office/sessions/${reopened.sessionId}/save`, {
+        draft: saved,
+        url: "http://127.0.0.1:3410/cache/files/slow.docx",
+      });
+      await started;
+      const restoredResponse = await request(
+        `/office/drafts/${draft.id}/versions/${oldVersion.id}/restore`,
+        { expectedHead: versions[0].id },
+      );
+      assert.equal(restoredResponse.status, 200);
+      const restored = await restoredResponse.json();
+      releaseSlow?.();
+      assert.equal(
+        (await saving).status,
+        410,
+        "An in-flight old save cannot overwrite restored content",
+      );
+      assert.match(
+        (await state()).drafts.find((d: any) => d.id === draft.id).html,
+        /Titre initial/,
+      );
+      assert.equal((await fetch(reopened.config.document.url)).status, 410);
+      const afterRestore = await (
+        await request(`/office/drafts/${draft.id}/versions`)
+      ).json();
+      assert.equal(afterRestore.length, 3);
+      assert.equal(afterRestore[0].restoredFrom, oldVersion.id);
+      assert.equal(
+        (
+          await request(
+            `/office/drafts/${draft.id}/versions/${versions[0].id}/restore`,
+            { expectedHead: versions[0].id },
+          )
+        ).status,
+        409,
+      );
+      const restoredSession = await (
+        await request("/office/sessions", { draft: restored, origin: base })
+      ).json();
+      const restoredBinary = Buffer.from(
+        await (await fetch(restoredSession.config.document.url)).arrayBuffer(),
+      );
+      assert.match(
+        (await mammoth.extractRawText({ buffer: restoredBinary })).value,
+        /Titre initial/,
+      );
+      const nativeRestored = await (
+        await request(
+          `/office/drafts/${draft.id}/versions/${versions[0].id}/restore`,
+          { expectedHead: afterRestore[0].id },
+        )
+      ).json();
+      const nativeSession = await (
+        await request("/office/sessions", {
+          draft: nativeRestored,
+          origin: base,
+        })
+      ).json();
+      assert.deepEqual(
+        Buffer.from(
+          await (await fetch(nativeSession.config.document.url)).arrayBuffer(),
+        ),
+        buffer,
+        "Restoring a native Word version preserves its exact bytes",
+      );
       const transient = { ...draft, id: randomUUID(), title: "Temporaire" };
       const temp = await (
         await request("/office/sessions", { draft: transient, origin: base })
@@ -157,6 +263,10 @@ test(
         false,
         "Native save keeps temporary documents out of the database",
       );
+      assert.equal(
+        (await request(`/office/drafts/${transient.id}/versions`)).status,
+        404,
+      );
       const explicit = await request(
         `/office/sessions/${temp.sessionId}/save`,
         { draft: transient, url: data.url },
@@ -166,7 +276,80 @@ test(
         (await state()).drafts.some((d: any) => d.id === transient.id),
         true,
       );
+      assert.equal(
+        (
+          await request(
+            `/office/drafts/${transient.id}/versions/${versions[0].id}`,
+          )
+        ).status,
+        404,
+        "Cannot read a version through a different document",
+      );
+      const newMatter = await (
+        await request("/matters", {
+          title: "Dossier de déplacement",
+          client: "Client test",
+          area: "Droit civil",
+        })
+      ).json();
+      const nativeVersions = await (
+        await request(`/office/drafts/${draft.id}/versions`)
+      ).json();
+      await request(`/office/sessions/${nativeSession.sessionId}/save`, {
+        draft: { ...nativeRestored, matterId: newMatter.id },
+        url: data.url,
+      });
+      const movedVersions = await (
+        await request(`/office/drafts/${draft.id}/versions`)
+      ).json();
+      const restoredAfterMove = await (
+        await request(
+          `/office/drafts/${draft.id}/versions/${nativeVersions[0].id}/restore`,
+          { expectedHead: movedVersions[0].id },
+        )
+      ).json();
+      assert.equal(
+        restoredAfterMove.matterId,
+        newMatter.id,
+        "Restoration preserves current matter association",
+      );
       await request(`/drafts/${draft.id}`, undefined, "DELETE");
+      const audit = new DatabaseSync(join(dir, "peritumia.sqlite"), {
+        readOnly: true,
+      });
+      assert.equal(
+        audit
+          .prepare(
+            "SELECT count(*) AS n FROM records WHERE kind='draftVersions' AND json_extract(data, '$.draftId')=?",
+          )
+          .get(draft.id)?.n,
+        0,
+      );
+      const associated = await (
+        await request("/drafts", {
+          title: "Document associé",
+          html: "<p>Historique à supprimer avec son dossier</p>",
+          matterId: newMatter.id,
+        })
+      ).json();
+      await request(`/matters/${newMatter.id}`, undefined, "DELETE");
+      assert.equal(
+        audit
+          .prepare(
+            "SELECT count(*) AS n FROM records WHERE kind='draftVersions' AND json_extract(data, '$.draftId')=?",
+          )
+          .get(associated.id)?.n,
+        0,
+      );
+      audit.close();
+      assert.equal(
+        (await request(`/office/drafts/${draft.id}/versions`)).status,
+        404,
+      );
+      assert.equal(
+        (await fetch(restoredSession.config.document.url)).status,
+        410,
+      );
       assert.equal((await fetch(reopened.config.document.url)).status, 410);
       assert.equal(
         (

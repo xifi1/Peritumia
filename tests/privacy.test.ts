@@ -60,17 +60,41 @@ test(
         scope: "personal",
         key: fakeKey,
       });
+      const form = new FormData();
+      form.append(
+        "file",
+        new Blob(["Pièce conservée pour tester les citations."], {
+          type: "text/plain",
+        }),
+        "preuve.txt",
+      );
+      const piece = await (
+        await fetch(`http://127.0.0.1:${port}/api/import`, {
+          method: "POST",
+          headers: { "x-peritumia-client": "local", Cookie: headers.Cookie },
+          body: form,
+        })
+      ).json();
       const body = {
         provider: "openai",
         scope: "personal",
-        model: "test-model",
+        model: "workflow-test",
         task: "Test",
-        guided: false,
+        guided: true,
         matterId: "",
-        pieceIds: [],
+        pieceIds: [piece.id],
         temporaryPieces: [],
         messages: [{ role: "user", content: "QUESTION CONSERVEE" }],
         temporary: false,
+        workflow: {
+          templateId: "note-juridique",
+          answers: {
+            question: "Question de test",
+            facts: "Faits de test conservés",
+          },
+          documentIds: [piece.id],
+          planApproved: false,
+        },
       };
       const saved = await request("/chat", body);
       const events = (await saved.text())
@@ -82,9 +106,51 @@ test(
       const state1 = await (await request("/state")).json();
       assert.equal(state1.conversations.length, 1);
       assert.equal(state1.conversations[0].messages.length, 2);
+      assert.deepEqual(state1.conversations[0].workflow, body.workflow);
+      assert.deepEqual(state1.conversations[0].pieceIds, [piece.id]);
+      const references = state1.conversations[0].messages[1].pieceReferences;
+      assert.deepEqual(references, [
+        { id: piece.id, name: "preuve.txt", pages: [1] },
+      ]);
+      const approved = await request("/chat", {
+        ...body,
+        conversationId: events.at(-1).conversationId,
+        messages: [
+          ...state1.conversations[0].messages,
+          { role: "user", content: "Plan validé, rédigez la note." },
+        ],
+        workflow: { ...body.workflow, planApproved: true },
+      });
+      assert.equal(
+        (await approved.text())
+          .trim()
+          .split("\n")
+          .map((line) => JSON.parse(line))
+          .at(-1).type,
+        "done",
+      );
+      const resumed = (await (await request("/state")).json()).conversations[0];
+      assert.equal(resumed.workflow.planApproved, true);
+      assert.equal(resumed.guided, true);
+      assert.equal(resumed.messages.length, 4);
+      assert.deepEqual(
+        resumed.messages[1].pieceReferences,
+        references,
+        "Earlier answer citations survive subsequent turns",
+      );
+      const invalid = await request("/chat", {
+        ...body,
+        workflow: { ...body.workflow, answers: {} },
+      });
+      assert.equal(invalid.status, 400);
+      assert.match((await invalid.json()).error, /Complétez/);
       const temp = await request("/chat", {
         ...body,
         temporary: true,
+        workflow: {
+          ...body.workflow,
+          answers: { question: "SECRET TEMPORAIRE", facts: "FICHE TEMPORAIRE" },
+        },
         messages: [{ role: "user", content: "SECRET TEMPORAIRE" }],
       });
       const tempEvents = (await temp.text())
@@ -99,6 +165,7 @@ test(
       const disk = readFileSync(join(dir, "peritumia.sqlite"));
       assert.ok(!disk.includes(Buffer.from(fakeKey)));
       assert.ok(!disk.includes(Buffer.from("SECRET TEMPORAIRE")));
+      assert.ok(!disk.includes(Buffer.from("FICHE TEMPORAIRE")));
     } finally {
       child.kill("SIGTERM");
       await new Promise<void>((r) => {

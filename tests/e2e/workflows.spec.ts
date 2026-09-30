@@ -1,0 +1,180 @@
+import { test, expect } from "@playwright/test";
+const headers = { "x-peritumia-client": "local" };
+
+test("Bibliothèque mobile : filtres, fiche requise et trame Word sans IA", async ({
+  page,
+  request,
+}) => {
+  const title = "Note juridique — trame";
+  const marker = `Faits trame ${Date.now()}`;
+  let draftId = "";
+  let chatCalls = 0;
+  await page.route("**/api/chat", () => {
+    chatCalls++;
+  });
+  try {
+    await page.goto("/");
+    await page
+      .getByRole("button", { name: "Modèles juridiques", exact: true })
+      .click();
+    await page.getByRole("button", { name: "Contrats", exact: true }).click();
+    await expect(page.locator(".workflow-item")).toHaveCount(3);
+    await page.getByRole("button", { name: "Conseil", exact: true }).click();
+    await page.getByLabel("Rechercher un modèle").fill("note juridique");
+    await expect(page.locator(".workflow-item")).toHaveCount(1);
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.locator(".workflow-item").click();
+    const modal = page.getByRole("dialog");
+    await modal.getByRole("button", { name: "Créer une trame Word" }).click();
+    await expect(modal).toBeVisible();
+    await modal
+      .getByLabel("Question juridique")
+      .fill("Quel cadre contractuel retenir ?");
+    await modal.getByLabel("Faits et chronologie").fill(marker);
+    await expect(page.locator("body")).toHaveJSProperty("scrollWidth", 390);
+    expect(
+      await modal.evaluate(
+        (element) => element.scrollWidth <= element.clientWidth + 1,
+      ),
+    ).toBe(true);
+    await modal
+      .getByLabel("Valider le plan d’abord", { exact: false })
+      .scrollIntoViewIfNeeded();
+    await expect(
+      modal.getByLabel("Valider le plan d’abord", { exact: false }),
+    ).toBeInViewport();
+    await page.screenshot({
+      path: "test-results/workflow-mobile.png",
+      fullPage: true,
+      animations: "disabled",
+    });
+    await modal.getByRole("button", { name: "Créer une trame Word" }).click();
+    await expect(page.getByLabel("Titre du document")).toHaveValue(title);
+    const state = await (await request.get("/api/state", { headers })).json();
+    const draft = state.drafts.find((d: any) => d.html.includes(marker));
+    draftId = draft?.id;
+    expect(draft.title).toBe(title);
+    expect(draft.html).toContain(
+      "aucune recherche juridique ni génération IA effectuée",
+    );
+    expect(draft.html).toContain("À COMPLÉTER");
+    expect(chatCalls).toBe(0);
+  } finally {
+    if (!draftId) {
+      const state = await (await request.get("/api/state", { headers })).json();
+      draftId = state.drafts.find((d: any) => d.html.includes(marker))?.id;
+    }
+    if (draftId) await request.delete(`/api/drafts/${draftId}`, { headers });
+  }
+});
+
+test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun stockage", async ({
+  page,
+  request,
+}) => {
+  const requests: any[] = [];
+  const filenameA = `reference-${Date.now()}.txt`;
+  const filenameB = `nouveau-${Date.now()}.txt`;
+  await page.addInitScript(() =>
+    localStorage.setItem("pt.model.openai", "test-model"),
+  );
+  await page.route("**/api/status", async (route) => {
+    const response = await route.fetch();
+    const data = await response.json();
+    data.keys.openai.personal = true;
+    await route.fulfill({ response, json: data });
+  });
+  await page.route("**/api/chat", async (route) => {
+    requests.push(route.request().postDataJSON());
+    await route.fulfill({
+      contentType: "application/x-ndjson",
+      body:
+        JSON.stringify({
+          type: "done",
+          message: {
+            role: "assistant",
+            content:
+              requests.length === 1
+                ? "Plan simulé : comparer le prix et les obligations des versions A et B."
+                : "| Clause | Impact |\n| --- | --- |\n| Prix | Hausse à négocier |",
+          },
+        }) + "\n",
+    });
+  });
+  await page.goto("/");
+  await page
+    .getByRole("button", { name: "Modèles juridiques", exact: true })
+    .click();
+  await page
+    .getByRole("button", { name: /Comparaison de deux contrats/ })
+    .click();
+  const modal = page.getByRole("dialog");
+  await modal
+    .getByLabel("Partie représentée et objectif")
+    .fill("Client : maîtriser le coût");
+  await modal
+    .getByLabel("Objectif de la comparaison")
+    .fill("Comparer les prix");
+  await modal.getByLabel("Session temporaire").check();
+  await modal.getByLabel("Importer une pièce pour le modèle").setInputFiles({
+    name: filenameA,
+    mimeType: "text/plain",
+    buffer: Buffer.from("Prix : 100 euros."),
+  });
+  await expect(modal.getByLabel("Version A — référence")).not.toHaveValue("");
+  await expect(
+    modal.getByLabel("Importer une pièce pour le modèle"),
+  ).toBeEnabled();
+  await modal.getByLabel("Importer une pièce pour le modèle").setInputFiles({
+    name: filenameB,
+    mimeType: "text/plain",
+    buffer: Buffer.from("Prix : 200 euros."),
+  });
+  await expect(modal.getByLabel("Version B — à comparer")).not.toHaveValue("");
+  const a = await modal.getByLabel("Version A — référence").inputValue();
+  const b = await modal.getByLabel("Version B — à comparer").inputValue();
+  await modal.getByLabel("Version B — à comparer").selectOption(a);
+  await modal.getByRole("button", { name: "Préparer avec l’IA" }).click();
+  await expect(modal.getByRole("alert")).toContainText(
+    "deux documents distincts",
+  );
+  // Reverse the import order deliberately to exercise explicit reference selection.
+  await modal.getByLabel("Version A — référence").selectOption(b);
+  await modal.getByRole("button", { name: "Préparer avec l’IA" }).click();
+  await expect(
+    page.getByRole("heading", {
+      name: "Comparaison de deux contrats",
+      exact: true,
+    }),
+  ).toBeVisible();
+  await page
+    .getByRole("button", { name: "Envoyer la demande", exact: true })
+    .click();
+  await expect(
+    page.getByRole("button", { name: "Valider le plan et lancer l’analyse" }),
+  ).toBeVisible();
+  expect(requests[0].workflow.documentIds).toEqual([b, a]);
+  expect(requests[0].workflow.planApproved).toBe(false);
+  expect(requests[0].temporary).toBe(true);
+  await page
+    .getByRole("button", { name: "Valider le plan et lancer l’analyse" })
+    .click();
+  await expect(
+    page.getByRole("cell", { name: "Hausse à négocier" }),
+  ).toBeVisible();
+  expect(requests[1].workflow.planApproved).toBe(true);
+  expect(requests[1].workflow.answers.position).toBe(
+    "Client : maîtriser le coût",
+  );
+  await expect(
+    page.getByRole("button", { name: "Valider le plan et lancer l’analyse" }),
+  ).toHaveCount(0);
+  const state = await (await request.get("/api/state", { headers })).json();
+  expect(JSON.stringify(state)).not.toContain(filenameA);
+  expect(JSON.stringify(state)).not.toContain(filenameB);
+  await page
+    .getByRole("button", { name: "Nouvelle session", exact: true })
+    .click();
+  await expect(page.locator(".workflow-context")).toHaveCount(0);
+  await expect(page.getByLabel("Votre demande juridique")).toHaveValue("");
+});

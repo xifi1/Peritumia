@@ -1,0 +1,199 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { createServer } from "node:http";
+import type { ServerResponse } from "node:http";
+import { createMcpConnection } from "../server/mcp-client";
+
+type Mode =
+  | "once"
+  | "always"
+  | "concurrent"
+  | "rpc"
+  | "auth"
+  | "validation"
+  | "tool-error"
+  | "removed";
+async function fixture(
+  mode: Mode,
+  run: (context: {
+    connection: ReturnType<typeof createMcpConnection>;
+    counts: { initializes: number; calls: number; freshCalls: number };
+  }) => Promise<void>,
+) {
+  const counts = { initializes: 0, calls: 0, freshCalls: 0 };
+  const initialHeaders: (string | string[] | undefined)[] = [];
+  const held: { response: ServerResponse; id: unknown }[] = [];
+  const send = (response: ServerResponse, status: number, value: unknown) => {
+    response.writeHead(status, { "content-type": "application/json" });
+    response.end(JSON.stringify(value));
+  };
+  const expired = (response: ServerResponse, id: unknown) =>
+    send(response, mode === "rpc" ? 200 : mode === "always" ? 404 : 400, {
+      jsonrpc: "2.0",
+      id: mode === "rpc" ? id : "server-error",
+      error: { code: -32600, message: "Session not found" },
+    });
+  const server = createServer(async (request, response) => {
+    if (request.method !== "POST") {
+      response.writeHead(405).end();
+      return;
+    }
+    const chunks = [];
+    for await (const chunk of request) chunks.push(chunk);
+    const message = JSON.parse(Buffer.concat(chunks).toString());
+    const result = (value: unknown) =>
+      send(response, 200, { jsonrpc: "2.0", id: message.id, result: value });
+    if (message.method === "initialize") {
+      counts.initializes++;
+      initialHeaders.push(request.headers["mcp-session-id"]);
+      response.setHeader("mcp-session-id", `session-${counts.initializes}`);
+      result({
+        protocolVersion: message.params.protocolVersion,
+        capabilities: { tools: {} },
+        serverInfo: { name: "mock-openlegi", version: "1" },
+      });
+    } else if (message.method === "notifications/initialized") {
+      response.writeHead(202).end();
+    } else if (message.method === "tools/list") {
+      result({
+        tools:
+          mode === "removed" && counts.initializes > 1
+            ? []
+            : [{ name: "rechercher_code", inputSchema: { type: "object" } }],
+      });
+    } else if (message.method === "tools/call") {
+      counts.calls++;
+      if (mode === "auth" || mode === "validation") {
+        send(response, mode === "auth" ? 401 : 400, {
+          jsonrpc: "2.0",
+          id: "server-error",
+          error: {
+            code: -32600,
+            message: mode === "auth" ? "Session not found" : "Invalid filter",
+          },
+        });
+      } else if (mode === "tool-error") {
+        result({
+          isError: true,
+          content: [
+            { type: "text", text: "Session not found in supplied document" },
+          ],
+        });
+      } else if (
+        request.headers["mcp-session-id"] === "session-1" ||
+        mode === "always"
+      ) {
+        if (mode === "concurrent") {
+          held.push({ response, id: message.id });
+          if (held.length === 2)
+            for (const h of held) expired(h.response, h.id);
+        } else expired(response, message.id);
+      } else {
+        counts.freshCalls++;
+        result({
+          content: [
+            {
+              type: "text",
+              text: `Source retrouvée : ${message.params.arguments.search}`,
+            },
+          ],
+        });
+      }
+    } else response.writeHead(404).end();
+  });
+  await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+  const address = server.address() as { port: number };
+  const connection = createMcpConnection(
+    `http://127.0.0.1:${address.port}/mcp`,
+    { Authorization: "Bearer test-only" },
+  );
+  try {
+    await run({ connection, counts });
+    assert.ok(
+      initialHeaders.every((h) => h === undefined),
+      "Each initialize starts without the stale session ID",
+    );
+  } finally {
+    await connection.close();
+    server.closeAllConnections();
+    await new Promise<void>((resolve) => server.close(() => resolve()));
+  }
+}
+
+test("Openlegi : session HTTP 400 expirée, nouvelle initialisation et reprise de la recherche", async () => {
+  await fixture("once", async ({ connection, counts }) => {
+    assert.equal((await connection.getTools()).length, 1);
+    assert.match(
+      await connection.callTool("rechercher_code", {
+        search: "responsabilité",
+      }),
+      /Source retrouvée : responsabilité/,
+    );
+    assert.equal(counts.initializes, 2);
+    assert.equal(counts.calls, 2);
+    assert.equal(connection.status().connected, true);
+    await connection.callTool("rechercher_code", { search: "contrat" });
+    assert.equal(counts.initializes, 2);
+  });
+});
+test("Openlegi : erreur JSON-RPC de session traitée comme une expiration", async () => {
+  await fixture("rpc", async ({ connection, counts }) => {
+    assert.match(
+      await connection.callTool("rechercher_code", { search: "preuve" }),
+      /Source retrouvée/,
+    );
+    assert.equal(counts.initializes, 2);
+  });
+});
+test("Openlegi : recherches simultanées, une seule reconnexion, fermeture obsolète ignorée", async () => {
+  await fixture("concurrent", async ({ connection, counts }) => {
+    const oldClient = await connection.connect();
+    const results = await Promise.all(
+      ["contrat", "preuve"].map((search) =>
+        connection.callTool("rechercher_code", { search }),
+      ),
+    );
+    assert.deepEqual(results, [
+      "Source retrouvée : contrat",
+      "Source retrouvée : preuve",
+    ]);
+    assert.equal(counts.initializes, 2);
+    assert.equal(counts.freshCalls, 2);
+    oldClient.onclose?.();
+    assert.equal(connection.status().connected, true);
+    assert.equal(connection.status().tools, 1);
+  });
+});
+test("Openlegi : deux expirations HTTP 404, arrêt sans boucle ni erreur technique exposée", async () => {
+  await fixture("always", async ({ connection, counts }) => {
+    await assert.rejects(
+      connection.callTool("rechercher_code", {}),
+      /indisponible après reconnexion/,
+    );
+    assert.equal(counts.initializes, 2);
+    assert.equal(counts.calls, 2);
+    assert.equal(connection.status().connected, false);
+    assert.equal(connection.status().tools, 0);
+  });
+});
+test("Openlegi : pas de nouvelle tentative pour authentification, filtre invalide ou erreur métier", async () => {
+  for (const mode of ["auth", "validation", "tool-error"] as const)
+    await fixture(mode, async ({ connection, counts }) => {
+      await assert.rejects(
+        connection.callTool("rechercher_code", {}),
+        /Openlegi/,
+      );
+      assert.equal(counts.initializes, 1);
+      assert.equal(counts.calls, 1);
+    });
+});
+test("Openlegi : autorisations des outils revérifiées après reconnexion", async () => {
+  await fixture("removed", async ({ connection, counts }) => {
+    await assert.rejects(
+      connection.callTool("rechercher_code", {}),
+      /Outil non autorisé/,
+    );
+    assert.equal(counts.initializes, 2);
+    assert.equal(counts.calls, 1);
+  });
+});

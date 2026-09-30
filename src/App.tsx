@@ -1,3 +1,14 @@
+import PieceViewer from "./PieceViewer";
+import DocumentHistory from "./DocumentHistory";
+import MatterWorkList from "./MatterWorkList";
+import WorkflowLibrary from "./WorkflowLibrary";
+import {
+  findWorkflow,
+  workflowBrief,
+  workflowOutline,
+  type WorkflowRun,
+  type PreparedWorkflow,
+} from "../shared/workflows";
 import {
   useEffect,
   useRef,
@@ -61,6 +72,7 @@ import { markdownHtml } from "./markdown";
 const Editor = lazy(() => import("./Editor"));
 
 type Page =
+  | "templates"
   | "home"
   | "assistant"
   | "matters"
@@ -149,6 +161,7 @@ export default function App() {
   const [page, setPage] = useState<Page>("home");
   const [state, setState] = useState<State>(empty);
   const [status, setStatus] = useState<Status>();
+  const [workflow, setWorkflow] = useState<WorkflowRun>();
   const [task, setTask] = useState(tasks[0]);
   const [prompt, setPrompt] = useState("");
   const [messages, setMessages] = useState<Message[]>([]);
@@ -171,6 +184,13 @@ export default function App() {
   const [filter, setFilter] = useState("");
   const [modal, setModal] = useState<"matter" | "pieces" | null>(null);
   const [pieceView, setPieceView] = useState<Piece>();
+  const [piecePage, setPiecePage] = useState<number>();
+  const [historyDraft, setHistoryDraft] = useState<Draft>();
+  const [editorRevision, setEditorRevision] = useState(0);
+  function openPiece(piece: Piece, page?: number) {
+    setPiecePage(page);
+    setPieceView(piece);
+  }
   const [deleting, setDeleting] = useState<{
     kind: string;
     id: string;
@@ -246,6 +266,7 @@ export default function App() {
       setNotice("Terminez ou arrêtez la demande en cours.");
       return;
     }
+    setWorkflow(undefined);
     setTask(t);
     setMessages([]);
     setConversationId(undefined);
@@ -260,6 +281,7 @@ export default function App() {
   }
   function switchTemporary() {
     if (busy || uploading) return;
+    setWorkflow(undefined);
     setTemporary(!temporary);
     setMessages([]);
     setConversationId(undefined);
@@ -275,19 +297,48 @@ export default function App() {
   function loadConversation(c: Conversation) {
     if (busy) return;
     setTemporary(false);
+    setWorkflow(c.workflow);
+    setGuided(c.guided ?? false);
+    setPrompt("");
     setMessages(c.messages);
     setTask(tasks.find((t) => t.title === c.task) || tasks[0]);
     setConversationId(c.id);
     setMatterId(c.matterId);
     setPieceIds(
-      state.pieces
-        .filter((p) => p.matterId === c.matterId && c.matterId)
-        .map((p) => p.id),
+      c.pieceIds ??
+        state.pieces
+          .filter((p) => p.matterId === c.matterId && c.matterId)
+          .map((p) => p.id),
     );
     setTempPieces([]);
     navigate("assistant");
   }
-  async function send(text = prompt, editorText?: string, fresh = false) {
+  function prepareWork(value: PreparedWorkflow) {
+    const template = findWorkflow(value.workflow.templateId)!;
+    setWorkflow(value.workflow);
+    setTask(tasks.find((t) => t.id === template.taskId) || tasks[0]);
+    setMatterId(value.matterId);
+    setTemporary(value.temporary);
+    setGuided(value.guided);
+    setMessages([]);
+    setConversationId(undefined);
+    setTempPieces(value.temporaryPieces);
+    setPieceIds(
+      value.workflow.documentIds.filter(
+        (id) => !value.temporaryPieces.some((p) => p.id === id),
+      ),
+    );
+    setPrompt(
+      `${value.guided ? "Propose un plan de travail pour" : "Prépare"} : ${template.title}. Appuie-toi sur ma fiche de préparation et les pièces sélectionnées.`,
+    );
+    navigate("assistant");
+  }
+  async function send(
+    text = prompt,
+    editorText?: string,
+    fresh = false,
+    override?: WorkflowRun,
+  ) {
     if (!text.trim() || busy) return;
     if (!status?.keys[provider]?.[scope] || !model) {
       setNotice(
@@ -310,7 +361,26 @@ export default function App() {
               : messages),
             { role: "user", content: text },
           ];
-    if (fresh) setTask(tasks[0]);
+    const currentWorkflow =
+      editorText !== undefined || fresh ? undefined : override || workflow;
+    const availableIds = [...pieceIds, ...tempPieces.map((p) => p.id)];
+    const submittedWorkflow = currentWorkflow
+      ? {
+          ...currentWorkflow,
+          documentIds: [
+            ...currentWorkflow.documentIds.filter((id) =>
+              availableIds.includes(id),
+            ),
+            ...availableIds.filter(
+              (id) => !currentWorkflow.documentIds.includes(id),
+            ),
+          ],
+        }
+      : undefined;
+    if (fresh) {
+      setTask(tasks[0]);
+      setWorkflow(undefined);
+    } else if (editorText === undefined) setWorkflow(submittedWorkflow);
     if (editorText === undefined) {
       setMessages(history);
       setPrompt("");
@@ -337,6 +407,7 @@ export default function App() {
           pieceIds: editorText !== undefined ? [] : pieceIds,
           temporaryPieces: editorText !== undefined ? [] : tempPieces,
           editorText,
+          workflow: submittedWorkflow,
         },
         (event) => {
           if (event.type === "status") setBusy(event.text);
@@ -390,6 +461,7 @@ export default function App() {
     content = "",
     title = "Nouveau document",
     mid = "",
+    temporaryDraft = temporary,
   ) {
     if (
       dirty &&
@@ -397,16 +469,16 @@ export default function App() {
         "Le document en cours contient des modifications non enregistrées. Les abandonner pour ouvrir un autre document ?",
       )
     )
-      return;
+      return false;
     if (dirty && draft) {
       try {
         await api(`/office/drafts/${draft.id}/discard`, {});
       } catch (e) {
         setError((e as Error).message);
-        return;
+        return false;
       }
     }
-    if (temporary && content) {
+    if (temporaryDraft && content) {
       setDraft({
         id: crypto.randomUUID(),
         title,
@@ -417,7 +489,7 @@ export default function App() {
       setDirty(true);
       setEditorAnswer("");
       navigate("editor");
-      return;
+      return true;
     }
     try {
       const d = await api<Draft>("/drafts", {
@@ -430,8 +502,10 @@ export default function App() {
       setEditorAnswer("");
       await refresh();
       navigate("editor");
+      return true;
     } catch (e) {
       setError((e as Error).message);
+      return false;
     }
   }
   async function officeDraftSaved(d: Draft) {
@@ -537,9 +611,11 @@ export default function App() {
     ...state.pieces.filter((p) => pieceIds.includes(p.id)),
     ...tempPieces,
   ];
+  const workflowTemplate = workflow && findWorkflow(workflow.templateId);
   const pageTitles: Record<Page, string> = {
     home: "Vue d’ensemble",
-    assistant: task.title,
+    templates: "Modèles juridiques",
+    assistant: workflowTemplate?.title || task.title,
     matters: currentMatter?.title || "Mes dossiers",
     documents: "Mes documents",
     sources: "Sources juridiques",
@@ -669,9 +745,19 @@ export default function App() {
       {mobile && (
         <div className="sidebar-scrim" onClick={() => setMobile(false)} />
       )}
-      <aside className={`sidebar ${mobile ? "open" : ""}`}>
-        <button className="brand" onClick={() => navigate("home")}>
-          <span>Peritumia</span>
+      <aside
+        aria-label="Navigation de l’espace de travail"
+        className={`sidebar ${mobile ? "open" : ""}`}
+      >
+        <button
+          className="brand"
+          aria-label="Peritumia"
+          onClick={() => navigate("home")}
+        >
+          <span className="brand-mark" aria-hidden="true">
+            P
+          </span>
+          <span className="brand-name">Peritumia</span>
         </button>
         <div className="workspace-label">
           <span className="workspace-avatar">P</span>
@@ -681,11 +767,14 @@ export default function App() {
         </div>
         <button
           className="new-work"
+          aria-label="Nouveau travail"
+          title="Nouveau travail"
           disabled={!!busy}
           onClick={() => newSession()}
         >
           <Plus size={18} />
-          Nouveau travail<span>↗</span>
+          <span className="nav-text">Nouveau travail</span>
+          <span className="new-work-arrow">↗</span>
         </button>
         <nav aria-label="Navigation principale">
           <span className="nav-label">ESPACE DE TRAVAIL</span>
@@ -693,6 +782,7 @@ export default function App() {
             [
               { id: "home", label: "Vue d’ensemble", icon: House },
               { id: "assistant", label: "Assistant juridique", icon: Sparkle },
+              { id: "templates", label: "Modèles juridiques", icon: Files },
               { id: "matters", label: "Mes dossiers", icon: FolderOpen },
               { id: "documents", label: "Mes documents", icon: FileText },
               { id: "sources", label: "Sources juridiques", icon: BookOpen },
@@ -700,6 +790,8 @@ export default function App() {
           ).map((n) => (
             <button
               key={n.id}
+              aria-label={n.label}
+              title={n.label}
               className={page === n.id ? "active" : ""}
               aria-current={page === n.id ? "page" : undefined}
               onClick={() => {
@@ -708,7 +800,7 @@ export default function App() {
               }}
             >
               <n.icon size={19} weight="regular" />
-              {n.label}
+              <span className="nav-text">{n.label}</span>
               {n.id === "matters" && state.matters.length > 0 && (
                 <span className="nav-count">{state.matters.length}</span>
               )}
@@ -735,11 +827,13 @@ export default function App() {
             </div>
           </div>
           <button
+            aria-label="Paramètres"
+            title="Paramètres"
             className={`settings-link ${page === "settings" ? "active" : ""}`}
             onClick={() => navigate("settings")}
           >
             <GearSix size={19} />
-            Paramètres
+            <span className="nav-text">Paramètres</span>
           </button>
           <div className="profile">
             <div className="profile-avatar">P</div>
@@ -750,7 +844,9 @@ export default function App() {
           </div>
         </div>
       </aside>
-      <main className={`main ${page === "editor" ? "editor-page" : ""}`}>
+      <main
+        className={`main ${page === "editor" ? "editor-page" : page === "assistant" ? "assistant-main" : ""}`}
+      >
         <header className="topbar">
           <div className="breadcrumb">
             <button
@@ -857,7 +953,12 @@ export default function App() {
                 <h2>Vos outils juridiques</h2>
                 <p>De la recherche au document final.</p>
               </div>
-              <span className="subtle-label">DROIT FRANÇAIS</span>
+              <button
+                className="text-button"
+                onClick={() => navigate("templates")}
+              >
+                Parcourir les modèles <ArrowRight size={15} />
+              </button>
             </div>
             <div className="tool-grid">
               {tasks.map((t) => (
@@ -960,155 +1061,266 @@ export default function App() {
             </footer>
           </div>
         )}
+        {page === "templates" && (
+          <WorkflowLibrary
+            matters={state.matters}
+            pieces={state.pieces}
+            defaultMatterId={selectedMatter || matterId}
+            disabled={!!busy || uploading}
+            onPrepare={prepareWork}
+            onImport={async (file, mid, temp) => {
+              const piece = await uploadPiece(file, mid, temp);
+              if (!temp) await refresh();
+              return piece;
+            }}
+            onOutline={async (value) => {
+              const title = findWorkflow(value.workflow.templateId)!.title;
+              if (
+                !(await createDraft(
+                  workflowOutline(value.workflow),
+                  `${title} — trame`,
+                  value.matterId,
+                  value.temporary,
+                ))
+              )
+                throw new Error(
+                  "La trame n’a pas été ouverte. Votre préparation est conservée dans ce formulaire.",
+                );
+            }}
+          />
+        )}
         {page === "assistant" && (
           <div className="assistant-page">
-            <div className="assistant-top">
-              <div>
-                <span className="eyebrow">ATELIER JURIDIQUE</span>
-                <h1>{task.title}</h1>
-              </div>
-              <button
-                className="secondary"
-                disabled={!!busy}
-                onClick={() => newSession(task, matterId)}
-              >
-                <Plus size={16} />
-                Nouvelle session
-              </button>
-            </div>
-            <div className="session-options">
-              <label>
-                <FolderOpen size={16} />
-                <select
-                  aria-label="Dossier de la conversation"
-                  disabled={!!busy || messages.length > 0}
-                  value={matterId}
-                  onChange={(e) => {
-                    setMatterId(e.target.value);
-                    setPieceIds(
-                      state.pieces
-                        .filter(
-                          (p) =>
-                            p.matterId === e.target.value && e.target.value,
-                        )
-                        .map((p) => p.id),
-                    );
-                  }}
-                >
-                  <option value="">Travail sans dossier</option>
-                  {state.matters.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      {m.title}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <div className="segmented">
+            <div className="assistant-scroll">
+              <div className="assistant-top">
+                <div>
+                  <span className="eyebrow">ATELIER JURIDIQUE</span>
+                  <h1>{workflowTemplate?.title || task.title}</h1>
+                </div>
                 <button
-                  className={!guided ? "selected" : ""}
-                  onClick={() => setGuided(false)}
+                  className="secondary"
                   disabled={!!busy}
+                  onClick={() => newSession(task, matterId)}
                 >
-                  Mode direct
-                </button>
-                <button
-                  className={guided ? "selected" : ""}
-                  onClick={() => setGuided(true)}
-                  disabled={!!busy}
-                >
-                  Mode guidé
+                  <Plus size={16} />
+                  Nouvelle session
                 </button>
               </div>
-              <button
-                className="text-button"
-                disabled={!!busy}
-                onClick={() => setModal("pieces")}
-              >
-                <Paperclip size={15} />
-                {attached.length} pièce{attached.length > 1 ? "s" : ""}
-              </button>
-            </div>
-            <div className="conversation">
-              {!messages.length && (
-                <div className="conversation-welcome">
-                  <span className="welcome-icon">
-                    <task.icon size={36} weight="light" />
-                  </span>
-                  <h2>
-                    {guided
-                      ? "Construisons votre raisonnement."
-                      : "Par où commençons-nous ?"}
-                  </h2>
-                  <p>
-                    {guided
-                      ? "L’assistant précise les faits, propose un plan et attend votre validation avant la rédaction."
-                      : task.description}
-                  </p>
-                  <div className="starter-prompts">
-                    {(task.id === "research"
-                      ? [
-                          "Identifier les textes applicables à ma situation",
-                          "Rechercher une jurisprudence sur une question précise",
-                        ]
-                      : [
-                          "Commencer à partir de mes pièces",
-                          "M’aider à structurer mon travail",
-                        ]
-                    ).map((s) => (
-                      <button key={s} onClick={() => setPrompt(s)}>
-                        {s}
-                        <ArrowUpRight size={16} />
-                      </button>
+              <div className="session-options">
+                <label>
+                  <FolderOpen size={16} />
+                  <select
+                    aria-label="Dossier de la conversation"
+                    disabled={!!busy || messages.length > 0}
+                    value={matterId}
+                    onChange={(e) => {
+                      setMatterId(e.target.value);
+                      setPieceIds(
+                        state.pieces
+                          .filter(
+                            (p) =>
+                              p.matterId === e.target.value && e.target.value,
+                          )
+                          .map((p) => p.id),
+                      );
+                    }}
+                  >
+                    <option value="">Travail sans dossier</option>
+                    {state.matters.map((m) => (
+                      <option key={m.id} value={m.id}>
+                        {m.title}
+                      </option>
                     ))}
+                  </select>
+                </label>
+                <div className="segmented">
+                  <button
+                    className={!guided ? "selected" : ""}
+                    onClick={() => setGuided(false)}
+                    disabled={!!busy}
+                  >
+                    Mode direct
+                  </button>
+                  <button
+                    className={guided ? "selected" : ""}
+                    onClick={() => setGuided(true)}
+                    disabled={!!busy}
+                  >
+                    Mode guidé
+                  </button>
+                </div>
+                <button
+                  className="text-button"
+                  disabled={!!busy}
+                  onClick={() => setModal("pieces")}
+                >
+                  <Paperclip size={15} />
+                  {attached.length} pièce{attached.length > 1 ? "s" : ""}
+                </button>
+              </div>
+              {workflow && workflowTemplate && (
+                <div className="workflow-context">
+                  <div>
+                    <span className="eyebrow">FICHE DE PRÉPARATION</span>
+                    <strong>{workflowTemplate.title}</strong>
+                    <span>
+                      {guided
+                        ? workflow.planApproved
+                          ? "Plan validé · production"
+                          : "Plan à valider"
+                        : "Premier projet"}
+                    </span>
                   </div>
+                  <details>
+                    <summary>Consulter les faits et les pièces</summary>
+                    <Markdown text={workflowBrief(workflow)} />
+                    <ol>
+                      {[
+                        ...workflow.documentIds.filter((id) =>
+                          attached.some((p) => p.id === id),
+                        ),
+                        ...attached
+                          .map((p) => p.id)
+                          .filter((id) => !workflow.documentIds.includes(id)),
+                      ].map((id, i) => (
+                        <li key={id}>
+                          {workflow.templateId === "comparaison-contrats"
+                            ? `Version ${i === 0 ? "A — référence" : "B — à comparer"} : `
+                            : ""}
+                          {attached.find((p) => p.id === id)?.name}
+                        </li>
+                      ))}
+                    </ol>
+                  </details>
                 </div>
               )}
-              {messages.map((m, i) => (
-                <article className={`message ${m.role}`} key={i}>
-                  <div className="message-avatar">
-                    {m.role === "user" ? "MO" : <Scales size={18} />}
-                  </div>
-                  <div className="message-body">
-                    <span className="message-author">
-                      {m.role === "user" ? "Vous" : "Peritumia"}
-                      {m.role === "assistant" && m.provider && (
-                        <small>{names[m.provider]}</small>
-                      )}
+              <div className="conversation">
+                {!messages.length && (
+                  <div className="conversation-welcome">
+                    <span className="welcome-icon">
+                      <task.icon size={36} weight="light" />
                     </span>
-                    <Markdown text={m.content} />
-                    {m.sources && <Sources sources={m.sources} />}{" "}
-                    {m.role === "assistant" && (
-                      <div className="message-actions">
-                        <button
-                          onClick={() =>
-                            void navigator.clipboard
-                              .writeText(m.content)
-                              .then(() => setNotice("Réponse copiée."))
-                              .catch(() =>
-                                setError(
-                                  "Copie impossible dans ce navigateur.",
-                                ),
-                              )
-                          }
-                        >
-                          <Files size={14} />
-                          Copier
+                    <h2>
+                      {guided
+                        ? "Construisons votre raisonnement."
+                        : "Par où commençons-nous ?"}
+                    </h2>
+                    <p>
+                      {guided
+                        ? "L’assistant précise les faits, propose un plan et attend votre validation avant la rédaction."
+                        : task.description}
+                    </p>
+                    <div className="starter-prompts">
+                      {(task.id === "research"
+                        ? [
+                            "Identifier les textes applicables à ma situation",
+                            "Rechercher une jurisprudence sur une question précise",
+                          ]
+                        : [
+                            "Commencer à partir de mes pièces",
+                            "M’aider à structurer mon travail",
+                          ]
+                      ).map((s) => (
+                        <button key={s} onClick={() => setPrompt(s)}>
+                          {s}
+                          <ArrowUpRight size={16} />
                         </button>
-                        <button
-                          onClick={() =>
-                            void createDraft(m.content, task.title, matterId)
-                          }
-                        >
-                          <PenNib size={14} />
-                          Ouvrir dans l’éditeur
-                        </button>
-                      </div>
-                    )}
+                      ))}
+                    </div>
                   </div>
-                </article>
-              ))}
-              {busy && <Busy text={busy} />}
-              <div ref={bottom} />
+                )}
+                {messages.map((m, i) => (
+                  <article className={`message ${m.role}`} key={i}>
+                    <div className="message-avatar">
+                      {m.role === "user" ? "MO" : <Scales size={18} />}
+                    </div>
+                    <div className="message-body">
+                      <span className="message-author">
+                        {m.role === "user" ? "Vous" : "Peritumia"}
+                        {m.role === "assistant" && m.provider && (
+                          <small>{names[m.provider]}</small>
+                        )}
+                      </span>
+                      <Markdown
+                        text={m.content}
+                        pieceReferences={
+                          m.pieceReferences ??
+                          attached.map((p) => ({
+                            id: p.id,
+                            name: p.name,
+                            pages: p.pages.map((page) => page.number),
+                          }))
+                        }
+                        availablePieceIds={[...state.pieces, ...tempPieces].map(
+                          (p) => p.id,
+                        )}
+                        onCitation={(id, page) => {
+                          const piece = [...state.pieces, ...tempPieces].find(
+                            (p) => p.id === id,
+                          );
+                          if (piece) openPiece(piece, page);
+                        }}
+                      />
+                      {m.sources && <Sources sources={m.sources} />}{" "}
+                      {m.role === "assistant" && (
+                        <div className="message-actions">
+                          <button
+                            onClick={() =>
+                              void navigator.clipboard
+                                .writeText(m.content)
+                                .then(() => setNotice("Réponse copiée."))
+                                .catch(() =>
+                                  setError(
+                                    "Copie impossible dans ce navigateur.",
+                                  ),
+                                )
+                            }
+                          >
+                            <Files size={14} />
+                            Copier
+                          </button>
+                          <button
+                            onClick={() =>
+                              void createDraft(
+                                m.content,
+                                workflowTemplate?.title || task.title,
+                                matterId,
+                              )
+                            }
+                          >
+                            <PenNib size={14} />
+                            Ouvrir dans l’éditeur
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  </article>
+                ))}
+                {guided &&
+                  workflow &&
+                  !workflow.planApproved &&
+                  messages.at(-1)?.role === "assistant" && (
+                    <button
+                      className="primary workflow-approve"
+                      disabled={!!busy}
+                      onClick={() => {
+                        void send(
+                          "Je valide le plan proposé. Produis maintenant le livrable complet en signalant les informations restant à compléter.",
+                          undefined,
+                          false,
+                          { ...workflow, planApproved: true },
+                        );
+                      }}
+                    >
+                      <CheckCircle size={18} />
+                      {workflowTemplate?.kind === "analysis"
+                        ? "Valider le plan et lancer l’analyse"
+                        : "Valider le plan et rédiger"}
+                    </button>
+                  )}
+                {busy && <Busy text={busy} />}
+                <div ref={bottom} />
+              </div>
             </div>
             <div className="assistant-composer">
               {composer()}
@@ -1277,7 +1489,7 @@ export default function App() {
                     .map((p) => (
                       <div className="piece-row" key={p.id}>
                         <FileText size={22} />
-                        <button onClick={() => setPieceView(p)}>
+                        <button onClick={() => openPiece(p)}>
                           <strong>{p.name}</strong>
                           <small>
                             {p.pages.length} page{p.pages.length > 1 ? "s" : ""}{" "}
@@ -1323,65 +1535,21 @@ export default function App() {
                     </div>
                   )}
                 </div>
-                <div className="section-heading">
-                  <h2>Documents rédigés</h2>
-                  <button
-                    className="text-button"
-                    onClick={() =>
-                      void createDraft("", "Nouveau document", currentMatter.id)
-                    }
-                  >
-                    <Plus size={16} />
-                    Nouveau document
-                  </button>
-                </div>
-                {state.drafts
-                  .filter((d) => d.matterId === currentMatter.id)
-                  .map((d) => (
-                    <button
-                      className="recent-row"
-                      key={d.id}
-                      onClick={() => {
-                        openDraft(d);
-                      }}
-                    >
-                      <FileText size={20} />
-                      <strong>{d.title}</strong>
-                      <span className="grow" />
-                      {formatDate(d.updatedAt)}
-                      <ArrowUpRight size={16} />
-                    </button>
-                  ))}
-                {!state.drafts.some((d) => d.matterId === currentMatter.id) && (
-                  <p className="muted">
-                    Aucun document rédigé dans ce dossier.
-                  </p>
-                )}
-                <div className="section-heading">
-                  <h2>Conversations</h2>
-                </div>
-                {state.conversations
-                  .filter((c) => c.matterId === currentMatter.id)
-                  .map((c) => (
-                    <button
-                      className="recent-row"
-                      key={c.id}
-                      onClick={() => loadConversation(c)}
-                    >
-                      <ChatsCircle size={20} />
-                      <strong>{c.title}</strong>
-                      <span className="grow" />
-                      {formatDate(c.updatedAt)}
-                      <ArrowUpRight size={16} />
-                    </button>
-                  ))}
-                {!state.conversations.some(
-                  (c) => c.matterId === currentMatter.id,
-                ) && (
-                  <p className="muted">
-                    Vos analyses conservées apparaîtront ici.
-                  </p>
-                )}
+                <MatterWorkList
+                  key={currentMatter.id}
+                  drafts={state.drafts.filter(
+                    (d) => d.matterId === currentMatter.id,
+                  )}
+                  conversations={state.conversations.filter(
+                    (c) => c.matterId === currentMatter.id,
+                  )}
+                  onDraft={openDraft}
+                  onConversation={loadConversation}
+                  onCreate={() =>
+                    void createDraft("", "Nouveau document", currentMatter.id)
+                  }
+                  onModel={() => navigate("templates")}
+                />
               </>
             )}
           </div>
@@ -1489,7 +1657,9 @@ export default function App() {
             </div>
             <Suspense fallback={<Busy text="Ouverture de l’éditeur…" />}>
               <Editor
-                key={draft.id}
+                key={`${draft.id}:${editorRevision}`}
+                onHistory={() => setHistoryDraft(draft)}
+                historyAvailable={state.drafts.some((d) => d.id === draft.id)}
                 draft={draft}
                 matters={state.matters}
                 onChange={(d) => {
@@ -2051,27 +2221,29 @@ export default function App() {
         </Modal>
       )}
       {pieceView && (
-        <Modal
-          title={pieceView.name}
-          wide
+        <PieceViewer
+          key={`${pieceView.id}:${piecePage}`}
+          piece={pieceView}
+          initialPage={piecePage}
           onClose={() => setPieceView(undefined)}
-        >
-          <div className="piece-view">
-            <p className="field-help">
-              Texte extrait · vérifiez les passages OCR avec l’original. Pour
-              Word/TXT, les blocs ne représentent pas la pagination originale.
-            </p>
-            {pieceView.pages.map((p) => (
-              <section key={p.number}>
-                <h3>
-                  Page / bloc {p.number}
-                  {p.ocr && <span>OCR</span>}
-                </h3>
-                <pre>{p.text}</pre>
-              </section>
-            ))}
-          </div>
-        </Modal>
+        />
+      )}
+      {historyDraft && (
+        <DocumentHistory
+          draft={historyDraft}
+          dirty={dirty && draft?.id === historyDraft.id}
+          onClose={() => setHistoryDraft(undefined)}
+          onRestored={(restored) => {
+            setDraft(restored);
+            setDirty(false);
+            setEditorAnswer("");
+            setEditorRevision((n) => n + 1);
+            setNotice(
+              "Version restaurée. L’état précédent reste disponible dans l’historique.",
+            );
+            void refresh().catch((e) => setError(e.message));
+          }}
+        />
       )}
       {deleting && (
         <Modal

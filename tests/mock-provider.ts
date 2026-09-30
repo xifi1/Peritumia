@@ -1,3 +1,4 @@
+import assert from "node:assert/strict";
 // Test process only. This file is never imported by application code.
 const originalFetch = globalThis.fetch;
 globalThis.fetch = async (input, init) => {
@@ -6,6 +7,23 @@ globalThis.fetch = async (input, init) => {
     const body = JSON.parse(init?.body as string);
     if (body.store !== false)
       throw new Error("Test: provider storage must be disabled");
+    if (body.model === "workflow-test") {
+      assert.match(body.instructions, /PARCOURS MÉTIER : Note juridique/);
+      assert.match(body.instructions, /Fiche \(JSON\)/);
+      assert.match(
+        body.instructions,
+        body.input.length > 1 ? /ÉTAPE PRODUCTION/ : /ÉTAPE PRÉPARATION/,
+      );
+      assert.ok(
+        body.instructions.includes(
+          body.input.length > 1
+            ? "Faits de test conservés"
+            : body.input[0].content === "SECRET TEMPORAIRE"
+              ? "FICHE TEMPORAIRE"
+              : "Faits de test conservés",
+        ),
+      );
+    }
     return Response.json({
       status: "completed",
       output: [

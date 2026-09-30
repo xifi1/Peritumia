@@ -5,9 +5,27 @@ import { randomUUID, randomBytes } from "node:crypto";
 import jwt from "jsonwebtoken";
 import { z } from "zod";
 import { parseDocument, DomUtils } from "htmlparser2";
-import { Document, Packer, Paragraph, TextRun, HeadingLevel } from "docx";
+import {
+  Document,
+  Packer,
+  Paragraph,
+  TextRun,
+  HeadingLevel,
+  Table,
+  TableRow,
+  TableCell,
+  WidthType,
+} from "docx";
 import mammoth from "mammoth";
-import { dataDir, get, put, saveOfficeDraft } from "./store";
+import {
+  dataDir,
+  get,
+  put,
+  saveOfficeDraft,
+  draftVersions,
+  getDraftVersion,
+  restoreDraftVersion,
+} from "./store";
 import type { Draft } from "../src/types";
 
 const configPath = resolve(dataDir, "euro-office.json");
@@ -37,6 +55,7 @@ type OfficeSession = {
 };
 const sessions = new Map<string, OfficeSession>();
 const latest = new Map<string, string>();
+const epochs = new Map<string, number>();
 const creating = new Map<string, Promise<OfficeSession>>();
 setInterval(() => {
   for (const [id, s] of sessions)
@@ -79,9 +98,46 @@ export async function htmlToWord(html: string) {
       ),
     );
   };
-  const paragraphs: Paragraph[] = [];
+  const paragraphs: (Paragraph | Table)[] = [];
   for (const el of dom.children as any[]) {
-    if (el.name === "ul" || el.name === "ol") {
+    if (el.name === "table") {
+      const rows = DomUtils.findAll(
+        (node: any) => node.name === "tr",
+        el.children || [],
+      );
+      const tableRows = rows
+        .map((row: any) => {
+          const cells = (row.children || []).filter((cell: any) =>
+            ["td", "th"].includes(cell.name),
+          );
+          return cells.length
+            ? new TableRow({
+                tableHeader: cells.every((cell: any) => cell.name === "th")
+                  ? true
+                  : undefined,
+                children: cells.map(
+                  (cell: any) =>
+                    new TableCell({
+                      children: [
+                        new Paragraph({
+                          children: runs(cell, cell.name === "th"),
+                          spacing: { after: 100 },
+                        }),
+                      ],
+                    }),
+                ),
+              })
+            : undefined;
+        })
+        .filter((row): row is TableRow => !!row);
+      if (tableRows.length)
+        paragraphs.push(
+          new Table({
+            width: { size: 100, type: WidthType.PERCENTAGE },
+            rows: tableRows,
+          }),
+        );
+    } else if (el.name === "ul" || el.name === "ol") {
       (el.children || [])
         .filter((n: any) => n.name === "li")
         .forEach((li: any, i: number) =>
@@ -174,6 +230,8 @@ async function persist(s: OfficeSession, draft: Draft, buffer: Buffer) {
   if (!s.temporary && !get("drafts", s.draftId))
     throw failure("Ce document a été supprimé.", 410);
   const { value: html } = await mammoth.convertToHtml({ buffer });
+  if (sessions.get(s.id) !== s || latest.get(s.draftId) !== s.id)
+    throw failure("Cette session a été remplacée. Rouvrez le document.", 410);
   const saved = { ...draft, html, updatedAt: new Date().toISOString() };
   saveOfficeDraft(saved, buffer);
   s.buffer = buffer;
@@ -231,15 +289,19 @@ officeApi.post("/sessions", async (req, res) => {
     let pending = creating.get(draft.id);
     if (!pending) {
       pending = (async () => {
+        const epoch = epochs.get(draft.id) ?? 0;
         const binary = get<{ base64: string }>("office", `office:${draft.id}`);
+        const buffer = binary
+          ? Buffer.from(binary.base64, "base64")
+          : await htmlToWord(stored?.html || draft.html);
+        if ((epochs.get(draft.id) ?? 0) !== epoch)
+          throw failure("Le document a changé. Rouvrez-le.", 409);
         const created: OfficeSession = {
           id: randomUUID(),
           draftId: draft.id,
           key: randomUUID(),
           capability: randomBytes(32).toString("hex"),
-          buffer: binary
-            ? Buffer.from(binary.base64, "base64")
-            : await htmlToWord(stored?.html || draft.html),
+          buffer,
           expires: Date.now() + 4 * 3600000,
           temporary: !stored,
           revision: 0,
@@ -344,6 +406,8 @@ officeApi.get("/sessions/:id/state", (req, res) => {
   });
 });
 export function invalidateOffice(draftId: string) {
+  epochs.set(draftId, (epochs.get(draftId) ?? 0) + 1);
+  creating.delete(draftId);
   for (const [id, s] of sessions)
     if (s.draftId === draftId) sessions.delete(id);
   latest.delete(draftId);
@@ -351,6 +415,49 @@ export function invalidateOffice(draftId: string) {
 officeApi.post("/drafts/:id/discard", (req, res) => {
   invalidateOffice(z.string().uuid().parse(req.params.id));
   res.json({ ok: true });
+});
+
+officeApi.get("/drafts/:id/versions", (req, res) => {
+  const id = z.string().uuid().parse(req.params.id);
+  if (!get("drafts", id)) throw failure("Document introuvable.", 404);
+  res.json(draftVersions(id));
+});
+officeApi.get("/drafts/:id/versions/:versionId", (req, res) => {
+  const id = z.string().uuid().parse(req.params.id);
+  const version = getDraftVersion(
+    id,
+    z.string().uuid().parse(req.params.versionId),
+  );
+  if (!get("drafts", id) || !version)
+    throw failure("Version introuvable.", 404);
+  const text = DomUtils.innerText(
+    parseDocument(version.draft.html.replace(/<\/(p|h[1-6]|li|tr)>/gi, "$&\n"))
+      .children,
+  );
+  res.json({ id: version.id, title: version.title, text });
+});
+officeApi.get("/drafts/:id/versions/:versionId/docx", async (req, res) => {
+  const id = z.string().uuid().parse(req.params.id);
+  const version = getDraftVersion(
+    id,
+    z.string().uuid().parse(req.params.versionId),
+  );
+  if (!get("drafts", id) || !version)
+    throw failure("Version introuvable.", 404);
+  const buffer = version.base64
+    ? Buffer.from(version.base64, "base64")
+    : await htmlToWord(version.draft.html);
+  res.attachment(`version-${version.number}.docx`).send(buffer);
+});
+officeApi.post("/drafts/:id/versions/:versionId/restore", (req, res) => {
+  const id = z.string().uuid().parse(req.params.id);
+  const versionId = z.string().uuid().parse(req.params.versionId);
+  const { expectedHead } = z
+    .object({ expectedHead: z.string().uuid() })
+    .parse(req.body);
+  const draft = restoreDraftVersion(id, versionId, expectedHead);
+  invalidateOffice(id);
+  res.json(draft);
 });
 
 // Capability-protected endpoints accessible to the document server, before the main local-only API guard.

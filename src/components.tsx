@@ -2,6 +2,8 @@ import { useEffect, useRef, useId, type ReactNode } from "react";
 import { X, ArrowUpRight, SpinnerGap, FileText } from "@phosphor-icons/react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { splitPieceCitations } from "../shared/citations";
+import type { PieceReference } from "./types";
 import type { Source } from "./types";
 export function Modal({
   title,
@@ -24,7 +26,10 @@ export function Modal({
       ref={ref}
       aria-labelledby={titleId}
       className={`modal ${wide ? "wide" : ""}`}
-      onCancel={onClose}
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -39,15 +44,93 @@ export function Modal({
     </dialog>
   );
 }
-export function Markdown({ text }: { text: string }) {
+export function Markdown({
+  text,
+  pieceReferences = [],
+  availablePieceIds = [],
+  onCitation,
+}: {
+  text: string;
+  pieceReferences?: PieceReference[];
+  availablePieceIds?: string[];
+  onCitation?: (id: string, page: number) => void;
+}) {
+  const targets: { id?: string; page: number; reason?: string }[] = [];
+  function citationPlugin() {
+    return (tree: any) => {
+      function visit(node: any) {
+        if (
+          !node.children ||
+          ["link", "linkReference", "code", "inlineCode", "html"].includes(
+            node.type,
+          )
+        )
+          return;
+        node.children = node.children.flatMap((child: any) => {
+          if (child.type !== "text") {
+            visit(child);
+            return [child];
+          }
+          return splitPieceCitations(child.value, pieceReferences).map(
+            (part) => {
+              if (!part.citation) return { type: "text", value: part.text };
+              const { reference, page, reason } = part.citation;
+              const index =
+                targets.push({
+                  id: reference?.id,
+                  page,
+                  reason:
+                    reason ||
+                    (!availablePieceIds.includes(reference?.id || "")
+                      ? "Cette pièce a été supprimée ou n’est plus disponible dans cette session."
+                      : undefined),
+                }) - 1;
+              return {
+                type: "link",
+                url: `#peritumia-citation-${index}`,
+                children: [{ type: "text", value: part.text }],
+              };
+            },
+          );
+        });
+      }
+      visit(tree);
+    };
+  }
   return (
     <div className="markdown">
       <ReactMarkdown
-        remarkPlugins={[remarkGfm]}
+        remarkPlugins={onCitation ? [remarkGfm, citationPlugin] : [remarkGfm]}
         components={{
-          a: (props) => (
-            <a {...props} target="_blank" rel="noopener noreferrer" />
-          ),
+          a: ({ node, ...props }) => {
+            const match = props.href?.match(/^#peritumia-citation-(\d+)$/);
+            const target = match && targets[Number(match[1])];
+            if (target)
+              return (
+                <button
+                  type="button"
+                  className={`piece-citation ${target.reason ? "unavailable" : ""}`}
+                  aria-disabled={!!target.reason}
+                  title={
+                    target.reason ||
+                    `Ouvrir la pièce à la page / bloc ${target.page}`
+                  }
+                  onClick={() => {
+                    if (!target.reason && target.id)
+                      onCitation?.(target.id, target.page);
+                  }}
+                >
+                  {props.children}
+                  {target.reason && (
+                    <span className="citation-unavailable-label">
+                      {" "}
+                      · référence indisponible
+                    </span>
+                  )}
+                </button>
+              );
+            return <a {...props} target="_blank" rel="noopener noreferrer" />;
+          },
         }}
       >
         {text}

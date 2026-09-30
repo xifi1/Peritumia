@@ -1,3 +1,4 @@
+import type { WorkflowRun } from "../shared/workflows";
 export type Provider = "openai" | "anthropic" | "mistral";
 export type Matter = {
   id: string;
@@ -24,11 +25,26 @@ export type Draft = {
   html: string;
   updatedAt: string;
 };
+export type DraftVersion = {
+  id: string;
+  draftId: string;
+  number: number;
+  createdAt: string;
+  title: string;
+  restoredFrom?: string;
+};
+export type PieceReference = {
+  id: string;
+  name: string;
+  originalName?: string;
+  pages: number[];
+};
 export type Source = { title: string; url: string };
 export type Message = {
   role: "user" | "assistant";
   content: string;
   sources?: Source[];
+  pieceReferences?: PieceReference[];
   tools?: string[];
   provider?: Provider;
   model?: string;
@@ -38,6 +54,9 @@ export type Conversation = {
   title: string;
   matterId: string;
   task: string;
+  workflow?: WorkflowRun;
+  pieceIds?: string[];
+  guided?: boolean;
   messages: Message[];
   updatedAt: string;
 };
