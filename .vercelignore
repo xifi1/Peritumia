@@ -1,0 +1,12 @@
+.git
+.codex
+.data
+.env
+.env.*
+node_modules
+dist
+dist-site
+test-results
+playwright-report
+*.log
+*.traineddata

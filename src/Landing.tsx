@@ -1,4 +1,4 @@
-import { useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -13,6 +13,7 @@ import {
 import "./landing.css";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
+const publicSite = import.meta.env.MODE === "public-site";
 
 const uses = [
   {
@@ -77,7 +78,10 @@ const questions = [
   ],
   [
     "Puis-je utiliser Peritumia dès maintenant ?",
-    "Cette installation donne accès au pilote local, en mode test. Si vous avez accès au dépôt, vous pouvez aussi l’installer sur votre machine avec Node.js 24 ou supérieur et Docker. Les comptes individuels et les cabinets se testent sur la même installation. L’accès distant sécurisé reste à préparer avant une utilisation en réseau.",
+    (publicSite
+      ? "Ce site présente le projet et les étapes d’installation ; il ne propose pas de compte en ligne. "
+      : "Cette installation donne accès au pilote local, en mode test. ") +
+      "Si vous avez accès au dépôt, vous pouvez l’installer sur votre machine avec Node.js 24 ou supérieur et Docker. Les comptes individuels et les cabinets se testent sur la même installation. L’accès distant sécurisé reste à préparer avant une utilisation en réseau.",
   ],
   [
     "Les réponses peuvent-elles être utilisées telles quelles ?",
@@ -175,6 +179,20 @@ function ProductTour() {
 export default function Landing() {
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (!hash) return;
+    let active = true;
+    // Direct links and Vercel redirects arrive before React mounts the anchor.
+    // Wait for fonts as well, so the section's final position is available.
+    void document.fonts.ready.then(() => {
+      if (active && window.location.hash === hash)
+        document.getElementById(hash.slice(1))?.scrollIntoView();
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
   return (
     <div
       className="lp"
@@ -211,8 +229,12 @@ export default function Landing() {
           <a href="#fonctionnalites">La plateforme</a>
           <a href="#installation">Installation</a>
           <a href="#questions">Questions fréquentes</a>
-          <a href="/app" className="lp-button lp-nav-cta">
-            Ouvrir l’application <ArrowUpRight size={17} aria-hidden="true" />
+          <a
+            href={publicSite ? "#installation" : "/app"}
+            className="lp-button lp-nav-cta"
+          >
+            {publicSite ? "Installer Peritumia" : "Ouvrir l’application"}{" "}
+            <ArrowUpRight size={17} aria-hidden="true" />
           </a>
         </nav>
       </header>
@@ -461,12 +483,14 @@ npm run dev`}</code>
           <a href="#installation" className="lp-button">
             Préparer l’installation <ArrowRight size={18} aria-hidden="true" />
           </a>
-          <p className="lp-installed">
-            Déjà sur votre installation ?{" "}
-            <a className="lp-text-link" href="/app">
-              Ouvrir l’application
-            </a>
-          </p>
+          {!publicSite && (
+            <p className="lp-installed">
+              Déjà sur votre installation ?{" "}
+              <a className="lp-text-link" href="/app">
+                Ouvrir l’application
+              </a>
+            </p>
+          )}
         </section>
       </main>
 

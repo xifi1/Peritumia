@@ -9,7 +9,7 @@ Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/
 ## Navigation et contenu
 
 - `/` : landing page sans appel API ni chargement des dossiers.
-- `/app` : pilote existant, importé à la demande ; liens natifs pour préserver retour navigateur et rechargement.
+- `/app` : pilote existant dans une installation locale, importé à la demande ; liens natifs pour préserver retour navigateur et rechargement. Sur Vercel, le mode `public-site` exclut ce module, remplace le lien par « Installer Peritumia » et redirige `/app` vers `/#installation`. La FAQ précise que le site public ne propose pas de comptes en ligne.
 - Les onglets présentent les usages réels ; les images sont des captures du produit, pas une démonstration IA interactive.
 - Menu mobile avec fermeture au clic et Échap, onglets navigables aux flèches/Début/Fin, FAQ native `details`, lien d’évitement.
 - Thèmes clair et sombre selon le système ; transitions supprimées en mode mouvement réduit.

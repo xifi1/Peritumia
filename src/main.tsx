@@ -2,8 +2,10 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import { lazy, Suspense } from "react";
 import Landing from "./Landing";
-const App = lazy(() => import("./Auth"));
-const isWorkspace = /^\/app(?:\/|$)/.test(window.location.pathname);
+// The public build contains no account or workspace bundle and calls no API.
+const App =
+  import.meta.env.MODE === "public-site" ? null : lazy(() => import("./Auth"));
+const isWorkspace = App && /^\/app(?:\/|$)/.test(window.location.pathname);
 if (isWorkspace) document.title = "Peritumia — Espace juridique";
 import "@fontsource/dm-sans/latin-400.css";
 import "@fontsource/dm-sans/latin-500.css";

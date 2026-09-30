@@ -22,6 +22,22 @@ La page `/` présente le projet open source à installer dans son propre environ
 
 Les captures du produit sont générées avec `node scripts/capture-landing.mjs` lorsque le serveur de développement est lancé. Ce script intercepte toutes les requêtes API et utilise un espace vide, sans lire ni publier les données locales. Les références visuelles et la provenance des assets sont décrites dans `docs/design/landing.md`.
 
+## Site public sur Vercel
+
+Le projet Vercel `peritumia` publie uniquement la présentation et les instructions d’installation. `vercel.json` sélectionne `npm run build:site` et le répertoire `dist-site`. Cette compilation exclut l’espace connecté et remplace les liens de connexion par un accès à l’installation. Les anciennes URL `/app` et `/app/...` redirigent temporairement vers `/#installation`. Les routes `/api/*` ne sont pas déployées et renvoient 404.
+
+Aucune variable d’environnement, clé IA, connexion Openlegi ni donnée locale n’est nécessaire sur Vercel. `.vercelignore` exclut les fichiers privés des envois par CLI. `.vercel/` et `dist-site/` sont ignorés par Git. Le déploiement public n’héberge ni le serveur Express, ni SQLite, ni Euro-Office : ces services restent dans l’environnement où l’utilisateur installe Peritumia.
+
+Les commandes `npm run dev` et `npm run build` restent celles de l’application complète locale, avec `/app` et son API. Pour prévisualiser uniquement le site public :
+
+```sh
+npm run build:site
+npx vite preview --outDir dist-site --host 127.0.0.1 --port 5176
+npm run test:site
+```
+
+La prévisualisation Vite ne reproduit pas les redirections Vercel. Après déploiement, `SITE_TEST_URL=https://peritumia.vercel.app npm run test:site` vérifie aussi les redirections, leur rechargement et l’absence d’API et de fichiers privés. Le déploiement du serveur complet demanderait un hébergement persistant et une configuration HTTPS dédiée ; cette configuration Vercel ne le remplace pas.
+
 ## Essayer
 
 1. Créer un compte à `/app` (individuel ou cabinet). Dans **Paramètres → Données & Openlegi**, ajouter sa propre connexion MCP (URL et token, ou fichier JSON), puis **Tester et enregistrer**. Dans **Sources juridiques**, lancer une recherche avec l’accès de cet espace. Aucune clé IA n’est nécessaire.
