@@ -1,7 +1,7 @@
 {
   "name": "peritumia",
   "version": "0.1.0",
-  "description": "Espace de travail juridique assisté par IA — pilote local",
+  "description": "Espace de travail juridique assist\u00e9 par IA \u2014 pilote local",
   "main": "index.js",
   "scripts": {
     "dev": "concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite --host 127.0.0.1\"",
@@ -14,7 +14,14 @@
     "office:setup": "node scripts/setup-euro-office.mjs",
     "test:docker": "./scripts/test-installation.sh",
     "qualification:prepare": "node scripts/prepare-qualification.mjs",
-    "test:metier": "tsx --test tests/qualification.test.ts"
+    "test:metier": "tsx --test tests/qualification.test.ts",
+    "licenses:generate": "node scripts/license-audit.mjs --generate",
+    "licenses:check": "node scripts/license-audit.mjs",
+    "licenses:notices": "node scripts/license-audit.mjs --notices",
+    "prebuild": "npm run licenses:notices",
+    "prebuild:site": "npm run licenses:notices",
+    "predev": "npm run licenses:notices",
+    "test:e2e:ci": "playwright test tests/e2e/accounts.spec.ts tests/e2e/assistant-layout.spec.ts tests/e2e/file-boundary.spec.ts tests/e2e/landing.spec.ts tests/e2e/onboarding.spec.ts tests/e2e/openlegi.spec.ts tests/e2e/qualification.spec.ts tests/e2e/workflows.spec.ts"
   },
   "keywords": [],
   "author": "",

@@ -5,6 +5,9 @@
 !vite.config.ts
 !index.html
 !LICENSE
+!THIRD_PARTY_NOTICES.md
+!third-party/
+!third-party/**
 !src/
 !src/**
 !shared/
@@ -16,3 +19,5 @@
 !scripts/
 scripts/*
 !scripts/data-maintenance.mjs
+!scripts/license-audit.mjs
+public/third-party-notices.txt

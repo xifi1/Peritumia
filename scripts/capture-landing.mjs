@@ -15,6 +15,8 @@ try {
   });
   await page.route("**/api/**", async (route) => {
     const path = new URL(route.request().url()).pathname;
+    if (path === "/api/account/onboarding")
+      return route.fulfill({ json: { step: 0, status: "deferred" } });
     if (path === "/api/auth/me") return route.fulfill({json:{user:{id:"demo",name:"Camille",email:"demo@example.test"},workspace:{id:"demo",kind:"individual",role:"admin",name:"Espace personnel"},workspaces:[{id:"demo",kind:"individual",role:"admin",name:"Espace personnel"}]}});
     if (path === "/api/state")
       return route.fulfill({

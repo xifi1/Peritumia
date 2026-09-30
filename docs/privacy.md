@@ -1,0 +1,40 @@
+# Données et confidentialité
+
+Revue du 1er octobre 2026. Ce document décrit le comportement du pilote ; chaque exploitant doit définir les finalités, accès, durées et contrats adaptés à son installation. La notice du site public ne remplace pas celle d’un cabinet.
+
+## Site public
+
+Le site Vercel est statique : aucun compte, dossier, document juridique ou secret d’accès n’y est demandé. Les polices et captures fictives sont servies avec le site. L’hébergement traite les requêtes réseau nécessaires à sa consultation.
+
+Vercel Analytics est réservé au build `public-site`. Son module et son script ne sont chargés qu’après consentement. Accepter et refuser ont la même présentation ; le choix expire après 180 jours. Le pied de page permet de le modifier ou de le retirer. Une absence de choix, un choix expiré ou un stockage inaccessible désactive la mesure. Un retrait bloque les prochains événements ; un rechargement retire le SDK déjà chargé. Si le navigateur refuse d’enregistrer le retrait, la mesure est bloquée sur la page et un message demande d’effacer les données du site pour retirer aussi l’accord précédemment mémorisé.
+
+Seules les pages `/`, `/mentions-legales`, `/confidentialite` et `/licence` peuvent produire une vue Analytics. Les paramètres et fragments d’URL sont retirés ; les événements personnalisés et chemins applicatifs sont rejetés. Le navigateur et Vercel peuvent néanmoins traiter des informations réseau, de provenance et d’appareil : cette protection n’est pas une promesse d’anonymat absolu.
+
+Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la durée confirmée par l’éditeur. Celui-ci a confirmé avoir communiqué son identité complète, son adresse et son téléphone à Vercel ; ces coordonnées privées ne sont pas copiées dans le dépôt. Les éléments de conservation Vercel et les sources sont suivis dans [la préparation légale](legal/publication.md).
+
+## Installation personnelle ou cabinet
+
+| Données | Destination et usage | Conservation et limites |
+| --- | --- | --- |
+| Comptes, rôles, dossiers, pièces extraites, conversations enregistrées, documents et versions | SQLite dans le volume de l’exploitant ; autorisations côté serveur | Pas de purge automatique selon une durée. Suppression par l’exploitant ; copies de sauvegarde et caches à traiter séparément. |
+| Mots de passe | Serveur local, hachage scrypt avec sel | Jusqu’à modification ou suppression du compte ; jamais stockés en clair par l’application. |
+| Clés IA et connexion MCP Openlegi | Chiffrement AES-GCM par espace ; utilisation côté serveur | Jusqu’au remplacement ou retrait. La clé maîtresse est sur l’hôte : la sauvegarder avec la base et protéger les deux. |
+| Session de connexion | Cookie `pt_auth`, HttpOnly, SameSite Strict ; état en mémoire serveur | 4 h d’inactivité, renouvelées lors de l’activité ; invalidation à la déconnexion et au redémarrage. HTTPS nécessaire à distance. |
+| Invitations | Lien à transmettre manuellement au destinataire | Validité de 7 jours, usage unique et révocation possible. Ne pas publier le lien. |
+| Édition Word | Navigateur, serveur Peritumia et serveur Euro-Office configuré | Document complet transmis à l’éditeur ; capacités et JWT valides 4 h, renouvelables. Les caches bureautiques ont une gestion distincte des documents SQLite. |
+| Requêtes IA | Fournisseur choisi : OpenAI, Anthropic ou Mistral | Question, historique utile, extraits et résultats d’outils selon la demande. Conservation régie par le fournisseur et le contrat de l’espace. `store: false` chez OpenAI ne garantit pas une rétention nulle de tous ses traitements. |
+| Recherche juridique | Serveur MCP configuré par l’espace | Arguments d’outils pouvant inclure des faits ou noms issus de la question ; pas uniquement des références législatives. Conservation dépendant de ce service. |
+| OCR | Traitement local via Tesseract | Au premier usage, téléchargement des modèles linguistiques français/anglais depuis jsDelivr, puis cache local. Ce téléchargement expose des métadonnées réseau au CDN, pas les pièces à reconnaître. |
+| Préférences du navigateur | Fournisseur/modèle, interface | Stockage local jusqu’à suppression ; aucune clé IA ni token Openlegi. Les premiers pas sont mémorisés dans la base par utilisateur/espace. |
+| Journaux Docker | Hôte de l’exploitant | Rotation configurée en taille (3 fichiers de 10 Mo par service), pas en nombre de jours. Vérifier aussi le proxy, l’hôte et Euro-Office. |
+| Sauvegardes | Emplacement choisi par l’exploitant | Archives contenant des données sensibles et la clé de chiffrement ; ni chiffrement de l’archive ni expiration automatique. Protection et purge à organiser. |
+
+Les documents et textes SQLite ne sont pas chiffrés au repos par Peritumia. Le chiffrement des accès API ne protège pas les dossiers contre un accès complet à l’hôte. Une suppression dans l’interface ne garantit pas l’effacement des sauvegardes, journaux SQLite, caches Euro-Office ou copies des fournisseurs.
+
+Le mode temporaire évite la sauvegarde de la conversation et des nouveaux imports dans Peritumia ; il ne supprime ni les documents déjà enregistrés, ni les copies détenues par un fournisseur ou l’éditeur. Enregistrer un document issu de cette session est une action persistante.
+
+## Avant une exploitation avec des données réelles
+
+L’exploitant doit définir et communiquer sa politique de conservation, protéger l’hôte et les sauvegardes, configurer HTTPS pour un accès distant et vérifier les contrats/localisations des prestataires qu’il choisit. Un hébergement de Peritumia en France ne localise pas automatiquement les traitements des API IA ou du serveur MCP.
+
+Les tests du dépôt utilisent des identités et dossiers fictifs. Les issues GitHub et captures jointes ne doivent contenir ni document client, ni secret, ni lien d’invitation ou capacité Euro-Office. Utiliser [SECURITY.md](../SECURITY.md) pour un signalement confidentiel.

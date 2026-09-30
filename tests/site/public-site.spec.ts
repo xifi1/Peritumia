@@ -11,6 +11,7 @@ test("Site public : installation sans compte ni appel API", async ({
   });
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
+  await page.getByRole("button", { name: "Refuser", exact: true }).click();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "dans votre environnement.",
   );
@@ -86,6 +87,7 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
+  await page.getByRole("button", { name: "Refuser", exact: true }).click();
   await expect(page.locator(".lp-footer-brand")).toHaveCount(0);
   for (const [label, path] of [
     ["Mentions légales", "/mentions-legales"],

@@ -1,6 +1,6 @@
 # Feuille de route Peritumia
 
-Cette feuille de route reprend les besoins exprimés et l’état vérifié du dépôt au 30 septembre 2026. Priorité confirmée par l’utilisateur : fonctions métier, modèles, rédaction et analyse juridique. Orientation confirmée : diffusion open source et auto-hébergement, sans abonnement à Peritumia. Les lots suivants restent à planifier.
+Cette feuille de route reprend les besoins exprimés et l’état vérifié du dépôt au 1er octobre 2026. Priorité confirmée par l’utilisateur : fonctions métier, modèles, rédaction et analyse juridique. Orientation confirmée : diffusion open source et auto-hébergement, sans abonnement à Peritumia. Les lots suivants restent à planifier.
 
 ## 1. Pilote local — réalisé
 
@@ -58,12 +58,14 @@ Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La
 ## 5. Préparation de la diffusion open source
 
 - [x] Licence ISC confirmée pour le code original ; fichier `LICENSE` ajouté (Mert Ozgur, 2026).
-- [ ] Vérifier les licences des dépendances et les conditions de distribution d’Euro-Office ; conserver les mentions requises.
+- [x] Revue des licences npm et Euro-Office, inventaire, notices et provenance des sources (`docs/legal/open-source-review.md`).
+- [ ] Compléter les notices des composants natifs et les obligations de sources avant distribution officielle d’images précompilées.
 - [x] Installation locale Docker Compose, configuration initiale, mises à jour, sauvegarde et restauration documentées dans `docs/installation.md`.
 - [x] Parcours d’installation sur volumes vierges et restauration dans un second projet Docker, avec édition Word/PDF et accès chiffré conservé (`docs/installation-validation.md`).
-- [ ] Ajouter un guide de contribution et une procédure de signalement des vulnérabilités.
+- [x] Guide de contribution, procédure de sécurité, formulaires GitHub et CI avec tests, licences, dépendances et secrets.
+- [ ] Premier passage de la nouvelle CI sur GitHub et protection de branche.
 - [x] Exemples de configuration sans secrets ni données de dossiers, génération automatique du secret Docker.
-- [ ] Vérifier le contenu et l’historique du dépôt avant publication publique.
+- [x] Contrôle des secrets dans l’historique accessible et revue du contenu publiable ; rapport et limites documentés.
 
 Les accès aux fournisseurs IA et aux autres services externes restent soumis à leurs propres conditions et coûts. L’auto-hébergement implique les coûts de l’infrastructure choisie.
 
@@ -72,5 +74,5 @@ Les accès aux fournisseurs IA et aux autres services externes restent soumis à
 - [ ] Retour des utilisateurs pilotes et corrections prioritaires.
 - [ ] Revue des accès et de l’isolation avant toute utilisation à plusieurs.
 - [ ] Documentation d’exploitation, sauvegarde, restauration et dépannage.
-- [ ] Informations de confidentialité et description des flux vers les services externes.
+- [x] Informations de confidentialité, consentement Analytics et description des flux vers les services externes (`docs/privacy.md`).
 - [ ] Première version publique documentée, notes de version et suivi des contributions.

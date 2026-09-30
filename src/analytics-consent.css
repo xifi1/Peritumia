@@ -1,0 +1,84 @@
+.analytics-consent {
+  position: fixed;
+  z-index: 100;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  max-width: 960px;
+  margin: auto;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper, #faf9f6);
+  color: var(--ink);
+  box-shadow: 0 8px 40px #0002;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.analytics-consent > div:first-child {
+  flex: 1;
+  min-width: 220px;
+}
+.analytics-consent h2 {
+  margin: 0 0 8px;
+  font:
+    500 18px/1.4 "DM Sans",
+    sans-serif;
+}
+.analytics-consent p {
+  font:
+    400 13px/1.6 "DM Sans",
+    sans-serif;
+  margin: 0;
+}
+.analytics-consent-actions {
+  display: flex;
+  gap: 10px;
+}
+.analytics-consent-actions button {
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: inherit;
+  border-radius: 4px;
+  padding: 10px 18px;
+  font:
+    500 14px "DM Sans",
+    sans-serif;
+  cursor: pointer;
+}
+.analytics-consent a,
+.analytics-choice {
+  text-decoration: underline;
+}
+.analytics-choice {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+.analytics-consent button:focus-visible,
+.analytics-choice:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (max-width: 480px) {
+  .analytics-consent {
+    padding: 16px;
+    bottom: 8px;
+    left: 8px;
+    right: 8px;
+    gap: 12px;
+    max-height: 65dvh;
+    overflow-y: auto;
+  }
+  .analytics-consent-actions {
+    width: 100%;
+  }
+  .analytics-consent-actions button {
+    flex: 1;
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "reviewedAt": "2026-10-01",
+  "image": "ghcr.io/euro-office/documentserver",
+  "indexDigest": "sha256:889e681923d2dcc8bdfb92fe128d10e185fcff880d302b6a0c0c7bf339499290",
+  "upstreamProvenanceRevision": "4ba0c0f202ae484eb202f24c59ddf5f4a7004161",
+  "source": "https://github.com/Euro-Office/DocumentServer/tree/4ba0c0f202ae484eb202f24c59ddf5f4a7004161",
+  "buildInstructions": "https://github.com/Euro-Office/DocumentServer/tree/4ba0c0f202ae484eb202f24c59ddf5f4a7004161/build",
+  "platformAttestations": {
+    "amd64": "sha256:418f2ff76fcf05880ad71af74db9800ee94e81a4df5f54ccd20ee98c9d609bcf",
+    "arm64": "sha256:26b20b4cf592d715df8598f2c881ceca60655dec90962531bc29555f496bb022"
+  },
+  "submodules": [
+    {
+      "path": "core",
+      "commit": "a5ac960ab90590c8e0978bbb6e6e27548c618281"
+    },
+    {
+      "path": "core-fonts",
+      "commit": "2de90688e07e2442a5fffc434fdf0a3d212c1f42"
+    },
+    {
+      "path": "dictionaries",
+      "commit": "08d46f8631b82af00f83b28657c54ed1aaf9e3fc"
+    },
+    {
+      "path": "document-formats",
+      "commit": "46995828084d4460112efec579499809f418ca6e"
+    },
+    {
+      "path": "document-server-integration",
+      "commit": "583fbf49d23e54fbb1feda69517bd7de4b5d094b"
+    },
+    {
+      "path": "document-server-package",
+      "commit": "84907ab05ebcc5132aab93001b6957eae9b56c9e"
+    },
+    {
+      "path": "document-templates",
+      "commit": "d697ab3d75dbec104e4a99f47852398752cb2ace"
+    },
+    {
+      "path": "sdkjs",
+      "commit": "d8a3d2477490c5cc1f6e043b2bc5ea21fed6ab52"
+    },
+    {
+      "path": "sdkjs-forms",
+      "commit": "e7859d1d421f14848a3114d7a22e55608d9c98f7"
+    },
+    {
+      "path": "server",
+      "commit": "abfa2946fcc7b6f31df497f73d7e48ca6dbef16b"
+    },
+    {
+      "path": "web-apps",
+      "commit": "b8eb618b91d682bb7bc3d55b1830c897ebc7e8d6"
+    }
+  ],
+  "limitation": "Upstream OCI provenance inspected; binary not independently rebuilt or compared."
+}

@@ -20,6 +20,16 @@ export default function SiteFooter() {
               {label}
             </a>
           ))}
+          {import.meta.env.MODE === "public-site" && (
+            <button
+              className="analytics-choice"
+              onClick={() =>
+                window.dispatchEvent(new Event("peritumia-analytics-choice"))
+              }
+            >
+              Choix de mesure d’audience
+            </button>
+          )}
         </nav>
       </div>
     </footer>

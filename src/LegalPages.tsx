@@ -17,8 +17,12 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
             également directeur de la publication.
           </p>
           <p>
-            Contact :{" "}
-            <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>.
+            Contact : <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>
+            .
+          </p>
+          <p>
+            Les coordonnées complètes de l’éditeur ont été communiquées à
+            l’hébergeur.
           </p>
         </section>
         <section>
@@ -107,10 +111,11 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
         <section>
           <h2>Mesure d’audience</h2>
           <p>
-            Le site public utilise Vercel Web Analytics pour mesurer sa
-            fréquentation : pages consultées, provenance des visites et
-            informations générales sur le navigateur et l’appareil. Aucun
-            événement portant sur un dossier juridique n’est configuré.
+            Avec votre consentement préalable, le site public utilise Vercel Web
+            Analytics pour mesurer sa fréquentation : pages consultées,
+            provenance des visites et informations générales sur le navigateur
+            et l’appareil. Aucun événement portant sur un dossier juridique
+            n’est configuré.
           </p>
           <p>
             Selon Vercel, cet outil identifie les visites à partir d’une
@@ -126,10 +131,13 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
           </p>
           <p>
             La mesure d’audience vise à comprendre l’utilisation du site et à
-            améliorer sa présentation. La qualification de ce traitement et les
-            conditions d’une éventuelle exemption de consentement restent à
-            valider ; l’absence de cookies ne suffit pas à établir cette
-            exemption.
+            améliorer sa présentation. Elle repose sur votre consentement.
+            Accepter ou refuser est possible sans empêcher la consultation du
+            site. Le choix est conservé 180 jours dans votre navigateur. Vous
+            pouvez le modifier ou le retirer via « Choix de mesure d’audience »
+            dans le pied de page. Aucun script Analytics n’est chargé avant
+            votre accord. Les paramètres de requête et fragments des URL sont
+            retirés des pages mesurées.
           </p>
         </section>
         <section>
@@ -142,10 +150,27 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
             commerciale.
           </p>
           <p>
-            Les durées précises de conservation des échanges, des journaux
-            d’hébergement et des statistiques restent à confirmer. Le délai de
-            24 heures annoncé pour l’identifiant Analytics ne doit pas être
-            interprété comme une suppression de l’ensemble des données.
+            Les échanges reçus par e-mail sont conservés un an. Le plan Vercel
+            Pro utilisé, sans option Analytics Plus, donne accès à une fenêtre
+            de statistiques de 12 mois, selon la{" "}
+            <a href="https://vercel.com/docs/analytics/limits-and-pricing">
+              documentation de Vercel
+            </a>
+            . Cette fenêtre de consultation et les 24 heures de l’identifiant
+            Analytics ne constituent pas une garantie de suppression de
+            l’ensemble des données chez l’hébergeur.
+          </p>
+          <p>
+            Pour ses traitements techniques internes, Vercel détermine la durée
+            nécessaire à l’exécution de ses obligations contractuelles et
+            légales, à la sécurité et à la gestion des litiges, puis supprime ou
+            anonymise les données selon sa{" "}
+            <a href="https://vercel.com/legal/privacy-notice#how-we-retain-your-information">
+              politique de conservation
+            </a>
+            . Une durée maximale unique pour tous ces traitements n’est pas
+            publiée par Vercel. Vous pouvez contacter l’éditeur pour toute
+            demande concernant leur conservation ou leur suppression.
           </p>
         </section>
         <section>
@@ -210,9 +235,16 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
             chaque installation ou redistribution.
           </p>
           <p>
-            Les mentions du script d’intégration bureautique, notamment sa
-            notice AGPL, sont conservées dans le dépôt. La revue des licences
-            des composants tiers reste en cours.
+            Le script d’intégration bureautique est fourni sous forme source,
+            avec sa notice AGPL et ses mentions additionnelles. Ces composants
+            ne sont pas couverts uniquement par ISC. L’inventaire npm et les
+            réserves de redistribution sont documentés dans le dépôt.
+          </p>
+          <p>
+            <a href="/third-party-notices.txt">
+              Consulter les notices tierces de cette distribution
+            </a>
+            .
           </p>
         </section>
         <section>

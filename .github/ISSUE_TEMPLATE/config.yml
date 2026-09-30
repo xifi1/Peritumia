@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Signaler une vulnérabilité en privé
+    url: https://github.com/xifi1/Peritumia/blob/main/SECURITY.md
+    about: Ne publiez pas la faille ou le secret dans une issue.
+  - name: Installation et dépannage
+    url: https://github.com/xifi1/Peritumia/blob/main/docs/installation.md
+    about: Prérequis, configuration, mises à jour et sauvegardes.

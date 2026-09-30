@@ -1,0 +1,41 @@
+# Licences et attributions tierces
+
+La licence ISC de [LICENSE](LICENSE) s’applique au code original de Peritumia. Elle ne remplace pas les licences ci-dessous. Conserver ce document et les textes fournis lors d’une redistribution. Les marques des fournisseurs ne sont pas concédées par la licence du projet.
+
+## Dépendances npm et polices
+
+L’inventaire exhaustif des **433 entrées** du verrou, y compris les outils de développement et variantes de plateforme, se trouve dans [third-party/npm-inventory.json](third-party/npm-inventory.json). Les notices des paquets réellement installés sont rassemblées au build dans `/third-party-notices.txt`, sans charger un service distant.
+
+- MIT, ISC, BSD-2-Clause, BSD-3-Clause, Apache-2.0, 0BSD et BlueOak-1.0.0 : conserver les notices applicables ; consulter les textes fournis par chaque paquet.
+- `@fontsource/dm-sans` et `@fontsource/libre-caslon-display` : SIL Open Font License 1.1, textes et copyrights conservés dans les notices. Les polices sont servies localement, sans modification ni vente isolée.
+- `jszip@3.10.2` : double licence MIT ou GPL-3.0-or-later ; option **MIT** retenue. Le texte amont complet reste conservé.
+- `pako@1.0.11` : expression MIT AND Zlib ; conserver les mentions des deux licences et des parties concernées.
+- `lightningcss` et ses variantes : MPL-2.0, outils de développement non modifiés. Une redistribution de ces fichiers doit conserver les conditions MPL et l’accès à leurs sources. Les fichiers Peritumia ne sont pas renommés sous MPL.
+- `busboy@1.6.0`, `streamsearch@1.1.0` et `png-js@2.0.0` : métadonnée absente du verrou, licence MIT confirmée par le fichier LICENSE livré.
+- `duck@0.1.12` : métadonnée « BSD » précisée en BSD-2-Clause après lecture des deux clauses du fichier livré.
+
+Certaines archives npm n’ont pas de fichier autonome : variantes natives d’esbuild/canvas/rolldown, brotli, dfa, fontkit, hash.js, isarray et tr46. Le générateur conserve leurs métadonnées d’attribution et la section de licence du README lorsqu’elle existe ; il ne fabrique pas de notice manquante. Voir les réserves de redistribution dans [la revue de publication](docs/legal/open-source-review.md). Les licences embarquées dans les binaires natifs et les dépendances système ne sont pas déduites de la seule métadonnée npm.
+
+## Bootstrap du plugin bureautique
+
+`server/vendor/office-plugins.js` est la copie **non modifiée et lisible** de `sdkjs-plugins/v1/plugins.dev.js`, publiée par ONLYOFFICE au commit `c2d42ebc6ef4b454246a6c87e21630bc33440ae9` :
+
+https://github.com/ONLYOFFICE/onlyoffice.github.io/blob/c2d42ebc6ef4b454246a6c87e21630bc33440ae9/sdkjs-plugins/v1/plugins.dev.js
+
+Copyright Ascensio System SIA. **AGPL version 3 avec les mentions additionnelles de son en-tête**, conservées intégralement, notamment la limitation de garantie, les notices d’interface et les conditions relatives aux marques/logos. L’en-tête indique également CC BY-SA 4.0 pour les éléments graphiques et écrits techniques du produit. Le texte AGPL est dans [third-party/licenses/AGPL-3.0.txt](third-party/licenses/AGPL-3.0.txt). Le fichier source complet est livré avec le dépôt et l’image Peritumia. Il n’est ni couvert uniquement par ISC ni fusionné dans le bundle React.
+
+La version minifiée utilisée précédemment a été remplacée par cette source le 1er octobre 2026. Son empreinte SHA-256 est `76f9d537f949db461c3ed7275f6fd23f21fe503da3a5337a538ce83d4390583f`. Les obligations de l’AGPL doivent être examinées pour l’ensemble de toute adaptation ou redistribution de cette intégration ; l’ISC des fichiers originaux ne permet pas de les écarter.
+
+## Euro-Office et environnement système
+
+Euro-Office est téléchargé directement depuis l’image amont épinglée dans Compose ; il n’est pas recompilé ni rebaptisé par Peritumia. Projet et licence : https://github.com/Euro-Office/DocumentServer ; procédure de compilation : https://github.com/Euro-Office/DocumentServer/tree/main/build. Licence AGPL-3.0 et licences de ses composants. Les marques, logos et notices de l’éditeur restent affichés.
+
+Image examinée : `ghcr.io/euro-office/documentserver@sha256:889e681923d2dcc8bdfb92fe128d10e185fcff880d302b6a0c0c7bf339499290`. Les attestations OCI amont des variantes AMD64 et ARM64 désignent le commit `4ba0c0f202ae484eb202f24c59ddf5f4a7004161`. Les sources, instructions de compilation et onze sous-modules épinglés sont recensés dans [third-party/euro-office-source.json](third-party/euro-office-source.json). Cette correspondance provient des attestations amont ; elle n’a pas été vérifiée par une recompilation indépendante. Avant de redistribuer une image dérivée ou une copie binaire, organiser la fourniture des sources correspondantes et conserver toutes les notices selon les licences applicables.
+
+L’image Peritumia repose sur Node.js et Debian et installe les polices DejaVu. Leurs licences, comme celles des bibliothèques natives de rendu/OCR, restent applicables ; les notices des paquets Debian se trouvent sous `/usr/share/doc/*/copyright` dans l’image. Cette liste npm n’est pas un inventaire complet des images système.
+
+## Visuels et services
+
+Les captures de la landing montrent des données fictives de Peritumia. Le visuel architectural est une image originale générée pour le projet ; leur provenance est décrite dans [docs/design/landing.md](docs/design/landing.md). Aucun visuel ou code Harvey/Mobbin n’est redistribué comme ressource du produit.
+
+OpenAI, Anthropic, Mistral, Openlegi et Vercel sont des services externes. La licence du dépôt ne concède aucun accès à leurs API et ne remplace pas leurs conditions de service.

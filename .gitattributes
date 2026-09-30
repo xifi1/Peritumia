@@ -1,0 +1,2 @@
+# Preserve the upstream Office source byte-for-byte (verified SHA-256).
+server/vendor/office-plugins.js -whitespace

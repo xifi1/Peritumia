@@ -1,7 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { lazy, Suspense } from "react";
-import { Analytics } from "@vercel/analytics/react";
+import AnalyticsConsent from "./AnalyticsConsent";
 import Landing from "./Landing";
 import LegalPages, { getLegalPage } from "./LegalPages";
 const legalPage = getLegalPage(window.location.pathname);
@@ -32,6 +32,6 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     ) : (
       <Landing />
     )}
-    {import.meta.env.MODE === "public-site" && <Analytics />}
+    {import.meta.env.MODE === "public-site" && <AnalyticsConsent />}
   </React.StrictMode>,
 );

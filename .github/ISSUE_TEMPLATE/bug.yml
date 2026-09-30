@@ -1,0 +1,56 @@
+name: Signaler un bug
+description: Décrire un problème reproductible avec des données fictives.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Pour une vulnérabilité ou un secret exposé, écrivez à admin@peritumia.fr. Ne publiez ni données clients, ni credentials, ni fichier .env, ni base ou sauvegarde."
+  - type: input
+    id: version
+    attributes:
+      label: Version ou commit
+      description: Résultat de git rev-parse --short HEAD, ou version utilisée.
+    validations:
+      required: true
+  - type: dropdown
+    id: installation
+    attributes:
+      label: Installation
+      options:
+        - Docker Compose
+        - Node.js local
+        - Site public
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environnement
+      description: OS, navigateur, versions Node/Docker, rôle (administrateur/éditeur/lecteur), espace individuel/cabinet. Pas d’identifiant personnel.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction
+      description: Étapes numérotées et données fictives minimales. Indiquez si le problème survient sans IA ou avec un fournisseur et son modèle, jamais sa clé.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Résultat attendu et résultat observé
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Erreur ou capture expurgée
+      description: Facultatif. Vérifiez les noms, adresses, tokens dans les URL, contenus et journaux avant de publier.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Vérification avant publication
+      options:
+        - label: Cette reproduction utilise uniquement des données fictives et ne contient aucun secret ni donnée client.
+          required: true

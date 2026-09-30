@@ -41,7 +41,7 @@ La page `/` présente le projet open source à installer dans son propre environ
 
 Les captures du produit sont générées avec `node scripts/capture-landing.mjs` lorsque le serveur de développement est lancé. Ce script intercepte toutes les requêtes API et utilise un espace vide, sans lire ni publier les données locales. Les références visuelles et la provenance des assets sont décrites dans `docs/design/landing.md`.
 
-Le footer comporte les liens vers `/mentions-legales`, `/confidentialite` et `/licence`, avec un retour au site et une navigation entre les pages. Le fichier `LICENSE` contient la licence ISC du code original (Mert Ozgur, 2026) ; la page licence affiche ce même fichier. Les composants tiers conservent leurs notices, notamment celles du script d’intégration bureautique. Les informations de confidentialité encore à valider sont signalées dans la page et suivies dans `docs/legal/publication.md`.
+Le footer comporte les liens vers `/mentions-legales`, `/confidentialite` et `/licence`, avec un retour au site et une navigation entre les pages. Le fichier `LICENSE` contient la licence ISC du code original (Mert Ozgur, 2026) ; la page licence affiche ce même fichier. Les composants tiers conservent leurs notices, notamment celles du script d’intégration bureautique. Les informations de confidentialité et les critères de conservation sont suivis dans [la préparation légale](docs/legal/publication.md).
 
 ## Site public sur Vercel
 
@@ -49,7 +49,7 @@ Le projet Vercel `peritumia` publie uniquement la présentation et les instructi
 
 Aucune variable d’environnement, clé IA, connexion Openlegi ni donnée locale n’est nécessaire sur Vercel. `.vercelignore` exclut les fichiers privés des envois par CLI. `.vercel/` et `dist-site/` sont ignorés par Git. Le déploiement public n’héberge ni le serveur Express, ni SQLite, ni Euro-Office : ces services restent dans l’environnement où l’utilisateur installe Peritumia.
 
-Vercel Web Analytics (`@vercel/analytics/react`) mesure les visites du site public. Le composant est activé uniquement dans la compilation `public-site` ; les installations locales, y compris `/app`, ne chargent pas Analytics. Aucun événement métier ou contenu de dossier n’est envoyé. Les statistiques sont consultables dans l’onglet Web Analytics du projet Vercel.
+Vercel Web Analytics mesure les visites du site public **après consentement**. Accepter et refuser sont aussi accessibles ; le choix expire après 180 jours et peut être retiré via « Choix de mesure d’audience » dans le footer. Le module et le script sont chargés après accord, uniquement dans le build `public-site`. Les installations locales, y compris `/app`, ne chargent pas Analytics. Les URL sont limitées aux pages publiques, sans paramètres ni fragments ; aucun événement métier n’est configuré. Les flux et limites sont décrits dans [docs/privacy.md](docs/privacy.md).
 
 Les commandes `npm run dev` et `npm run build` restent celles de l’application complète locale, avec `/app` et son API. Pour prévisualiser uniquement le site public :
 
@@ -173,6 +173,15 @@ Les tests unitaires incluent un vrai PDF numérique et un vrai PDF scanné trait
 Un test d’intégration démarre une API isolée et vérifie le cycle complet de conversation, la conservation normale, l’absence de conservation temporaire et l’absence de clé en clair sur disque. Le fournisseur y est explicitement simulé. Les tests navigateur vérifient les dossiers, imports, la saisie dans le véritable serveur Euro-Office, l’assistance sur le document et une sélection, l’insertion d’une réponse simulée, les téléchargements DOCX/PDF, la persistance après rechargement, la reprise après navigation, le mobile et les protections d’origine. Euro-Office doit être démarré pour ces tests. Ils utilisent une base temporaire et leurs propres comptes, sans modifier les données de votre installation.
 
 Les connexions personnelles Openlegi sont testées avec un serveur MCP simulé : isolation de deux comptes, import, remplacement, recherche et appels IA, suppression, annulation, erreurs et absence de reprise de la configuration globale. Aucun token réel n’est utilisé par ces tests. La génération IA réelle reste à tester avec les clés de l’utilisateur. Playwright utilise Chrome sur macOS ; définir `PLAYWRIGHT_CHROME` ou installer Chromium et adapter la configuration sur un autre système.
+
+## Contribuer et préparer la publication
+
+- [Guide de contribution](CONTRIBUTING.md) et modèles GitHub pour les bugs et pull requests.
+- [Signalement privé des vulnérabilités](SECURITY.md) : admin@peritumia.fr.
+- [Licences et attributions](THIRD_PARTY_NOTICES.md), inventaire reproductible avec `npm run licenses:check` et notices générées à chaque build.
+- [Revue de publication](docs/legal/open-source-review.md) : périmètre des scans, confidentialité et réserves à traiter avant redistribution de binaires.
+
+La CI GitHub vérifie les builds, tests, licences, dépendances et secrets sur chaque pull request et poussée sur `main`. Le test Docker complet tourne chaque semaine et sur lancement manuel. Aucun secret IA/Openlegi réel n’est nécessaire. Le dépôt reste privé jusqu’à sa publication explicite.
 
 ## Structure
 
