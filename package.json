@@ -11,7 +11,8 @@
     "test": "tsx --test tests/*.test.ts",
     "test:e2e": "playwright test",
     "test:site": "playwright test --config playwright.site.config.ts",
-    "office:setup": "node scripts/setup-euro-office.mjs"
+    "office:setup": "node scripts/setup-euro-office.mjs",
+    "test:docker": "./scripts/test-installation.sh"
   },
   "keywords": [],
   "author": "",
@@ -37,6 +38,7 @@
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1",
     "tesseract.js": "^7.0.0",
+    "tsx": "^4.23.15",
     "zod": "^4.6.5"
   },
   "devDependencies": {
@@ -53,7 +55,6 @@
     "concurrently": "^10.0.5",
     "pdfkit": "^0.20.2",
     "prettier": "^3.9.9",
-    "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.3.1"
   },

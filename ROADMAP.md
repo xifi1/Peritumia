@@ -56,9 +56,10 @@ Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La
 
 - [x] Licence ISC confirmée pour le code original ; fichier `LICENSE` ajouté (Mert Ozgur, 2026).
 - [ ] Vérifier les licences des dépendances et les conditions de distribution d’Euro-Office ; conserver les mentions requises.
-- [ ] Documenter l’auto-hébergement, la configuration et les mises à jour.
+- [x] Installation locale Docker Compose, configuration initiale, mises à jour, sauvegarde et restauration documentées dans `docs/installation.md`.
+- [x] Parcours d’installation sur volumes vierges et restauration dans un second projet Docker, avec édition Word/PDF et accès chiffré conservé (`docs/installation-validation.md`).
 - [ ] Ajouter un guide de contribution et une procédure de signalement des vulnérabilités.
-- [ ] Préparer des exemples de configuration sans secrets ni données de dossiers.
+- [x] Exemples de configuration sans secrets ni données de dossiers, génération automatique du secret Docker.
 - [ ] Vérifier le contenu et l’historique du dépôt avant publication publique.
 
 Les accès aux fournisseurs IA et aux autres services externes restent soumis à leurs propres conditions et coûts. L’auto-hébergement implique les coûts de l’infrastructure choisie.

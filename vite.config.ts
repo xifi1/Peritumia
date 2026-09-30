@@ -17,7 +17,7 @@ const privateFiles: Plugin = {
         return;
       }
       if (
-        /(?:^|\/)(?:\.data|\.codex|\.git|server|test-results|playwright-report)(?:\/|$)/i.test(
+        /(?:^|\/)(?:\.data|\.codex|\.git|backups|server|test-results|playwright-report)(?:\/|$)/i.test(
           path,
         ) ||
         /(?:^|\/)(?:\.env(?:\.[^/]*)?|\.npmrc|\.yarnrc\.yml)$/.test(path) ||
@@ -49,6 +49,7 @@ export default defineConfig({
         "**/.git/**",
         "**/.codex/**",
         "**/.data/**",
+        "**/backups/**",
         "**/*.{sqlite,sqlite-*,db,db-*,key,pem,crt,p12,pfx,cer,der}",
         "**/.npmrc",
         "**/.yarnrc.yml",

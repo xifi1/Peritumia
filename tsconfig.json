@@ -19,6 +19,7 @@
     "tests",
     "vite.config.ts",
     "playwright.config.ts",
-    "playwright.site.config.ts"
+    "playwright.site.config.ts",
+    "playwright.docker.config.ts"
   ]
 }

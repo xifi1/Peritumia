@@ -47,7 +47,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
     page.getByRole("link", { name: "Guide du dépôt (accès requis)" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   await expect(page.getByLabel("Commandes d’installation")).toContainText(
-    "npm run office:setup",
+    "./scripts/peritumia.sh up",
   );
   await page.getByRole("link", { name: "La plateforme", exact: true }).click();
   await expect(
@@ -110,10 +110,12 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
   ).toBeHidden();
   await page.getByRole("button", { name: "Ouvrir le menu" }).click();
   await page
-    .getByRole("navigation")
+    .getByRole("navigation", { name: "Navigation du site" })
     .getByRole("link", { name: "Installation", exact: true })
     .click();
-  await expect(page.getByRole("navigation")).toBeHidden();
+  await expect(
+    page.getByRole("navigation", { name: "Navigation du site" }),
+  ).toBeHidden();
   await expect(
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
   ).toBeInViewport();
@@ -179,7 +181,7 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole("button", { name: "Ouvrir le menu" }).click();
   await page
-    .getByRole("navigation")
+    .getByRole("navigation", { name: "Navigation du site" })
     .getByRole("link", { name: "Ouvrir l’application" })
     .click();
   await expect(page).toHaveURL(/\/app$/);

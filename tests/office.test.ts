@@ -49,7 +49,8 @@ test(
     writeFileSync(
       join(dir, "euro-office.json"),
       JSON.stringify({
-        url: "http://127.0.0.1:3410",
+        url: "http://127.0.0.1:3419",
+        internalUrl: "http://127.0.0.1:3410",
         callbackBase: "http://127.0.0.1:3403",
         jwtSecret: secret,
       }),
@@ -146,7 +147,7 @@ test(
       assert.match(saved.html, /Texte réellement enregistré/);
       await request(`/office/sessions/${opened.sessionId}/save`, {
         draft: saved,
-        url: `http://127.0.0.1:3410/cache/files/data/${opened.config.document.key}_1/test.docx`,
+        url: `http://127.0.0.1:3419/cache/files/data/${opened.config.document.key}_1/test.docx`,
       });
       assert.equal(
         (await (await request(`/office/drafts/${draft.id}/versions`)).json())

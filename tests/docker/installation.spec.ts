@@ -1,0 +1,156 @@
+import { test, expect } from "@playwright/test";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+import { randomUUID } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import mammoth from "mammoth";
+
+const run = promisify(execFile);
+const headers = { "x-peritumia-client": "local" };
+
+test("Installation vierge, Word/PDF, redémarrage, sauvegarde et restauration avec clés", async ({
+  page,
+  context,
+  baseURL,
+}) => {
+  const originalEnv = process.env.DOCKER_TEST_ENV;
+  const restoreEnv = process.env.DOCKER_RESTORE_ENV;
+  const backup = process.env.DOCKER_TEST_BACKUP;
+  const restoredURL =
+    process.env.DOCKER_RESTORE_URL || "http://127.0.0.1:18092";
+  expect(
+    originalEnv && restoreEnv && backup,
+    "Utiliser npm run test:docker pour isoler les données",
+  ).toBeTruthy();
+  const maintenance = (env: string, ...args: string[]) =>
+    run("./scripts/peritumia.sh", args, {
+      env: { ...process.env, PERITUMIA_ENV_FILE: env },
+      timeout: 600000,
+      maxBuffer: 4 * 1024 * 1024,
+    });
+  const api = context.request;
+  const initial = await api.get("/api/auth/me", { headers });
+  expect(initial.status()).toBe(401);
+  expect(
+    (await initial.json()).firstAccount,
+    "L’installation de test doit être neuve",
+  ).toBe(true);
+  const account = {
+    name: "Installation test",
+    email: `docker-${randomUUID()}@example.test`,
+    password: randomUUID(),
+  };
+  expect(
+    (await api.post("/api/auth/register", { headers, data: account })).status(),
+  ).toBe(201);
+  expect(
+    (
+      await api.get("/api/state", {
+        headers: { ...headers, Origin: "https://untrusted.example" },
+      })
+    ).status(),
+  ).toBe(403);
+  expect((await api.get("/api/state")).status()).toBe(403);
+  expect(
+    (
+      await api.post("/api/keys", {
+        headers,
+        data: { provider: "openai", key: `sk-test-${randomUUID()}` },
+      })
+    ).ok(),
+  ).toBeTruthy();
+  const draft = await (
+    await api.post("/api/drafts", {
+      headers,
+      data: {
+        title: "Document installation",
+        matterId: "",
+        html: "<p>Contenu avant sauvegarde.</p>",
+      },
+    })
+  ).json();
+  const analytics: string[] = [];
+  page.on("request", (r) => {
+    if (/vercel-insights|_vercel\/insights/.test(r.url()))
+      analytics.push(r.url());
+  });
+  const openDocument = async (url: string) => {
+    await page.goto(`${url}/app`);
+    await page
+      .getByRole("button", { name: "Mes documents", exact: true })
+      .click();
+    await page
+      .locator(".document-preview")
+      .filter({ hasText: draft.title })
+      .click();
+    await expect(
+      page.getByText("Euro-Office connecté", { exact: true }),
+    ).toBeVisible({ timeout: 90000 });
+  };
+  const exportedWord = async () => {
+    const downloading = page.waitForEvent("download");
+    await page.getByRole("button", { name: "Exporter en Word" }).click();
+    return (
+      await mammoth.extractRawText({
+        path: (await (await downloading).path())!,
+      })
+    ).value;
+  };
+  await openDocument(baseURL!);
+  await page.frameLocator(".office-frame iframe").locator("#area_id").focus();
+  await page.keyboard.insertText("Texte saisi dans Docker. ");
+  await page.getByRole("button", { name: "Enregistrer", exact: true }).click();
+  await expect(
+    page.getByText("Document enregistré", { exact: true }),
+  ).toBeVisible({ timeout: 60000 });
+  expect(await exportedWord()).toContain("Texte saisi dans Docker.");
+  const pdf = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Exporter en PDF" }).click();
+  expect(
+    (await readFile((await (await pdf).path())!)).subarray(0, 4).toString(),
+  ).toBe("%PDF");
+  await page.goto("about:blank");
+  await maintenance(originalEnv!, "backup", backup!);
+  await expect
+    .poll(
+      async () => {
+        try {
+          return (await api.get(`${baseURL}/healthz`)).status();
+        } catch {
+          return 0;
+        }
+      },
+      { timeout: 60000 },
+    )
+    .toBe(200);
+  expect((await api.get("/api/auth/me", { headers })).status()).toBe(401);
+  expect(
+    (await api.post("/api/auth/login", { headers, data: account })).ok(),
+  ).toBeTruthy();
+  expect(
+    (await (await api.get("/api/state", { headers })).json()).drafts.some(
+      (d: any) => d.id === draft.id,
+    ),
+  ).toBeTruthy();
+  await maintenance(originalEnv!, "stop");
+  await maintenance(restoreEnv!, "restore", backup!);
+  // A second restore must refuse to overwrite the now-populated destination.
+  await expect(maintenance(restoreEnv!, "restore", backup!)).rejects.toThrow();
+  await maintenance(restoreEnv!, "up");
+  expect(
+    (
+      await api.post(`${restoredURL}/api/auth/login`, {
+        headers,
+        data: account,
+      })
+    ).ok(),
+  ).toBeTruthy();
+  expect(
+    (await (await api.get(`${restoredURL}/api/status`, { headers })).json())
+      .keys.openai.personal,
+  ).toBe(true);
+  await openDocument(restoredURL);
+  expect(await exportedWord()).toContain("Texte saisi dans Docker.");
+  await page.screenshot({ path: "test-results/docker-restored-editor.png" });
+  expect(analytics).toEqual([]);
+});

@@ -32,6 +32,6 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     ) : (
       <Landing />
     )}
-    <Analytics />
+    {import.meta.env.MODE === "public-site" && <Analytics />}
   </React.StrictMode>,
 );

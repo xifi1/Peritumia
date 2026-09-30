@@ -46,6 +46,9 @@ test("Sans connexion : les fichiers privés ne sont jamais servis par Vite", asy
       "/.codex/config.toml",
       "/.git/config",
       "/.env",
+      "/.env.docker",
+      "/backups/example/compose.env",
+      "/backups/example/data.tar.gz?raw",
       "/.npmrc",
     ]) {
       expect((await request.head(path)).status(), path).toBe(403);

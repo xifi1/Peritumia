@@ -4,17 +4,36 @@ Première version de test locale d’un espace de travail IA pour les profession
 
 ## Lancer
 
-Node.js 24 ou supérieur (SQLite natif requis), Docker et Docker Compose. Euro-Office fonctionne dans un conteneur local. Prévoir 4 Go de RAM pour Docker et au moins 10 Go d’espace libre avant l’installation.
+L’installation recommandée utilise **Docker et Docker Compose**, sans installer Node.js sur votre machine (macOS, Linux, ou Windows via WSL2). Prévoir 6 Go de RAM pour Docker et 15 Go d’espace libre.
 
 ```sh
-npm install
+./scripts/peritumia.sh init
+./scripts/peritumia.sh up
+```
+
+Ouvrir **http://127.0.0.1:8090/app** et créer son compte. L’application et Euro-Office démarrent ensemble ; leurs données sont conservées dans des volumes privés. Les services sont accessibles uniquement depuis la machine locale. Aucun compte ni accès IA/Openlegi n’est préconfiguré.
+
+Le [guide d’installation et d’exploitation](docs/installation.md) détaille les ports, la configuration initiale, les mises à jour, les sauvegardes et la restauration sur une installation neuve.
+
+```sh
+./scripts/peritumia.sh status
+./scripts/peritumia.sh backup
+./scripts/peritumia.sh stop
+```
+
+### Développement avec Node sur l’hôte
+
+Node.js 24 ou supérieur (SQLite natif requis), Docker et Docker Compose :
+
+```sh
+npm ci
 npm run office:setup
 npm run dev
 ```
 
-Ouvrir **http://127.0.0.1:5173** pour la landing page, puis **Ouvrir l’application**, ou accéder directement à **http://127.0.0.1:5173/app**. L’API écoute exclusivement sur `127.0.0.1:3001`.
+Ouvrir **http://127.0.0.1:5173/app**. L’API de développement écoute sur `127.0.0.1:3001`. Ce mode utilise `.data/` et l’ancien Compose Euro-Office séparé ; ses données ne sont pas importées automatiquement dans la nouvelle installation Docker.
 
-Pour exécuter la version compilée : `npm run build`, puis `npm start` et ouvrir `http://127.0.0.1:3001`.
+Pour exécuter la version compilée hors Docker : `npm run build`, puis `npm start` et ouvrir `http://127.0.0.1:3001`.
 
 ## Landing page
 
@@ -83,7 +102,7 @@ Les tests automatisés couvrent plusieurs comptes/rôles, les invitations, les a
 
 `npm run office:setup` crée une configuration privée dans `.data/euro-office.json`, génère un secret JWT aléatoire et démarre l’image officielle, épinglée par empreinte dans `compose.euro-office.yaml`. L’éditeur écoute sur **http://127.0.0.1:8085**. Son premier démarrage peut prendre quelques minutes : `curl http://127.0.0.1:8085/healthcheck` doit répondre `true`.
 
-Sur cette machine, Docker utilise Colima. L’adresse de rappel est `http://host.lima.internal:3001`. Avec Docker Desktop, adapter `callbackBase` dans la configuration privée à `http://host.docker.internal:3001`. `url` doit être accessible au navigateur ET au serveur Peritumia. Redémarrer l’API après modification. Le secret partagé ne doit jamais être exposé dans le client ou versionné.
+Avec l’installation Docker Compose complète, ces adresses sont configurées automatiquement. Les indications suivantes concernent uniquement le développement avec Node sur l’hôte. Sur la machine de développement initiale, Docker utilise Colima. L’adresse de rappel est `http://host.lima.internal:3001`. Avec Docker Desktop, adapter `callbackBase` dans la configuration privée à `http://host.docker.internal:3001`. `url` doit être accessible au navigateur ET au serveur Peritumia. Redémarrer l’API après modification. Le secret partagé ne doit jamais être exposé dans le client ou versionné.
 
 La restauration invalide les anciennes sessions Euro-Office, y compris leurs enregistrements en cours, et refuse une restauration si une autre sauvegarde a modifié la dernière version depuis l’ouverture de l’historique.
 
@@ -135,6 +154,8 @@ npm run build
 npm test
 # Les tests démarrent leur propre API et interface, ports 3411 / 5175 :
 npm run test:e2e
+# Installation complète et restauration dans des projets Docker temporaires :
+npm run test:docker
 ```
 
 Les tests des parcours métier couvrent les fiches invalides, le choix et l’ordre des pièces A/B, la validation du plan, la conservation des fiches, les trames sans IA et les tableaux Word. Les tests navigateur couvrent aussi les formulaires sur mobile et le parcours de comparaison temporaire avec réponses IA simulées.
@@ -150,6 +171,8 @@ Les connexions personnelles Openlegi sont testées avec un serveur MCP simulé :
 - `src/` : interface React, éditeur et client API.
 - `shared/workflows.ts` : catalogue de modèles, champs et structure des livrables partagés entre interface et serveur.
 - `ROADMAP.md` : avancement et prochaines étapes.
+- `compose.yaml`, `Dockerfile`, `scripts/peritumia.sh` : installation complète et maintenance.
+- `docs/installation.md` : installation, mise à jour, sauvegarde et restauration.
 - `server/` : Express, SQLite, extraction/OCR, MCP, adaptateurs IA.
 - `tests/` : vérifications fonctionnelles et tests navigateur.
 - `.data/` : données privées locales, jamais à versionner.

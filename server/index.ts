@@ -4,6 +4,7 @@ import {
   selectWorkflowContext,
 } from "./workflows";
 import "dotenv/config";
+import { allowedHosts, allowedOrigins, bindHost } from "./runtime";
 import express from "express";
 import multer from "multer";
 import { z } from "zod";
@@ -39,12 +40,6 @@ const app = express();
 app.disable("x-powered-by");
 app.use("/office-bridge", officeBridge);
 const port = Number(process.env.PORT || 3001);
-const allowedHosts = new Set([
-  `127.0.0.1:${port}`,
-  `localhost:${port}`,
-  `127.0.0.1:${process.env.WEB_PORT || 5173}`,
-  `localhost:${process.env.WEB_PORT || 5173}`,
-]);
 app.use((req, res, next) => {
   if (!allowedHosts.has(req.headers.host || ""))
     return void res.status(403).json({ error: "Hôte non autorisé." });
@@ -58,8 +53,7 @@ app.use((req, res, next) => {
     if (req.headers.origin) {
       try {
         const o = new URL(req.headers.origin);
-        if (o.protocol !== "http:" || !allowedHosts.has(o.host))
-          throw new Error();
+        if (!allowedOrigins.has(o.origin)) throw new Error();
       } catch {
         return void res.status(403).json({ error: "Origine non autorisée." });
       }
@@ -68,6 +62,10 @@ app.use((req, res, next) => {
   next();
 });
 app.use(express.json({ limit: "4mb" }));
+app.get("/healthz", (_req, res) => {
+  db.prepare("SELECT 1").get();
+  res.json({ ready: true });
+});
 app.use("/api/auth", authApi);
 app.use("/api", requireAuth);
 app.use("/api/account", accountApi);
@@ -551,6 +549,8 @@ app.use(
     res.status(err.status || 400).json({ error: message });
   },
 );
-app.listen(port, "127.0.0.1", () =>
-  console.log(`Peritumia API locale : http://127.0.0.1:${port}`),
+app.listen(port, bindHost, () =>
+  console.log(
+    `Peritumia : ${process.env.PUBLIC_APP_URL || `http://127.0.0.1:${port}`}`,
+  ),
 );

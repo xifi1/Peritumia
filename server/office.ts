@@ -29,11 +29,33 @@ import {
   restoreDraftVersion,
 } from "./store";
 import type { Draft } from "../src/types";
+import { allowedOrigins } from "./runtime";
+import { officeDownloadUrl } from "./office-urls";
+export { officeDownloadUrl } from "./office-urls";
 
 const configPath = resolve(dataDir, "euro-office.json");
 const cfg:
-  { url: string; callbackBase: string; jwtSecret: string } | undefined =
-  existsSync(configPath)
+  | {
+      url: string;
+      internalUrl?: string;
+      callbackBase: string;
+      jwtSecret: string;
+    }
+  | undefined = process.env.EURO_OFFICE_URL
+  ? z
+      .object({
+        url: z.string().url(),
+        internalUrl: z.string().url(),
+        callbackBase: z.string().url(),
+        jwtSecret: z.string().min(32),
+      })
+      .parse({
+        url: process.env.EURO_OFFICE_URL,
+        internalUrl: process.env.EURO_OFFICE_INTERNAL_URL,
+        callbackBase: process.env.EURO_OFFICE_CALLBACK_BASE,
+        jwtSecret: process.env.EURO_OFFICE_JWT_SECRET,
+      })
+  : existsSync(configPath)
     ? JSON.parse(readFileSync(configPath, "utf8"))
     : undefined;
 const pluginGuid = "asc.{187C3752-C1B9-49A1-902A-E4E9B73B1146}";
@@ -208,39 +230,13 @@ export async function htmlToWord(html: string) {
   );
 }
 
-// URLs returned by the editor are untrusted input. Only its own cache is downloadable, without redirects.
-export function officeDownloadUrl(value: string, base: string, key: string) {
-  const u = new URL(value);
-  const b = new URL(base);
-  if (
-    u.origin !== b.origin ||
-    u.username ||
-    u.password ||
-    !u.pathname.startsWith("/cache/files/")
-  )
-    throw failure("Adresse de document Euro-Office non autorisée.");
-  const path = decodeURIComponent(u.pathname);
-  const folder = path.match(/^\/cache\/files\/(?:data\/)?([^/]+)\//)?.[1];
-  if (
-    !folder ||
-    !new RegExp(`^${key}(?:_[0-9]+)?$`).test(folder) ||
-    /%2f|%5c|%25/i.test(u.pathname) ||
-    path.includes("\\") ||
-    path.split("/").some((part) => part === "." || part === "..")
-  )
-    throw failure(
-      "Ce fichier n’appartient pas à cette session Euro-Office.",
-      403,
-    );
-  return u;
-}
 async function download(
   s: OfficeSession,
   value: string,
   format: "docx" | "pdf" = "docx",
 ) {
   const c = configured();
-  const url = officeDownloadUrl(value, c.url, s.key);
+  const url = officeDownloadUrl(value, c.url, s.key, c.internalUrl);
   const response = await fetch(url, {
     redirect: "error",
     signal: AbortSignal.timeout(30000),
@@ -297,7 +293,7 @@ officeApi.get("/status", async (_req, res) => {
     try {
       ready =
         (await (
-          await fetch(`${cfg.url}/healthcheck`, {
+          await fetch(`${cfg.internalUrl || cfg.url}/healthcheck`, {
             signal: AbortSignal.timeout(3000),
           })
         ).text()) === "true";
@@ -310,19 +306,11 @@ officeApi.post("/sessions", async (req, res) => {
   const { draft, origin } = z
     .object({ draft: draftSchema, origin: z.string().url() })
     .parse(req.body);
-  if (
-    ![
-      `http://127.0.0.1:${process.env.WEB_PORT || 5173}`,
-      `http://localhost:${process.env.WEB_PORT || 5173}`,
-      `http://127.0.0.1:${process.env.PORT || 3001}`,
-      `http://localhost:${process.env.PORT || 3001}`,
-    ].includes(origin)
-  )
-    throw failure("Origine non autorisée.", 403);
+  if (!allowedOrigins.has(origin)) throw failure("Origine non autorisée.", 403);
   try {
     if (
       (await (
-        await fetch(`${c.url}/healthcheck`, {
+        await fetch(`${c.internalUrl || c.url}/healthcheck`, {
           signal: AbortSignal.timeout(5000),
         })
       ).text()) !== "true"

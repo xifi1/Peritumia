@@ -82,7 +82,7 @@ const questions = [
     (publicSite
       ? "Ce site présente le projet et les étapes d’installation ; il ne propose pas de compte en ligne. "
       : "Cette installation donne accès au pilote local, en mode test. ") +
-      "Si vous avez accès au dépôt, vous pouvez l’installer sur votre machine avec Node.js 24 ou supérieur et Docker. Les comptes individuels et les cabinets se testent sur la même installation. L’accès distant sécurisé reste à préparer avant une utilisation en réseau.",
+      "Si vous avez accès au dépôt, vous pouvez l’installer avec Docker et Docker Compose, sans installer Node.js. Les comptes individuels et les cabinets se testent sur la même installation. L’accès distant sécurisé reste à préparer avant une utilisation en réseau.",
   ],
   [
     "Les réponses peuvent-elles être utilisées telles quelles ?",
@@ -383,9 +383,9 @@ export default function Landing() {
               <p className="lp-eyebrow">Prendre en main le projet</p>
               <h2 id="install-title">Installez votre espace de travail.</h2>
               <p className="lp-intro">
-                Le pilote fonctionne sur votre machine. Prévoyez Node.js 24 ou
-                supérieur, Docker et Docker Compose, avec 4 Go de RAM pour
-                Docker et au moins 10 Go d’espace libre.
+                Le pilote fonctionne sur votre machine avec Docker et Docker
+                Compose. Prévoyez 6 Go de RAM pour Docker et au moins 15 Go
+                d’espace libre. Sur Windows, utilisez un terminal WSL2.
               </p>
             </div>
             <aside
@@ -425,15 +425,15 @@ export default function Landing() {
               </span>
               <h3>Démarrez le pilote.</h3>
               <p>
-                Installez les dépendances, lancez Euro-Office, puis Peritumia.
+                Générez la configuration privée, puis démarrez Peritumia et
+                Euro-Office ensemble.
               </p>
               <pre aria-label="Commandes d’installation">
-                <code>{`npm install
-npm run office:setup
-npm run dev`}</code>
+                <code>{`./scripts/peritumia.sh init
+./scripts/peritumia.sh up`}</code>
               </pre>
               <p className="lp-install-address">
-                Ouvrez ensuite <code>http://127.0.0.1:5173</code>.
+                Ouvrez ensuite <code>http://127.0.0.1:8090/app</code>.
               </p>
             </li>
             <li>
@@ -450,8 +450,8 @@ npm run dev`}</code>
           </ol>
           <p className="lp-install-limit">
             Version de test locale. L’accès distant sécurisé reste à préparer
-            avant une utilisation en réseau. Le guide précise la configuration
-            d’Euro-Office selon votre environnement Docker.
+            avant une utilisation en réseau. Le guide détaille la configuration,
+            les mises à jour et la restauration des sauvegardes.
           </p>
         </section>
 
