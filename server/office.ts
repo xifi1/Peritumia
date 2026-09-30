@@ -1,0 +1,448 @@
+import express from "express";
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { randomUUID, randomBytes } from "node:crypto";
+import jwt from "jsonwebtoken";
+import { z } from "zod";
+import { parseDocument, DomUtils } from "htmlparser2";
+import { Document, Packer, Paragraph, TextRun, HeadingLevel } from "docx";
+import mammoth from "mammoth";
+import { dataDir, get, put, saveOfficeDraft } from "./store";
+import type { Draft } from "../src/types";
+
+const configPath = resolve(dataDir, "euro-office.json");
+const cfg:
+  { url: string; callbackBase: string; jwtSecret: string } | undefined =
+  existsSync(configPath)
+    ? JSON.parse(readFileSync(configPath, "utf8"))
+    : undefined;
+const pluginGuid = "asc.{187C3752-C1B9-49A1-902A-E4E9B73B1146}";
+const draftSchema = z.object({
+  id: z.string().uuid(),
+  title: z.string().trim().min(1).max(200),
+  matterId: z.union([z.string().uuid(), z.literal("")]),
+  html: z.string().max(1000000),
+  updatedAt: z.string(),
+});
+type OfficeSession = {
+  id: string;
+  draftId: string;
+  key: string;
+  capability: string;
+  buffer: Buffer;
+  expires: number;
+  temporary: boolean;
+  revision: number;
+  closed: boolean;
+};
+const sessions = new Map<string, OfficeSession>();
+const latest = new Map<string, string>();
+const creating = new Map<string, Promise<OfficeSession>>();
+setInterval(() => {
+  for (const [id, s] of sessions)
+    if (s.expires < Date.now()) {
+      sessions.delete(id);
+      if (latest.get(s.draftId) === id) latest.delete(s.draftId);
+    }
+}, 60000).unref();
+const failure = (text: string, status = 400) =>
+  Object.assign(new Error(text), { status });
+function configured() {
+  if (!cfg)
+    throw failure(
+      "Euro-Office n’est pas configuré. Lancez npm run office:setup puis redémarrez Peritumia.",
+      503,
+    );
+  return cfg;
+}
+function session(id: string) {
+  const s = sessions.get(id);
+  if (!s || s.expires < Date.now())
+    throw failure("La session Euro-Office a expiré. Rouvrez le document.", 410);
+  s.expires = Date.now() + 4 * 3600000;
+  return s;
+}
+
+// Existing drafts contain basic HTML. Convert it once; subsequent editing preserves the original DOCX binary.
+export async function htmlToWord(html: string) {
+  const dom = parseDocument(html);
+  const runs = (node: any, bold = false, italic = false): TextRun[] => {
+    if (node.type === "text")
+      return [new TextRun({ text: node.data, bold, italics: italic })];
+    if (node.name === "br") return [new TextRun({ break: 1 })];
+    if (["script", "style"].includes(node.name)) return [];
+    return (node.children || []).flatMap((n: any) =>
+      runs(
+        n,
+        bold || ["b", "strong"].includes(node.name),
+        italic || ["i", "em"].includes(node.name),
+      ),
+    );
+  };
+  const paragraphs: Paragraph[] = [];
+  for (const el of dom.children as any[]) {
+    if (el.name === "ul" || el.name === "ol") {
+      (el.children || [])
+        .filter((n: any) => n.name === "li")
+        .forEach((li: any, i: number) =>
+          paragraphs.push(
+            new Paragraph({
+              children:
+                el.name === "ol"
+                  ? [new TextRun(`${i + 1}. `), ...runs(li)]
+                  : runs(li),
+              bullet: el.name === "ul" ? { level: 0 } : undefined,
+              spacing: { after: 120 },
+            }),
+          ),
+        );
+    } else if (el.type !== "text" || DomUtils.textContent(el).trim()) {
+      const heading = (
+        {
+          h1: HeadingLevel.HEADING_1,
+          h2: HeadingLevel.HEADING_2,
+          h3: HeadingLevel.HEADING_3,
+        } as Record<string, (typeof HeadingLevel)[keyof typeof HeadingLevel]>
+      )[el.name];
+      paragraphs.push(
+        new Paragraph({ children: runs(el), heading, spacing: { after: 160 } }),
+      );
+    }
+  }
+  return Packer.toBuffer(
+    new Document({
+      styles: {
+        default: {
+          document: {
+            run: {
+              font: "Times New Roman",
+              size: 24,
+              language: { value: "fr-FR" },
+            },
+          },
+        },
+      },
+      sections: [
+        { children: paragraphs.length ? paragraphs : [new Paragraph("")] },
+      ],
+    }),
+  );
+}
+
+// URLs returned by the editor are untrusted input. Only its own cache is downloadable, without redirects.
+export function officeDownloadUrl(value: string, base: string) {
+  const u = new URL(value);
+  const b = new URL(base);
+  if (
+    u.origin !== b.origin ||
+    u.username ||
+    u.password ||
+    !u.pathname.startsWith("/cache/files/")
+  )
+    throw failure("Adresse de document Euro-Office non autorisée.");
+  return u;
+}
+async function download(value: string, format: "docx" | "pdf" = "docx") {
+  const c = configured();
+  const url = officeDownloadUrl(value, c.url);
+  const response = await fetch(url, {
+    redirect: "error",
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!response.ok || !response.body)
+    throw failure("Euro-Office n’a pas transmis le document.", 502);
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for await (const chunk of response.body) {
+    size += chunk.length;
+    if (size > 25 * 1024 * 1024) throw failure("Document supérieur à 25 Mo.");
+    chunks.push(chunk);
+  }
+  const buffer = Buffer.concat(chunks);
+  if (
+    format === "docx"
+      ? buffer.subarray(0, 2).toString() !== "PK"
+      : buffer.subarray(0, 4).toString() !== "%PDF"
+  )
+    throw failure("Le document reçu est invalide.");
+  return buffer;
+}
+async function persist(s: OfficeSession, draft: Draft, buffer: Buffer) {
+  if (draft.id !== s.draftId) throw failure("Document incohérent.");
+  if (draft.matterId && !get("matters", draft.matterId))
+    throw failure("Dossier introuvable.", 404);
+  if (!s.temporary && !get("drafts", s.draftId))
+    throw failure("Ce document a été supprimé.", 410);
+  const { value: html } = await mammoth.convertToHtml({ buffer });
+  const saved = { ...draft, html, updatedAt: new Date().toISOString() };
+  saveOfficeDraft(saved, buffer);
+  s.buffer = buffer;
+  s.temporary = false;
+  s.revision++;
+  return saved;
+}
+
+export const officeApi = express.Router();
+officeApi.get("/status", async (_req, res) => {
+  let ready = false;
+  if (cfg)
+    try {
+      ready =
+        (await (
+          await fetch(`${cfg.url}/healthcheck`, {
+            signal: AbortSignal.timeout(3000),
+          })
+        ).text()) === "true";
+    } catch {}
+  res.json({ configured: !!cfg, ready, url: cfg?.url });
+});
+officeApi.post("/sessions", async (req, res) => {
+  const c = configured();
+  const { draft, origin } = z
+    .object({ draft: draftSchema, origin: z.string().url() })
+    .parse(req.body);
+  if (
+    ![
+      "http://127.0.0.1:5173",
+      "http://localhost:5173",
+      `http://127.0.0.1:${process.env.PORT || 3001}`,
+      `http://localhost:${process.env.PORT || 3001}`,
+    ].includes(origin)
+  )
+    throw failure("Origine non autorisée.", 403);
+  try {
+    if (
+      (await (
+        await fetch(`${c.url}/healthcheck`, {
+          signal: AbortSignal.timeout(5000),
+        })
+      ).text()) !== "true"
+    )
+      throw new Error();
+  } catch {
+    throw failure(
+      "Le serveur Euro-Office est indisponible ou démarre encore. Relancez npm run office:setup, puis réessayez.",
+      503,
+    );
+  }
+  const stored = get<Draft>("drafts", draft.id);
+  let s = sessions.get(latest.get(draft.id) || "");
+  if (!s || s.closed || s.expires < Date.now()) {
+    let pending = creating.get(draft.id);
+    if (!pending) {
+      pending = (async () => {
+        const binary = get<{ base64: string }>("office", `office:${draft.id}`);
+        const created: OfficeSession = {
+          id: randomUUID(),
+          draftId: draft.id,
+          key: randomUUID(),
+          capability: randomBytes(32).toString("hex"),
+          buffer: binary
+            ? Buffer.from(binary.base64, "base64")
+            : await htmlToWord(stored?.html || draft.html),
+          expires: Date.now() + 4 * 3600000,
+          temporary: !stored,
+          revision: 0,
+          closed: false,
+        };
+        sessions.set(created.id, created);
+        latest.set(draft.id, created.id);
+        return created;
+      })();
+      creating.set(draft.id, pending);
+    }
+    try {
+      s = await pending;
+    } finally {
+      if (creating.get(draft.id) === pending) creating.delete(draft.id);
+    }
+  }
+  const path = `/office-bridge/${s.id}/${s.capability}`;
+  const config = {
+    documentType: "word",
+    width: "100%",
+    height: "100%",
+    type: "desktop",
+    document: {
+      fileType: "docx",
+      key: s.key,
+      title: `${draft.title}.docx`,
+      url: `${c.callbackBase}${path}/document.docx`,
+      permissions: {
+        edit: true,
+        download: true,
+        print: true,
+        review: true,
+        comment: true,
+        chat: false,
+      },
+    },
+    editorConfig: {
+      mode: "edit",
+      lang: "fr",
+      region: "fr-FR",
+      callbackUrl: `${c.callbackBase}${path}/callback`,
+      user: { id: "peritumia-local", name: "Utilisateur Peritumia" },
+      customization: {
+        forcesave: true,
+        autosave: true,
+        compactHeader: true,
+        hideRightMenu: true,
+        features: { featuresTips: false },
+        zoom: 80,
+        help: false,
+        feedback: false,
+        macrosMode: "disable",
+        unit: "cm",
+      },
+      plugins: {
+        autostart: [pluginGuid],
+        pluginsData: [`${origin}${path}/config.json`],
+      },
+    },
+  };
+  res.json({
+    sessionId: s.id,
+    channel: s.capability,
+    url: c.url,
+    config: {
+      ...config,
+      token: jwt.sign(config, c.jwtSecret, {
+        algorithm: "HS256",
+        expiresIn: "4h",
+      }),
+    },
+  });
+});
+officeApi.post("/sessions/:id/save", async (req, res) => {
+  const s = session(String(req.params.id));
+  const b = z
+    .object({ draft: draftSchema, url: z.string().url() })
+    .parse(req.body);
+  const saved = await persist(s, b.draft, await download(b.url));
+  res.json(saved);
+});
+officeApi.post("/sessions/:id/export", async (req, res) => {
+  session(String(req.params.id));
+  const b = z
+    .object({ url: z.string().url(), format: z.enum(["docx", "pdf"]) })
+    .parse(req.body);
+  const buffer = await download(b.url, b.format);
+  res
+    .type(
+      b.format === "pdf"
+        ? "application/pdf"
+        : "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    )
+    .send(buffer);
+});
+officeApi.get("/sessions/:id/state", (req, res) => {
+  const s = session(String(req.params.id));
+  res.json({
+    revision: s.revision,
+    draft: s.temporary ? null : get("drafts", s.draftId),
+  });
+});
+export function invalidateOffice(draftId: string) {
+  for (const [id, s] of sessions)
+    if (s.draftId === draftId) sessions.delete(id);
+  latest.delete(draftId);
+}
+officeApi.post("/drafts/:id/discard", (req, res) => {
+  invalidateOffice(z.string().uuid().parse(req.params.id));
+  res.json({ ok: true });
+});
+
+// Capability-protected endpoints accessible to the document server, before the main local-only API guard.
+export const officeBridge = express.Router();
+officeBridge.use("/:id/:capability", (req, res, next) => {
+  try {
+    const s = session(String(req.params.id));
+    if (s.capability !== req.params.capability) return void res.sendStatus(403);
+    res.locals.officeSession = s;
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader("Referrer-Policy", "no-referrer");
+    res.setHeader("X-Content-Type-Options", "nosniff");
+    res.setHeader("Access-Control-Allow-Origin", configured().url);
+    next();
+  } catch {
+    res.sendStatus(410);
+  }
+});
+officeBridge.get("/:id/:capability/document.docx", (_req, res) =>
+  res
+    .type(
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    )
+    .send((res.locals.officeSession as OfficeSession).buffer),
+);
+officeBridge.post(
+  "/:id/:capability/callback",
+  express.json({ limit: "1mb" }),
+  async (req, res) => {
+    try {
+      const s: OfficeSession = res.locals.officeSession;
+      const token =
+        req.body.token || req.headers.authorization?.replace(/^Bearer /, "");
+      const decoded = jwt.verify(token, configured().jwtSecret, {
+        algorithms: ["HS256"],
+      }) as any;
+      const data = decoded.payload || decoded;
+      if (data.key !== s.key || typeof data.status !== "number")
+        return void res.status(403).json({ error: 1 });
+      if ([2, 6].includes(data.status)) {
+        const buffer = await download(data.url);
+        // Closing an editor only updates its in-memory snapshot. Native Save (type 1) explicitly persists existing drafts.
+        s.buffer = buffer;
+        if (data.status === 6 && data.forcesavetype === 1 && !s.temporary) {
+          const draft = get<Draft>("drafts", s.draftId);
+          if (draft) await persist(s, draft, buffer);
+        }
+      }
+      if ([2, 4].includes(data.status)) s.closed = true;
+      res.json({ error: 0 });
+    } catch {
+      res.status(400).json({ error: 1 });
+    }
+  },
+);
+officeBridge.get("/:id/:capability/config.json", (req, res) => {
+  res.json({
+    name: "Assistant Peritumia",
+    guid: pluginGuid,
+    version: "1.0.0",
+    variations: [
+      {
+        description: "Connexion à l’assistant de rédaction Peritumia",
+        url: "index.html",
+        icons: [],
+        isViewer: false,
+        EditorsSupport: ["word"],
+        isVisual: false,
+        isSystem: true,
+        initDataType: "none",
+        initData: "",
+        buttons: [],
+      },
+    ],
+  });
+});
+officeBridge.get("/:id/:capability/index.html", (_req, res) => {
+  const s: OfficeSession = res.locals.officeSession;
+  const c = configured();
+  res.setHeader(
+    "Content-Security-Policy",
+    `default-src 'none'; script-src 'self' 'unsafe-eval'; connect-src 'self'; style-src 'unsafe-inline'; frame-ancestors 'self' ${c.url}`,
+  );
+  res
+    .type("html")
+    .send(
+      `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Assistant Peritumia</title></head><body data-channel="${s.capability}"><script src="sdk.js"></script><script src="plugin.js"></script></body></html>`,
+    );
+});
+officeBridge.get("/:id/:capability/plugin.js", (_req, res) =>
+  res.sendFile(resolve("server/office-plugin.js")),
+);
+officeBridge.get("/:id/:capability/sdk.js", (_req, res) =>
+  res.sendFile(resolve("server/vendor/office-plugins.js")),
+);

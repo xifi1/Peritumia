@@ -1,0 +1,76 @@
+export async function api<T = any>(
+  path: string,
+  body?: unknown,
+  method?: string,
+): Promise<T> {
+  const response = await fetch(`/api${path}`, {
+    method: method || (body ? "POST" : "GET"),
+    headers: {
+      "x-peritumia-client": "local",
+      ...(body ? { "Content-Type": "application/json" } : {}),
+    },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const result = await response.json().catch(() => {
+    throw new Error(
+      "Le serveur Peritumia ne répond pas. Réessayez dans quelques instants.",
+    );
+  });
+  if (!response.ok) throw new Error(result.error || "La demande a échoué.");
+  return result;
+}
+export async function uploadPiece(
+  file: File,
+  matterId: string,
+  temporary: boolean,
+) {
+  const form = new FormData();
+  form.append("file", file);
+  form.append("matterId", matterId);
+  form.append("temporary", String(temporary));
+  const response = await fetch("/api/import", {
+    method: "POST",
+    headers: { "x-peritumia-client": "local" },
+    body: form,
+  });
+  const result = await response.json();
+  if (!response.ok) throw new Error(result.error);
+  return result;
+}
+export async function chat(
+  body: unknown,
+  onEvent: (e: any) => void,
+  signal?: AbortSignal,
+) {
+  const response = await fetch("/api/chat", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "x-peritumia-client": "local",
+    },
+    body: JSON.stringify(body),
+    signal,
+  });
+  if (!response.ok) {
+    const result = await response.json();
+    throw new Error(result.error);
+  }
+  const reader = response.body!.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  let done = false;
+  while (true) {
+    const r = await reader.read();
+    if (r.done) break;
+    buffer += decoder.decode(r.value, { stream: true });
+    let line;
+    while ((line = buffer.indexOf("\n")) >= 0) {
+      const event = JSON.parse(buffer.slice(0, line));
+      buffer = buffer.slice(line + 1);
+      if (event.type === "error") throw new Error(event.error);
+      if (event.type === "done") done = true;
+      onEvent(event);
+    }
+  }
+  if (!done) throw new Error("La connexion a été interrompue. Réessayez.");
+}

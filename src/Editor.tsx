@@ -1,0 +1,451 @@
+import { useEffect, useRef, useState } from "react";
+import {
+  FloppyDisk,
+  DownloadSimple,
+  Sparkle,
+  ArrowUp,
+  ArrowClockwise,
+  FilePdf,
+  Quotes,
+} from "@phosphor-icons/react";
+import type { Draft, Matter } from "./types";
+import { api } from "./api";
+import { Busy, Markdown } from "./components";
+import { markdownHtml } from "./markdown";
+
+type Office = {
+  sessionId: string;
+  channel: string;
+  url: string;
+  config: Record<string, any>;
+};
+type DocEditor = { destroyEditor(): void; downloadAs(format: string): void };
+declare global {
+  interface Window {
+    DocsAPI?: { DocEditor: new (id: string, config: any) => DocEditor };
+  }
+}
+let scriptPromise: Promise<void> | undefined;
+function loadOffice(url: string) {
+  if (window.DocsAPI) return Promise.resolve();
+  if (!scriptPromise)
+    scriptPromise = new Promise<void>((resolve, reject) => {
+      const el = document.createElement("script");
+      el.src = `${url}/web-apps/apps/api/documents/api.js`;
+      el.onload = () => resolve();
+      el.onerror = () => {
+        el.remove();
+        scriptPromise = undefined;
+        reject(
+          new Error(
+            "Le script Euro-Office est inaccessible. Vérifiez que son serveur est démarré.",
+          ),
+        );
+      };
+      document.head.appendChild(el);
+    });
+  return scriptPromise;
+}
+
+export default function Editor({
+  draft,
+  matters,
+  onChange,
+  onSaved,
+  onAsk,
+  busy,
+  answer,
+}: {
+  draft: Draft;
+  matters: Matter[];
+  onChange: (d: Draft) => void;
+  onSaved: (d: Draft) => void;
+  onAsk: (question: string, text: string) => void;
+  busy: string;
+  answer: string;
+}) {
+  const [instruction, setInstruction] = useState("");
+  const [selection, setSelection] = useState("");
+  const [loading, setLoading] = useState(true);
+  const [ready, setReady] = useState(false);
+  const [bridgeReady, setBridgeReady] = useState(false);
+  const [error, setError] = useState("");
+  const [working, setWorking] = useState("");
+  const [retry, setRetry] = useState(0);
+  const holder = useRef<HTMLDivElement>(null);
+  const editor = useRef<DocEditor | null>(null);
+  const office = useRef<Office | null>(null);
+  const plugin = useRef<Window | null>(null);
+  const pending = useRef(
+    new Map<
+      string,
+      {
+        resolve: (v: any) => void;
+        reject: (e: Error) => void;
+        timer: ReturnType<typeof setTimeout>;
+      }
+    >(),
+  );
+  const download = useRef<{
+    action: "save" | "docx" | "pdf";
+    draft: Draft;
+    timer: ReturnType<typeof setTimeout>;
+  } | null>(null);
+  const live = useRef({ draft, onChange, onSaved, onAsk });
+  live.current = { draft, onChange, onSaved, onAsk };
+
+  useEffect(() => {
+    let cancelled = false;
+    setError("");
+    setLoading(true);
+    setReady(false);
+    setBridgeReady(false);
+    const mount = document.createElement("div");
+    mount.id = `euro-office-${crypto.randomUUID()}`;
+    holder.current!.replaceChildren(mount);
+    function message(e: MessageEvent) {
+      if (
+        e.origin !== window.location.origin ||
+        e.data?.channel !== office.current?.channel
+      )
+        return;
+      if (e.data.type === "ready" && e.source) {
+        plugin.current = e.source as Window;
+        setBridgeReady(true);
+      }
+      if (e.source !== plugin.current || e.data.type !== "result") return;
+      const p = pending.current.get(e.data.id);
+      if (p) {
+        clearTimeout(p.timer);
+        pending.current.delete(e.data.id);
+        p.resolve(e.data.value);
+      }
+    }
+    window.addEventListener("message", message);
+    async function start() {
+      const data = await api<Office>("/office/sessions", {
+        draft: live.current.draft,
+        origin: window.location.origin,
+      });
+      if (cancelled) return;
+      office.current = data;
+      await loadOffice(data.url);
+      if (cancelled) return;
+      editor.current = new window.DocsAPI!.DocEditor(mount.id, {
+        ...data.config,
+        events: {
+          onDocumentReady: () => {
+            if (!cancelled) {
+              setLoading(false);
+              setReady(true);
+            }
+          },
+          onDocumentStateChange: (e: { data: boolean }) => {
+            if (!cancelled && e.data) live.current.onChange(live.current.draft);
+          },
+          onError: () => {
+            if (!cancelled) {
+              setLoading(false);
+              setError(
+                "Euro-Office n’a pas pu ouvrir ou enregistrer ce document. Réessayez après avoir vérifié le serveur.",
+              );
+            }
+          },
+          onDownloadAs: async (event: {
+            data: { url: string; fileType: string };
+          }) => {
+            const job = download.current;
+            if (!job) return;
+            clearTimeout(job.timer);
+            download.current = null;
+            try {
+              if (job.action === "save") {
+                const saved = await api<Draft>(
+                  `/office/sessions/${data.sessionId}/save`,
+                  { draft: job.draft, url: event.data.url },
+                );
+                if (!cancelled) live.current.onSaved(saved);
+              } else {
+                const r = await fetch(
+                  `/api/office/sessions/${data.sessionId}/export`,
+                  {
+                    method: "POST",
+                    headers: {
+                      "x-peritumia-client": "local",
+                      "Content-Type": "application/json",
+                    },
+                    body: JSON.stringify({
+                      url: event.data.url,
+                      format: job.action,
+                    }),
+                  },
+                );
+                if (!r.ok)
+                  throw new Error(
+                    (await r.json()).error || "Export impossible.",
+                  );
+                const url = URL.createObjectURL(await r.blob());
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = `${job.draft.title}.${job.action}`;
+                a.click();
+                setTimeout(() => URL.revokeObjectURL(url), 30000);
+              }
+            } catch (e) {
+              if (!cancelled) setError((e as Error).message);
+            } finally {
+              if (!cancelled) setWorking("");
+            }
+          },
+        },
+      });
+    }
+    void start().catch((e) => {
+      if (!cancelled) {
+        setLoading(false);
+        setError(e.message);
+      }
+    });
+    const timeout = setTimeout(() => {
+      if (!cancelled)
+        setLoading((current) => {
+          if (current)
+            setError(
+              "Euro-Office met du temps à répondre. Vous pouvez réessayer l’ouverture.",
+            );
+          return false;
+        });
+    }, 90000);
+    return () => {
+      cancelled = true;
+      clearTimeout(timeout);
+      window.removeEventListener("message", message);
+      editor.current?.destroyEditor();
+      editor.current = null;
+      plugin.current = null;
+      for (const p of pending.current.values()) {
+        clearTimeout(p.timer);
+        p.reject(new Error("Éditeur fermé."));
+      }
+      pending.current.clear();
+      if (download.current) clearTimeout(download.current.timer);
+      download.current = null;
+    };
+  }, [draft.id, retry]);
+
+  function call(command: "read" | "append", html?: string): Promise<any> {
+    if (!plugin.current || !office.current)
+      return Promise.reject(
+        new Error(
+          "La connexion à l’assistant dans Euro-Office n’est pas encore prête.",
+        ),
+      );
+    const id = crypto.randomUUID();
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => {
+        pending.current.delete(id);
+        reject(
+          new Error("Euro-Office n’a pas répondu à la demande de l’assistant."),
+        );
+      }, 12000);
+      pending.current.set(id, { resolve, reject, timer });
+      plugin.current!.postMessage(
+        { channel: office.current!.channel, id, command, html },
+        window.location.origin,
+      );
+    });
+  }
+  function requestDownload(action: "save" | "docx" | "pdf") {
+    if (!editor.current || download.current) return;
+    setError("");
+    setWorking(
+      action === "save"
+        ? "Enregistrement du document…"
+        : "Préparation du téléchargement…",
+    );
+    const timer = setTimeout(() => {
+      download.current = null;
+      setWorking("");
+      setError(
+        "Le document n’a pas été enregistré : Euro-Office n’a pas répondu. Réessayez.",
+      );
+    }, 90000);
+    download.current = { action, draft: live.current.draft, timer };
+    editor.current.downloadAs(action === "pdf" ? "pdf" : "docx");
+  }
+  async function ask() {
+    setError("");
+    try {
+      const context = await call("read");
+      setSelection(context.selection);
+      live.current.onAsk(
+        instruction,
+        context.selection || context.text || "Document vide.",
+      );
+      setInstruction("");
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  }
+  return (
+    <div className="editor-layout euro-office-layout">
+      <section className="editor-main">
+        <div className="document-meta">
+          <input
+            aria-label="Titre du document"
+            value={draft.title}
+            disabled={!!working}
+            onChange={(e) => onChange({ ...draft, title: e.target.value })}
+          />
+          <select
+            aria-label="Dossier du document"
+            value={draft.matterId}
+            disabled={!!working}
+            onChange={(e) => onChange({ ...draft, matterId: e.target.value })}
+          >
+            <option value="">Sans dossier</option>
+            {matters.map((m) => (
+              <option value={m.id} key={m.id}>
+                {m.title}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="editor-toolbar">
+          <span className="office-label">
+            Euro-Office <span>•</span> Document Word
+          </span>
+          <div className="grow" />
+          <button
+            title="Exporter en Word"
+            aria-label="Exporter en Word"
+            disabled={!ready || !!working}
+            onClick={() => requestDownload("docx")}
+          >
+            <DownloadSimple />
+          </button>
+          <button
+            title="Exporter en PDF"
+            aria-label="Exporter en PDF"
+            disabled={!ready || !!working}
+            onClick={() => requestDownload("pdf")}
+          >
+            <FilePdf />
+          </button>
+          <button
+            className="save"
+            disabled={!ready || !!working || !draft.title.trim()}
+            onClick={() => requestDownload("save")}
+          >
+            <FloppyDisk />
+            Enregistrer
+          </button>
+        </div>
+        {error && (
+          <div className="office-error" role="alert">
+            <p>{error}</p>
+            {!ready && (
+              <button
+                className="secondary"
+                onClick={() => setRetry((n) => n + 1)}
+              >
+                <ArrowClockwise size={16} />
+                Réessayer
+              </button>
+            )}
+          </div>
+        )}
+        <div className="office-surface">
+          <div className="office-frame" ref={holder} />
+          {(loading || working) && (
+            <div className="office-overlay">
+              <Busy text={working || "Ouverture dans Euro-Office…"} />
+            </div>
+          )}
+        </div>
+        <div className="editor-status">
+          <span>
+            {ready ? "Euro-Office connecté" : "Connexion à Euro-Office"}
+          </span>
+          <span>Projet à relire · Enregistrer pour conserver</span>
+        </div>
+      </section>
+      <aside className="writing-assistant">
+        <h3>
+          <Sparkle size={20} />
+          Assistant de rédaction
+        </h3>
+        <p>
+          Sélectionnez un passage dans Euro-Office ou travaillez sur le document
+          entier.
+        </p>
+        {selection && (
+          <div className="selection">
+            <Quotes size={17} />
+            <span>{selection.slice(0, 250)}</span>
+          </div>
+        )}
+        <div className="writing-suggestions">
+          {[
+            "Clarifier la formulation",
+            "Renforcer l’argumentation",
+            "Relever les points à vérifier",
+          ].map((s) => (
+            <button key={s} onClick={() => setInstruction(s)}>
+              {s}
+              <ArrowUp size={14} />
+            </button>
+          ))}
+        </div>
+        {busy && <Busy text={busy} />}
+        {answer && (
+          <div className="writing-answer">
+            <Markdown text={answer} />
+            <button
+              className="secondary"
+              disabled={!bridgeReady || !!working}
+              onClick={async () => {
+                try {
+                  setError("");
+                  setWorking("Insertion de la proposition…");
+                  await call("append", markdownHtml(answer));
+                  onChange(live.current.draft);
+                } catch (e) {
+                  setError((e as Error).message);
+                } finally {
+                  setWorking("");
+                }
+              }}
+            >
+              Ajouter à la fin du document
+            </button>
+          </div>
+        )}
+        <form
+          className="writing-input"
+          onSubmit={(e) => {
+            e.preventDefault();
+            void ask();
+          }}
+        >
+          <textarea
+            aria-label="Instruction de rédaction"
+            placeholder="Que souhaitez-vous améliorer ?"
+            value={instruction}
+            onChange={(e) => setInstruction(e.target.value)}
+          />
+          <button
+            className="primary"
+            disabled={
+              !!busy || !!working || !instruction.trim() || !bridgeReady
+            }
+          >
+            <ArrowUp size={16} />
+            Envoyer
+          </button>
+          {!bridgeReady && <small>Connexion de l’assistant à l’éditeur…</small>}
+        </form>
+      </aside>
+    </div>
+  );
+}

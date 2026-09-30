@@ -1,0 +1,2115 @@
+import {
+  useEffect,
+  useRef,
+  useState,
+  lazy,
+  Suspense,
+  type FormEvent,
+} from "react";
+import {
+  Scales,
+  House,
+  FolderOpen,
+  Plus,
+  MagnifyingGlass,
+  ArrowUp,
+  ArrowRight,
+  ArrowUpRight,
+  Sparkle,
+  FileText,
+  FileMagnifyingGlass,
+  PenNib,
+  Files,
+  ChatsCircle,
+  BookOpen,
+  GearSix,
+  CaretDown,
+  Paperclip,
+  ShieldCheck,
+  ClockCounterClockwise,
+  LockSimple,
+  Users,
+  Key,
+  CreditCard,
+  CheckCircle,
+  WarningCircle,
+  Trash,
+  DownloadSimple,
+  X,
+  SidebarSimple,
+  LinkSimple,
+  Lightning,
+  Globe,
+  Check,
+  Stop,
+  Buildings,
+} from "@phosphor-icons/react";
+import type { Icon } from "@phosphor-icons/react";
+import { api, chat, uploadPiece } from "./api";
+import type {
+  Conversation,
+  Draft,
+  Matter,
+  Message,
+  Piece,
+  Provider,
+  State,
+  Status,
+} from "./types";
+import { Busy, Empty, Markdown, Modal, Sources } from "./components";
+import { markdownHtml } from "./markdown";
+const Editor = lazy(() => import("./Editor"));
+
+type Page =
+  | "home"
+  | "assistant"
+  | "matters"
+  | "documents"
+  | "sources"
+  | "settings"
+  | "editor";
+const tasks: {
+  id: string;
+  title: string;
+  description: string;
+  icon: Icon;
+  prompt: string;
+  tag: string;
+}[] = [
+  {
+    id: "research",
+    title: "Recherche juridique",
+    description: "Explorez les textes et la jurisprudence, sources à l’appui.",
+    icon: MagnifyingGlass,
+    prompt: "Quelle question juridique souhaitez-vous examiner ?",
+    tag: "S’informer",
+  },
+  {
+    id: "analysis",
+    title: "Analyse contractuelle",
+    description:
+      "Identifiez les risques, comparez les clauses et les versions.",
+    icon: FileMagnifyingGlass,
+    prompt: "Ajoutez votre contrat et précisez les points à analyser…",
+    tag: "Analyser",
+  },
+  {
+    id: "contract",
+    title: "Rédaction de contrats",
+    description: "Construisez un projet adapté aux intérêts de votre client.",
+    icon: PenNib,
+    prompt:
+      "Quel contrat souhaitez-vous rédiger ? Précisez les parties et l’objectif…",
+    tag: "Rédiger",
+  },
+  {
+    id: "procedure",
+    title: "Actes de procédure",
+    description: "Préparez vos assignations et documents de procédure.",
+    icon: Scales,
+    prompt:
+      "Quel acte souhaitez-vous préparer ? Indiquez la juridiction et les faits…",
+    tag: "Préparer",
+  },
+  {
+    id: "response",
+    title: "Réponse aux conclusions",
+    description: "Structurez vos arguments face aux écritures adverses.",
+    icon: ChatsCircle,
+    prompt: "Ajoutez les conclusions adverses et décrivez votre position…",
+    tag: "Argumenter",
+  },
+  {
+    id: "summary",
+    title: "Synthèse de dossier",
+    description: "Retrouvez les faits essentiels et les pièces déterminantes.",
+    icon: Files,
+    prompt: "Ajoutez les pièces et précisez le type de synthèse attendu…",
+    tag: "Comprendre",
+  },
+];
+const empty: State = { matters: [], pieces: [], drafts: [], conversations: [] };
+const names: Record<Provider, string> = {
+  openai: "OpenAI",
+  anthropic: "Anthropic",
+  mistral: "Mistral",
+};
+const formatDate = (date: string) =>
+  new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(
+    new Date(date),
+  );
+const getPreference = (key: string, fallback: string) => {
+  try {
+    return localStorage.getItem(key) || fallback;
+  } catch {
+    return fallback;
+  }
+};
+export default function App() {
+  const [page, setPage] = useState<Page>("home");
+  const [state, setState] = useState<State>(empty);
+  const [status, setStatus] = useState<Status>();
+  const [task, setTask] = useState(tasks[0]);
+  const [prompt, setPrompt] = useState("");
+  const [messages, setMessages] = useState<Message[]>([]);
+  const [conversationId, setConversationId] = useState<string>();
+  const [matterId, setMatterId] = useState("");
+  const [selectedMatter, setSelectedMatter] = useState("");
+  const [pieceIds, setPieceIds] = useState<string[]>([]);
+  const [tempPieces, setTempPieces] = useState<Piece[]>([]);
+  const [temporary, setTemporary] = useState(false);
+  const [guided, setGuided] = useState(false);
+  const [provider, setProvider] = useState<Provider>(
+    getPreference("pt.provider", "openai") as Provider,
+  );
+  const [model, setModel] = useState(getPreference("pt.model.openai", ""));
+  const [scope, setScope] = useState<"personal" | "team">("personal");
+  const [busy, setBusy] = useState("");
+  const [uploading, setUploading] = useState(false);
+  const [notice, setNotice] = useState("");
+  const [error, setError] = useState("");
+  const [filter, setFilter] = useState("");
+  const [modal, setModal] = useState<"matter" | "pieces" | null>(null);
+  const [pieceView, setPieceView] = useState<Piece>();
+  const [deleting, setDeleting] = useState<{
+    kind: string;
+    id: string;
+    label: string;
+  }>();
+  const [draft, setDraft] = useState<Draft>();
+  const [editorAnswer, setEditorAnswer] = useState("");
+  const [dirty, setDirty] = useState(false);
+  const [mobile, setMobile] = useState(false);
+  const [settingsTab, setSettingsTab] = useState("ai");
+  const [keyInput, setKeyInput] = useState("");
+  const [models, setModels] = useState<{ id: string; name: string }[]>([]);
+  const [settingsBusy, setSettingsBusy] = useState(false);
+  const [sourceQuery, setSourceQuery] = useState("");
+  const [sourceKind, setSourceKind] = useState("code");
+  const [sourceCode, setSourceCode] = useState("Code civil");
+  const [sourceResult, setSourceResult] = useState<any>();
+  const [searching, setSearching] = useState(false);
+  const fileInput = useRef<HTMLInputElement>(null);
+  const bottom = useRef<HTMLDivElement>(null);
+  const abort = useRef<AbortController | undefined>(undefined);
+  const uploadTarget = useRef({
+    matterId: "",
+    temporary: false,
+    attach: false,
+  });
+  const draftVersion = useRef(0);
+  async function refresh() {
+    const data = await api<State>("/state");
+    setState(data);
+  }
+  async function refreshStatus() {
+    setStatus(await api<Status>("/status"));
+  }
+  useEffect(() => {
+    Promise.all([refresh(), refreshStatus()]).catch((e) => setError(e.message));
+    api("/openlegi/connect", {})
+      .then(() => refreshStatus())
+      .catch(() => {});
+    return () => abort.current?.abort();
+  }, []);
+  useEffect(() => {
+    if (!notice) return;
+    const id = setTimeout(() => setNotice(""), 4500);
+    return () => clearTimeout(id);
+  }, [notice]);
+  useEffect(() => {
+    if (!dirty) return;
+    const prevent = (e: BeforeUnloadEvent) => {
+      e.preventDefault();
+    };
+    window.addEventListener("beforeunload", prevent);
+    return () => window.removeEventListener("beforeunload", prevent);
+  }, [dirty]);
+  useEffect(() => {
+    bottom.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages, busy]);
+  useEffect(() => {
+    setModel(getPreference(`pt.model.${provider}`, ""));
+    setModels([]);
+    setKeyInput("");
+    try {
+      localStorage.setItem("pt.provider", provider);
+    } catch {}
+  }, [provider]);
+  function navigate(p: Page) {
+    setPage(p);
+    setMobile(false);
+    setError("");
+  }
+  function newSession(t = tasks[0], mid = "") {
+    if (busy) {
+      setNotice("Terminez ou arrêtez la demande en cours.");
+      return;
+    }
+    setTask(t);
+    setMessages([]);
+    setConversationId(undefined);
+    setPrompt("");
+    setMatterId(mid);
+    setPieceIds(
+      state.pieces.filter((p) => p.matterId === mid && mid).map((p) => p.id),
+    );
+    setTempPieces([]);
+    setError("");
+    navigate("assistant");
+  }
+  function switchTemporary() {
+    if (busy || uploading) return;
+    setTemporary(!temporary);
+    setMessages([]);
+    setConversationId(undefined);
+    setTempPieces([]);
+    setPieceIds([]);
+    setPrompt("");
+    setNotice(
+      temporary
+        ? "Nouvelle session avec conservation."
+        : "Nouvelle session temporaire : aucun nouvel échange ni import ne sera conservé.",
+    );
+  }
+  function loadConversation(c: Conversation) {
+    if (busy) return;
+    setTemporary(false);
+    setMessages(c.messages);
+    setTask(tasks.find((t) => t.title === c.task) || tasks[0]);
+    setConversationId(c.id);
+    setMatterId(c.matterId);
+    setPieceIds(
+      state.pieces
+        .filter((p) => p.matterId === c.matterId && c.matterId)
+        .map((p) => p.id),
+    );
+    setTempPieces([]);
+    navigate("assistant");
+  }
+  async function send(text = prompt, editorText?: string, fresh = false) {
+    if (!text.trim() || busy) return;
+    if (!status?.keys[provider]?.[scope] || !model) {
+      setNotice(
+        "Ajoutez votre clé API et choisissez un modèle pour commencer.",
+      );
+      setSettingsTab("ai");
+      navigate("settings");
+      return;
+    }
+    setError("");
+    setBusy("Préparation de votre demande…");
+    const controller = new AbortController();
+    abort.current = controller;
+    const history: Message[] =
+      editorText !== undefined || fresh
+        ? [{ role: "user", content: text }]
+        : [
+            ...(messages.at(-1)?.role === "user"
+              ? messages.slice(0, -1)
+              : messages),
+            { role: "user", content: text },
+          ];
+    if (fresh) setTask(tasks[0]);
+    if (editorText === undefined) {
+      setMessages(history);
+      setPrompt("");
+      setPage("assistant");
+    }
+    try {
+      await chat(
+        {
+          provider,
+          model,
+          scope,
+          messages: history,
+          task:
+            editorText !== undefined
+              ? "Amélioration d’un document juridique"
+              : fresh
+                ? tasks[0].title
+                : task.title,
+          guided: editorText !== undefined ? false : guided,
+          temporary: editorText !== undefined ? true : temporary,
+          matterId: editorText !== undefined ? draft?.matterId || "" : matterId,
+          conversationId:
+            editorText !== undefined || fresh ? undefined : conversationId,
+          pieceIds: editorText !== undefined ? [] : pieceIds,
+          temporaryPieces: editorText !== undefined ? [] : tempPieces,
+          editorText,
+        },
+        (event) => {
+          if (event.type === "status") setBusy(event.text);
+          if (event.type === "done") {
+            if (editorText !== undefined)
+              setEditorAnswer(event.message.content);
+            else {
+              setMessages([...history, event.message]);
+              setConversationId(event.conversationId);
+              if (!temporary) void refresh();
+            }
+          }
+        },
+        controller.signal,
+      );
+    } catch (e) {
+      if (e instanceof Error && e.name === "AbortError")
+        setNotice("Demande arrêtée.");
+      else setError(e instanceof Error ? e.message : "La demande a échoué.");
+    } finally {
+      setBusy("");
+      abort.current = undefined;
+    }
+  }
+  function importFiles(mid: string, temp: boolean, attach: boolean) {
+    uploadTarget.current = { matterId: mid, temporary: temp, attach };
+    fileInput.current?.click();
+  }
+  async function handleUpload(files: FileList | null) {
+    if (!files?.length) return;
+    setUploading(true);
+    setError("");
+    const target = { ...uploadTarget.current };
+    try {
+      for (const file of Array.from(files)) {
+        setNotice(`Import de ${file.name}…`);
+        const p = await uploadPiece(file, target.matterId, target.temporary);
+        if (target.temporary) setTempPieces((prev) => [...prev, p]);
+        else if (target.attach) setPieceIds((prev) => [...prev, p.id]);
+      }
+      if (!target.temporary) await refresh();
+      setNotice("Pièces importées. Le texte est prêt à être analysé.");
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setUploading(false);
+      if (fileInput.current) fileInput.current.value = "";
+    }
+  }
+  async function createDraft(
+    content = "",
+    title = "Nouveau document",
+    mid = "",
+  ) {
+    if (
+      dirty &&
+      !window.confirm(
+        "Le document en cours contient des modifications non enregistrées. Les abandonner pour ouvrir un autre document ?",
+      )
+    )
+      return;
+    if (dirty && draft) {
+      try {
+        await api(`/office/drafts/${draft.id}/discard`, {});
+      } catch (e) {
+        setError((e as Error).message);
+        return;
+      }
+    }
+    if (temporary && content) {
+      setDraft({
+        id: crypto.randomUUID(),
+        title,
+        html: markdownHtml(content),
+        matterId: mid,
+        updatedAt: new Date().toISOString(),
+      });
+      setDirty(true);
+      setEditorAnswer("");
+      navigate("editor");
+      return;
+    }
+    try {
+      const d = await api<Draft>("/drafts", {
+        title,
+        html: content ? markdownHtml(content) : "",
+        matterId: mid,
+      });
+      setDraft(d);
+      setDirty(false);
+      setEditorAnswer("");
+      await refresh();
+      navigate("editor");
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  }
+  async function officeDraftSaved(d: Draft) {
+    setDraft(d);
+    setDirty(false);
+    setNotice("Document Euro-Office enregistré sur cette machine.");
+    try {
+      await refresh();
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  }
+  async function openDraft(d: Draft) {
+    if (
+      dirty &&
+      draft?.id !== d.id &&
+      !window.confirm(
+        "Abandonner les modifications non enregistrées du document en cours ?",
+      )
+    )
+      return;
+    if (dirty && draft && draft.id !== d.id) {
+      try {
+        await api(`/office/drafts/${draft.id}/discard`, {});
+      } catch (e) {
+        setError((e as Error).message);
+        return;
+      }
+    }
+    if (!dirty || draft?.id !== d.id) {
+      draftVersion.current++;
+      setDraft(d);
+      setDirty(false);
+      setEditorAnswer("");
+    }
+    navigate("editor");
+  }
+  async function createMatter(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const f = new FormData(e.currentTarget);
+    try {
+      const m = await api<Matter>("/matters", Object.fromEntries(f));
+      await refresh();
+      setModal(null);
+      setSelectedMatter(m.id);
+      navigate("matters");
+      setNotice("Dossier créé.");
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  }
+  async function saveKey() {
+    setSettingsBusy(true);
+    setError("");
+    try {
+      await api("/keys", { provider, key: keyInput, scope });
+      setKeyInput("");
+      await refreshStatus();
+      setNotice("Clé conservée uniquement en mémoire pour cette session.");
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setSettingsBusy(false);
+    }
+  }
+  async function fetchModels() {
+    setSettingsBusy(true);
+    setError("");
+    try {
+      const r = await api("/models", { provider, scope });
+      setModels(r.models);
+      setNotice(
+        "Connexion validée. Choisissez un modèle de texte dans la liste.",
+      );
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setSettingsBusy(false);
+    }
+  }
+  async function searchSources(e: FormEvent) {
+    e.preventDefault();
+    if (!sourceQuery.trim()) return;
+    setSearching(true);
+    setError("");
+    try {
+      setSourceResult(
+        await api("/openlegi/search", {
+          query: sourceQuery,
+          kind: sourceKind,
+          code: sourceCode,
+        }),
+      );
+      await refreshStatus();
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setSearching(false);
+    }
+  }
+  const currentMatter = state.matters.find((m) => m.id === selectedMatter);
+  const attached = [
+    ...state.pieces.filter((p) => pieceIds.includes(p.id)),
+    ...tempPieces,
+  ];
+  const pageTitles: Record<Page, string> = {
+    home: "Vue d’ensemble",
+    assistant: task.title,
+    matters: currentMatter?.title || "Mes dossiers",
+    documents: "Mes documents",
+    sources: "Sources juridiques",
+    settings: "Paramètres",
+    editor: "Atelier de rédaction",
+  };
+  const keyConfigured = status?.keys[provider]?.[scope];
+  function composer(home = false) {
+    return (
+      <div className={`composer ${home ? "home-composer" : ""}`}>
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            void send(prompt, undefined, home);
+          }}
+        >
+          <textarea
+            aria-label="Votre demande juridique"
+            placeholder={
+              home
+                ? "Posez votre question juridique ou décrivez votre besoin…"
+                : task.prompt
+            }
+            value={prompt}
+            onChange={(e) => setPrompt(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && !e.shiftKey) {
+                e.preventDefault();
+                if (!busy && !uploading) void send(prompt, undefined, home);
+              }
+            }}
+          />
+          {attached.length > 0 && (
+            <div className="attachment-chips">
+              {attached.map((p) => (
+                <span key={p.id}>
+                  <FileText size={14} />
+                  {p.name}
+                  <button
+                    type="button"
+                    aria-label={`Retirer ${p.name}`}
+                    onClick={() => {
+                      setPieceIds((prev) => prev.filter((id) => id !== p.id));
+                      setTempPieces((prev) =>
+                        prev.filter((x) => x.id !== p.id),
+                      );
+                    }}
+                  >
+                    <X size={12} />
+                  </button>
+                </span>
+              ))}
+            </div>
+          )}
+          <div className="composer-bottom">
+            <div className="composer-controls">
+              <button
+                type="button"
+                title="Joindre des pièces"
+                aria-label="Joindre des pièces"
+                className="icon-button"
+                disabled={uploading || !!busy}
+                onClick={() => importFiles(matterId, temporary, true)}
+              >
+                <Paperclip size={21} />
+              </button>
+              <span className="separator" />
+              <select
+                aria-label="Fournisseur IA"
+                value={provider}
+                onChange={(e) => setProvider(e.target.value as Provider)}
+                disabled={!!busy}
+              >
+                <option value="openai">OpenAI</option>
+                <option value="anthropic">Anthropic</option>
+                <option value="mistral">Mistral</option>
+              </select>
+              <span
+                className={`connection-dot ${keyConfigured ? "ready" : ""}`}
+                title={keyConfigured ? "Clé configurée" : "Clé à configurer"}
+              />
+            </div>
+            <div className="composer-controls">
+              <button
+                type="button"
+                disabled={!!busy || uploading}
+                className={`temporary-button ${temporary ? "active" : ""}`}
+                onClick={switchTemporary}
+              >
+                <ClockCounterClockwise size={15} />
+                {temporary ? "Temporaire" : "Conservé"}
+              </button>
+              {busy ? (
+                <button
+                  type="button"
+                  aria-label="Arrêter la réponse"
+                  className="send-button"
+                  onClick={() => abort.current?.abort()}
+                >
+                  <Stop size={18} />
+                </button>
+              ) : (
+                <button
+                  className="send-button"
+                  aria-label="Envoyer la demande"
+                  disabled={!prompt.trim() || uploading}
+                >
+                  <ArrowUp size={21} />
+                </button>
+              )}
+            </div>
+          </div>
+        </form>
+      </div>
+    );
+  }
+  return (
+    <div className="app-shell">
+      <input
+        type="file"
+        ref={fileInput}
+        hidden
+        multiple
+        accept=".pdf,.docx,.txt,.md"
+        onChange={(e) => void handleUpload(e.target.files)}
+      />
+      {mobile && (
+        <div className="sidebar-scrim" onClick={() => setMobile(false)} />
+      )}
+      <aside className={`sidebar ${mobile ? "open" : ""}`}>
+        <button className="brand" onClick={() => navigate("home")}>
+          <span>Peritumia</span>
+        </button>
+        <div className="workspace-label">
+          <span className="workspace-avatar">P</span>
+          <div>
+            Espace personnel<small>Environnement de test</small>
+          </div>
+        </div>
+        <button
+          className="new-work"
+          disabled={!!busy}
+          onClick={() => newSession()}
+        >
+          <Plus size={18} />
+          Nouveau travail<span>↗</span>
+        </button>
+        <nav aria-label="Navigation principale">
+          <span className="nav-label">ESPACE DE TRAVAIL</span>
+          {(
+            [
+              { id: "home", label: "Vue d’ensemble", icon: House },
+              { id: "assistant", label: "Assistant juridique", icon: Sparkle },
+              { id: "matters", label: "Mes dossiers", icon: FolderOpen },
+              { id: "documents", label: "Mes documents", icon: FileText },
+              { id: "sources", label: "Sources juridiques", icon: BookOpen },
+            ] as { id: Page; label: string; icon: Icon }[]
+          ).map((n) => (
+            <button
+              key={n.id}
+              className={page === n.id ? "active" : ""}
+              aria-current={page === n.id ? "page" : undefined}
+              onClick={() => {
+                if (n.id === "matters") setSelectedMatter("");
+                navigate(n.id);
+              }}
+            >
+              <n.icon size={19} weight="regular" />
+              {n.label}
+              {n.id === "matters" && state.matters.length > 0 && (
+                <span className="nav-count">{state.matters.length}</span>
+              )}
+            </button>
+          ))}
+        </nav>
+        <div className="sidebar-history">
+          <span className="nav-label">TRAVAUX RÉCENTS</span>
+          {state.conversations.slice(0, 4).map((c) => (
+            <button key={c.id} onClick={() => loadConversation(c)}>
+              <ChatsCircle size={15} />
+              <span>{c.title}</span>
+            </button>
+          ))}
+          {!state.conversations.length && (
+            <p>Vos conversations conservées apparaîtront ici.</p>
+          )}
+        </div>
+        <div className="sidebar-bottom">
+          <div className="local-note">
+            <ShieldCheck size={20} />
+            <div>
+              Vos connexions IA<small>Avec vos propres clés API</small>
+            </div>
+          </div>
+          <button
+            className={`settings-link ${page === "settings" ? "active" : ""}`}
+            onClick={() => navigate("settings")}
+          >
+            <GearSix size={19} />
+            Paramètres
+          </button>
+          <div className="profile">
+            <div className="profile-avatar">P</div>
+            <div>
+              Mon espace<small>Version de test locale</small>
+            </div>
+            <span className="test-badge">TEST</span>
+          </div>
+        </div>
+      </aside>
+      <main className={`main ${page === "editor" ? "editor-page" : ""}`}>
+        <header className="topbar">
+          <div className="breadcrumb">
+            <button
+              className="mobile-menu icon-button"
+              aria-label="Ouvrir le menu"
+              onClick={() => setMobile(true)}
+            >
+              <SidebarSimple size={22} />
+            </button>
+            <span>Espace de travail</span>
+            <span className="slash">/</span>
+            <strong>{pageTitles[page]}</strong>
+          </div>
+          <div className="topbar-actions">
+            <button
+              className="top-search"
+              onClick={() => {
+                setSelectedMatter("");
+                navigate("matters");
+              }}
+            >
+              <MagnifyingGlass size={17} />
+              <span>Rechercher un dossier</span>
+            </button>
+            <span className="top-divider" />
+            <span className="local-pill">
+              <span />
+              Mode test
+            </span>
+          </div>
+        </header>
+        {notice && (
+          <div className="toast" role="status">
+            <CheckCircle size={19} />
+            {notice}
+            <button
+              aria-label="Fermer la notification"
+              onClick={() => setNotice("")}
+            >
+              <X size={16} />
+            </button>
+          </div>
+        )}
+        {error && (
+          <div className="error-banner" role="alert">
+            <WarningCircle size={19} />
+            <span>{error}</span>
+            <button
+              className="icon-button"
+              aria-label="Fermer l’erreur"
+              onClick={() => setError("")}
+            >
+              <X size={17} />
+            </button>
+          </div>
+        )}
+        {uploading && (
+          <div className="upload-banner">
+            <Busy text="Extraction du document en cours. Les scans peuvent demander plusieurs minutes…" />
+          </div>
+        )}
+        {page === "home" && (
+          <div className="home-content">
+            <div className="home-intro">
+              <div>
+                <div className="eyebrow">L’ESPACE DE VOTRE PRATIQUE</div>
+                <h1>
+                  Votre expertise,
+                  <br />
+                  augmentée.
+                </h1>
+              </div>
+              <div className="intro-context">
+                <p>
+                  Un même espace pour vos recherches, vos dossiers et vos écrits
+                  juridiques.
+                </p>
+                <span>
+                  <BookOpen size={14} />
+                  Droit français · Sources Openlegi
+                </span>
+              </div>
+            </div>
+            {composer(true)}
+            <div className="composer-caption">
+              <ShieldCheck size={14} />
+              <span>
+                {temporary
+                  ? "Session temporaire · aucun nouvel échange conservé"
+                  : "Espace local · votre clé API est nécessaire pour les réponses IA"}
+              </span>
+              <button
+                onClick={() => {
+                  setSettingsTab("ai");
+                  navigate("settings");
+                }}
+              >
+                Configurer mon IA
+                <ArrowRight size={13} />
+              </button>
+            </div>
+            <div className="section-heading">
+              <div>
+                <h2>Vos outils juridiques</h2>
+                <p>De la recherche au document final.</p>
+              </div>
+              <span className="subtle-label">DROIT FRANÇAIS</span>
+            </div>
+            <div className="tool-grid">
+              {tasks.map((t) => (
+                <button
+                  className="tool-card"
+                  key={t.id}
+                  onClick={() => newSession(t)}
+                >
+                  <span className="tool-icon">
+                    <t.icon size={23} weight="regular" />
+                  </span>
+                  <div className="tool-copy">
+                    <h3>{t.title}</h3>
+                    <p>{t.description}</p>
+                  </div>
+                  <ArrowUpRight className="tool-arrow" size={18} />
+                </button>
+              ))}
+            </div>
+            <div className="home-bottom">
+              <section className="recent-section">
+                <div className="section-heading compact">
+                  <h2>Vos dossiers récents</h2>
+                  <button
+                    className="text-button"
+                    onClick={() => {
+                      setSelectedMatter("");
+                      navigate("matters");
+                    }}
+                  >
+                    Tout voir
+                    <ArrowRight size={14} />
+                  </button>
+                </div>
+                {state.matters.length ? (
+                  state.matters.slice(0, 3).map((m) => (
+                    <button
+                      className="recent-row"
+                      key={m.id}
+                      onClick={() => {
+                        setSelectedMatter(m.id);
+                        navigate("matters");
+                      }}
+                    >
+                      <span className="folder-tile">
+                        <FolderOpen size={20} />
+                      </span>
+                      <span>
+                        <strong>{m.title}</strong>
+                        <small>
+                          {m.client} · {m.area}
+                        </small>
+                      </span>
+                      <ArrowUpRight size={16} />
+                    </button>
+                  ))
+                ) : (
+                  <div className="first-matter">
+                    <FolderOpen size={27} weight="light" />
+                    <div>
+                      <strong>Votre premier dossier commence ici.</strong>
+                      <p>Rassemblez les pièces, les échanges et les actes.</p>
+                    </div>
+                    <button
+                      aria-label="Créer mon premier dossier"
+                      onClick={() => setModal("matter")}
+                    >
+                      <Plus size={19} />
+                    </button>
+                  </div>
+                )}
+              </section>
+              <section className="openlegi-card">
+                <div className="openlegi-heading">
+                  <BookOpen size={21} />
+                  <span>À la source du droit.</span>
+                  <span
+                    className={`connection-dot ${status?.openlegi.connected ? "ready" : ""}`}
+                  />
+                </div>
+                <p>
+                  Les sources officielles Légifrance,
+                  <br />
+                  accessibles grâce à Openlegi.
+                </p>
+                <button onClick={() => navigate("sources")}>
+                  Explorer les sources
+                  <ArrowUpRight size={16} />
+                </button>
+                <small>
+                  {status?.openlegi.connected
+                    ? `${status.openlegi.tools} outils Openlegi disponibles`
+                    : "Connexion Openlegi à vérifier"}
+                </small>
+              </section>
+            </div>
+            <footer className="page-footer">
+              <span>Peritumia</span>
+              <span>Environnement local · version de test</span>
+            </footer>
+          </div>
+        )}
+        {page === "assistant" && (
+          <div className="assistant-page">
+            <div className="assistant-top">
+              <div>
+                <span className="eyebrow">ATELIER JURIDIQUE</span>
+                <h1>{task.title}</h1>
+              </div>
+              <button
+                className="secondary"
+                disabled={!!busy}
+                onClick={() => newSession(task, matterId)}
+              >
+                <Plus size={16} />
+                Nouvelle session
+              </button>
+            </div>
+            <div className="session-options">
+              <label>
+                <FolderOpen size={16} />
+                <select
+                  aria-label="Dossier de la conversation"
+                  disabled={!!busy || messages.length > 0}
+                  value={matterId}
+                  onChange={(e) => {
+                    setMatterId(e.target.value);
+                    setPieceIds(
+                      state.pieces
+                        .filter(
+                          (p) =>
+                            p.matterId === e.target.value && e.target.value,
+                        )
+                        .map((p) => p.id),
+                    );
+                  }}
+                >
+                  <option value="">Travail sans dossier</option>
+                  {state.matters.map((m) => (
+                    <option key={m.id} value={m.id}>
+                      {m.title}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <div className="segmented">
+                <button
+                  className={!guided ? "selected" : ""}
+                  onClick={() => setGuided(false)}
+                  disabled={!!busy}
+                >
+                  Mode direct
+                </button>
+                <button
+                  className={guided ? "selected" : ""}
+                  onClick={() => setGuided(true)}
+                  disabled={!!busy}
+                >
+                  Mode guidé
+                </button>
+              </div>
+              <button
+                className="text-button"
+                disabled={!!busy}
+                onClick={() => setModal("pieces")}
+              >
+                <Paperclip size={15} />
+                {attached.length} pièce{attached.length > 1 ? "s" : ""}
+              </button>
+            </div>
+            <div className="conversation">
+              {!messages.length && (
+                <div className="conversation-welcome">
+                  <span className="welcome-icon">
+                    <task.icon size={36} weight="light" />
+                  </span>
+                  <h2>
+                    {guided
+                      ? "Construisons votre raisonnement."
+                      : "Par où commençons-nous ?"}
+                  </h2>
+                  <p>
+                    {guided
+                      ? "L’assistant précise les faits, propose un plan et attend votre validation avant la rédaction."
+                      : task.description}
+                  </p>
+                  <div className="starter-prompts">
+                    {(task.id === "research"
+                      ? [
+                          "Identifier les textes applicables à ma situation",
+                          "Rechercher une jurisprudence sur une question précise",
+                        ]
+                      : [
+                          "Commencer à partir de mes pièces",
+                          "M’aider à structurer mon travail",
+                        ]
+                    ).map((s) => (
+                      <button key={s} onClick={() => setPrompt(s)}>
+                        {s}
+                        <ArrowUpRight size={16} />
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {messages.map((m, i) => (
+                <article className={`message ${m.role}`} key={i}>
+                  <div className="message-avatar">
+                    {m.role === "user" ? "MO" : <Scales size={18} />}
+                  </div>
+                  <div className="message-body">
+                    <span className="message-author">
+                      {m.role === "user" ? "Vous" : "Peritumia"}
+                      {m.role === "assistant" && m.provider && (
+                        <small>{names[m.provider]}</small>
+                      )}
+                    </span>
+                    <Markdown text={m.content} />
+                    {m.sources && <Sources sources={m.sources} />}{" "}
+                    {m.role === "assistant" && (
+                      <div className="message-actions">
+                        <button
+                          onClick={() =>
+                            void navigator.clipboard
+                              .writeText(m.content)
+                              .then(() => setNotice("Réponse copiée."))
+                              .catch(() =>
+                                setError(
+                                  "Copie impossible dans ce navigateur.",
+                                ),
+                              )
+                          }
+                        >
+                          <Files size={14} />
+                          Copier
+                        </button>
+                        <button
+                          onClick={() =>
+                            void createDraft(m.content, task.title, matterId)
+                          }
+                        >
+                          <PenNib size={14} />
+                          Ouvrir dans l’éditeur
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                </article>
+              ))}
+              {busy && <Busy text={busy} />}
+              <div ref={bottom} />
+            </div>
+            <div className="assistant-composer">
+              {composer()}
+              <p className="input-hint">
+                {temporary
+                  ? "Session temporaire : échanges et nouveaux imports non enregistrés."
+                  : "Les échanges sont conservés localement après chaque réponse."}{" "}
+                Les projets doivent être relus.
+              </p>
+            </div>
+          </div>
+        )}
+        {page === "matters" && (
+          <div className="standard-content">
+            <div className="page-heading">
+              <div>
+                <span className="eyebrow">VOTRE PRATIQUE, ORGANISÉE</span>
+                <h1>{currentMatter ? currentMatter.title : "Mes dossiers"}</h1>
+                <p>
+                  {currentMatter
+                    ? `${currentMatter.reference} · ${currentMatter.client} · ${currentMatter.area}`
+                    : "Les pièces, les analyses et les actes. Au même endroit."}
+                </p>
+              </div>
+              <button
+                className="primary"
+                onClick={() =>
+                  currentMatter
+                    ? newSession(tasks[0], currentMatter.id)
+                    : setModal("matter")
+                }
+              >
+                <Plus size={17} />
+                {currentMatter
+                  ? "Travailler sur ce dossier"
+                  : "Nouveau dossier"}
+              </button>
+            </div>
+            {!currentMatter ? (
+              <>
+                <div className="list-controls">
+                  <label className="search-input">
+                    <MagnifyingGlass size={18} />
+                    <input
+                      aria-label="Rechercher un dossier"
+                      placeholder="Rechercher par client, titre ou matière…"
+                      value={filter}
+                      onChange={(e) => setFilter(e.target.value)}
+                    />
+                  </label>
+                  <span>
+                    {state.matters.length} dossier
+                    {state.matters.length > 1 ? "s" : ""}
+                  </span>
+                </div>
+                {!state.matters.length ? (
+                  <Empty
+                    title="Ouvrez votre premier dossier"
+                    description="Un dossier rassemble le contexte client, les pièces et tous les travaux associés."
+                    action={
+                      <button
+                        className="primary"
+                        onClick={() => setModal("matter")}
+                      >
+                        <Plus size={16} />
+                        Créer un dossier
+                      </button>
+                    }
+                  />
+                ) : (
+                  <div className="matter-list">
+                    {state.matters
+                      .filter((m) =>
+                        `${m.title} ${m.client} ${m.area}`
+                          .toLowerCase()
+                          .includes(filter.toLowerCase()),
+                      )
+                      .map((m) => (
+                        <button
+                          key={m.id}
+                          className="matter-row"
+                          onClick={() => setSelectedMatter(m.id)}
+                        >
+                          <span className="folder-tile">
+                            <FolderOpen size={25} weight="duotone" />
+                          </span>
+                          <div>
+                            <small>{m.reference}</small>
+                            <h3>{m.title}</h3>
+                            <p>{m.client}</p>
+                          </div>
+                          <span className="area-badge">{m.area}</span>
+                          <span className="row-meta">
+                            {
+                              state.pieces.filter((p) => p.matterId === m.id)
+                                .length
+                            }{" "}
+                            pièces
+                          </span>
+                          <span className="row-meta">
+                            {formatDate(m.updatedAt)}
+                          </span>
+                          <ArrowUpRight size={18} />
+                        </button>
+                      ))}
+                    {state.matters.length > 0 &&
+                      !state.matters.some((m) =>
+                        `${m.title} ${m.client} ${m.area}`
+                          .toLowerCase()
+                          .includes(filter.toLowerCase()),
+                      ) && (
+                        <Empty
+                          title="Aucun dossier trouvé"
+                          description="Essayez un autre nom ou une autre matière."
+                        />
+                      )}
+                  </div>
+                )}
+              </>
+            ) : (
+              <>
+                <button
+                  className="text-button back-button"
+                  onClick={() => setSelectedMatter("")}
+                >
+                  ← Tous les dossiers
+                </button>
+                <div className="matter-info">
+                  <span>
+                    <LockSimple size={16} />
+                    {currentMatter.visibility === "private"
+                      ? "Privé"
+                      : "Partage équipe prévu"}
+                  </span>
+                  <span>
+                    Stockage local · accès mono-utilisateur pour ce pilote
+                  </span>
+                  <button
+                    className="danger-text"
+                    onClick={() =>
+                      setDeleting({
+                        kind: "matters",
+                        id: currentMatter.id,
+                        label: "ce dossier et tous ses travaux",
+                      })
+                    }
+                  >
+                    <Trash size={15} />
+                    Supprimer le dossier
+                  </button>
+                </div>
+                <div className="section-heading">
+                  <h2>Pièces du dossier</h2>
+                  <button
+                    className="secondary"
+                    disabled={uploading}
+                    onClick={() => importFiles(currentMatter.id, false, false)}
+                  >
+                    <Paperclip size={16} />
+                    Importer des pièces
+                  </button>
+                </div>
+                <div className="pieces-list">
+                  {state.pieces
+                    .filter((p) => p.matterId === currentMatter.id)
+                    .map((p) => (
+                      <div className="piece-row" key={p.id}>
+                        <FileText size={22} />
+                        <button onClick={() => setPieceView(p)}>
+                          <strong>{p.name}</strong>
+                          <small>
+                            {p.pages.length} page{p.pages.length > 1 ? "s" : ""}{" "}
+                            extraite{p.pages.length > 1 ? "s" : ""}
+                            {p.pages.some((x) => x.ocr) ? " · OCR" : ""} ·{" "}
+                            {(p.size / 1024).toFixed(0)} Ko
+                          </small>
+                        </button>
+                        <button
+                          className="icon-button"
+                          aria-label={`Supprimer ${p.name}`}
+                          onClick={() =>
+                            setDeleting({
+                              kind: "pieces",
+                              id: p.id,
+                              label: p.name,
+                            })
+                          }
+                        >
+                          <Trash size={17} />
+                        </button>
+                      </div>
+                    ))}
+                  {!state.pieces.some(
+                    (p) => p.matterId === currentMatter.id,
+                  ) && (
+                    <div className="drop-zone">
+                      <Files size={31} weight="thin" />
+                      <strong>Donnez du contexte à votre dossier</strong>
+                      <p>
+                        PDF, Word, TXT · 20 Mo et 150 pages maximum par fichier
+                      </p>
+                      <button
+                        className="text-button"
+                        disabled={uploading}
+                        onClick={() =>
+                          importFiles(currentMatter.id, false, false)
+                        }
+                      >
+                        Parcourir les fichiers
+                        <ArrowRight size={15} />
+                      </button>
+                    </div>
+                  )}
+                </div>
+                <div className="section-heading">
+                  <h2>Documents rédigés</h2>
+                  <button
+                    className="text-button"
+                    onClick={() =>
+                      void createDraft("", "Nouveau document", currentMatter.id)
+                    }
+                  >
+                    <Plus size={16} />
+                    Nouveau document
+                  </button>
+                </div>
+                {state.drafts
+                  .filter((d) => d.matterId === currentMatter.id)
+                  .map((d) => (
+                    <button
+                      className="recent-row"
+                      key={d.id}
+                      onClick={() => {
+                        openDraft(d);
+                      }}
+                    >
+                      <FileText size={20} />
+                      <strong>{d.title}</strong>
+                      <span className="grow" />
+                      {formatDate(d.updatedAt)}
+                      <ArrowUpRight size={16} />
+                    </button>
+                  ))}
+                {!state.drafts.some((d) => d.matterId === currentMatter.id) && (
+                  <p className="muted">
+                    Aucun document rédigé dans ce dossier.
+                  </p>
+                )}
+                <div className="section-heading">
+                  <h2>Conversations</h2>
+                </div>
+                {state.conversations
+                  .filter((c) => c.matterId === currentMatter.id)
+                  .map((c) => (
+                    <button
+                      className="recent-row"
+                      key={c.id}
+                      onClick={() => loadConversation(c)}
+                    >
+                      <ChatsCircle size={20} />
+                      <strong>{c.title}</strong>
+                      <span className="grow" />
+                      {formatDate(c.updatedAt)}
+                      <ArrowUpRight size={16} />
+                    </button>
+                  ))}
+                {!state.conversations.some(
+                  (c) => c.matterId === currentMatter.id,
+                ) && (
+                  <p className="muted">
+                    Vos analyses conservées apparaîtront ici.
+                  </p>
+                )}
+              </>
+            )}
+          </div>
+        )}
+        {page === "documents" && (
+          <div className="standard-content">
+            <div className="page-heading">
+              <div>
+                <span className="eyebrow">DE L’IDÉE À L’ACTE</span>
+                <h1>Mes documents</h1>
+                <p>Rédigez, affinez et exportez vos projets.</p>
+              </div>
+              <button className="primary" onClick={() => void createDraft()}>
+                <Plus size={17} />
+                Nouveau document
+              </button>
+            </div>
+            {dirty && draft && (
+              <button
+                className="unsaved-row"
+                onClick={() => navigate("editor")}
+              >
+                <PenNib size={18} />
+                Reprendre « {draft.title} » — modifications non enregistrées
+                <ArrowRight size={16} />
+              </button>
+            )}
+            {state.drafts.length ? (
+              <div className="document-grid">
+                {state.drafts.map((d) => (
+                  <div className="document-card" key={d.id}>
+                    <button
+                      className="document-preview"
+                      onClick={() => {
+                        openDraft(d);
+                      }}
+                    >
+                      <div>
+                        <FileText size={30} weight="thin" />
+                        <span>DOCUMENT DE TRAVAIL</span>
+                        <h3>{d.title}</h3>
+                        <p className="document-excerpt">
+                          {d.html
+                            .replace(/<[^>]*>/g, " ")
+                            .replace(/&nbsp;/g, " ")
+                            .trim() ||
+                            "Votre document est prêt pour la rédaction."}
+                        </p>
+                      </div>
+                    </button>
+                    <div className="document-card-footer">
+                      <div>
+                        <strong>{d.title}</strong>
+                        <small>
+                          {state.matters.find((m) => m.id === d.matterId)
+                            ?.title || "Sans dossier"}{" "}
+                          · {formatDate(d.updatedAt)}
+                        </small>
+                      </div>
+                      <button
+                        className="icon-button"
+                        aria-label={`Supprimer ${d.title}`}
+                        onClick={() =>
+                          setDeleting({
+                            kind: "drafts",
+                            id: d.id,
+                            label: d.title,
+                          })
+                        }
+                      >
+                        <Trash size={16} />
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <Empty
+                title="Votre prochain acte commence ici"
+                description="Créez un document libre ou ouvrez une réponse de l’assistant dans l’éditeur."
+                action={
+                  <button
+                    className="primary"
+                    onClick={() => void createDraft()}
+                  >
+                    <PenNib size={17} />
+                    Commencer à rédiger
+                  </button>
+                }
+              />
+            )}
+          </div>
+        )}
+        {draft && (
+          <div hidden={page !== "editor"}>
+            <div className="draft-banner">
+              <span>
+                {dirty
+                  ? "Modifications non enregistrées"
+                  : "Document enregistré"}
+              </span>
+              {dirty && temporary && (
+                <span>Enregistrer conservera ce document localement.</span>
+              )}
+            </div>
+            <Suspense fallback={<Busy text="Ouverture de l’éditeur…" />}>
+              <Editor
+                key={draft.id}
+                draft={draft}
+                matters={state.matters}
+                onChange={(d) => {
+                  draftVersion.current++;
+                  setDraft(d);
+                  setDirty(true);
+                }}
+                onSaved={(d) => void officeDraftSaved(d)}
+                onAsk={(q, t) => void send(q, t)}
+                busy={busy}
+                answer={editorAnswer}
+              />
+            </Suspense>
+          </div>
+        )}
+        {page === "sources" && (
+          <div className="standard-content sources-page">
+            <div className="page-heading">
+              <div>
+                <span className="eyebrow">LE DROIT À LA SOURCE</span>
+                <h1>Sources juridiques</h1>
+                <p>
+                  Interrogez directement Openlegi. Aucune clé IA n’est
+                  nécessaire.
+                </p>
+              </div>
+              <span
+                className={`status-badge ${status?.openlegi.connected ? "connected" : ""}`}
+              >
+                <span />
+                {status?.openlegi.connected
+                  ? "Openlegi connecté"
+                  : "Connexion à vérifier"}
+              </span>
+            </div>
+            <form className="source-search" onSubmit={searchSources}>
+              <div className="source-filters">
+                <label>
+                  Fonds documentaire
+                  <select
+                    value={sourceKind}
+                    onChange={(e) => setSourceKind(e.target.value)}
+                  >
+                    <option value="code">Codes juridiques</option>
+                    <option value="judicial">Jurisprudence judiciaire</option>
+                    <option value="administrative">
+                      Jurisprudence administrative
+                    </option>
+                    <option value="collective">Conventions collectives</option>
+                    <option value="jorf">Journal officiel</option>
+                  </select>
+                </label>
+                {sourceKind === "code" && (
+                  <label>
+                    Code
+                    <input
+                      aria-label="Nom du code"
+                      value={sourceCode}
+                      onChange={(e) => setSourceCode(e.target.value)}
+                      list="codes"
+                    />
+                    <datalist id="codes">
+                      {[
+                        "Code civil",
+                        "Code du travail",
+                        "Code de procédure civile",
+                        "Code pénal",
+                        "Code de commerce",
+                        "Code de justice administrative",
+                      ].map((c) => (
+                        <option key={c}>{c}</option>
+                      ))}
+                    </datalist>
+                  </label>
+                )}
+              </div>
+              <div className="source-query">
+                <MagnifyingGlass size={21} />
+                <input
+                  aria-label="Recherche Openlegi"
+                  placeholder="Une notion juridique, une expression, des mots-clés…"
+                  value={sourceQuery}
+                  onChange={(e) => setSourceQuery(e.target.value)}
+                />
+                <button
+                  className="primary"
+                  disabled={searching || !sourceQuery.trim()}
+                >
+                  Rechercher
+                  <ArrowRight size={16} />
+                </button>
+              </div>
+            </form>
+            {searching ? (
+              <Busy text="Consultation des sources officielles via Openlegi…" />
+            ) : sourceResult ? (
+              <section className="source-results">
+                <div className="section-heading">
+                  <h2>Résultats Openlegi</h2>
+                  <span className="subtle-label">
+                    RÉSULTATS BRUTS · NON SYNTHÉTISÉS PAR IA
+                  </span>
+                </div>
+                <Sources sources={sourceResult.sources} />
+                <pre>{sourceResult.text}</pre>
+              </section>
+            ) : (
+              <div className="sources-intro">
+                <BookOpen size={43} weight="thin" />
+                <h2>Des références que vous pouvez consulter.</h2>
+                <p>
+                  Codes, décisions et textes officiels. Les résultats conservent
+                  les métadonnées et les liens transmis par Openlegi.
+                </p>
+                <div>
+                  <span>Codes & textes</span>
+                  <span>Jurisprudence</span>
+                  <span>Conventions collectives</span>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+        {page === "settings" && (
+          <div className="standard-content settings-page">
+            <div className="page-heading">
+              <div>
+                <span className="eyebrow">VOTRE ESPACE, VOS CHOIX</span>
+                <h1>Paramètres</h1>
+                <p>Connectez vos services et adaptez votre environnement.</p>
+              </div>
+            </div>
+            <div className="settings-tabs">
+              {[
+                { id: "ai", name: "Connexions IA", icon: Key },
+                { id: "data", name: "Données & Openlegi", icon: ShieldCheck },
+                { id: "team", name: "Équipe", icon: Users },
+                { id: "billing", name: "Abonnement", icon: CreditCard },
+              ].map((t) => (
+                <button
+                  key={t.id}
+                  className={settingsTab === t.id ? "active" : ""}
+                  onClick={() => setSettingsTab(t.id)}
+                >
+                  <t.icon size={17} />
+                  {t.name}
+                </button>
+              ))}
+            </div>
+            {settingsTab === "ai" && (
+              <>
+                <div className="settings-intro">
+                  <h2>Votre IA, sans intermédiaire.</h2>
+                  <p>
+                    Les demandes sont envoyées au fournisseur choisi avec votre
+                    propre clé API. La consommation est facturée par ce
+                    fournisseur.
+                  </p>
+                </div>
+                <div className="provider-grid">
+                  {(Object.keys(names) as Provider[]).map((p) => (
+                    <button
+                      className={`provider-card ${provider === p ? "selected" : ""}`}
+                      key={p}
+                      onClick={() => setProvider(p)}
+                    >
+                      <span className={`provider-monogram ${p}`}>
+                        {p === "openai" ? (
+                          <Sparkle size={24} />
+                        ) : p === "anthropic" ? (
+                          "A"
+                        ) : (
+                          "M"
+                        )}
+                      </span>
+                      <strong>{names[p]}</strong>
+                      <span>
+                        {status?.keys[p]?.personal || status?.keys[p]?.team
+                          ? "Clé configurée"
+                          : "À connecter"}
+                      </span>
+                      {provider === p && (
+                        <CheckCircle size={19} weight="fill" />
+                      )}
+                    </button>
+                  ))}
+                </div>
+                <section className="settings-panel">
+                  <h3>Connexion {names[provider]}</h3>
+                  <div className="form-grid">
+                    <label>
+                      Utiliser une clé
+                      <select
+                        value={scope}
+                        onChange={(e) =>
+                          setScope(e.target.value as "personal" | "team")
+                        }
+                      >
+                        <option value="personal">Personnelle</option>
+                        <option value="team">De l’espace de test</option>
+                      </select>
+                    </label>
+                    <label>
+                      Clé API
+                      <input
+                        autoComplete="off"
+                        type="password"
+                        placeholder={
+                          keyConfigured
+                            ? "Une clé est configurée · saisir pour remplacer"
+                            : "Saisissez votre clé API"
+                        }
+                        value={keyInput}
+                        onChange={(e) => setKeyInput(e.target.value)}
+                      />
+                    </label>
+                  </div>
+                  <p className="field-help">
+                    <LockSimple size={14} />
+                    La clé reste en mémoire serveur. Elle n’est ni enregistrée
+                    dans le navigateur, ni écrite sur disque. La clé personnelle
+                    expire après 4 h d’inactivité ; les clés de l’espace
+                    disparaissent à l’arrêt du serveur.
+                  </p>
+                  <div className="button-row">
+                    <button
+                      className="primary"
+                      disabled={!keyInput.trim() || settingsBusy}
+                      onClick={() => void saveKey()}
+                    >
+                      Enregistrer pour la session
+                    </button>
+                    <button
+                      className="secondary"
+                      disabled={!keyConfigured || settingsBusy}
+                      onClick={() => void fetchModels()}
+                    >
+                      Tester et lister les modèles
+                    </button>
+                    {keyConfigured && (
+                      <button
+                        className="danger-text"
+                        onClick={() => {
+                          api("/keys", { provider, scope, key: "" })
+                            .then(() => refreshStatus())
+                            .catch((e) => setError(e.message));
+                        }}
+                      >
+                        Retirer la clé
+                      </button>
+                    )}
+                  </div>
+                  <hr />
+                  <label>
+                    Modèle de texte
+                    <input
+                      list="available-models"
+                      placeholder="Choisissez ou saisissez l’identifiant du modèle"
+                      value={model}
+                      onChange={(e) => {
+                        setModel(e.target.value);
+                        try {
+                          localStorage.setItem(
+                            `pt.model.${provider}`,
+                            e.target.value,
+                          );
+                        } catch {}
+                      }}
+                    />
+                    <datalist id="available-models">
+                      {models.map((m) => (
+                        <option value={m.id} key={m.id}>
+                          {m.name}
+                        </option>
+                      ))}
+                    </datalist>
+                  </label>
+                  <p className="field-help">
+                    Le modèle choisi doit prendre en charge le texte et les
+                    appels d’outils. Utilisez « Tester et lister les modèles »
+                    pour consulter ceux de votre compte.
+                  </p>
+                  {settingsBusy && (
+                    <Busy text="Vérification de la connexion…" />
+                  )}
+                </section>
+              </>
+            )}
+            {settingsTab === "data" && (
+              <>
+                <section className="settings-panel">
+                  <h2>Openlegi</h2>
+                  <p>
+                    Le serveur MCP fournit les sources juridiques utilisées pour
+                    la recherche et les réponses de l’assistant.
+                  </p>
+                  <div className="connection-row">
+                    <BookOpen size={27} />
+                    <div>
+                      <strong>
+                        {status?.openlegi.connected
+                          ? "Connexion établie"
+                          : status?.openlegi.configured
+                            ? "Configuration détectée"
+                            : "À configurer"}
+                      </strong>
+                      <small>
+                        {status?.openlegi.tools || 0} outils disponibles
+                      </small>
+                    </div>
+                    <button
+                      className="secondary"
+                      onClick={() => {
+                        setSettingsBusy(true);
+                        api("/openlegi/connect", {})
+                          .then(() => refreshStatus())
+                          .then(() => setNotice("Connexion Openlegi vérifiée."))
+                          .catch((e) => setError(e.message))
+                          .finally(() => setSettingsBusy(false));
+                      }}
+                      disabled={settingsBusy}
+                    >
+                      Vérifier la connexion
+                    </button>
+                  </div>
+                </section>
+                <section className="settings-panel">
+                  <h2>Conservation et confidentialité</h2>
+                  <div className="data-facts">
+                    <div>
+                      <Buildings size={23} />
+                      <strong>Sur cette machine</strong>
+                      <p>
+                        Le pilote est local. L’hébergement en France sera mis en
+                        place avant l’ouverture du service.
+                      </p>
+                    </div>
+                    <div>
+                      <ClockCounterClockwise size={23} />
+                      <strong>Sessions temporaires</strong>
+                      <p>
+                        Les nouveaux échanges et imports temporaires restent en
+                        mémoire. Un enregistrement explicite dans l’éditeur les
+                        conserve.
+                      </p>
+                    </div>
+                    <div>
+                      <Globe size={23} />
+                      <strong>Fournisseurs externes</strong>
+                      <p>
+                        Les demandes et extraits joints sont transmis au
+                        fournisseur IA sélectionné. Ses conditions de traitement
+                        s’appliquent séparément.
+                      </p>
+                    </div>
+                  </div>
+                  <p className="field-help">
+                    Les pièces conservées sont stockées sous forme de texte
+                    extrait ; les fichiers originaux ne sont pas archivés par ce
+                    pilote. L’OCR est exécuté localement. Conservez vos
+                    originaux.
+                  </p>
+                </section>
+              </>
+            )}
+            {settingsTab === "team" && (
+              <section className="settings-panel">
+                <span className="planned-badge">PROCHAINE ÉTAPE</span>
+                <h2>Un espace pour votre équipe</h2>
+                <p>
+                  Ce pilote fonctionne avec un utilisateur local. Les
+                  invitations, l’authentification et les droits d’accès seront
+                  activés avant les essais à plusieurs.
+                </p>
+                <div className="role-list">
+                  {[
+                    [
+                      "Administrateur",
+                      "Gère les membres, les connexions et la facturation.",
+                    ],
+                    [
+                      "Éditeur",
+                      "Travaille sur les dossiers auxquels il a accès.",
+                    ],
+                    [
+                      "Lecteur",
+                      "Consulte les dossiers partagés sans les modifier.",
+                    ],
+                  ].map(([r, d]) => (
+                    <div key={r}>
+                      <Users size={19} />
+                      <strong>{r}</strong>
+                      <p>{d}</p>
+                    </div>
+                  ))}
+                </div>
+                <p className="field-help">
+                  Le choix « équipe » d’un dossier prépare son organisation ; il
+                  n’active pas de partage réseau dans cette version.
+                </p>
+              </section>
+            )}
+            {settingsTab === "billing" && (
+              <section className="settings-panel">
+                <span className="planned-badge">
+                  MODE TEST · AUCUN PAIEMENT
+                </span>
+                <h2>Une offre adaptée à votre pratique</h2>
+                <p>
+                  La facturation Stripe sera activée après définition des tarifs
+                  et connexion d’un compte de test.
+                </p>
+                <div className="plan-grid">
+                  <div>
+                    <span>INDÉPENDANT</span>
+                    <h3>Une pratique individuelle</h3>
+                    <p>Un utilisateur, ses dossiers et ses connexions IA.</p>
+                    <strong>Tarif à définir</strong>
+                  </div>
+                  <div>
+                    <span>CABINET & ENTREPRISE</span>
+                    <h3>Un espace collectif</h3>
+                    <p>
+                      Des utilisateurs inclus et des sièges supplémentaires.
+                    </p>
+                    <strong>Tarif à définir</strong>
+                  </div>
+                </div>
+                <p className="field-help">
+                  La consommation des API d’IA reste facturée directement par
+                  OpenAI, Anthropic ou Mistral.
+                </p>
+              </section>
+            )}
+          </div>
+        )}
+      </main>
+      {modal === "matter" && (
+        <Modal title="Nouveau dossier" onClose={() => setModal(null)}>
+          <form onSubmit={createMatter} className="modal-form">
+            <p>
+              Créez un espace pour le contexte client, les pièces et les
+              travaux.
+            </p>
+            <label>
+              Intitulé du dossier
+              <input
+                name="title"
+                autoFocus
+                required
+                maxLength={200}
+                placeholder="Ex. Litige commercial — Société Martin"
+              />
+            </label>
+            <label>
+              Client ou organisation
+              <input
+                name="client"
+                required
+                maxLength={200}
+                placeholder="Nom du client"
+              />
+            </label>
+            <div className="form-grid">
+              <label>
+                Matière
+                <select name="area">
+                  {[
+                    "Droit civil",
+                    "Droit commercial",
+                    "Droit social",
+                    "Droit pénal",
+                    "Droit administratif",
+                    "Droit immobilier",
+                    "Droit de la famille",
+                    "Autre",
+                  ].map((a) => (
+                    <option key={a}>{a}</option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Organisation prévue
+                <select name="visibility">
+                  <option value="private">Privé</option>
+                  <option value="team">Équipe (à venir)</option>
+                </select>
+              </label>
+            </div>
+            <div className="modal-footer">
+              <button
+                type="button"
+                className="secondary"
+                onClick={() => setModal(null)}
+              >
+                Annuler
+              </button>
+              <button className="primary">
+                Créer le dossier
+                <ArrowRight size={16} />
+              </button>
+            </div>
+          </form>
+        </Modal>
+      )}
+      {modal === "pieces" && (
+        <Modal title="Pièces de la conversation" onClose={() => setModal(null)}>
+          <div className="modal-form">
+            <p>
+              Sélectionnez les pièces à transmettre à votre fournisseur IA avec
+              la demande.
+            </p>
+            {state.pieces.map((p) => (
+              <label className="piece-checkbox" key={p.id}>
+                <input
+                  type="checkbox"
+                  checked={pieceIds.includes(p.id)}
+                  onChange={(e) =>
+                    setPieceIds((prev) =>
+                      e.target.checked
+                        ? [...prev, p.id]
+                        : prev.filter((id) => id !== p.id),
+                    )
+                  }
+                />
+                <FileText size={18} />
+                <span>
+                  {p.name}
+                  <small>{p.pages.length} page(s)</small>
+                </span>
+              </label>
+            ))}
+            {tempPieces.map((p) => (
+              <div className="piece-checkbox" key={p.id}>
+                <Check size={18} />
+                <span>
+                  {p.name}
+                  <small>Import temporaire</small>
+                </span>
+              </div>
+            ))}
+            {!state.pieces.length && !tempPieces.length && (
+              <p className="muted">Aucune pièce importée.</p>
+            )}
+            <button
+              className="secondary"
+              disabled={uploading}
+              onClick={() => importFiles(matterId, temporary, true)}
+            >
+              <Paperclip size={16} />
+              Importer des pièces
+            </button>
+            <div className="modal-footer">
+              <button className="primary" onClick={() => setModal(null)}>
+                Terminer
+              </button>
+            </div>
+          </div>
+        </Modal>
+      )}
+      {pieceView && (
+        <Modal
+          title={pieceView.name}
+          wide
+          onClose={() => setPieceView(undefined)}
+        >
+          <div className="piece-view">
+            <p className="field-help">
+              Texte extrait · vérifiez les passages OCR avec l’original. Pour
+              Word/TXT, les blocs ne représentent pas la pagination originale.
+            </p>
+            {pieceView.pages.map((p) => (
+              <section key={p.number}>
+                <h3>
+                  Page / bloc {p.number}
+                  {p.ocr && <span>OCR</span>}
+                </h3>
+                <pre>{p.text}</pre>
+              </section>
+            ))}
+          </div>
+        </Modal>
+      )}
+      {deleting && (
+        <Modal
+          title="Confirmer la suppression"
+          onClose={() => setDeleting(undefined)}
+        >
+          <div className="modal-form">
+            <p>
+              Supprimer définitivement {deleting.label} de cet espace local ?
+            </p>
+            <div className="modal-footer">
+              <button
+                className="secondary"
+                onClick={() => setDeleting(undefined)}
+              >
+                Annuler
+              </button>
+              <button
+                className="danger"
+                onClick={() => {
+                  api(`/${deleting.kind}/${deleting.id}`, undefined, "DELETE")
+                    .then(() => {
+                      if (deleting.kind === "matters") setSelectedMatter("");
+                      setPieceIds((prev) =>
+                        prev.filter((id) => id !== deleting.id),
+                      );
+                      setDeleting(undefined);
+                      return refresh();
+                    })
+                    .catch((e) => setError(e.message));
+                }}
+              >
+                Supprimer
+              </button>
+            </div>
+          </div>
+        </Modal>
+      )}
+    </div>
+  );
+}

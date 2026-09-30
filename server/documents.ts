@@ -1,0 +1,99 @@
+import mammoth from "mammoth";
+import { createWorker } from "tesseract.js";
+import { createCanvas } from "@napi-rs/canvas";
+import { dataDir } from "./store";
+export async function extractDocument(buffer: Buffer, name: string) {
+  const extension = name.toLowerCase().split(".").pop();
+  if (extension === "txt" || extension === "md")
+    return [{ number: 1, text: buffer.toString("utf8") }];
+  if (extension === "docx")
+    return [
+      { number: 1, text: (await mammoth.extractRawText({ buffer })).value },
+    ];
+  if (extension !== "pdf")
+    throw new Error("Formats acceptés : PDF, DOCX, TXT et MD.");
+  const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
+  const loading = pdfjs.getDocument({
+    data: new Uint8Array(buffer),
+    useSystemFonts: true,
+  });
+  const pdf = await loading.promise;
+  if (pdf.numPages > 150) {
+    await loading.destroy();
+    throw new Error(
+      "Limite du pilote : 150 pages par fichier. Divisez ce document.",
+    );
+  }
+  const pages: { number: number; text: string; ocr?: boolean }[] = [];
+  let worker: Awaited<ReturnType<typeof createWorker>> | undefined;
+  try {
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const page = await pdf.getPage(i);
+      const content = await page.getTextContent();
+      let text = content.items
+        .map((x: any) => (x.str ? x.str + (x.hasEOL ? "\n" : " ") : ""))
+        .join("");
+      let ocr = false;
+      if (text.trim().length < 30) {
+        worker ||= await createWorker("fra+eng", 1, { cachePath: dataDir });
+        const viewport = page.getViewport({ scale: 1.6 });
+        if (viewport.width * viewport.height > 22000000)
+          throw new Error(
+            "Une page dépasse la taille maximale de traitement OCR.",
+          );
+        const canvas = createCanvas(
+          Math.ceil(viewport.width),
+          Math.ceil(viewport.height),
+        );
+        await page.render({
+          canvas: canvas as any,
+          canvasContext: canvas.getContext("2d") as any,
+          viewport,
+        }).promise;
+        text = (await worker.recognize(canvas.toBuffer("image/png"))).data.text;
+        ocr = true;
+      }
+      pages.push({ number: i, text, ocr });
+      page.cleanup();
+    }
+    return pages;
+  } finally {
+    await worker?.terminate();
+    await loading.destroy();
+  }
+}
+export function selectContext(
+  pieces: { name: string; pages: { number: number; text: string }[] }[],
+  question: string,
+  budget = 90000,
+) {
+  const words =
+    question.toLocaleLowerCase("fr").match(/[\p{L}\p{N}]{4,}/gu) || [];
+  const all = pieces.flatMap((p) =>
+    p.pages.map((page) => ({
+      name: p.name,
+      ...page,
+      score: words.reduce(
+        (n, w) => n + (page.text.toLocaleLowerCase("fr").includes(w) ? 1 : 0),
+        0,
+      ),
+    })),
+  );
+  const total = all.reduce((n, p) => n + p.text.length + 80, 0);
+  const ranked =
+    total > budget ? [...all].sort((a, b) => b.score - a.score) : all;
+  const selected = [];
+  let remaining = budget;
+  for (const p of ranked) {
+    if (remaining < 200) break;
+    const text = p.text.slice(0, remaining);
+    remaining -= text.length + 80;
+    selected.push(`[Pièce : ${p.name} — page ${p.number}]\n${text}`);
+  }
+  return {
+    text: selected.join("\n\n"),
+    partial: total > budget,
+    pagesIncluded: selected.length,
+    pagesTotal: all.length,
+  };
+}

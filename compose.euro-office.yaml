@@ -1,0 +1,26 @@
+name: peritumia-office
+services:
+  editor:
+    image: ghcr.io/euro-office/documentserver@sha256:889e681923d2dcc8bdfb92fe128d10e185fcff880d302b6a0c0c7bf339499290
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8085:80"
+    environment:
+      JWT_ENABLED: "true"
+      JWT_SECRET: "${EURO_OFFICE_JWT_SECRET:?Run npm run office:setup first}"
+      ALLOW_PRIVATE_IP_ADDRESS: "true"
+      EXAMPLE_ENABLED: "false"
+    volumes:
+      - office-data:/var/lib/euro-office/documentserver
+      - office-private:/var/www/euro-office/Data
+      - office-logs:/var/log/euro-office/documentserver
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost/healthcheck"]
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 120s
+volumes:
+  office-data:
+  office-private:
+  office-logs:
