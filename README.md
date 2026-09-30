@@ -28,6 +28,8 @@ Le projet Vercel `peritumia` publie uniquement la présentation et les instructi
 
 Aucune variable d’environnement, clé IA, connexion Openlegi ni donnée locale n’est nécessaire sur Vercel. `.vercelignore` exclut les fichiers privés des envois par CLI. `.vercel/` et `dist-site/` sont ignorés par Git. Le déploiement public n’héberge ni le serveur Express, ni SQLite, ni Euro-Office : ces services restent dans l’environnement où l’utilisateur installe Peritumia.
 
+Vercel Web Analytics (`@vercel/analytics/react`) mesure les visites du site public. Le composant est activé uniquement dans la compilation `public-site` ; les installations locales, y compris `/app`, ne chargent pas Analytics. Aucun événement métier ou contenu de dossier n’est envoyé. Les statistiques sont consultables dans l’onglet Web Analytics du projet Vercel.
+
 Les commandes `npm run dev` et `npm run build` restent celles de l’application complète locale, avec `/app` et son API. Pour prévisualiser uniquement le site public :
 
 ```sh
