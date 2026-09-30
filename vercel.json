@@ -4,6 +4,14 @@
   "buildCommand": "npm run build:site",
   "outputDirectory": "dist-site",
   "installCommand": "npm ci",
+  "rewrites": [
+    { "source": "/mentions-legales", "destination": "/index.html" },
+    { "source": "/mentions-legales/", "destination": "/index.html" },
+    { "source": "/confidentialite", "destination": "/index.html" },
+    { "source": "/confidentialite/", "destination": "/index.html" },
+    { "source": "/licence", "destination": "/index.html" },
+    { "source": "/licence/", "destination": "/index.html" }
+  ],
   "redirects": [
     {
       "source": "/app/",

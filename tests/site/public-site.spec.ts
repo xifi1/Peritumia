@@ -80,3 +80,54 @@ test("Vercel : anciennes routes app redirigées, API et fichiers privés absents
     page.getByRole("heading", { name: "Installez votre espace de travail." }),
   ).toBeInViewport();
 });
+
+test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await expect(page.locator(".lp-footer-brand")).toHaveCount(0);
+  for (const [label, path] of [
+    ["Mentions légales", "/mentions-legales"],
+    ["Confidentialité", "/confidentialite"],
+    ["Licence open source", "/licence"],
+  ]) {
+    await page
+      .getByRole("navigation", { name: "Informations légales" })
+      .getByRole("link", { name: label, exact: true })
+      .click();
+    await expect(page).toHaveURL(new RegExp(`${path}$`));
+    await expect(
+      page.getByRole("heading", { name: label, level: 1 }),
+    ).toBeVisible();
+    await expect(page).toHaveTitle(`${label} | Peritumia`);
+    await page.reload();
+    await expect(
+      page.getByRole("heading", { name: label, level: 1 }),
+    ).toBeVisible();
+    await expect(
+      page
+        .getByRole("navigation", { name: "Informations légales" })
+        .getByRole("link", { name: label, exact: true }),
+    ).toHaveAttribute("aria-current", "page");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    if (path === "/mentions-legales") {
+      await expect(page.locator("main")).toContainText("Mert Ozgur");
+      await expect(
+        page.locator('main a[href="mailto:mert.ozgur@outlook.fr"]'),
+      ).toBeVisible();
+    }
+    if (path === "/licence")
+      await expect(page.locator("pre")).toContainText(
+        "Copyright (c) 2026 Mert Ozgur",
+      );
+  }
+  await page.getByRole("link", { name: "Retour au site" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(
+    "dans votre environnement.",
+  );
+});

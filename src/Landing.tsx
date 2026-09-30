@@ -11,6 +11,7 @@ import {
   PenNib,
 } from "@phosphor-icons/react";
 import "./landing.css";
+import SiteFooter from "./SiteFooter";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
 const publicSite = import.meta.env.MODE === "public-site";
@@ -62,7 +63,7 @@ const uses = [
 const questions = [
   [
     "Quel est le modèle de Peritumia ?",
-    "Peritumia est un projet destiné à être distribué en open source et installé dans votre propre environnement. Le dépôt est encore privé : la publication du code et de sa licence est en préparation. Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les services externes restent à votre charge.",
+    "Peritumia est un projet destiné à être distribué en open source et installé dans votre propre environnement. Le dépôt est encore privé : la publication du code est en préparation. Le code original est sous licence ISC. Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les services externes restent à votre charge.",
   ],
   [
     "À qui s’adresse Peritumia ?",
@@ -395,7 +396,7 @@ export default function Landing() {
               <p>
                 Le dépôt est encore privé. Les étapes ci-dessous s’adressent aux
                 personnes qui y ont accès, en attendant la publication du code
-                et de sa licence.
+                sous licence ISC.
               </p>
               <a className="lp-text-link" href={repositoryUrl}>
                 Dépôt GitHub (accès requis)
@@ -494,18 +495,7 @@ npm run dev`}</code>
         </section>
       </main>
 
-      <footer className="lp-footer">
-        <div className="lp-footer-meta">
-          <p>© {new Date().getFullYear()} Peritumia</p>
-          <p>Projet open source · Installation locale</p>
-          <a href="#questions">
-            À propos du projet <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
-        </div>
-        <span className="lp-footer-brand" aria-hidden="true">
-          Peritumia
-        </span>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
