@@ -4,9 +4,9 @@ La licence ISC de [LICENSE](LICENSE) s’applique au code original de Peritumia.
 
 ## Dépendances npm et polices
 
-L’inventaire exhaustif des **433 entrées** du verrou, y compris les outils de développement et variantes de plateforme, se trouve dans [third-party/npm-inventory.json](third-party/npm-inventory.json). Les notices des paquets réellement installés sont rassemblées au build dans `/third-party-notices.txt`, sans charger un service distant.
+L’inventaire exhaustif des **435 entrées** du verrou, y compris les outils de développement et variantes de plateforme, se trouve dans [third-party/npm-inventory.json](third-party/npm-inventory.json). Les notices des paquets réellement installés sont rassemblées au build dans `/third-party-notices.txt`, sans charger un service distant.
 
-- MIT, ISC, BSD-2-Clause, BSD-3-Clause, Apache-2.0, 0BSD et BlueOak-1.0.0 : conserver les notices applicables ; consulter les textes fournis par chaque paquet.
+- MIT, MIT-0, ISC, BSD-2-Clause, BSD-3-Clause, Apache-2.0, 0BSD et BlueOak-1.0.0 : conserver les notices applicables ; consulter les textes fournis par chaque paquet.
 - `@fontsource/dm-sans` et `@fontsource/libre-caslon-display` : SIL Open Font License 1.1, textes et copyrights conservés dans les notices. Les polices sont servies localement, sans modification ni vente isolée.
 - `jszip@3.10.2` : double licence MIT ou GPL-3.0-or-later ; option **MIT** retenue. Le texte amont complet reste conservé.
 - `pako@1.0.11` : expression MIT AND Zlib ; conserver les mentions des deux licences et des parties concernées.
@@ -39,3 +39,5 @@ L’image Peritumia repose sur Node.js et Debian et installe les polices DejaVu.
 Les captures de la landing montrent des données fictives de Peritumia. Le visuel architectural est une image originale générée pour le projet ; leur provenance est décrite dans [docs/design/landing.md](docs/design/landing.md). Aucun visuel ou code Harvey/Mobbin n’est redistribué comme ressource du produit.
 
 OpenAI, Anthropic, Mistral, Openlegi et Vercel sont des services externes. La licence du dépôt ne concède aucun accès à leurs API et ne remplace pas leurs conditions de service.
+
+Le mode serveur utilise Caddy 2.11.4, sous Apache-2.0, via son image officielle épinglée dans `compose.server.yaml` ([source](https://github.com/caddyserver/caddy/tree/v2.11.4), [licence](https://github.com/caddyserver/caddy/blob/v2.11.4/LICENSE)). Nodemailer 10.0.13 est sous MIT-0 ; son texte est inclus dans les notices npm générées. Les licences des composants inclus dans l’image Caddy restent applicables.

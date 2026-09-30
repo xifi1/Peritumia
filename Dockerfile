@@ -20,7 +20,7 @@ COPY LICENSE THIRD_PARTY_NOTICES.md ./
 COPY third-party ./third-party
 COPY server ./server
 COPY shared ./shared
-COPY scripts/data-maintenance.mjs ./scripts/data-maintenance.mjs
+COPY scripts/data-maintenance.mjs scripts/check-server.ts ./scripts/
 USER node
 EXPOSE 3001
 CMD ["node", "--import", "tsx", "server/index.ts"]

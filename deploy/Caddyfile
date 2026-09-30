@@ -1,0 +1,25 @@
+{
+	email {$ACME_EMAIL}
+	admin off
+}
+
+{$APP_DOMAIN} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	# No access log: account links and document capabilities must not be recorded.
+	reverse_proxy app:3001 {
+		header_up X-Forwarded-For {remote_host}
+		header_up X-Forwarded-Proto https
+		header_up X-Forwarded-Host {hostport}
+		flush_interval -1
+	}
+}
+
+{$OFFICE_DOMAIN} {
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy editor:80 {
+		header_up X-Forwarded-For {remote_host}
+		header_up X-Forwarded-Proto https
+		header_up X-Forwarded-Host {hostport}
+	}
+}

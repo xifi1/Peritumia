@@ -27,7 +27,7 @@ Les essais doivent viser votre propre installation isolée et des données ficti
 
 ## Limites de l’installation actuelle
 
-Le Compose fourni est lié à la boucle locale. Il ne constitue pas un déploiement Internet durci : HTTPS, vérification des adresses e-mail, récupération des comptes et exploitation distante demandent des travaux supplémentaires. SQLite n’a pas de RLS native ici ; les [contrôles d’accès](docs/security/access-control.md) sont appliqués par le serveur.
+Le Compose local reste lié à la boucle locale. Le [profil serveur de cabinet](docs/serveur-cabinet.md) ajoute un proxy HTTPS, des cookies Secure, des inscriptions sur invitation, une vérification d’adresse et une récupération par e-mail. Il suppose que seul Caddy expose le service et remplace les en-têtes proxy ; ne publiez pas directement le port Express. Le MFA, le SSO, la supervision et un audit externe restent à organiser selon l’exploitation. SQLite n’a pas de RLS native ici ; les [contrôles d’accès](docs/security/access-control.md) sont appliqués par le serveur.
 
 Les clés IA/Openlegi sont chiffrées, mais la clé de chiffrement est sur l’hôte. Les documents et les sauvegardes ne sont pas chiffrés par l’application. Euro-Office possède ses propres caches et journaux. Le mode temporaire ne supprime pas les obligations de conservation des fournisseurs externes.
 

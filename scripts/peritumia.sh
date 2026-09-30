@@ -2,7 +2,7 @@
 # Docker-only installation and maintenance. macOS, Linux and Windows via WSL2.
 set -eu
 umask 077
-ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+ROOT=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
 cd "$ROOT"
 ENV_FILE=${PERITUMIA_ENV_FILE:-$ROOT/.env.docker}
 case "$ENV_FILE" in /*) ;; *) ENV_FILE="$ROOT/$ENV_FILE" ;; esac
@@ -15,11 +15,19 @@ else
   die "Installez Docker avec Docker Compose (version 2 ou supérieure)."
 fi
 docker info >/dev/null 2>&1 || die "Démarrez Docker avant de continuer."
-dc() { compose --env-file "$ENV_FILE" -f "$ROOT/compose.yaml" "$@"; }
+server_mode() { [ -f "$ENV_FILE" ] && [ "$(value DEPLOYMENT_MODE)" = server ]; }
+dc() {
+  config="$ROOT/compose.yaml"
+  if server_mode; then config="$ROOT/compose.server.yaml"; fi
+  compose --env-file "$ENV_FILE" -f "$config" "$@"
+}
 value() { sed -n "s/^$1=//p" "$ENV_FILE"; }
-ready() { dc up -d --wait --wait-timeout 600 app editor; }
+ready() {
+  dc up -d --wait --wait-timeout 600 app editor
+  if server_mode; then dc up -d proxy; fi
+}
 usage() {
-  printf '%s\n' "Usage : ./scripts/peritumia.sh init|up|stop|status|logs|backup [dossier]|restore dossier" \
+  printf '%s\n' "Usage : ./scripts/peritumia.sh init|init-server|check|up|stop|status|logs|backup [dossier]|restore dossier" \
     "init : crée la configuration privée sans démarrer les services" \
     "up : construit l’application et attend les deux services" \
     "backup : ferme les services, sauvegarde puis rétablit leur état" \
@@ -31,7 +39,7 @@ case "$ACTION" in help|--help|-h) usage; exit 0 ;; esac
 case "$ACTION" in
   status|logs)
     [ -f "$ENV_FILE" ] || die "Lancez d’abord ./scripts/peritumia.sh init."
-    if [ "$ACTION" = status ]; then dc ps; else dc logs --tail 100 app editor; fi
+    if [ "$ACTION" = status ]; then dc ps; else dc logs --tail 100; fi
     exit 0
     ;;
 esac
@@ -43,6 +51,8 @@ finish() {
   trap - EXIT HUP INT TERM
   if [ -n "$RESTART" ]; then
     # Only restart services that were running before the backup.
+    # Service names from Compose are intentionally split.
+    # shellcheck disable=SC2086
     dc start $RESTART >&2 || code=1
   fi
   rmdir "$LOCK"
@@ -50,6 +60,16 @@ finish() {
 }
 trap finish EXIT
 trap 'exit 130' HUP INT TERM
+if [ "$ACTION" = init-server ]; then
+  if [ -f "$ENV_FILE" ]; then printf '%s\n' "Configuration existante conservée : $ENV_FILE"; exit 0; fi
+  secrets=$(docker run --rm node:24-bookworm-slim node -e "const c=require('node:crypto'); process.stdout.write(c.randomBytes(32).toString('hex')+' '+c.randomBytes(32).toString('hex'))")
+  office_secret=${secrets%% *}
+  setup_secret=${secrets#* }
+  sed -e "s/^EURO_OFFICE_JWT_SECRET=.*/EURO_OFFICE_JWT_SECRET=$office_secret/" -e "s/^SETUP_TOKEN=.*/SETUP_TOKEN=$setup_secret/" "$ROOT/.env.server.example" > "$ENV_FILE"
+  chmod 600 "$ENV_FILE"
+  printf '%s\n' "Configuration privée créée : $ENV_FILE" "Renseignez vos domaines et SMTP, puis lancez ./scripts/peritumia-server.sh check et up."
+  exit 0
+fi
 if [ "$ACTION" = init ]; then
   if [ -f "$ENV_FILE" ]; then
     printf '%s\n' "Configuration existante conservée : $ENV_FILE"
@@ -72,16 +92,35 @@ if [ "$ACTION" = init ]; then
 fi
 [ -f "$ENV_FILE" ] || die "Lancez d’abord ./scripts/peritumia.sh init."
 case "$ACTION" in
-  up)
+  check)
+    server_mode || die "Cette vérification concerne le mode serveur."
     dc build app
+    dc run --rm --no-deps -T app node --import tsx scripts/check-server.ts
+    dc run --rm --no-deps -T proxy caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
+    ;;
+  up)
+    if server_mode; then
+      for name in APP_DOMAIN OFFICE_DOMAIN SMTP_HOST; do
+        entry=$(value "$name")
+        case "$entry" in ''|*.example|*[!a-zA-Z0-9.-]*) die "Renseignez $name avec votre propre nom DNS (sans protocole ni chemin)." ;; esac
+      done
+      [ "$(value APP_DOMAIN)" != "$(value OFFICE_DOMAIN)" ] || die "Les domaines doivent être distincts."
+    fi
+    dc build app
+    if server_mode; then dc run --rm --no-deps -T app node --import tsx scripts/check-server.ts; fi
     ready
+    if server_mode; then
+      printf '\nPeritumia : https://%s/app (vérifiez la délivrance des certificats).\n' "$(value APP_DOMAIN)"
+      exit 0
+    fi
     printf '\nPeritumia est prêt : http://127.0.0.1:%s/app\n' "$(value APP_PORT)"
     ;;
-  stop) dc stop -t 60 editor; dc stop -t 30 app ;;
+  stop) if server_mode; then dc stop -t 15 proxy; fi; dc stop -t 60 editor; dc stop -t 30 app ;;
   backup)
     target=${2:-"$ROOT/backups/$(date +%Y%m%d-%H%M%S)"}
     [ ! -e "$target" ] || die "Le dossier de sauvegarde existe déjà."
     RESTART=$(dc ps --status running --services)
+    if server_mode; then dc stop -t 15 proxy; fi
     dc stop -t 60 editor
     dc stop -t 30 app
     mkdir -p "$target"

@@ -21,6 +21,17 @@ Le [guide d’installation et d’exploitation](docs/installation.md) détaille 
 ./scripts/peritumia.sh stop
 ```
 
+### Installation sur un serveur de cabinet
+
+Le [guide serveur](docs/serveur-cabinet.md) permet d’utiliser vos propres domaines et votre service SMTP. Caddy gère HTTPS ; seuls ses ports 80/443 sont exposés. Le premier compte nécessite un code d’installation et une vérification d’adresse ; les autres comptes rejoignent le cabinet sur invitation. La récupération par e-mail utilise un lien temporaire et ferme les anciennes sessions.
+
+```sh
+./scripts/peritumia-server.sh init
+# Renseignez vos domaines et SMTP dans le fichier privé .env.server.
+./scripts/peritumia-server.sh check
+./scripts/peritumia-server.sh up
+```
+
 ### Développement avec Node sur l’hôte
 
 Node.js 24 ou supérieur (SQLite natif requis), Docker et Docker Compose :
@@ -91,10 +102,10 @@ La prévisualisation Vite ne reproduit pas les redirections Vercel. Après dépl
 
 - À `/app`, créer un compte individuel ou un cabinet. Chaque compte possède aussi un espace personnel privé. Le premier compte reprend les anciennes données du pilote dans cet espace personnel ; une sauvegarde SQLite est créée avant la migration, dans `.data/before-accounts-*.sqlite`.
 - **Paramètres → Compte & équipe** : changer d’espace, créer un cabinet, modifier son mot de passe ou se déconnecter. Enregistrer le document avant de changer d’espace.
-- L’administrateur crée une invitation pour une adresse e-mail et un rôle, puis copie le lien. Le destinataire l’ouvre dans un autre profil de navigateur, crée son compte ou se connecte et accepte. Le lien expire après 7 jours et ne s’utilise qu’une fois ; il peut être révoqué.
+- L’administrateur crée une invitation pour une adresse e-mail et un rôle, puis envoie l’invitation par e-mail en mode serveur (copie du lien en mode local sans SMTP). Le destinataire l’ouvre dans un autre profil de navigateur, crée son compte ou se connecte et accepte. Le lien expire après 7 jours et ne s’utilise qu’une fois ; il peut être révoqué.
 - L’administrateur gère les membres et les connexions. L’éditeur crée et modifie les travaux accessibles. Le lecteur consulte et exporte sans modifier. Le dernier administrateur ne peut pas être retiré ou rétrogradé.
 - Un dossier privé reste visible par son créateur ; un dossier partagé est accessible aux membres du cabinet. Les pièces, documents, versions et conversations héritent du dossier. Sans dossier, un travail reste privé à son créateur. Les administrateurs n’accèdent pas automatiquement aux dossiers privés des autres membres.
-- Les mots de passe sont hachés avec scrypt et un sel aléatoire. Les sessions utilisent un cookie HttpOnly/SameSite et expirent après 4 h d’inactivité ou au redémarrage. La déconnexion, le changement de mot de passe, la révocation et les changements de rôle invalident les accès concernés, y compris les capacités Euro-Office. Une page ouverte vérifie périodiquement son identité.
+- Les mots de passe sont hachés avec scrypt et un sel aléatoire. Les sessions utilisent un cookie HttpOnly/SameSite (Secure en mode serveur) et expirent après 4 h d’inactivité ou au redémarrage. La déconnexion, le changement de mot de passe, la révocation et les changements de rôle invalident les accès concernés, y compris les capacités Euro-Office. Une page ouverte vérifie périodiquement son identité.
 - Le serveur choisit les accès IA/Openlegi selon l’espace de la session : clés personnelles dans l’espace individuel, clés du cabinet pour tous ses membres. Aucune clé personnelle de repli dans un cabinet, aucun secret transmis aux membres.
 - Sauvegarder **ensemble** la base SQLite et `.data/credentials.key` (permissions 0600). La clé locale de chiffrement doit rester privée et être conservée pour restaurer les connexions. Ne jamais versionner `.data/`. Perdre cette clé rend les accès enregistrés illisibles. Ce chiffrement ne protège pas contre un accès complet à la machine hôte.
 
@@ -143,7 +154,7 @@ L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-del
 
 Les demandes, l’historique de conversation et les extraits sélectionnés sont transmis au fournisseur IA choisi ; les requêtes juridiques sont transmises à Openlegi. Le mode temporaire concerne la conservation par Peritumia, sans promesse sur la politique de conservation des fournisseurs. Le processus peut encore attendre une réponse distante après une annulation côté navigateur ; aucune nouvelle étape n’est lancée après détection de la déconnexion.
 
-L’hébergement français, HTTPS pour l’accès distant, la récupération de mot de passe par e-mail, la vérification des adresses e-mail et la collaboration simultanée restent à préparer. Les invitations sont des liens à transmettre manuellement, sans envoi d’e-mail. La publication open source et l’auto-hébergement sont suivis dans `ROADMAP.md`.
+Le domaine, l’hébergement et la localisation sont choisis par l’exploitant. Le mode serveur ajoute HTTPS, la récupération et la vérification d’adresse par e-mail ; le MFA, le SSO et la collaboration simultanée restent à préparer. En mode local sans SMTP, les invitations sont des liens à transmettre manuellement. En mode serveur, elles sont envoyées par e-mail. La publication open source et l’auto-hébergement sont suivis dans `ROADMAP.md`.
 
 ## Isolation et audit des accès
 

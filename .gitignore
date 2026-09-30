@@ -6,8 +6,10 @@ dist-site/
 .env.*
 !.env.example
 !.env.docker.example
+!.env.server.example
 backups/
 .env.docker.lock/
+.env.server.lock/
 .data/
 .codex/config.toml
 test-results/

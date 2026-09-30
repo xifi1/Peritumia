@@ -21,3 +21,20 @@ test("Docker : le port navigateur explicite est accepté sans ouvrir les origine
   ])
     assert.throws(() => browserOrigins({ PUBLIC_APP_URL }));
 });
+
+test("Serveur : origines HTTPS explicites et distinctes, aucune origine locale implicite", () => {
+  const env = {
+    DEPLOYMENT_MODE: "server",
+    PUBLIC_APP_URL: "https://app.cabinet.test",
+    EURO_OFFICE_URL: "https://office.cabinet.test",
+    SETUP_TOKEN: "test-setup-code-".repeat(4),
+  };
+  assert.deepEqual([...browserOrigins(env)], [env.PUBLIC_APP_URL]);
+  for (const change of [
+    { PUBLIC_APP_URL: "http://app.cabinet.test" },
+    { EURO_OFFICE_URL: env.PUBLIC_APP_URL },
+    { PUBLIC_APP_URL: "https://app.cabinet.test/path" },
+    { SETUP_TOKEN: "" },
+  ])
+    assert.throws(() => browserOrigins({ ...env, ...change }));
+});

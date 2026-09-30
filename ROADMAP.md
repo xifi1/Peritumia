@@ -47,10 +47,11 @@ Critère de fin : un utilisateur ne peut ni consulter ni modifier les données d
 
 - [ ] Choix d’un hébergeur et d’une région en France ; nom de domaine de test.
 - [ ] Déploiement de l’application, du stockage et d’Euro-Office.
-- [ ] HTTPS, gestion des secrets, sauvegarde et restauration vérifiée.
+- [x] Profil serveur générique : domaines de l’exploitant, Caddy/HTTPS, ports internes non publiés et maintenance intégrée.
+- [ ] Validation DNS, certificats publics et restauration sur l’hébergement réellement choisi.
 - [ ] Politique de conservation couvrant également les caches Euro-Office.
 - [ ] Supervision et journaux sans clés API ni contenu confidentiel inutile.
-- [ ] Vérification des adresses e-mail et récupération de compte pour un service distant.
+- [x] SMTP configurable, invitations par e-mail, premier compte protégé, vérification d’adresse et récupération à usage unique avec révocation des sessions.
 - [ ] Essais à distance après validation de l’isolation et des accès.
 
 Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La localisation du serveur ne détermine pas à elle seule le traitement des données par les fournisseurs IA.

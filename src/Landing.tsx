@@ -50,7 +50,7 @@ const uses = [
     icon: PenNib,
     title: "Du premier plan à l’acte.",
     description:
-      "Partez d’un modèle, validez votre plan et affinez vos arguments. Poursuivez la rédaction dans l’éditeur Word intégré.",
+      "Partez d’un modèle, validez votre plan et affinez vos arguments. Poursuivez la rédaction dans Euro-Office, l’éditeur Word intégré.",
     points: [
       "Contrats, assignations et conclusions",
       "Édition et historique des versions",
@@ -75,14 +75,26 @@ const questions = [
   ],
   [
     "Comment sont traités les documents ?",
-    "Dans le pilote, les dossiers sont conservés dans une base locale. Les demandes et les extraits de pièces sélectionnés sont transmis au fournisseur IA choisi. Le mode temporaire évite leur conservation dans la base Peritumia ; Euro-Office conserve toutefois son propre cache de travail.",
+    "Les dossiers sont conservés dans la base de votre installation, sur votre ordinateur ou votre serveur. Les demandes et les extraits de pièces sélectionnés sont transmis au fournisseur IA choisi. Le mode temporaire évite leur conservation dans la base Peritumia ; Euro-Office conserve toutefois son propre cache de travail. Vous gérez l’hébergement et les sauvegardes.",
   ],
   [
     "Puis-je utiliser Peritumia dès maintenant ?",
     (publicSite
       ? "Ce site présente le projet et les étapes d’installation ; il ne propose pas de compte en ligne. "
-      : "Cette installation donne accès au pilote local, en mode test. ") +
-      "Si vous avez accès au dépôt, vous pouvez l’installer avec Docker et Docker Compose, sans installer Node.js. Les comptes individuels et les cabinets se testent sur la même installation. L’accès distant sécurisé reste à préparer avant une utilisation en réseau.",
+      : "Cette installation donne accès à l’application en mode test. ") +
+      "Si vous avez accès au dépôt, vous pouvez l’installer avec Docker et Docker Compose, sans installer Node.js. Deux modes sont disponibles : sur votre ordinateur ou sur un serveur de cabinet avec vos domaines, HTTPS et votre messagerie. Le projet reste en phase de test.",
+  ],
+  [
+    "Que faut-il prévoir pour un serveur de cabinet ?",
+    "Un serveur Linux avec Docker et Compose, deux sous-domaines de votre choix pour l’application et Euro-Office, et un service d’envoi d’e-mails SMTP. Le guide accompagne la configuration DNS, HTTPS et de la messagerie. Aucun domaine ni service de messagerie n’est fourni par Peritumia. Les certificats publics et la réception des e-mails sont à vérifier sur votre serveur.",
+  ],
+  [
+    "Comment inviter les membres et récupérer un compte ?",
+    "En mode serveur, le premier compte nécessite le code d’installation et la vérification de son adresse e-mail. Les inscriptions suivantes se font sur invitation. L’administrateur du cabinet invite les membres par e-mail et choisit leur rôle : administrateur, éditeur ou lecteur. Un lien de réinitialisation à usage unique permet de récupérer un compte ; le changement de mot de passe par ce lien ferme les anciennes sessions.",
+  ],
+  [
+    "Comment maintenir mon installation ?",
+    "Les guides décrivent les mises à jour, les sauvegardes et leur restauration, ainsi que le passage du mode local au serveur. L’exploitant garde la responsabilité de ces opérations, de la protection du serveur et des sauvegardes. Le projet dispose de tests automatiques ; la validation métier avec des appels réels aux trois fournisseurs IA reste à réaliser.",
   ],
   [
     "Les réponses peuvent-elles être utilisées telles quelles ?",
@@ -251,16 +263,16 @@ export default function Landing() {
             </h1>
             <div className="lp-hero-aside">
               <p>
-                Un espace de travail à installer chez vous pour rechercher,
-                analyser et rédiger. Votre infrastructure, vos accès, l’IA de
-                votre choix.
+                Un espace de travail à installer sur votre ordinateur ou le
+                serveur de votre cabinet pour rechercher, analyser et rédiger.
+                Vos accès, l’IA de votre choix.
               </p>
               <a href="#installation" className="lp-button">
                 Préparer l’installation{" "}
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
               <span className="lp-hero-note">
-                Pilote local · Publication du code en préparation
+                Installation locale ou serveur · Code en cours de publication
               </span>
             </div>
           </div>
@@ -327,11 +339,11 @@ export default function Landing() {
           </div>
           <div className="lp-principles">
             <article>
-              <h3>Vos dossiers sur votre machine.</h3>
+              <h3>Vos dossiers dans votre environnement.</h3>
               <p>
-                Les dossiers et documents enregistrés restent dans la base de
-                votre installation. Vous en assurez l’hébergement et les
-                sauvegardes.
+                Sur votre ordinateur ou votre serveur, Peritumia et Euro-Office
+                se lancent ensemble avec Docker Compose. Vous gérez les données,
+                l’hébergement et les sauvegardes de votre installation.
               </p>
             </article>
             <article>
@@ -347,7 +359,15 @@ export default function Landing() {
               <p>
                 Un compte individuel utilise ses propres accès. Dans un cabinet,
                 l’administrateur configure les clés IA et la connexion Openlegi
-                communes à ses membres.
+                communes à ses membres, puis attribue à chacun son rôle.
+              </p>
+            </article>
+            <article>
+              <h3>Un accès à distance pour votre équipe.</h3>
+              <p>
+                Le mode serveur associe vos domaines à HTTPS. Votre messagerie
+                prend en charge la vérification des adresses, les invitations et
+                la récupération de compte par lien à usage unique.
               </p>
             </article>
           </div>
@@ -383,9 +403,10 @@ export default function Landing() {
               <p className="lp-eyebrow">Prendre en main le projet</p>
               <h2 id="install-title">Installez votre espace de travail.</h2>
               <p className="lp-intro">
-                Le pilote fonctionne sur votre machine avec Docker et Docker
-                Compose. Prévoyez 6 Go de RAM pour Docker et au moins 15 Go
-                d’espace libre. Sur Windows, utilisez un terminal WSL2.
+                Choisissez votre environnement. Les deux modes regroupent
+                l’application et Euro-Office avec Docker Compose. Prévoyez au
+                moins 6 Go de RAM et 15 Go d’espace libre, à adapter à vos
+                dossiers.
               </p>
             </div>
             <aside
@@ -404,54 +425,102 @@ export default function Landing() {
               </a>
             </aside>
           </div>
-          <ol className="lp-install-steps">
-            <li>
-              <span className="lp-step-number" aria-hidden="true">
-                01
-              </span>
-              <h3>Récupérez le projet.</h3>
+          <div className="lp-install-options">
+            <article aria-labelledby="local-install-title">
+              <p className="lp-eyebrow">Sur votre ordinateur</p>
+              <h3 id="local-install-title">Découvrir à votre rythme.</h3>
               <p>
-                Clonez le dépôt ou téléchargez ses sources. Ouvrez un terminal
-                dans le dossier Peritumia.
-              </p>
-              <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
-                Guide du dépôt (accès requis)
-                <ArrowUpRight size={17} aria-hidden="true" />
-              </a>
-            </li>
-            <li>
-              <span className="lp-step-number" aria-hidden="true">
-                02
-              </span>
-              <h3>Démarrez le pilote.</h3>
-              <p>
-                Générez la configuration privée, puis démarrez Peritumia et
-                Euro-Office ensemble.
+                Récupérez le dépôt, puis lancez ces commandes depuis son
+                dossier. L’accès reste limité à votre machine. Sur Windows,
+                utilisez WSL2.
               </p>
               <pre aria-label="Commandes d’installation">
                 <code>{`./scripts/peritumia.sh init
 ./scripts/peritumia.sh up`}</code>
               </pre>
               <p className="lp-install-address">
-                Ouvrez ensuite <code>http://127.0.0.1:8090/app</code>.
+                Ouvrez <code>http://127.0.0.1:8090/app</code>.
+              </p>
+              <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
+                Guide du dépôt (accès requis)
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
+            </article>
+            <article aria-labelledby="server-install-title">
+              <p className="lp-eyebrow">Sur le serveur du cabinet</p>
+              <h3 id="server-install-title">Réunir votre équipe.</h3>
+              <p>
+                Préparez un serveur Linux, deux sous-domaines et votre service
+                SMTP. Initialisez la configuration avec la commande suivante.
+              </p>
+              <pre aria-label="Initialisation du serveur">
+                <code>./scripts/peritumia-server.sh init</code>
+              </pre>
+              <p>
+                Renseignez vos domaines et votre messagerie dans le fichier
+                privé
+                <code> .env.server</code>, puis vérifiez et démarrez les
+                services.
+              </p>
+              <pre aria-label="Vérification et démarrage du serveur">
+                <code>{`./scripts/peritumia-server.sh check
+./scripts/peritumia-server.sh up`}</code>
+              </pre>
+              <a
+                className="lp-text-link"
+                href={`${repositoryUrl}/blob/main/docs/serveur-cabinet.md`}
+              >
+                Guide serveur (accès requis)
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
+            </article>
+          </div>
+          <h3 className="lp-onboarding-title">
+            Vos premiers pas, accompagnés.
+          </h3>
+          <ol
+            className="lp-install-steps"
+            aria-label="Assistant de première utilisation"
+          >
+            <li>
+              <span className="lp-step-number" aria-hidden="true">
+                01
+              </span>
+              <h3>Créez votre espace.</h3>
+              <p>
+                Choisissez un espace individuel ou un cabinet. En mode serveur,
+                le code d’installation protège la création du premier compte,
+                puis vous confirmez votre adresse e-mail.
+              </p>
+            </li>
+            <li>
+              <span className="lp-step-number" aria-hidden="true">
+                02
+              </span>
+              <h3>Connectez vos services.</h3>
+              <p>
+                L’assistant vous guide pour connecter OpenAI, Anthropic ou
+                Mistral, puis votre accès Openlegi. En cabinet, l’administrateur
+                configure les accès communs aux membres.
               </p>
             </li>
             <li>
               <span className="lp-step-number" aria-hidden="true">
                 03
               </span>
-              <h3>Connectez vos services.</h3>
+              <h3>Ouvrez votre premier document.</h3>
               <p>
-                Créez votre compte individuel ou votre cabinet. Dans les
-                paramètres, ajoutez les clés IA et la connexion Openlegi de cet
-                espace, puis commencez votre premier dossier.
+                Vérifiez Euro-Office depuis l’assistant, puis créez votre
+                première trame Word, même sans clé IA. Retrouvez ensuite vos
+                modèles, dossiers et documents dans votre espace de travail.
               </p>
             </li>
           </ol>
           <p className="lp-install-limit">
-            Version de test locale. L’accès distant sécurisé reste à préparer
-            avant une utilisation en réseau. Le guide détaille la configuration,
-            les mises à jour et la restauration des sauvegardes.
+            Projet en phase de test. Les guides couvrent aussi les mises à jour,
+            les sauvegardes et leur restauration. Sur un serveur, vérifiez les
+            certificats HTTPS et la réception des e-mails avant d’inviter votre
+            équipe.
           </p>
         </section>
 

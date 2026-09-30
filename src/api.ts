@@ -22,6 +22,9 @@ export async function api<T = any>(
     throw Object.assign(new Error(result.error || "La demande a échoué."), {
       status: response.status,
       firstAccount: result.firstAccount,
+      serverMode: result.serverMode,
+      mailEnabled: result.mailEnabled,
+      code: result.code,
     });
   }
   return result;

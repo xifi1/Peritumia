@@ -2,6 +2,8 @@
 
 Cette distribution installe **l’application complète et Euro-Office sur votre machine**. Le site public Vercel reste une présentation du projet. Les ports Docker sont liés à `127.0.0.1` : cette configuration ne publie pas l’application sur Internet ou le réseau du cabinet.
 
+Pour un domaine de cabinet avec HTTPS, invitations par e-mail et récupération de compte, utilisez [le guide serveur](serveur-cabinet.md).
+
 ## Prérequis
 
 - Docker Engine ou Docker Desktop, avec Docker Compose v2 ou supérieur. Le script accepte aussi la commande autonome `docker-compose`.
@@ -126,7 +128,7 @@ N’utilisez pas `docker compose down -v` pour une mise à jour : l’option `-v
 - **Clé manquante** : restaurez la sauvegarde complète ; générer une nouvelle clé ne récupère pas les anciens accès.
 - **Restauration refusée car volume non vide** : choisissez un nouveau projet. Ne supprimez pas vos volumes pour contourner cette protection.
 
-La publication distante avec domaine, HTTPS, récupération de compte et politique de conservation reste un chantier séparé. Ne remplacez pas les liens de port `127.0.0.1` par `0.0.0.0` pour exposer ce pilote. Vercel Analytics est exclu de la compilation de l’application auto-hébergée ; les requêtes métier ne partent que vers les services configurés par l’utilisateur. Le premier OCR peut télécharger ses modèles de langue.
+La publication distante avec domaine, HTTPS et récupération de compte utilise le [profil serveur](serveur-cabinet.md), avec une politique de conservation à définir par l’exploitant. Ne remplacez pas les liens de port `127.0.0.1` par `0.0.0.0` pour exposer ce pilote. Vercel Analytics est exclu de la compilation de l’application auto-hébergée ; les requêtes métier ne partent que vers les services configurés par l’utilisateur. Le premier OCR peut télécharger ses modèles de langue.
 
 Références : [ordre de démarrage Compose](https://docs.docker.com/compose/how-tos/startup-order/), [installation et volumes Euro-Office](https://euro-office.github.io/documentation/installation/docker/).
 

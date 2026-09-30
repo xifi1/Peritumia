@@ -20,4 +20,5 @@
 scripts/*
 !scripts/data-maintenance.mjs
 !scripts/license-audit.mjs
+!scripts/check-server.ts
 public/third-party-notices.txt

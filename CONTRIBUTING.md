@@ -12,7 +12,7 @@ Ne joignez jamais de dossier client, contrat réel, clé API, token, cookie, fic
 
 ## Environnement de développement
 
-Utilisez Node.js 24 LTS et npm. La CI utilise Linux ; Chrome est utilisé par défaut sur macOS, Chromium de Playwright sur Linux.
+Utilisez Node.js 24 LTS, npm et OpenSSL (certificats temporaires des tests SMTP). La CI utilise Linux ; Chrome est utilisé par défaut sur macOS, Chromium de Playwright sur Linux.
 
 ```sh
 git clone https://github.com/xifi1/Peritumia.git
@@ -44,7 +44,7 @@ npm run test:site
 git diff --check
 ```
 
-La CI exécute les contrôles à chaque pull request et poussée sur `main`. Le test complet Docker/Euro-Office/sauvegarde-restauration s’exécute chaque semaine et sur lancement manuel. Les tests avec services simulés ne valident pas la qualité juridique d’une réponse IA. Voir le [protocole métier](docs/qualification-metier.md).
+La CI exécute les contrôles à chaque pull request et poussée sur `main`. Les tests complets Docker/Euro-Office/sauvegarde-restauration et HTTPS/SMTP (`npm run test:server`) s’exécutent chaque semaine et sur lancement manuel. Les tests avec services simulés ne valident pas la qualité juridique d’une réponse IA. Voir le [protocole métier](docs/qualification-metier.md).
 
 ## Dépendances, licences et sécurité
 

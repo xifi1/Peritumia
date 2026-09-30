@@ -133,7 +133,7 @@ test("Landing mobile : menu, retour, thèmes et images sans débordement", async
     .getByText("Puis-je utiliser Peritumia dès maintenant ?", { exact: true })
     .click();
   await expect(page.locator("details[open]")).toContainText(
-    "pilote local, en mode test",
+    "l’application en mode test",
   );
   await page.goto("/");
   await page.evaluate(() => document.fonts.ready);

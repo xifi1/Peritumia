@@ -1,0 +1,340 @@
+// Isolated HTTPS + SMTP integration test. No public DNS, ACME request or real mail.
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+import {
+  mkdtempSync,
+  mkdirSync,
+  writeFileSync,
+  readFileSync,
+  copyFileSync,
+  rmSync,
+  chmodSync,
+} from "node:fs";
+import { join, resolve } from "node:path";
+import { randomBytes } from "node:crypto";
+import { chromium, expect } from "@playwright/test";
+import { smtpFixture } from "../tests/helpers/smtp";
+const exec = promisify(execFile);
+mkdirSync(".data", { recursive: true, mode: 0o700 });
+const dir = mkdtempSync(resolve(".data/server-validation-"));
+const project = `pt-https-test-${process.pid}`;
+const envFile = join(dir, "test.env"),
+  configFile = join(dir, "compose.json");
+const setup = randomBytes(32).toString("hex");
+const secret = randomBytes(32).toString("hex");
+const appPort = Number(process.env.SERVER_TEST_APP_PORT || 18444),
+  officePort = Number(process.env.SERVER_TEST_OFFICE_PORT || 18445);
+const base = `https://localhost:${appPort}`;
+let binary = "docker",
+  prefix = ["compose"];
+try {
+  await exec(binary, [...prefix, "version"]);
+} catch {
+  binary = "docker-compose";
+  prefix = [];
+}
+const dc = (...args: string[]) =>
+  exec(binary, [...prefix, "-p", project, "-f", configFile, ...args], {
+    timeout: 600000,
+    maxBuffer: 16 * 1024 * 1024,
+  });
+const smtpDir = join(dir, "smtp");
+mkdirSync(smtpDir);
+const fixture = smtpFixture(smtpDir);
+fixture.server.close();
+const fixtureDir = join(dir, "fixture");
+mkdirSync(fixtureDir, { mode: 0o755 });
+copyFileSync("tests/helpers/smtp.ts", join(fixtureDir, "smtp.ts"));
+writeFileSync(
+  join(fixtureDir, "start.ts"),
+  `import { createSMTPServer } from './smtp.ts'; import {writeFileSync} from 'node:fs'; const s=createSMTPServer('/mail/smtp.key','/mail/smtp.pem'); s.server.listen(2465,'0.0.0.0'); setInterval(()=>writeFileSync('/mail/messages.json',JSON.stringify(s.messages)),50);`,
+);
+const caddyFile = join(dir, "Caddyfile");
+writeFileSync(
+  caddyFile,
+  readFileSync("deploy/Caddyfile", "utf8").replace(
+    "email {$ACME_EMAIL}",
+    "local_certs",
+  ),
+);
+chmodSync(caddyFile, 0o644);
+writeFileSync(
+  envFile,
+  `COMPOSE_PROJECT_NAME=${project}\nAPP_DOMAIN=localhost:${appPort}\nOFFICE_DOMAIN=localhost:${officePort}\nACME_EMAIL=test@example.test\nEURO_OFFICE_JWT_SECRET=${secret}\nSETUP_TOKEN=${setup}\nSMTP_HOST=smtp\nSMTP_PORT=2465\nSMTP_TLS=implicit\nSMTP_FROM=test@example.test\n`,
+  { mode: 0o600 },
+);
+const rendered = JSON.parse(
+  (
+    await exec(binary, [
+      ...prefix,
+      "--env-file",
+      envFile,
+      "-f",
+      "compose.server.yaml",
+      "config",
+      "--format",
+      "json",
+    ])
+  ).stdout,
+);
+rendered.services.app.image = "peritumia-server-check:local";
+rendered.services.app.environment.NODE_EXTRA_CA_CERTS = "/smtp-ca.pem";
+rendered.services.app.volumes.push({
+  type: "bind",
+  source: join(smtpDir, "smtp.pem"),
+  target: "/smtp-ca.pem",
+  read_only: true,
+});
+rendered.services.proxy.ports = [appPort, officePort].map((p) => ({
+  target: p,
+  published: String(p),
+  host_ip: "127.0.0.1",
+  protocol: "tcp",
+}));
+rendered.services.proxy.volumes = rendered.services.proxy.volumes.filter(
+  (v: any) => v.target !== "/etc/caddy/Caddyfile",
+);
+rendered.services.proxy.volumes.push({
+  type: "bind",
+  source: caddyFile,
+  target: "/etc/caddy/Caddyfile",
+  read_only: true,
+});
+rendered.services.smtp = {
+  image: "peritumia-server-check:local",
+  user: "0:0",
+  command: ["node", "--import", "tsx", "/fixture/start.ts"],
+  volumes: [`${fixtureDir}:/fixture:ro`, `${smtpDir}:/mail`],
+  networks: ["default"],
+};
+writeFileSync(configFile, JSON.stringify(rendered), { mode: 0o600 });
+const messages = () => {
+  try {
+    return JSON.parse(readFileSync(join(smtpDir, "messages.json"), "utf8")) as {
+      to: string;
+      text: string;
+    }[];
+  } catch {
+    return [];
+  }
+};
+async function mailLink(index: number, kind: string) {
+  await expect
+    .poll(() => messages().length, { timeout: 15000 })
+    .toBeGreaterThan(index);
+  const token = messages()[index].text.match(
+    new RegExp(`#${kind}=([A-Za-z0-9_-]{43})`),
+  )?.[1];
+  expect(Boolean(token)).toBe(true);
+  return `${base}/app#${kind}=${token}`;
+}
+let success = false;
+let browser: Awaited<ReturnType<typeof chromium.launch>> | undefined;
+try {
+  console.log("Construction et démarrage du projet HTTPS isolé…");
+  await dc("build", "app");
+  await dc("up", "-d", "smtp");
+  await dc("up", "-d", "--wait", "--wait-timeout", "600", "app", "editor");
+  await dc(
+    "run",
+    "--rm",
+    "--no-deps",
+    "-T",
+    "app",
+    "node",
+    "--import",
+    "tsx",
+    "scripts/check-server.ts",
+  );
+  await dc("up", "-d", "proxy");
+  browser = await chromium.launch({
+    executablePath:
+      process.env.PLAYWRIGHT_CHROME ||
+      (process.platform === "darwin"
+        ? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+        : undefined),
+  });
+  const context = await browser.newContext({
+    ignoreHTTPSErrors: true,
+    baseURL: base,
+    viewport: { width: 1440, height: 1000 },
+  });
+  const page = await context.newPage();
+  for (let n = 0; n < 60; n++) {
+    try {
+      await page.goto(base + "/app");
+      break;
+    } catch {
+      await new Promise((r) => setTimeout(r, 500));
+    }
+  }
+  const headers = { "x-peritumia-client": "local" };
+  const password = "server-browser-test-password-123";
+  await page
+    .getByRole("button", { name: "Créer un compte", exact: true })
+    .click();
+  await page.getByLabel("Nom complet").fill("Admin fictif");
+  await page.getByLabel("Adresse e-mail").fill("admin@example.test");
+  await page.getByLabel("Mot de passe", { exact: true }).fill(password);
+  await page.getByLabel("Type de compte").selectOption("team");
+  await page.getByLabel("Nom du cabinet").fill("Cabinet HTTPS fictif");
+  await page.getByLabel("Code d’installation").fill(setup);
+  await page.getByRole("button", { name: "Créer mon compte" }).click();
+  await expect(page.getByRole("status")).toContainText("Compte créé");
+  await page.goto(await mailLink(0, "verify"));
+  await page
+    .getByRole("button", { name: "Confirmer mon adresse e-mail" })
+    .click();
+  await expect(page.getByRole("status")).toContainText("vérifiée");
+  await page.getByLabel("Adresse e-mail").fill("admin@example.test");
+  await page.getByLabel("Mot de passe", { exact: true }).fill(password);
+  await page.getByRole("button", { name: "Se connecter", exact: true }).click();
+  await page.getByRole("button", { name: "Reprendre plus tard" }).click();
+  expect(
+    (await context.cookies()).find((c) => c.name === "pt_auth")?.secure,
+  ).toBe(true);
+  await page.getByRole("button", { name: "Paramètres", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Compte & équipe", exact: true })
+    .click();
+  await page.getByLabel("E-mail du membre").fill("member@example.test");
+  await page
+    .getByRole("button", { name: "Envoyer l’invitation par e-mail" })
+    .click();
+  await expect(page.getByRole("status")).toContainText("Invitation confiée");
+  const guest = await browser.newContext({
+    ignoreHTTPSErrors: true,
+    baseURL: base,
+  });
+  const member = await guest.newPage();
+  await member.goto(await mailLink(1, "invitation"));
+  await member
+    .getByRole("button", { name: "Créer un compte", exact: true })
+    .click();
+  await member.getByLabel("Nom complet").fill("Membre fictif");
+  await member.getByLabel("Mot de passe", { exact: true }).fill(password);
+  await member.getByRole("button", { name: "Créer mon compte" }).click();
+  await member.getByRole("button", { name: "Reprendre plus tard" }).click();
+  console.log(
+    "Comptes vérifiés et invitation SMTP acceptée ; ouverture d’Euro-Office HTTPS…",
+  );
+  // Real Office behind the second TLS origin: cookies, iframe, sockets and callbacks.
+  const draft = await (
+    await context.request.post("/api/drafts", {
+      headers,
+      data: {
+        title: "Document HTTPS fictif",
+        matterId: "",
+        html: "<p>Texte via HTTPS.</p>",
+      },
+    })
+  ).json();
+  await page.reload();
+  await page
+    .getByRole("button", { name: "Mes documents", exact: true })
+    .click();
+  await page
+    .getByRole("button", { name: /DOCUMENT DE TRAVAIL Document HTTPS fictif/ })
+    .click();
+  await expect(
+    page.getByText("Euro-Office connecté", { exact: true }),
+  ).toBeVisible({ timeout: 90000 });
+  await page.frameLocator(".office-frame iframe").locator("#area_id").focus();
+  await page.keyboard.insertText("Ajout TLS. ");
+  await page.getByRole("button", { name: "Enregistrer", exact: true }).click();
+  await expect(
+    page.getByText("Document enregistré", { exact: true }),
+  ).toBeVisible({ timeout: 60000 });
+  expect(
+    (
+      await context.request.get(`/api/office/drafts/${draft.id}/versions`, {
+        headers,
+      })
+    ).ok(),
+  ).toBe(true);
+  console.log("Édition et sauvegarde HTTPS validées ; récupération mobile…");
+  const recoveryContext = await browser.newContext({
+    ignoreHTTPSErrors: true,
+    baseURL: base,
+    viewport: { width: 320, height: 740 },
+  });
+  const recovery = await recoveryContext.newPage();
+  await recovery.goto(base + "/app");
+  await recovery.getByRole("button", { name: "Mot de passe oublié ?" }).click();
+  await recovery.getByLabel("Adresse e-mail").fill("admin@example.test");
+  await recovery.getByRole("button", { name: "Envoyer le lien" }).click();
+  const resetLink = await mailLink(2, "reset");
+  await recovery.goto(resetLink);
+  expect(await recovery.evaluate(() => location.hash)).toBe("");
+  await recovery
+    .getByLabel("Nouveau mot de passe", { exact: true })
+    .fill(password + "-new");
+  await recovery
+    .getByLabel("Confirmer le mot de passe")
+    .fill(password + "-new");
+  mkdirSync("test-results/server-installation", { recursive: true });
+  await recovery.screenshot({
+    path: "test-results/server-installation/reset-mobile.png",
+  });
+  expect(
+    await recovery.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await recovery
+    .getByRole("button", { name: "Enregistrer le nouveau mot de passe" })
+    .click();
+  await expect(recovery.getByRole("status")).toContainText(
+    "anciennes sessions",
+  );
+  expect(
+    (await context.request.get("/api/auth/me", { headers })).status(),
+  ).toBe(401);
+  expect((await guest.request.get("/api/auth/me", { headers })).status()).toBe(
+    200,
+  );
+  await recovery.getByLabel("Adresse e-mail").fill("admin@example.test");
+  await recovery
+    .getByLabel("Mot de passe", { exact: true })
+    .fill(password + "-new");
+  await recovery
+    .getByRole("button", { name: "Se connecter", exact: true })
+    .click();
+  await expect(
+    recovery.getByRole("heading", { name: "Votre expertise, augmentée." }),
+  ).toBeVisible();
+  success = true;
+  console.log(
+    "HTTPS, cookie Secure, SMTP TLS, vérification, invitation, Euro-Office réel et récupération mobile : validés.",
+  );
+} catch (e) {
+  for (const [i, context] of (browser?.contexts() || []).entries()) {
+    for (const [j, page] of context.pages().entries()) {
+      await page
+        .screenshot({ path: join(dir, `failure-${i}-${j}.png`) })
+        .catch(() => {});
+    }
+  }
+  const officeLogs = await dc(
+    "exec",
+    "-T",
+    "editor",
+    "sh",
+    "-c",
+    "cat /var/log/euro-office/documentserver/docservice/out.log /var/log/euro-office/documentserver/converter/out.log",
+  ).catch(() => ({ stdout: "Office logs unavailable" }));
+  writeFileSync(join(dir, "private-office.log"), officeLogs.stdout, {
+    mode: 0o600,
+  });
+  const logs = await dc("logs", "--no-color").catch(() => ({
+    stdout: "Logs indisponibles",
+  }));
+  writeFileSync(join(dir, "private-debug.log"), logs.stdout, { mode: 0o600 });
+  console.error(`Validation échouée. Diagnostic privé : ${dir}`);
+  throw e;
+} finally {
+  await browser?.close();
+  await dc("down", "--volumes", "--remove-orphans");
+  if (success) rmSync(dir, { recursive: true, force: true });
+  // Keep private diagnostics outside Git on failure; no services remain.
+}

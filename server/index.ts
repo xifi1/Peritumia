@@ -4,7 +4,7 @@ import {
   selectWorkflowContext,
 } from "./workflows";
 import "dotenv/config";
-import { allowedHosts, allowedOrigins, bindHost } from "./runtime";
+import { allowedHosts, allowedOrigins, bindHost, serverMode } from "./runtime";
 import express from "express";
 import multer from "multer";
 import { z } from "zod";
@@ -38,9 +38,14 @@ import type {
 
 const app = express();
 app.disable("x-powered-by");
+// Only the bundled Caddy proxy can expose this port in server mode.
+if (serverMode) app.set("trust proxy", 1);
 app.use("/office-bridge", officeBridge);
 const port = Number(process.env.PORT || 3001);
 app.use((req, res, next) => {
+  if (serverMode && req.path === "/healthz") return next();
+  if (serverMode && !req.secure)
+    return void res.status(403).json({ error: "HTTPS requis." });
   if (!allowedHosts.has(req.headers.host || ""))
     return void res.status(403).json({ error: "Hôte non autorisé." });
   res.setHeader("X-Content-Type-Options", "nosniff");
@@ -86,7 +91,7 @@ app.get("/api/status", (_req, res) => {
     .prepare("SELECT kind,name FROM workspaces WHERE id=?")
     .get(access.workspaceId)!;
   res.json({
-    localOnly: true,
+    localOnly: !serverMode,
     openlegi: openlegiStatus(),
     credentialScope: workspace.kind === "team" ? "team" : "personal",
     canManageCredentials: access.role === "admin",

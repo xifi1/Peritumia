@@ -1,0 +1,89 @@
+name: ${COMPOSE_PROJECT_NAME:-peritumia-server}
+services:
+  app:
+    image: ${COMPOSE_PROJECT_NAME:-peritumia}-app:local
+    build: .
+    init: true
+    restart: unless-stopped
+    environment:
+      DEPLOYMENT_MODE: server
+      PUBLIC_APP_URL: "https://${APP_DOMAIN:?Configure APP_DOMAIN}"
+      EURO_OFFICE_URL: "https://${OFFICE_DOMAIN:?Configure OFFICE_DOMAIN}"
+      SETUP_TOKEN: "${SETUP_TOKEN:?Run ./scripts/peritumia-server.sh init}"
+      SMTP_HOST: "${SMTP_HOST:?Configure SMTP_HOST}"
+      SMTP_PORT: "${SMTP_PORT:-587}"
+      SMTP_TLS: "${SMTP_TLS:-starttls}"
+      SMTP_FROM: "${SMTP_FROM:?Configure SMTP_FROM}"
+      SMTP_USER: "${SMTP_USER:-}"
+      SMTP_PASSWORD: "${SMTP_PASSWORD:-}"
+      EURO_OFFICE_INTERNAL_URL: "http://editor"
+      EURO_OFFICE_CALLBACK_BASE: "http://app:3001"
+      EURO_OFFICE_JWT_SECRET: "${EURO_OFFICE_JWT_SECRET:?Run ./scripts/peritumia.sh init first}"
+    volumes:
+      - app-data:/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3001/healthz').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    logging:
+      options: { max-size: "10m", max-file: "3" }
+  editor:
+    image: ghcr.io/euro-office/documentserver@sha256:889e681923d2dcc8bdfb92fe128d10e185fcff880d302b6a0c0c7bf339499290
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      JWT_ENABLED: "true"
+      JWT_SECRET: "${EURO_OFFICE_JWT_SECRET:?Run ./scripts/peritumia.sh init first}"
+      ALLOW_PRIVATE_IP_ADDRESS: "true"
+      EXAMPLE_ENABLED: "false"
+    volumes:
+      - office-data:/var/lib/euro-office/documentserver
+      - office-private:/var/www/euro-office/Data
+      - office-logs:/var/log/euro-office/documentserver
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost/healthcheck"]
+      interval: 15s
+      timeout: 10s
+      retries: 30
+      start_period: 120s
+    logging:
+      options: { max-size: "10m", max-file: "3" }
+  proxy:
+    image: caddy:2.11.4-alpine@sha256:6aeddd44c3078b0f9a35206472a11420648a79c184603ef95957d0a20044cb2b
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+      editor:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      APP_DOMAIN: "${APP_DOMAIN:?Configure APP_DOMAIN}"
+      OFFICE_DOMAIN: "${OFFICE_DOMAIN:?Configure OFFICE_DOMAIN}"
+      ACME_EMAIL: "${ACME_EMAIL:?Configure ACME_EMAIL}"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - proxy-data:/data
+      - proxy-config:/config
+    logging:
+      options: { max-size: "10m", max-file: "3" }
+volumes:
+  proxy-data:
+  proxy-config:
+  app-data:
+  office-data:
+  office-private:
+  office-logs:

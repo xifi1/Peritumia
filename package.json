@@ -1,7 +1,7 @@
 {
   "name": "peritumia",
   "version": "0.1.0",
-  "description": "Espace de travail juridique assist\u00e9 par IA \u2014 pilote local",
+  "description": "Espace de travail juridique assisté par IA — pilote local",
   "main": "index.js",
   "scripts": {
     "dev": "concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite --host 127.0.0.1\"",
@@ -21,7 +21,8 @@
     "prebuild": "npm run licenses:notices",
     "prebuild:site": "npm run licenses:notices",
     "predev": "npm run licenses:notices",
-    "test:e2e:ci": "playwright test tests/e2e/accounts.spec.ts tests/e2e/assistant-layout.spec.ts tests/e2e/file-boundary.spec.ts tests/e2e/landing.spec.ts tests/e2e/onboarding.spec.ts tests/e2e/openlegi.spec.ts tests/e2e/qualification.spec.ts tests/e2e/workflows.spec.ts"
+    "test:e2e:ci": "playwright test tests/e2e/accounts.spec.ts tests/e2e/assistant-layout.spec.ts tests/e2e/file-boundary.spec.ts tests/e2e/landing.spec.ts tests/e2e/onboarding.spec.ts tests/e2e/openlegi.spec.ts tests/e2e/qualification.spec.ts tests/e2e/workflows.spec.ts",
+    "test:server": "tsx scripts/test-server.ts"
   },
   "keywords": [],
   "author": "",
@@ -41,6 +42,7 @@
     "jsonwebtoken": "^9.0.3",
     "mammoth": "^1.13.0",
     "multer": "^2.4.0",
+    "nodemailer": "^10.0.13",
     "pdfjs-dist": "^6.3.289",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
@@ -56,6 +58,7 @@
     "@types/jsonwebtoken": "^9.0.10",
     "@types/multer": "^2.3.0",
     "@types/node": "^26.6.3",
+    "@types/nodemailer": "^8.0.2",
     "@types/pdfkit": "^0.17.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",

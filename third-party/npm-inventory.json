@@ -1,5 +1,5 @@
 {
-  "lockSha256": "796b9752450b30e06d4ff522bd8e62b0440631ac79aca65cf30cfb20da516ca9",
+  "lockSha256": "1529c7d2dda3cfbb4f46ff1e34f539467fe7610f0c1f7decde0905daecd31d98",
   "packages": [
     {
       "path": "node_modules/@esbuild/aix-ppc64",
@@ -780,6 +780,16 @@
       "dev": false,
       "optional": false,
       "integrity": "sha512-dsqMQQoeTLqu9wynDD00q573mNzso3IdQOAfHRJqLCcmCFPoGo9A1bDpUcv/9tnKpErQWv9uKeGfl37EIS02Yg=="
+    },
+    {
+      "path": "node_modules/@types/nodemailer",
+      "name": "@types/nodemailer",
+      "version": "8.0.2",
+      "declaredLicense": "MIT",
+      "reviewedLicense": "MIT",
+      "dev": true,
+      "optional": false,
+      "integrity": "sha512-c7M5ox8p0nEOfbJ2E9Qcmt8/QCu/VzsiAhzBiZbvky2PhKZDHpKB3sQHBM5MEZNkCfBOaS6S9//AGPRTNB7IaA=="
     },
     {
       "path": "node_modules/@types/pdfkit",
@@ -3150,6 +3160,16 @@
       "dev": false,
       "optional": false,
       "integrity": "sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A=="
+    },
+    {
+      "path": "node_modules/nodemailer",
+      "name": "nodemailer",
+      "version": "10.0.13",
+      "declaredLicense": "MIT-0",
+      "reviewedLicense": "MIT-0",
+      "dev": false,
+      "optional": false,
+      "integrity": "sha512-SzG86OlvcW/NNhUFC6uROMwRTL4n7MswfQqC/T8mhkmnY1YVa23zUEMYi4ijSeXSl9GLz9ZeTJDUatEDuY5FeQ=="
     },
     {
       "path": "node_modules/object-assign",

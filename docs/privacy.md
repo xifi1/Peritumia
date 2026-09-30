@@ -1,6 +1,6 @@
 # Données et confidentialité
 
-Revue du 1er octobre 2026. Ce document décrit le comportement du pilote ; chaque exploitant doit définir les finalités, accès, durées et contrats adaptés à son installation. La notice du site public ne remplace pas celle d’un cabinet.
+Revue du 1er octobre 2026, complétée pour le mode serveur de cabinet. Ce document décrit le comportement du pilote ; chaque exploitant doit définir les finalités, accès, durées et contrats adaptés à son installation. La notice du site public ne remplace pas celle d’un cabinet.
 
 ## Site public
 
@@ -19,8 +19,8 @@ Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la
 | Comptes, rôles, dossiers, pièces extraites, conversations enregistrées, documents et versions | SQLite dans le volume de l’exploitant ; autorisations côté serveur | Pas de purge automatique selon une durée. Suppression par l’exploitant ; copies de sauvegarde et caches à traiter séparément. |
 | Mots de passe | Serveur local, hachage scrypt avec sel | Jusqu’à modification ou suppression du compte ; jamais stockés en clair par l’application. |
 | Clés IA et connexion MCP Openlegi | Chiffrement AES-GCM par espace ; utilisation côté serveur | Jusqu’au remplacement ou retrait. La clé maîtresse est sur l’hôte : la sauvegarder avec la base et protéger les deux. |
-| Session de connexion | Cookie `pt_auth`, HttpOnly, SameSite Strict ; état en mémoire serveur | 4 h d’inactivité, renouvelées lors de l’activité ; invalidation à la déconnexion et au redémarrage. HTTPS nécessaire à distance. |
-| Invitations | Lien à transmettre manuellement au destinataire | Validité de 7 jours, usage unique et révocation possible. Ne pas publier le lien. |
+| Session de connexion | Cookie `pt_auth`, HttpOnly, SameSite Strict, Secure en mode serveur ; état en mémoire serveur | 4 h d’inactivité, renouvelées lors de l’activité ; invalidation à la déconnexion et au redémarrage. HTTPS nécessaire à distance. |
+| Invitations | Lien envoyé par SMTP en mode serveur, à transmettre manuellement en mode local sans SMTP | Validité de 7 jours, usage unique et révocation possible. Ne pas publier le lien. |
 | Édition Word | Navigateur, serveur Peritumia et serveur Euro-Office configuré | Document complet transmis à l’éditeur ; capacités et JWT valides 4 h, renouvelables. Les caches bureautiques ont une gestion distincte des documents SQLite. |
 | Requêtes IA | Fournisseur choisi : OpenAI, Anthropic ou Mistral | Question, historique utile, extraits et résultats d’outils selon la demande. Conservation régie par le fournisseur et le contrat de l’espace. `store: false` chez OpenAI ne garantit pas une rétention nulle de tous ses traitements. |
 | Recherche juridique | Serveur MCP configuré par l’espace | Arguments d’outils pouvant inclure des faits ou noms issus de la question ; pas uniquement des références législatives. Conservation dépendant de ce service. |
@@ -32,6 +32,14 @@ Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la
 Les documents et textes SQLite ne sont pas chiffrés au repos par Peritumia. Le chiffrement des accès API ne protège pas les dossiers contre un accès complet à l’hôte. Une suppression dans l’interface ne garantit pas l’effacement des sauvegardes, journaux SQLite, caches Euro-Office ou copies des fournisseurs.
 
 Le mode temporaire évite la sauvegarde de la conversation et des nouveaux imports dans Peritumia ; il ne supprime ni les documents déjà enregistrés, ni les copies détenues par un fournisseur ou l’éditeur. Enregistrer un document issu de cette session est une action persistante.
+
+## E-mails du serveur de cabinet
+
+L’exploitant configure son SMTP. Ce prestataire reçoit l’adresse du destinataire, l’objet, le nom du cabinet pour une invitation et un lien personnel ; aucun dossier, pièce ou contenu juridique n’est inclus. La conservation chez le prestataire dépend de son contrat, distinct de la conservation d’un an des e-mails reçus par l’éditeur du site public.
+
+Les empreintes des liens de récupération expirent après 30 minutes, celles de vérification après 24 heures ; une tâche les purge à expiration. Les invitations restent valables 7 jours. L’horodatage de vérification d’adresse est conservé avec le compte. Les compteurs de limitation sont indexés par empreintes d’adresse/IP et expirent après 15 minutes ; leur purge est périodique. Ces empreintes ne doivent pas être considérées comme anonymes. Les sauvegardes peuvent contenir des copies antérieures de ces lignes, ainsi que les identifiants SMTP dans le fichier d’environnement.
+
+Les e-mails de récupération/vérification sont préparés en mémoire et ne sont pas archivés par l’application. Une panne SMTP ou un redémarrage peut nécessiter une nouvelle demande. Le SMTP exige TLS avec certificat vérifié. Les liens ne sont consommés que sur confirmation explicite, pas par la simple consultation d’un e-mail.
 
 ## Avant une exploitation avec des données réelles
 

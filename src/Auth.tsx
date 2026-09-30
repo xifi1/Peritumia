@@ -1,10 +1,31 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import App from "./App";
+import AccountRecovery, { type RecoveryAction } from "./AccountRecovery";
 import { api } from "./api";
 import type { Identity } from "./types";
 import "./accounts.css";
 
+function readAccountLink() {
+  const fragment = new URLSearchParams(location.hash.slice(1));
+  const query = new URLSearchParams(location.search);
+  return {
+    invitation: fragment.get("invitation") || query.get("invitation") || "",
+    reset: fragment.get("reset") || "",
+    verify: fragment.get("verify") || "",
+  };
+}
 export default function Auth() {
+  const [linkData, setLinkData] = useState(readAccountLink);
+  const [recovery, setRecovery] = useState<RecoveryAction | "">(() =>
+    linkData.reset ? "reset" : linkData.verify ? "verify" : "",
+  );
+  const [notice, setNotice] = useState("");
+  const [serverMode, setServerMode] = useState(false);
+  const [mailEnabled, setMailEnabled] = useState(false);
+  useEffect(() => {
+    if (linkData.invitation || linkData.reset || linkData.verify)
+      history.replaceState(null, "", "/app");
+  }, [linkData]);
   const [identity, updateIdentity] = useState<Identity>();
   const revision = useRef(0);
   function setIdentity(value: Identity | undefined) {
@@ -17,14 +38,30 @@ export default function Auth() {
   const [kind, setKind] = useState("individual");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const [token, setToken] = useState(
-    () => new URLSearchParams(location.search).get("invitation") || "",
-  );
+  const [token, setToken] = useState(() => linkData.invitation);
   const [invite, setInvite] = useState<{
     workspaceName: string;
     email: string;
     role: string;
   }>();
+  useEffect(() => {
+    const followLink = () => {
+      const next = readAccountLink();
+      if (!next.invitation && !next.reset && !next.verify) return;
+      setLinkData(next);
+      setToken(next.invitation);
+      setInvite(undefined);
+      setRecovery(next.reset ? "reset" : next.verify ? "verify" : "");
+      setError("");
+      setNotice("");
+    };
+    window.addEventListener("hashchange", followLink);
+    window.addEventListener("popstate", followLink);
+    return () => {
+      window.removeEventListener("hashchange", followLink);
+      window.removeEventListener("popstate", followLink);
+    };
+  }, []);
   useEffect(() => {
     let alive = true;
     const refresh = async () => {
@@ -36,6 +73,8 @@ export default function Auth() {
         if (alive && revision.current === version && e.status === 401) {
           updateIdentity(undefined);
           setFirstAccount(!!e.firstAccount);
+          setServerMode(!!e.serverMode);
+          setMailEnabled(!!e.mailEnabled);
         } else if (alive && revision.current === version) setError(e.message);
       } finally {
         if (alive) setLoading(false);
@@ -57,7 +96,7 @@ export default function Auth() {
   useEffect(() => {
     let alive = true;
     if (token)
-      api(`/auth/invitation/${encodeURIComponent(token)}`)
+      api("/auth/invitation", { token })
         .then((value) => {
           if (alive) setInvite(value);
         })
@@ -80,11 +119,16 @@ export default function Auth() {
     setError("");
     const form = Object.fromEntries(new FormData(event.currentTarget));
     try {
-      const next = await api<Identity>(
+      const next = await api<Identity & { verificationRequired?: boolean }>(
         register ? "/auth/register" : "/auth/login",
         { ...form, kind, ...(register && token ? { invitation: token } : {}) },
       );
-      setIdentity(next);
+      if (next.verificationRequired) {
+        setFirstAccount(false);
+        setNotice(
+          "Compte créé. Consultez votre messagerie pour vérifier votre adresse avant de vous connecter. Vous pouvez demander un nouveau lien ci-dessous.",
+        );
+      } else setIdentity(next);
       if (register && token) consumed();
       setRegister(false);
     } catch (e: any) {
@@ -96,6 +140,7 @@ export default function Auth() {
   async function logout() {
     revision.current++;
     await api("/auth/logout", {});
+    window.dispatchEvent(new Event("peritumia-auth-expired"));
     setIdentity(undefined);
     setRegister(false);
     setError("");
@@ -105,6 +150,21 @@ export default function Auth() {
       <div className="auth-screen" role="status">
         Ouverture de votre espace…
       </div>
+    );
+  if (recovery)
+    return (
+      <AccountRecovery
+        key={`${recovery}:${linkData.reset}:${linkData.verify}`}
+        action={recovery}
+        token={recovery === "reset" ? linkData.reset : linkData.verify}
+        onBack={(message) => {
+          setRecovery("");
+          setRegister(false);
+          setError("");
+          setNotice(message || "");
+          if (message) setIdentity(undefined);
+        }}
+      />
     );
   if (identity && !token)
     return (
@@ -135,6 +195,7 @@ export default function Auth() {
             {invite.email}.
           </p>
         )}
+        {notice && <p role="status">{notice}</p>}
         {error && (
           <p className="account-error" role="alert">
             {error}
@@ -234,6 +295,21 @@ export default function Auth() {
                   )}
                 </>
               )}
+              {register && firstAccount && serverMode && (
+                <label>
+                  Code d’installation
+                  <input
+                    name="setupToken"
+                    type="password"
+                    required
+                    autoComplete="off"
+                    maxLength={256}
+                  />
+                  <span className="field-help">
+                    Fourni par l’administrateur qui a installé le serveur.
+                  </span>
+                </label>
+              )}
               {register && firstAccount && (
                 <p className="field-help">
                   Premier compte : les données existantes du pilote seront
@@ -248,20 +324,43 @@ export default function Auth() {
                     : "Se connecter"}
               </button>
             </form>
-            <button
-              className="text-button"
-              onClick={() => {
-                setRegister(!register);
-                setError("");
-              }}
-            >
-              {register ? "J’ai déjà un compte" : "Créer un compte"}
-            </button>
+            {(!serverMode || firstAccount || token || register) && (
+              <button
+                className="text-button"
+                onClick={() => {
+                  setRegister(!register);
+                  setError("");
+                }}
+              >
+                {register ? "J’ai déjà un compte" : "Créer un compte"}
+              </button>
+            )}
+            {!register && serverMode && !firstAccount && !token && (
+              <p className="field-help">
+                Pour créer un compte, demandez une invitation à votre cabinet.
+              </p>
+            )}
+            {!register && mailEnabled && (
+              <>
+                <button
+                  className="text-button"
+                  onClick={() => setRecovery("forgot")}
+                >
+                  Mot de passe oublié ?
+                </button>
+                <button
+                  className="text-button"
+                  onClick={() => setRecovery("verification")}
+                >
+                  Renvoyer le lien de vérification
+                </button>
+              </>
+            )}
           </>
         )}
         <p className="field-help">
-          Installation locale de test · Vos identifiants de connexion sont
-          propres à cette installation.
+          Vos identifiants de connexion sont propres à cette installation
+          Peritumia.
         </p>
       </section>
     </main>

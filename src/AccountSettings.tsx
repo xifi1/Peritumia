@@ -20,6 +20,7 @@ export default function AccountSettings({
   const [data, setData] = useState<{
     members: Member[];
     invitations: Invitation[];
+    mailEnabled?: boolean;
   }>({ members: [], invitations: [] });
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
@@ -178,8 +179,14 @@ export default function AccountSettings({
                   void act(async () => {
                     const i = await api("/account/invitations", b);
                     setLink(
-                      `${location.origin}/app?invitation=${encodeURIComponent(i.token)}`,
+                      i.sent
+                        ? ""
+                        : `${location.origin}/app#invitation=${encodeURIComponent(i.token)}`,
                     );
+                    if (i.sent)
+                      setNotice(
+                        "Invitation confiée au serveur de messagerie. Demandez au membre de consulter sa boîte et les courriers indésirables.",
+                      );
                     await refresh();
                   });
                 }}
@@ -202,7 +209,9 @@ export default function AccountSettings({
                     </label>
                   </div>
                   <button className="primary">
-                    Créer le lien d’invitation
+                    {data.mailEnabled
+                      ? "Envoyer l’invitation par e-mail"
+                      : "Créer le lien d’invitation"}
                   </button>
                 </fieldset>
               </form>

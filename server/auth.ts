@@ -8,6 +8,8 @@ import {
 } from "node:crypto";
 import { z } from "zod";
 import { db } from "./store";
+import { serverMode } from "./runtime";
+import { mailEnabled, sendAccountMail } from "./mail";
 import {
   currentAccess,
   requireAdmin,
@@ -41,6 +43,14 @@ db.exec(`CREATE TABLE IF NOT EXISTS onboarding(
   status TEXT NOT NULL DEFAULT 'active',
   PRIMARY KEY(user_id,workspace_id)
 );`);
+if (
+  !(db.prepare("PRAGMA table_info(users)").all() as { name: string }[]).some(
+    (c) => c.name === "email_verified_at",
+  )
+)
+  db.exec("ALTER TABLE users ADD COLUMN email_verified_at INTEGER");
+db.exec(`CREATE TABLE IF NOT EXISTS account_tokens(token_hash TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),purpose TEXT NOT NULL,expires INTEGER NOT NULL,password_version TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS auth_limits(id TEXT PRIMARY KEY,count INTEGER NOT NULL,until INTEGER NOT NULL);`);
 type LoginSession = { userId: string; workspaceId: string; seen: number };
 const sessions = new Map<string, LoginSession>();
 const attempts = new Map<string, { count: number; until: number }>();
@@ -86,6 +96,7 @@ function setCookie(res: express.Response, token: string) {
   res.removeHeader("Set-Cookie");
   res.cookie("pt_auth", token, {
     httpOnly: true,
+    secure: serverMode,
     sameSite: "strict",
     path: "/api",
     maxAge: TTL,
@@ -159,9 +170,148 @@ function joinInvite(token: string, userId: string, address: string) {
     "INSERT INTO memberships VALUES(?,?,?) ON CONFLICT DO NOTHING",
   ).run(userId, i.workspace_id, i.role);
   db.prepare("DELETE FROM invitations WHERE id=?").run(i.id);
+  db.prepare("UPDATE users SET email_verified_at=? WHERE id=?").run(
+    Date.now(),
+    userId,
+  );
   return String(i.workspace_id);
 }
+function limited(key: string, max: number, duration = 15 * 60000) {
+  const id = hash(key),
+    now = Date.now();
+  const value = db
+    .prepare("SELECT count,until FROM auth_limits WHERE id=?")
+    .get(id);
+  if (value && Number(value.until) > now && Number(value.count) >= max)
+    return true;
+  db.prepare(
+    "INSERT INTO auth_limits VALUES(?,?,?) ON CONFLICT(id) DO UPDATE SET count=excluded.count,until=excluded.until",
+  ).run(
+    id,
+    value && Number(value.until) > now ? Number(value.count) + 1 : 1,
+    value && Number(value.until) > now ? value.until : now + duration,
+  );
+  return false;
+}
+function revokeSessions(userId: string) {
+  for (const [id, session] of sessions)
+    if (session.userId === userId) sessions.delete(id);
+}
+function sendToken(user: any, purpose: "reset" | "verify") {
+  const token = randomBytes(32).toString("base64url");
+  db.prepare("DELETE FROM account_tokens WHERE user_id=? AND purpose=?").run(
+    user.id,
+    purpose,
+  );
+  db.prepare("INSERT INTO account_tokens VALUES(?,?,?,?,?)").run(
+    hash(token),
+    user.id,
+    purpose,
+    Date.now() + (purpose === "reset" ? 30 * 60000 : 24 * 3600000),
+    hash(String(user.password)),
+  );
+  // Reply before SMTP completes, identically for known and unknown addresses.
+  void sendAccountMail(String(user.email), purpose, token).catch(() => {
+    db.prepare("DELETE FROM account_tokens WHERE token_hash=?").run(
+      hash(token),
+    );
+    console.warn(
+      "Peritumia : échec d’un envoi de récupération/vérification. Vérifiez SMTP.",
+    );
+  });
+}
+const tokenSchema = z.string().regex(/^[A-Za-z0-9_-]{43}$/);
+function recoveryToken(token: string, purpose: string) {
+  const row = db
+    .prepare(
+      "SELECT t.*,u.password FROM account_tokens t JOIN users u ON u.id=t.user_id WHERE t.token_hash=? AND t.purpose=? AND t.expires>?",
+    )
+    .get(hash(token), purpose, Date.now());
+  if (!row || row.password_version !== hash(String(row.password)))
+    throw error(
+      "Lien expiré, déjà utilisé ou invalide. Demandez un nouveau lien.",
+      400,
+    );
+  return row;
+}
 export const authApi = express.Router();
+authApi.use((req, _res, next) => {
+  if (serverMode && req.method === "POST" && limited(`auth-ip:${req.ip}`, 60))
+    throw error("Trop de tentatives. Réessayez dans quinze minutes.", 429);
+  next();
+});
+for (const purpose of ["reset", "verify"] as const) {
+  authApi.post(`/${purpose}/request`, (req, res) => {
+    if (!mailEnabled)
+      throw error(
+        "La récupération par e-mail n’est pas configurée. Contactez l’administrateur de cette installation.",
+        503,
+      );
+    const address = email.parse(req.body.email);
+    const ipLimited = limited(`mail-ip:${req.ip}`, 10);
+    const addressLimited = limited(`mail-address:${address}`, 3);
+    if (!ipLimited && !addressLimited) {
+      const user = db.prepare("SELECT * FROM users WHERE email=?").get(address);
+      if (user && (purpose === "reset" || !user.email_verified_at))
+        sendToken(user, purpose);
+    }
+    res.json({
+      ok: true,
+      message:
+        "Si un compte correspond à cette adresse, un lien vous sera envoyé. Consultez aussi les courriers indésirables.",
+    });
+  });
+}
+authApi.post("/reset/confirm", async (req, res) => {
+  const b = z.object({ token: tokenSchema, password }).parse(req.body);
+  if (limited(`token-ip:${req.ip}`, 10))
+    throw error("Trop de tentatives. Réessayez plus tard.", 429);
+  recoveryToken(b.token, "reset");
+  const digest = await passwordHash(b.password);
+  db.exec("BEGIN IMMEDIATE");
+  let userId: string;
+  try {
+    const row = recoveryToken(b.token, "reset"); // Recheck after scrypt; concurrent use must fail.
+    userId = String(row.user_id);
+    db.prepare(
+      "UPDATE users SET password=?,email_verified_at=? WHERE id=?",
+    ).run(digest, Date.now(), userId);
+    db.prepare("DELETE FROM account_tokens WHERE user_id=?").run(userId);
+    db.exec("COMMIT");
+  } catch (e) {
+    db.exec("ROLLBACK");
+    throw e;
+  }
+  revokeSessions(userId);
+  res.clearCookie("pt_auth", {
+    path: "/api",
+    httpOnly: true,
+    sameSite: "strict",
+    secure: serverMode,
+  });
+  res.json({ ok: true });
+});
+authApi.post("/verify/confirm", (req, res) => {
+  if (limited(`token-ip:${req.ip}`, 10))
+    throw error("Trop de tentatives. Réessayez plus tard.", 429);
+  const token = tokenSchema.parse(req.body.token);
+  const row = recoveryToken(token, "verify");
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    db.prepare("UPDATE users SET email_verified_at=? WHERE id=?").run(
+      Date.now(),
+      row.user_id,
+    );
+    db.prepare(
+      "DELETE FROM account_tokens WHERE user_id=? AND purpose='verify'",
+    ).run(row.user_id);
+    db.exec("COMMIT");
+  } catch (e) {
+    db.exec("ROLLBACK");
+    throw e;
+  }
+  res.json({ ok: true });
+});
 authApi.get("/me", (req, res) => {
   const id = sessionId(req),
     access = accessFor(id);
@@ -169,6 +319,8 @@ authApi.get("/me", (req, res) => {
     return void res.status(401).json({
       error: "Connectez-vous pour ouvrir votre espace.",
       firstAccount: !db.prepare("SELECT 1 FROM users LIMIT 1").get(),
+      serverMode,
+      mailEnabled,
     });
   sessions.get(id)!.seen = Date.now();
   const token = req.headers.cookie!.match(/(?:^|; )pt_auth=([\w-]+)/)![1];
@@ -184,9 +336,30 @@ authApi.post("/register", async (req, res) => {
       kind: z.enum(["individual", "team"]).default("individual"),
       workspaceName: z.string().trim().max(120).default(""),
       invitation: z.string().max(100).optional(),
+      setupToken: z.string().max(256).optional(),
     })
     .parse(req.body);
   rateLimit(req, "registration");
+  function checkRegistration() {
+    if (!serverMode) return;
+    const first = !db.prepare("SELECT 1 FROM users LIMIT 1").get();
+    if (first) {
+      if (
+        !timingSafeEqual(
+          Buffer.from(hash(b.setupToken || "")),
+          Buffer.from(hash(process.env.SETUP_TOKEN!)),
+        )
+      )
+        throw error("Code d’installation incorrect.", 403);
+    } else if (!b.invitation)
+      throw error(
+        "Une invitation du cabinet est nécessaire pour créer un compte.",
+        403,
+      );
+    if (b.invitation && invitation(b.invitation).email !== b.email)
+      throw error("Invitation invalide pour cette adresse.", 403);
+  }
+  checkRegistration();
   if (b.kind === "team" && !b.workspaceName)
     throw error("Indiquez le nom du cabinet.");
   if (db.prepare("SELECT 1 FROM users WHERE email=?").get(b.email))
@@ -197,8 +370,9 @@ authApi.post("/register", async (req, res) => {
   db.exec("BEGIN IMMEDIATE");
   let workspaceId: string = personal;
   try {
+    checkRegistration();
     const first = !db.prepare("SELECT 1 FROM users LIMIT 1").get();
-    db.prepare("INSERT INTO users VALUES(?,?,?,?)").run(
+    db.prepare("INSERT INTO users(id,email,name,password) VALUES(?,?,?,?)").run(
       id,
       b.email,
       b.name,
@@ -238,6 +412,10 @@ authApi.post("/register", async (req, res) => {
     throw e;
   }
   sessions.delete(sessionId(req));
+  if (serverMode && !b.invitation) {
+    sendToken(db.prepare("SELECT * FROM users WHERE id=?").get(id), "verify");
+    return void res.status(201).json({ verificationRequired: true });
+  }
   res.status(201).json(identity(login(res, id, workspaceId)));
 });
 authApi.post("/login", async (req, res) => {
@@ -253,6 +431,12 @@ authApi.post("/login", async (req, res) => {
       ?.password !== user!.password
   )
     throw error("Adresse e-mail ou mot de passe incorrect.", 401);
+  if (serverMode && !user!.email_verified_at)
+    return void res.status(403).json({
+      error:
+        "Vérifiez votre adresse e-mail avant de vous connecter. Vous pouvez demander un nouveau lien de vérification.",
+      code: "EMAIL_UNVERIFIED",
+    });
   attempts.delete(limit);
   const workspace = db
     .prepare(
@@ -264,10 +448,21 @@ authApi.post("/login", async (req, res) => {
 });
 authApi.post("/logout", (req, res) => {
   sessions.delete(sessionId(req));
-  res.clearCookie("pt_auth", { path: "/api" });
+  res.clearCookie("pt_auth", {
+    path: "/api",
+    httpOnly: true,
+    sameSite: "strict",
+    secure: serverMode,
+  });
   res.json({ ok: true });
 });
+authApi.post("/invitation", (req, res) => {
+  const i = invitation(tokenSchema.parse(req.body.token));
+  res.json({ workspaceName: i.name, email: i.email, role: i.role });
+});
 authApi.get("/invitation/:token", (req, res) => {
+  if (serverMode)
+    return void res.status(404).json({ error: "Route introuvable." });
   const i = invitation(z.string().max(100).parse(req.params.token));
   res.json({ workspaceName: i.name, email: i.email, role: i.role });
 });
@@ -381,9 +576,9 @@ accountApi.get("/members", (_req, res) => {
           )
           .all(a.workspaceId, Date.now())
       : [];
-  res.json({ members, invitations: invites });
+  res.json({ members, invitations: invites, mailEnabled });
 });
-accountApi.post("/invitations", (req, res) => {
+accountApi.post("/invitations", async (req, res) => {
   const a = requireAdmin(),
     b = z.object({ email, role: roleSchema }).parse(req.body);
   if (
@@ -399,6 +594,12 @@ accountApi.post("/invitations", (req, res) => {
       .get(a.workspaceId, b.email)
   )
     throw error("Cette personne est déjà membre.");
+  if (
+    mailEnabled &&
+    (limited(`invitation-user:${a.userId}`, 20) ||
+      limited(`invitation:${a.workspaceId}`, 20))
+  )
+    throw error("Trop d’invitations. Réessayez dans quinze minutes.", 429);
   const token = randomBytes(32).toString("base64url"),
     id = randomUUID(),
     expires = Date.now() + 7 * 86400000;
@@ -414,7 +615,25 @@ accountApi.post("/invitations", (req, res) => {
     hash(token),
     expires,
   );
-  res.status(201).json({ id, token, expires });
+  if (mailEnabled) {
+    try {
+      const workspace = db
+        .prepare("SELECT name FROM workspaces WHERE id=?")
+        .get(a.workspaceId)!;
+      await sendAccountMail(
+        b.email,
+        "invitation",
+        token,
+        String(workspace.name),
+      );
+      currentAccess();
+    } catch (e) {
+      db.prepare("DELETE FROM invitations WHERE id=?").run(id);
+      throw e;
+    }
+    return void res.status(201).json({ id, expires, sent: true });
+  }
+  res.status(201).json({ id, token, expires, sent: false });
 });
 accountApi.delete("/invitations/:id", (req, res) => {
   const a = requireAdmin();
@@ -488,12 +707,19 @@ accountApi.post("/password", async (req, res) => {
     throw error("Mot de passe actuel incorrect.");
   const next = await passwordHash(b.password);
   currentAccess();
-  db.prepare("UPDATE users SET password=? WHERE id=?").run(next, a.userId);
+  const updated = db
+    .prepare("UPDATE users SET password=? WHERE id=? AND password=?")
+    .run(next, a.userId, user.password);
+  if (!updated.changes)
+    throw error("Le mot de passe a changé. Reconnectez-vous.", 409);
+  db.prepare("DELETE FROM account_tokens WHERE user_id=?").run(a.userId);
   for (const [id, s] of sessions)
     if (s.userId === a.userId) sessions.delete(id);
   res.json(identity(login(res, a.userId, a.workspaceId)));
 });
 setInterval(() => {
+  db.prepare("DELETE FROM account_tokens WHERE expires<=?").run(Date.now());
+  db.prepare("DELETE FROM auth_limits WHERE until<=?").run(Date.now());
   for (const [id, s] of sessions)
     if (Date.now() - s.seen >= TTL) sessions.delete(id);
   for (const [id, v] of attempts) if (v.until < Date.now()) attempts.delete(id);
