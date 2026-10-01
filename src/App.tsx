@@ -1038,6 +1038,17 @@ export default function App({
             <GearSix size={19} />
             <span className="nav-text">Paramètres</span>
           </button>
+          <a
+            href="/licence"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="settings-link"
+            aria-label="Licence et sources (nouvel onglet)"
+            title="Licence et sources (nouvel onglet)"
+          >
+            <Scales size={19} aria-hidden="true" />
+            <span className="nav-text">Licence et sources</span>
+          </a>
           <button
             className="profile account-profile"
             aria-label="Mon compte"

@@ -58,7 +58,7 @@ Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La
 
 ## 5. Préparation de la diffusion open source
 
-- [x] Licence ISC confirmée pour le code original ; fichier `LICENSE` ajouté (Mert Ozgur, 2026).
+- [x] Licence AGPL-3.0-only confirmée pour le code original ; fichier `LICENSE` ajouté (Mert Ozgur, 2026).
 - [x] Revue des licences npm et Euro-Office, inventaire, notices et provenance des sources (`docs/legal/open-source-review.md`).
 - [ ] Compléter les notices des composants natifs et les obligations de sources avant distribution officielle d’images précompilées.
 - [x] Installation locale Docker Compose, configuration initiale, mises à jour, sauvegarde et restauration documentées dans `docs/installation.md`.

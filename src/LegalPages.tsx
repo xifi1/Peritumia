@@ -211,12 +211,24 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
     content: (
       <>
         <section>
-          <h2>Une licence permissive : ISC</h2>
+          <h2>GNU AGPL version 3 uniquement</h2>
           <p>
-            Le code original de Peritumia est proposé sous licence ISC,
-            copyright © 2026 Mert Ozgur. Vous pouvez l’utiliser, le copier, le
-            modifier et le distribuer, y compris à des fins commerciales, en
-            conservant la mention de copyright et le texte de permission.
+            Le code original de Peritumia est proposé sous licence
+            AGPL-3.0-only. Copyright © 2026 Mert Ozgur. Vous pouvez l’utiliser,
+            le modifier et le redistribuer, y compris à des fins commerciales,
+            sous les conditions de cette licence.
+          </p>
+          <p>
+            Lors d’une redistribution, les obligations de conservation des
+            notices, de licence et de fourniture des sources s’appliquent selon
+            la forme distribuée. Une version modifiée utilisée par réseau doit
+            proposer à ses utilisateurs un accès gratuit à ses sources
+            correspondantes, conformément à l’article 13.
+          </p>
+          <p>
+            La licence porte sur le logiciel. Elle n’impose pas la publication
+            des dossiers clients, des clés d’accès ou des documents juridiques
+            simplement créés ou traités avec Peritumia.
           </p>
           <p>
             Le logiciel est fourni en l’état, selon les exclusions de garantie
@@ -224,7 +236,10 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
             autorisées par le droit applicable. Le texte ci-dessous est celui du
             fichier LICENSE du dépôt.
           </p>
-          <pre className="lp-license-text">{licenseText}</pre>
+          <details className="lp-license-disclosure">
+            <summary>Lire le texte intégral de l’AGPLv3</summary>
+            <pre className="lp-license-text">{licenseText}</pre>
+          </details>
         </section>
         <section>
           <h2>Dépendances et composants tiers</h2>
@@ -237,8 +252,9 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
           <p>
             Le script d’intégration bureautique est fourni sous forme source,
             avec sa notice AGPL et ses mentions additionnelles. Ces composants
-            ne sont pas couverts uniquement par ISC. L’inventaire npm et les
-            réserves de redistribution sont documentés dans le dépôt.
+            conservent leurs propres mentions ; le choix de licence de Peritumia
+            ne les remplace pas. L’inventaire npm et les réserves de
+            redistribution sont documentés dans le dépôt.
           </p>
           <p>
             <a href="/third-party-notices.txt">
@@ -264,6 +280,13 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
             </a>{" "}
             est actuellement privé. Son accès nécessite une autorisation en
             attendant sa publication.
+          </p>
+          <p>
+            Pour distribuer ou exploiter une version modifiée, fournissez aux
+            utilisateurs concernés les sources correspondant exactement à cette
+            version, avec les éléments requis pour la construire et l’installer.
+            Un lien vers un dépôt auquel ils n’ont pas accès ne constitue pas
+            une mise à disposition des sources.
           </p>
         </section>
       </>
@@ -300,7 +323,12 @@ export default function LegalPages({
       <main className="lp-legal-main" id="contenu">
         <p className="lp-eyebrow">Informations sur le projet</p>
         <h1>{page.title}</h1>
-        <p className="lp-legal-date">Mise à jour : 30 septembre 2026</p>
+        <p className="lp-legal-date">
+          Mise à jour :{" "}
+          {page.title === "Licence open source"
+            ? "1er octobre 2026"
+            : "30 septembre 2026"}
+        </p>
         {page.title === "Confidentialité" && (
           <p className="lp-legal-notice">
             Notice en cours de finalisation : les durées de conservation et le

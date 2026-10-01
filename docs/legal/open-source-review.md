@@ -2,6 +2,8 @@
 
 Date : **1er octobre 2026**. Périmètre : dépôt au commit `990e941` et modifications de préparation présentes dans l’arbre de travail. Le dépôt est toujours privé ; cette revue ne le publie pas et ne vaut pas certification juridique ou audit de sécurité exhaustif.
 
+**Addendum du 1er octobre 2026 :** après cette revue, l’auteur a choisi **AGPL-3.0-only** pour les nouvelles versions du code original. Voir [NOTICE](../../NOTICE) et [le guide de licence](licensing.md). Les mentions ISC et les comptes de dépendances ci-dessous décrivent l’état historique examiné ; les composants tiers et leurs mentions additionnelles ne sont pas relicenciés. L’inventaire courant reste celui de `third-party/npm-inventory.json`.
+
 ## Contribution et automatisation
 
 - `CONTRIBUTING.md`, `SECURITY.md`, formulaire de bug et modèle de pull request ajoutés ; contact public et signalement privé : **admin@peritumia.fr**.

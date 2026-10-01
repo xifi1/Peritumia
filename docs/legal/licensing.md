@@ -1,0 +1,35 @@
+# Licence du code et diffusion de Peritumia
+
+Décision de l’auteur du **1er octobre 2026** : le code original de Peritumia passe d’ISC à **GNU Affero General Public License, version 3 uniquement**, identifiant SPDX **AGPL-3.0-only**.
+
+## Périmètre
+
+`NOTICE` porte le copyright © 2026 Mert Ozgur et le choix de version. `LICENSE` conserve le texte intégral non modifié de l’AGPLv3. L’exemple « or any later version » figurant dans les instructions générales à la fin de ce texte n’est pas la déclaration de licence de Peritumia : aucune option de version ultérieure n’est accordée par `NOTICE`.
+
+Les licences des dépendances, polices et composants tiers ne changent pas. Conserver leurs copyrights, textes et mentions additionnelles, notamment ceux du bootstrap ONLYOFFICE et d’Euro-Office. `THIRD_PARTY_NOTICES.md`, les notices générées et l’inventaire npm détaillent ces composants. L’AGPL de Peritumia ne concède aucun droit sur les marques des tiers et ne supprime pas leurs conditions applicables.
+
+Les droits déjà accordés aux destinataires de versions antérieures sous ISC ne sont pas révoqués. Leur historique Git reste intact. Les nouvelles contributions au code original sont proposées sous AGPL-3.0-only ; les fichiers tiers restent soumis à leur licence propre.
+
+L’utilisation commerciale reste permise. Les documents clients, comptes, clés, tokens et pièces simplement traités par l’application n’ont pas à être publiés du fait de sa licence. Ne jamais les joindre à une archive de sources.
+
+## Sources de la version diffusée
+
+Le choix d’une licence n’ouvre pas le dépôt GitHub. Tant que celui-ci reste privé, son URL ne suffit pas à fournir les sources à des destinataires sans accès.
+
+Avant toute nouvelle diffusion de versions compilées, y compris le JavaScript du site public, préparer un accès aux sources correspondantes conformément à l’article 6. Pour une version modifiée avec interaction par réseau, proposer également un accès gratuit, visible et effectif aux sources aux utilisateurs concernés conformément à l’article 13. Cet accès peut être servi par l’exploitant ; il doit correspondre à la version effectivement utilisée, pas simplement à une branche susceptible de changer.
+
+Pour chaque diffusion :
+
+1. Identifier le commit ou l’archive exacte, en incluant les modifications locales distribuées.
+2. Fournir le code requis, les fichiers d’interface, la configuration de construction et les scripts nécessaires pour construire et installer cette version. Inclure les sources tierces requises ou organiser leur mise à disposition selon les licences applicables ; un verrou npm ou un digest Docker seuls ne sont pas des sources.
+3. Conserver `LICENSE`, `NOTICE`, les notices tierces et les mentions des modifications. Afficher depuis l’interface une offre de sources réellement accessible aux utilisateurs concernés. Le lien « Licence et sources » actuel donne accès aux informations de licence ; il ne remplace pas une offre effective de téléchargement des sources.
+4. Exclure toute configuration privée, secret, base de données, sauvegarde et document de cabinet. Relire et analyser les archives avant leur mise en ligne.
+5. Conserver les sources et leur accès pendant la durée requise par le mode de diffusion retenu.
+
+Les notices générées au build regroupent la licence du projet et celles des paquets installés. Elles ne constituent pas, à elles seules, une archive de sources correspondantes. Les obligations relatives aux composants natifs, à Euro-Office et aux images système restent à compléter avant distribution officielle d’images précompilées, comme décrit dans [la revue de publication](open-source-review.md).
+
+## Vérifications du dépôt
+
+`npm run licenses:check` contrôle le choix de licence dans `package.json` et le verrou, la déclaration `NOTICE`, le texte AGPL intégral, l’inventaire tiers et l’empreinte du bootstrap Office non modifié. Ces contrôles préviennent les dérives de fichiers ; ils ne certifient pas la conformité de chaque mode de distribution ou intégration.
+
+Références : [AGPLv3](https://www.gnu.org/licenses/agpl-3.0.en.html), notamment articles 1, 4 à 7 et 13 ; [identifiant SPDX AGPL-3.0-only](https://spdx.org/licenses/AGPL-3.0-only.html) ; [version Euro-Office épinglée](https://github.com/Euro-Office/DocumentServer/tree/4ba0c0f202ae484eb202f24c59ddf5f4a7004161).

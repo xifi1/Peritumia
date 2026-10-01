@@ -5,6 +5,16 @@ import { join } from "node:path";
 const read = (path) => readFileSync(path, "utf8");
 const hash = (value) => createHash("sha256").update(value).digest("hex");
 const lock = JSON.parse(read("package-lock.json"));
+const projectLicense = "AGPL-3.0-only";
+if (
+  JSON.parse(read("package.json")).license !== projectLicense ||
+  lock.packages[""].license !== projectLicense ||
+  !read("NOTICE").includes(`SPDX-License-Identifier: ${projectLicense}`) ||
+  read("LICENSE") !== read("third-party/licenses/AGPL-3.0.txt")
+)
+  throw new Error(
+    "Licence du projet incohérente : vérifier AGPL-3.0-only, NOTICE et le texte AGPL intégral.",
+  );
 // Reviewed against the license supplied in the exact installed package.
 const corrections = {
   "busboy@1.6.0": "MIT",
@@ -78,6 +88,8 @@ if (
 if (process.argv.includes("--notices") || process.argv.includes("--generate")) {
   let notices =
     "PERITUMIA — NOTICES DE DISTRIBUTION\n\n" +
+    read("NOTICE") +
+    "\n\n" +
     read("LICENSE") +
     "\n\n" +
     read("THIRD_PARTY_NOTICES.md") +

@@ -14,14 +14,14 @@ Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/
 - Menu mobile avec fermeture au clic et Échap, onglets navigables aux flèches/Début/Fin, FAQ native `details`, lien d’évitement.
 - Thèmes clair et sombre selon le système ; transitions supprimées en mode mouvement réduit.
 - Le premier écran présente le projet open source à installer dans son propre environnement. Le CTA principal mène à `#installation` : prérequis, récupération des sources, commandes de démarrage et configuration des services. L’accès à `/app` reste disponible pour une installation existante.
-- Le dépôt étant encore privé au moment de cette mise à jour, la publication du code sous licence ISC est indiquée en préparation ; les liens GitHub et README sont explicitement marqués « accès requis ». À actualiser lorsque le dépôt sera publié.
+- Le dépôt étant encore privé au moment de cette mise à jour, la publication du code sous licence AGPL-3.0-only est indiquée en préparation ; les liens GitHub et README sont explicitement marqués « accès requis ». À actualiser lorsque le dépôt sera publié.
 - Les connexions individuelles et celles du cabinet sont distinguées. Le stockage local ne masque pas les transmissions aux fournisseurs IA et à Openlegi. Le stade pilote local, les coûts externes et la nécessité de relecture sont précisés.
 
 ## Footer et pages légales
 
 Footer compact sans grand mot-symbole, avec trois liens : Mentions légales, Confidentialité, Licence open source. Le même composant est présent sur chaque page légale, avec indication de la page courante. Les liens natifs permettent le retour navigateur et le rechargement. Les réécritures Vercel concernent uniquement ces trois routes (avec ou sans barre finale), sans règle générale qui masquerait une erreur sur `/api`.
 
-La licence ISC est affichée depuis le fichier `LICENSE` du dépôt. La notice de confidentialité reflète la distinction site public / installation locale et signale les points non encore validés ; voir `docs/legal/publication.md`.
+La licence AGPL-3.0-only est affichée depuis le fichier `LICENSE` du dépôt. La notice de confidentialité reflète la distinction site public / installation locale et signale les points non encore validés ; voir `docs/legal/publication.md`.
 
 ## Assets
 

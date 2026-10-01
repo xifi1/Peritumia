@@ -55,6 +55,14 @@
   font-size: 14px;
   line-height: 1.7;
 }
+.lp-license-disclosure {
+  margin-top: 24px;
+}
+.lp-license-disclosure summary {
+  cursor: pointer;
+  padding: 16px 0;
+  font-weight: 500;
+}
 .lp-license-text {
   margin: 24px 0 0;
   padding: 24px;

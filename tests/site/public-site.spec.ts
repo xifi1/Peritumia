@@ -123,10 +123,27 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
         page.locator('main a[href="mailto:admin@peritumia.fr"]'),
       ).toBeVisible();
     }
-    if (path === "/licence")
-      await expect(page.locator("pre")).toContainText(
-        "Copyright (c) 2026 Mert Ozgur",
+    if (path === "/licence") {
+      await expect(page.locator("main")).toContainText("AGPL-3.0-only");
+      await expect(page.locator("main")).toContainText(
+        "Copyright © 2026 Mert Ozgur",
       );
+      await page
+        .getByText("Lire le texte intégral de l’AGPLv3", { exact: true })
+        .click();
+      await expect(page.locator("pre")).toBeVisible();
+      await expect(page.locator("pre")).toContainText(
+        "GNU AFFERO GENERAL PUBLIC LICENSE",
+      );
+      await expect(page.locator("pre")).toContainText(
+        "13. Remote Network Interaction",
+      );
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true);
+    }
   }
   await page.getByRole("link", { name: "Retour au site" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(

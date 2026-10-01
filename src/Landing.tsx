@@ -63,7 +63,7 @@ const uses = [
 const questions = [
   [
     "Quel est le modèle de Peritumia ?",
-    "Peritumia est un projet destiné à être distribué en open source et installé dans votre propre environnement. Le dépôt est encore privé : la publication du code est en préparation. Le code original est sous licence ISC. Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les services externes restent à votre charge.",
+    "Peritumia est un projet destiné à être distribué en open source et installé dans votre propre environnement. Le dépôt est encore privé : la publication du code est en préparation. Le code original est sous licence AGPL-3.0-only. Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les services externes restent à votre charge.",
   ],
   [
     "À qui s’adresse Peritumia ?",
@@ -417,7 +417,7 @@ export default function Landing() {
               <p>
                 Le dépôt est encore privé. Les étapes ci-dessous s’adressent aux
                 personnes qui y ont accès, en attendant la publication du code
-                sous licence ISC.
+                sous licence AGPL-3.0-only.
               </p>
               <a className="lp-text-link" href={repositoryUrl}>
                 Dépôt GitHub (accès requis)

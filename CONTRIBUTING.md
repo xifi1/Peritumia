@@ -1,6 +1,6 @@
 # Contribuer à Peritumia
 
-Peritumia est un pilote auto-hébergé pour le travail juridique en droit français. Le code original est sous [licence ISC](LICENSE) ; les composants tiers conservent leurs licences, décrites dans [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Peritumia est un pilote auto-hébergé pour le travail juridique en droit français. Le code original est sous [licence AGPL-3.0-only](LICENSE) ; les composants tiers conservent leurs licences, décrites dans [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Avant de commencer
 
@@ -52,4 +52,4 @@ Utilisez `npm ci` pour reproduire le verrou ; ne modifiez pas une version sans m
 
 N’ajoutez pas de télémétrie, service distant ou envoi de documents sans documenter les données transmises et le choix de l’utilisateur. Les clés et le périmètre d’espace doivent être résolus côté serveur. Un compte de cabinet ne doit jamais utiliser une clé personnelle de repli.
 
-En proposant une contribution, vous confirmez disposer des droits nécessaires pour la proposer sous la licence applicable aux fichiers concernés. Le texte ISC ne remplace pas les droits et obligations des composants tiers. Aucun accord de cession de droits supplémentaire n’est demandé ici.
+En proposant une contribution, vous confirmez disposer des droits nécessaires pour la proposer sous la licence applicable aux fichiers concernés. Le texte AGPLv3 ne remplace pas les droits et obligations des composants tiers. Aucun accord de cession de droits supplémentaire n’est demandé ici.

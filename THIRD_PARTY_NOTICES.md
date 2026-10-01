@@ -1,6 +1,6 @@
 # Licences et attributions tierces
 
-La licence ISC de [LICENSE](LICENSE) s’applique au code original de Peritumia. Elle ne remplace pas les licences ci-dessous. Conserver ce document et les textes fournis lors d’une redistribution. Les marques des fournisseurs ne sont pas concédées par la licence du projet.
+La licence AGPL-3.0-only de [LICENSE](LICENSE), précisée dans [NOTICE](NOTICE), s’applique au code original de Peritumia. Elle ne remplace pas les licences ci-dessous. Conserver ce document et les textes fournis lors d’une redistribution. Les marques des fournisseurs ne sont pas concédées par la licence du projet.
 
 ## Dépendances npm et polices
 
@@ -22,9 +22,9 @@ Certaines archives npm n’ont pas de fichier autonome : variantes natives d’e
 
 https://github.com/ONLYOFFICE/onlyoffice.github.io/blob/c2d42ebc6ef4b454246a6c87e21630bc33440ae9/sdkjs-plugins/v1/plugins.dev.js
 
-Copyright Ascensio System SIA. **AGPL version 3 avec les mentions additionnelles de son en-tête**, conservées intégralement, notamment la limitation de garantie, les notices d’interface et les conditions relatives aux marques/logos. L’en-tête indique également CC BY-SA 4.0 pour les éléments graphiques et écrits techniques du produit. Le texte AGPL est dans [third-party/licenses/AGPL-3.0.txt](third-party/licenses/AGPL-3.0.txt). Le fichier source complet est livré avec le dépôt et l’image Peritumia. Il n’est ni couvert uniquement par ISC ni fusionné dans le bundle React.
+Copyright Ascensio System SIA. **AGPL version 3 avec les mentions additionnelles de son en-tête**, conservées intégralement, notamment la limitation de garantie, les notices d’interface et les conditions relatives aux marques/logos. L’en-tête indique également CC BY-SA 4.0 pour les éléments graphiques et écrits techniques du produit. Le texte AGPL est dans [third-party/licenses/AGPL-3.0.txt](third-party/licenses/AGPL-3.0.txt). Le fichier source complet est livré avec le dépôt et l’image Peritumia. Les mentions additionnelles de ce fichier restent applicables ; il n’est pas fusionné dans le bundle React.
 
-La version minifiée utilisée précédemment a été remplacée par cette source le 1er octobre 2026. Son empreinte SHA-256 est `76f9d537f949db461c3ed7275f6fd23f21fe503da3a5337a538ce83d4390583f`. Les obligations de l’AGPL doivent être examinées pour l’ensemble de toute adaptation ou redistribution de cette intégration ; l’ISC des fichiers originaux ne permet pas de les écarter.
+La version minifiée utilisée précédemment a été remplacée par cette source le 1er octobre 2026. Son empreinte SHA-256 est `76f9d537f949db461c3ed7275f6fd23f21fe503da3a5337a538ce83d4390583f`. Les obligations de l’AGPL doivent être examinées pour l’ensemble de toute adaptation ou redistribution de cette intégration ; le choix AGPL-3.0-only pour les fichiers originaux ne remplace pas leurs mentions additionnelles ni les obligations de fourniture des sources.
 
 ## Euro-Office et environnement système
 

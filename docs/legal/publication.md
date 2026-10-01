@@ -1,13 +1,13 @@
 # Pages légales — préparation de publication
 
-Revue mise à jour le **1er octobre 2026**. Éditeur : Mert Ozgur, particulier ; contact public et données personnelles : **admin@peritumia.fr**. Licence ISC du code original.
+Revue mise à jour le **1er octobre 2026**. Éditeur : Mert Ozgur, particulier ; contact public et données personnelles : **admin@peritumia.fr**. Licence AGPL-3.0-only du code original.
 
 ## Informations confirmées
 
 - L’éditeur confirme avoir communiqué son identité complète, son adresse et son téléphone à Vercel. Ces coordonnées personnelles ne sont pas reproduites dans le dépôt.
 - Conservation des e-mails reçus : **un an**, confirmée par l’éditeur.
 - Mesure d’audience conservée **avec consentement préalable**, conformément au choix de l’éditeur. Refus et acceptation aussi accessibles, retrait dans le footer, choix mémorisé 180 jours. L’absence de cookie tiers ne sert pas de justification d’exemption.
-- Les pages de licence distinguent ISC, notices npm/polices et intégration bureautique AGPL. Voir [la revue open source](open-source-review.md).
+- Les pages de licence distinguent AGPL-3.0-only, notices npm/polices et intégration bureautique AGPL. Voir [la revue open source](open-source-review.md).
 
 ## Hébergement et conservation
 
@@ -35,4 +35,4 @@ Sources consultées le 1er octobre 2026 :
 - [Vercel — journaux runtime](https://vercel.com/docs/logs/runtime)
 - [Vercel — politique de conservation et coordonnées](https://vercel.com/legal/privacy-notice)
 - [Vercel — accord de traitement des données](https://vercel.com/legal/dpa)
-- [ISC — texte de licence](https://opensource.org/license/isc)
+- [AGPLv3 — texte de licence](https://www.gnu.org/licenses/agpl-3.0.en.html)
