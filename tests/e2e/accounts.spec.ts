@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { randomUUID } from "node:crypto";
+import { setTimeout as delay } from "node:timers/promises";
 import { mockOpenlegi } from "../helpers/mock-openlegi";
 const headers = { "x-peritumia-client": "local" };
 test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et reconnexion", async ({
@@ -7,6 +8,7 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
   browser,
 }) => {
   test.setTimeout(90000);
+  page.setDefaultTimeout(15000);
   const suffix = randomUUID(),
     email = `admin-${suffix}@example.test`,
     memberEmail = `member-${suffix}@example.test`,
@@ -18,6 +20,19 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     viewport: { width: 390, height: 844 },
   });
   const member = await context.newPage();
+  member.setDefaultTimeout(15000);
+  // Keep the onboarding save in flight long enough to expose navigation races
+  // even on a fast local machine. This delays the response, not the UI actions.
+  await member.route("**/api/account/onboarding", async (route) => {
+    if (
+      route.request().method() === "POST" &&
+      route.request().postDataJSON()?.status === "deferred"
+    ) {
+      const response = await route.fetch();
+      await delay(1000);
+      await route.fulfill({ response });
+    } else await route.continue();
+  });
   try {
     await page.goto("/app");
     await expect(
@@ -88,6 +103,11 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     await member.getByLabel("Mot de passe", { exact: true }).fill(password);
     await member.getByRole("button", { name: "Créer mon compte" }).click();
     await member.getByRole("button", { name: "Reprendre plus tard" }).click();
+    // The read-only banner is also visible during onboarding. Wait for the
+    // completed save and return home before opening a menu that onClose closes.
+    await expect(
+      member.getByRole("heading", { name: "Votre expertise, augmentée." }),
+    ).toBeVisible();
     await expect(
       member.getByText("Lecture seule · Vous pouvez consulter", {
         exact: false,
