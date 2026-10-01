@@ -238,8 +238,9 @@ export default function Onboarding({
         {progress.step === 1 && (
           <>
             <p>
-              Enregistrez votre clé, vérifiez l’accès et choisissez un modèle.
-              Le test liste les modèles disponibles ; il ne génère aucun texte.
+              Enregistrez votre connexion, vérifiez l’accès et choisissez un
+              modèle. Le test liste les modèles disponibles ; il ne génère aucun
+              texte.
             </p>
             {aiPanel}
           </>

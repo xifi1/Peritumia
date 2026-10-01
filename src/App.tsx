@@ -2,6 +2,12 @@ import "./styles.css";
 import AccountSettings from "./AccountSettings";
 import Onboarding from "./Onboarding";
 import type { Identity, OnboardingProgress } from "./types";
+import {
+  providerNames as names,
+  providerIds,
+  customProvider,
+  defaultProviderUrls,
+} from "../shared/providers";
 import OpenlegiSettings from "./OpenlegiSettings";
 import PieceViewer from "./PieceViewer";
 import DocumentHistory from "./DocumentHistory";
@@ -146,11 +152,6 @@ const tasks: {
   },
 ];
 const empty: State = { matters: [], pieces: [], drafts: [], conversations: [] };
-const names: Record<Provider, string> = {
-  openai: "OpenAI",
-  anthropic: "Anthropic",
-  mistral: "Mistral",
-};
 const formatDate = (date: string) =>
   new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(
     new Date(date),
@@ -189,7 +190,9 @@ export default function App({
   const [temporary, setTemporary] = useState(false);
   const [guided, setGuided] = useState(false);
   const [provider, setProvider] = useState<Provider>(
-    getPreference("pt.provider", "openai") as Provider,
+    providerIds.includes(getPreference("pt.provider", "openai") as Provider)
+      ? (getPreference("pt.provider", "openai") as Provider)
+      : "openai",
   );
   const [model, setModel] = useState(getPreference("pt.model.openai", ""));
   const scope = identity.workspace.kind === "team" ? "team" : "personal";
@@ -218,6 +221,17 @@ export default function App({
   const [mobile, setMobile] = useState(false);
   const [settingsTab, setSettingsTab] = useState("ai");
   const [keyInput, setKeyInput] = useState("");
+  const [baseUrlInput, setBaseUrlInput] = useState("");
+  const isCustomProvider = customProvider(provider);
+  const savedBaseUrl = status?.connections?.[provider]?.baseUrl;
+  useEffect(() => {
+    setBaseUrlInput(
+      savedBaseUrl ||
+        (provider === "ollama" || provider === "openwebui"
+          ? defaultProviderUrls[provider]
+          : ""),
+    );
+  }, [provider, savedBaseUrl]);
   const [models, setModels] = useState<{ id: string; name: string }[]>([]);
   const [settingsBusy, setSettingsBusy] = useState(false);
   const [sourceQuery, setSourceQuery] = useState("");
@@ -400,7 +414,7 @@ export default function App({
     if (readOnly || !text.trim() || busy) return;
     if (!status?.keys[provider]?.[scope] || !model) {
       setNotice(
-        "Ajoutez votre clé API et choisissez un modèle pour commencer.",
+        "Configurez votre connexion IA et choisissez un modèle pour commencer.",
       );
       setSettingsTab("ai");
       navigate("settings");
@@ -623,10 +637,18 @@ export default function App({
     setSettingsBusy(true);
     setError("");
     try {
-      await api("/keys", { provider, key: keyInput, scope });
+      await api("/keys", {
+        provider,
+        key: isCustomProvider ? keyInput.trim() || undefined : keyInput,
+        ...(isCustomProvider ? { baseUrl: baseUrlInput.trim() } : {}),
+      });
       setKeyInput("");
       await refreshStatus();
-      setNotice("Clé enregistrée et chiffrée pour cet espace.");
+      setNotice(
+        isCustomProvider
+          ? "Connexion enregistrée pour cet espace."
+          : "Clé enregistrée et chiffrée pour cet espace.",
+      );
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -690,11 +712,11 @@ export default function App({
   const aiSettings = (
     <>
       <div className="settings-intro">
-        <h2>Votre IA, sans intermédiaire.</h2>
+        <h2>Votre IA, à votre adresse.</h2>
         <p>
-          Les demandes sont envoyées au fournisseur choisi avec la clé de votre
-          espace personnel ou celle de votre cabinet. La consommation est
-          facturée par ce fournisseur.
+          Connectez un fournisseur IA, votre serveur Ollama ou votre instance
+          Open WebUI. L’espace personnel utilise ses propres accès ; le cabinet
+          partage ceux configurés par son administrateur.
         </p>
       </div>
       <div className="provider-grid">
@@ -702,6 +724,7 @@ export default function App({
           <button
             className={`provider-card ${provider === p ? "selected" : ""}`}
             key={p}
+            disabled={settingsBusy}
             onClick={() => setProvider(p)}
           >
             <span className={`provider-monogram ${p}`}>
@@ -709,14 +732,18 @@ export default function App({
                 <Sparkle size={24} />
               ) : p === "anthropic" ? (
                 "A"
-              ) : (
+              ) : p === "mistral" ? (
                 "M"
+              ) : p === "ollama" ? (
+                <Lightning size={24} />
+              ) : (
+                <Globe size={24} />
               )}
             </span>
             <strong>{names[p]}</strong>
             <span>
               {status?.keys[p]?.personal || status?.keys[p]?.team
-                ? "Clé configurée"
+                ? "Connexion configurée"
                 : "À connecter"}
             </span>
             {provider === p && <CheckCircle size={19} weight="fill" />}
@@ -732,13 +759,46 @@ export default function App({
         </p>
         {canManage ? (
           <>
+            {isCustomProvider && (
+              <>
+                <label>
+                  URL de l’API
+                  <input
+                    type="url"
+                    autoComplete="off"
+                    disabled={settingsBusy}
+                    value={baseUrlInput}
+                    onChange={(e) => setBaseUrlInput(e.target.value)}
+                    placeholder={
+                      provider === "ollama"
+                        ? defaultProviderUrls.ollama
+                        : defaultProviderUrls.openwebui
+                    }
+                  />
+                </label>
+                <p className="field-help">
+                  {provider === "ollama"
+                    ? "Ollama local : http://localhost:11434/v1, sans clé. Ollama Cloud : https://ollama.com/v1, avec votre clé."
+                    : "Indiquez l’adresse d’Open WebUI suivie de /api. Créez votre clé dans Settings → Account ; les clés API doivent être activées par son administrateur."}{" "}
+                  L’adresse est contactée depuis le serveur Peritumia. Dans
+                  Docker, localhost désigne le conteneur.
+                </p>
+              </>
+            )}
             <label>
-              Clé API
+              {provider === "ollama"
+                ? "Clé API (facultative en local)"
+                : "Clé API"}
               <input
                 autoComplete="off"
                 type="password"
+                disabled={settingsBusy}
                 placeholder={
-                  keyConfigured
+                  (
+                    isCustomProvider
+                      ? status?.connections?.[provider]?.hasKey
+                      : keyConfigured
+                  )
                     ? "Une clé est configurée · saisir pour remplacer"
                     : "Saisissez votre clé API"
                 }
@@ -750,6 +810,13 @@ export default function App({
               <LockSimple size={14} /> La clé est chiffrée sur le serveur. Elle
               n’est jamais renvoyée au navigateur.
             </p>
+            {isCustomProvider && keyConfigured && (
+              <p className="field-help">
+                Laissez la clé vide pour conserver celle enregistrée à cette
+                adresse. Pour utiliser Ollama sans clé après une connexion
+                authentifiée, retirez la connexion puis recréez-la.
+              </p>
+            )}
           </>
         ) : (
           <p className="field-help">
@@ -760,10 +827,15 @@ export default function App({
           {canManage && (
             <button
               className="primary"
-              disabled={!keyInput.trim() || settingsBusy}
+              disabled={
+                settingsBusy ||
+                (isCustomProvider ? !baseUrlInput.trim() : !keyInput.trim())
+              }
               onClick={() => void saveKey()}
             >
-              Enregistrer la clé
+              {isCustomProvider
+                ? "Enregistrer la connexion"
+                : "Enregistrer la clé"}
             </button>
           )}
           <button
@@ -776,13 +848,20 @@ export default function App({
           {canManage && keyConfigured && (
             <button
               className="danger-text"
+              disabled={settingsBusy}
               onClick={() => {
-                api("/keys", { provider, key: "" })
-                  .then(() => refreshStatus())
-                  .catch((e) => setError(e.message));
+                setSettingsBusy(true);
+                api("/keys", { provider, remove: true })
+                  .then(async () => {
+                    setKeyInput("");
+                    setModels([]);
+                    await refreshStatus();
+                  })
+                  .catch((e) => setError(e.message))
+                  .finally(() => setSettingsBusy(false));
               }}
             >
-              Retirer la clé
+              {isCustomProvider ? "Retirer la connexion" : "Retirer la clé"}
             </button>
           )}
         </div>
@@ -809,9 +888,9 @@ export default function App({
           </datalist>
         </label>
         <p className="field-help">
-          Le modèle choisi doit prendre en charge le texte et les appels
-          d’outils. Utilisez « Tester et lister les modèles » pour consulter
-          ceux de votre compte.
+          Choisissez un modèle de texte. Les recherches IA avec Openlegi
+          nécessitent aussi la prise en charge des appels d’outils. Le test de
+          connexion liste les modèles sans lancer de génération.
         </p>
         {settingsBusy && <Busy text="Vérification de la connexion…" />}
       </section>
@@ -884,13 +963,19 @@ export default function App({
                 onChange={(e) => setProvider(e.target.value as Provider)}
                 disabled={!!busy}
               >
-                <option value="openai">OpenAI</option>
-                <option value="anthropic">Anthropic</option>
-                <option value="mistral">Mistral</option>
+                {providerIds.map((p) => (
+                  <option key={p} value={p}>
+                    {names[p]}
+                  </option>
+                ))}
               </select>
               <span
                 className={`connection-dot ${keyConfigured ? "ready" : ""}`}
-                title={keyConfigured ? "Clé configurée" : "Clé à configurer"}
+                title={
+                  keyConfigured
+                    ? "Connexion configurée"
+                    : "Connexion à configurer"
+                }
               />
             </div>
             <div className="composer-controls">
@@ -1201,7 +1286,7 @@ export default function App({
               <span>
                 {temporary
                   ? "Session temporaire · aucun nouvel échange conservé"
-                  : "Espace local · votre clé API est nécessaire pour les réponses IA"}
+                  : "Espace local · configurez une connexion IA pour obtenir des réponses"}
               </span>
               <button
                 onClick={() => {

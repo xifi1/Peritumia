@@ -15,6 +15,7 @@ import { randomUUID } from "node:crypto";
 import { createServer } from "node:http";
 import { Document, Packer, Paragraph } from "docx";
 import { DatabaseSync } from "node:sqlite";
+import { mockCustomAI } from "./helpers/mock-custom-ai";
 import { mockOpenlegi } from "./helpers/mock-openlegi";
 const delay = (ms: number) => new Promise((r) => setTimeout(r, ms));
 test(
@@ -28,6 +29,7 @@ test(
     const clockPath = join(dir, "test-clock");
     writeFileSync(clockPath, "0");
     const mock = await mockOpenlegi();
+    const customAI = await mockCustomAI();
     mock.labels.set("personal-test-token", "Individuel");
     mock.labels.set("cabinet-test-token", "Cabinet");
     const word = await Packer.toBuffer(
@@ -228,7 +230,17 @@ test(
         url: mock.url,
         token: "personal-test-token",
       });
+      await request(a, "/keys", { provider: "ollama", baseUrl: customAI.url });
+      assert.equal(
+        (await request(a, "/status")).data.keys.ollama.personal,
+        true,
+      );
       await switchTo(a, team);
+      assert.equal(
+        (await request(a, "/models", { provider: "ollama" })).status,
+        400,
+        "No personal Ollama fallback",
+      );
       assert.equal((await request(a, "/status")).data.keys.openai.team, false);
       assert.equal(
         (await request(a, "/status")).data.openlegi.configured,
@@ -355,6 +367,73 @@ test(
         url: mock.url,
         token: "cabinet-test-token",
       });
+      for (const provider of ["ollama", "openwebui"] as const) {
+        const config = {
+          provider,
+          baseUrl: customAI.url,
+          ...(provider === "openwebui"
+            ? { key: "cabinet-webui-fake-key" }
+            : {}),
+        };
+        if (provider === "openwebui")
+          assert.equal(
+            (await request(a, "/keys", { provider, baseUrl: customAI.url }))
+              .status,
+            400,
+          );
+        assert.equal((await request(a, "/keys", config)).status, 200);
+        for (const member of [b, reader]) {
+          assert.equal((await request(member, "/keys", config)).status, 403);
+          assert.equal(
+            (await request(member, "/keys", { provider, remove: true })).status,
+            403,
+          );
+          const info = await request(member, "/status");
+          assert.equal(info.data.keys[provider].team, true);
+          assert.deepEqual(info.data.connections, {});
+          assert.ok(!info.text.includes("cabinet-webui-fake-key"));
+          assert.equal(
+            (
+              await request(member, "/models", {
+                provider,
+                baseUrl: "https://ignored.example",
+              })
+            ).data.models[0].id,
+            "local-test-model",
+          );
+          assert.equal(
+            customAI.requests.at(-1)?.authorization,
+            provider === "ollama" ? undefined : "Bearer cabinet-webui-fake-key",
+          );
+        }
+        assert.equal(
+          (await request(outside, "/models", { provider })).status,
+          400,
+        );
+      }
+      assert.equal(
+        (
+          await request(a, "/keys", {
+            provider: "openwebui",
+            baseUrl: customAI.url + "/changed",
+          })
+        ).status,
+        400,
+        "Existing secret must not follow a changed URL",
+      );
+      assert.equal(
+        (
+          await request(a, "/keys", {
+            provider: "openwebui",
+            baseUrl: customAI.url,
+          })
+        ).status,
+        200,
+      );
+      assert.equal(
+        (await request(a, "/status")).data.connections.openwebui.hasKey,
+        true,
+      );
       for (const c of [a, b, reader]) {
         const status = (await request(c, "/status")).data;
         assert.equal(status.credentialScope, "team");
@@ -396,6 +475,21 @@ test(
         /Source simulée du Cabinet/,
         "Forged personal scope still uses cabinet MCP",
       );
+      for (const provider of ["ollama", "openwebui"] as const) {
+        const result = await request(b, "/chat", {
+          ...chat,
+          provider,
+          model: "local-test-model",
+          temporary: true,
+        });
+        assert.match(result.text, /Réponse IA simulée/);
+        assert.equal(
+          customAI.requests.at(-1)?.path,
+          provider === "ollama"
+            ? "/v1/chat/completions"
+            : "/api/chat/completions",
+        );
+      }
       const shared = (
         await request(a, "/matters", {
           title: "Partagé",
@@ -799,6 +893,24 @@ test(
         200,
       );
       assert.equal((await request(a, "/status")).data.keys.openai.team, true);
+      assert.equal((await request(a, "/status")).data.keys.ollama.team, true);
+      assert.equal(
+        (await request(a, "/models", { provider: "openwebui" })).status,
+        200,
+      );
+      assert.equal(
+        customAI.requests.at(-1)?.authorization,
+        "Bearer cabinet-webui-fake-key",
+      );
+      assert.equal(
+        (await request(a, "/keys", { provider: "openwebui", remove: true }))
+          .status,
+        200,
+      );
+      assert.equal(
+        (await request(a, "/models", { provider: "openwebui" })).status,
+        400,
+      );
       assert.deepEqual((await request(a, "/account/onboarding")).data, {
         step: 3,
         status: "deferred",
@@ -845,6 +957,7 @@ test(
           pass,
           "personal-test-key",
           "cabinet-test-key",
+          "cabinet-webui-fake-key",
           "personal-test-token",
           "cabinet-test-token",
         ])
@@ -857,6 +970,7 @@ test(
       mock.release();
       await stop();
       await mock.close();
+      await customAI.close();
       await new Promise<void>((r) => office.close(() => r()));
       rmSync(dir, { recursive: true, force: true });
     }

@@ -21,7 +21,7 @@
     "prebuild": "npm run licenses:notices",
     "prebuild:site": "npm run licenses:notices",
     "predev": "npm run licenses:notices",
-    "test:e2e:ci": "playwright test tests/e2e/accounts.spec.ts tests/e2e/assistant-layout.spec.ts tests/e2e/file-boundary.spec.ts tests/e2e/landing.spec.ts tests/e2e/onboarding.spec.ts tests/e2e/openlegi.spec.ts tests/e2e/qualification.spec.ts tests/e2e/workflows.spec.ts",
+    "test:e2e:ci": "playwright test tests/e2e/custom-providers.spec.ts tests/e2e/accounts.spec.ts tests/e2e/assistant-layout.spec.ts tests/e2e/file-boundary.spec.ts tests/e2e/landing.spec.ts tests/e2e/onboarding.spec.ts tests/e2e/openlegi.spec.ts tests/e2e/qualification.spec.ts tests/e2e/workflows.spec.ts",
     "test:server": "tsx scripts/test-server.ts"
   },
   "keywords": [],

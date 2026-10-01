@@ -260,7 +260,10 @@ test(
             workflow,
           });
           assert.equal(failure.status, 400);
-          assert.match((await failure.json()).error, /Ajoutez votre clé API/);
+          assert.match(
+            (await failure.json()).error,
+            /Configurez votre connexion/,
+          );
         }
         results.push({
           caseId: scenario.id,

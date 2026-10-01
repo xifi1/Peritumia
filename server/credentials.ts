@@ -6,6 +6,8 @@ import { currentAccess, requireAdmin } from "./access";
 import { createPersonalOpenlegi } from "./mcp";
 import { parseOpenlegiConfig, type OpenlegiConfig } from "../shared/openlegi";
 import type { Provider } from "../src/types";
+import { customProvider, type ProviderConnection } from "../shared/providers";
+import { validateProviderUrl } from "./provider-endpoints";
 db.exec(
   "CREATE TABLE IF NOT EXISTS credentials (workspace_id TEXT NOT NULL, kind TEXT NOT NULL, sealed TEXT NOT NULL, PRIMARY KEY(workspace_id,kind))",
 );
@@ -63,10 +65,44 @@ function write(workspace: string, kind: string, value: unknown) {
     "INSERT INTO credentials VALUES(?,?,?) ON CONFLICT(workspace_id,kind) DO UPDATE SET sealed=excluded.sealed",
   ).run(workspace, kind, sealed);
 }
+export function getProviderConnection(
+  provider: Provider,
+): ProviderConnection | undefined {
+  const value = read<string | ProviderConnection>(
+    currentAccess().workspaceId,
+    provider,
+  );
+  return typeof value === "string" ? { key: value } : value;
+}
 export const getProviderKey = (provider: Provider) =>
-  read<string>(currentAccess().workspaceId, provider);
+  getProviderConnection(provider)?.key;
 export function setProviderKey(provider: Provider, value: string) {
   write(requireAdmin().workspaceId, provider, value || undefined);
+}
+export function configureProvider(
+  provider: Provider,
+  input: { key?: string; baseUrl?: string; remove?: boolean },
+) {
+  const workspace = requireAdmin().workspaceId;
+  if (input.remove) return write(workspace, provider, undefined);
+  if (!customProvider(provider)) {
+    if (input.key === undefined) throw new Error("Renseignez la clé API.");
+    return setProviderKey(provider, input.key);
+  }
+  const baseUrl = validateProviderUrl(provider, input.baseUrl || "");
+  const previous = getProviderConnection(provider);
+  // Never forward an existing secret to a newly entered destination.
+  if (previous?.key && previous.baseUrl !== baseUrl && input.key === undefined)
+    throw new Error(
+      "L’adresse a changé. Saisissez à nouveau la clé pour cette destination, ou retirez la connexion pour repartir sans clé.",
+    );
+  const key = input.key ?? (previous?.baseUrl === baseUrl ? previous.key : "");
+  if (
+    (provider === "openwebui" || new URL(baseUrl).hostname === "ollama.com") &&
+    !key
+  )
+    throw new Error("Une clé API est nécessaire pour cette connexion.");
+  write(workspace, provider, { key, baseUrl });
 }
 const connections = new Map<
   string,

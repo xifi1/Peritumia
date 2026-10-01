@@ -71,7 +71,7 @@ const questions = [
   ],
   [
     "Faut-il un abonnement à une IA ?",
-    "Un compte individuel utilise ses propres clés API et sa connexion Openlegi. Dans un cabinet, un administrateur configure les accès communs pour les membres. Les fournisseurs IA compatibles sont OpenAI, Anthropic et Mistral. Un abonnement à une application de chat ne fournit pas nécessairement un accès API. Les consommations sont facturées directement par le fournisseur choisi. La recherche Openlegi nécessite votre propre connexion MCP, mais pas de clé IA. La création de trames Word ne nécessite aucune clé IA.",
+    "Un compte individuel utilise ses propres clés API et sa connexion Openlegi. Dans un cabinet, un administrateur configure les accès communs pour les membres. Les fournisseurs IA compatibles sont OpenAI, Anthropic, Mistral, Ollama et Open WebUI. Ollama local peut fonctionner sans clé API. Un abonnement à une application de chat ne fournit pas nécessairement un accès API. Les services IA distants peuvent facturer les consommations ; les modèles locaux utilisent les ressources de votre machine. La recherche Openlegi nécessite votre propre connexion MCP, mais pas de clé IA. La création de trames Word ne nécessite aucune clé IA.",
   ],
   [
     "Comment sont traités les documents ?",
@@ -94,7 +94,7 @@ const questions = [
   ],
   [
     "Comment maintenir mon installation ?",
-    "Les guides décrivent les mises à jour, les sauvegardes et leur restauration, ainsi que le passage du mode local au serveur. L’exploitant garde la responsabilité de ces opérations, de la protection du serveur et des sauvegardes. Le projet dispose de tests automatiques ; la validation métier avec des appels réels aux trois fournisseurs IA reste à réaliser.",
+    "Les guides décrivent les mises à jour, les sauvegardes et leur restauration, ainsi que le passage du mode local au serveur. L’exploitant garde la responsabilité de ces opérations, de la protection du serveur et des sauvegardes. Le projet dispose de tests automatiques ; la validation métier avec des appels réels aux services IA reste à réaliser.",
   ],
   [
     "Les réponses peuvent-elles être utilisées telles quelles ?",
@@ -386,6 +386,8 @@ export default function Landing() {
             <li>OpenAI</li>
             <li>Anthropic</li>
             <li>Mistral</li>
+            <li>Ollama</li>
+            <li>Open WebUI</li>
           </ul>
           <p className="lp-provider-note">
             Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les
@@ -500,8 +502,9 @@ export default function Landing() {
               <h3>Connectez vos services.</h3>
               <p>
                 L’assistant vous guide pour connecter OpenAI, Anthropic ou
-                Mistral, puis votre accès Openlegi. En cabinet, l’administrateur
-                configure les accès communs aux membres.
+                Mistral, ou votre serveur Ollama ou Open WebUI, puis votre accès
+                Openlegi. En cabinet, l’administrateur configure les accès
+                communs aux membres.
               </p>
             </li>
             <li>

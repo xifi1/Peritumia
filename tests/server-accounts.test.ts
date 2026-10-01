@@ -35,7 +35,8 @@ test(
           EURO_OFFICE_CALLBACK_BASE: base,
           EURO_OFFICE_JWT_SECRET: "office-test-secret-".repeat(3),
           SETUP_TOKEN: setup,
-          SMTP_HOST: "localhost",
+          // Match the fixture binding and avoid host DNS fallback delays.
+          SMTP_HOST: "127.0.0.1",
           SMTP_PORT: String((smtp.server.address() as any).port),
           SMTP_TLS: "implicit",
           SMTP_FROM: "noreply@cabinet.test",

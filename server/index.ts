@@ -15,8 +15,8 @@ import { list, get, put, remove, deleteMatter, saveDraft } from "./store";
 import { authApi, accountApi, requireAuth } from "./auth";
 import { currentAccess, requireAdmin } from "./access";
 import {
-  getProviderKey,
-  setProviderKey,
+  getProviderConnection,
+  configureProvider,
   openlegiStatus,
   workspaceOpenlegi,
   configureOpenlegi,
@@ -35,6 +35,7 @@ import type {
   Message,
   Source,
 } from "../src/types";
+import { providerIds, customProvider } from "../shared/providers";
 
 const app = express();
 app.disable("x-powered-by");
@@ -75,7 +76,7 @@ app.use("/api/auth", authApi);
 app.use("/api", requireAuth);
 app.use("/api/account", accountApi);
 app.use("/api/office", officeApi);
-const providers = z.enum(["openai", "anthropic", "mistral"]);
+const providers = z.enum(providerIds);
 const now = () => new Date().toISOString();
 const uuid = z.string().uuid();
 const matterId = z.union([uuid, z.literal("")]);
@@ -96,34 +97,75 @@ app.get("/api/status", (_req, res) => {
     credentialScope: workspace.kind === "team" ? "team" : "personal",
     canManageCredentials: access.role === "admin",
     keys: Object.fromEntries(
-      ["openai", "anthropic", "mistral"].map((p) => [
+      providerIds.map((p) => [
         p,
         {
           personal:
-            workspace.kind === "individual" && !!getProviderKey(p as Provider),
-          team: workspace.kind === "team" && !!getProviderKey(p as Provider),
+            workspace.kind === "individual" && !!getProviderConnection(p),
+          team: workspace.kind === "team" && !!getProviderConnection(p),
         },
       ]),
     ),
+    connections:
+      access.role === "admin"
+        ? Object.fromEntries(
+            providerIds.filter(customProvider).flatMap((p) => {
+              const value = getProviderConnection(p);
+              return value
+                ? [[p, { baseUrl: value.baseUrl, hasKey: !!value.key }]]
+                : [];
+            }),
+          )
+        : {},
   });
 });
 app.post("/api/keys", (req, res) => {
   requireAdmin();
   const b = z
-    .object({ provider: providers, key: z.string().trim().max(1024) })
+    .object({
+      provider: providers,
+      key: z
+        .string()
+        .trim()
+        .max(8192)
+        .regex(/^[^\r\n\x00]*$/)
+        .optional(),
+      baseUrl: z.string().max(2048).optional(),
+      remove: z.boolean().optional(),
+    })
     .parse(req.body);
-  setProviderKey(b.provider, b.key);
+  configureProvider(b.provider, b);
   res.json({ ok: true });
 });
 app.post("/api/models", async (req, res) => {
   const b = z.object({ provider: providers }).parse(req.body);
-  const key = getProviderKey(b.provider);
-  if (!key) throw fail("La clé IA de cet espace n’est pas configurée.");
-  const data = await providerRequest(b.provider, key, "/models");
+  const connection = getProviderConnection(b.provider);
+  if (!connection)
+    throw fail("La connexion IA de cet espace n’est pas configurée.");
+  const data = await providerRequest(
+    b.provider,
+    connection.key,
+    "/models",
+    undefined,
+    connection.baseUrl,
+  );
   currentAccess();
+  if (!Array.isArray(data?.data))
+    throw fail(
+      "Le serveur IA n’a pas renvoyé une liste de modèles compatible.",
+    );
   res.json({
-    models: (data.data || [])
-      .map((m: any) => ({ id: m.id, name: m.display_name || m.name || m.id }))
+    models: data.data
+      .filter((m: any) => typeof m?.id === "string")
+      .map((m: any) => ({
+        id: m.id,
+        name:
+          typeof m.display_name === "string"
+            ? m.display_name
+            : typeof m.name === "string"
+              ? m.name
+              : m.id,
+      }))
       .sort((a: any, b: any) => a.id.localeCompare(b.id)),
   });
 });
@@ -349,10 +391,10 @@ app.post("/api/chat", async (req, res) => {
   if (b.pieceIds.some((id) => !get("pieces", id)))
     throw fail("Pièce introuvable.", 404);
   const openlegi = await workspaceOpenlegi();
-  const key = getProviderKey(b.provider);
-  if (!key)
+  const connection = getProviderConnection(b.provider);
+  if (!connection)
     throw fail(
-      "Ajoutez votre clé API dans Paramètres → Connexions IA pour lancer cette demande.",
+      "Configurez votre connexion dans Paramètres → Connexions IA pour lancer cette demande.",
     );
   requireMatter(b.matterId);
   const stored = b.pieceIds
@@ -406,11 +448,12 @@ ${b.editorText ? `<document_en_cours>${b.editorText}</document_en_cours>` : ""}`
       currentAccess(!b.temporary);
       const turn = await generateTurn(
         b.provider,
-        key,
+        connection.key,
         b.model,
         system,
         history,
         step < 6 ? tools : [],
+        connection.baseUrl,
       );
       currentAccess(!b.temporary);
       if (!turn.calls.length) {

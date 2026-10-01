@@ -7,6 +7,7 @@ services:
     restart: unless-stopped
     environment:
       DEPLOYMENT_MODE: server
+      AI_ALLOWED_ORIGINS: "${AI_ALLOWED_ORIGINS:-}"
       PUBLIC_APP_URL: "https://${APP_DOMAIN:?Configure APP_DOMAIN}"
       EURO_OFFICE_URL: "https://${OFFICE_DOMAIN:?Configure OFFICE_DOMAIN}"
       SETUP_TOKEN: "${SETUP_TOKEN:?Run ./scripts/peritumia-server.sh init}"

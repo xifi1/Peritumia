@@ -267,8 +267,9 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
           <h2>Services externes</h2>
           <p>
             La licence du code ne fournit pas d’accès à OpenAI, Anthropic,
-            Mistral ou Openlegi. Vous configurez vos propres accès et restez
-            soumis aux conditions des services que vous choisissez.
+            Mistral, Ollama Cloud, Open WebUI ou Openlegi. Vous configurez vos
+            propres accès et restez soumis aux conditions des services que vous
+            choisissez.
           </p>
         </section>
         <section>

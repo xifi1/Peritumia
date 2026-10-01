@@ -1,4 +1,7 @@
+import { randomUUID } from "node:crypto";
 import type { Provider } from "../src/types";
+import { customProvider } from "../shared/providers";
+import { validateProviderUrl } from "./provider-endpoints";
 export type ToolDef = { name: string; description?: string; inputSchema: any };
 export type Turn = {
   text: string;
@@ -6,7 +9,7 @@ export type Turn = {
   raw: any;
   truncated: boolean;
 };
-const bases = {
+const bases: Partial<Record<Provider, string>> = {
   openai: "https://api.openai.com/v1",
   anthropic: "https://api.anthropic.com/v1",
   mistral: "https://api.mistral.ai/v1",
@@ -16,21 +19,26 @@ export async function providerRequest(
   key: string,
   path: string,
   body?: unknown,
+  baseUrl?: string,
 ) {
+  const base = customProvider(provider)
+    ? validateProviderUrl(provider, baseUrl || "")
+    : bases[provider];
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
   };
   if (provider === "anthropic") {
     headers["x-api-key"] = key;
     headers["anthropic-version"] = "2023-06-01";
-  } else headers.Authorization = `Bearer ${key}`;
+  } else if (key) headers.Authorization = `Bearer ${key}`;
   let response: Response;
   try {
-    response = await fetch(`${bases[provider]}${path}`, {
+    response = await fetch(`${base}${path}`, {
       method: body ? "POST" : "GET",
       headers,
       body: body ? JSON.stringify(body) : undefined,
       signal: AbortSignal.timeout(150000),
+      redirect: "error",
     });
   } catch {
     throw new Error(
@@ -41,7 +49,7 @@ export async function providerRequest(
     const messages: Record<number, string> = {
       401: "Clé API invalide.",
       403: "Ce compte n’a pas accès au modèle demandé.",
-      404: "Modèle introuvable. Vérifiez son identifiant dans les paramètres.",
+      404: "Modèle ou endpoint introuvable. Vérifiez le modèle et l’URL de l’API dans les paramètres.",
       429: "Quota ou limite de requêtes atteint chez le fournisseur.",
       400: "Requête refusée : vérifiez le modèle choisi et réduisez la taille des pièces si nécessaire.",
     };
@@ -50,7 +58,13 @@ export async function providerRequest(
         `Le fournisseur IA a renvoyé une erreur (${response.status}).`,
     );
   }
-  return response.json();
+  try {
+    return await response.json();
+  } catch {
+    throw new Error(
+      "Réponse IA incompatible : une réponse JSON est attendue. Pour Open WebUI, désactivez le streaming forcé du modèle.",
+    );
+  }
 }
 export async function generateTurn(
   provider: Provider,
@@ -59,6 +73,7 @@ export async function generateTurn(
   system: string,
   history: any[],
   tools: ToolDef[],
+  baseUrl?: string,
 ): Promise<Turn> {
   if (provider === "openai") {
     const r = await providerRequest(provider, key, "/responses", {
@@ -125,31 +140,63 @@ export async function generateTurn(
       truncated: r.stop_reason === "max_tokens",
     };
   }
-  const r = await providerRequest(provider, key, "/chat/completions", {
-    model,
-    messages: [{ role: "system", content: system }, ...history],
-    max_tokens: 7000,
-    ...(tools.length
-      ? {
-          tools: tools.map((t) => ({
-            type: "function",
-            function: {
-              name: t.name,
-              description: t.description,
-              parameters: t.inputSchema,
-            },
-          })),
-        }
-      : {}),
-  });
-  const message = r.choices[0].message;
+  const r = await providerRequest(
+    provider,
+    key,
+    "/chat/completions",
+    {
+      model,
+      stream: false,
+      messages: [{ role: "system", content: system }, ...history],
+      max_tokens: 7000,
+      ...(tools.length
+        ? {
+            tools: tools.map((t) => ({
+              type: "function",
+              function: {
+                name: t.name,
+                description: t.description,
+                parameters: t.inputSchema,
+              },
+            })),
+          }
+        : {}),
+    },
+    baseUrl,
+  );
+  const message = r?.choices?.[0]?.message;
+  if (!message || typeof message !== "object")
+    throw new Error(
+      "Le serveur IA n’a pas renvoyé de message compatible. Vérifiez le modèle et l’URL de l’API.",
+    );
+  const calls: Turn["calls"] = [];
+  try {
+    for (const call of message.tool_calls || []) {
+      const args =
+        typeof call.function.arguments === "string"
+          ? JSON.parse(call.function.arguments)
+          : call.function.arguments;
+      if (
+        !args ||
+        typeof args !== "object" ||
+        Array.isArray(args) ||
+        typeof call.function.name !== "string"
+      )
+        throw new Error();
+      // Older compatible servers may omit IDs or return arguments as objects.
+      call.id ||= `call_${randomUUID()}`;
+      call.type = "function";
+      call.function.arguments = JSON.stringify(args);
+      calls.push({ id: call.id, name: call.function.name, arguments: args });
+    }
+  } catch {
+    throw new Error(
+      "Le modèle a renvoyé un appel d’outil invalide. Choisissez un modèle compatible avec les appels d’outils.",
+    );
+  }
   return {
     text: typeof message.content === "string" ? message.content : "",
-    calls: (message.tool_calls || []).map((p: any) => ({
-      id: p.id,
-      name: p.function.name,
-      arguments: JSON.parse(p.function.arguments),
-    })),
+    calls,
     raw: message,
     truncated: r.choices[0].finish_reason === "length",
   };

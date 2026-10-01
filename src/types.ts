@@ -1,6 +1,7 @@
 import type { OpenlegiStatus } from "../shared/openlegi";
 import type { WorkflowRun } from "../shared/workflows";
-export type Provider = "openai" | "anthropic" | "mistral";
+import type { Provider } from "../shared/providers";
+export type { Provider } from "../shared/providers";
 export type Matter = {
   id: string;
   title: string;
@@ -72,6 +73,7 @@ export type Status = {
   canManageCredentials: boolean;
   openlegi: OpenlegiStatus;
   keys: Record<Provider, { personal: boolean; team: boolean }>;
+  connections?: Partial<Record<Provider, { baseUrl: string; hasKey: boolean }>>;
   localOnly: boolean;
 };
 
