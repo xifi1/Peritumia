@@ -27,6 +27,13 @@ dans la base applicative ni utilisé par la recherche Openlegi. Vite ne le
 surveille pas et ne le sert pas par HTTP ; les envois Vercel et le contexte de
 construction Docker l'excluent.
 
+L'import XML du commit `0e0e0cabd9d1d407df973aff9263f7d31479df7c` a été vérifié
+fichier par fichier et soumis à un contrôle Gitleaks complet, sans secret détecté.
+Pour éviter de rescanner 9,51 Go à chaque exécution de CI, `.gitleaks.toml` exempte
+uniquement les fichiers `legi/global/*.xml` de ce commit immuable (sous-dossiers
+compris). Le code applicatif et toute modification XML ultérieure restent
+contrôlés avec les règles Gitleaks par défaut.
+
 La licence AGPL-3.0-only du code original de Peritumia ne constitue pas une
 relicence de ces données tierces. Les métadonnées et mentions d'origine restent
 conservées.

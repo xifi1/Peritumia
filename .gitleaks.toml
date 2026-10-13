@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Immutable LEGI French-law XML snapshot, fully scanned before publication"
+condition = "AND"
+commits = ["0e0e0cabd9d1d407df973aff9263f7d31479df7c"]
+paths = ['''^legi/global/.*\.xml$''']
