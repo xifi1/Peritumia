@@ -1,5 +1,5 @@
 {
-  "lockSha256": "028fe1d28e1b19a8add0ae495024759e6d5c7fe6d66878f1c49c7ec57fd087f2",
+  "lockSha256": "693f385da4cdb4dbabcee6dc0cde656ccbb8274d28ef119cc21a52397aebff9f",
   "packages": [
     {
       "path": "node_modules/@esbuild/aix-ppc64",
@@ -1394,12 +1394,12 @@
     {
       "path": "node_modules/concurrently",
       "name": "concurrently",
-      "version": "10.0.5",
+      "version": "10.0.6",
       "declaredLicense": "MIT",
       "reviewedLicense": "MIT",
       "dev": true,
       "optional": false,
-      "integrity": "sha512-JaP/CoftUrCcAFW/g//RbgEGwlelnEae6cfBLgH6ZdO6s8jPkn6p9SB9u6pdVxYXoiSnFqseOlHfrEfF82TVOg=="
+      "integrity": "sha512-qgICXXFp2/3nAebRLmxcINKEXM1mLK3ij/y31P02VTs/KIkddIeC05n73DxOXsXMB9LFSqNU1/na3lDlOhcbIw=="
     },
     {
       "path": "node_modules/content-disposition",
@@ -3714,12 +3714,12 @@
     {
       "path": "node_modules/shell-quote",
       "name": "shell-quote",
-      "version": "1.9.0",
+      "version": "1.12.0",
       "declaredLicense": "MIT",
       "reviewedLicense": "MIT",
       "dev": true,
       "optional": false,
-      "integrity": "sha512-Iov+JwFv/2HcTpcwNMKd8+IWNb8tboQJNQTkAY/LLVK7gGH9jy+LGkVqPxfekHl+yMmiqXszdGWXgkfml7hjqA=="
+      "integrity": "sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q=="
     },
     {
       "path": "node_modules/side-channel",
@@ -3764,12 +3764,12 @@
     {
       "path": "node_modules/source-map-js",
       "name": "source-map-js",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "declaredLicense": "BSD-3-Clause",
       "reviewedLicense": "BSD-3-Clause",
       "dev": true,
       "optional": false,
-      "integrity": "sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA=="
+      "integrity": "sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw=="
     },
     {
       "path": "node_modules/space-separated-tokens",
