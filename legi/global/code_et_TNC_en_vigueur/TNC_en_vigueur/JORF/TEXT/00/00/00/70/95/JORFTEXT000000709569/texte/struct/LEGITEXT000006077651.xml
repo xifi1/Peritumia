@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006077651</ID>
+<ANCIEN_ID>PFHXN</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/76/LEGITEXT000006077651.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000709569</CID>
+<NUM>91-462</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>MENF9100588D</NOR>
+<DATE_PUBLI>1991-05-17</DATE_PUBLI>
+<DATE_TEXTE>1991-05-14</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-10-29</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000709569" num="91-462"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2007-05-03" fin="2999-01-01" id="LEGITEXT000006077652" num="91-462"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1990-01-01" fin="2007-05-03" id="LEGITEXT000006077651" num="91-462"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1990-01-01" etat="MODIFIE" fin="1995-08-01" id="LEGIARTI000006461294" num="1" origine="LEGI"/>
+<LIEN_ART debut="2007-05-03" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000006461297" num="1" origine="LEGI"/>
+<LIEN_ART debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033043804" num="1" origine="LEGI"/>
+<LIEN_ART debut="2005-10-01" etat="MODIFIE" fin="2007-05-03" id="LEGIARTI000006461296" num="1" origine="LEGI"/>
+<LIEN_ART debut="1995-08-01" etat="MODIFIE" fin="2005-10-01" id="LEGIARTI000006461295" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006092319" debut="2007-05-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006092319" niv="1" url="/LEGI/SCTA/00/00/06/09/23/LEGISCTA000006092319.xml">TITRE Ier : Dispositions statutaires applicables au corps des adjoints techniques des établissements d'enseignement du ministère de l'éducation nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092315" debut="1990-01-01" etat="ABROGE" fin="2007-05-03" id="LEGISCTA000006092315" niv="1" url="/LEGI/SCTA/00/00/06/09/23/LEGISCTA000006092315.xml">TITRE Ier : Dispositions statutaires applicables au corps des ouvriers d'entretien et d'accueil des établissements d'enseignement du ministère de l'éducation nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092316" debut="1990-01-01" etat="ABROGE" fin="2007-05-03" id="LEGISCTA000006092316" niv="1" url="/LEGI/SCTA/00/00/06/09/23/LEGISCTA000006092316.xml">TITRE II : Dispositions statutaires relatives au corps des ouvriers professionnels des établissements d'enseignement du ministère de l'éducation nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092317" debut="1990-01-01" etat="ABROGE" fin="2007-05-03" id="LEGISCTA000006092317" niv="1" url="/LEGI/SCTA/00/00/06/09/23/LEGISCTA000006092317.xml">TITRE III : Dispositions statutaires relatives au corps des maîtres ouvriers des établissements d'enseignement du ministère de l'éducation nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092318" debut="1990-01-01" etat="ABROGE" fin="2007-05-03" id="LEGISCTA000006092318" niv="1" url="/LEGI/SCTA/00/00/06/09/23/LEGISCTA000006092318.xml">TITRE IV : Dispositions statutaires relatives au corps des techniciens de l'éducation nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092320" debut="2007-05-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006092320" niv="1" url="/LEGI/SCTA/00/00/06/09/23/LEGISCTA000006092320.xml">TITRE II : Dispositions statutaires relatives au corps des techniciens de l'éducation nationale</LIEN_SECTION_TA>
+<LIEN_ART debut="2007-05-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006461293" num="77" origine="LEGI"/>
+<LIEN_ART debut="1990-01-01" etat="MODIFIE" fin="2007-05-03" id="LEGIARTI000006461292" num="77" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

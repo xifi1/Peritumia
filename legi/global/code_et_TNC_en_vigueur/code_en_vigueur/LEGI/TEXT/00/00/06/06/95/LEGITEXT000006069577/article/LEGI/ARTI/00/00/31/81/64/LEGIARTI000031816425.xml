@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031816425</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/81/64/LEGIARTI000031816425.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1599 sexies</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-12-29" fin="2999-01-01" id="LEGISCTA000006114497">Deuxième Partie : Impositions perçues au profit des collectivités locales et de divers organismes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-03-02" fin="2018-06-26" id="LEGISCTA000006133855">Titre II bis : Impositions perçues au profit des régions et de la collectivité territoriale de Corse</TITRE_TM>
+<TITRE_TM debut="2018-06-26" fin="2999-01-01" id="LEGISCTA000037255498">Titre II bis : Impositions perçues au profit des régions et de la collectivité de Corse</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-03-02" fin="2999-01-01" id="LEGISCTA000006147080">Chapitre II : Enregistrement, publicité foncière et timbre</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-07-15" fin="2999-01-01" id="LEGISCTA000006162683">Section I : Droits d'enregistrement - Taxe de publicité foncière</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-07-15" etat="MODIFIE" fin="1995-10-27" id="LEGIARTI000006306444" num="1599 sexies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-10-27" etat="ABROGE" fin="1999-03-31" id="LEGIARTI000006306445" num="1599 sexies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031816425" num="1599 sexies" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il est perçu au profit de la région d'Ile-de-France une taxe additionnelle aux droits d'enregistrement ou à la taxe de publicité foncière exigibles sur les mutations à titre onéreux, autres que celles mentionnées au A de l'article 1594 F quinquies, de locaux à usage de bureaux, de locaux commerciaux et de locaux de stockage mentionnés à l'article L. 520-1 du code de l'urbanisme. </p>
+<br/>
+<p>Le taux de la taxe est fixé à 0,6 %. </p>
+<br/>
+<p>Cette taxe est assise, recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les droits et taxes auxquels elle s'ajoute.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">CGI 1635 bis E</LIEN>
+<LIEN cidtexte="JORFTEXT000031733082" datesignatexte="2015-12-29" id="LEGIARTI000042194274" naturetexte="LOI" nortexte="FCPX1525022L" num="50" numtexte="2015-1786" sens="cible" typelien="MODIFIE">LOI n° 2015-1786 du 29 décembre 2015 - art. 50 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006306393" naturetexte="CODE" nortexte="" num="1594 F quinquies" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1594 F quinquies (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006816044" naturetexte="CODE" nortexte="" num="L520-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L520-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

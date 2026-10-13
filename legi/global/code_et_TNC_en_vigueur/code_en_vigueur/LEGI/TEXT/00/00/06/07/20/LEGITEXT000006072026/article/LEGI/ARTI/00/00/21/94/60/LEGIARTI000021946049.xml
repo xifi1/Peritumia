@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021946049</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/94/60/LEGIARTI000021946049.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R736-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-03-09</DATE_DEBUT>
+<DATE_FIN>2014-05-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2999-01-01" id="LEGISCTA000006100807">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2022-11-25" id="LEGISCTA000006123615">Livre VII : Régime de l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2009-01-01" id="LEGISCTA000006139683">Titre III : Dispositions applicables à Mayotte.</TITRE_TM>
+<TITRE_TM debut="2009-01-01" fin="2022-11-25" id="LEGISCTA000020092822">Titre III : Dispositions spécifiques à Mayotte</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2009-01-01" id="LEGISCTA000006153824">Chapitre VI : Les institutions en matière bancaire et financière.</TITRE_TM>
+<TITRE_TM debut="2009-01-01" fin="2014-05-18" id="LEGISCTA000020092622">Chapitre VI : Dispositions d'adaptation du livre VI</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-08-25" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000006690224" num="R736-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2010-03-09" id="LEGIARTI000020092617" num="R736-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-03-09" etat="ABROGE" fin="2014-05-18" id="LEGIARTI000021946049" num="R736-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Décret n° 2010-217 du 3 mars 2010 article 12 : Le présent décret entre en vigueur à la date de la première réunion du collège de l'Autorité de contrôle prudentiel (9 mars 2010), à l'exception de son article 11.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ne sont pas applicables à Mayotte les dispositions du livre VI ci-après : </p>
+<p>1° Les articles R. 613-24 à R. 613-27 ; </p>
+<p>2° Dans le titre II, le d du 1° de l'article R. 621-31 ; </p>
+<p>3° Dans le titre III, l'article R. 633-1.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021902234" datesignatexte="2010-03-03" id="LEGIARTI000021903983" naturetexte="DECRET" nortexte="ECET1002561D" num="9" numtexte="2010-217" sens="cible" typelien="MODIFIE">Décret n°2010-217 du 3 mars 2010 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000028939232" datesignatexte="2014-05-15" id="LEGIARTI000028940642" naturetexte="DECRET" nortexte="FCPT1305515D" num="1" numtexte="2014-488" sens="cible" typelien="ABROGE">Décret n°2014-488 du 15 mai 2014 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006687719" naturetexte="CODE" nortexte="" num="R613-24" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. R613-24</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006688230" naturetexte="CODE" nortexte="" num="R621-31" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. R621-31</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006688792" naturetexte="CODE" nortexte="" num="R633-1" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. R633-1</LIEN>
+</LIENS>
+</ARTICLE>

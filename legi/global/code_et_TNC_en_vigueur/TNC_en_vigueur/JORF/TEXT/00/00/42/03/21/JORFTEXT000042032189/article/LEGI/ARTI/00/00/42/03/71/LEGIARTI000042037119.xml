@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037119</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/71/LEGIARTI000042037119.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>137</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359465">Titre III : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES INSTALLATIONS DE CONSOMMATION ET DES RACCORDEMENTS ENTRE RÉSEAUX PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359484">Chapitre Ier : Dispositions générales applicables à tous les utilisateurs de réseaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359802">Section 4 : Prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359821">Sous-section 1 : Raccordement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037119" num="137" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032380" num="137" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le système de protection du réseau public de distribution doit être conçu pour éliminer tout défaut d'isolement en son sein susceptible de créer une surintensité ou une dégradation de la qualité de l'électricité sur le réseau public de transport.<br/>Ce système doit aussi être conçu pour éliminer l'apport de courant de court-circuit émanant du réseau public de distribution lors de l'occurrence d'un défaut d'isolement affectant le jeu de barres HTB du poste source ou les liaisons HTB qui lui sont reliées.<br/>En complément, le système de protection doit être conçu pour éliminer l'apport de courant de court-circuit émanant du réseau public de distribution lors de certains défauts d'isolement situés sur les liaisons HTB connectées aux autres postes du réseau public de transport qui encadrent le poste source concerné. Cette fonction est généralement assurée en imposant aux protections HTB du poste source des critères de fonctionnement liés aux dépassements de seuils (amplitude, durée) relatifs à des grandeurs électriques mesurables définies par le gestionnaire du réseau public de transport.<br/>Le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution se concertent pour définir les moyens à mettre en œuvre pour respecter les exigences fonctionnelles précédentes, compte tenu de la structure du poste source et de leurs limites de responsabilité respectives.<br/>Dans le cas où l'interface entre le réseau public de distribution et le réseau public de transport ne se situe pas dans un poste source, les conditions d'application des alinéas du présent article sont adaptées de façon cohérente avec les règles de protection et d'exploitation applicables sur le réseau public de transport et sur le réseau public de distribution.<br/>Le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution peuvent prévoir, si nécessaire, la mise en place d'un dispositif d'échange d'informations en temps réel permettant de coordonner le fonctionnement des protections aux deux extrémités de la liaison de raccordement.<br/>Le cahier des charges fonctionnel du système de protection établi à la suite de cette concertation fournit au gestionnaire du réseau public de distribution toute information nécessaire pour la conception de ce système de protection, son réglage et sa coordination avec le système de protection du réseau public de transport. Il prescrit les exigences fonctionnelles que ce système de protection doit respecter en termes de rapidité et de sélectivité d'élimination des défauts d'isolement et précise notamment les temps maximaux dans lesquels il doit éliminer les défauts. Il est annexé à la convention de raccordement.<br/>Le gestionnaire du réseau public de transport précise aussi au gestionnaire du réseau public de distribution les exigences de qualité qui permettent de garantir le fonctionnement correct dans le temps de son système de protection. Les exigences du gestionnaire du réseau public de transport sont établies selon les règles publiées dans son référentiel technique. Le gestionnaire du réseau public de distribution explicite dans la convention d'exploitation les modalités détaillées qu'il met en œuvre.<br/>Si, en cours de vie de l'installation, il s'avère nécessaire de modifier le système de protection à l'interface entre le réseau public de transport et le réseau public de distribution pour adapter ce système à des évolutions des installations qui sont raccordées au réseau public de distribution ou à de nécessaires évolutions du plan de protection du réseau public de transport, de telles modifications et leurs échéances de mise en œuvre doivent être définies dans le cadre d'une concertation entre le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

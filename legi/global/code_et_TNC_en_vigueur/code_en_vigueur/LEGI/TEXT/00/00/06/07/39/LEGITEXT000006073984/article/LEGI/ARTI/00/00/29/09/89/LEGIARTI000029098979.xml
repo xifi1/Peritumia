@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029098979</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/09/89/LEGIARTI000029098979.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L132-22-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-01-01</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128391">Livre Ier : Le contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142719">Titre III : Règles relatives aux assurances de personnes et aux opérations de capitalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006157304">Chapitre II : Les assurances sur la vie et les opérations de capitalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-17" fin="2999-01-01" id="LEGISCTA000006174038">Section I : Dispositions générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1992-07-17" etat="TRANSFERE" fin="1994-07-01" id="LEGIARTI000006793393" num="L132-22-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-12-16" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000006793394" num="L132-22-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-01-01" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000029098979" num="L132-22-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour chaque contrat d'assurance sur la vie ou de capitalisation, la valeur de rachat ou de transfert ne peut être inférieure de plus de 5 % à la valeur de rachat ou de transfert qui serait calculée sans que la provision mathématique ne tienne compte des chargements d'acquisition dudit contrat contenus dans les primes devant être versées par l'intéressé. Le montant des frais à l'entrée et sur versement mis à la charge de ce dernier au cours d'une année donnée ne peut excéder 5 % du montant des primes versées cette même année.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret n° 76-666 du 16 juillet 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000029095362" datesignatexte="2014-06-13" id="LEGIARTI000029096144" naturetexte="LOI" nortexte="FCPX1402615L" num="5" numtexte="2014-617" sens="cible" typelien="MODIFIE">LOI n°2014-617 du 13 juin 2014 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000030430065" datesignatexte="2015-04-02" id="LEGIARTI000030431490" naturetexte="ORDONNANCE" nortexte="FCPX1431022R" num="6" numtexte="2015-378" sens="cible" typelien="ABROGE">ORDONNANCE n°2015-378 du 2 avril 2015 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006798706" naturetexte="CODE" nortexte="" num="L331-1" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. L331-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006798716" naturetexte="CODE" nortexte="" num="L331-2" numtexte="" sens="source" typelien="CONCORDE">Code des assurances - art. L331-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006798717" naturetexte="CODE" nortexte="" num="L331-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code des assurances - art. L331-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

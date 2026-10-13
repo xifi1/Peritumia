@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024430326</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/43/03/LEGIARTI000024430326.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>885 O</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-07-31</DATE_DEBUT>
+<DATE_FIN>2012-05-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2018-01-01" id="LEGISCTA000006133850">Titre IV : Enregistrement, publicité foncière. Impôt de solidarité sur la fortune, timbre</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036611615">Titre IV : Enregistrement, publicité foncière, timbre, impôt sur la fortune, immobilière</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-28" fin="2018-01-01" id="LEGISCTA000006147067">Chapitre I bis : Impôt de solidarité sur la fortune</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-28" fin="2018-01-01" id="LEGISCTA000006162634">Section IV : Biens professionnels</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-01" etat="ABROGE" fin="1987-01-01" id="LEGIARTI000006310931" num="885 O" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-12-28" etat="MODIFIE" fin="2011-07-31" id="LEGIARTI000006310932" num="885 O" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-07-31" etat="MODIFIE" fin="2012-05-07" id="LEGIARTI000024430326" num="885 O" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-05-07" etat="ABROGE" fin="2018-01-01" id="LEGIARTI000025842105" num="885 O" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont également considérées comme des biens professionnels les parts de sociétés de personnes soumises à l'impôt sur le revenu visées aux articles 8 et 8 ter lorsque le redevable exerce dans la société son activité professionnelle principale. </p>
+<p>Les parts détenues par le redevable dans plusieurs sociétés de personnes constituent un seul bien professionnel lorsque les sociétés ont des activités soit similaires, soit connexes et complémentaires. </p>
+<p>Sont également considérées comme des biens professionnels les parts ou actions détenues par une personne mentionnée au premier alinéa du présent article dans une société soumise à l'impôt sur les sociétés si chaque participation, prise isolément, satisfait aux conditions prévues à l'article 885 O bis pour avoir la qualité de biens professionnels.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024413775" datesignatexte="2011-07-29" id="LEGIARTI000024415881" naturetexte="LOI" nortexte="BCRX1110529L" num="39" numtexte="2011-900" sens="cible" typelien="MODIFIE">LOI n°2011-900
+ du 29 juillet 2011 - art. 39 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006307033" naturetexte="CODE" nortexte="" num="8" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006302206" naturetexte="CODE" nortexte="" num="8 ter" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 8 ter</LIEN>
+</LIENS>
+</ARTICLE>

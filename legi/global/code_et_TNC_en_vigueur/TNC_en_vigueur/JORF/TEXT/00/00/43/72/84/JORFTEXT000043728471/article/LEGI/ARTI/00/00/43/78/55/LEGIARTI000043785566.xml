@@ -1,0 +1,1278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043785566</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/78/55/LEGIARTI000043785566.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-07-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043728471" date_publi="2021-07-01" date_signature="2021-06-24" ministere="Ministère de la mer" nature="ARRETE" nor="MERM2119552A" num="" num_parution_jo="0151">
+<TITRE_TXT c_titre_court="Arrêté du 24 juin 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043728471">Arrêté du 24 juin 2021 fixant les prescriptions applicables aux équipements du système de surveillance des navires embarqués à bord des navires de pêche de moins de douze mètres sous pavillon français ainsi qu'aux opérateurs de communications qui assurent la transmission des données associées</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 juin 2021" debut="2021-07-02" fin="2999-01-01" id_txt="LEGITEXT000043740482">Arrêté du 24 juin 2021 fixant les prescriptions applicables aux équipements du système de surveillance des navires embarqués à bord des navires de pêche de moins de douze mètres sous pavillon français ainsi qu'aux opérateurs de communications qui assurent la transmission des données associées</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-07-02" fin="2999-01-01" id="LEGISCTA000043740491">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-07-02" etat="MODIFIE" fin="2021-07-14" id="LEGIARTI000043740492" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-07-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043785566" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043728486" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>ANNEXE<br/>
+<br/>
+À L'ARRÊTÉ DU 24 JUIN 2021 FIXANT LES PRESCRIPTIONS APPLICABLES AUX ÉQUIPEMENTS DU SYSTÈME DE SURVEILLANCE DES NAVIRES EMBARQUÉS À BORD DES NAVIRES DE PÊCHE DE MOINS DE DOUZE MÈTRES SOUS PAVILLON FRANÇAIS AINSI QU'AUX OPÉRATEURS DE COMMUNICATIONS QUI ASSURENT LA TRANSMISSION DES DONNÉES ASSOCIÉES<br/>
+<br/>
+CAHIER DES CHARGES<br/>
+<br/>
+Balise VMS " Petits Côtiers "<br/>
+<br/>
+Prescriptions applicables aux équipements du système de surveillance des navires embarqués à bord des navires de pêche de moins de douze mètres sous pavillon français, ainsi qu'aux opérateurs de communications qui assurent la transmission des données associées<br/>
+<br/>
+Sommaire</p>
+<p>
+<br/>
+I. - DISPOSITIONS GÉNÉRALES ET OBJET DU CAHIER DES CHARGES<br/>
+<br/>
+1. Contexte et références règlementaires<br/>
+<br/>
+2. Définitions<br/>
+<br/>
+3. Description<br/>
+<br/>
+4. Acteurs<br/>
+<br/>
+5. Périmètre d'application<br/>
+<br/>
+6. Homologation, approbation et qualification<br/>
+<br/>
+II. - PRÉSENTATION DES EXIGENCES<br/>
+<br/>
+1. Le Terminal SSN<br/>
+<br/>
+2. Les exigences techniques<br/>
+<br/>
+A. - Flux d'information du SSN<br/>
+<br/>
+B. - Prescriptions applicables au terminal SSN<br/>
+<br/>
+C. - Prescriptions relatives à l'installation et à l'entretien du terminal SSN<br/>
+<br/>
+D. - Prescriptions relatives à l'opérateur de communications<br/>
+<br/>
+E. - Format des messages (hors connexion internet sécurisée)<br/>
+<br/>
+III. - SÉCURITÉ DU PROJET<br/>
+<br/>
+IV. - LA TRANSMISSION À LA DIRECTION DES AFFAIRES MARITIMES<br/>
+<br/>
+1. Modalités d'authentification<br/>
+<br/>
+2. Modalités d'échéances<br/>
+<br/>
+V. - LA PROCÉDURE D'HOMOLOGATION ET D'APPROBATION<br/>
+<br/>
+1. Contenu<br/>
+<br/>
+2. Organisation<br/>
+<br/>
+3. Décision d'homologation<br/>
+<br/>
+4. Décision d'approbation<br/>
+<br/>
+VI. - LA PROCÉDURE D'INSTALLATION<br/>
+<br/>
+1. Plan de déploiement (Obligatoire)<br/>
+<br/>
+2. Points de contacts<br/>
+<br/>
+3. Authentification de la balise et du navire<br/>
+<br/>
+4. Tests<br/>
+<br/>
+5. Validation</p>
+<p>
+<br/>
+I. - DISPOSITIONS GÉNÉRALES ET OBJET DU CAHIER DES CHARGES</p>
+<p>
+<br/>
+1. Contexte et références règlementaires<br/>
+<br/>
+L'article 9 du règlement (CE) n° 1224/2009 du Conseil du 20 novembre 2009 impose à tout navire de pêche de 12 mètres ou plus d'être équipé " d'un dispositif pleinement opérationnel lui permettant d'être automatiquement localisé et identifié par le système de surveillance des navires grâce à la transmission de données de position à intervalles réguliers ". Les Etats membres peuvent contraindre ou autoriser les autres navires de pêche à s'équiper d'un système de surveillance des navires.<br/>
+<br/>
+En France, les navires de pêche de moins de 12 mètres peuvent s'équiper d'un dispositif de géolocalisation de leur navire, ci-après appelée " VMS petits côtiers ". L'équipement à bord des navires de moins de 12 mètres d'un dispositif de surveillance hybride ou satellitaire peut être rendu obligatoire selon les modalités fixées par arrêté du ministre chargé des pêches maritimes et de l'aquaculture.<br/>
+<br/>
+Le présent cahier des charges a pour objet de préciser les exigences applicables à cette balise.<br/>
+<br/>
+Le référentiel applicable pour l'homologation de terminaux et services SSN/VMS est déterminé par la réglementation communautaire et notamment par le règlement (UE) n° 1380/2013 du Parlement européen et du Conseil du 11 décembre 2013 relatif à la politique commune de la pêche, le règlement d'exécution (UE) n° 404/2011 de la Commission du 8 avril 2011, et le règlement (CE) n° 1224/2009 du Conseil du 20 novembre 2009, ainsi que par les organisations régionales de gestion des pêches et les accords avec des pays tiers, auxquels la France, ou l'Union européenne, est Partie, sauf à ce que le présent cahier des charges ne fixe des contraintes supplémentaires.<br/>
+<br/>
+2. Définitions<br/>
+<br/>
+Aux fins du présent document :</p>
+<p>
+<br/>
+1. Un terminal SSN, ou SSN, ou balise, est un ensemble de solutions à bord d'un navire de pêche, destiné à assurer le suivi de ce navire, à émettre des données et à recevoir les requêtes des autorités de l'Etat du Pavillon, par le biais de réseau de communication satellitaire ou hybride.<br/>
+<br/>
+2. Un réseau de communication hybride est un réseau utilisant à la fois les canaux satellitaire et terrestre avec un basculement automatique de connexion entre ces derniers en fonction de leur disponibilité, sans perte de données.<br/>
+<br/>
+3. Un opérateur, ou opérateur de communications, est un prestataire de services qui assure les communications de données entre un terminal et le CNSP.<br/>
+<br/>
+4. Le CNSP est le Centre National de Surveillance des Pêches français situé à Etel (Morbihan).<br/>
+<br/>
+5. L'UTC est le Temps Universel Coordonné.<br/>
+<br/>
+6. Le SSN est le Système de Suivi des Navires (en anglais : VMS Vessel Monitoring System).<br/>
+<br/>
+7. Le GNSS est l'équipement à bord du système global de positionnement par satellites " Global Navigation Satellite System ".<br/>
+<br/>
+8. Un navire de pêche petit côtier est tout navire de moins de 12 mètres.</p>
+<p>
+<br/>
+3. Description<br/>
+<br/>
+Le terminal SSN permet d'assurer la transmission de la position du navire (latitude et longitude) la plus récente, associée à une date et une heure (au format UTC), ainsi que la vitesse et le cap du navire de pêche.<br/>
+<br/>
+Sa réalisation est faite conformément au présent cahier des charges. Son installation est précédée d'une procédure d'homologation et d'approbation pilotée par la direction des pêches maritimes et de l'aquaculture (DPMA). Après l'approbation de la solution, l'installation à bord des navires est menée conformément à la procédure décrite dans le présent cahier des charges.<br/>
+<br/>
+Le cahier des charges intègre le volet de transmission des données collectées vers le système d'information de la pêche et de l'aquaculture ainsi qu'également un suivi des incidents de services.<br/>
+<br/>
+4. Acteurs<br/>
+<br/>
+La DPMA dirige les étapes d'homologation, d'approbation et d'installation du terminal SSN.<br/>
+<br/>
+La Direction des affaires maritimes (DAM) est responsable de la mise à disposition des environnements permettant la réception de la donnée dans le Système d'Information de la Pêche et de l'Aquaculture (SIPA) et des outils de supervision nécessaires.<br/>
+<br/>
+Le CNSP participe aux étapes d'installation des terminaux SSN à bord des navires. Le CNSP est en charge du contrôle opérationnel du SSN. A ce titre, il reçoit et gère les données issues du SSN. Le CNSP est donc l'autorité qui possède à tout moment les données de position des navires, définies au paragraphe II.2.A.1.<br/>
+<br/>
+L'opérateur élabore et propose une solution SSN conforme au présent cahier des charges. Il se soumet également aux étapes d'homologation, d'approbation et d'installation de la balise.<br/>
+<br/>
+5. Périmètre d'application<br/>
+<br/>
+La présente réglementation s'applique aux solutions mises à bord des navires de pêche de moins de 12 mètres sous pavillon français et aux services de communications associées entre lesdits navires de pêche et le CNSP, aux fins d'assurer le suivi de ces navires par des réseaux satellitaires ou hybrides.<br/>
+<br/>
+La population de navires visée se caractérise notamment par :</p>
+<p>
+<br/>
+- des navires pontés et non pontés ;<br/>
+<br/>
+- des navires présentant une alimentation électrique continue à bord, ou sans alimentation électrique continue.</p>
+<p>
+<br/>
+6. Homologation, approbation et qualification<br/>
+<br/>
+Au terme de la procédure d'homologation définie par la note de service SG/SM/SDSI/MSSI/N2012-1403 CAB/MD/N2012-0004 du 28 mars 2020 sur l'homologation de sécurité des systèmes d'information, l'approbation des terminaux SSN et la qualification des prestataires d'installation et d'entretien desdits terminaux, ainsi que des opérateurs de communications seront soumises à la décision du Directeur des Pêches Maritimes et de l'Aquaculture dans les conditions définies par arrêté du ministre en charge des pêches maritimes et de l'aquaculture.</p>
+<p>
+<br/>
+II. - PRÉSENTATION DES EXIGENCES</p>
+<p>
+<br/>
+1. Le Terminal SSN<br/>
+<br/>
+L'équipement de bord nominal doit comporter :</p>
+<p>
+<br/>
+- un boitier de contrôle et sa base ;<br/>
+<br/>
+- connectée au dôme de communication hybride ou satellitaire.</p>
+<p>
+<br/>
+Cet équipement de bord peut être complété par des éléments optionnels, comme une interface avec un appareil mobile, par exemple.</p>
+<p>
+<br/>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>
+2. Les exigences techniques<br/>
+<br/>
+A. - Flux d'information du SSN<br/>
+<br/>
+1. Données de position du navire<br/>
+<br/>
+Les données relatives à la position du navire sont :<br/>
+<br/>
+a) L'identification du terminal SSN du navire de pêche ;<br/>
+<br/>
+b) La position géographique la plus récente du navire de pêche, avec une marge d'erreur inférieure à 100 mètres et un intervalle de confiance de 99 % ;<br/>
+<br/>
+c) La date et l'heure (en temps universel coordonné " UTC ") de la détermination de ladite position du navire ;<br/>
+<br/>
+d) La vitesse et la route instantanées du navire de pêche.<br/>
+<br/>
+2. Les flux d'informations réglementaires du SSN<br/>
+<br/>
+a. Flux électronique des données de position du navire<br/>
+<br/>
+Emetteur : Terminal SSN<br/>
+<br/>
+Destinataire : CNSP<br/>
+<br/>
+Description :</p>
+<p>
+<br/>
+1. Le terminal SSN enregistre automatiquement et en temps réel les données de position du navire de pêche a minima toutes les 10 minutes. Le terminal, ou l'opérateur de communications, transmet ces données au CNSP périodiquement selon la cadence paramétrée telle que définie par le CNSP. La cadence est modifiable conformément aux dispositions du paragraphe II.2.A.2.c.<br/>
+<br/>
+2. En outre le terminal SSN dispose d'un bouton poussoir ou d'un autre dispositif de commande qui déclenche l'envoi des données de position du navire à des fins de test.</p>
+<p>
+<br/>
+b. Flux d'interrogation électronique des données de position du navire<br/>
+<br/>
+Emetteur : CNSP<br/>
+<br/>
+Destinataire : Terminal SSN/Opérateur de communication<br/>
+<br/>
+Description :</p>
+<p>
+<br/>
+1. Le terminal SSN directement, via l'opérateur de communication ou l'opérateur directement peuvent à tout instant être interrogés par le CNSP (service de polling). A chacune de ces requêtes, devront être fournies :</p>
+<p>
+<br/>
+1.1. Les données actuelles de position du navire de pêche ;<br/>
+<br/>
+1.2. L'ensemble des données de position (stockées dans la mémoire interne) du navire entre deux dates, si ces dates sont fournies, lors de l'interrogation dans la limite des 90 jours précédant la requête.</p>
+<p>
+<br/>
+2. L'utilisation de la commande d'interrogation à distance par le CNSP n'est pas portée à la connaissance du capitaine du navire ou de l'armateur.</p>
+<p>
+<br/>
+c. Flux électronique de changement de cadencement<br/>
+<br/>
+Emetteur : CNSP<br/>
+<br/>
+Destinataire : Terminal SSN/Opérateur de communication<br/>
+<br/>
+Description :<br/>
+<br/>
+Le CNSP peut à tout instant commander à distance le terminal SSN directement, via l'opérateur de communication ou l'opérateur directement afin d'augmenter ou de diminuer la cadence d'envoi des données de position d'un navire de pêche (service de cadencement).<br/>
+<br/>
+d. Flux électronique de défaut de signal GNSS dans la balise<br/>
+<br/>
+Emetteur : Terminal SSN<br/>
+<br/>
+Destinataire : CNSP<br/>
+<br/>
+Description :</p>
+<p>
+<br/>
+1. En cas de défaut de signal du GNSS intégré au terminal SSN, celui-ci envoie un message de type " DEF " conformément au II.2.E - " Format des messages ", composé :</p>
+<p>
+<br/>
+1.1. Du groupe dateur de l'évènement ;<br/>
+<br/>
+1.2. De la dernière position acquise et du groupe dateur correspondant.</p>
+<p>
+<br/>
+2. Le terminal stoppe alors l'envoi automatique des messages de données de position du navire.</p>
+<p>
+<br/>
+e. Flux électronique en cas d'intrusion dans la balise<br/>
+<br/>
+Emetteur : Terminal SSN<br/>
+<br/>
+Destinataire : CNSP<br/>
+<br/>
+Description :</p>
+<p>
+<br/>
+1. Le terminal doit être capable de détecter une intrusion sur l'ensemble " communication ".<br/>
+<br/>
+2. En cas d'intrusion sur l'ensemble " communication " du terminal, celui-ci envoie un message de type " INT " conformément au II.2.E - " Format des messages ", composé :</p>
+<p>
+<br/>
+2.1. Du groupe dateur de l'évènement ;<br/>
+<br/>
+2.2. D'un message de position associée.<br/>
+<br/>
+f. Flux électronique passage mode batterie/mode normal<br/>
+<br/>
+Emetteur : Terminal SSN<br/>
+<br/>
+Destinataire : CNSP<br/>
+<br/>
+Description :</p>
+<p>
+<br/>
+1. Le terminal détecte le passage de la balise en chacun des modes batterie B1 et B2, définis au paragraphe II.2.B.4.c, et la reprise du fonctionnement normal.<br/>
+<br/>
+2. En cas de changement de mode du terminal, celui-ci envoie un message composé :</p>
+<p>
+<br/>
+II.1. Du groupe dateur de l'évènement,<br/>
+<br/>
+II.2. d'un message de type BA1 (passage mode batterie B1), BA2 (passage mode batterie B2) ou NOR (reprise fonctionnement courant).<br/>
+<br/>
+g. Flux électronique accusé de réception<br/>
+<br/>
+Emetteur : CNSP<br/>
+<br/>
+Destinataire : Terminal SSN<br/>
+<br/>
+Description :<br/>
+<br/>
+Lors de la réception d'un message test (déclenchement manuel d'envoi des données de position du navire), un accusé de réception est transmis au terminal SSN.<br/>
+<br/>
+3. Synoptique des segments de communication<br/>
+<br/>
+a. Segment terminal SSN /opérateur<br/>
+<br/>
+1. Ce segment est utilisé par les flux suivants :<br/>
+<br/>
+1.1. Sens terminal SSN opérateur<br/>
+<br/>
+1.1.1. Données de position du navire<br/>
+<br/>
+1.1.2. Défaut de signal GNSS de la balise<br/>
+<br/>
+1.1.3. Message d'intrusion dans la balise<br/>
+<br/>
+1.1.4. Passage mode batterie/mode normal<br/>
+<br/>
+1.2 Sens opérateur terminal SSN<br/>
+<br/>
+1.2.1. Interrogation des données de position du navire<br/>
+<br/>
+1.2.2. Changement de cadencement<br/>
+<br/>
+1.2.3. Accusé de réception de message test<br/>
+<br/>
+2. Le segment de communication navire/opérateur est un segment satellitaire ou hybride. Dans le cas d'un système hybride, la démonstration du basculement automatique entre les segments satellitaire et terrestre en fonction de leur disponibilité est soumise à l'approbation de l'autorité compétente.<br/>
+<br/>
+3. La communication peut être du type connecté ou non.<br/>
+<br/>
+4. Le format des échanges entre le terminal SSN et l'opérateur fournisseur de services est libre.<br/>
+<br/>
+5. L'opérateur de communications assure les fonctionnalités suivantes :<br/>
+<br/>
+5.1. Authentifier sans ambigüité le navire émetteur<br/>
+<br/>
+5.2. Assurer l'intégrité des données<br/>
+<br/>
+5.3. Assurer la confidentialité des données<br/>
+<br/>
+5.4. Assurer le traitement confidentiel de ces données avant de les transmettre à l'autorité unique France<br/>
+<br/>
+5.5. Assurer le transfert vers l'Autorité unique en temps réel<br/>
+<br/>
+5.6. Assurer la réponse en temps réel des commandes et interrogations envoyées par l'Autorité<br/>
+<br/>
+5.7. Etre opérationnel 24h/24, 7j/7 avec une disponibilité conforme à celle du paragraphe II.2.D.5.<br/>
+<br/>
+5.8. Journaliser, sur un support propre à l'opérateur, tous les échanges avec le navire, et stocker les données pendant une durée de 90 jours glissants<br/>
+<br/>
+b. Segment opérateur / CNSP<br/>
+<br/>
+1. Ce segment est utilisé par les flux suivants :<br/>
+<br/>
+1.1. Sens opérateur CNSP<br/>
+<br/>
+1.1.1. Positionnement géographique du navire<br/>
+<br/>
+1.1.2. Défaut de signal GNSS de la balise<br/>
+<br/>
+1.1.3. Message d'intrusion dans la balise<br/>
+<br/>
+1.1.4. Passage mode batterie/mode normal<br/>
+<br/>
+1.2. CNSP opérateur<br/>
+<br/>
+1.2.1. Interrogation du positionnement géographique actuel, et éventuellement sur un intervalle de dates limitées aux 90 jours précédant la requête, d'une liste de navires<br/>
+<br/>
+1.2.2. Interrogation du positionnement géographique actuel, et éventuellement sur un intervalle de dates limitées aux 90 jours précédant la requête, d'un navire<br/>
+<br/>
+1.2.3. Changement de cadencement<br/>
+<br/>
+1.2.4. Interrogation des navires sur une zone géographique donnée<br/>
+<br/>
+1.2.5. Accusé de réception de message test<br/>
+<br/>
+2. Les protocoles de communication supportés doivent être l'un des protocoles suivants : SOAP/HTTPS (HTTP1.0), SMTP, TELNETIP et X25. Le protocole proposé par l'opérateur de communications est soumis à approbation par le CNSP.<br/>
+<br/>
+3. Les messages échangés sont conformes au format défini dans le présent cahier des charges, sauf dans le cas d'une connexion internet sécurisée. Le format de ces messages est modifié sur demande des autorités françaises.<br/>
+<br/>
+4. Dans le cas d'une connexion internet sécurisée :<br/>
+<br/>
+4.1. Les services web doivent être en mode " requête/réponse "<br/>
+<br/>
+4.2. Les services web doivent être compatibles avec la recommandation " WS-I Basic Profile 1.1 "<br/>
+<br/>
+4.3. Le protocole HTTPS doit être utilisé pour garantir l'authentification du CNSP, la confidentialité et l'intégrité de la transmission<br/>
+<br/>
+4.4. Le fournisseur de services fournira un certificat au format X509 issu d'un tiers de confiance<br/>
+<br/>
+4.5. Toutes les données contenues dans les messages SOAP seront codées en UTF-8<br/>
+<br/>
+4.6. Le CNSP fournit le contrat de service (WSDL et documentation) au fournisseur de services.<br/>
+<br/>
+B. - Prescriptions applicables au terminal SSN<br/>
+<br/>
+Le terminal SSN est conçu pour une utilisation professionnelle dans le secteur de la pêche maritime. Il s'inscrit dans un dispositif réglementaire de gestion des pêches.<br/>
+<br/>
+1. Eléments constitutifs<br/>
+<br/>
+a. Dispositions générales<br/>
+<br/>
+1. Le terminal SSN est composé de deux éléments distincts :<br/>
+<br/>
+1.1. Un ensemble communication,<br/>
+<br/>
+1.2. Un ensemble contrôle.</p>
+<p>
+<br/>
+2. Le terminal SSN est prévu pour être alimenté par le circuit électrique principal de bord ou par une source d'alimentation autonome. En cas de terminal mobile dont la source d'alimentation n'est pas présente à bord, les batteries doivent pouvoir assurer le fonctionnement complet du terminal pendant une durée minimale de 15 jours.<br/>
+<br/>
+3. Le terminal SSN est conçu pour que son fonctionnement ne soit pas altéré par les conditions de navigation de la flotte de pêche française, quelle que soit la zone d'opération de celle-ci.<br/>
+<br/>
+4. L'opérateur doit assurer l'identification du couple terminal-navire par tout moyen. Un terminal ne peut concerner qu'un seul navire. Un dispositif doit assurer que le terminal émet bien sur le navire identifié comme son porteur par le CNSP (par exemple, un dispositif Near Field Communication) et porter une indication dans chaque message en cas contraire.<br/>
+<br/>
+5. L'approbation du terminal porte sur deux ensembles :<br/>
+<br/>
+- l'ensemble de communication ;<br/>
+<br/>
+- l'ensemble de contrôle.</p>
+<p>
+<br/>
+b. Ensemble communication<br/>
+<br/>
+1. Les antennes GNSS et de communication par satellite, et par dispositifs terrestres dans le cadre d'un terminal hybride, ainsi que les émetteurs/récepteurs correspondants et les supports logiciels constituent l'ensemble communication . Cependant tout ou partie du support logiciel peut être intégré dans l'ensemble contrôle défini au paragraphe c suivant. L'ensemble " communication " est constitué d'un boitier unique regroupant l'ensemble de l'équipement de positionnement et de communication. Il est dépourvu de connexions autres que celles nécessaires à son alimentation électrique et au raccordement avec l'ensemble " contrôle ". Il est destiné à être installé sur le navire de manière à garantir une fixation inaltérable en mer.<br/>
+<br/>
+2. L'ensemble communication assure le transfert de données entre le navire et l'opérateur de communications conformément aux prescriptions relatives aux flux et segments de communication.<br/>
+<br/>
+c. Ensemble contrôle<br/>
+<br/>
+Un boîtier plombé par un installateur agréé est installé en passerelle (ensemble " contrôle "). Celui-ci permet de visualiser le bon fonctionnement de l'ensemble " communication ". Cependant l'ensemble de contrôle pourra se présenter sous une forme dématérialisée de type e-boîtier.<br/>
+<br/>
+2. Utilisation dédiée<br/>
+<br/>
+1. L'utilisation du terminal répond aux dispositions suivantes :<br/>
+<br/>
+1.1. Le terminal ainsi que l'ensemble des périphériques (antenne de communication et GNSS) et accessoires (câbles) sont dédiés exclusivement au SSN.<br/>
+<br/>
+1.2. Seules les données liées à de futures évolutions réglementaires pourront être émises par l'émetteur du dispositif de communication du terminal pour transmettre les informations requises aux autorités françaises dans le format requis.<br/>
+<br/>
+3. Dispositions constructives<br/>
+<br/>
+a. Construction<br/>
+<br/>
+1. Le terminal est conçu pour résister aux conditions environnementales de la norme de la commission électronique internationale (CEI) 60945.<br/>
+<br/>
+2. En particulier, toutes les parties du terminal sont conçues de telle manière à endurer et à résister aux chaleurs sèches, aux chaleurs humides, aux basses températures, aux chocs thermiques, aux vibrations, au rayonnement solaire, à la corrosion (brouillard salin), aux perturbations électromagnétiques, dans les conditions définies par la norme CEI 60945. Elles doivent être conçues pour résister aux fortes variations électriques induites par une alimentation électrique fournie par le navire, telles que définies par la norme CEI 60945.<br/>
+<br/>
+3. Les parties du terminal, y compris les câbles et connexions, exposés aux éléments extérieurs, sont étanches aux projections d'eau de mer. L'indice de protection minimal au sens de la normalisation de la Commission électrotechnique internationale est l'indice IP56.<br/>
+<br/>
+4. Les deux ensembles sont monoblocs, ne permettant pas l'intrusion après fabrication sauf à causer des dommages aisément détectables lors d'une inspection. A cette fin, chaque ensemble monobloc est scellé.<br/>
+<br/>
+b. Identification<br/>
+<br/>
+1. L'équipement est visuellement identifiable par :<br/>
+<br/>
+1.1. Le nom du fabricant<br/>
+<br/>
+1.2. Le type de Dôme de communication (" ensemble communication ")<br/>
+<br/>
+1.3. Le type de boîtier ou de e-boîtier(" ensemble contrôle ")<br/>
+<br/>
+1.4. L'année du modèle<br/>
+<br/>
+1.5. Le numéro de série<br/>
+<br/>
+2. Les données seront gravées de façon définitive sur les deux ensembles.</p>
+<p>
+<br/>
+3. En l'absence d'une fixation inviolable sur le navire, un dispositif s'assure que le terminal est bien sur le navire identifié comme porteur du terminal.<br/>
+<br/>
+4. L'équipement fait en outre l'objet d'un marquage CE.</p>
+<p>
+<br/>
+c. Interférences<br/>
+<br/>
+1. Toutes les parties du terminal SSN et leur installation ne remettent pas en cause le respect du règlement relatif à la sécurité des navires, en particulier en ce qui concerne le fonctionnement des appareils de navigation et de radiocommunications.<br/>
+<br/>
+2. L'antenne est installée dans un lieu tel que les personnes ne peuvent pas recevoir des niveaux de radiations électromagnétiques dangereux.<br/>
+<br/>
+d. Alimentation électrique<br/>
+<br/>
+1. L'ensemble des fonctionnalités du terminal est assuré par l'alimentation électrique principale du navire ou par une alimentation électrique autonome. En cas de terminal mobile dont la source d'alimentation n'est pas présente à bord, les batteries doivent pouvoir assurer le fonctionnement complet du terminal pendant une durée minimale de 15 jours et le terminal doit disposer d'un système alertant en continu le pêcheur du niveau des batteries.<br/>
+<br/>
+2. En cas de rupture de cette alimentation, une alimentation de secours par batterie(s) est assurée. Cette alimentation de secours peut être intégrée dans l'ensemble " communication " du terminal SSN. Elle est constituée d'une ou plusieurs batterie(s) interne(s) maintenue(s) en charge par le réseau électrique principal du navire ou le système d'alimentation autonome.<br/>
+<br/>
+e. Mémoire interne<br/>
+<br/>
+1. Le terminal dispose d'une mémoire interne lui permettant de stocker automatiquement toutes les données de positionnement toutes les cinq minutes, dans le mode transmission " normal " ou " batterie B1 ", définis au paragraphe II.2.B.4, et les autres messages opérationnels.<br/>
+<br/>
+2. Ces données sont conservées en mémoire pendant au moins 90 jours.<br/>
+<br/>
+4. Fonctionnalités<br/>
+<br/>
+a. Système de positionnement<br/>
+<br/>
+1. Le GNSS est utilisé dans le terminal pour calculer la position, la date, l'heure en temps universel (UTC) et pour donner le cap et la vitesse instantanée du navire.<br/>
+<br/>
+2. La position du navire est rapportée au système géodésique mondial WGS 84.<br/>
+<br/>
+3. La marge d'erreur de position est inférieure à 100 mètres avec un intervalle de confiance de 99%.<br/>
+<br/>
+b. Transmission mode " normal " ou " normal autonome "<br/>
+<br/>
+1. En mode " normal " ou " normal autonome " de transmission, le terminal SSN est alimenté par l'alimentation électrique du navire, un système d'alimentation autonome ou fonctionne sur batteries en l'absence de source d'alimentation à bord. Le mode " normal " ou " normal autonome " est le mode de transmission par défaut.<br/>
+<br/>
+2. Le terminal transmet automatiquement au CNSP les messages relatifs à la position du navire sur la base réglementaire d'au moins 1 fois par heure.<br/>
+<br/>
+c. Transmission mode " batterie "<br/>
+<br/>
+1. Le mode " batterie " est celui d'une alimentation du terminal SSN par la(es) batterie(s) interne(s) du terminal lorsque celui-ci ne dispose pas de source d'alimentation à bord ou autonome suite à une interruption imprévue ou lorsque le mode " normal autonome " d'un terminal SSN fonctionnant sur batteries en l'absence de source d'alimentation arrive en fin d'autonomie. En cas de source d'alimentation autonome, les modes " batterie " définis ci-dessous ne sont pas exigés mais le terminal ne devra pas fournir de prestations plus faibles que celles exigées aux paragraphes II.2.B.4.c.2.1. et II.2.B.4.c.2.2 ci-dessous quant à la cadence demandée suite à un certain temps passé sans alimentation.<br/>
+<br/>
+2. Deux modes " batterie " sont exigés :<br/>
+<br/>
+2.1. Mode B1<br/>
+<br/>
+2.1.1. Après rupture de l'alimentation électrique du navire, le terminal passe du mode " normal " au mode B1. De plus, un terminal fonctionnant sur batteries en mode " normal autonome " passe en mode B1 quand sa(es) batterie(s) interne(s) arrive(nt) en fin d'autonomie.<br/>
+<br/>
+2.1.2. Lors du passage en mode B1, le terminal transmet dans les dix minutes les données de position du navire avec le code spécifique de message type " BA1 " indiquant la coupure de l'alimentation principale.<br/>
+<br/>
+2.1.3. Pendant 72 heures, le terminal assure les mêmes fonctionnalités que dans le mode " normal ", excepté son alimentation.<br/>
+<br/>
+2.2. Mode B2<br/>
+<br/>
+2.2.1. Après 72 heures en mode " B1 ", le terminal passe au mode B2, et transmet dans les dix minutes les données de position du navire avec le code spécifique de message type " BA2 ".<br/>
+<br/>
+2.2.2. Le terminal transmet une position toutes les 24 heures pendant 30 jours.<br/>
+<br/>
+2.2.3. Le terminal enregistre les données de position a minima toutes les heures.<br/>
+<br/>
+d. Retour à une transmission des modes " normal " et " normal autonome " après une transmission sous mode " batterie "<br/>
+<br/>
+Après un passage en mode B1 ou B2 et lorsque le terminal est de nouveau alimenté par le courant du bord, ou par son système d'alimentation autonome, ou encore après avoir été rechargé pleinement il :</p>
+<p>
+<br/>
+1. Transmet un message du nouveau positionnement du navire avec le code spécifique de message type " NOR " indiquant la fin de la coupure de l'alimentation principale<br/>
+<br/>
+2. Transmet automatiquement tous les messages de positionnement sur la période correspondante au mode B2 sur la base d'une position par heure<br/>
+<br/>
+3. Assure les fonctionnalités requises en mode " normal " ou " normal autonome "</p>
+<p>
+<br/>
+e. Réponses aux commandes à distance du CNSP<br/>
+<br/>
+1. Le terminal ou l'opérateur de communication directement :<br/>
+<br/>
+1.1. Fournit la position actuelle à la demande du CNSP (polling).<br/>
+<br/>
+1.2. Fournit les données de position stockées dans la mémoire interne entre deux dates, si la demande de polling le spécifie.<br/>
+<br/>
+1.3. Augmente la cadence d'envoi de position à la demande du CNSP sur un mode renforcé jusqu'à un message toutes les 15 minutes, ou diminue cette cadence.<br/>
+<br/>
+2. L'utilisation de la commande à distance du terminal, dans le cas du polling, n'est pas portée à la connaissance du capitaine du navire ou de l'armateur.<br/>
+<br/>
+f. Information du capitaine<br/>
+<br/>
+1. L'ensemble " contrôle " permet au capitaine du navire de pêche de vérifier visuellement le bon fonctionnement du terminal.<br/>
+<br/>
+2. La visualisation fournit une indication différenciée permanente pour :<br/>
+<br/>
+2.1. La mise sous tension du terminal et son alimentation électrique<br/>
+<br/>
+2.2. La liaison opérationnelle avec les systèmes satellitaire ou hybride satellitaire/terrestre<br/>
+<br/>
+2.3. Le bon fonctionnement du GNSS<br/>
+<br/>
+2.4. Les indications mentionnées au paragraphe II.2.B.4.e.1.3.<br/>
+<br/>
+3. Le terminal vérifie automatiquement et quotidiennement ces différents paramètres.<br/>
+<br/>
+g. Défaillance suite à un problème d'antenne<br/>
+<br/>
+Lorsque la liaison entre le terminal et les dispositifs de communication a été coupée, interrompue ou a été inopérante, par exemple suite à un problème d'antenne du terminal ou de liaison avec les réseaux satellitaire ou hybride satellitaire/terrestre, le terminal transmet dès le rétablissement de son fonctionnement, les messages de positionnements non transmis et autres messages opérationnels stockés automatiquement dans sa mémoire interne.<br/>
+<br/>
+h. Message test<br/>
+<br/>
+Le terminal permet l'envoi par commande d'un message test. Si 10 minutes après la commande, il n'y a pas eu réception d'un message d'accusé de réception, une alarme sonore et visuelle est déclenchée. Cette alarme peut être acquittée. Une signalisation dédiée est activée lors de la réception d'un accusé de réception dans les 10 minutes. Cette signalisation est désactivée à la commande suivante d'un envoi de message test.<br/>
+<br/>
+C. - Prescriptions relatives à l'installation et à l'entretien du terminal SSN<br/>
+<br/>
+1. Installation du terminal SSN<br/>
+<br/>
+1. L'opérateur de communications assure ou fait assurer l'installation du terminal. En outre, il maintient à jour une liste des équipements installés qui comprend a minima le nom du fabricant, le type de Dôme de communication, le type de boitier ou de e-boitier, l'année du modèle, le numéro de série, l'identifiant du terminal, la version mise à jour de l'application utilisée et l'identifiant unique du navire fourni par le CNSP. Une nouvelle version à jour de cette liste est transmise au CNSP à chaque modification.<br/>
+<br/>
+2. L'opérateur du service de suivi satellitaire ou hybride satellitaire/terrestre s'assure à cette occasion, s'il y a lieu, que l'alimentation électrique principale du navire, ou l'alimentation autonome du terminal, est propre à assurer les fonctionnalités demandées pour le terminal (permanence de l'alimentation électrique du navire y compris en cas de coupure du(es) moteur(s) principal (aux) et des auxiliaires) et que la qualité du courant fourni permet un fonctionnement sans perte de performance du terminal SSN.<br/>
+<br/>
+3. Le montage et l'installation du terminal SSN, y compris les systèmes de fixation, se font selon les prescriptions " constructeur(s) " et tiennent compte des conditions d'environnement rencontrées dans le secteur de la pêche, et en particulier dans les espaces ou locaux ou sont installés les différents composants (vibrations ; tangage ; roulis ; accélérations-décélérations, hygrométrie, humidité, variations de température etc).<br/>
+<br/>
+4. Des scellés extérieurs identifiables seront apposés sur l'ensemble " communication " lors de son installation dans la mâture du navire afin d'en détecter le déplacement.<br/>
+<br/>
+5. L'installation fait l'objet d'un procès-verbal de recette constatant le bon fonctionnement du terminal SSN. Le suivi technique de la mise en service est du ressort de l'opérateur en lien avec le CNSP.<br/>
+<br/>
+6. Il est remis au capitaine du navire ou à l'armateur un manuel technique détaillant l'utilisation et l'installation du terminal SSN ainsi que les opérations de maintenance préventive.<br/>
+<br/>
+2. Maintenance - Garantie<br/>
+<br/>
+1. Le fournisseur du terminal définit et s'assure de l'exécution d'un programme de maintenance préventive du terminal, et notamment du remplacement de la(es) batterie(s) interne(s).<br/>
+<br/>
+2. La garantie pour le terminal SSN, y compris l'installation, est d'un an au minimum.<br/>
+<br/>
+D. - Prescriptions relatives à l'opérateur de communications<br/>
+<br/>
+1. Couverture géographique et segment(s) de communication<br/>
+<br/>
+1. La zone géographique opérationnelle du ou des segments de communication utilisé(s) par le terminal SSN sera communiquée par l'opérateur de communications au capitaine ou à l'armateur préalablement à tout engagement contractuel. Le capitaine ou l'armateur reste en dernier lieu responsable du choix du terminal SSN à installer à bord du navire, en fonction de sa zone géographique d'activité.<br/>
+<br/>
+2. Il appartiendra à l'opérateur de communications de renseigner l'administration et chacun de ses clients d'éventuelle(s) modification(s) apportée(s) à la couverture géographique opérationnelle du ou des segments de communication utilisé(s) pendant la durée de son(es) contrat(s).<br/>
+<br/>
+3. L'opérateur de communications assure la transmission des données entre le navire et le CNSP conformément aux prescriptions du chapitre 2 relatives aux flux et segments de communication.<br/>
+<br/>
+4. Que ce soit dans le cas d'un terminal satellitaire ou hybride, le segment satellitaire devra être temps réel avec un délai maximum de transmission conforme au point II. 2. D. 4<br/>
+<br/>
+2. Données - Stockage<br/>
+<br/>
+1. L'opérateur fournisseur de services assure le stockage de l'intégralité des messages reçus des terminaux de son parc durant 90 jours, sur un mode glissant, à compter de l'heure de réception.<br/>
+<br/>
+2. Sur demande du CNSP, il assure la retransmission des messages archivés.<br/>
+<br/>
+3. Données - Format des messages<br/>
+<br/>
+Le format des messages transmis par l'opérateur fournisseur de services vers le CNSP est décrit au point II.2.E, sauf dans le cas d'une connexion internet sécurisée. Ce format est modifié sur demande des autorités françaises.<br/>
+<br/>
+4. Données - Délai de transmission<br/>
+<br/>
+1. Le délai de transmission des différents messages entre le terminal SSN installé à bord du navire et son envoi par l'opérateur fournisseur de services vers le CNSP ne doit pas excéder 5 minutes quel que soit le cadencement demandé et la position géographique du navire dans au moins 99 % des cas.<br/>
+<br/>
+2. Le fournisseur transmettra au CNSP ses indicateurs de performance de façon mensuelle.<br/>
+<br/>
+5. Disponibilité<br/>
+<br/>
+1. La disponibilité du segment satellitaire et du segment terrestre dans le cas de système hybride, le traitement, le stockage et la transmission des données dans le délai requis sont assurés avec un taux minimal de disponibilité de 99 % par période de 12 mois glissants.<br/>
+<br/>
+2. L'opérateur transmettra mensuellement au CNSP la liste des avaries reçues et leurs motifs.<br/>
+<br/>
+6. Confidentialité<br/>
+<br/>
+1. L'opérateur fournisseur de services assure le traitement confidentiel des données reçues et transmises conformément aux exigences mentionnées dans le cahier des charges.<br/>
+<br/>
+2. Les données collectées et reçues dans le cadre de la présente règlementation sont traitées conformément aux règles applicables en matière de protection des données à caractère personnel, professionnel ou commercial.<br/>
+<br/>
+3. Les données de position d'un navire peuvent être communiquées à l'armateur de ce navire. Les données ne sont utilisées à aucune autre fin que celles prévues par le présent règlement.<br/>
+<br/>
+7. Support technique<br/>
+<br/>
+L'opérateur fournisseur de services met en place et assure gratuitement à l'égard du CNSP une prestation " assistance technique " ayant les caractéristiques minimales suivantes :<br/>
+<br/>
+1. Mise à disposition de personnel dédié à une permanence téléphonique et messagerie électronique 24h/24h et 7j/7j.<br/>
+<br/>
+2. Compétence technique appropriée pour répondre à des demandes opérationnelles et techniques.<br/>
+<br/>
+3. Utilisation du français comme langue de travail ou de l'anglais en cas d'accord des deux parties.<br/>
+<br/>
+4. En cas d'interruption momentanée du service (satellite ; traitement ; transmission), informer le CNSP en 1 heure en jour ouvrable et en 2 heures en jour non ouvrable<br/>
+<br/>
+8. Facturation<br/>
+<br/>
+L'opérateur de communications identifie et discrimine les différentes catégories de messages utilisés dans le cadre de la réglementation sur le système de suivi des navires par satellite. Cette discrimination doit permettre une facturation partagée en fonction du type de message entre l'armateur du navire (" Client ") et l'administration française. Cette facturation séparée suit les principes suivants :<br/>
+<br/>
+a. Facturation du Client<br/>
+<br/>
+Cette facturation comprend l'ensemble des coûts d'envoi, réception, stockage, traitement et retransmission au CNSP des messages émanant d'un terminal SSN, hormis ceux facturés à l'administration française.<br/>
+<br/>
+b. Facturation à charge de l'administration française<br/>
+<br/>
+Cette facturation comprend uniquement les coûts liés aux opérations suivantes :<br/>
+<br/>
+1. Message de positionnement immédiat transmis suite à une demande spécifique du CNSP (" Polling ").<br/>
+<br/>
+2. Message de positionnement supplémentaire transmis suite une demande spécifique du CNSP (changement de cadence d'émission) hors prescriptions réglementaires.<br/>
+<br/>
+9. Tarification<br/>
+<br/>
+1. Le fournisseur de services établi une offre tarifaire forfaitaire mensuelle à destination des navires. Cette offre intègre la fourniture d'au moins 24 positions horaires par jour.<br/>
+<br/>
+2. La tarification appliquée à l'administration française repose sur la même base tarifaire rapportée au message.<br/>
+<br/>
+10. Pérennité du service<br/>
+<br/>
+L'opérateur met en place un dispositif d'information à destination des capitaines et armateurs ainsi que du CNSP afin d'informer ceux-ci avec un préavis d'un an minimum de tout changement dans les caractéristiques des terminaux SSN et du service pouvant affecter :<br/>
+<br/>
+1. La couverture géographique du service<br/>
+<br/>
+2. Les performances du dispositif<br/>
+<br/>
+3. Le support technique à destination du CNSP<br/>
+<br/>
+4. Le(s) programme(s) de maintenance préventive des terminaux SSN à destination de l'armement et du CNSP.<br/>
+<br/>
+E. - Format des messages (hors connexion internet sécurisée)</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Libellé</th>
+<th>
+<br/>
+			Champ</th>
+<th>
+<br/>
+			Commentaire</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Début message</td>
+<td align="justify">
+<br/>
+			SR</td>
+<td align="justify">
+<br/>
+			Début du message</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Type message</td>
+<td align="justify">
+<br/>
+			TM</td>
+<td align="justify">
+<br/>
+			Message de type " POS " ou de service identifié comme suit :<br/>
+<br/>
+			POL -&gt; requête et suite demande polling<br/>
+<br/>
+			DEF -&gt; défaut signal GNSS<br/>
+<br/>
+			INT -&gt; intrusion balise<br/>
+<br/>
+			BA1 -&gt; passage mode batterie B1<br/>
+<br/>
+			BA2 -&gt; passage mode batterie B2<br/>
+<br/>
+			NOR -&gt; reprise fonctionnement courant<br/>
+<br/>
+			NOR A-&gt; reprise fonctionnement autonome normal<br/>
+<br/>
+			CAD -&gt; changement de cadencement de balise<br/>
+<br/>
+			TES -&gt; message test<br/>
+<br/>
+			RET -&gt; message test reçu et correct<br/>
+<br/>
+			POS -&gt; autres messages</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			ID Opérateur/Terminal</td>
+<td align="justify">
+<br/>
+			OP</td>
+<td align="justify">
+<br/>
+			Identifiant de balise (dans le sens CNSP -&gt; navire, l'identifiant contient plusieurs valeurs s'il s'agit d'un polling sur une liste de navires)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Latitude</td>
+<td align="justify">
+<br/>
+			LT</td>
+<td align="justify">
+<br/>
+			Latitude, codée en degré décimal, entre -90 et 90 degrés (signe négatif pour les positions de l'hémisphère sud). Pas de limitation sur le nombre de décimale transmissibles (généralement 3 à 6 décimales). Le séparateur est le point (.).</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Longitude</td>
+<td align="justify">
+<br/>
+			LG</td>
+<td align="justify">
+<br/>
+			Longitude, codée en degré décimal, entre -180 et 180 degrés (signe négatif pour les positions de l'hémisphère ouest). Pas de limitation sur le nombre de décimales transmissibles (généralement 3 à 6 décimales). Le séparateur est le point (.).</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Vitesse</td>
+<td align="justify">
+<br/>
+			SP</td>
+<td align="justify">
+<br/>
+			Vitesse instantanée exprimée en 1/10 de nœud (1 nœud = 1,852 km/h). La valeur est sous forme d'entier (ex : 12,7 nœuds → 127)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Cap</td>
+<td align="justify">
+<br/>
+			CO</td>
+<td align="justify">
+<br/>
+			Cap instantané exprimé en degré (0° = Nord, 180° = Sud) avec une précision de 1 degré. Le cap est codé sur 3 chiffres complété par des zéros à gauche (ex : 17° → 017)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Date position</td>
+<td align="justify">
+<br/>
+			DA</td>
+<td align="justify">
+<br/>
+			Date UTC de la position sous la forme " YYYYMMDD " (ex : 01/04/2009 → 20090401)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Heure position</td>
+<td align="justify">
+<br/>
+			TI</td>
+<td align="justify">
+<br/>
+			Heure UTC de la position sous la forme " HHMMSS " (ex : 17 : 57 : 06 → 175706)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Date événement</td>
+<td align="justify">
+<br/>
+			DE</td>
+<td align="justify">
+<br/>
+			Date UTC de l'évènement de message de service (défaut de signal, intrusion balise, sous la forme " YYYYMMDD " (ex : 01/04/2009 → 20090401)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Heure évènement</td>
+<td align="justify">
+<br/>
+			HE</td>
+<td align="justify">
+<br/>
+			Heure UTC de l'évènement de message de service sous la forme " HHMMSS " (ex : 17 : 57 : 06 → 175706)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Date de début de polling (sens CNSP -&gt; navire seulement)</td>
+<td align="justify">
+<br/>
+			DD</td>
+<td align="justify">
+<br/>
+			Date UTC à partir de laquelle le polling est demandé, en plus de la date au moment du polling, sous la forme " YYYYMMDD "</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Date de fin de polling (sens CNSP -&gt; navire seulement)</td>
+<td align="justify">
+<br/>
+			DF</td>
+<td align="justify">
+<br/>
+			Date UTC jusqu'à laquelle le polling est demandé, en plus de la date au moment du polling, sous la forme " YYYYMMDD "</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Rayon géographique de polling (sens CNSP -&gt; navire seulement)</td>
+<td align="justify">
+<br/>
+			RP</td>
+<td align="justify">
+<br/>
+			Rayon géographique à l'intérieur duquel le polling est éventuellement demandé, exprimé en milles nautiques. Le séparateur est le point (.).</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Mode de cadencement</td>
+<td align="justify">
+<br/>
+			CA</td>
+<td align="justify">
+<br/>
+			Numérique sous la forme de 4 caractères (0.15, 2.00)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Observations</td>
+<td align="justify">
+<br/>
+			OB</td>
+<td align="justify">
+<br/>
+			Champ observations</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Fin message</td>
+<td align="justify">
+<br/>
+			ER</td>
+<td align="justify">
+<br/>
+			Fin du message</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<br/>
+<p>
+<br/>
+Chaque transmission de données est structurée comme ci-après :<br/>
+<br/>
+Une double barre oblique (//) et les caractères " SR " indiquent le début du message<br/>
+<br/>
+Une double barre oblique (//) et le code de champ indiquent le début de l'élément de données<br/>
+<br/>
+Une seule barre oblique (/) sépare le code de champ et les données<br/>
+<br/>
+Les caractères " ER " et une double barre oblique (//) indiquent la fin d'un enregistrement.<br/>
+<br/>
+Exemple de message :<br/>
+<br/>
+//SR//TM/POS//OP/OOO123456//LT/45.150887//LG/-<br/>
+<br/>
+2.647596//SP/68//CO/074//DA/20080405//TI/141735//ER</p>
+<br/>
+<p>
+<br/>
+III. - SÉCURITÉ DU PROJET</p>
+<br/>
+<p>
+<br/>
+Les exigences suivantes doivent être garanties par l'opérateur :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Exigences</th>
+<th>
+<br/>
+			Référentiel DICP MAA</th>
+<th>
+<br/>
+			Equivalence Référentiel DICT MTE</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Disponibilité</td>
+<td align="justify">
+<br/>
+			Niveau 4<br/>
+<br/>
+			Un délai maximal d'interruption est autorisé jusqu'à 8 heures consécutives ouvrées.</td>
+<td align="justify">
+<br/>
+			Niveau 3<br/>
+<br/>
+			De 2h à 4h d'interruption tolérable</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Intégrité</td>
+<td align="justify">
+<br/>
+			Niveau 3<br/>
+<br/>
+			L'exactitude des informations est garantie par dispositif de scellement protégé. L'authenticité des transactions est garantie par scellement sur toutes les transactions. Une sauvegarde quotidienne suffit à la récupération des données perdues. La modification illicite n'est pas tolérée et doit être détectée sous 24H.</td>
+<td align="justify">
+<br/>
+			Niveau 3<br/>
+<br/>
+			Besoin d'intégrité renforcée. Une perte temporaire d'intégrité est acceptée mais la détection et la reconstruction sont obligatoires</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Confidentialité</td>
+<td align="justify">
+<br/>
+			Niveau 1<br/>
+<br/>
+			Ce niveau traduit que la diffusion est seulement possible en interne du ministère tout service et direction confondus</td>
+<td align="justify">
+<br/>
+			Niveau 2<br/>
+<br/>
+			Diffusion d'informations internes au personnel du ministère</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Traçabilité/Preuve</td>
+<td align="justify">
+<br/>
+			Niveau 2<br/>
+<br/>
+			Ce niveau traduit un besoin de journalisation systématique des accès et des entrées-sorties de données d'un système ou d'une application. L'élément de preuve est suffisant, il ne sera pas nécessaire de l'opposer dans le cadre d'une procédure en contentieux.</td>
+<td align="justify">
+<br/>
+			Niveau 2<br/>
+<br/>
+			Besoin d'identification des acteurs des actions</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<br/>
+<p>
+<br/>
+IV. - LA TRANSMISSION À LA DIRECTION DES AFFAIRES MARITIMES</p>
+<br/>
+<p>
+<br/>
+1. Modalités d'authentification<br/>
+<br/>
+2. Modalités d'échéances</p>
+<br/>
+<br/>
+<p>
+<br/>
+V. - LA PROCÉDURE D'HOMOLOGATION ET D'APPROBATION</p>
+<br/>
+<p>
+<br/>
+Cette procédure est conforme aux dispositions de :</p>
+<p>
+<br/>
+- la note de service SG/SM/SDSI/MSSI/N2012-1403 CAB/MD/N2012-0004 du 28 mars 2020 sur l'homologation de sécurité des systèmes d'information ;<br/>
+<br/>
+- l'arrêté du ministre en charge des pêches maritimes et de l'aquaculture fixant les conditions d'approbation des équipements du système de surveillance des navires embarqués à bord des navires de pêche de moins de douze mètres sous pavillon français ainsi que les conditions de qualification des opérateurs de communications qui assurent les transmissions des données associées. Cette procédure est également conforme aux dispositions présentées ci-dessous dans le présent cahier des charges.</p>
+<p>
+<br/>
+1. Contenu<br/>
+<br/>
+L'homologation du système a pour objet de s'assurer que l'opérateur :</p>
+<p>
+<br/>
+- a appliqué les exigences du DICT ;<br/>
+<br/>
+- a mis en œuvre les fonctionnalités décrites par le présent cahier des charges<br/>
+<br/>
+- est en capacité :<br/>
+<br/>
+- d'organiser le déploiement et l'installation des équipements sur les navires en respectant les procédures définies par la direction des pêches maritimes et de l'aquaculture (DPMA) ;<br/>
+<br/>
+- de traiter les messages transmis (accusé réception, traitement des fils de messages, etc.) ;<br/>
+<br/>
+- de transmettre ces messages au système compétent ;<br/>
+<br/>
+- de s'adapter aux demandes de modification à distance de la fréquence d'envoi ;<br/>
+<br/>
+- de fournir l'assistance nécessaire aux installateurs et aux utilisateurs ;<br/>
+<br/>
+- de mettre en place l'organisation et les outils permettant d'assurer le maintien en condition opérationnel de l'ensemble de la chaîne (supervision, gestions des incidents, communication, etc.).</p>
+<p>
+<br/>
+2. Organisation<br/>
+<br/>
+La procédure d'homologation respecte les étapes suivantes :</p>
+<p>
+<br/>
+- livraison de la balise à la DPMA ;<br/>
+<br/>
+- réalisation de test de conformité aux exigences métiers par la DPMA ;<br/>
+<br/>
+- commande d'un audit d'homologation par la DPMA auprès d'une entité habilitée ci-après dénommé " prestataire " ;<br/>
+<br/>
+- réunion de lancement avec le prestataire choisi ;<br/>
+<br/>
+- envoi des documents d'organisation, technique et d'architecture par l'opérateur ;<br/>
+<br/>
+- analyse documentaire par le prestataire ;<br/>
+<br/>
+- contrôle physique chez l'opérateur et l'hébergeur du SIPA ;<br/>
+<br/>
+- bilan de l'audit en présence du prestataire choisi, de la DPMA et de l'opérateur.</p>
+<p>
+<br/>
+Le détail des étapes et des documents sera affiné, le cas échéant, lors du lancement de la procédure d'homologation.<br/>
+<br/>
+3. Décision d'homologation<br/>
+<br/>
+La décision d'homologation est prise par le secrétariat général du Ministère de l'agriculture et de l'alimentation.<br/>
+<br/>
+4. Décision d'approbation<br/>
+<br/>
+La décision d'approbation est prise par la DPMA si l'audit y conclue favorablement.</p>
+<p>
+<br/>
+VI. - LA PROCÉDURE D'INSTALLATION</p>
+<p>
+<br/>
+1. Plan de déploiement (obligatoire)<br/>
+<br/>
+Un plan de déploiement doit être élaboré par l'opérateur identifiant les navires à équiper et leur ordre d'équipement avec les points de contacts de l'installateur missionné. Ce plan est construit en lien avec le CNSP.<br/>
+<br/>
+Le plan est soumis à la DPMA au plus tard un mois avant le début de la campagne d'équipement.<br/>
+<br/>
+2. Points de contacts<br/>
+<br/>
+Avant toute installation, l'opérateur s'assure que l'armateur a vérifié et mis à jour ses informations et celles de son navire, en lien avec la direction départementale compétente. Les informations à jour attendues sont les suivantes :</p>
+<p>
+<br/>
+- nom, prénom ou raison sociale de l'armateur : doit être identique aux données détenues par les services de l'Etat ;<br/>
+<br/>
+- mail de l'armateur : doit être identique aux données détenues par les services de l'Etat ;<br/>
+<br/>
+- identifiant IRCS du navire : les navires doivent avoir communiqué un identifiant IRC aux services de l'Etat.</p>
+<p>
+<br/>
+3. Authentification de la balise et du navire<br/>
+<br/>
+L'authentification de la balise et du navire respecte les étapes suivantes :<br/>
+<br/>
+1° Récupération et enregistrement des éléments d'identification de la BALISE :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			VMS satellite operator (code)</th>
+<th>
+<br/>
+			Code from the specified list</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			VMS manufacturer name</td>
+<td align="left">
+<br/>
+			Length &lt;= 50 characters max</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			VMS model name</td>
+<td align="left">
+<br/>
+			Length &lt;= 50 characters max</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			VMS satellite operator (name)</td>
+<td align="left">
+<br/>
+			Length &lt;= 50 characters max</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			VMS serial number</td>
+<td align="left">
+<br/>
+			Length &lt;= 50 characters max</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			VMS software version</td>
+<td align="left">
+<br/>
+			Length &lt;= 50 characters max</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			VMS features</td>
+<td align="left">
+<br/>
+			Length &lt;= 300 characters max</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<br/>
+<p>
+<br/>
+2° Récupération et vérification des informations mentionnées au point 2 précédent.<br/>
+<br/>
+En cas de discordance entre les informations opérateur et Etat, une confirmation est requise auprès de l'armateur et peut donner lui à une demande de mise à jour dans les outils dédiées NAVPRO et ADMINISTRE. En pareil cas, le CNSP doit en être informé par l'opérateur.<br/>
+<br/>
+4. Tests<br/>
+<br/>
+La procédure de test vérifie les étapes suivantes :<br/>
+<br/>
+1° Vérification de l'installation et de la fixation de la balise ;<br/>
+<br/>
+2° Envoi d'un message test ;<br/>
+<br/>
+3° Accusé/réception du message test : l'opérateur et l'installateur s'assurent notamment que ces messages sont réceptionnés par les autorités françaises, notamment le CNSP et que les messages venant du CNSP soient bien réceptionnés par la balise.<br/>
+<br/>
+5. Validation<br/>
+<br/>
+Une fois la procédure d'installation terminée, la validation prend la forme d'un récépissé. La procédure ne se termine qu'après l'aval du CNSP et la liaison entre le numéro de la balise au navire.<br/>
+<br/>
+A chaque changement de balise, la procédure d'installation d'un navire est à re-dérouler.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043783105" datesignatexte="2021-07-07" id="LEGIARTI000043783902" naturetexte="ARRETE" nortexte="MERM2120164A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2021 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043783105" datesignatexte="2021-07-07" id="LEGIARTI000043783904" naturetexte="ARRETE" nortexte="MERM2120164A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2021 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000043783105" datesignatexte="2021-07-07" id="LEGIARTI000043783906" naturetexte="ARRETE" nortexte="MERM2120164A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2021 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000043783105" datesignatexte="2021-07-07" id="LEGIARTI000043783908" naturetexte="ARRETE" nortexte="MERM2120164A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2021 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000043783105" datesignatexte="2021-07-07" id="LEGIARTI000043783910" naturetexte="ARRETE" nortexte="MERM2120164A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2021 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000043783105" datesignatexte="2021-07-07" id="LEGIARTI000043783912" naturetexte="ARRETE" nortexte="MERM2120164A" num="6" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2021 - art. 6</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">article 9 du règlement (CE) n° 1224/2009</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">règlement (CE) n° 1224/2009</LIEN>
+</LIENS>
+</ARTICLE>

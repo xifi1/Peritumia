@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032715708</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/71/57/LEGIARTI000032715708.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D371-10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-07-01</DATE_DEBUT>
+<DATE_FIN>2016-08-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-03-17" fin="2999-01-01" id="LEGISCTA000006121450">Livre III : Exploitation agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-06-30" fin="2016-07-01" id="LEGISCTA000027629268">Titre VII : Dispositions particulières à l'outre-mer</TITRE_TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032715746">Titre VII : Dispositions relatives à l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-08-19" fin="2016-07-01" id="LEGISCTA000027853411">Chapitre Ier : Guadeloupe, Guyane, Martinique, La Réunion, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon</TITRE_TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032715743">Chapitre Ier : Guadeloupe, Guyane, Martinique, La Réunion et Mayotte</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-08-19" fin="2016-07-01" id="LEGISCTA000027853417">Section 3 : Financement de l'agriculture </TITRE_TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032715716">Section 3 : Installation et financement de l'agriculture</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-08-19" etat="MODIFIE" fin="2016-07-01" id="LEGIARTI000027854108" num="D371-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-07-01" etat="ABROGE" fin="2016-08-24" id="LEGIARTI000032715708" num="D371-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Pour l'application en Guadeloupe, en Guyane, en Martinique et à La Réunion des articles D. 343-20 et D. 343-21, les missions confiées au comité départemental à l'installation sont exercées par le comité mentionné à l'article R. 181-7.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032677523" datesignatexte="2016-06-10" id="LEGIARTI000032678848" naturetexte="DECRET" nortexte="AGRS1608309D" num="4" numtexte="2016-781" sens="cible" typelien="MODIFIE">Décret n°2016-781 du 10 juin 2016 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000033057733" datesignatexte="2016-08-22" id="LEGIARTI000033058104" naturetexte="DECRET" nortexte="AGRE1611982D" num="2" numtexte="2016-1140" sens="cible" typelien="ABROGE">Décret n°2016-1140 du 22 août 2016 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000020096457" naturetexte="CODE" nortexte="" num="D343-20" numtexte="" sens="source" typelien="CITATION">Code rural - art. D343-20</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000026080705" naturetexte="CODE" nortexte="" num="R181-7" numtexte="" sens="source" typelien="CITATION">Code rural - art. R181-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000021644457" naturetexte="CODE" nortexte="" num="D348-3-1" numtexte="" sens="cible" typelien="CONCORDE">Code rural et de la pêche maritime - art. D348-3-1 (T)</LIEN>
+</LIENS>
+</ARTICLE>

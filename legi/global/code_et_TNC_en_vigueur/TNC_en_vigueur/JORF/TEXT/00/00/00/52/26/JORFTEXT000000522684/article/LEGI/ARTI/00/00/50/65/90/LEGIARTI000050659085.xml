@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050659085</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/65/90/LEGIARTI000050659085.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2025-01-01</DATE_DEBUT>
+<DATE_FIN>2025-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000522684" date_publi="1923-12-29" date_signature="1923-12-27" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 27 décembre 1923" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000522684">Loi du 27 décembre 1923 SUPPLEANCE DES HUISSIERS BLESSES ET CREATION DE CLERCS ASSERMENTES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 27 décembre 1923" debut="1923-12-29" fin="2999-01-01" id_txt="LEGITEXT000006071036">Loi du 27 décembre 1923 relative à la suppléance des huissiers blessés et à la création des clercs assermentés.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1923-12-29" fin="2999-01-01" id="LEGISCTA000006094062">CHAPITRE III.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1923-12-29" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000006492954" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2025-01-01" etat="ABROGE" fin="2025-04-01" id="LEGIARTI000050659085" num="10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au II de l’article 16 du décret n° 2024-1049 du 21 novembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il sera statué en dernier ressort sur la nomination d'un ou de plusieurs clercs assermentés, après avis de la chambre régionale des commissaires de justice, sur conclusion du ministère public, par la cour d'appel en chambre du conseil.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000050654129" datesignatexte="2024-11-21" id="LEGIARTI000050656485" naturetexte="DECRET" nortexte="JUSC2414880D" num="8" numtexte="2024-1049" sens="cible" typelien="MODIFIE">Décret n°2024-1049 du 21 novembre 2024 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000051362622" datesignatexte="2025-03-21" id="LEGIARTI000051364353" naturetexte="DECRET" nortexte="JUSC2428147D" num="5" numtexte="2025-258" sens="cible" typelien="ABROGE">Décret n°2025-258 du 21 mars 2025 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

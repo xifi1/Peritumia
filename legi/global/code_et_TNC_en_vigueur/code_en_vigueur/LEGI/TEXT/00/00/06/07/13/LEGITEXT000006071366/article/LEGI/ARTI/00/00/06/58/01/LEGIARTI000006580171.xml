@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580171</ID>
+<ANCIEN_ID>RAA0XXXXXXX0401AAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/01/LEGIARTI000006580171.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>401</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-07-01</DATE_DEBUT>
+<DATE_FIN>1989-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1994-01-01" id="LEGISCTA000006098250">Livre III : La chasse et la pêche</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-07-01" fin="1989-11-04" id="LEGISCTA000006121373">Titre II : De la pêche et de la gestion des ressources piscicoles en eaux douces</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-07-01" fin="1989-11-04" id="LEGISCTA000006138302">Chapitre Ier : Champ d'application.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1957-03-24" etat="MODIFIE" fin="1985-07-01" id="LEGIARTI000006580170" num="401" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-07-01" etat="ABROGE" fin="1989-11-04" id="LEGIARTI000006580171" num="401" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La préservation des milieux aquatiques et la protection du patrimoine piscicole sont d'intérêt général.<br/>
+<br/>   La protection du patrimoine piscicole implique une gestion équilibrée des ressources piscicoles dont la pêche, activité à caractère social et économique, constitue le principal élément.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L230-1</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000692732" datesignatexte="1984-06-29" id="LEGIARTI000006847457" naturetexte="LOI" nortexte="" num="2" numtexte="84-512" sens="source" typelien="CREATION">Loi n°84-512 du 29 juin 1984 - art. 2 () JORF 30 juin 1984 en vigueur le 1er juillet 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000336190" datesignatexte="1989-10-27" id="LEGIARTI000006605474" naturetexte="DECRET" nortexte="PRME8961361D" num="3" numtexte="89-804" sens="source" typelien="ABROGATION">Décret n°89-804 du 27 octobre 1989 - art. 3 (V) JORF 4 novembre 1989</LIEN>
+</LIENS>
+</ARTICLE>

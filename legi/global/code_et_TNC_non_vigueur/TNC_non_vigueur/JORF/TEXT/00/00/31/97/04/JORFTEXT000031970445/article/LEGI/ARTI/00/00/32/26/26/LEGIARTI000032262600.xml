@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032262600</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/26/26/LEGIARTI000032262600.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-03-21</DATE_DEBUT>
+<DATE_FIN>2017-04-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031970445" date_publi="2016-02-03" date_signature="2016-02-02" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVT1600896A" num="" num_parution_jo="0028">
+<TITRE_TXT c_titre_court="Arrêté du 2 février 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031970445">Arrêté du 2 février 2016 relatif à la formation et à l'examen de conducteur de voiture de transport avec chauffeur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 février 2016" debut="2016-02-04" fin="2017-04-08" id_txt="LEGITEXT000031971305">Arrêté du 2 février 2016 relatif à la formation et à l'examen de conducteur de voiture de transport avec chauffeur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-02-04" fin="2017-04-08" id="LEGISCTA000031971313">Chapitre II : Examen</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-02-04" etat="MODIFIE" fin="2016-03-21" id="LEGIARTI000031971328" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-03-21" etat="ABROGE" fin="2017-04-08" id="LEGIARTI000032262600" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031970470" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Le dossier d'inscription à l'examen comporte les pièces suivantes :<br/>1° Une demande d'inscription à l'examen présentée par le candidat qui comprend la date de la session souhaitée ;<br/>2° Une photocopie de la carte nationale d'identité ou du passeport en cours de validité ;<br/>3° Pour les étrangers, s'il y a lieu, l'autorisation de travail mentionnée au 2° de l'article L. 5221-2 du code du travail ;<br/>4° Un justificatif de domicile ;<br/>5° Une photocopie du permis de conduire de catégorie B en cours de validité et dont le nombre maximal de points n'est pas affecté par le délai probatoire prévu à l'article L. 223-1 du code de la route ;<br/>6° La photocopie de l'attestation d'obtention de l'unité d'enseignement  prévention et secours civiques de niveau 1  délivrée depuis moins de deux ans au moment du dépôt du dossier.<br/>II. - Le centre de formation accuse réception du dépôt de candidature. Il l'accepte sauf si :<br/>1° Le dossier est incomplet et n'a pas été complété malgré une demande de complément ;<br/>2° La session est complète.<br/>Le centre peut également refuser l'inscription du candidat, ou annuler une inscription déjà acceptée si ce dernier ne s'est pas acquitté des frais d'inscription à l'examen.<br/>Le centre informe le candidat du refus du dossier et des motifs de ce refus dans un délai d'au plus sept jours après la réception de la demande.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032260391" datesignatexte="2016-03-18" id="LEGIARTI000032261093" naturetexte="ARRETE" nortexte="DEVT1604648A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 mars 2016 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000034379070" datesignatexte="2017-04-06" id="LEGIARTI000034385082" naturetexte="ARRETE" nortexte="DEVT1710357A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 6 avril 2017 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006903732" naturetexte="CODE" nortexte="" num="L5221-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L5221-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006840953" naturetexte="CODE" nortexte="" num="L223-1" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. L223-1</LIEN>
+</LIENS>
+</ARTICLE>

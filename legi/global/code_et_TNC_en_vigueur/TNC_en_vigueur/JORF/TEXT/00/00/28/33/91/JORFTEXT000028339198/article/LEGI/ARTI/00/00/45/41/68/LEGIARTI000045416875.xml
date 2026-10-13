@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045416875</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/41/68/LEGIARTI000045416875.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-03-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028339198" date_publi="2013-12-19" date_signature="2013-12-03" ministere="Ministère des affaires sociales et de la santé" nature="ARRETE" nor="AFSP1328993A" num="" num_parution_jo="0294">
+<TITRE_TXT c_titre_court="Arrêté du 3 décembre 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028339198">Arrêté du 3 décembre 2013 relatif aux conditions de fonctionnement du site internet public unique mentionné à l'article R. 1453-4 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 décembre 2013" debut="2013-12-20" fin="2999-01-01" id_txt="LEGITEXT000028344073">Arrêté du 3 décembre 2013 relatif aux conditions de fonctionnement du site internet public unique mentionné à l'article R. 1453-4 du code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-12-20" fin="2999-01-01" id="LEGISCTA000028344080">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-12-20" etat="MODIFIE" fin="2017-03-27" id="LEGIARTI000028344104" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-03-27" etat="MODIFIE" fin="2022-03-27" id="LEGIARTI000034289300" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045416875" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000028339229" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>FORMAT DES DÉCLARATIONS</p>
+<p>
+<br/>
+Pour faciliter la lecture de la présente annexe, il est précisé que le terme " influenceur " utilisé dans celle-ci renvoie aux bénéficiaires suivant mentionnés au I de l'article L. 1453-1 du code de la santé publique : " 7° bis Les personnes qui, dans les médias ou sur les réseaux sociaux, présentent un ou plusieurs produits de santé, de manière à influencer le public ; ".</p>
+<p>1. Généralités</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			REGLES LIEES A CHAQUE DECLARATION</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Toute déclaration est enregistrée au moyen d'un couple unique composé de :<br/>
+<br/>
+			-l'identifiant interne à la base identifiant l'entreprise,<br/>
+<br/>
+			-et de l'identifiant unique attribué par l'entreprise à chaque ligne déclarée.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			L'identifiant interne de l'entreprise :<br/>
+<br/>
+			-est automatiquement enregistré par le système lorsque l'utilisateur se rend sur l'écran Déclarer correspondant à l'entreprise pour saisir en ligne dans le tableau ;<br/>
+<br/>
+			-doit être renseigné par l'utilisateur entreprise lorsque la déclaration s'effectue par envoi automatique par l'intermédiaire du webservice.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			REGLES LIEES AUX FORMAT</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Un champ obligatoire non rempli génère une erreur (donc la ligne n'est pas transmise et enregistrée en base)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Un champ de type Liste dont la valeur n'appartient pas à la liste des valeurs possibles génère une erreur</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Un champ dont la valeur ne correspond pas à son format génère une erreur</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Une valeur non-renseignée correspond à aucun caractère (et non pas à un caractère espace par exemple)</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+2. Déclaration<br/>
+<br/>
+Par saisie en ligne ou envoi par webservice :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			NOM<br/>
+<br/>
+			DU CHAMP</th>
+<th>
+<br/>
+			OBLIGATOIRE/<br/>
+<br/>
+			FACULTATIF</th>
+<th>
+<br/>
+			DESCRIPTION</th>
+<th>
+<br/>
+			FORMAT</th>
+<th>
+<br/>
+			LISTE DE VALEURS<br/>
+<br/>
+			Codes à utiliser pour le Webservice<br/>
+<br/>
+			=<br/>
+<br/>
+			Libellés à utiliser pour la saisie en ligne</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Action</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Action de déclaration à indiquer.<br/>
+<br/>
+			. Une seule valeur attendue.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			-C = Création<br/>
+<br/>
+			-M = Modification<br/>
+<br/>
+			-S = Suppression</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Déclaration</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Type de déclaration à indiquer.<br/>
+<br/>
+			. Une seule valeur attendue.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			-convention = Convention<br/>
+<br/>
+			-remuneration = Rémunération<br/>
+<br/>
+			-avantage = Avantage</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identifiant unique</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Identifiant unique de déclaration dans le système de l'entreprise déclarante à indiquer.<br/>
+<br/>
+			. Cette valeur joue le rôle de clé pour identifier de manière unique la déclaration. Elle est fournie en entrée par l'entreprise pour pouvoir par exemple procéder à une correction ultérieure.<br/>
+<br/>
+			. Format : [0-9] [A-Z], caractères " tiret " et " underscore " autorisés, 128 caractères maximum.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" rowspan="2">
+<br/>
+			Identifiant de la convention liée</td>
+<td align="left">
+<br/>
+			Obligatoire pour une rémunération</td>
+<td align="left">
+<br/>
+			. Identifiant unique de la convention à laquelle est liée obligatoirement une rémunération.<br/>
+<br/>
+			. Format : [0-9] [A-Z], caractères " tiret " et " underscore " autorisés, 128 caractères maximum.</td>
+<td align="left" rowspan="2">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Facultatif pour un avantage</td>
+<td align="left">
+<br/>
+			. Identifiant unique de la convention à laquelle peut être lié un avantage.<br/>
+<br/>
+			. Format : [0-9] [A-Z], caractères " tiret " et " underscore " autorisés, 128 caractères maximum.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Objet convention/ nature avantage</td>
+<td align="left">
+<br/>
+			Obligatoire pour les conventions et les avantages</td>
+<td align="left">
+<br/>
+			. Objet de la convention/ nature de l'avantage<br/>
+<br/>
+			. Une seule valeur attendue.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			Typologie pour les objets de convention :<br/>
+<br/>
+			-ADS = Achat de documentation scientifique<br/>
+<br/>
+			-AUTRE = Autre<br/>
+<br/>
+			-AECES = Contrat d'achat ou de location d'espaces dans le cadre de manifestations scientifiques<br/>
+<br/>
+			-AEP = Contrat d'achat ou de location d'espaces publicitaires<br/>
+<br/>
+			-CEAS = Contrat de conseil/ d'expertise autre que scientifique<br/>
+<br/>
+			-CES = Contrat d'expert scientifique<br/>
+<br/>
+			-EEE = Enquête, étude, étude de marché (hors recherche)<br/>
+<br/>
+			-CDLE = Cession de droits/ licence d'exploitation<br/>
+<br/>
+			-CEVS = Contrat d'évaluation scientifique<br/>
+<br/>
+			-CI = Contrat d'interview<br/>
+<br/>
+			-IC = Contrat de participation à une manifestation<br/>
+<br/>
+			-CIM = Contrat d'intervenant à une manifestation<br/>
+<br/>
+			-RB = Contrat de remise d'une bourse de recherche<br/>
+<br/>
+			-RP = Contrat de remise de prix<br/>
+<br/>
+			-RS = Contrat de recherche scientifique<br/>
+<br/>
+			-DON = Mécénat<br/>
+<br/>
+			-ED = Edition<br/>
+<br/>
+			-EPC = Evaluation produit cosmétique<br/>
+<br/>
+			-FOR = Formation<br/>
+<br/>
+			-PARR = Parrainage<br/>
+<br/>
+			-PART = Partenariat<br/>
+<br/>
+			-VPC = Vigilance produit cosmétique<br/>
+<br/>
+			Typologie pour les natures d'avantage :<br/>
+<br/>
+			-AUTRE = Autre<br/>
+<br/>
+			-BR = Bourse de recherche<br/>
+<br/>
+			-BF = Bourse de formation<br/>
+<br/>
+			-DEF = Défraiement<br/>
+<br/>
+			-DF = Don ou prêt pour la formation<br/>
+<br/>
+			-DM = Don de matériel<br/>
+<br/>
+			-DE = Don d'échantillons<br/>
+<br/>
+			-DO = Don d'ouvrages<br/>
+<br/>
+			-DP = Don ou prêt pour la recherche<br/>
+<br/>
+			-DFT = Don de fonctionnement<br/>
+<br/>
+			-FI = Frais d'inscription à une manifestation<br/>
+<br/>
+			-FRO = Frais de réunion/ d'organisation<br/>
+<br/>
+			-FT = Frais de transport<br/>
+<br/>
+			-HC = Hospitalité-collation<br/>
+<br/>
+			-HH = Hospitalité-hébergement<br/>
+<br/>
+			-HR = Hospitalité-restauration<br/>
+<br/>
+			-IND = Indemnisation<br/>
+<br/>
+			-PM = Prêt de matériel<br/>
+<br/>
+			-PR = Prix de recherche</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Autre</td>
+<td align="left">
+<br/>
+			Obligatoire si la valeur " Autre " a été saisie dans le champ " Objet convention/ nature avantage "</td>
+<td align="left">
+<br/>
+			. Si la valeur " Autre " a été saisie dans le champ " Objet convention/ nature avantage ", indiquer dans ce champ les compléments nécessaires pour préciser l'objet de la convention ou la nature de l'avantage.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant</td>
+<td align="left">
+<br/>
+			Obligatoire pour les rémunérations et les avantages.<br/>
+<br/>
+			Facultatif pour les conventions</td>
+<td align="left">
+<br/>
+			. Montant des conventions, des rémunérations et des avantages.<br/>
+<br/>
+			. Nombre entier.<br/>
+<br/>
+			. Montant en euros.<br/>
+<br/>
+			. Montant supérieur ou égal à 10 € pour les rémunérations et les avantages.</td>
+<td align="left">
+<br/>
+			Montant</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de signature/ versement</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Date de signature des conventions.<br/>
+<br/>
+			. Date de versement des rémunérations et des avantages.<br/>
+<br/>
+			. Format : jj/ mm/ aaaa.</td>
+<td align="left">
+<br/>
+			Date</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de début</td>
+<td align="left">
+<br/>
+			Obligatoire pour les conventions</td>
+<td align="left">
+<br/>
+			. Date de début de la convention.<br/>
+<br/>
+			. Format : jj/ mm/ aaaa.</td>
+<td align="left">
+<br/>
+			Date</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de fin</td>
+<td align="left">
+<br/>
+			Facultative pour les conventions</td>
+<td align="left">
+<br/>
+			. Date de fin de la convention.<br/>
+<br/>
+			. Format : jj/ mm/ aaaa.<br/>
+<br/>
+			. La date de fin doit être supérieure ou égale à la date début.</td>
+<td align="left">
+<br/>
+			Date</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" rowspan="2">
+<br/>
+			Informations convention</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Lorsque la convention a pour objet une manifestation, indiquer l'organisateur, le nom, la date et le lieu de la manifestation.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left" rowspan="2">
+<br/>
+			Texte</td>
+<td align="left" rowspan="2"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Facultatif</td>
+<td align="left">
+<br/>
+			. Indiquer des précisions sur la convention.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Catégorie de bénéficiaire</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Catégorie du bénéficiaire.<br/>
+<br/>
+			. Une seule valeur possible.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			Personnes physiques :<br/>
+<br/>
+			-ETU = Etudiant<br/>
+<br/>
+			-INF = Influenceur<br/>
+<br/>
+			-PRS = Professionnel de santé<br/>
+<br/>
+			-VET = Vétérinaire<br/>
+<br/>
+			Personnes morales :<br/>
+<br/>
+			-FON = Académie, fondation, société savante et organisme de conseils<br/>
+<br/>
+			-APS = Association de professionnels de santé<br/>
+<br/>
+			-ADU = Association d'étudiants<br/>
+<br/>
+			-AUS = Association d'usagers du système de santé<br/>
+<br/>
+			-LOG = Editeur de logiciel<br/>
+<br/>
+			-ETA = Etablissement de santé<br/>
+<br/>
+			-AGR = Groupement professionnel agricole<br/>
+<br/>
+			-SAN = Groupement sanitaire<br/>
+<br/>
+			-PMO = Personne morale assurant la formation initiale ou continue des professionnels de santé<br/>
+<br/>
+			-PRE = Presse et média<br/>
+<br/>
+			-VPM = Vétérinaire personne morale</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type d'identifiant professionnel</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Type d'identifiant utilisé pour identifier le bénéficiaire.<br/>
+<br/>
+			. Une seule valeur possible.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			Les valeurs sont les mêmes pour la saisie en ligne et le web service.<br/>
+<br/>
+			Pour les professionnels de santé :<br/>
+<br/>
+			-RPPS/ ADELI<br/>
+<br/>
+			-ORDRE<br/>
+<br/>
+			-AUTRE<br/>
+<br/>
+			Pour les étudiants :<br/>
+<br/>
+			-RPPS/ ADELI<br/>
+<br/>
+			-AUTRE<br/>
+<br/>
+			Pour les vétérinaires :<br/>
+<br/>
+			-ORDRE<br/>
+<br/>
+			-AUTRE<br/>
+<br/>
+			Pour les influenceurs :<br/>
+<br/>
+			-AUTRE<br/>
+<br/>
+			Pour les personnes morales :<br/>
+<br/>
+			-SIREN<br/>
+<br/>
+			-FINESS<br/>
+<br/>
+			-AUTRE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Numéro d'identifiant professionnel</td>
+<td align="left">
+<br/>
+			Obligatoire sauf pour la catégorie de bénéficiaire " Influenceur "</td>
+<td align="left">
+<br/>
+			. Valeur de l'identifiant du bénéficiaire correspondant au Type d'identifiant professionnel choisi :<br/>
+<br/>
+			-Si le Type d'identifiant professionnel est RPPS/ ADELI : identifiant personnel du bénéficiaire dans le Répertoire Partagé des Professionnel de Santé ;<br/>
+<br/>
+			-Si le Type d'identifiant professionnel est ORDRE : numéro d'inscription à l'ordre ;<br/>
+<br/>
+			-Si le Type d'identifiant professionnel est SIREN : le numéro siren ;<br/>
+<br/>
+			-Si le Type d'identifiant professionnel est FINESS : le numéro finess ;<br/>
+<br/>
+			-Si le Type d'identifiant professionnel est AUTRE : valeur à renseigner. Ne rien mettre si inconnu.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" rowspan="2">
+<br/>
+			Profession</td>
+<td align="left">
+<br/>
+			Obligatoire pour la catégorie de bénéficiaire " Professionnel de santé "</td>
+<td align="left">
+<br/>
+			. Qualité/ profession du bénéficiaire.<br/>
+<br/>
+			. Une seule valeur possible.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			-01 = Préparateur en pharmacie et préparateur en pharmacie hospitalière<br/>
+<br/>
+			-02 = Aide-soignant<br/>
+<br/>
+			-03 = Auxiliaire de puériculture<br/>
+<br/>
+			-04 = Ambulancier<br/>
+<br/>
+			-10 = Médecin<br/>
+<br/>
+			-21 = Pharmacien<br/>
+<br/>
+			-26 = Audioprothésiste<br/>
+<br/>
+			-28 = Opticien-lunetier<br/>
+<br/>
+			-40 = Chirurgien-dentiste<br/>
+<br/>
+			-50 = Sage-femme<br/>
+<br/>
+			-60 = Infirmier<br/>
+<br/>
+			-70 = Masseur-kinésithérapeute<br/>
+<br/>
+			-80 = Pédicure-podologue<br/>
+<br/>
+			-82 = Prothésiste et orthésistes pour l'appareillage de personnes handicapées<br/>
+<br/>
+			-86 = Technicien de laboratoire médical<br/>
+<br/>
+			-91 = Orthophoniste<br/>
+<br/>
+			-92 = Orthoptiste<br/>
+<br/>
+			-94 = Ergothérapeute<br/>
+<br/>
+			-95 = Diététicien<br/>
+<br/>
+			-96 = Psychomotricien<br/>
+<br/>
+			-98 = Manipulateur d'électroradiologie médicale<br/>
+<br/>
+			-99 = Physicien médical<br/>
+<br/>
+			-ADE = Assistant dentaire</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Facultatif pour la catégorie de bénéficiaire " Etudiant "</td>
+<td align="left">
+<br/>
+			. Qualité/ profession du bénéficiaire.<br/>
+<br/>
+			. Une seule valeur possible.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			-01 = Préparateur en pharmacie et préparateur en pharmacie hospitalière<br/>
+<br/>
+			-02 = Aide-soignant<br/>
+<br/>
+			-03 = Auxiliaire de puériculture<br/>
+<br/>
+			-04 = Ambulancier<br/>
+<br/>
+			-10 = Médecin<br/>
+<br/>
+			-21 = Pharmacien<br/>
+<br/>
+			-26 = Audioprothésiste<br/>
+<br/>
+			-28 = Opticien-lunetier<br/>
+<br/>
+			-40 = Chirurgien-dentiste<br/>
+<br/>
+			-50 = Sage-femme<br/>
+<br/>
+			-60 = Infirmier<br/>
+<br/>
+			-70 = Masseur-kinésithérapeute<br/>
+<br/>
+			-80 = Pédicure-podologue<br/>
+<br/>
+			-82 = Prothésiste et orthésistes pour l'appareillage de personnes handicapées<br/>
+<br/>
+			-86 = Technicien de laboratoire médical<br/>
+<br/>
+			-91 = Orthophoniste<br/>
+<br/>
+			-92 = Orthoptiste<br/>
+<br/>
+			-94 = Ergothérapeute<br/>
+<br/>
+			-95 = Diététicien<br/>
+<br/>
+			-96 = Psychomotricien<br/>
+<br/>
+			-98 = Manipulateur d'électroradiologie médicale<br/>
+<br/>
+			-99 = Physicien médical<br/>
+<br/>
+			-ADE = Assistant dentaire<br/>
+<br/>
+			-VET = Vétérinaire</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identité/ Nom</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Pour les personnes physiques :<br/>
+<br/>
+			-Nom d'un professionnel de santé, d'un vétérinaire ou d'un étudiant ;<br/>
+<br/>
+			-Dénomination d'un influenceur.<br/>
+<br/>
+			. Pour les personnes morales :<br/>
+<br/>
+			-Nom de l'établissement ou de l'association ;<br/>
+<br/>
+			-Dénomination sociale d'une entreprise.<br/>
+<br/>
+			. Format : 255 caractères.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Prénom</td>
+<td align="left">
+<br/>
+			Obligatoire sauf pour la catégorie de bénéficiaire " Influenceur "</td>
+<td align="left">
+<br/>
+			. Prénom d'une personne physique hors catégorie professionnelle " Influenceur " : professionnel de santé, vétérinaire ou étudiant.<br/>
+<br/>
+			. Format : 255 caractères.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" rowspan="2">
+<br/>
+			Structure d'exercice/ de rattachement</td>
+<td align="left">
+<br/>
+			Obligatoire pour la catégorie de bénéficiaire " Etudiant "</td>
+<td align="left">
+<br/>
+			. Nom de l'établissement d'enseignement ou de l'organisme de rattachement.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Facultatif pour les catégories de bénéficiaire " Professionnel de santé " et " Vétérinaire "</td>
+<td align="left">
+<br/>
+			. Indiquer des précisions sur la structure d'exercice.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Pays</td>
+<td align="left">
+<br/>
+			Obligatoire sauf pour la catégorie de bénéficiaire " Influenceur "</td>
+<td align="left">
+<br/>
+			. Pays du bénéficiaire.<br/>
+<br/>
+			. Une seule valeur possible.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			Norme ISO 3166-1 alpha-2</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Code postal</td>
+<td align="left">
+<br/>
+			Obligatoire sauf pour la catégorie de bénéficiaire " Influenceur "</td>
+<td align="left">
+<br/>
+			. Pour les personnes physiques :<br/>
+<br/>
+			-Si la catégorie de bénéficiaire est " Professionnel de santé " ou " Vétérinaire " : le code postal de l'adresse professionnelle ;<br/>
+<br/>
+			-Si la catégorie de bénéficiaire est " Etudiant " : le code postal de l'adresse de son établissement de rattachement.<br/>
+<br/>
+			. Pour les personnes morales :<br/>
+<br/>
+			-Le code postal de l'adresse de l'établissement ;<br/>
+<br/>
+			-Le code postal d'adresse du siège social de l'entreprise ou de l'association.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left">
+<br/>
+			Code postal</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ville</td>
+<td align="left">
+<br/>
+			Obligatoire sauf pour la catégorie de bénéficiaire " Influenceur "</td>
+<td align="left">
+<br/>
+			. Pour les personnes physiques :<br/>
+<br/>
+			-Si la catégorie de bénéficiaire est " Professionnel de santé " ou " Vétérinaire " : la ville de l'adresse professionnelle ;<br/>
+<br/>
+			-Si la catégorie de bénéficiaire est " Etudiant " : la ville de l'adresse de son établissement de rattachement.<br/>
+<br/>
+			. Pour les personnes morales ;<br/>
+<br/>
+			-La ville de l'adresse de l'établissement ;<br/>
+<br/>
+			-La ville de l'adresse du siège social de l'entreprise ou de l'association.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Adresse</td>
+<td align="left">
+<br/>
+			Obligatoire sauf pour la catégorie de bénéficiaire " Influenceur "</td>
+<td align="left">
+<br/>
+			. Pour les personnes physiques :<br/>
+<br/>
+			-Si la catégorie est " Professionnel de santé " ou " Vétérinaire " : l'adresse professionnelle ;<br/>
+<br/>
+			-Si la catégorie de bénéficiaire est " Etudiant " : l'adresse de son établissement de rattachement.<br/>
+<br/>
+			. Pour les personnes morales :<br/>
+<br/>
+			-L'adresse de l'établissement ;<br/>
+<br/>
+			-L'adresse du siège social de l'entreprise ou de l'association.<br/>
+<br/>
+			. Format : 255 caractères maximum.</td>
+<td align="left">
+<br/>
+			Texte</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+Champ supplémentaire pour l'envoi par webservice :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			NOM<br/>
+<br/>
+			DU CHAMP</th>
+<th>
+<br/>
+			OBLIGATOIRE/<br/>
+<br/>
+			FACULTATIF</th>
+<th>
+<br/>
+			DESCRIPTION</th>
+<th>
+<br/>
+			FORMAT</th>
+<th>
+<br/>
+			LISTE DE VALEUR</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Demande de rectification</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			. Pour indiquer si la déclaration est faite en réponse à une demande de rectification d'un bénéficiaire.<br/>
+<br/>
+			. Si l'Action sur une déclaration est " Modification " ou " Suppression ", indiquer une seule valeur possible.<br/>
+<br/>
+			. Si la valeur " Oui " est indiquée : l'action une fois enregistrée éteint la demande de rectification sur la déclaration et le marqueur disparaît sur le site grand public.</td>
+<td align="left">
+<br/>
+			Liste</td>
+<td align="left">
+<br/>
+			-OUI-NON</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045410675" datesignatexte="2022-03-15" id="LEGIARTI000045415714" naturetexte="ARRETE" nortexte="SSAP2208104A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 15 mars 2022 - art.</LIEN>
+</LIENS>
+</ARTICLE>

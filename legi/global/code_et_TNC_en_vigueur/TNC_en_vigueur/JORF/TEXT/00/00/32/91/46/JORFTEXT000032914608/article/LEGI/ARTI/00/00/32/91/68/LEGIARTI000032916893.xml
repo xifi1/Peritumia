@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032916893</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/91/68/LEGIARTI000032916893.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-07-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032914608" date_publi="2016-07-20" date_signature="2016-07-15" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVM1615623A" num="" num_parution_jo="0167">
+<TITRE_TXT c_titre_court="Arrêté du 15 juillet 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032914608">Arrêté du 15 juillet 2016 fixant les prescriptions applicables aux équipements d'enregistrement et de communication électroniques des données relatives aux activités de pêche, embarqués à bord des navires de pêche sous pavillon français, ainsi qu'aux opérateurs de communications qui assurent la transmission des données au format ERS en version 3</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 juillet 2016" debut="2016-07-21" fin="2999-01-01" id_txt="LEGITEXT000032916878">Arrêté du 15 juillet 2016 fixant les prescriptions applicables aux équipements d'enregistrement et de communication électroniques des données relatives aux activités de pêche, embarqués à bord des navires de pêche sous pavillon français, ainsi qu'aux opérateurs de communications qui assurent la transmission des données au format ERS en version 3</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-21" fin="2999-01-01" id="LEGISCTA000032916889">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-07-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032916893" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032914626" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>                      Table des matières<br/>
+</p>
+<p>           1. Dispositions générales<br/>           1.1. Références réglementaires<br/>           1.2. Références documentaires<br/>           1.3. Définitions<br/>           1.4. Champ d'application<br/>           2. Flux d'informations du JPE<br/>           2.1. Flux électroniques de données du JPE<br/>           2.2. Les segments de communication<br/>           2.2.1. Synoptique des segments de communication<br/>           2.2.2. Segment navire - opérateur<br/>           2.2.3. Segment opérateur - autorité unique France<br/>           3. Prescriptions applicables au terminal JPE<br/>           3.1. Eléments constitutifs<br/>           3.2. Prescriptions générales<br/>           3.3. Prescription applicables au logiciel de gestion du JPE<br/>           4. Prescriptions relatives à l'installation et à l'entretien du terminal JPE<br/>           4.1. Installation du terminal JPE<br/>           4.2. Mise à jour du terminal JPE<br/>           4.3. Maintenance informatique du terminal JPE<br/>           4.3.1. La maintenance préventive<br/>           4.3.2. La maintenance corrective<br/>           4.3.3. La maintenance évolutive<br/>           5. Prescriptions relatives à l'opérateur de communications<br/>           5.1. Fonctions assurées<br/>           5.2. Couverture géographique<br/>           5.3. Environnements informatiques<br/>           5.3.1. Environnement de formation<br/>           5.3.2. Environnement de production<br/>           5.4. Stockage des données<br/>           5.5. Format des messages<br/>           5.6. Délai de transmission des données<br/>           5.7. Disponibilité des données<br/>           5.7.1. Maintenance planifiée<br/>           5.7.2. Interruption non programmée<br/>           5.8. Intégrité des données<br/>           5.9. Confidentialité des données<br/>           5.10. Support technique<br/>           5.10.1. Caractéristiques du support<br/>           5.10.2. Documentation et base de connaissances<br/>           5.10.3. Organisation du support et demandes prises en charge<br/>           5.10.4. Traçabilité des demandes et de leur traitement - Reporting<br/>           5.10.5. Qualité de la prise en charge<br/>           5.10.6. Demandes d'intervention d'un installateur/réparateur à bord des navires<br/>           5.11. Maintenance informatique<br/>           5.11.1. La maintenance préventive<br/>           5.11.2. La maintenance corrective<br/>           5.11.3. La maintenance évolutive<br/>           6. Annexes<br/>           6.1. Annexe 1. - Format d'échange des données du JP<br/>           6.2. Annexe 2. - Cahier des charges d'homologation des logiciels de gestion du JPE<br/>           6.3. Annexe 3. - Exemple de fiche de signalement d'un incident<br/>           6.4. Annexe 4. - Exemple de fiche de contact du support technique de l'opérateur<br/>
+</p>
+<p>           1. Dispositions générales<br/>           1.1. Références réglementaires<br/>
+</p>
+<p>           Le règlement (CE) n° 1224/2009  du Conseil du 20 novembre 2009 instituant un régime communautaire de  contrôle afin d'assurer le respect des règles de la politique commune de  la pêche et le règlement d'exécution (UE) n° 404/2011 de la Commission  du 8 avril 2011 portant modalités d'application du règlement (CE) n° 1224/2009  constituent la base réglementaire de la mise en œuvre des dispositions  relatives au terminal du journal de pêche électronique (JPE) et au  centre de traitement à terre qui recevra et exploitera ces données.<br/>            Le référentiel réglementaire européen défini ci-dessus est  complété par l'arrêté ministériel du 18 mars 2015 relatif aux  obligations déclaratives en matière de pêche maritime et le référentiel  issu des organisations régionales de gestion de pêches et des accords  avec les pays tiers, desquels la France, ou l'Union européenne, est  partie contractante.<br/>
+</p>
+<p>           1.2. Références documentaires<br/>
+</p>
+<br/>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>                     DOCUMENT<br/>
+</th>
+<th>                     FICHIERS<br/>
+</th>
+<th>                     VERSION<br/>
+</th>
+</tr>
+<tr>
+<td align="justify" valign="middle">                     Schéma XSD du format ERS V3 national<br/>
+</td>
+<td align="justify" valign="middle">                     ers-operations-3.xsd<br/>                     ers-3.xsd<br/>                     ers-codes-3.xsd<br/>
+</td>
+<td align="center" valign="middle">                     3.4.5<br/>
+</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">                     Schéma XSD du format NOR-ERS<br/>
+</td>
+<td align="justify" valign="middle">                     crews-codes-v2.xsd<br/>                     crews-config-v2.xsd<br/>                     crews-nor-xeu-v2.xsd<br/>                     crews-reports-v2.xsd<br/>                     crews-v2.xsd<br/>
+</td>
+<td align="center" valign="middle">                     2.1<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>           1.3. Définitions<br/>
+</p>
+<p>           Aux fins du présent document :<br/>            1. Un terminal, ou terminal JPE, est un ensemble  d'équipements constitué d'un logiciel, dit logiciel JPE, d'un ordinateur  sur lequel est installé le logiciel ainsi que d'un récepteur GPS et  d'un moyen de communication bidirectionnel connectés à cet ordinateur.<br/>            2. Un opérateur, ou opérateur de communications, est un  prestataire de services qui assure les communications de données entre  un terminal et l'autorité unique mentionnée au point 11.<br/>           3. Le CNSP est le Centre national de surveillance des pêches français situé à Etel (Morbihan).<br/>           4. L'UTC est le temps universel coordonné.<br/>            5. Le JPE est le journal de pêche électronique (distinct du  journal de bord, le JPE incluant les données du journal de bord, les  déclarations de débarquement et les notifications d'entrée au port,  ainsi que la transmission des données sous format électronique).<br/>            6. Le récepteur GPS, ou GPS, est l'équipement à bord utilisant le  système global de positionnement par satellite ("Global Positioning  System") pour déterminer la position du navire.<br/>           7. Un ACK  est un accusé de réception de message bien reçu et conforme vis-à-vis  des prescriptions réglementaires et techniques en vigueur.<br/>            8. Un NAK est un accusé de réception de message reçu mais non conforme  vis-à-vis des prescriptions réglementaires et techniques en vigueur.<br/>           9. Le NOK est le résultat négatif du contrôle de cohérence, par traitement logiciel, des données saisies.<br/>            10. Un élément du journal de pêche est un groupe de données  cohérent et complet qui permet de constituer une déclaration du journal  de pêche.<br/>           Dans l'arborescence XML des fichiers échangés,  un élément du journal de bord est identifié par un élément XML qui se  situe directement à la racine de l'élément XML qui désigne une  déclaration du journal de bord.<br/>           11. Autorité unique France.<br/>            11.1. Dans chaque Etat membre, une autorité unique est  chargée de la transmission, de la réception, de la gestion et du  traitement de l'ensemble des données couvertes par le règlement (CE)  1224/2009.<br/>           11.2. Pour la France, cette autorité unique est la direction des pêches maritimes et de l'aquaculture (DPMA).<br/>
+</p>
+<p>           1.4. Champ d'application<br/>
+</p>
+<p>            La présente réglementation s'applique au matériel mis à bord  des navires de pêche sous pavillon français et aux services de  communications associées entre les navires de pêche et l'autorité unique  définie au chapitre 1.3, en application du référentiel réglementaire  mentionné au chapitre 1.1.<br/>
+</p>
+<p>           2. Flux d'informations du JPE<br/>
+</p>
+<p>           Les flux d'information du JPE sont conformes aux dispositions suivantes.<br/>
+</p>
+<p>           2.1. Flux électroniques de données du JPE<br/>
+</p>
+<br/>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>                     N°<br/>
+</th>
+<th>                     FLUX<br/>
+</th>
+<th>                     ÉMETTEUR<br/>
+</th>
+<th>                     DESTINATAIRE<br/>
+</th>
+<th>                     DESCRIPTION<br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">                     1<br/>
+</td>
+<td align="left" valign="middle">                     Données du JPE<br/>
+</td>
+<td align="justify" valign="middle">                     Capitaine du navire de pêche ou son représentant<br/>
+</td>
+<td align="left" valign="middle">                     Autorité unique France<br/>
+</td>
+<td align="justify" valign="middle">                      Le capitaine envoie électroniquement à l'autorité  unique France, selon les dispositions prévues par la réglementation en  vigueur, les données du journal de pêche (incluant la notification  préalable de retour au port, la déclaration de transbordement, de  débarquement, de transfert). Ces données sont transmises en mode nominal  via le terminal JPE. En mode secours, elles peuvent être transmises par  messagerie électronique à l'adresse indiquée par l'autorité unique  France. En outre l'opérateur de communications peut mettre à disposition  de l'armateur un service web afin de permettre la notification  préalable d'entrée au port et la déclaration électronique de  débarquement/transbordement par connexion internet. Ce service permet de  fournir en retour l'accusé de réception de l'autorité unique.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">                     2<br/>
+</td>
+<td align="left" valign="middle">                     Accusé de réception au navire<br/>
+</td>
+<td align="left" valign="middle">                     Autorité unique France<br/>
+</td>
+<td align="justify" valign="middle">                     Capitaine du navire de pêche ou son représentant<br/>
+</td>
+<td align="justify" valign="middle">                      Suite à chaque transmission de données effectuée  par un navire vers l'autorité unique France, à l'exception des accusés  de réception eux-mêmes (n° 2 et n° 4), un accusé de réception, conforme  au format de données cité en annexe 1, est envoyé par cette Autorité  unique vers le navire. Cet accusé de réception informe le capitaine du  navire de pêche de la bonne réception des données par l'autorité unique  France et de la conformité des données reçues (complétude des données  obligatoires, qualité des données, cohérence métier, etc.). Si elle  détecte des erreurs, manques ou incohérences dans les données transmises  par le navire, l'autorité unique envoie un accusé de réception de  non-conformité (NAK), qui mentionne le type d'erreur rencontré. En outre  l'absence de réception d'accusé de réception suite à l'envoi de données  par le navire déclenche une alarme au niveau du terminal JPE dans les  conditions définies au chapitre XX du cahier des charges d'homologation  présenté en annexe.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">                     3<br/>
+</td>
+<td align="left" valign="middle">                     Message au navire<br/>
+</td>
+<td align="left" valign="middle">                     Autorité unique France<br/>
+</td>
+<td align="justify" valign="middle">                     Capitaine du navire de pêche ou son représentant<br/>
+</td>
+<td align="justify" valign="middle">                      En tant que de besoin, l'autorité unique envoie au  navire un message d'information, de requête de transmission de données,  ou d'alerte.<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>           2.2. Les segments de communication<br/>           2.2.1. Synoptique des segments de communication <br/>
+</p>
+<p>
+<br/>
+</p>
+<p>  </p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO nº 0167 du 20/07/2016, texte nº 9 à l'adresse suivante  https://www.legifrance.gouv.fr/jo_pdf.do?id=JORFTEXT000032914608
+</p>
+<br/>
+<p>            Le présent document s'intéresse aux segments navire -  opérateur et opérateur - autorité unique France. Les autres flux  d'informations ne sont pas couverts.<br/>
+</p>
+<p>           2.2.2. Segment navire - opérateur<br/>
+</p>
+<p>           1. Le segment navire - opérateur est utilisé par les flux suivants :<br/>
+</p>
+<br/>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>                     N°<br/>
+</th>
+<th>                     ÉMETTEUR<br/>
+</th>
+<th>                     DESTINATAIRE<br/>
+</th>
+<th>                     DONNÉES TRANSMISES<br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">                     1<br/>
+</td>
+<td align="center" valign="middle">                     Navire<br/>
+</td>
+<td align="center" valign="middle">                     Opérateur<br/>
+</td>
+<td align="left" valign="middle">                     Données du journal de pêche électronique envoyées depuis le terminal JPE.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">                     2<br/>
+</td>
+<td align="center" valign="middle">                     Opérateur<br/>
+</td>
+<td align="center" valign="middle">                     Navire<br/>
+</td>
+<td align="left" valign="middle">                     Accusés de réception (de l'autorité unique vers le navire).<br/>                     Messages au navire. Ces messages peuvent être :<br/>                     - des alertes, par exemple en cas d'absence de données reçues dans le délai imparti<br/>                     - des requêtes de transmission de données<br/>                     - des informations<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>            2. Le segment de communication navire - opérateur est un  segment satellitaire. La démonstration de la zone de navigation  compatible et de la disponibilité des segments est soumise à  l'approbation de l'autorité compétente conformément aux dispositions du  chapitre 5.2.<br/>           3. La communication peut être du type connecté ou non.<br/>           4. Le format des messages échangés entre le terminal JPE et l'opérateur est libre.<br/>            5. Tout changement des modalités de communication avec  l'opérateur doit être faire l'objet d'un préavis d'au moins 30 jours  ouvrables auprès de l'autorité unique, du CNSP et des usagers.<br/>
+</p>
+<p>           2.2.3. Segment opérateur - autorité unique France<br/>
+</p>
+<p>           1. Le segment navire - autorité unique est utilisé par les flux suivants :<br/>
+</p>
+<br/>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>                     N°<br/>
+</th>
+<th>                     ÉMETTEUR<br/>
+</th>
+<th>                     DESTINATAIRE<br/>
+</th>
+<th>                     DONNÉES TRANSMISES<br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">                     1<br/>
+</td>
+<td align="center" valign="middle">                     Opérateur<br/>
+</td>
+<td align="center" valign="middle">                     Autorité unique France<br/>
+</td>
+<td align="left" valign="middle">                     Données du journal de pêche électronique envoyées depuis le terminal JPE.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">                     2<br/>
+</td>
+<td align="center" valign="middle">                     Autorité unique France<br/>
+</td>
+<td align="center" valign="middle">                     Opérateur<br/>
+</td>
+<td align="left" valign="middle">                     Accusés de réception (de l'Autorité unique vers le navire).<br/>                     Messages au navire. Ces messages peuvent être :<br/>                     - des alertes, par exemple en cas d'absence de données reçues dans le délai imparti ;<br/>                     - des requêtes de transmission de données ;<br/>                     - des informations.<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>           2. Le segment opérateur - autorité unique France utilise une connexion internet sécurisée.<br/>            3. L'opérateur utilise le service web mis en place par  l'autorité unique France pour émettre les données envoyées par les  navires de pêches, ainsi que pour transmettre les messages émis par  l'autorité unique, à destination du navire.<br/>           4. Les  caractéristiques techniques de ce service web sont décrites dans un  protocole dédié fourni par l'administration, à la demande de  l'opérateur. Ce protocole est susceptible de faire l'objet  d'actualisations par l'administration, en cas de nécessité. Il est dès  lors communiqué à l'opérateur dans les meilleurs délais.<br/>           5. Toutes les données contenues dans les messages SOAP sont codées en UTF-8.<br/>           6. L'administration fournit le contrat de service (WSDL et documentation) à l'opérateur de communications.<br/>           7. Les messages échangés sont au format XML.<br/>           8. Chaque message échangé fait l'objet d'un contrôle préalable de conformité vis-à-vis du schéma XSD en vigueur.<br/>            9. Tout changement des modalités de communication avec  l'opérateur, de son initiative et impactant l'interface de communication  avec l'autorité unique doit faire l'objet d'un préavis de 30 jours  ouvrables auprès de l'autorité unique.<br/>
+</p>
+<p>           3. Prescriptions applicables au terminal JPE<br/>           3.1. Eléments constitutifs<br/>
+</p>
+<p>           Les éléments constituant a minima le terminal JPE sont :<br/>
+</p>
+<p>           - un logiciel installé sur un ordinateur ;<br/>           - un GPS dédié ;<br/>           - un moyen de communication bidirectionnel.<br/>
+</p>
+<p>           3.2. Prescriptions générales<br/>
+</p>
+<p>            1. Le logiciel est installé sur un système dédié ou  mutualisé. Dans ce dernier cas, il ne devra pas être compromis par les  autres fonctionnalités de l'ordinateur et des installations auquel il  est connecté. Le fournisseur du JPE spécifie les paramètres de  configuration minimale requise (système d'exploitation, processeur,  mémoire RAM, disque dur, carte graphique, etc.) permettant de garantir  le bon fonctionnement du logiciel.<br/>           2. Les données de  positionnement issues du GPS sont utilisables par le logiciel.  Cependant, en l'absence de signal GPS, le logiciel continue de  fonctionner. Les positions peuvent alors être saisies manuellement.<br/>            3. Le moyen de communication assure l'envoi et la réception de  données entre le navire et une station de l'opérateur de communication à  terre, conformément aux prescriptions du chapitre 2.<br/>           4.  Le matériel est conçu pour résister aux perturbations électromagnétiques  définies par la norme CEI 60945 au titre de l'immunité  électromagnétique, ainsi qu'aux variations de tension définies par cette  norme.<br/>
+</p>
+<p>           3.3. Prescriptions applicables au logiciel de gestion du JPE<br/>
+</p>
+<p>            Les prescriptions applicables au logiciel de gestion du JPE  sont définies dans le cahier des charges d'homologation présenté en  annexe. Ce cahier des charges décrit en particulier :<br/>           a) Les fonctions à implémenter et règles d'implémentation à respecter ;<br/>            b) Les exigences de disponibilité, d'intégrité, de  confidentialité, de traçabilité (DICT) et de performances à respecter ;<br/>            c) Les exigences et préconisations pour la bonne ergonomie  des logiciels et leur utilisabilité dans un contexte contraignant de  terrain ;<br/>           d) Les exigences et préconisations en matière  d'installation et de mise à jour du logiciel et des données de  référence.<br/>
+</p>
+<p>           4. Prescriptions relatives à l'installation et à l'entretien du terminal JPE<br/>           4.1. Installation du terminal JPE<br/>
+</p>
+<p>           1. Le fournisseur du terminal JPE installe ou fait installer le terminal.<br/>           2. Le fournisseur maintient à jour une liste des équipements installés qui comprend :<br/>           a) La date de l'installation ;<br/>           b) Les numéros de série du logiciel installé et des autres composants du terminal définis au paragraphe 3.1 ;<br/>           c) La version du logiciel installé ;<br/>           d) L'identifiant unique du navire (délivré par le fournisseur ou l'opérateur) ;<br/>           e) L'identifiant CFR du navire ;<br/>           f) Le nom du navire.<br/>            3. Le montage et l'installation du terminal JPE se font selon  les prescriptions "constructeur(s)" et tiennent compte des conditions  d'environnement rencontrées dans le secteur de la pêche et en  particulier dans les espaces ou locaux où sont installés les différents  composants (vibrations, tangage, roulis, accélérations-décélérations,  hygrométrie, humidité, variations de température, etc.).<br/>            4. L'installation fait l'objet d'un procès-verbal d'installation  constant le bon fonctionnement après l'émission d'un message de test et  réception d'un accusé ACK.<br/>           5. L'installation incluant la  configuration du terminal est ensuite validée par les autorités (CNSP)  via la réalisation d'une "marée test" à quai, en présence de  l'installateur. Cette "marée test" consiste en l'envoi par le  représentant du navire, via le terminal JPE, de quatre messages du JPE  et la réception des ACK correspondants.<br/>           6. Sont remis au représentant du navire à l'issue de l'installation :<br/>           a) Le procès-verbal d'installation ;<br/>           b) Un manuel technique détaillant l'installation et l'utilisation du terminal JPE ;<br/>           c) Une fiche rappelant les points de contact du support technique ;<br/>           d) Une fiche de bonne conduite à tenir en cas de panne ou d'incident technique.<br/>
+</p>
+<p>           4.2. Mise à jour du terminal JPE<br/>
+</p>
+<p>           1. Le logiciel JPE peut être mis à jour pour suivre les évolutions :<br/>            a) De la réglementation des organisations régionales de  gestion des pêches ou issue des accords de partenariat avec les pays  tiers ;<br/>           b) De la réglementation communautaire et/ou nationale ;<br/>           c) Des différentes versions des référentiels (code-lists).<br/>            Le terminal peut également être mis à jour afin de pouvoir  fonctionner avec un autre réseau de communications ou un autre  opérateur.<br/>           2. Toute modification du terminal et/ou du  logiciel de gestion du JPE (ou des données de référence embarquées),  issue ou non de modification réglementaire, doit faire l'objet d'un  nouveau numéro de version du terminal et/ou du logiciel. Chaque numéro  est unique.<br/>           Une évolution du format d'échange de données  (ERS) implique un changement de numéro de version du logiciel ; exemple :  v 1.0.5 à v2.0.0.<br/>           Une évolution dite "majeure" du  logiciel mais ne supposant pas d'évolution du format de données donne  lieu à l'incrémentation du numéro de sous-version ; exemple v1.1.1 vers  v1.2.<br/>           Une évolution "mineure" conduit à l'incrémentation  du numéro de sous-sous-version du logiciel ; exemple : v1.0.1 vers  1.0.2.<br/>           3. Toute modification du terminal et/ou du logiciel  de gestion du JPE (ou des données de référence embarquées) doit être  préalablement déclarée et fournie à l'autorité unique. Cette fourniture  inclut :<br/>           a) Une fiche de livraison décrivant l'ensemble  des modifications apportées et mettant en évidence les risques éventuels  de régression ;<br/>           b) Une procédure d'installation (ou de mise à jour, le cas échéant).<br/>            L'homologation de cette version par l'autorité unique est  nécessaire pour que la version puisse être mise à disposition des  utilisateurs.<br/>           4. Le fournisseur du terminal maintient une  liste des différentes versions du matériel et du logiciel et la  correspondance avec le référentiel réglementaire (format ERS, cahier des  charges d'homologation, tables de références utilisées).<br/>            5. Le fournisseur transmet à l'autorité unique France et au CNSP, à une  fréquence mensuelle, l'état du parc logiciel, incluant a minima le  numéro de version du logiciel installé sur chaque navire équipé  (identifié par son numéro CFR et son nom).<br/>
+</p>
+<p>           4.3. Maintenance informatique du terminal JPE<br/>
+</p>
+<p>           Le fournisseur assure un service de maintenance des différentes versions homologuées du terminal JPE incluant :<br/>
+</p>
+<p>           4.3.1. La maintenance préventive<br/>
+</p>
+<p>            Le fournisseur teste le fonctionnement correct de son parc  d'installation, physiquement (intervention d'un technicien) ou à  distance, périodiquement et de manière spontanée, selon des modalités  contractuelles qui lui incombent, pour vérifier que les terminaux JPE  installé à bord des navires clients sont en bon état de fonctionnement.  Le cas échéant, le fournisseur informe l'armement de toute déficience  constatée.<br/>
+</p>
+<p>           4.3.2. La maintenance corrective<br/>
+</p>
+<p>            Le fournisseur assure un service de maintenance corrective  qui consiste en le traitement des pannes ou dysfonctionnements du  terminal JPE.<br/>
+</p>
+<p>           4.3.3. La maintenance évolutive<br/>
+</p>
+<p>            Le fournisseur assure un service de maintenance évolutive  pour garantir la pérennité des matériels et logiciels, leur  interopérabilité avec de nouveaux systèmes.<br/>           Cette  maintenance peut conduire à fournir aux clients des mises à jour ou de  nouvelles versions du terminal JPE selon les modalités définies au  chapitre 4.2.<br/>
+</p>
+<p>           5. Prescriptions relatives à l'opérateur de communications<br/>           5.1. Fonctions assurées<br/>
+</p>
+<p>            1. L'opérateur de communications, auprès duquel a contracté  le capitaine ou l'armateur, assure la transmission des données du JPE  entre le navire et l'autorité unique, conformément aux prescriptions du  chapitre 2.<br/>           2. L'opérateur a pour fonctions :<br/>           a) De recevoir les messages émis par le navire de pêche ;<br/>           b) De transmettre en temps réel ces messages vers l'autorité unique France, à l'adresse qu'elle a fournie ;<br/>            c) De recevoir les accusés de réception et les autres  messages (informations, requêtes et alertes) émis par l'autorité unique  France ;<br/>           d) De transmettre en temps réel au navire de  pêche les accusés de réception et les autres messages (informations,  requêtes et alertes) émis par l'autorité unique France ;<br/>            e) S'il le souhaite, de mettre en place et maintenir un service web qui  permette au représentant du navire d'effectuer des déclarations en ligne  (débarquement/transbordement), pour le compte du capitaine.<br/>            3. L'opérateur doit mettre en œuvre les mesures permettant  d'authentifier sans ambiguïté le navire émetteur des données ainsi que  la version du logiciel qu'il utilise et de détecter toute incohérence  (ex. : doublons, mauvaise association logiciel-navire).<br/>           En  cas d'incohérence, l'opérateur en identifie la cause et prend les  mesures nécessaires afin de résoudre le problème dans les meilleurs  délais (paramétrage/gestion interne, échanges avec le navire, etc.).<br/>            4. En cas d'erreur de transmission des données vers le navire  de pêche, l'opérateur effectue automatiquement de nouvelles tentatives  d'envoi (3 tentatives à intervalle de 10 minutes).<br/>           En cas  d'échecs répétés de transmission, l'opérateur contacte le capitaine du  navire ou son représentant (y compris à terre) pour l'en informer,  identifier la cause du problème et prendre les mesures correctives  nécessaires incluant l'information du pêcheur visant à basculer en mode  secours (logiciel embarqué ou externe).<br/>           5. En cas d'erreur  de transmission des données du navire vers l'autorité unique France,  l'opérateur effectue automatiquement de nouvelles tentatives d'envoi (3  tentatives à intervalle de 10 minutes), sans recourir au renvoi des  données par le navire.<br/>           En cas d'échecs répétés de  transmission, l'opérateur contacte l'autorité unique afin de l'en  informer, de concourir à l'identification de la cause du problème et de  prendre, le cas échéant, les mesures correctives nécessaires.<br/>           6. L'opérateur assure la traçabilité des échanges de données et le suivi des erreurs.<br/>           7. L'opérateur doit mettre en œuvre les mesures permettant de conserver l'intégrité des données.<br/>            8. L'opérateur doit mettre en œuvre les mesures permettant  d'assurer la confidentialité des données jusqu'à leur acheminement vers  l'autorité unique France, conformément aux modalités définies au  chapitre 5.9.<br/>           9. L'opérateur doit être opérationnel 24 h/24, 7 j/7 avec une disponibilité conforme à celle définie au chapitre 5.7.<br/>            10. L'opérateur doit journaliser tous les échanges avec le  navire, et stocker les données selon les modalités définies au chapitre  5.4.<br/>
+</p>
+<p>           5.2. Couverture géographique<br/>
+</p>
+<p>            1. L'opérateur de communications précise la couverture  géographique permise en la justifiant notamment au regard de la  constellation satellitaire.<br/>           2. Les limitations  géographiques conditionnent la possibilité pour un navire de pêche de  recourir à l'opérateur de communications correspondant en fonction de  son activité et de la réglementation applicable.<br/>
+</p>
+<p>           5.3. Environnements informatiques<br/>
+</p>
+<p>            1. L'opérateur met en place, maintient et utilise au moins un  environnement dit "de formation" et un environnement "de production"  pour la communication électronique des données décrite au chapitre 2.<br/>            2. L'opérateur tient à jour, pour chaque environnement, un  registre des erreurs lui permettant de le superviser et le faire  évoluer.<br/>           3. L'ensemble des prescriptions applicables à  l'opérateur décrites dans le présent document s'applique à l'un comme à  l'autre de deux environnements suscités.<br/>
+</p>
+<p>           5.3.1. Environnement de formation<br/>
+</p>
+<p>            L'environnement de formation est utilisé pour vérifier et  tester l'installation (chapitre 4.1) ou la mise à jour (chapitre 4.2) du  terminal JPE à bord d'un navire.<br/>
+</p>
+<p>           5.3.2. Environnement de production<br/>
+</p>
+<p>           L'environnement de production est utilisé pour les flux réels d'information décrits au chapitre 2.<br/>
+</p>
+<p>           5.4. Stockage des données<br/>
+</p>
+<p>            1. L'opérateur journalise tous les échanges avec les navires  de pêche de son ressort et l'autorité unique France pendant une durée de  90 jours sur un mode glissant, à compter de l'heure de réception.<br/>            2. Sur demande de l'autorité unique France, il assure sans  délai la retransmission de tout ou partie des messages archivés, via un  support externe ou en utilisant le service web en place. Dans ce dernier  cas, l'opérateur doit s'assurer de retransmettre les messages dans  l'ordre chronologique de leur transmission initiale par le navire.<br/>
+</p>
+<p>           5.5. Format des messages<br/>
+</p>
+<p>            1. Le format en vigueur pour l'échange de données du JPE  entre l'opérateur et l'autorité unique France est défini en annexe 1 du  présent document.<br/>           2. Ce format est décrit via les schémas  XSD cités en références, mis à disposition de l'opérateur, et, s'il le  souhaite, du fournisseur, par l'administration.<br/>
+</p>
+<p>           5.6. Délai de transmission des données<br/>
+</p>
+<p>            1. Le délai de transmission des différents messages entre le  terminal JPE installé à bord du navire et son envoi par l'opérateur vers  l'autorité unique France n'excède pas 5 minutes, quelle que soit la  position géographique du navire au sein de la zone de couverture  géographique déclarée par l'opérateur dans au moins 99 % des cas.<br/>            2. Le fournisseur transmet à l'autorité unique France et au CNSP  ses indicateurs de performance de façon mensuelle, pour les 30 derniers  jours et pour la période des 12 derniers mois.<br/>           Ces indicateurs incluent a minima :<br/>           a) Le nombre de messages reçus des navires ;<br/>           b) Le nombre de messages transmis aux navires ;<br/>            c) La durée moyenne de traitement d'un message, de son envoi  par le navire jusqu'à la transmission de l'accusé de réception de  l'autorité unique par l'opérateur ;<br/>           d) Le pourcentage de messages dont le délai de transmission a excédé 5 minutes ;<br/>           e) Le nombre de messages dont la transmission à l'autorité unique a échoué ;<br/>           f) Le nombre de messages qui n'ont pas reçu d'accusé de réception de l'autorité unique.<br/>
+</p>
+<p>           5.7. Disponibilité des données<br/>
+</p>
+<p>            1. La disponibilité satellitaire, le traitement, le stockage  et la transmission des données dans le délai requis sont assurés 24  h/24, 7 j/7 avec un taux minimal de disponibilité de 99 % par période de  12 mois glissants.<br/>           2. La durée maximale d'interruption de  service est de 21 heures et 54 minutes par période de 90 jours  glissants, excluant les périodes de maintenance planifiée.<br/>            3. Le délai pour la remise en service, incluant le temps de détection  de l'interruption, doit être inférieur à 4 heures en jours ouvrés (hors  délai d'intervention ne relevant pas de l'opérateur).<br/>           4.  Dans certaines circonstances exceptionnelles (ex. : infrastructure  sinistrée), la remise en service doit avoir lieu dans les plus brefs  délais dès lors que les conditions le permettent.<br/>           5.  L'opérateur transmet mensuellement et de manière cumulative à l'autorité  unique France la liste des avaries rencontrées et leurs motifs. Cette  liste inclut a minima les éléments suivants :<br/>           a) La date et l'heure de l'avarie ;<br/>           b) Le type d'interruption (planifiée/imprévue) ;<br/>            c) Le cas échéant, l'origine du signalement (ex. : navire,  DPMA, CNSP, opérateur) et, si possible, son type (personne/dispositif de  détection automatique) ;<br/>           d) Le cas échéant, le navire concerné (numéro CFR) ;<br/>           e) Sa durée ;<br/>           f) Sa catégorie ;<br/>           g) Son motif (descriptif de l'événement) ;<br/>           h) La/les mesures correctives et/ou préventives (techniques, organisationnelles) prises.<br/>           Un exemple de fiche de signalement est fourni en annexe (chapitre 6.3).<br/>
+</p>
+<p>           5.7.1. Maintenance planifiée<br/>
+</p>
+<p>           1. Des opérations normales de maintenance peuvent être programmées régulièrement.<br/>            2. Une opération normale de maintenance ne doit pas causer  d'indisponibilité du service d'une durée supérieure à 4 heures.<br/>           3. Toute opération de maintenance doit faire l'objet :<br/>           a) D'une communication initiale au moins 7 jours ouvrables à l'avance ;<br/>           b) D'une communication de relance 24 heures à l'avance a minima, auprès de l'autorité unique, du CNSP et des usagers.<br/>           Ces délais de prénotification peuvent être omis en cas de situation d'urgence.<br/>            4. Durant les opérations de maintenance, les messages émis  par les navires ou l'autorité unique et reçus par l'opérateur doivent  être stockés par ce dernier jusqu'à la reprise du service et retransmis  dès lors sans délai, en suivant l'ordre de leur transmission initiale.<br/>            5. Dès lors que le service reprend, l'opérateur doit en  informer ses usagers, l'autorité unique et le CNSP dans un délai maximal  de 1 heure en jour ouvrable et 2 heures en jour non ouvrable, après la  reprise du service.<br/>           6. Sur demande de l'autorité unique  France, l'opérateur assure sans délai la retransmission de tout ou  partie des messages reçus au cours de la période de maintenance, via un  support externe ou en utilisant le service web (secours) en place. Dans  ce dernier cas, l'opérateur doit s'assurer de retransmettre les messages  dans l'ordre chronologique de leur transmission initiale par le navire.<br/>           Un exemple de fiche de signalement est fourni en annexe (chapitre 6.3).<br/>
+</p>
+<p>           5.7.2. Interruption non programmée<br/>
+</p>
+<p>            Une interruption non programmée a lieu lorsque le système  d'échanges de données s'arrête subitement de manière imprévue. Cette  interruption peut intervenir à tout moment et sa durée varier en  fonction de la cause du problème.<br/>           1. En cas d'interruption de service non programmée, l'opérateur doit :<br/>            a) En informer ses usagers, l'autorité unique et le CNSP dans  un délai maximal de 1 heure en jour ouvrable et 2 heures en jour non  ouvrable, après la détection de l'incident, en indiquant un délai  approximatif de remise en service ;<br/>           b) Prendre les mesures appropriées pour une remise en service rapide ;<br/>            c) Le cas échéant, stocker les messages reçus des navires ou  de l'autorité unique jusqu'à la reprise du service et les retransmettre  dès lors, sans délai, en suivant l'ordre de leur transmission initiale.<br/>            2. Dès lors que le service reprend, l'opérateur doit en  informer ses usagers, l'autorité unique et le CNSP dans un délai maximal  de 1 heure en jour ouvrable et 2 heures en jour non ouvrable, après la  reprise du service.<br/>           3. Sur demande de l'autorité unique  France, l'opérateur assure sans délai la communication de tout ou partie  des messages reçus des navires au cours de la période de rupture (via  un support externe, un FTP sécurisé, par courrier électronique, etc.).<br/>
+</p>
+<p>           5.8. Intégrité des données<br/>
+</p>
+<p>            L'opérateur doit prendre les mesures nécessaires pour que le  contenu des messages ne soit pas altéré entre ce qui est émis par le  navire et ce qui est transmis à l'autorité unique (et inversement).<br/>
+</p>
+<p>           5.9. Confidentialité des données<br/>
+</p>
+<p>           1. L'opérateur assure la confidentialité des données, y compris lors de leur traitement.<br/>            Notamment, l'opérateur s'attache à rendre l'information  inintelligible à d'autres personnes que les seuls acteurs de la  transaction (cryptage, chiffrement, nettoyage des traces, etc.) et  s'assure que seules les personnes autorisées ont accès aux données  (bases courantes, sauvegardes, outils de consultation, de traitement,  etc.).<br/>           2. Les données collectées et reçues dans le cadre  du présent arrêté sont traitées conformément aux règles applicables en  matière de secret des données à caractère personnel, professionnel ou  commercial.<br/>           3. Les données ne sont utilisées à aucune  autre fin que celles prévues par la réglementation en vigueur susvisée,  sauf accord explicite des capitaines des navires ou de leurs  représentants.<br/>
+</p>
+<p>           5.10. Support technique<br/>           5.10.1. Caractéristiques du support<br/>
+</p>
+<p>            L'opérateur met en place et assure gratuitement une  prestation d'"assistance technique" auprès de l'administration et des  navires de son ressort, ayant les caractéristiques minimales suivantes :<br/>           1. Mise à disposition d'une permanence téléphonique et d'une messagerie électronique 24 h/24 et 7 j/7.<br/>           2. Compétence appropriée pour répondre à des demandes opérationnelles et techniques.<br/>            3. Utilisation du français comme langue de travail ou de  l'anglais en cas d'accord écrit des deux parties ou si cela convient  mieux au demandeur.<br/>           4. En cas d'interruption momentanée du  service (satellite / traitement / transmission), l'opérateur en informe  l'autorité unique, le CNSP et les usagers, conformément aux  prescriptions décrites au chapitre 5.7.<br/>
+</p>
+<p>           5.10.2. Documentation et base de connaissances<br/>
+</p>
+<p>            1. L'opérateur met à disposition des utilisateurs une  documentation claire de la procédure d'accès au support technique, sous  forme d'une fiche remise au représentant du navire lors de  l'installation du terminal JPE et, le cas échéant, intégrée au terminal  et/ou accessible via un site internet. Un exemple de fiche est présenté  en annexe 4.<br/>           2. L'opérateur construit une base de  connaissances accessible à l'ensemble des utilisateurs, contenant des  informations utiles et structurées concernant des problèmes techniques  déjà résolus et pouvant être de nouveau rencontrés.<br/>           Cette  base doit être informatisée, accessible sur une plate-forme web 24 h/24,  7 j/7 (sauf interruption de service liée à une maintenance planifiée)  et conduire, dans la mesure du possible, à l'automatisation du  traitement des demandes par l'assistance.<br/>
+</p>
+<p>           5.10.3. Organisation du support et demandes prises en charge<br/>
+</p>
+<p>           1. L'opérateur désigne auprès de l'autorité unique un responsable qui supervise toutes les activités du support.<br/>            2. Par soucis d'efficacité, le personnel en charge de  l'assistance technique dispose des droits d'accès à l'ensemble des  données JPE passant par la plateforme de l'opérateur, dans la limite des  conditions fixées au chapitre 5.9.<br/>           3. L'opérateur a la charge de l'assistance technique de niveau 1 et niveau 2 ; à savoir :<br/>            a) Niveau 1 (front desk) : l'intervenant prend l'appel (ou le  courriel), l'enregistre (voir chapitre 6.10.4), lui donne un numéro de  référence, pose un diagnostic et donne des conseils de base pour sa  résolution.<br/>           Son champ d'action est relativement limité. Il  a à sa disposition une documentation, sur support papier ou  électronique, sur les problèmes les plus couramment rencontrés par les  utilisateurs (en relation avec son intervention).<br/>           Si la  démarche n'aboutit pas (hors délais, niveau de compétence, etc.), il  passe le relai à un intervenant de niveau 2.<br/>           b) Niveau 2  (back desk) : l'intervenant diagnostique la panne (si le niveau 1 ne l'a  pas déjà fait). Il guide le demandeur pour la résolution du problème.  Il est également à même de déclencher une intervention sur site.<br/>            Selon le guide de bonnes pratiques ITIL, le niveau 2 peut  appartenir à différents types : réglementaire, fonctionnel, technique.<br/>            4. Toute demande ne pouvant être supportée par le niveau 1 ou  le niveau 2 de l'opérateur doit faire l'objet d'une transmission à  l'administration (niveau 3). La réponse apportée par l'administration  est enregistrée et transmise en retour au demandeur, sans délai, par le  support technique de l'opérateur.<br/>           Les modalités d'escalade  vers l'administration sont indiquées à la demande de l'opérateur et  sont susceptibles d'être révisées.<br/>
+</p>
+<p>           5.10.4. Traçabilité des demandes et de leur traitement - Reporting<br/>
+</p>
+<p>            1. L'opérateur enregistre toutes les demandes d'assistance  reçues et l'historique de leur traitement. Ce suivi inclut a minima :<br/>           a) Les coordonnées de l'interlocuteur qui a sollicité l'assistance ;<br/>           b) La référence au navire concerné (le cas échéant) ;<br/>           c) La date et l'heure de premier contact ;<br/>           d) La date et l'heure de résolution ;<br/>           e) Le canal de communication initial (téléphone, courriel, autre) ;<br/>           f) Le type de demande ;<br/>           g) La description de la demande et de la réponse fournie.<br/>            La description de la réponse doit, le cas échéant,  explicitement faire apparaître le recours à l'intervention d'un  installateur/réparateur agréé à bord du navire.<br/>           2.  L'opérateur fournit sur une base mensuelle ou sur demande de l'autorité  unique et au CNSP, dans un format électronique, la liste des demandes  d'assistance, classées par type.<br/>           Cette liste contient a minima :<br/>           a) Les coordonnées de l'interlocuteur qui a sollicité l'assistance ;<br/>           b) La référence au navire concerné (le cas échéant) ;<br/>           c) La date et l'heure de premier contact ;<br/>           d) La date et l'heure de résolution ;<br/>           e) Le type de demande ;<br/>           f) le canal de communication initial (téléphone, courriel, autre) ;<br/>           g) La description de la demande et de la réponse fournie.<br/>            La description de la réponse doit, le cas échéant,  explicitement faire apparaître le recours à l'intervention d'un  installateur/réparateur agréé à bord du navire.<br/>
+</p>
+<p>           5.10.5. Qualité de la prise en charge<br/>
+</p>
+<p>            1. Des indicateurs de qualité de la prise en charge par le  support technique sont définis, calculés par l'opérateur par période de  12 mois glissants et fournis à l'administration sur une base mensuelle.<br/>            2. L'accessibilité au service support téléphonique est  évaluée au travers du taux de décroché, après l'éventuel serveur vocal  interactif, le cas échéant.<br/>           Ce taux ne prend pas en compte le pourcentage d'appels dissuadés ou perdus avant la mise en relation avec le support.<br/>           Une valeur de référence est fixée à 90 % des appels décrochés en moins de 2 minutes.<br/>            3. La durée moyenne de traitement (DMT) d'une demande est  également calculée par l'opérateur. Elle doit être appréciée par  typologie de demande et canal de communication initial.<br/>            Une valeur de référence est définie à 90 % des demandes traitées dans un  délai maximal fixé à 24 heures (excluant les temps de traitement  faisant intervenir le niveau 3 du support technique).<br/>           4.  L'administration se réserve le droit de mettre en œuvre des campagnes de  sondage, des enquêtes de satisfaction et des audits complémentaires  afin d'apprécier la qualité de service proposée par l'opérateur.<br/>
+</p>
+<p>           5.10.6. Demandes d'intervention d'un installateur/réparateur à bord des navires<br/>
+</p>
+<p>            1. La liste des demandes d'assistance décrite au chapitre  5.10.4 permet notamment à l'administration de suivre le nombre  d'interventions des installateurs/réparateurs, demandées par  l'opérateur, pour un navire donné. Elle permet également de définir un  taux annuel moyen d'interventions des installateurs à bord des navires.<br/>           2. Des seuils d'acceptabilité concernant ce taux d'intervention sont définis comme suit :<br/>            a) Niveau 1 : si le nombre moyen de demandes d'intervention à  bord des navires (non liées à une utilisation anormale du dispositif à  bord) est supérieur à 3 par période de 12 mois glissants, l'opérateur  doit mettre en œuvre un plan de mesures correctives pour ramener ce taux  à une valeur moyenne appropriée, dans un délai maximal de 6 mois ;<br/>            b) Niveau 2 : si le nombre moyen de demandes d'intervention à  bord d'un navire (non liées à une utilisation anormale du dispositif à  bord) est supérieur à 5 par période de 12 mois glissants, l'opérateur  doit mettre en œuvre un plan de mesures correctives pour ramener ce taux  a minima au niveau 1, dans un délai maximum de 6 mois.<br/>
+</p>
+<p>           5.11. Maintenance informatique<br/>
+</p>
+<p>           Le fournisseur assure un service de maintenance du dispositif de communication et de supervision des données :<br/>
+</p>
+<p>           5.11.1. La maintenance préventive<br/>
+</p>
+<p>            L'opérateur teste le fonctionnement correct de son système de  communications et de supervision des données, physiquement  (intervention d'un technicien) ou à distance, périodiquement et de  manière spontanée. Le cas échéant, il prend les mesures nécessaires pour  prévenir tout dysfonctionnement.<br/>
+</p>
+<p>           5.11.2. La maintenance corrective<br/>
+</p>
+<p>            L'opérateur assure un service de maintenance corrective qui  consiste en le traitement des pannes ou dysfonctionnement de son système  de communication et de supervision des données.<br/>
+</p>
+<p>           5.11.3. La maintenance évolutive<br/>
+</p>
+<p>            L'opérateur assure un service de maintenance évolutive pour  garantir la pérennité de son dispositif de communication et de  supervision des données, son interopérabilité avec de nouveaux systèmes.<br/>
+</p>
+<p>           6. Annexes<br/>           6.1. Annexe 1. - Format d'échange des données du JPE<br/>
+</p>
+<p>            Se référer aux schémas de données cités au chapitre 1.2,  fournis sur demande auprès de la direction des pêches maritimes et de  l'aquaculture.<br/>
+</p>
+<p>           6.2. Annexe 2. - Cahier des charges d'homologation des logiciels de gestion du JPE<br/>           6.3. Annexe 3. - Exemple de fiche de signalement d'un incident<br/>
+</p>
+<br/>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<td align="left" valign="middle">                     Fiche n° :<br/>
+</td>
+<td align="left" valign="middle">                     IS-OOZ-AAAA-MM-JJ-NNNN<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Service :<br/>
+</td>
+<td align="left" valign="middle">                     ERS V1 / ERS V3 / VMS<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Plate-forme :<br/>
+</td>
+<td align="left" valign="middle">                     Production / Pré-production<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Date et heure de début d'incident :<br/>
+</td>
+<td align="left" valign="middle">                     JJ/MM/AAAA HH : MM (UTC)<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Type d'interruption :<br/>
+</td>
+<td align="left" valign="middle">                     Planifiée / Spontanée<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Origine supposée :<br/>
+</td>
+<td align="left" valign="middle">                     Communication satellite /Plateforme d'échange opérateur / Plateforme d'échange DPMA<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Origine confirmée :<br/>
+</td>
+<td align="left" valign="middle">                     Communication satellite /Plate-forme d'échange opérateur / Plate-forme d'échange DPMA<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Etat :<br/>
+</td>
+<td align="left" valign="middle">                     En cours d'analyse / En cours de résolution / Clos<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Date et heure de fin d'incident :<br/>
+</td>
+<td align="left" valign="middle">                     JJ/MM/AAAA HH : MM (UTC)<br/>
+</td>
+</tr>
+<tr>
+<td align="left" rowspan="2" valign="middle">                     Commentaire :<br/>
+</td>
+<td align="left" valign="middle">                     Aucun message ERS V3 ne peut être échangé avec les autorités.<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                      Nous invitons les utilisateurs à poursuivre la  saisie de leurs déclarations mais à ne plus procéder à leur envoi  jusqu'à reprise du service.<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>           6.4. Annexe 4. - Exemple de fiche de contact du support technique de l'opérateur<br/>
+</p>
+<br/>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<td align="left" valign="middle">                     Opérateur :<br/>
+</td>
+<td align="left" valign="middle">                     Nom_Opérateur<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Logiciel :<br/>
+</td>
+<td align="left" valign="middle">                     Nom_logiciel numéro_version<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Numéro de téléphone (jours ouvrés) :<br/>
+</td>
+<td align="left" valign="middle">                     (+YY) N NN NN NN NN<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Numéro de téléphone (WE et jours fériés) :<br/>
+</td>
+<td align="left" valign="middle">                     (+YY) N NN NN NN NN<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Courrier électronique :<br/>
+</td>
+<td align="left" valign="middle">                     support@operateur.com<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Fax :<br/>
+</td>
+<td align="left" valign="middle">                     (+YY) N NN NN NN NN<br/>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">                     Commentaire :<br/>
+</td>
+<td align="left" valign="middle">                      Pour tout contact, merci de bien vouloir préciser  l'identité du navire (nom, immatriculation) et donner le plus  d'indications possibles sur le problème rencontré (description,  fréquence, contexte, etc.).<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

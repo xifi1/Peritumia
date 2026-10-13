@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039392279</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/39/22/LEGIARTI000039392279.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-06-07</DATE_DEBUT>
+<DATE_FIN>2020-02-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038554598" date_publi="2019-06-06" date_signature="2019-05-28" ministere="Ministère de la justice" nature="ARRETE" nor="JUST1915427A" num="" num_parution_jo="0130">
+<TITRE_TXT c_titre_court="Arrêté du 28 mai 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038554598">Arrêté du 28 mai 2019 autorisant la mise en œuvre d'un traitement automatisé de données à caractère personnel dénommé « Portail du justiciable » (suivi en ligne par le justiciable de l'état d'avancement de son affaire judiciaire)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 mai 2019" debut="2020-02-23" fin="2021-10-25" id_txt="LEGITEXT000041619392">Arrêté du 28 mai 2019 autorisant la mise en œuvre d'un traitement automatisé de données à caractère personnel dénommé « Portail du justiciable »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 mai 2019" debut="2019-06-07" fin="2020-02-23" id_txt="LEGITEXT000039392270">Arrêté du 28 mai 2019 autorisant la mise en œuvre d'un traitement automatisé de données à caractère personnel dénommé « Portail du justiciable » (suivi en ligne par le justiciable de l'état d'avancement de son affaire judiciaire)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-07" etat="MODIFIE" fin="2020-02-23" id="LEGIARTI000039392279" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-02-23" etat="ABROGE" fin="2021-10-25" id="LEGIARTI000041619410" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000038554607" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories d'informations et de données à caractère personnel communes à toutes les procédures enregistrées dans le traitement sont les suivantes :</p>
+<p>
+<br/>- l'indication du consentement ou de l'absence de consentement de l'utilisateur ;<br/>- l'adresse électronique du justiciable ;<br/>- le numéro de téléphone mobile du justiciable ;<br/>- le numéro d'affaire Portalis ;<br/>- la clé de fédération générée par FranceConnect ;<br/>- le nom de la juridiction en charge de l'affaire ;<br/>- la date de saisine de la juridiction ;<br/>- la nature de l'affaire ;<br/>- les éléments identifiant les parties : civilité, nom, nom d'usage, prénom(s), date de naissance, raison sociale et forme juridique pour les personnes morales, le titre pour les autorités administratives ainsi que la qualité dans l'affaire ;<br/>- les éléments d'identification des représentants des parties : nom, prénom, barreau et civilité pour l'avocat ; civilité, nom et prénom pour le délégué syndical ; nom et prénom du représentant légal ;<br/>- le statut de l'affaire : en cours, suspendue, terminée, jugée, classée, faisant l'objet d'un recours, dossier rattaché à un autre dossier, mesure de protection en cours et mesure de protection terminée ;<br/>- les éléments relatifs aux audiences : les date, heure, lieu et nature de l'audience.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

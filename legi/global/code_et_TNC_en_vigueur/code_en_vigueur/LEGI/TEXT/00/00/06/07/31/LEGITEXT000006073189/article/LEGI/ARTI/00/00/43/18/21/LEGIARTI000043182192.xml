@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043182192</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/18/21/LEGIARTI000043182192.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R165-96</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-02-26</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1961-01-12" fin="2999-01-01" id="LEGISCTA000006106085">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006126950">Livre I : Généralités - Dispositions communes à tout ou partie des régimes de base</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006141849">Titre VI : Dispositions relatives aux prestations et aux soins - Contrôle médical - Tutelle aux prestations sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-03-28" fin="2999-01-01" id="LEGISCTA000006156534">Chapitre 5 : Dispositifs médicaux, tissus et cellules, produits de santé autres que les médicaments et prestations associées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-08-23" fin="2999-01-01" id="LEGISCTA000038945991">Section 19 : Prise en charge précoce de produits ou prestations, au titre de l'article L. 165-1-5</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-08-23" etat="MODIFIE" fin="2021-02-26" id="LEGIARTI000038946078" num="R165-96" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-02-26" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000043182192" num="R165-96" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>L'article R. 163-35 est applicable aux produits et prestations faisant l'objet de la prise en charge transitoire, le cas échéant suspendue mentionnée au I de l'article R. 165-90.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043179015" datesignatexte="2021-02-23" id="LEGIARTI000043179681" naturetexte="DECRET" nortexte="SSAS2033200D" num="1" numtexte="2021-204" sens="cible" typelien="MODIFIE">Décret n°2021-204 du 23 février 2021 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043728288" datesignatexte="2021-06-30" id="LEGIARTI000043734170" naturetexte="DECRET" nortexte="SSAS2114883D" num="2" numtexte="2021-869" sens="cible" typelien="ABROGE">Décret n°2021-869 du 30 juin 2021 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000034460623" naturetexte="CODE" nortexte="" num="R163-35" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. R163-35</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000038946005" naturetexte="CODE" nortexte="" num="R165-90" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. R165-90</LIEN>
+</LIENS>
+</ARTICLE>

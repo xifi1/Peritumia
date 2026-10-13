@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021066541</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/06/65/LEGIARTI000021066541.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-04-15</DATE_DEBUT>
+<DATE_FIN>2024-05-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000802880" date_publi="1962-02-01" date_signature="1962-01-06" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 1962" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000802880">Arrêté du 6 janvier 1962 DES ACTES MEDICAUX NE POUVANT ETRE PRATIQUES QUE PAR DES MEDECINS OU POUVANT ETRE PRATIQUES PAR DES AUXILIAIRES MEDICAUX OU PAR DES DIRECTEURS DE LABORATOIRES D'ANALYSE MEDICALES NON MEDECINS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 1962" debut="1962-02-02" fin="2999-01-01" id_txt="LEGITEXT000021065346">Arrêté du 6 janvier 1962 fixant liste des actes médicaux ne pouvant être pratiqués que par des médecins ou pouvant être pratiqués également par des auxiliaires médicaux ou par des directeurs de laboratoires d'analyses médicales non médecins</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1962-02-02" etat="MODIFIE" fin="1973-01-31" id="LEGIARTI000021065350" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-01-31" etat="MODIFIE" fin="1973-05-19" id="LEGIARTI000021065369" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-05-19" etat="MODIFIE" fin="2007-04-15" id="LEGIARTI000021065711" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-04-15" etat="MODIFIE" fin="2024-05-27" id="LEGIARTI000021066541" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-05-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049595364" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ne peuvent être pratiqués que par les docteurs en médecine, conformément à l'article L. 372 (1°) du code de la santé publique, les actes médicaux suivants : </p>
+<p>1° Toute mobilisation forcée des articulations et toute réduction de déplacement osseux, ainsi que toutes manipulations vertébrales, et, d'une façon générale, tous les traitements dits d'ostéopathie, de spondylothérapie (ou vertébrothérapie) et de chiropraxie. </p>
+<p>2° Le massage prostatique. </p>
+<p>3° Le massage gynécologique. </p>
+<p>4° Tout acte de physiothérapie aboutissant à la destruction si limitée, soit-elle des téguments, et notamment la cryothérapie, l'électrolyse, l'électro-coagulation et la diathermo-coagulation. </p>
+<p>5° Tout mode d'épilation, sauf les épilations à la pince ou à la cire. </p>
+<p>6° Toute abrasion instrumentale des téguments à l'aide d'un matériel susceptible de provoquer l'effusion du sang (rabotage, meulage, fraisage). </p>
+<p>7° (supprimé) </p>
+<p>8° Audiométrie tonale et vocale à l'exclusion des mesures pratiquées pour l'appareillage des déficients de l'ouïe, en application des dispositions de l'article L. 510-1 du code de la santé publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000650436" datesignatexte="2007-04-13" id="JORFARTI000002104370" naturetexte="ARRETE" nortexte="SANH0721554A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 13 avril 2007 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000049592678" datesignatexte="2024-05-24" id="LEGIARTI000049594914" naturetexte="ARRETE" nortexte="TSSP2407832A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 24 mai 2024 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006693011" naturetexte="CODE" nortexte="" num="L372" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L372 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006693381" naturetexte="CODE" nortexte="" num="L510-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L510-1 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

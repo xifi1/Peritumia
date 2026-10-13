@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025708452</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/70/84/LEGIARTI000025708452.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>242-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-12-31</DATE_DEBUT>
+<DATE_FIN>2021-08-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000791277" date_publi="2007-03-01" date_signature="2007-02-20" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOT0614580A" num="" num_parution_jo="0051">
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000791277">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2007-03-02" fin="2021-08-02" id_txt="LEGITEXT000021766459">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021772795">TITRE V : TITRISATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021766606">Chapitre IV :   Calcul des montants des expositions pondérées   dans le cadre de l'approche fondée sur les notations internes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021766483">Section 3 :   Méthode fondée sur les notations</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-02" etat="MODIFIE" fin="2011-12-31" id="LEGIARTI000021767192" num="242-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-12-31" etat="ABROGE" fin="2021-08-02" id="LEGIARTI000025708452" num="242-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001084792" num="242-4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Aux fins du calcul du nombre effectif des expositions titrisées, toutes les expositions sur un même débiteur sont traitées comme une seule et même exposition. Le nombre effectif des expositions est calculé de la façon suivante : </p>
+<p>Vous pouvez consulter la formule à l'adresse suivante : </p>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20111202&amp;numTexte=21&amp;pageDebut=20359&amp;pageFin=20366
+</p>
+<p>
+<br clear="none"/>où EADi est la somme des valeurs exposées au risque de toutes les expositions sur le nième débiteur. </p>
+<p>Lorsque l'établissement assujetti a connaissance de la part du portefeuille associée à l'exposition la plus importante, C1, l'établissement assujetti peut calculer le nombre effectif des expositions, N, comme étant égal à 1/ C1.</p>
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024892557" datesignatexte="2011-11-23" id="LEGIARTI000025450064" naturetexte="ARRETE" nortexte="EFIT1126998A" num="11" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 23 novembre 2011 - art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000043878704" datesignatexte="2021-07-28" id="LEGIARTI000043901206" naturetexte="ARRETE" nortexte="ECOT2122054A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 28 juillet 2021 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

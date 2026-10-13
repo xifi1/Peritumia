@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024642171</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/64/21/LEGIARTI000024642171.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-09-01</DATE_DEBUT>
+<DATE_FIN>2013-10-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000772948" date_publi="2001-08-31" date_signature="2001-07-31" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOI0100389A" num="" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Arrêté du 31 juillet 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000772948">Arrêté du 31 juillet 2001 fixant les conditions d'achat de l'électricité produite par les installations de cogénération d'électricité et de chaleur valorisée telles que visées à l'article 3 du décret no 2000-1196 du 6 décembre 2000 fixant par catégorie d'installations les limites de puissance des installations pouvant bénéficier de l'obligation d'achat d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 juillet 2001" debut="2001-09-01" fin="2016-11-16" id_txt="LEGITEXT000024642161">Arrêté du 31 juillet 2001 fixant les conditions d'achat de l'électricité produite par les installations de cogénération d'électricité et de chaleur valorisée telles que visées à l'article 3 du décret n° 2000-1196 du 6 décembre 2000 fixant par catégorie d'installations les limites de puissance des installations pouvant bénéficier de l'obligation d'achat d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-09-01" fin="2016-11-16" id="LEGISCTA000024642224">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-09-01" etat="MODIFIE" fin="2013-10-19" id="LEGIARTI000024642171" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-10-19" etat="ABROGE" fin="2016-11-16" id="LEGIARTI000028089514" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002232188" num="Annexe" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>TARIFS MENTIONNES A L'ARTICLE 6 DE L'ARRETE</p>
+<p align="left"> </p>
+<p align="left">Les tarifs mentionnés à l'article 6 de l'arrêté comportent :</p>
+<p align="left"> </p>
+<p align="left">- une prime fixe fonction de la tension de raccordement de l'installation et du respect de la puissance électrique garantie en hiver par le producteur. Cette prime est calculée conformément au 1° de la présente annexe.</p>
+<p align="left">- une rémunération de l'énergie électrique active fournie prévue au 2° de la présente annexe.</p>
+<p align="left"> </p>
+<p align="left">1° PRIME FIXE</p>
+<p align="left"> </p>
+<p align="left">L'acheteur verse à la fin de chaque mois d'hiver, pour la mise à disposition par le producteur de la puissance électrique garantie stipulée dans le contrat, une prime fixe dont le montant est calculé comme ci-après.</p>
+<p align="left"> </p>
+<p align="left">La prime fixe annuelle PF est égale à :</p>
+<p align="left"> </p>
+<table border="1" cellpadding="4" cellspacing="0" width="100%">
+<tbody>
+<tr valign="top">
+<td width="33%">
+<p align="left">si d &lt; 0,90</p>
+</td>
+<td width="33%">
+<p align="left">PF = PGH x TB x ( 0,95 - ( 0,90 - d ) x 1,5 )</p>
+</td>
+<td width="33%">
+<p align="left">avec PF ≥ 0</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="33%">
+<p align="left">si 0,90 ≤ d &lt; 0,95</p>
+</td>
+<td width="33%">
+<p align="left">PF = PGH x TB x ( 1 - ( 0,95 - d ) )</p>
+</td>
+<td width="33%">
+<p align="left"> </p>
+<br/>
+</td>
+</tr>
+<tr valign="top">
+<td width="33%">
+<p align="left">si d = 0,95</p>
+</td>
+<td width="33%">
+<p align="left">PF = PGH x TB</p>
+</td>
+<td width="33%">
+<p align="left"> </p>
+<br/>
+</td>
+</tr>
+<tr valign="top">
+<td width="33%">
+<p align="left">si d &gt; 0,95 </p>
+</td>
+<td width="33%">
+<p align="left">PF = PGH x TB x ( 1 + ( d - 0,95 ) x 0,5 ) </p>
+</td>
+<td width="33%">
+<p align="left">avec PF ≤ PGH x TB x 1,025</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p align="left">Formules dans lesquelles :</p>
+<p align="left"> </p>
+<p align="left">- PGH est la puissance électrique garantie par le producteur en hiver, figurant dans le contrat ;</p>
+<p align="left"> </p>
+<p align="left">- TB est le taux de base annuel de la prime fixe, dont la valeur en €/kW hors TVA figure au 3° de la</p>
+<p align="left">présente annexe ;</p>
+<p align="left"> </p>
+<p align="left">- d est la disponibilité effective en hiver, définie comme le rapport de l'énergie effectivement livrée en hiver sous une puissance électrique instantanée inférieure ou égale à 1,075 fois la puissance électrique garantie PGH, sur l'énergie qu'aurait livrée l'installation si elle avait fonctionné sous la puissance électrique garantie en permanence pendant la totalité de la période d'hiver.</p>
+<p align="left">Cette prime fixe annuelle ne peut être négative.</p>
+<p align="left"> </p>
+<p align="left">Elle est versée mensuellement selon les modalités suivantes :</p>
+<p align="left"> </p>
+<p align="left">- la prime fixe mensuelle PFM, mois de mars excepté, est égale à : PFM = PGH x TBM x 0,95 ;</p>
+<p align="left"> </p>
+<p align="left">- la prime fixe du mois de mars PFMmars est égale à : PFMmars = PF - 4 x ( PGH x TBM x 0,95 ).</p>
+<p align="left">Formules dans lesquelles TBM est le taux de base de la prime fixe mensuelle, égal au cinquième du taux de base annuel TB défini ci-dessus.</p>
+<p align="left"> </p>
+<p align="left">2° REMUNERATION DE L'ENERGIE ELECTRIQUE ACTIVE FOURNIE</p>
+<p align="left"> </p>
+<p align="left">L'énergie électrique active fournie est facturée à l'acheteur sur la base des montants définis au 3°.</p>
+<p align="left"> </p>
+<p align="left">Ces tarifs sont exprimés en c€/kWh hors TVA et sont la somme de trois composantes : une rémunération fonction de la puissance électrique garantie et de la tension de raccordement ; une rémunération fonction du prix du gaz ; une prime fonction de l'économie d'énergie primaire.</p>
+<p align="left"> </p>
+<p align="left">3° VALEURS DU TAUX DE BASE ANNUEL ET DE LA REMUNERATION DE L'ENERGIE ELECTRIQUE ACTIVE</p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<table border="1" cellpadding="4" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="100%">
+<p align="center">Taux de base annuel de la prime fixe TB (€/kW)</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">HTA et BT</p>
+<p align="center">(moyenne et basse tensions)</p>
+</td>
+<td width="50%">
+<p align="center">144,94 - 1,71 x (0,001 x PGH - 5) avec PGH exprimé en kW</p>
+<p align="center">(avec 136,39 ≤ TB ≤ 153,49)</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">HTB</p>
+<p align="center">(haute tension)</p>
+</td>
+<td width="50%">
+<p align="center">144,94 - 1,71 x (0,001 x PGH - 5)</p>
+<p align="center">(avec 132,97 ≤ TB ≤ 136,39)</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">225 kV</p>
+</td>
+<td width="50%">
+<p align="center">85,11</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p align="left"> </p>
+<table border="1" cellpadding="4" cellspacing="0" width="100%">
+<tbody>
+<tr>
+<td colspan="4" valign="top" width="100%">
+<p align="center">Rémunération de l'énergie électrique active fournie (c€/kWh)</p>
+</td>
+</tr>
+<tr valign="top">
+<td colspan="2" width="50%">
+<p align="center">Rémunération proportionnelle RP (en fonction de la tension de raccordement et de la puissance électrique garantie), versée uniquement pour l'énergie livrée </p>
+<p align="center">sous une puissance instantanée inférieure ou égale à PGH (0 sinon)</p>
+</td>
+<td width="25%">
+<p align="center"> </p>
+<p align="center">Rémunération du</p>
+<p align="center">gaz</p>
+</td>
+<td width="25%">
+<p align="center"> </p>
+<p align="center">Prime à l'efficacité</p>
+<p align="center">énergétique</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="25%">
+<p align="center"> </p>
+<p align="center">HTA/BT</p>
+<p align="center">(moyenne et</p>
+<p align="center">basse tension)</p>
+</td>
+<td width="25%">
+<p align="center"> </p>
+<p align="center">0,58 - 0,015 x (0,001 x PGH - 5) avec PGH exprimé en kW</p>
+<p align="center">avec 0,51 ≤ RP ≤ 0,65</p>
+</td>
+<td rowspan="3" width="25%">
+<p align="center">tarif du gaz</p>
+<p align="center">(hiver/été) en</p>
+<p align="center">c€/kWh PCI, divisé</p>
+<p align="center">par 0,54,</p>
+<p align="center">éventuellement</p>
+<p align="center">plafonné selon le</p>
+<p align="center">mécanisme du 4° ci-dessous</p>
+</td>
+<td rowspan="3" width="25%">
+<p align="center"> </p>
+<p align="center"> </p>
+<p align="center"> </p>
+<p align="center"> </p>
+<p align="center">8 x (Ep - 0,05)</p>
+<p align="center">plafonné à 180 k€/an</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="25%">
+<p align="center"> </p>
+<p align="center">HTB</p>
+<p align="center">(haute tension)</p>
+</td>
+<td width="25%">
+<p align="center">0,58 - 0,015 x (0,001 x PGH - 5) avec PGH exprimé en kW</p>
+<p align="center">avec 0,48 ≤ RP ≤ 0,51</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="25%">
+<p align="center">225 kV</p>
+</td>
+<td width="25%">
+<p align="center">0,31</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left">Dans ce tableau, l'économie d'énergie primaire Ep est définie par la formule figurant au a) de l'article 2 de l'arrêté du 3 juillet susvisé.</p>
+<p align="left"> </p>
+<p align="left">Dans ce tableau, le tarif du gaz est le tarif saisonnier grand transport applicable à un industriel. En cas de disparition de ce tarif ou de déconnexion entre ce tarif et les prix effectivement pratiqués, un nouveau paramètre d'indexation du prix du gaz sera défini par arrêté du ministre chargé de l'électricité.</p>
+<p align="left"> </p>
+<p align="left">4° PLAFONNEMENT DU PRIX DU GAZ</p>
+<p align="left"> </p>
+<p align="left">La rémunération du gaz mentionnée au 3° ci-dessus est plafonnée, si le prix annuel du gaz (Prg) est supérieur au prix-plafond annuel défini ci-dessous.</p>
+<p align="left"> </p>
+<p>Le prix annuel du gaz Prg est calculé comme suit :</p>
+<p align="left"> </p>
+<p align="left">Prg = ( ( 3623 x prix d'hiver du gaz ) + ( dfe x prix d'été du gaz ) ) / (3623 + dfe),</p>
+<p align="left"> </p>
+<p align="left">formule dans laquelle :</p>
+<p align="left">- 3623 sera remplacé par 3647 pour une année bissextile ;</p>
+<p align="left">- dfe est la durée de fourniture d'électricité en été (dfe), déterminée annuellement.</p>
+<p>- Le prix-plafond annuel est défini ci-dessous :</p>
+<p align="left"> </p>
+<table border="1" cellpadding="4" cellspacing="0" width="100%">
+<tbody>
+<tr valign="top">
+<td width="50%">
+<p align="center">Durée de fonctionnement en été dfe</p>
+<p align="center">( heures )</p>
+</td>
+<td width="50%">
+<p align="center">Prix-plafond annuel du gaz</p>
+<p align="center">( c€ / kWh PCI hors TVA)</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">0 ( fourniture exclusive d'hiver ) </p>
+</td>
+<td width="50%">
+<p align="center">1,96</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">376</p>
+</td>
+<td width="50%">
+<p align="center">1,84</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">1376</p>
+</td>
+<td width="50%">
+<p align="center">1,56</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">2376</p>
+</td>
+<td width="50%">
+<p align="center">1,33</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">3376</p>
+</td>
+<td width="50%">
+<p align="center">1,29</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">4376</p>
+</td>
+<td width="50%">
+<p align="center">1,27</p>
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+<p align="center">5136</p>
+</td>
+<td width="50%">
+<p align="center">1,25</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left">Nota : 1 kWh PCI = 0,9 kWh PCS</p>
+<p align="left">Lorsque la durée de fourniture d'électricité en été de l'installation de cogénération (dfe) est comprise entre deux valeurs du tableau précédent, le prix-plafond annuel est obtenu par interpolation linéaire des deux valeurs de prix-plafond encadrantes.</p>
+<p align="left"> </p>
+<p>- Les prix plafonnés (hiver, été) du gaz sont obtenus par multiplication des prix (hiver, été) du gaz par le coefficient de plafonnement suivant : prix-plafond annuel (tableau ci-dessus) / prix annuel du gaz (Prg).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

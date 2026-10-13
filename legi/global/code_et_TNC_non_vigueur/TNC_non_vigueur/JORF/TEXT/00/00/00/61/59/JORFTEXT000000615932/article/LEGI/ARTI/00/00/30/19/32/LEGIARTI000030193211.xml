@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030193211</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/19/32/LEGIARTI000030193211.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-02-06</DATE_DEBUT>
+<DATE_FIN>2019-10-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000615932" date_publi="2007-05-13" date_signature="2007-04-11" ministere="MINISTERE DES TRANSPORTS, DE L'EQUIPEMENT, DU TOURISME ET DE LA MER TOURISME" nature="ARRETE" nor="TOUZ0751617A" num="" num_parution_jo="0111">
+<TITRE_TXT c_titre_court="Arrêté du 11 avril 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000615932">Arrêté du 11 avril 2007 fixant les conditions de destruction des chèques-vacances</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 avril 2007" debut="2007-05-13" fin="2019-10-06" id_txt="LEGITEXT000006056291">Arrêté du 11 avril 2007 fixant les conditions de destruction des chèques-vacances.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2007-05-13" etat="TRANSFERE" fin="2015-02-06" id="LEGIARTI000006264672" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-02-06" etat="ABROGE" fin="2019-10-06" id="LEGIARTI000030193211" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001085111" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Tous les chèques-vacances destinés à la destruction doivent être conjointement convoyés du lieu de stockage au lieu de broyage par le directeur général de l'Agence nationale pour les chèques-vacances et l'agent comptable.<br/>
+<br/>   La destruction des chèques-vacances remboursés doit annuellement faire l'objet d'un procès-verbal de broyage cosigné par le directeur général de l'Agence nationale pour les chèques-vacances et l'agent comptable, permettant l'identification des chèques détruits.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000615932" datesignatexte="2007-04-11" id="LEGIARTI000006264671" naturetexte="ARRETE" nortexte="TOUZ0751617A" num="4" numtexte="" sens="cible" typelien="CONCORDE">Arrêté du 11 avril 2007 - art. 4 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000615932" datesignatexte="2007-04-11" id="LEGIARTI000030193208" naturetexte="ARRETE" nortexte="TOUZ0751617A" num="6" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 11 avril 2007 - art. 6 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000030191514" datesignatexte="2015-01-27" id="LEGIARTI000030191760" naturetexte="ARRETE" nortexte="EINI1418562A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 27 janvier 2015 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000039183656" datesignatexte="2019-10-02" id="LEGIARTI000039185408" naturetexte="ARRETE" nortexte="ECOI1922311A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 2 octobre 2019 - art. 6</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023620374</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/62/03/LEGIARTI000023620374.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-02-23</DATE_DEBUT>
+<DATE_FIN>2014-08-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000334024" date_publi="1986-12-24" date_signature="1986-12-22" ministere="" nature="DECRET" nor="" num="86-1301" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 86-1301 du 22 décembre 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000334024">Décret n° 86-1301 du 22 décembre 1986 relatif au développement de l'informatique, de la bureautique et des réseaux de communication dans l'administration </TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°86-1301 du 22 décembre 1986" debut="1986-12-24" fin="2014-08-07" id_txt="LEGITEXT000006065335">Décret n°86-1301 du 22 décembre 1986 relatif au développement de l'informatique, de la bureautique et des réseaux de communication dans l'administration</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-12-24" etat="MODIFIE" fin="2011-02-23" id="LEGIARTI000006531140" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-02-23" etat="ABROGE" fin="2014-08-07" id="LEGIARTI000023620374" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>L'informatisation de l'administration a pour objectif d'améliorer la qualité et l'efficacité et l'efficience du service public ainsi que de simplifier ses relations avec les usagers.</p>
+<br/>
+<br/>
+<p>Elle est conduite sous la responsabilité de chaque ministre, dans les conditions fixées par le présent décret et par le décret n° 2011-193 du 21 février 2011 portant création d'une direction interministérielle des systèmes d'information et de communication de l'Etat .</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023619023" datesignatexte="2011-02-21" id="LEGIARTI000023619892" naturetexte="DECRET" nortexte="PRMX1104430D" num="11" numtexte="2011-193" sens="cible" typelien="MODIFIE">Décret n°2011-193 du 21 février 2011 - art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000023619023" datesignatexte="2011-02-21" id="JORFTEXT000023619023" naturetexte="DECRET" nortexte="PRMX1104430D" num="" numtexte="2011-193" sens="source" typelien="CITATION">Décret n°2011-193 du 21 février 2011</LIEN>
+<LIEN cidtexte="JORFTEXT000029337021" datesignatexte="2014-08-01" id="LEGIARTI000029338256" naturetexte="DECRET" nortexte="PRMX1418841D" num="5" numtexte="2014-879" sens="cible" typelien="ABROGE">DÉCRET n°2014-879 du 1er août 2014 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

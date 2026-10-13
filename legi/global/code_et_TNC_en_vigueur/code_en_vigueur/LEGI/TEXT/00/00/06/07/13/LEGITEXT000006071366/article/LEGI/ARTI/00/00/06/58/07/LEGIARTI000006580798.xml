@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580798</ID>
+<ANCIEN_ID>RAA0XXXXXXX1039AAXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/07/LEGIARTI000006580798.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1039</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1991-01-06</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006138272">Chapitre II : Assurances sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006152101">Section 3 : Prestations.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1956-09-29" etat="ABROGE" fin="1988-12-31" id="LEGIARTI000006580796" num="1039" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-01-25" etat="MODIFIE" fin="1991-01-06" id="LEGIARTI000006580797" num="1039" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-01-06" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580798" num="1039" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Bénéficient pour eux-mêmes et leurs ayants droit des prestations en nature des assurances maladie et maternité du régime des assurances sociales agricoles les métayers mentionnés à l'article 1025 ayant cessé leur activité et qui répondent à des conditions d'âge et de durée d'activité fixées par décret. Le maintien de ces droits leur est assuré jusqu'à l'âge auquel ils peuvent prétendre à bénéficier de la pension de retraite du régime des assurances sociales agricoles.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 1025</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L742-4</LIEN>
+<LIEN cidtexte="JORFTEXT000000336226" datesignatexte="1951-03-27" id="JORFTEXT000000336226" naturetexte="LOI" nortexte="" num="" numtexte="51-374" sens="source" typelien="CONCORDANCE">Loi 51-374 1951-03-27 art. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000533880" datesignatexte="1991-01-03" id="LEGIARTI000006600289" naturetexte="LOI" nortexte="AGRX9000138L" num="29" numtexte="91-5" sens="source" typelien="MODIFICATION">Loi n°91-5 du 3 janvier 1991 - art. 29 () JORF 6 janvier 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000000583733" datesignatexte="2000-06-15" id="LEGIARTI000006601338" naturetexte="ORDONNANCE" nortexte="AGRX0000054R" num="6" numtexte="2000-550" sens="source" typelien="ABROGATION">Rapport - art. 6 (V) JORF 22 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585726" naturetexte="CODE" nortexte="" num="L742-4" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L742-4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

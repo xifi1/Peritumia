@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042377909</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/37/79/LEGIARTI000042377909.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-10-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042376114" date_publi="2020-09-30" date_signature="2020-09-29" ministere="Ministère de l'économie, des finances et de la relance" nature="DECRET" nor="ECOT2015707D" num="2020-1186" num_parution_jo="0238">
+<TITRE_TXT c_titre_court="Décret n°2020-1186 du 29 septembre 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042376114">Décret n° 2020-1186 du 29 septembre 2020 pris pour l'application de l'article 199 terdecies-0 AB du code général des impôts relatif aux investissements effectués par des contribuables au capital de certaines entreprises agréées « entreprise solidaire d'utilité sociale »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-1186 du 29 septembre 2020" debut="2020-10-01" fin="2999-01-01" id_txt="LEGITEXT000042377848">Décret n° 2020-1186 du 29 septembre 2020 pris pour l'application de l'article 199 terdecies-0 AB du code général des impôts relatif aux investissements effectués par des contribuables au capital de certaines entreprises agréées « entreprise solidaire d'utilité sociale »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-10-01" fin="2999-01-01" id="LEGISCTA000042377885">Annexe</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-10-01" fin="2999-01-01" id="LEGISCTA000042377871">Partie 1 : Secteur des services sociaux et d'insertion relatifs au logement social</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042377909" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042376175" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Pour l'application du 4 de l'article 2 du présent décret :<br/>
+1° le loyer annuel moyen au mètre carré pour chaque commune du territoire national apparaissant dans le marché de référence (LmComRef) est calculé selon la formule suivante :<br/>
+LmComRefj = LTComRefj / STComRefj<br/>
+Dans laquelle :<br/>
+a) LmComRefj représente le loyer annuel moyen au mètre carré pour la commune j du marché de référence, exprimé en euros par mètre carré ;<br/>
+b) LTComRefj représente la somme des loyers principaux des logements facturés chaque année sur l'ensemble du marché de référence dans la commune j, exprimé en euros ;<br/>
+c) STComRefj représente la somme des surfaces des logements loués sur l'ensemble du marché de référence dans la commune j, exprimé en mètres carrés alternativement selon chacune des trois méthodes de présentation de la surface suivantes : surface habitable, surface utile et surface corrigée.<br/>
+Pour un logement donné, si sa surface n'est pas exprimée selon l'une des trois méthodes susmentionnées, son loyer n'est alors pas pris en compte dans la somme des loyers des logements facturés sur le marché de référence lors du calcul du loyer moyen par mètre carré selon cette méthode ;<br/>
+2° la liste des moyennes des loyers annuels par mètre carré comporte, pour chaque commune correspondant à la nomenclature établie par l'Institut national de la statistique et des études économiques (INSEE) et apparaissant dans le marché de référence, au moins les valeurs suivantes :</p>
+<p>- le code officiel géographique de la commune ;<br/>
+- la moyenne des loyers annuels par mètre carré de surface habitable, pour cette commune ;<br/>
+- la moyenne des loyers annuels par mètre carré de surface utile, pour cette commune ;<br/>
+- la moyenne des loyers annuels par mètre carré de surface corrigée, pour cette commune.</p>
+<p>2. Pour l'application du 2 de l'article 2 du présent décret, la valeur économique de l'écart de loyer des logements (VEELL) est calculée par l'entreprise selon la formule suivante :<br/>
+VEELL = Sommej [[ Sommei [ SLi x (LmComRefj - LLi) ] ]]<br/>
+Dans laquelle :<br/>
+a) VEELL représente la valeur économique de l'écart de loyer des logements, exprimée en euros ;<br/>
+b) SLi représente la surface, exprimée en mètres carrés, du logement i, selon la méthode de calcul de la surface choisie par l'entreprise parmi l'une des trois méthodes suivantes : habitable, utile, ou corrigée ;<br/>
+c) LLi représente le loyer principal annuel au mètre carré, exprimé en euros par mètre carré, facturé par l'entreprise pour le logement i ;<br/>
+d) LmComRefj représente le loyer annuel moyen au mètre carré pour la commune j du marché de référence, exprimé en euros par mètre carré, calculé par l'administration selon la formule présentée au I précédent ;<br/>
+e) (LmComRefj - LLi) représente la différence de tarif mentionnée au 3 de l'article 2 du présent décret, exprimée en euros ;<br/>
+f) l'expression " Sommej [[…]] " (communément représentée par la lettre capitale sigma Σ) signifie que la formule entre double crochets est appliquée successivement pour chaque commune, numérotés j, dans laquelle intervient l'entreprise et ces résultats sont ensuite additionnés ;<br/>
+g) l'expression " Sommei […] " signifie que la formule entre crochets est appliquée successivement pour chaque logement, numérotés i, que l'entreprise met en location et ces résultats sont ensuite additionnés.<br/>
+3. Pour les calculs définis aux 1 et 2 de la présente partie, sont appliqués les indications et paramètres suivants :<br/>
+a) les communes sont identifiées selon leur code officiel géographique tel que publié par l'Institut national de la statistique et des études économiques (INSEE) ;<br/>
+b) pour l'application de l'article 2 du présent décret, les logements pris en compte dans l'établissement de la liste des moyennes des loyers annuels par mètre carré dans le marché de référence répondent aux conditions suivantes :<br/>
+i) ils sont publiés par le service statistique ministériel du logement sur le site internet  www.data.gouv.fr au titre du répertoire intitulé " répertoire des logements locatifs des bailleurs sociaux (RPLS) ", constituée en application de l'article L. 411-10 du code de la construction et de l'habitation ;<br/>
+ii) ils sont loués à des personnes physiques au moment de l'établissement de la liste ;<br/>
+iii) ils ont été mis en location à compter du 1er janvier 1990 ;<br/>
+c) seuls les loyers principaux des logements sont pris en compte.<br/>
+4. Les logements collectifs qui appartiennent à l'entreprise et qui sont loués, directement par celle-ci ou par le biais d'un tiers, à des personnes physiques sont également pris en compte pour le calcul, défini au 2 de la présente partie, de la valeur économique de l'écart de loyer des logements (VEELL). Pour ces logements :</p>
+<p>- la surface prise en compte dans le calcul est la surface totale du logement collectif, exprimée selon la méthode de calcul de la surface choisie par l'entreprise ;<br/>
+- le loyer principal annuel pris en compte dans le calcul est la somme totale des loyers facturés à chacun des locataires du logement collectif ou au tiers dans le cas d'une sous location.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000020460613" naturetexte="CODE" nortexte="" num="L411-10" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L411-10 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046051309</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/05/13/LEGIARTI000046051309.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R54-25</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-07-17</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-01" fin="2999-01-01" id="LEGISCTA000036899681">LIVRE III : Autres services, dispositions communes et finales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-01" fin="2999-01-01" id="LEGISCTA000036899688">TITRE Ier : Autres services</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-01" fin="2022-07-17" id="LEGISCTA000036965439">Chapitre II : Service d'identification électronique</TITRE_TM>
+<TITRE_TM debut="2022-07-17" fin="2999-01-01" id="LEGISCTA000046051973">Chapitre II : Service d'identification électronique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-07-17" fin="2999-01-01" id="LEGISCTA000046051275">Section 3 :  Cahier des charges du moyen d'identification électronique présumé fiable</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-07-17" fin="2999-01-01" id="LEGISCTA000046051307">Sous-section 5 :  Cycle de vie des secrets cryptographiques </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-07-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046051309" num="R54-25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les secrets cryptographiques employés dans le cadre de l'identification d'un utilisateur auprès d'un service numérique, et dont la divulgation permettrait l'usurpation ou l'altération de l'identité de l'utilisateur, sont utilisés pour une durée maximale de cinq ans.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046048607" datesignatexte="2022-07-15" id="LEGIARTI000046050871" naturetexte="DECRET" nortexte="PRMD2210493D" num="1" numtexte="2022-1004" sens="cible" typelien="CREE">Décret n°2022-1004 du 15 juillet 2022 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

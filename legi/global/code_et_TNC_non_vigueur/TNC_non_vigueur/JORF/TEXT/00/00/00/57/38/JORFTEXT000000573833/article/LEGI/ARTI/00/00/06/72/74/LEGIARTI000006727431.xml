@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006727431</ID>
+<ANCIEN_ID>SQI4GXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/72/74/LEGIARTI000006727431.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1998-08-26</DATE_DEBUT>
+<DATE_FIN>2003-07-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000573833" date_publi="1998-08-26" date_signature="1998-07-29" ministere="MINISTERE DE L'EMPLOI ET DE LA SOLIDARITE" nature="ARRETE" nor="MESH9822487A" num="" num_parution_jo="0196">
+<TITRE_TXT c_titre_court="Arrêté du 29 juillet 1998" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000573833">Arrêté du 29 juillet 1998 relatif au recueil, au traitement des données d'activité médicale visées à l'article L. 710-6 du code de la santé publique, par les établissements de santé publics et privés financés par dotation globale visés par l'article L. 710-16-1 du même code, et à la transmission, visée à l'article L. 710-7 du code de la santé publique, aux agences régionales de l'hospitalisation et à l'Etat, d'informations issues de ce traitement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 juillet 1998" debut="1998-08-26" fin="2003-07-06" id_txt="LEGITEXT000005626457">Arrêté du 29 juillet 1998 relatif au recueil, au traitement des données d'activité médicale visées à l'article L. 710-6 du code de la santé publique, par les établissements de santé publics et privés financés par dotation globale visés par l'article L. 710-16-1 du même code, et à la transmission, visée à l'article L. 710-7 du code de la santé publique, aux agences régionales de l'hospitalisation et à l'Etat, d'informations issues de ce traitement</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-08-26" etat="ABROGE" fin="2003-07-06" id="LEGIARTI000006727431" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - Plusieurs résumés hebdomadaires standardisés (RHS) peuvent être produits successivement au cours d'un séjour, chacun de ces RHS faisant l'objet d'un classement dans une catégorie majeure clinique (CMC) et dans un groupe homogène de journées (GHJ).<br/>
+<br/>   II. - Les RHS sont produits et groupés au niveau de l'entité juridique, pour les structures de statut juridique public, et au niveau de l'établissement, pour celles de statut juridique privé, sauf le cas échéant, pour les structures qui, sur dérogation du directeur de l'agence régionale de l'hospitalisation, peuvent constituer et grouper les RHS par établissement ou groupe hospitalier.<br/>
+<br/>   III. - Les variables de morbidité (finalité principale de prise en charge, manifestation morbide principale, affection étiologique et diagnostics associés significatifs) sont codées selon la classification internationale des maladies (CIM) de l'Organisation mondiale de la santé (OMS), complétée, le cas échéant, d'extensions publiées au Bulletin officiel du ministère chargé de la santé. Les activités de rééducation-réadaptation sont recueillies selon le catalogue des activités de rééducation-réadaptation paru au Bulletin officiel. Les variables de dépendance sont codées selon une grille de dépendance élaborée spécifiquement pour le recueil des RHS, présentée dans un guide méthodologique de production des RHS paru au Bulletin officiel. Les actes médicaux sont recueillis et codés selon une liste fermée d'actes parue dans ce même guide.<br/>
+<br/>   IV. - Un guide méthodologique, édité au Bulletin officiel, précise les modalités de production, de codage et de groupage des RHS. Les catégories majeures cliniques (CMC) et les groupes homogènes de journées (GHJ) sont répertoriés et décrits selon la classification parue au Bulletin officiel.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2003-06-25 art. 8 JORF 6 juillet 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694609" naturetexte="CODE" nortexte="" num="L710-16-1" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la santé publique - art. L710-16-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694599" naturetexte="CODE" nortexte="" num="L710-6" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la santé publique - art. L710-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694602" naturetexte="CODE" nortexte="" num="L710-7" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la santé publique - art. L710-7 (M)</LIEN>
+</LIENS>
+</ARTICLE>

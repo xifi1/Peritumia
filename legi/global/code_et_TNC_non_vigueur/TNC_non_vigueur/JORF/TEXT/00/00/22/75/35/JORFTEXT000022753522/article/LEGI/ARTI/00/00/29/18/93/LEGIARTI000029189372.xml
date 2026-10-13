@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029189372</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/18/93/LEGIARTI000029189372.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-07-05</DATE_DEBUT>
+<DATE_FIN>2023-12-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000022753522" date_publi="2010-08-31" date_signature="2010-08-02" ministere="Ministère de la santé et des sports" nature="ARRETE" nor="SASP1013629A" num="" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Arrêté du 2 août 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000022753522">Arrêté du 2 août 2010  relatif à l'utilisation d'eaux issues du traitement d'épuration des eaux résiduaires urbaines pour l'irrigation de cultures ou d'espaces verts</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 août 2010" debut="2010-09-01" fin="2023-12-29" id_txt="LEGITEXT000022785448">Arrêté du 2 août 2010  relatif à l'utilisation d'eaux issues du traitement d'épuration des eaux résiduaires urbaines pour l'irrigation de cultures ou d'espaces verts</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-09-01" etat="MODIFIE" fin="2014-07-05" id="LEGIARTI000022785454" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-07-05" etat="ABROGE" fin="2023-12-29" id="LEGIARTI000029189372" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000022753526" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Champ d'application.</p>
+<p>
+<br/>Le présent arrêté fixe les prescriptions sanitaires et techniques applicables à l'utilisation d'eaux usées traitées, pour l'arrosage ou l'irrigation, à des fins agronomiques ou agricoles, de cultures, d'espaces verts ou de forêts. Ces prescriptions visent à garantir la protection de la santé publique, de la santé animale et de l'environnement ainsi que la sécurité sanitaire des productions agricoles.</p>
+<p>
+<br/>Au sens du présent arrêté, les eaux usées traitées sont celles issues des stations de traitement  des eaux usées mentionnées au II de l'article L. 2224-8 du code général des collectivités territoriales et celles issues des installations d'assainissement non collectif mentionnées au III de l'article L. 2224-8 du code général des collectivités territoriales et dont la charge brute de pollution organique est supérieure à 1,2 kg de demande biologique en oxygène sur cinq jours (DBO5) par jour.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029186641" datesignatexte="2014-06-25" id="LEGIARTI000029187627" naturetexte="ARRETE" nortexte="AFSP1410752A" num="2" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 25 juin 2014 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000048679665" datesignatexte="2023-12-18" id="LEGIARTI000048887233" naturetexte="ARRETE" nortexte="TREL2314434A" num="16" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 décembre 2023 - art. 16</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390353" naturetexte="CODE" nortexte="" num="L2224-8" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L2224-8</LIEN>
+</LIENS>
+</ARTICLE>

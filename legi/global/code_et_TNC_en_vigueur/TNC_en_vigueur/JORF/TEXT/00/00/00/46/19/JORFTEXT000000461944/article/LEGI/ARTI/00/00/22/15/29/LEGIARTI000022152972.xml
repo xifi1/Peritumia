@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022152972</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/15/29/LEGIARTI000022152972.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2007-04-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000461944" date_publi="2007-04-03" date_signature="2007-03-21" ministere="MINISTERE DES TRANSPORTS, DE L'EQUIPEMENT, DU TOURISME ET DE LA MER" nature="ARRETE" nor="EQUT0700600A" num="" num_parution_jo="0079">
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000461944">Arrêté du 21 mars 2007 relatif aux prescriptions de sécurité et de santé applicables en cas d'exposition aux risques dus au bruit des personnels employés à bord des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 2007" debut="2007-04-04" fin="2999-01-01" id_txt="LEGITEXT000022152966">Arrêté du 21 mars 2007 relatif aux prescriptions de sécurité et de santé applicables en cas d'exposition aux risques dus au bruit des personnels employés à bord des navires</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-04-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022152972" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001691640" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Définition des paramètres physiques indicateurs du risque.<br/> 1. Le niveau d'exposition quotidienne au bruit, LEX,8h est la valeur du niveau de pression acoustique continu équivalent pondéré A évalué pendant la durée totale effective de la journée de travail TE, normalisé par la durée de référence T0 de 8 heures. Il est donné en dB (A) par la formule :</p>
+<p align="center">
+<br/> LEX,8h = LAeq, TE + 10 lg (TE/T0)</p>
+<p align="left">
+<br/>où :<br/> TE est la durée totale effective de la journée de travail ;<br/> T0 est la durée de référence, fixée à 8 heures ;<br/> LAeq, TE est le niveau de pression acoustique continu équivalent pondéré A.<br/> 2. Le niveau de pression acoustique de crête Lpc est donné en décibels pondérés C par la formule :</p>
+<p align="center">
+<br/> Lpc = 10 lg (Pc/Po)²</p>
+<p align="left">
+<br/>où :<br/> Pc est la valeur maximale durant la journée de travail de la pression acoustique instantanée, mesurée avec la pondération fréquentielle C, au niveau de l'oreille des travailleurs sans tenir compte du port éventuel d'une protection individuelle.<br/> 3. Le niveau d'exposition hebdomadaire au bruit, LEX,40h, est évalué à l'aide des niveaux d'exposition quotidienne au bruit. Il est donné en dB(A) par la formule</p>
+<div/>
+<p align="left">
+<br/>
+<br/>où :<br/> S est le nombre de journées de travail durant la semaine ;<br/> (LEX,8h)i est le niveau d'exposition quotidienne au bruit de la -ième journée de travail.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

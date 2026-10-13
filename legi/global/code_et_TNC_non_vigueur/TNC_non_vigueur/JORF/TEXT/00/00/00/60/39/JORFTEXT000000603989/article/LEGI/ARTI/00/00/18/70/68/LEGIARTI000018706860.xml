@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018706860</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/70/68/LEGIARTI000018706860.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-04-26</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000603989" date_publi="2003-07-02" date_signature="2003-06-27" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="DECRET" nor="INDI0301440D" num="2003-588" num_parution_jo="0151">
+<TITRE_TXT c_titre_court="Décret n°2003-588 du 27 juin 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000603989">Décret n° 2003-588 du 27 juin 2003 relatif aux prescriptions techniques générales de conception et de fonctionnement auxquelles doivent satisfaire les installations en vue de leur raccordement au réseau public de transport de l'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2003-588 du 27 juin 2003" debut="2003-07-02" fin="2016-01-01" id_txt="LEGITEXT000005634643">Décret n°2003-588 du 27 juin 2003 relatif aux prescriptions techniques générales de conception et de fonctionnement auxquelles doivent satisfaire les installations en vue de leur raccordement au réseau public de transport de l'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-07-02" fin="2016-01-01" id="LEGISCTA000006100249">Chapitre Ier : Champ d'application.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-07-02" etat="MODIFIE" fin="2008-04-26" id="LEGIARTI000006632262" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-04-26" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000018706860" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les installations doivent être équipées d'un système de protection capable de les protéger contre les aléas électriques d'origine interne ou en provenance du réseau public de transport. Ce système doit notamment être capable d'isoler rapidement l'installation qu'il protège, en cas de défaut d'isolement interne à celle-ci, ou sur sa liaison de raccordement au réseau public. Cette action doit être coordonnée avec les protections du réseau public de transport et se faire dans des conditions qui permettent de préserver la sécurité des personnes et des biens, et sans perturber le fonctionnement des réseaux sains.<br/>
+<br/>   Afin de permettre le respect de ces impératifs, le gestionnaire du réseau public de transport fournit à chaque utilisateur du réseau un cahier des charges fonctionnel du système de protection lui précisant les performances auxquelles doit satisfaire son système de protection et les conditions dans lesquelles doit se faire la mise à la terre du neutre HTB dans son installation.<br/>
+<br/>   Le gestionnaire du réseau public de transport communique à l'utilisateur toutes les informations qui sont nécessaires à la conception et au réglage des dispositifs de protection de l'installation.<br/>
+<br/>   Il appartient aux utilisateurs de concevoir, de réaliser et de maintenir leurs systèmes de protection et leurs dispositifs de mise à la terre du neutre HTB en respectant les performances exprimées par le gestionnaire du réseau public de transport.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018692779" datesignatexte="2008-04-23" id="LEGIARTI000018695001" naturetexte="DECRET" nortexte="DEVE0806640D" num="18" numtexte="2008-386" sens="cible" typelien="DEPLACE">Décret n°2008-386
+ du 23 avril 2008 - art. 18 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743213" naturetexte="DECRET" nortexte="DEVR1510508D" num="6" numtexte="2015-1823" sens="cible" typelien="ABROGE">Décret n°2015-1823 du 30 décembre 2015 - art. 6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

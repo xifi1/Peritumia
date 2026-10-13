@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028701385</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/70/13/LEGIARTI000028701385.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9.08</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-21</DATE_DEBUT>
+<DATE_FIN>2018-12-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020413946" date_publi="2009-03-20" date_signature="2008-12-30" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVT0828761A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020413946">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-11-11" fin="2018-12-07" id_txt="LEGITEXT000021248962">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-03-21" fin="2009-11-11" id_txt="LEGITEXT000020414683">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685169">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685178">Annexe 1 : Prescriptions techniques minimales applicables aux bâtiments titulaires d’un certificat communautaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685375">Partie II</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028701308">Chapitre 9 : Installations électriques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-21" etat="ABROGE" fin="2018-12-07" id="LEGIARTI000028701385" num="9.08" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left"> </p>
+<p align="center">Branchement à la rive ou à d'autres réseaux externes </p>
+<p align="left">1. Les câbles d'alimentation venant de réseaux de terre ou d'autres réseaux externes vers des installations du réseau de bord doivent avoir un raccordement fixe à bord à l'aide de bornes fixes ou de dispositifs de prises de courant fixes. Les connexions des câbles ne doivent pas pouvoir être sollicitées à la traction. </p>
+<p align="left">2. La coque doit pouvoir être mise à la masse d'une façon efficace lorsque la tension du branchement dépasse 50 V. Le branchement de mise à la masse doit être signalé d'une façon particulière. </p>
+<p align="left">3. Les dispositifs de commutation du branchement doivent pouvoir être verrouillés de manière à empêcher le fonctionnement en parallèle des génératrices du réseau de bord avec le réseau de terre ou un autre réseau extérieur. Un bref fonctionnement en parallèle est admis pour le passage d'un système à l'autre sans interruption de tension. </p>
+<p align="left">4. Le branchement doit être protégé contre les courts-circuits et les surcharges. </p>
+<p align="left">5. Le tableau principal de distribution doit indiquer si le branchement est sous tension. </p>
+<p align="left">6. Des dispositifs indicateurs doivent être installés qui permettent de comparer la polarité en courant continu et l'ordre des phases en courant alternatif entre le branchement et le réseau de bord. </p>
+<p align="left">7. Au branchement un panneau doit indiquer :</p>
+<p align="left">a) les mesures à prendre pour effectuer le branchement ;</p>
+<p align="left">b) la nature du courant et la tension nominale et en outre, en cas de courant alternatif, la fréquence. </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037738393" datesignatexte="2018-11-05" id="LEGIARTI000037746825" naturetexte="ARRETE" nortexte="TRAT1826430A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 5 novembre 2018 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032099012</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/09/90/LEGIARTI000032099012.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D631-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-02-25</DATE_DEBUT>
+<DATE_FIN>2016-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2021-12-05" id="LEGISCTA000031749815">LIVRE VI : LES DISPOSITIONS RELATIVES AU PÉTROLE, AUX BIOCARBURANTS ET BIOLIQUIDES</TITRE_TM>
+<TITRE_TM debut="2021-12-05" fin="2999-01-01" id="LEGISCTA000044439914">LIVRE VI : LES DISPOSITIONS RELATIVES AU PÉTROLE, AUX CARBURANTS ALTERNATIFS ET AUX BIOLIQUIDES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031749829">TITRE III : LE TRANSPORT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031749831">Chapitre Ier : Le transport par navire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2016-02-25" id="LEGIARTI000031749841" num="D631-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-02-25" etat="MODIFIE" fin="2016-12-31" id="LEGIARTI000032099012" num="D631-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033771530" num="D631-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque des assujettis se regroupent en vue de conclure un contrat de couverture d'obligation de capacité, un représentant de l'Etat désigné par les ministres chargés de l'énergie et de la marine marchande assiste aux réunions des organes d'administration ou de surveillance et de contrôle des personnes mentionnées au 2° du II de l'article L. 361-1. </p>
+<br/>
+<br/>
+<p>Les contrats de couverture d'obligation de capacité sont transmis au ministre chargé de la marine marchande.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743221" naturetexte="DECRET" nortexte="DEVR1510508D" num="" numtexte="2015-1823" sens="source" typelien="CODIFICATION">Décret n°2015-1823 du 30 décembre 2015 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000032097243" datesignatexte="2016-02-23" id="LEGIARTI000032098175" naturetexte="DECRET" nortexte="DEVT1600732D" num="1" numtexte="2016-176" sens="cible" typelien="MODIFIE">Décret n°2016-176 du 23 février 2016 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749839" naturetexte="CODE" nortexte="" num="D631-4" numtexte="" sens="cible" typelien="CITATION">Code de l'énergie - art. D631-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749843" naturetexte="CODE" nortexte="" num="D631-6" numtexte="" sens="cible" typelien="CITATION">Code de l'énergie - art. D631-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031058277" naturetexte="CODE" nortexte="" num="L361-1" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L361-1</LIEN>
+</LIENS>
+</ARTICLE>

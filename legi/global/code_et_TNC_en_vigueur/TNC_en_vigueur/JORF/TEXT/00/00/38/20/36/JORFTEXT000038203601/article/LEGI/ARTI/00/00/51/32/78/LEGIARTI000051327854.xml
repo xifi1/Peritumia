@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051327854</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/32/78/LEGIARTI000051327854.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-03-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038203601" date_publi="2019-03-07" date_signature="2019-03-05" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRED1803160A" num="" num_parution_jo="0056">
+<TITRE_TXT c_titre_court="Arrêté du 5 mars 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038203601">Arrêté du 5 mars 2019 portant application du décret n° 2000-1276 du 26 décembre 2000 modifié portant application de l'article 89 de la loi n° 95-115 du 4 février 1995 modifiée d'orientation pour l'aménagement et le développement durable du territoire relatif aux conditions d'exécution et de publication des levés de plans entrepris par les services publics</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 mars 2019" debut="2019-03-08" fin="2999-01-01" id_txt="LEGITEXT000038208338">Arrêté du 5 mars 2019 portant application du décret n° 2000-1276 du 26 décembre 2000 modifié portant application de l'article 89 de la loi n° 95-115 du 4 février 1995 modifiée d'orientation pour l'aménagement et le développement durable du territoire relatif aux conditions d'exécution et de publication des levés de plans entrepris par les services publics</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-03-08" etat="MODIFIE" fin="2025-03-15" id="LEGIARTI000038208349" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-03-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051327854" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000038203612" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les représentations planes associées aux réalisations des systèmes de référence terrestre en vigueur sont définies ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Zone géographique</th>
+<th>Sigle</th>
+<th>Intitulé</th>
+<th>Réalisation associée</th>
+</tr>
+<tr>
+<td align="center">France métropolitaine</td>
+<td align="center">RGF93LAMB93</td>
+<td align="center">Lambert-93</td>
+<td align="center">RGF93</td>
+</tr>
+<tr>
+<td align="left" rowspan="9"/>
+<td align="center">RGF93CC42</td>
+<td align="center">Conique conforme zone 1 (CC42)</td>
+<td align="left" rowspan="9"/>
+</tr>
+<tr>
+<td align="center">RGF93CC43</td>
+<td align="center">Conique conforme zone 2 (CC43)</td>
+</tr>
+<tr>
+<td align="center">RGF93CC44</td>
+<td align="center">Conique conforme zone 3 (CC44)</td>
+</tr>
+<tr>
+<td align="center">RGF93CC45</td>
+<td align="center">Conique conforme zone 4 (CC45)</td>
+</tr>
+<tr>
+<td align="center">RGF93CC46</td>
+<td align="center">Conique conforme zone 5 (CC46)</td>
+</tr>
+<tr>
+<td align="center">RGF93CC47</td>
+<td align="center">Conique conforme zone 6 (CC47)</td>
+</tr>
+<tr>
+<td align="center">RGF93CC48</td>
+<td align="center">Conique conforme zone 7 (CC48)</td>
+</tr>
+<tr>
+<td align="center">RGF93CC49</td>
+<td align="center">Conique conforme zone 8 (CC49)</td>
+</tr>
+<tr>
+<td align="center">RGF93CC50</td>
+<td align="center">Conique conforme zone 9 (CC50)</td>
+</tr>
+<tr>
+<td align="center">Antilles françaises</td>
+<td align="center">RGAF09UTM20</td>
+<td align="center">Universal transverse Mercator fuseau 20 nord</td>
+<td align="center">RGAF09</td>
+</tr>
+<tr>
+<td align="center">Guyane</td>
+<td align="center">RGFG95UTM22</td>
+<td align="center">Universal transverse Mercator fuseau 22 nord</td>
+<td align="center">RGFG95</td>
+</tr>
+<tr>
+<td align="center">La Réunion</td>
+<td align="center">RGR92UTM40S</td>
+<td align="center">Universal transverse Mercator fuseau 40 sud</td>
+<td align="center">RGR92</td>
+</tr>
+<tr>
+<td align="center">Saint-Pierre-et-Miquelon</td>
+<td align="center">RGSPM06U21</td>
+<td align="center">Universal transverse Mercator fuseau 21 nord</td>
+<td align="center">RGSPM06</td>
+</tr>
+<tr>
+<td align="center">Mayotte</td>
+<td align="center">RGM23UTM38S</td>
+<td align="center">Universal Transverse Mercator Fuseau 38 Sud</td>
+<td align="center">RGM23</td>
+</tr>
+<tr>
+<td align="center">Ile Amsterdam</td>
+<td align="center">RGTAAFUTM43S</td>
+<td align="center">Universal transverse Mercator fuseau 43 sud</td>
+<td align="center">RGTAAF07</td>
+</tr>
+<tr>
+<td align="center">Ile Saint-Paul</td>
+<td align="center">RGTAAFUTM43S</td>
+<td align="center">Universal transverse Mercator fuseau 43 sud</td>
+<td align="center">RGTAAF07</td>
+</tr>
+<tr>
+<td align="center">Archipel Crozet</td>
+<td align="center">RGTAAFUTM39S</td>
+<td align="center">Universal transverse Mercator fuseau 39 sud</td>
+<td align="center">RGTAAF07</td>
+</tr>
+<tr>
+<td align="center">Ile Europa</td>
+<td align="center">RGTAAFUTM37S</td>
+<td align="center">Universal transverse Mercator fuseau 37 sud</td>
+<td align="center">RGTAAF07</td>
+</tr>
+<tr>
+<td align="center">Iles Glorieuses</td>
+<td align="center">GLOR77UTM38S</td>
+<td align="center">Universal transverse Mercator fuseau 38 sud</td>
+<td align="center">MHG 1977</td>
+</tr>
+<tr>
+<td align="center">Ile Juan de Nova</td>
+<td align="center">NOVA53UTM38S</td>
+<td align="center">Universal transverse Mercator fuseau 38 sud</td>
+<td align="center">MHM 1953</td>
+</tr>
+<tr>
+<td align="center">Ile Tromelin</td>
+<td align="center">TROM56MD</td>
+<td align="center">Mercator directe</td>
+<td align="center">SGM 1956</td>
+</tr>
+<tr>
+<td align="center">Archipel Kerguelen</td>
+<td align="center">RGTAAFUTM42S</td>
+<td align="center">Universal transverse Mercator fuseau 42 sud</td>
+<td align="center">RGTAAF07</td>
+</tr>
+<tr>
+<td align="center">Terre Adélie</td>
+<td align="center">RGTAAFUTM53S</td>
+<td align="center">Universal transverse Mercator fuseau 53 sud</td>
+<td align="center">RGTAAF07</td>
+</tr>
+<tr>
+<td align="center">Ile des Pétrels</td>
+<td align="center">RGTAAFUTM53S</td>
+<td align="center">Universal transverse Mercator fuseau 53 sud</td>
+<td align="center">RGTAAF07</td>
+</tr>
+<tr>
+<td align="center">Ile Clipperton</td>
+<td align="center">CLIP67UTM12</td>
+<td align="center">Universal transverse Mercator fuseau 12 nord</td>
+<td align="center">Marine 1967</td>
+</tr>
+<tr>
+<td align="center">Iles Wallis et Futuna</td>
+<td align="center">RGWF96UTM1S</td>
+<td align="center">Universal transverse Mercator fuseau 1 sud</td>
+<td align="center">RGWF96</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051324997" datesignatexte="2025-03-10" id="LEGIARTI000051326774" naturetexte="ARRETE" nortexte="TECD2503600A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 10 mars 2025 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000051324997" datesignatexte="2025-03-10" id="LEGIARTI000051326780" naturetexte="ARRETE" nortexte="TECD2503600A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 10 mars 2025 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

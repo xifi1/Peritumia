@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861767</ID>
+<ANCIEN_ID>UPIHZXXXXXX008AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/17/LEGIARTI000006861767.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE PAR. 4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1975-10-12</DATE_DEBUT>
+<DATE_FIN>1988-05-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074517" date_publi="2999-01-01" date_signature="1975-08-12" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 12 août 1975" debut="1975-10-12" fin="1988-05-10" id_txt="LEGITEXT000006074517">Arrêté du 12 août 1975 fixant une méthode de mesure des niveaux sonores en milieu de travail en vue de la protection de l'audition</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-10-12" fin="1988-05-10" id="LEGISCTA000006110140">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-10-12" fin="1988-05-10" id="LEGISCTA000006130115">Méthode de surveillance des niveaux sonores en milieu de travail.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-10-12" fin="1988-05-10" id="LEGISCTA000006144514">Emplacement des points de mesure</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1975-10-12" etat="ABROGE" fin="1988-05-10" id="LEGIARTI000006861767" num="ANNEXE PAR. 4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les mesures seront faites à l'emplacement approximatif de l'oreille du travailleur, celui-ci étant, si possible, absent (hauteur 1,60 mètre pour la position debout ; 1,10 ou 1,30 mètre pour les positions assises sur chaise ou tabouret).<br/>
+<br/>   Trois types de postes de travail pourront être définis :<br/>
+<br/>   Poste de travail fixe.<br/>
+<br/>   Bruit stable : en réponse lente pour un bruit stable "tc = T". On peut alors réduire le temps d'observation, le niveau acoustique continu équivalent ne dépendant alors que du temps d'exposition.<br/>
+<br/>   Bruit non stable : pour les fruits fluctuants, variés ou intermittents, le temps d'observation dépendra des conditions locales et sera d'autant plus grand que la dispersion des temps partiels sera elle-même plus grande.<br/>
+<br/>   Pour les bruits dont l'apparition est aléatoire, les techniques plus élaborées indiquées au paragraphe 2 (enregistrement, dosimètre, etc.) seront avantageusement utilisées.<br/>
+<br/>   Poste de travail multiple.<br/>
+<br/>   Travailleurs occupant plusieurs postes au cours de la semaine.<br/>
+<br/>   Que les bruits soient stables ou non, les observations se feront pour chacun des postes ; les temps d'exposition "D" à chaque poste étant soigneusement définis (cf. par. 5).<br/>
+<br/>   Poste de travail mobile.<br/>
+<br/>   (Entretien, manutention, rondier, etc.)<br/>
+<br/>   On peut :<br/>
+<br/>   Soit relever le temps d'exposition et le niveau de bruit aux différents emplacements où le travailleur est conduit à séjourner pour effectuer une tâche définie ;<br/>
+<br/>   Soit, lorsqu'il s'agit de postes de travail très mobiles (rondiers par exemple), repérer géographiquement, pour les zones de passage fréquent, les limites de classes et définir, pour un trajet donné, les temps de présence "tc" dans chaque classe.<br/>
+<br/>   Une extension de ce repérage à la totalité du site permet d'en établir la carte des niveaux sonores sur laquelle on porte les lignes isobares des limites de classe. Tout trajet reporté sur ces cartes permet d'en définir les temps de présence dans chaque classe de niveau.<br/>
+<br/>   Note - On peut aussi, dans ce cas, donner au travailleur un dosimètre individuel.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Arrêté 1972-03-16 art. 3 travail</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1975-08-12 annexe par. 5</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1988-04-22 art. 8 JORF 10 mai 1988</LIEN>
+</LIENS>
+</ARTICLE>

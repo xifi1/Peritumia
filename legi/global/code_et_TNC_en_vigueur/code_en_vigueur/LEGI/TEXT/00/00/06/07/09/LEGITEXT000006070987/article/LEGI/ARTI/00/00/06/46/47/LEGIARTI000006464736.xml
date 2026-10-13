@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006464736</ID>
+<ANCIEN_ID>PGAXXXXXXXX3X385D05AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/47/LEGIARTI000006464736.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D385-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1987-09-25</DATE_DEBUT>
+<DATE_FIN>1991-07-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092417">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1995-02-03" id="LEGISCTA000006118592">LIVRE II : Le service des télécommunications</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1995-02-03" id="LEGISCTA000006136595">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1995-02-03" id="LEGISCTA000006150595">CHAPITRE  V : Services particuliers des télécommunications</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-10-14" fin="1992-03-29" id="LEGISCTA000006165824">SECTION 2 : Liaisons spécialisées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1987-09-25" fin="1991-07-12" id="LEGISCTA000006181912">Paragraphe 2 : Régime des réseaux télématiques ouverts à des tiers.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-09-25" etat="MODIFIE" fin="1991-07-12" id="LEGIARTI000006464736" num="D385-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-07-12" etat="ABROGE" fin="1992-03-29" id="LEGIARTI000006464737" num="D385-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Une personne morale peut prendre en location des liaisons spécialisées en vue de la constitution ou de l'extension d'un réseau de catégorie I si elle a fait une déclaration préalable auprès du ministre chargé des télécommunications.<br/>
+<br/>   Cette déclaration, qui doit être mise à jour chaque année, indique :<br/>
+<br/>   -la dénomination ou la raison sociale de la personne morale, le nom de son représentant légal et, s'il s'agit d'une société, la composition de son capital ;<br/>
+<br/>   -la liste des services offerts par le réseau et les catégories d'utilisateurs auxquels sont destinés ces services ;<br/>
+<br/>   -l'architecture du réseau, et notamment la description et le débit des liaisons spécialisées utilisées, y compris des liaisons internationales ; le cas échéant, les interconnexions avec d'autres réseaux télématiques ouverts à des tiers ainsi que les connexions avec les réseaux étrangers ;<br/>
+<br/>   -le nombre, le type et le débit nominal des accès internes et externes ;<br/>
+<br/>   -les procédures proposées aux utilisateurs pour l'accès aux services offerts par le réseau.<br/>
+<br/>   Le contrat conclu par la personne morale déclarée avec l'administration des télécommunications pour la location des liaisons spécialisées constituant le réseau doit comporter des prescriptions spéciales interdisant le transport de signaux vocaux entre tiers, rappelant l'obligation visée à l'article D. 385-4 et assurant le contrôle du respect de ces prescriptions. Il mentionne également les obligations auxquelles est soumis le réseau en application des articles D. 385-9 et D. 385-10.<br/>
+<br/>   Le ministre chargé des télécommunications tient régulièrement informée la Commission nationale de la communication et des libertés des déclarations qu'il reçoit.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des postes et télécommunications D385-4, D385-9 et D385-10</LIEN>
+<LIEN cidtexte="JORFTEXT000000669032" datesignatexte="1962-03-12" id="JORFTEXT000000669032" naturetexte="DECRET" nortexte="" num="" numtexte="62-275" sens="source" typelien="CODIFICATION">Décret 62-275 1962-03-12</LIEN>
+<LIEN cidtexte="JORFTEXT000000867405" datesignatexte="1987-09-24" id="JORFTEXT000000867405" naturetexte="DECRET" nortexte="PTTT8700662D" num="" numtexte="87-775" sens="source" typelien="CREATION">Décret 87-775 1987-09-24 art. 9 JORF 25 septembre 1987</LIEN>
+</LIENS>
+</ARTICLE>

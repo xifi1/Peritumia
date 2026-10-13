@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006638610</ID>
+<ANCIEN_ID>RLIALXXXXXX011AAXXXXXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/86/LEGIARTI000006638610.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-01-01</DATE_DEBUT>
+<DATE_FIN>1990-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072008" date_publi="2999-01-01" date_signature="1963-05-29" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 29 mai 1963" debut="1963-07-16" fin="1990-07-01" id_txt="LEGITEXT000006072008">Arrêté du 29 mai 1963 fixant certaines mesures financières prises pour l'application du décret n° 63-301 du 19 mars 1963 relatif à la prophylaxie de la tuberculose bovine</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-01-01" etat="ABROGE" fin="1988-01-01" id="LEGIARTI000006638607" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-01-01" etat="MODIFIE" fin="1989-01-01" id="LEGIARTI000006638608" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-01-01" etat="MODIFIE" fin="1990-01-01" id="LEGIARTI000006638609" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-01-01" etat="ABROGE" fin="1990-07-01" id="LEGIARTI000006638610" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les animaux dont l'infection tuberculeuse n'est découverte qu'à l'abattage ouvrent droit à l'indemnité si les trois conditions ci-après sont remplies :<br/>
+<br/>   - abattage non ordonné par l'Etat ;<br/>
+<br/>   - animal non marqué du T ;<br/>
+<br/>   - carcasse saisie en totalité pour tuberculose.<br/>
+<br/>   L'indemnité est dans ce cas de 75 p. 100 de la valeur des viandes saisies avec un maximum de 1 100 F par animal.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1988-12-28 art. 1 *les dispositions fixées par le présent arrêté sont applicables à compter du 1er janvier 1989 jusqu'au 31 décembre 1989 inclus*</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1989-12-06 art. 2 JORF 21 décembre 1989 en vigueur le 1er janvier 1990</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1990-07-06 art. 19 JORF 10 août 1990 en vigueur le 1er juillet 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000504068" datesignatexte="1963-03-19" id="JORFTEXT000000504068" naturetexte="DECRET" nortexte="" num="" numtexte="63-301" sens="source" typelien="TXT_SOURCE">Décret 63-301 1963-03-19</LIEN>
+</LIENS>
+</ARTICLE>

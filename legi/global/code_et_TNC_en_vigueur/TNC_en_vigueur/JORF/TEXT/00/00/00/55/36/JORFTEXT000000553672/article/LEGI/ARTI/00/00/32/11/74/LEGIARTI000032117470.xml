@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032117470</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/11/74/LEGIARTI000032117470.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2016-02-28</DATE_DEBUT>
+<DATE_FIN>2024-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000553672" date_publi="1997-09-13" date_signature="1997-09-11" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="DECRET" nor="ECOI9700541D" num="97-840" num_parution_jo="0213">
+<TITRE_TXT c_titre_court="Décret n°97-840 du 11 septembre 1997" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000553672">Décret no 97-840 du 11 septembre 1997 portant création de la chambre de    commerce et d'industrie des Ardennes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°97-840 du 11 septembre 1997" debut="1997-09-13" fin="2024-01-01" id_txt="LEGITEXT000005624218">Décret n°97-840 du 11 septembre 1997 portant création de la chambre de commerce et d'industrie des Ardennes</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-09-13" etat="MODIFIE" fin="2016-02-28" id="LEGIARTI000006539115" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2016-02-28" etat="ABROGE_DIFF" fin="2024-01-01" id="LEGIARTI000032117470" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Il est créé une chambre de commerce et d'industrie dénommée chambre de commerce et d'industrie des Ardennes, dont le siège est fixé à Charleville-Mézières et qui a pour circonscription le département des Ardennes.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032111352" datesignatexte="2016-02-25" id="LEGIARTI000032116191" naturetexte="DECRET" nortexte="EINI1603808D" num="1" numtexte="2016-199" sens="cible" typelien="MODIFIE">Décret n°2016-199 du 25 février 2016 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000047583955" datesignatexte="2023-05-24" id="LEGIARTI000047586076" naturetexte="DECRET" nortexte="ECOI2309923D" num="4" numtexte="2023-391" sens="cible" typelien="ABROGE">Décret n°2023-391 du 24 mai 2023 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

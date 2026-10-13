@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006889294</ID>
+<ANCIEN_ID>UTIHMXXXXXX003BAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/92/LEGIARTI000006889294.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-05-31</DATE_DEBUT>
+<DATE_FIN>2002-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000829916" date_publi="1968-03-07" date_signature="1967-11-24" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 24 novembre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000829916">Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 novembre 1967" debut="1968-03-07" fin="2999-01-01" id_txt="LEGITEXT000006075080">Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-10-18" etat="MODIFIE" fin="2001-01-13" id="LEGIARTI000006889292" num="3-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-13" etat="MODIFIE" fin="2001-05-31" id="LEGIARTI000006889293" num="3-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-05-31" etat="MODIFIE" fin="2002-09-21" id="LEGIARTI000006889294" num="3-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-09-21" etat="MODIFIE" fin="2011-12-23" id="LEGIARTI000006889295" num="3-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-12-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025041314" num="3-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les signaux d'intersections et de priorités sont les suivants :<br/>
+ Panneau AB 1 : Intersection où le conducteur est tenu de céder le passage aux véhicules débouchant de la ou des routes situées à sa droite.<br/>
+ Panneau AB 2 : Intersection avec une route dont les usagers doivent céder le passage dans le cas où un panneau AB 6 ne peut être utilisé.<br/>
+ Panneau AB 3 a : Cédez le passage à l'intersection. Signal de position.<br/>
+ Panneau AB 3 b : Cédez le passage à l'intersection. Signal avancé du AB 3 a.<br/>
+ Panneau AB 4 : Arrêt à l'intersection dans les conditions définies à l'article R 27 du code de la route. Signal de position.<br/>
+ Panneau AB 5 : Arrêt à l'intersection. Signal avancé du AB 4.<br/>
+ Panneau AB 6 : Indication du caractère prioritaire d'une route.<br/>
+ Panneau AB 7 : Fin du caractère prioritaire d'une route.<br/>
+ Panneau AB25 : Carrefour à sens giratoire.<br/>
+<br/>   Les panneaux AB 1, AB 2 et AB 25 sont de forme triangulaire. Ils sont à fond blanc et bordés d'une bande rouge elle-même entourée d'un listel blanc.<br/>
+ Les symboles sont noirs.<br/>
+ Le panneau AB 3 a est de forme triangulaire, la pointe orientée vers le bas. Il est à fond blanc, bordé d'une large bande rouge, elle-même bordée d'un listel blanc. Il doit être complété par un panonceau M 9 c Cédez le passage défini à l'article 2-1 sauf lorsqu'il est associé aux feux tricolores.<br/>
+<br/>   Le panneau AB 3 b est constitué d'un panneau AB 3 a complété par un panonceau de distance M 1 défini à l'article 2-1.<br/>
+<br/>   Le panneau AB 4 est de forme octogonale. Il est à fond rouge et est bordé d'un listel blanc. Il porte l'inscription STOP en lettres blanches.<br/>
+<br/>   Le panneau AB 5 est constitué par un panneau AB 3 a complété par un panonceau M 5 STOP défini à l'article 2-1.<br/>
+ Les panneaux AB 6 et AB 7 ont la forme d'un carré dont une diagonale est placée verticalement. Ils sont bordés d'un listel noir et comportent en leur centre un carré jaune avec listel noir, l'espace entre les deux listels est blanc. Le panneau AB 7 est barré d'une bande noire.<br/>
+<br/>   Les panneaux AB 2, AB 3, AB 4 et AB 6 peuvent être complétés par un panonceau schéma M7 décrit à l'article 2-1.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1967-11-24 art. 2-1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2001-05-16 art. 3 JORF 31 mai 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la route R27</LIEN>
+</LIENS>
+</ARTICLE>

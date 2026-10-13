@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000024830571</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/24/83/05/LEGITEXT000024830571.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000024829782</CID>
+<NUM>2011-1595</NUM>
+<NUM_PARUTION>0270</NUM_PARUTION>
+<NUM_SEQUENCE>8</NUM_SEQUENCE>
+<NOR>DEVR1107324D</NOR>
+<DATE_PUBLI>2011-11-22</DATE_PUBLI>
+<DATE_TEXTE>2011-11-21</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-02-20</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0270 du 22 novembre 2011</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>19556</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>19558</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000024829782" num="2011-1595"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2011-11-23" fin="2016-02-20" id="LEGITEXT000024830571" num="2011-1595"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000024829785" debut="2011-11-23" etat="ABROGE" fin="2016-02-20" id="LEGISCTA000024830574" niv="1" url="/LEGI/SCTA/00/00/24/83/05/LEGISCTA000024830574.xml">Chapitre Ier : Gestion du compte spécifique relatif à la compensation des charges de service public portant sur l'achat de biométhane injecté dans les réseaux de gaz naturel</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000024829786" debut="2011-11-23" etat="ABROGE" fin="2016-02-20" id="LEGISCTA000024830575" niv="1" url="/LEGI/SCTA/00/00/24/83/05/LEGISCTA000024830575.xml">Chapitre II : Définition des charges imputables à l'achat  de biométhane injecté dans les réseaux de gaz naturel</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000024829787" debut="2011-11-23" etat="ABROGE" fin="2016-02-20" id="LEGISCTA000024830576" niv="1" url="/LEGI/SCTA/00/00/24/83/05/LEGISCTA000024830576.xml">Chapitre III : Procédure de détermination du montant  des charges à compenser et de la contribution unitaire</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000024829788" debut="2011-11-23" etat="ABROGE" fin="2016-02-20" id="LEGISCTA000024830577" niv="1" url="/LEGI/SCTA/00/00/24/83/05/LEGISCTA000024830577.xml">Chapitre IV : Détermination de l'assiette des contributions  et opérations de recouvrement et de reversement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000024829789" debut="2011-11-23" etat="ABROGE" fin="2016-02-20" id="LEGISCTA000024830578" niv="1" url="/LEGI/SCTA/00/00/24/83/05/LEGISCTA000024830578.xml">Chapitre V : Traitement des défauts de déclaration  et des défaillances de paiement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000024829790" debut="2011-11-23" etat="ABROGE" fin="2016-02-20" id="LEGISCTA000024830579" niv="1" url="/LEGI/SCTA/00/00/24/83/05/LEGISCTA000024830579.xml">Chapitre VI : Dispositions transitoires</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

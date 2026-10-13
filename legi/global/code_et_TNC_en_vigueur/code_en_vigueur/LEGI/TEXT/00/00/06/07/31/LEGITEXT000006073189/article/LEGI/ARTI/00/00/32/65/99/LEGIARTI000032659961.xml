@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032659961</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/65/99/LEGIARTI000032659961.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D542-18</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-09-01</DATE_DEBUT>
+<DATE_FIN>2019-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106031">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006126858">Livre V : Prestations familiales et prestations assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006141558">Titre IV : Prestations à affectation spéciale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006155874">Chapitre 2 : Allocation de logement familiale - Primes de déménagement - Prêts à l'amélioration de l'habitat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2019-09-01" id="LEGISCTA000006172222">Section 2 : Conditions générales d'attribution</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-12-21" etat="MODIFIE" fin="2016-09-01" id="LEGIARTI000006737247" num="D542-18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-09-01" etat="ABROGE" fin="2019-09-01" id="LEGIARTI000032659961" num="D542-18" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les changements dans les conditions de peuplement des locaux doivent être déclarés dans le délai d'un mois. </p>
+<br/>
+<p>Les déménagements et les résiliations de bail doivent être déclarés par le bailleur à l'organisme payeur dans le délai d'un mois à dater du jour du déménagement ou de la résiliation de son bail. Ce délai peut être prolongé d'un mois si le bailleur apporte la preuve qu'il n'était manifestement pas en mesure de signaler ce déménagement dans le premier délai d'un mois. </p>
+<p>Le délai prévu au cinquième alinéa du II de l'article L. 553-4 est fixé à un mois à compter de la date de remboursement du solde du prêt.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000499900" datesignatexte="1972-06-29" id="JORFTEXT000000499900" naturetexte="DECRET" nortexte="" num="" numtexte="72-533" sens="source" typelien="CONCORDANCE">Décret 72-533 1972-06-29 art. 7 al. 2 4° (phrases 3 et 4)</LIEN>
+<LIEN cidtexte="JORFTEXT000000507924" datesignatexte="1985-12-17" id="JORFTEXT000000507924" naturetexte="DECRET" nortexte="" num="" numtexte="85-1354" sens="source" typelien="CODIFICATION">Décret n°85-1354 du 17 décembre 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000032644156" datesignatexte="2016-06-06" id="LEGIARTI000032644868" naturetexte="DECRET" nortexte="LHAL1428817D" num="27" numtexte="2016-748" sens="cible" typelien="MODIFIE">Décret n°2016-748 du 6 juin 2016 - art. 27</LIEN>
+<LIEN cidtexte="JORFTEXT000038812273" datesignatexte="2019-07-24" id="LEGIARTI000038820709" naturetexte="DECRET" nortexte="LOGL1910290D" num="2" numtexte="2019-772" sens="cible" typelien="ABROGE">Décret n°2019-772 du 24 juillet 2019 - art. 2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000038878909" naturetexte="CODE" nortexte="" num="D823-15" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la construction et de l'habitation. - art. D823-15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000038878623" naturetexte="CODE" nortexte="" num="R844-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la construction et de l'habitation. - art. R844-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006743260" naturetexte="CODE" nortexte="" num="L553-4" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L553-4</LIEN>
+</LIENS>
+</ARTICLE>

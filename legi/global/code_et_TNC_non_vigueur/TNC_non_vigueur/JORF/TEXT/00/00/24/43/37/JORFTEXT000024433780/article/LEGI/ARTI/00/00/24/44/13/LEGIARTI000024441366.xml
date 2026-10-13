@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024441366</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/44/13/LEGIARTI000024441366.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-01-01</DATE_DEBUT>
+<DATE_FIN>2019-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024433780" date_publi="2011-08-04" date_signature="2011-07-21" ministere="Ministère de l'économie, des finances et de l'industrie" nature="ARRETE" nor="EFIM1119964A" num="" num_parution_jo="0179">
+<TITRE_TXT c_titre_court="Arrêté du 21 juillet 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024433780">Arrêté du 21 juillet 2011  relatif au recensement économique de l'achat public</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 juillet 2011" debut="2012-01-01" fin="2019-04-01" id_txt="LEGITEXT000024441354">Arrêté du 21 juillet 2011  relatif au recensement économique de l'achat public</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-01-01" etat="ABROGE" fin="2019-04-01" id="LEGIARTI000024441366" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024433794" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le numéro d'identification prévu à l'article 5 du décret du 28 août 2006 susvisé est composé de dix-huit caractères définis comme suit :<br/> Les quatre premiers caractères correspondent à l'année de lancement de la procédure.<br/> Les caractères 5 à 14 correspondent au numéro d'ordre interne de la procédure et sont attribués par l'organisme acheteur.<br/> Les caractères 15 et 16 constituent les numéros d'ordre, le cas échéant, du ou des avenants qui interviennent postérieurement à la notification.<br/> Les caractères 17 et 18 constituent les numéros d'ordre, le cas échéant, du ou des actes spéciaux de sous-traitance qui interviennent postérieurement à la notification.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000817167" datesignatexte="2006-08-28" id="JORFARTI000002102942" naturetexte="DECRET" nortexte="ECOM0620012D" num="5" numtexte="2006-1071" sens="source" typelien="CITATION">Décret n° 2006-1071 du 28 août 2006 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000038318714" datesignatexte="2019-03-22" id="LEGIARTI000038321788" naturetexte="ARRETE" nortexte="ECOM1831557A" num="9" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 22 mars 2019 - art. 9</LIEN>
+</LIENS>
+</ARTICLE>

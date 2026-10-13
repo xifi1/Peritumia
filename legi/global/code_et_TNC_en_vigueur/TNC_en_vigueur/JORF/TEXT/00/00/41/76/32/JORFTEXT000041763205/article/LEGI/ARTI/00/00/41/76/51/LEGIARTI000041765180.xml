@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041765180</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/76/51/LEGIARTI000041765180.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-03-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041763205" date_publi="2020-03-29" date_signature="2020-03-27" ministere="Ministère de la justice" nature="DECRET" nor="JUST1930979D" num="2020-356" num_parution_jo="0077">
+<TITRE_TXT c_titre_court="Décret n°2020-356 du 27 mars 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041763205">Décret n° 2020-356 du 27 mars 2020 portant création d'un traitement automatisé de données à caractère personnel dénommé « DataJust »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-356 du 27 mars 2020" debut="2020-03-30" fin="2999-01-01" id_txt="LEGITEXT000041765175">Décret n° 2020-356 du 27 mars 2020 portant création d'un traitement automatisé de données à caractère personnel dénommé « DataJust »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-03-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041765180" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041763211" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories de données à caractère personnel et informations enregistrées dans le traitement prévu à l'article 1er sont extraites des décisions de justice rendues en appel entre le 1er janvier 2017 et le 31 décembre 2019 par les juridictions administratives et les formations civiles des juridictions judiciaires dans les seuls contentieux portant sur l'indemnisation des préjudices corporels.<br/>Elles peuvent comporter des données mentionnées à l'article 6 de la loi du 6 janvier 1978 susvisée et sont constituées par :<br/>1° Les noms et prénoms des personnes physiques mentionnées dans les décisions de justice, à l'exception de ceux des parties. Il est interdit de sélectionner dans le traitement une catégorie particulière de personnes à partir de ces seules données ;<br/>2° Les éléments d'identification des personnes physiques suivants : la date de naissance, le genre, le lien de parenté avec les victimes et le lieu de résidence ;<br/>3° Les données et informations relatives aux préjudices subis, notamment :</p>
+<p>
+<br/>- la nature et l'ampleur des atteintes à l'intégrité, à la dignité et à l'intimité subies, en particulier la description et la localisation des lésions, les durées d'hospitalisation, les préjudices d'agrément, esthétique, d'établissement, d'impréparation ou sexuel, les souffrances physiques et morales endurées, le déficit fonctionnel, ainsi que le préjudice d'accompagnement et d'affection des proches de la victime directe ;<br/>- les différents types de dépenses de santé (notamment frais médicaux, paramédicaux, pharmaceutiques et d'hospitalisation) et d'aménagement (notamment frais de logement, d'équipement et de véhicule adaptés) ;<br/>- le coût et la durée d'intervention des personnes amenées à remplacer ou suppléer les victimes dans leurs activités professionnelles ou parentales durant leur période d'incapacité ;<br/>- les types et l'ampleur des besoins de la victime en assistance par tierce personne ;<br/>- les préjudices scolaires, universitaires ou de formation subis par la victime directe ;<br/>- l'état antérieur de la victime, ses prédispositions pathologiques et autres antécédents médicaux ;</p>
+<p>
+<br/>4° Les données relatives à la vie professionnelle et à la situation financière, notamment la profession, le statut, les perspectives d'évolution et droits à la retraite, le montant des gains et pertes de gains professionnels des victimes, ainsi que des responsables ou personnes tenues à réparation ;<br/>5° Les avis des médecins et experts ayant examiné la victime et le montant de leurs honoraires ;<br/>6° Les données relatives à des infractions et condamnations pénales ;<br/>7° Les données relatives à des fautes civiles ;<br/>8° Le numéro des décisions de justice.<br/>Ces données sont transmises par le Conseil d'Etat et la Cour de cassation au service chargé des développements informatiques du secrétariat général du ministère de la justice. Elles sont extraites des bases de données tenues, d'une part, par la Cour de cassation en application du deuxième alinéa de l'article R. 433-3 du code de l'organisation judiciaire et, d'autre part, par le Conseil d'Etat.<br/>Les noms et prénoms des personnes physiques parties aux instances concernées sont occultés préalablement à leur transmission au secrétariat général du ministère de la justice.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528068" naturetexte="LOI" nortexte="" num="6" numtexte="78-17" sens="source" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 - art. 6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071164" datesignatexte="2999-01-01" id="LEGIARTI000018920357" naturetexte="CODE" nortexte="" num="R433-3" numtexte="" sens="source" typelien="CITATION">Code de l'organisation judiciaire - art. R433-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

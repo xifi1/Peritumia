@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006832751</ID>
+<ANCIEN_ID>UCIUQXXXXXX092AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/83/27/LEGIARTI000006832751.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE III</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-05-17</DATE_DEBUT>
+<DATE_FIN>2018-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108615">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2018-01-01" id="LEGISCTA000006128981">DÉFINITIONS ET MODALITÉS DE CALCUL DE LA RÉSISTANCE THERMIQUE.</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000035303300">Prise en compte de la résistance thermique additionnelle d'une fermeture dans le calcul de la performance d'une paroi vitrée</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832751" num="ANNEXE III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034310785" num="ANNEXE III" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Définition</p>
+<p>La résistance thermique R d'une paroi est l'inverse du flux thermique à travers 1 mètre carré de paroi pour une différence de température de 1 kelvin entre les deux faces de la paroi. Elle s'exprime en m2.K/W et elle est fonction des caractéristiques géométriques et thermiques des matériaux constituants la paroi.</p>
+<p>Calcul</p>
+<p>La résistance thermique d'une paroi isolée est obtenue en ajoutant la résistance thermique de la paroi existante et celle de l'isolant mis en place.</p>
+<p>Lorsque la paroi existante est composée de plusieurs couches de matériaux, en particulier lorsqu'elle comporte déjà une couche existante de matériau isolant, la résistance thermique de cette paroi est égale à la somme des résistances des matériaux qui la composent.</p>
+<p>Les règles Th-bât définissent le mode de calcul des résistances thermiques des produits et des parois.</p>
+<p>Valeurs par défaut</p>
+<p>En l'absence de valeurs connues, les valeurs de résistance thermique données dans les tableaux suivants peuvent être utilisés pour le calcul de la résistance thermique de la paroi existante. Les valeurs par défaut données par les règles Th-U et Th-bât peuvent également être utilisée pour calculer la résistance de la paroi existante.</p>
+<p>A. - Murs en briques</p>
+<p>A-1. Briques pleines</p>
+<p>a. Murs simples</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="144">
+<p>Épaisseur du mur en cm</p>
+</td>
+<td width="113">
+<p align="center">9 à 15</p>
+</td>
+<td width="129">
+<p align="center">15 à 22,5</p>
+</td>
+<td width="129">
+<p align="center">22,5 à 34</p>
+</td>
+<td width="129">
+<p align="center">supérieure à 34</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="144">
+<p>R en m<sup>2</sup>.K/W</p>
+</td>
+<td width="113">
+<p align="center">0,09</p>
+</td>
+<td width="129">
+<p align="center">0,16</p>
+</td>
+<td width="129">
+<p align="center">0,23</p>
+</td>
+<td width="129">
+<p align="center">0,33</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>b. Murs doubles avec lame d'air</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="144">
+<p>Épaisseur du mur en cm</p>
+</td>
+<td valign="top" width="113">
+<p align="center">20 à 25</p>
+</td>
+<td valign="top" width="129">
+<p align="center">25 à 30</p>
+</td>
+<td valign="top" width="129">
+<p align="center">30 à 35</p>
+</td>
+<td valign="top" width="129">
+<p align="center">supérieure à 35</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="144">
+<p>R en m<sup>2</sup>.K/W</p>
+</td>
+<td valign="top" width="113">
+<p align="center">0,33</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,37</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,43</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,48</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>A-2. Briques creuses</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="144">
+<p>Épaisseur du mur en cm</p>
+</td>
+<td valign="top" width="113">
+<p align="center">15 à 20</p>
+</td>
+<td valign="top" width="129">
+<p align="center">20 à 25</p>
+</td>
+<td valign="top" width="129">
+<p align="center">25 à 30</p>
+</td>
+<td valign="top" width="129">
+<p align="center">supérieure à 30</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="144">
+<p>R en m<sup>2</sup>.K/W</p>
+</td>
+<td valign="top" width="113">
+<p align="center">0,30</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,35</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,42</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,44</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>B. - Murs en béton</p>
+<p>B-1. En blocs pleins ou en béton banché</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="144">
+<p align="center">Épaisseur du mur en cm</p>
+</td>
+<td valign="top" width="113">
+<p align="center">15 à 20</p>
+</td>
+<td valign="top" width="129">
+<p align="center">20 à 25</p>
+</td>
+<td valign="top" width="129">
+<p align="center">25 à 30</p>
+</td>
+<td valign="top" width="129">
+<p align="center">supérieure à 30</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="144">
+<p>R en m<sup>2</sup>.K/W</p>
+</td>
+<td valign="top" width="113">
+<p align="center">0,10</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,12</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,15</p>
+</td>
+<td valign="top" width="129">
+<p align="center">0,18</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>B-2. En blocs creux</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="212">
+<p>Épaisseur du mur en cm</p>
+</td>
+<td valign="top" width="212">
+<p align="center">20 à 25</p>
+</td>
+<td valign="top" width="212">
+<p align="center">supérieure à 25</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="212">
+<p>R en m<sup>2</sup>.K/W</p>
+</td>
+<td valign="top" width="212">
+<p align="center">0,19</p>
+</td>
+<td valign="top" width="212">
+<p align="center">0,22</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>C. - Isolation existante</p>
+<p>La résistance R en m2.K/W s'obtient en multipliant l'épaisseur, en centimètres, par :</p>
+<p>0,33 pour les mousses de polyuréthanne ou polystyrène extrudé,</p>
+<p>0,23 pour les autres isolants thermiques (laine minérale, polystyrène expansé, verre cellulaire, etc.).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000822199" datesignatexte="2007-05-03" id="LEGIARTI000034310788" naturetexte="ARRETE" nortexte="SOCU0751906A" num="ANNEXE II" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 3 mai 2007 - art. ANNEXE II (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000000822199" datesignatexte="2007-05-03" id="LEGIARTI000006832752" naturetexte="ARRETE" nortexte="SOCU0751906A" num="ANNEXE IV" numtexte="" sens="cible" typelien="CONCORDE">Arrêté du 3 mai 2007 - art. ANNEXE IV (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000034271631" datesignatexte="2017-03-22" id="LEGIARTI000034280661" naturetexte="ARRETE" nortexte="LHAL1614615A" num="10" numtexte="" sens="cible" typelien="TRANSFERE">Arrêté du 22 mars 2017 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036864249</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/86/42/LEGIARTI000036864249.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-05-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036863198" date_publi="2018-05-03" date_signature="2018-04-09" ministere="Ministère de l'action et des comptes publics" nature="ARRETE" nor="CPAE1810083A" num="" num_parution_jo="0102">
+<TITRE_TXT c_titre_court="Arrêté du 9 avril 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036863198">Arrêté du 9 avril 2018 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel permettant l'intégration automatique de données transmises par les organismes mentionnés aux articles L. 411-2 et L. 481-1 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 avril 2018" debut="2018-05-04" fin="2999-01-01" id_txt="LEGITEXT000036864231">Arrêté du 9 avril 2018 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel permettant l'intégration automatique de données transmises par les organismes mentionnés aux articles L. 411-2 et L. 481-1 du code de la construction et de l'habitation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-05-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036864249" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036863212" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories de données et informations traitées sont :<br/>1° Données relatives à l'identification des bailleurs : nom, numéro SIRET, adresse de messagerie électronique ;<br/>2° Données relatives aux occupants :</p>
+<p>
+<br/>- titre, nom d'usage, nom de famille, prénom, date de naissance et numéro d'identification fiscal des titulaires des baux présents au 1er janvier de l'année de la déclaration ;<br/>- titre, nom d'usage, nom de famille, prénom, date de naissance, numéro d'identification fiscal, date de départ du local et nouvelle adresse des titulaires des baux présents au 1er janvier de l'année précédent la déclaration ;<br/>- indicateur du changement de locataire ;</p>
+<p>
+<br/>3° Données relatives au local : numéro d'identifiant interne de localisation, numéro du répertoire des logements locatifs des bailleurs sociaux, numéro invariant, code postal, code du département, libellé de la commune, voie, numéro d'immeuble et indice de répétition, bâtiment, escalier, numéro de boîte aux lettres, porte, étage, nature du local, type de logement, surface, code de changement, code de gestion de la vacance du local, code du service des impôts des particuliers gestionnaire ;<br/>4° Indicateur de fichier correctif.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

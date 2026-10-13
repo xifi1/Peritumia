@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018113137</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/11/31/LEGIARTI000018113137.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-02-14</DATE_DEBUT>
+<DATE_FIN>2009-09-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000594810" date_publi="2003-03-15" date_signature="2003-03-04" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301181A" num="" num_parution_jo="0063">
+<TITRE_TXT c_titre_court="Arrêté du 4 mars 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000594810">Arrêté du 4 mars 2003 relatif à la Commission centrale des appareils à pression</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 mars 2003" debut="2003-03-15" fin="2009-09-05" id_txt="LEGITEXT000005634093">Arrêté du 4 mars 2003 relatif à la Commission centrale des appareils à pression.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-03-15" etat="MODIFIE" fin="2008-02-14" id="LEGIARTI000006217781" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-02-14" etat="ABROGE" fin="2009-09-05" id="LEGIARTI000018113137" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001248496" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La Commission centrale des appareils à pression instituée par l'article 26 du décret du 13 décembre 1999 susvisé est consultée dans tous les cas où son intervention est prévue par les règlements en vigueur.</p>
+<p> Elle peut également être saisie de toute question touchant à l'application des lois et règlements concernant les équipements sous pression, notamment l'élaboration des textes réglementaires, par les ministres chargés de la sûreté nucléaire, par le directeur de l'action régionale, de la qualité et de la sécurité industrielle, ou par le président de l'Autorité de sûreté nucléaire, chacun pour ce qui le concerne.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000580255" datesignatexte="1999-12-13" id="LEGIARTI000006631966" naturetexte="DECRET" nortexte="ECOI9900400D" num="26" numtexte="99-1046" sens="source" typelien="CITATION">Décret n°99-1046 du 13 décembre 1999 - art. 26</LIEN>
+<LIEN cidtexte="JORFTEXT000018111084" datesignatexte="2008-02-04" id="LEGIARTI000018112076" naturetexte="ARRETE" nortexte="DEVQ0800402A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 4 février 2008 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000021017359" datesignatexte="2009-07-31" id="LEGIARTI000021019341" naturetexte="ARRETE" nortexte="DEVP0918229A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 juillet 2009 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

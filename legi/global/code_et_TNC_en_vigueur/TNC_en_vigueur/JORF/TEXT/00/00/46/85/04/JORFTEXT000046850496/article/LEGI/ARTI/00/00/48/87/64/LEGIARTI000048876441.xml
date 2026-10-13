@@ -1,0 +1,1533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048876441</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/87/64/LEGIARTI000048876441.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046850496" date_publi="2023-01-01" date_signature="2022-12-22" ministere="Ministère de l'économie, des finances et de la souveraineté industrielle et numérique" nature="ARRETE" nor="ECOM2235715A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046850496">Arrêté du 22 décembre 2022 relatif aux données essentielles des marchés publics</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 2022" debut="2024-01-01" fin="2999-01-01" id_txt="LEGITEXT000046888826">Arrêté du 22 décembre 2022 relatif aux données essentielles des marchés publics</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-01-01" fin="2999-01-01" id="LEGISCTA000046888833">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2024-01-01" etat="MODIFIE_MORT_NE" fin="2024-01-01" id="LEGIARTI000046888849" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048876441" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046850531" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 3 de l’arrêté du 22 décembre 2023 (NOR : ECOM2332906A), ces dispositions entrent en vigueur le 1er janvier 2024 sur l'ensemble du territoire de la République.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE<br/>
+<br/>RÉFÉRENTIEL DES DONNÉES RELATIF AUX MARCHÉS PUBLICS</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Nom du champ</th>
+<th>
+<br/>
+			Obligatoire/<br/>
+<br/>
+			Conditionnel</th>
+<th>
+<br/>
+			Format</th>
+<th>
+<br/>
+			Norme et nomenclature<br/>
+<br/>
+			de référence</th>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Identifiant unique de marché public</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Numéro d'identification unique du marché public<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			id</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Identifiant du marché public<br/>
+<br/>
+			Composition : numéro interne (1 caractère minimum à 16 caractères maximum) propre au système d'information de l'acheteur<br/>
+<br/>
+			Exemples :<br/>
+<br/>
+			-v1234 _ AB-mp<br/>
+<br/>
+			-MP00457363712701<br/>
+<br/>
+			-2022-0425</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Caractéristiques de l'acheteur</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Acheteur ou mandataire<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			acheteur</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Objet (propriétés ci-après)<br/>
+<br/>
+			Si le marché public est passé par un groupement d'acheteurs, c'est le mandataire du groupement qui est décrit dans les données.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Numéro d'inscription SIRET de l'acheteur<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			acheteur &gt; id</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Identifiant du Système d'Identification du Répertoire des Etablissements (SIRET)<br/>
+<br/>
+			Type INSEE : ChaineNumeriqueType<br/>
+<br/>
+			Taille : 14</td>
+<td align="left">
+<br/>
+ http://xml.insee.fr/schema/siret.html#SIRET_stype
+</td>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Caractéristiques du marché public</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Nature du marché public<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			nature</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Nature du marché public<br/>
+<br/>
+			Champ limité à une des valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-Marché<br/>
+<br/>
+			-Marché de partenariat<br/>
+<br/>
+			-Marché de défense ou de sécurité</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Objet du marché public ou du lot<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			objet</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Limité à 1 000 caractères.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Technique d'achat<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			technique</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une ou plusieurs des valeurs suivantes (plusieurs choix possibles) :<br/>
+<br/>
+			-Accord-cadre<br/>
+<br/>
+			-Concours<br/>
+<br/>
+			-Système de qualification<br/>
+<br/>
+			-Système d'acquisition dynamique<br/>
+<br/>
+			-Catalogue électronique<br/>
+<br/>
+			-Enchère électronique<br/>
+<br/>
+			-Sans objet</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Modalité d'exécution du marché public<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modaliteExecution</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une ou plusieurs des valeurs suivantes (plusieurs choix possibles) :<br/>
+<br/>
+			-Tranches<br/>
+<br/>
+			-Bons de commande<br/>
+<br/>
+			-Marchés subséquents<br/>
+<br/>
+			-Sans objet</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Numéro d'identification unique de l'accord-cadre auquel est rattaché le marché subséquent<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			idAccordCadre</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Identifiant de l'accord-cadre<br/>
+<br/>
+			L'identifiant saisi est celui de l'accord-cadre sur lequel est fondé le marché subséquent, objet de la déclaration.<br/>
+<br/>
+			Ce champ a le même format que l'identifiant de marché public (id).<br/>
+<br/>
+			Si ce marché public n'est pas lié à un accord-cadre, laisser ce champ vide.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Code CPV principal<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			codeCPV</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Le code CPV principal (10 caractères)<br/>
+<br/>
+			Exemple : 03452000-3 (Arbres)</td>
+<td align="left">
+<br/>
+			Système de classification CPV 2008 ( https://simap.ted.europa.eu/fr/web/simap/cpv)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Procédure de passation du marché public<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			procedure</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une des valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-Procédure adaptée<br/>
+<br/>
+			-Appel d'offres ouvert<br/>
+<br/>
+			-Appel d'offres restreint<br/>
+<br/>
+			-Procédure avec négociation<br/>
+<br/>
+			-Marché passé sans publicité ni mise en concurrence préalable<br/>
+<br/>
+			-Dialogue compétitif</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Lieu principal d'exécution<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			lieuExecution</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Objet (propriétés ci-après)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identifiant du lieu principal d'exécution<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			lieuExecution &gt; code</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Code du lieu d'exécution (code postal, commune, canton, arrondissement, département, région, pays<br/>
+<br/>
+			Exemples :<br/>
+<br/>
+			-2B002<br/>
+<br/>
+			-35136<br/>
+<br/>
+			-75018<br/>
+<br/>
+			-13<br/>
+<br/>
+			-91<br/>
+<br/>
+			-99132</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type de code du lieu principal d'exécution<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			lieuExecution &gt; typeCode</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Le type de code utilisé pour désigner le lieu principal d'exécution. Hormis le " Code postal ", les codes sont des codes géographiques gérés par l'INSEE (http :// www. insee. fr/ fr/ methodes/ nomenclatures/ cog/ default. asp)<br/>
+<br/>
+			Valeurs possibles (un seul choix possible) :<br/>
+<br/>
+			-Code postal<br/>
+<br/>
+			-Code commune<br/>
+<br/>
+			-Code arrondissement<br/>
+<br/>
+			-Code canton<br/>
+<br/>
+			-Code département<br/>
+<br/>
+			-Code région<br/>
+<br/>
+			-Code pays</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Durée totale du marché public en nombre de mois<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			dureeMois</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Unité : en mois<br/>
+<br/>
+			Nombre entier<br/>
+<br/>
+			Valeur minimum : 1<br/>
+<br/>
+			Si la durée n'est pas un nombre exact de mois, arrondir au nombre entier supérieur.<br/>
+<br/>
+			Exemples :<br/>
+<br/>
+			-9 pour 9 mois<br/>
+<br/>
+			-1 pour 2 semaines<br/>
+<br/>
+			-2 pour 1 mois et 3 semaines<br/>
+<br/>
+			Si, une fois les données du marché publiées, une modification de la durée du marché intervient, elle doit être retranscrite dans le bloc modifications et la propriété dureeMois initiale ne doit pas être modifiée.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de notification<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			dateNotification</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Date de la réception de la notification par le titulaire<br/>
+<br/>
+			Date de notification du marché au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-14</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu<br/>
+<br/>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Considération sociale<br/>
+<br/>
+			Nom du champ<br/>
+<br/>
+			considerationsSociales</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une ou plusieurs valeurs suivantes (plusieurs choix possibles) :<br/>
+<br/>
+			-Clause sociale<br/>
+<br/>
+			-Critère social<br/>
+<br/>
+			-Marché réservé<br/>
+<br/>
+			Ou :<br/>
+<br/>
+			-Pas de considération sociale</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Considération environnementale<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			considerationsEnvironnementales</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ Liste, limité à une ou plusieurs valeurs suivantes (plusieurs choix possibles) :<br/>
+<br/>
+			-Clause environnementale<br/>
+<br/>
+			-Critère environnemental<br/>
+<br/>
+			Ou :<br/>
+<br/>
+			-Pas de considération environnementale</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Marché comportant des travaux, services ou fournitures innovants<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			marcheInnovant</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Booléen<br/>
+<br/>
+			Champ limité à une des deux valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-oui<br/>
+<br/>
+			-non</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Part des produits issus de l'Union européenne<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			origineUE</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Nombre décimal<br/>
+<br/>
+			Ne peut pas être inférieur à la valeur de origineFrance (ci-dessous), la France faisant partie de l'Union européenne.<br/>
+<br/>
+			Le séparateur décimal est le point.<br/>
+<br/>
+			Exemples : 1 pour 100 %, 0.6 pour 60 %, 0.45 pour 45 %, 0 pour 0 %</td>
+<td align="left">
+<br/>
+			Nombre JSON<br/>
+<br/>
+			Nombre XML</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Part de produits fabriqués en France<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			origineFrance</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Nombre décimal<br/>
+<br/>
+			Le séparateur décimal est le point.<br/>
+<br/>
+			Exemples : 1 pour 100 %, 0.6 pour 60 %, 0.45 pour 45 %, 0 pour 0 %</td>
+<td align="left">
+<br/>
+			Nombre JSON ( https://json-schema.org/understanding-json-schema/reference/numeric#number)<br/>
+<br/>
+			Nombre XML ( https://www.w3.org/TR/xmlschema-2/#decimal)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			CCAG de référence<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			ccag</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une des valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-Travaux<br/>
+<br/>
+			-Maitrise d'œuvre<br/>
+<br/>
+			-Fournitures courantes et services<br/>
+<br/>
+			-Marchés industriels<br/>
+<br/>
+			-Prestations intellectuelles<br/>
+<br/>
+			-Techniques de l'information et de la communication<br/>
+<br/>
+			-Pas de CCAG</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Caractéristiques financières</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Nombre d'offres reçues<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			offresRecues</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Toutes les offres reçues (comprenant les offres irrégulières, inacceptables, inappropriées et anormalement basses)<br/>
+<br/>
+			Nombre entier<br/>
+<br/>
+			Valeur minimale : 1</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant HT forfaitaire en euros ou estimé maximum en euros<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			montant</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Nombre décimal<br/>
+<br/>
+			Montant initial du marché hors taxes en €<br/>
+<br/>
+			Si, une fois les données du marché publiées, une modification du montant intervient, elle doit être retranscrite dans le bloc modifications et la propriété montant initiale ne doit pas être modifiée.<br/>
+<br/>
+			Le séparateur décimal est le point.<br/>
+<br/>
+			Exemple : 14982.29</td>
+<td align="left">
+<br/>
+			Nombre JSON<br/>
+<br/>
+			Nombre XML</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forme du prix<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			formePrix</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une des valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-Unitaire<br/>
+<br/>
+			-Forfaitaire<br/>
+<br/>
+			-Mixte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type de prix<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			typePrix</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une ou plusieurs des valeurs suivantes (plusieurs choix possibles) :<br/>
+<br/>
+			-Définitif ferme<br/>
+<br/>
+			-Définitif actualisable<br/>
+<br/>
+			-Définitif révisable<br/>
+<br/>
+			-Provisoire</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Attribution d'une avance<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			attributionAvance</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Booléen<br/>
+<br/>
+			Champ limité à une des deux valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-oui<br/>
+<br/>
+			-non<br/>
+<br/>
+			Possibilité de répondre non pour les entités adjudicatrices</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Taux de l'avance attribuée<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			tauxAvance</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Nombre décimal<br/>
+<br/>
+			Taux de l'avance attribuée au titulaire principal du marché.<br/>
+<br/>
+			Si attributionAvance est oui, ce nombre doit être supérieur à 0.<br/>
+<br/>
+			Le séparateur décimal est le point.<br/>
+<br/>
+			Exemple : 1 pour 100 %, 0.6 pour 60 %, 0.45 pour 45 %, 0 pour 0 %</td>
+<td align="left">
+<br/>
+			Nombre JSON<br/>
+<br/>
+			Nombre XML</td>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Caractéristiques d'identification des opérateurs économiques</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Titulaires<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			titulaires</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Liste d'objets<br/>
+<br/>
+			(voir les propriétés ci-après)<br/>
+<br/>
+			Si le marché public n'a qu'un seul titulaire, c'est malgré tout une liste à une entrée.<br/>
+<br/>
+			Si une fois les données initiales du marché publiées des modifications des données des titulaires interviennent, elles doivent être retranscrites dans le bloc modifications et non modifiées dans l'objet Titulaires.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identifiant du titulaire<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			titulaires &gt; id</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Types d'identifiants possibles (favoriser le SIRET) :<br/>
+<br/>
+			-SIRET (identifiant français, 14 chiffres)<br/>
+<br/>
+			-TVA (numéro de TVA intracommunautaire, pour les entreprises de pays membres de l'Union Européenne)<br/>
+<br/>
+			-TAHITI (identifiants pour Tahiti et la Polynésie française, 9 chiffres)<br/>
+<br/>
+			-RIDET (identifiants pour la Nouvelle-Calédonie, 10 chiffres)<br/>
+<br/>
+			-FRWF (identifiants pour Wallis-et-Futuna, " FRWF " + 14 premières lettres de la raison sociale). Ex : FRWFDURANDCHAUFFAG<br/>
+<br/>
+			-IREP (personnes physiques françaises, 5 chiffres + LIEU DE NAISSANCE + NOM + PRENOM). Ex : 18102VANNESDURANDMATHIEU<br/>
+<br/>
+			-HORS-UE (identifiants pour les entreprises de pays non membres de l'Union Européenne. Code pays ISO 3166 + 16 premiers caractères de la dénomination sociale). Ex : BRDASILVAMOTORES</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type d'identifiant<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			titulaires &gt; typeIdentifiant</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une des valeurs suivantes (un seul choix) :<br/>
+<br/>
+			-SIRET<br/>
+<br/>
+			-TVA<br/>
+<br/>
+			-TAHITI<br/>
+<br/>
+			-RIDET<br/>
+<br/>
+			-FRWF<br/>
+<br/>
+			-IREP<br/>
+<br/>
+			-HORS-UE</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type de groupement d'opérateurs économiques<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			typeGroupementOperateurs</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Champ limité à une des valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-Conjoint<br/>
+<br/>
+			-Solidaire<br/>
+<br/>
+			-Pas de groupement</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sous-traitance déclarée pendant la phase de passation<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			sousTraitanceDeclaree</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			Booléen<br/>
+<br/>
+			Champ limité à une des deux valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-oui<br/>
+<br/>
+			-non</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de publication des données essentielles du marché public<br/>
+<br/>
+			Nom du champ : datePublicationDonnees</td>
+<td align="left">
+<br/>
+			Obligatoire</td>
+<td align="left">
+<br/>
+			La date à laquelle les données du marché ont été publiées.<br/>
+<br/>
+			Date au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-14</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu<br/>
+<br/>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</td>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Actes de sous-traitance ‍</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Actes de sous-traitance<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			actesSousTraitance</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Liste d'objets (voir propriétés ci-après)<br/>
+<br/>
+			Si le marché public n'a qu'un seul acte de sous-traitance, c'est malgré tout une liste à une entrée.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Numéro d'identification de l'acte spécial de sous-traitance<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			actesSousTraitance &gt; id</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Nombre entier<br/>
+<br/>
+			Doit être unique dans la liste d'objets.<br/>
+<br/>
+			Valeur minimale : 1<br/>
+<br/>
+			Les numéros d'identification doivent être attribués en ordre croissant, en suivant l'ordre des notifications.<br/>
+<br/>
+			En l'absence de sous-traitance, ce champ est laissé vide.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identification du sous-traitant<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			actesSousTraitance &gt; sousTraitant</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Objet</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identifiant du sous-traitant<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			actesSousTraitance &gt; sousTraitant &gt; id</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Mêmes types d'identifiants autorisés que pour titulaires &gt; id.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type d'identifiant<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			actesSousTraitance &gt; sousTraitant &gt; typeIdentifiant</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Champ limité à une seule valeur : mêmes valeurs possibles que pour titulaires &gt; typeIdentifiant.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Durée du contrat de sous-traitance en nombre de mois<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			actesSousTraitance &gt; dureeMois</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Unité : en mois<br/>
+<br/>
+			Nombre entier<br/>
+<br/>
+			Valeur minimum : 1<br/>
+<br/>
+			Ce champ a le même format que la durée de marché public (dureeMois).</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de notification de l'acte spécial de sous-traitance<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			actesSousTraitance &gt; dateNotification</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Date de la réception de la notification de l'acte spécial de sous-traitance par le titulaire.<br/>
+<br/>
+			Date de notification de l'acte spécial de sous-traitance au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-24</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu
+			<p>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant en euros HT attribué au sous-traitant<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			actesSousTraitance &gt; montant</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Unité : en euros<br/>
+<br/>
+			Nombre décimal<br/>
+<br/>
+			Montant attribué au sous-traitant hors taxes en € (ou montant estimé maximum attribué en €)<br/>
+<br/>
+			Le séparateur décimal est le point.<br/>
+<br/>
+			Exemple : 14982.29</td>
+<td align="left">
+<br/>
+			Nombre JSON<br/>
+<br/>
+			Nombre XML</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Modalités de variation du prix du contrat de sous-traitance<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			actesSousTraitance &gt; variationPrix</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Champ limité à une des valeurs suivantes (un seul choix possible) :<br/>
+<br/>
+			-Ferme<br/>
+<br/>
+			-Actualisable<br/>
+<br/>
+			-Révisable</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de publication des données essentielles de l'acte spécial de sous-traitance<br/>
+<br/>
+			Nom du champ : actesSousTraitance &gt; datePublicationDonnees</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			La date à laquelle les données de l'acte spécial de sous-traitance ont été publiées.<br/>
+<br/>
+			Date au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-14</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu
+			<p>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</p>
+</td>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Modifications du marché public</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Modifications du marché public<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			modifications</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Liste d'objets (voir propriétés ci-après)<br/>
+<br/>
+			Si le marché public n'a qu'une seule modification, c'est malgré tout une liste à une entrée.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Numéro d'identification de la modification<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modifications &gt; id</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Nombre entier<br/>
+<br/>
+			Doit être unique dans la liste d'objets.<br/>
+<br/>
+			Valeur minimale : 1<br/>
+<br/>
+			Les numéros d'identification doivent être attribués en ordre croissant, en suivant l'ordre des notifications.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Durée modifiée du marché public en nombre de mois<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modifications &gt; dureeMois</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Unité : en mois<br/>
+<br/>
+			Nombre entier<br/>
+<br/>
+			Valeur minimum : 1<br/>
+<br/>
+			Ce champ a le même format que la durée de marché public (dureeMois).</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant en euros HT modifié du marché public<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modifications &gt; montant</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Nombre décimal<br/>
+<br/>
+			Montant hors taxes en €<br/>
+<br/>
+			(ou montant estimé maximum en € dans le cas d'un accord cadre)<br/>
+<br/>
+			Le séparateur décimal est le point.<br/>
+<br/>
+			Exemple : 14982.29</td>
+<td align="left">
+<br/>
+			Nombre JSON<br/>
+<br/>
+			Nombre XML</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Titulaires modifiés<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			modifications &gt; titulaires</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Liste d'objets<br/>
+<br/>
+			(voir les propriétés ci-après)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identifiant du titulaire modifié<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modifications &gt; titulaires &gt; id</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Mêmes types d'identifiants autorisés que pour titulaires &gt; id.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type d'identifiant du titulaire modifié<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modifications &gt; titulaires &gt; typeIdentifiant</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Texte<br/>
+<br/>
+			Champ limité à une seule valeur : mêmes valeurs possibles que pour titulaires &gt; typeIdentifiant.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de la notification de la modification apportée au marché public<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modifications &gt; dateNotificationModification</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Date de la réception de la notification de la modification par le titulaire au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-14</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu
+			<p>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de publication des données essentielles de la modification apportée au marché public<br/>
+<br/>
+			Nom du champ : modifications &gt; datePublicationDonneesModification</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			La date à laquelle les données de la modification ont été publiées.<br/>
+<br/>
+			Date au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-14</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu
+			<p>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</p>
+</td>
+</tr>
+<tr>
+<td align="left" colspan="4">
+<br/>
+			Modifications de sous-traitance pendant l'exécution</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Modification de sous-traitance pendant l'exécution<br/>
+<br/>
+			Nom du bloc :<br/>
+<br/>
+			modificationsActesSousTraitance</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Liste d'objets (voir propriétés ci-après)<br/>
+<br/>
+			Si le marché public n'a qu'une seule modification de sous-traitance, c'est malgré tout une liste à une entrée.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Numéro d'identification de l'acte spécial de sous-traitance modifié<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modificationsActesSousTraitance &gt; id</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Nombre entier<br/>
+<br/>
+			Doit correspondre au numéro d'identifiant dans actesSousTraitance &gt; id</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Durée modifiée du contrat de sous-traitance en nombre de mois<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modificationsActesSousTraitance &gt; dureeMois</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Unité : en mois<br/>
+<br/>
+			Nombre entier<br/>
+<br/>
+			Valeur minimum : 1<br/>
+<br/>
+			Si la durée n'est pas un nombre exact de mois, arrondir au nombre supérieur.<br/>
+<br/>
+			Exemples :<br/>
+<br/>
+			-9 pour 9 mois<br/>
+<br/>
+			-1 pour 2 semaines<br/>
+<br/>
+			-2 pour 1 mois et 3 semaines</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de notification de la modification de l'acte spécial de sous-traitance<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modificationsActesSousTraitance &gt; dateNotificationModificationSousTraitance</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Date de la réception de la notification de la modification de l'acte spécial de sous-traitance au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-14</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu<br/>
+<br/>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant en euros HT modifié de l'acte spécial de sous-traitance<br/>
+<br/>
+			Nom du champ :<br/>
+<br/>
+			modificationsActesSousTraitance &gt; montant</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			Unité : en euros<br/>
+<br/>
+			Nombre décimal<br/>
+<br/>
+			Montant attribué au sous-traitant hors taxes en € (ou montant estimé maximum en € attribué modifié)<br/>
+<br/>
+			Le séparateur décimal est le point.<br/>
+<br/>
+			Exemple : 14982.29</td>
+<td align="left">
+<br/>
+			Nombre JSON<br/>
+<br/>
+			Nombre XML</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de publication des données essentielles de la modification de l'acte spécial de sous-traitance<br/>
+<br/>
+			Nom du champ : modificationsActesSousTraitance &gt; datePublicationDonnees</td>
+<td align="left">
+<br/>
+			Conditionnel</td>
+<td align="left">
+<br/>
+			La date à laquelle les données de la modification d'acte de sous-traitance ont été publiées.<br/>
+<br/>
+			Date au format AAAA-MM-JJ<br/>
+<br/>
+			Type INSEE : DateType<br/>
+<br/>
+			Expression régulière de validation ('d { 4 }-'d { 2 }-'d { 2 })<br/>
+<br/>
+			Exemple : 2022-02-14</td>
+<td align="left">
+<br/>
+			ISO 8601,<br/>
+<br/>
+			format étendu
+			<p>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048678644" datesignatexte="2023-12-22" id="LEGIARTI000048874071" naturetexte="ARRETE" nortexte="ECOM2332906A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 décembre 2023 - art.</LIEN>
+</LIENS>
+</ARTICLE>

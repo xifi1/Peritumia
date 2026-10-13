@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035639576</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/63/95/LEGIARTI000035639576.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-11-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000035607150" date_publi="2017-09-23" date_signature="2017-09-08" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER1724924A" num="" num_parution_jo="0223">
+<TITRE_TXT c_titre_court="Arrêté du 8 septembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000035607150">Arrêté du 8 septembre 2017 portant diverses mesures réglementaires de transposition de la directive 2015/652 du Conseil du 20 avril 2015 établissant des méthodes de calcul et des exigences de déclaration au titre de la directive 98/70/CE du Parlement européen et du Conseil concernant la qualité de l'essence et des carburants diesel</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 septembre 2017" debut="2017-11-01" fin="2999-01-01" id_txt="LEGITEXT000035639549">Arrêté du 8 septembre 2017 portant diverses mesures réglementaires de transposition de la directive 2015/652 du Conseil du 20 avril 2015 établissant des méthodes de calcul et des exigences de déclaration au titre de la directive 98/70/CE du Parlement européen et du Conseil concernant la qualité de l'essence et des carburants diesel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-11-01" fin="2999-01-01" id="LEGISCTA000035639563">Annexe I</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-11-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035639576" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000035607179" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>MÉTHODE DE CALCUL ET DE DÉCLARATION DE L'INTENSITÉ D'ÉMISSION DE GAZ À EFFET DE SERRE SUR L'ENSEMBLE DU CYCLE DE VIE DES CARBURANTS ET DE L'ÉLECTRICITÉ, À L'INTENTION DES FOURNISSEURS D'ÉLECTRICITÉ ET DES PERSONNES PHYSIQUE OU MORALE QUI METTENT À LA CONSOMMATION DES CARBURANTS</p>
+<p>Partie 1 - Calcul de l'intensité d'émission de gaz à effet de serre des carburants et de l'électricité<br/>
+L'intensité d'émission de gaz à effet de serre des carburants et de l'énergie s'exprime en gramme équivalent dioxyde de carbone par mégajoule de carburant (gCO2eq/MJ).<br/>
+Les gaz à effet de serre pris en compte aux fins du calcul de l'intensité d'émission de gaz à effet de serre du carburant sont le dioxyde de carbone (CO2), le protoxyde d'azote (N2O) et le méthane (CH4). Aux fins du calcul de l'équivalence en CO2, les émissions de ces gaz sont associées aux valeurs d'émissions suivantes, en équivalents CO2 :</p>
+<p>- CO2 : 1 ;<br/>
+- CH4 : 25 ;<br/>
+- N2O : 298</p>
+<p>Les émissions résultant de la fabrication des machines et des équipements utilisés pour l'extraction, la production, le raffinage et la consommation de carburants fossiles ne doivent pas être prises en compte dans le calcul des émissions de gaz à effet de serre.<br/>
+L'intensité d'émission de gaz à effet de serre sur l'ensemble du cycle de vie des émissions de gaz à effet de serre de tous les carburants et énergies fournis par un fournisseur se calcule selon la formule ci-dessous :</p>
+<p>Intensité d'émission de gaz à effet de serre d'un fournisseur (#) =∑<sub>x</sub>(GHGi<sub>x</sub> x AF x MJ<sub>x</sub>) /∑<sub>x</sub> MJ<sub>x</sub>
+</p>
+<p>dans laquelle :</p>
+<p>- # est l'identification du fournisseur d'électricité ou de la personne physique ou morale qui met à la consommation du carburant ;<br/>
+- x correspond aux types de carburants et d'énergie entrant dans le champ d'application de l'article L. 641-7 du code de l'énergie, tels qu'ils figurent à l'annexe I, tableau 1, point 17 c), du règlement (CE) n° 684/2009 de la Commission susvisé ;<br/>
+- MJ<sub>x</sub> est l'énergie totale fournie et convertie à partir des volumes communiqués du carburant x, exprimée en mégajoules. Ce calcul s'effectue comme suit :<br/>
+- La quantité de chaque carburant, par type de carburant :</p>
+<p>Elle se calcule sur la base des données déclarées conformément à l'annexe I, tableau 1, points 17 d), f) et o), du règlement (CE) n° 684/2009 de la Commission susvisé. Les quantités de biocarburants et carburants d'origine non biologique sont converties à leur contenu énergétique (pouvoir calorifique inférieur) conformément à l'annexe I de l'arrêté du 2 mai 2012 susvisé ;</p>
+<p>- Cotraitement simultané de carburants fossiles et de biocarburants :</p>
+<p>Le traitement inclut toute modification apportée au cours du cycle de vie du carburant ou de l'énergie fournis, entraînant un changement de la structure moléculaire du produit. L'ajout d'un dénaturant ne constitue pas un traitement. La quantité de biocarburants cotraités avec des carburants d'origine non biologique reflète l'état des biocarburants à l'issue du procédé de production. La quantité du biocarburant cotraité est déterminée par le bilan énergétique et l'efficacité du procédé de cotraitement.<br/>
+Lorsque plusieurs biocarburants sont mélangés avec des carburants fossiles, la quantité et le type de chaque biocarburant sont pris en compte dans le calcul et communiqués par les personnes physique ou morale qui mettent à la consommation des carburants.<br/>
+La quantité des biocarburants fournis qui ne satisfont pas aux critères de durabilité définis par l'article L. 661-3 du code de l'énergie est comptabilisée comme s'il s'agissait de carburant fossile.<br/>
+Le mélange essence-éthanol E85 fera l'objet d'un calcul en tant que carburant distinct aux fins de l'article 6 du règlement (CE) n° 443/2009 du Parlement européen et du Conseil susvisé ;</p>
+<p>- quantité d'électricité consommée :</p>
+<p>Il s'agit de la quantité d'électricité consommée par les véhicules routiers ou les motocycles qu'un fournisseur communique au ministère en charge de l'énergie conformément à la formule suivante :<br/>
+Electricité consommée = distance parcourue (km) × efficacité de la consommation d'électricité (MJ/km) ;</p>
+<p>- GHGi<sub>x</sub> est l'intensité d'émission de gaz à effet de serre du carburant ou de l'énergie x, exprimée en gCO2eq/MJ. Ce calcul s'effectue comme suit :<br/>
+- L'intensité d'émission de gaz à effet de serre de carburants d'origine non biologique est définie dans la troisième colonne du tableau à la partie 2, point 4, de la présente annexe ;<br/>
+- L'électricité est calculée conformément à la partie 2, point 5 ;<br/>
+- L'intensité d'émission de gaz à effet de serre des biocarburants répondant aux critères de durabilité définis par l'article L. 661-3 du code de l'énergie se calcule conformément à l'arrêté du 23 novembre 2011 modifié susvisé. Lorsque les données relatives aux émissions de gaz à effet de serre des biocarburants sur l'ensemble du cycle de vie ont été obtenues dans le cadre de règles définies par des systèmes volontaires reconnus par la Commission européenne à cette fin ou par des accords conclus avec des pays tiers par la Commission européenne et reconnus par elle à cette fin, ces données sont également utilisées pour établir l'intensité d'émission de gaz à effet de serre des biocarburants. L'intensité d'émission de gaz à effet de serre des biocarburants ne répondant pas aux critères de durabilité définis par l'article L. 661-3 du code de l'énergie est égale à l'intensité d'émission de gaz à effet de serre des carburants fossiles correspondants issus de pétrole brut ou de gaz conventionnels ;<br/>
+- L'intensité d'émission de gaz à effet de serre des biocarburants cotraités avec des carburants fossiles reflète l'état des biocarburants à l'issue du traitement ;<br/>
+- AF est le facteur d'ajustement pour l'efficacité du groupe motopropulseur :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Technologie de conversion prédominante</th>
+<th>Facteur d'efficacité</th>
+</tr>
+<tr>
+<td align="left">Moteur à combustion interne</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Groupe motopropulseur électrique à accumulateur</td>
+<td align="center">0,4</td>
+</tr>
+<tr>
+<td align="left">Groupe motopropulseur électrique à pile à combustible alimentée par hydrogène</td>
+<td align="center">0,4</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Partie 2 - Informations communiquées par les fournisseurs d'électricité ou les personnes physique ou morale qui mettent à la consommation des carburants<br/>
+1. Origine<br/>
+L'origine est la dénomination commerciale de la matière de base, mais uniquement lorsque les personnes physique ou morale qui mettent à la consommation des carburants détiennent l'information nécessaire :</p>
+<p>- du fait qu'ils sont une personne ou entreprise qui effectue une importation de pétrole brut en provenance des pays tiers ou qui reçoit une livraison de pétrole brut en provenance d'un autre État membre, conformément à l'article 1er du règlement (CE) n° 2964/95 du Conseil susvisé ; ou<br/>
+- en vertu de modalités d'échange d'informations convenues avec d'autres personnes physique ou morale qui mettent à la consommation des carburants.</p>
+<p>Dans tous les autres cas, l'origine indique si le carburant est originaire de l'Union ou de pays tiers.<br/>
+Les informations que les personnes physique ou morale qui mettent à la consommation des carburants recueillent et communiquent au ministère en charge de l'énergie concernant l'origine des carburants sont confidentielles.<br/>
+Pour les biocarburants, l'origine signifie la filière de production des biocarburants figurant en annexe de l'arrêté du 21 mars 2014 modifié susvisé.<br/>
+Lorsque plusieurs matières de base sont utilisées, les personnes physique ou morale qui mettent à la consommation des carburants communiquent la quantité en tonnes du produit fini pour chaque matière de base produite dans l'installation de traitement correspondante au cours de l'année de déclaration.<br/>
+2. Lieu d'achat<br/>
+Le lieu d'achat est le pays et le nom de l'installation de traitement où le carburant ou l'énergie a subi sa dernière transformation substantielle, utilisés pour conférer son origine au carburant ou à l'énergie conformément au règlement (CEE) n° 2454/93 de la Commission susvisé, mais uniquement lorsque les personnes physique ou morale qui mettent à la consommation des carburants détiennent l'information nécessaire.<br/>
+Dans tous les autres cas, le lieu d'achat indique si le carburant a subi sa dernière transformation substantielle dans l'Union ou dans un pays tiers.<br/>
+3. Petites et moyennes entreprises (PME)<br/>
+Par dérogation, dans le cas des personnes physique ou morale qui mettent à la consommation des carburants qui sont des PME, l'origine et le lieu d'achat sont soit l'Union soit un pays tiers, selon le cas, que ces personnes physique ou morale qui mettent à la consommation des carburants importent du pétrole brut ou qu'ils fournissent des huiles de pétrole et des huiles de matières bitumineuses.<br/>
+4. Valeurs moyennes par défaut d'intensité d'émission de gaz à effet de serre sur l'ensemble du cycle de vie en ce qui concerne les carburants et l'électricité</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Source de matières premières et procédé</th>
+<th>Type de carburant mis sur le marché</th>
+<th>Intensité d'émission de gaz à effet de serre pondérée sur l'ensemble du cycle de vie (gCO2eq/MJ)</th>
+</tr>
+<tr>
+<td align="center">Pétrole brut conventionnel</td>
+<td align="center" rowspan="5">Essence</td>
+<td align="center" rowspan="5">93,3</td>
+</tr>
+<tr>
+<td align="center">Gaz naturel liquéfié</td>
+</tr>
+<tr>
+<td align="center">Charbon liquéfié</td>
+</tr>
+<tr>
+<td align="center">Bitume naturel</td>
+</tr>
+<tr>
+<td align="center">Schistes bitumineux</td>
+</tr>
+<tr>
+<td align="center">Pétrole brut conventionnel</td>
+<td align="center" rowspan="5">Gazole</td>
+<td align="center" rowspan="5">95,1</td>
+</tr>
+<tr>
+<td align="center">Gaz naturel liquéfié</td>
+</tr>
+<tr>
+<td align="center">Charbon liquéfié</td>
+</tr>
+<tr>
+<td align="center">Bitume naturel</td>
+</tr>
+<tr>
+<td align="center">Schistes bitumineux</td>
+</tr>
+<tr>
+<td align="center">Toute source fossile</td>
+<td align="center">Gaz de pétrole liquéfié pour moteur à allumage commandé</td>
+<td align="center">73,6</td>
+</tr>
+<tr>
+<td align="center">Gaz naturel, mélange UE</td>
+<td align="center">Gaz naturel comprimé pour moteur à allumage commandé</td>
+<td align="center">69,3</td>
+</tr>
+<tr>
+<td align="center">Gaz naturel, mélange UE</td>
+<td align="center">Gaz naturel liquéfié pour moteur à allumage commandé</td>
+<td align="center">74,5</td>
+</tr>
+<tr>
+<td align="center">Réaction de Sabatier utilisant l'hydrogène produit par hydrolyse à l'aide d'énergies renouvelables non biologiques</td>
+<td align="center">Méthane de synthèse comprimé pour moteur à allumage commandé</td>
+<td align="center">3,3</td>
+</tr>
+<tr>
+<td align="center">Gaz naturel par vaporeformage</td>
+<td align="center">Hydrogène comprimé dans une pile à combustible</td>
+<td align="center">104,3</td>
+</tr>
+<tr>
+<td align="center">Électrolyse utilisant exclusivement des énergies renouvelables non biologiques</td>
+<td align="center">Hydrogène comprimé dans une pile à combustible</td>
+<td align="center">9,1</td>
+</tr>
+<tr>
+<td align="center">Charbon</td>
+<td align="center">Hydrogène comprimé dans une pile à combustible</td>
+<td align="center">234,4</td>
+</tr>
+<tr>
+<td align="center">Charbon avec captage et stockage du carbone des émissions du procédé</td>
+<td align="center">Hydrogène comprimé dans une pile à combustible</td>
+<td align="center">52,7</td>
+</tr>
+<tr>
+<td align="center">Déchets plastiques issus de matières de base fossiles</td>
+<td align="center">Essence ou gazole</td>
+<td align="center">86</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>5. Electricité<br/>
+Conformément à l'article D. 641-13 du code de l'énergie, l'apport de l'électricité produite à partir de sources renouvelables et consommée dans les véhicules électriques et les motocycles est calculé sur la base de la part moyenne nationale que représentait deux ans avant l'année considérée l'électricité produite à partir de sources renouvelables dans la production totale d'électricité.</p>
+<p>Les valeurs d'intensité d'émission de gaz à effet de serre (en gCO2eq/MJ) de l'électricité peuvent être déterminées à partir des données communiquées au titre des règlements suivants :<br/>
+- règlement (CE) n° 1099/2008 du Parlement européen et du Conseil susvisé ;<br/>
+- règlement (UE) n° 525/2013 du Parlement européen et du Conseil susvisé ; ou<br/>
+- règlement délégué (UE) n° 666/2014 de la Commission susvisé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749887" naturetexte="CODE" nortexte="" num="D641-13" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D641-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000024563743" naturetexte="CODE" nortexte="" num="L641-7" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L641-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000024563976" naturetexte="CODE" nortexte="" num="L661-3" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L661-3 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">article 1er du règlement (CE) n° 2964/95</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">article 6 du règlement (CE) n° 443/2009</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">règlement (CE) n° 1099/2008</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">règlement (CE) n° 684/2009</LIEN>
+</LIENS>
+</ARTICLE>

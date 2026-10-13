@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000041725829</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/41/72/58/LEGITEXT000041725829.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000041722917</CID>
+<NUM/>
+<NUM_PARUTION>0064</NUM_PARUTION>
+<NUM_SEQUENCE>16</NUM_SEQUENCE>
+<NOR>SSAZ2007749A</NOR>
+<DATE_PUBLI>2020-03-15</DATE_PUBLI>
+<DATE_TEXTE>2020-03-14</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2020-03-24</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0064 du 15 mars 2020</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000041722917" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2020-03-15" fin="2020-03-24" id="LEGITEXT000041725829" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000041725970" debut="2020-03-16" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041725970" niv="1" url="/LEGI/SCTA/00/00/41/72/59/LEGISCTA000041725970.xml">Chapitre préliminaire : Mesures générales de prévention
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041722924" debut="2020-03-15" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041725836" niv="1" url="/LEGI/SCTA/00/00/41/72/58/LEGISCTA000041725836.xml">Chapitre 1er : Mesures concernant les établissements recevant du public</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041722925" debut="2020-03-15" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041725837" niv="1" url="/LEGI/SCTA/00/00/41/72/58/LEGISCTA000041725837.xml">Chapitre 2 : Mesures concernant les rassemblements, réunions, activités et navires transportant des voyageurs</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041722926" debut="2020-03-15" etat="MODIFIE" fin="2020-03-18" id="LEGISCTA000041725838" niv="1" url="/LEGI/SCTA/00/00/41/72/58/LEGISCTA000041725838.xml">Chapitre 3 : Mesures concernant les établissements d'accueil des enfants et les établissements d'enseignement scolaire et supérieur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041722926" debut="2020-03-18" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041732676" niv="1" url="/LEGI/SCTA/00/00/41/73/26/LEGISCTA000041732676.xml">Chapitre 3 : Mesures concernant les établissements d'accueil des enfants et les établissements d'enseignement scolaire et supérieur, concours et examens</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041722927" debut="2020-03-15" etat="MODIFIE" fin="2020-03-21" id="LEGISCTA000041725839" niv="1" url="/LEGI/SCTA/00/00/41/72/58/LEGISCTA000041725839.xml">Chapitre 4 : Mesures concernant les pharmacies d'officine</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041722927" debut="2020-03-20" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041740680" niv="1" url="/LEGI/SCTA/00/00/41/74/06/LEGISCTA000041740680.xml">Chapitre 4 : Mesures concernant les pharmacies d'officine, les pharmacies à usage intérieur, les prestataires de service et les distributeurs de matériels</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041742073" debut="2020-03-22" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041742073" niv="1" url="/LEGI/SCTA/00/00/41/74/20/LEGISCTA000041742073.xml">Chapitre 4 A : Mesures concernant les établissements de santé&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041732407" debut="2020-03-18" etat="MODIFIE" fin="2020-03-21" id="LEGISCTA000041732407" niv="1" url="/LEGI/SCTA/00/00/41/73/24/LEGISCTA000041732407.xml">Chapitre 4 bis : Transports sanitaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041732407" debut="2020-03-20" etat="MODIFIE" fin="2020-03-21" id="LEGISCTA000041740672" niv="1" url="/LEGI/SCTA/00/00/41/74/06/LEGISCTA000041740672.xml">Chapitre 4 bis : Mesures concernant les autres transports</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041732407" debut="2020-03-21" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041742445" niv="1" url="/LEGI/SCTA/00/00/41/74/24/LEGISCTA000041742445.xml">Chapitre 4 bis : Utilisation des moyens relevant du ministère des armées</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041742161" debut="2020-03-22" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041742161" niv="1" url="/LEGI/SCTA/00/00/41/74/21/LEGISCTA000041742161.xml">Chapitre 4 bis A : Mesures concernant les autres transports</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041738135" debut="2020-03-20" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041738135" niv="1" url="/LEGI/SCTA/00/00/41/73/81/LEGISCTA000041738135.xml">Chapitre 4 ter : Mesures concernant la télésanté</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041722928" debut="2020-03-15" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041725840" niv="1" url="/LEGI/SCTA/00/00/41/72/58/LEGISCTA000041725840.xml">Chapitre 5 : Dispositions finales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041726024" debut="2020-03-16" etat="ABROGE" fin="2020-03-24" id="LEGISCTA000041726032" niv="1" url="/LEGI/SCTA/00/00/41/72/60/LEGISCTA000041726032.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

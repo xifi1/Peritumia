@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046342640</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/34/26/LEGIARTI000046342640.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D147-14</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2010-12-29" id="LEGISCTA000006150965">Chapitre II : De l'exécution des peines privatives de liberté</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410368">Chapitre II : Des conditions générales de détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2010-10-29" id="LEGISCTA000006166163">Section 9 : De la mise à exécution de certaines peines privatives de liberté à l'égard des condamnés libres</TITRE_TM>
+<TITRE_TM debut="2010-10-29" fin="2015-01-01" id="LEGISCTA000022968089">Section 9 : Des procédures simplifiées d'aménagement des peines</TITRE_TM>
+<TITRE_TM debut="2015-01-01" fin="2999-01-01" id="LEGISCTA000029972343">Section 9 : Procédure d'aménagement de peine applicable aux condamnés libres</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2007-05-05" id="LEGIARTI000006515593" num="D147-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-05" etat="MODIFIE" fin="2010-10-29" id="LEGIARTI000006515594" num="D147-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-10-29" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000022968045" num="D147-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046342640" num="D147-14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Se reporter aux conditions d'application prévues à l'article 13 du décret n° 2022-1261 du 28 septembre 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le procureur de la République peut faire application des dispositions de l'article 723-15 et de la présente sous-section pour des peines d'emprisonnement dont le reliquat restant à subir est supérieur à un an si, du fait de la détention provisoire exécutée par le condamné, et du total des réductions de peine susceptibles d'être octroyées conformément aux dispositions de l'article 723-18, il ne reste plus de reliquat de peine à exécuter. <br/>
+<br/>Le procureur de la République peut également faire application des dispositions de l'article 723-15 et de la présente sous-section pour des peines d'emprisonnement dont le reliquat restant à subir est supérieur à un an si, du fait de la détention provisoire exécutée par le condamné, ce dernier est admissible à la libération conditionnelle.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret n° 59-322 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000046337964" datesignatexte="2022-09-28" id="LEGIARTI000046338654" naturetexte="DECRET" nortexte="JUSD2220712D" num="6" numtexte="2022-1261" sens="cible" typelien="MODIFIE">Décret n°2022-1261 du 28 septembre 2022 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578053" naturetexte="CODE" nortexte="" num="723-15" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-15 (V)</LIEN>
+</LIENS>
+</ARTICLE>

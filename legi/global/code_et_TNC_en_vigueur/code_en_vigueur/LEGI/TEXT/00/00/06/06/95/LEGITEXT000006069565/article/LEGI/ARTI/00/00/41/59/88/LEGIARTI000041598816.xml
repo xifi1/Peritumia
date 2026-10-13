@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041598816</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/59/88/LEGIARTI000041598816.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L217-7</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2021-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227021">Livre II : FORMATION ET ÉXECUTION DES CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227019">Titre Ier : CONDITIONS GÉNÉRALES DES CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2021-10-01" id="LEGISCTA000032226953">Chapitre VII : Obligation de conformité au contrat</TITRE_TM>
+<TITRE_TM debut="2021-10-01" fin="2999-01-01" id="LEGISCTA000044142624">Chapitre VII : Obligation de conformité dans les contrats de vente de biens</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2021-10-01" id="LEGISCTA000032226943">Section 2 : Garantie légale de conformité</TITRE_TM>
+<TITRE_TM debut="2021-10-01" fin="2999-01-01" id="LEGISCTA000044142621">Section 2 : Garantie légale de conformité pour les biens</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE" fin="2021-10-01" id="LEGIARTI000032226935" num="L217-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2022-01-01" etat="MODIFIE_MORT_NE" fin="2021-10-01" id="LEGIARTI000041598816" num="L217-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044152587" num="L217-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 130 de la loi n° 2020-105 du 10 février 2020, ces dispositions <font color="black">entrent en vigueur le 1er janvier 2022.</font>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les défauts de conformité qui apparaissent dans un délai de vingt-quatre mois à partir de la délivrance du bien sont présumés exister au moment de la délivrance, sauf preuve contraire.<br/>
+Pour les biens vendus d'occasion, ce délai est fixé à douze mois.<br/>
+Le vendeur peut combattre cette présomption si celle-ci n'est pas compatible avec la nature du bien ou le défaut de conformité invoqué.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n°2016-301 du 14 mars 2016 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000041553759" datesignatexte="2020-02-10" id="LEGIARTI000041554668" naturetexte="LOI" nortexte="TREP1902395L" num="21" numtexte="2020-105" sens="cible" typelien="MODIFIE">LOI n°2020-105 du 10 février 2020 - art. 21</LIEN>
+<LIEN cidtexte="JORFTEXT000044125847" datesignatexte="2021-09-29" id="LEGIARTI000044127777" naturetexte="ORDONNANCE" nortexte="ECOC2121017R" num="20" numtexte="2021-1247" sens="cible" typelien="ABROGE">Ordonnance n°2021-1247 du 29 septembre 2021 - art. 20</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000028747707" naturetexte="CODE" nortexte="" num="L211-7" numtexte="" sens="source" typelien="CONCORDANCE">Code de la consommation - art. L211-7 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000044142785" naturetexte="CODE" nortexte="" num="L213-1" numtexte="" sens="cible" typelien="CITATION">Code rural et de la pêche maritime - art. L213-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

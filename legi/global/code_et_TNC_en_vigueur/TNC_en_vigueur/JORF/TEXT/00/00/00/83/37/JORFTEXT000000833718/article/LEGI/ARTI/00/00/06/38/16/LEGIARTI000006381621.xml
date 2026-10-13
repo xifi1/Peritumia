@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006381621</ID>
+<ANCIEN_ID>MSIEYXXXXXX019AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/38/16/LEGIARTI000006381621.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1982-08-26</DATE_DEBUT>
+<DATE_FIN>2004-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000833718" date_publi="1971-02-09" date_signature="1970-12-30" ministere="" nature="ARRETE" nor="LGFX0833718A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 1970" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000833718">Arrêté du 30 décembre 1970 MODALITES DE FONCTIONNEMENT DU REGIME DE RETRAITES COMPLEMENTAIRE DES ASSURANCES SOCIALES INSTITUE PAR LE DECRET DU 23-12-1970 (IRCANTEC)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 1970" debut="1971-02-09" fin="2999-01-01" id_txt="LEGITEXT000006070460">Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1971-02-09" etat="MODIFIE" fin="1976-01-03" id="LEGIARTI000006381619" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-03" etat="MODIFIE" fin="1982-08-26" id="LEGIARTI000006381620" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-08-26" etat="MODIFIE" fin="2004-01-01" id="LEGIARTI000006381621" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-01-01" etat="ABROGE" fin="2008-09-25" id="LEGIARTI000006381622" num="19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La valeur du point de retraite est fixée au 1er janvier et au 1er juillet de chaque année par arrêté du ministre chargé du budget et du ministre chargé de la sécurité sociale, pris après avis du conseil d'administration de l'institution.<br/>
+<br/>   Cette valeur est déterminée en fonction de l'évolution du montant moyen du salaire correspondant à l'indice net 200 de la fonction publique entre les périodes du 1er octobre au 31 mars, d'une part, et du 1er avril au 30 septembre, d'autre part.<br/>
+<br/>   Pour ce calcul, les traitements de la fonction publique pour les mois de février et mars, d'une part, d'août et septembre, d'autre part, sont supposés égaux à ceux des mois de janvier ou juillet.<br/>
+<br/>   Si une augmentation de ces traitements intervient entre la date de fixation de la valeur du point et le 1er mars ou le 1er septembre inclus, un arrêté rectifie la valeur initialement fixée.<br/>
+<br/>   Le coefficient de revalorisation T (S (t)) est égal à :<br/>
+<br/>              S' / S    où :<br/>
+ S' désigne le montant moyen du salaire sur la période de six mois entourant la date de revalorisation ; S désigne le montant moyen du salaire sur la période de six mois immédiatement antérieure.<br/>
+<br/>   Le salaire S (t) du mois t est défini par :<br/>
+ S(t) = (I(t) x V(t) / 100) + Ir(t) / 12    où :<br/>
+ V (t) = valeur à la date t du traitement afférent à l'indice 100 ; I (t) = indice nouveau majoré correspondant à la date t à l'indice         200 net ; Ir (t) = valeur à la date t de l'indemnité de résidence en 1ère         zone afférente à l'indice net 200.<br/>
+<br/>   A titre exceptionnel, au 1er janvier 1982 la valeur du point est déterminée en fonction de l'évolution constatée du montant moyen du salaire correspondant à l'indice 200 net de la fonction publique entre les périodes du 1er juillet au 31 mars 1982, d'une part, et du 1er janvier au 30 juin 1981, d'autre part.<br/>
+<br/>   Au cas où dans la période de six mois précédant la date de revalorisation il est intégré une fraction de l'indemnité de résidence, les comptes de points sont majorés à cette date du pourcentage suivant :<br/>
+<br/>             T (S' (t)) = T (S (t))    où :<br/>
+<br/>         S' (t) = V (t) x I (t) / 100 x 12    Pour le calcul, la période de référence considérée est celle comprise entre les deux dates de fixation de la valeur du point.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000306984" datesignatexte="1970-12-23" id="JORFTEXT000000306984" naturetexte="DECRET" nortexte="" num="" numtexte="70-1277" sens="source" typelien="TXT_SOURCE">Décret 70-1277 1970-12-23</LIEN>
+</LIENS>
+</ARTICLE>

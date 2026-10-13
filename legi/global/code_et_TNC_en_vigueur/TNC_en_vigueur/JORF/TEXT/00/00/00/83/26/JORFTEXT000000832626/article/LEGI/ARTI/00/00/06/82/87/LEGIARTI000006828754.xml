@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828754</ID>
+<ANCIEN_ID>UCICMXXXXXX014AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/87/LEGIARTI000006828754.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1979-03-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000832626" date_publi="1979-03-31" date_signature="1979-03-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 mars 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000832626">Arrêté du 13 mars 1979 CARACTERISTIQUES TECHNIQUES ET PRIX DES IMMEUBLES BATIS, ACQUIS ET AMELIORES AVEC L'AIDE DE L'ETAT POUR Y AMENAGER DES LOGEMENTS EN ACCESSION A LA PROPRIETE (PRIX DE VENTE, PRIX DE REFERENCE)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 mars 1979" debut="1979-03-31" fin="2999-01-01" id_txt="LEGITEXT000006074156">Arrêté du 13 mars 1979 relatif aux caractéristiques techniques et aux prix des immeubles bâtis, acquis et améliorés avec l'aide de l'Etat, pour y aménager des logements en accession à la propriété.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-03-31" fin="2999-01-01" id="LEGISCTA000006108294">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-03-31" fin="2999-01-01" id="LEGISCTA000006128847">Coefficient de difficulté d'exécution des travaux d</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1979-03-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006828754" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   d = d1 + d2 + d3<br/>
+    VI-1-d1 dépend des facilités d'accès pour les camions :<br/>
+    Opération située en centre ville dans une agglomération de plus de 150.000 habitants : d1 = 0,050<br/>
+    Opération située au centre ville dans une agglomération entre 30.000 et 150.000 habitants : d1 = 0,025<br/>
+    Dans les autres cas : d1 = 0,000<br/>
+    VI-2-d2 dépend des facilités de stockage des matériaux :<br/>
+    Emplacement disponible de moins de 30 mètres carrés : d1 = 0,050<br/>
+    Emplacement disponible entre 30 et 100 mètres carrés : d2 = 0,025<br/>
+    Emplacement disponible supérieur à 100 mètres carrés : d2 = 0,000<br/>
+    VI-3-d3 dépend de la distance séparant le lieu de déchargement des matériaux et le lieu de stockage :<br/>
+    Aucune manutention, le camion ayant directement accès sur le lieu de stockage : d3 = 0,000<br/>
+    Il faut traverser l'épaisseur de l'immeuble : d3 = 0,025<br/>
+    Il faut faire plus d'une cinquantaine de mètres (par exemple si les camions ne peuvent se garer qu'à une certaine distance de l'immeuble, ou si l'immeuble comporte plusieurs courettes intérieures qu'il faudra traverser successivement) : d3 = 0,050.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

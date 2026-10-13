@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006916100</ID>
+<ANCIEN_ID>AKFAGXXXXXX009AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/91/61/LEGIARTI000006916100.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1816-07-22</DATE_DEBUT>
+<DATE_FIN>1945-11-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000878069" date_publi="2999-01-01" date_signature="1816-06-26" ministere="" nature="ORDONNANCE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance du 26 juin 1816" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000878069">Ordonnance du Roi du 26 juin 1816, qui établit, en exécution de la loi du 28 avril 1816, des commissaires-priseurs dans les villes chefs-lieux d'arrondissement, ou qui sont le siège d'un tribunal de première instance, et dans celles qui, n'ayant ni sous-préfecture, ni tribunal, renferment une population de cinq mille âmes et au-dessus. </TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance du 26 juin 1816" debut="2000-07-11" fin="2022-07-01" id_txt="LEGITEXT000006075136">Ordonnance du 26 juin 1816 qui établit, en exécution de la loi du 28 avril 1816, des commissaires-priseurs judiciaires dans les villes chefs-lieux d'arrondissement, ou qui sont le siège d'un tribunal de grande instance, et dans celles qui, n'ayant ni sous-préfecture ni tribunal, renferment une population de cinq mille âmes et au-dessus</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1816-07-22" etat="ABROGE" fin="1945-11-03" id="LEGIARTI000006916100" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-01-01" etat="ABROGE" fin="2022-07-01" id="LEGIARTI000032626686" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les commissaires-priseurs seront nommés par nous, sur la présentation qui nous en sera faite par notre ministre de la justice.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 1816-04-28</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Ordonnance 1816-06-26 promulguée le 22 juillet 1816</LIEN>
+<LIEN cidtexte="JORFTEXT000000889039" datesignatexte="1945-11-02" id="JORFTEXT000000889039" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="45-2593" sens="source" typelien="ABROGATION">Ordonnance 45-2593 1945-11-02 art. 12 JORF 3 novembre 1945 rectificatif JORF 8 novembre 1945</LIEN>
+</LIENS>
+</ARTICLE>

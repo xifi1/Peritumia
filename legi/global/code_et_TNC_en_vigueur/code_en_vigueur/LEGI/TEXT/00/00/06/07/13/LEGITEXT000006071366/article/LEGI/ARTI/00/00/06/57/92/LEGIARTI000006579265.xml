@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006579265</ID>
+<ANCIEN_ID>RAA0XXXXXXX0019AAXXXXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/92/LEGIARTI000006579265.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-01-25</DATE_DEBUT>
+<DATE_FIN>1992-11-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-09-21" id="LEGISCTA000006098247">Livre Ier : Régime du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1992-12-12" id="LEGISCTA000006121347">Titre Ier : De l'aménagement foncier</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-09-28" fin="1992-11-12" id="LEGISCTA000006138177">Chapitre III : Du remembrement rural.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-01-09" etat="MODIFIE" fin="1985-01-10" id="LEGIARTI000006579262" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-01-10" etat="MODIFIE" fin="1986-01-03" id="LEGIARTI000006579263" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-03" etat="MODIFIE" fin="1990-01-25" id="LEGIARTI000006579264" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-01-25" etat="ABROGE" fin="1992-11-12" id="LEGIARTI000006579265" num="19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le remembrement, applicable aux propriétés rurales non bâties, se fait au moyen d'une nouvelle distribution des parcelles morcelées et dispersées.<br/>
+<br/>   Il a principalement pour but, par la constitution d'exploitations rurales d'un seul tenant ou à grandes parcelles bien groupées, d'améliorer l'exploitation agricole des biens qui y sont soumis. Il doit également avoir pour objet l'aménagement rural du périmètre dans lequel il est mis en oeuvre.<br/>
+<br/>   Sauf accord des propriétaires et exploitants intéressés, le nouveau lotissement ne peut allonger la distance moyenne des terres au centre d'exploitation principal, si ce n'est dans la mesure nécessaire au regroupement parcellaire.<br/>
+<br/>   Lorsqu'a été ordonné un remembrement-aménagement en vertu de l'article 19-1, les dispositions des deuxième et troisième alinéas du présent article relatives à l'amélioration des conditions d'exploitation ne s'appliquent qu'aux terres agricoles visées au II dudit article.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000525219" datesignatexte="1990-01-23" id="LEGIARTI000006600135" naturetexte="LOI" nortexte="AGRX8900045L" num="34" numtexte="90-85" sens="source" typelien="MODIFICATION">Loi n°90-85 du 23 janvier 1990 - art. 34 () JORF 25 janvier 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000542506" datesignatexte="1992-12-11" id="LEGIARTI000006600053" naturetexte="LOI" nortexte="AGRX9100211L" num="5" numtexte="92-1283" sens="source" typelien="ABROGATION">Loi n°92-1283 du 11 décembre 1992 - art. 5 (V) JORF 12 décembre 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000018229265" datesignatexte="2008-02-14" id="LEGIARTI000018230906" naturetexte="ARRETE" nortexte="AGRF0805256A" num="18" numtexte="" sens="cible" typelien="CITATION">Arrêté du 14 février 2008 - art. 18 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006581818" naturetexte="CODE" nortexte="" num="L123-21" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L123-21 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 19-1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1941-03-09</LIEN>
+</LIENS>
+</ARTICLE>

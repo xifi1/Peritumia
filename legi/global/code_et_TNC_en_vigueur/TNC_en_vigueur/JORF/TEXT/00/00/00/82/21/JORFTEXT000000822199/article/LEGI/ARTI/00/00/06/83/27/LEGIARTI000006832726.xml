@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006832726</ID>
+<ANCIEN_ID>UCIUQXXXXXX022AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/83/27/LEGIARTI000006832726.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-05-17</DATE_DEBUT>
+<DATE_FIN>2018-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108609">Chapitre III : Chauffage.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832726" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2018-01-01" etat="ABROGE_DIFF" fin="2027-01-01" id="LEGIARTI000034310717" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2027-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000047684800" num="22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les pompes à chaleur utilisant l'électricité à destination de chauffage, installées ou remplacées, doivent satisfaire à un coefficient de performance (COP), au sens de la norme NF EN 14-511, supérieur ou égal à la valeur donnée dans le tableau suivant, pour les températures indiquées :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td rowspan="2" width="197">
+<p align="center">TYPE</p>
+<p align="center">d'équipement</p>
+</td>
+<td rowspan="2" width="125">
+<p align="center">COEFFICIENT</p>
+<p align="center">de performance</p>
+<p align="center">(COP) minimal</p>
+<p align="center">mode chauffage</p>
+</td>
+<td colspan="2" width="321">
+<p align="center">TEMPÉRATURE DE SOURCE</p>
+</td>
+</tr>
+<tr>
+<td width="161">
+<p align="center">Extérieure</p>
+</td>
+<td width="161">
+<p align="center">Intérieure</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Air extérieur-air</p>
+</td>
+<td rowspan="8" valign="top" width="125">
+<p align="center">3,2</p>
+</td>
+<td valign="top" width="161">
+<p align="center">7 <sup>o</sup>C</p>
+</td>
+<td rowspan="2" valign="top" width="161">
+<p align="center">20 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Eau-air (sur boucle)</p>
+</td>
+<td valign="top" width="161">
+<p align="center">15 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Air extérieur-eau</p>
+</td>
+<td valign="top" width="161">
+<p align="center">7 <sup>o</sup>C</p>
+</td>
+<td rowspan="5" valign="top" width="161">
+<p align="center">35 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Eau-eau sur nappe phréatique</p>
+</td>
+<td valign="top" width="161">
+<p align="center">10 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Eau-eau avec capteurs enterrés</p>
+</td>
+<td valign="top" width="161">
+<p align="center">0/- 3 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Sol-eau</p>
+</td>
+<td rowspan="3" valign="top" width="161">
+<p align="center">- 5 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Sol-sol</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Sol-air</p>
+</td>
+<td valign="top" width="161">
+<p align="center">20 <sup>o</sup>C</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Les pompes à chaleur présentant les COP minimaux suivants pour les températures indiquées sont réputées satisfaire à l'exigence du premier alinéa de l'article 22.</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td rowspan="2" width="197">
+<p align="center">TYPE</p>
+<p align="center">d'équipement</p>
+</td>
+<td rowspan="2" width="138">
+<p align="center">COEFFICIENT</p>
+<p align="center">de performance</p>
+<p align="center">(COP) minimal</p>
+<p align="center">mode chauffage</p>
+</td>
+<td colspan="2" width="308">
+<p align="center">TEMPÉRATURE DE SOURCE</p>
+</td>
+</tr>
+<tr>
+<td width="147">
+<p align="center">Extérieure</p>
+</td>
+<td width="161">
+<p align="center">Intérieure</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Air extérieur-eau</p>
+</td>
+<td valign="top" width="138">
+<p align="center">2,7</p>
+</td>
+<td valign="top" width="147">
+<p align="center">7 <sup>o</sup>C</p>
+</td>
+<td valign="top" width="161">
+<p align="center">45 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Eau-eau sur nappe phréatique</p>
+</td>
+<td valign="top" width="138">
+<p align="center">3,2</p>
+</td>
+<td valign="top" width="147">
+<p align="center">10 <sup>o</sup>C</p>
+</td>
+<td valign="top" width="161">
+<p align="center">45 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Eau-eau avec capteurs enterrés</p>
+</td>
+<td valign="top" width="138">
+<p align="center">2,7</p>
+</td>
+<td valign="top" width="147">
+<p align="center">0/- 3 <sup>o</sup>C</p>
+</td>
+<td valign="top" width="161">
+<p align="center">45 <sup>o</sup>C</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="197">
+<p>Sol-eau</p>
+</td>
+<td valign="top" width="138">
+<p align="center">2,7</p>
+</td>
+<td valign="top" width="147">
+<p align="center">- 5 <sup>o</sup>C</p>
+</td>
+<td valign="top" width="161">
+<p align="center">45 <sup>o</sup>C</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Ces dispositions peuvent ne pas s'appliquer pour les bâtiments achevés depuis moins de 15 ans par rapport à la date des travaux d'installation ou de remplacement de l'équipement visé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2007-05-03 art. 22</LIEN>
+</LIENS>
+</ARTICLE>

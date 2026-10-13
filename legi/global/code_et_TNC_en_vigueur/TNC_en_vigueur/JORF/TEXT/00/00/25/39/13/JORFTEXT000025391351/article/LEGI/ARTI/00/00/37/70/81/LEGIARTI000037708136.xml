@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037708136</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/70/81/LEGIARTI000037708136.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025391351" date_publi="2012-02-22" date_signature="2012-02-15" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVP1116359A" num="" num_parution_jo="0045">
+<TITRE_TXT c_titre_court="Arrêté du 15 février 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025391351">Arrêté du 15 février 2012 pris en application du chapitre IV du titre V du livre V du code de l'environnement relatif à l'exécution de travaux à proximité de certains ouvrages souterrains, aériens ou subaquatiques de transport ou de distribution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 février 2012" debut="2012-07-01" fin="2999-01-01" id_txt="LEGITEXT000025394141">Arrêté du 15 février 2012 pris en application du chapitre IV du titre V du livre V du code de l'environnement relatif à l'exécution de travaux à proximité de certains ouvrages souterrains, aériens ou subaquatiques de transport ou de distribution</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2999-01-01" id="LEGISCTA000025394151">TITRE IV : DONNÉES DE LOCALISATION GÉOGRAPHIQUE  DANS LES RÉCÉPISSÉS</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-07-01" etat="MODIFIE" fin="2014-07-01" id="LEGIARTI000025394185" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-07-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000029173521" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037708136" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025391387" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les exploitants qui établissent les récépissés visés aux articles R. 554-22 et R. 554-26 du code de l'environnement indiquent la précision de la localisation géographique des différents tronçons en service de leurs ouvrages concernés par le récépissé, selon les trois classes de précision définies à l'article 1er et conformément aux dispositions prévues à l'article 7. Le cas échéant, ils indiquent également s'il reste dans l'emprise des travaux des branchements non cartographiés munis d'affleurants visibles ou dotés de dispositifs automatiques de sécurité supprimant tout risque pour les personnes en cas d'endommagement, dans les conditions prévues à l'article 7-1.<br/>
+<br/>
+Ils indiquent également, le cas échéant, les ouvrages ou tronçons d'ouvrages pour lesquels existait une profondeur minimale réglementaire d'enfouissement à la date à laquelle ils ont été implantés. Pour ces ouvrages ou tronçons d'ouvrages, ils signalent, le cas échéant, les tronçons qui ne respectent pas la profondeur réglementaire d'enfouissement ainsi que le risque de modification de la profondeur réelle lorsqu'ils ont connaissance d'informations à ce sujet liées aux travaux ou activités effectués au droit de l'ouvrage postérieurement à sa construction.</p>
+<p>Lorsque le projet ou les travaux modifient ou sont susceptibles de modifier, en fin de réalisation, la profondeur d'enfouissement d'un ouvrage, l'exploitant concerné signale au responsable de projet l'éventuelle incompatibilité de ce projet ou de ces travaux avec les dispositions réglementaires applicables à la profondeur de l'ouvrage. Si le projet ou les travaux sont compatibles, l'exploitant modifie en conséquence les données de localisation géographique de son ouvrage.</p>
+<p>Pour tout ouvrage, tronçon d'ouvrage ou branchement mis en service postérieurement au 1er juillet 2012, l'exploitant est tenu d'indiquer et garantir la classe de précision A.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037662105" datesignatexte="2018-10-26" id="LEGIARTI000037666161" naturetexte="ARRETE" nortexte="TREP1723507A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 26 octobre 2018 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000024643872" naturetexte="CODE" nortexte="" num="R554-22" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R554-22</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000024643882" naturetexte="CODE" nortexte="" num="R554-26" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R554-26</LIEN>
+</LIENS>
+</ARTICLE>

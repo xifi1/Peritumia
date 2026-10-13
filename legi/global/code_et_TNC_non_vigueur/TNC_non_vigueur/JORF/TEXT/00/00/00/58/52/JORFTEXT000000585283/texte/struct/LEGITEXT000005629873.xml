@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005629873</ID>
+<ANCIEN_ID>RJHDQ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/62/98/LEGITEXT000005629873.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000585283</CID>
+<NUM>2000-827</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRP0000394D</NOR>
+<DATE_PUBLI>2000-08-30</DATE_PUBLI>
+<DATE_TEXTE>2000-08-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2003-09-06</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000585283" num="2000-827"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2000-08-30" fin="2003-09-06" id="LEGITEXT000005629873" num="2000-827"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2000-08-30" etat="ABROGE" fin="2003-09-06" id="LEGIARTI000006636838" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006100622" debut="2000-08-30" etat="ABROGE" fin="2003-09-06" id="LEGISCTA000006100622" niv="1" url="/LEGI/SCTA/00/00/06/10/06/LEGISCTA000006100622.xml">Section 1 : Dispositions applicables à la procédure d'examen des demandes d'enregistrement des attestations de spécificité et des demandes de modification du cahier des charges d'attestations de spécificité déposées en France.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100623" debut="2000-08-30" etat="ABROGE" fin="2003-09-06" id="LEGISCTA000006100623" niv="1" url="/LEGI/SCTA/00/00/06/10/06/LEGISCTA000006100623.xml">Section 2 : Dispositions applicables à la procédure d'opposition aux demandes d'enregistrement ou de modifications du cahier des charges des attestations de spécificité présentées par les autres Etats membres.</LIEN_SECTION_TA>
+<LIEN_ART debut="2000-08-30" etat="ABROGE" fin="2003-09-06" id="LEGIARTI000006636837" num="11" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

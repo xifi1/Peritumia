@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041434674</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/43/46/LEGIARTI000041434674.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R853-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2020-06-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071191" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'éducation" debut="2000-06-22" fin="2999-01-01" id_txt="LEGITEXT000006071191">Code de l'éducation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-07-17" fin="2999-01-01" id="LEGISCTA000006095806">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-06-14" fin="2999-01-01" id="LEGISCTA000030722167">Livre VIII : La vie universitaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-06-14" fin="2022-01-01" id="LEGISCTA000030722339">Titre V : Dispositions applicables dans les îles Wallis et Futuna, à Mayotte, en Polynésie française et en Nouvelle-Calédonie</TITRE_TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000045006649">Titre V : Dispositions relatives à l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-06-14" fin="2022-01-01" id="LEGISCTA000030722363">Chapitre III : Dispositions applicables en Polynésie française</TITRE_TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000045006628">Chapitre III : Saint-Martin</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-06-14" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000030722365" num="R853-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2020-06-28" id="LEGIARTI000041434674" num="R853-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-06-28" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000042055166" num="R853-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les articles R. 811-10 à R. 811-15 et R. 821-2 sont applicables en Polynésie française dans leur rédaction résultant du décret n° 2015-652 du 10 juin 2015 relatif aux dispositions réglementaires des livres VIII et IX du code de l'éducation (décrets en Conseil d'Etat et décrets).<br/>
+<br/>
+Pour l'application de ces articles, les mots : " recteur de région académique " sont remplacés par le mot : " vice-recteur ".</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000019498876" datesignatexte="2008-09-18" id="LEGIARTI000027906026" naturetexte="DECRET" nortexte="ESRS0814210D" num="5-1" numtexte="2008-974" sens="source" typelien="CONCORDANCE">Décret n°2008-974&#13;
+ du 18 septembre 2008 - art. 5-1, ecqc la Polynésie française (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000030715134" datesignatexte="2015-06-10" id="JORFTEXT000030715134" naturetexte="DECRET" nortexte="MENJ1505524D" num="" numtexte="2015-652" sens="source" typelien="CITATION">DÉCRET n°2015-652 du 10 juin 2015</LIEN>
+<LIEN cidtexte="JORFTEXT000030715134" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">DÉCRET n°2015-652 du 10 juin 2015 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000039700158" datesignatexte="2019-12-30" id="LEGIARTI000041409807" naturetexte="DECRET" nortexte="MENG1931811D" num="1" numtexte="2019-1554" sens="cible" typelien="MODIFIE">Décret n°2019-1554 du 30 décembre 2019 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000030722195" naturetexte="CODE" nortexte="" num="R811-10" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. R811-10</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000030722215" naturetexte="CODE" nortexte="" num="R821-2" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. R821-2</LIEN>
+</LIENS>
+</ARTICLE>

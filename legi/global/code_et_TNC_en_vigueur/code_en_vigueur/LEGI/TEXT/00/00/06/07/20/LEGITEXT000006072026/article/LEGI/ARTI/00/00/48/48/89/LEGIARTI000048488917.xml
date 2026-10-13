@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048488917</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/48/89/LEGIARTI000048488917.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L224-26</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-12-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006101336">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006123871">Livre II : Les produits</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006139941">Titre II : Les produits d'épargne</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-10-01" fin="2999-01-01" id="LEGISCTA000038507559">Chapitre IV : Plans d'épargne retraite </TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-10-01" fin="2999-01-01" id="LEGISCTA000038818241">Section 2 : Le plan d'épargne retraite d'entreprise </TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-10-01" fin="2999-01-01" id="LEGISCTA000038818379">Sous-section 3 : Le plan d'épargne retraite obligatoire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-10-01" fin="2999-01-01" id="LEGISCTA000038818516">Paragraphe 4 : Gouvernance </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-10-01" etat="MODIFIE" fin="2023-12-01" id="LEGIARTI000038818620" num="L224-26" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048488917" num="L224-26" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il est institué, pour chaque plan d'épargne retraite obligatoire pouvant être alimenté par l'intéressement, la participation, par la prime de partage de la valeur prévue à l'article 1er de la loi n° 2022-1158 du 16 août 2022 portant mesures d'urgence pour la protection du pouvoir d'achat et par la prime de partage de la valorisation de l'entreprise prévue à l'article 10 de la loi n° 2023-1107 du 29 novembre 2023 portant transposition de l'accord national interprofessionnel relatif au partage de la valeur au sein de l'entreprise, un comité de surveillance relevant des dispositions des articles L. 224-21 et L. 224-22. Toutefois, ce comité de surveillance est facultatif lorsque les versements sont affectés uniquement à l'acquisition de parts de fonds communs de placement d'entreprise mentionnés à l'article L. 214-164 du code monétaire et financier. </p>
+<p>Lorsque le plan donne lieu à l'adhésion à un contrat d'assurance de groupe et lorsque les versements peuvent être affectés à des parts de fonds communs de placement d'entreprise mentionnés à l'article L. 214-164, les titulaires du plan sont représentés au conseil de surveillance de ces fonds en lieu et place de l'entreprise d'assurance porteuse des parts.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046186723" datesignatexte="2022-08-16" id="JORFARTI000046186741" naturetexte="LOI" nortexte="ECOX2217989L" num="1" numtexte="2022-1158" sens="source" typelien="CITATION">LOI n°2022-1158 du 16 août 2022 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000048480565" datesignatexte="2023-11-29" id="JORFARTI000048480579" naturetexte="LOI" nortexte="MTRT2311707L" num="10" numtexte="2023-1107" sens="source" typelien="CITATION">LOI n°2023-1107 du 29 novembre 2023 - art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000048480565" datesignatexte="2023-11-29" id="LEGIARTI000048485550" naturetexte="LOI" nortexte="MTRT2311707L" num="11" numtexte="2023-1107" sens="cible" typelien="MODIFIE">LOI n°2023-1107 du 29 novembre 2023 - art. 11</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000039714946" naturetexte="CODE" nortexte="" num="D224-12-1" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. D224-12-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000048489250" naturetexte="CODE" nortexte="" num="L214-164" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L214-164 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000038818174" naturetexte="CODE" nortexte="" num="L224-21" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L224-21</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000048489149" naturetexte="CODE" nortexte="" num="L224-22" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L224-22 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

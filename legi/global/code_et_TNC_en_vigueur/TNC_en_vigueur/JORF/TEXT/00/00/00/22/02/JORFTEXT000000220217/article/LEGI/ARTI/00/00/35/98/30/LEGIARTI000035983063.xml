@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035983063</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/98/30/LEGIARTI000035983063.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>26</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2000-12-01</DATE_DEBUT>
+<DATE_FIN>2004-02-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000220217" date_publi="2000-11-30" date_signature="2000-11-29" ministere="MINISTERE DE L'EQUIPEMENT, DES TRANSPORTS ET DU LOGEMENT" nature="ARRETE" nor="EQUU0000805A" num="" num_parution_jo="0277">
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000220217">Arrêté du 29 novembre 2000 relatif aux caractéristiques thermiques des bâtiments nouveaux et des parties nouvelles de bâtiments</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 2000" debut="2000-12-01" fin="2999-01-01" id_txt="LEGITEXT000035982987">Arrêté du 29 novembre 2000 relatif aux caractéristiques thermiques des bâtiments nouveaux et des parties nouvelles de bâtiments</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-01" fin="2999-01-01" id="LEGISCTA000035984137">Titre II : Caractéristiques thermiques de référence</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-12-01" fin="2999-01-01" id="LEGISCTA000035984611">Chapitre VII : Eclairage des locaux</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-12-01" etat="MODIFIE" fin="2004-02-08" id="LEGIARTI000035983063" num="26" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-02-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035996230" num="26" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002224003" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">La puissance d'éclairage de référence, notée " P<sub>eclref</sub> ", dépend de la destination de la zone ou du local. Elle est donnée dans les tableaux suivants en watt par mètre carré de surface au sol des locaux ou en watt par mètre carré de surface au sol pour 100 lux d'éclairement maintenu.</p>
+<p align="left">L'un quelconque des deux modes de calcul, global ou détaillé, indiqués dans la méthode de calcul Th-C peut être utilisé pour obtenir la consommation de référence d'éclairage.</p>
+<p align="left">Calcul global :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td>
+<p align="center">Destination de la zone</p>
+</td>
+<td>
+<p align="center">P<sub>ectref</sub>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Commerces et bureaux</p>
+</td>
+<td>
+<p align="center">16 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Enseignement. - Etablissement sanitaire sans hébergement. - Salles de spectacle, salle de conférence. – Industrie</p>
+</td>
+<td>
+<p align="center">15 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Etablissement sanitaire avec hébergement. - Hôtellerie et restauration. - Locaux non mentionnés dans une autre catégorie</p>
+</td>
+<td>
+<p align="center">12 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Etablissement sportif. - Stockage. – Transport</p>
+</td>
+<td>
+<p align="center">10 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Zone où l'éclairage général est insuffisant pour assurer seul le confort visuel</p>
+</td>
+<td>
+<p align="center">3 W/m<sup>2</sup> pour 100 lux</p>
+</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<p align="left"> </p>
+<br/>
+<p align="left">Calcul détaillé :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td>
+<p align="center">Type de local</p>
+</td>
+<td>
+<p align="center">P<sub>ectref</sub>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Stockage et archives</p>
+</td>
+<td>
+<p align="center">6 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Hall d'accueil et circulations</p>
+</td>
+<td>
+<p align="center">12 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Autre local de plus de 30 m<sup>2</sup>
+</p>
+</td>
+<td>
+<p align="center">15 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Autre local de moins de 30 m<sup>2</sup>
+</p>
+</td>
+<td>
+<p align="center">18 W/m<sup>2</sup>
+</p>
+</td>
+</tr>
+<tr>
+<td>Local demandant un éclairement à maintenir de plus de 600 lux ou local où l'éclairage général est insuffisant pour assurer seul le confort visuel :</td>
+<td/>
+</tr>
+<tr>
+<td>
+<p>- local de moins de 30 m<sup>2</sup>
+</p>
+</td>
+<td>
+<p align="center">4 W/m<sup>2</sup> pour 100 lux</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>- local de plus de 30 m<sup>2</sup>
+</p>
+</td>
+<td>
+<p align="center">3 W/m<sup>2</sup> pour 100 lux</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

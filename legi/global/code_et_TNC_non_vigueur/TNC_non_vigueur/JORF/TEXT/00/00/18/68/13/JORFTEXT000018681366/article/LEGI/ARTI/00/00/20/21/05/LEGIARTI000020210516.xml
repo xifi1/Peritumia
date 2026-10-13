@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020210516</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/21/05/LEGIARTI000020210516.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-02-04</DATE_DEBUT>
+<DATE_FIN>2015-09-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018681366" date_publi="2008-04-22" date_signature="2008-03-17" ministere="Ministère de la défense" nature="ARRETE" nor="DEFD0809039A" num="" num_parution_jo="0095">
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000018681366">Arrêté du 17 mars 2008 portant création d'un traitement automatisé de données à caractère personnel relatif à la gestion du parc automobile de la délégation générale pour l'armement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2008" debut="2009-10-07" fin="2015-09-04" id_txt="LEGITEXT000021122495">Arrêté du 17 mars 2008 portant création d'un traitement automatisé de données à caractère personnel relatif à la gestion du parc automobile de la direction générale de l'armement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2008" debut="2008-04-23" fin="2009-10-07" id_txt="LEGITEXT000018681971">Arrêté du 17 mars 2008 portant création d'un traitement automatisé de données à caractère personnel relatif à la gestion du parc automobile de la délégation générale pour l'armement</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-04-23" etat="MODIFIE" fin="2009-02-04" id="LEGIARTI000018681975" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-02-04" etat="ABROGE" fin="2015-09-04" id="LEGIARTI000020210516" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000018681370" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les catégories de données à caractère personnel enregistrées sont celles relatives :</p>
+<p>I. - Pour les missionnaires :</p>
+<p>― à l'identité (civilité, nom, prénoms, permis de conduire [numéro, type, date de délivrance], adresse personnelle [facultatif], adresse et numéro de téléphone professionnels) ;</p>
+<p>― à la situation professionnelle (affectation, localisation, grade) ;</p>
+<p>― au véhicule (type, modèle, immatriculation, mission [lieux de départ et de destination, dates et horaires de départ et de retour]).</p>
+<p>II. - Pour les personnels ayant un véhicule de fonction ou un véhicule affecté :</p>
+<p>― à l'identité (civilité, nom, prénoms, permis de conduire [numéro , type, date de délivrance], adresse personnelle [facultatif], adresse et numéro de téléphone professionnels) ;</p>
+<p>― à la situation professionnelle (grade, fonction, affectation, localisation) ;</p>
+<p>― au véhicule (contrat d'assurance pour les déplacements privés [date d'échéance, nom de la compagnie, numéro de contrat], type, modèle, immatriculation, mission [lieux de départ et de destination, dates et horaires de départ et de retour]).</p>
+<p>III. - Pour les fournisseurs :</p>
+<p>― à l'identité (nom ou raison sociale, contact [nom, adresse électronique, numéros de téléphone et de fax professionnels], adresse du siège social, adresse de facturation, code d'identification comptable, numéros de téléphone et de fax, numéros SIRET et SIREN, contrat [références, dates de début et de fin]) ;</p>
+<p>― à la vie professionnelle (activité) ;</p>
+<p>― aux éléments de facturation et de règlement (commandes et factures [articles, produits, services, quantité, prix, numéro, date, montant, échéance, conditions de livraison], règlement [moyens de paiement, références bancaires ou postales, remises, acomptes, avoirs]).</p>
+<p>IV. - Pour les incidents et contraventions :</p>
+<p>― aux incidents (accident [date, heure, lieu, constat amiable O/N], panne (date, suivi de la réparation [réparé ou en réparation], vol date, heure et lieu, déclaration O/N]) ;</p>
+<p>― aux contraventions (procès-verbal, formulaire de requête en exonération [identification du contrevenant, date d'envoi]) ;</p>
+<p>― aux entretiens et réparations (véhicule du pool [contrôle technique : dates, révisions : dates, kilométrages, réparations : dates, kilométrages, travaux effectués], véhicule de fonction [contrôle technique : dates, coût, révisions : dates, kilométrages, coût, réparations : dates, kilométrages, travaux effectués, coût]).</p>
+<p>V. - Pour la gestion des permis et autorisations de conduire : </p>
+<p>- à l'identité (nom, prénom, date de naissance, permis de conduire civil [n°, type, date de délivrance, préfecture ou sous-préfecture de délivrance]) ; </p>
+<p>- à la situation professionnelle (affectation, matricule établissement, profession) ; </p>
+<p>- à l'autorisation de conduire (demande d'autorisation [catégorie (s) de permis demandé ; date, nom et visa du chef de département ; date, nom et visa du chef de division ; date d'instruction de la demande ; date, nom et visa de l'adjoint au directeur], numéro d'autorisation, date de délivrance de l'autorisation, type de véhicule autorisé, autorité signataire de l'autorisation, autorité de délivrance de l'autorisation). </p>
+<p>VI. - Pour la gestion du carburant : </p>
+<p>- à l'identité (n° de badge, n° de matricule, nom, prénom) ; </p>
+<p>- à la situation professionnelle (affectation [service, site], fonction justifiant l'autorisation d'accès aux pompes à essence [chauffeur, missionnaire, personnel ayant un véhicule de fonction ou utilisant un véhicule de service, conducteur d'engin de manutention]) ; </p>
+<p>- au véhicule (n° de badge véhicule, code véhicule, immatriculation, marque, type, modèle, kilométrage au moment de la prise de carburant, capacité du réservoir) ; </p>
+<p>- au suivi de la consommation (date et heure de prise de carburant, nombre de litres de carburant pris, nature du carburant). </p>
+<p>Les données à caractère personnel ainsi enregistrées sont conservées :<br/>
+<br/>I. - Pour les missionnaires :<br/>
+<br/>― un an après le départ de l'intéressé ;<br/>
+<br/>― deux ans après le retour de mission pour les données relatives aux véhicules.<br/>
+<br/>II. - Pour les personnels ayant un véhicule de fonction ou un véhicule affecté : un an après restitution du véhicule.<br/>
+<br/>III. - Pour les fournisseurs : effacées dès qu'elles ne sont plus utilisées.<br/>
+<br/>IV. - Pour les incidents et contraventions :<br/>
+<br/>― deux ans après résolution de l'incident pour les données relatives aux incidents ;<br/>
+<br/>― deux ans après transmission à l'officier du ministère public pour les données relatives aux contraventions ;<br/>
+<br/>― un an après la fin du contrat de location pour les véhicules du pool concernant les données relatives à l'entretien et aux réparations ;<br/>
+<br/>― un an après la mise en réforme pour les véhicules de fonction.<br/>
+<br/>V. - Pour la gestion des permis et autorisations de conduire : </p>
+<p>- un an après le départ de l'intéressé pour les données relatives à la gestion des permis et autorisations de conduire. </p>
+<p>VI. - Pour la gestion des carburants : </p>
+<p>- un an après de départ de l'intéressé pour les données relatives à l'identité et à la vie professionnelle ; </p>
+<p>- deux ans pour les données relatives au suivi de la consommation ; </p>
+<p>- un an après restitution ou cession du véhicule pour les données relatives au véhicule. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020193336" datesignatexte="2009-01-13" id="LEGIARTI000020194179" naturetexte="ARRETE" nortexte="DEFD0901916A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 13 janvier 2009 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000031125505" datesignatexte="2015-08-13" id="LEGIARTI000031125957" naturetexte="ARRETE" nortexte="DEFD1519822A" num="1" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 13 août 2015 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046367394</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/36/73/LEGIARTI000046367394.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D754-7</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-10-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000045476241" date_publi="2022-04-06" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénitentiaire" debut="2022-05-01" fin="2999-01-01" id_txt="LEGITEXT000045476241">Code pénitentiaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045494553">PARTIE RÉGLEMENTAIRE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491515">Livre VII : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491359">Titre V : DISPOSITIONS APPLICABLES DANS LES ÎLES WALLIS ET FUTUNA</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491293">Chapitre IV : DISPOSITIONS SPÉCIFIQUES RELATIVES AU LIVRE III</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2022-05-01" etat="TRANSFERE" fin="2022-10-06" id="LEGIARTI000045491279" num="D754-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-10-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046367394" num="D754-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour son application dans les îles Wallis et Futuna, à l'alinéa 3 de l'article D. 332-14 les mots " dont la conversion a été rendue obligatoire par le décret n° 59-734 du 15 juin 1959 " sont supprimés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000673736" datesignatexte="1959-06-15" id="JORFTEXT000000673736" naturetexte="DECRET" nortexte="" num="" numtexte="59-734" sens="source" typelien="CITATION">Décret n°59-734 du 15 juin 1959 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045489062" naturetexte="CODE" nortexte="" num="D332-14" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. D332-14 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045491281" naturetexte="CODE" nortexte="" num="D754-6" numtexte="" sens="cible" typelien="CONCORDE">Code pénitentiaire - art. D754-6 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000046367399" naturetexte="CODE" nortexte="" num="D754-8" numtexte="" sens="source" typelien="CONCORDE">Code pénitentiaire - art. D754-8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000046362606" datesignatexte="2022-10-04" id="LEGIARTI000046363153" naturetexte="DECRET" nortexte="JUSK2212515D" num="3" numtexte="2022-1287" sens="cible" typelien="MODIFIE">Décret n°2022-1287 du 4 octobre 2022 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

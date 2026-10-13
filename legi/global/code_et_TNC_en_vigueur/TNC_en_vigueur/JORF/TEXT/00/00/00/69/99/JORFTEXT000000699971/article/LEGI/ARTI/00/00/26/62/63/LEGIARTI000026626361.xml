@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026626361</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/62/63/LEGIARTI000026626361.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>18</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2025-03-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000699971" date_publi="1987-03-25" date_signature="1987-03-24" ministere="" nature="DECRET" nor="EQUU8700226D" num="87-191" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°87-191 du 24 mars 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000699971">Décret n°87-191 du 24 mars 1987 portant création d'un établissement public chargé de l'aménagement du secteur IV de Marne-la-Vallée</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-191 du 24 mars 1987" debut="2025-03-19" fin="2999-01-01" id_txt="LEGITEXT000051351710">Décret n° 87-191 du 24 mars 1987 portant création de l'établissement public d'aménagement EPAFRANCE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-191 du 24 mars 1987" debut="1987-03-25" fin="2025-03-19" id_txt="LEGITEXT000006065868">Décret n°87-191 du 24 mars 1987 portant création d'un établissement public chargé de l'aménagement du secteur IV de Marne-la-Vallée</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-03-25" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000006342513" num="18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2025-03-19" id="LEGIARTI000026626361" num="18" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>L'établissement est soumis aux dispositions de l'article R. * 321-21 du code de l'urbanisme.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026597385" datesignatexte="2012-11-07" id="LEGIARTI000026602913" naturetexte="DECRET" nortexte="EFIX1207333D" num="119" numtexte="2012-1247" sens="cible" typelien="MODIFIE">Décret n°2012-1247
+ du 7 novembre 2012 - art. 119</LIEN>
+<LIEN cidtexte="JORFTEXT000051336570" datesignatexte="2025-03-17" id="LEGIARTI000051343251" naturetexte="DECRET" nortexte="ATDL2417398D" num="1" numtexte="2025-241" sens="cible" typelien="ABROGE">Décret n°2025-241 du 17 mars 2025 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006818085" naturetexte="CODE" nortexte="" num="R*321-21" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R*321-21</LIEN>
+</LIENS>
+</ARTICLE>

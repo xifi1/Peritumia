@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020666166</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/66/61/LEGIARTI000020666166.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-05-24</DATE_DEBUT>
+<DATE_FIN>2010-10-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020645047" date_publi="2009-05-23" date_signature="2009-04-30" ministere="Ministère de l'agriculture et de la pêche" nature="ARRETE" nor="AGRP0904090A" num="" num_parution_jo="0118">
+<TITRE_TXT c_titre_court="Arrêté du 30 avril 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020645047">Arrêté du 30 avril 2009 relatif à la mise en œuvre de la conditionnalité au titre de 2009</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 avril 2009" debut="2009-05-24" fin="2010-10-07" id_txt="LEGITEXT000020666133">Arrêté du 30 avril 2009 relatif à la mise en œuvre de la conditionnalité au titre de 2009</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-05-24" etat="ABROGE" fin="2010-10-07" id="LEGIARTI000020666166" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020645066" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les grilles figurant en annexe II déterminent le classement des cas de non-conformité mentionnés aux I à IV de l'article D. 615-57 et à l'article D. 341-14 du code rural ainsi que la valeur qui leur est affectée en application du V de l'article D. 615-57 et du II de l'article D. 341-14-1 du code rural.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022890472" datesignatexte="2010-09-14" id="LEGIARTI000022891305" naturetexte="ARRETE" nortexte="AGRT1018823A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 14 septembre 2010 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006591449" naturetexte="CODE" nortexte="" num="D341-14" numtexte="" sens="source" typelien="CITATION">Code rural - art. D341-14</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000017639061" naturetexte="CODE" nortexte="" num="D341-14-1" numtexte="" sens="source" typelien="CITATION">Code rural - art. D341-14-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006594233" naturetexte="CODE" nortexte="" num="D615-57" numtexte="" sens="source" typelien="CITATION">Code rural - art. D615-57</LIEN>
+</LIENS>
+</ARTICLE>

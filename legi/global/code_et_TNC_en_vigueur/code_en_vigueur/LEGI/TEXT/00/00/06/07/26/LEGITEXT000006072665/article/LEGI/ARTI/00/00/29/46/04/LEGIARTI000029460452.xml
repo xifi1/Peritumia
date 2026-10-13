@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029460452</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/46/04/LEGIARTI000029460452.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R1223-7-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-09-15</DATE_DEBUT>
+<DATE_FIN>2017-01-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006112927">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006132378">Première partie : Protection générale de la santé</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-05-27" fin="2999-01-01" id="LEGISCTA000006145468">Livre II : Don et utilisation des éléments et produits du corps humain</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-05-27" fin="2999-01-01" id="LEGISCTA000006160952">Titre II : Sang humain</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-05-27" fin="2017-07-30" id="LEGISCTA000006178481">Chapitre III : Etablissements de transfusion sanguine</TITRE_TM>
+<TITRE_TM debut="2017-07-30" fin="2999-01-01" id="LEGISCTA000035333829">Chapitre III : Communication à caractère promotionnel</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-02-03" fin="2017-07-30" id="LEGISCTA000006190238">Section 2 : Agrément et inspection des établissements.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-02-03" etat="MODIFIE" fin="2012-05-01" id="LEGIARTI000006908976" num="R1223-7-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-01" etat="MODIFIE" fin="2014-09-15" id="LEGIARTI000025788471" num="R1223-7-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-09-15" etat="ABROGE" fin="2017-01-12" id="LEGIARTI000029460452" num="R1223-7-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'Agence nationale de sécurité du médicament et des produits de santé diligente des inspections des établissements de transfusion sanguine à un rythme au moins biennal. Ces inspections visent à s'assurer de la conformité des activités de transfusion sanguine de l'établissement avec les bonnes pratiques mentionnées à l'article L. 1223-3 ainsi qu'avec les normes de fonctionnement et d'équipement qui leur sont applicables. </p>
+<p>Dans le cadre de ces inspections, l'agence peut également diligenter des inspections au siège de l'Etablissement français du sang dès lors qu'elles sont nécessaires à l'objectif mentionné à l'alinéa précédent. </p>
+<p>Le directeur général de l'agence peut requérir à cet effet de l'Etablissement français du sang et des établissements de transfusion sanguine toutes informations nécessaires.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000412528" datesignatexte="2003-05-21" id="JORFTEXT000000412528" naturetexte="DECRET" nortexte="SANP0321523D" num="" numtexte="2003-462" sens="source" typelien="CODIFICATION">Décret n°2003-462 du 21 mai 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000029449080" datesignatexte="2014-09-12" id="LEGIARTI000029450351" naturetexte="DECRET" nortexte="AFSP1401585D" num="8" numtexte="2014-1042" sens="cible" typelien="MODIFIE">DÉCRET n°2014-1042 du 12 septembre 2014 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000033850698" datesignatexte="2017-01-09" id="LEGIARTI000033851321" naturetexte="DECRET" nortexte="AFSP1622630D" num="1" numtexte="2017-20" sens="cible" typelien="ABROGE">Décret n°2017-20 du 9 janvier 2017 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686128" naturetexte="CODE" nortexte="" num="L1223-3" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1223-3</LIEN>
+</LIENS>
+</ARTICLE>

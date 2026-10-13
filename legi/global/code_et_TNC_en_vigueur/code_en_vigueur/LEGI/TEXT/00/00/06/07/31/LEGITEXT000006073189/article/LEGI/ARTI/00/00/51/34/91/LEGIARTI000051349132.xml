@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051349132</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/34/91/LEGIARTI000051349132.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R165-110</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-03-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1961-01-12" fin="2999-01-01" id="LEGISCTA000006106085">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006126950">Livre I : Généralités - Dispositions communes à tout ou partie des régimes de base</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006141849">Titre VI : Dispositions relatives aux prestations et aux soins - Contrôle médical - Tutelle aux prestations sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-03-28" fin="2999-01-01" id="LEGISCTA000006156534">Chapitre 5 : Dispositifs médicaux, tissus et cellules, produits de santé autres que les médicaments et prestations associées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-03-20" fin="2999-01-01" id="LEGISCTA000051349112">Section 21 : Remise en bon état d'usage</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-03-20" fin="2999-01-01" id="LEGISCTA000051349130">Sous-section 3 : Informations détenues et accès à la base</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-03-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051349132" num="R165-110" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Le système d'information comporte pour chaque identifiant de produit concerné deux modules : </p>
+<p align="left">1° Un module “ produit ” comportant : </p>
+<p align="left">a) Le nom commercial du produit mis en service, sa référence produit et toute information permettant d'identifier avec précision le modèle du produit ainsi que, le cas échéant, la nature des options associées ; </p>
+<p align="left">b) L'identifiant unique des dispositifs prévu à l'article 27 du règlement (UE) 2017/745 du 5 avril 2017 relatif aux dispositifs médicaux, s'il n'est pas apposé sur le produit ; </p>
+<p align="left">c) Le code correspondant à l'inscription du produit sur la liste des produits et prestations mentionnée à l'article L. 165-1, qui correspond, pour un produit inscrit sous description générique, au code mentionné à l'article L. 165-5-1 ; </p>
+<p align="left">d) La date de mise en service lors de la distribution par un distributeur au détail du produit à un patient ; </p>
+<p align="left">e) La date de chaque distribution du produit à tout nouveau patient ainsi que le nom, le numéro SIRET, le numéro AMELI et l'adresse du distributeur concerné ; </p>
+<p align="left">f) La mention des opérations de maintenance et de réparation effectuées, dans le respect des conditions prévues à l'article R. 5212-46 du code de la santé publique, sur le produit au cours de sa durée d'usage ainsi que la date, le nom, le cas échéant le numéro SIRET, et l'adresse de la personne qui les a effectuées ; </p>
+<p align="left">g) La mention d'une remise en bon état d'usage ainsi que la date, le nom, le numéro SIRET et l'adresse du centre ou du professionnel certifié qui a effectué les opérations de remise en bon état d'usage ; </p>
+<p align="left">h) Le statut du produit en temps réel : affecté à un patient, stocké, en cours de remise en bon état d'usage, stocké postérieurement à cette dernière ou détruit. Sauf en cas d'affectation à un patient, sont précisés le nom, le numéro SIRET, le numéro AMELI et l'adresse du distributeur, centre ou professionnel certifié concerné. </p>
+<p align="left">Le module “ produit ” permet l'accès à l'historique de la durée d'usage du produit et contient les caractéristiques du produit ainsi que les diverses opérations de maintenance et de réparation effectuées depuis sa mise en service ; </p>
+<p align="left">2° Un module “ patient ” contenant les données à caractère personnel suivantes : </p>
+<p align="left">a) Les noms de famille et d'usage et prénoms du patient ; </p>
+<p align="left">b) Les informations nécessaires à la prise de contact avec le patient : adresses postale et électronique, coordonnées téléphoniques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051347713" datesignatexte="2025-03-17" id="LEGIARTI000051348709" naturetexte="DECRET" nortexte="TSSS2419040D" num="2" numtexte="2025-247" sens="cible" typelien="CREE">Décret n°2025-247 du 17 mars 2025 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740893" naturetexte="CODE" nortexte="" num="L165-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L165-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741443" naturetexte="CODE" nortexte="" num="L165-5-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L165-5-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000051349824" naturetexte="CODE" nortexte="" num="R165-111" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R165-111 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000051349136" naturetexte="CODE" nortexte="" num="R165-112" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R165-112 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000051349138" naturetexte="CODE" nortexte="" num="R165-113" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R165-113 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000051349140" naturetexte="CODE" nortexte="" num="R165-114" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R165-114 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000051349142" naturetexte="CODE" nortexte="" num="R165-115" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R165-115 (V)</LIEN>
+</LIENS>
+</ARTICLE>

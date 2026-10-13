@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043357108</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/35/71/LEGIARTI000043357108.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-04-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000647392" date_publi="2007-07-01" date_signature="2007-06-27" ministere="MINISTERE DE L'INTERIEUR, DE L'OUTRE-MER ET DES COLLECTIVITES TERRITORIALES" nature="ARRETE" nor="IOCD0758413A" num="" num_parution_jo="0151">
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000647392">Arrêté du 27 juin 2007 autorisant la création d'un traitement automatisé dénommé « Télépoints » et modifiant l'arrêté du 29 juin 1992 portant création du système national des permis de conduire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2007" debut="2007-07-02" fin="2999-01-01" id_txt="LEGITEXT000035667346">Arrêté du 27 juin 2007 autorisant la création d'un traitement automatisé dénommé « Télépoints » et modifiant l'arrêté du 29 juin 1992 portant création du système national des permis de conduire</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-07-02" etat="MODIFIE" fin="2021-04-14" id="LEGIARTI000035667350" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-04-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043357108" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001307697" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="left">
+<br/>
+Le traitement est alimenté par extraction des données enregistrées dans le système national des permis de conduire :<br/>
+<br/>
+1° Les numéros des dossiers des titulaires de permis de conduire et les codes confidentiels sécurisés attribués à chaque dossier de permis de conduire permettent l'identification des utilisateurs du téléservice ;<br/>
+<br/>
+2° Les noms, prénoms, adresse, dates de naissance des titulaires de permis de conduire et les soldes de points associés au permis de conduire des intéressés permettent l'information des utilisateurs du téléservice.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043353112" datesignatexte="2021-03-24" id="LEGIARTI000043354682" naturetexte="ARRETE" nortexte="INTS2101713A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 24 mars 2021 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

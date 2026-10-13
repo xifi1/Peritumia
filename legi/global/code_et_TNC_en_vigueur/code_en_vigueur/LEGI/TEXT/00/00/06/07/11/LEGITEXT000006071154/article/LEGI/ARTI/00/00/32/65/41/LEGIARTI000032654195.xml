@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032654195</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/65/41/LEGIARTI000032654195.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>720-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-06-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121331">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006138143">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006151943">Chapitre II : De l'exécution des peines privatives de liberté</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-12-20" fin="2999-01-01" id="LEGISCTA000006167557">Section 3 : De la période de sûreté</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-11-23" etat="ABROGE" fin="1994-03-01" id="LEGIARTI000006577955" num="720-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-06-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032654195" num="720-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque la personne condamnée exécute plusieurs peines qui ne sont pas en concours et qui sont toutes assorties d'une période de sûreté, ces périodes de sûreté s'exécutent cumulativement et de manière continue. </p>
+<p>En cas de condamnations en concours comportant toutes des périodes de sûreté, la période totale de sûreté à exécuter est réduite au maximum des deux tiers de ces condamnations après leur réduction au maximum légal. Si une peine de réclusion criminelle à perpétuité a été prononcée, les périodes de sûreté s'exécutent cumulativement dans la limite de 22 ans ou, le cas échéant, dans la limite de la période de sûreté fixée spécialement par la cour d'assises en application du second alinéa de l'article 221-3, du dernier alinéa de l'article 221-4 et de l'article 421-7 du code pénal. </p>
+<p>Lorsque la personne condamnée exécute plusieurs peines assorties d'une période de sûreté et qui ont fait l'objet d'une confusion, la durée de la période de sûreté à exécuter est celle de la période de sûreté la plus longue.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339261" datesignatexte="1958-12-23" id="JORFTEXT000000339261" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1296" sens="source" typelien="CODIFICATION">Ordonnance n° 58-1296 du 23 décembre 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000032627231" datesignatexte="2016-06-03" id="LEGIARTI000032631191" naturetexte="LOI" nortexte="JUSD1532276L" num="12" numtexte="2016-731" sens="cible" typelien="MODIFIE">LOI n°2016-731 du 3 juin 2016 - art. 12</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417563" naturetexte="CODE" nortexte="" num="221-3" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 221-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417565" naturetexte="CODE" nortexte="" num="221-4" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 221-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000032632973" naturetexte="CODE" nortexte="" num="421-7" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 421-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

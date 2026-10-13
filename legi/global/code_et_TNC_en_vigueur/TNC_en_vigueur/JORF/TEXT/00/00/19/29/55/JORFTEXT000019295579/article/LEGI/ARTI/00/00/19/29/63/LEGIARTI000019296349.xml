@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019296349</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/29/63/LEGIARTI000019296349.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-08-08</DATE_DEBUT>
+<DATE_FIN>2014-01-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000019295579" date_publi="2008-08-07" date_signature="2008-07-28" ministere="Ministère du budget, des comptes publics et de la fonction publique" nature="ARRETE" nor="BCFZ0818913A" num="" num_parution_jo="0183">
+<TITRE_TXT c_titre_court="Arrêté du 28 juillet 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000019295579">Arrêté du 28 juillet 2008 portant création d'une application informatique pour la gestion budgétaire, financière et comptable de l'Etat dénommée « CHORUS »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 juillet 2008" debut="2008-08-08" fin="2999-01-01" id_txt="LEGITEXT000019296335">Arrêté du 28 juillet 2008 portant création d'une application informatique pour la gestion budgétaire, financière et comptable de l'Etat dénommée « CHORUS »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-08-08" etat="MODIFIE" fin="2014-01-22" id="LEGIARTI000019296349" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-01-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028496514" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000019295593" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories de données à caractère personnel enregistrées sont les suivantes :<br/> Pour les tiers (fournisseurs ou clients de l'Etat) :<br/> 1. Identifiant technique.<br/> 2. Identifiant fonctionnel composé de :<br/> ― pour les personnes immatriculées : SIRET ; <br/> ― pour les personnes physiques immatriculées des collectivités d'outre-mer : RIDET ; <br/> ― pour les agents de l'Etat : nom, prénom, jour, mois, année de naissance ; <br/> ― pour les personnes physiques hors agents de l'Etat : nom, prénom, jour, mois, année de naissance ; <br/> ― pour les comptables publics : SIRET ; <br/> ― pour les tiers clients débiteurs : un identifiant baptisé « Identité REP » ou « IREP » ; <br/> ― dans le cadre de la tenue des comptabilités, pour les bénéficiaires des impôts et taxes à recouvrer : SIRET et/ou SIREN et/ou code INSEE, ainsi que la catégorie juridique à laquelle ils appartiennent ; <br/> ― dans le cadre de la comptabilité développée du recouvrement : l'identifiant fiscal du redevable.<br/> 3. Adresse, numéro de téléphone fixe, numéro de téléphone portable, télécopie, adresse électronique, nom du représentant du fournisseur, numéro d'identification TVA. <br/> 4. RIB ou IBAN.<br/> Pour les occupants ou partenaires des biens immobiliers de l'Etat dans le cadre de la gestion des actifs :<br/> ― nom, prénom, adresse ; <br/> ― qualification (occupant ou partenaire) ; <br/> ― coordonnées bancaires.<br/> Pour les utilisateurs de CHORUS :<br/> ― nom et prénom ;<br/> ― code utilisateur ;<br/> ― matricule ;<br/> ― fonction ;<br/> ― adresse professionnelle et localisation ;<br/> ― numéro de téléphone fixe professionnel ;<br/> ― numéro de téléphone portable professionnel ;<br/> ― numéro de télécopie professionnel ;<br/> ― adresse électronique professionnelle ;<br/> ― date et heure de l'évènement applicatif ;<br/> ― identification de l'auteur de l'opération ;<br/> ― date et heure de l'entrée, du traitement, et de la sortie du flux (pour le système d'échange) ;<br/> ― pour l'infocentre de CHORUS ;<br/>  ― suivi des connexions interactives ;<br/>  ― date et heure de l'événement applicatif.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

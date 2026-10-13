@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021236659</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/23/66/LEGIARTI000021236659.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexes</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2002-01-17</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000409775" date_publi="2002-01-16" date_signature="2002-01-08" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOC0100129A" num="" num_parution_jo="0013">
+<TITRE_TXT c_titre_court="Arrêté du 8 janvier 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000409775">Arrêté du 8 janvier 2002 relatif à l'agrément et aux contrôles et vérifications des installations de traitement des denrées par ionisation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 janvier 2002" debut="2002-01-17" fin="2999-01-01" id_txt="LEGITEXT000021236645">Arrêté du 8 janvier 2002 relatif à l'agrément et aux contrôles et vérifications des installations de traitement des denrées par ionisation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2002-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021236659" num="Annexes" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001848951" num="Annexe" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">ANNEXE I</p>
+<p>NOMENCLATURE DU NUMÉRO D'AGRÉMENT</p>
+<p align="left">Le numéro d'agrément est composé des deux numéros suivants, séparés par un tiret :<br/>
+<br/>- le numéro de codification du département dans lequel se situe l'installation ;<br/>
+<br/>- le numéro de codification de la commune dans laquelle se situe l'installation.<br/>
+<br/>Le numéro d'agrément doit être suivi de la lettre F .</p>
+<p>
+<br/>
+</p>
+<p align="center">ANNEXE II</p>
+<p>DOSIMÉTRIE</p>
+<p align="left">On peut admettre, pour déterminer la salubrité d'un aliment traité avec une dose globale moyenne égale ou inférieure à 10 kGy, que tous les effets chimiques des rayonnements dans cette gamme de doses particulière sont proportionnels à la dose.<br/>La dose globale moyenne D est définie par l'intégrale ci-après pour le volume total de produits :</p>
+<p align="center">D = (1/M) o r (x, y, z) . d (x, y, z) . dV</p>
+<p align="left">où<br/>M = est la masse totale de l'échantillon traité ;<br/>
+<br/>r = la densité locale au point (x, y, z) ;<br/>
+<br/>d = la dose locale absorbée au point (x, y, z) ;<br/>
+<br/>dV = dx, dy, dz l'élément de volume infinitésimal représenté dans la pratique par les fractions de volume, les dosimètres étant répartis de manière stratégique et au hasard.<br/>
+<br/>On peut déterminer directement la dose globale moyenne absorbée, pour des produits homogènes ou pour des denrées en vrac de densité apparente homogène, en répartissant un nombre suffisant de dosimètres de manière stratégique et au hasard dans tout le volume de produits. En partant de la répartition des doses ainsi déterminée, on peut calculer une moyenne qui est la dose globale absorbée.<br/>
+<br/>Si la forme de la courbe de répartition des doses dans le produit est bien déterminée, on connaît les positions des doses minimale et maximale. La répartition des doses dans ces deux positions peut être mesurée dans une série d'échantillons du produit pour obtenir une estimation de la dose globale moyenne. Dans certains cas, la moyenne arithmétique des valeurs moyennes de la dose minimale (Dmin) et maximale (Dmax) donnera une bonne estimation de la dose globale moyenne.<br/>
+<br/>Dans ces cas :<br/>Dose globale moyenne [Dmax Dmin] /2.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006726096</ID>
+<ANCIEN_ID>AFHCKXXXXXX017AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/72/60/LEGIARTI000006726096.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-09-21</DATE_DEBUT>
+<DATE_FIN>2007-03-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000872144" date_publi="1945-08-07" date_signature="1945-08-06" ministere="" nature="DECRET" nor="" num="45-1754" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°45-1754 du 6 août 1945" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000872144">Décret n°45-1754 du 6 août 1945 PORTANT APPLICATION DE L'ORDONNANCE DU 06-08-1945 RELATIVE AUX MAGASINS GENERAUX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°45-1754 du 6 août 1945" debut="1945-08-07" fin="2999-01-01" id_txt="LEGITEXT000006060432">Décret n°45-1754 du 6 août 1945 pris pour l'application des articles L. 522-1 à L. 522-40 de code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1945-08-07" fin="2007-03-27" id="LEGISCTA000006105435">Titre IV : Contrôle des exploitations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1945-08-07" etat="MODIFIE" fin="2000-09-21" id="LEGIARTI000006726095" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-09-21" etat="ABROGE" fin="2007-03-27" id="LEGIARTI000006726096" num="17" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les magasins généraux sont soumis aux mesures générales de police concernant les lieux publics affectés au commerce, sans préjudice des droits du service des douanes lorsqu'ils sont établis dans des locaux placés sous le régime de l'entrepôt réel ou lorsqu'ils contiennent des marchandises en entrepôt fictif.<br/>
+<br/>   Le préfet surveille l'activité des magasins généraux situés dans sa circonscription et contrôle la régularité de leur fonctionnement dans le cadre des dispositions législatives et réglementaires en vigueur.<br/>
+<br/>   Il a libre accès aux établissements placés sous son contrôle et peut procéder ou faire procéder à toutes les vérifications et enquêtes nécessaires à l'accomplissement de sa mission.<br/>
+<br/>   Lorsque l'exploitant est une société, le préfet reçoit communication de toutes modifications intervenues dans la présidence ou la gérance, dans le mois qui suit l'entrée en fonction du nouveau président ou gérant.<br/>
+<br/>   L'inspecteur général de la production industrielle a délégation permanente pour exercer ce contrôle. Il peut proposer au préfet le retrait de l'agrément dans les cas et formes prévus à l'article L. 522-39 du code de commerce.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000701432" datesignatexte="1945-08-06" id="JORFTEXT000000701432" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="45-1744" sens="source" typelien="TXT_SOURCE">Ordonnance 45-1744 1945-08-06</LIEN>
+<LIEN cidtexte="JORFTEXT000000872144" datesignatexte="1945-08-06" id="LEGIARTI000006726128" naturetexte="DECRET" nortexte="" num="22" numtexte="45-1754" sens="cible" typelien="CITATION">Décret n°45-1754 du 6 août 1945 - art. 22 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="MODIFICATION">Ordonnance 2000-912 2000-09-18 art. 4 XI JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000820567" datesignatexte="2007-03-25" id="LEGIARTI000006261692" naturetexte="DECRET" nortexte="JUSX0600197D" num="3" numtexte="2007-431" sens="source" typelien="ABROGATION">Décret n°2007-431 du 25 mars 2007 - art. 3 (V) JORF 27 mars 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006234262" naturetexte="CODE" nortexte="" num="L522-39" numtexte="" sens="source" typelien="CITATION">Code de commerce. - art. L522-39 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006267986" naturetexte="CODE" nortexte="" num="R522-16" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. R522-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006267987" naturetexte="CODE" nortexte="" num="R522-17" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. R522-17 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006268016" naturetexte="CODE" nortexte="" num="R522-19" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. R522-19 (V)</LIEN>
+</LIENS>
+</ARTICLE>

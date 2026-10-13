@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000032522575</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/32/52/25/LEGITEXT000032522575.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000032520378</CID>
+<NUM>2016-582</NUM>
+<NUM_PARUTION>0111</NUM_PARUTION>
+<NUM_SEQUENCE>32</NUM_SEQUENCE>
+<NOR>RDFF1604199D</NOR>
+<DATE_PUBLI>2016-05-13</DATE_PUBLI>
+<DATE_TEXTE>2016-05-11</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2022-10-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000032520378" num="2016-582"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2016-01-01" fin="2022-10-01" id="LEGITEXT000032522575" num="2016-582"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000032520385" debut="2017-01-01" etat="ABROGE" fin="2022-10-01" id="LEGISCTA000032522582" niv="1" url="/LEGI/SCTA/00/00/32/52/25/LEGISCTA000032522582.xml">Chapitre Ier : Dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B à caractère paramédical de la fonction publique de l'Etat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520386" debut="2016-01-01" etat="ABROGE" fin="2022-10-01" id="LEGISCTA000032522583" niv="1" url="/LEGI/SCTA/00/00/32/52/25/LEGISCTA000032522583.xml">Chapitre II : Dispositions relatives aux corps d'infirmières et infirmiers et modifiant le décret n° 94-1020 du 23 novembre 1994 fixant les dispositions statutaires communes applicables aux corps des infirmières et infirmiers des services médicaux des administrations de l'Etat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520387" debut="2016-01-01" etat="ABROGE" fin="2022-10-01" id="LEGISCTA000032522584" niv="1" url="/LEGI/SCTA/00/00/32/52/25/LEGISCTA000032522584.xml">Chapitre III : Dispositions relatives au corps des infirmiers civils de soins généraux et modifiant le décret n° 2005-1597 du 19 décembre 2005 portant statut particulier du corps d'infirmiers civils de soins généraux du ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520388" debut="2016-01-01" etat="ABROGE" fin="2022-10-01" id="LEGISCTA000032522585" niv="1" url="/LEGI/SCTA/00/00/32/52/25/LEGISCTA000032522585.xml">Chapitre IV : Dispositions relatives au corps des techniciens paramédicaux civils du ministère de la défense et modifiant le décret n° 2013-974 du 30 octobre 2013 portant statut particulier du corps des techniciens paramédicaux civils du ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520389" debut="2016-05-14" etat="ABROGE" fin="2022-10-01" id="LEGISCTA000032522586" niv="1" url="/LEGI/SCTA/00/00/32/52/25/LEGISCTA000032522586.xml">Chapitre V : Dispositions transitoires et finales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000032595112" debut="2017-01-01" etat="ABROGE" fin="2022-10-01" id="LEGISCTA000032595112" niv="1" url="/LEGI/SCTA/00/00/32/59/51/LEGISCTA000032595112.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

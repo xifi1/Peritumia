@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038902336</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/90/23/LEGIARTI000038902336.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L262-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071191" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'éducation" debut="2000-06-22" fin="2999-01-01" id_txt="LEGITEXT000006071191">Code de l'éducation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006095794">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006120383">Première partie : Dispositions générales et communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006137618">Livre II : L'administration de l'éducation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2022-01-01" id="LEGISCTA000006151338">Titre VI : Dispositions applicables dans les îles Wallis et Futuna, à Mayotte, en Polynésie française et en Nouvelle-Calédonie</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2022-01-01" id="LEGISCTA000006166595">Chapitre II : Dispositions applicables à Mayotte.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-07-01" etat="MODIFIE" fin="2019-10-02" id="LEGIARTI000020731082" num="L262-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-10-02" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000039163148" num="L262-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000038902336" num="L262-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 63 de la loi n° 2019-791 du 26 juillet 2019, ces dispositions entrent en vigueur le 1er janvier 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour son application à Mayotte, le I de l'article L. 241-4 est ainsi rédigé :</p>
+<p>" L'inspection des établissements d'enseignement du premier et du second degré publics ou privés est exercée :</p>
+<p>" 1° Par les inspecteurs généraux de l'éducation, du sport et de la recherche ;</p>
+<p>" 2° Par le recteur d'académie ;</p>
+<p>" 3° Par les inspecteurs de l'éducation nationale ;</p>
+<p>" 4° Par le maire. "</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+
+<LIEN cidtexte="JORFTEXT000038829065" datesignatexte="2019-07-26" id="LEGIARTI000038847587" naturetexte="LOI" nortexte="MENX1828765L" num="36" numtexte="2019-791" sens="cible" typelien="MODIFIE">LOI n°2019-791 du 26 juillet 2019 - art. 36</LIEN>
+<LIEN cidtexte="JORFTEXT000039160249" datesignatexte="2019-09-30" id="LEGIARTI000039161256" naturetexte="DECRET" nortexte="MENH1924076D" num="1" numtexte="2019-1008" sens="cible" typelien="MODIFIE">Décret n°2019-1008 du 30 septembre 2019 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043477594" datesignatexte="2021-05-05" id="LEGIARTI000043478218" naturetexte="ORDONNANCE" nortexte="MENJ2106225R" num="2" numtexte="2021-552" sens="cible" typelien="ABROGE">Ordonnance n°2021-552 du 5 mai 2021 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524694" naturetexte="CODE" nortexte="" num="L241-4" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L241-4</LIEN>
+</LIENS>
+</ARTICLE>

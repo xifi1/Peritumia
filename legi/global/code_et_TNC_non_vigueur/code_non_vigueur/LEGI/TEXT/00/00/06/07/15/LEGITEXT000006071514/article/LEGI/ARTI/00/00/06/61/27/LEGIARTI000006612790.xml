@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006612790</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X321R22AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/27/LEGIARTI000006612790.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R321-22</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>1984-02-15</DATE_DEBUT>
+<DATE_FIN>2002-05-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121952">Livre III : Conservation et police des bois et forêts en général.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138726">Titre II : Défense et lutte contre les incendies.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006152933">Chapitre Ier : Mesures d'aménagement, d'équipement et de lutte.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006168946">Section 2 : Dispositions particulières à certains massifs forestiers.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-02-07" etat="MODIFIE" fin="1984-02-15" id="LEGIARTI000006612789" num="R321-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1984-02-15" etat="TRANSFERE" fin="2002-05-02" id="LEGIARTI000006612790" num="R321-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-05-02" etat="MODIFIE" fin="2006-07-14" id="LEGIARTI000006612791" num="R*321-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-07-14" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006612792" num="R321-22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le commissaire de la République prend les mesures prévues par l'article L. 321-11.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret 79-114 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000886618" datesignatexte="1984-02-09" id="LEGIARTI000006604569" naturetexte="DECRET" nortexte="" num="8" numtexte="84-96" sens="source" typelien="MODIFICATION">Décret n°84-96 du 9 février 1984 - art. 8 () JORF 11 février 1984 en vigueur le 15 février 1984</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610841" naturetexte="CODE" nortexte="" num="L321-11" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L321-11 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612813" naturetexte="CODE" nortexte="" num="R*321-32" numtexte="" sens="source" typelien="CONCORDE">Code forestier - art. R*321-32 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612814" naturetexte="CODE" nortexte="" num="R321-32" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier - art. R321-32 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

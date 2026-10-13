@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034780460</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/78/04/LEGIARTI000034780460.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-05-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000034580481" date_publi="2017-05-05" date_signature="2017-05-03" ministere="Ministère des affaires sociales et de la santé" nature="ARRETE" nor="AFSP1713442A" num="" num_parution_jo="0106">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000034580481">Arrêté du 3 mai 2017 relatif à la structure du code européen unique et du numéro unique du don prévus à l'article R. 1245-33 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2017" debut="2017-05-06" fin="2999-01-01" id_txt="LEGITEXT000034780449">Arrêté du 3 mai 2017 relatif à la structure du code européen unique et du numéro unique du don prévus à l'article R. 1245-33 du code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-05-06" fin="2999-01-01" id="LEGISCTA000034780451">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-05-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034780460" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000034580492" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<br/>
+STRUCTURE DU CODE EUROPÉEN UNIQUE</p>
+<p>
+<br/>
+Préambule</p>
+<br/>
+<p>La traçabilité des tissus et cellules d'origine humaine utilisés à des fins thérapeutiques, allant du donneur au receveur et inversement, est assurée en partie par la codification des tissus et cellules et les documents qui les accompagnent.<br/>
+Afin de faciliter cette traçabilité, un identifiant unique appelé " code européen unique " est appliqué aux tissus et cellules circulant dans l'Union européenne. Ce code européen unique donne des informations sur l'origine et la nature des tissus et cellules. Il permet l'identification du don et du produit concerné.<br/>
+Conformément à l'article R. 1245-32 du code de la santé publique, le code européen unique est attribué à tous les tissus et cellules utilisés à des fins thérapeutiques, quel que soit leur pays d'origine (y compris ceux importés de pays tiers à l'Union européenne ou à l'accord sur l'Espace économique européen), avant leur distribution en France ou leur transfert à des fins de greffe ou d'administration vers un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen.<br/>
+Lorsque des tissus et cellules sont libérés pour mise en circulation à des fins autres que la distribution, les établissements ou organismes autorisés au titre des articles L. 1243-2, L. 1245-5-II, alinéas 1 et 2, L. 1245-5-1-II, alinéa 1, L. 4211-9-1, L. 4211-9-2, L. 5124-3 et L. 5124-9-1 du code de la santé publique qui réceptionnent des tissus ou des cellules leur attribuent au minimum la séquence d'identification du don, lorsque cette séquence n'a pas déjà été attribuée à des tissus ou des cellules provenant d'un Etat membre de l'Union européenne.<br/>
+Conformément à l'article R. 1245-33 du code de la santé publique, les modalités pratiques de mise en œuvre du code européen unique sont définies dans la décision de bonnes pratiques du directeur général de l'Agence nationale de sécurité du médicament et des produits de santé prévue à l'article L. 1245-6 du code de la santé publique.</p>
+<p>STRUCTURE DU CODE EUROPéEN UNIQUE<br/>
+Le code européen unique respecte la structure suivante :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">SÉQUENCE D'IDENTIFICATION DU DON</th>
+<th colspan="4">SÉQUENCE D'IDENTIFICATION DU PRODUIT</th>
+</tr>
+<tr>
+<td align="left" colspan="2">CODE D'ÉTABLISSEMENT DE TISSUS DE L'UNION</td>
+<td align="left" rowspan="2">NUMÉRO UNIQUE DE DON</td>
+<td align="left" colspan="2">CODE DE PRODUIT</td>
+<td align="left" rowspan="2">NUMÉRO DE SOUS-LOT</td>
+<td align="left" rowspan="2">DATE<br/>
+			DE PEREMPTION<br/>
+			(AAAAMMJJ)</td>
+</tr>
+<tr>
+<td align="left">Code ISO du pays</td>
+<td align="left">Numéro d'établissement de tissus</td>
+<td align="left">Identifiant du système de codification des produits</td>
+<td align="left">Numéro de produit</td>
+</tr>
+<tr>
+<td align="left">2 caractères alphabétiques</td>
+<td align="left">6 caractères alphanumériques</td>
+<td align="left">13 caractères alphanumériques</td>
+<td align="left">1 caractère alphabétique</td>
+<td align="left">7 caractères alphanumériques</td>
+<td align="left">3 caractères alphanumériques</td>
+<td align="left">8 caractères numériques</td>
+</tr>
+</tbody>
+</table>
+
+<p>1. La séquence d'identification du don</p>
+<p>Elle constitue la première partie du code européen unique et comprend 21 caractères alphanumériques.<br/>
+Elle est composée du code d'établissement de tissus de l'Union européenne attribué par l'Agence nationale de sécurité du médicament et des produits de santé en France ou par l'autorité compétente d'un autre Etat membre de l'Union européenne et du numéro unique de don.<br/>
+a) Le code d'établissement de tissus de l'Union<br/>
+Il est composé :</p>
+<p>- du code ISO de l'Etat membre de l'Union européenne composé de deux caractères alphabétiques (FR pour la France) ; et<br/>
+- du numéro d'établissement de tissus attribué par l'Agence nationale de sécurité du médicament et des produits de santé en France ou par les autorités compétentes des autres Etats membres de l'Union européenne, aux établissements autorisés à effectuer des activités portant sur les tissus et les cellules. Il est constitué de six caractères alphanumériques.</p>
+<p>Les établissements concernés en France sont les établissements mentionnés au 1° de l'article R. 1245-34 du code de la santé publique, c'est-à-dire les établissements autorisés par l'Agence nationale de sécurité du médicament et des produits de santé en application des articles L. 1243-2, L. 1245-5-II, alinéas 1 et 2, L. 1245-5-1-II, alinéa 1, L. 4211-9-1, L. 4211-9-2, L. 5124-3 et L. 5124-9-1 du code de la santé publique à effectuer des activités portant sur des tissus et cellules d'origine humaine.<br/>
+La liste des codes attribués à ces établissements figure sur le registre informatisé hébergé par la Commission européenne et accessible à l'adresse suivante :  https://webgate.ec.europa.eu/eucoding/.<br/>
+b) Le numéro unique de don<br/>
+Ce numéro unique de don est composé de 13 caractères alphanumériques. Si le numéro de don est inférieur à 13 chiffres celui-ci est complété par des 0 devant le chiffre pour atteindre 13 chiffres. Par exemple si le numéro du don est " 491276 ", le numéro unique de don à appliquer dans la séquence d'identification de don sera " 0000000491276 " (13 caractères).<br/>
+Ce numéro est attribué à chaque don de tissus et de cellules par les établissements ou organismes autorisés au titre des articles L. 1243-2, L. 1245-5, L.1245-5-1-II, alinéa 1, L. 4211-9-1, L. 4211-9-2, L. 5124-3 et L. 5124-9-1 du code de la santé publique.<br/>
+Un numéro de don unique est attribué par l'établissement ou organisme, sauf si ce numéro est un numéro unique attribué à l'échelon mondial par le système de codification ISBT 128.</p>
+<p>2. La séquence d'identification du produit</p>
+<p>Elle constitue la deuxième partie du code européen unique et comprend 19 caractères alphanumériques. Elle est composée du code de produit, du numéro de sous lot et de la date de péremption.<br/>
+a) Code du produit :<br/>
+Il s'agit du code identifiant le type spécifique de tissus et cellules concerné.<br/>
+Ce code à 8 caractères alphanumérique est composé :</p>
+<p>- de l'identifiant du système de codification du produit qui indique le système de codification utilisé par l'établissement ou l'organisme autorisé en application des articles L. 1243-2 et L. 1245-5 parmi les trois systèmes de codification autorisés par la Commission européenne (EUTC, ISBT 128, Eurocode). Il est constitué d'un caractère alphabétique (" E " pour EUTC, " A " pour ISBT 128, " B " pour Eurocode) ;<br/>
+- du numéro du produit tissulaire ou cellulaire tel que prévu dans le système de codification retenu pour le type de produit parmi les trois systèmes de codification autorisés (EUTC, ISBT 128, Eurocode). Ce numéro est constitué de sept caractères alphanumériques. Si ce numéro est inférieur à sept chiffres il est complété par des 0 devant ce numéro.</p>
+<p>Par exemple, pour un produit tel que des cellules souches hématopoïétiques périphériques identifié dans le système de codification EUTC par le numéro 80, le code de produit à appliquer dans la séquence d'identification de ce produit est " E0000080 ".<br/>
+La liste de ces codes de produit figure sur le registre informatisé des produits tissulaires et cellulaires de l'Union hébergé par la Commission européenne et accessible à l'adresse suivante :  https://webgate.ec.europa.eu/eucoding/. Il s'agit du registre de tous les types de tissus et cellules circulant dans l'Union et des codes de produit correspondants dans les trois systèmes de codification autorisés (EUTC, ISBT 128 et Eurocode).<br/>
+Pour attribuer la séquence d'identification du produit, seul le code de produit qui figure sur ce registre peut être utilisé.<br/>
+b) Numéro de sous lot : ce numéro distingue et identifie de manière unique les tissus et cellules ayant le même numéro de don et le même code de produit et provenant du même établissement ou organisme autorisé au titre des articles L. 1243-2 ou L. 1245-5-II du code de la santé publique. Il est constitué de trois caractères alphanumériques. Si ce numéro est inférieur à trois caractères, il doit être complété par des 0 devant le chiffre.<br/>
+c) Date de péremption des tissus et des cellules : date jusqu'à laquelle les tissus et cellules peuvent être utilisés. Cette date est composée de 8 caractères numériques incluant l'année, le mois et le jour (AAAAMMJJ). Dans le cas des tissus et cellules pour lesquels aucune date de péremption n'est définie, la date d'expiration est 00000000.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686215" naturetexte="CODE" nortexte="" num="L1243-2" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1243-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686261" naturetexte="CODE" nortexte="" num="L1245-5" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1245-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686264" naturetexte="CODE" nortexte="" num="L1245-6" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1245-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000023753593" naturetexte="CODE" nortexte="" num="L4211-9-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L4211-9-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000031921712" naturetexte="CODE" nortexte="" num="L4211-9-2" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L4211-9-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006689977" naturetexte="CODE" nortexte="" num="L5124-3" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5124-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000023753731" naturetexte="CODE" nortexte="" num="L5124-9-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5124-9-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000034430165" naturetexte="CODE" nortexte="" num="R1245-32" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1245-32 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000034430286" naturetexte="CODE" nortexte="" num="R1245-33" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1245-33 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000034430300" naturetexte="CODE" nortexte="" num="R1245-34" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1245-34 (V)</LIEN>
+</LIENS>
+</ARTICLE>

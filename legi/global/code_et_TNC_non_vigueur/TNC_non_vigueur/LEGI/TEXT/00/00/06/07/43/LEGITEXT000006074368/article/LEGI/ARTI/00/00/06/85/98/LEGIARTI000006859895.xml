@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006859895</ID>
+<ANCIEN_ID>UPIBNXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/98/LEGIARTI000006859895.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1978-01-18</DATE_DEBUT>
+<DATE_FIN>1987-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074368" date_publi="2999-01-01" date_signature="1977-12-28" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 28 décembre 1977" debut="1978-01-18" fin="1987-12-30" id_txt="LEGITEXT000006074368">Arrêté du 28 décembre 1977 relatif aux modalités de mesure de la biodégradabilité des agents de surface anioniques.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-01-18" etat="ABROGE" fin="1987-12-30" id="LEGIARTI000006859895" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les taux de biodégradation des agents de surface anioniques soumis aux essais sont calculés à l'aide de paramètres et formules ci-après :<br/>
+<br/>   1. Les paramètres résultant de déterminations analytiques définis de la façon suivante :<br/>
+<br/>   CE,7 ; CE,7,7 et CE,10, sont les teneurs en agents de surface anioniques en milligrammes par litre de la solution soumise à l'essai biologique :<br/>
+<br/>   Après sept jours et avant le nouvel ajout d'agents de surface anioniques ;<br/>
+<br/>   Après sept jours et après cet ajout ;<br/>
+<br/>   Après dix jours.<br/>
+<br/>   CZ,7 et CZ,10 sont les teneurs en agents de surface anioniques, en milligrammes par litre de la solution étalon de biodégradabilité ;<br/>
+<br/>   Après sept jours ;<br/>
+<br/>   Après dix jours ;<br/>
+<br/>   C1,Y,7 et C2,Y,10 sont les teneurs en agents de surface anioniques, en milligrammes par litres, de la solution témoin du milieu d'ensemencement bactérien, après sept jours et dix jours, déterminées par rapport à la courbe d'étalonnage du produit essayé.<br/>
+<br/>   C2,Y,7 et C2,Y,10 sont les teneurs en agents de surface anioniques, en milligrammes par litre, de la solution témoin du milieu d'ensemencement bactérien, après sept jours et dix jours, déterminées par rapport à la courbe d'étalonnage de la solution étalon de biodégradabilité.<br/>
+<br/>   2. Les taux de biodégradation sont définis de la façon suivante :<br/>
+<br/>   BE,7 et BE,10 sont les taux de biodégradation de l'agent de surface anionique soumis à l'essai biologique :<br/>
+<br/>   A la fin de la première période de sept jours ;<br/>
+<br/>   A la fin de la seconde période, après dix jours.<br/>
+<br/>   BZ,7 et BZ,10 sont les taux de biodégradation du produit étalon après sept et dix jours.<br/>
+<br/>   Ils sont calculés par les formules :<br/>
+<br/>   BE,7  = 100 - 5 (CE,7 - C1,Y,7) ;<br/>
+<br/>   BE,10 = 100 - 2,5 (CE,10 - C1,Y,10) ;<br/>
+<br/>   BZ,7  = 100 - 5 (CZ,7 - C2,Y,7) ;<br/>
+<br/>   BZ,10 = 100 - 2,5 (CZ,10 - C2,Y,10).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1987-12-24 art. 3 JORF 30 décembre 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000331299" datesignatexte="1977-12-28" id="LEGIARTI000006852755" naturetexte="DECRET" nortexte="" num="3" numtexte="77-1554" sens="source" typelien="TXT_SOURCE">Décret n°77-1554 du 28 décembre 1977 - art. 3 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006399028</ID>
+<ANCIEN_ID>ABEAAXXXXXX127AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/39/90/LEGIARTI000006399028.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>127</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1983-05-03</DATE_DEBUT>
+<DATE_FIN>1986-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000878028" date_publi="1967-07-14" date_signature="1967-07-13" ministere="" nature="LOI" nor="" num="67-563" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°67-563 du 13 juillet 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000878028">Loi n°67-563 du 13 juillet 1967 SUR LE REGLEMENT JUDICIAIRE,LA LIQUIDATION DES BIENS,LA FAILLITE PERSONNELLE ET LES BANQUEROUTES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 67-563 du 13 juillet 1967" debut="1968-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068312">Loi n° 67-563 du 13 juillet 1967 sur le règlement judiciaire, la liquidation des biens, la faillite personnelle et les banqueroutes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1968-01-01" fin="1986-01-01" id="LEGISCTA000006088055">Titre III : Banqueroutes et autres infractions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1968-01-01" fin="1986-01-01" id="LEGISCTA000006116716">Chapitre Ier : Banqueroutes et délits assimilés aux banqueroutes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1968-01-01" fin="1986-01-01" id="LEGISCTA000006135648">Section 1 : Banqueroute simple.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1968-01-01" etat="MODIFIE" fin="1983-05-03" id="LEGIARTI000006399027" num="127" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1983-05-03" etat="ABROGE" fin="1986-01-01" id="LEGIARTI000006399028" num="127" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Est coupable de banqueroute simple tout commerçant personne physique en état de cessation des paiements qui se trouve dans un des cas suivants :<br/>
+<br/>   1° Si ses dépenses personnelles ou les dépenses de sa maison sont jugées excessives :<br/>
+<br/>   2° S'il a consommé des sommes élevées dans des opérations de pur hasard ou des opérations fictives ;<br/>
+<br/>   3° Si, dans l'intention de retarder la constatation de la cessation de ses paiements, il a fait des achats en vue d'une revente au-dessous du cours ou si, dans la même intention, il a employé des moyens ruineux pour se procurer des fonds ;<br/>
+<br/>   4° Si, ayant été déclaré, soit deux fois en faillite au sens des articles 437 à 614-26 du code de commerce tels qu'ils étaient en vigueur avant la mise en application de la présente loi, soit une fois en faillite au sens desdits articles et une fois en état de liquidation des biens, soit deux fois en état de liquidation des biens, ces procédures ont été clôturées pour insuffisance d'actif ;    5° S'il n'a tenu aucune comptabilité conforme aux lois, règlements et usages du commerce en vigueur, eu égard à l'importance de l'entreprise ;    6° S'il a exercé sa profession contrairement à une interdiction prévue par la loi.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Loi 86-98 1986-01-25 art. 243 *date d'effet*</LIEN>
+<LIEN cidtexte="JORFTEXT000000504454" datesignatexte="1983-04-30" id="LEGIARTI000006307235" naturetexte="LOI" nortexte="" num="16" numtexte="83-353" sens="source" typelien="MODIFICATION">Loi n°83-353 du 30 avril 1983 - art. 16 () JORF 3 mai 1983</LIEN>
+<LIEN cidtexte="JORFTEXT000000693911" datesignatexte="1985-01-25" id="LEGIARTI000006401791" naturetexte="LOI" nortexte="" num="238" numtexte="85-98" sens="source" typelien="ABROGATION">Loi n°85-98 du 25 janvier 1985 - art. 238 (Ab) JORF 26 janvier 1985 en vigueur le 1er janvier 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000684074" datesignatexte="1988-07-20" id="LEGIARTI000006491079" naturetexte="LOI" nortexte="JUSX8800077L" num="20" numtexte="88-828" sens="cible" typelien="CITATION">Loi n°88-828 du 20 juillet 1988 - art. 20 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGITEXT000005634379" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de commerce 437 à 614-26</LIEN>
+</LIENS>
+</ARTICLE>

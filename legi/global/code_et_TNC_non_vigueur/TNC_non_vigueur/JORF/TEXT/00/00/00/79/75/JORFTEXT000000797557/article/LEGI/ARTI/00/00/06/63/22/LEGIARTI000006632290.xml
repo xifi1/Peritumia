@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006632290</ID>
+<ANCIEN_ID>RIHIAXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/22/LEGIARTI000006632290.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-01-17</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000797557" date_publi="2004-01-17" date_signature="2004-01-14" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="DECRET" nor="INDI0302207D" num="2004-66" num_parution_jo="0014">
+<TITRE_TXT c_titre_court="Décret n° 2004-66 du 14 janvier 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000797557">Décret n° 2004-66 du 14 janvier 2004 relatif au fonds de péréquation de l'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2004-66 du 14 janvier 2004" debut="2004-01-17" fin="2016-01-01" id_txt="LEGITEXT000005765198">Décret n°2004-66 du 14 janvier 2004 relatif au fonds de péréquation de l'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-01-17" fin="2016-01-01" id="LEGISCTA000006100255">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-01-17" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006632290" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'évaluation des charges C supportées par le gestionnaire de réseau public de distribution d'électricité, visée à l'article 11, est effectuée conformément à la formule suivante :<br/>
+<br/>   C = a1 x L (BT aérien) + a2 x L (BT souterrain) + a3 x L (HTA aérien) + a4 x L (HTA souterrain) + a5 x L (HTB et THT) + a6 x Nb (postes HTA/BT) + a7 x Nb (postes HTB/HTA) + a8 x Nb (postes THT/HTB) + a9 x Nb (abonnements),<br/>
+ dans laquelle, les longueurs étant exprimées en km :<br/>
+<br/>   L (BT aérien) est la longueur des canalisations aériennes en basse tension ;<br/>
+<br/>   L (BT souterrain) est la longueur des canalisations souterraines en basse tension ;<br/>
+<br/>   L (HTA aérien) est la longueur des canalisations aériennes en haute tension A ;<br/>
+<br/>   L (HTA souterrain) est la longueur des canalisations souterraines en haute tension A ;<br/>
+<br/>   L (HTB et THT) est la longueur des canalisations en haute tension B et en très haute tension ;<br/>
+<br/>   Nb (postes HTA/BT) est le nombre de postes de transformation de haute tension A en basse tension ;<br/>
+<br/>   Nb (postes HTB/HTA) est le nombre de postes de transformation de haute tension B en haute tension A ;<br/>
+<br/>   Nb (postes THT/HTB) est le nombre de postes de transformation de très haute tension en haute tension B ;<br/>
+<br/>   Nb (abonnements) est le nombre des abonnements du gestionnaire.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000797557" datesignatexte="2004-01-14" id="JORFARTI000001725047" naturetexte="DECRET" nortexte="INDI0302207D" num="11" numtexte="2004-66" sens="source" typelien="CITATION">Décret n° 2004-66 du 14 janvier 2004 - art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743213" naturetexte="DECRET" nortexte="DEVR1510508D" num="6" numtexte="2015-1823" sens="cible" typelien="ABROGE">Décret n°2015-1823 du 30 décembre 2015 - art. 6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

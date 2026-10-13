@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037090146</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/09/01/LEGIARTI000037090146.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2018-05-25</DATE_DEBUT>
+<DATE_FIN>2019-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886460" date_publi="1978-01-07" date_signature="1978-01-06" ministere="" nature="LOI" nor="" num="78-17" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 78-17 du 6 janvier 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886460">LOI n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 78-17 du 6 janvier 1978" debut="1978-01-07" fin="2999-01-01" id_txt="LEGITEXT000006068624">Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-08-07" fin="2019-06-01" id="LEGISCTA000006095900">Chapitre IV : Formalités préalables à la mise en oeuvre des traitements.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-01-01" etat="MODIFIE" fin="2004-08-07" id="LEGIARTI000006528102" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-08-07" etat="MODIFIE" fin="2016-01-28" id="LEGIARTI000006528103" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-28" etat="MODIFIE" fin="2016-05-01" id="LEGIARTI000031932077" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-05-01" etat="MODIFIE" fin="2016-10-09" id="LEGIARTI000032411462" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-10-09" etat="MODIFIE" fin="2018-05-25" id="LEGIARTI000033219302" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-05-25" etat="MODIFIE" fin="2019-06-01" id="LEGIARTI000037090146" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-01" etat="MODIFIE" fin="2024-02-17" id="LEGIARTI000037822788" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-02-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049578561" num="22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Un décret en Conseil d'Etat, pris après avis motivé et publié de la Commission nationale de l'informatique et des libertés, détermine les catégories de responsables de traitement et les finalités de ces traitements au vu desquelles ces derniers peuvent être mis en œuvre lorsqu'ils portent sur des données comportant le numéro d'inscription des personnes au répertoire national d'identification des personnes physiques. La mise en œuvre des traitements intervient sans préjudice des obligations qui incombent aux responsables de traitement ou à leurs sous-traitants en application de la section 3 du chapitre IV du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 précité.</p>
+<p> N'entrent pas dans le champ d'application du premier alinéa du présent article ceux des traitements portant sur des données à caractère personnel parmi lesquelles figure le numéro d'inscription des personnes au répertoire national d'identification des personnes physiques ou qui requièrent une consultation de ce répertoire :</p>
+<p> 1° Qui ont exclusivement des finalités de statistique publique, sont mis en œuvre par le service statistique public et ne comportent aucune des données mentionnées au I de l'article 8 ou à l'article 9 ;</p>
+<p> 2° Qui ont exclusivement des finalités de recherche scientifique ou historique ;</p>
+<p> 3° Qui ont pour objet de mettre à la disposition des usagers de l'administration un ou plusieurs téléservices de l'administration électronique définis à l'article 1er de l'ordonnance n° 2005-1516 du 8 décembre 2005 relative aux échanges électroniques entre les usagers et les autorités administratives et entre les autorités administratives, mis en œuvre par l'Etat, une personne morale de droit public ou une personne morale de droit privé gérant un service public.</p>
+<p> Pour les traitements dont les finalités sont mentionnées aux 1° et 2° du présent article, le numéro d'inscription au répertoire national d'identification des personnes physiques fait préalablement l'objet d'une opération cryptographique lui substituant un code statistique non signifiant. Cette opération est renouvelée à une fréquence définie par décret en Conseil d'Etat, pris après avis motivé et publié de la Commission nationale de l'informatique et des libertés. Les traitements ayant comme finalité exclusive de réaliser cette opération cryptographique ne sont pas soumis au premier alinéa.</p>
+<p> Pour les traitements dont les finalités sont mentionnées au 1°, l'utilisation du code statistique non signifiant n'est autorisée qu'au sein du service statistique public.</p>
+<p> Pour les traitements dont les finalités sont mentionnées au 2°, l'opération cryptographique et, le cas échéant, l'interconnexion de deux fichiers par l'utilisation du code spécifique non signifiant qui en est issu ne peuvent être assurées par la même personne ni par le responsable de traitement.</p>
+<p> A l'exception des traitements mentionnés au deuxième alinéa de l'article 55, le présent article n'est pas applicable aux traitements de données à caractère personnel dans le domaine de la santé qui sont régis par le chapitre IX.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000033219700" naturetexte="LOI" nortexte="" num="67" numtexte="78-17" sens="cible" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 - art. 67 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528131" naturetexte="LOI" nortexte="" num="34" numtexte="78-17" sens="cible" typelien="CITATION">Loi n°78-17 du 6 janvier 1978 - art. 34 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528178" naturetexte="LOI" nortexte="" num="45" numtexte="78-17" sens="cible" typelien="CITATION">Loi n°78-17 du 6 janvier 1978 - art. 45 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000696384" datesignatexte="1978-11-09" id="LEGIARTI000030743952" naturetexte="DECRET" nortexte="" num="19" numtexte="78-1067" sens="cible" typelien="CITATION">Décret n°78-1067 du 9 novembre 1978 - art. 19 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000519327" datesignatexte="1979-12-28" id="LEGIARTI000006530929" naturetexte="DECRET" nortexte="" num="2" numtexte="79-1160" sens="cible" typelien="CITATION">Décret n°79-1160 du 28 décembre 1979 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000520382" datesignatexte="1982-01-22" id="LEGIARTI000038403381" naturetexte="DECRET" nortexte="" num="9" numtexte="82-103" sens="cible" typelien="CITATION">Décret n°82-103 du 22 janvier 1982 - art. 9 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000241445" datesignatexte="2005-10-20" id="LEGIARTI000006551835" naturetexte="DECRET" nortexte="JUSC0520586D" num="105" numtexte="2005-1309" sens="cible" typelien="CITATION">Décret n°2005-1309 du 20 octobre 2005 - art. 105 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000241445" datesignatexte="2005-10-20" id="LEGIARTI000033717216" naturetexte="DECRET" nortexte="JUSC0520586D" num="12-1" numtexte="2005-1309" sens="cible" typelien="CITATION">Décret n°2005-1309 du 20 octobre 2005 - art. 12-1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000241445" datesignatexte="2005-10-20" id="LEGIARTI000006551729" naturetexte="DECRET" nortexte="JUSC0520586D" num="52" numtexte="2005-1309" sens="cible" typelien="CITATION">Décret n°2005-1309 du 20 octobre 2005 - art. 52 (Ab)</LIEN>
+
+
+
+<LIEN cidtexte="JORFTEXT000021113643" datesignatexte="2009-09-21" id="LEGITEXT000021115492" naturetexte="ARRETE" nortexte="ECES0921612A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 septembre 2009 (V)</LIEN>
+
+
+
+
+<LIEN cidtexte="JORFTEXT000033735139" datesignatexte="2016-12-28" id="LEGIARTI000037301078" naturetexte="DECRET" nortexte="ECFO1631032D" num="1" numtexte="2016-1930" sens="cible" typelien="CITATION">Décret n°2016-1930 du 28 décembre 2016 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033735139" datesignatexte="2016-12-28" id="LEGIARTI000037301074" naturetexte="DECRET" nortexte="ECFO1631032D" num="5" numtexte="2016-1930" sens="cible" typelien="CITATION">Décret n°2016-1930 du 28 décembre 2016 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033735139" datesignatexte="2016-12-28" id="LEGIARTI000037301088" naturetexte="DECRET" nortexte="ECFO1631032D" num="7" numtexte="2016-1930" sens="cible" typelien="CITATION">Décret n°2016-1930 du 28 décembre 2016 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033735139" datesignatexte="2016-12-28" id="LEGIARTI000037301084" naturetexte="DECRET" nortexte="ECFO1631032D" num="9" numtexte="2016-1930" sens="cible" typelien="CITATION">Décret n°2016-1930 du 28 décembre 2016 - art. 9 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000036021023" datesignatexte="2017-11-14" id="LEGIARTI000036021743" naturetexte="DECRET" nortexte="SSAH1726802D" num="7" numtexte="2017-1560" sens="cible" typelien="CITATION">Décret n°2017-1560 du 14 novembre 2017 - art. 7 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000037085952" datesignatexte="2018-06-20" id="LEGIARTI000037086782" naturetexte="LOI" nortexte="JUSC1732261L" num="11" numtexte="2018-493" sens="cible" typelien="MODIFIE">LOI n°2018-493 du 20 juin 2018 - art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000038396526" datesignatexte="2019-04-19" id="LEGITEXT000038397273" naturetexte="DECRET" nortexte="JUSC1835107D" num="" numtexte="2019-341" sens="cible" typelien="CITATION">Décret n°2019-341 du 19 avril 2019 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000038396526" datesignatexte="2019-04-19" id="LEGIARTI000046563583" naturetexte="DECRET" nortexte="JUSC1835107D" num="2" numtexte="2019-341" sens="cible" typelien="CITATION">Décret n°2019-341 du 19 avril 2019 - art. 2 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000038396526" datesignatexte="2019-04-19" id="LEGIARTI000038397323" naturetexte="DECRET" nortexte="JUSC1835107D" num="3" numtexte="2019-341" sens="cible" typelien="CITATION">Décret n°2019-341 du 19 avril 2019 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000038528420" datesignatexte="2019-05-29" id="LEGIARTI000045544812" naturetexte="DECRET" nortexte="JUSC1911425D" num="40" numtexte="2019-536" sens="cible" typelien="CITATION">Décret n°2019-536 du 29 mai 2019 - art. 40 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000045538006" datesignatexte="2022-04-08" id="LEGIARTI000045540122" naturetexte="DECRET" nortexte="JUSC2206445D" num="3" numtexte="2022-517" sens="cible" typelien="CITATION">Décret n°2022-517 du 8 avril 2022 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000049563368" datesignatexte="2024-05-21" id="LEGIARTI000049565860" naturetexte="LOI" nortexte="ECOI2309270L" num="45" numtexte="2024-449" sens="cible" typelien="CITATION">LOI n°2024-449 du 21 mai 2024 - art. 45</LIEN>
+<LIEN cidtexte="JORFTEXT000049563368" datesignatexte="2024-05-21" id="LEGIARTI000049565862" naturetexte="LOI" nortexte="ECOI2309270L" num="46" numtexte="2024-449" sens="cible" typelien="CITATION">LOI n°2024-449 du 21 mai 2024 - art. 46</LIEN>
+<LIEN cidtexte="JORFTEXT000049563368" datesignatexte="2024-05-21" id="LEGIARTI000049565864" naturetexte="LOI" nortexte="ECOI2309270L" num="47" numtexte="2024-449" sens="cible" typelien="CITATION">LOI n°2024-449 du 21 mai 2024 - art. 47</LIEN>
+<LIEN cidtexte="LEGITEXT000006071164" datesignatexte="2999-01-01" id="LEGIARTI000049579538" naturetexte="CODE" nortexte="" num="L453-1" numtexte="" sens="cible" typelien="CITATION">Code de l'organisation judiciaire - art. L453-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000049566597" naturetexte="CODE" nortexte="" num="L111-18" numtexte="" sens="cible" typelien="CITATION">Code des juridictions financières - art. L111-18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686950" naturetexte="CODE" nortexte="" num="L1413-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1413-1</LIEN>
+</LIENS>
+</ARTICLE>

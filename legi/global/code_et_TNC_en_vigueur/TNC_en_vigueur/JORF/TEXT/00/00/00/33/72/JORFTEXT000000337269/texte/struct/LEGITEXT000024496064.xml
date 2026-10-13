@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000024496064</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/24/49/60/LEGITEXT000024496064.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000337269</CID>
+<NUM>85-1534</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1986-01-15</DATE_PUBLI>
+<DATE_TEXTE>1985-12-31</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000337269" num="85-1534"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2011-08-19" fin="2999-01-01" id="LEGITEXT000024496064" num="85-1534"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1986-01-15" fin="2011-08-19" id="LEGITEXT000006064861" num="85-1534"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006095436" debut="1986-01-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006095436" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095436.xml">Titre Ier : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095437" debut="1986-01-15" etat="MODIFIE" fin="2011-08-19" id="LEGISCTA000006095437" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095437.xml">Titre II : Dispositions statutaires propres aux divers corps d'ingénieurs et de personnels techniques de recherche et de formation du ministère de l'éducation nationale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095437" debut="2011-08-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000024496076" niv="1" url="/LEGI/SCTA/00/00/24/49/60/LEGISCTA000024496076.xml">Titre II : Dispositions statutaires propres aux divers corps d'ingénieurs et de personnels techniques de recherche et de formation du ministère chargé de l'enseignement supérieur.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095438" debut="1986-01-15" etat="MODIFIE" fin="2011-09-01" id="LEGISCTA000006095438" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095438.xml">Titre III : Dispositions statutaires propres aux divers corps de personnels administratifs de recherche et de formation du ministère de l'éducation nationale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095438" debut="2011-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000024496192" niv="1" url="/LEGI/SCTA/00/00/24/49/61/LEGISCTA000024496192.xml">TITRE III : Dispositions statutaires relatives au corps des attachés d'administration de recherche et de formation du ministère chargé de l'enseignement supérieur.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095441" debut="1986-01-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006095441" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095441.xml">Titre IV : Dispositions statutaires communes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095442" debut="1986-01-15" etat="ABROGE" fin="2011-09-01" id="LEGISCTA000006095442" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095442.xml">Titre V : Dispositions transitoires</LIEN_SECTION_TA>
+<LIEN_ART debut="1986-01-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006512254" num="174" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

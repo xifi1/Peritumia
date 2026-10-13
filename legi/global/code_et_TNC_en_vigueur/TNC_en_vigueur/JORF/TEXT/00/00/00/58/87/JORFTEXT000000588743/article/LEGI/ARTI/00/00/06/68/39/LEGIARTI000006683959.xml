@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006683959</ID>
+<ANCIEN_ID>SMHC8XXXXXX007AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/68/39/LEGIARTI000006683959.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2003-11-07</DATE_DEBUT>
+<DATE_FIN>2004-10-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000588743" date_publi="2001-11-21" date_signature="2001-11-20" ministere="MINISTERE DE L'EMPLOI ET DE LA SOLIDARITE" nature="DECRET" nor="MESA0124007D" num="2001-1085" num_parution_jo="0270">
+<TITRE_TXT c_titre_court="Décret n°2001-1085 du 20 novembre 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000588743">Décret n° 2001-1085 du 20 novembre 2001 portant application de la loi n° 2001-647 du 20 juillet 2001 relative à la prise en charge de la perte d'autonomie des personnes âgées et à l'allocation personnalisée d'autonomie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-1085 du 20 novembre 2001" debut="2002-01-01" fin="2999-01-01" id_txt="LEGITEXT000005631692">Décret n°2001-1085 du 20 novembre 2001 portant application de la loi n° 2001-647 du 20 juillet 2001 relative à la prise en charge de la perte d'autonomie des personnes âgées et à l'allocation personnalisée d'autonomie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2002-01-01" fin="2004-10-26" id="LEGISCTA000006103277">TITRE Ier : ATTRIBUTION DE L'ALLOCATION PERSONNALISÉE D'AUTONOMIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-01" fin="2004-10-26" id="LEGISCTA000006125234">Chapitre III : Modalités de versement et révision de l'APA.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2003-11-07" id="LEGIARTI000006683958" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-11-07" etat="ABROGE" fin="2004-10-26" id="LEGIARTI000006683959" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - L'allocation personnalisée d'autonomie n'est pas versée lorsque son montant mensuel après déduction de la participation financière de l'intéressé mentionnée à l'article L. 232-4 du code de l'action sociale et des familles est inférieur ou égal à trois fois la valeur brute du salaire horaire minimum de croissance.<br/>
+<br/>   II. - Tout paiement indu est récupéré par retenues sur le montant des allocations à échoir ou, si le bénéficiaire n'est plus éligible à l'allocation personnalisée d'autonomie, par remboursement du trop-perçu en un ou plusieurs versements. Les retenues ne peuvent excéder, par versement, 20 % du montant de l'allocation versée. Toutefois, les indus ne sont pas recouvrés lorsque leur montant total est inférieur ou égal au montant mentionné au I.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000406361" datesignatexte="2001-07-20" id="JORFTEXT000000406361" naturetexte="LOI" nortexte="MESX0100027L" num="" numtexte="2001-647" sens="source" typelien="TXT_SOURCE">Loi 2001-647 2001-07-20</LIEN>
+<LIEN cidtexte="JORFTEXT000000429765" datesignatexte="2003-11-05" id="LEGIARTI000006225209" naturetexte="DECRET" nortexte="SOCA0324213D" num="2" numtexte="2003-1057" sens="source" typelien="MODIFICATION">Décret n°2003-1057 du 5 novembre 2003 - art. 2 () JORF 7 novembre 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000000441044" datesignatexte="2004-10-21" id="LEGIARTI000006235407" naturetexte="DECRET" nortexte="SOCA0422170D" num="4" numtexte="2004-1136" sens="source" typelien="ABROGATION">Décret n°2004-1136 du 21 octobre 2004 - art. 4 (V) JORF 26 octobre 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006905647" naturetexte="CODE" nortexte="" num="D232-31" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'action sociale et des familles - art. D232-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006905647" naturetexte="CODE" nortexte="" num="D232-31" numtexte="" sens="source" typelien="CONCORDE">Code de l'action sociale et des familles - art. D232-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006796967" naturetexte="CODE" nortexte="" num="L232-4" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L232-4 (M)</LIEN>
+</LIENS>
+</ARTICLE>

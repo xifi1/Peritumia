@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038212484</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/21/24/LEGIARTI000038212484.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-03-07</DATE_DEBUT>
+<DATE_FIN>2023-11-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026269678" date_publi="2012-08-08" date_signature="2012-08-01" ministere="Ministère de l'agriculture, de l'agroalimentaire et de la forêt" nature="ARRETE" nor="AGRG1228993A" num="" num_parution_jo="0183">
+<TITRE_TXT c_titre_court="Arrêté du 1er août 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026269678">Arrêté du 1er août 2012 relatif à l'identification des carnivores domestiques et fixant les modalités de mise en œuvre du fichier national d'identification des carnivores domestiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er août 2012" debut="2012-12-30" fin="2023-11-18" id_txt="LEGITEXT000026272466">Arrêté du 1er août 2012 relatif à l'identification des carnivores domestiques et fixant les modalités de mise en œuvre du fichier national d'identification des carnivores domestiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-12-30" fin="2023-11-18" id="LEGISCTA000026272511">TITRE II : ÉTABLISSEMENT ET MODIFICATION DES DONNÉES  D'IDENTIFICATION DES CARNIVORES DOMESTIQUES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-12-30" fin="2023-11-18" id="LEGISCTA000026272477">Chapitre II : Marquage</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-12-30" fin="2023-11-18" id="LEGISCTA000026272497">Section 3 : Identification par radiofréquence</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-12-30" etat="MODIFIE" fin="2019-03-07" id="LEGIARTI000026272553" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-03-07" etat="ABROGE" fin="2023-11-18" id="LEGIARTI000038212484" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026269752" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La commande d'un ensemble insert-injecteur est adressée par le vétérinaire au gestionnaire du fichier national d'identification des carnivores domestiques, ou directement à un fabricant ou à un importateur par un vétérinaire qui peut être :</p>
+<br/>
+<p>-une personne physique ou morale habilitée à exercer la médecine et la chirurgie des animaux, inscrit au tableau de l'ordre des vétérinaires ou déclarée, en application de l'article L 241-3 ;</p>
+<p>-un agent des écoles nationales vétérinaires autorisé par le directeur de l'école, en application de l'article R. 812-10 du code rural et de la pêche maritime ;</p>
+<p>-au service d'une structure dépendante du service de santé des armées. </p>
+<p>Lorsque la commande de l'ensemble insert-injecteur est adressée au gestionnaire du fichier national d'identification des carnivores domestiques, elle est enregistrée et transmise au fabricant ou distributeur concerné. </p>
+<p>Sous huit jours, le fabricant ou l'importateur fournit les ensembles inserts-injecteurs aux personnes (physiques ou morales) et communique, sous un format dématérialisé, la liste des codes des transpondeurs contenus dans les inserts ainsi que l'identité de leur destinataire au gestionnaire du fichier national de l'identification des carnivores domestiques. </p>
+<p>Le bénéficiaire de la commande, vétérinaire individuel ou structure autorisée, a la responsabilité de la gestion du stock des ensembles insert-injecteur qu'il a commandés. </p>
+<p>Le fabricant ou l'importateur ne peut délivrer que des inserts ayant une date de péremption strictement supérieure à un an. </p>
+<p>Le gestionnaire du fichier national d'identification des carnivores domestiques s'assure de l'unicité des numéros d'identification.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038201015" datesignatexte="2019-02-15" id="LEGIARTI000038202662" naturetexte="ARRETE" nortexte="AGRG1905148A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 15 février 2019 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000048418470" datesignatexte="2023-11-09" id="LEGIARTI000048420278" naturetexte="ARRETE" nortexte="AGRG2329335A" num="48" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 novembre 2023 - art. 48</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006582839" naturetexte="CODE" nortexte="" num="L241-3" numtexte="" sens="source" typelien="CITATION">Code rural - art. L241-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006598983" naturetexte="CODE" nortexte="" num="R812-10" numtexte="" sens="source" typelien="CITATION">Code rural - art. R812-10</LIEN>
+</LIENS>
+</ARTICLE>

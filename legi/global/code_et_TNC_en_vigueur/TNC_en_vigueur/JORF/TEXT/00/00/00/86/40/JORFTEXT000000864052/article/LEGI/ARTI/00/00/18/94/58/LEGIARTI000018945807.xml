@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018945807</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/94/58/LEGIARTI000018945807.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2008-06-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000864052" date_publi="1989-11-23" date_signature="1989-10-27" ministere="" nature="ARRETE" nor="INDD8900819A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000864052">Arrêté du 27 octobre 1989 RELATIF A LA CONSTRUCTION ET AU CONTROLE DES SONOMETRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 1989" debut="1989-11-23" fin="2999-01-01" id_txt="LEGITEXT000006059292">Arrêté du 27 octobre 1989 relatif à la construction et au contrôle des sonomètres</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1989-11-23" fin="2999-01-01" id="LEGISCTA000006083423">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1989-11-23" fin="2999-01-01" id="LEGISCTA000006113869">Liste des essais effectués lors des vérifications métrologiques réglementaires.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-11-23" etat="MODIFIE" fin="2008-06-13" id="LEGIARTI000006276565" num="Annexe II" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2008-06-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000018945807" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les essais définis ci-dessous sont effectués conformément à la norme NF S 61672-3 lors de la vérification primitive, de la vérification périodique ou de la vérification après réparation ou modification. </p>
+<p>Des instructions d'application ou la décision d'approbation de modèle préciseront en tant que de besoin les modalités d'exécution de chacune des phases du contrôle. Elles pourront spécifier des essais différents de ceux définis dans la liste ci-dessous.</p>
+<p>I.-Essais à effectuer sur les sonomètres conventionnels et sur les sonomètres intégrateurs : </p>
+<p>1. Vérification de l'exactitude et de la stabilité du calibreur (niveau de pression acoustique et fréquence) ; </p>
+<p>2. Etude du couplage acoustique entre le calibreur et le microphone, et vérification du taux de distorsion harmonique total et de la durée du signal acoustique délivré, lorsque la décision d'approbation de modèle du calibreur prévoit ces opérations ; </p>
+<p>3. Vérification de l'aptitude au réglage au moyen du calibreur et du dispositif de calibrage ; </p>
+<p>4. Vérification des pondérations fréquentielles faisant intervenir une méthode acoustique ; </p>
+<p>5. Vérification du sélecteur de gammes de niveaux ; </p>
+<p>6. Vérification de la linéarité ; </p>
+<p>7. Vérification du détecteur de surcharges si l'instrument est équipé de ce dispositif ; </p>
+<p>8. Vérification du bruit de fond électrique ; </p>
+<p>9. Essais complémentaires, lorsque ceux-ci sont spécifiés par la décision d'approbation de modèle. </p>
+<p>II.-Essais spécifiques aux sonomètres conventionnels : </p>
+<p>1. Vérification de la détection quadratique ; </p>
+<p>2. Vérification des caractéristiques des pondérations temporelles. </p>
+<p>III.-Essais spécifiques aux sonomètres intégrateurs : </p>
+<p>1. Vérification du moyennage temporel ; </p>
+<p>2. Vérification du domaine d'aptitude à la mesure des impulsions.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018944509" datesignatexte="2008-05-30" id="LEGIARTI000018944917" naturetexte="ARRETE" nortexte="ECEQ0812750A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 mai 2008 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

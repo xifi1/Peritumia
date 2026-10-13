@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037556575</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/55/65/LEGIARTI000037556575.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L631-29</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-11-02</DATE_DEBUT>
+<DATE_FIN>2021-10-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-12-01" fin="2999-01-01" id="LEGISCTA000006098262">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-07-09" fin="2999-01-01" id="LEGISCTA000006121424">Livre VI : Production et marchés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-07-09" fin="2014-10-15" id="LEGISCTA000006138354">Titre III : Les accords interprofessionnels agricoles</TITRE_TM>
+<TITRE_TM debut="2014-10-15" fin="2999-01-01" id="LEGISCTA000029593706">Titre III : Contrats et accords interprofessionnels portant sur des produits agricoles ou alimentaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-07-09" fin="2999-01-01" id="LEGISCTA000006152304">Chapitre Ier : Le régime contractuel en agriculture</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-10-15" fin="2999-01-01" id="LEGISCTA000029582091">Section 4 : Le règlement des litiges</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-10-15" etat="MODIFIE" fin="2015-10-09" id="LEGIARTI000029582095" num="L631-29" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-10-09" etat="MODIFIE" fin="2018-11-02" id="LEGIARTI000031284079" num="L631-29" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-11-02" etat="ABROGE" fin="2021-10-20" id="LEGIARTI000037556575" num="L631-29" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au III de l'article 96 de la loi n° 2018-938 du 30 octobre 2018, ces dispositions ne sont pas applicables aux procédures de médiation en cours à la date de publication de ladite loi.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Les accords interprofessionnels étendus mentionnés à l'article L. 631-24-2 et au deuxième alinéa de l'article L. 632-2-1 ou le décret mentionné à l'article L. 631-24-2 peuvent préciser les clauses du contrat pour lesquelles un recours à l'arbitrage est recommandé en cas de litiges.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037547946" datesignatexte="2018-10-30" id="LEGIARTI000037549033" naturetexte="LOI" nortexte="AGRX1736303L" num="4" numtexte="2018-938" sens="cible" typelien="MODIFIE">LOI n°2018-938 du 30 octobre 2018 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000044220683" datesignatexte="2021-10-18" id="LEGIARTI000044221127" naturetexte="LOI" nortexte="AGRX2119054L" num="11" numtexte="2021-1357" sens="cible" typelien="ABROGE">LOI n°2021-1357 du 18 octobre 2021 - art. 11</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000022524502" naturetexte="CODE" nortexte="" num="L631-24" numtexte="" sens="source" typelien="CITATION">Code rural - art. L631-24</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000022523582" naturetexte="CODE" nortexte="" num="L632-2-1" numtexte="" sens="source" typelien="CITATION">Code rural - art. L632-2-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043938727</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/93/87/LEGIARTI000043938727.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2022-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043936431" date_publi="2021-08-15" date_signature="2021-08-04" ministere="Ministère de la transition écologique Logement" nature="ARRETE" nor="LOGL2107359A" num="" num_parution_jo="0189">
+<TITRE_TXT c_titre_court="Arrêté du 4 août 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043936431">Arrêté du 4 août 2021 relatif aux exigences de performance énergétique et environnementale des constructions de bâtiments en France métropolitaine et portant approbation de la méthode de calcul prévue à l'article R. 172-6 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 août 2021" debut="2022-01-01" fin="2999-01-01" id_txt="LEGITEXT000043938654">Arrêté du 4 août 2021 relatif aux exigences de performance énergétique et environnementale des constructions de bâtiments en France métropolitaine et portant approbation de la méthode de calcul prévue à l'article R. 172-6 du code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000043938677">Titre II : PRÉCISIONS SUR L'EXPRESSION DES EXIGENCES DE PERFORMANCE ÉNERGETIQUE ET ENVIRONNEMENTALE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000043938666">Chapitre V : ÉVALUATION DU RESPECT DES EXIGENCES</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-01" etat="MODIFIE" fin="2022-04-15" id="LEGIARTI000043938727" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-04-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045581713" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043936500" num="10" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les coefficients de transformation de l'énergie entrant dans le bâtiment en quantité de gaz à effet de serre émis sont utilisés dans la détermination de l'indicateur Icénergie et pris par convention égaux à :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Type d'énergie par kWh EF PCI</th>
+<th>
+<br/>kg équivalent CO2 par kilowattheure d'énergie finale en PCI</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>Bois, biomasse - plaquettes forestière</td>
+<td align="center">
+<br/>0,024</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Bois, biomasse - Granulés (pellets) ou briquettes</td>
+<td align="center">
+<br/>0,03</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Bois, biomasse - Buche</td>
+<td align="center">
+<br/>0,03</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Électricité chauffage</td>
+<td align="center">
+<br/>0,079</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Électricité refroidissement</td>
+<td align="center">
+<br/>0,064</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Électricité ECS</td>
+<td align="center">
+<br/>0,065</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Électricité éclairage tertiaire</td>
+<td align="center">
+<br/>0,064</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Électricité éclairage habitation</td>
+<td align="center">
+<br/>0,069</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Électricité autres usages</td>
+<td align="center">
+<br/>0,064</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Gaz méthane (naturel) issu des réseaux</td>
+<td align="center">
+<br/>0,227</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Gaz butane</td>
+<td align="center">
+<br/>0,272</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Gaz propane</td>
+<td align="center">
+<br/>0,272</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Autres combustibles fossiles</td>
+<td align="center">
+<br/>0,324</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Le facteur d'émission des réseaux de chaleur ou de froid urbains est défini par arrêté pour chaque infrastructure existante.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

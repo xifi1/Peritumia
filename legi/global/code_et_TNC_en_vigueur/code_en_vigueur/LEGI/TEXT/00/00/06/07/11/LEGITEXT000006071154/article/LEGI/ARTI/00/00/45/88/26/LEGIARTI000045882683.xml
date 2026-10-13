@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045882683</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/88/26/LEGIARTI000045882683.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D580</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-06-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-04-14" fin="2999-01-01" id="LEGISCTA000006137385">Titre XI : Le service pénitentiaire d'insertion et de probation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-04-14" fin="2999-01-01" id="LEGISCTA000006150997">Chapitre III : L'organisation et le fonctionnement du service pénitentiaire d'insertion et de probation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-06-01" etat="MODIFIE" fin="1998-12-09" id="LEGIARTI000006516761" num="D580" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-12-09" etat="MODIFIE" fin="1999-04-14" id="LEGIARTI000006516762" num="D580" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-04-14" etat="MODIFIE" fin="2022-06-09" id="LEGIARTI000006516763" num="D580" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-06-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045882683" num="D580" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les conditions dans lesquelles le service pénitentiaire d'insertion et de probation communique à l'autorité judiciaire des éléments d'information concernant des personnes placées sous main de justice ou lui rend compte de son activité sont déterminées par les dispositions des articles D. 112-36, D. 112-38, D. 113-34, D. 113-42, et D. 113-45 du code pénitentiaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret n° 59-322 du 23 février 1959</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045487380" naturetexte="CODE" nortexte="" num="D112-36" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. D112-36 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045487384" naturetexte="CODE" nortexte="" num="D112-38" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. D112-38 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045487552" naturetexte="CODE" nortexte="" num="D113-34" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. D113-34 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045487576" naturetexte="CODE" nortexte="" num="D113-42" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. D113-42 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045487588" naturetexte="CODE" nortexte="" num="D113-45" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. D113-45 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000045872970" datesignatexte="2022-06-07" id="LEGIARTI000045874542" naturetexte="DECRET" nortexte="JUSK2212674D" num="2" numtexte="2022-855" sens="cible" typelien="MODIFIE">Décret n°2022-855 du 7 juin 2022 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006516765" naturetexte="CODE" nortexte="" num="D581" numtexte="" sens="cible" typelien="CITATION">CODE DE PROCEDURE PENALE - art. D581 (M)</LIEN>
+</LIENS>
+</ARTICLE>

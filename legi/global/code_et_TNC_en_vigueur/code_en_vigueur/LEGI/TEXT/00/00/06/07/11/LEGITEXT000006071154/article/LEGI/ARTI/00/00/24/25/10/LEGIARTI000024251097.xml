@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024251097</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/25/10/LEGIARTI000024251097.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A53-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-06-26</DATE_DEBUT>
+<DATE_FIN>2014-05-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095533">Partie Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-26" fin="2999-01-01" id="LEGISCTA000024251091">Livre V bis : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-26" fin="2019-09-13" id="LEGISCTA000024251093">Chapitre unique : Dispositions relatives à la signature électronique, la signature numérique et l'archivage&#13;
+&#13;
+&#13;
+</TITRE_TM>
+<TITRE_TM debut="2019-09-13" fin="2021-08-01" id="LEGISCTA000039081926">Chapitre unique : Dispositions relatives à la procédure numérique</TITRE_TM>
+<TITRE_TM debut="2021-08-01" fin="2999-01-01" id="LEGISCTA000043894445">Chapitre Ier : Dispositions relatives à la procédure numérique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-26" fin="2999-01-01" id="LEGISCTA000024251095">Section 1 : Dispositions relatives à la signature électronique&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-26" etat="MODIFIE" fin="2014-05-12" id="LEGIARTI000024251097" num="A53-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-05-12" etat="MODIFIE" fin="2019-09-13" id="LEGIARTI000028922478" num="A53-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-09-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039081916" num="A53-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Tout procédé utilisé pour apposer une signature électronique sur les actes mentionnés à l'article 801-1 doit être conforme au référentiel général de sécurité prévu par le décret n° 2010-112 du 2 février 2010 pris pour l'application des articles 9, 10 et 12 de l'ordonnance n° 2005-1516 du 8 décembre 2005 relative aux échanges électroniques entre les usagers et les autorités administratives et entre les autorités administratives, approuvé par l'arrêté du 6 mai 2010, en particulier aux dispositions relatives aux fonctions de sécurité. </p>
+<p>Le système d'information qui met en œuvre la signature électronique fait l'objet d'une homologation de sécurité conformément à l'article 5 du décret n° 2010-112 du 2 février 2010 susvisé. </p>
+<p>Cette homologation couvre l'ensemble du processus lié à la mise en œuvre de la signature électronique et des éléments permettant la création, la vérification, la conservation des actes signés par ce procédé. </p>
+<p>Les prestataires de services de certification électronique qui délivrent les certificats électroniques nécessaires à la mise en œuvre de la signature électronique doivent faire l'objet d'une qualification selon la procédure prévue au chapitre IV du décret n° 2010-112, qui atteste de leur conformité aux exigences du référentiel général de sécurité. </p>
+<p>Les signatures électroniques réalisées par les personnes énumérées aux articles A. 53-3 et A. 53-4 font l'objet d'une vérification qui est attestée par un cachet électronique et un horodatage conformes aux exigences du référentiel général de sécurité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000636232" datesignatexte="2005-12-08" id="LEGIARTI000006317203" naturetexte="ORDONNANCE" nortexte="ECOX0500286R" num="9" numtexte="2005-1516" sens="source" typelien="CITATION">Ordonnance n° 2005-1516 du 8 décembre 2005 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000021779444" datesignatexte="2010-02-02" id="JORFSCTA000021779463" naturetexte="DECRET" nortexte="PRMX0909445D" num="" numtexte="2010-112" sens="source" typelien="CITATION">Décret n°2010-112 du 2 février 2010</LIEN>
+<LIEN cidtexte="JORFTEXT000021779444" datesignatexte="2010-02-02" id="JORFARTI000021779472" naturetexte="DECRET" nortexte="PRMX0909445D" num="5" numtexte="2010-112" sens="source" typelien="CITATION">Décret n°2010-112 du 2 février 2010 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000022220429" datesignatexte="2010-05-06" id="JORFTEXT000022220429" naturetexte="ARRETE" nortexte="PRMD1012351A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 6 mai 2010</LIEN>
+<LIEN cidtexte="JORFTEXT000024248517" datesignatexte="2011-06-21" id="LEGIARTI000024250896" naturetexte="ARRETE" nortexte="JUST1115638A" num="1" numtexte="" sens="cible" typelien="CREE">Arrêté du 21 juin 2011 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000024251099" naturetexte="CODE" nortexte="" num="A53-3" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. A53-3</LIEN>
+</LIENS>
+</ARTICLE>

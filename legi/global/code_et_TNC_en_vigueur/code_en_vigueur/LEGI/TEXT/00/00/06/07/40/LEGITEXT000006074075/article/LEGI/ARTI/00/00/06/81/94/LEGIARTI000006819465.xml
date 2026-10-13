@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006819465</ID>
+<ANCIEN_ID>UBAXXXXXXXX2X441R08AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/94/LEGIARTI000006819465.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*441-8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1978-01-01</DATE_DEBUT>
+<DATE_FIN>1984-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1988-08-05" id="LEGISCTA000006128594">Règles relatives à l'acte de construire et à divers modes d'utilisation du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1988-08-05" id="LEGISCTA000006143408">Dispositions relatives aux modes particuliers d'utilisation du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-01-01" fin="1986-03-16" id="LEGISCTA000006158806">Autorisation des clôtures.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-01-01" fin="1984-04-01" id="LEGISCTA000006175925">Cas général.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-01-01" etat="ABROGE" fin="1984-04-01" id="LEGIARTI000006819465" num="R*441-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-10-01" etat="MODIFIE" fin="2017-04-01" id="LEGIARTI000006819466" num="R*441-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034355617" num="R*441-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>        La notification de la décision doit intervenir dans les conditions et les délais qui sont prévus par les articles R. 421-18 (alinéas 1, 3 et 4) et R. 421-34. Toutefois, si la demande intéresse un site inscrit, le délai d'instruction est fixé uniformément à cinq mois.<br/>
+<br/>        A défaut de notification de la décision dans le délai imparti, l'autorisation est réputée accordée dans les termes où elle a été demandée, sous réserve du retrait, dans le délai du recours contentieux, de l'autorisation tacite, au cas où elle serait illégale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1023 1973-11-08</LIEN>
+<LIEN cidtexte="JORFTEXT000000701235" datesignatexte="1984-03-29" id="JORFTEXT000000701235" naturetexte="DECRET" nortexte="" num="" numtexte="84-226" sens="source" typelien="ABROGATION">Décret 84-226 1984-03-29 art. 11 JORF 31 MARS 1984 en vigueur le 1er AVRIL 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000701235" datesignatexte="1984-03-29" id="JORFTEXT000000701235" naturetexte="DECRET" nortexte="" num="" numtexte="84-226" sens="source" typelien="SPEC_APPLI">Décret 84-226 1984-03-29 art. 33, art. 34 : Modalités d'application</LIEN>
+<LIEN cidtexte="JORFTEXT000000701235" datesignatexte="1984-03-29" id="LEGIARTI000006821327" naturetexte="DECRET" nortexte="" num="33" numtexte="84-226" sens="source" typelien="SPEC_APPLI">Décret n°84-226 du 29 mars 1984 - art. 33 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000025054282" datesignatexte="2011-12-29" id="LEGIARTI000025087054" naturetexte="DECRET" nortexte="DEVL1027792D" num="30" numtexte="2011-2020" sens="cible" typelien="CITATION">Décret n°2011-2020 du 29 décembre 2011 - art. 30 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006819054" naturetexte="CODE" nortexte="" num="R421-18" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R421-18 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006819126" naturetexte="CODE" nortexte="" num="R421-34" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R421-34 (M)</LIEN>
+</LIENS>
+</ARTICLE>

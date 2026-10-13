@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006682695</ID>
+<ANCIEN_ID>SMHACXXXXXX016AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/68/26/LEGIARTI000006682695.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-07-01</DATE_DEBUT>
+<DATE_FIN>2004-10-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000492230" date_publi="1954-09-10" date_signature="1954-09-02" ministere="" nature="DECRET" nor="" num="54-883" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 54-883 du 2 septembre 1954" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000492230">Décret n° 54-883 du 2 septembre 1954 portant règlement d'administration publique pour l'application de l'ensemble des dispositions du décret n° 53-1186 du 29 novembre 1953 relatif à la réforme des lois d'assistance</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°54-883 du 2 septembre 1954" debut="1954-09-10" fin="2999-01-01" id_txt="LEGITEXT000006060705">Décret n°54-883 du 2 septembre 1954 portant règlement d'administration publique pour l'application de l'ensemble des dispositions du décret n° 53-1186 du 29 novembre 1953 relatif à la réforme des lois d'assistance.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1954-09-10" fin="2004-10-26" id="LEGISCTA000006103201">Titre 2 : Aide sociale aux personnes âgées</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1962-04-19" etat="MODIFIE" fin="1990-07-01" id="LEGIARTI000006682694" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-07-01" etat="ABROGE" fin="2004-10-26" id="LEGIARTI000006682695" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le placement à titre onéreux chez un particulier au titre de l'aide sociale donne lieu à une prise en charge déterminée par la commission d'admission à l'aide sociale, compte tenu :<br/>
+<br/>   a) D'un plafond constitué par la rémunération visée au premier alinéa de l'article 6 de la loi n° 89-475 du 10 juillet 1989, le cas échéant selon la convention accompagnant l'habilitation à recevoir des bénéficiaires de l'aide sociale ;<br/>
+<br/>   b) Des ressources de la personne accueillie, y compris celles résultant de l'obligation alimentaire.<br/>
+<br/>   Cette prise en charge doit garantir à l'intéressé la libre disposition d'une somme au moins égale au dixième de ses ressources, ainsi qu'au centième du montant annuel des prestations minimales de vieillesse arrondi au franc le plus proche.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507984" datesignatexte="1953-11-29" id="JORFTEXT000000507984" naturetexte="DECRET" nortexte="" num="" numtexte="53-1186" sens="source" typelien="TXT_ASSOCIE">Décret 53-1186 1953-11-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000492230" datesignatexte="1954-09-02" id="LEGIARTI000006682718" naturetexte="DECRET" nortexte="" num="21" numtexte="54-883" sens="cible" typelien="CITATION">Décret n°54-883 du 2 septembre 1954 - art. 21 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000322092" datesignatexte="1989-07-10" id="JORFTEXT000000322092" naturetexte="LOI" nortexte="MPAX8900022L" num="" numtexte="89-475" sens="source" typelien="CITATION">Loi 89-475 1989-07-10 art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000000707635" datesignatexte="1990-06-22" id="LEGIARTI000006683246" naturetexte="DECRET" nortexte="MPAC9000821D" num="8" numtexte="90-504" sens="source" typelien="MODIFICATION">Décret n°90-504 du 22 juin 1990 - art. 8 () JORF 24 juin 1990 en vigueur le 1er juillet 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000441044" datesignatexte="2004-10-21" id="LEGIARTI000006235407" naturetexte="DECRET" nortexte="SOCA0422170D" num="4" numtexte="2004-1136" sens="source" typelien="ABROGATION">Décret n°2004-1136 du 21 octobre 2004 - art. 4 (V) JORF 26 octobre 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006905604" naturetexte="CODE" nortexte="" num="R231-4" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'action sociale et des familles - art. R231-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006905603" naturetexte="CODE" nortexte="" num="R231-4" numtexte="" sens="source" typelien="CONCORDE">Code de l'action sociale et des familles - art. R231-4 (M)</LIEN>
+</LIENS>
+</ARTICLE>

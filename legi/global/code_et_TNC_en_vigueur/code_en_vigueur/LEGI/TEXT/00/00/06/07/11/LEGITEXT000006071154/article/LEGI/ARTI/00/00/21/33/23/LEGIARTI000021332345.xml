@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021332345</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/33/23/LEGIARTI000021332345.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>723-25</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-11-26</DATE_DEBUT>
+<DATE_FIN>2015-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121331">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006138143">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006151943">Chapitre II : De l'exécution des peines privatives de liberté</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2009-11-26" id="LEGISCTA000006167537">Section 7 : De la mise à exécution de certaines peines privatives de liberté à l'égard des condamnés libres</TITRE_TM>
+<TITRE_TM debut="2009-11-26" fin="2999-01-01" id="LEGISCTA000021332384">Section 7 : Des procédures simplifiées d'aménagement des peines</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-11-26" fin="2015-01-01" id="LEGISCTA000021332360">Paragraphe 2 : Dispositions applicables aux condamnés incarcérés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-03-10" etat="MODIFIE" fin="2009-11-26" id="LEGIARTI000006578064" num="723-25" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-11-26" etat="ABROGE" fin="2015-01-01" id="LEGIARTI000021332345" num="723-25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le juge de l'application des peines ou le président de la chambre de l'application des peines de la cour d'appel saisis en application des dispositions de l'article 723-20 ou de l'article 723-22 peuvent substituer à la mesure d'aménagement proposée une des autres mesures prévues par l'article 723-19. Ils peuvent de même modifier ou compléter les obligations et interdictions énumérées à l'article 132-45 du code pénal et accompagnant la mesure. La mesure est alors octroyée, sans débat contradictoire, par ordonnance motivée. </p>
+<p>Lorsqu'elle est rendue par le juge de l'application des peines, cette ordonnance peut faire l'objet d'un appel de la part du condamné ou du procureur de la République selon les modalités prévues par le 1° de l'article 712-11.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021312171" datesignatexte="2009-11-24" id="LEGIARTI000021329731" naturetexte="LOI" nortexte="JUSX0814219L" num="84" numtexte="2009-1436" sens="cible" typelien="MODIFIE">LOI n°2009-1436
+ du 24 novembre 2009 - art. 84</LIEN>
+<LIEN cidtexte="JORFTEXT000029362502" datesignatexte="2014-08-15" id="LEGIARTI000029363447" naturetexte="LOI" nortexte="JUSX1322682L" num="46" numtexte="2014-896" sens="cible" typelien="ABROGE">LOI n°2014-896 du 15 août 2014 - art. 46</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577891" naturetexte="CODE" nortexte="" num="712-11" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 712-11</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578057" naturetexte="CODE" nortexte="" num="723-19" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-19</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000021332353" naturetexte="CODE" nortexte="" num="723-20" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-20 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000021332316" naturetexte="CODE" nortexte="" num="723-22" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-22 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

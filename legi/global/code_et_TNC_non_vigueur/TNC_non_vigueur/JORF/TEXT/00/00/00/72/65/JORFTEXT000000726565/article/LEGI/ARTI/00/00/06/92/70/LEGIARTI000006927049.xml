@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006927049</ID>
+<ANCIEN_ID>SHIMJXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/92/70/LEGIARTI000006927049.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2000-09-28</DATE_DEBUT>
+<DATE_FIN>2007-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000726565" date_publi="1993-02-19" date_signature="1993-01-05" ministere="" nature="ARRETE" nor="TEFT9300030A" num="" num_parution_jo="42">
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000726565">Arrêté du 5 janvier 1993 fixant la liste des substances, préparations et procédés cancérogènes au sens du deuxième alinéa de l'article R. 231-56 du code du travail</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 1993" debut="1993-02-19" fin="2021-01-01" id_txt="LEGITEXT000006081184">Arrêté du 5 janvier 1993 fixant la liste des substances, préparations et procédés cancérogènes au sens du deuxième alinéa de l'article R. 231-56 du code du travail</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-02-19" etat="MODIFIE" fin="2000-09-28" id="LEGIARTI000006927048" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-09-28" etat="MODIFIE" fin="2007-01-01" id="LEGIARTI000006927049" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000006927050" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001706614" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les substances, préparations et procédés considérés comme cancérogènes au sens du deuxième alinéa de l'article R. 231-56 du code du travail sont les suivants :<br/>
+<br/>   Fabrication d'auramine ;<br/>
+<br/>   Travaux exposant aux hydrocarbures polycycliques aromatiques présents dans la suie, le goudron, la poix, la fumée ou les poussières de la houille ;<br/>
+<br/>   Travaux exposant aux poussières, fumées ou brouillards produits lors du grillage et de l'électroraffinage des mattes de nickel ;<br/>
+<br/>   Procédé à l'acide fort dans la fabrication d'alcool isopropylique.<br/>
+<br/>   Travaux exposant aux poussières de bois inhalables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2000-09-18 art. 1 JORF 28 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006806539" naturetexte="CODE" nortexte="" num="R231-56" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R231-56 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006806539" naturetexte="CODE" nortexte="" num="R231-56" numtexte="" sens="source" typelien="TXT_SOURCE">Code du travail - art. R231-56 (M)</LIEN>
+</LIENS>
+</ARTICLE>

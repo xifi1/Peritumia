@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021663181</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/66/31/LEGIARTI000021663181.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>56</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-01-09</DATE_DEBUT>
+<DATE_FIN>2011-09-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000686521" date_publi="1956-03-03" date_signature="1956-02-29" ministere="" nature="DECRET" nor="" num="56-222" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 56-222 du 29 février 1956" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000686521">Décret n° 56-222 du 29 février 1956 portant règlement d'administration publique pour l'application de l'ordonnance du 2 novembre 1945 relative au statut des huissiers de justice</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°56-222 du 29 février 1956" debut="1956-03-03" fin="2999-01-01" id_txt="LEGITEXT000006060767">Décret n°56-222 du 29 février 1956 pris pour l'application de l'ordonnance du 2 novembre 1945 relative au statut des huissiers de justice</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1956-03-03" fin="2999-01-01" id="LEGISCTA000006113016">Chapitre II : De l'organisation professionnelle des huissiers de justice.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-04-19" fin="2022-04-30" id="LEGISCTA000006132433">Section I : Des chambres départementales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-03-03" fin="1994-04-19" id="LEGISCTA000006145546">Paragraphe VII : De la vérification de la comptabilité.</TITRE_TM>
+<TITRE_TM debut="2010-01-09" fin="2011-09-26" id="LEGISCTA000021663186">Paragraphe VII : De la vérification du respect des obligations relatives à la lutte contre le blanchiment de capitaux et le financement du terrorisme.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-03-03" etat="MODIFIE" fin="1986-05-13" id="LEGIARTI000006920164" num="56" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-05-13" etat="ABROGE" fin="1994-04-19" id="LEGIARTI000006920165" num="56" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-01-09" etat="ABROGE" fin="2011-09-26" id="LEGIARTI000021663181" num="56" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour les vérifications effectuées en application du 5° de l'article 6 de l'ordonnance du 2 novembre 1945 précitée, les huissiers de justice communiquent à la chambre, sur simple demande, les documents dont la conservation est prévue par l'article L. 561-12 du code monétaire et financier.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000699573" datesignatexte="1945-11-02" id="LEGIARTI000006916553" naturetexte="ORDONNANCE" nortexte="" num="6" numtexte="45-2592" sens="source" typelien="CITATION">Ordonnance n° 45-2592 du 2 novembre 1945 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000021637067" datesignatexte="2010-01-06" id="LEGIARTI000021657009" naturetexte="DECRET" nortexte="JUSC0921456D" num="3" numtexte="2010-9" sens="cible" typelien="MODIFIE">Décret n°2010-9
+ du 6 janvier 2010 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000024584361" datesignatexte="2011-09-23" id="LEGIARTI000024586663" naturetexte="DECRET" nortexte="JUSC1111356D" num="8" numtexte="2011-1173" sens="cible" typelien="ABROGE">Décret n°2011-1173
+ du 23 septembre 2011 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020180241" naturetexte="CODE" nortexte="" num="L561-12" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L561-12</LIEN>
+</LIENS>
+</ARTICLE>

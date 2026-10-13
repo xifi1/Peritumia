@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023410343</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/41/03/LEGIARTI000023410343.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D52</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2010-12-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-03-02" etat="MODIFIE" fin="2007-11-18" id="LEGIARTI000006515230" num="D52" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-11-18" etat="MODIFIE" fin="2010-12-29" id="LEGIARTI000006515231" num="D52" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023410343" num="D52" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les détenus qui sont prévenus pour une cause et condamnés pour une autre doivent être soumis au même régime que les condamnés, sauf à bénéficier des avantages et facilités accordés aux prévenus pour les besoins de leur défense. </p>
+<p>Sauf décision contraire du magistrat visé à l'article R. 57-5, ils peuvent être détenus dans des établissements pour peines. </p>
+<p>Ce magistrat dispose à leur égard des prérogatives prévues par le présent code pour les prévenus.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret n° 59-322 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000023304857" datesignatexte="2010-12-23" id="LEGIARTI000023353157" naturetexte="DECRET" nortexte="JUSK1014573D" num="2" numtexte="2010-1635" sens="cible" typelien="MODIFIE">Décret n°2010-1635 du 23 décembre 2010 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000029675719" datesignatexte="2014-10-23" id="LEGIARTI000029689161" naturetexte="DECRET" nortexte="JUST1419212D" num="" numtexte="2014-1279" sens="cible" typelien="CITATION">DÉCRET n°2014-1279 du 23 octobre 2014 - art. (VD)</LIEN>
+
+
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045493859" naturetexte="CODE" nortexte="" num="D211-3" numtexte="" sens="cible" typelien="CITATION">Code pénitentiaire - art. D211-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000051868414" naturetexte="CODE" nortexte="" num="D211-4" numtexte="" sens="cible" typelien="CITATION">Code pénitentiaire - art. D211-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000045883312" naturetexte="CODE" nortexte="" num="D53" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D53 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517669" naturetexte="CODE" nortexte="" num="R57-5" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R57-5</LIEN>
+</LIENS>
+</ARTICLE>

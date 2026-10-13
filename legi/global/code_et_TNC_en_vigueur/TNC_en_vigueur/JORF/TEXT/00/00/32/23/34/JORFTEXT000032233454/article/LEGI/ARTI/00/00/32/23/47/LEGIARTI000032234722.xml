@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032234722</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/23/47/LEGIARTI000032234722.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-03-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032233454" date_publi="2016-03-17" date_signature="2016-02-29" ministere="Ministère des finances et des comptes publics" nature="ARRETE" nor="FCPE1606672A" num="" num_parution_jo="0065">
+<TITRE_TXT c_titre_court="Arrêté du 29 février 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032233454">Arrêté du 29 février 2016 portant création par la direction générale des finances publiques d'un traitement automatisé de transfert de données à caractère personnel relatives à la taxe d'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 février 2016" debut="2016-03-18" fin="2999-01-01" id_txt="LEGITEXT000032234716">Arrêté du 29 février 2016 portant création par la direction générale des finances publiques d'un traitement automatisé de transfert de données à caractère personnel relatives à la taxe d'habitation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-03-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032234722" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032233460" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les données à caractère personnel traitées sont :<br/>1. Concernant le fichier de taxe d'habitation nominatif « fichier TH format 3 » :<br/>a) Données d'identification :</p>
+<p>
+<br/>- titre, nom et prénom de l'occupant ;</p>
+<p>
+<br/>b) Données de localisation :</p>
+<p>
+<br/>- concernant la commune : code département, code direction fiscale, code INSEE, code rural, libellé de la commune ;<br/>- adresse fiscale de taxation ;<br/>- libellé de la voie ou du lieudit où se situe le local, adresse du local (en rural) ou éventuellement profession de l'occupant ;<br/>- description de l'identifiant foncier : code département, code direction fiscale, code INSEE de la commune, numéro de voirie, indice de répétition, code bâtiment, code escalier, code niveau, numéro d'ordre du local par niveau, numéro d'ordre de la déclaration lorsque pour un même local il existe plusieurs déclarations ;<br/>- données cadastrales : code arrondissement quartier, code section, numéro de plan dans la section ;</p>
+<p>
+<br/>c) Données d'ordre économique et financier :</p>
+<p>
+<br/>- code discordance entre le fichier de taxe d'habitation et le fichier des propriétés bâties ;<br/>- concernant le local : nature du local, nombre de pièces habitables, de pièces professionnelles, superficie réelle totale de la partie habitation, correctif d'ensemble, correctif d'entretien, code ascenseur, nombre de mètres carrés d'équivalences superficielles correspondant aux surfaces représentatives des éléments d'équipement en état de fonctionnement, superficie réelle des dépendances ordinaires du local, nombre des dépendances d'agrément, code classement du local dans une des catégories figurant sur le procès-verbal d'évaluation des propriétés du secteur locatif de la commune, code affectation (habitation, mixte - habitation et professionnel -, affectation fiscale, biens divers passibles de la taxe d'habitation), code occupation, code pilote pour local majeur ;<br/>- concernant l'imposition du local : code d'intégration fiscale progressive (IFP) dans le cas de fusion de communes avec maintien de taux d'imposition différents, code taxation, numéro de division fiscale le cas échéant, valeur locative du local, valeur locative des locaux communs, code « valeur locative provisoire », valeur locative brute de toute la cote, cotisation totale, nombre total de personnes à charge au sens de la législation sur la taxe d'habitation.</p>
+<p>
+<br/>2. Concernant le fichier de taxe d'habilitation simulation « fichier TH format 4 » :<br/>a) Données de localisation :</p>
+<p>
+<br/>- concernant la commune : code département, code direction fiscale, code INSEE de la commune, libellé de la commune ;<br/>- description foncière du local : code département, code direction fiscale, code INSEE de la commune, code arrondissement quartier, code section ;</p>
+<p>
+<br/>b) Données d'ordre économique et financier :</p>
+<p>
+<br/>- concernant la description foncière du local : nature du local, nombre de pièces habitables, de pièces professionnelles, superficie réelle totale de la partie habitation, correctif d'ensemble, correctif d'entretien, code ascenseur, nombre de mètres carrés d'équivalences superficielles, superficie réelle des dépendances ordinaires du local, nombre de dépendances d'agrément, code classement du local dans une des catégories figurant sur le procès-verbal d'évaluation des propriétés du secteur locatif de la commune ;<br/>- concernant le local : code affectation (habitation, mixte - habitation et professionnelle -, affectation fiscale et biens divers passibles de la taxe d'habitation), code occupation (propriétaire, occupation soumise à bail rural, locataire, occupant à titre gratuit, propriétaire soumis au droit de bail, local vacant, dépendance non imposable, local meublé soumis à la cotisation foncière des entreprises) ;<br/>- concernant l'impôt sur le revenu : nombre total de personnes à charge au sens de la législation de l'impôt sur le revenu, situation au regard de l'impôt sur le revenu (imposable, non imposable, restitution partielle, restitution totale, cotisation non mise en recouvrement, cotisation non recouvrable) ;<br/>- concernant l'imposition du local : code d'intégration fiscale progressive (IFP) dans le cas de fusion de communes avec maintien de taux d'imposition différents, numéro de division fiscale le cas échéant, code taxation, valeur locative du local, valeur locative des locaux communs, code « valeur locative provisoire », valeur locative brute de toute la cote, présente sur tous les articles de la cote, cotisation totale, nombre total de personnes à charge au sens de la législation sur la taxe d'habitation, code nature des dégrèvements ou exonérations.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

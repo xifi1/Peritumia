@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042425953</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/42/59/LEGIARTI000042425953.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-10-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032575814" date_publi="2016-05-25" date_signature="2016-05-23" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVP1525037A" num="" num_parution_jo="0120">
+<TITRE_TXT c_titre_court="Arrêté du 23 mai 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032575814">Arrêté du 23 mai 2016 relatif aux installations de production de chaleur et/ou d'électricité à partir de déchets non dangereux préparés sous forme de combustibles solides de récupération dans des installations prévues à cet effet associés ou non à un autre combustible et relevant de la rubrique 2971 de la nomenclature des installations classées pour la protection de l'environnement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 mai 2016" debut="2016-05-26" fin="2999-01-01" id_txt="LEGITEXT000032583271">Arrêté du 23 mai 2016 relatif aux installations de production de chaleur et/ou d'électricité à partir de déchets non dangereux préparés sous forme de combustibles solides de récupération dans des installations prévues à cet effet associés ou non à un autre combustible et relevant de la rubrique 2971 de la nomenclature des installations classées pour la protection de l'environnement </TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-05-26" fin="2999-01-01" id="LEGISCTA000032583286">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-05-26" etat="MODIFIE" fin="2020-10-16" id="LEGIARTI000032583293" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-10-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042425953" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032575880" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">VALEURS LIMITES DE REJETS ATMOSPHÉRIQUES</p>
+<p align="center">Détermination des valeurs limites d'émission atmosphériques</p>
+<p>La formule ci-après (règle du prorata) est appliquée dans tous les cas où une valeur limite d'émission totale spécifique C n'est pas fixée dans un tableau de la présente annexe.<br/>
+La valeur limite de chaque substance polluante en cause et du monoxyde de carbone contenus dans les gaz de combustion produits par la co-incinération de CSR est calculée comme suit :<br/>
+C = (V CSR* C inc. + V procédé* C procédé) / (V CSR + V procédé)<br/>
+V CSR : volume des gaz de combustion résultant de la co-incinération de CSR, rapporté aux conditions définies à l'article 18. Si une seule valeur limite est calculée, quel que soit le pourcentage de la chaleur produite par l'installation apporté par la co-incinération de CSR, ce pourcentage est alors fixé à sa valeur maximum. Le PCI des CSR est celui des CSR ayant la plus faible valeur calorifique spécifiée dans l'arrêté d'autorisation.<br/>
+C inc. : valeur limite d'émission fixée pour les installations d'incinération figurant dans le tableau ci-dessous en mg/Nm3.</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>C inc</th>
+</tr>
+<tr>
+<td>Poussières totales</td>
+<td align="center">10 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Substances organiques à l'état de gaz ou de vapeur exprimées en carbone organique total (COT)</td>
+<td align="center">10 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Chlorure d'hydrogène (HCl)</td>
+<td align="center">10 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Fluorure d'hydrogène (HF)</td>
+<td align="center">1 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Dioxyde de soufre (SO<sub>2</sub>)</td>
+<td align="center">50 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Monoxyde d'azote (NO) et dioxyde d'azote (NO2) exprimés en dioxyde d'azote</td>
+<td align="center">200 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>CO (en dehors de phase de démarrage et d'arrêt)</td>
+<td align="center">50 mg/Nm<sup>3</sup>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Les valeurs C inc. ci-dessus sont calculées à une température de 273,15 K, à une pression de 101,3 kPa et après correction en fonction de la teneur en vapeur d'eau des gaz résiduaires. Elles sont normalisées pour une teneur en oxygène des gaz résiduaires de 11 %.<br/>
+V procédé : volume des gaz de combustion résultant du fonctionnement de l'installation, y compris de la combustion des combustibles habituellement utilisés dans l'installation (à l'exclusion des CSR), déterminé sur la base de la teneur en oxygène fixée par la réglementation communautaire ou nationale à laquelle les émissions doivent être rapportées.<br/>
+En l'absence d'une réglementation pour ce type d'installation, il convient d'utiliser la teneur réelle en oxygène des gaz de combustion non dilués par addition d'air non indispensable au procédé. L'article 18 indique les autres conditions auxquelles les résultats de mesure doivent être rapportés.<br/>
+C procédé : valeur limite d'émission fixée dans les tableaux de la présente annexe pour certains secteurs industriels et certains polluants ou, en l'absence de tel tableau ou de telles valeurs, valeur limite pour la substance concernée conforme aux dispositions réglementaires relatives au type d'installation considéré et brûlant des combustibles normalement autorisés (à l'exclusion des déchets). En l'absence de telles dispositions, c'est la valeur limite fixée dans l'arrêté d'autorisation qui est utilisée. En l'absence de valeur fixée dans l'arrêté d'autorisation, c'est la concentration massique réelle qui est utilisée. Les C procédé sont converties à un taux d'oxygène de référence de 11 %.<br/>
+I. - Dispositions applicables aux cimenteries co-incinérant des CSR<br/>
+C pour poussières totales, HCl, HF et NOx, métaux, dioxines et furanes (teneur en O2 de 10 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR</th>
+</tr>
+<tr>
+<td>Poussières totales</td>
+<td align="center">30 mg/Nm<sup>3</sup> (moyenne journalière) (*)</td>
+</tr>
+<tr>
+<td>Chlorure d'hydrogène (HCl)</td>
+<td align="center">10 mg/Nm<sup>3</sup> (moyenne journalière) (*)</td>
+</tr>
+<tr>
+<td>Fluorure d'hydrogène (HF)</td>
+<td align="center">1 mg/Nm<sup>3</sup> (moyenne journalière) (*)</td>
+</tr>
+<tr>
+<td>NOx</td>
+<td align="center">500 mg/Nm<sup>3</sup> (moyenne journalière) (*)</td>
+</tr>
+<tr>
+<td>Cd + Tl</td>
+<td align="center">0,05 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Hg</td>
+<td align="center">0,05 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Sb + As + Pb + Cr + Co + Cu + Mn + Ni + V</td>
+<td align="center">0.5 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Dioxines et furanes</td>
+<td align="center">0,1 ng/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td colspan="2">(*) Les moyennes sur une demi-heure ne sont nécessaires que pour calculer les moyennes journalières</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">Pour les métaux, la méthode de mesure utilisée est la moyenne mesurée sur une période d'échantillonnage d'une demi-heure au minimum et de huit heures au maximum.<br/>
+Ces valeurs s'appliquent aux émissions de métaux et de leurs composés sous toutes leurs formes physiques.<br/>
+La concentration en dioxines et furanes est définie comme la somme des concentrations en dioxines et furanes déterminée selon les indications de l'annexe II.<br/>
+La méthode de mesure employée est la moyenne mesurée sur une période d'échantillonnage de six heures au minimum et de huit heures au maximum.<br/>
+C pour SO<sub>2</sub> et COT (teneur en O2 de 10 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>C</th>
+</tr>
+<tr>
+<td>SO<sub>2</sub>
+</td>
+<td align="center">50 mg/Nm³ (moyenne journalière) (*)</td>
+</tr>
+<tr>
+<td>COT</td>
+<td align="center">10 mg/Nm³ (moyenne journalière) (*)</td>
+</tr>
+<tr>
+<td colspan="2">(*) Les moyennes sur une demi-heure ne sont nécessaires que pour calculer les moyennes journalières.</td>
+</tr>
+</tbody>
+</table>
+
+<p>Toutefois, sur certains sites, les matières premières (calcaires, argiles, etc.) mises en œuvre peuvent contenir des minéraux soufrés de nature à provoquer des émissions d'oxydes de soufre difficiles à capter, ou, de par leur composition, ne pas jouer le rôle de captation des produits soufrés présents dans le combustible. Pour chacun de ces cas particuliers, après justification à l'aide d'une étude technique réalisée par l'exploitant, une valeur spécifique est définie dans l'arrêté d'autorisation. Cette valeur limite, en moyenne journalière, ne peut toutefois dépasser :<br/>
+- 1 020 mg/Nm³ lorsque le débit massique en oxydes de soufre est supérieur ou égal à 200 kg/h ;<br/>
+- 1 620 mg/Nm³ lorsque le débit massique en oxydes de soufre est inférieur à 200 kg/h.</p>
+<p>Pour les substances organiques à l'état de gaz ou de vapeur, exprimées en carbone organique total, une mesure à l'émission est réalisée lorsque l'installation ne traite pas de déchets pour déterminer la valeur moyenne sur une période de trente jours des moyennes journalières.<br/>
+Si cette valeur moyenne augmentée de deux fois l'écart type est inférieure à 10 mg/Nm³, la valeur limite à l'émission est fixée à 10 mg/Nm³ en moyenne journalière.<br/>
+Si cette valeur moyenne augmentée de deux fois l'écart type est supérieure à 10 mg/Nm³, la valeur limite à l'émission en moyenne journalière est déterminée en application de la formule définie au premier paragraphe de la présente annexe, à partir de cette valeur moyenne augmentée de deux fois l'écart type. Toutefois, cette valeur limite ne pourra dépasser 100 mg/Nm³.<br/>
+C pour l'ammoniac (teneur en O2 de 10 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR JOURNALIÈRE MOYENNE</th>
+</tr>
+<tr>
+<td>Ammoniac</td>
+<td align="center">30 mg/Nm³</td>
+</tr>
+</tbody>
+</table>
+
+<p>L'arrêté préfectoral d'autorisation peut prévoir une valeur limite différente pour l'ammoniac pour les cimenteries, sous réserve que l'exploitant justifie qu'il mette en œuvre les meilleures technologies disponibles et que l'excès d'ammoniac dans ses émissions soit lié à la teneur en ammoniac dans les matières premières calcaires, argiles, etc.) mises en œuvre. Pour chacun de ces cas particuliers, après justification à l'aide d'une étude technique réalisée par l'exploitant, une valeur spécifique est définie dans l'arrêté d'autorisation. En tout état de cause, cette valeur ne peut dépasser 100 mg/Nm³.<br/>
+II. - Dispositions applicables aux autres installations co-incinérant des CSR à l'exclusion des turbines et moteurs à gaz visés au point III<br/>
+Les moyennes sur une demi-heure ne sont nécessaires que pour calculer les moyennes journalières.</p>
+<p>Pour le calcul de la puissance thermique nominale totale des installations de combustion, les règles de cumul suivantes s'appliquent :<br/>
+- lorsque les gaz résiduaires d'au moins deux installations de combustion distinctes sont rejetés par une cheminée commune, l'ensemble formé par ces installations est considéré comme une seule installation de combustion et les capacités de chacune d'elles s'additionnent aux fins du calcul de la puissance thermique nominale totale ;<br/>
+- aux fins du calcul de la puissance thermique nominale totale d'un ensemble d'installations de combustion visé aux paragraphes 1 et 2, les installations de combustion individuelles dont la puissance thermique nominale est inférieure à 15 MW ne sont pas prises en compte.</p>
+<p>a) COT, HCl, HF (teneur en O2 de 11 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C<br/>
+			en moyenne journalière</th>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Substances organiques à l'état de gaz ou de vapeur exprimées en carbone organique total (COT)</p>
+</td>
+<td align="center">10 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Chlorure d'hydrogène (HCI)</td>
+<td align="center">10 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Fluorure d'hydrogène (HF)</td>
+<td align="center">1 mg/Nm<sup>3</sup>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">b) Métaux (teneur en O2 de 11 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C</th>
+</tr>
+<tr>
+<td>Cadmium et ses composés, exprimés en cadmium (Cd) + thallium et ses composés, exprimés en thallium (TI).</td>
+<td align="center">0,05 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Mercure et ses composés, exprimés en mercure (Hg)</td>
+<td align="center">0,05 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Total des autres métaux lourds (Sb+As+Pb+Cr+Co+Cu+Mn+Ni+V)</td>
+<td align="center">0,5 mg/Nm<sup>3</sup>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">Le total des autres métaux lourds est composé de la somme :</p>
+<p align="left">- de l'antimoine et de ses composés, exprimés en antimoine (Sb) ;<br/>
+- de l'arsenic et de ses composés, exprimés en arsenic (As) ;<br/>
+- du plomb et de ses composés, exprimés en plomb (Pb) ;<br/>
+- du chrome et de ses composés, exprimés en chrome (Cr) ;<br/>
+- du cobalt et de ses composés, exprimés en cobalt (Co) ;<br/>
+- du cuivre et de ses composés, exprimés en cuivre (Cu) ;<br/>
+- du manganèse et de ses composés, exprimés en manganèse (Mn) ;<br/>
+- du nickel et de ses composés, exprimés en nickel (Ni) ;<br/>
+- du vanadium et de ses composés, exprimés en vanadium (V).</p>
+<p align="left">La méthode de mesure utilisée est la moyenne mesurée sur une période d'échantillonnage d'une demi-heure au minimum et de huit heures au maximum.<br/>
+Ces valeurs s'appliquent aux émissions de métaux et de leurs composés sous toutes leurs formes physiques.<br/>
+c) Dioxines et furanes (teneur en O2 de 11 %).</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C</th>
+</tr>
+<tr>
+<td>Dioxines et furanes</td>
+<td align="center">0,1 ng/Nm³</td>
+</tr>
+</tbody>
+</table>
+
+<p>La concentration en dioxines et furanes est définie comme la somme des concentrations en dioxines et furanes déterminée selon les indications de l'annexe II.<br/>
+c-1. Mesures ponctuelles<br/>
+Les échantillons analysés sont constitués de prélèvements issus des gaz, réalisés sur une période d'échantillonnage de six à huit heures.<br/>
+c-2. Mesures en semi-continu<br/>
+Les échantillons analysés sont constitués de prélèvements de gaz sur une période d'échantillonnage de quatre semaines. Une durée de prélèvement inférieure peut être définie par l'arrêté d'autorisation, notamment lorsque la sensibilité du milieu récepteur le justifie.<br/>
+La mise en place et le retrait des dispositifs d'échantillonnage et l'analyses des échantillons prélevés sont réalisés par un organisme mentionné à l'article 28.<br/>
+d) Ammoniac (teneur en O2 de 11 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C<br/>
+			journalière moyenne</th>
+</tr>
+<tr>
+<td>Ammoniac</td>
+<td align="center">30 mg/Nm³</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">e) SO<sub>2</sub>, NOx, poussières<br/>
+C procédé, à l'exception des turbines à gaz et des moteurs à gaz, exprimée en moyennes journalières (mg/Nm<sup>3</sup>) :<br/>
+C procédé pour les combustibles solides à l'exception de la biomasse (teneur en O2 de 6 %)</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>SUBSTANCE POLLUANTE</th>
+<th>&lt; 50 MWth</th>
+<th>50 À 100 MWth</th>
+<th>100 À 300 MWth</th>
+<th>&gt; 300 MWth</th>
+</tr>
+<tr>
+<td>SO<sub>2</sub>
+</td>
+<td align="center">400</td>
+<td align="center">400 pour la tourbe : 300</td>
+<td>200 pour la tourbe : 300 sauf en cas de combustion en lit fluidisé : 250</td>
+<td>150 pour la combustion en lit fluidisé sous pression ou circulant ou, en cas de combustion de tourbe, pour toutes les combustions en lit fluidisé : 200</td>
+</tr>
+<tr>
+<td>NOx</td>
+<td align="center">450</td>
+<td align="center">300 pour la tourbe : 250</td>
+<td align="center">200</td>
+<td>150 pour la combustion de lignite pulvérisé : 200</td>
+</tr>
+<tr>
+<td>Poussières</td>
+<td align="center">20</td>
+<td align="center">20</td>
+<td align="center">20</td>
+<td align="center">10 pour la tourbe : 20</td>
+</tr>
+</tbody>
+</table>
+
+<p>C procédé pour la biomasse (teneur en O2 de 6 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>SUBSTANCE POLLUANTE</th>
+<th>&lt; 50 MW</th>
+<th>50 À 100 MWth</th>
+<th>100 À 300 MWth</th>
+<th>&gt; 300 MWth</th>
+</tr>
+<tr>
+<td>SO<sub>2</sub>
+</td>
+<td align="center">200</td>
+<td align="center">200</td>
+<td align="center">200</td>
+<td align="center">150</td>
+</tr>
+<tr>
+<td>NOx</td>
+<td align="center">400</td>
+<td align="center">250</td>
+<td align="center">200</td>
+<td align="center">150</td>
+</tr>
+<tr>
+<td>Poussières</td>
+<td align="center">50</td>
+<td align="center">20</td>
+<td align="center">20</td>
+<td align="center">20</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">C procédé pour les combustibles liquides (teneur en O2 de 3 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>SUBSTANCE POLLUANTE</th>
+<th>&lt; 50 MWth</th>
+<th>50 À 100 MWth</th>
+<th>100 À 300 MWth</th>
+<th>&gt; 300 MWth</th>
+</tr>
+<tr>
+<td>SO<sub>2</sub>
+</td>
+<td align="center">170</td>
+<td align="center">170</td>
+<td align="center">170</td>
+<td align="center">150</td>
+</tr>
+<tr>
+<td>NOx</td>
+<td align="center">150</td>
+<td align="center">150</td>
+<td align="center">150</td>
+<td align="center">100</td>
+</tr>
+<tr>
+<td>Poussières</td>
+<td align="center">50</td>
+<td align="center">20</td>
+<td align="center">20</td>
+<td align="center">10</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">III. - C pour les turbines à gaz et les moteurs à gaz alimentés par le gaz produit par une installation de pyrolyse ou de gazéification de CSR, exprimée en moyennes journalières (mg/Nm<sup>3</sup>)<br/>
+Dans le cas des turbines à gaz et des moteurs à gaz, les valeurs limites sont respectées dans les conditions de marche des installations à pleine charge.<br/>
+Si l'installation comporte un appareil de combustion sur le circuit des gaz d'échappement des turbines ou moteurs, les limites fixées dans la présente section s'entendent en aval de cet appareil lorsque les moteurs et turbines sont en fonctionnement. Lorsque l'appareil fonctionne seul (turbine et moteur à l'arrêt), les valeurs limites qui lui sont applicables sont déterminées en se référant à la catégorie d'appareil concerné.<br/>
+Lorsque l'installation comporte à la fois des turbines et des moteurs, les valeurs limites ci-dessous s'appliquent à chaque catégorie d'appareil (turbine ou moteur) prise séparément.<br/>
+Le volume des effluents gazeux est exprimé en mètres cubes normaux (Nm³), rapportés à des conditions normalisées de température (273,15 K) et de pression (101,325 kPa) après déduction de la vapeur d'eau (gaz secs).<br/>
+Les turbines à gaz et les moteurs à gaz respectent les valeurs limites d'émission dans l'air suivantes :<br/>
+a) COT, HCl, HF (teneur en O2 de 11 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C<br/>
+			EN MOYENNE JOURNALIÈRE</th>
+</tr>
+<tr>
+<td>Substances organiques à l'état de gaz ou de vapeur exprimées en carbone organique total (COT)</td>
+<td align="center">10 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Chlorure d'hydrogène (HCI)</td>
+<td align="center">10 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Fluorure d'hydrogène (HF)</td>
+<td align="center">1 mg/Nm<sup>3</sup>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">b) Métaux (teneur en O2 de 11 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C</th>
+</tr>
+<tr>
+<td>Cadmium et ses composés, exprimés en cadmium (Cd) + thallium et ses composés, exprimés en thallium (TI).</td>
+<td align="center">0,05 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Mercure et ses composés, exprimés en mercure (Hg)</td>
+<td align="center">0,05 mg/Nm<sup>3</sup>
+</td>
+</tr>
+<tr>
+<td>Total des autres métaux lourds (Sb+As+Pb+Cr+Co+Cu+Mn+Ni+V)</td>
+<td align="center">0,5 mg/Nm<sup>3</sup>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Le total des autres métaux lourds est composé de la somme :</p>
+<p align="left">- de l'antimoine et de ses composés, exprimés en antimoine (Sb) ;<br/>
+- de l'arsenic et de ses composés, exprimés en arsenic (As) ;<br/>
+- du plomb et de ses composés, exprimés en plomb (Pb) ;<br/>
+- du chrome et de ses composés, exprimés en chrome (Cr) ;<br/>
+- du cobalt et de ses composés, exprimés en cobalt (Co) ;<br/>
+- du cuivre et de ses composés, exprimés en cuivre (Cu) ;<br/>
+- du manganèse et de ses composés, exprimés en manganèse (Mn) ;<br/>
+- du nickel et de ses composés, exprimés en nickel (Ni) ;<br/>
+- du vanadium et de ses composés, exprimés en vanadium (V).</p>
+<p align="left">La méthode de mesure utilisée est la moyenne mesurée sur une période d'échantillonnage d'une demi-heure au minimum et de huit heures au maximum.<br/>
+Ces valeurs s'appliquent aux émissions de métaux et de leurs composés sous toutes leurs formes physiques.<br/>
+c) Dioxines et furanes (teneur en O2 de 11 %).</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C</th>
+</tr>
+<tr>
+<td>Dioxines et furanes</td>
+<td align="center">0,1 ng/Nm³ TEQ</td>
+</tr>
+</tbody>
+</table>
+
+<p>La concentration en dioxines et furanes est définie comme la somme des concentrations en dioxines et furanes déterminée selon les indications de l'annexe II.<br/>
+c-1. Mesures ponctuelles<br/>
+Les échantillons analysés sont constitués de prélèvements issus des gaz, réalisés sur une période d'échantillonnage de six à huit heures.<br/>
+c-2. Mesures en semi-continu<br/>
+Les échantillons analysés sont constitués de prélèvements de gaz sur une période d'échantillonnage de quatre semaines. Une durée de prélèvement inférieure peut être définie par l'arrêté d'autorisation, notamment lorsque la sensibilité du milieu récepteur le justifie.<br/>
+La mise en place et le retrait des dispositifs d'échantillonnage et l'analyses des échantillons prélevés sont réalisés par un organisme mentionné à l'article 28.<br/>
+d) Ammoniac (teneur en O2 de 11 %)</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>PARAMÈTRE</th>
+<th>VALEUR C<br/>
+			journalière moyenne</th>
+</tr>
+<tr>
+<td>Ammoniac</td>
+<td align="center">30 mg/Nm³</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">e) SO<sub>2</sub>, NOx, poussières et CO.<br/>
+Le débit des effluents gazeux ainsi que les concentrations en polluants sont rapportés à une teneur en oxygène dans les effluents en volume de 15 % dans le cas des turbines et des moteurs, sauf pour les oxydes de soufre et d'azote (11%).<br/>
+Les turbines à gaz respectent les valeurs limites d'émission dans l'air suivantes :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th rowspan="2">COMBUSTIBLES</th>
+<th colspan="4">POLLUANTS</th>
+</tr>
+<tr>
+<th>Oxydes de soufre en équivalent SO<sub>2</sub> (mg/Nm³)</th>
+<th>Oxydes d'azote en équivalent NO2 (mg/Nm³)</th>
+<th>Poussières (mg/Nm³)</th>
+<th>CO (mg/Nm³)</th>
+</tr>
+<tr>
+<td>Syngaz</td>
+<td align="center">50</td>
+<td align="center">200</td>
+<td align="center">10</td>
+<td align="center">150</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">Les moteurs à gaz respectent les valeurs limites d'émission dans l'air suivantes :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th rowspan="2">COMBUSTIBLES</th>
+<th colspan="4">POLLUANTS</th>
+</tr>
+<tr>
+<th>Oxydes de soufre en équivalent SO<sub>2</sub> (mg/Nm³)</th>
+<th>Oxydes d'azote en équivalent NO2 (mg/Nm³)</th>
+<th>Poussières (mg/Nm³)</th>
+<th>CO (mg/Nm³)</th>
+</tr>
+<tr>
+<td>Syngaz</td>
+<td align="center">50</td>
+<td align="center">200</td>
+<td align="center">10</td>
+<td align="center">300</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042423871" datesignatexte="2020-10-02" id="LEGIARTI000042424983" naturetexte="ARRETE" nortexte="TREP2026413A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 2 octobre 2020 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

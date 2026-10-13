@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028727579</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/72/75/LEGIARTI000028727579.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-03-15</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000457188" date_publi="2006-08-23" date_signature="2006-08-21" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="DECRET" nor="INDI0608021D" num="2006-1034" num_parution_jo="0194">
+<TITRE_TXT c_titre_court="Décret n° 2006-1034 du 21 août 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000457188">Décret n° 2006-1034 du 21 août 2006 relatif à l'accès aux stockages souterrains de gaz naturel</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2006-1034 du 21 août 2006" debut="2006-08-23" fin="2016-01-01" id_txt="LEGITEXT000006054266">Décret n°2006-1034 du 21 août 2006 relatif à l'accès aux stockages souterrains de gaz naturel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2006-08-23" fin="2014-03-15" id="LEGISCTA000006100337">Chapitre 5 : Obligation de déclaration et de détention de stocks des fournisseurs.</TITRE_TM>
+<TITRE_TM debut="2014-03-15" fin="2016-01-01" id="LEGISCTA000028727574">Chapitre 5 : Obligation de déclaration et de détention de stocks et de capacités de stockage des fournisseurs</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-08-23" etat="MODIFIE" fin="2014-03-15" id="LEGIARTI000006633904" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-03-15" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000028727579" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Au 31 octobre de chaque année, les volumes de gaz stockés par un fournisseur et les débits de soutirage assortis ne peuvent être inférieurs à 80 % de la somme des droits de stockage en volume utile et en débit de soutirage, tels que définis à l'article 5, de ceux de ses clients mentionnés à l'article 4 du décret n° 2004-251 du 19 mars 2004 raccordés au réseau de distribution.</p>
+<p> II. - En vue de garantir le respect de l'obligation mentionnée au I, il lui est associé une obligation de détention de capacités de stockage acquises au titre des droits, en volume utile et en débit de soutirage de pointe, correspondant à l'obligation de détention de stocks.</p>
+<p> Le transfert des droits de stockage au titre de l'article 7 entraîne le transfert des obligations associées de détention de stocks et de détention de capacités de stockage. L'estimation de ces obligations associées aux droits de stockage transférés est de la responsabilité du fournisseur qui cède les droits de stockage.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000248518" datesignatexte="2004-03-19" id="JORFTEXT000000248518" naturetexte="DECRET" nortexte="INDI0402494D" num="" numtexte="2004-251" sens="source" typelien="CITATION">Décret n° 2004-251 du 19 mars 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000000457188" datesignatexte="2006-08-21" id="JORFTEXT000000457188" naturetexte="DECRET" nortexte="INDI0608021D" num="" numtexte="2006-1034" sens="source" typelien="CITATION">Décret n° 2006-1034 du 21 août 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000028720629" datesignatexte="2014-03-12" id="LEGIARTI000028723261" naturetexte="DECRET" nortexte="DEVR1331661D" num="9" numtexte="2014-328" sens="cible" typelien="MODIFIE">Décret n°2014-328 du 12 mars 2014 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743213" naturetexte="DECRET" nortexte="DEVR1510508D" num="6" numtexte="2015-1823" sens="cible" typelien="ABROGE">Décret n°2015-1823 du 30 décembre 2015 - art. 6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

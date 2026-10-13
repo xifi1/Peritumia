@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006404783</ID>
+<ANCIEN_ID>PAEAXXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/40/47/LEGIARTI000006404783.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1960-04-17</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000695350" date_publi="1955-04-07" date_signature="1955-04-03" ministere="" nature="LOI" nor="" num="55-385" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 55-385 du 3 avril 1955" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000695350">Loi n° 55-385 du 3 avril 1955 instituant un état d'urgence et en déclarant l'application en Algérie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°55-385 du 3 avril 1955" debut="2015-11-21" fin="2999-01-01" id_txt="LEGITEXT000031504662">Loi n° 55-385 du 3 avril 1955 relative à l'état d'urgence.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 55-385 du 3 avril 1955" debut="2011-05-19" fin="2015-11-21" id_txt="LEGITEXT000024042375">Loi n° 55-385 du 3 avril 1955 relatif à l'état d'urgence.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°55-385 du 3 avril 1955" debut="1955-04-07" fin="2011-05-19" id_txt="LEGITEXT000006068145">Loi n°55-385 du 3 avril 1955 instituant un état d'urgence et en déclarant l'application en Algérie.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-07" fin="2999-01-01" id="LEGISCTA000006088706">TITRE Ier</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1955-04-07" etat="MODIFIE" fin="1960-04-17" id="LEGIARTI000033143317" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1960-04-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006404783" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'état d'urgence est déclaré par décret en Conseil des ministres. Ce décret détermine la ou les circonscriptions territoriales à l'intérieur desquelles il entre en vigueur.</p>
+<p>Dans la limite de ces circonscriptions, les zones où l'état d'urgence recevra application seront fixées par décret.</p>
+<p>La prorogation de l'état d'urgence au-delà de douze jours ne peut être autorisée que par la loi.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000695350" datesignatexte="1955-04-03" id="LEGIARTI000033143536" naturetexte="LOI" nortexte="" num="11" numtexte="55-385" sens="cible" typelien="CITATION">Loi n°55-385 du 3 avril 1955 - art. 11 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000695350" datesignatexte="1955-04-03" id="LEGIARTI000006404798" naturetexte="LOI" nortexte="" num="15" numtexte="55-385" sens="cible" typelien="CITATION">Loi n°55-385 du 3 avril 1955 - art. 15 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000695350" datesignatexte="1955-04-03" id="LEGIARTI000036537338" naturetexte="LOI" nortexte="" num="5" numtexte="55-385" sens="cible" typelien="CITATION">Loi n°55-385 du 3 avril 1955 - art. 5 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000000695350" datesignatexte="1955-04-03" id="LEGIARTI000006404787" naturetexte="LOI" nortexte="" num="6" numtexte="55-385" sens="cible" typelien="CITATION">Loi n°55-385 du 3 avril 1955 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000695350" datesignatexte="1955-04-03" id="LEGIARTI000006404790" naturetexte="LOI" nortexte="" num="8" numtexte="55-385" sens="cible" typelien="CITATION">Loi n°55-385 du 3 avril 1955 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000517669" datesignatexte="1960-04-15" id="JORFTEXT000000517669" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="60-372" sens="source" typelien="MODIFICATION">Ordonnance 60-372 1960-04-15 art. 1 JORF 17 avril 1960</LIEN>
+</LIENS>
+</ARTICLE>

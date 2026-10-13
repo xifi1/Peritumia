@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006381110</ID>
+<ANCIEN_ID>MSIDAXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/38/11/LEGIARTI000006381110.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1979-05-01</DATE_DEBUT>
+<DATE_FIN>1980-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070416" date_publi="2999-01-01" date_signature="1979-05-16" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 16 mai 1979" debut="1979-05-01" fin="1980-05-01" id_txt="LEGITEXT000006070416">Arrêté du 16 mai 1979 fixant le taux des indemnités forfaitaires de changement de résidence prévues par les articles 21 et 22 du décret n° 66-619 du 10 août 1966 modifié.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1979-05-01" etat="ABROGE" fin="1980-05-01" id="LEGIARTI000006381110" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le montant de l'indemnité forfaitaire prévue à l'article 21 du décret susvisé du 10 août 1966, modifié par celui du 3 mai 1968, est déterminé à l'aide de la formule suivante :<br/>
+<br/>                     I = 834 + (1,86 x DP)    Dans laquelle :<br/>
+<br/>   I est le montant de l'indemnité forfaitaire exprimé en francs ;<br/>
+<br/>   D est la distance kilométrique mesurée d'après l'itinéraire le plus court par la route ou la distance orthodromique exprimée en kilomètres entre l'ancienne et la nouvelle résidence :<br/>
+<br/>   P le poids des bagages à transporter, fixé forfaitairement ainsi qu'il suit, en tonnes :<br/>
+ ----------------------------------------------------------------- :           :              :     POUR      :     PAR ENFANT     :<br/>
+<br/>
+<table>
+<tr>
+<td> :  GROUPES  : POUR L'AGENT :  LE CONJOINT  :         ou         :</td>
+</tr>
+<tr>
+<td> :           :              :               : ascendant à charge :</td>
+</tr>
+<tr>
+<td> :-----------:--------------:---------------:--------------------:</td>
+</tr>
+<tr>
+<td> :           :              :               :                    :</td>
+</tr>
+<tr>
+<td> : I         :    0,600     :     0,400     :        0,200       :</td>
+</tr>
+<tr>
+<td> : II et III :    0,500     :     0,350     :        0,200       :</td>
+</tr>
+<tr>
+<td> :           :              :               :                    :</td>
+</tr>
+</table>
+<br/>
+ -----------------------------------------------------------------</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000876794" datesignatexte="1966-08-10" id="JORFTEXT000000876794" naturetexte="DECRET" nortexte="" num="" numtexte="66-619" sens="source" typelien="TXT_SOURCE">Décret 66-619 1966-08-10 ART. 21 et ART. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000000876794" datesignatexte="1966-08-10" id="LEGIARTI000006503043" naturetexte="DECRET" nortexte="" num="21" numtexte="66-619" sens="source" typelien="CITATION">Décret n°66-619 du 10 août 1966 - art. 21 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000702938" datesignatexte="1968-05-03" id="JORFTEXT000000702938" naturetexte="DECRET" nortexte="" num="" numtexte="68-451" sens="source" typelien="CITATION">Décret 68-451 1968-05-03</LIEN>
+</LIENS>
+</ARTICLE>

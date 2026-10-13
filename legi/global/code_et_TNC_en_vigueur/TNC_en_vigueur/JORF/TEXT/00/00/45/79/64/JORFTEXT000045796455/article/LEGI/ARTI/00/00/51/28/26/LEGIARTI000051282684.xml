@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051282684</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/28/26/LEGIARTI000051282684.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-03-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000045796455" date_publi="2022-05-14" date_signature="2022-05-12" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAE2213990A" num="" num_parution_jo="0112">
+<TITRE_TXT c_titre_court="Arrêté du 12 mai 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000045796455">Arrêté du 12 mai 2022 relatif aux données alimentant la base principale et aux bases de données du catalogue du système national des données de santé</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 mai 2022" debut="2022-05-15" fin="2999-01-01" id_txt="LEGITEXT000051281128">Arrêté du 12 mai 2022 relatif aux données alimentant la base principale et aux bases de données du catalogue du système national des données de santé</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-05-15" etat="MODIFIE" fin="2025-03-02" id="LEGIARTI000051281152" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-03-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051282684" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000045796481" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le catalogue du système national des données de santé est constitué des données issues des bases mentionnées ci-après. La transmission des données à la Plateforme des données de santé sera effective après la signature de la convention prévue à l'article 4 du présent arrêté.<br/>
+<br/>
+1° La base de données relative au dépistage du cancer du sein des départements du Gard et de la Lozère, dénommée " base E-SIS " ;<br/>
+<br/>
+2° La base de données relative à l'enquête statistique sur l'état de santé et les conditions de vie en lien avec l'épidémie due au coronavirus, dénommée " EpiCov " ;<br/>
+<br/>
+3° La base de données relative à la banque nationale des maladies rares centralisant les dossiers patients informatisés créés par les centres experts, dénommée " BNDMR " ;<br/>
+<br/>
+4° La base de données relative aux données de surveillance de 33 maladies à déclaration obligatoire permettant de prévenir les risques d'épidémie, dénommée " Maladies déclaration obligatoire " ;<br/>
+<br/>
+5° La base de données relative à l'accès précoce de 1402 patients atteints de cancer bronchique à petites cellules traités par TECENTRIQ en association au carboplatine et à l'étoposide en première ligne de traitement de stade étendu et présentant un score ECOG de 0 ou 1, dénommée " ATU CBPC atezolizumabR " ;<br/>
+<br/>
+6° La base de données relative aux patients atteints d'hépatite B ou C, dénommée " HEPATHER " ;<br/>
+<br/>
+7° La base de données relative à l'exploitation des données de passages aux urgences, dénommée " OSCOUR " ;<br/>
+<br/>
+8° La base de données relative à l'entrepôt de données structurées issues des dossiers médicaux de patientes atteintes d'un cancer du sein métastatique prises en charge dans des Centres régionaux de lutte contre le cancer, dénommée " ESME CSM " ;<br/>
+<br/>
+9° La base de données relative à une étude sur l'histoire naturelle de la maladie d'Alzheimer, dénommée " MEMENTO " ;<br/>
+<br/>
+10° La base de données relative aux infarctus du myocarde pris en charge par les services d'aide médicale urgente (SAMU) et les structures mobiles d'urgences et de réanimation (SMUR) d'Ile-de-France, dénommée " registre E-MUST ".<br/>
+<br/>
+11° La base de données relative à l'analyse des restes à charge finaux des assurés, dénommée “ ARAC ” ;<br/>
+<br/>
+12° La base de données relative à la mesure de l'impact des traitements complémentaires avant et après chirurgie sur la survie globale des patients atteints de sarcome, dénommée “ DeepSARC ” ;<br/>
+<br/>
+13° La base de données relative à l'apprentissage profond renforcé par immunohistochimie pour la requalification d'images microscopiques de cancers du sein, dénommée “ APRIORICS ” ;<br/>
+<br/>
+14° La base de données relative à l'amélioration du parcours de soins du patient traumatisé crânien par le développement d'un modèle d'intelligence artificielle en réseau de neurone appliqué à des jeux de données massives, dénommée “ APSOREN ” ;<br/>
+<br/>
+15° La base de données relative au dépistage des maladies oculaires à l'aide d'une analyse automatisée d'imageries rétiniennes, dénommée “ SEDAAR ” ;<br/>
+<br/>
+16° La base de données relative à la compréhension de l'hétérogénéité de la réponse tumorale aux thérapies ciblées en utilisant les techniques d'intelligence artificielle, dénommée “ Precision Predict ” ;<br/>
+<br/>
+17° La base de données relative au traitement automatique des résumés des passages aux urgences pour un observatoire national, dénommé “ TARPON ” ;<br/>
+<br/>
+18° La base de données relative à la santé reproductive des femmes après un cancer du sein, dénommée “ ISIS ” ;<br/>
+<br/>
+19° La base de données relative aux patients pris en charge pour une tumeur stromale gastro-intestinale (GIST) sur le territoire national, dénommée “ REALIGIST ” ;<br/>
+<br/>
+20° La base de données nationale relative au cancer du rein, dénommée “ UroCCR ” ;</p>
+<p>21° La base de données relative à la signature du profil de risque de la mortalité dans une cohorte hospitalière des patients présentant des maladies métaboliques, dénommée “ Cohorte INTEGRA ” ;<br/>
+<br/>
+22° La base de données relative aux données contenues dans les dossiers électroniques de la patientèle des médecins généralistes, dénommée “ P4DP ”.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051270828" datesignatexte="2025-02-07" id="LEGIARTI000051281122" naturetexte="ARRETE" nortexte="TSSE2504080A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 février 2025 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

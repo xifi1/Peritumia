@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027648663</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/64/86/LEGIARTI000027648663.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-07-03</DATE_DEBUT>
+<DATE_FIN>2014-06-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027646528" date_publi="2013-07-02" date_signature="2013-06-27" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVR1314767A" num="" num_parution_jo="0151">
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027646528">Arrêté du 27 juin 2013 relatif aux tarifs réglementés de vente du gaz naturel de Gaz de Barr</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2013" debut="2013-07-03" fin="2014-06-30" id_txt="LEGITEXT000027648651">Arrêté du 27 juin 2013 relatif aux tarifs réglementés de vente du gaz naturel de Gaz de Barr</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-07-03" etat="ABROGE" fin="2014-06-30" id="LEGIARTI000027648663" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000027646532" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'évolution des coûts d'approvisionnement en gaz naturel est fonction de l'évolution de la variable m des prix, convertis en euros le cas échéant, d'un panier d'hydrocarbures cotés en Europe et du prix coté au point d'échange du gaz (PEG) Nord du contrat futur mensuel de gaz naturel.<br clear="none"/>Elle s'établit selon la formule suivante :</p>
+<p>Vous pouvez consulter la formule à l'adresse suivante : </p>
+<p>
+http://legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20130702&amp;numTexte=26&amp;pageDebut=11008&amp;pageFin=11009
+</p>
+<p>où :<br clear="none"/>Q<sub>x,k</sub> représente les volumes de gaz acheté par Gaz de Barr auprès d'un fournisseur selon les clauses contractuelles d'approvisionnement x, au cours de la période d'un mois se terminant k mois avant la date du mouvement tarifaire ;<br clear="none"/>C<sub>x,k</sub> représente les constantes définies dans les clauses contractuelles d'approvisionnement x de Gaz de Barr au cours de la période d'un mois se terminant k mois avant la date du mouvement tarifaire ;<br clear="none"/>FOD<sub>K</sub> représente la cotation à Rotterdam du fioul domestique à 0,1 % en euros par tonne, sur la période de trois mois se terminant un mois avant le début du trimestre civil dans lequel est inclus le mois se terminant k mois avant la date du mouvement tarifaire ;<br clear="none"/>FOL<sub>K</sub> représente la cotation à Rotterdam du fioul lourd basse teneur en soufre en euros par tonne, sur la période de trois mois se terminant un mois avant le début du trimestre civil dans lequel est inclus le mois se terminant k mois avant la date du mouvement tarifaire ;<br clear="none"/>FOD<sub>k</sub> représente la cotation à Rotterdam du fioul domestique à 0,1 % en euros par tonne, sur les périodes d'un mois se terminant k mois avant la date du mouvement tarifaire ;<br clear="none"/>FOL<sub>k</sub> représente la cotation à Rotterdam du fioul lourd basse teneur en soufre en euros par tonne, sur les périodes d'un mois se terminant k mois avant la date du mouvement tarifaire ;<br clear="none"/>peg<sub>k</sub> représente la cotation moyenne du contrat futur mensuel de gaz naturel au point d'échange du gaz (PEG) Nord en euros par mégawattheure, sur les périodes d'un mois se terminant k mois avant la date du mouvement tarifaire.<br clear="none"/>A l'occasion des mouvements effectués en application des articles 5 et 6 du décret du 18 décembre 2009 modifié susvisé, Gaz de Barr communique à la Commission de régulation de l'énergie l'ensemble des factures nécessaires au contrôle des quantités Q<sub>x,k</sub> et des constantes C<sub> x,k</sub>.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027646528" datesignatexte="2013-06-27" id="JORFTEXT000027646528" naturetexte="ARRETE" nortexte="DEVR1314767A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 27 juin 2013</LIEN>
+<LIEN cidtexte="JORFTEXT000029147558" datesignatexte="2014-06-25" id="LEGIARTI000029163937" naturetexte="ARRETE" nortexte="DEVR1413517A" num="6" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 25 juin 2014 - art. 6</LIEN>
+</LIENS>
+</ARTICLE>

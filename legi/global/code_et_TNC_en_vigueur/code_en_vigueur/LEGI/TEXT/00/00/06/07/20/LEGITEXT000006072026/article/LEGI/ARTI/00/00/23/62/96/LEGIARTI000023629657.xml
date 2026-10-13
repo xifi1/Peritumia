@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023629657</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/62/96/LEGIARTI000023629657.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R515-7-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-02-26</DATE_DEBUT>
+<DATE_FIN>2014-05-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2999-01-01" id="LEGISCTA000006100807">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2999-01-01" id="LEGISCTA000006123547">Livre V : Les prestataires de services</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2014-11-06" id="LEGISCTA000006139648">Titre Ier : Etablissements du secteur bancaire</TITRE_TM>
+<TITRE_TM debut="2014-11-06" fin="2999-01-01" id="LEGISCTA000029723044">Titre Ier : Prestataires de services bancaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2014-11-06" id="LEGISCTA000006153803">Chapitre V : Les sociétés financières.</TITRE_TM>
+<TITRE_TM debut="2014-11-06" fin="2999-01-01" id="LEGISCTA000029723200">Chapitre V : Les sociétés de financement.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2014-11-06" id="LEGISCTA000006169773">Section 4 : Les sociétés de crédit foncier.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2014-11-06" id="LEGISCTA000006185244">Sous-section 2 : Opérations.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-02-26" etat="MODIFIE" fin="2014-05-26" id="LEGIARTI000023629657" num="R515-7-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2014-05-26" etat="TRANSFERE" fin="2014-11-06" id="LEGIARTI000028972747" num="R515-7-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La société de crédit foncier est tenue de respecter à tout moment un ratio de couverture des ressources privilégiées par les éléments d'actifs, y compris les valeurs de remplacement, au moins égal à 102 %, dans les conditions fixées par arrêté du ministre chargé de l'économie. <br/>
+<br/>Pour le calcul de ce ratio, lorsque son actif comprend des créances garanties en application des articles L. 211-36 à L. 211-40, L. 313-23 à L. 313-35, et L. 313-42 à L. 313-49, et sauf s'il s'agit de valeurs de remplacement, la société de crédit foncier tient compte, non de ces créances mais des actifs reçus à titre de garantie, en nantissement ou en pleine propriété.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023628333" datesignatexte="2011-02-23" id="LEGIARTI000023629538" naturetexte="DECRET" nortexte="EFIT1032814D" num="1" numtexte="2011-205" sens="cible" typelien="CREE">Décret n°2011-205 du 23 février 2011 - art. 1</LIEN>
+
+<LIEN cidtexte="JORFTEXT000029675735" datesignatexte="2014-10-23" id="LEGIARTI000048654978" naturetexte="DECRET" nortexte="FCPM1418263D" num="" numtexte="2014-1280" sens="cible" typelien="CITATION">DÉCRET n°2014-1280 du 23 octobre 2014 - art. (VD)</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020087630" naturetexte="CODE" nortexte="" num="L211-36" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L211-36</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006652138" naturetexte="CODE" nortexte="" num="L313-23" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L313-23</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006652160" naturetexte="CODE" nortexte="" num="L313-42" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L313-42</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000045738929" naturetexte="CODE" nortexte="" num="R513-8" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. R513-8 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033304085</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/30/40/LEGIARTI000033304085.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>54</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-10-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033293814" date_publi="2016-10-25" date_signature="2016-10-14" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVP1523880A" num="" num_parution_jo="0249">
+<TITRE_TXT c_titre_court="Arrêté du 14 octobre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033293814">Arrêté du 14 octobre 2016 relatif aux travaux de recherches par forage et d'exploitation par puits de substances minières</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 octobre 2016" debut="2016-10-26" fin="2999-01-01" id_txt="LEGITEXT000033304003">Arrêté du 14 octobre 2016 relatif aux travaux de recherches par forage et d'exploitation par puits de substances minières</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-10-26" fin="2999-01-01" id="LEGISCTA000033304043">Titre II : DISPOSITIONS SPÉCIFIQUES AUX TRAVAUX DE FORAGE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-10-26" fin="2999-01-01" id="LEGISCTA000033304036">Chapitre III : Maîtrise des venues</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-10-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033304085" num="54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033293916" num="54" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La capacité des accumulateurs de fluides de commande du bloc d'obturation de puits permet la fermeture et l'ouverture de l'ensemble des composants du bloc d'obturation de puits. <br/>A terre, les accumulateurs de fluides de commande doivent être protégés contre tout effet d'une flamme d'éruption et situés en un lieu d'accès facile en toutes circonstances. <br/>Pour les travaux en mer, opérés à partir de supports flottants, les dispositions de l'article 30 du décret n° 2016-1303 du 4 octobre 2016 susvisé sont complétées par les dispositions suivantes :</p>
+<p>
+<br/>-la manœuvre d'obturation du sondage ou du puits est assurée par deux circuits indépendants entre le bloc d'obturation de puits et la centrale d'accumulation du fluide de commande ;<br/>-le circuit en utilisation peut être sélectionné de n'importe quel poste de commande. </p>
+<p>
+<br/>En outre, pour les travaux en mer opérés à partir de supports flottants, en cas de défaillance des deux circuits cités à l'alinéa précédent, la manœuvre d'obturation doit pouvoir être assurée à la fois par un système « homme mort » dont la source d'énergie est maintenue en permanence à un niveau permettant son actionnement par un système acoustique ou par tout autre système équivalent actionnable depuis au moins deux postes de commande, l'un sur le support, l'autre sur un bateau annexe. <br/>Le système « homme mort » est à sécurité positive et permet de déclencher la séquence automatique de fermeture et de déconnexion. L'exploitant justifie à tout moment de la disponibilité des accumulateurs du système « homme mort ». <br/>Pour les installations à terre comme pour celles situées en mer, en cas de perte de la redondance des circuits de commande d'obturation, le puits est mis en sécurité le plus rapidement possible afin de rétablir la redondance des circuits de commande du bloc d'obturation de puits. <br/>Le bloc d'obturation de puits a des réserves d'énergie suffisantes pour permettre la déconnexion et la mise en sécurité du puits en cas de venue. L'exploitant justifie de la disponibilité et du bon fonctionnement des accumulateurs et batteries à tout moment. <br/>Le poste principal de commande du bloc d'obturation de puits est installé en dehors des zones ATEX. L'alimentation en énergie du bloc d'obturation de puits est située dans un local sûr et facile d'accès. <br/>Le temps de fermeture de chaque obturateur respecte celui recommandé par les normes internationales ou à défaut par le constructeur, et en tout état de cause est inférieur à 60 secondes pour les obturateurs annulaires et à 45 secondes pour les obturateurs à mâchoires et lors des déconnexions. <br/>En mer sur les supports flottants, il est prévu l'installation d'un système de commande acoustique de secours ou tout autre système équivalent permettant la mise en sécurité du puits et la déconnexion d'urgence.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033189378" datesignatexte="2016-10-04" id="JORFARTI000033189466" naturetexte="DECRET" nortexte="DEVP1523859D" num="30" numtexte="2016-1303" sens="source" typelien="CITATION">Décret n°2016-1303 du 4 octobre 2016 - art. 30 (V)</LIEN>
+</LIENS>
+</ARTICLE>

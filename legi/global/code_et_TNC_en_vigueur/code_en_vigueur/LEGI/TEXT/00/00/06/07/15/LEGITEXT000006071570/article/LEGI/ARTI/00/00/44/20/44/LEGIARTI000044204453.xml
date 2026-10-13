@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044204453</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/20/44/LEGIARTI000044204453.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>241</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2021-10-15</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071570" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des douanes" debut="1949-01-01" fin="2999-01-01" id_txt="LEGITEXT000006071570">Code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2999-01-01" id="LEGISCTA000006099270">Titre IX : Navigation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2999-01-01" id="LEGISCTA000006122114">Chapitre Ier : Régime administratif des navires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2999-01-01" id="LEGISCTA000006138895">Section 7 : Hypothèques maritimes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1969-03-28" fin="2999-01-01" id="LEGISCTA000006153124">Paragraphe 1 : Constitution de l'hypothèque.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1969-03-28" etat="MODIFIE" fin="2016-06-22" id="LEGIARTI000006615751" num="241" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-06-22" etat="MODIFIE" fin="2021-10-15" id="LEGIARTI000032747120" num="241" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-10-15" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000044204453" num="241" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044872639" num="241" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les navires et autres bâtiments de mer, y compris les drones maritimes tels que définis à l'article L. 5000-2-2 du code des transports, francisés sont susceptibles d'hypothèques, sauf s'ils ont été francisés parce qu'ils remplissent les conditions définies au E du 2° du I des articles 219 ou 219 bis.</p>
+<p>Ils ne peuvent être grevés que d'hypothèques conventionnelles.</p>
+<p>L'hypothèque doit, à peine de nullité, être constituée par écrit.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031425234" datesignatexte="2015-11-05" id="LEGIARTI000049827241" naturetexte="DECRET" nortexte="FCPX1523631D" num="Annexe II" numtexte="2015-1415" sens="cible" typelien="CITATION">DÉCRET n°2015-1415 du 5 novembre 2015 - art. Annexe II (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000044202140" datesignatexte="2021-10-13" id="LEGIARTI000044202853" naturetexte="ORDONNANCE" nortexte="MERT2120154R" num="9" numtexte="2021-1330" sens="cible" typelien="MODIFIE">Ordonnance n°2021-1330 du 13 octobre 2021 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGIARTI000006615704" naturetexte="CODE" nortexte="" num="219" numtexte="" sens="source" typelien="CITATION">Code des douanes - art. 219</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 48-1985 1948-12-08</LIEN>
+</LIENS>
+</ARTICLE>

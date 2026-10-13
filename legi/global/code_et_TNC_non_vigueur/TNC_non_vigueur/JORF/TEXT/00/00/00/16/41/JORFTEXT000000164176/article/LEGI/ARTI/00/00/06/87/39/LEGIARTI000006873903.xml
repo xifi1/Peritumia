@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006873903</ID>
+<ANCIEN_ID>UQIRIXXXXXX013EAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/39/LEGIARTI000006873903.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-07-08</DATE_DEBUT>
+<DATE_FIN>2003-07-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000164176" date_publi="1993-07-08" date_signature="1993-05-14" ministere="" nature="ARRETE" nor="ENVP9320202A" num="" num_parution_jo="156">
+<TITRE_TXT c_titre_court="Arrêté du 14 mai 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000164176">Arrêté du 14 mai 1993 relatif à l'industrie du verre</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 mai 1993" debut="1993-07-08" fin="2003-07-06" id_txt="LEGITEXT000006082326">Arrêté du 14 mai 1993 relatif à l'industrie du verre</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-07-08" fin="2003-07-06" id="LEGISCTA000006111186">TITRE XIII : CONDITIONS DE REJET.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-07-08" etat="ABROGE" fin="2003-07-06" id="LEGIARTI000006873903" num="13-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   13.4.1. La hauteur de la cheminée (différence entre l'altitude du débouché à l'air libre et l'altitude moyenne du sol à l'endroit considéré) exprimée en mètres est déterminée, d'une part, en fonction du niveau des émissions de polluants à l'atmosphère, d'autre part, en fonction de l'existence d'obstacles susceptibles de gêner la dispersion des gaz.<br/>
+<br/>         Cette hauteur, qui ne peut être inférieure à 10 mètres, est fixée par l'arrêté d'autorisation conformément aux articles 13.4.2 à 13.4.3.3 ci-après.<br/>
+ 13.4.2. Une étude des conditions de dispersion des gaz adaptée au site peut être réalisée par l'exploitant afin de déterminer la hauteur de la cheminée, conformément aux articles 13.1 et 13.4.1.<br/>
+<br/>         Cette étude est obligatoire pour les rejets qui dépassent par conduit l'une des valeurs suivantes :<br/>
+<br/>         50 kg/h de poussières ;<br/>
+<br/>         200 kg/h d'oxydes de soufre ;<br/>
+<br/>         200 kg/h d'oxydes d'azote ;<br/>
+<br/>         50 kg/h de composés inorganiques gazeux du chlore ;<br/>
+<br/>         10 kg/h de fluor et composés du fluor ;<br/>
+<br/>         150 kg/h de composés organiques ou 20 kg/h dans le cas de composés visés à l'annexe III ;<br/>
+<br/>         1 kg/h de métaux visés à l'article 11.2.4.<br/>
+<br/>         Elle est également obligatoire dans les vallées encaissées ainsi que lorsqu'il y a un ou des immeubles de grande hauteur (supérieure à 28 mètres) à proximité de l'installation.<br/>
+<br/>         En l'absence d'étude des conditions de dispersion des émissions, la hauteur de la cheminée est fixée par les articles qui suivent.<br/>
+ 13.4.3. On calcule d'abord la quantité s = k q/cm pour chacun des principaux polluants où :<br/>
+<br/>         - k est un coefficient qui vaut 340 pour les polluants gazeux et 640 pour les poussières ;<br/>
+<br/>         - q est le débit théorique instantané maximal du polluant considéré émis à la cheminée exprimé en kilogrammes par heure ;<br/>
+<br/>         - cm est la concentration maximale du polluant considérée comme admissible au niveau du sol du fait de l'installation exprimée en milligrammes par mètre cube normal ;<br/>
+<br/>         - cm est égale à cr - co où cr est une valeur de référence donnée par le tableau ci-dessous et où co est la moyenne annuelle de la concentration mesurée au lieu considéré.<br/>
+<br/>
+<br/>
+<br/>
+ POLLUANT : VALEURS DE Cr<br/>
+<br/>
+<br/>
+ Poussières. : 0,15  <br/>
+ Oxydes de soufre. : 0,15  <br/>
+ Oxydes d'azote. : 0,14  <br/>
+ Acide chlorhydrique.  : 0,05  <br/>
+ Plomb. :  0,002 <br/>
+Cadmium. : 0,0005<br/>
+<br/>
+<br/>         En l'absence de mesures de la pollution, co peut être prise forfaitairement de la manière suivante :<br/>
+<br/>
+<br/>
+ Zone peu polluée. :<br/>
+ OXYDES de soufre : 0,01<br/>
+ OXYDES d'azote : 0,01<br/>
+ POUSSIÈRES : 0,01<br/>
+<br/>
+ Zone moyennement urbanisée ou moyennement industrialisée. :<br/>
+ OXYDES de soufre : 0,04<br/>
+ OXYDES d'azote : 0,05<br/>
+ POUSSIÈRES : 0,04<br/>
+<br/>
+ Zone très urbanisée ou très industrialisée. : <br/>
+ OXYDES de soufre : 0,07<br/>
+ OXYDES d'azote : 0,10<br/>
+ POUSSIÈRES : 0,08<br/>
+<br/>         Pour les autres polluants, en l'absence de mesure, la valeur de co est supposée égale à zéro.<br/>
+<br/>         On détermine ensuite S qui est égal à la plus grande des valeurs de s calculées pour chacun des principaux polluants.<br/>
+<br/>   13. : :4. :3. :1. : La hauteur de la cheminée doit être au moins égale à la valeur hp ainsi calculée par la formule :<br/>
+ hp = S1/2(R * T) - 1/6<br/>
+ où :<br/>
+<br/>         - S est défini à l'article précédent ;<br/>
+<br/>         - R est le débit de gaz exprimé en mètres cubes par heure et compté à la température effective d'éjection des gaz ;<br/>
+<br/>         - T est la différence exprimée en kelvins entre la température au débouché de la cheminée et la température moyenne annuelle de l'air ambiant ; si T est inférieure à 50 kelvins, on adopte la valeur de 50 pour le calcul.<br/>
+ 13. :4. :3. :2. : Si une installation est équipée de plusieurs cheminées ou s'il existe dans son voisinage d'autres rejets des mêmes polluants à l'atmosphère, le calcul de la hauteur de la cheminée considérée est effectué comme suit :<br/>
+<br/>         Deux cheminées i et j, dont la hauteur calculée conformément au paragraphe 13. :4. :3. :1 est respectivement hi et hj, sont considérées comme dépendantes si les trois conditions suivantes sont simultanément remplies :<br/>
+<br/>         - la distance entre les axes des deux cheminées est inférieure à la somme : hi + hj + 10 (en mètres) ;<br/>
+<br/>         - hi est supérieure à la moitié de hj ;<br/>
+<br/>         - hj est supérieure à la moitié de hi.<br/>
+<br/>         On détermine ainsi l'ensemble des cheminées dépendantes de la cheminée considérée dont la hauteur doit être au moins égale à la valeur de hp calculée pour le débit total de polluant et le volume total des gaz émis par l'ensemble de ces cheminées.<br/>
+ 13. :4. :3. :3. : S'il y a dans le voisinage des obstacles naturels ou artificiels de nature à perturber la dispersion des gaz de combustion, la hauteur de la cheminée doit être corrigée comme suit :<br/>
+<br/>         On calcule la valeur hp définie au paragraphe 13. :4. :3. :<br/>
+ 1, en tenant compte des autres rejets lorsqu'il y en a, comme indiqué au paragraphe 13. :4. :3. :2 ;<br/>
+<br/>         On considère comme obstacles les structures et immeubles, y compris celui abritant l'installation étudiée, remplissant simultanément les conditions suivantes :<br/>
+<br/>         - ils sont situés à une distance horizontale (exprimée en mètres) inférieure à 10 hp + 50 de l'axe de la cheminée considérée ;<br/>
+<br/>         - ils ont une largeur supérieure à 2 mètres ;<br/>
+<br/>         - ils sont vus de la cheminée considérée sous un angle supérieur à 15 ° dans le plan horizontal.<br/>
+<br/>         Soit hi l'altitude (exprimée en mètres et prise par rapport au niveau moyen du sol à l'endroit de la cheminée considérée) d'un point d'un obstacle situé à une distance horizontale di (exprimée en mètres) de l'axe de la cheminée considérée, et soit Hi défini comme suit :<br/>
+<br/>         - si di,2 hp + 10,<br/>
+ Hi = hi + 5 ;<br/>
+<br/>         - si 2hp + 10&lt;di &lt;10 hp + 50,<br/>
+ Hi = 5/4 (hi + 5) (1 - di/[10 hp + 50]).<br/>
+<br/>         Soit Hp la plus grande des valeurs Hi calculées pour tous les points de tous les obstacles définis ci-dessus, la hauteur de la cheminée doit être supérieure ou égale à la plus grande des valeurs Hp et hp.<br/>
+ 13. :4. :3. :4. : La vitesse d'éjection des gaz en marche continue maximale doit être au moins égale à :<br/>
+<br/>         8 m/s si le débit d'émission de la cheminée considérée dépasse 5 000 m3/h ;<br/>
+<br/>         5 m/s si ce débit est inférieur ou égal à 5 000 m3/h.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1993-05-14 art. 13 à 13, art. 13, annexe III, art. 11</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2003-03-12 art. 85 JORF 6 juillet 2003</LIEN>
+</LIENS>
+</ARTICLE>

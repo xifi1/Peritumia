@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032697468</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/69/74/LEGIARTI000032697468.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IX</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-06-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032676232" date_publi="2016-06-11" date_signature="2016-06-09" ministere="Ministère de l'économie, de l'industrie et du numérique" nature="ARRETE" nor="EINI1610894A" num="" num_parution_jo="0135">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032676232">Arrêté du 9 juin 2016 fixant les modalités d'application du titre II du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2016" debut="2016-06-12" fin="2999-01-01" id_txt="LEGITEXT000032697377">Arrêté du 9 juin 2016 fixant les modalités d'application du titre II du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-06-12" fin="2999-01-01" id="LEGISCTA000032697404">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-06-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032697468" num="Annexe IX" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032676321" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">TAXIMÈTRES (MI-007)</p>
+<p>
+<br/>
+Les exigences pertinentes de l'annexe I, les exigences spécifiques de la présente annexe et les procédures d'évaluation de la conformité énumérées dans la présente annexe s'appliquent aux taximètres.<br/>
+<br/>
+DÉFINITIONS<br/>
+<br/>
+Taximètre<br/>
+<br/>
+Dispositif couplé à un générateur de signaux (1) pour constituer un instrument de mesure.<br/>
+<br/>
+Le dispositif mesure la durée, calcule la distance sur la base d'un signal produit par le générateur de signaux de distance. En outre, il calcule et affiche le prix à payer pour un trajet sur la base de la distance calculée ou de la durée mesurée du trajet.<br/>
+<br/>
+(1) Le générateur de signaux de distance et donc l'instrument de mesure complet installé dans le véhicule ne relèvent pas du champ d'application de la présente annexe.<br/>
+<br/>
+Prix<br/>
+<br/>
+Montant total dû pour un trajet, sur la base d'un forfait initial de prise en charge ou de la longueur ou durée du trajet. Le prix n'inclut pas un supplément éventuel pour service supplémentaire.<br/>
+<br/>
+Vitesse de changement d'entraînement<br/>
+<br/>
+Vitesse obtenue en divisant la valeur du tarif horaire par la valeur du tarif à la distance.<br/>
+<br/>
+Mode de calcul normal S (simple application du tarif)<br/>
+<br/>
+Calcul du prix fondé sur l'application du tarif horaire en deçà de la vitesse de changement d'entraînement et l'application du tarif à la distance au-delà de la vitesse de changement d'entraînement.<br/>
+<br/>
+Mode de calcul normal D (double application du tarif)<br/>
+<br/>
+Calcul du prix fondé sur l'application simultanée du tarif horaire et du tarif à la distance pour l'ensemble du trajet.<br/>
+<br/>
+Positions de fonctionnement<br/>
+<br/>
+Différents modes dans lesquels un taximètre opère conformément à sa finalité. Les positions de fonctionnement se distinguent par les indications suivantes :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">
+<br/>
+			" Libre "</td>
+<td align="center">
+<br/>
+			:</td>
+<td align="left">
+<br/>
+			La position de fonctionnement dans laquelle le calcul du prix est désactivé ;</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			" Occupé "</td>
+<td align="center">
+<br/>
+			:</td>
+<td align="justify">
+<br/>
+			la position de fonctionnement dans laquelle le calcul du prix du trajet s'effectue sur la base d'une éventuelle prise en charge initiale et du tarif à la distance ou du tarif horaire ;</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			" À payer "</td>
+<td align="center">
+<br/>
+			:</td>
+<td align="justify">
+<br/>
+			la position de fonctionnement dans laquelle le prix du trajet est indiqué et où au moins le calcul du prix à la durée est désactivé.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+EXIGENCES DE CONCEPTION<br/>
+<br/>
+1. Le taximètre doit être conçu pour calculer la distance et mesurer la durée d'un trajet.<br/>
+<br/>
+2. Le taximètre doit être conçu pour calculer et afficher le prix qui augmente par paliers égaux à la résolution fixée par l'État membre dans la position " Occupé ", et afficher le prix final du trajet dans la position " À payer ".<br/>
+<br/>
+3. Le taximètre doit être capable d'appliquer les modes de calcul normaux S et D. Le choix entre ces modes de calcul doit être possible grâce à un réglage sûr.<br/>
+<br/>
+4. Un taximètre doit être capable de fournir les données suivantes au moyen d'une ou de plusieurs interfaces sécurisées appropriées :<br/>
+<br/>
+- position de fonctionnement : " Libre ", " Occupé " ou " À payer ",<br/>
+<br/>
+- valeurs des totalisateurs conformément au point 15.1,<br/>
+<br/>
+- informations générales : constante du générateur de signaux de distance, date de la sécurisation, identification du taxi, temps réel, identification du tarif,<br/>
+<br/>
+- informations sur le prix pour un trajet : prix total demandé, calcul du prix, majoration pour charges, date, heure de départ, heure d'arrivée, distance parcourue,<br/>
+<br/>
+- informations sur le ou les tarifs : paramètres du ou des tarifs.<br/>
+<br/>
+La législation nationale peut exiger que certains dispositifs soient connectés à l'interface ou aux interfaces du taximètre. Dans ce cas, le fonctionnement du taximètre doit pouvoir être rendu automatiquement impossible par un dispositif de sécurité lorsque le dispositif exigé n'est pas connecté ou ne fonctionne pas normalement.</p>
+<p>
+<br/>
+5. Le cas échéant, il doit être possible d'ajuster un taximètre en fonction de la constante du générateur de signaux de distance auquel il est destiné à être relié et de sécuriser l'ajustage.</p>
+<p>
+<br/>
+6. Conditions assignées de fonctionnement<br/>
+<br/>
+6.1. La classe d'environnement mécanique applicable est la classe M3.<br/>
+<br/>
+6.2. Le fabricant spécifie les conditions assignées de fonctionnement de l'instrument, notamment :<br/>
+<br/>
+- une étendue de température d'au moins 80 °C pour l'environnement climatique ;<br/>
+<br/>
+- les limites de l'alimentation en courant continu pour lesquelles l'instrument a été conçu.<br/>
+<br/>
+7. Erreurs maximales tolérées (EMT)<br/>
+<br/>
+Les EMT, à l'exclusion de toute erreur due à l'installation du taximètre dans un taxi, sont les suivantes :<br/>
+<br/>
+- pour le temps écoulé : ± 0,1 %, avec pour valeur minimale de l'EMT : 0,2 s ;<br/>
+<br/>
+- pour la distance parcourue : ± 0,2 %, avec pour valeur minimale de l'EMT : 4 m ;<br/>
+<br/>
+- pour le calcul du prix : ± 0,1 %, avec pour valeur minimale de l'EMT : arrondi compris, l'échelon de prix.<br/>
+<br/>
+8. Effet toléré de perturbations (immunité électromagnétique)<br/>
+<br/>
+8.1. La classe électromagnétique applicable est la classe E3.<br/>
+<br/>
+8.2. Les EMT définies au point 7 doivent aussi être respectées en présence d'une perturbation électromagnétique.<br/>
+<br/>
+9. Panne d'alimentation électrique<br/>
+<br/>
+En cas de baisse de la tension d'alimentation électrique jusqu'à une valeur inférieure à la limite de fonctionnement inférieure spécifiée par le fabricant, le taximètre doit :<br/>
+<br/>
+- continuer à fonctionner correctement ou reprendre son fonctionnement correct sans perdre les données existant avant la baisse de tension si celle-ci est momentanée, c'est-à-dire si elle est due au redémarrage du moteur ;<br/>
+<br/>
+- arrêter la mesure en cours et retourner à la position " libre " si la baisse de tension dure plus longtemps.<br/>
+<br/>
+Autres exigences<br/>
+<br/>
+10. Les conditions de compatibilité entre le taximètre et le générateur de signaux de distance doivent être spécifiées par le fabricant du taximètre.<br/>
+<br/>
+11. Si le prix est majoré en raison d'un service supplémentaire, enregistré par le chauffeur à l'aide d'une commande manuelle, ce supplément doit être exclu du prix affiché. Dans ce cas, le taximètre peut toutefois afficher temporairement le prix incluant le supplément.<br/>
+<br/>
+12. Si le prix est calculé selon le mode de calcul D, le taximètre peut comporter un mode d'affichage supplémentaire dans lequel seules la distance totale et la durée totale du trajet sont affichées en temps réel.<br/>
+<br/>
+13. Toutes les valeurs affichées à l'intention du passager doivent être identifiées de façon adéquate. Ces valeurs ainsi que leur identification doivent être clairement lisibles de jour et de nuit.<br/>
+<br/>
+14 Sécurisation<br/>
+<br/>
+14.1. Si le prix à payer ou les mesures à prendre contre l'utilisation frauduleuse peuvent être influencés par le choix de la fonctionnalité à partir d'une série de données préprogrammées ou pouvant être déterminées librement, il doit être possible de protéger les réglages de l'instrument et les données introduites.<br/>
+<br/>
+14.2. Les possibilités de protection existant dans un taximètre doivent permettre une protection séparée des réglages.<br/>
+<br/>
+14.3. Les dispositions du point 8.3 de l'annexe I s'appliquent également aux tarifs.<br/>
+<br/>
+15 Indications<br/>
+<br/>
+15.1. Un taximètre doit être équipé de totalisateurs ne pouvant être réinitialisés pour toutes les valeurs suivantes:<br/>
+<br/>
+- la distance totale parcourue par le taxi ;<br/>
+<br/>
+- la distance totale parcourue par le taxi en position " Occupé " ;<br/>
+<br/>
+- le nombre total de courses ;<br/>
+<br/>
+- le montant total des suppléments appliqués ;<br/>
+<br/>
+- le montant total des prix des courses.<br/>
+<br/>
+Les valeurs totalisées doivent comprendre les valeurs sauvegardées en cas de rupture de l'alimentation électrique, conformément au point 9 de la présente annexe.<br/>
+<br/>
+15.2. Lorsqu'il est déconnecté de la source d'énergie électrique, un taximètre doit permettre de conserver les valeurs totalisées pendant une période d'un an aux fins de les transférer sur un autre support.<br/>
+<br/>
+15.3. Des mesures appropriées doivent être prises pour éviter que l'affichage des valeurs totalisées puisse être utilisé pour tromper le client.<br/>
+<br/>
+16. Un changement automatique de tarif est autorisé en fonction de :<br/>
+<br/>
+- la distance du trajet,<br/>
+<br/>
+- la durée du trajet,<br/>
+<br/>
+- l'heure de la journée,<br/>
+<br/>
+- la date,<br/>
+<br/>
+- le jour de la semaine.<br/>
+<br/>
+17. Si des caractéristiques du taxi sont importantes pour le fonctionnement correct du taximètre, celui-ci doit comporter des moyens permettant de protéger la connexion du taximètre au taxi dans lequel il est installé.<br/>
+<br/>
+18. Pour les besoins des essais après installation, le taximètre doit permettre de tester séparément l'exactitude des mesures de temps et de distance et l'exactitude des calculs.<br/>
+<br/>
+19. Un taximètre et ses instructions d'installation spécifiées par le fabricant doivent être conçus de telle manière que, en cas d'installation conforme aux instructions du fabricant, des modifications frauduleuses du signal de mesure représentant la distance parcourue soient suffisamment empêchées.<br/>
+<br/>
+20. L'exigence essentielle générale concernant l'utilisation frauduleuse doit être satisfaite de telle sorte que les intérêts du client, du chauffeur, de l'employeur de ce dernier et des autorités fiscales soient protégés.<br/>
+<br/>
+21. Un taximètre doit être conçu de telle sorte qu'il puisse, sans ajustage, respecter les erreurs maximales tolérées pendant une période d'un an d'utilisation normale.<br/>
+<br/>
+22. Le taximètre doit être équipé d'une horloge temps réel, à l'aide de laquelle l'heure de la journée et la date sont conservées, l'une ou l'autre de ces données ou les deux pouvant servir à changer automatiquement le tarif. Les exigences applicables à l'horloge temps réel sont les suivantes :<br/>
+<br/>
+- la mémorisation du temps doit avoir une exactitude de 0,02 % ou mieux,<br/>
+<br/>
+- la possibilité de correction de l'horloge ne doit pas dépasser 2 minutes par semaine. Le passage de l'heure d'été à l'heure d'hiver doit se faire automatiquement,<br/>
+<br/>
+- toute correction, qu'elle soit automatique ou manuelle, pendant une course doit être empêchée.<br/>
+<br/>
+23. Les valeurs de distance parcourue et de temps écoulé, lorsqu'elles sont affichées ou imprimées, doivent être exprimées dans les unités suivantes :<br/>
+<br/>
+- distance parcourue : en kilomètres.<br/>
+<br/>
+- temps écoulé : secondes, minutes ou heures, selon ce qui convient le mieux, compte tenu de la résolution nécessaire et de la nécessité d'éviter des malentendus.<br/>
+<br/>
+Toutefois, la distance peut être exprimé en miles pour les taximètres exclusivement réservés aux états membres auxquels l'article 1er, point b), de la directive 80/181/CEE s'applique.<br/>
+<br/>
+EVALUATION DE LA CONFORMITÉ<br/>
+<br/>
+Les procédures d'évaluation de la conformité parmi lesquelles le fabricant peut choisir sont :<br/>
+<br/>
+B + F ou B + D ou H1.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006644262</ID>
+<ANCIEN_ID>SAAXXXXXXXX3X124D01AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/42/LEGIARTI000006644262.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D124-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1974-09-29</DATE_DEBUT>
+<DATE_FIN>1980-11-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1983-03-15" id="LEGISCTA000006123850">CONVENTIONS RELATIVES AU TRAVAIL</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-29" fin="1982-02-27" id="LEGISCTA000006139707">CONTRAT DE TRAVAIL</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-29" fin="1982-02-27" id="LEGISCTA000006153867">TRAVAIL TEMPORAIRE .</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1974-09-29" etat="MODIFIE" fin="1980-11-08" id="LEGIARTI000006644262" num="D124-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-11-08" etat="MODIFIE" fin="1982-02-27" id="LEGIARTI000006644263" num="D124-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-02-27" etat="MODIFIE" fin="1991-04-27" id="LEGIARTI000006644264" num="D124-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-04-27" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006644265" num="D124-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   A défaut de sa détermination par voie de convention collective à la date du 5 janvier 1973, le taux minimum de l'indemnité de précarité d'emploi prévue à l'article L. 124-5 susvisé du code du travail est fixé à 4 p. 100 du salaire brut perçu pour chaque mission effectivement accomplie par le salarié lié par un contrat de travail temporaire.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006644152" naturetexte="CODE" nortexte="" num="D124-2" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. D124-2 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006644152" naturetexte="CODE" nortexte="" num="D124-2" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. D124-2 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018534295" naturetexte="CODE" nortexte="" num="D3141-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. D3141-8 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646945" naturetexte="CODE" nortexte="" num="L124-5" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L124-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646945" naturetexte="CODE" nortexte="" num="L124-5" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. L124-5 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006332939</ID>
+<ANCIEN_ID>FBIRFXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/29/LEGIARTI000006332939.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1996-06-28</DATE_DEBUT>
+<DATE_FIN>2005-08-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000171658" date_publi="1996-06-28" date_signature="1996-06-19" ministere="MINISTERE DU BUDGET" nature="ARRETE" nor="BUDL9600075A" num="" num_parution_jo="0149">
+<TITRE_TXT c_titre_court="Arrêté du 19 juin 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000171658">Arrêté du 19 juin 1996 relatif à la création par la direction générale des    impôts de traitements automatisés de gestion et de contrôle des dossiers    relevant de la compétence des services de fiscalité immobilière et du domaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 juin 1996" debut="2008-08-09" fin="2999-01-01" id_txt="LEGITEXT000019323488">Arrêté du 19 juin 1996 relatif à la création par la   direction générale des finances publiques de traitements automatisés de gestion et de contrôle des dossiers relevant de la compétence des services de fiscalité immobilière et du domaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 juin 1996" debut="1996-06-28" fin="2008-08-09" id_txt="LEGITEXT000005621252">Arrêté du 19 juin 1996 relatif à la création par la direction générale des impôts de traitements automatisés de gestion et de contrôle des dossiers relevant de la compétence des services de fiscalité immobilière et du domaine</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-06-28" etat="MODIFIE" fin="2005-08-11" id="LEGIARTI000006332939" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-08-11" etat="MODIFIE" fin="2008-08-09" id="LEGIARTI000006332940" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2008-08-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000019323483" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les informations traitées sont les suivantes :<br/>
+<br/>   1° Informations communes aux modules :<br/>
+<br/>   Agent de la D.G.I. : nom, prénom, habilitation, grade ;<br/>
+<br/>   Contribuable : identifiant, nom, prénom, adresse, date de naissance ;<br/>
+<br/>   Courrier ;<br/>
+<br/>   Service de fiscalité immobilière ;<br/>
+<br/>   Commune ;<br/>
+<br/>   Mutation ;<br/>
+<br/>   Références cadastrales ;<br/>
+<br/>   Correspondant du service : contribuable ou mandataire, intervenants habituels (maires, notaires, banques...) ;<br/>
+<br/>   Suivi statistique de l'activité du service.<br/>
+<br/>   2° Informations propres au module OEIL :<br/>
+<br/>   Bien : habitat en copropriété, habitat individuel, immeuble de rapport, bâti professionnel, terrains non bâtis, fonds de commerce ;<br/>
+<br/>   Lien avec nature de bien, lien avec constituants du bien ;<br/>
+<br/>   Constituants du bien :<br/>
+<br/>   - pour les immeubles bâtis : année de construction, type, nombre et surface des locaux ou pièces, des dépendances. Catégorie cadastrale, coefficient de situation. Situation locative : type de bail, date, montant ;<br/>
+<br/>   - pour le non-bâti : niveau d'équipement, données d'urbanisme (P.O.S., C.O.S., Z.A.C.), situation locative ;<br/>
+<br/>   - pour les fonds de commerce : nature et code activité, emplacement (centre-ville, zone piétonne ...). Situation locative, montant des chiffres d'affaires et bénéfices des trois dernières années ;<br/>
+<br/>   Exercice fiscal (fonds de commerce) : date de début et de fin des exercices fiscaux pour un fonds de commerce ;<br/>
+<br/>   Nature de document : table des différents types de documents supports de la mutation ou de l'évaluation du bien (mutation à titre onéreux, à titre gratuit, rapport d'évaluation domaniale, déclaration d'intention d'aliéner...) ;<br/>
+<br/>   Voie et lieudit : table des voies, code commune, code voie ;<br/>
+<br/>   Zone d'évaluation : ensemble de communes formant un marché immobilier homogène. Code, libellé, liste des communes ;<br/>
+<br/>   Régime fiscal : table des différents régimes fiscaux applicables aux mutations. Articles du code général des impôts et libellé abrégé ;<br/>
+<br/>   Bail/nature : table des différents types de baux ;<br/>
+<br/>   Services : table recensant, pour un département donné, les recettes, les conservations des hypothèques, les centres des impôts, les centres des impôts fonciers ;<br/>
+<br/>   Nature de biens : table contenant la nomenclature cadastrale de classification des biens en groupes, sous-groupes et classes. Codes et libellés.<br/>
+<br/>   3° Informations propres au module FI-3S :<br/>
+<br/>   Défunt : identifiant, nom, prénom, adresse du domicile, date et lieu de naissance, date et lieu de décès, situation familiale, lien avec héritier, lien avec les services de la direction générale des impôts compétents ;<br/>
+<br/>   Déclaration de succession : numéro d'enregistrement par la recette, date, type, montant de l'actif, abattements, impôt dû et acomptes ;<br/>
+<br/>   Successeur : nom, prénoms, adresse, qualité, lien avec le défunt ;<br/>
+<br/>   Patrimoine : liste des impositions fiscales établies au nom du de cujus (type et adresse) ;<br/>
+<br/>   Secteur d'assiette des impôts : code et libellé du secteur gestionnaire du dossier fiscal (n° 2004) du défunt ;<br/>
+<br/>   Recette des impôts : code et libellé de la recette du lieu de dépôt de la déclaration de succession ;<br/>
+<br/>   Résultats de l'affaire : redressements (types et dates), droits initiaux et droits redressés, abattements, références à la mise en recouvrement, lien avec l'héritier concerné.<br/>
+<br/>   4° Informations propres au module SRF :<br/>
+<br/>   Régime fiscal de faveur : table contenant la liste des régimes fiscaux de faveur, articles du code général des impôts, libellé, conditions d'octroi du régime de faveur, lien avec délai de surveillance ;<br/>
+<br/>   Délai de surveillance : type, dates de début et de fin.<br/>
+<br/>   5° Informations propres au module GLOBE-FI :<br/>
+<br/>   Activité : nom et code des types de contrôle ;<br/>
+<br/>   Affaire : identifiant, date, nom de l'affaire, identification du défunt dans le cas d'une affaire concernant une succession, bases et droits avant et après contrôle, pénalités, lien avec contribuable concerné ;<br/>
+<br/>   Lien entre affaires (même contribuable, même thème) permettant de constituer un dossier virtuel ;<br/>
+<br/>   Eléments taxables : élément (bien, mutation), objet du contrôle fiscal : document source, dates de fait générateur et de prescription ;<br/>
+<br/>   Description technique :<br/>
+<br/>   Immeubles d'habitation : adresse, surface et nombre de pièces, année de construction, valeur déclarée, éléments de confort, d'entretien, situation locative ;<br/>
+<br/>   Bâti professionnel : surface, nombre de locaux, année de construction, valeur déclarée, situation locative ;<br/>
+<br/>   Non-bâti : surface, valeur déclarée, situation au regard des règlements d'urbanisme, situation locative ;<br/>
+<br/>   Fonds de commerce : localisation, bénéfices et chiffres d'affaires des trois dernières années ;<br/>
+<br/>   Autres meubles ;<br/>
+<br/>   Autres ;<br/>
+<br/>   Surveillances : descriptif de la mutation et du type de surveillance exercée ;<br/>
+<br/>   Calcul : table présentant tous les éléments du calcul d'impôt (barèmes, abattements, réductions, formules) ;<br/>
+<br/>   Base et droits avant et après redressement opéré par le service ;<br/>
+<br/>   Motivation : table de textes légaux appliqués dans le cadre des contrôles, numéros d'articles (code général des impôts, livre des procédures fiscales). Contenu des textes ;<br/>
+<br/>   Procédure : table des différentes procédures de contrôle prévues au code général des impôts, code et libellé ;<br/>
+<br/>   Terme de comparaison : éléments taxables précités.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000051196170</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/51/19/61/LEGITEXT000051196170.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000051194719</CID>
+<NUM>2025-148</NUM>
+<NUM_PARUTION>0042</NUM_PARUTION>
+<NUM_SEQUENCE>17</NUM_SEQUENCE>
+<NOR>ECOP2420785D</NOR>
+<DATE_PUBLI>2025-02-19</DATE_PUBLI>
+<DATE_TEXTE>2025-02-17</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-02-20</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0042 du 19 février 2025</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000051194719" num="2025-148"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2025-02-20" fin="2999-01-01" id="LEGITEXT000051196170" num="2025-148"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000051194731" debut="2025-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000051196182" niv="1" url="/LEGI/SCTA/00/00/51/19/61/LEGISCTA000051196182.xml">Chapitre Ier : Dispositions relatives à l'échelonnement indiciaire des corps des cadres supérieurs de France Télécom et des cadres supérieurs de La Poste</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000051194732" debut="2025-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000051196183" niv="1" url="/LEGI/SCTA/00/00/51/19/61/LEGISCTA000051196183.xml">Chapitre II : Dispositions relatives à l'échelonnement indiciaire des corps des personnels administratifs supérieurs des services extérieurs de France Télécom et des corps des personnels administratifs supérieurs des services extérieurs de La Poste</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000051194733" debut="2025-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000051196184" niv="1" url="/LEGI/SCTA/00/00/51/19/61/LEGISCTA000051196184.xml">Chapitre III : Dispositions relatives à l'échelonnement indiciaire des emplois supérieurs de France Télécom et des emplois supérieurs de La Poste</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

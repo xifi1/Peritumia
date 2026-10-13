@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043895466</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/89/54/LEGIARTI000043895466.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>511-10</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-08-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-09-01" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006117604">Livre V : Des autres crimes et délits</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-07-30" fin="2999-01-01" id="LEGISCTA000006136050">Titre Ier : Des infractions en matière de santé publique</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-07-30" fin="2999-01-01" id="LEGISCTA000006149859">Chapitre Ier : Des infractions en matière d'éthique biomédicale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-07-30" fin="2999-01-01" id="LEGISCTA000006165390">Section 2 : De la protection du corps humain</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-07-30" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006418897" num="511-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2021-08-04" id="LEGIARTI000006418898" num="511-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-08-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043895466" num="511-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sauf dans le cas prévu à l'article 16-8-1 du code civil, le fait de divulguer une information permettant à la fois d'identifier une personne ou un couple qui a fait don de gamètes et le couple ou la femme non mariée qui les a reçus est puni de deux ans d'emprisonnement et de 30 000 euros d'amende.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="CODIFICATION">Loi n° 92-1336 du 16 décembre 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000000731389" datesignatexte="1994-07-25" id="LEGIARTI000006696769" naturetexte="LOI" nortexte="SPSX9400290L" num="17" numtexte="94-630" sens="cible" typelien="CITATION">Loi n°94-630 du 25 juillet 1994 - art. 17 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000043884384" datesignatexte="2021-08-02" id="LEGIARTI000043886081" naturetexte="LOI" nortexte="SSAX1917211L" num="5" numtexte="2021-1017" sens="cible" typelien="MODIFIE">LOI n°2021-1017 du 2 août 2021 - art. 5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000043895478" naturetexte="CODE" nortexte="" num="L1273-3" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1273-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000043895478" naturetexte="CODE" nortexte="" num="L1273-3" numtexte="" sens="cible" typelien="PILOTE_SUIVEUR">Code de la santé publique - art. L1273-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694141" naturetexte="CODE" nortexte="" num="L675-11" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L675-11 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

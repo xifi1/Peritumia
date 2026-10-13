@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006400991</ID>
+<ANCIEN_ID>ABEACXXXXXX004AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/40/09/LEGIARTI000006400991.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-01-25</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000693911" date_publi="1985-01-26" date_signature="1985-01-25" ministere="" nature="LOI" nor="" num="85-98" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-98 du 25 janvier 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000693911">Loi n°85-98 du 25 janvier 1985 RELATIVE AU REDRESSEMENT ET A LA LIQUIDATION JUDICIAIRE DES ENTREPRISES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-98 du 25 janvier 1985" debut="1985-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068923">Loi n° 85-98 du 25 janvier 1985 relative au redressement et à la liquidation judiciaires des entreprises</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2999-01-01" id="LEGISCTA000006088096">Titre I : Régime général du redressement judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2999-01-01" id="LEGISCTA000006116757">Chapitre I : La procédure d'observation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2999-01-01" id="LEGISCTA000006135671">Section I : Ouverture de la procédure</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2999-01-01" id="LEGISCTA000006149553">Sous-section I : Saisine et décision du tribunal.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-01" etat="MODIFIE" fin="1988-12-31" id="LEGIARTI000006400989" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-12-31" etat="MODIFIE" fin="1990-01-25" id="LEGIARTI000006400990" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-01-25" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006400991" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La procédure peut également être ouverte sur l'assignation d'un créancier, quelle que soit la nature de sa créance. Toutefois, sous réserve des articles 16 et 17, la procédure ne peut être ouverte à l'encontre d'une exploitation agricole qui n'est pas constituée sous la forme d'une société commerciale, que si le président du tribunal de grande instance a été préalablement saisi d'une demande tendant à la désignation d'un conciliateur présentée en application de l'article 23 de la loi n° 88-1202 du 30 décembre 1988 relative à l'adaptation de l'exploitation agricole à son environnement économique et social.<br/>
+<br/>   En outre, le tribunal peut se saisir d'office ou être saisi par le procureur de la République.<br/>
+<br/>   Le comité d'entreprise ou, à défaut, les délégués du personnel peuvent communiquer au président du tribunal ou au procureur de la République tout fait révélant la cessation des paiements de l'entreprise.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000693911" datesignatexte="1985-01-25" id="JORFTEXT000000693911" naturetexte="LOI" nortexte="" num="" numtexte="85-98" sens="source" typelien="CITATION">Loi 85-98 1985-01-25 art. 16, art. 17</LIEN>
+<LIEN cidtexte="JORFTEXT000000693911" datesignatexte="1985-01-25" id="LEGIARTI000006399861" naturetexte="LOI" nortexte="" num="17" numtexte="85-98" sens="cible" typelien="CITATION">Loi n°85-98 du 25 janvier 1985 - art. 17 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000875191" datesignatexte="1988-12-30" id="JORFTEXT000000875191" naturetexte="LOI" nortexte="AGRX8800119L" num="" numtexte="88-1202" sens="source" typelien="SPEC_APPLI">Loi 88-1202 1988-12-30 art. 67 *champ d'application territorial*</LIEN>
+<LIEN cidtexte="JORFTEXT000000875191" datesignatexte="1988-12-30" id="LEGIARTI000006600029" naturetexte="LOI" nortexte="AGRX8800119L" num="23" numtexte="88-1202" sens="source" typelien="CITATION">Loi n°88-1202 du 30 décembre 1988 - art. 23 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000525219" datesignatexte="1990-01-23" id="LEGIARTI000006600177" naturetexte="LOI" nortexte="AGRX8900045L" num="87" numtexte="90-85" sens="source" typelien="MODIFICATION">Loi n°90-85 du 23 janvier 1990 - art. 87 () JORF 25 janvier 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006235400" naturetexte="CODE" nortexte="" num="L621-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code de commerce. - art. L621-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006235400" naturetexte="CODE" nortexte="" num="L621-2" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L621-2 (M)</LIEN>
+</LIENS>
+</ARTICLE>

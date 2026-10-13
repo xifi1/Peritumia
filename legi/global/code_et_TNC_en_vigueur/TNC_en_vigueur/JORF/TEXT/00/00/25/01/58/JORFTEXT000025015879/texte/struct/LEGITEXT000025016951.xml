@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000025016951</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/25/01/69/LEGITEXT000025016951.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000025015879</CID>
+<NUM>2011-1923</NUM>
+<NUM_PARUTION>0297</NUM_PARUTION>
+<NUM_SEQUENCE>40</NUM_SEQUENCE>
+<NOR>ETSX1130874R</NOR>
+<DATE_PUBLI>2011-12-23</DATE_PUBLI>
+<DATE_TEXTE>2011-12-22</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2012-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0297 du 23 décembre 2011</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>22002</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>22012</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000025015879" num="2011-1923"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2012-01-01" fin="2999-01-01" id="LEGITEXT000025016951" num="2011-1923"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000025015891" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025016979" niv="1" url="/LEGI/SCTA/00/00/25/01/69/LEGISCTA000025016979.xml">Chapitre Ier : Modification de l'ordonnance n° 96-1122 du 20 décembre 1996 modifiée relative à l'amélioration de la santé publique à Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025015892" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025016980" niv="1" url="/LEGI/SCTA/00/00/25/01/69/LEGISCTA000025016980.xml">Chapitre II : Modifications de l'ordonnance n° 2002-149 du 7 février 2002 relative à l'extension et la généralisation des prestations familiales et à la protection sociale dans la collectivité départementale de Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025015893" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025016981" niv="1" url="/LEGI/SCTA/00/00/25/01/69/LEGISCTA000025016981.xml">Chapitre III : Modification de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025015894" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025016982" niv="1" url="/LEGI/SCTA/00/00/25/01/69/LEGISCTA000025016982.xml">Chapitre IV : Modifications de l'ordonnance n° 2006-1588 du 13 décembre 2006 relative au régime de prévention, de réparation et de tarification des accidents du travail et des maladies professionnelles à Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025015895" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025016983" niv="1" url="/LEGI/SCTA/00/00/25/01/69/LEGISCTA000025016983.xml">Chapitre V : Dispositions diverses et transitoires</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

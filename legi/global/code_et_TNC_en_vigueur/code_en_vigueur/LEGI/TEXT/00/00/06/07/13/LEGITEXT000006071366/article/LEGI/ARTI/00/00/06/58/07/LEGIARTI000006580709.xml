@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580709</ID>
+<ANCIEN_ID>RAA0XXXXXXX1010AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/07/LEGIARTI000006580709.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1010</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1955-04-19</DATE_DEBUT>
+<DATE_FIN>1984-01-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1988-12-31" id="LEGISCTA000006138270">Chapitre Ier : Elections des conseils d'administration.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1955-04-19" etat="MODIFIE" fin="1984-01-03" id="LEGIARTI000006580709" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-03" etat="MODIFIE" fin="1987-07-31" id="LEGIARTI000006580710" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-07-31" etat="MODIFIE" fin="1994-02-11" id="LEGIARTI000006580711" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-02-11" etat="MODIFIE" fin="1999-07-10" id="LEGIARTI000006580712" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-07-10" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580713" num="1010" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sont éligibles par chacun des collèges prévus aux articles ci-dessus, les Français et Françaises jouissant de leurs droits civiques et appartenant au collège considéré, à condition qu'ils n'aient pas fait l'objet :<br/>
+<br/>   Soit de la mesure prévue à l'article 1er de l'ordonnance du 12 novembre 1944 relative à l'épuration des conseils d'administration et du personnel des organismes d'assurances sociales, de mutualité et de prévoyance ou de l'une des sanctions visées à l'article 6 de ladite ordonnance ;<br/>
+<br/>   Soit de l'une des mesures prévues aux articles 1er et 4 de l'ordonnance du 14 février 1945 relative à l'épuration des caisses de compensation d'allocations familiales et des caisses de congés payés ;<br/>
+<br/>   Soit, dans les cinq années précédentes, d'une condamnation en application des articles 1034, 1035, 1036, 1037, 1047 du présent code, des articles 46 et 59 de l'ordonnance du 4 octobre 1945, 110 à 114 de l'ordonnance du 19 octobre 1945 (2) et 18 à 21 de la loi du 22 août 1946 fixant le régime des prestations familiales reproduits par l'article 1089 ci-après ;<br/>
+<br/>   Soit de la mesure de destitution prévue à l'article 4 de l'ordonnance du 12 octobre 1944 déclarant nuls et de nul effet les actes et textes tendant à l'organisation corporative de l'agriculture.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000333985" datesignatexte="1945-10-19" id="JORFTEXT000000333985" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="45-2454" sens="source" typelien="CITATION">Ordonnance 45-2454 1945-10-19</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585303" naturetexte="CODE" nortexte="" num="L723-30" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-30 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585308" naturetexte="CODE" nortexte="" num="L723-31" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-31 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 1034, 1035, 1036, 1037, 1047, 1089</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-30</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-31</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1949-06-08 art. 7, art. 8</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 46-1835 1946-08-22</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Ordonnance 1944-10-12 art. 4</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Ordonnance 1944-11-12 art. 1, art. 6</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Ordonnance 1945-02-14 art. 1, art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000698857" datesignatexte="1945-10-04" id="JORFTEXT000000698857" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="45-2250" sens="source" typelien="CITATION">Ordonnance 45-2250 1945-10-04 art. 46, art. 59</LIEN>
+</LIENS>
+</ARTICLE>

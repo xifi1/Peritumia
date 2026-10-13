@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006069119</ID>
+<ANCIEN_ID>AGEAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/91/LEGITEXT000006069119.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000322093</CID>
+<NUM>89-531</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ECOX8900024L</NOR>
+<DATE_PUBLI>1989-08-04</DATE_PUBLI>
+<DATE_TEXTE>1989-08-02</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2001-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000322093" num="89-531"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1989-08-04" fin="2999-01-01" id="LEGITEXT000006069119" num="89-531"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006107362" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006107362" niv="1" url="/LEGI/SCTA/00/00/06/10/73/LEGISCTA000006107362.xml">Titre Ier : Dispositions modifiant l'ordonnance n° 67-833 du 28 septembre 1967 instituant une commission des opérations de bourse et relative à l'information des porteurs de valeurs mobilières et à la publicité de certaines opérations de bourse.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006107367" debut="1989-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006107367" niv="1" url="/LEGI/SCTA/00/00/06/10/73/LEGISCTA000006107367.xml">Titre II : Dispositions modifiant l'ordonnance n° 67-833 du 28 septembre 1967 instituant une Commission des Opérations de Bourse et relative à l'information des porteurs de valeurs mobilières et à la publicité de certaines opérations de Bourse.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006107368" debut="1989-08-04" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006107368" niv="1" url="/LEGI/SCTA/00/00/06/10/73/LEGISCTA000006107368.xml">Titre III : Dispositions relatives à l'activité de gestion de portefeuille.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006107369" debut="1989-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006107369" niv="1" url="/LEGI/SCTA/00/00/06/10/73/LEGISCTA000006107369.xml">Titre IV : Dispositions diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025878774</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/87/87/LEGIARTI000025878774.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-05-10</DATE_DEBUT>
+<DATE_FIN>2020-05-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023791805" date_publi="2011-03-31" date_signature="2011-03-30" ministere="Ministère de la justice et des libertés" nature="ARRETE" nor="JUST1108798A" num="" num_parution_jo="0076">
+<TITRE_TXT c_titre_court="Arrêté du 30 mars 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023791805">Arrêté du 30 mars 2011 relatif à la communication par voie électronique dans les procédures avec représentation obligatoire devant les cours d'appel</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 mars 2011" debut="2011-03-31" fin="2020-05-22" id_txt="LEGITEXT000023796239">Arrêté du 30 mars 2011 relatif à la communication par voie électronique dans les procédures avec représentation obligatoire devant les cours d'appel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-03-31" fin="2020-05-22" id="LEGISCTA000023796253">CHAPITRE IER : DES CONDITIONS DE FORME DES ACTES DE PROCEDURE  REMIS PAR LA VOIE ELECTRONIQUE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-31" etat="MODIFIE" fin="2012-05-10" id="LEGIARTI000023796287" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-05-10" etat="ABROGE" fin="2020-05-22" id="LEGIARTI000025878774" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023791830" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le message de données relatif à l'envoi d'un acte de procédure remis par la voie électronique est constitué d'un fichier au format XML destiné à faire l'objet d'un traitement automatisé par une application informatique du destinataire. </p>
+<p>Les conclusions mentionnées à l'article 2 du présent arrêté sont communiquées en pièce jointe d'un message électronique. La réception de ce message génère un avis de réception à destination de ses expéditeurs. Cet avis tient lieu de visa par la partie destinataire au sens de l'article 673 du code de procédure civile. L'envoi simultané au greffe et aux parties du fichier les contenant tient lieu de remise au greffe au sens de l'article 906 du code de procédure civile. </p>
+<p>Les actes de constitution mentionnés aux articles 2 et 3 du présent arrêté sont communiqués en pièce jointe d'un message électronique. La réception de ce message génère un avis de réception à destination de son expéditeur.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025835354" datesignatexte="2012-04-18" id="LEGIARTI000025857741" naturetexte="ARRETE" nortexte="JUST1222336A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 avril 2012 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000041897396" datesignatexte="2020-05-20" id="LEGIARTI000041899933" naturetexte="ARRETE" nortexte="JUST2002909A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 20 mai 2020 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411058" naturetexte="CODE" nortexte="" num="673" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 673</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411523" naturetexte="CODE" nortexte="" num="906" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 906</LIEN>
+</LIENS>
+</ARTICLE>

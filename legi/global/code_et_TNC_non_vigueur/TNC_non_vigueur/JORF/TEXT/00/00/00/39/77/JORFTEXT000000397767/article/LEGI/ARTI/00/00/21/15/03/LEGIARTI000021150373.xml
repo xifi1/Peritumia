@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021150373</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/15/03/LEGIARTI000021150373.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>63</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-10-15</DATE_DEBUT>
+<DATE_FIN>2013-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000397767" date_publi="1999-12-12" date_signature="1999-12-10" ministere="MINISTERE DE L'INTERIEUR" nature="DECRET" nor="INTE9900284D" num="99-1039" num_parution_jo="0288">
+<TITRE_TXT c_titre_court="Décret n°99-1039 du 10 décembre 1999" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000397767">Décret no 99-1039 du 10 décembre 1999  relatif aux sapeurs-pompiers volontaires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°99-1039 du 10 décembre 1999" debut="1999-12-12" fin="2013-06-01" id_txt="LEGITEXT000005628788">Décret n°99-1039 du 10 décembre 1999 relatif aux sapeurs-pompiers volontaires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1999-12-12" fin="2013-06-01" id="LEGISCTA000006087262">Chapitre III : Catégories particulières de sapeurs-pompiers volontaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-12-02" fin="2013-06-01" id="LEGISCTA000006116114">Section 3 : Volontaires civils, jeunes sapeurs-pompiers et personnels issus des professions de la sécurité.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-12-12" etat="MODIFIE" fin="2003-12-02" id="LEGIARTI000006378886" num="63" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-12-02" etat="MODIFIE" fin="2009-10-15" id="LEGIARTI000006378887" num="63" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-10-15" etat="ABROGE" fin="2013-06-01" id="LEGIARTI000021150373" num="63" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'ils sont sapeurs-pompiers volontaires, l'avancement de grade des volontaires civils affectés dans le domaine de la prévention, de la sécurité et de la défense civiles, visés à l'article L. 122-1 du code du service national et en activité à ce titre, entraîne l'avancement concomitant au même grade en qualité de sapeur-pompier volontaire, dans la limite des postes disponibles. </p>
+<br/>
+<p>Ils sont dispensés de la période probatoire prévue à l'article 12 s'ils sont affectés à un service d'incendie et de secours dans un délai de cinq ans à l'issue de leur activité de volontaire civil. </p>
+<br/>
+<p>Les volontaires civils peuvent être engagés en qualité de sapeur-pompier volontaire sous une appellation ou dans un grade identique à celui qu'ils détiennent ou à celui qu'ils détenaient au moment de la cessation de leur activité, lorsque celle-ci est intervenue depuis moins de cinq ans.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000397767" datesignatexte="1999-12-10" id="LEGIARTI000006378789" naturetexte="DECRET" nortexte="INTE9900284D" num="10" numtexte="99-1039" sens="cible" typelien="CITATION">Décret n°99-1039 du 10 décembre 1999 - art. 10 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000021147901" datesignatexte="2009-10-13" id="LEGIARTI000021148633" naturetexte="DECRET" nortexte="IOCE0921993D" num="2" numtexte="2009-1224" sens="cible" typelien="MODIFIE">Décret n°2009-1224
+ du 13 octobre 2009 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000027517141" datesignatexte="2013-05-17" id="LEGIARTI000027520001" naturetexte="DECRET" nortexte="INTE1301138D" num="88" numtexte="2013-412" sens="cible" typelien="ABROGE">Décret n°2013-412
+ du 17 mai 2013 - art. 88</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000006555966" naturetexte="CODE" nortexte="" num="L122-1" numtexte="" sens="source" typelien="CITATION">Code du service national - art. L122-1</LIEN>
+</LIENS>
+</ARTICLE>

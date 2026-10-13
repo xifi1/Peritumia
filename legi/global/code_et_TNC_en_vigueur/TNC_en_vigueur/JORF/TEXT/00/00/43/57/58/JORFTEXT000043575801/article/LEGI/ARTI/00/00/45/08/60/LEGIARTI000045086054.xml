@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045086054</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/08/60/LEGIARTI000045086054.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4 bis</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-01-30</DATE_DEBUT>
+<DATE_FIN>2022-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043575801" date_publi="2021-06-02" date_signature="2021-06-01" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAZ2116944A" num="" num_parution_jo="0126">
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043575801">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 juin 2021" debut="2022-08-01" fin="2999-01-01" id_txt="LEGITEXT000046118188">Arrêté du 1er juin 2021 relatif aux mesures d'organisation et de fonctionnement du système de santé maintenues en matière de lutte contre la covid 19</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2021-06-02" fin="2022-08-01" id_txt="LEGITEXT000043577203">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-06-02" fin="2999-01-01" id="LEGISCTA000043577221">Chapitre 1er : Dispositions concernant les pharmacies d'officine, les pharmacies à usage intérieur, les prestataires de services et les distributeurs de matériels</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-12-11" etat="MODIFIE" fin="2022-01-30" id="LEGIARTI000044465996" num="4 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-30" etat="MODIFIE" fin="2022-04-01" id="LEGIARTI000045086054" num="4 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-04-01" etat="MODIFIE" fin="2022-06-30" id="LEGIARTI000045453880" num="4 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-06-30" etat="MODIFIE" fin="2022-10-01" id="LEGIARTI000045974838" num="4 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-10-01" etat="ABROGE" fin="2023-07-02" id="LEGIARTI000046352112" num="4 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation au quatrième alinéa de l'article L. 5125-17 du code de la santé publique, les pharmacies ayant déclaré l'activité de vaccination conformément à l'article R. 5125-33-8 du même code, peuvent, jusqu'au 31 mars 2022, ouvrir le dimanche pour les seules activités suivantes :</p>
+<p>1° Prélèvement d'un échantillon biologique pour l'examen de biologie médicale de détection du SARS-CoV-2 ;</p>
+<p>2° Test de détection du SARS-CoV-2 ;</p>
+<p>3° Vaccination contre la covid-19 ;</p>
+<p>4° Double vaccination contre la covid-19 et la grippe saisonnière, mentionnée au 1° du XI de l'article 5 ;</p>
+<p>5° Dispensation de médicaments antalgiques de niveau 1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045083085" datesignatexte="2022-01-28" id="LEGIARTI000045085915" naturetexte="ARRETE" nortexte="SSAZ2203184A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 janvier 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006690041" naturetexte="CODE" nortexte="" num="L5125-17" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5125-17</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000038412674" naturetexte="CODE" nortexte="" num="R5125-33-8" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5125-33-8</LIEN>
+</LIENS>
+</ARTICLE>

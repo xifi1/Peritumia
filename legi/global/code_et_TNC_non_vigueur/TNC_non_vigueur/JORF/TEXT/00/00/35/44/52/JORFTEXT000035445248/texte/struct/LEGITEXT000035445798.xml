@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000035445798</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/35/44/57/LEGITEXT000035445798.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000035445248</CID>
+<NUM>2017-1285</NUM>
+<NUM_PARUTION>0195</NUM_PARUTION>
+<NUM_SEQUENCE>3</NUM_SEQUENCE>
+<NOR>JUSB1713676D</NOR>
+<DATE_PUBLI>2017-08-22</DATE_PUBLI>
+<DATE_TEXTE>2017-08-21</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-10-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0195 du 22 août 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000035445248" num="2017-1285"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2017-08-23" fin="2024-10-01" id="LEGITEXT000035445798" num="2017-1285"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000035445264" debut="2017-08-23" etat="ABROGE" fin="2024-10-01" id="LEGISCTA000035445815" niv="1" url="/LEGI/SCTA/00/00/35/44/58/LEGISCTA000035445815.xml">Chapitre Ier : Dispositions relatives à l'attribution au cours de la formation probatoire d'une indemnité forfaitaire mensuelle aux candidats à l'intégration au titre des articles 22 et 23 de l'ordonnance n° 58-1270 du 22 décembre 1958 susvisée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035445265" debut="2017-08-23" etat="ABROGE" fin="2024-10-01" id="LEGISCTA000035445816" niv="1" url="/LEGI/SCTA/00/00/35/44/58/LEGISCTA000035445816.xml">Chapitre II : Dispositions relatives à l'attribution d'une indemnité de formation ou d'indemnités de stage aux candidats à l'intégration au titre des articles 22 et 23 de l'ordonnance n° 58-1270 du 22 décembre 1958 pendant la formation probatoire</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

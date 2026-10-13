@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006793602</ID>
+<ANCIEN_ID>SVAXXXXXXXX3X069D00AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/36/LEGIARTI000006793602.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D69</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-07-27</DATE_DEBUT>
+<DATE_FIN>2010-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074068" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des pensions militaires d'invalidité et des victimes de la guerre." debut="1951-04-26" fin="2017-01-01" id_txt="LEGITEXT000006074068">Code des pensions militaires d'invalidité et des victimes de la guerre</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code des pensions militaires d'invalidité et des victimes de guerre." debut="2017-01-01" fin="2999-01-01" id_txt="LEGITEXT000031712069">Code des pensions militaires d'invalidité et des victimes de guerre</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1951-04-28" fin="2999-01-01" id="LEGISCTA000006107973">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1951-04-28" fin="2999-01-01" id="LEGISCTA000006128427">Livre Ier : Régime général des pensions militaires d'invalidité.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1951-04-28" fin="2017-01-01" id="LEGISCTA000006142733">Titre VII : Soins, traitement et rééducation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-12-05" fin="2017-01-01" id="LEGISCTA000006157328">Chapitre Ier : Soins gratuits.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-12-05" fin="2017-01-01" id="LEGISCTA000006174067">Section 3 : Hospitalisations.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-12-05" etat="MODIFIE" fin="2001-07-27" id="LEGIARTI000006793601" num="D69" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-27" etat="MODIFIE" fin="2010-01-01" id="LEGIARTI000006793602" num="D69" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-01-01" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000021687146" num="D69" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Si l'hospitalisation est jugée nécessaire, le médecin traitant doit en demander la prise en charge au titre de l'article L. 115 par une lettre d'avis écrite sur papier à en-tête, accompagnée d'un bulletin extrait du carnet de soins et adressée, sous pli confidentiel, par lui-même ou par le pensionné, six jours à l'avance au médecin contrôleur des soins gratuits de la direction interdépartementale dont relève l'établissement hospitalier, sauf le cas d'urgence prévu à l'article D. 71.<br/>
+<br/>   Le bulletin doit spécifier la nature exacte de l'affection ou complication justifiant l'hospitalisation. Il doit également indiquer l'établissement public ou privé choisi par le pensionné.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000757741" datesignatexte="2001-07-25" id="LEGIARTI000006780186" naturetexte="DECRET" nortexte="DEFR0101461D" num="1" numtexte="2001-668" sens="source" typelien="MODIFICATION">Décret n°2001-668 du 25 juillet 2001 - art. 1 () JORF 27 juillet 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000033770702" naturetexte="CODE" nortexte="" num="R211-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code des pensions militaires d'invalidité et de... - art. R211-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006793604" naturetexte="CODE" nortexte="" num="D71" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des v - art. D71 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006793606" naturetexte="CODE" nortexte="" num="D73" numtexte="" sens="cible" typelien="CITATION">Code des pensions militaires d'invalidité et des v - art. D73 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006794356" naturetexte="CODE" nortexte="" num="L115" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des v - art. L115 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 51-471 1951-04-24 JORF 28 avril 1951</LIEN>
+</LIENS>
+</ARTICLE>

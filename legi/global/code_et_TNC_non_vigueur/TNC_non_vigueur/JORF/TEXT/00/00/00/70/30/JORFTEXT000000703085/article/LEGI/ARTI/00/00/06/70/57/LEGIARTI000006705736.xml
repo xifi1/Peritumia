@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006705736</ID>
+<ANCIEN_ID>SPHFSXXXXXX031AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/57/LEGIARTI000006705736.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>31</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-07-27</DATE_DEBUT>
+<DATE_FIN>2004-10-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000703085" date_publi="1978-05-30" date_signature="1978-05-23" ministere="" nature="DECRET" nor="" num="78-612" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°78-612 du 23 mai 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000703085">Décret n°78-612 du 23 mai 1978 RELATIF AUX ETABLISSEMENTS PUBLICS COMMUNAUX, INTERCOMMUNAUX, DEPARTEMENTAUX ET INTERDEPARTEMENTAUX ENUMERES A L'ARTICLE 19 DE LA LOI 75535 DU 30 JUIN 1975 RELATIVE AUX INSTITUTIONS SOCIALES ET MEDICO-SOCIALES ET A LA COMMISSION CONSULTATIVE PREVUE A L'ARTICLE 22 (DERNIER ALINEA) DE LA MEME LOI</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°78-612 du 23 mai 1978" debut="1978-05-30" fin="2004-10-26" id_txt="LEGITEXT000006062901">Décret n°78-612 du 23 mai 1978 relatif aux établissements publics communaux, intercommunaux, départementaux et interdépartementaux énumérés à l'article 19 de la loi n° 75-535 du 30 juin 1975 relative aux institutions sociales et médico-sociales et à la commission consultative prévue à l'article 22 (dernier alinéa) de la même loi.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-05-30" fin="2004-10-26" id="LEGISCTA000006104099">Chapitre 7 - Dispositions transitoires et diverses.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1978-05-30" etat="MODIFIE" fin="1989-07-27" id="LEGIARTI000006705735" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-07-27" etat="ABROGE" fin="2004-10-26" id="LEGIARTI000006705736" num="31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le décret n° 72-351 du 2 mai 1972 relatif aux conseils d'administration des maisons de retraite publiques est abrogé.<br/>
+<br/>   Les dispositions du décret n° 66-292 du 6 mai 1966 relatif à l'organisation de certains établissements à caractère sanitaire ou social gérés par les départements ou les communes cesseront d'être applicables aux établissements mentionnés à l'article 26 du présent décret à dater de leur érection en établissements publics et au plus tard au 1er juillet 1990.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000691774" datesignatexte="1966-05-06" id="JORFTEXT000000691774" naturetexte="DECRET" nortexte="" num="" numtexte="66-292" sens="source" typelien="CITATION">Décret 66-292 1966-05-06</LIEN>
+<LIEN cidtexte="JORFTEXT000000513354" datesignatexte="1972-05-02" id="JORFTEXT000000513354" naturetexte="DECRET" nortexte="" num="" numtexte="72-351" sens="source" typelien="CITATION">Décret 72-351 1972-05-02 (abrogé)</LIEN>
+<LIEN cidtexte="JORFTEXT000000699217" datesignatexte="1975-06-30" id="LEGIARTI000006681793" naturetexte="LOI" nortexte="" num="19" numtexte="75-535" sens="source" typelien="TXT_SOURCE">Loi n°75-535 du 30 juin 1975 - art. 19 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000699217" datesignatexte="1975-06-30" id="LEGIARTI000006681799" naturetexte="LOI" nortexte="" num="22" numtexte="75-535" sens="source" typelien="TXT_SOURCE">Loi n°75-535 du 30 juin 1975 - art. 22 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000703085" datesignatexte="1978-05-23" id="LEGIARTI000006705727" naturetexte="DECRET" nortexte="" num="26" numtexte="78-612" sens="source" typelien="CITATION">Décret n°78-612 du 23 mai 1978 - art. 26 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000885801" datesignatexte="1989-07-25" id="LEGIARTI000006705754" naturetexte="DECRET" nortexte="SPSA8801703D" num="17" numtexte="89-519" sens="source" typelien="MODIFICATION">Décret n°89-519 du 25 juillet 1989 - art. 17 () JORF 27 juillet 1989</LIEN>
+<LIEN cidtexte="JORFTEXT000000441044" datesignatexte="2004-10-21" id="LEGIARTI000006235407" naturetexte="DECRET" nortexte="SOCA0422170D" num="4" numtexte="2004-1136" sens="source" typelien="ABROGATION">Décret n°2004-1136 du 21 octobre 2004 - art. 4 (V) JORF 26 octobre 2004</LIEN>
+</LIENS>
+</ARTICLE>

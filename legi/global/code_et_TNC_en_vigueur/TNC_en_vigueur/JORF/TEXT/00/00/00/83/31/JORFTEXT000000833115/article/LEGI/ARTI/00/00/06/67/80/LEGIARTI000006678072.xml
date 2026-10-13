@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006678072</ID>
+<ANCIEN_ID>SHIGBXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/80/LEGIARTI000006678072.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1972-05-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000833115" date_publi="1972-05-31" date_signature="1972-05-04" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 4 mai 1972" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000833115">Arrêté du 4 mai 1972 METHODE D'ANALYSE DES PRODUITS SOUMIS AUX DISPOSITIONS DU DECRET 69646 DU 14-06-1969 RELATIF A L'INTERDICTION D'EMPLOI DU BENZENE COMME DISSOLVANT</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 mai 1972" debut="1972-05-31" fin="2999-01-01" id_txt="LEGITEXT000006072561">Arrêté du 4 mai 1972 fixant la méthode d'analyse des produits soumis aux dispositions du décret du 14 juin 1969 relatif à l'interdiction d'emploi du benzène comme dissolvant.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-05-31" fin="2999-01-01" id="LEGISCTA000006102863">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-05-31" fin="2999-01-01" id="LEGISCTA000006124941">Méthode de chromatographie en phase gazeuse pour le dosage du benzène dans les solvants, diluants et préparations en refermant</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-05-31" fin="2999-01-01" id="LEGISCTA000006140441">Conduite de l'analyse.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1972-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006678072" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans un premier temps, les vannes étant placées dans la position indiquée sur la figure 1 A, du benzène seul est injecté afin de chronométrer les temps de rétention à la sortie de la colonne apolaire (détecteur Da) correspondant au pied avant et au pied arrière du pic du benzène par rapport au pic de l'air.</p>
+<p>Dans un deuxième temps la même opération est répétée avec l'étalon.</p>
+<p>Dans un troisième temps un mélange équivolumique du benzène et d'étalon est chromatographié sans commutation afin de déterminer le rapport Kh des hauteurs des pics ou Ks de leurs surfaces, celles-ci étant exprimées en nombre d'impulsions décomptées par un intégrateur.</p>
+<p>Dans un quatrième temps il est procédé au mélange d'un volume V du solvant dans lequel doit être dosé le benzène et d'un volume v de l'étalon choisi de manière que le rapport V/V+v soit voisin de 1 p. 100.</p>
+<p>Ce mélange doit être chromatographié de la façon suivante :</p>
+<p>Tout ce qui passe à la sortie de la colonne Ca avant l'ensemble benzène-étalon est envoyé à l'extérieur de l'appareil par la vanne A (voir fig. 1 A) (non reproduite).</p>
+<p>Lorsque le temps correspondant au pied avant du pic du plus rapide des deux corps est atteint, la vanne A est placée dans la position de la figure 1 B. Le benzène, l'étalon et les corps qui peuvent accompagner ces deux solutés sont ainsi dirigés vers la colonne polaire.</p>
+<p>Dès que le pied arrière du pic du moins rapide de ces deux corps, benzène ou étalon, quitte le détecteur Da, la vanne A est replacée dans sa position initiale (fig. 1 A) et immédiatement après la vanne B est placée dans la position qui assure le nettoyage de la colonne Ca par "inversion de sens (backflushing)" (fig. 1 B) (non reproduite).</p>
+<p>Les corps introduits dans la colonne polaire continuent leur chemin. Le benzène est séparé de son étalon ainsi que des autres corps qui ont pu l'accompagner.</p>
+<p>On détermine soit le rapport des hauteurs des pics K'h, soit le rapport des surfaces K's et on déduit la concentration C en benzène (en volume) par l'une des deux formules suivantes :</p>
+<p>C p. 100 = 100.(v/V).(K'h/Kh)</p>
+<p>ou</p>
+<p>C p. 100 = 100.(v/V).(K's/Ks).</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000334512" datesignatexte="1969-06-14" id="LEGIARTI000006675195" naturetexte="DECRET" nortexte="" num="4" numtexte="69-646" sens="source" typelien="TXT_SOURCE">Décret n°69-646 du 14 juin 1969 - art. 4 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

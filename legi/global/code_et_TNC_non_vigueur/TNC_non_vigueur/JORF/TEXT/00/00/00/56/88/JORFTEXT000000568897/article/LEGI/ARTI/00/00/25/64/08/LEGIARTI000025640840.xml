@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025640840</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/64/08/LEGIARTI000025640840.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>31</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-07-01</DATE_DEBUT>
+<DATE_FIN>2016-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000568897" date_publi="1997-10-02" date_signature="1997-09-09" ministere="MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DE L'ENVIRONNEMENT" nature="ARRETE" nor="ATEP9760348A" num="" num_parution_jo="0229">
+<TITRE_TXT c_titre_court="Arrêté du 9 septembre 1997" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000568897">Arrêté du 9 septembre 1997 relatif aux décharges existantes et aux nouvelles    installations de stockage de déchets ménagers et assimilés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 septembre 1997" debut="2006-03-16" fin="2016-07-01" id_txt="LEGITEXT000005624344">Arrêté du 9 septembre 1997 relatif aux installations de stockage de déchets non dangereux.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 septembre 1997" debut="2002-03-02" fin="2006-03-16" id_txt="LEGITEXT000005624343">Arrêté du 9 septembre 1997 relatif aux installations de stockage de déchets non dangereux.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 septembre 1997" debut="1998-10-02" fin="2002-03-02" id_txt="LEGITEXT000005624342">Arrêté du 9 septembre 1997 relatif aux installations de stockage de déchets non dangereux.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1998-10-02" fin="2016-07-01" id="LEGISCTA000006110888">TITRE III : EXPLOITATION DE L'INSTALLATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-10-02" fin="2016-07-01" id="LEGISCTA000006130588">Chapitre Ier : Règles générales d'exploitation.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-10-02" etat="MODIFIE" fin="2002-03-02" id="LEGIARTI000006869959" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-02" etat="MODIFIE" fin="2006-03-16" id="LEGIARTI000006869960" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-16" etat="MODIFIE" fin="2012-07-01" id="LEGIARTI000006869961" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-07-01" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000025640840" num="31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>L'exploitation est menée de manière à limiter autant que faire se peut les dégagements d'odeurs. L'inspection des installations classées peut demander la réalisation d'une campagne d'évaluation de l'impact olfactif de l'installation afin de permettre une meilleure prévention des nuisances. </p>
+<br/>
+<br/>
+<p>Des moyens de lutte contre les nuisances olfactives, notamment la mise en place d'un réseau de drainage des émissions gazeuses, et un programme de surveillance renforcée peuvent être prescrits par l'arrêté d'autorisation ou ultérieurement par un arrêté pris dans les formes prévues à l'article R. 512-31 du code de l'environnement.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025634289" datesignatexte="2012-03-12" id="LEGIARTI000025639057" naturetexte="ARRETE" nortexte="DEVP1206286A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 12 mars 2012 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000032275960" datesignatexte="2016-02-15" id="LEGIARTI000032277426" naturetexte="ARRETE" nortexte="DEVP1519168A" num="67" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 15 février 2016 - art. 67 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006838708" naturetexte="CODE" nortexte="" num="R512-31" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R512-31</LIEN>
+</LIENS>
+</ARTICLE>

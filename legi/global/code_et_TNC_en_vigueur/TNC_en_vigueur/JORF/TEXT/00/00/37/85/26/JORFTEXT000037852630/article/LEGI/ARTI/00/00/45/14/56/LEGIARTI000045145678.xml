@@ -1,0 +1,1404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045145678</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/14/56/LEGIARTI000045145678.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-10-09</DATE_DEBUT>
+<DATE_FIN>2021-10-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000037852630" date_publi="2018-12-26" date_signature="2018-12-21" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="ECOI1832469A" num="" num_parution_jo="0298">
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000037852630">Arrêté du 21 décembre 2018 définissant la liste complémentaire des zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif de couverture ciblée pour l'année 2018</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2018-12-27" fin="2999-01-01" id_txt="LEGITEXT000044165763">Arrêté du 21 décembre 2018 définissant la liste complémentaire des zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif de couverture ciblée pour l'année 2018</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2018-12-27" fin="2999-01-01" id="LEGISCTA000044165767">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-12-27" etat="MODIFIE" fin="2020-10-09" id="LEGIARTI000044165771" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-10-09" etat="MODIFIE" fin="2021-10-06" id="LEGIARTI000045145678" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-10-06" etat="MODIFIE" fin="2022-10-29" id="LEGIARTI000044171158" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-10-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046501819" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000037852638" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE<br/>
+zones à couvrir</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>NUMÉRO<br/>
+			de zone</th>
+<th>RÉGION</th>
+<th>DÉPARTEMENT</th>
+<th>IDENTIFIANT<br/>
+			de la zone</th>
+<th>NOM<br/>
+			de la zone</th>
+<th>OPÉRATEURS</th>
+<th>POINTS D'INTÉRÊT<br/>
+			à couvrir</th>
+<th>X<br/>
+			(RGF93/Lambert-93 - ESPG : 2154)</th>
+<th>Y<br/>
+			(RGF93/Lambert-93 - ESPG : 2154)</th>
+<th>NOMBRE<br/>
+			de sites</th>
+</tr>
+<tr>
+<td align="center">2018_02_01-1</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Ain</td>
+<td align="center">GC_01_006</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">857199</td>
+<td align="center">6587376</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_03-1</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">GC_03_011</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">705359</td>
+<td align="center">6591664</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_03-2</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">GC_03_012</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">746746</td>
+<td align="center">6617693</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_03-3</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">GC_03_999</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">753493</td>
+<td align="center">6541299</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_03-4</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">ZN_03_001</td>
+<td align="center">Saint-Bonnet-Troncais</td>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">680369</td>
+<td align="center">6616743</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_07-1</td>
+<td align="center" rowspan="2">Auvergne-Rhône-Alpe</td>
+<td align="center" rowspan="2">Ardèche</td>
+<td align="center" rowspan="2">ZN_07_001</td>
+<td align="center" rowspan="2">Saint Martial</td>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Plate-forme du Gerbier de Joncs</td>
+<td align="center">796270</td>
+<td align="center">6416601</td>
+<td align="center" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Bois Négre</td>
+<td align="center">796 353</td>
+<td align="center">6 417 261</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_15-1</td>
+<td align="center" rowspan="3">Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3">Cantal</td>
+<td align="center" rowspan="3">GC_15_004</td>
+<td align="left" rowspan="3"/>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">662047</td>
+<td align="center">6469351</td>
+<td align="center" rowspan="3">3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">663664</td>
+<td align="center">6471535</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">657432</td>
+<td align="center">6467142</td>
+</tr>
+<tr>
+<td align="center">2018_02_15-2</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Cantal</td>
+<td align="center">GC_15_009</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">660158</td>
+<td align="center">6420596</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_15-3</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Cantal</td>
+<td align="center">GC_15_016</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">657869</td>
+<td align="center">6457381</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_43-1</td>
+<td align="center" rowspan="5">Auvergne Rhône Alpes</td>
+<td align="center" rowspan="5">Haute-Loire</td>
+<td align="center" rowspan="5">ZG_43_001</td>
+<td align="center" rowspan="5">Alleyras</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">752759</td>
+<td align="center">6424175</td>
+<td align="center" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">752481</td>
+<td align="center">6424373</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">752824</td>
+<td align="center">6424494</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">753003</td>
+<td align="center">6424525</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">753144</td>
+<td align="center">6424274</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">2018_02_63-1</td>
+<td align="center" rowspan="4">Auvergne Rhône-Alpes</td>
+<td align="center" rowspan="4">Puy-de-Dôme</td>
+<td align="center" rowspan="4">GU63001</td>
+<td align="center" rowspan="4">Station de pleine nature de Prabouré</td>
+<td align="center" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Village de Vacances</td>
+<td align="center">767868</td>
+<td align="center">6496321</td>
+<td align="center" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Snack au pied des pistes</td>
+<td align="center">767784</td>
+<td align="center">6496667</td>
+</tr>
+<tr>
+<td align="left">Départ de la tyrolienne</td>
+<td align="center">767888</td>
+<td align="center">6496660</td>
+</tr>
+<tr>
+<td align="left">Le Jas du Mas</td>
+<td align="center">768858</td>
+<td align="center">6497859</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_63-2</td>
+<td align="center" rowspan="5">Auvergne Rhône Alpes</td>
+<td align="center" rowspan="5">Puy de Dôme</td>
+<td align="center" rowspan="5">GU63006</td>
+<td align="center" rowspan="5">Col du Béal - Hautes-Chaumes</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Chalet de la Roche</td>
+<td align="center">760353</td>
+<td align="center">6506797</td>
+<td align="center" rowspan="5">2</td>
+</tr>
+<tr>
+<td align="left">Gite du Béal</td>
+<td align="center">760908</td>
+<td align="center">6509829</td>
+</tr>
+<tr>
+<td align="left">Auberge du Béal</td>
+<td align="center">760903</td>
+<td align="center">6509807</td>
+</tr>
+<tr>
+<td align="left">Chemin d accès au "Peyre Mayou"</td>
+<td align="center">760957</td>
+<td align="center">6509711</td>
+</tr>
+<tr>
+<td align="left">Chemin vers la table d'orientation du col du Béal</td>
+<td align="center">760963</td>
+<td align="center">6509709</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_63-3</td>
+<td align="center" rowspan="5">Auvergne Rhône Alpes</td>
+<td align="center" rowspan="5">Puy de Dôme</td>
+<td align="center" rowspan="5">GU63002</td>
+<td align="center" rowspan="5">Zone nordique de Pessade</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Bar d'Altitude</td>
+<td align="center">690130</td>
+<td align="center">6503086</td>
+<td align="center" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Croisement de pistes</td>
+<td align="center">690498</td>
+<td align="center">6503427</td>
+</tr>
+<tr>
+<td align="left">Croisement de pistes</td>
+<td align="center">690898</td>
+<td align="center">6504160</td>
+</tr>
+<tr>
+<td align="left">Devant l'Eglise de Saulzet le Froid</td>
+<td align="center">693619</td>
+<td align="center">6504671</td>
+</tr>
+<tr>
+<td align="left">Parking RD789 entre Saulzet et Pessade</td>
+<td align="center">691841</td>
+<td align="center">6504854</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_63-4</td>
+<td align="center" rowspan="5">Auvergne Rhône Alpes</td>
+<td align="center" rowspan="5">Puy de Dôme</td>
+<td align="center" rowspan="5">GU63003</td>
+<td align="center" rowspan="5">Domaine nordique de Guery</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Parking Col du Guéry</td>
+<td align="center">685998</td>
+<td align="center">6502485</td>
+<td align="center" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Restaurant au Sud du Lac</td>
+<td align="center">686291</td>
+<td align="center">6501348</td>
+</tr>
+<tr>
+<td align="left">La maison de site</td>
+<td align="center">685995</td>
+<td align="center">6502347</td>
+</tr>
+<tr>
+<td align="left">Pontons sur le Lac au Sud</td>
+<td align="center">686217</td>
+<td align="center">6501412</td>
+</tr>
+<tr>
+<td align="left">Chemin d'accès au Lac, à l'est</td>
+<td align="center">686407</td>
+<td align="center">6501606</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">2018_02_63-5</td>
+<td align="center" rowspan="4">Auvergne Rhône Alpes</td>
+<td align="center" rowspan="4">Puy-de-Dôme</td>
+<td align="center" rowspan="4">GU63004</td>
+<td align="center" rowspan="4">Plan d'eau des Fades</td>
+<td align="center" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Pont du Bouchet</td>
+<td align="center">682009</td>
+<td align="center">6536453</td>
+<td align="center" rowspan="4">2</td>
+</tr>
+<tr>
+<td align="left">Viaduc des Fades / Barrage.</td>
+<td align="center">684484</td>
+<td align="center">6541098</td>
+</tr>
+<tr>
+<td align="left">Plage de Confolant</td>
+<td align="center">681097</td>
+<td align="center">6534846</td>
+</tr>
+<tr>
+<td align="left">la Chazotte</td>
+<td align="center">680733</td>
+<td align="center">6534297</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_63-6</td>
+<td align="center" rowspan="3">Auvergne Rhône Alpes</td>
+<td align="center" rowspan="3">Puy de Dôme</td>
+<td align="center" rowspan="3">GU63005</td>
+<td align="center" rowspan="3">Gorges de la Sioule</td>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Hôtel Le Beau Site</td>
+<td align="center">696788</td>
+<td align="center">6557593</td>
+<td align="center" rowspan="3">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">697786</td>
+<td align="center">6558035</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">698385</td>
+<td align="center">6558352</td>
+</tr>
+<tr>
+<td align="center">2018_02_73-1</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Rhône</td>
+<td align="center">ZN_69_002</td>
+<td align="center">Vaurenard</td>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">826423</td>
+<td align="center">6570464</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_73-2</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Savoie</td>
+<td align="center">GC_73_103</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">936890</td>
+<td align="center">6512755</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_73-3</td>
+<td align="center" rowspan="5">Auvergne Rhône Alpes</td>
+<td align="center" rowspan="5">Savoie</td>
+<td align="center" rowspan="5">ZN_73_001</td>
+<td align="center" rowspan="5">Saint Alban des Villards</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">954 528</td>
+<td align="center">6 473 271</td>
+<td align="center" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">955 372</td>
+<td align="center">6 473 863</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">954 475</td>
+<td align="center">6 472 933</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">954 206</td>
+<td align="center">6 472 426</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">954 529</td>
+<td align="center">6 472 258</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_21-1</td>
+<td align="center" rowspan="2">Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="2">Côte-d'or</td>
+<td align="center" rowspan="2">GC_21_003</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">843399</td>
+<td align="center">6703004</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">840557</td>
+<td align="center">6697832</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_39-1</td>
+<td align="center" rowspan="2">Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="2">Jura</td>
+<td align="center" rowspan="2">GC_39_006</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">883068</td>
+<td align="center">6597946</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">888754</td>
+<td align="center">6608489</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_70-1</td>
+<td align="center" rowspan="2">Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="2">Haute-Saône</td>
+<td align="center" rowspan="2">GC_70_998</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">914772</td>
+<td align="center">6705990</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">915363</td>
+<td align="center">6704985</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_89-1</td>
+<td align="center" rowspan="3">Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="3">Yonne</td>
+<td align="center" rowspan="3">GC_89_003</td>
+<td align="left" rowspan="3"/>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">714886</td>
+<td align="center">6749464</td>
+<td align="center" rowspan="3">3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">717532</td>
+<td align="center">6755038</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">714320</td>
+<td align="center">6753466</td>
+</tr>
+<tr>
+<td align="center" rowspan="6">2018_02_29-1</td>
+<td align="center" rowspan="6">Bretagne</td>
+<td align="center" rowspan="6">Finistère</td>
+<td align="center" rowspan="6">GC_29_004</td>
+<td align="left" rowspan="6"/>
+<td align="center" rowspan="6">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">171702</td>
+<td align="center">6828288</td>
+<td align="center" rowspan="6">6</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">166168</td>
+<td align="center">6836128</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">172946</td>
+<td align="center">6833875</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">174890</td>
+<td align="center">6827064</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">170789</td>
+<td align="center">6839089</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">167558</td>
+<td align="center">6834917</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_18-1</td>
+<td align="center" rowspan="2">Centre-Val de Loire</td>
+<td align="center" rowspan="2">Cher</td>
+<td align="center" rowspan="2">GC_18_002</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">647763</td>
+<td align="center">6705461</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">649000</td>
+<td align="center">6710047</td>
+</tr>
+<tr>
+<td align="center">2018_02_36-1</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Indre</td>
+<td align="center">GC_36_009</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">587455</td>
+<td align="center">6663398</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_52-1</td>
+<td align="center" rowspan="2">Grand Est</td>
+<td align="center" rowspan="2">Haute-Marne</td>
+<td align="center" rowspan="2">GC_52_001</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">891278</td>
+<td align="center">6786135</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">887645</td>
+<td align="center">6781969</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_55-1</td>
+<td align="center" rowspan="2">Grand Est</td>
+<td align="center" rowspan="2">Meuse</td>
+<td align="center" rowspan="2">GC_55_001</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">855590</td>
+<td align="center">6913162</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">862343</td>
+<td align="center">6908107</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_88-1</td>
+<td align="center" rowspan="3">Grand Est</td>
+<td align="center" rowspan="3">Vosges</td>
+<td align="center" rowspan="3">GC_88_006</td>
+<td align="left" rowspan="3"/>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">913138</td>
+<td align="center">6771557</td>
+<td align="center" rowspan="3">3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">915370</td>
+<td align="center">6775535</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">915570</td>
+<td align="center">6775533</td>
+</tr>
+<tr>
+<td align="center">2018_02_02-1</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">GC_02_013</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">769516</td>
+<td align="center">6945680</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_02-2</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">GC_02_015</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">785063</td>
+<td align="center">6963938</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_02-3</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">GC_02_022</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">763729</td>
+<td align="center">6993905</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_59-1</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Nord</td>
+<td align="center">GC_59_001</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">742324</td>
+<td align="center">7015676</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_59-2</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Nord</td>
+<td align="center">GC_59_106</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">784194</td>
+<td align="center">7002726</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_60-1</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Oise</td>
+<td align="center">GC_60_002</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">619995</td>
+<td align="center">6945542</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_60-2</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Oise</td>
+<td align="center">GC_60_003</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">653331</td>
+<td align="center">6916279</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_62-1</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Pas-de-Calais</td>
+<td align="center">GC_62_107</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">647387</td>
+<td align="center">7041665</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_62-2</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Pas-de-Calais</td>
+<td align="center">GC_62_999</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">636579</td>
+<td align="center">7063945</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_80-1</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">GC_80_004</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">645031</td>
+<td align="center">6999105</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_80-2</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">GC_80_005</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">660701</td>
+<td align="center">6960793</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_80-3</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">GC_80_006</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">647935</td>
+<td align="center">7011675</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">2018_02_73-1</td>
+<td align="center" rowspan="4">Normandie</td>
+<td align="center" rowspan="4">Eure</td>
+<td align="center" rowspan="4">GC_27_001</td>
+<td align="left" rowspan="4"/>
+<td align="center" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">538735</td>
+<td align="center">6860868</td>
+<td align="center" rowspan="4">4</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">542186</td>
+<td align="center">6867236</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">528344</td>
+<td align="center">6861155</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">539341</td>
+<td align="center">6861663</td>
+</tr>
+<tr>
+<td align="center">2018_02_73-2</td>
+<td align="center">Normandie</td>
+<td align="center">Eure</td>
+<td align="center">GC_27_006</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">555628</td>
+<td align="center">6873320</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">2018_02_17-1</td>
+<td align="center" rowspan="4">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="4">Charente-Maritime</td>
+<td align="center" rowspan="4">GC_17_001</td>
+<td align="left" rowspan="4"/>
+<td align="center" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">434552</td>
+<td align="center">6466831</td>
+<td align="center" rowspan="4">4</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">442186</td>
+<td align="center">6471764</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">435157</td>
+<td align="center">6467425</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">434531</td>
+<td align="center">6464234</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_23-1</td>
+<td align="center" rowspan="2">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="2">Creuse</td>
+<td align="center" rowspan="2">GC_23_013</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">659383</td>
+<td align="center">6542493</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">660176</td>
+<td align="center">6541687</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_23-2</td>
+<td align="center" rowspan="5">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="5">Creuse</td>
+<td align="center" rowspan="5">ZG_23_003</td>
+<td align="center" rowspan="5">Franseches</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Les Essards</td>
+<td align="center">624996</td>
+<td align="center">6547624</td>
+<td align="center" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Masgot</td>
+<td align="center">625379</td>
+<td align="center">6549049</td>
+</tr>
+<tr>
+<td align="left">Durazat</td>
+<td align="center">623210</td>
+<td align="center">6548672</td>
+</tr>
+<tr>
+<td align="left">Eglise</td>
+<td align="center">626485</td>
+<td align="center">6546937</td>
+</tr>
+<tr>
+<td align="left">Bussieras</td>
+<td align="center">627595</td>
+<td align="center">6547316</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_23-3</td>
+<td align="center" rowspan="3">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="3">Creuse</td>
+<td align="center" rowspan="3">ZG_23_010</td>
+<td align="center" rowspan="3">St Pardoux Morterolles</td>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Domaine de Vaupeline</td>
+<td align="center">607324</td>
+<td align="center">6532292</td>
+<td align="center" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Buze</td>
+<td align="center">609147</td>
+<td align="center">6532172</td>
+</tr>
+<tr>
+<td align="left">La Cour de ROZET</td>
+<td align="center">606089</td>
+<td align="center">6533862</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_23-4</td>
+<td align="center" rowspan="5">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="5">Creuse</td>
+<td align="center" rowspan="5">ZN_23_003</td>
+<td align="center" rowspan="5">Royère de Vassivière</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Village de Masgrangeas</td>
+<td align="center">613354</td>
+<td align="center">6524736</td>
+<td align="center" rowspan="5">2</td>
+</tr>
+<tr>
+<td align="left">Les Hameaux du Lac</td>
+<td align="center">614736</td>
+<td align="center">6524208</td>
+</tr>
+<tr>
+<td align="left">Presqu'ile de Broussas</td>
+<td align="center">614780</td>
+<td align="center">6522167</td>
+</tr>
+<tr>
+<td align="left">Vauveix</td>
+<td align="center">614120</td>
+<td align="center">6521676</td>
+</tr>
+<tr>
+<td align="left">Les Rives de Soumeix</td>
+<td align="center">616051</td>
+<td align="center">6523120</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_23-5</td>
+<td align="center" rowspan="5">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="5">Creuse</td>
+<td align="center" rowspan="5">ZN_23_004</td>
+<td align="center" rowspan="5">Saint Dizier les domaines</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">La borde (hameau)</td>
+<td align="center">627338</td>
+<td align="center">6579656</td>
+<td align="center" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">La jarge (hameau)</td>
+<td align="center">626533</td>
+<td align="center">6580783</td>
+</tr>
+<tr>
+<td align="left">Eglise</td>
+<td align="center">625798</td>
+<td align="center">6580304</td>
+</tr>
+<tr>
+<td align="left">Les Boissieres (Hameau)</td>
+<td align="center">627806</td>
+<td align="center">6582170</td>
+</tr>
+<tr>
+<td align="left">La verriere (Hameau)</td>
+<td align="center">628310</td>
+<td align="center">6580690</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_23-6</td>
+<td align="center" rowspan="3">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="3">Creuse</td>
+<td align="center" rowspan="3">ZN_23_006</td>
+<td align="center" rowspan="3">Cressat</td>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Mairie de cressat</td>
+<td align="center">631124</td>
+<td align="center">6560510</td>
+<td align="center" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Auberge de cressat</td>
+<td align="center">631175</td>
+<td align="center">6560352</td>
+</tr>
+<tr>
+<td align="left">Les Monts</td>
+<td align="center">629561</td>
+<td align="center">6562810</td>
+</tr>
+<tr>
+<td align="center">2018_02_24-1</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">GC_24_013</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">500795</td>
+<td align="center">6406939</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_24-2</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">GC_24_031</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">535861</td>
+<td align="center">6490970</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_24-3</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">GC_24_033</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">509755</td>
+<td align="center">6499579</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_33-1</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">GC_33_111</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">432477</td>
+<td align="center">6384726</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">2018_02_64-1</td>
+<td align="center" rowspan="4">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="4">Pyrénées-Atlantiques</td>
+<td align="center" rowspan="4">GC_64_003</td>
+<td align="left" rowspan="4"/>
+<td align="center" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">353548</td>
+<td align="center">6261900</td>
+<td align="center" rowspan="4">4</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">363943</td>
+<td align="center">6262614</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">357529</td>
+<td align="center">6260069</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">359140</td>
+<td align="center">6261654</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_79-2</td>
+<td align="center" rowspan="3">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="3">Deux-Sèvres</td>
+<td align="center" rowspan="3">GC_79_007</td>
+<td align="left" rowspan="3"/>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">463122</td>
+<td align="center">6587291</td>
+<td align="center" rowspan="3">3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">464517</td>
+<td align="center">6586879</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">462329</td>
+<td align="center">6588097</td>
+</tr>
+<tr>
+<td align="center" rowspan="3">2018_02_86-1</td>
+<td align="center" rowspan="3">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="3">Vienne</td>
+<td align="center" rowspan="3">ZN_86_001</td>
+<td align="center" rowspan="3">Domaine de Roiffé</td>
+<td align="center" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">ClubHouse</td>
+<td align="center">476279</td>
+<td align="center">6677409</td>
+<td align="center" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Jaumain</td>
+<td align="center">476642</td>
+<td align="center">6676078</td>
+</tr>
+<tr>
+<td align="left">Coopérative du Lac</td>
+<td align="center">476642</td>
+<td align="center">6675193</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_86-2</td>
+<td align="center" rowspan="2">Nouvelle-Aquitaine</td>
+<td align="center" rowspan="2">Vienne</td>
+<td align="center" rowspan="2">ZN_86_002</td>
+<td align="center" rowspan="2">Vallée des singes</td>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Restaurant</td>
+<td align="center">491090</td>
+<td align="center">6574833</td>
+<td align="center" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Entrée_Boutiques</td>
+<td align="center">491215</td>
+<td align="center">6575003</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">2018_02_09-1</td>
+<td align="center" rowspan="4">Occitanie</td>
+<td align="center" rowspan="4">Ariège</td>
+<td align="center" rowspan="4">GC_09_005</td>
+<td align="left" rowspan="4"/>
+<td align="center" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">602645</td>
+<td align="center">6209294</td>
+<td align="center" rowspan="4">4</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">597857</td>
+<td align="center">6210133</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">607095</td>
+<td align="center">6215850</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">601641</td>
+<td align="center">6208703</td>
+</tr>
+<tr>
+<td align="center">2018_02_12-1</td>
+<td align="center">Occitanie</td>
+<td align="center">Aveyron</td>
+<td align="center">GC_12_017</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">648198</td>
+<td align="center">6352562</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_12-2</td>
+<td align="center">Occitanie</td>
+<td align="center">Aveyron</td>
+<td align="center">GC_12_032</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">701730</td>
+<td align="center">6327137</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_65-2</td>
+<td align="center">Occitanie</td>
+<td align="center">Hautes-Pyrénées</td>
+<td align="center">GC_65_102</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">472842</td>
+<td align="center">6191793</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">2018_02_49-1</td>
+<td align="center" rowspan="2">Pays de la Loire</td>
+<td align="center" rowspan="2">Maine-et-Loire</td>
+<td align="center" rowspan="2">GC_49_007</td>
+<td align="left" rowspan="2"/>
+<td align="center" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">487033</td>
+<td align="center">6723788</td>
+<td align="center" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">490050</td>
+<td align="center">6726162</td>
+</tr>
+<tr>
+<td align="center">2018_02_49-2</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Maine-et-Loire</td>
+<td align="center">GC_49_105</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">425778</td>
+<td align="center">6736085</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">2018_02_53-1</td>
+<td align="center" rowspan="5">Pays de la Loire</td>
+<td align="center" rowspan="5">Mayenne</td>
+<td align="center" rowspan="5">ZN_53_001</td>
+<td align="center" rowspan="5">Cossé en Champagne</td>
+<td align="center" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Mairie</td>
+<td align="center">451 216</td>
+<td align="center">6 767 730</td>
+<td align="center" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">RD 130 direction Saulges</td>
+<td align="center">450 856</td>
+<td align="center">6 767 851</td>
+</tr>
+<tr>
+<td align="left">Ecole</td>
+<td align="center">451 491</td>
+<td align="center">6 767 612</td>
+</tr>
+<tr>
+<td align="left">RD563 direction Vire en Champagne</td>
+<td align="center">451 430</td>
+<td align="center">6 768 092</td>
+</tr>
+<tr>
+<td align="left">Le Moulin à Vent</td>
+<td align="center">450 981</td>
+<td align="center">6 767 346</td>
+</tr>
+<tr>
+<td align="center">2018_02_72-1</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Sarthe</td>
+<td align="center">ZN_72_001</td>
+<td align="center">Louplande</td>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">RD 31</td>
+<td align="center">474945</td>
+<td align="center">6762954</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_72-2</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Sarthe</td>
+<td align="center">ZN_72_002</td>
+<td align="center">Nogent le bernard</td>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">rue des murs / rue basse</td>
+<td align="center">513610</td>
+<td align="center">6795733</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_72-3</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Sarthe</td>
+<td align="center">ZN_72_003</td>
+<td align="center">Evaillé</td>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">rue de l'école</td>
+<td align="center">518626</td>
+<td align="center">6762312</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_85-1</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Vendée</td>
+<td align="center">GC_85_006</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">353709</td>
+<td align="center">6599180</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_85-2</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Vendée</td>
+<td align="center">GC_85_007</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">412144</td>
+<td align="center">6609293</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_85-3</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Vendée</td>
+<td align="center">GC_85_999</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">412744</td>
+<td align="center">6633669</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_05-1</td>
+<td align="center">Provence-Alpes-Côte d'Azur</td>
+<td align="center">Hautes-Alpes</td>
+<td align="center">GC_05_002</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">926370</td>
+<td align="center">6381568</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_05-3</td>
+<td align="center">Provence-Alpes-Côte d'Azur</td>
+<td align="center">Hautes-Alpes</td>
+<td align="center">GC_05_005</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">981439</td>
+<td align="center">6395879</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2018_02_05-4</td>
+<td align="center">Provence-Alpes-Côte d'Azur</td>
+<td align="center">Hautes-Alpes</td>
+<td align="center">GC_05_007</td>
+<td align="left"/>
+<td align="center">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="center">992702</td>
+<td align="center">6404374</td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042407499" datesignatexte="2020-10-01" id="LEGIARTI000045145326" naturetexte="ARRETE" nortexte="ECOI2019094A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 1er octobre 2020 - art. 2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

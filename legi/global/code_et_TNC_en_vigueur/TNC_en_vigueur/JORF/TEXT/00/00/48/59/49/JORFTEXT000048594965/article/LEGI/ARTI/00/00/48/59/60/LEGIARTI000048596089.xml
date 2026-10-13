@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048596089</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/59/60/LEGIARTI000048596089.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-12-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000048594965" date_publi="2023-12-20" date_signature="2023-12-18" ministere="Ministère de l'Europe et des affaires étrangères" nature="DECRET" nor="EAEJ2332898D" num="2023-1205" num_parution_jo="0294">
+<TITRE_TXT c_titre_court="Décret n°2023-1205 du 18 décembre 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000048594965">Décret n° 2023-1205 du 18 décembre 2023 portant publication des résolutions 2021-I-11 et 2021-I-12, adoptées le 2 juin 2021 et 2021-II-17 adoptée le 9 décembre 2021, de la Commission centrale pour la navigation du Rhin (CCNR) relatives au Règlement de police pour la navigation du Rhin (RPNR) (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2023-1205 du 18 décembre 2023" debut="2023-12-21" fin="2999-01-01" id_txt="LEGITEXT000048596077">Décret n° 2023-1205 du 18 décembre 2023 portant publication des résolutions 2021-I-11 et 2021-I-12, adoptées le 2 juin 2021 et 2021-II-17 adoptée le 9 décembre 2021, de la Commission centrale pour la navigation du Rhin (CCNR) relatives au Règlement de police pour la navigation du Rhin (RPNR) (1)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2023-12-21" fin="2999-01-01" id="LEGISCTA000048596081">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-12-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048596089" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000048594980" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>1. Exigences minimales et recommandations concernant les cartes électroniques de navigation intérieure utilisées</p>
+<p>
+<br/>Exigences minimales :</p>
+<p>
+<br/>- les cartes électroniques de navigation intérieure doivent reproduire de façon précise les contours de la rivière et du chenal navigable et doivent être basées sur des cartes électroniques de navigation intérieure officielles ;<br/>- les cartes électroniques de navigation intérieure doivent être stockées dans l'appareil pour la visualisation de cartes électroniques de navigation intérieure, à bord du bâtiment.</p>
+<p>
+<br/>Recommandation :</p>
+<p>
+<br/>- il est recommandé d'utiliser les CEN (1) officielles les plus récentes.</p>
+<p>
+<br/>2. Exigences minimales et recommandations concernant les appareils pour la visualisation de cartes électroniques de navigation intérieure</p>
+<p>
+<br/>Exigences minimales :</p>
+<p>
+<br/>- les appareils pour la visualisation de cartes électroniques de navigation intérieure doivent être connectés à l'appareil AIS Intérieur par une liaison câblée fiable ;<br/>- lorsque le bâtiment fait route, les appareils doivent être dédiés exclusivement à la visualisation de cartes électroniques de navigation intérieure ;<br/>- les informations visualisées doivent être bien visibles depuis le poste de gouverne.</p>
+<p>
+<br/>Recommandations :</p>
+<p>
+<br/>- l'appareil pour la visualisation de cartes électroniques de navigation intérieure devrait respecter les exigences du standard ECDIS Intérieur pour le mode navigation figurant dans la partie I de l'ES-RIS ;<br/>- si le bâtiment est équipé d'un appareil ECDIS Intérieur en mode navigation, il est recommandé d'utiliser, pour le mode information, un appareil supplémentaire et distinct pour la visualisation de cartes électroniques de navigation intérieure.</p>
+<p>
+<br/>3. Exigences minimales et recommandations concernant le logiciel pour la visualisation de cartes électroniques de navigation intérieure</p>
+<p>
+<br/>Exigences minimales :</p>
+<p>
+<br/>- le logiciel doit afficher sur la carte électronique de navigation intérieure la position correcte et actuelle du propre bâtiment ;<br/>- le logiciel doit afficher sur la carte électronique de navigation intérieure la position correcte et actuelle des autres bâtiments ;<br/>- le logiciel doit permettre, pour un bâtiment choisi, d'afficher la liste détaillée des informations AIS selon l'article 4.07, chiffre 4, du Règlement de police pour la navigation du Rhin.</p>
+<p>
+<br/>Recommandations :</p>
+<p>
+<br/>- le logiciel pour la visualisation de cartes électroniques de navigation intérieure devrait respecter les exigences du mode navigation du standard ECDIS Intérieur figurant dans la partie I de l'ES-RIS ;<br/>- si aucun cap (heading) n'a été fixé, le logiciel pour la visualisation de cartes électroniques de navigation intérieure devrait orienter la carte de sorte que le bâtiment suive l'axe de la voie d'eau.</p>
+<p class="note">
+<br/>1. CEN : Cartes Electroniques de Navigation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020196913</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/19/69/LEGIARTI000020196913.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2009-02-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000512228" date_publi="1970-01-04" date_signature="1970-01-02" ministere="" nature="LOI" nor="" num="70-9" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 70-9 du 2 janvier 1970" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000512228">Loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 70-9 du 2 janvier 1970" debut="1973-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068387">Loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-07-02" fin="2999-01-01" id="LEGISCTA000006112887">Titre II : De l'incapacité d'exercer des activités d'entremise et de gestion des immeubles et fonds de commerce.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-01-01" etat="MODIFIE" fin="2004-07-02" id="LEGIARTI000006902326" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-07-02" etat="MODIFIE" fin="2009-02-01" id="LEGIARTI000006902327" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2009-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020196913" num="10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'incapacité prévue à l'article 9 s'applique également : </p>
+<br/>
+<p>a) A toute personne à l'égard de laquelle a été prononcée une mesure définitive de faillite personnelle ou une autre mesure définitive d'interdiction dans les conditions prévues par le livre VI du code de commerce ; </p>
+<br/>
+<p>b) Aux administrateurs judiciaires et mandataires judiciaires au redressement et à la liquidation des entreprises ayant fait l'objet d'une décision de radiation de la liste prévue aux articles L. 811-12 et L. 812-9 du code de commerce ; </p>
+<br/>
+<p>c) Aux membres et anciens membres des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé ayant fait l'objet d'une décision définitive prononçant une interdiction d'exercer d'une durée au moins égale à six mois ; </p>
+<p>d) A toute personne morale dont les associés ou actionnaires détenant au moins 25 % des parts ou des droits de vote ont fait l'objet d'une condamnation irrévocable depuis moins de dix ans pour les infractions visées à l'article 9.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020176088" datesignatexte="2009-01-30" id="LEGIARTI000020178314" naturetexte="ORDONNANCE" nortexte="ECET0828284R" num="12" numtexte="2009-104" sens="cible" typelien="MODIFIE">Ordonnance n°2009-104
+ du 30 janvier 2009 - art. 12</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006241956" naturetexte="CODE" nortexte="" num="L811-12" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L811-12</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006242139" naturetexte="CODE" nortexte="" num="L812-9" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L812-9</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042129250</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/12/92/LEGIARTI000042129250.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R111-22-7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-07-22</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074096" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la construction et de l'habitation." debut="1977-03-10" fin="2999-01-01" id_txt="LEGITEXT000006074096">Code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-03-10" fin="2999-01-01" id="LEGISCTA000006112857">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006132252">Livre Ier : Dispositions générales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006145268">Titre Ier : Construction des bâtiments.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006160482">Chapitre Ier : Règles générales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-25" fin="2012-04-22" id="LEGISCTA000006177820">Section 4 : Caractéristiques thermiques et performances énergétiques.</TITRE_TM>
+<TITRE_TM debut="2012-04-22" fin="2021-07-01" id="LEGISCTA000025732281">Section 4 : Performance énergétique et environnementale et caractéristiques énergétiques et environnementales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-07-22" fin="2021-07-01" id="LEGISCTA000042129242">Sous-section 5 : Pilotage des systèmes techniques des bâtiments </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-07-22" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000042129250" num="R111-22-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les systèmes d'automatisation et de contrôle des bâtiments font l'objet, en vue de garantir leur maintien en bon état de fonctionnement, de vérifications périodiques par un prestataire externe ou un personnel interne compétent. Ces vérifications sont encadrées par des consignes écrites données au gestionnaire du système d'automatisation et de contrôle du bâtiment, qui doivent préciser la périodicité des interventions, les points à contrôler et prévoir la réparation rapide ou le remplacement des éléments défaillants de ces systèmes d'automatisation et de contrôle.<br/>
+<br/>
+ Les systèmes techniques reliés à un système d'automatisation et de contrôle des bâtiments sont exemptés des visites d'inspections prévues aux articles R. 224-31 à R. 224-41, R. 224-41-4 à R. 224-41-9 et R. 224-43-2 à R. 224-43-11 du code de l'environnement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042128488" datesignatexte="2020-07-20" id="LEGIARTI000042129192" naturetexte="DECRET" nortexte="TRER2014562D" num="1" numtexte="2020-887" sens="cible" typelien="CREE">Décret n°2020-887 du 20 juillet 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043808633" datesignatexte="2021-06-30" id="LEGIARTI000043816014" naturetexte="DECRET" nortexte="LOGL2102494D" num="1" numtexte="2021-872" sens="cible" typelien="ABROGE">Décret n°2021-872 du 30 juin 2021 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000043819543" naturetexte="CODE" nortexte="" num="R175-4" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la construction et de l'habitation. - art. R175-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837160" naturetexte="CODE" nortexte="" num="R224-31" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R224-31</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000020725505" naturetexte="CODE" nortexte="" num="R224-41-4" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R224-41-4</LIEN>
+</LIENS>
+</ARTICLE>

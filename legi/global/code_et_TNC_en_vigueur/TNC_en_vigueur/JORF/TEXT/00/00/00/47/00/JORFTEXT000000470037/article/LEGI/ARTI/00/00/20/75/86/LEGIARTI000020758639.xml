@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020758639</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/75/86/LEGIARTI000020758639.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1982-09-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000470037" date_publi="1982-09-05" date_signature="1982-07-02" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000470037">Arrêté du 2 juillet 1982 RELATIF AU TRANSPORT EN COMMUN DE PERSONNES.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 1982" debut="1982-09-06" fin="2999-01-01" id_txt="LEGITEXT000020742453">Arrêté du 2 juillet 1982 relatif aux transports en commun de personnes.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-09-06" fin="2999-01-01" id="LEGISCTA000020742474">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1982-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020758639" num="Annexe 3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Hypothèse de calcul</p>
+<p>
+<br/>1.1. La condition de charge est celle qui donne le centre de gravité le plus haut situé dans le plan longitudinal médian du véhicule :</p>
+<p>
+<br/>- véhicule en ordre de marche avec chauffeur ;</p>
+<p>
+<br/>- toutes les places de l'étage supérieur occupées.</p>
+<p>
+<br/>1.2. La surface d'appui du véhicule ne tient pas compte du bourrelet des pneumatiques au voisinage du sol. Seule est prise en compte la largeur de la bande de roulement ou une valeur approchée par défaut (voir point n° 2).</p>
+<p>
+<br/>1.3. Le véhicule reposant sur un plan horizontal sera réputé stable si l'oblique passant par le centre de gravité G et faisant, dans un plan transversal, un angle de 25° avec la verticale coupe le plan horizontal à l'intérieur de la surface limitée par la droite joignant l'extérieur des bandes de roulement des roues avant et arrière.</p>
+<p>
+<br/>1.4. Le constructeur pourra présenter une note de calcul plus complexe dans les conditions qui lui sont plus défavorables.</p>
+<p>
+<br/>2. Relevé du rapport largeur de bande de roulement/grosseur de boudin pour différents types de pneumatiques (selon les manufacturiers).</p>
+<p>
+<br/>(tableau non reproduit, voir JO du 05/09/1982 page 8249)</p>
+<p>
+<br/>En prenant une largeur de bande de roulement R = 0,7 G on prend l'hypothèse la plus défavorable. Cette valeur peut être retenue si on ne dispose pas de la valeur exacte de la largeur de la bande de roulement.</p>
+<p>
+<br/>3. Expressions mathématique.</p>
+<p>
+<br/>En fonction des caractéristiques du véhicule (voir figure (non reproduite))</p>
+<p>
+<br/>h = hauteur du centre de gravité selon 1.1. ;</p>
+<p>
+<br/>a = voie avant ;</p>
+<p>
+<br/>b = voie arrière (ou voie des pneus extérieurs dans le cas d'une monte jumelée) ;</p>
+<p>
+<br/>R = largeur de la bande de roulement ;</p>
+<p>
+<br/>E = empattement ;</p>
+<p>
+<br/>D = distance du centre de gravité G par rapport à l'essieu avant.</p>
+<p>On doit avoir :</p>
+<p>
+<br/>(Formules non reproduites, voir JO du 05/09/1982 page 8249).</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000252334" datesignatexte="2007-08-03" id="LEGIARTI000006268676" naturetexte="ARRETE" nortexte="DEVS0758852A" num="7" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 août 2007 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

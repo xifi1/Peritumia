@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020568990</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/56/89/LEGIARTI000020568990.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-05-04</DATE_DEBUT>
+<DATE_FIN>2010-07-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020568463" date_publi="2009-05-03" date_signature="2009-04-30" ministere="Ministère de l'agriculture et de la pêche" nature="ARRETE" nor="AGRP0904092A" num="" num_parution_jo="0103">
+<TITRE_TXT c_titre_court="Arrêté du 30 avril 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020568463">Arrêté du 30 avril 2009 portant application des articles D. 615-46, D. 615-48, D. 615-49, D. 615-50 du code rural et relatif aux règles de couvert environnemental, d'assolement, de prélèvements pour l'irrigation et d'entretien des terres</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 avril 2009" debut="2009-05-04" fin="2010-07-18" id_txt="LEGITEXT000020568960">Arrêté du 30 avril 2009 portant application des articles D. 615-46, D. 615-48, D. 615-49, D. 615-50 du code rural et relatif aux règles de couvert environnemental, d'assolement, de prélèvements pour l'irrigation et d'entretien des terres</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-05-04" etat="ABROGE" fin="2010-07-18" id="LEGIARTI000020568990" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020568496" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>En application du III de l'article D. 615-50, les règles d'entretien définies au niveau national sont mentionnées à l'annexe II.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022485129" datesignatexte="2010-07-13" id="LEGIARTI000022499235" naturetexte="ARRETE" nortexte="AGRT1010321A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 13 juillet 2010 - art. 10</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006594220" naturetexte="CODE" nortexte="" num="D615-50" numtexte="" sens="source" typelien="CITATION">Code rural - art. D615-50</LIEN>
+</LIENS>
+</ARTICLE>

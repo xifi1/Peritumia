@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006819674</ID>
+<ANCIEN_ID>AHAXXXXXXXX2X342R005XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/96/LEGIARTI000006819674.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R342-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1976-07-21</DATE_DEBUT>
+<DATE_FIN>1991-07-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128519">Livre III : Les entreprises</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006143406">Titre IV : Dispositions comptables et statistiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006158815">Chapitre II : La comptabilité des entreprises d'assurance et de capitalisation</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000030584288">Chapitre II : Dispositions comptables particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1994-06-11" id="LEGISCTA000006175933">Section I : Dispositions générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1991-07-28" id="LEGIARTI000006819674" num="R342-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-07-28" etat="ABROGE" fin="1994-06-11" id="LEGIARTI000006819675" num="R342-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-06-29" etat="MODIFIE" fin="2014-09-07" id="LEGIARTI000006819676" num="R342-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-09-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029437284" num="R342-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Dans le cas où l'entreprise possède un actif exprimé ou a des engagements libellés en monnaies étrangères, les comptes concernés sont tenus dans ces monnaies.<br/>
+<br/>   L'inventaire annuel, le bilan, le compte d'exploitation, le compte de pertes et profits et les autres documents publiés sont établis en francs français ; les monnaies étrangères sont converties en francs français d'après les cours des changes constatés et notifiés à cet effet par le ministre de l'économie et de finances.<br/>
+<br/>   Les plus-values nettes de change éventuellement dégagées sont portées selon le cas à un compte de "Réserve spéciale pour fluctuations de change" ou de "Réserve spéciale pour cautionnement à l'étranger".<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000500079" datesignatexte="1969-08-29" id="JORFTEXT000000500079" naturetexte="DECRET" nortexte="" num="" numtexte="69-836" sens="source" typelien="CONCORDANCE">Décret 69-836 1969-08-29 art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000000507291" datesignatexte="1976-07-16" id="JORFTEXT000000507291" naturetexte="DECRET" nortexte="" num="" numtexte="76-667" sens="source" typelien="CODIFICATION">Décret 76-667 1976-07-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000024850933" naturetexte="CODE" nortexte="" num="A331-4" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. A331-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000031773086" naturetexte="CODE" nortexte="" num="A342-1" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. A342-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006788895" naturetexte="CODE" nortexte="" num="A342-1-2" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. A342-1-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006819367" naturetexte="CODE" nortexte="" num="R*341-1" numtexte="" sens="source" typelien="TXT_SOURCE">Code des assurances - art. R*341-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

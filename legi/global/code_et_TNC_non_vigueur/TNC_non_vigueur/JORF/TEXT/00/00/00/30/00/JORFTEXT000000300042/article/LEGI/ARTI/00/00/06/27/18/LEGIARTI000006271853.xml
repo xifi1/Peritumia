@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006271853</ID>
+<ANCIEN_ID>ANHBAXXXXXX011AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/18/LEGIARTI000006271853.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1928-08-05</DATE_DEBUT>
+<DATE_FIN>2016-07-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000300042" date_publi="1926-04-22" date_signature="1926-04-02" ministere="" nature="DECRET" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000300042">Décret du 2 avril 1926 portant règlement sur les appareils à pression de vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="1926-04-22" fin="2016-07-19" id_txt="LEGITEXT000006062479">Décret du 2 avril 1926 portant règlement sur les appareils à vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1926-04-22" fin="2016-07-19" id="LEGISCTA000006083322">Titre I : Mesures de sûreté relatives aux générateurs placés à demeure.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-04-22" etat="MODIFIE" fin="1928-08-05" id="LEGIARTI000047500965" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1928-08-05" etat="ABROGE" fin="2016-07-19" id="LEGIARTI000006271853" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Toute chaudière est munie d'un manomètre en bon état placé en vue du chauffeur et gradué de manière à indiquer en hectopièzes ou provisoirement en kilogrammes par centimètre carré la pression effective de la vapeur dans la chaudière.</p>
+<p>Une marque très apparente indique sur l'échelle du manomètre la limite que la pression effective ne doit pas dépasser.</p>
+<p>La chaudière est munie d’un ajutage disposé pour recevoir le manomètre vérificateur ; lorsque le timbre est égal ou inférieur à 30 hectopièzes, cet ajutage se termine par une bride de 4 centimètres de diamètre et 5 millimètres d’épaisseur, pour les timbres supérieurs, il se termine par un dispositif de fixation dont les caractéristiques sont déterminées par arrêté ministériel.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000006271834" naturetexte="DECRET" nortexte="" num="1-2" numtexte="" sens="cible" typelien="CITATION">Décret du 2 avril 1926 - art. 1-2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000301567" datesignatexte="1928-08-04" id="JORFTEXT000000301567" naturetexte="DECRET" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Décret du 4 août 1928, v. init. - Art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000030829769" datesignatexte="2015-07-01" id="LEGIARTI000030831128" naturetexte="DECRET" nortexte="DEVP1422804D" num="5" numtexte="2015-799" sens="source" typelien="ABROGATION">DÉCRET n°2015-799 du 1er juillet 2015 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

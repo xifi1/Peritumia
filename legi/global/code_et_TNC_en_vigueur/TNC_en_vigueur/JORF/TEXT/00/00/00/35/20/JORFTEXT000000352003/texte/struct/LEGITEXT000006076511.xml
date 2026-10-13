@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006076511</ID>
+<ANCIEN_ID>MSHHR</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/65/LEGITEXT000006076511.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000352003</CID>
+<NUM>90-829</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>MDIX9010285D</NOR>
+<DATE_PUBLI>1990-09-21</DATE_PUBLI>
+<DATE_TEXTE>1990-09-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1990-08-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000352003" num="90-829"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1990-08-01" fin="2999-01-01" id="LEGITEXT000006076511" num="90-829"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006372971" num="1" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006372972" num="2" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006372973" num="3" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006086703" debut="1990-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086703" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086703.xml">CHAPITRE II : Dispositions portant modifications du décret n° 87-1109 du 30 décembre 1987 modifié portant statut particulier du cadre d'emplois des commis territoriaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086704" debut="1990-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086704" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086704.xml">CHAPITRE III : Dispositions portant modifications du décret n° 87-1110 du 30 décembre 1987 modifié portant statut particulier du cadre d'emplois des agents administratifs territoriaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086705" debut="1990-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086705" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086705.xml">CHAPITRE IV : Dispositions portant modification du décret n° 87-1111 du 30 décembre 1987 portant statut particulier du cadre d'emplois des agents de bureau territoriaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086706" debut="1990-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086706" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086706.xml">CHAPITRE VIII : Dispositions portant modifications du décret n° 88-554 du 6 mai 1988 portant statut particulier du cadre d'emplois des agents techniques territoriaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086707" debut="1990-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086707" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086707.xml">CHAPITRE XII : Dispositions diverses.</LIEN_SECTION_TA>
+<LIEN_ART debut="1990-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006372970" num="50" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

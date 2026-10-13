@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037222214</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/22/22/LEGIARTI000037222214.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R760-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2018-07-20</DATE_DEBUT>
+<DATE_FIN>2018-12-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074236" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du patrimoine" debut="2004-02-24" fin="2999-01-01" id_txt="LEGITEXT000006074236">Code du patrimoine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024239714">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-02-14" fin="2999-01-01" id="LEGISCTA000028601918">LIVRE VII : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-02-14" fin="2999-01-01" id="LEGISCTA000028602058">TITRE VI : DISPOSITIONS APPLICABLES  DANS LES ÎLES WALLIS ET FUTUNA</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-02-14" etat="MODIFIE" fin="2015-03-22" id="LEGIARTI000028602060" num="R760-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-03-22" etat="MODIFIE" fin="2016-11-07" id="LEGIARTI000030380495" num="R760-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-11-07" etat="MODIFIE" fin="2017-05-05" id="LEGIARTI000033356758" num="R760-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-05-05" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000034576933" num="R760-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-01-01" etat="MODIFIE" fin="2018-07-20" id="LEGIARTI000034722026" num="R760-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-07-20" etat="MODIFIE" fin="2018-12-27" id="LEGIARTI000037222214" num="R760-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-12-27" etat="MODIFIE" fin="2022-10-13" id="LEGIARTI000037899494" num="R760-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-10-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046409116" num="R760-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dispositions des articles R. 112-27, R. 112-28, R. 113-1 et R. 123-1 sont applicables dans les îles Wallis et Futuna dans leur rédaction résultant du décret n° 2018-630 du 17 juillet 2018.</p>
+<p>Les autres dispositions identifiées par un R applicables dans les îles Wallis et Futuna en vertu du présent titre sont celles en vigueur dans leur rédaction résultant du décret n° 2017-933 du 10 mai 2017.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028595812" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n°2014-119 du 11 février 2014 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000034674169" datesignatexte="2017-05-10" id="JORFTEXT000034674169" naturetexte="DECRET" nortexte="PRMJ1707612D" num="" numtexte="2017-933" sens="source" typelien="CITATION">Décret n°2017-933 du 10 mai 2017</LIEN>
+<LIEN cidtexte="JORFTEXT000037218270" datesignatexte="2018-07-17" id="JORFTEXT000037218270" naturetexte="DECRET" nortexte="MICB1731625D" num="" numtexte="2018-630" sens="source" typelien="CITATION">Décret n°2018-630 du 17 juillet 2018</LIEN>
+<LIEN cidtexte="JORFTEXT000037218270" datesignatexte="2018-07-17" id="LEGIARTI000037219156" naturetexte="DECRET" nortexte="MICB1731625D" num="5" numtexte="2018-630" sens="cible" typelien="MODIFIE">Décret n°2018-630 du 17 juillet 2018 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

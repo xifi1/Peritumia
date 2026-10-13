@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048966622</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/96/66/LEGIARTI000048966622.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3-6-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2023-11-30</DATE_DEBUT>
+<DATE_FIN>2024-11-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030001603" date_publi="2014-12-31" date_signature="2014-12-29" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVR1428328A" num="" num_parution_jo="0302">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 29 décembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030001603">Arrêté du 29 décembre 2014 relatif aux modalités d'application de la troisième période du dispositif des certificats d'économies d'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 décembre 2014" debut="2018-01-01" fin="2999-01-01" id_txt="LEGITEXT000036495020">Arrêté du 29 décembre 2014 relatif aux modalités d'application du dispositif des certificats d'économies d'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 29 décembre 2014" debut="2015-01-01" fin="2018-01-01" id_txt="LEGITEXT000030066891">Arrêté du 29 décembre 2014 relatif aux modalités d'application de la troisième période du dispositif des certificats d'économies d'énergie</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-11-30" etat="ABROGE" fin="2024-11-22" id="LEGIARTI000048966622" num="3-6-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 5 de l’arrêté du 22 novembre 2023 (NOR : ENER2332128A), ces dispositions sont applicables aux opérations engagées à compter à compter du 1er décembre 2023.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Sont bonifiées les opérations engagées jusqu'au 31 décembre 2024, pour lesquelles le demandeur est signataire de la charte d'engagement “Coup de pouce Pilotage connecté du chauffage pièce par pièce” figurant en annexe V-5, et lorsque le rôle actif et incitatif prévu à l'article R. 221-22 du code de l'énergie est conforme à cette charte.<br/>
+Ces bonifications ne sont pas cumulables avec celles prévues aux articles 4 à 6-1.<br/>
+II. - Sont éligibles les opérations respectant les dispositions prévues par la charte et dont la date d'engagement est postérieure à la date de signature de la charte et à la date de prise d'effet de la charte indiquée par le demandeur dans sa charte.<br/>
+III. - Pour les actions relevant de la fiche d'opération standardisée BAR-TH-173 “Système de régulation par programmation horaire pièce par pièce”, la bonification porte le volume total de certificats d'économies d'énergie délivrés par logement et quelle que soit la zone climatique, dès lors que le système récupère en temps réel le signal EcoWatt ou EcoGaz de façon directe ou relayé au sein d'un signal émis par le fournisseur d'énergie et en restitue automatiquement l'information à l'utilisateur :</p>
+<p>- 80 000 kWh cumac pour la mise en place d'un système de régulation par programmation horaire pièce par pièce de classe A ou de classe B, multiplié par un facteur correctif de surface dépendant de la surface chauffée du logement.</p>
+<p>Les facteurs correctifs de surface susmentionnés dépendant de la surface chauffée du logement sont les suivants :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Surface chauffée en m2</th>
+<th>
+<br/>
+			Facteur correctif</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			S&lt;35</td>
+<td align="center">
+<br/>
+			0,5</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			35 ≤ S &lt; 60</td>
+<td align="center">
+<br/>
+			0,6</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			60 ≤ S &lt; 70</td>
+<td align="center">
+<br/>
+			0,7</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			70 ≤ S &lt; 90</td>
+<td align="center">
+<br/>
+			0,8</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			90 ≤ S &lt; 110</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			110 ≤ S ≤ 130</td>
+<td align="center">
+<br/>
+			1,1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			S &gt;130</td>
+<td align="center">
+<br/>
+			1,2</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048473771" datesignatexte="2023-11-22" id="LEGIARTI000048964737" naturetexte="ARRETE" nortexte="ENER2332128A" num="3" numtexte="" sens="cible" typelien="CREE">Arrêté du 22 novembre 2023 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000050626971" datesignatexte="2024-11-18" id="LEGIARTI000050627969" naturetexte="ARRETE" nortexte="TECR2430085A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 18 novembre 2024 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000050626971" datesignatexte="2024-11-18" id="LEGIARTI000050627969" naturetexte="ARRETE" nortexte="TECR2430085A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 novembre 2024 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748003" naturetexte="CODE" nortexte="" num="R221-22" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R221-22</LIEN>
+</LIENS>
+</ARTICLE>

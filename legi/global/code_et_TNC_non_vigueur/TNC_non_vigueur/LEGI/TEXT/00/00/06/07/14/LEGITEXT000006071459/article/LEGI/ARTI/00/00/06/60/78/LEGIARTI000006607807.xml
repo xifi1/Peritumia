@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006607807</ID>
+<ANCIEN_ID>RAIFNXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/60/78/LEGIARTI000006607807.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-01-20</DATE_DEBUT>
+<DATE_FIN>1991-10-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071459" date_publi="2999-01-01" date_signature="1981-01-30" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 30 janvier 1981" debut="1981-02-19" fin="1991-10-31" id_txt="LEGITEXT000006071459">Arrêté du 30 janvier 1981 relatif à l'aide financière à l'habitat autonome des jeunes agriculteurs</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-02-19" etat="MODIFIE" fin="1982-01-20" id="LEGIARTI000006607806" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-20" etat="ABROGE" fin="1991-10-31" id="LEGIARTI000006607807" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les subventions prévues à l'article 1er ne pourront être attribuées qu'aux agriculteurs dont les ressources totales sont inférieures aux plafonds visés à l'article R. 331-42 du code de la construction et de l'habitation.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1981-01-30 art. 1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1991-09-02 art. 1 JORF 31 octobre 1991</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006898590" naturetexte="CODE" nortexte="" num="R331-42" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R331-42 (M)</LIEN>
+</LIENS>
+</ARTICLE>

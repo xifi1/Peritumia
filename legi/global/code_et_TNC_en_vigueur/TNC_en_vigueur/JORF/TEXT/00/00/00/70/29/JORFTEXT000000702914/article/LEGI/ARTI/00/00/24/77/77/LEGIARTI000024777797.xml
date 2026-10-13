@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024777797</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/77/77/LEGIARTI000024777797.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>88</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-11-11</DATE_DEBUT>
+<DATE_FIN>2016-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000702914" date_publi="1967-11-04" date_signature="1967-10-27" ministere="" nature="DECRET" nor="" num="67-967" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 67-967 du 27 octobre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000702914">Décret n° 67-967 du 27 octobre 1967 portant statut des navires et autres bâtiments de mer</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°67-967 du 27 octobre 1967" debut="1968-02-04" fin="2999-01-01" id_txt="LEGITEXT000006061498">Décret n°67-967 du 27 octobre 1967 relatif au statut des navires et autres bâtiments de mer</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-11-11" fin="2016-12-30" id="LEGISCTA000024776694">Chapitre VIII : Obligations d'assurance générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1968-02-04" etat="TRANSFERE" fin="2011-11-11" id="LEGIARTI000006879766" num="88" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-11-11" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000024777797" num="88" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les renseignements devant figurer dans le certificat mentionné à l'article L. 5123-1 du code des transports émis par le fournisseur de l'assurance ou de la garantie financière sont : </p>
+<br/>
+<p>1° Le nom du navire, le numéro OMI d'identification du navire et le port d'immatriculation ; </p>
+<br/>
+<p>2° Le nom et le lieu du principal établissement du propriétaire du navire ou, le cas échéant, du responsable de son exploitation ; </p>
+<br/>
+<p>3° Le type et la durée de l'assurance ou de la garantie financière ; </p>
+<br/>
+<p>4° Le nom et le lieu du principal établissement de l'assureur ou du garant et, le cas échéant, le lieu de l'établissement auprès duquel l'assurance ou la garantie a été souscrite. </p>
+<br/>
+<p>Le certificat est traduit en français, en anglais ou en espagnol, s'il n'est pas rédigé dans l'une de ces langues.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000702914" datesignatexte="1967-10-27" id="LEGIARTI000006879711" naturetexte="DECRET" nortexte="" num="37" numtexte="67-967" sens="cible" typelien="CITATION">Décret n°67-967 du 27 octobre 1967 - art. 37 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000702914" datesignatexte="1967-10-27" id="LEGIARTI000024777749" naturetexte="DECRET" nortexte="" num="93" numtexte="67-967" sens="source" typelien="CONCORDE">Décret n°67-967 du 27 octobre 1967 - art. 93 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000024772858" datesignatexte="2011-11-09" id="LEGIARTI000024773440" naturetexte="DECRET" nortexte="TRAT1116468D" num="1" numtexte="2011-1485" sens="cible" typelien="MODIFIE">Décret n°2011-1485
+ du 9 novembre 2011 - art. 1 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000033740739" datesignatexte="2016-12-28" id="LEGIARTI000033742104" naturetexte="DECRET" nortexte="DEVK1525391D" num="4" numtexte="2016-1893" sens="cible" typelien="ABROGE">Décret n°2016-1893 du 28 décembre 2016 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000033744117" naturetexte="CODE" nortexte="" num="R5123-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R5123-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000031792156" naturetexte="CODE" nortexte="" num="R5333-4" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. R5333-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000024148841" naturetexte="CODE" nortexte="" num="L5123-1" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L5123-1</LIEN>
+</LIENS>
+</ARTICLE>

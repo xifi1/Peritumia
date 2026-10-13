@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030320421</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/32/04/LEGIARTI000030320421.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-03-07</DATE_DEBUT>
+<DATE_FIN>2019-05-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024613667" date_publi="2011-10-01" date_signature="2011-09-29" ministere="Ministère de la défense et des anciens combattants" nature="DECRET" nor="DEFD1111996D" num="2011-1213" num_parution_jo="0228">
+<TITRE_TXT c_titre_court="Décret n°2011-1213 du 29 septembre 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024613667">Décret n° 2011-1213 du 29 septembre 2011 pris pour l'application de l'article 4 de la loi n° 94-589 du 15 juillet 1994 relative à la lutte contre la piraterie et aux modalités de l'exercice par l'Etat de ses pouvoirs de police en mer</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2011-1213 du 29 septembre 2011" debut="2011-10-02" fin="2019-05-09" id_txt="LEGITEXT000024625883">Décret n° 2011-1213 du 29 septembre 2011 pris pour l'application de l'article 4 de la loi n° 94-589 du 15 juillet 1994 relative à la lutte contre la piraterie et aux modalités de l'exercice par l'Etat de ses pouvoirs de police en mer</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-10-02" etat="MODIFIE" fin="2012-10-01" id="LEGIARTI000024625894" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-10-01" etat="MODIFIE" fin="2015-03-07" id="LEGIARTI000026473257" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-03-07" etat="ABROGE" fin="2019-05-09" id="LEGIARTI000030320421" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024613676" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 36 du décret n° 2012-1064 du 18 septembre 2012 la mention "contrôleur des affaires maritimes" est remplacée par la mention "technicien supérieur du développement durable". <br clear="none"/>
+<br clear="none"/>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Peuvent être spécialement habilités à rechercher et à constater les infractions commises en matière de piraterie en mer mentionnées à l'article 1er de la loi du 15 juillet 1994 susvisée :</p>
+<p>
+<br/>1° Les commandants et commandants en second d'un élément naval ainsi que, lorsqu'ils commandent un autre bâtiment de l'Etat, les administrateurs des affaires maritimes, les inspecteurs des affaires maritimes, les officiers du corps technique et administratif des affaires maritimes et les contrôleurs des affaires maritimes ;</p>
+<p>
+<br/>2° Lorsqu'ils sont embarqués sur un élément naval ou un autre bâtiment de l'Etat, les officiers de la marine nationale de spécialité fusilier ou, à défaut, l'officier exerçant auprès du commandant les fonctions relatives à la sûreté et à la protection de l'élément naval et les commissaires des armées ainsi que les administrateurs des affaires maritimes et les officiers du corps technique et administratif des affaires maritimes ;</p>
+<p>
+<br/>3° Les commandants de bord des aéronefs de l'Etat chargés de la surveillance en mer.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000713756" datesignatexte="1994-07-15" id="LEGIARTI000006404462" naturetexte="LOI" nortexte="DEFX9400020L" num="1" numtexte="94-589" sens="source" typelien="CITATION">LOI n° 94-589 du 15 juillet 1994 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000030316912" datesignatexte="2015-03-04" id="LEGIARTI000030317789" naturetexte="DECRET" nortexte="DEFD1429214D" num="13" numtexte="2015-258" sens="cible" typelien="MODIFIE">DÉCRET n°2015-258 du 4 mars 2015 - art. 13</LIEN>
+<LIEN cidtexte="JORFTEXT000038449448" datesignatexte="2019-05-07" id="LEGIARTI000038450969" naturetexte="DECRET" nortexte="ARMD1910865D" num="3" numtexte="2019-415" sens="cible" typelien="ABROGE">Décret n°2019-415 du 7 mai 2019 - art. 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

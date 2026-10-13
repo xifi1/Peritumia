@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028255441</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/25/54/LEGIARTI000028255441.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-12-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028253372" date_publi="2013-11-30" date_signature="2013-11-21" ministere="Ministère de l'économie et des finances Budget" nature="ARRETE" nor="BUDE1326889A" num="" num_parution_jo="0278">
+<TITRE_TXT c_titre_court="Arrêté du 21 novembre 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028253372">Arrêté du 21 novembre 2013 fixant la nature des épreuves et les règles d'organisation générale des concours réservés pour l'accès au grade d'inspecteur des finances publiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 novembre 2013" debut="2013-12-01" fin="2999-01-01" id_txt="LEGITEXT000028255345">Arrêté du 21 novembre 2013 fixant la nature des épreuves et les règles d'organisation générale des concours réservés pour l'accès au grade d'inspecteur des finances publiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-12-01" fin="2999-01-01" id="LEGISCTA000028255357">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028255441" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>PROGRAMME DE L'ÉPREUVE D'ADMISSIBILITÉ DU CONCOURS RÉSERVÉ POUR LE RECRUTEMENT D'INSPECTEURS DES FINANCES PUBLIQUES AFFECTÉS AU TRAITEMENT DE L'INFORMATION EN QUALITÉ DE PROGRAMMEUR SYSTÈME D'EXPLOITATION</p>
+<p align="center">I. - Connaissances de base</p>
+<p align="center">1. Représentation de l'information</p>
+<p>Notion de bit, caractère, mot.<br/>Les systèmes de numération.<br/>Les opérations élémentaires.<br/>Représentation alphanumérique.<br/>Codage de l'information (tables de codes).</p>
+<p align="center">2. Quantité d'information</p>
+<p align="center">3. Saisie et contrôle de l'information</p>
+<p align="center">4. Transmission de l'information</p>
+<p align="center">5. Traitement de l'information</p>
+<p>Connaissance d'un langage évolué (Java, SQL...).</p>
+<p>Langage d'assemblage, macro-assembleur.</p>
+<p>Langage machine.</p>
+<p align="center">6. Organisation des travaux de programmation</p>
+<p>Méthodes de programmation (structurée, objet...).</p>
+<p>Algorithmes, modes de représentation.</p>
+<p>Compilation.</p>
+<p>Essais et mise au point.</p>
+<p>Maintenance des programmes.</p>
+<p>Bibliothèque de programmes.</p>
+<p>Reprises.</p>
+<p align="center">7. L'environnement de la programmation</p>
+<p>Langage de commande.</p>
+<p>Enchaînement des phases et des travaux.</p>
+<p>Identification, compatibilité.</p>
+<p>Réservation des ressources.</p>
+<p>Appels des processeurs logiciels.</p>
+<p>Manipulation de programme.</p>
+<p>Aides à l'exploitation et à la mise au point.</p>
+<p align="center">8. Systèmes interactifs, éditeurs</p>
+<p align="center">9. Les systèmes</p>
+<p>Monoprogrammation.</p>
+<p>Multiprogrammation.</p>
+<p>Système temps réel.</p>
+<p>Temps partagé.</p>
+<p>Transmission de données.</p>
+<p align="center">10. Chargement initial d'un système</p>
+<p align="center">11. Les structures de données et leur utilisation</p>
+<p>Base de données, fichiers :</p>
+<p>- persistance des données, droits, partage ;<br/>- fiabilité, sauvegarde.</p>
+<p>Tables.<br/>Piles, files.<br/>Représentation des arbres, graphes.</p>
+<p align="center">II. - Logiciel</p>
+<p align="center">1. Processus et ressources</p>
+<p>Activation et blocage d'un processus.</p>
+<p>Partage des ressources.</p>
+<p align="center">2. Gestion des entrées-sorties</p>
+<p align="center">3. Etablissement de liaisons mémoire-canal-unité de liaison périphérique</p>
+<p align="center">4. Informations de contrôle, programme canal</p>
+<p align="center">5. Instructions spéciales d'entrée-sortie</p>
+<p align="center">6. Réalisation d'une instruction d'entrée-sortie</p>
+<p>Simultanéités, contexte d'exécutions, interruption, méthodes assistées.</p>
+<p align="center">7. Transferts périphériques à périphériques</p>
+<p align="center">8. Mise en place de la multiprogrammation, fonctions assurées</p>
+<p>Commutation des processus et simultanéité interusagers.</p>
+<p>Synchronisation et simultanéité interusagers :</p>
+<p>- allocation du processus central ;<br/>- gérant de tâches, gérant de travaux, gérant d'interruptions ;<br/>- description des différents modules et différentes tables.</p>
+<p align="center">9. Gestion de la ressource mémoire</p>
+<p>Comportement dynamique de programmes.</p>
+<p>Technique de recouvrement.</p>
+<p>Allocation de la mémoire :</p>
+<p>- allocation statique fixe, partitions ;</p>
+<p>- allocation statique variable ;</p>
+<p>- allocation dynamique (déplacement, tassement) ;</p>
+<p>- mémoire paginée ou topographique.</p>
+<p align="center">10. Mémoire virtuelle</p>
+<p>Stratégies d'allocation et algorithmes.</p>
+<p>Phénomène d'écroulement (" perte de performance ").</p>
+<p>Mémoires associatives, défauts de page.</p>
+<p align="center">11. Utilisation d'antémémoire</p>
+<p align="center">12. Système de transmission de données</p>
+<p>Mode de communication : synchrone, asynchrone, vitesse de transmission, type de ligne.</p>
+<p>Système de communication : typologie (internet, intranet, interopérabilité...), protocoles...</p>
+<p>Message, bloc, procédure de transmission.</p>
+<p>Commutation par paquets.</p>
+<p>Matériels liés aux transmissions.</p>
+<p>Interfaces avec le système de communication.</p>
+<p align="center">13. Installation et personnalisation de système</p>
+<p>Configuration.</p>
+<p>Critères de choix.</p>
+<p align="center">14. Métrologie</p>
+<p>Mesure des performances : temps de réponse, débits de traitements.</p>
+<p align="center">III. - Technologie</p>
+<p align="center">1. Supports de l'information : caractéristiques et performances</p>
+<p>Circuits logiques.</p>
+<p>Mémoires, registres (différents types, principes de fonctionnement).</p>
+<p>Les supports magnétiques.</p>
+<p align="center">2. Les organes de traitement</p>
+<p>Organisation générale de machine, carte machine.</p>
+<p>Organes de calcul.</p>
+<p>Organes de liaison : les bus.</p>
+<p>Organes de commande (câblée, microprogrammée).</p>
+<p>Les mécanismes d'adressage.</p>
+<p align="center">3. Les unités périphériques d'entrée ou de sortie<br/>(caractéristiques détaillées)</p>
+<p align="center">4. Les unités d'échange et de commande<br/>(canaux, unités de contrôle ou de liaison)</p>
+<p align="center">5. Mécanisme de traitement des interruptions</p>
+<p align="center">6. Eléments constitutifs d'un réseau de transmission de données</p>
+<p align="center">7. Types de machines</p>
+<p>Ordinateurs de grande puissance.<br/>Mini-ordinateurs.<br/>Micro-ordinateurs.<br/>Smartphones, tablettes.</p>
+<p align="center">IV. - Centre de traitement de l'information</p>
+<p align="center">1. Organisation du travail</p>
+<p align="center">2. Les fonctions de programmeur système d'exploitation</p>
+<p align="center">3. La sécurité physique des matériels, du réseau, des données (plan de secours, plan de continuité...)</p>
+<p align="center">V. - Le droit de l'informatique</p>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

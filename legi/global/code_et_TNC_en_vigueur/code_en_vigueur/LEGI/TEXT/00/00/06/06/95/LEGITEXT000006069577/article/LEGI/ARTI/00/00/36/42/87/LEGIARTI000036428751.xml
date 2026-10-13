@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036428751</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/42/87/LEGIARTI000036428751.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1679 ter</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006114517">Chapitre premier : Paiement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133930">Section I : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006147232">II : Exigibilité de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2003-12-31" id="LEGISCTA000006162999">8 : Prélèvement à la charge des sociétés</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036428753">8 : Impôt sur la fortune immobilière</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006312704" num="1679 ter" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-01" etat="ABROGE" fin="2003-12-31" id="LEGIARTI000006312705" num="1679 ter" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036428751" num="1679 ter" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément aux dispositions du B du IX de l'article 31 de la loi n° 2017-1837 du 30 décembre 2017, les dispositions de l'article 1679 ter résultant des dispositions du 23° du B du I dudit article 31 s'appliquent au titre de l'impôt sur la fortune immobilière dû à compter du 1er janvier 2018.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'impôt sur la fortune immobilière est recouvré selon les modalités prévues à l'article 1658 et acquitté dans les conditions prévues au 1 de l'article 1663 et sous les mêmes sûretés, privilèges, garanties et sanctions que l'impôt sur le revenu.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036339197" datesignatexte="2017-12-30" id="LEGIARTI000036377428" naturetexte="LOI" nortexte="CPAX1723900L" num="31" numtexte="2017-1837" sens="cible" typelien="MODIFIE">LOI n°2017-1837 du 30 décembre 2017 - art. 31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006312660" naturetexte="CODE" nortexte="" num="1658" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1658 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006312670" naturetexte="CODE" nortexte="" num="1663" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1663 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Livre des procédures fiscales L169 A (en partie)</LIEN>
+</LIENS>
+</ARTICLE>

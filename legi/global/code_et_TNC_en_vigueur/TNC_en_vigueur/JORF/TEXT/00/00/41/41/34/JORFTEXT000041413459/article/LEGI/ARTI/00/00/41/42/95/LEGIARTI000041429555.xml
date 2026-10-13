@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041429555</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/42/95/LEGIARTI000041429555.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041413459" date_publi="2020-01-17" date_signature="2020-01-06" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2000334A" num="" num_parution_jo="0014">
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041413459">Arrêté du 6 janvier 2020 pris en application de l'article R. 111-19-10 du code de l'énergie et portant format des informations relatives aux réseaux de distribution publique d'électricité issues des conférences départementales mentionnées au troisième alinéa du I de l'article L. 2224-31 du code général des collectivités territoriales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 2020" debut="2020-01-18" fin="2999-01-01" id_txt="LEGITEXT000041429552">Arrêté du 6 janvier 2020 pris en application de l'article R. 111-19-10 du code de l'énergie et portant format des informations relatives aux réseaux de distribution publique d'électricité issues des conférences départementales mentionnées au troisième alinéa du I de l'article L. 2224-31 du code général des collectivités territoriales</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041429555" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041413462" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>A l'issue des conférences départementales mentionnées au troisième alinéa du I de l'article L. 2224-31 du code général des collectivités territoriales, l'autorité administrative communique, en application de l'article R. 111-19-10 du code de l'énergie, par voie électronique, au ministre chargé de l'énergie et à la société mentionnée au 1° de l'article L. 111-52, les informations suivantes : <br/>1. Caractéristiques de la consommation et de la production sur le réseau <br/>Il s'agit des données de l'année précédant la tenue de la conférence départementale. Ces données sont renseignées par chaque gestionnaire de réseau du département pour son périmètre. </p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Critère </th>
+<th>
+<br/>Définition/ précisions </th>
+</tr>
+<tr>
+<td align="left">
+<br/>Nombre de points de livraison BT </td>
+<td align="left">
+<br/>Points de livraison en basse tension actifs au moins une fois dans l'année </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Consommation des clients BT </td>
+<td align="left">
+<br/>Consommation annuelle en MWh des clients en basse tension </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Nombre de points de livraison HTA </td>
+<td align="left">
+<br/>Points de livraison en moyenne tension actifs au moins une fois dans l'année </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Consommation des clients HTA </td>
+<td align="left">
+<br/>Consommation annuelle en MWh </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Nombre de points d'injection BT </td>
+<td align="left">
+<br/>Nombre d'installations de production raccordées en basse tension avec injection sur le réseau de la totalité de la production </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Nombre d'installations en autoconsommation BT </td>
+<td align="left">
+<br/>Nombre d'installations de production faisant l'objet d'une autoconsommation partielle ou totale, en raccordement direct ou indirect sur le réseau basse tension, connues du gestionnaire de réseau </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Production raccordée en BT </td>
+<td align="left">
+<br/>Production annuelle en MWh des installations de production raccordées en basse tension, hors énergie autoconsommée </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Nombre de points d'injection HTA </td>
+<td align="left">
+<br/>Nombre d'installations de production raccordées en moyenne tension avec injection sur le réseau de la totalité de la production </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Nombre d'installations en autoconsommation HTA </td>
+<td align="left">
+<br/>Nombre d'installations de production faisant l'objet d'une autoconsommation partielle ou totale, en raccordement direct ou indirect sur le réseau moyenne tension, connues du gestionnaire de réseau </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Production raccordée en HTA </td>
+<td align="left">
+<br/>Production annuelle en MWh des installations de production raccordées en HTA </td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>2. Caractéristiques du réseau <br/>Il s'agit des caractéristiques du réseau au 31 décembre de l'année précédant la tenue de la conférence départementale. Ces données sont renseignées par chaque gestionnaire de réseau du département pour son périmètre. </p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Critère </th>
+<th>
+<br/>Définition/ précisions </th>
+</tr>
+<tr>
+<td align="left">
+<br/>Longueur du réseau BT aérien fils nus </td>
+<td align="left">
+<br/>En km </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Longueur du réseau BT aérien hors fils nus </td>
+<td align="left">
+<br/>En km </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Longueur du réseau BT souterrain </td>
+<td align="left">
+<br/>En km </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Longueur du réseau HTA aérien </td>
+<td align="left">
+<br/>En km </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Longueur du réseau HTA souterrain-papier imprégné (CPI) </td>
+<td align="left">
+<br/>En km </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Longueur du réseau HTA souterrain-hors papier imprégné </td>
+<td align="left">
+<br/>En km </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Age moyen du réseau BT </td>
+<td align="left">
+<br/>En années (avec une décimale) </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Age moyen du réseau HTA </td>
+<td align="left">
+<br/>En années (avec une décimale) </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Clients Mal Alimentés </td>
+<td align="left">
+<br/>Nombre de clients mal alimentés (CMA). </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Postes source </td>
+<td align="left">
+<br/>Nombre de postes source présents sur le territoire du gestionnaire de réseau dans le département </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Postes de distribution </td>
+<td align="left">
+<br/>Nombre de postes de distribution HTA/ BT </td>
+</tr>
+<tr>
+<td align="left">
+<br/>Critère B hors incidents exceptionnels </td>
+<td align="left">
+<br/>En minutes, durée moyenne annuelle de coupure par utilisateur raccordé en BT, hors incidents exceptionnels, en moyenne sur l'ensemble des communes desservies. </td>
+</tr>
+<tr>
+<td align="right">
+<br/>Dont coupures pour travaux </td>
+<td align="left">
+<br/>En minutes, durée moyenne annuelle de coupure par utilisateur raccordé en BT pour travaux </td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>3. Investissements sur le réseau <br/>Les informations ci-dessous sont apportées par chaque maître d'ouvrage, pour :</p>
+<p>
+<br/>-les investissements réalisés à l'année précédant la tenue de la conférence départementale ;<br/>-les investissements prévus de l'année en cours ;<br/>-les investissements prévisionnels de l'année suivante. </p>
+<p>
+<br/>Les montants sont indiqués en milliers d'euros (k €). </p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Destination de l'investissement </th>
+<th>
+<br/>Définition </th>
+</tr>
+<tr>
+<td align="justify">
+<br/>I. Raccordements des utilisateurs consommateurs et producteurs </td>
+<td align="justify">
+<br/>Total des dépenses (postes sources et postes HTA BT réseaux HTA et BT). Le périmètre des investissements associé à un raccordement (branchement et extension) est précisé au chapitre 6 du cahier des charges. Il n'intègre pas la résorption de contraintes électriques existantes non liée à la demande de raccordement </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont raccordement des consommateurs HTA </td>
+<td align="justify">
+<br/>Total des dépenses de raccordement des consommateurs en HTA (y compris raccordement simultané producteur-consommateur) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont raccordement des consommateurs BT </td>
+<td align="justify">
+<br/>Total des dépenses de raccordement des consommateurs en BT (y compris raccordement simultané producteur-consommateur) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont raccordement des producteurs HTA </td>
+<td align="justify">
+<br/>Total des dépenses de raccordement de producteurs (hors raccordement simultané producteur-consommateur) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont raccordement des producteurs BT </td>
+<td align="justify">
+<br/>Total des dépenses de raccordement de producteurs (hors raccordement simultané producteur-consommateur) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>II. Investissements pour l'amélioration du patrimoine </td>
+<td align="justify">
+<br/>Total des dépenses (Postes, réseaux HTA et BT) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>II. 1 Investissements pour la performance et la modernisation du réseau </td>
+<td align="justify">
+<br/>Total des dépenses (Postes, réseaux HTA et BT) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont renforcement des réseaux BT </td>
+<td align="justify">
+<br/>Levée de contraintes électriques sur les réseaux BT (dont tranche FACE renforcement) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont renforcement des réseaux HTA </td>
+<td align="justify">
+<br/>Levée de contraintes électriques sur les réseaux HTA </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont actions visant à améliorer la résilience des réseaux et des postes </td>
+<td align="justify">
+<br/>Actions visant à améliorer la résilience des composants vis-à-vis des aléas climatiques intenses mais rares (tempêtes, crues, aléa technique majeur …). En particulier, actions dans le cadre du plan aléas climatiques en HTA, ou résorption des fils nus BT dans le cadre des tranches sécurisation fils nus et fils nus de faible section du FACE ou via d'autres financements </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont actions visant à améliorer la fiabilité des réseaux et des postes (hors programmes de prolongation de durée de vie) </td>
+<td align="justify">
+<br/>Actions visant à améliorer la fiabilité des composants et la réalimentation en cas de défauts, et la qualité d'alimentation. Développement de l'automatisation, action sur les structures de réseaux, renouvellement des composants du réseau … <br/>Cette catégorie n'intègre pas les programmes de prolongation de durée de vie </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont actions visant à améliorer la fiabilité des réseaux et des postes (programmes de prolongation de durée de vie) </td>
+<td align="justify">
+<br/>Actions visant à améliorer la fiabilité des réseaux et des postes réalisées par des programmes de prolongation de durée de vie </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont moyens d'exploitation </td>
+<td align="left">
+<br/>Par exemple véhicules, engins, moyens télécommunication outils de télé conduite (1) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont Smart-Grids </td>
+<td align="justify">
+<br/>Par exemple, mise en œuvre de solutions permettant d'optimiser la gestion de la capacité électrique du réseau </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont compteurs communicants </td>
+<td align="justify">
+<br/>Intègre les dépenses de concentrateurs LINKY </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>II. 2 Investissements motivés par des exigences environnementales et des contraintes externes </td>
+<td align="justify">
+<br/>Total des dépenses (PS, HTA, BT) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont intégration d'ouvrages dans l'environnement </td>
+<td align="left">
+<br/>Enfouissement de réseaux dont la finalité est l'esthétique et/ ou l'amélioration de la fiabilité, réalisées notamment dans le cadre de l'article 8 du modèle de cahier des charges de concession (2) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont sécurité et obligations réglementaires </td>
+<td align="justify">
+<br/>Notamment les investissements associés aux règlementations PCB, amiante, de mise à niveau des fonds de plan cartographique en regard de la réglementation DT DICT … </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont modification d'ouvrages à la demande de tiers </td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">
+<br/>III. Investissement de logistique </td>
+<td align="left">
+<br/>Total des dépenses d'immobilier et des systèmes d'information … (3) </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>IV-Autres investissements </td>
+<td align="justify">
+<br/>Investissements ne rentrant dans les catégories précédentes. </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Total (= I + II. 1 + II. 2 + III + IV) </td>
+<td align="justify">
+<br/>Total des dépenses d'investissement </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont total des investissements concernant les postes sources </td>
+<td align="justify">
+<br/>Total des dépenses de modernisation, de renforcement, de développement des postes sources </td>
+</tr>
+<tr>
+<td align="justify">
+<br/>dont création de capacités d'accueil des énergies renouvelables dans les postes sources </td>
+<td align="justify">
+<br/>Dépenses concernant des composants de postes sources de développement des capacités d'accueil d'énergie renouvelable dans le cadre des Schémas Régionaux de Raccordement au Réseau des Énergies Renouvelables </td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>(1) Pour les investissements qui ne peuvent pas être affectés à une concession, les clés du compte rendu annuel de concession seront utilisées. <br/>(2) Pour l'article 8, lors de l'assemblage des investissements des autorités concédantes et des gestionnaires de réseau, seuls les investissements du maître d'ouvrage seront pris en compte pour éviter une double affectation. <br/>(3) Pour les investissements non affectés à une concession, les clés du compte rendu annuel d'activité seront utilisées.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390402" naturetexte="CODE" nortexte="" num="L2224-31" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L2224-31 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023985372" naturetexte="CODE" nortexte="" num="L111-52" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L111-52 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031925856" naturetexte="CODE" nortexte="" num="R111-19-10" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R111-19-10 (V)</LIEN>
+</LIENS>
+</ARTICLE>

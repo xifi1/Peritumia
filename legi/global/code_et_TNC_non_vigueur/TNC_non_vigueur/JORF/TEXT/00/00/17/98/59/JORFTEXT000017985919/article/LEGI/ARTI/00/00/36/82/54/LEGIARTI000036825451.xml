@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036825451</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/82/54/LEGIARTI000036825451.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-04-21</DATE_DEBUT>
+<DATE_FIN>2023-01-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000017985919" date_publi="2008-01-25" date_signature="2008-01-23" ministere="Ministère de la santé, de la jeunesse et des sports" nature="ARRETE" nor="SJSH0801209A" num="" num_parution_jo="0021">
+<TITRE_TXT c_titre_court="Arrêté du 23 janvier 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000017985919">Arrêté du 23 janvier 2008 relatif aux modalités de versement des ressources des établissements publics de santé et des établissements de santé privés mentionnés aux b et c de l'article L. 162-22-6 du code de la sécurité sociale par les caisses d'assurance maladie mentionnées à l'article R. 174-1 du code de la sécurité sociale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 janvier 2008" debut="2008-01-26" fin="2023-01-02" id_txt="LEGITEXT000018012974">Arrêté du 23 janvier 2008 relatif aux modalités de versement des ressources des établissements publics de santé et des établissements de santé privés mentionnés aux b et c de l'article L. 162-22-6 du code de la sécurité sociale par les caisses d'assurance maladie mentionnées à l'article R. 174-1 du code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-01-26" fin="2017-05-11" id="LEGISCTA000018012985">Annexe</TITRE_TM>
+<TITRE_TM debut="2017-05-11" fin="2023-01-02" id="LEGISCTA000034829633">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-01-26" etat="MODIFIE" fin="2012-08-20" id="LEGIARTI000018012986" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-08-20" etat="MODIFIE" fin="2016-03-31" id="LEGIARTI000026295282" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-03-31" etat="MODIFIE" fin="2017-03-01" id="LEGIARTI000032308505" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-03-01" etat="MODIFIE" fin="2018-04-21" id="LEGIARTI000034829635" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-04-21" etat="ABROGE" fin="2023-01-02" id="LEGIARTI000036825451" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000017985966" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center"> </p>
+<p align="center">MODALITÉS DE DÉTERMINATION DE LA PART PAYÉE PAR L'ASSURANCE MALADIE SELON LE CAS-PRESTATIONS RELEVANT DU CHAMP MCO</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			DONNÉES</th>
+<th>
+<br/>
+			VARIABLES</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Tarifs des séjours GHS</td>
+<td align="center">
+<br/>
+			GHS</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfaits journaliers hospitaliers FJH (incluant le forfait journalier ainsi que le forfait journalier de sortie)</td>
+<td align="center">
+<br/>
+			FJH</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfaits journaliers FJ</td>
+<td align="center">
+<br/>
+			FJ</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Tarif journalier de prestations</td>
+<td align="center">
+<br/>
+			TJP</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Durée de séjour DS</td>
+<td align="center">
+<br/>
+			DS</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Taux de remboursement TR</td>
+<td align="center">
+<br/>
+			TR</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Taux de ticket modérateur TM</td>
+<td align="center">
+<br/>
+			= 1-TR</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur forfaitaire TMF 18 euros</td>
+<td align="center">
+<br/>
+			18 euros</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coefficient géographique CG</td>
+<td align="center">
+<br/>
+			CG</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coefficient prudentiel CP</td>
+<td align="center">
+<br/>
+			CP</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coefficient relatif aux allègements de charges CAC</td>
+<td align="center">
+<br/>
+			CAC</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT AVEC UN TICKET MODÉRATEUR À 20 %</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur M _ TM</td>
+<td align="center">
+<br/>
+			M _ TM = (TJP*DS) * (1-TR)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			M _ FJH = (FJ × DS) + FJ (1)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier M _ FJ</td>
+<td align="center">
+<br/>
+			M _ FJ = (FJ × DS)</td>
+</tr>
+<tr>
+<td align="left" colspan="2">
+<br/>
+			Montant payé par l'assurance maladie AMO :</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-si M _ TM &lt; M _ FJH</td>
+<td align="center">
+<br/>
+			M _ AMO = (GHS × CG x CP x CAC) × TR-(M _ FJ-M _ TM)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-si M _ TM &gt; M _ FJH</td>
+<td align="center">
+<br/>
+			M _ AMO = (GHS × CG × x CP x CAC) × TR</td>
+</tr>
+<tr>
+<td align="left" colspan="2">
+<br/>
+			(1) Le patient acquitte le forfait journalier le jour de sortie.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT EXONÉRÉ DU TM<br/>
+<br/>
+			ET NON EXONÉRÉ DU FORFAIT JOURNALIER</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur M _ TM</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			M _ FJH = (FJ × DS) + FJ</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = (GHS × CG x CP x CAC)-((FJ × DS) + FJ)</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT EXONÉRÉ DU TM ET DU FORFAIT JOURNALIER</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur M _ TM</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = GHS × CG x CP x CAC</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT PRIS EN CHARGE À 100 %<br/>
+<br/>
+			soumis au TM de 18 € et non exonéré du forfait journalier</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur forfaitaire M _ TMF</td>
+<td align="center">
+<br/>
+			18 euros</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			M _ FJ = (FJ × DS) + FJ</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = (GHS × CG x CP x CAC)-((FJ × DS) + FJ)-18</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT PRIS EN CHARGE À 100 %<br/>
+<br/>
+			soumis au TM de 18 € et exonéré du forfait journalier</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur forfaitaire M _ TMF</td>
+<td align="center">
+<br/>
+			18 euros</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = (GHS × CG x CP x CAC)-18</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p align="left"> </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022362587" datesignatexte="2010-06-17" id="JORFTEXT000022362587" naturetexte="DECRET" nortexte="SASH1003494D" num="" numtexte="2010-667" sens="source" typelien="CITATION">Décret n°2010-667 du 17 juin 2010</LIEN>
+<LIEN cidtexte="JORFTEXT000036819372" datesignatexte="2018-04-17" id="LEGIARTI000036823610" naturetexte="ARRETE" nortexte="SSAH1810895A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 17 avril 2018 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000046850933" datesignatexte="2022-12-31" id="LEGIARTI000046889434" naturetexte="ARRETE" nortexte="SPRH2235892A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 décembre 2022 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021333112</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/33/31/LEGIARTI000021333112.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>747-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-11-26</DATE_DEBUT>
+<DATE_FIN>2020-03-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121331">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-03-01" fin="2999-01-01" id="LEGISCTA000006138147">Titre IV : Du sursis et de l'ajournement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2020-03-24" id="LEGISCTA000006151950">Chapitre III : Du sursis assorti de l'obligation d'accomplir un travail d'intérêt général</TITRE_TM>
+<TITRE_TM debut="2020-03-24" fin="2999-01-01" id="LEGISCTA000038313942">Chapitre III : Des conversions de peines</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-06-27" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006578203" num="747-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006578204" num="747-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2009-11-26" id="LEGIARTI000006578205" num="747-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-11-26" etat="ABROGE" fin="2020-03-24" id="LEGIARTI000021333112" num="747-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas prévu à l'article 132-57 du code pénal, le juge de l'application des peines est saisi et statue selon les dispositions de l'article 712-6 ou de l'article 723-15.
+</p>
+<br/>
+<p>Dès sa saisine, le juge de l'application des peines peut ordonner la suspension de l'exécution de la peine jusqu'à sa décision sur le fond. </p>
+<br/>
+<p>Le sursis ne peut être ordonné que si, après avoir été informé du droit de refuser l'accomplissement d'un travail d'intérêt général, le condamné a expressément déclaré renoncer à se prévaloir de ce droit.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021312171" datesignatexte="2009-11-24" id="LEGIARTI000021329699" naturetexte="LOI" nortexte="JUSX0814219L" num="94" numtexte="2009-1436" sens="cible" typelien="MODIFIE">LOI n°2009-1436
+ du 24 novembre 2009 - art. 94</LIEN>
+<LIEN cidtexte="JORFTEXT000038261631" datesignatexte="2019-03-23" id="LEGIARTI000038262696" naturetexte="LOI" nortexte="JUST1806695L" num="85" numtexte="2019-222" sens="cible" typelien="ABROGE">LOI n°2019-222 du 23 mars 2019 - art. 85</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417468" naturetexte="CODE" nortexte="" num="132-57" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 132-57</LIEN>
+<LIEN cidtexte="LEGITEXT000006073540" datesignatexte="1984-01-25" id="LEGIARTI000006782635" naturetexte="ARRETE" nortexte="" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 25 janvier 1984 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577885" naturetexte="CODE" nortexte="" num="712-6" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 712-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578053" naturetexte="CODE" nortexte="" num="723-15" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-15</LIEN>
+</LIENS>
+</ARTICLE>

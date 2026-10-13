@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006720036</ID>
+<ANCIEN_ID>AFGAAXXXXXX072AAXXXXXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/72/00/LEGIARTI000006720036.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>72</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000295221" date_publi="1935-10-31" date_signature="1935-10-30" ministere="" nature="DECRET_LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret-loi du 30 octobre 1935" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000295221">Décret-loi du 30 octobre 1935 unifiant le droit en matière de chèques </TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret-loi du 30 octobre 1935" debut="1992-01-01" fin="2006-04-01" id_txt="LEGITEXT000006072897">Décret-loi du 30 octobre 1935 unifiant le droit en matière de chèques et relatif aux cartes de paiement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1935-10-31" fin="2006-04-01" id="LEGISCTA000006105014">Chapitre XI : Dispositions générales et pénales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-01-01" etat="MODIFIE" fin="1976-01-01" id="LEGIARTI000006720033" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="1992-01-01" id="LEGIARTI000006720034" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-06-01" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006720035" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006720036" num="72" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Est passible d'une amende de 80.000 F :<br/>
+<br/>   1° Le tiré qui indique une provision inférieure à la provision existante et disponible ;<br/>
+<br/>   1° bis Le tiré qui rejette un chèque pour insuffisance ou indisponibilité de la provision sans indiquer, lorsque tel est le cas, que le chèque a été émis au mépris d'une injonction adressée en application de l'article 65-3 ou en violation d'une interdiction prononcée en application de l'article 68 ;<br/>
+<br/>   2° Le tiré qui contrevient aux dispositions réglementaires lui faisant obligation de déclarer dans un certain délai les incidents de paiement de chèques ainsi que les infractions prévues à l'article 69 ;<br/>
+<br/>   3° Le tiré qui contrevient aux dispositions des articles 65-2, 65-3 et 68 (alinéa 3).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000175236" datesignatexte="1992-05-22" id="JORFTEXT000000175236" naturetexte="DECRET" nortexte="JUSD9230011D" num="" numtexte="92-456" sens="source" typelien="SPEC_APPLI">Décret 92-456 1992-05-22 art. 46 *date d'effet*</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491860" naturetexte="LOI" nortexte="JUSX9200040L" num="322" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 322 (V) JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="ABROGATION">Ordonnance 2000-1223 2000-12-14 art. 4 JORF 16 décembre 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006646252" naturetexte="CODE" nortexte="" num="L163-10" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L163-10 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret-loi 1935-10-30 art. 65-2, art. 65-3, art. 68, art. 69</LIEN>
+</LIENS>
+</ARTICLE>

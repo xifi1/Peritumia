@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032588845</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/58/88/LEGIARTI000032588845.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-05-28</DATE_DEBUT>
+<DATE_FIN>2018-06-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030785022" date_publi="2015-06-28" date_signature="2015-06-24" ministere="Ministère des finances et des comptes publics" nature="DECRET" nor="FCPE1502800D" num="2015-751" num_parution_jo="0148">
+<TITRE_TXT c_titre_court="Décret n° 2015-751 du 24 juin 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030785022">Décret n° 2015-751 du 24 juin 2015 relatif aux modalités de publication et de notification des décisions prises en vue de la détermination des paramètres d'évaluation des valeurs locatives des locaux professionnels</TITRE_TXT>
+<TITRE_TXT c_titre_court="DÉCRET n°2015-751 du 24 juin 2015" debut="2015-06-29" fin="2018-06-30" id_txt="LEGITEXT000030788691">Décret n° 2015-751 du 24 juin 2015 relatif aux modalités de publication et de notification des décisions prises en vue de la détermination des paramètres d'évaluation des valeurs locatives des locaux professionnels</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-06-29" etat="MODIFIE" fin="2016-05-28" id="LEGIARTI000030788696" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-05-28" etat="ABROGE" fin="2018-06-30" id="LEGIARTI000032588845" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030785027" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les décisions prises par la commission départementale des valeurs locatives des locaux professionnels en application du 3 du A du VII ou du XI de l'article 34 de la loi du 29 décembre 2010 susvisée et par la commission départementale des impôts directs locaux en application du B ou du D du VII du même article sont notifiées  :</p>
+<p>
+<br/>1° Au président du conseil départemental ;</p>
+<p>
+<br/>2° Aux maires des communes et aux présidents des établissements publics de coopération intercommunale à fiscalité propre du département.</p>
+<p>
+<br/>Elles sont transmises sans délai au directeur départemental des finances publiques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023316044" datesignatexte="2010-12-29" id="JORFARTI000023316348" naturetexte="LOI" nortexte="BCRX1028078L" num="34" numtexte="2010-1658" sens="source" typelien="CITATION">LOI n° 2010-1658 du 29 décembre 2010 - art. 34</LIEN>
+<LIEN cidtexte="JORFTEXT000032587141" datesignatexte="2016-05-25" id="LEGIARTI000032587964" naturetexte="DECRET" nortexte="FCPE1601667D" num="1" numtexte="2016-673" sens="cible" typelien="MODIFIE">Décret n°2016-673 du 25 mai 2016 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000037116568" datesignatexte="2018-06-28" id="LEGIARTI000037124404" naturetexte="DECRET" nortexte="ECOE1814952D" num="2" numtexte="2018-535" sens="cible" typelien="ABROGE">Décret n°2018-535 du 28 juin 2018 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

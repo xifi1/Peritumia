@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006870045</ID>
+<ANCIEN_ID>AIIFSXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/00/LEGIARTI000006870045.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1977-11-09</DATE_DEBUT>
+<DATE_FIN>1992-06-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074897" date_publi="2999-01-01" date_signature="1977-07-08" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 8 juillet 1977" debut="1977-11-09" fin="1992-06-14" id_txt="LEGITEXT000006074897">Arrêté du 8 juillet 1977 relatif aux ovoproduits destinés à la consommation humaine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-11-09" fin="1992-06-14" id="LEGISCTA000006110890">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-11-09" fin="1992-06-14" id="LEGISCTA000006130596">Critères bactériologiques des ovoproduits.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1977-11-09" etat="ABROGE" fin="1992-06-14" id="LEGIARTI000006870045" num="Annexe I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour être reconnus propres à la consommation humaine, conformément à l'article 3 du décret n° 71-636 du 21 juillet 1971, les ovoproduits doivent satisfaire aux critères bactériologiques suivants :<br/>
+<br/>   1. Ovoproduits pasteurisés.<br/>
+<br/>   Flore aérobie mésophile : moins de 10 puissance 5 germes par gramme de produit.<br/>
+<br/>   Entérobactériacées : moins de 10 germes par gramme de produit.<br/>
+<br/>   Staphylococcus aureus : moins de 10 puissance 2 germes par gramme de produit.<br/>
+<br/>   Salmonella : absence dans vingt-cinq grammes de produit.<br/>
+<br/>   2. Blanc d'oeuf ou albumine d'oeuf non pasteurisé.<br/>
+<br/>   Absence de salmonella dans vingt-cinq grammes de produit.<br/>
+<br/>
+<br/>   Examen des lots : Interprétation des résultats.<br/>
+<br/>   Pour les salmonella on utilisera un plan à deux classes, pour les autres critères un plan à trois classes.<br/>
+<br/>   1. Définitions.<br/>
+<br/>   n = nombre d'échantillons à examiner ;<br/>
+<br/>   m = valeur seuil des dénombrements microbiens au-dessous de laquelle l'examen est considéré comme satisfaisant, les valeurs de m figurent aux paragraphes 1 et 2 ci-dessus.<br/>
+<br/>   M = valeur plafond des dénombrements microbiens au-delà de laquelle le produit ne peut pas être accepté.<br/>
+<br/>   Les valeurs de M sont les suivantes :<br/>
+<br/>   Flore aérobie mésophile : 10 puissance 6 germes par gramme de produit.<br/>
+<br/>   Entérobactériacées : 10 puissance 2 germes par gramme de produit.<br/>
+<br/>   Staphylococcus aureus : 10 puissance 3 germes par gramme de produit.<br/>
+<br/>   c = nombre d'échantillons donnant des valeurs situées entre m et M.<br/>
+<br/>   2. Application.<br/>
+<br/>   Salmonella : aucun échantillon ne doit contenir de Salmonella dans vingt-cinq grammes de produit.<br/>
+<br/>   Autres critères : le lot sera accepté si c / n est inférieur ou égal à 1 / 3 et si aucun échantillon ne dépasse les valeurs admises pour M.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1992-04-15 art. 8 JORF 14 juin 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000000335914" datesignatexte="1971-07-21" id="LEGIARTI000006638191" naturetexte="DECRET" nortexte="" num="3" numtexte="71-636" sens="source" typelien="CITATION">Décret n°71-636 du 21 juillet 1971 - art. 3 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

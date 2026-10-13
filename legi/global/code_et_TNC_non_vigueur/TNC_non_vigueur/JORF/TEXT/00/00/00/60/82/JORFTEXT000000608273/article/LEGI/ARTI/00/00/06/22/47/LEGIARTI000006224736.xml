@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006224736</ID>
+<ANCIEN_ID>PAIGCXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/22/47/LEGIARTI000006224736.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-12-21</DATE_DEBUT>
+<DATE_FIN>2014-08-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000608273" date_publi="2003-10-18" date_signature="2003-10-03" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nor="DEFS0302096A" num="" num_parution_jo="0242">
+<TITRE_TXT c_titre_court="Arrêté du 3 octobre 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000608273">Arrêté du 3 octobre 2003 portant création d'un site internet par la direction de la mémoire, du patrimoine et des archives</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 octobre 2003" debut="2003-10-18" fin="2014-08-16" id_txt="LEGITEXT000005678921">Arrêté du 3 octobre 2003 portant création d'un site internet par la direction de la mémoire, du patrimoine et des archives.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-10-18" etat="MODIFIE" fin="2004-12-21" id="LEGIARTI000006224735" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-12-21" etat="ABROGE" fin="2014-08-16" id="LEGIARTI000006224736" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002451131" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les catégories de données à caractère personnel enregistrées sont :<br/>
+<br/>   - pour les personnes indexées dans les fichiers (état civil, signalement, lieu de résidence, situation professionnelle et militaire, personne à prévenir en cas d'accident, circonstances de l'incarcération, de l'exécution ou du décès et de l'inhumation, conditions d'attribution de la mention "Mort pour la France", origine des données saisies) ;<br/>
+<br/>   - pour la mise en oeuvre de la messagerie électronique (l'adresse de messagerie électronique de l'émetteur du message, les dates et heures d'émission et de réception du message et de son contenu) ;<br/>
+<br/>   - pour le questionnaire de satisfaction (civilité, année de naissance, pays, code postal) ;<br/>
+<br/>   - pour le recueil des données de connexion (estimation de la fréquentation du site et statistiques de consultation).<br/>
+<br/>   La durée de conservation des données à caractère personnel ainsi enregistrées est limitée à un an pour les données relatives au courrier électronique, tant qu'elles sont pertinentes pour les données contenues dans les fichiers, jusqu'au traitement de la réponse pour le questionnaire de satisfaction et trois mois pour les données de connexion.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029361926" datesignatexte="2014-07-24" id="LEGIARTI000029369632" naturetexte="ARRETE" nortexte="DEFD1419300A" num="7" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 24 juillet 2014 - art. 7</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2004-12-03 art. 1 JORF 21 décembre 2004</LIEN>
+</LIENS>
+</ARTICLE>

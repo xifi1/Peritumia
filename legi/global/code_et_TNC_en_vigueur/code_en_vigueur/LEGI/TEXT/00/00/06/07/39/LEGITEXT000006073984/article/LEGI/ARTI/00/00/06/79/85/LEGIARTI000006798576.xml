@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006798576</ID>
+<ANCIEN_ID>AHAXXXXXXXX1X328L10AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/85/LEGIARTI000006798576.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L328-10</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1976-07-21</DATE_DEBUT>
+<DATE_FIN>1990-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128455">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142837">Titre II : Régime administratif.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006157713">Chapitre VIII : Sanctions.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1990-07-01" id="LEGIARTI000006798576" num="L328-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-07-01" etat="ABROGE" fin="1994-07-01" id="LEGIARTI000006798577" num="L328-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les peines prévues à l'article 433 de la loi n° 66-537 du 24 juillet 1966 sur les sociétés commerciales seront également applicables, en ce qui concerne les entreprises de toute nature mentionnées à l'article L. 310-1, à ceux qui sciemment :<br/>
+<br/>   1° Dans la déclaration prévue pour la validité de la constitution de l'entreprise, auront fait état de souscriptions de contrats qu'ils savaient fictives, ou auront déclaré des versements de fonds qui n'ont pas été mis définitivement à la disposition de l'entreprise ;<br/>
+<br/>   2° Par simulation de souscriptions de contrats ou par publication ou allégation de souscriptions qui n'existent pas ou de tous autres faits faux, auront obtenu ou tenté d'obtenir des souscriptions de contrats ;<br/>
+<br/>   3° Pour provoquer des souscriptions de contrats, auront publié les noms de personnes désignées contrairement à la vérité comme étant ou devant être attachées à l'entreprise à un titre quelconque ;<br/>
+<br/>   4° Auront procédé à toutes autres déclarations ou dissimulations frauduleuses dans tous documents produits au ministre de l'économie et des finances ou portés à la connaissance du public.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 1938-06-14 art. 39</LIEN>
+<LIEN cidtexte="JORFTEXT000000692245" datesignatexte="1966-07-24" id="JORFTEXT000000692245" naturetexte="LOI" nortexte="" num="" numtexte="66-537" sens="source" typelien="CITATION">Loi 66-537 1966-07-24 art. 433</LIEN>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret 76-666 1976-07-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006796293" naturetexte="CODE" nortexte="" num="L310-1" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code des assurances - art. L310-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006796289" naturetexte="CODE" nortexte="" num="L310-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L310-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006819907" naturetexte="CODE" nortexte="" num="R342-20" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. R342-20 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006856523</ID>
+<ANCIEN_ID>UPHNLXXXXXX037AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/65/LEGIARTI000006856523.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>37</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1970-01-18</DATE_DEBUT>
+<DATE_FIN>1995-05-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000849713" date_publi="1965-01-31" date_signature="1965-01-13" ministere="" nature="DECRET" nor="" num="65-72" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°65-72 du 13 janvier 1965" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000849713">Décret n°65-72 du 13 janvier 1965 RAP. POUR L'APPLICATION DE L'ORDONNANCE 581332 DU 23 décembre 1958</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°65-72 du 13 janvier 1965" debut="1965-01-31" fin="2006-06-03" id_txt="LEGITEXT000006061297">Décret n°65-72 du 13 janvier 1965 portant règlement d'administration publique pour l'application de l'ordonnance 58-1332 du 23 décembre 1958 relative au stockage souterrain d'hydrocarbures liquides ou liquéfiés.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1965-01-31" fin="2006-06-03" id="LEGISCTA000006109639">TITRE VII : Dispositions diverses.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1970-01-18" etat="MODIFIE" fin="1995-05-07" id="LEGIARTI000006856523" num="37" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-05-07" etat="ABROGE" fin="2006-06-03" id="LEGIARTI000006856524" num="37" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   La redevance susceptible d'être imposée en application de l'article 3 de l'ordonnance susvisée du 23 décembre 1958 est perçue annuellement. Son montant est fixé conformément au barème ci-après, en fonction de la capacité maximum du stockage précisée par le décret en Conseil d'Etat prévu à l'article 16 :<br/>
+    1° Hydrocarbures liquéfiés et assimilés : par chaque millier de mètres cubes de capacité de stockage autorisée, 60 F, quelle que soit l'importance de la capacité.<br/>
+    2° Hydrocarbures liquides : pour chaque millier de mètres cubes de capacité de stockage :<br/>
+    30 F pour la capacité de stockage comprise entre 0 et 500000 mètres cubes ;<br/>
+    20 F pour la capacité de stockage comprise entre 500000 et 2000000 de mètres cubes ;<br/>
+    15 F pour la capacité de stockage comprise entre 2000000 et 5000000 de mètres cubes ;<br/>
+    10 F pour la capacité de stockage supérieure à 5000000 de mètres cubes.<br/>
+<br/>   Même si elles ont été l'objet d'autorisations d'exploitation successives, les cavités établies en un même site géologique constituent, au regard des dispositions du présent article, un seul stockage, lorsque le titulaire des autorisations est le même.<br/>
+<br/>
+<br/>   Un arrêté concerté du ministre du développement industriel et scientifique et du ministre de l'économie et des finances fixe les conditions dans lesquelles la redevance est liquidée et perçue par le service des domaines.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000516299" datesignatexte="1958-12-23" id="JORFTEXT000000516299" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1332" sens="source" typelien="TXT_SOURCE">Ordonnance 58-1332 1958-12-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000516299" datesignatexte="1958-12-23" id="LEGIARTI000006879552" naturetexte="ORDONNANCE" nortexte="" num="3" numtexte="58-1332" sens="source" typelien="CITATION">Ordonnance n°58-1332 du 23 décembre 1958 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000849713" datesignatexte="1965-01-13" id="LEGIARTI000006856483" naturetexte="DECRET" nortexte="" num="16" numtexte="65-72" sens="cible" typelien="CITATION">Décret n°65-72 du 13 janvier 1965 - art. 16 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000188112" datesignatexte="1995-05-06" id="LEGIARTI000006851462" naturetexte="DECRET" nortexte="INDH9500478D" num="19" numtexte="95-599" sens="cible" typelien="CITATION">Décret n°95-599 du 6 mai 1995 - art. 19 (V)</LIEN>
+</LIENS>
+</ARTICLE>

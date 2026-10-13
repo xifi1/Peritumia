@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028748336</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/74/83/LEGIARTI000028748336.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L215-9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-03-19</DATE_DEBUT>
+<DATE_FIN>2016-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2017-07-01" id="LEGISCTA000006084133">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2016-07-01" id="LEGISCTA000006114372">Livre II : Conformité et sécurité des produits et des services</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2016-07-01" id="LEGISCTA000006133624">Titre Ier : Conformité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2016-07-01" id="LEGISCTA000006146569">Chapitre V : Pouvoirs d'enquête</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2016-07-01" id="LEGISCTA000006161849">Section 4 : Expertises</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-07-27" etat="MODIFIE" fin="2004-07-10" id="LEGIARTI000006292280" num="L215-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-07-10" etat="MODIFIE" fin="2014-03-19" id="LEGIARTI000006292281" num="L215-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-03-19" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000028748336" num="L215-9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les essais et analyses effectués dans le cadre de la recherche et de la constatation des infractions au présent livre sont contradictoires et le prix des échantillons dont la non-conformité à la réglementation n'a pas été établie est remboursé d'après leur valeur le jour du prélèvement.</p>
+<p>Les rapports d'essai ou d'analyse peuvent être transmis aux personnes concernées.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1905-08-01 art. 12</LIEN>
+<LIEN cidtexte="JORFTEXT000000508748" datesignatexte="1905-08-01" id="LEGIARTI000006506361" naturetexte="LOI" nortexte="" num="12" numtexte="" sens="cible" typelien="CONCORDE">Loi n°1905-08-01 du 1 août 1905 - art. 12 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000529228" datesignatexte="1993-07-26" id="JORFTEXT000000529228" naturetexte="LOI" nortexte="ECOX9300016L" num="" numtexte="93-949" sens="source" typelien="CODIFICATION">Loi n° 93-949 du 26 juillet 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000028738036" datesignatexte="2014-03-17" id="LEGIARTI000028740012" naturetexte="LOI" nortexte="EFIX1307316L" num="85" numtexte="2014-344" sens="cible" typelien="MODIFIE">LOI n°2014-344
+ du 17 mars 2014 - art. 85</LIEN>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="2016-03-14" id="LEGIARTI000032216175" naturetexte="ORDONNANCE" nortexte="EINC1602822R" num="34" numtexte="2016-301" sens="cible" typelien="ABROGE">Ordonnance n°2016-301 du 14 mars 2016 - art. 34 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000032402159" datesignatexte="2016-04-14" id="LEGIARTI000032403207" naturetexte="ORDONNANCE" nortexte="AFSP1605276R" num="1" numtexte="2016-462" sens="cible" typelien="CITATION">Ordonnance n°2016-462 du 14 avril 2016 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000028748344" naturetexte="CODE" nortexte="" num="L215-10" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L215-10 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000006292284" naturetexte="CODE" nortexte="" num="L215-11" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L215-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032225073" naturetexte="CODE" nortexte="" num="L512-23" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. L512-23 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032225071" naturetexte="CODE" nortexte="" num="L512-24" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. L512-24 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032225035" naturetexte="CODE" nortexte="" num="L512-39" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. L512-39 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000033034014" naturetexte="CODE" nortexte="" num="L1413-8" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. L1413-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799556" naturetexte="CODE" nortexte="" num="R5080" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R5080 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000049066901" naturetexte="CODE" nortexte="" num="434" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 434 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006583192" naturetexte="CODE" nortexte="" num="L251-18" numtexte="" sens="cible" typelien="CITATION">Code rural - art. L251-18 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071366" datesignatexte="2999-01-01" id="LEGIARTI000006580082" naturetexte="CODE" nortexte="" num="363-1" numtexte="" sens="cible" typelien="CITATION">Code rural ancien - art. 363-1 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

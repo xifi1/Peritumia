@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006788219</ID>
+<ANCIEN_ID>AHAXXXXXXXX4X332A05AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/82/LEGIARTI000006788219.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A332-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1976-07-21</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128179">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006142569">Titre III : Régime financier.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031773014">Titre III : Régime prudentiel applicable aux entreprises ne relevant pas du régime dit "Solvabilité 2"</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006157000">Chapitre II : Réglementation des placements et autres éléments d'actif</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006173857">Section III : Estimation des éléments d'actif.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-07-21" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006788219" num="A332-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Le montant maximal de l'évaluation prévue au 1° (d) de l'article R. 332-20, en ce qui concerne les nues-propriétés figurant à l'actif du bilan des entreprises, doit être calculé d'après la table de mortalité R. F. et le taux d'intérêt de 4,25 p. 100. Les nues-propriétés sont assimilées pour cette évaluation à la prime unique de l'assurance d'un capital payable au décès de l'usufruitier. <br/>
+<br/>Le montant maximal de cette prime unique doit être évalué suivant la formule : <br/>
+<br/>P = (((1-0,0425 ax)/ (1,0425 1/2))-(0,001 (1 + ax))) C, <br/>dans laquelle ax représente l'annuité viagère calculée d'après la table de mortalité et le taux d'intérêt précités à l'âge x de l'usufruitier, et C le capital. <br/>
+<br/>Ce capital est celui qui représente le prix d'achat de la toute-propriété supposée acquise à la même date que la nue-propriété. <br/>
+<br/>Pour les valeurs mobilières cotées en bourse, l'estimation prévue au 2° de l'article R. 332-20 est faite d'après les mêmes règles en remplaçant le capital C par la valeur de la toute-propriété au cours le plus bas du jour de l'inventaire et, pour les autres placements, la valeur estimée comme il est prévu à l'alinéa précédent, sauf les cas où une autre valeur résulte soit d'une expertise effectuée conformément à l'article R. 332-23, soit d'un accord entre le ministre de l'économie et des finances et l'entreprise, auxquels cas cette valeur est retenue.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Arrêté 1941-08-07 art. 1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1976-07-16</LIEN>
+<LIEN cidtexte="JORFTEXT000031702029" datesignatexte="2015-12-28" id="LEGIARTI000031731970" naturetexte="ARRETE" nortexte="FCPT1529210A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 28 décembre 2015 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816608" naturetexte="CODE" nortexte="" num="R*332-20" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R*332-20</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816608" naturetexte="CODE" nortexte="" num="R*332-20" numtexte="" sens="source" typelien="TXT_SOURCE">Code des assurances - art. R*332-20 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816709" naturetexte="CODE" nortexte="" num="R*332-23" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R*332-23</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816609" naturetexte="CODE" nortexte="" num="R332-20" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code des assurances - art. R332-20 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021122199</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/12/21/LEGIARTI000021122199.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-10-07</DATE_DEBUT>
+<DATE_FIN>2010-05-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000596530" date_publi="2003-06-06" date_signature="2003-05-16" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nor="DEFA0301588A" num="" num_parution_jo="0130">
+<TITRE_TXT c_titre_court="Arrêté du 16 mai 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000596530">Arrêté du 16 mai 2003 portant création d'un traitement automatisé d'informations nominatives relatif à la gestion administrative et à la collecte de données permettant le calcul de la paie du personnel militaire et civil de la délégation générale pour l'armement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 mai 2003" debut="2009-10-07" fin="2010-05-16" id_txt="LEGITEXT000021122537">Arrêté du 16 mai 2003 portant création d'un traitement automatisé d'informations nominatives relatif à la gestion administrative et à la collecte de données permettant le calcul de la paie du personnel militaire et civil de la     direction générale de l'armement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 mai 2003" debut="2003-06-06" fin="2009-10-07" id_txt="LEGITEXT000005634488">Arrêté du 16 mai 2003 portant création d'un traitement automatisé d'informations nominatives relatif à la gestion administrative et à la collecte de données permettant le calcul de la paie du personnel militaire et civil de la délégation générale pour l'armement</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-06-06" etat="MODIFIE" fin="2009-10-07" id="LEGIARTI000006219637" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-10-07" etat="ABROGE" fin="2010-05-16" id="LEGIARTI000021122199" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002017432" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Il est créé au ministère de la défense, à la     direction générale de l'armement, un traitement automatisé d'informations nominatives dénommé CHORUS mis en oeuvre par la direction des ressources humaines et dont les finalités sont la gestion administrative et la collecte de données permettant le calcul de la paie du personnel militaire et civil de la     direction générale de l'armement.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021113897" datesignatexte="2009-10-05" id="LEGIARTI000021114561" naturetexte="DECRET" nortexte="DEFD0918700D" num="11" numtexte="2009-1180" sens="cible" typelien="MODIFIE">Décret n°2009-1180
+ du 5 octobre 2009 - art. 11 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000022209788" datesignatexte="2010-04-12" id="LEGIARTI000022212191" naturetexte="ARRETE" nortexte="DEFD1011338A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 12 avril 2010 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

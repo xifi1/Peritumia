@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034499370</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/49/93/LEGIARTI000034499370.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-10-01</DATE_DEBUT>
+<DATE_FIN>2019-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000034492557" date_publi="2017-04-27" date_signature="2017-04-14" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="ECFM1637253A" num="" num_parution_jo="0099">
+<TITRE_TXT c_titre_court="Arrêté du 14 avril 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000034492557">Arrêté du 14 avril 2017 relatif aux fonctionnalités et exigences minimales des profils d'acheteurs</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 avril 2017" debut="2018-10-01" fin="2019-04-01" id_txt="LEGITEXT000034499347">Arrêté du 14 avril 2017 relatif aux fonctionnalités et exigences minimales des profils d'acheteurs</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-10-01" etat="ABROGE" fin="2019-04-01" id="LEGIARTI000034499370" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000034492575" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Pour les autorités concédantes, le profil d'acheteur permet d'effectuer les actions suivantes :<br/>1° S'identifier et s'authentifier ;<br/>2° Mettre à disposition des documents de la consultation ;<br/>3° Réceptionner et conserver des candidatures ;<br/>4° Réceptionner et conserver des offres, y compris hors délais ;<br/>5° Compléter un formulaire nécessaire à la publication des données essentielles prévues par l'arrêté du 14 avril 2017 susvisé ou importer ces données lorsqu'elles sont disponibles dans un autre système d'information ;<br/>6° Accéder à un historique des évènements permettant l'enregistrement et la traçabilité des actions ayant eu lieu sur le profil d'acheteur notamment le retrait et le dépôt de documents.<br/>II. - Le profil d'acheteur permet à l'opérateur économique d'effectuer les actions suivantes :<br/>1° S'identifier et s'authentifier ;<br/>2° Connaître les prérequis techniques et les modules d'extension nécessaires pour utiliser le profil d'acheteur ;<br/>3° Accéder à un espace permettant de tester que la configuration du poste de travail utilisé est en adéquation avec les prérequis techniques du profil d'acheteur ;<br/>4° Effectuer une recherche permettant d'accéder notamment aux consultations et aux données essentielles ;<br/>5° Consulter et télécharger en accès gratuit, libre, direct et complet les documents de la consultation ;<br/>6° Accéder à un espace permettant de simuler le dépôt de documents ;<br/>7° Déposer une candidature ;<br/>8° Déposer des offres ;<br/>9° Solliciter une assistance ou consulter un support utilisateur permettant d'apporter des réponses aux problématiques techniques ;<br/>10° Consulter et télécharger les données essentielles conformément aux dispositions de l'arrêté du 14 avril 2017 susvisé.<br/>III. - Les fonctionnalités visées au I et au II de l'article 3 répondent aux exigences techniques, de sécurité et d'accessibilité suivantes  :<br/>1° Le profil d'acheteur garantit la confidentialité des candidatures, des offres et des demandes de participation jusqu'à l'expiration du délai prévu pour leur présentation. Les documents sont inaccessibles avant cette date. A l'expiration de ce délai, ils ne sont accessibles qu'aux personnes autorisées. Le profil d'acheteur recourt à des moyens de cryptologie ou à un outil de gestion des droits d'accès et des privilèges ou à une technique équivalente ;<br/>2° Assurer l'intégrité des données ;<br/>3° Permettre une visualisation adaptée au média utilisé ;<br/>4° Le profil d'acheteur répond aux exigences fixées dans les référentiels généraux de sécurité, d'interopérabilité et d'accessibilité prévues aux articles 9 et 11 de l'ordonnance n° 2005-1516 du 8 décembre 2005.<br/>IV. - Les dépôts, par l'opérateur économique, de documents sur le profil d'acheteur donnent immédiatement lieu à l'envoi d'un accusé réception automatique portant les mentions suivantes  :</p>
+<p>
+<br/>- l'identification de l'opérateur économique auteur du dépôt ;<br/>- le nom de l'autorité concédante ;<br/>- l'intitulé et l'objet de la consultation concernée ;<br/>- la date et l'heure de réception des documents ;<br/>- la liste détaillée des documents transmis.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000636232" datesignatexte="2005-12-08" id="LEGIARTI000006317209" naturetexte="ORDONNANCE" nortexte="ECOX0500286R" num="11" numtexte="2005-1516" sens="source" typelien="CITATION">Ordonnance n° 2005-1516 du 8 décembre 2005 - art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000000636232" datesignatexte="2005-12-08" id="LEGIARTI000006317203" naturetexte="ORDONNANCE" nortexte="ECOX0500286R" num="9" numtexte="2005-1516" sens="source" typelien="CITATION">Ordonnance n° 2005-1516 du 8 décembre 2005 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000038318516" datesignatexte="2019-03-22" id="LEGIARTI000038320210" naturetexte="ARRETE" nortexte="ECOM1831551A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 22 mars 2019 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

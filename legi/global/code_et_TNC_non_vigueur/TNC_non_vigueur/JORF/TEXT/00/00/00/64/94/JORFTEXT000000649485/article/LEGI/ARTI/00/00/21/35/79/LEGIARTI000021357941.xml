@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021357941</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/35/79/LEGIARTI000021357941.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-11-29</DATE_DEBUT>
+<DATE_FIN>2012-10-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000649485" date_publi="2007-09-29" date_signature="2007-08-29" ministere="MINISTERE DE L'ECOLOGIE, DU DEVELOPPEMENT ET DE L'AMENAGEMENT DURABLES" nature="ARRETE" nor="DEVA0764439A" num="" num_parution_jo="0226">
+<TITRE_TXT c_titre_court="Arrêté du 29 août 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000649485">Arrêté du 29 août 2007 relatif aux modalités d'application de l'article R. 213-1-3 du code de l'aviation civile pour l'approbation des programmes de sûreté</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 août 2007" debut="2007-09-29" fin="2012-10-19" id_txt="LEGITEXT000006057008">Arrêté du 29 août 2007 relatif aux modalités d'application de l'article R. 213-1-3 du code de l'aviation civile pour l'approbation des programmes de sûreté.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-09-29" etat="MODIFIE" fin="2009-11-29" id="LEGIARTI000006268368" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-11-29" etat="ABROGE" fin="2012-10-19" id="LEGIARTI000021357941" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001138729" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application du I de l'article R. 213-1-3 du code de l'aviation civile :</p>
+<p>- les exploitants de tout aérodrome dont le trafic annuel a été supérieur à 750 000 passagers sur des vols commerciaux au cours des trois dernières années civiles écoulées sont tenus de déposer leur demande avant le 30 septembre 2007, en vue de l'approbation de leur programme de sûreté avant le 31 mars 2008 ;</p>
+<p>- les exploitants de tout aérodrome dont le trafic annuel a été supérieur à 200 000 passagers sur des vols commerciaux au cours des trois dernières années civiles écoulées sont tenus de déposer leur demande avant le 31 octobre 2008, en vue de l'approbation de leur programme de sûreté avant le 31 octobre 2009 ;</p>
+<p>- les exploitants de tout aérodrome dont le trafic annuel a été supérieur à 120 000 passagers sur les vols commerciaux au cours des trois dernières années civiles écoulées sont tenus de déposer leur demande avant le 30 juin 2010, en vue de l'approbation de leur programme de sûreté avant le 30 juin 2011 ;</p>
+<p>- les exploitants de tout aérodrome dont le trafic annuel a été supérieur à 70 000 passagers sur les vols commerciaux au cours des trois dernières années civiles écoulées sont tenus de déposer leur demande avant le 30 juin 2011, en vue de l'approbation de leur programme de sûreté avant le 30 juin 2012 ;</p>
+<p>- les exploitants de tout aérodrome figurant sur la liste fixée par le ministre des transports prévue au I de l'article R. 213-1-1 du code de l'aviation civile sont tenus de déposer leur demande avant le 30 juin 2012, en vue de l'approbation de leur programme de sûreté avant le 30 juin 2013.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021343875" datesignatexte="2009-10-29" id="LEGIARTI000021345462" naturetexte="ARRETE" nortexte="DEVA0925427A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 29 octobre 2009 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000026503870" datesignatexte="2012-10-05" id="LEGIARTI000026504315" naturetexte="ARRETE" nortexte="DEVA1236429A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 5 octobre 2012 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGIARTI000006844636" naturetexte="CODE" nortexte="" num="R213-1-1" numtexte="" sens="source" typelien="CITATION">Code de l'aviation civile - art. R213-1-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGIARTI000006844634" naturetexte="CODE" nortexte="" num="R213-1-3" numtexte="" sens="source" typelien="CITATION">Code de l'aviation civile - art. R213-1-3</LIEN>
+</LIENS>
+</ARTICLE>

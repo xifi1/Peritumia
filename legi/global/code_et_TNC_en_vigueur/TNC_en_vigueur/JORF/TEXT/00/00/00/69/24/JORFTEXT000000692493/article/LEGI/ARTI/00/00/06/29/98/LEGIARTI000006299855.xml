@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006299855</ID>
+<ANCIEN_ID>AAEBXXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/29/98/LEGIARTI000006299855.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-09-21</DATE_DEBUT>
+<DATE_FIN>2023-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000692493" date_publi="1983-07-21" date_signature="1983-07-20" ministere="" nature="LOI" nor="" num="83-657" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 83-657 du 20 juillet 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000692493">Loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-657 du 20 juillet 1983" debut="1983-07-21" fin="2999-01-01" id_txt="LEGITEXT000006068815">Loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-07-21" fin="2023-07-01" id="LEGISCTA000006084200">Titre Ier : Statut des coopératives artisanales et de leurs unions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-07-21" fin="2023-07-01" id="LEGISCTA000006114441">Chapitre Ier : Définition et forme juridique.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-07-21" etat="MODIFIE" fin="2000-09-21" id="LEGIARTI000006299854" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-09-21" etat="ABROGE" fin="2023-07-01" id="LEGIARTI000006299855" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>   Les sociétés coopératives artisanales sont régies par les dispositions du présent titre et, en ce qu'elles ne sont pas contraires à celles-ci, par les dispositions du chapitre Ier du titre III du livre II de la partie législative du code de commerce, de la loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération et du code de commerce.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684004" datesignatexte="1947-09-10" id="JORFTEXT000000684004" naturetexte="LOI" nortexte="" num="" numtexte="47-1775" sens="source" typelien="CITATION">Loi n° 47-1775 du 10 septembre 1947</LIEN>
+<LIEN cidtexte="JORFTEXT000000692493" datesignatexte="1983-07-20" id="LEGIARTI000038791243" naturetexte="LOI" nortexte="" num="31" numtexte="83-657" sens="cible" typelien="CITATION">Loi n° 83-657 du 20 juillet 1983 - art. 31 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="LEGIARTI000006528409" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="3" numtexte="2000-912" sens="source" typelien="MODIFICATION">Ordonnance n°2000-912 du 18 septembre 2000 - art. 3 (V) JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000047358025" datesignatexte="2023-03-28" id="LEGIARTI000047361634" naturetexte="ORDONNANCE" nortexte="ECOI2234224R" num="5" numtexte="2023-208" sens="cible" typelien="ABROGE">Ordonnance n°2023-208 du 28 mars 2023 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006075116" datesignatexte="2999-01-01" id="LEGIARTI000047362306" naturetexte="CODE" nortexte="" num="L134-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'artisanat - art. L134-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

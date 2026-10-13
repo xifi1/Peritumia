@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027889068</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/88/90/LEGIARTI000027889068.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R325-8</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2013-07-28</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128519">Livre III : Les entreprises</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006143146">Titre II : Régime administratif</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006158655">Chapitre V : Retrait de l'agrément administratif</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006175695">Section I : Règles générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1994-07-26" id="LEGIARTI000006816169" num="R*325-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-07-26" etat="MODIFIE" fin="2004-03-14" id="LEGIARTI000006816170" num="R325-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-03-14" etat="MODIFIE" fin="2010-01-23" id="LEGIARTI000006816171" num="R325-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-23" etat="MODIFIE" fin="2013-07-28" id="LEGIARTI000021948428" num="R325-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-07-28" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000027889068" num="R325-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030584495" num="R325-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas de retrait d'agrément d'une entreprise étrangère par l'autorité de contrôle de son siège social, l'Autorité de contrôle prudentiel et de résolution procède au retrait de l'agrément précédemment accordé à la succursale française de cette entreprise en application des articles L. 321-7 ou L. 321-9.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027754539" datesignatexte="2013-07-26" id="LEGIARTI000027757633" naturetexte="LOI" nortexte="EFIX1239994L" num="24" numtexte="2013-672" sens="source" typelien="MODIFICATION">LOI n°2013-672 du 26 juillet 2013 - art. 24 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006797178" naturetexte="CODE" nortexte="" num="L321-7" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L321-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006797234" naturetexte="CODE" nortexte="" num="L321-9" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L321-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816194" naturetexte="CODE" nortexte="" num="R*325-12" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. R*325-12 (M)</LIEN>
+</LIENS>
+</ARTICLE>

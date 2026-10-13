@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006870369</ID>
+<ANCIEN_ID>AIIFXXXXXXX010AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/03/LEGIARTI000006870369.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1991-06-01</DATE_DEBUT>
+<DATE_FIN>1995-05-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000349165" date_publi="1990-03-24" date_signature="1990-02-21" ministere="MINISTERE DU TRAVAIL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE" nature="ARRETE" nor="TEFT9003189A" num="" num_parution_jo="0071">
+<TITRE_TXT c_titre_court="Arrêté du 21 février 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000349165">Arrêté du 21 février 1990 définissant les critères de classification et les    conditions d'étiquetage et d'emballage des préparations dangereuses</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 février 1990" debut="1991-06-01" fin="2004-11-18" id_txt="LEGITEXT000006075600">Arrêté du 21 février 1990 définissant les critères de classification et les conditions d'étiquetage et d'emballage des préparations dangereuses</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1991-06-01" fin="2004-11-18" id="LEGISCTA000006110914">Titre III : Modalités de classification.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-06-01" etat="MODIFIE" fin="1995-05-11" id="LEGIARTI000006870369" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-05-11" etat="ABROGE" fin="2004-11-18" id="LEGIARTI000006870370" num="10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   B. - Détermination par le calcul des propriétés toxicologiques.    Sur la base de leurs effets aigus létaux, sont considérées comme nocives et affectées au moins du symbole Xn les préparations qui contiennent au moins une substance très toxique, toxique ou nocive à une concentration supérieure ou égale à la limite éventuellement fixée à l'annexe I de l'arrêté du 10 octobre 1983 modifié ou, en l'absence de celle-ci, la limite fixée dans le tableau I de l'annexe I du présent arrêté.<br/>
+<br/>   Les préparations contenant plusieurs substances très toxiques, toxiques ou nocives sont considérées comme nocives lorsque :<br/>
+ Epsilon ( PT+ / LXn + PT / LXn + PXn / LXn ) &gt; ou = 1.<br/>
+<br/>
+<br/>   PT+ : pourcentage en poids de chaque substance très toxique contenue dans la préparation ;<br/>
+<br/>   PT : pourcentage en poids de chaque substance toxique contenue dans la préparation ;<br/>
+<br/>   PXn : pourcentage en poids de chaque substance nocive contenue dans la préparation ;<br/>
+<br/>   LXn : limite, exprimée en pourcentage en poids, fixée pour chaque substance très toxique, toxique ou nocive à l'annexe I de l'arrêté du 10 octobre 1983 modifié ou dans le tableau I de l'annexe I du présent arrêté.<br/>
+<br/>
+<br/>   Sont également considérées comme nocives et affectées au moins du symbole Xn et de la phrase R 42 les préparations qui contiennent au moins une substance affectée de la phrase R 42 et présentant des propriétés sensibilisantes par inhalation à une concentration supérieure ou égale à la limite éventuellement fixée à l'annexe I de l'arrêté du 10 octobre 1983 modifié, ou, en l'absence de celle-ci, la limite fixée dans le tableau V de l'annexe I du présent arrêté.    Sont également considérées comme nocives et affectées au moins du symbole Xn les préparations qui contiennent au moins une substance présentant des effets irréversibles non létaux après une seule exposition ou des effets à long terme, à une concentration supérieure ou égale à la limite éventuellement fixée à l'annexe I de l'arrêté du 10 octobre 1983 modifié, ou, en l'absence de celle-ci, la limite fixée dans les tableaux II et III de l'annexe I du présent arrêté pour, respectivement, les effets irréversibles non létaux après une seule exposition et pour les effets à long terme.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1983-10-10 annexe I</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1990-02-21 annexe I</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000036285490</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/36/28/54/LEGITEXT000036285490.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036268292</CID>
+<NUM>2017-1770</NUM>
+<NUM_PARUTION>0302</NUM_PARUTION>
+<NUM_SEQUENCE>102</NUM_SEQUENCE>
+<NOR>AGRS1704933D</NOR>
+<DATE_PUBLI>2017-12-28</DATE_PUBLI>
+<DATE_TEXTE>2017-12-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-12-29</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0302 du 28 décembre 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036268292" num="2017-1770"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2017-12-29" fin="2999-01-01" id="LEGITEXT000036285490" num="2017-1770"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000036268302" debut="2017-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036285499" niv="1" url="/LEGI/SCTA/00/00/36/28/54/LEGISCTA000036285499.xml">Chapitre Ier : Dispositions permanentes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036268303" debut="2017-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036285500" niv="1" url="/LEGI/SCTA/00/00/36/28/55/LEGISCTA000036285500.xml">Chapitre II : Dispositions transitoires relatives aux personnels enseignants et de documentation appartenant au deuxieme groupe de la 1re catégorie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036268304" debut="2017-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036285501" niv="1" url="/LEGI/SCTA/00/00/36/28/55/LEGISCTA000036285501.xml">Chapitre III : Dispositions transitoires relatives aux personnels enseignants et de documentation des 2e et 4e catégories</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036268305" debut="2017-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036285502" niv="1" url="/LEGI/SCTA/00/00/36/28/55/LEGISCTA000036285502.xml">Chapitre IV : Dispositions transitoires relatives aux personnels enseignants et de documentation de 3e catégorie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036268306" debut="2017-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036285503" niv="1" url="/LEGI/SCTA/00/00/36/28/55/LEGISCTA000036285503.xml">Chapitre V : Dispositions transitoires communes aux personnels enseignants et de documentation appartenant au deuxieme groupe de la 1re catégorie et des 2e, 3e et 4e catégories</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

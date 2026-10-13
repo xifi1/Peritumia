@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021374918</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/37/49/LEGIARTI000021374918.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-09-26</DATE_DEBUT>
+<DATE_FIN>2014-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000652535" date_publi="1983-01-23" date_signature="1982-12-06" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 6 décembre 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000652535">Arrêté du 6 décembre 1982 réglementation technique des canalisations de transports de fluides sous pression autres que les hydrocarbures et le gaz combustible</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 décembre 1982" debut="1983-01-24" fin="2014-01-01" id_txt="LEGITEXT000021288555">Arrêté du 6 décembre 1982 portant réglementation technique des canalisations de transport de fluides sous pression autres que les hydrocarbures et le gaz combustible</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-01-24" etat="MODIFIE" fin="2009-09-26" id="LEGIARTI000021288558" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-09-26" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000021374918" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Paragraphe 1er. Le présent arrêté a pour objet de fixer les dispositions techniques générales de sécurité que doivent observer les constructeurs et utilisateurs des canalisations de transport désignées ci-après, à l'exclusion de celles qui sont visées à l'article 1er (1°, b, dernier alinéa) du décret du 19 janvier 1943 susvisé :</p>
+<p>1° Canalisations d'eau surchauffée dans lesquelles la température peut excéder 120 °C ou de vapeur d'eau, lorsque les trois conditions suivantes sont simultanément remplies :</p>
+<p>Le diamètre intérieur est supérieur à 80 mm ;</p>
+<p>La pression effective du fluide peut dépasser 4 bar ;</p>
+<p>Le produit de la pression effective maximale en service exprimée en bars par le diamètre intérieur exprimé en millimètres dépasse le nombre 1000.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000843349" datesignatexte="1943-01-19" id="JORFTEXT000000843349" naturetexte="DECRET" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret du 19 janvier 1943</LIEN>
+<LIEN cidtexte="JORFTEXT000000457394" datesignatexte="2006-08-04" id="LEGIARTI000006832678" naturetexte="ARRETE" nortexte="INDI0608092A" num="23" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 4 août 2006 - art. 23 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000027851861" datesignatexte="2013-08-08" id="LEGIARTI000027853060" naturetexte="ARRETE" nortexte="DEVP1321291A" num="26" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 8 août 2013 - art. 26 (V)</LIEN>
+</LIENS>
+</ARTICLE>

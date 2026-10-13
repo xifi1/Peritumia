@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861846</ID>
+<ANCIEN_ID>UPIIGXXXXXX011AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/18/LEGIARTI000006861846.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1979-08-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000676022" date_publi="1979-08-18" date_signature="1979-07-03" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 juillet 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000676022">Arrêté du 3 juillet 1979 GENERAL DE MESURE RELATIF AU BRUIT AERIEN EMIS PAR LES MATERIELS ET ENGINS DE CHANTIER</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 juillet 1979" debut="1979-08-18" fin="2999-01-01" id_txt="LEGITEXT000006074524">Arrêté du 3 juillet 1979 fixant le code général de mesure relatif au bruit aérien émis par les matériels et engins de chantier.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-08-18" fin="2999-01-01" id="LEGISCTA000006110146">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-08-18" fin="2999-01-01" id="LEGISCTA000021064645">Annexe I</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1979-08-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006861846" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<b>8. Exploitation des résultats</b>. </p>
+<p>8.1. Calcul des niveaux moyens.</p>
+<p>8.1.1. Niveau moyen en un point de mesure.</p>
+<p>Les valeurs résultant des mesures visées au point 7.2. sont des valeurs moyennes quadratiques temporelles.</p>
+<p>8.1.2. Niveau moyen sur la surface de mesure.</p>
+<p>A partir des valeurs établies selon la méthode décrite au point 8.1.1., on calculera le niveau correspondant à la moyenne quadratique spatiale des pressions acoustiques de l'ensemble des points de mesure.</p>
+<p>8.2. Calcul du niveau moyen des bruits étrangers.</p>
+<p>Le niveau moyen des bruits étrangers sur la surface de mesure s'obtient en appliquant la méthode décrite au point 8.1.2. aux niveaux des bruits étrangers déterminés aux différents points de mesure.</p>
+<p>Le niveau des bruits étrangers en un point de mesure est égal au niveau de la somme quadratique des pressions acoustiques dues respectivement au bruit de fond et aux bruits parasites en ce point.</p>
+<p>8.3. Calcul de l'aire S de la surface de mesure.</p>
+<p>Dans le cas d'un hémisphère, l'aire S exprimée en mètres carrés de la surface de mesure est égale à :</p>
+<p>S = 2 x pi de r2</p>
+<p>où :</p>
+<p>r = rayon de l'hémisphère de mesure en mètres.</p>
+<p>Dans le cas d'un parallélépipède, l'aire S exprimée en mètres carrés de la surface de mesure est égale à :</p>
+<p>S = 4 (ab + bc + ca)</p>
+<p>où :</p>
+<p>2 a = 2 d + l longueur de la surface de mesure en mètres ;</p>
+<p>2 b = 2 d + e longueur de la surface de mesure en mètres ;</p>
+<p>c = d + h hauteur de la surface de mesure en mètres ;</p>
+<p>d distance séparant la surface de mesure de la source sonore en mètres ;</p>
+<p>l longueur de la source sonore en mètres ;</p>
+<p>e largeur de la source sonore en mètres ;</p>
+<p>h hauteur de la source sonore en mètres.</p>
+<p>L'aire de la surface de mesure peut être calculée approximativement.</p>
+<p>Il convient de noter qu'une erreur de plus ou moins 20 p. 100 sur le calcul de cette aire conduit à un écart de plus ou moins 1 dB sur le terme :</p>
+<p>10 log puissance 10 de S/So (niveau surfacique).</p>
+<p>8.4. Calcul du niveau de pression acoustique surfacique LpAm.</p>
+<p>Le niveau de pression acoustique surfacique est celui qui est calculé conformément à la méthode décrite au point 8.1.2 et ensuite corrigé comme indiqué aux points 8.6.1, 8.6.3 et 8.6.4.</p>
+<p>8.5. Calcul du niveau de puissance acoustique LwA.</p>
+<p>Le niveau de puissance acoustique LwA de la source sonore est calculé à l'aide de la relation suivante :</p>
+<p>Lwa = Lpam + 10 log puissance 10 de S/So + K2</p>
+<p>où :</p>
+<p>LwA = niveau de puissance acoustique de la source testée exprimé en dB (voir point 3.4) ;</p>
+<p>LpAm = niveau de pression acoustique surfacique, exprimé en dB, tel que défini au point 3.3 ;</p>
+<p>S = aire de la surface de mesure en mètres carrés calculée selon la méthode décrite au point 8.3 ;</p>
+<p>So = aire de référence de 1 mètre carré ;</p>
+<p>K2 = terme correcteur relatif à l'aire d'essais, en dB.</p>
+<p>Il est égal à zéro à moins que, compte tenu des dispositions du point 8.6.2 en liaison des dispositions des directives particulières, il ne doive être égal à C.</p>
+<p>Remarque (voir point 6.4.1) :</p>
+<p>Pour r = 4 mètres 10 log puissance 10 de S/So = 20 dB ;</p>
+<p>Pour r = 10 mètres 10 log puissance 10 de S/So = 28 dB.</p>
+<p>8.6 Corrections à apporter aux mesures.</p>
+<p>8.6.1. Bruits étrangers.</p>
+<p>Le niveau moyen de pression acoustique sur la surface de mesure, calculé selon la méthode décrite au point 8.1, doit être éventuellement corrigé pour tenir compte des bruits étrangers déterminés selon la méthode décrite au point 8.2. La correction K1, en dB, à soustraire au niveau moyen de pression acoustique sur la surface de mesure, est indiquée au tableau II. </p>
+<br/>
+<br/>
+<table border="1" width="680">
+<tbody>
+<tr>
+<td>
+<p align="center">DIFFERENCE 5 (en db)</p>
+<p align="center">entre  le niveau de pression </p>
+<p align="center">acoustique calculé lorsque la source sonore fonctionne </p>
+<p align="center">et le niveau de pression acoustique dû aux seuls bruits étrangers </p>
+<p align="center"> </p>
+</td>
+<td>
+<p align="center"> CORRECTION K1 EN dB</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center"> Inférieur à 6</p>
+</td>
+<td>
+<p align="center"> Pas de mesure valable</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center"> 6</p>
+</td>
+<td>
+<p align="center"> 1,0</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center"> 7</p>
+</td>
+<td>
+<p align="center"> 1,0</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center"> 8</p>
+</td>
+<td>
+<p align="center"> 1,0</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center"> 9</p>
+</td>
+<td>
+<p align="center"> 0,5</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center"> 10</p>
+</td>
+<td>
+<p align="center"> 0,5</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center"> supérieur à 10</p>
+</td>
+<td>
+<p align="center"> Pas de correction</p>
+</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<br/>
+<p>(Tableau non reproduit)</p>
+<p>8.6.2. Qualité acoustique de l'aire d'essais.</p>
+<p>La constante C donnant la qualité acoustique de l'aire d'essais est donnée par la relation :</p>
+<p>C = LwA1 - LwAo</p>
+<p>LwA1 : niveau de puissance acoustique nominal de la source de référence exprimé en dB ;</p>
+<p>LwAo : niveau de puissance acoustique de la source de référence, calculé à partir de mesures effectuées sur l'aire d'essais, en tenant compte du point 7.1 (a, b, c).</p>
+<p>Il n'y a pas lieu de déterminer une constante d'environnement C si le sol de l'aire d'essais est rigide, construit en béton ou en asphalte non poreux et si le site est exempt d'objets réfléchissants.</p>
+<p>Si le sol est partiellement réfléchissant, la valeur de C doit être comprise entre des valeurs limites fixées dans les directives particulières. La valeur effective de C décrivant la qualité acoustique du site utilisé est déterminée grâce à la formule ci-dessus.</p>
+<p>Cette valeur est utilisée comme K1, pour la fixation du niveau de puissance acoustique de la source, sauf spécification différente des directives particulières.</p>
+<p>Il convient, en outre, d'apporter d'autres corrections propres au fonctionnement de la source sonore (par exemple altitude du site de mesure).</p>
+<p>8.6.3. Grandeurs d'influence : température, humidité, altitude du site et autres.</p>
+<p>Appareillage de mesure :</p>
+<p>Il convient de se référer aux indications données par le constructeur du matériel de mesure afin de tenir compte des effets éventuels de toutes les grandeurs d'influence signalées par ce dernier et notamment température, pression barométrique, degré hygrométrique.</p>
+<p>Source sonore :</p>
+<p>Les directives particulières indiqueront éventuellement les grandeurs d'influence qui peuvent modifier les mesures et la manière de les prendre en compte.</p>
+<p>8.6.4. Influence du vent.</p>
+<p>La vitesse maximale admissible pour le vent est de 8 mètres à la seconde.</p>
+<p>A partir de la vitesse indiquée par le constructeur du microphone, il y a lieu de munir celui-ci d'un protecteur antivent. Les corrections éventuelles aux calculs mentionnés au point 8.4 sont données par le constructeur des protecteurs antivent.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1979-07-03 annexe (3), (7)</LIEN>
+<LIEN cidtexte="JORFTEXT000000500110" datesignatexte="1969-04-18" id="JORFTEXT000000500110" naturetexte="DECRET" nortexte="" num="" numtexte="69-380" sens="source" typelien="TXT_SOURCE">Décret 69-380 1969-04-18</LIEN>
+</LIENS>
+</ARTICLE>

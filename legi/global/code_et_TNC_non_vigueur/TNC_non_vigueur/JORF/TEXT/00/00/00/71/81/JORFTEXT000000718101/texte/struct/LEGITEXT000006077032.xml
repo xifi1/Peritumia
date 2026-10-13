@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006077032</ID>
+<ANCIEN_ID>AKEAY</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/70/LEGITEXT000006077032.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000718101</CID>
+<NUM>90-1258</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>JUSX9000026L</NOR>
+<DATE_PUBLI>1991-01-05</DATE_PUBLI>
+<DATE_TEXTE>1990-12-31</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2024-09-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000718101" num="90-1258"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2001-12-12" fin="2024-09-01" id="LEGITEXT000006077032" num="90-1258"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1992-01-01" fin="2001-12-12" id="LEGITEXT000006077031" num="90-1258"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006112921" debut="1992-01-01" etat="ABROGE" fin="2024-09-01" id="LEGISCTA000006112921" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112921.xml">Titre Ier : Exercice sous forme de sociétés d'exercice libéral des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112922" debut="1992-01-01" etat="ABROGE" fin="2024-09-01" id="LEGISCTA000006112922" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112922.xml">Titre II : Exercice sous forme de sociétés en participation des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112923" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112923" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112923.xml">Titre III : Dispositions modifiant la loi n° 66-879 du 29 novembre 1966 relative aux sociétés civiles professionnelles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112924" debut="2001-12-12" etat="ABROGE" fin="2024-09-01" id="LEGISCTA000006112924" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112924.xml">Titre IV : Sociétés de participations financières de professions libérales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000032335205" debut="2016-04-02" etat="ABROGE" fin="2024-09-01" id="LEGISCTA000032335216" niv="1" url="/LEGI/SCTA/00/00/32/33/52/LEGISCTA000032335216.xml">Titre IV bis : Dispositions relatives aux sociétés constituées pour l'exercice en commun de certaines professions libérales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112925" debut="1991-01-05" etat="ABROGE" fin="2001-12-12" id="LEGISCTA000006112925" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112925.xml">Titre IV : Dispositions diverses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112926" debut="2001-12-12" etat="ABROGE" fin="2024-09-01" id="LEGISCTA000006112926" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112926.xml">Titre V : Dispositions diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

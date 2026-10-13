@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022850856</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/85/08/LEGIARTI000022850856.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>275</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-12-31</DATE_DEBUT>
+<DATE_FIN>2021-08-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000791277" date_publi="2007-03-01" date_signature="2007-02-20" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOT0614580A" num="" num_parution_jo="0051">
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000791277">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2007-03-02" fin="2021-08-02" id_txt="LEGITEXT000021766459">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021773173">TITRE VI : TRAITEMENT DU RISQUE DE CONTREPARTIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021766612">Chapitre IV :   Méthode d'évaluation selon la méthode standard</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-02" etat="MODIFIE" fin="2010-12-31" id="LEGIARTI000021766819" num="275" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-12-31" etat="ABROGE" fin="2021-08-02" id="LEGIARTI000022850856" num="275" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001484197" num="275" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Pour les positions en risque de taux d'intérêt associées aux dépôts d'espèces constitutifs de sûretés réelles reçues, aux jambes de paiement et aux titres de créance sous-jacents, lorsqu'une exigence de fonds propres inférieure ou égale à 1,60 % s'applique conformément au tableau visé à l'article 321, six ensembles de couverture, pour chaque monnaie, sont distingués conformément au tableau suivant :<br/>
+<br/>
+</p>
+
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td width="196">
+<p align="center"> </p>
+</td>
+<td width="233">
+<p align="center">TAUX D'INTÉRÊT<br/>référencés par rapport à un taux public</p>
+</td>
+<td width="233">
+<p align="center">TAUX D'INTÉRÊT<br/>référencés par rapport à un autre taux</p>
+</td>
+</tr>
+<tr>
+<td width="196">
+<p>Echéance</p>
+</td>
+<td width="233">
+<p>Inférieure à 1 an.</p>
+</td>
+<td width="233">
+<p>Inférieure à 1 an.</p>
+</td>
+</tr>
+<tr>
+<td width="196">
+<p>Echéance</p>
+</td>
+<td width="233">
+<p>De 1 à 5 ans.</p>
+</td>
+<td width="233">
+<p>De 1 à 5 ans.</p>
+</td>
+</tr>
+<tr>
+<td width="196">
+<p>Echéance</p>
+</td>
+<td width="233">
+<p>Supérieure à 5 ans.</p>
+</td>
+<td width="233">
+<p>Supérieure à 5 ans.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left">Pour les positions en risque de taux d'intérêt associées à des titres de créance sous-jacents ou à des jambes de paiement pour lesquels le taux d'intérêt est lié à un taux d'intérêt de référence, qui représente un niveau général des taux sur un marché, l'échéance résiduelle correspond à la durée de l'intervalle restant à courir jusqu'au prochain réajustement du taux d'intérêt. Dans tous les autres cas, elle correspond à la durée résiduelle du titre de créance sous-jacent ou, pour une branche de paiement, à la durée résiduelle de l'opération.<br/>
+<br/>Un seul ensemble de couverture est constitué pour chaque émetteur d'un titre de référence sous-jacent à un contrat d'échange sur défaut (credit default swap, CDS en anglais).</p>
+<p align="left">Les contrats d'échange sur défaut au énième défaut sont traités comme suit : </p>
+<p>a) La mesure de la position en risque d'un titre de référence sous-jacent à un contrat d'échange sur défaut au énième défaut correspond à la valeur notionnelle effective du titre de référence, multipliée par la duration modifiée du dérivé au énième défaut rapportée à une variation de la marge de crédit du titre de référence ; </p>
+<p>b) Un seul ensemble de couverture est constitué pour chaque titre de référence sous-jacent à un contrat d'échange sur défaut au énième défaut ; les positions en risque associées à différents contrats d'échange sur défaut au énième défaut ne sont pas comprises dans le même ensemble de couverture ; </p>
+<p>c) Le coefficient multiplicateur applicable à l'ensemble de couverture constitué pour chaque titre de référence d'un dérivé au énième défaut est : </p>
+<p>0, 3 % lorsque le titre de référence fait l'objet d'une évaluation de crédit établie par un organisme externe d'évaluation de crédit reconnu, équivalente à un échelon 1 à 3 de qualité de crédit ; </p>
+<p>0, 6 % dans les autres cas. </p>
+<p>Un seul ensemble de couverture par émetteur est constitué pour les positions en risque de taux d'intérêt associées :<br/>
+<br/>- aux dépôts d'espèces auprès d'une contrepartie constitutive d'une sûreté réelle lorsque cette contrepartie n'a pas de dette assortie à un risque spécifique faible ;<br/>- aux titres de créance sous-jacents lorsqu'une exigence de fonds propres supérieure à 1,60 % s'applique conformément au tableau visé à l'article 321 ;<br/>- aux jambes de paiement qui reproduisent les titres de créance visées à l'alinéa précédent.<br/>
+<br/>Les établissements assujettis affectent à un même ensemble de couverture les positions en risque correspondant à :<br/>- des titres de créance d'un émetteur donné ou ;<br/>- des titres de créance de référence du même émetteur qui sont reproduits par des jambes de paiement ou ;<br/>- des titres de créances sous-jacents à un contrat d'échange sur défaut (credit default swap, CDS en anglais).<br/>
+<br/>Les établissements assujettis affectent à un même ensemble de couverture les instruments financiers sous-jacents autres que des titres de créance lorsque ces instruments sont identiques ou similaires. Dans tous les autres cas, les instruments financiers sont affectés à des ensembles de couverture distincts. Les instruments financiers sont considérés comme similaires conformément aux dispositions suivantes :<br/>a) Les actions sont traitées comme similaires lorsqu'elles sont émises par le même émetteur. Un indice d'action est traité comme un émetteur distinct ;<br/>
+<br/>b) Pour les métaux précieux, les instruments sont considérés comme similaires lorsqu'ils portent sur un même métal. Un indice de métaux précieux est traité comme un métal précieux distinct ;<br/>
+<br/>c) Pour les produits de base, les instruments sont traités comme similaires lorsqu'ils portent sur un même produit de base. Un indice de produits de base est traité comme un produit de base distinct.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022845898" datesignatexte="2010-08-25" id="LEGIARTI000022849191" naturetexte="ARRETE" nortexte="ECET1021403A" num="32" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 25 août 2010 - art. 32</LIEN>
+<LIEN cidtexte="JORFTEXT000043878704" datesignatexte="2021-07-28" id="LEGIARTI000043901206" naturetexte="ARRETE" nortexte="ECOT2122054A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 28 juillet 2021 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026011336</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/01/13/LEGIARTI000026011336.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2012-06-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026009214" date_publi="2012-06-12" date_signature="2012-05-29" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTA1223547A" num="" num_parution_jo="0135">
+<TITRE_TXT c_titre_court="Arrêté du 29 mai 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026009214">Arrêté du 29 mai 2012 fixant les modalités d'organisation et les épreuves des examens professionnels pour l'accès aux grades de technicien de classe supérieure et de technicien de classe exceptionnelle des systèmes d'information et de communication du ministère de l'intérieur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 mai 2012" debut="2012-06-13" fin="2999-01-01" id_txt="LEGITEXT000026010909">Arrêté du 29 mai 2012 fixant les modalités d'organisation et les épreuves des examens professionnels pour l'accès aux grades de technicien de classe supérieure et de technicien de classe exceptionnelle des systèmes d'information et de communication du ministère de l'intérieur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-06-13" fin="2999-01-01" id="LEGISCTA000026010916">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-06-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026011336" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">PROGRAMME DE L'EXAMEN PROFESSIONNEL DE TECHNICIEN DE CLASSE SUPÉRIEURE<br/>DES SYSTÈMES D'INFORMATION ET DE COMMUNICATION DU MINISTÈRE DE L'INTÉRIEUR</p>
+<p align="center">
+<br/>Réseaux de télécommunications et équipements associés</p>
+<p align="left">Matériels :<br/>- micro-ordinateurs : architecture, constituants ;<br/>- périphériques : modems, imprimantes, scanners, moniteurs ;<br/>- éléments de liaison (câblages, réseaux sans fil...).<br/>Logiciels :<br/>- systèmes d'exploitation station, serveur, multisystèmes ;<br/>- logiciel d'application (notamment messagerie, annuaire...).<br/>Sécurisation des données :<br/>- onduleur ;<br/>- sauvegarde ;<br/>- antivirus ;<br/>- redondance disque ;<br/>- sécurité d'accès : ports, encryptage, pare-feu.<br/>Transmission du signal :<br/>- caractérisation du signal dans les domaines fréquentiels et temporels ;<br/>- transmission du signal sur support cuivre, fibre optique, hertzien, radio ;<br/>- techniques utilisées : modulation, codage bande de base, multiplexage, modulation par impulsions codées.<br/>Précâblage, câblage, normalisation :<br/>- supports physiques :<br/>- paires torsadées : caractérisation et classification (cat. 5, 5e, 6...) ;<br/>- coaxial ;<br/>- fibres optiques ;<br/>- règles de câblage : perturbations, équipotentialité, brassage ;<br/>- recette de câblage, outils de test et de mesure ;<br/>- logiciel de gestion de câblage ;<br/>- sécurité électrique (connaissances des normes).<br/>Généralités sur les réseaux :<br/>- architecture OSI, TCP/IP ;<br/>- topologies, méthodes d'accès ;<br/>- commutation, routage, encapsulation, multiplexage.<br/>Typologie de réseaux et protocoles :<br/>- commutation de circuits, trames, paquets ;<br/>- réseaux cellulaires, réseaux sans fil.<br/>Interconnexions de réseaux :<br/>- routage, liaisons spécialisées, internet.<br/>Equipements d'interconnexions de réseaux :<br/>- matériels : répéteurs, concentrateurs, commutateurs, routeurs ;<br/>- logiciels : systèmes d'exploitation routeurs, configurations d'équipements via une interface Web et en mode console.<br/>Administration du réseau :<br/>- Définition d'un plan d'adressage IP ;<br/>- Configurations de serveurs DHCP et DNS ;<br/>- partage des ressources ;<br/>- gestion des utilisateurs ;<br/>- scripts.<br/>Voix et image sur IP :<br/>- constituants d'une architecture de téléphonie sur IP (call server, media gateway...) ;<br/>- codage de la voix et de la vidéo ;<br/>- gestion de la qualité de service ;<br/>- protocoles de signalisation : SIP...<br/>Supervision du réseau :<br/>- SNMP (Simple Network Management Protocol ou protocole simple de gestion de réseau en français) ;<br/>- analyse de logs (fichier ou base de données de tous les événements affectant un processus particulier d'exploitation du réseau).<br/>Méthodologie de maintenance :<br/>- techniques de recherche de pannes ;<br/>- utilisation des ressources constructeur en ligne ;<br/>- exploitation de documentations, lecture de plans architecturaux ;<br/>- utilisation d'une application de schéma de câblage et réseaux ;<br/>- planification des tâches ;<br/>- réalisation d'un compte rendu.<br/>Phénomènes physiques associés-théorie :<br/>- phénomènes de propagation (interférences, ondes stationnaires) ;<br/>- traitement du signal (filtrage, représentation spectrale, transcodage, utilisation des résultats de transformation de Fourier, codage numérique du son et de l'image ;<br/>- optique géométrique (application de la loi de Descartes aux supports) et optique physique appliquée à la production d'image.<br/>Méthodologie de maintenance :<br/>- techniques de recherche de pannes ;<br/>- algorithmique ;<br/>- utilisation des ressources constructeur en ligne ;<br/>- exploitation de documentations, lecture de plans architecturaux ;<br/>- utilisation d'une application de schéma de câblage et réseaux ;<br/>- planification des tâches ;<br/>- réalisation d'un compte rendu.</p>
+<p align="center">Gestion du système d'information</p>
+<p align="left">Matériels et systèmes d'exploitation :<br/>- principes généraux d'architecture des serveurs ;<br/>- systèmes d'exploitation (rôle, organisation générale, composition et principaux systèmes du marché) ;<br/>- sous-systèmes périphériques (principes généraux des réseaux de stockage).<br/>L'accès aux données :<br/>- définition des données (objets de la base de données, tables, contraintes d'intégrité, vues), requêtes SQL de définition des données ;<br/>- interrogation et mise à jour des données (médiateur d'accès, requêtes SQL d'interrogation et de mise à jour) ;<br/>- contrôle d'accès aux données (compte utilisateur, rôle et privilège).<br/>L'échange d'informations :<br/>- services et protocoles réseau (normalisation ISO, TCP/IP) ;<br/>- formats d'échange (documents électroniques, formats de fichiers, HTML, XML).<br/>Sécurisation des accès et des échanges :<br/>- types de faiblesses, attaques et risques associés ;<br/>- fonctions de sécurisation : authentification, fiabilité, intégrité, confidentialité, imputabilité ;<br/>- moyens de sécurisation : protocole de sécurité (HTTPS, SSL, SSH notamment), pare-feu, infrastructures à clé publique, signature électronique, certificat, tiers de confiance.<br/>Intégration d'applications :<br/>- applications clientes : environnement d'exécution (système d'exploitation, navigateur, machine virtuelle), outils bureautiques, collaboratifs, messagerie ;<br/>- applications client-serveur : modèle, schéma de principe de l'architecture technique ;<br/>- progiciel de gestion intégré (PGI) : rôle, modules et intégration fonctionnelle, paramétrage, limites et contraintes.<br/>Démarche de développement :<br/>- cadre du développement : cycle de vie d'une application, charte graphique, contraintes juridiques (CNIL notamment) ;<br/>- formalisation des besoins : processus (métier, support, pilotage), cas d'utilisation (diagramme de cas, acteur, système, interaction, scénario), jeu d'essai ;<br/>- conduite du développement : définition projet technique, cycles de développement, tâches, planification ordonnancement, suivi.<br/>Adaptation de l'application :<br/>- prise en charge du dialogue homme-machine (interface, maquette, ergonomie, contrôle graphique, événement) ;<br/>- exploitation des données : structure des données, tableau, indice, jeu d'enregistrement, accès aux données à partir d'un langage de programmation ;<br/>- programmation des traitements : maîtrise des modèles et principaux traitements utilisant les enregistrements (2) (algorithme, programme, module, organigramme, bibliothèque, objet, méthode, attribut, procédure, fonction, paramètre, structure de contrôle).<br/>Intégration à l'organisation :<br/>- déploiement de la solution : exportation, importation, conversion de données, procédure d'installation, gestion des droits des utilisateurs ;<br/>- accompagnement des utilisateurs : formation, documentation, assistance, aide électronique ;<br/>- exploitation des applications : procédures d'exploitation (sauvegarde, archivage, épuration, critères d'organisation de l'épuration et de l'archivage).<br/>Théorie mathématique associée :<br/>- représentation interne des données dans les systèmes numériques. Détection et correction d'erreurs ;<br/>- algèbre de Boole. Portes logiques. Représentation et réalisation de fonctions logiques combinatoires.<br/>Logique mixte. - Simplification par tables de Karnaugh. - Réseaux itératifs :<br/>- machines à états finis. Systèmes simples à mémoire : bascules et bistables ;<br/>- méthodes d'analyse et de synthèse de systèmes séquentiels synchrones et asynchrones.</p>
+<p align="center">Connaissances de l'administration et des systèmes d'information et de communication</p>
+<p align="left">
+<br/>- missions et organisation du ministère de l'intérieur ;<br/>- notions de base concernant la réglementation générale du code des marchés publics ;<br/>- principes de la LOLF ;<br/>- principaux projets des systèmes d'information et de communication du ministère de l'intérieur ;<br/>- normes et directives des systèmes d'information et de communication internes au ministère de l'intérieur : grandes lignes.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

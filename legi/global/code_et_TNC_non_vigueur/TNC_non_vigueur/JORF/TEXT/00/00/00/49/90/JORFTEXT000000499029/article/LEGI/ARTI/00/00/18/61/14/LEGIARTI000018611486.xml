@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018611486</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/61/14/LEGIARTI000018611486.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>14</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-09-01</DATE_DEBUT>
+<DATE_FIN>2011-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000499029" date_publi="1989-10-14" date_signature="1989-10-12" ministere="" nature="ARRETE" nor="SPSM8901919A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 12 octobre 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000499029">Arrêté du 12 octobre 1989 RELATIF A L'ORGANISATION DES CONCOURS D'INTERNAT EN PHARMACIE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 octobre 1989" debut="2008-09-12" fin="2011-12-31" id_txt="LEGITEXT000019458965">Arrêté du 12 octobre 1989 relatif à l'organisation des concours d'internat en pharmacie et détermination des interrégions de pharmacie.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 octobre 1989" debut="1989-10-14" fin="2008-09-12" id_txt="LEGITEXT000006059222">Arrêté du 12 octobre 1989 relatif à l'organisation des concours d'internat en pharmacie.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1989-10-14" fin="2011-12-31" id="LEGISCTA000006105643">Banque nationale de questions</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-10-14" etat="MODIFIE" fin="1990-07-14" id="LEGIARTI000006728905" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-07-14" etat="MODIFIE" fin="1998-10-04" id="LEGIARTI000006728906" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-10-04" etat="MODIFIE" fin="2001-09-01" id="LEGIARTI000006728907" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-09-01" etat="ABROGE" fin="2011-12-31" id="LEGIARTI000018611486" num="14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Arrêté du 24 août 2009 article 9 : Les dispositions du présent arrêté prendront effet à compter des concours d'internat donnant accès au troisième cycle spécialisé des études pharmaceutiques au titre de l'année universitaire 2010-2011.</p>
+<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dispositions du présent arrêté prendront effet à compter des concours de l'internat en pharmacie ouverts au titre de l'année universitaire 2002-2003.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Arrêté 1989-10-12 art. 17</LIEN>
+<LIEN cidtexte="JORFTEXT000000592213" datesignatexte="2001-07-06" id="LEGIARTI000018611608" naturetexte="ARRETE" nortexte="MESH0122595A" num="14" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 6 juillet 2001 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000021089971" datesignatexte="2009-08-24" id="LEGIARTI000021090835" naturetexte="ARRETE" nortexte="ESRS0920690A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 24 août 2009 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

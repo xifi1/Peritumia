@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025313308</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/31/33/LEGIARTI000025313308.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>42</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-02-06</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000700869" date_publi="1985-06-18" date_signature="1985-06-10" ministere="" nature="DECRET" nor="" num="85-603" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 85-603 du 10 juin 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000700869">Décret n° 85-603 du 10 juin 1985 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la médecine professionnelle et préventive dans la fonction publique territoriale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-603 du 10 juin 1985" debut="1985-06-18" fin="2999-01-01" id_txt="LEGITEXT000006065048">Décret n°85-603 du 10 juin 1985 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la médecine professionnelle et préventive dans la fonction publique territoriale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-06-18" fin="2014-12-31" id="LEGISCTA000006086419">TITRE IV : Organismes compétents en matière d'hygiène et de sécurité</TITRE_TM>
+<TITRE_TM debut="2014-12-31" fin="2023-01-01" id="LEGISCTA000025313804">TITRE IV : Organismes compétents en matière d'hygiène, de sécurité et des conditions de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-06-18" fin="2012-02-06" id="LEGISCTA000006115897">CHAPITRE V : Fonctionnement des comités d'hygiène et de sécurité.</TITRE_TM>
+<TITRE_TM debut="2012-02-06" fin="2023-01-01" id="LEGISCTA000025313433">CHAPITRE V : Rôle et attributions des comités d'hygiène, de sécurité et des conditions de travail</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-06-18" etat="MODIFIE" fin="2012-02-06" id="LEGIARTI000006368892" num="42" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-02-06" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000025313308" num="42" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le comité peut demander au président de faire appel à un expert agréé conformément aux articles R. 4614-6 et suivants du code du travail : </p>
+<p>1° En cas de risque grave, révélé ou non par un accident de service ou par un accident du travail ou en cas de maladie professionnelle ou à caractère professionnel ; </p>
+<p>2° En cas de projet important modifiant les conditions de santé et de sécurité ou les conditions de travail, prévu à l'article 45 du présent décret. </p>
+<p>Les frais d'expertise sont supportés par la collectivité territoriale ou l'établissement dont relève le comité. </p>
+<p>L'autorité territoriale fournit à l'expert les informations nécessaires à sa mission. Ce dernier est soumis à une obligation de discrétion. </p>
+<p>La décision de l'autorité territoriale refusant de faire appel à un expert doit être substantiellement motivée. Cette décision est communiquée sans délai au comité. </p>
+<p>En cas de désaccord sérieux et persistant entre le comité et l'autorité territoriale sur le recours à l'expert agréé, la procédure prévue à l'article 5-2 du présent décret peut être mise en œuvre.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025283229" datesignatexte="2012-02-03" id="LEGIARTI000025285988" naturetexte="DECRET" nortexte="IOCB1130432D" num="16" numtexte="2012-170" sens="cible" typelien="MODIFIE">Décret n°2012-170 du 3 février 2012 - art. 16</LIEN>
+<LIEN cidtexte="JORFTEXT000043492190" datesignatexte="2021-05-10" id="LEGIARTI000043493342" naturetexte="DECRET" nortexte="TERB2035564D" num="104" numtexte="2021-571" sens="cible" typelien="ABROGE">Décret n°2021-571 du 10 mai 2021 - art. 104</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018492619" naturetexte="CODE" nortexte="" num="R4614-6" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R4614-6</LIEN>
+</LIENS>
+</ARTICLE>

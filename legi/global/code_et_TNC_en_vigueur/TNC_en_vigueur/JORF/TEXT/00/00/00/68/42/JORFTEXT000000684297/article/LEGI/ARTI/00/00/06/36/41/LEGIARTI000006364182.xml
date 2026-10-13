@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006364182</ID>
+<ANCIEN_ID>MRE01XXXXXX009AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/36/41/LEGIARTI000006364182.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-04-15</DATE_DEBUT>
+<DATE_FIN>1986-01-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684297" date_publi="1972-07-09" date_signature="1972-07-05" ministere="" nature="LOI" nor="" num="72-619" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°72-619 du 5 juillet 1972" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000684297">Loi n°72-619 du 5 juillet 1972 PORTANT CREATION ET ORGANISATION DES REGIONS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 72-619 du 5 juillet 1972" debut="1973-10-01" fin="2999-01-01" id_txt="LEGITEXT000006068445">Loi n° 72-619 du 5 juillet 1972 portant création et organisation des régions.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-10-01" etat="MODIFIE" fin="1982-04-15" id="LEGIARTI000006364181" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-04-15" etat="ABROGE" fin="1986-01-08" id="LEGIARTI000006364182" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le conseil régional donne son avis au moins une fois par an sur les conditions d'utilisation des crédits de l'Etat destinés aux investissements d'intérêt régional et départemental.<br/>
+<br/>   Le conseil régional est consulté une seconde fois si le représentant de l'Etat dans la région n'estime pas possible de suivre le premier avis exprimé.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684297" datesignatexte="1972-07-05" id="LEGIARTI000006364200" naturetexte="LOI" nortexte="" num="14" numtexte="72-619" sens="cible" typelien="CITATION">Loi n°72-619 du 5 juillet 1972 - art. 14 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000880039" datesignatexte="1982-03-02" id="LEGIARTI000006338314" naturetexte="LOI" nortexte="" num="80" numtexte="82-213" sens="source" typelien="MODIFICATION">Loi n°82-213 du 2 mars 1982 - art. 80 () JORF 3 MARS 1982 date d'entrée en vigueur 15 AVRIL 1982</LIEN>
+<LIEN cidtexte="JORFTEXT000000512456" datesignatexte="1986-01-06" id="JORFTEXT000000512456" naturetexte="LOI" nortexte="" num="" numtexte="86-16" sens="source" typelien="ABROGATION">Loi 86-16 1986-01-06 art. 37 1° JORF 8 janvier 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000512456" datesignatexte="1986-01-06" id="LEGIARTI000006364524" naturetexte="LOI" nortexte="" num="32" numtexte="86-16" sens="source" typelien="SPEC_APPLI">Loi n°86-16 du 6 janvier 1986 - art. 32 (V)</LIEN>
+</LIENS>
+</ARTICLE>

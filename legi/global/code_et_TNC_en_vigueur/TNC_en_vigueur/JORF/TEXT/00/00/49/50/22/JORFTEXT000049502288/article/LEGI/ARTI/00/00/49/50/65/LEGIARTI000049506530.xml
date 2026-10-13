@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049506530</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/50/65/LEGIARTI000049506530.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-05-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000049502288" date_publi="2024-05-04" date_signature="2024-04-29" ministere="Ministère de l'intérieur et des outre-mer" nature="ARRETE" nor="IOMS2411531A" num="" num_parution_jo="0104">
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000049502288">Arrêté du 29 avril 2024 portant cahier des charges pour l'organisation des épreuves théoriques du permis de conduire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 2024" debut="2024-05-05" fin="2999-01-01" id_txt="LEGITEXT000049506485">Arrêté du 29 avril 2024 portant cahier des charges pour l'organisation des épreuves théoriques du permis de conduire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-05-05" fin="2999-01-01" id="LEGISCTA000049506496">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-05-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049506530" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000049502344" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE IV<br/>CARACTÉRISTIQUES DES MESURES DE SÉCURISATION DU SI OA EN SUPPORT DU SERVICE DE GESTION DE L'ÉPREUVE THÉORIQUE GÉNÉRALE DU PERMIS DE CONDUIRE</p>
+<p>
+<br/>4.1. Les échanges avec le service web unifié de gestion des épreuves théoriques générales du permis de conduire</p>
+<p>
+<br/>[T-1] L'acquisition d'un certificat client SSL, conforme à l'annexe A4 du RGS, est à la charge de l'OA pour accéder au WS-ETG (Le contrat d'interface du WS-ETG est délivré au candidat à l'agrément lors du dépôt de la demande).<br/>[T-2] Le SI OA doit prendre en compte et respecter les spécifications fonctionnelles détaillées du WS-ETG présentées en annexe IV du présent document.</p>
+<p>
+<br/>4.2. Sécurité des études &amp; développements</p>
+<p>
+<br/>[T-3] Les objectifs Méthode de conduite de projet formelle.<br/>[T-4] Séparation effective des rôles relatifs au développement, à la recette, à la livraison.<br/>[T-5] Organisation/Environnement de développement « à l'état de l'art », notamment :</p>
+<p>
+<br/>- gestion des versions ;<br/>- procédures formelles de développement, dans le respect des meilleures pratiques de qualité - Recours à un outillage de contrôle qualité ;<br/>- procédures formelles de codage sécurisé, dans le respect des meilleures pratiques.</p>
+<p>
+<br/>[T-6] Procédure formelle de recette technique et fonctionnelle des composants logiciels entrant dans le périmètre du SI OA.<br/>[T-7] Mise en œuvre d'une revue de code finale en phase de recette, intégrant les problématiques de sécurité informatique.<br/>[T-8] Procédure formelle de livraison des composants logiciels entrant dans le périmètre du SI OA incluant un contrôle de conformité/intégrité avant déploiement.</p>
+<p>
+<br/>4.3. Contrôle des accès logiques</p>
+<p>
+<br/>[T-9] Accès aux comptes d'administration du SI OA par authentification forte ; à défaut :</p>
+<p>
+<br/>- sensibilisation du personnel OA à la protection des mots de passe ;<br/>- politique de mots de passe relative aux comptes à privilège (robustesse, renouvellement, « time out », etc.) à l'état de l'art ;<br/>- procédures formelles de gestion (création/renouvellement/communication) des mots de passe, notamment ceux associés à des privilèges élevés, en garantissant la confidentialité et l'intégrité ; - restriction des accès réseaux aux uniques administrateurs (filtrage).</p>
+<p>
+<br/>[T-10] Traçabilité de l'ensemble des accès/actions d'administration des ressources logicielles et matérielles permettant de délivrer les services OA.<br/>[T-11] Rapatriement temps réel des traces d'administration des ressources logicielles et matérielles permettant de délivrer les services OA sur un dispositif centralisé administré de manière spécifique.<br/>[T-12] Procédure formelle (a minima hebdomadaire) d'exploitation des traces d'administration des ressources logicielles et matérielles permettant de délivrer les services OA (main courante attestant de la mise en œuvre de la procédure tenue à disposition du ministère chargé de la sécurité routière).</p>
+<p>
+<br/>4.4. Cloisonnement du réseau support du SI OA</p>
+<p>
+<br/>[T-13] Existence d'une politique de sécurisation des réseaux de l'organisateur agréé conforme aux meilleures pratiques et régulièrement réactualisée, notamment en matière :</p>
+<p>
+<br/>- de sécurisation des flux d'échange avec internet ;<br/>- de cloisonnement et de filtrage du LAN utilisateur ;<br/>- de cloisonnement et de filtrage des LANs serveurs afin de limiter l'exposition de services à des populations ou serveurs non souhaités ;<br/>- de cloisonnement et de filtrage des accès d'administration aux serveurs.</p>
+<p>
+<br/>[T-14] Mise en place d'une architecture de contrôle/filtrage des flux de communication entre le réseau interne de l'OA et celui support des services délivrés dans le cadre du projet WS ETG-OA, basée sur une analyse des risques potentiels.<br/>[T-15] Existence d'un processus de maintien en condition de sécurité des dispositifs entrant dans l'architecture de contrôle/filtrage des flux de communication faisant l'objet d'une évaluation régulière.<br/>[T-16] Contrôle périodique, via des audits techniques, du niveau de sécurité des dispositifs de contrôle/filtrage des flux de communication.</p>
+<p>
+<br/>4.5. Sécurité des serveurs</p>
+<p>
+<br/>[T-17] Existence d'une politique de sécurisation des systèmes d'exploitation conforme aux meilleures pratiques et régulièrement réactualisée, notamment en matière de réduction de la surface d'exposition.<br/>[T-18] Existence de guides de durcissement (ou guides de configuration sécurisée) formels et régulièrement actualisés.<br/>[T-19] Existence d'un processus de maintien en condition de sécurité des systèmes d'exploitation faisant l'objet d'une évaluation régulière.<br/>[T-20] Chiffrement intégral des disques stockant les fichiers de diapositives, utilisant des algorithmes conforme aux annexes B1, B2, B3 du RGS.</p>
+<p>
+<br/>4.6. Sécurité des postes candidats</p>
+<p>
+<br/>[T-21] Inventaire tenu à jour des équipements ayant stocké des diapositives (serveurs, micro-ordinateurs, tablettes, supports amovibles…).<br/>[T-22] Contrôle des accès aux locaux contenant des équipements (micro-ordinateurs, tablettes, supports amovibles…) stockant des fichiers de diapositives.<br/>[T-23] Stockage des équipements (micro-ordinateurs, tablettes, supports amovibles…) stockant des fichiers de diapositives dans des armoires fermant à clé.<br/>[T-24] Procédure formelle de gestion des clés des armoires entreposant des équipements (micro-ordinateurs, tablettes, supports amovibles…) stockant des fichiers de diapositives.<br/>[T-25] Durcissement des configurations des équipements (micro-ordinateurs, tablettes…) utilisés par les candidats, notamment :</p>
+<p>
+<br/>- désactivation des ports et services inutiles ;<br/>- interdiction de la prise de main à distance, sauf dans le cadre éventuel de l'administration du poste (dans ce cas, obligation de tracer les actions réalisées et de les sécuriser conformément aux règles énoncées pour la thématique « contrôle des accès logiques » ci-dessus) ;<br/>- création de comptes utilisateurs sans droit d'administration ni privilège pour les candidats ;<br/>- mots de passe au démarrage de l'équipement ;<br/>- chiffrement intégral du disque dur ;<br/>- désactivation des ports USB ou, à défaut, interdiction des clés USB ;<br/>- mise à jour automatique des socles (OS, logiciels et progiciels) ;<br/>- le « bureau » candidat est réduit au minimum, seule une icône donne accès au portail de l'examen ; - pas d'accès à internet : seule l'application d'examen doit être accessible.</p>
+<p>
+<br/>4.7. Sécurité de l'exploitation</p>
+<p>
+<br/>[T-26] Procédures formelles d'administration des ressources logicielles et matérielles permettant de délivrer les services OA.<br/>[T-27] Supervision/surveillance des ressources logicielles et matérielles permettant de délivrer les services OA.<br/>[T-28] Procédure formelle de réaction aux alertes générées par la supervision/surveillance des ressources logicielles et matérielles permettant de délivrer les services OA en cas de panne/dysfonctionnement d'un composant.<br/>[T-29] Inventaire tenu à jour des équipements ayant stocké des diapositives (serveurs, micro-ordinateurs, tablettes, supports amovibles…).<br/>[T-30] Procédure formelle de recyclage/mise au rebut des équipements ayant stocké des diapositives (serveurs, micro-ordinateurs, tablettes, supports amovibles…).<br/>[T-31] Contrôle des accès aux locaux contenant des équipements (serveurs, micro-ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives en attente de recyclage/mise au rebut.<br/>[T-32] Stockage des équipements (serveurs, micro-ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives en attente de recyclage/mise au rebut dans des armoires fermant à clé.<br/>[T-33] Procédure formelle de gestion des clés des armoires entreposant des équipements (serveurs, micro- ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives en attente de recyclage/mise au rebut.<br/>[T-34] Procédure formelle d'effacement sécurisée des équipements (serveurs, micro-ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives lors de leur recyclage/mise au rebut.<br/>[T-35] Procédure formelle de maintenance sécurisée des équipements (serveurs, micro-ordinateurs, tablettes…) stockant des fichiers de diapositives.</p>
+<p>
+<br/>4.8. Protection des horodatages</p>
+<p>
+<br/>[T-36] Mise en œuvre d'une source de temps fiable ainsi que d'un dispositif de génération des horodatages non manipulable.<br/>[T-37] Traçabilité de l'ensemble des accès au dispositif d'horodatage et des actions réalisées par les acteurs autorisés.<br/>[T-38] Rapatriement temps réel des traces d'administration du dispositif d'horodatage sur un dispositif centralisé administré de manière spécifique.<br/>[T-39] Procédure formelle (a minima hebdomadaire) d'exploitation des traces d'administration du dispositif d'horodatage (main courante attestant de la mise en œuvre de la procédure tenue à disposition du ministère chargé de la sécurité routière).<br/>[T-40] Notifier sans délai au ministère chargé de la sécurité routière tout incident touchant à la fonction d'horodatage.<br/>[T-41] Garantir le maintien des ressources suffisantes permettant l'assurance d'une pérennité du service d'horodatage.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

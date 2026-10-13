@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026910718</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/91/07/LEGIARTI000026910718.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-01-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026871753" date_publi="2013-01-01" date_signature="2012-12-28" ministere="Ministère de l'égalité des territoires et du logement" nature="ARRETE" nor="ETLL1233337A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 28 décembre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026871753">Arrêté du 28 décembre 2012 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments autres que ceux concernés par l'article 2 du décret du 26 octobre 2010 relatif aux caractéristiques thermiques et à la performance énergétique des constructions</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 décembre 2012" debut="2013-01-02" fin="2999-01-01" id_txt="LEGITEXT000026910098">Arrêté du 28 décembre 2012 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments autres que ceux concernés par l'article 2 du décret du 26 octobre 2010 relatif aux caractéristiques thermiques et à la performance énergétique des constructions</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-01-02" fin="2999-01-01" id="LEGISCTA000026910121">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-01-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026910718" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">RÉCAPITULATIF STANDARDISÉ D'ÉTUDE THERMIQUE<br/>
+<br/>
+<br/>
+</p>
+<p>Pour chaque bâtiment faisant l'objet d'une justification selon les modalités de l'article 7 du présent arrêté, le récapitulatif standardisé de l'étude thermique est un fichier informatique au format XML, comportant les éléments suivants :<br/>Chapitre Ier : données administratives du bâtiment. <br/>
+<br/>Chapitre II : exigences de performance énergétique du titre II et les caractéristiques thermiques et exigences de moyens du titre III du présent arrêté et comportant :<br/>
+<br/>- les valeurs du Bbio, Bbiomax, Cep, et Cepmax du bâtiment en kWh d'énergie primaire par m² de SRT ;<br/>- la valeur de la SRT du bâtiment utilisée dans les calculs ;<br/>- pour les zones ou parties de zones de catégorie CE1 et pour chacune des zones du bâtiment définies par leur usage, les valeurs de Tic et Ticréf ;<br/>- le statut du projet de bâtiment vis-à-vis de chacune des exigences de moyens, définies au titre III du présent arrêté, auquel le projet est soumis.<br/>
+<br/>Chapitre III : indicateurs pédagogiques représentant, entre autres sous forme graphique, la décomposition du besoin bioclimatique, Bbio, de la consommation conventionnelle d'énergie, Cep, et la température intérieure conventionnelle, Tic, du bâtiment.<br/>
+<br/>Chapitre IV : détail des entrées et sorties des calculs réglementaires, notamment :<br/>
+<br/>- la décomposition des caractéristiques de l'enveloppe du bâtiment, par catégorie de paroi (surfaces, orientations, caractéristiques énergétiques...) ;<br/>- la décomposition des caractéristiques des systèmes énergétiques du bâtiment ;<br/>- la décomposition des besoins, consommations et productions d'énergie du bâtiment, entre autres par type d'usage et par énergie ;<br/>- pour chaque projet, bâtiment, zones, groupes et locaux, l'intégralité des caractéristiques telles que définies dans la méthode de calcul Th-B-C-E 2012 approuvée par un arrêté du ministre chargé de la construction et de l'habitation et du ministre chargé de l'énergie.<br/>
+<br/>Chapitre V, calculé de manière optionnelle : impact de différents paramètres sur les résultats conventionnels (Bbio, Cep et Tic) :<br/>
+<br/>- à but pédagogique pour les concepteurs, sensibilités des résultats de calcul à des modifications de caractéristiques techniques du bâtiment ;<br/>- à but pédagogique pour les futurs occupants, pour les bâtiments à usage d'habitation, sensibilités des résultats de calcul à des comportements différents des comportements conventionnels servant de base au calcul réglementaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

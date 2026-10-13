@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580360</ID>
+<ANCIEN_ID>RAA0XXXXXXX0626AAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/03/LEGIARTI000006580360.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>626</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1992-09-08</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098252">Livre V : Crédit agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121379">Titre Ier : Des caisses de crédit agricole mutuel</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2005-08-25" id="LEGISCTA000006138246">Chapitre Ier : Organisation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1955-04-19" etat="MODIFIE" fin="1992-09-08" id="LEGIARTI000006580359" num="626" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-09-08" etat="MODIFIE" fin="2001-01-01" id="LEGIARTI000006580360" num="626" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-01-01" etat="ABROGE" fin="2005-08-25" id="LEGIARTI000006580361" num="626" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les statuts déterminent le siège, la circonscription territoriale et le mode d'administration des caisses de crédit agricole mutuel.<br/>
+<br/>   Ils fixent la nature et l'étendue de leurs opérations, les règles à suivre pour la modification des statuts, la dissolution de la société, la composition du capital, la proportion dans laquelle chacun des membres peut contribuer à la constitution de ce capital et les conditions dans lesquelles il peut se retirer.<br/>
+<br/>   Ils peuvent prévoir la possibilité pour les caisses de crédit agricole mutuel d'admettre comme sociétaires les personnes pour lesquelles elles ont effectué une des opérations visées aux articles 1er, 5, 6 et 7 de la loi n° 84-46 du 24 janvier 1984 relative à l'activité et au contrôle des établissements de crédit.<br/>
+<br/>   Ils règlent l'étendue et les conditions de la responsabilité qui incombe à chacun des sociétaires dans les engagements pris par la caisse, conformément aux dispositions de l'article 621.<br/>
+<br/>   Les statuts des caisses de crédit agricole mutuel doivent en outre, rappeler expressément les règles visées dans les articles 618, troisième alinéa, 637, 640 et 647.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 618, 621, 637, 640, 647</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000504724" datesignatexte="1984-01-24" id="JORFTEXT000000504724" naturetexte="LOI" nortexte="" num="" numtexte="84-46" sens="source" typelien="CITATION">Loi 84-46 1984-01-24 art. 1, art. 5, art. 6, art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000000504724" datesignatexte="1984-01-24" id="LEGIARTI000006703585" naturetexte="LOI" nortexte="" num="6" numtexte="84-46" sens="source" typelien="CITATION">Loi n°84-46 du 24 janvier 1984 - art. 6 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000504724" datesignatexte="1984-01-24" id="LEGIARTI000006703596" naturetexte="LOI" nortexte="" num="7" numtexte="84-46" sens="source" typelien="CITATION">Loi n°84-46 du 24 janvier 1984 - art. 7 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000357754" datesignatexte="1992-09-02" id="LEGIARTI000006725589" naturetexte="DECRET" nortexte="ECOT9213545D" num="1" numtexte="92-916" sens="source" typelien="MODIFICATION">Décret n°92-916 du 2 septembre 1992 - art. 1 () JORF 8 septembre 1992</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006684520" naturetexte="CODE" nortexte="" num="R512-8" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. R512-8 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038582110</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/58/21/LEGIARTI000038582110.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D45-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-04-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2009-01-01" id="LEGISCTA000019933279">Livre II</TITRE_TM>
+<TITRE_TM debut="2009-01-01" fin="2999-01-01" id="LEGISCTA000020056442">Livre II : Des juridictions de jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-01-01" fin="2016-09-09" id="LEGISCTA000020056438">Titre II</TITRE_TM>
+<TITRE_TM debut="2016-09-09" fin="2999-01-01" id="LEGISCTA000033102421">Titre II : Du jugement des délits</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-09-09" fin="2999-01-01" id="LEGISCTA000033101731">Chapitre Ier : Du tribunal correctionnel</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-11-01" fin="2999-01-01" id="LEGISCTA000034309356">Section 9 : De la procédure de l'amende forfaitaire applicable à certains délits</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-11-01" etat="MODIFIE" fin="2020-04-23" id="LEGIARTI000034310308" num="D45-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-04-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038582110" num="D45-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au III de l'article 11 du décret n° 2019-507 du 24 avril 2019, ces dispositions entreront en vigueur le lendemain de la publication au Journal officiel de l'arrêté mentionné au dernier alinéa de l'article 495-20 du code de procédure pénale modifiant les articles A. 36-14 à A. 36-16 de ce code et précisant les modalités selon lesquelles les requêtes et les réclamations peuvent être adressées de façon dématérialisée. Cet arrêté du 17 avril 2020 a été publié le 22 avril 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La procédure de l'amende forfaitaire est applicable aux délits pour lesquels la loi le prévoit, lorsque ces délits sont constatés par un procès-verbal électronique dressé au moyen d'un appareil sécurisé permettant le recours à une signature sous forme numérique conformément à l'article 801-1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038504896" datesignatexte="2019-05-24" id="LEGIARTI000038547710" naturetexte="DECRET" nortexte="JUSD1913848D" num="7" numtexte="2019-507" sens="cible" typelien="MODIFIE">Décret n°2019-507 du 24 mai 2019 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000020619637" naturetexte="CODE" nortexte="" num="801-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 801-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000041813652" naturetexte="CODE" nortexte="" num="A36-14" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. A36-14 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000048374911" naturetexte="CODE" nortexte="" num="D45-4" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D45-4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

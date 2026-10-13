@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050932960</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/93/29/LEGIARTI000050932960.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032975079" date_publi="2016-08-07" date_signature="2016-08-03" ministere="Ministère des affaires sociales et de la santé" nature="DECRET" nor="AFSP1614773D" num="2016-1080" num_parution_jo="0183">
+<TITRE_TXT c_titre_court="Décret n°2016-1080 du 3 août 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032975079">Décret n° 2016-1080 du 3 août 2016 portant création d'un traitement automatisé de données à caractère personnel relatif à une étude du risque de cancer radio-induit après exposition dans l'enfance, dénommée « Enfant scanner »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2016-1080 du 3 août 2016" debut="2016-08-08" fin="2999-01-01" id_txt="LEGITEXT000032977245">Décret n° 2016-1080 du 3 août 2016 portant création d'un traitement automatisé de données à caractère personnel relatif à une étude du risque de cancer radio-induit après exposition dans l'enfance, dénommée « Enfant scanner »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-08-08" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000032977256" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050932960" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032975090" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Afin de fournir annuellement à l'Autorité de sûreté nucléaire et de radioprotection les données mentionnées au 3° de l'article 2, la Caisse nationale de l'assurance maladie est autorisée à utiliser le numéro d'inscription au répertoire national des personnes physiques (NIR) des personnes faisant l'objet de l'étude.</p>
+<p>II. - Le numéro d'inscription au répertoire national des personnes physiques (NIR) ne peut être utilisé qu'en vue de permettre à l'Autorité de sûreté nucléaire et de radioprotection d'effectuer un appariement avec les données concernant ces personnes extraites du système national d'information inter-régimes de l'assurance maladie (SNIIR-AM).</p>
+<p>III. - Afin d'obtenir ces données, la Caisse nationale de l'assurance maladie transmet à la Caisse nationale d'assurance vieillesse chargée de la gestion du répertoire national inter-régime des bénéficiaires de l'assurance maladie les données mentionnées au 1° de l'article 2 qui lui ont été communiquées par l'Autorité de sûreté nucléaire et de radioprotection.</p>
+<p>IV. - La Caisse nationale d'assurance vieillesse reconstitue le numéro d'inscription au répertoire national des personnes physiques et le transmet à la Caisse nationale de l'assurance maladie qui le chiffre sans délai.</p>
+<p>V. - La Caisse nationale de l'assurance maladie procède, après un deuxième chiffrement du numéro d'inscription au répertoire national des personnes physiques chiffré, à l'extraction des données individuelles mentionnées au 3° de l'article 2 du présent décret, du système national d'information inter-régimes de l'assurance maladie (SNIIR-AM).</p>
+<p>VI. - Elle transmet ces données à l'Autorité de sûreté nucléaire et de radioprotection au moyen d'un flux sécurisé. Cette communication de données ne comporte pas le numéro d'identification au répertoire national des personnes physiques faisant l'objet de l'étude mais un code de confidentialité.</p>
+<p>VII. - Le rapprochement des informations relatives aux personnes faisant l'objet de l'étude avec ces données extraites du système national d'information inter-régimes de l'assurance maladie (SNIIR-AM) est effectué par l'Autorité de sûreté nucléaire et de radioprotection.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000050871575" datesignatexte="2024-12-30" id="LEGIARTI000050921893" naturetexte="DECRET" nortexte="TSSP2429781D" num="4" numtexte="2024-1240" sens="cible" typelien="MODIFIE">Décret n°2024-1240 du 30 décembre 2024 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

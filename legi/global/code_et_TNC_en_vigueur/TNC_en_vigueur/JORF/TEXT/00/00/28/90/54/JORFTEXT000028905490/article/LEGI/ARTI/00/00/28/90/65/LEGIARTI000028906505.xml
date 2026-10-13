@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028906505</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/90/65/LEGIARTI000028906505.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-05-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028905490" date_publi="2014-05-07" date_signature="2014-04-16" ministere="Ministère des finances et des comptes publics" nature="ARRETE" nor="FCPE1408313A" num="" num_parution_jo="0106">
+<TITRE_TXT c_titre_court="Arrêté du 16 avril 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028905490">Arrêté du 16 avril 2014 portant création par la direction générale des finances publiques d'un traitement automatisé de transfert des données à caractère personnel relatives à l'assiette du crédit d'impôt pour la compétitivité et l'emploi (CICE)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 avril 2014" debut="2014-05-08" fin="2999-01-01" id_txt="LEGITEXT000028906498">Arrêté du 16 avril 2014 portant création par la direction générale des finances publiques d'un traitement automatisé de transfert des données à caractère personnel relatives à l'assiette du crédit d'impôt pour la compétitivité et l'emploi (CICE)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-05-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028906505" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000028905497" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les données à caractère personnel traitées sont les suivantes :<br/> I. - S'agissant des données fiscales :<br/> ― indicateur permettant de savoir si la déclaration est une déclaration initiale, une déclaration rectificative ou une déclaration rectificative suite à contrôle par les services sociaux ;<br/> ― le numéro SIRET composé du SIREN, codé sur 9 caractères, suivi du NIC, codé sur 5 caractères ;<br/> ― une variable d'identification des caisses de sécurité sociale ou des caisses agricoles ;<br/> ― une variable pour identifier la catégorie de régime social : régime général ou dispositifs de simplification. Cette variable ne concerne que l'Agence centrale des organismes de sécurité sociale ;<br/> ― la période de déclaration suivant le type de déclaration : annuelle, trimestrielle ou mensuelle ;<br/> ― le nombre de salariés rémunérés à moins de 2,5 fois le SMIC ;<br/> ― les rémunérations brutes soumises aux cotisations sociales pour ces salariés.<br/> II. - S'agissant des données de connexion au serveur :<br/> ― date et heure de connexion et de déconnexion ;<br/> ― données d'identification de l'utilisateur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

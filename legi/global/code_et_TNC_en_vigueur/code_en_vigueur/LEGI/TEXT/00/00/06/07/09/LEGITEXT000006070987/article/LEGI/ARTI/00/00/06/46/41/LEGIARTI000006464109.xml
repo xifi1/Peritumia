@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006464109</ID>
+<ANCIEN_ID>PGAXXXXXXXX3X098D10AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/41/LEGIARTI000006464109.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D98-10</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2005-07-29</DATE_DEBUT>
+<DATE_FIN>2021-09-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092417">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-12" fin="2999-01-01" id="LEGISCTA000006118591">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-12" fin="2999-01-01" id="LEGISCTA000006136592">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-12-29" fin="2999-01-01" id="LEGISCTA000006150588">Chapitre II : Régime juridique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-07-29" fin="2999-01-01" id="LEGISCTA000006165810">Section 1 : Réseaux et services</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-07-29" fin="2999-01-01" id="LEGISCTA000006181878">Paragraphe 2 : Obligations des opérateurs.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-07-29" etat="MODIFIE" fin="2021-09-03" id="LEGIARTI000006464109" num="D98-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-09-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044016543" num="D98-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Règles portant sur les conditions nécessaires pour assurer l'interopérabilité des services. <br/>
+<br/>Outre les conditions d'interconnexion qui garantissent l'interopérabilité des services, l'opérateur se conforme aux prescriptions techniques arrêtées par l'Autorité de régulation des communications électroniques et des postes dans les conditions prévues à l'article L. 36-6 et applicables au réseau et aux services fournis sur ce réseau en vue de garantir leur interopérabilité.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000669032" datesignatexte="1962-03-12" id="JORFTEXT000000669032" naturetexte="DECRET" nortexte="" num="" numtexte="62-275" sens="source" typelien="CODIFICATION">Décret 62-275 1962-03-12</LIEN>
+<LIEN cidtexte="JORFTEXT000000633339" datesignatexte="2005-07-26" id="LEGIARTI000006243269" naturetexte="DECRET" nortexte="INDI0505257D" num="1" numtexte="2005-862" sens="source" typelien="CREATION">Décret n°2005-862 du 26 juillet 2005 - art. 1 () JORF 29 juillet 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000048309786" naturetexte="CODE" nortexte="" num="D98-3" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électroni... - art. D98-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465843" naturetexte="CODE" nortexte="" num="L36-6" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. L36-6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

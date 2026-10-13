@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006326360</ID>
+<ANCIEN_ID>FAHXZXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/32/63/LEGIARTI000006326360.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1991-06-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000870209" date_publi="1991-06-22" date_signature="1991-06-20" ministere="" nature="DECRET" nor="BUDF9100018D" num="91-579" num_parution_jo="0144">
+<TITRE_TXT c_titre_court="Décret n°91-579 du 20 juin 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000870209">Décret n°91-579 du 20 juin 1991 PRIS POUR L'APPLICATION DE L'ARTICLE 47 DE LA LOI DE FINANCES RECTIFICATIVE POUR 1990 RELATIF A LA TRANSMISSION DES FACTURES PAR VOIE TELEMATIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°91-579 du 20 juin 1991" debut="1991-06-22" fin="2999-01-01" id_txt="LEGITEXT000006067667">Décret n°91-579 du 20 juin 1991 pris pour l'application de l'article 47 de la loi de finances rectificative pour 1990 relatif à la transmission des factures par voie télématique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1991-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006326360" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La liste récapitulative des messages prévue au III de l'article 47 de la loi précitée comporte au minimum les mentions suivantes :<br/>
+<br/>   a) Pour ce qui concerne les informations relatives aux factures :<br/>
+<br/>   - la date et le numéro de la facture ;<br/>
+<br/>   - la date et l'heure d'émission ou de réception de la facture ;<br/>
+<br/>   - un numéro de réception ;<br/>
+<br/>   - les montants hors taxes et toutes taxes de la transaction, ainsi que le code monnaie lorsque la facture n'est pas libellée en francs français ;<br/>
+<br/>   - les identifiants de l'émetteur et du récepteur donnés par le système de télétransmission ;<br/>
+<br/>   b) Pour ce qui concerne les informations relatives au système de télétransmission :<br/>
+<br/>   - la date d'édition de la liste ;<br/>
+<br/>   - la version du logiciel utilisée.<br/>
+<br/>   L'édition de cette liste intervient lors de chaque télétransmission ou au moins une fois par jour lorsqu'il y a eu télétransmission.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000864574" datesignatexte="1990-12-29" id="JORFTEXT000000864574" naturetexte="LOI" nortexte="ECOX9000172L" num="" numtexte="90-1169" sens="source" typelien="CITATION">Loi 90-1169 1990-12-29 art. 47 III finances rectificative pour 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000864574" datesignatexte="1990-12-29" id="JORFTEXT000000864574" naturetexte="LOI" nortexte="ECOX9000172L" num="" numtexte="90-1169" sens="source" typelien="TXT_SOURCE">Loi 90-1169 1990-12-29 art. 47 finances rectificative pour 1990</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000006298745" naturetexte="CODE" nortexte="" num="96 H" numtexte="" sens="cible" typelien="CREATION">CODE GENERAL DES IMPOTS ANNEXE 3, CGIAN3. - art. 96 H (M)</LIEN>
+</LIENS>
+</ARTICLE>

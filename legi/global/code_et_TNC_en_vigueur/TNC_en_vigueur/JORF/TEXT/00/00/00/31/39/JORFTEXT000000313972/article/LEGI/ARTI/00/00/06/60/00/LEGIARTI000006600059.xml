@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006600059</ID>
+<ANCIEN_ID>RAEADXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/60/00/LEGIARTI000006600059.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-01-25</DATE_DEBUT>
+<DATE_FIN>2011-11-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000313972" date_publi="1962-08-10" date_signature="1962-08-08" ministere="" nature="LOI" nor="" num="62-933" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°62-933 du 8 août 1962" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000313972">Loi n°62-933 du 8 août 1962 AIRE A LA LOI D'ORIENTATION AGRICOLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 62-933 du 8 août 1962" debut="1962-08-10" fin="2999-01-01" id_txt="LEGITEXT000006068226">Loi n° 62-933 du 8 août 1962 complémentaire à la loi d'orientation agricole</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-08-10" fin="2999-01-01" id="LEGISCTA000006098352">Titre I : De l'aménagement foncier</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-08-10" fin="2999-01-01" id="LEGISCTA000006121517">Chapitre I : De la mise en valeur des terres.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1962-08-10" etat="MODIFIE" fin="1990-01-25" id="LEGIARTI000006600058" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-01-25" etat="ABROGE" fin="2011-11-24" id="LEGIARTI000006600059" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  Ordonnance 2006-460 du 21 avril 2006 article 7 II, article 8 II : Le II est abrogé à compter du 1er juillet 2006 à l'exception des termes " après avis de la commission départementale d'aménagement foncier " dont l'abrogation ne prend effet qu'à compter de la publication des dispositions réglementaires correspondantes du code général de la propriété des personnes publiques.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - (paragraphe modificateur).<br/>
+<br/>
+<br/>   II. - Lorsqu'un immeuble à destination agricole est entré dans le domaine de l'Etat, conformément à l'article L. 27 bis du code du domaine de l'Etat, le représentant de l'Etat dans le département peut, quelle qu'en soit la valeur, en décider, après avis de la commission départementale d'aménagement foncier, la cession amiable au prix fixé par l'administration des domaines.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Date de fin de vigueur indéterminée</LIEN>
+<LIEN cidtexte="JORFTEXT000000525219" datesignatexte="1990-01-23" id="LEGIARTI000006600132" naturetexte="LOI" nortexte="AGRX8900045L" num="31" numtexte="90-85" sens="source" typelien="MODIFICATION">Loi n°90-85 du 23 janvier 1990 - art. 31 () JORF 25 janvier 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000456141" datesignatexte="2006-04-21" id="LEGIARTI000024899513" naturetexte="ORDONNANCE" nortexte="ECOX0400219R" num="8" numtexte="2006-460" sens="cible" typelien="CITATION">Ordonnance n° 2006-460 du 21 avril 2006 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000456141" datesignatexte="2006-04-21" id="LEGIARTI000006250833" naturetexte="ORDONNANCE" nortexte="ECOX0400219R" num="7" numtexte="2006-460" sens="source" typelien="ABROGATION">Ordonnance n°2006-460 du 21 avril 2006 - art. 7 (V) JORF 22 avril 2006 en vigueur le 1er juillet 2006</LIEN>
+<LIEN cidtexte="LEGITEXT000006070299" datesignatexte="2999-01-01" id="LEGIARTI000024885670" naturetexte="CODE" nortexte="" num="R3211-18" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la propriété des personnes publ... - art. R3211-18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070208" datesignatexte="2999-01-01" id="LEGIARTI000006350338" naturetexte="CODE" nortexte="" num="L27 bis" numtexte="" sens="source" typelien="CITATION">Code du domaine de l'Etat - art. L27 bis (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070299" datesignatexte="2999-01-01" id="LEGIARTI000006361427" naturetexte="CODE" nortexte="" num="L3211-8" numtexte="" sens="source" typelien="CONCORDE">Code général de la propriété des personnes publiqu - art. L3211-8 (V)</LIEN>
+</LIENS>
+</ARTICLE>

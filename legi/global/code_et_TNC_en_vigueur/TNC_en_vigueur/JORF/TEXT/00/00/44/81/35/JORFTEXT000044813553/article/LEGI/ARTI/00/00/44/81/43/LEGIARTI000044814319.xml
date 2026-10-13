@@ -1,0 +1,3427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044814319</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/81/43/LEGIARTI000044814319.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-01-05</DATE_DEBUT>
+<DATE_FIN>2022-10-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000044813553" date_publi="2022-01-04" date_signature="2021-12-21" ministere="Ministère de l'économie, des finances et de la relance" nature="ARRETE" nor="ECOI2136818A" num="" num_parution_jo="0002">
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000044813553">Arrêté du 21 décembre 2021 définissant la troisième liste de zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif de couverture ciblée pour l'année 2021</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2021" debut="2022-01-05" fin="2999-01-01" id_txt="LEGITEXT000044814315">Arrêté du 21 décembre 2021 définissant la troisième liste de zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif de couverture ciblée pour l'année 2021</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-01-05" fin="2999-01-01" id="LEGISCTA000044814318">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-05" etat="MODIFIE" fin="2022-10-29" id="LEGIARTI000044814319" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-10-29" etat="MODIFIE" fin="2023-12-17" id="LEGIARTI000046501854" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-12-17" etat="MODIFIE" fin="2024-11-29" id="LEGIARTI000048601725" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-11-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050672738" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000044813560" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>NUMÉRO DE ZONE</th>
+<th>
+<br/>RÉGION</th>
+<th>
+<br/>Département</th>
+<th>
+<br/>IDENTIFIANT 
+      <br/>
+    DE LA ZONE</th>
+<th>
+<br/>NOM DE LA ZONE / 
+      <br/>
+    COMMUNES</th>
+<th>
+<br/>OPÉRATEURS</th>
+<th>
+<br/>POINTS D'INTÉRÊT 
+      <br/>
+    À COUVRIR</th>
+<th>
+<br/>X (RGF93/
+      <br/>
+    Lambert-93 - ESPG : 2154)</th>
+<th>
+<br/>Y (RGF93/
+      <br/>
+    Lambert-93 - ESPG : 2154)</th>
+<th>
+<br/>IDENTIFIANT 
+      <br/>
+    DU SITE</th>
+<th>
+<br/>NOMBRE DE SITES</th>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_07-01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Ardèche</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT1_ZN_07_06</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>SAINT-BASILE</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Village</td>
+<td align="center" valign="middle">
+<br/>823899</td>
+<td align="center" valign="middle">
+<br/>6429795</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT1_ZN_07_06_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Fardaille / Les Meules / Blache / Pèzelier</td>
+<td align="center" valign="middle">
+<br/>824299</td>
+<td align="center" valign="middle">
+<br/>6430581</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_07-02</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Ardèche</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_07_15</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>SAINT-SERNIN</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Les sagniers</td>
+<td align="center" valign="middle">
+<br/>809769</td>
+<td align="center" valign="middle">
+<br/>6386819</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_07_15_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La bruge</td>
+<td align="center" valign="middle">
+<br/>809441</td>
+<td align="center" valign="middle">
+<br/>6387904</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Les Savels</td>
+<td align="center" valign="middle">
+<br/>810198</td>
+<td align="center" valign="middle">
+<br/>6387926</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Centre Bourg</td>
+<td align="center" valign="middle">
+<br/>810416</td>
+<td align="center" valign="middle">
+<br/>6386981</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_07-03</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Ardèche</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_07_16</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>SAINT-ANDEOL-DE-BERG</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Ladou</td>
+<td align="center" valign="middle">
+<br/>822132</td>
+<td align="center" valign="middle">
+<br/>6381472</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_07_16_S2</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Centre Bourg</td>
+<td align="center" valign="middle">
+<br/>821404</td>
+<td align="center" valign="middle">
+<br/>6382158</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_07-04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Ardèche</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_07_02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>SAINT-MAURICE-D'IBIE</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Camping Le sous bois</td>
+<td align="center" valign="middle">
+<br/>817395</td>
+<td align="center" valign="middle">
+<br/>6377739</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_07_02_S2</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Centre Bourg</td>
+<td align="center" valign="middle">
+<br/>817854</td>
+<td align="center" valign="middle">
+<br/>6379061</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_07-05</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Ardèche</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT3_ZN_07_09</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>VINZIEUX</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Mairie</td>
+<td align="center" valign="middle">
+<br/>833244</td>
+<td align="center" valign="middle">
+<br/>6471232</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT3_ZN_07_09_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Route de Montcaissard</td>
+<td align="center" valign="middle">
+<br/>833088</td>
+<td align="center" valign="middle">
+<br/>6471382</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Entrée du village</td>
+<td align="center" valign="middle">
+<br/>832882</td>
+<td align="center" valign="middle">
+<br/>6470917</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La Maze</td>
+<td align="center" valign="middle">
+<br/>833822</td>
+<td align="center" valign="middle">
+<br/>6471981</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Gourgoulin</td>
+<td align="center" valign="middle">
+<br/>833985</td>
+<td align="center" valign="middle">
+<br/>6472377</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_07-06</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Ardèche</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3bis_ZN_07_01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BROSSAINC</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>FREE MOBILE/ORANGE</td>
+<td align="center" valign="middle">
+<br/>Le châtaignier</td>
+<td align="center" valign="middle">
+<br/>830842</td>
+<td align="center" valign="middle">
+<br/>6471014</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3bis_ZN_07_01_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Revoux</td>
+<td align="center" valign="middle">
+<br/>831274</td>
+<td align="center" valign="middle">
+<br/>6471261</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Centre Bourg</td>
+<td align="center" valign="middle">
+<br/>831488</td>
+<td align="center" valign="middle">
+<br/>6471461</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_26-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Drôme</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_26_02</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Establet</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Point 1</td>
+<td align="center" valign="middle">
+<br/>893785</td>
+<td align="center" valign="middle">
+<br/>6381511</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_26_02_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 2</td>
+<td align="center" valign="middle">
+<br/>893671</td>
+<td align="center" valign="middle">
+<br/>6381607</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 3</td>
+<td align="center" valign="middle">
+<br/>893791</td>
+<td align="center" valign="middle">
+<br/>6381619</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_38-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Isère</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_38_02</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Saint-Sulpice-des-Rivoires</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>FREE MOBILE/ORANGE</td>
+<td align="center" valign="middle">
+<br/>Platière</td>
+<td align="center" valign="middle">
+<br/>904071</td>
+<td align="center" valign="middle">
+<br/>6489797</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_38_02_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Rajans</td>
+<td align="center" valign="middle">
+<br/>904264</td>
+<td align="center" valign="middle">
+<br/>6491030</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Croix des Rajans</td>
+<td align="center" valign="middle">
+<br/>904047</td>
+<td align="center" valign="middle">
+<br/>6490540</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_38-02</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Isère</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_38_03</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Le Haut-Bréda</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Pinsot Mairie</td>
+<td align="center" valign="middle">
+<br/>942738</td>
+<td align="center" valign="middle">
+<br/>6477712</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_38_03_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La combe de charvin</td>
+<td align="center" valign="middle">
+<br/>941854</td>
+<td align="center" valign="middle">
+<br/>6477229</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La friquat</td>
+<td align="center" valign="middle">
+<br/>942356</td>
+<td align="center" valign="middle">
+<br/>6478306</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_38-03</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Isère</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_38_01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Gresse-en-vercors</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>GEV-1</td>
+<td align="center" valign="middle">
+<br/>902972</td>
+<td align="center" valign="middle">
+<br/>6422814</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_38_01_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>GEV-2</td>
+<td align="center" valign="middle">
+<br/>902083</td>
+<td align="center" valign="middle">
+<br/>6421644</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>GEV-3</td>
+<td align="center" valign="middle">
+<br/>902133</td>
+<td align="center" valign="middle">
+<br/>6421846</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_38-04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Isère</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_38_02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Izeron</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Patente-1</td>
+<td align="center" valign="middle">
+<br/>891325</td>
+<td align="center" valign="middle">
+<br/>6450619</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_38_02_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Patente-2</td>
+<td align="center" valign="middle">
+<br/>891406</td>
+<td align="center" valign="middle">
+<br/>6450738</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_42-01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_42_02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>LA-VALLA-EN-GIER</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_42_02_Point1</td>
+<td align="center" valign="middle">
+<br/>823146</td>
+<td align="center" valign="middle">
+<br/>6478019</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_42_02_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_42_02_Point2</td>
+<td align="center" valign="middle">
+<br/>823136</td>
+<td align="center" valign="middle">
+<br/>6478056</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_43-01</td>
+<td align="center" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" valign="middle">
+<br/>Haute-Loire</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_43_01</td>
+<td align="center" valign="middle">
+<br/>LA CHAPELLE GENESTE / LA CHAISE DIEU</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>scierie</td>
+<td align="center" valign="middle">
+<br/>752362</td>
+<td align="center" valign="middle">
+<br/>6470846</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_43_01_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_43-02</td>
+<td align="center" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" valign="middle">
+<br/>Haute-Loire</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_43_02</td>
+<td align="center" valign="middle">
+<br/>SAINT JULIEN DU PINET</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>La Varenne</td>
+<td align="center" valign="middle">
+<br/>781633</td>
+<td align="center" valign="middle">
+<br/>6448394</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_43_02_S2</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_43-03</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Haute-Loire</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_43_04</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BLASSAC/SAINT ILPIZE</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Bourg</td>
+<td align="center" valign="middle">
+<br/>731471</td>
+<td align="center" valign="middle">
+<br/>6452402</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_43_04_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Chambon</td>
+<td align="center" valign="middle">
+<br/>732176</td>
+<td align="center" valign="middle">
+<br/>6452727</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Laboue</td>
+<td align="center" valign="middle">
+<br/>732084</td>
+<td align="center" valign="middle">
+<br/>6452349</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_43-04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Haute-Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_43_05</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>SAINT-ILPIZE/VIEILLE BRIOUDE</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Tapon</td>
+<td align="center" valign="middle">
+<br/>731425</td>
+<td align="center" valign="middle">
+<br/>6458299</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_43_05_S2</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champlong</td>
+<td align="center" valign="middle">
+<br/>731420</td>
+<td align="center" valign="middle">
+<br/>6459387</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_43-05</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Haute-Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_43_06</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>RIOTORD</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Clavas</td>
+<td align="center" valign="middle">
+<br/>815072</td>
+<td align="center" valign="middle">
+<br/>6459121</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_43_06_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Les Sétoux</td>
+<td align="center" valign="middle">
+<br/>814229</td>
+<td align="center" valign="middle">
+<br/>6459250</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_63-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Puy-de-Dôme</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_63_02</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>LOUBEYRAT</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>FREE MOBILE/ORANGE</td>
+<td align="center" valign="middle">
+<br/>Mairie</td>
+<td align="center" valign="middle">
+<br/>700827</td>
+<td align="center" valign="middle">
+<br/>6537276</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_63_02_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le Court</td>
+<td align="center" valign="middle">
+<br/>701680</td>
+<td align="center" valign="middle">
+<br/>6537979</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le Bois d'Agnat</td>
+<td align="center" valign="middle">
+<br/>702588</td>
+<td align="center" valign="middle">
+<br/>6537645</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_69-01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Rhône</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_69_07</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>LONGES</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Combes</td>
+<td align="center" valign="middle">
+<br/>831901</td>
+<td align="center" valign="middle">
+<br/>6491452</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_69_07_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Dizimieux</td>
+<td align="center" valign="middle">
+<br/>829782</td>
+<td align="center" valign="middle">
+<br/>6492800</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La Balasserie</td>
+<td align="center" valign="middle">
+<br/>829927</td>
+<td align="center" valign="middle">
+<br/>6490992</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Centre</td>
+<td align="center" valign="middle">
+<br/>831817</td>
+<td align="center" valign="middle">
+<br/>6490943</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_69-02</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Rhône</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT3_ZN_69_06</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>CHARENTAY</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Centre</td>
+<td align="center" valign="middle">
+<br/>829793</td>
+<td align="center" valign="middle">
+<br/>6555615</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT3_ZN_69_06_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La Verpillière</td>
+<td align="center" valign="middle">
+<br/>829666</td>
+<td align="center" valign="middle">
+<br/>6555876</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le Nerval</td>
+<td align="center" valign="middle">
+<br/>831198</td>
+<td align="center" valign="middle">
+<br/>6554656</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>MFR</td>
+<td align="center" valign="middle">
+<br/>829784</td>
+<td align="center" valign="middle">
+<br/>6554828</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>ZI</td>
+<td align="center" valign="middle">
+<br/>830566</td>
+<td align="center" valign="middle">
+<br/>6556185</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_74-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Auvergne-Rhône-Alpes</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Haute-Savoie</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_74_05</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>SIXT-FER-A-CHEVAL</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>FREE MOBILE/ORANGE</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_74_05_Point3</td>
+<td align="center" valign="middle">
+<br/>996664</td>
+<td align="center" valign="middle">
+<br/>6559782</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_74_05_S2</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_74_05_Point4</td>
+<td align="center" valign="middle">
+<br/>997083</td>
+<td align="center" valign="middle">
+<br/>6560419</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_74_05_Point5</td>
+<td align="center" valign="middle">
+<br/>996661</td>
+<td align="center" valign="middle">
+<br/>6560336</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_21-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Côte-d'Or</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LO1_ZN_21_03</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Cormot</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>824977</td>
+<td align="center" valign="middle">
+<br/>6654242</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT1_ZN_21_03_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>824800</td>
+<td align="center" valign="middle">
+<br/>6653295</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>825705</td>
+<td align="center" valign="middle">
+<br/>6653319</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_25-01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Doubs</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_25_01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Les Fins ; Noel-Cerneux, Le Bélieu</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Les Fins Centre</td>
+<td align="center" valign="middle">
+<br/>975315</td>
+<td align="center" valign="middle">
+<br/>6671244</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_25_01_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Bas de la Chaux</td>
+<td align="center" valign="middle">
+<br/>975041</td>
+<td align="center" valign="middle">
+<br/>6673383</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Noël-Cerneux</td>
+<td align="center" valign="middle">
+<br/>977505</td>
+<td align="center" valign="middle">
+<br/>6673355</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le Belieu</td>
+<td align="center" valign="middle">
+<br/>975446</td>
+<td align="center" valign="middle">
+<br/>6675189</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_25-02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Doubs</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_25_08</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Belleherbe</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>La Violette (rue de Pierrefontaine)</td>
+<td align="center" valign="middle">
+<br/>973591</td>
+<td align="center" valign="middle">
+<br/>6689914</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_25_08_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La Violette (rue du Clos Dessus)</td>
+<td align="center" valign="middle">
+<br/>973410</td>
+<td align="center" valign="middle">
+<br/>6690226</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_58-01</td>
+<td align="center" valign="middle">
+<br/>Bourgogne-Franche-Comté</td>
+<td align="center" valign="middle">
+<br/>Nièvre</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_58_03</td>
+<td align="center" valign="middle">
+<br/>Planchez</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>L'Huis Prunelle</td>
+<td align="center" valign="middle">
+<br/>780844</td>
+<td align="center" valign="middle">
+<br/>6669693</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_58_03_S2</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_89-01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Bourgogne-Franche-Comté</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Yonne</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_89_04</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Turny</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Turny - Bourg</td>
+<td align="center" valign="middle">
+<br/>755625</td>
+<td align="center" valign="middle">
+<br/>6770739</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_89_04_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Turny - Linant</td>
+<td align="center" valign="middle">
+<br/>755635</td>
+<td align="center" valign="middle">
+<br/>6772322</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Turny - Le Saudurant</td>
+<td align="center" valign="middle">
+<br/>755169</td>
+<td align="center" valign="middle">
+<br/>6775133</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Turny - Courchamp</td>
+<td align="center" valign="middle">
+<br/>756238</td>
+<td align="center" valign="middle">
+<br/>6772823</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_22-01</td>
+<td align="center" valign="middle">
+<br/>Bretagne</td>
+<td align="center" valign="middle">
+<br/>Côtes-d'Armor</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_22_06</td>
+<td align="center" valign="middle">
+<br/>Mantallot</td>
+<td align="center" valign="middle">
+<br/>FREE MOBILE</td>
+<td align="center" valign="middle">
+<br/>Mantallot Centre</td>
+<td align="center" valign="middle">
+<br/>237117</td>
+<td align="center" valign="middle">
+<br/>6863556</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_22_06_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_22-02</td>
+<td align="center" valign="middle">
+<br/>Bretagne</td>
+<td align="center" valign="middle">
+<br/>Côtes-d'Armor</td>
+<td align="center" valign="middle">
+<br/>2019_LOT3_ZN_22_002</td>
+<td align="center" valign="middle">
+<br/>Lanfains</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Le Pas</td>
+<td align="center" valign="middle">
+<br/>264933</td>
+<td align="center" valign="middle">
+<br/>6823463</td>
+<td align="center" valign="middle">
+<br/>2019_LOT3_ZN_22_002_S1_bis</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_56-01</td>
+<td align="center" valign="middle">
+<br/>Bretagne</td>
+<td align="center" valign="middle">
+<br/>Morbihan</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_56_01</td>
+<td align="center" valign="middle">
+<br/>PERSQUEN</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Mairie</td>
+<td align="center" valign="middle">
+<br/>238681</td>
+<td align="center" valign="middle">
+<br/>6788109</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_56_01_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_41-01</td>
+<td align="center" valign="middle">
+<br/>Centre-Val de Loire</td>
+<td align="center" valign="middle">
+<br/>Loir-et-Cher</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_41_04</td>
+<td align="center" valign="middle">
+<br/>BONNEVEAU</td>
+<td align="center" valign="middle">
+<br/>FREE MOBILE/ORANGE</td>
+<td align="center" valign="middle">
+<br/>Lieu-dit La Pagerie</td>
+<td align="center" valign="middle">
+<br/>532683</td>
+<td align="center" valign="middle">
+<br/>6747367</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_41_04_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_45-01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Centre-Val de Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Loiret</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT1_ZN_45_04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Seichebrières</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>SFR</td>
+<td align="center" valign="middle">
+<br/>Eglise</td>
+<td align="center" valign="middle">
+<br/>645340</td>
+<td align="center" valign="middle">
+<br/>6763497</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT1_ZN_45_04_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La Vallée</td>
+<td align="center" valign="middle">
+<br/>645416</td>
+<td align="center" valign="middle">
+<br/>6763156</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_2B-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Corse</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Haute-Corse</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_2B_05</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Pino</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Barruccia</td>
+<td align="center" valign="middle">
+<br/>1218569</td>
+<td align="center" valign="middle">
+<br/>6222002</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_2B_05_S2</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Pino</td>
+<td align="center" valign="middle">
+<br/>1218640</td>
+<td align="center" valign="middle">
+<br/>6221797</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Lavonese</td>
+<td align="center" valign="middle">
+<br/>1218872</td>
+<td align="center" valign="middle">
+<br/>6221930</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_08-01</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Grand Est</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Ardennes</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_08_02</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>GRUYERES</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Point1</td>
+<td align="center" valign="middle">
+<br/>815591</td>
+<td align="center" valign="middle">
+<br/>6958003</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_08_02_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point2</td>
+<td align="center" valign="middle">
+<br/>815742</td>
+<td align="center" valign="middle">
+<br/>6957720</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point3</td>
+<td align="center" valign="middle">
+<br/>815492</td>
+<td align="center" valign="middle">
+<br/>6957494</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point4</td>
+<td align="center" valign="middle">
+<br/>816109</td>
+<td align="center" valign="middle">
+<br/>6959105</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point5</td>
+<td align="center" valign="middle">
+<br/>816938</td>
+<td align="center" valign="middle">
+<br/>6957871</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_10-01</td>
+<td align="center" valign="middle">
+<br/>Grand Est</td>
+<td align="center" valign="middle">
+<br/>Aube</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_10_04</td>
+<td align="center" valign="middle">
+<br/>Vauchassis</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Mairie</td>
+<td align="center" valign="middle">
+<br/>768612</td>
+<td align="center" valign="middle">
+<br/>6791663</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_10_04_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_51-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Grand Est</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Marne</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_51_01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>MONTMORT LUCY</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>FREE MOBILE</td>
+<td align="center" valign="middle">
+<br/>Montmort 1</td>
+<td align="center" valign="middle">
+<br/>758931</td>
+<td align="center" valign="middle">
+<br/>6869555</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_51_01_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Montmort 2</td>
+<td align="center" valign="middle">
+<br/>759340</td>
+<td align="center" valign="middle">
+<br/>6869735</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Méhard</td>
+<td align="center" valign="middle">
+<br/>759968</td>
+<td align="center" valign="middle">
+<br/>6870577</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_51-02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Grand Est</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Marne</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_51_02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>MAISONS EN CHAMPAGNE</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>FREE MOBILE</td>
+<td align="center" valign="middle">
+<br/>Maisons en Ch 1</td>
+<td align="center" valign="middle">
+<br/>809643</td>
+<td align="center" valign="middle">
+<br/>6850965</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_51_02_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Maisons en Ch 2</td>
+<td align="center" valign="middle">
+<br/>810345</td>
+<td align="center" valign="middle">
+<br/>6851221</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_57-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Grand Est</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Moselle</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT1_ZN_57_03</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>LAMBACH</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>LAMBACH</td>
+<td align="center" valign="middle">
+<br/>1018024</td>
+<td align="center" valign="middle">
+<br/>6890480</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT1_ZN_57_03_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1018356</td>
+<td align="center" valign="middle">
+<br/>6890996</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1019143</td>
+<td align="center" valign="middle">
+<br/>6890292</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_68-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Grand Est</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Haut-Rhin</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_68_01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Nambsheim</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Point3</td>
+<td align="center" valign="middle">
+<br/>1043078</td>
+<td align="center" valign="middle">
+<br/>6771487</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_68_01_S2</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point4</td>
+<td align="center" valign="middle">
+<br/>1042435</td>
+<td align="center" valign="middle">
+<br/>6770572</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point5</td>
+<td align="center" valign="middle">
+<br/>1042807</td>
+<td align="center" valign="middle">
+<br/>6771128</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_68-02</td>
+<td align="center" valign="middle">
+<br/>Grand Est</td>
+<td align="center" valign="middle">
+<br/>Haut-Rhin</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_68_03</td>
+<td align="center" valign="middle">
+<br/>Oderen</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Point1</td>
+<td align="center" valign="middle">
+<br/>1001026</td>
+<td align="center" valign="middle">
+<br/>6765763</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_68_03_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_68-03</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Grand Est</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Haut-Rhin</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_68_04</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Stosswihr - Mulbach sur Munster</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>1001472</td>
+<td align="center" valign="middle">
+<br/>6778358</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_68_04_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point2</td>
+<td align="center" valign="middle">
+<br/>1001331</td>
+<td align="center" valign="middle">
+<br/>6778152</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point3</td>
+<td align="center">
+<br/>1001772</td>
+<td align="center">
+<br/>6778169</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_62-01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Hauts-de-France</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pas-de-Calais</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_62_01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>VERCHOCQ</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Verchocq_Rue Principale</td>
+<td align="center" valign="middle">
+<br/>631271</td>
+<td align="center" valign="middle">
+<br/>7052389</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_62_01_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Verchocq_Rue Principale 2</td>
+<td align="center" valign="middle">
+<br/>632472</td>
+<td align="center" valign="middle">
+<br/>7052514</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_77-01</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_77_01</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>COMPANS</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/SFR</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>674872</td>
+<td align="center" valign="middle">
+<br/>6876809</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_77_01_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>675477</td>
+<td align="center" valign="middle">
+<br/>6877422</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>674563</td>
+<td align="center" valign="middle">
+<br/>6877626</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>675833</td>
+<td align="center" valign="middle">
+<br/>6876541</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>675889</td>
+<td align="center" valign="middle">
+<br/>6875825</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_77-02</td>
+<td align="center" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_77_11</td>
+<td align="center" valign="middle">
+<br/>PUISIEUX</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/SFR</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>694276</td>
+<td align="center" valign="middle">
+<br/>6885297</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_77_11_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_77-03</td>
+<td align="center" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_77_01</td>
+<td align="center" valign="middle">
+<br/>FORFRY</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>688891</td>
+<td align="center" valign="middle">
+<br/>6884231</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_77_01_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_77-04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_77_03</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>GIREMOUTIERS</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>702766</td>
+<td align="center" valign="middle">
+<br/>6861011</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_77_03_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>702133</td>
+<td align="center" valign="middle">
+<br/>6860322</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_77-05</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_77_05</td>
+<td align="center" valign="middle">
+<br/>LE PLESSIS-AUX-BOIS</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>ORANGE</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>683265</td>
+<td align="center" valign="middle">
+<br/>6878177</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_77_05_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>LE PLESSIS-L'ÉVÈQUE</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>683259</td>
+<td align="center" valign="middle">
+<br/>6878183</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_77-06</td>
+<td align="center" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_77_07</td>
+<td align="center" valign="middle">
+<br/>LE PLESSIS-PLACY</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>699617</td>
+<td align="center" valign="middle">
+<br/>6884162</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_77_07_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_77-07</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_77_10</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Liverdy-en-Brie</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>684548</td>
+<td align="center" valign="middle">
+<br/>6842882</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_77_10_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>684165</td>
+<td align="center" valign="middle">
+<br/>6844649</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_77-08</td>
+<td align="center" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" valign="middle">
+<br/>Seine-et-Marne</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_77_14</td>
+<td align="center" valign="middle">
+<br/>LA CHAPELLE-IGER</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>699718</td>
+<td align="center" valign="middle">
+<br/>6839176</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_77_14_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_78_01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Yvelines</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_78_04</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Saint-Lambert-des-Bois</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Point 1</td>
+<td align="center" valign="middle">
+<br/>628222</td>
+<td align="center" valign="middle">
+<br/>6848343</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_78_04_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 2</td>
+<td align="center" valign="middle">
+<br/>627890</td>
+<td align="center" valign="middle">
+<br/>6848581</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 3</td>
+<td align="center" valign="middle">
+<br/>628062</td>
+<td align="center" valign="middle">
+<br/>6848525</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 4</td>
+<td align="center" valign="middle">
+<br/>627986</td>
+<td align="center" valign="middle">
+<br/>6848585</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_78_02</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Yvelines</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_78_07</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Brueil-en-Vexin</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>FREE MOBILE</td>
+<td align="center" valign="middle">
+<br/>Point 1</td>
+<td align="center" valign="middle">
+<br/>613951</td>
+<td align="center" valign="middle">
+<br/>6881940</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_78_07_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 2</td>
+<td align="center" valign="middle">
+<br/>613425</td>
+<td align="center" valign="middle">
+<br/>6881692</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 3</td>
+<td align="center" valign="middle">
+<br/>613373</td>
+<td align="center" valign="middle">
+<br/>6881725</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 4</td>
+<td align="center" valign="middle">
+<br/>613483</td>
+<td align="center" valign="middle">
+<br/>6881584</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Point 5</td>
+<td align="center" valign="middle">
+<br/>613948</td>
+<td align="center" valign="middle">
+<br/>6880553</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_91-01</td>
+<td align="center" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" valign="middle">
+<br/>Essonne</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_91_02</td>
+<td align="center" valign="middle">
+<br/>MORIGNY-CHAMPIGNY</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_91_02_Point1</td>
+<td align="center" valign="middle">
+<br/>639495</td>
+<td align="center" valign="middle">
+<br/>6816602</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_91_02_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_91-02</td>
+<td align="center" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" valign="middle">
+<br/>Essonne</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_91_04</td>
+<td align="center" valign="middle">
+<br/>SOUZY-LA-BRICHE</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_91_04_Point1</td>
+<td align="center" valign="middle">
+<br/>637072</td>
+<td align="center" valign="middle">
+<br/>6825749</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_91_04_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_95-01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Val-d'Oise</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_95_02</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Bellay-en-Vexin</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>mairie</td>
+<td align="center" valign="middle">
+<br/>618850</td>
+<td align="center" valign="middle">
+<br/>6895150</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_95_02_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>D43/rue des bons garçons</td>
+<td align="center" valign="middle">
+<br/>618460</td>
+<td align="center" valign="middle">
+<br/>6895634</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>D43/Grande rue</td>
+<td align="center" valign="middle">
+<br/>618700</td>
+<td align="center" valign="middle">
+<br/>6895013</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>618880</td>
+<td align="center" valign="middle">
+<br/>6895384</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_95-02</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Val-d'Oise</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_95_04</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Boisemont</td>
+<td align="center" valign="middle">
+<br/>FREE MOBILE/ORANGE</td>
+<td align="center" valign="middle">
+<br/>rue de Meulan</td>
+<td align="center" valign="middle">
+<br/>626316</td>
+<td align="center" valign="middle">
+<br/>6880599</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_95_04_S3</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Eglise</td>
+<td align="center" valign="middle">
+<br/>626979</td>
+<td align="center" valign="middle">
+<br/>6880550</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_95_04_S1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>rue de Vauréal</td>
+<td align="center" valign="middle">
+<br/>626925</td>
+<td align="center" valign="middle">
+<br/>6880894</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_95-03</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Île-de-France</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Val-d'Oise</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_95_01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Saint-Martin-du-Tertre</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>maison médicale</td>
+<td align="center" valign="middle">
+<br/>651492</td>
+<td align="center" valign="middle">
+<br/>6889790</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_95_01_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>rue Corentin Celton</td>
+<td align="center" valign="middle">
+<br/>651729</td>
+<td align="center" valign="middle">
+<br/>6889479</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>rue Gabriel Péri</td>
+<td align="center" valign="middle">
+<br/>652601</td>
+<td align="center" valign="middle">
+<br/>6889846</td>
+</tr>
+<tr>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>651093</td>
+<td align="center">
+<br/>6890822</td>
+<td align="center">
+<br/>2021_LOT3_ZN_95_01_S2</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_14-01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Normandie</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Calvados</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_14_04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Saint-Martin-de-Bienfaite-la-Cressonière</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Balletière</td>
+<td align="center" valign="middle">
+<br/>506794</td>
+<td align="center" valign="middle">
+<br/>6885152</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_14_04_S3</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Eglise</td>
+<td align="center" valign="middle">
+<br/>506985</td>
+<td align="center" valign="middle">
+<br/>6884057</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_61-01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Normandie</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Orne</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_61_03</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Lougé-sur-Maire</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Le Bourg</td>
+<td align="center" valign="middle">
+<br/>462738</td>
+<td align="center" valign="middle">
+<br/>6848525</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_61_03_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La Métairie</td>
+<td align="center" valign="middle">
+<br/>462629</td>
+<td align="center" valign="middle">
+<br/>6848065</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le Plessis</td>
+<td align="center" valign="middle">
+<br/>462090</td>
+<td align="center" valign="middle">
+<br/>6848280</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>La Ressandière</td>
+<td align="center" valign="middle">
+<br/>462977</td>
+<td align="center" valign="middle">
+<br/>6848469</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_61-02</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Normandie</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Orne</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT3_ZN_61_01</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Montabard</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Le Bourg</td>
+<td align="center" valign="middle">
+<br/>474120</td>
+<td align="center" valign="middle">
+<br/>6861381</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT3_ZN_61_01_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le Bout de Bas</td>
+<td align="center" valign="middle">
+<br/>473516</td>
+<td align="center" valign="middle">
+<br/>6860134</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Villers</td>
+<td align="center" valign="middle">
+<br/>472924</td>
+<td align="center" valign="middle">
+<br/>6860413</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Raveton</td>
+<td align="center" valign="middle">
+<br/>474714</td>
+<td align="center" valign="middle">
+<br/>6861793</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Crelu</td>
+<td align="center" valign="middle">
+<br/>474942</td>
+<td align="center" valign="middle">
+<br/>6861111</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_79-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Nouvelle-Aquitaine</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Deux-Sèvres</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_79_05</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>SURIN</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_79_05_Point1</td>
+<td align="center" valign="middle">
+<br/>434305</td>
+<td align="center" valign="middle">
+<br/>6601592</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_79_05_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_79_05_Point2</td>
+<td align="center" valign="middle">
+<br/>433930</td>
+<td align="center" valign="middle">
+<br/>6602506</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_79_05_Point3</td>
+<td align="center" valign="middle">
+<br/>434969</td>
+<td align="center" valign="middle">
+<br/>6602129</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_01_09-01</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Occitanie</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Ariège</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2020_LOT2_ZN_09_03</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Perles-et-Castelet</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Village de Perles</td>
+<td align="center" valign="middle">
+<br/>600473</td>
+<td align="center" valign="middle">
+<br/>6182702</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2020_LOT2_ZN_09_03_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>accès à Perles</td>
+<td align="center" valign="middle">
+<br/>600048</td>
+<td align="center" valign="middle">
+<br/>6183901</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>village du Castelet</td>
+<td align="center" valign="middle">
+<br/>600302</td>
+<td align="center" valign="middle">
+<br/>6183483</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>village du Castelet</td>
+<td align="center" valign="middle">
+<br/>600942</td>
+<td align="center" valign="middle">
+<br/>6182990</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>village de Perles</td>
+<td align="center" valign="middle">
+<br/>601254</td>
+<td align="center" valign="middle">
+<br/>6182228</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_12-01</td>
+<td align="center" valign="middle">
+<br/>Occitanie</td>
+<td align="center" valign="middle">
+<br/>Aveyron</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_12_01</td>
+<td align="center" valign="middle">
+<br/>Lunac</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Les Mazières</td>
+<td align="center" valign="middle">
+<br/>626620</td>
+<td align="center" valign="middle">
+<br/>6352091</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_12_01_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_01_48-01</td>
+<td align="center" valign="middle">
+<br/>Occitanie</td>
+<td align="center" valign="middle">
+<br/>Lozère</td>
+<td align="center" valign="middle">
+<br/>2020_LOT2_ZN_48_02</td>
+<td align="center" valign="middle">
+<br/>ARZENC D'APCHER</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>707862</td>
+<td align="center" valign="middle">
+<br/>6417331</td>
+<td align="center" valign="middle">
+<br/>2020_LOT2_ZN_48_02_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_65-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Occitanie</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Hautes-Pyrénées</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT1_ZN_65_06</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>HITTE</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Hitte</td>
+<td align="center" valign="middle">
+<br/>469315</td>
+<td align="center" valign="middle">
+<br/>6231723</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT1_ZN_65_06_S2</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Larriou</td>
+<td align="center" valign="middle">
+<br/>468889</td>
+<td align="center" valign="middle">
+<br/>6231213</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Cap de Hitte</td>
+<td align="center" valign="middle">
+<br/>469792</td>
+<td align="center" valign="middle">
+<br/>6231108</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_66-01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Occitanie</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pyrénées-Orientales</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT1_ZN_66_05</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>CAMELAS</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>Camelas</td>
+<td align="center" valign="middle">
+<br/>674008</td>
+<td align="center" valign="middle">
+<br/>6170013</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT1_ZN_66_05_S3</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>St Martin</td>
+<td align="center" valign="middle">
+<br/>673814</td>
+<td align="center" valign="middle">
+<br/>6169475</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_66-02</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Occitanie</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Pyrénées-Orientales</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_66_01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>ARLES /TECH</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>1- Gorges</td>
+<td align="center" valign="middle">
+<br/>668016</td>
+<td align="center" valign="middle">
+<br/>6150866</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_66_01_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2- Balmes</td>
+<td align="center" valign="middle">
+<br/>667464</td>
+<td align="center" valign="middle">
+<br/>6151458</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3- Can Jepo</td>
+<td align="center" valign="middle">
+<br/>668302</td>
+<td align="center" valign="middle">
+<br/>6151051</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4- Can Botes</td>
+<td align="center" valign="middle">
+<br/>668102</td>
+<td align="center" valign="middle">
+<br/>6150451</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_66-03</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Occitanie</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pyrénées-Orientales</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_66_04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>THUES ENTRE VALLS</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Thuès</td>
+<td align="center" valign="middle">
+<br/>635862</td>
+<td align="center" valign="middle">
+<br/>6158639</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_66_04_S2</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Garanca</td>
+<td align="center" valign="middle">
+<br/>635969</td>
+<td align="center" valign="middle">
+<br/>6158278</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_44-01</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_44_02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>CLION SUR MER</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_02_Point4</td>
+<td align="center" valign="middle">
+<br/>317537</td>
+<td align="center" valign="middle">
+<br/>6682521</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_44_02_S2</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_02_Point5</td>
+<td align="center" valign="middle">
+<br/>316320</td>
+<td align="center" valign="middle">
+<br/>6681940</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_44-02</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_44_04</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>LA ROCHE BLANCHE</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_04_Point1</td>
+<td align="center" valign="middle">
+<br/>388768</td>
+<td align="center" valign="middle">
+<br/>6711900</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_44_04_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_04_Point2</td>
+<td align="center" valign="middle">
+<br/>387284</td>
+<td align="center" valign="middle">
+<br/>6711660</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_44-03</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_44_05</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>CAMPBON</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>FREE MOBILE/ORANGE</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_05_Point1</td>
+<td align="center" valign="middle">
+<br/>326812</td>
+<td align="center" valign="middle">
+<br/>6713502</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_44_05_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_05_Point2</td>
+<td align="center" valign="middle">
+<br/>325594</td>
+<td align="center" valign="middle">
+<br/>6713704</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_05_Point3</td>
+<td align="center" valign="middle">
+<br/>325461</td>
+<td align="center" valign="middle">
+<br/>6712671</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_05_Point4</td>
+<td align="center" valign="middle">
+<br/>326029</td>
+<td align="center" valign="middle">
+<br/>6711761</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_05_Point5</td>
+<td align="center" valign="middle">
+<br/>327141</td>
+<td align="center" valign="middle">
+<br/>6712546</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_44-04</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_44_07</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>SAINT COLOMBAN</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_07_Point2</td>
+<td align="center" valign="middle">
+<br/>352398</td>
+<td align="center" valign="middle">
+<br/>6667699</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_44_07_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_07_Point3</td>
+<td align="center" valign="middle">
+<br/>353613</td>
+<td align="center" valign="middle">
+<br/>6665767</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_07_Point4</td>
+<td align="center" valign="middle">
+<br/>353875</td>
+<td align="center" valign="middle">
+<br/>6666874</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_07_Point5</td>
+<td align="center" valign="middle">
+<br/>353322</td>
+<td align="center" valign="middle">
+<br/>6667537</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_44-05</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_44_10</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>LA PAQUELAIS</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_10_Point4</td>
+<td align="center" valign="middle">
+<br/>346369</td>
+<td align="center" valign="middle">
+<br/>6702939</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_44_10_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_10_Point5</td>
+<td align="center" valign="middle">
+<br/>345354</td>
+<td align="center" valign="middle">
+<br/>6702450</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_44-06</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_44_11</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>MALVILLE</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_11_Point1</td>
+<td align="center" valign="middle">
+<br/>334424</td>
+<td align="center" valign="middle">
+<br/>6709015</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_44_11_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_11_Point2</td>
+<td align="center" valign="middle">
+<br/>335700</td>
+<td align="center" valign="middle">
+<br/>6707782</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_11_Point3</td>
+<td align="center" valign="middle">
+<br/>336487</td>
+<td align="center" valign="middle">
+<br/>6709009</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_44-07</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_44_12</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>LA CHEVALLERAIS</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_12_Point1</td>
+<td align="center" valign="middle">
+<br/>346219</td>
+<td align="center" valign="middle">
+<br/>6713622</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_44_12_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_12_Point2</td>
+<td align="center" valign="middle">
+<br/>345084</td>
+<td align="center" valign="middle">
+<br/>6714451</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_12_Point3</td>
+<td align="center" valign="middle">
+<br/>344579</td>
+<td align="center" valign="middle">
+<br/>6715381</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_12_Point4</td>
+<td align="center" valign="middle">
+<br/>346838</td>
+<td align="center" valign="middle">
+<br/>6714770</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_12_Point5</td>
+<td align="center" valign="middle">
+<br/>345906</td>
+<td align="center" valign="middle">
+<br/>6716207</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_44-08</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Loire-Atlantique</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_44_14</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>MARSAC SUR DON</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_14_Point2</td>
+<td align="center" valign="middle">
+<br/>348418</td>
+<td align="center" valign="middle">
+<br/>6732647</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_44_14_S2</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_14_Point3</td>
+<td align="center" valign="middle">
+<br/>349413</td>
+<td align="center" valign="middle">
+<br/>6733325</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_44_14_Point4</td>
+<td align="center" valign="middle">
+<br/>350117</td>
+<td align="center" valign="middle">
+<br/>6732312</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_49-01</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Maine-et-Loire</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_49_01</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>LES-CERQUEUX-SOUS-PASSAVANT</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_01_Point1</td>
+<td align="center" valign="middle">
+<br/>437299</td>
+<td align="center" valign="middle">
+<br/>6673185</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_49_01_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_01_Point2</td>
+<td align="center" valign="middle">
+<br/>437826</td>
+<td align="center" valign="middle">
+<br/>6672179</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_01_Point3</td>
+<td align="center" valign="middle">
+<br/>436795</td>
+<td align="center" valign="middle">
+<br/>6672372</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_01_Point4</td>
+<td align="center" valign="middle">
+<br/>438402</td>
+<td align="center" valign="middle">
+<br/>6671403</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_01_Point5</td>
+<td align="center" valign="middle">
+<br/>436888</td>
+<td align="center" valign="middle">
+<br/>6673554</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_49-02</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Maine-et-Loire</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_49_05</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>SAINT-GEORGES-DES-7-VOIES</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_05_Point1</td>
+<td align="center" valign="middle">
+<br/>451616</td>
+<td align="center" valign="middle">
+<br/>6699209</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT1_ZN_49_05_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_05_Point2</td>
+<td align="center" valign="middle">
+<br/>452099</td>
+<td align="center" valign="middle">
+<br/>6699223</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_05_Point3</td>
+<td align="center" valign="middle">
+<br/>452182</td>
+<td align="center" valign="middle">
+<br/>6699613</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_05_Point4</td>
+<td align="center" valign="middle">
+<br/>450796</td>
+<td align="center" valign="middle">
+<br/>6701043</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT1_ZN_49_05_Point5</td>
+<td align="center" valign="middle">
+<br/>450965</td>
+<td align="center" valign="middle">
+<br/>6698765</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_49-03</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Maine-et-Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_49_03</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>AUVERSE</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_49_03_Point1</td>
+<td align="center" valign="middle">
+<br/>478111</td>
+<td align="center" valign="middle">
+<br/>6717158</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT2_ZN_49_03_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_49_03_Point5</td>
+<td align="center" valign="middle">
+<br/>476393</td>
+<td align="center" valign="middle">
+<br/>6716577</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_53-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Mayenne</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT3_ZN_53_01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Champgénéteux/Hardanges</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>5, rue des lilas</td>
+<td align="center" valign="middle">
+<br/>450695</td>
+<td align="center" valign="middle">
+<br/>6804207</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_53_01_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>Rue des lavandières</td>
+<td align="center" valign="middle">
+<br/>447805</td>
+<td align="center" valign="middle">
+<br/>6809363</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_53_01_S4</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le petit bel air</td>
+<td align="center" valign="middle">
+<br/>447034</td>
+<td align="center" valign="middle">
+<br/>6811237</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_53-02</td>
+<td align="center" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" valign="middle">
+<br/>Mayenne</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_53_03</td>
+<td align="center" valign="middle">
+<br/>Désertines</td>
+<td align="center" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>1 Launay</td>
+<td align="center" valign="middle">
+<br/>414068</td>
+<td align="center" valign="middle">
+<br/>6825334</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_53_03_S4</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_72-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Sarthe</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT1_ZN_72_05</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Nouans</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>1, rue Sainte Barbe</td>
+<td align="center" valign="middle">
+<br/>493721</td>
+<td align="center" valign="middle">
+<br/>6796843</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT1_ZN_72_05_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 place Marcel Jousse</td>
+<td align="center" valign="middle">
+<br/>493797</td>
+<td align="center" valign="middle">
+<br/>6796808</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Sortie sud bourg</td>
+<td align="center" valign="middle">
+<br/>494046</td>
+<td align="center" valign="middle">
+<br/>6796640</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_72-02</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Sarthe</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_72_01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Saint-Georges-du-Bois</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>ORANGE</td>
+<td align="center" valign="middle">
+<br/>24, rue de Souligné</td>
+<td align="center" valign="middle">
+<br/>483324</td>
+<td align="center" valign="middle">
+<br/>6767606</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_72_01_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4 impasse du houx</td>
+<td align="center" valign="middle">
+<br/>483210</td>
+<td align="center" valign="middle">
+<br/>6767216</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>5 cours des Olympiades</td>
+<td align="center" valign="middle">
+<br/>483436</td>
+<td align="center" valign="middle">
+<br/>6767771</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>8, rue des marguerites</td>
+<td align="center" valign="middle">
+<br/>483811</td>
+<td align="center" valign="middle">
+<br/>6767304</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_85-01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Vendée</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_85_01</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>LA MEILLERAIE TILLAY</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_01_Point1</td>
+<td align="center" valign="middle">
+<br/>406554</td>
+<td align="center" valign="middle">
+<br/>6633650</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT2_ZN_85_01_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_01_Point2</td>
+<td align="center" valign="middle">
+<br/>405037</td>
+<td align="center" valign="middle">
+<br/>6634098</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_01_Point4</td>
+<td align="center" valign="middle">
+<br/>406354</td>
+<td align="center" valign="middle">
+<br/>6634048</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_01_Point5</td>
+<td align="center" valign="middle">
+<br/>404948</td>
+<td align="center" valign="middle">
+<br/>6632613</td>
+</tr>
+<tr>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_03_85-02</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>Vendée</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_85_02</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>REAUMUR</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_02_Point1</td>
+<td align="center" valign="middle">
+<br/>409587</td>
+<td align="center" valign="middle">
+<br/>6631446</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>2021_LOT2_ZN_85_02_S1</td>
+<td align="center" rowspan="5" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_02_Point2</td>
+<td align="center" valign="middle">
+<br/>406371</td>
+<td align="center" valign="middle">
+<br/>6631871</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_02_Point3</td>
+<td align="center" valign="middle">
+<br/>408246</td>
+<td align="center" valign="middle">
+<br/>6632191</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_02_Point4</td>
+<td align="center" valign="middle">
+<br/>409908</td>
+<td align="center" valign="middle">
+<br/>6631120</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_85_02_Point5</td>
+<td align="center" valign="middle">
+<br/>409834</td>
+<td align="center" valign="middle">
+<br/>6630071</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_03_85-03</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>Vendée</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_85_03</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>ANTIGNY</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_85_03_Point1</td>
+<td align="center" valign="middle">
+<br/>411779</td>
+<td align="center" valign="middle">
+<br/>6620408</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>2021_LOT3_ZN_85_03_S1</td>
+<td align="center" rowspan="2" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_85_03_Point4</td>
+<td align="center" valign="middle">
+<br/>413223</td>
+<td align="center" valign="middle">
+<br/>6619026</td>
+</tr>
+<tr>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_03_85-04</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Pays de la Loire</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Vendée</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_85_05</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>GROSBREUIL</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_85_05_Point1</td>
+<td align="center" valign="middle">
+<br/>349758</td>
+<td align="center" valign="middle">
+<br/>6615999</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>2021_LOT3_ZN_85_05_S1</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_85_05_Point2</td>
+<td align="center" valign="middle">
+<br/>350120</td>
+<td align="center" valign="middle">
+<br/>6615382</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_85_05_Point3</td>
+<td align="center" valign="middle">
+<br/>348797</td>
+<td align="center" valign="middle">
+<br/>6615408</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_LOT3_ZN_85_05_Point4</td>
+<td align="center" valign="middle">
+<br/>347961</td>
+<td align="center" valign="middle">
+<br/>6615642</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2021_03_04_01</td>
+<td align="center" valign="middle">
+<br/>Provence-Alpes-Côte d'Azur</td>
+<td align="center" valign="middle">
+<br/>Alpes-de-Haute-Provence</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_04_02</td>
+<td align="center">
+<br/>ESPARRON DE VERDON</td>
+<td align="center" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center">
+<br/>Albiosc</td>
+<td align="center">
+<br/>942876</td>
+<td align="center">
+<br/>6298192</td>
+<td align="center" valign="middle">
+<br/>2021_LOT2_ZN_04_02_S1</td>
+<td align="center" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_03_83-01</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Provence-Alpes-Côte d'Azur</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Var</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_83_09</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>Artignosc</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="center" valign="middle">
+<br/>camping du lac</td>
+<td align="center" valign="middle">
+<br/>949307</td>
+<td align="center" valign="middle">
+<br/>6296455</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>2021_LOT2_ZN_83_09_S1</td>
+<td align="center" rowspan="3" valign="middle">
+<br/>1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>lac d'artignosc</td>
+<td align="center" valign="middle">
+<br/>949017</td>
+<td align="center" valign="middle">
+<br/>6296221</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>RD471 nord</td>
+<td align="center" valign="middle">
+<br/>948814</td>
+<td align="center" valign="middle">
+<br/>6295752</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

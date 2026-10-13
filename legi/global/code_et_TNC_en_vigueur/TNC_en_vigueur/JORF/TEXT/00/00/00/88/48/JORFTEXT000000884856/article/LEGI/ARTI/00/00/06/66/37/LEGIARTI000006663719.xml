@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006663719</ID>
+<ANCIEN_ID>SEHHKXXXXXXA01AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/66/37/LEGIARTI000006663719.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2005-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000884856" date_publi="1987-02-20" date_signature="1987-02-18" ministere="" nature="DECRET" nor="ASET8703110D" num="87-112" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°87-112 du 18 février 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000884856">Décret n°87-112 du 18 février 1987 FIXANT,EN APPLICATION DE L'ART. R513-30 DU CODE DU TRAVAIL,LES NORMES TECHNIQUES ET LES MODELES TECHNIQUES DES ETATS RELATIFS AUX DECLARATIONS NOMINATIVES DES SALARIES INVOLONTAIREMENT PRIVES D'EMPLOI EN VUE DE L'ETABLISSEMENT DES LISTES ELECTORALES PRUD'HOMALES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-112 du 18 février 1987" debut="1987-02-20" fin="2999-01-01" id_txt="LEGITEXT000006065806">Décret n°87-112 du 18 février 1987 fixant, en application de l'article R. 513-30 du code du travail, les normes techniques et les modèles des états relatifs aux déclarations nominatives des salariés et des employeurs et aux demandes des salariés involontairement privés d'emploi *chômeurs* en vue de l'établissement des listes électorales prud'homales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-02-20" fin="2999-01-01" id="LEGISCTA000006101778">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1987-02-20" fin="2999-01-01" id="LEGISCTA000006124157">NORMES TECHNIQUES DES DECLARATIONS SUR SUPPORT MAGNETIQUE (BANDE OU DISQUETTE) EN VUE DE L'ETABLISSEMENT DES LISTES ELECTORALES PRUD'HOMALES *suite* Format des enregistrements</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-02-20" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006663718" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2005-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006663719" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   NATURE DE LA ZONE    Enregistrement en tête<br/>
+<br/>
+ Zone indicatif :<br/>
+<br/>
+ Numéro SIRET (1)<br/>
+ Longueur : 14 ; Position : 1 à 14 ; Structure : Alpha Suffixe de l'identifiant (2)<br/>
+ Longueur : 2 ; Position : 15 à 16 ; Structure : Alpha Validité (non utilisé)<br/>
+ Longueur : 2 ; Position : 17 à 18 ; Structure : Alpha<br/>
+ Type DADS (non utilisé)<br/>
+ Longueur : 1 ; Position : 19 ; Structure : Alpha Type d'enregistrement (020)<br/>
+ Longueur : 3 ; Position : 20 à 22 ; Structure : Alpha Numéro SIRET (1)<br/>
+ Longueur : 14 ; Position : 23 à 36 ; Structure : Alpha Code APE Longueur : 4 ; Position : 37 à 40 ; Structure : Alpha<br/>
+ Zone réservée (non utilisé)<br/>
+ Longueur : 1 ; Position : 41 ; Structure : Alpha SIRET au 1er janvier (si changement)<br/>
+ Longueur : 14 ; Position : 42 à 55 ; Structure : Alpha Code URSSAF (non utilisé)<br/>
+ Longueur : 4 ; Position : 56 à 59 ; Structure : Alpha Zone réservée URSSAF (non utilisé)<br/>
+ Longueur : 20 ; Position : 60 à 79 ; Structure : Alpha<br/>
+ Zone réservée CRAM (non utilisé)<br/>
+ Longueur : 17 ; Position : 80 à 96 ; Structure : Alpha Raison sociale Longueur : 50 ; Position : 97 à 146 ; Structure : Alpha<br/>
+<br/>   Adresse :<br/>
+<br/>   Complément d'adresse Longueur : 32 ; Position : 147 à 178 ; Structure : Alpha<br/>
+<br/>   Zone réservée (non utilisé)<br/>
+ Longueur : 1 ; Position : 179 ; Structure : Alpha    Numéro dans la voie Longueur : 4 ; Position : 180 à 183 ; Structure : Alpha    Bis ou ter Longueur : 1 ; Position : 184 ; Structure : Alpha    Séparateur (non utilisé)<br/>
+ Longueur : 1 ; Position : 185 ; Structure : Alpha<br/>
+<br/>   Nom de la voie ou lieudit Longueur : 26 ; Position : 186 à 211 ; Structure : Alpha    Code I.N.S.E.E. commune (non communiqué)<br/>
+ Longueur : 5 ; Position : 212 à 216 ; Structure : Alpha    Séparateur (non utilisé)<br/>
+ Longueur : 1 ; Position : 217 ; Structure : Alpha    Commune Longueur : 26 ; Position : 218 à 243 ; Structure : Alpha<br/>
+<br/>   Code postal Longueur : 5 ; Position : 244 à 248 ; Structure :<br/>
+ Alpha    Séparateur (non utilisé)<br/>
+ Longueur : 1 ; Position : 249 ; Structure : Alpha    Bureau distributeur Longueur : 26 ; Position : 250 à 275 ; Structure : Alpha Type d'employeur (blanc, 01, 02, 03) (2).   2276 à 277Alpha<br/>
+ Longueur : 2 ; Position : 276 à 277 ; Structure : Alpha<br/>
+ Filler Longueur : 23 ; Position : 278 à 300 ; Structure : Alpha<br/>
+<br/>   Enregistrement détail<br/>
+ Zone indicatif :<br/>
+<br/>   Numéro SIRET (1)<br/>
+ Longueur : 14 ; Position : 1 à 14 ; Structure : Alpha    Suffixe de l'identifiant (2)<br/>
+ Longueur : 2 ; Position : 15 à 16 ; Structure : Alpha    Validité (non utilisé)<br/>
+ Longueur : 2 ; Position : 17 à 18 ; Structure : Alpha<br/>
+<br/>   Type DADS (non utilisé)<br/>
+ Longueur : 1 ; Position : 19 ; Structure : Alpha Type d'enregistrement (200)<br/>
+ Longueur : 3 ; Position : 20 à 22 ; Structure : Alpha Matricule dans l'entreprise ou l'établissement (non utilisé)<br/>
+ Longueur : 10 ; Position : 23 à 32 ; Structure : Alpha Numéro de sécurité sociale Longueur : 13 ; Position : 33 à 45 ; Structure :<br/>
+ Alpha<br/>
+ Clé du numéro de sécurité sociale Longueur : 2 ; Position : 46 à 47 ; Structure : Alpha Date de naissance (J.J.M.M.A.A.)<br/>
+ Longueur : 6 ; Position : 48 à 53 ; Structure : Alpha Département de naissance Longueur : 2 ; Position : 54 à 55 ; Structure : Alpha Code pays de naissance (non utilisé)<br/>
+ Longueur : 3 ; Position : 56 à 58 ; Structure : Alpha<br/>
+ Libellé lieu de naissance Longueur : 26 ; Position : 59 à 84 ; Structure : Alpha Titre (non utilisé)<br/>
+ Longueur : 3 ; Position : 85 à 87 ; Structure : Alpha Nom de famille (3)<br/>
+ Longueur : 30 ; Position : 88 à 117 ; Structure : Alpha Prénom Longueur : 20 ; Position : 118 à 137 ; Structure : Alpha<br/>
+ Nom d'épouse Longueur : 30 ; Position : 138 à 167 ; Structure : Alpha<br/>
+<br/>   Adresse :<br/>
+<br/>   Complément d'adresse Longueur : 32 ; Position : 168 à 199 ; Structure : Alpha    Zone réservée (non utilisé)<br/>
+ Longueur : 1 ; Position : 200 ; Structure : Alpha<br/>
+<br/>   Numéro dans la voie Longueur : 4 ; Position : 201 à 204 ; Structure : Alpha    Bis ou ter Longueur : 1 ; Position : 205 ; Structure : Alpha    Séparateur Longueur : 1 ; Position : 206 ; Structure : Alpha    Nom de la voie ou lieudit Longueur : 26 ; Position : 207 à 232 ; Structure : Alpha<br/>
+<br/>   INSEE commune Longueur : 5 ; Position : 233 à 237 ; Structure :<br/>
+ Alpha    Séparateur (non utilisé)<br/>
+ Longueur : 1 ; Position : 238 ; Structure : Alpha    Commune Longueur : 26 ; Position : 239 à 264 ; Structure : Alpha    Code postal Longueur : 5 ; Position : 265 à 269 ; Structure : Alpha<br/>
+<br/>   Séparateur (non utilisé)<br/>
+ Longueur :1 ; Position : 270 ; Structure : Alpha    Bureau distributeur Longueur : 26 ; Position : 271 à 296 ; Structure : Alpha Collège électoral (1 ou 2) (2)<br/>
+ Longueur : 1 ; Position : 297 ; Structure : Alpha Section (1 à 5) (2)<br/>
+ Longueur : 1 ; Position : 298 ; Structure : Alpha<br/>
+ Lieu de vote (1 ou 2) (2)<br/>
+ Longueur : 1 ; Position : 299 ; Structure : Alpha Filler Longueur : 1 ; Position : 300 ; Structure : Alpha<br/>
+<br/>   Enregistrement fin<br/>
+ Zone indicatif :<br/>
+<br/>   Numéro SIRET (1)<br/>
+ Longueur : 14 ; Position : 1 à 14 ; Structure : Alpha    Suffixe de l'identifiant (2)<br/>
+ Longueur : 2 ; Position : 15 à 16 ; Structure : Alpha    Validité (non utilisé)<br/>
+ Longueur : 2 ; Position : 17 à 18 ; Structure : Alpha<br/>
+<br/>   Type DADS (non utilisé)<br/>
+ Longueur : 1 ; Position : 19 ; Structure : Alpha Type d'enregistrement (300)<br/>
+ Longueur : 3 ; Position : 20 à 22 ; Structure : Alpha Nombre de DADS (non utilisé)<br/>
+ Longueur : 5 ; Position : 23 à 27 ; Structure : Alpha Nombre de lignes salariés Longueur : 6 ; Position : 28 à 33 ; Structure : Alpha <br/>
+ Filler.<br/>
+ Longueur : 267 ; Position : 34 à 300 ; Structure : Alpha<br/>
+<br/>
+<br/>
+<br/>   (1) Pour les entreprises ayant un identifiant autre que le numéro SIRET (ex. : MSA..) ne dépassant pas 14 caractères, renseigner la zone SIRET avec cet identifiant en cadrant à gauche et en complétant à droite par des blancs.<br/>
+<br/>   (2) Informations spécifiques pour les élections prud'homales (voir codification ci-dessus).<br/>
+<br/>   (3) Nom de jeune fille pour les femmes mariées, veuves ou divorcées.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000237596" datesignatexte="2004-10-29" id="LEGIARTI000006286409" naturetexte="DECRET" nortexte="JUSC0420812D" num="19" numtexte="2004-1159" sens="source" typelien="MODIFICATION">Décret n°2004-1159 du 29 octobre 2004 - art. 19 (V) JORF 31 octobre 2004 en vigueur le 1er janvier 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006805099" naturetexte="CODE" nortexte="" num="R513-30" numtexte="" sens="source" typelien="TXT_SOURCE">Code du travail - art. R513-30 (M)</LIEN>
+</LIENS>
+</ARTICLE>

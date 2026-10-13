@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046118542</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/11/85/LEGIARTI000046118542.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-08-01</DATE_DEBUT>
+<DATE_FIN>2023-02-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041936881" date_publi="2020-05-30" date_signature="2020-05-29" ministere="Ministère des solidarités et de la santé" nature="DECRET" nor="SSAZ2012567D" num="2020-650" num_parution_jo="0131">
+<TITRE_TXT c_titre_court="Décret n°2020-650 du 29 mai 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041936881">Décret n° 2020-650 du 29 mai 2020 relatif au traitement de données dénommé « StopCovid »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-650 du 29 mai 2020" debut="2021-02-15" fin="2023-07-01" id_txt="LEGITEXT000043137027">Décret n° 2020-650 du 29 mai 2020 relatif au traitement de données dénommé « TousAntiCovid »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-650 du 29 mai 2020" debut="2020-05-31" fin="2021-02-15" id_txt="LEGITEXT000041940165">Décret n° 2020-650 du 29 mai 2020 relatif au traitement de données dénommé « StopCovid »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-05-31" etat="MODIFIE" fin="2021-02-15" id="LEGIARTI000041940175" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-02-15" etat="MODIFIE" fin="2021-03-02" id="LEGIARTI000043137016" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-03-02" etat="MODIFIE" fin="2021-12-08" id="LEGIARTI000043139043" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-12-08" etat="MODIFIE" fin="2022-08-01" id="LEGIARTI000044450594" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-08-01" etat="MODIFIE" fin="2023-02-12" id="LEGIARTI000046118542" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-02-12" etat="ABROGE" fin="2023-07-01" id="LEGIARTI000047124347" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041936890" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le traitement est mis en œuvre jusqu'au 31 janvier 2023.</p>
+<p>La clé d'authentification partagée et l'identifiant aléatoire permanent sont conservés jusqu'à ce que l'utilisateur désinstalle l'application TousAntiCovid, et au plus tard pour la durée mentionnée au premier alinéa.</p>
+<p>Les données de l'historique de proximité enregistrées par l'application sur le téléphone mobile sont conservées quinze jours à compter de leur enregistrement par cette application.</p>
+<p>Lorsqu'elles ont été partagées sur le serveur central, les données de l'historique de proximité des contacts à risque de contamination sont conservées sur ce serveur quinze jours à compter de leur enregistrement par l'application du téléphone mobile de la personne dépistée ou diagnostiquée positive au virus du covid-19.</p>
+<p>Les données mentionnées au 8° du I de l'article 2 ne sont pas conservées. Elles ne sont traitées qu'une seule fois afin que l'utilisateur de l'application soit autorisé par le serveur à partager son historique de proximité.</p>
+<p>Les actions réalisées par les administrateurs dans le traitement font l'objet d'un enregistrement, qui est conservé pendant une durée maximale de six mois à compter de la fin de l'état d'urgence sanitaire. Cet enregistrement comporte l'identification de l'administrateur, les données de traçabilité, notamment la date, l'heure et la nature de l'intervention dans le traitement.</p>
+<p>La donnée mentionnée au 11° du I de l'article 2 n'est pas conservée.</p>
+<p>Le QR-code mentionné au 12° du I de l'article 2 ne peut être conservé plus de 24 heures à compter de sa date et heure de validité.</p>
+<p>Les données et justificatifs mentionnés au 13° du I de l'article 2 peuvent être supprimés à tout moment par les personnes utilisatrices de l'application.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041746313" datesignatexte="2020-03-23" id="JORFARTI000041746321" naturetexte="LOI" nortexte="PRMX2007883L" num="4" numtexte="2020-290" sens="source" typelien="CITATION">LOI n°2020-290 du 23 mars 2020 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000046115241" datesignatexte="2022-07-30" id="LEGIARTI000046117681" naturetexte="DECRET" nortexte="SPRP2222426D" num="1" numtexte="2022-1098" sens="cible" typelien="MODIFIE">Décret n°2022-1098 du 30 juillet 2022 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

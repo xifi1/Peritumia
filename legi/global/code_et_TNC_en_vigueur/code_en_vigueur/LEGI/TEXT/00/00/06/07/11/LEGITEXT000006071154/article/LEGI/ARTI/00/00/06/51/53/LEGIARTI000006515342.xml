@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006515342</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X085D00A0XAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/53/LEGIARTI000006515342.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D85</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1975-05-27</DATE_DEBUT>
+<DATE_FIN>1998-12-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2010-12-29" id="LEGISCTA000006150965">Chapitre II : De l'exécution des peines privatives de liberté</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410368">Chapitre II : Des conditions générales de détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2010-12-29" id="LEGISCTA000006166155">Section 3 : Du régime auquel les condamnés sont soumis</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410430">Section 3 : Des modalités de prise en charge des personnes détenues condamnées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2010-12-29" id="LEGISCTA000006182089">Paragraphe 1er : Maisons d'arrêt</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410428">Paragraphe 1er : Répartition des personnes détenues dans les établissements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2010-12-29" id="LEGISCTA000006193063">A : Etablissements cellulaires</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1975-05-27" etat="MODIFIE" fin="1998-12-09" id="LEGIARTI000006515342" num="D85" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-12-09" etat="MODIFIE" fin="2010-12-29" id="LEGIARTI000006515343" num="D85" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-12-29" etat="ABROGE" fin="2022-06-09" id="LEGIARTI000023410414" num="D85" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Au cas où le nombre des cellules ne serait pas suffisant pour que chaque détenu puisse en occuper une individuellement, le chef de l'établissement désigne les détenus qui peuvent être placés ensemble dans le quartier en commun ou dans les locaux de désencombrement s'il en existe, et, à défaut, dans les cellules.<br/>
+    Les détenus ainsi désignés ne doivent comprendre, ni les prévenus à l'égard desquels l'autorité judiciaire aura prescrit l'interdiction de communiquer ou la mise à l'isolement, ni les détenus âgés de moins de 21 ans, ni les condamnés à l'emprisonnement de police, non plus, dans la mesure du possible, que les prévenus et les condamnés n'ayant pas subi antérieurement une peine privative de liberté.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret 59-322 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000512877" datesignatexte="1975-05-23" id="JORFTEXT000000512877" naturetexte="DECRET" nortexte="" num="" numtexte="75-402" sens="source" typelien="MODIFICATION">Décret 75-402 1975-05-23 art. 1 JORF 27 mai 1975</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006515253" naturetexte="CODE" nortexte="" num="D59" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D59 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGITEXT000006071154" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de procédure pénale 714 à 728</LIEN>
+</LIENS>
+</ARTICLE>

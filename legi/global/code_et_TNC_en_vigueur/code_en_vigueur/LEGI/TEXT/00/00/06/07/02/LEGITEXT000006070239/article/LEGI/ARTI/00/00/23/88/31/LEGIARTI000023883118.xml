@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023883118</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/88/31/LEGIARTI000023883118.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L341-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-04-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085760">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-05-14" fin="2999-01-01" id="LEGISCTA000006115463">Livre IV : Election des conseillers régionaux et des conseillers à l'Assemblée de Corse</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-05-14" fin="2999-01-01" id="LEGISCTA000006134787">Titre Ier : Election des conseillers régionaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-05-14" fin="2999-01-01" id="LEGISCTA000006148559">Chapitre III : Conditions d'éligibilité et inéligibilités</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-09-01" etat="MODIFIE" fin="1991-05-14" id="LEGIARTI000006353962" num="L341-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-05-14" etat="MODIFIE" fin="1996-04-11" id="LEGIARTI000006353963" num="L341-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-04-11" etat="MODIFIE" fin="2011-04-20" id="LEGIARTI000006353964" num="L341-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-04-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023883118" num="L341-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ne peuvent pas faire acte de candidature les personnes déclarées inéligibles en application des articles L. 118-3, L. 118-4, LO. 136-1 ou LO. 136-3.
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000670066" datesignatexte="1964-10-27" id="JORFTEXT000000670066" naturetexte="DECRET" nortexte="" num="" numtexte="64-1086" sens="source" typelien="CODIFICATION">Décret n° 64-1086 du 27 octobre 1964</LIEN>
+
+<LIEN cidtexte="JORFTEXT000023877131" datesignatexte="2011-04-14" id="LEGIARTI000023878227" naturetexte="LOI" nortexte="IOCX1101461L" num="18" numtexte="2011-412" sens="cible" typelien="MODIFIE">LOI n°2011-412
+ du 14 avril 2011 - art. 18</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353281" naturetexte="CODE" nortexte="" num="L118-3" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L118-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353995" naturetexte="CODE" nortexte="" num="L350" numtexte="" sens="cible" typelien="CITATION">Code électoral - art. L350 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353999" naturetexte="CODE" nortexte="" num="L351" numtexte="" sens="cible" typelien="CITATION">Code électoral - art. L351 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353319" naturetexte="CODE" nortexte="" num="LO136-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. LO136-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000023878665" naturetexte="CODE" nortexte="" num="LO136-3" numtexte="" sens="source" typelien="CITATION">Code électoral - art. LO136-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031721260</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/72/12/LEGIARTI000031721260.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R111-26</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2017-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031721470">Livre Ier : Réglementation de l'urbanisme </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031721324">Titre Ier : Règles applicables sur l'ensemble du territoire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031721322">Chapitre Ier : Règlement national d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031721262">Section 5 : Préservation des éléments présentant un intérêt architectural, patrimonial, paysager ou écologique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2017-03-01" id="LEGIARTI000031721260" num="R111-26" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033942341" num="R111-26" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le permis ou la décision prise sur la déclaration préalable doit respecter les préoccupations d'environnement définies aux articles L. 110-1 et L. 110-2 du code de l'environnement. Le projet peut n'être accepté que sous réserve de l'observation de prescriptions spéciales si, par son importance, sa situation ou sa destination, il est de nature à avoir des conséquences dommageables pour l'environnement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031704629" datesignatexte="2015-12-28" id="LEGIARTI000031717285" naturetexte="DECRET" nortexte="ETLL1516944D" num="" numtexte="2015-1783" sens="source" typelien="CODIFICATION">Décret n°2015-1783 du 28 décembre 2015 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000031704629" datesignatexte="2015-12-28" id="LEGIARTI000031717285" naturetexte="DECRET" nortexte="ETLL1516944D" num="" numtexte="2015-1783" sens="cible" typelien="CREE">Décret n°2015-1783 du 28 décembre 2015 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000046975005" naturetexte="CODE" nortexte="" num="R181-43" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R181-43 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006816955" naturetexte="CODE" nortexte="" num="*R111-15" numtexte="" sens="source" typelien="CONCORDANCE">Code de l'urbanisme - art. *R111-15 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006832855" naturetexte="CODE" nortexte="" num="L110-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L110-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006832857" naturetexte="CODE" nortexte="" num="L110-2" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L110-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

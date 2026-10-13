@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026272551</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/27/25/LEGIARTI000026272551.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-12-30</DATE_DEBUT>
+<DATE_FIN>2023-11-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026269678" date_publi="2012-08-08" date_signature="2012-08-01" ministere="Ministère de l'agriculture, de l'agroalimentaire et de la forêt" nature="ARRETE" nor="AGRG1228993A" num="" num_parution_jo="0183">
+<TITRE_TXT c_titre_court="Arrêté du 1er août 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026269678">Arrêté du 1er août 2012 relatif à l'identification des carnivores domestiques et fixant les modalités de mise en œuvre du fichier national d'identification des carnivores domestiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er août 2012" debut="2012-12-30" fin="2023-11-18" id_txt="LEGITEXT000026272466">Arrêté du 1er août 2012 relatif à l'identification des carnivores domestiques et fixant les modalités de mise en œuvre du fichier national d'identification des carnivores domestiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-12-30" fin="2023-11-18" id="LEGISCTA000026272511">TITRE II : ÉTABLISSEMENT ET MODIFICATION DES DONNÉES  D'IDENTIFICATION DES CARNIVORES DOMESTIQUES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-12-30" fin="2023-11-18" id="LEGISCTA000026272477">Chapitre II : Marquage</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-12-30" fin="2023-11-18" id="LEGISCTA000026272497">Section 3 : Identification par radiofréquence</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-12-30" etat="ABROGE" fin="2023-11-18" id="LEGIARTI000026272551" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026269750" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les matériels d'identification électronique sont agréés selon la procédure définie en annexe II et en tenant compte des recommandations techniques présentées dans la même annexe.<br/> L'ensemble insert-injecteur est stérile. Le conditionnement de l'ensemble insert-injecteur en emballage individuel à usage unique doit mentionner la date de péremption.<br/> L'insert à enrobage biocompatible contenant le transpondeur doit répondre aux prescriptions définies dans l'annexe II.<br/> Hormis l'insert de référence, la structure du code du transpondeur doit correspondre aux caractéristiques suivantes :<br/> ― code ISO pays (valeur du code pour la France : 250) ;<br/> ― code national d'identification lui-même composé :<br/>  ― du code espèce, ayant la valeur 26 pour les carnivores domestiques ;<br/>  ― du code attribué au fabricant et composé de deux chiffres, code attribué définitivement après obtention de l'agrément des matériels ;<br/>  ― du numéro d'ordre de huit chiffres géré sous la responsabilité du fabricant afin d'obtenir un code national d'identification unique.<br/> Toute lecture du code d'un transpondeur doit être effectuée au moyen d'un lecteur répondant aux prescriptions énoncées à l'annexe II.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048418470" datesignatexte="2023-11-09" id="LEGIARTI000048420278" naturetexte="ARRETE" nortexte="AGRG2329335A" num="48" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 novembre 2023 - art. 48</LIEN>
+</LIENS>
+</ARTICLE>

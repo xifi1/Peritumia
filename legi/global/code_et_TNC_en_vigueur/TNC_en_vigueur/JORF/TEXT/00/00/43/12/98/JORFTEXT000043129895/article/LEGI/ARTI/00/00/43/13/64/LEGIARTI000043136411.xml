@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043136411</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/13/64/LEGIARTI000043136411.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-02-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043129895" date_publi="2021-02-13" date_signature="2021-02-11" ministere="Ministère de l'économie, des finances et de la relance" nature="DECRET" nor="ECOE2020899D" num="2021-148" num_parution_jo="0038">
+<TITRE_TXT c_titre_court="Décret n°2021-148 du 11 février 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043129895">Décret n° 2021-148 du 11 février 2021 portant modalités de mise en œuvre par la direction générale des finances publiques et la direction générale des douanes et droits indirects de traitements informatisés et automatisés permettant la collecte et l'exploitation de données rendues publiques sur les sites internet des opérateurs de plateforme en ligne</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2021-148 du 11 février 2021" debut="2021-02-14" fin="2999-01-01" id_txt="LEGITEXT000043136372">Décret n° 2021-148 du 11 février 2021 portant modalités de mise en œuvre par la direction générale des finances publiques et la direction générale des douanes et droits indirects de traitements informatisés et automatisés permettant la collecte et l'exploitation de données rendues publiques sur les sites internet des opérateurs de plateforme en ligne</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-02-14" fin="2999-01-01" id="LEGISCTA000043136387">Chapitre III : Modalités de mise en œuvre des traitements pendant la phase d'exploitation</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-02-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043136411" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043129935" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Pour la recherche d'activités occultes mentionnées au I de l'article 4, l'administration fiscale collecte et traite de manière automatique les contenus visés à l'article 2 et relatifs aux personnes physiques et morales susceptibles d'exercer une activité économique dissimulée à l'administration fiscale.<br/>1° L'administration fiscale collecte :<br/>a) Les données d'identification ;<br/>b) Les données susceptibles de caractériser certaines activités professionnelles, c'est-à-dire les contenus pouvant correspondre aux indicateurs définis lors de la phase d'apprentissage ;<br/>2° L'administration recense dans des tables informatiques les indicateurs ainsi identifiés et les éléments d'identification des comptes et des publications qui contiennent ces indicateurs.<br/>Les données collectées qui ne figurent pas dans les tables informatiques ainsi que les données sensibles, au sens du I de l'article 6 de la loi du 6 janvier 1978 susmentionnée sont détruites au plus tard cinq jours ouvrés après leur collecte.<br/>II. - Les informations figurant dans les tables informatiques mentionnées au 2° du I sont transférées vers le traitement automatisé de lutte contre la fraude dénommé « ciblage de la fraude et valorisation des requêtes » pour y être rapprochées des données à caractère personnel de ce traitement afin de vérifier si la personne ne s'est pas fait connaître de l'administration.<br/>III. - Les informations figurant dans les tables informatiques mentionnées au 2° du I sont réputées constituer un indice lorsqu'elles ne peuvent être rattachées à un contribuable connu de l'administration au titre de l'activité en cause à la suite du transfert effectué conformément aux dispositions du II. Les autres informations figurant dans ces tables sont détruites dans un délai maximum de trente jours à compter de la collecte à laquelle elles se rapportent.<br/>Les informations réputées constituer un indice sont conservées pour un examen approfondi pour une période maximale d'un an à compter de la collecte à laquelle elle se rapportent. Elles sont détruites à l'issue de cette période sauf si elles sont utilisées dans le cadre d'une procédure pénale ou fiscale. Dans ce cas, elles ne sont détruites qu'au terme de la procédure.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

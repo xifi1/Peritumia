@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006286256</ID>
+<ANCIEN_ID>ARHCGXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/62/LEGIARTI000006286256.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-03-31</DATE_DEBUT>
+<DATE_FIN>2016-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000404810" date_publi="2001-03-31" date_signature="2001-03-30" ministere="MINISTERE DE LA JUSTICE" nature="DECRET" nor="JUSC0120141D" num="2001-272" num_parution_jo="0077">
+<TITRE_TXT c_titre_court="Décret n° 2001-272 du 30 mars 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000404810">Décret n° 2001-272 du 30 mars 2001 pris pour l'application de l'article 1316-4 du code civil et relatif à la signature électronique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-272 du 30 mars 2001" debut="2001-03-31" fin="2017-10-01" id_txt="LEGITEXT000005630796">Décret n°2001-272 du 30 mars 2001 pris pour l'application de l'article 1316-4 du code civil et relatif à la signature électronique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-03-31" etat="MODIFIE" fin="2016-10-01" id="LEGIARTI000006286256" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-10-01" etat="ABROGE" fin="2017-10-01" id="LEGIARTI000033202081" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Au sens du présent décret, on entend par :<br/>
+<br/>   1. Signature électronique : une donnée qui résulte de l'usage d'un procédé répondant aux conditions définies à la première phrase du second alinéa de l'article 1316-4 du code civil ;<br/>
+<br/>   2. Signature électronique sécurisée : une signature électronique qui satisfait, en outre, aux exigences suivantes :<br/>
+<br/>   - être propre au signataire ;<br/>
+<br/>   - être créée par des moyens que le signataire puisse garder sous son contrôle exclusif ;<br/>
+<br/>   - garantir avec l'acte auquel elle s'attache un lien tel que toute modification ultérieure de l'acte soit détectable ;<br/>
+<br/>   3. Signataire : toute personne physique, agissant pour son propre compte ou pour celui de la personne physique ou morale qu'elle représente, qui met en oeuvre un dispositif de création de signature électronique ;<br/>
+<br/>   4. Données de création de signature électronique : les éléments propres au signataire, tels que des clés cryptographiques privées, utilisés par lui pour créer une signature électronique ;<br/>
+<br/>   5. Dispositif de création de signature électronique : un matériel ou un logiciel destiné à mettre en application les données de création de signature électronique ;<br/>
+<br/>   6. Dispositif sécurisé de création de signature électronique : un dispositif de création de signature électronique qui satisfait aux exigences définies au I de l'article 3 ;<br/>
+<br/>   7. Données de vérification de signature électronique : les éléments, tels que des clés cryptographiques publiques, utilisés pour vérifier la signature électronique ;<br/>
+<br/>   8. Dispositif de vérification de signature électronique : un matériel ou un logiciel destiné à mettre en application les données de vérification de signature électronique ;<br/>
+<br/>   9. Certificat électronique : un document sous forme électronique attestant du lien entre les données de vérification de signature électronique et un signataire ;<br/>
+<br/>   10. Certificat électronique qualifié : un certificat électronique répondant aux exigences définies à l'article 6 ;<br/>
+<br/>   11. Prestataire de services de certification électronique : toute personne qui délivre des certificats électroniques ou fournit d'autres services en matière de signature électronique ;<br/>
+<br/>   12. Qualification des prestataires de services de certification électronique : l'acte par lequel un tiers, dit organisme de qualification, atteste qu'un prestataire de services de certification électronique fournit des prestations conformes à des exigences particulières de qualité.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000533747" datesignatexte="1990-12-29" id="JORFTEXT000000533747" naturetexte="LOI" nortexte="PTTX9000123L" num="" numtexte="90-1170" sens="source" typelien="TXT_SOURCE">Loi 90-1170 1990-12-29 art. 28</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="JORFTEXT000000404810" naturetexte="DECRET" nortexte="JUSC0120141D" num="" numtexte="2001-272" sens="source" typelien="SPEC_APPLI">Décret 2001-272 2001-03-30 art. 10 (champ d'application)</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="LEGIARTI000006286258" naturetexte="DECRET" nortexte="JUSC0120141D" num="3" numtexte="2001-272" sens="source" typelien="CITATION">Décret n°2001-272 du 30 mars 2001 - art. 3 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="LEGIARTI000006286264" naturetexte="DECRET" nortexte="JUSC0120141D" num="6" numtexte="2001-272" sens="source" typelien="CITATION">Décret n°2001-272 du 30 mars 2001 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000412673" datesignatexte="2002-04-18" id="LEGIARTI000021544807" naturetexte="DECRET" nortexte="PRMX0100183D" num="16" numtexte="2002-535" sens="cible" typelien="CITATION">Décret n°2002-535 du 18 avril 2002 - art. 16 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000000646995" datesignatexte="2007-05-02" id="LEGIARTI000006428332" naturetexte="DECRET" nortexte="PRMD0751412D" num="Annexe 1" numtexte="2007-663" sens="cible" typelien="CITATION">Décret n°2007-663 du 2 mai 2007 - art. Annexe 1 (V)</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000033201791" naturetexte="CODE" nortexte="" num="R249-10" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R249-10 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006437841" naturetexte="CODE" nortexte="" num="1316-4" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1316-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGITEXT000006070721" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code civil 1316 à 1316-4</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000025285108</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/25/28/51/LEGITEXT000025285108.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000025283503</CID>
+<NUM>2012-173</NUM>
+<NUM_PARUTION>0031</NUM_PARUTION>
+<NUM_SEQUENCE>15</NUM_SEQUENCE>
+<NOR>ESRS1119330D</NOR>
+<DATE_PUBLI>2012-02-05</DATE_PUBLI>
+<DATE_TEXTE>2012-02-03</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2013-08-21</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0031 du 5 février 2012</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>2101</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>2103</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000025283503" num="2012-173"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2012-02-06" fin="2013-08-21" id="LEGITEXT000025285108" num="2012-173"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000025283512" debut="2012-02-06" etat="ABROGE" fin="2013-08-21" id="LEGISCTA000025285118" niv="1" url="/LEGI/SCTA/00/00/25/28/51/LEGISCTA000025285118.xml">Chapitre Ier : Accès des pharmaciens ressortissants des Etats membres de l'Union européenne, d'un autre Etat partie à l'accord sur l'Espace économique européen, de la Principauté d'Andorre ou de la Confédération suisse à une formation du troisième cycle spécialisé des études pharmaceutiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025283513" debut="2012-02-06" etat="ABROGE" fin="2013-08-21" id="LEGISCTA000025285119" niv="1" url="/LEGI/SCTA/00/00/25/28/51/LEGISCTA000025285119.xml">Chapitre II : Changement d'orientation des internes inscrits  en troisième cycle spécialisé des études pharmaceutiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025283514" debut="2012-02-06" etat="ABROGE" fin="2013-08-21" id="LEGISCTA000025285120" niv="1" url="/LEGI/SCTA/00/00/25/28/51/LEGISCTA000025285120.xml">Chapitre III : Accès des pharmaciens des armées au troisième cycle  spécialisé des études pharmaceutiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025283515" debut="2012-02-06" etat="ABROGE" fin="2013-08-21" id="LEGISCTA000025285121" niv="1" url="/LEGI/SCTA/00/00/25/28/51/LEGISCTA000025285121.xml">Chapitre IV : Accès aux formations spécialisées du troisième cycle des études pharmaceutiques des pharmaciens autres que les ressortissants d'Etats membres de l'Union européenne, d'un autre Etat partie à l'accord sur l'Espace économique européen, de la Principauté d'Andorre ou de la Confédération suisse</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025283516" debut="2012-02-06" etat="ABROGE" fin="2013-08-21" id="LEGISCTA000025285122" niv="1" url="/LEGI/SCTA/00/00/25/28/51/LEGISCTA000025285122.xml">Chapitre V : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

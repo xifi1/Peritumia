@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031416710</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/41/67/LEGIARTI000031416710.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-11-02</DATE_DEBUT>
+<DATE_FIN>2017-05-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023661449" date_publi="2011-03-05" date_signature="2011-03-04" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVR1106450A" num="" num_parution_jo="0054">
+<TITRE_TXT c_titre_court="Arrêté du 4 mars 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023661449">Arrêté du 4 mars 2011 fixant les conditions d'achat de l'électricité produite par les installations utilisant l'énergie radiative du soleil telles que visées au 3° de l'article 2 du décret n° 2000-1196 du 6 décembre 2000</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 mars 2011" debut="2011-03-10" fin="2017-05-11" id_txt="LEGITEXT000023665320">Arrêté du 4 mars 2011 fixant les conditions d'achat de l'électricité produite par les installations utilisant l'énergie radiative du soleil telles que visées au 3° de l'article 2 du décret n° 2000-1196 du 6 décembre 2000</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-03-10" fin="2017-05-11" id="LEGISCTA000023665331">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-10" etat="MODIFIE" fin="2013-02-01" id="LEGIARTI000023665371" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-02-01" etat="MODIFIE" fin="2015-07-01" id="LEGIARTI000027012325" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-07-01" etat="MODIFIE" fin="2015-11-02" id="LEGIARTI000030820065" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-11-02" etat="ABROGE" fin="2017-05-11" id="LEGIARTI000031416710" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023661471" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>TARIFS D'ACHAT<br clear="none"/>
+</p>
+<p>1. L'énergie active fournie par le producteur est facturée à l'acheteur sur la base des tarifs définis ci-dessous. Ils sont exprimés en c€/kWh hors TVA.</p>
+<p>2. En fonction de la puissance crête de l'installation, notée P et exprimée en kW, et de la puissance crête de l'ensemble des autres installations raccordées ou en projet sur le même bâtiment ou la même parcelle cadastrale, notée Q et exprimée en kW, il est défini un coefficient D de la façon suivante : </p>
+<p>- si P + Q est inférieure ou égale à 9 kW, alors D = 1 ; </p>
+<p>- si P + Q est supérieure à 9 kW, alors D = 0.</p>
+<p>Les références des parcelles cadastrales faisant foi sont celles extraites du plan cadastral mis à jour et en vigueur à la date de la demande complète de raccordement. </p>
+<p>3. En fonction de la puissance crête de l'installation, notée P et exprimée en kW, et de la puissance crête de l'ensemble des autres installations raccordées ou en projet sur le même bâtiment ou la même parcelle cadastrale, notée Q et exprimé en kW, il est défini un coefficient E de la façon suivante :</p>
+<p>― si P + Q est inférieure ou égale à 36 kW, alors E = 1 ;</p>
+<p>― si P + Q est supérieure à 36 kW et est inférieure ou égale à 100 kW, alors E = 0,95 ;</p>
+<p>― si P + Q est supérieure à 100 kW, alors E = 0.</p>
+<p>Les références des parcelles cadastrales faisant foi sont celles extraites du plan cadastral mis à jour et en vigueur à la date de la demande complète de raccordement. </p>
+<p>4. A l'issue de chaque trimestre, représenté par l'indice i, il est défini un coefficient S'i en fonction de la somme des puissances crête des demandes complètes de raccordement sur l'ensemble du territoire national durant le trimestre selon le tableau suivant : </p>
+
+<table align="center" border="1" width="720">
+<tbody>
+<tr>
+<td>
+<p align="center">
+<br clear="none"/>PUISSANCE CRÊTE CUMULÉE DES INSTALLATIONS SOUHAITANT BÉNÉFICIER DU TARIF D'INTÉGRATION AU BÂTI<br clear="none"/>pour lesquelles une demande complète de raccordement a été effectuée durant le trimestre i</p>
+</td>
+<td>
+<p align="center">VALEUR<br clear="none"/>du coefficient S'<sub>i<br clear="none"/>
+</sub>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 130 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,095<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 110 MW et inférieure ou égale à 130 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,075<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 90 MW et inférieure ou égale à 110 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,060<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 70 MW et inférieure ou égale à 90 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,045<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 54 MW et inférieure ou égale à 70 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,035<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 46 MW et inférieure ou égale à 54 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,026<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 30 MW et inférieure ou égale à 46 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,020<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Supérieure à 10 MW et inférieure ou égale à 30 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,015<br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">Inférieure ou égale à 10 MW</p>
+</td>
+<td align="center">
+<br clear="none"/>0,000<br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="left">A l'issue de chaque trimestre, représenté par l'indice i, il est défini un coefficient Si en fonction de S'i de la manière suivante :</p>
+<p align="left">- pour i inférieur ou égal à 9, Si = S'i ;</p>
+<p align="left">- pour i égal à 10 :<br clear="none"/>
+</p>
+<p align="left">Vous pouvez consulter la formule dans le JO n° 26 du 31/01/2013 texte numéro 18 à l'adresse suivante : </p>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20130131&amp;numTexte=18&amp;pageDebut=01920&amp;pageFin=01923
+</p>
+<p align="left">sinon Si = S'i ;</p>
+<p align="left">- pour i supérieur ou égal à 11 :</p>
+<p align="left">Vous pouvez consulter la formule dans le JO n° 26 du 31/01/2013 texte numéro 18 à l'adresse suivante : </p>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20130131&amp;numTexte=18&amp;pageDebut=01920&amp;pageFin=01923
+</p>
+<p align="left">sinon Si = S'i ;</p>
+<p align="left">Formules dans lesquelles :</p>
+<p align="left">Les indices i représentent les trimestres écoulés entre la date d'entrée en vigueur du présent arrêté et la date à laquelle le producteur a envoyé la demande complète de raccordement au gestionnaire de réseau auquel l'installation est raccordée ;</p>
+<p align="left">Les indices k représentent les trimestres précédant le trimestre représenté par un indice i, dans la limite de trois trimestres consécutifs ;</p>
+<p align="left">Le symbole</p>
+<p align="left">Vous pouvez consulter la formule dans le JO n° 26 du 31/01/2013 texte numéro 18 à l'adresse suivante : </p>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20130131&amp;numTexte=18&amp;pageDebut=01920&amp;pageFin=01923
+</p>
+<p align="left">est égal au produit des deux coefficients (1 - SK) au 4 de la présente annexe, pour k variant de i - 2 à i - 1 ;</p>
+<p align="left">Le symbole</p>
+<p align="left">Vous pouvez consulter la formule dans le JO n° 26 du 31/01/2013 texte numéro 18 à l'adresse suivante : </p>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20130131&amp;numTexte=18&amp;pageDebut=01920&amp;pageFin=01923
+</p>
+<p align="left">est égal au produit des trois coefficients (1 - SK) décrits au 4 de la présente annexe, pour k variant de i - 3 à i - 1. </p>
+<p align="left"> </p>
+<p align="left">5. A l'issue de chaque trimestre, représenté par l'indice i, il est défini un coefficient V'i en fonction de la somme des puissances crête des demandes complètes de raccordement effectuées sur l'ensemble du territoire national durant le trimestre selon les tableaux suivants : <br clear="none"/>
+</p>
+<p>Si i est inférieur ou égal à 16 </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br clear="none"/>Puissance crête cumulée des installations souhaitant bénéficier du tarif d'intégration simplifiée au bâti et des installations souhaitant bénéficier du tarif d'intégration au bâti situées sur un bâtiment à usage principal autre qu'un usage d'habitation <p>pour lesquelles une demande complète de raccordement a été effectuée durant le trimestre i <br clear="none"/>
+</p>
+</th>
+<th>
+<br clear="none"/>VALEUR <p>du coefficient V'i <br clear="none"/>
+</p>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 130 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,095 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 110 MW et inférieure ou égale à 130 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,075 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 90 MW et inférieure ou égale à 110 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,060 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 70 MW et inférieure ou égale à 90 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,045 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 54 MW et inférieure ou égale à 70 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,035 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 46 MW et inférieure ou égale à 54 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,026 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 30 MW et inférieure ou égale à 46 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,020 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Supérieure à 10 MW et inférieure ou égale à 30 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,015 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br clear="none"/>Inférieure ou égale à 10 MW <br clear="none"/>
+</td>
+<td align="center" valign="middle">
+<br clear="none"/>0,000 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>Si i est supérieur ou égal à 17 et inférieur ou égal à 18 </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br clear="none"/>Puissance crête cumulée des installations souhaitant bénéficier du tarif d'intégration simplifiée au bâti et des installations souhaitant bénéficier du tarif d'intégration au bâti situées sur un bâtiment à usage principal autre qu'un usage d'habitation <p>pour lesquelles une demande complète de raccordement a été effectuée durant le trimestre i <br clear="none"/>
+</p>
+</th>
+<th>
+<br clear="none"/>VALEUR <p>du coefficient V'i <br clear="none"/>
+</p>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 160 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,095 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 120 MW et inférieure ou égale à 160 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,06 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 80 MW et inférieure ou égale à 120 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,04 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 50 MW et inférieure ou égale à 80 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,02 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Inférieure ou égale à 50 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>Si i est supérieur ou égal à 19 </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br clear="none"/>Puissance crête cumulée des installations souhaitant bénéficier du tarif d'intégration simplifiée au bâti et des installations souhaitant bénéficier du tarif d'intégration au bâti situées sur un bâtiment à usage principal autre qu'un usage d'habitation <p>pour lesquelles une demande complète de raccordement a été effectuée durant le trimestre i <br clear="none"/>
+</p>
+</th>
+<th>
+<br clear="none"/>VALEUR <p>du coefficient V'i <br clear="none"/>
+</p>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 160 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,095 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 120 MW et inférieure ou égale à 160 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,06 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 80 MW et inférieure ou égale à 120 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,04 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 50 MW et inférieure ou égale à 80 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,02 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Supérieure à 30 MW et inférieure ou égale à 50 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0,008 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>Inférieure ou égale à 30 MW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>A l'issue de chaque trimestre, représenté par l'indice i, il est défini un coefficient Vi en fonction du coefficient V'i de la manière suivante : </p>
+<p>-pour i inférieur ou égal à 9, V i = V'i ;</p>
+<p>-pour i égal à 10 : <br clear="none"/>
+</p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO nº 0149 du 30/06/2015, texte nº 31 à l'adresse suivante http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20150630&amp;numTexte=31&amp;pageDebut=11013&amp;pageFin=11016
+</p>
+<p>sinon V i = V'i</p>
+<p>-pour i supérieur ou égal à 11 : </p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO nº 0149 du 30/06/2015, texte nº 31 à l'adresse suivante http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20150630&amp;numTexte=31&amp;pageDebut=11013&amp;pageFin=11016
+</p>
+<p>sinon V i = V'i </p>
+<p>Formules dans lesquelles : </p>
+<p>Les indices i représentent les trimestres écoulés entre la date d'entrée en vigueur du présent arrêté et la date à laquelle le producteur a envoyé la demande complète de raccordement au gestionnaire de réseau auquel l'installation est raccordée. </p>
+<p>Les indices k représentent les trimestres précédant le trimestre représenté par un indice i, dans la limite de trois trimestres consécutifs. </p>
+<p>Le symbole </p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO nº 0149 du 30/06/2015, texte nº 31 à l'adresse suivante http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20150630&amp;numTexte=31&amp;pageDebut=11013&amp;pageFin=11016
+</p>
+<p>est égal au produit des deux coefficients (1-Min (0,095 ; Vk)) décrits au 5 de la présente annexe, pour k variant de i-2 à i-1. </p>
+<p>Le symbole </p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO nº 0149 du 30/06/2015, texte nº 31 à l'adresse suivante http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20150630&amp;numTexte=31&amp;pageDebut=11013&amp;pageFin=11016
+</p>
+<p>est égal au produit des trois coefficients (1-Min (0,095 ; Vk)) décrits au 5 de la présente annexe, pour k variant de i-3 à i-1.</p>
+<div align="left"/>
+<p align="left">6. Pour une installation respectant les critères d'intégration au bâti définis à l'annexe 2, et dont la demande complète de raccordement est effectuée après l'entrée en vigueur du présent arrêté, le tarif d'achat, noté T1 et exprimé en c€/kWh, est défini par la formule suivante :<br clear="none"/>
+</p>
+<p align="left">Vous pouvez consulter le tableau dans le JO n° 54 du 05/03/2011 texte numéro 9</p>
+<p align="left">― l'indice N correspond au trimestre durant lequel le producteur a envoyé la demande complète de raccordement au gestionnaire de réseau auquel l'installation est raccordée ;</p>
+<p align="left">― les indices i représentent les trimestres écoulés entre la date d'entrée en vigueur du présent arrêté et la date à laquelle le producteur a envoyé la demande complète de raccordement au gestionnaire de réseau auquel l'installation est raccordée ;</p>
+<p align="left">Vous pouvez consulter le tableau dans le JO n° 54 du 05/03/2011 texte numéro 9</p>
+<p align="left">(1 ― Si) décrits au 4 de la présente annexe pour i variant de 1 à N ― 1 lorsque N est supérieur à 1 ;<br clear="none"/>― D est le coefficient décrit au 2 de la présente annexe.<br clear="none"/>Le cas échéant, la valeur du tarif T1, calculée sans arrondi intermédiaire, est arrondie par défaut à la seconde décimale.</p>
+<p align="left"> </p>7. Pour une installation respectant les critères d'intégration simplifiée au bâti définis à l'annexe 2 et dont la demande complète de raccordement est effectuée après l'entrée en vigueur du présent arrêté et avant le 1er octobre 2012, le tarif d'achat, noté T4 et exprimé en c €/ kWh, est défini par la formule suivante : <br clear="none"/>
+<p>
+<br clear="none"/>Vous pouvez consulter l'image dans le fac-similé du JO nº 0254 du 01/11/2015, texte n º 4 </p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20151101&amp;numTexte=4&amp;pageDebut=20469&amp;pageFin=20469
+</p>
+<p>Pour une installation respectant les critères d'intégration simplifiée au bâti définis à l'annexe 2 et dont la demande complète de raccordement est effectuée entre le 1er octobre 2012 et le 31 mars 2015, le tarif d'achat, noté T4 et exprimé en c €/ kWh, est défini par la formule suivante : </p>
+<p>
+<br clear="none"/>Vous pouvez consulter l'image dans le fac-similé du JO nº 0254 du 01/11/2015, texte n º 4 </p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20151101&amp;numTexte=4&amp;pageDebut=20469&amp;pageFin=20469
+</p>
+<p>Pour une installation respectant les critères d'intégration simplifiée au bâti définis à l'annexe 2 et dont la première demande complète de raccordement est effectuée entre le 1er avril 2015 et le 30 juin 2015, le tarif d'achat, noté T4 et exprimé en c €/ kWh, est défini par la formule suivante : </p>
+<p>
+<br clear="none"/>Vous pouvez consulter l'image dans le fac-similé du JO nº 0254 du 01/11/2015, texte n º 4 </p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20151101&amp;numTexte=4&amp;pageDebut=20469&amp;pageFin=20469
+</p>
+<p>Pour une installation respectant les critères d'intégration simplifiée au bâti définis à l'annexe 2 et dont la première demande complète de raccordement est effectuée à compter du 1er juillet 2015, le tarif d'achat, noté T4 et exprimé en c €/ kWh, est défini par la formule suivante : </p>
+<p>
+<br clear="none"/>Vous pouvez consulter l'image dans le fac-similé du JO nº 0254 du 01/11/2015, texte n º 4 </p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20151101&amp;numTexte=4&amp;pageDebut=20469&amp;pageFin=20469
+</p>
+<p>Formules dans lesquelles : </p>
+<p>L'indice N correspond au trimestre durant lequel le producteur a envoyé la demande complète de raccordement au gestionnaire de réseau auquel l'installation est raccordée ; </p>
+<p>Les indices i représentent les trimestres écoulés entre la date d'entrée en vigueur du présent arrêté et la date à laquelle le producteur a envoyé la demande complète de raccordement au gestionnaire de réseau auquel l'installation est raccordée ; </p>
+<p>Le symbole </p>
+<p>
+<br clear="none"/>Vous pouvez consulter l'image dans le fac-similé du JO nº 0254 du 01/11/2015, texte n º 4 </p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20151101&amp;numTexte=4&amp;pageDebut=20469&amp;pageFin=20469
+</p>
+<p>est égal à 1 lorsque N vaut 1 et est égal au produit des coefficients (1-Vi) décrits au 5 de la présente annexe pour i variant de 1 à N-1 lorsque N est supérieur à 1 et inférieur à 7 ; </p>
+<p>Le symbole </p>
+<p>
+<br clear="none"/>Vous pouvez consulter l'image dans le fac-similé du JO nº 0254 du 01/11/2015, texte n º 4 </p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20151101&amp;numTexte=4&amp;pageDebut=20469&amp;pageFin=20469
+</p>
+<p>est égal à 1 lorsque N vaut 7 et est égal au produit des coefficients (1-Vi) décrits au 5 de la présente annexe pour i variant de 7 à N-1 lorsque N est supérieur à 7 et inférieur à 17 ; </p>
+<p>Le symbole </p>
+<p>
+<br clear="none"/>Vous pouvez consulter l'image dans le fac-similé du JO nº 0254 du 01/11/2015, texte n º 4 </p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20151101&amp;numTexte=4&amp;pageDebut=20469&amp;pageFin=20469
+</p>
+<p>est égal à 1 lorsque N vaut 18 et est égal au produit des coefficients (1-Vi) décrits au 5 de la présente annexe pour i variant de 18 à N-1 lorsque N est supérieur à 18 ; </p>
+<p>E est le coefficient décrit au 3 de la présente annexe. </p>
+<p>Le cas échéant, la valeur du tarif T4, calculée sans arrondi intermédiaire, est arrondie par défaut à la seconde décimale. </p>
+<p align="left">8. Pour les installations au sol, les installations sur bâtiment ne respectant ni les critères d'intégration au bâti, ni les critères d'intégration simplifiée au bâti définis à l'annexe 2 et les installations sur bâtiment de puissance crête supérieure à 100 kW qui respectent les critères d'intégration au bâti ou d'intégration simplifiée au bâti définis à l'annexe 2, le tarif d'achat, noté T5 et exprimé en c€/kWh, est défini par les formules suivantes :</p>
+<p align="left">T<i>
+<sub>5</sub> = </i>12 × 0,974<sup>
+<i>N-1</i>
+</sup>lorsque la demande complète de raccordement est effectuée après la date d'entrée en vigueur du présent arrêté et avant le 1er octobre 2012 ;</p>
+<p align="left">T<i>
+<sub>5</sub> = </i>8,40 × 0,974<i>
+<sup>N-7</sup>
+</i> lorsque la demande complète de raccordement est effectuée à compter du 1er octobre 2012,</p>
+<p align="left">formules dans lesquelles l'indice N correspond au trimestre durant lequel le producteur a envoyé la demande complète de raccordement au gestionnaire de réseau auquel l'installation est raccordée. </p>
+<p align="left">9. Par exception aux dispositions du 4 de la présente annexe, à l'issue de chaque trimestre, représenté par l'indice i, lorsque la puissance crête cumulée des installations souhaitant bénéficier du tarif d'intégration au bâti pour lesquelles une demande complète de raccordement a été effectuée durant le trimestre i est supérieure ou égale à 250 MW, alors le coefficient Si est égal à 0,20.</p>
+<p align="left">Par exception aux dispositions du 5 de la présente annexe, à l'issue de chaque trimestre, représenté par l'indice i, lorsque la puissance crête cumulée des installations souhaitant bénéficier du tarif d'intégration simplifiée au bâti pour lesquelles une demande complète de raccordement a été effectuée durant le trimestre i est supérieure ou égale à 250 MW, alors le coefficient Vi est égal à 0,20. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023661449" datesignatexte="2011-03-04" id="JORFTEXT000023661449" naturetexte="ARRETE" nortexte="DEVR1106450A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 4 mars 2011</LIEN>
+<LIEN cidtexte="JORFTEXT000027008867" datesignatexte="2013-01-07" id="JORFTEXT000027008867" naturetexte="ARRETE" nortexte="DEVR1302613A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 7 janvier 2013</LIEN>
+<LIEN cidtexte="JORFTEXT000031402193" datesignatexte="2015-10-30" id="LEGIARTI000031404438" naturetexte="ARRETE" nortexte="DEVR1526131A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 30 octobre 2015 - art. 1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="JORFCONT000023661376" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION"/>
+<LIEN cidtexte="JORFTEXT000034631446" datesignatexte="2017-05-09" id="LEGIARTI000034792595" naturetexte="ARRETE" nortexte="DEVR1712972A" num="15" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 9 mai 2017 - art. 15 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

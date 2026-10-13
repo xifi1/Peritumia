@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006397670</ID>
+<ANCIEN_ID>AAIJYXXXXXX013AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/39/76/LEGIARTI000006397670.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2003-08-31</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000794886" date_publi="2003-08-31" date_signature="2003-07-04" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301721A" num="" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000794886">Arrêté du 4 juillet 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement direct au réseau public de transport d'une installation de consommation d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2003" debut="2003-08-31" fin="2020-06-26" id_txt="LEGITEXT000005644998">Arrêté du 4 juillet 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement direct au réseau public de transport d'une installation de consommation d'énergie électrique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-31" fin="2020-06-26" id="LEGISCTA000006088032">Chapitre III : Prescriptions générales aux installations de consommations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-08-31" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000006397670" num="13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   Arrêté du 4 juillet 2003 art. 22 : Le présent arrêté entrera en vigueur dans un délai de trois mois après sa publication au Journal officiel de la République française.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Des échanges d'informations entre le consommateur et le gestionnaire du réseau public de transport sont nécessaires pour assurer la bonne intégration de l'installation dans le système électrique, gérer les situations exceptionnelles du réseau et assurer le comptage et la mesure de la qualité de l'électricité.<br/>
+<br/>   Les informations à échanger avec le gestionnaire du réseau dépendent de la nature et de la puissance de l'installation, de son importance par rapport à la conduite du réseau et, le cas échéant, de la présence de groupes de production.<br/>
+<br/>   Le consommateur doit disposer d'équipements de communication (téléphonique, informatique, messagerie...) permettant d'assurer convenablement ces échanges avec le centre de conduite du réseau public de transport. Des équipements spécifiques, compatibles avec les systèmes de communication et de téléconduite du gestionnaire du réseau public de transport, pourront être installés aussi sur demande de ce dernier.<br/>
+<br/>   A la demande du gestionnaire du réseau public de transport, les centres de conduite des installations de consommation dont la puissance active Pmax est supérieure à 120 MW doivent s'équiper d'un système de transmission d'ordres permettant aux centres de conduite du gestionnaire du réseau de leur communiquer d'une manière instantanée des messages d'alerte informant leurs équipes de conduite de l'occurrence d'une situation exceptionnelle, puis de son évolution, ainsi que des ordres de délestage à exécuter immédiatement. Un opérateur doit être joignable sur le site pour prendre en compte ces ordres.<br/>
+<br/>   Le système de transmission d'ordres doit être conforme aux spécifications du gestionnaire du réseau public de transport qui a la charge de son exploitation et de sa maintenance. La convention de raccordement de l'installation doit préciser la nature des informations à échanger et les équipements à utiliser pour ces échanges ainsi que les conditions de mise en place et de maintien en condition opérationnelle des équipements connectés au système de communication du gestionnaire du réseau public de transport.<br/>
+<br/>   Le gestionnaire du réseau est responsable de l'acheminement des informations et des voies de transmission depuis les équipements installés chez le consommateur jusqu'à ses centres de conduite. II est également responsable de la disponibilité des liaisons de communication avec le site du consommateur.<br/>
+<br/>   Le consommateur est responsable de la mise en oeuvre des mesures assurant la protection des personnes et des biens contre les risques électriques qui peuvent être générés par le matériel de communication, notamment celles destinées à limiter une montée de potentiel dangereuse des masses sur le réseau de télécommunication en cas de défaut.<br/>
+<br/>   Si, en cours de vie de l'installation, il s'avère nécessaire de les modifier pour les adapter à des évolutions de l'installation ou à de nécessaires évolutions du système de communication ou de comptage du réseau public de transport, de telles modifications et leurs échéances doivent être définies dans le cadre d'une concertation entre le gestionnaire du réseau et le consommateur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2003-07-04 art. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Directive 98-34 CE 1998-06-22 (Parlement et Conseil)</LIEN>
+</LIENS>
+</ARTICLE>

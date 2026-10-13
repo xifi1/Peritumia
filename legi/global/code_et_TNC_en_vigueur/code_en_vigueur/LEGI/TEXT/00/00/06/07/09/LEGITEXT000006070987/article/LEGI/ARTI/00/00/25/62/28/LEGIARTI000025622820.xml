@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025622820</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/62/28/LEGIARTI000025622820.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R20-30-8</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-04-01</DATE_DEBUT>
+<DATE_FIN>2016-12-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-05-21" fin="2999-01-01" id="LEGISCTA000006118613">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006136656">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-19" fin="2999-01-01" id="LEGISCTA000006150700">Chapitre III : Les obligations de service public.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-19" fin="2021-09-03" id="LEGISCTA000006165965">Section 1 : Le service universel et les modalités de désignation des opérateurs chargés du service universel.</TITRE_TM>
+<TITRE_TM debut="2021-09-03" fin="2999-01-01" id="LEGISCTA000044015650">Section 1 : Fourniture d'un service universel des communications électroniques abordable aux utilisateurs finals à faibles revenus ou ayant des besoins sociaux particuliers</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-19" etat="MODIFIE" fin="2008-08-22" id="LEGIARTI000006466395" num="R20-30-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-08-22" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000019348245" num="R20-30-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-01" etat="MODIFIE" fin="2016-12-29" id="LEGIARTI000025622820" num="R20-30-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-12-29" etat="ABROGE" fin="2021-09-03" id="LEGIARTI000033711036" num="R20-30-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les opérateurs chargés, en application de l'article L. 35-2, de fournir la composante du service universel mentionnée au 3° de l'article L. 35-1 ou les composantes ou un des éléments des composantes décrites aux 1° et 2° du même article informent les utilisateurs de leur offre de service universel, des tarifs correspondants et de leurs éventuelles modifications, suspensions ou suppressions dans les conditions prévues par le présent code, par le code de la consommation et, le cas échéant, par leur cahier des charges. </p>
+<p>Ils assurent aux utilisateurs handicapés un accès à ces informations adapté à leur handicap. </p>
+<p>Ils mettent ces informations régulièrement mises à jour à la disposition du public dans toutes leurs agences commerciales et tous leurs points de contact avec les clients, ainsi que par un moyen électronique accessible en temps réel à un tarif raisonnable.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025597103" datesignatexte="2012-03-30" id="LEGIARTI000025599230" naturetexte="DECRET" nortexte="INDI1134028D" num="14" numtexte="2012-436" sens="cible" typelien="MODIFIE">Décret n°2012-436
+ du 30 mars 2012 - art. 14</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465416" naturetexte="CODE" nortexte="" num="L35-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. L35-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000025622807" naturetexte="CODE" nortexte="" num="R20-30-5" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électroni... - art. R20-30-5 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465807" naturetexte="CODE" nortexte="" num="L35-2" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L35-2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022663027</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/66/30/LEGIARTI000022663027.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-03-12</DATE_DEBUT>
+<DATE_FIN>2010-08-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021954619" date_publi="2010-03-11" date_signature="2010-01-13" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVU0926206A" num="" num_parution_jo="0059">
+<TITRE_TXT c_titre_court="Arrêté du 13 janvier 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021954619">Arrêté du 13 janvier 2010 relatif à l'agrément de la demande de titre V relative à la prise en compte du système « Héliopac » dans la réglementation thermique 2005</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 janvier 2010" debut="2010-03-12" fin="2011-09-23" id_txt="LEGITEXT000022663023">Arrêté du 13 janvier 2010 relatif à l'agrément de la demande de titre V relative à la prise en compte du système « Héliopac » dans la réglementation thermique 2005</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2010-03-12" fin="2011-09-23" id="LEGISCTA000022663026">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-03-12" etat="MODIFIE" fin="2010-08-04" id="LEGIARTI000022663027" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-08-04" etat="ABROGE" fin="2011-09-23" id="LEGIARTI000022672312" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000021954625" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+</p>
+<p align="center">MODALITÉS DE PRISE EN COMPTE DU SYSTÈME HÉLIOPAC DANS LA RÉGLEMENTATION THERMIQUE 2005<br/>
+<br/>
+<br/>1. Définition du système Héliopac<br/>
+<br/>
+<br/>
+</p>
+<p>Au sens du présent arrêté, le système Héliopac permet de produire de l'eau chaude sanitaire en couplant un capteur solaire non vitré de marque Solerpool à une pompe à chaleur eau-eau de marque Solerpac.<br/>
+<br/>Le système est associé à un appoint qui permet de compenser la diminution de la puissance de la pompe à chaleur par temps froid et d'assurer un relais complet en dessous de ― 5 °C extérieur.<br/>
+<br/>
+</p>
+<p align="center">2. Domaine d'application</p>
+<p>Cette méthode s'applique uniquement aux immeubles collectifs d'habitations et aux bâtiments hôteliers qui respectent les conditions suivantes :<br/>― des besoins annuels compris entre 1 000 m³ et 12 500 m³ d'eau chaude sanitaire à 40 °C ;<br/>― un nombre de pompes à chaleur inférieur à 6 ;<br/>― des capteurs solaires non vitrés implantés avec un angle d'inclinaison par rapport au plan horizontal inférieur à 15° et dont la surface est comprise entre 30 m² et 100 m² par pompe à chaleur ;<br/>― une distance maximale de 20 m entre la pompe à chaleur et le ballon d'eau chaude sanitaire le plus éloigné ;<br/>― une altitude maximale du bâtiment de 400 m.<br/>
+<br/>
+</p>
+<p align="center">3. Méthode de prise en compte dans les calculs pour la partie non directement modélisable</p>
+<p>La présente méthode propose l'intégration du système Héliopac comme suit :<br/>
+<br/>― modéliser le système Héliopac, dans la méthode de calcul Th-C-E, comme un générateur collectif classique en saisissant uniquement l'appoint sans pertes de stockage ;<br/>
+<br/>― corriger la consommation d'eau chaude sanitaire en énergie primaire ainsi obtenue (Cecs) par le moteur de calcul par la performance globale annuelle du système (Pgs) pour la part assurée par le système Héliopac.<br/>
+<br/>Le coefficient Pgs prend en compte les consommations énergétiques de la PAC, celles de l'appoint, des pompes et l'ensemble des pertes thermiques des ballons.</p>
+<p align="center">3.1. Détermination du coefficient de performance globale annuelle du système (Pgs)</p>
+<p>Le coefficient de performance globale annuelle du système est déterminé à partir d'un des deux tableaux ci-dessous (tableaux 1 et 2) qui se différencient suivant l'usage du bâtiment (immeuble collectif d'habitations et bâtiment hôtelier).<br/>
+<br/>Les données du projet nécessaires à la détermination de ce coefficient sont :<br/>― la zone climatique ;<br/>― le besoin en eau chaude sanitaire annuel (en m³/an à 40 °C) divisé par le nombre de pompes à chaleur Solerpac du projet ;<br/>― la surface effective de capteurs solaires retenue pour le projet divisé par le nombre de pompes à chaleur Solerpac du projet.<br/>
+<br/>La surface effective de capteurs solaires retenue pour le projet correspond à la surface totale des capteurs amputée des zones d'ombrage éventuelles. Les zones d'ombrage sont définies comme les parties du capteur sur lesquelles un obstacle sur les directions EST/SUD/OUEST apparaît avec une hauteur de plus de 45°.<br/>
+<br/>
+</p>
+<p>
+<br/>Vous pouvez consulter les tableaux dans le JO n° 59 du 11/03/2010 texte numéro 5</p>
+<p>
+<br/>
+</p>
+<p>
+<br/>Si les valeurs de besoin en eau chaude sanitaire ou celles de la surface effective du projet ne correspondent pas aux valeurs proposées dans les deux tableaux, on obtient les valeurs de Pgs et de Papp par une interpolation linéaire entre deux lignes et/ou entre deux colonnes.</p>
+<p align="center">3.2. Saisie du générateur collectif d'eau chaude sanitaire dans le moteur de calcul Th-C-E<br/>
+<br/>
+</p>
+<p>Le système de génération à considérer dans le moteur de calcul Th-C-E est celui de l'appoint seul, avec une constante de refroidissement (Cr) des ballons de stockage prise égale à zéro.<br/>
+<br/>Le système utilisé dans le moteur de calcul Th-C-E pour calculer la consommation d'énergie du bâtiment de référence est défini dans le titre II de l'arrêté du 24 mai 2006 susvisé et correspond au générateur prévu pour l'appoint.<br/>
+<br/>
+</p>
+<p align="center">3.3. Post-traitement pour l'intégration dans le moteur de calcul Th-C-E<br/>
+<br/>
+</p>
+<p>La consommation d'ECS en énergie primaire du système  Héliopac + appoint  est définie la formule suivante :</p>
+<p>Cecs Héliopac = Cecs /Pgs* (1 ― Papp) + Papp* Cecs</p>
+<p>où :<br/>Cecs : consommation d'ECS en énergie primaire du projet.<br/>
+<br/>Pgs : performance globale annuelle du système Héliopac.<br/>
+<br/>Papp : part du besoin produit par l'appoint (en %). Ce coefficient est déterminé à partir de la zone climatique du projet, de la surface de capteurs solaires et du besoin d'eau chaude sanitaire. Les tableaux 1 et 2 donnent les valeurs de ce coefficient.<br/>
+<br/>Les corrections à apporter à la consommation énergétique d'ECS du projet sont les suivantes :</p>
+<p>Cep corrigé = Cep ― Cecs + Cecs Héliopac</p>
+<p>où :<br/>Cep : consommation en énergie primaire du projet.<br/>
+<br/>Cecs : consommation d'ECS en énergie primaire du projet.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021954619" datesignatexte="2010-01-13" id="JORFTEXT000021954619" naturetexte="ARRETE" nortexte="DEVU0926206A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 13 janvier 2010, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

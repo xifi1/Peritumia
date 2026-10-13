@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028255380</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/25/53/LEGIARTI000028255380.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-12-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028253372" date_publi="2013-11-30" date_signature="2013-11-21" ministere="Ministère de l'économie et des finances Budget" nature="ARRETE" nor="BUDE1326889A" num="" num_parution_jo="0278">
+<TITRE_TXT c_titre_court="Arrêté du 21 novembre 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028253372">Arrêté du 21 novembre 2013 fixant la nature des épreuves et les règles d'organisation générale des concours réservés pour l'accès au grade d'inspecteur des finances publiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 novembre 2013" debut="2013-12-01" fin="2999-01-01" id_txt="LEGITEXT000028255345">Arrêté du 21 novembre 2013 fixant la nature des épreuves et les règles d'organisation générale des concours réservés pour l'accès au grade d'inspecteur des finances publiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-12-01" fin="2999-01-01" id="LEGISCTA000028255357">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028255380" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000028253403" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>PROGRAMME DE L'ÉPREUVE D'ADMISSIBILITÉ DU CONCOURS RÉSERVÉ POUR LE RECRUTEMENT D'INSPECTEURS DES FINANCES PUBLIQUES AFFECTÉS AU TRAITEMENT DE L'INFORMATION EN QUALITÉ D'ANALYSTE</p>
+<p align="center">I. ― Techniques de l'analyse</p>
+<p align="center">1. Organisation du système d'information</p>
+<p>A. ― Le système d'information :</p>
+<p>Les processus métiers.<br/>La structuration des données métiers.<br/>La définition, le rôle, les composantes.<br/>La décomposition des processus en tâches et activités.<br/>Le diagramme d'activité.<br/>Les méthodes de modélisation données et procédures.</p>
+<p>B. ― Définition des objectifs :</p>
+<p>Le schéma directeur informatique.<br/>Le budget informatique et l'analyse des coûts informatiques.</p>
+<p>C. ― Organisation du projet informatique :</p>
+<p>La planification d'un projet (cycle de vie).<br/>Les méthodes d'évaluation d'un projet.</p>
+<p>D. ― Etude et critique du système d'information existant :</p>
+<p>Support de l'information.<br/>Schéma de circulation.<br/>Mesure des performances.<br/>L'analyse critique de l'existant.</p>
+<p>E. ― Conception du système d'information :</p>
+<p>La démarche de conception : architecture technique.<br/>La démarche de conception : architecture applicative.</p>
+<p>F. ― Spécifications du système d'information (cahier des charges) :</p>
+<p>Evaluation des objectifs et des contraintes.<br/>Organisation des données.<br/>Les spécifications fonctionnelles des traitements.<br/>Le schéma conceptuel des données.<br/>Les spécifications techniques des traitements.<br/>L'architecture technique.<br/>Mode de rédaction des spécifications.</p>
+<p>G. ― La documentation de synthèse (rôle, contenu, mode d'établissement, tenue à jour) :</p>
+<p>Le dossier d'analyse.<br/>Le dossier de programmation.<br/>Le dossier d'architecture.<br/>Le dossier d'exploitation.<br/>Les fiches de procédure et de séquencement.</p>
+<p>H. ― Méthodes d'investigation :</p>
+<p>Document d'information (fiche de données, dictionnaire des données).<br/>Outils de modélisation.</p>
+<p>I. ― Tests et recettes :</p>
+<p>Organisation des tests.<br/>Plan de tests.<br/>Jeux d'essais.<br/>Outils de tests.</p>
+<p align="center">2. Organisation du système technique</p>
+<p>A. ― Définition des objectifs : identification des exigences techniques du logiciel.</p>
+<p>B. ― Les structures de données et leurs utilisations :</p>
+<p>Base de données relationnelles.<br/>Fichiers (structuration, plat, XML...).</p>
+<p>C. ― Organisation des traitements :</p>
+<p>La conception des interfaces homme-machine.<br/>La conception des traitements par lots.</p>
+<p>D. ― Sécurité des données et des traitements :</p>
+<p>Politique de sauvegarde.<br/>Intégrité des données.<br/>Architectures techniques de confiance.<br/>Surveillance des processus.<br/>Plan de reprise d'activité.</p>
+<p>E. ― Maintenance :</p>
+<p>Maintenance corrective, évolutive.<br/>Contrat de maintenance.<br/>Tierce maintenance applicative.</p>
+<p align="center">II. ― Logiciel</p>
+<p align="center">1. Le traitement de l'information</p>
+<p>Algorithmes ou modèles en couche.<br/>Méthode d'organisation des traitements.<br/>Programmation des traitements, utilisation de patterns de réalisation.<br/>Les frameworks.<br/>Interrogation des bases de données.<br/>Les différents types de langage applicables à la gestion.</p>
+<p align="center">2. Les différents types de logiciel</p>
+<p>Système d'exploitation.<br/>Programmes utilitaires.<br/>Middlewares.<br/>Systèmes de gestion de base de données.<br/>Programme d'application.<br/>Progiciels.</p>
+<p align="center">3. Notions générales sur les systèmes</p>
+<p>Système temps réel.<br/>Temps partagé.<br/>Transfert de données.<br/>Parallélisation des traitements.<br/>Standard des couches réseau.</p>
+<p align="center">III. ― Matériel</p>
+<p align="center">1. Les mémoires</p>
+<p>Les principes de fonctionnement.</p>
+<p align="center">2. Les organes de traitement<br/>3. Les unités périphériques</p>
+<p>Les canaux.<br/>Les unités d'entrée et de sortie.<br/>Les unités de stockage d'information.</p>
+<p align="center">4. Les différents types de machines</p>
+<p>Réseaux de transmission de données et architectures de réseaux.</p>
+<p align="center">IV. ― Centre de traitement de l'information</p>
+<p align="center">1. Objectifs et structure d'un centre de traitement de l'information<br/>2. Sécurité des locaux, des matériels et des données<br/>3. Organisation du travail, tâches et qualification<br/>4. Le contrôle</p>
+<p align="center">V. ― Le droit de l'informatique</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028253372" datesignatexte="2013-11-21" id="JORFTEXT000028253372" naturetexte="ARRETE" nortexte="BUDE1326889A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 21 novembre 2013, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

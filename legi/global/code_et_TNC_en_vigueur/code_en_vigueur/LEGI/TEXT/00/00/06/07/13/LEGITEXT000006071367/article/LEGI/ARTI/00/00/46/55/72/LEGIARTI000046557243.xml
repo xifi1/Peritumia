@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046557243</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/55/72/LEGIARTI000046557243.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R813-41</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-11-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006121487">Livre VIII : Enseignement, formation professionnelle et développement agricoles, recherche agronomique</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006138451">Titre Ier : Enseignement et formation professionnelle agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-05-15" fin="2999-01-01" id="LEGISCTA000006152696">Chapitre III : Dispositions relatives aux établissements d'enseignement agricole privés sous contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-05-15" fin="2999-01-01" id="LEGISCTA000006168669">Section 2 : Dispositions particulières à chaque catégorie d'établissements sous contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-05-15" fin="2999-01-01" id="LEGISCTA000006183779">Sous-section 1 : Dispositions particulières aux établissements mentionnés à l'article L. 813-8.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-05-15" etat="MODIFIE" fin="2022-11-16" id="LEGIARTI000006599148" num="R813-41" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-11-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046557243" num="R813-41" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les effectifs d'élèves pris en compte pour le calcul de la subvention annuelle mentionnée à l'article L. 813-8 sont ceux qui sont constatés au cours du premier trimestre de l'année scolaire débutée au mois de septembre de l'année précédant celle au titre de laquelle la subvention est due. </p>
+<p>Toutefois, les élèves ayant opté pour le statut d'apprenti à l'issue du premier trimestre de ladite année scolaire ne sont pris en compte dans ces effectifs qu'après application d'un coefficient d'un tiers.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000331060" datesignatexte="1980-07-11" id="JORFTEXT000000331060" naturetexte="DECRET" nortexte="" num="" numtexte="80-561" sens="source" typelien="CODIFICATION">Décret n°80-561 du 11 juillet 1980</LIEN>
+<LIEN cidtexte="JORFTEXT000000314811" datesignatexte="1988-09-14" id="LEGIARTI000006438011" naturetexte="DECRET" nortexte="AGRE8801283D" num="39" numtexte="88-922" sens="source" typelien="CONCORDANCE">Décret n°88-922 du 14 septembre 1988 - art. 39 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000046556349" datesignatexte="2022-11-14" id="LEGITEXT000046556826" naturetexte="DECRET" nortexte="AGRE2212362D" num="" numtexte="2022-1429" sens="cible" typelien="CITATION">Décret n°2022-1429 du 14 novembre 2022 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000046556349" datesignatexte="2022-11-14" id="LEGIARTI000046556837" naturetexte="DECRET" nortexte="AGRE2212362D" num="2" numtexte="2022-1429" sens="cible" typelien="MODIFIE">Décret n°2022-1429 du 14 novembre 2022 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006586167" naturetexte="CODE" nortexte="" num="L813-8" numtexte="" sens="source" typelien="CITATION">Code rural - art. L813-8</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023687321</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/68/73/LEGIARTI000023687321.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-03-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018008488" date_publi="2008-01-29" date_signature="2008-01-17" ministere="Ministère du budget, des comptes publics et de la fonction publique" nature="ARRETE" nor="BCFL0801837A" num="" num_parution_jo="0024">
+<TITRE_TXT c_titre_court="Arrêté du 17 janvier 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000018008488">Arrêté du 17 janvier 2008 relatif à la mise en service par la direction générale des impôts et la direction générale de la comptabilité publique d'un traitement automatisé d'identification des personnes physiques et morales dénommé « PERS »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 janvier 2008" debut="2011-03-12" fin="2999-01-01" id_txt="LEGITEXT000023688434">Arrêté du 17 janvier 2008 relatif à la mise en service par la direction générale des finances publiques d'un traitement automatisé d'identification des personnes physiques et morales dénommé « PERS »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 janvier 2008" debut="2008-01-30" fin="2011-03-12" id_txt="LEGITEXT000018043139">Arrêté du 17 janvier 2008 relatif à la mise en service par la direction générale des impôts et la direction générale de la comptabilité publique d'un traitement automatisé d'identification des personnes physiques et morales dénommé « PERS »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-03-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023687321" num="6-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Les numéros d'inscription au répertoire national d'identification des personnes physiques sont exclusivement conservés dans des fichiers informatisés dédiés, dénommées "table de correspondance NIR/ITIP-SPI”, qui permettent d'établir un lien fixe entre le NIR et l'identifiant technique (ITIP) utilisé dans les traitements internes de la DGFiP et l'identifiant métier (SPI) utilisé dans les traitements internes et dans les relations avec les usagers. Ces fichiers sont enregistrés sur des supports informatiques distincts et font l'objet de mesures de sécurité renforcées.<br/>
+<br/>Une copie de la table de correspondance NIR/ITIP-SPI est mise à disposition de l'application "Transfert de données fiscales”. Les fichiers ainsi constitués sont soumis aux règles de sécurité décrites à l'alinéa précédent.<br/>
+<br/>Le rapprochement entre le fichier transmis, au plus tard le 30 juin de l'année en cours, par la Caisse nationale des allocations familiales (CNAF) et la Mutualité sociale agricole (MSA) des bénéficiaires du revenu minimum d'insertion (RMI), du revenu de solidarité active (RSA) et de l'allocation aux adultes handicapés (AAH) et la "table de correspondance NIT/ITIP-SPI visée au premier alinéa permet de substituer au numéro d'inscription au répertoire national d'identification des personnes physiques contenu dans le fichier les numéros ITIP et SPI afin d'effectuer la mise à jour automatique de la liste de ces bénéficiaires dans le fichier de la taxe d'habitation (TH)”.</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023686054" datesignatexte="2011-02-17" id="LEGIARTI000023687269" naturetexte="ARRETE" nortexte="BCRE1105981A" num="3" numtexte="" sens="cible" typelien="CREE">Arrêté du 17 février 2011 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

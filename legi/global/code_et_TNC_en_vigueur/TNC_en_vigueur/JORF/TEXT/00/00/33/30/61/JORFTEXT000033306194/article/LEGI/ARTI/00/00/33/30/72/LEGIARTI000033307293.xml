@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033307293</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/30/72/LEGIARTI000033307293.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 7</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-10-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033306194" date_publi="2016-10-26" date_signature="2016-10-10" ministere="Ministère du logement et de l'habitat durable" nature="ARRETE" nor="LHAL1626110A" num="" num_parution_jo="0250">
+<TITRE_TXT c_titre_court="Arrêté du 10 octobre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033306194">Arrêté du 10 octobre 2016 relatif au traitement de données à caractère personnel intitulé « registre national d'immatriculation des syndicats de copropriétaires » pris en application des articles R. 711-1 à R. 711-21 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 octobre 2016" debut="2016-10-27" fin="2999-01-01" id_txt="LEGITEXT000033307228">Arrêté du 10 octobre 2016 relatif au traitement de données à caractère personnel intitulé « registre national d'immatriculation des syndicats de copropriétaires » pris en application des articles R. 711-1 à R. 711-21 du code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-10-27" fin="2999-01-01" id="LEGISCTA000033307248">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-10-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033307293" num="Annexe 7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033306271" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE 7</p>
+<p>
+<br/>Définition des informations et des données d'identification mentionnées à l'article R. 711-11 du code de la construction et de l'habitation que les notaires sont tenus de fournir lors de l'immatriculation des nouvelles copropriétés ou de l'immatriculation d'office :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>RUBRIQUE</th>
+<th>
+<br/>INTITULÉ DE LA DONNÉE</th>
+<th>
+<br/>DÉFINITION</th>
+<th>
+<br/>FORMAT</th>
+</tr>
+<tr>
+<td align="justify" rowspan="15" valign="middle">
+<br/>Si elles sont connues du notaire, informations sur le syndic (immatriculation d'office) ou le syndic provisoire (immatriculation d'une nouvelle copropriété)</td>
+<td align="center" rowspan="4" valign="middle">
+<br/>Données d'identification</td>
+<td align="center" valign="middle">
+<br/>Le syndic ou le syndic provisoire est-il connu du notaire ?</td>
+<td align="center" valign="middle">
+<br/>Choix entre oui ou non</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Catégorie du représentant légal</td>
+<td align="center" valign="middle">
+<br/>Choix entre syndic bénévole ou télédéclarant professionnel mentionné au 1 de l'article annexe 1</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Civilité, nom et prénom du représentant légal de la société ou du dirigeant de l'établissement pour une personne morale</td>
+<td align="center" valign="middle">
+<br/>Choix entre Madame ou Monsieur<br/>64 caractères alphanumériques pour le nom et pour le prénom</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Civilité, nom et prénom pour un syndic non professionnel</td>
+<td align="center" valign="middle">
+<br/>Choix entre Madame ou Monsieur<br/>64 caractères alphanumériques pour le nom et pour le prénom</td>
+</tr>
+<tr>
+<td align="center" rowspan="11" valign="middle">
+<br/>Coordonnées</td>
+<td align="justify" valign="middle">
+<br/>Une adresse obligatoire (celle du dirigeant de l'établissement pour une personne morale) :</td>
+<td align="left" valign="middle"/>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>- l'adresse électronique,</td>
+<td align="center" valign="middle">
+<br/>Le format des adresses électroniques doit correspondre à la norme Angular</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>- ou à défaut l'adresse postale.</td>
+<td align="left" valign="middle"/>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Le télédéclarant est-il domicilié en France ?</td>
+<td align="center" valign="middle">
+<br/>Choix entre oui ou non</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Complément d'adressage (facultatif)</td>
+<td align="center" valign="middle">
+<br/>38 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Immeuble, résidence (facultatif)</td>
+<td align="center" valign="middle">
+<br/>38 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Voie</td>
+<td align="center" valign="middle">
+<br/>38 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Lieu-dit</td>
+<td align="center" valign="middle">
+<br/>38 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Code postal</td>
+<td align="center" valign="middle">
+<br/>5 chiffres pour une adresse française<br/>20 caractères alphanumériques maximum pour une adresse hors du territoire français</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Nom de la commune</td>
+<td align="center" valign="middle">
+<br/>Caractères alphanumériques pour une adresse française<br/>38 caractères alphanumériques maximum pour une adresse hors du territoire français</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Pays (si l'adresse n'est pas en France)</td>
+<td align="center" valign="middle">
+<br/>38 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="justify" valign="middle">
+<br/>Nom d'usage de la copropriété</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>50 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="center" valign="middle">
+<br/>Adresse de référence</td>
+<td align="center" valign="middle">
+<br/>1re adresse figurant au règlement de copropriété</td>
+<td align="center" valign="middle">
+<br/>Voie avec 1 seul numéro de rue<br/>Code postal<br/>Commune</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="center" valign="middle">
+<br/>Adresses complémentaires<br/>facultatives</td>
+<td align="center" valign="middle">
+<br/>Autres adresses figurant au règlement de copropriété</td>
+<td align="center" valign="middle">
+<br/>Voie avec plage de numéros autorisée<br/>Code postal<br/>Commune</td>
+</tr>
+<tr>
+<td align="justify" rowspan="6" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="justify" rowspan="6" valign="middle">
+<br/>Références cadastrales figurant sur le règlement de copropriété, telles qu'enregistrées au cadastre</td>
+<td align="center" valign="middle">
+<br/>Code postal</td>
+<td align="center" valign="middle">
+<br/>5 chiffres</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Commune</td>
+<td align="center" valign="middle">
+<br/>Caractères alphanumériques</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Commune absorbée</td>
+<td align="center" valign="middle">
+<br/>Caractères alphanumériques</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Préfixe</td>
+<td align="center" valign="middle">
+<br/>3 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Section</td>
+<td align="center" valign="middle">
+<br/>2 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Numéro parcelle</td>
+<td align="center" valign="middle">
+<br/>4 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="center" valign="middle">
+<br/>Date du règlement de copropriété</td>
+<td align="center" valign="middle">
+<br/>Date figurant sur le règlement de copropriété</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="center" valign="middle">
+<br/>Nombre total de lots</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Chiffre inférieur ou égal à 99999</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="justify" valign="middle">
+<br/>Nombre total de lots à usage d'habitation, de bureaux ou de commerces</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Chiffre inférieur ou égal à 99999</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="center" valign="middle">
+<br/>Nombre de lots à usage d'habitation</td>
+<td align="justify" valign="middle">
+<br/>Il s'agit des lots à usage total ou partiel d'habitation.<br/>Le nombre de lots à usage d'habitation comprend ainsi les lots à usage mixte, incluant de l'habitation et une autre activité (par exemple habitation et profession libérale).</td>
+<td align="center" valign="middle">
+<br/>Chiffre inférieur ou égal à 99999</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Identification de la copropriété</td>
+<td align="justify" valign="middle">
+<br/>Nombre de lots de stationnement</td>
+<td align="center" valign="middle">
+<br/>Tout type de stationnement : aérien ou protégé, y compris garages</td>
+<td align="center" valign="middle">
+<br/>Chiffre inférieur ou égal à 99999</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Données techniques</td>
+<td align="center" valign="middle">
+<br/>Nombre de bâtiments par valeur d'Etiquette énergie</td>
+<td align="justify" valign="middle">
+<br/>La valeur d'Etiquette énergie est établie dans le cadre d'un audit énergétique pour les copropriétés de plus de 50 lots et dont le permis de construire a été déposé avant le 30 juin 2001, ou dans les diagnostics de performance énergétique « collectif » pour les copropriétés munies d'une installation collective de chauffage ou de refroidissement.<br/>Elle correspond a la valeur à jour du classement énergétique de chaque bâtiment prévu au e de l'article R. 134-2 du code de la construction et de l'habitation, selon la nomenclature prévue par l'article annexe 3.2 de l'arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine.<br/>Pour chaque valeur d'Etiquette énergie, il est demandé de renseigner le nombre de bâtiments concernés, le terme « bâtiment » désignant une construction immobilière autonome.<br/>Si aucun diagnostic n'a été réalisé, le nombre total de bâtiments doit être reporté en face de la mention « non déterminé ».</td>
+<td align="center" valign="middle">
+<br/>Nombre à 3 chiffres<br/>Le nombre total de bâtiments est strictement positif</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGITEXT000006074096" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896277" naturetexte="CODE" nortexte="" num="R134-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R134-2 (M)</LIEN>
+</LIENS>
+</ARTICLE>

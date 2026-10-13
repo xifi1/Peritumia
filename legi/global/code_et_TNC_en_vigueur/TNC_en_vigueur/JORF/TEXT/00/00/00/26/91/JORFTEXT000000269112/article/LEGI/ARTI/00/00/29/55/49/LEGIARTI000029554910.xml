@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029554910</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/55/49/LEGIARTI000029554910.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-10-09</DATE_DEBUT>
+<DATE_FIN>2020-02-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000269112" date_publi="2006-06-15" date_signature="2006-05-15" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCT0611077A" num="" num_parution_jo="0137">
+<TITRE_TXT c_titre_court="Arrêté du 15 mai 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000269112">Arrêté du 15 mai 2006 relatif aux conditions de délimitation et de signalisation des zones surveillées et contrôlées et des zones spécialement réglementées ou interdites compte tenu de l'exposition aux rayonnements ionisants, ainsi qu'aux règles d'hygiène, de sécurité et d'entretien qui y sont imposées</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 mai 2006" debut="2020-02-02" fin="2999-01-01" id_txt="LEGITEXT000041593643">Arrêté du 15 mai 2006 modifié relatif aux conditions de délimitation et de signalisation des zones surveillées et contrôlées dites zones délimitées compte tenu de l'exposition aux rayonnements ionisants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 mai 2006" debut="2006-12-15" fin="2020-02-02" id_txt="LEGITEXT000006053850">Arrêté du 15 mai 2006 relatif aux conditions de délimitation et de signalisation des zones surveillées et contrôlées et des zones spécialement réglementées ou interdites compte tenu de l'exposition aux rayonnements ionisants, ainsi qu'aux règles d'hygiène, de sécurité et d'entretien qui y sont imposées</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2006-12-15" fin="2020-02-02" id="LEGISCTA000006102006">TITRE Ier : DÉLIMITATION ET SIGNALISATION DES ZONES CONTRÔLÉES ET SURVEILLÉES ET DES ZONES SPÉCIALEMENT RÉGLEMENTÉES OU INTERDITES.</TITRE_TM>
+<TITRE_TM debut="2020-02-02" fin="2999-01-01" id="LEGISCTA000041593655">TITRE Ier : DÉLIMITATION ET SIGNALISATION DES ZONES CONTRÔLÉES ET SURVEILLÉES.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-12-15" fin="2020-02-02" id="LEGISCTA000006124259">Section I : Dispositions générales relatives aux installations.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-12-15" etat="MODIFIE" fin="2014-10-09" id="LEGIARTI000006667808" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-10-09" etat="ABROGE" fin="2020-02-02" id="LEGIARTI000029554910" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A l'intérieur de la zone contrôlée, l'employeur délimite, s'il y a lieu, les zones spécialement réglementées ou interdites suivantes :</p>
+<br/>
+<p>a) Les zones spécialement réglementées, désignées zones contrôlées jaunes, où la dose efficace susceptible d'être reçue en une heure reste inférieure à 2 mSv et où la dose équivalente (mains, avant-bras, pieds, chevilles) susceptible d'être reçue en une heure reste inférieure à 50 mSv.</p>
+<br/>
+<p>Pour l'exposition externe du corps entier, le débit d'équivalent de dose ne doit pas dépasser 2 mSv/h ;</p>
+<br/>
+<p>b) Les zones spécialement réglementées, désignées zones contrôlées orange, où la dose efficace susceptible d'être reçue en une heure reste inférieure à 100 mSv et où la dose équivalente (mains, avant-bras, pieds, chevilles) susceptible d'être reçue en une heure reste inférieure à 2,5 Sv.</p>
+<br/>
+<p>Pour l'exposition externe du corps entier, le débit d'équivalent de dose ne doit pas dépasser 100 mSv/h ;</p>
+<br/>
+<p>c) Les zones interdites, désignées zones rouges, où les doses efficaces ou équivalentes susceptibles d'être reçues en une heure ou le débit d'équivalent de dose sont égaux ou supérieurs à l'une des valeurs maximales définies pour les zones orange.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029552467" datesignatexte="2014-05-15" id="LEGIARTI000029553420" naturetexte="ARRETE" nortexte="ETST1400636A" num="2" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 15 mai 2014 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000041513554" datesignatexte="2020-01-28" id="LEGIARTI000041528596" naturetexte="ARRETE" nortexte="MTRT1920695A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 28 janvier 2020 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

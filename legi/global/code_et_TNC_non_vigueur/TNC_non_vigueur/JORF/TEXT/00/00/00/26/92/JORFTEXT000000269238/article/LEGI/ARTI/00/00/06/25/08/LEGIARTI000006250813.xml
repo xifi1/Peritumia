@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006250813</ID>
+<ANCIEN_ID>PSI5JXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/25/08/LEGIARTI000006250813.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-04-21</DATE_DEBUT>
+<DATE_FIN>2011-07-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000269238" date_publi="2006-04-21" date_signature="2006-03-23" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE BUDGET ET REFORME DE L'ETAT" nature="ARRETE" nor="BUDR0507080A" num="" num_parution_jo="0094">
+<TITRE_TXT c_titre_court="Arrêté du 23 mars 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000269238">Arrêté du 23 mars 2006 relatif à la création d'un traitement informatisé dénommé OP x 2</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 mars 2006" debut="2006-04-21" fin="2011-07-17" id_txt="LEGITEXT000006053587">Arrêté du 23 mars 2006 relatif à la création d'un traitement informatisé dénommé OP x 2.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-04-21" etat="ABROGE" fin="2011-07-17" id="LEGIARTI000006250813" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002071666" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les informations utilisées sont :<br/>
+<br/>   1. Concernant la planification et le suivi des projets informatiques :<br/>
+<br/>   a) Identification et vie professionnelle de la ressource humaine de développement : nom, prénom, structure d'affectation, taux de disponibilité, catégorie, qualification informatique, période d'indisponibilité de la ressource ;<br/>
+<br/>   b) Identification projet : nom du projet, nom de l'application, maîtrise d'ouvrage, maîtrise d'oeuvre, nom et prénom du planificateur, bloc note (sans information nominative), état du projet (à l'étude, en cours et achevé), informations relatives à la planification prévisionnelle du projet, travaux réalisés.<br/>
+<br/>   2. Concernant les données d'identification et d'habilitation :<br/>
+<br/>   Identification du type d'utilisateur, son nom, son prénom, son mél, son affectation et son identifiant LDAP.<br/>
+<br/>   3. L'authentification des agents de la DGCP s'effectue par l'intermédiaire de l'application " annuaire DGCP " et utilise l'identifiant LDAP et le mot de passe de l'utilisateur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024363204" datesignatexte="2011-05-31" id="LEGIARTI000024365450" naturetexte="ARRETE" nortexte="BCRE1118283A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 mai 2011 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020763094</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/76/30/LEGIARTI000020763094.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>101</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-06-20</DATE_DEBUT>
+<DATE_FIN>2010-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072051" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail maritime" debut="1926-02-15" fin="2999-01-01" id_txt="LEGITEXT000006072051">Code du travail maritime</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-05-19" fin="2010-12-01" id="LEGISCTA000006101383">Titre 5 : De la fin du contrat liant le marin à l'armateur et des indemnités auxquelles peut donner lieu la rupture de ce contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-05-19" fin="2010-12-01" id="LEGISCTA000006123921">Chapitre 1 : Dispositions communes à tous les contrats d'engagement</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-05-19" etat="MODIFIE" fin="1996-02-27" id="LEGIARTI000006652550" num="101" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-02-27" etat="MODIFIE" fin="2009-06-20" id="LEGIARTI000006652551" num="101" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-06-20" etat="ABROGE" fin="2010-12-01" id="LEGIARTI000020763094" num="101" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le marin qui demande la résolution judiciaire du contrat pour inexécution des obligations de l'armateur peut être autorisé à débarquer immédiatement pour motif grave par l'autorité chargée de l'inspection du travail.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020756186" datesignatexte="2009-06-18" id="LEGIARTI000020756893" naturetexte="ORDONNANCE" nortexte="DEVT0909151R" num="6" numtexte="2009-717" sens="cible" typelien="MODIFIE">Ordonnance n°2009-717
+ du 18 juin 2009 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="source" typelien="ABROGATION">Ordonnance n° 2010-1307 du 28 octobre 2010 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023079705" naturetexte="CODE" nortexte="" num="L5542-39" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. L5542-39 (V)</LIEN>
+</LIENS>
+</ARTICLE>

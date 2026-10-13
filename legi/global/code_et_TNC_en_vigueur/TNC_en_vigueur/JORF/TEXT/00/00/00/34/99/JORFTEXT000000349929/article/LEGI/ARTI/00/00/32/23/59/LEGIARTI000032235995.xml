@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032235995</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/23/59/LEGIARTI000032235995.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000349929" date_publi="1994-08-05" date_signature="1994-08-04" ministere="" nature="LOI" nor="MCCX9400007L" num="94-665" num_parution_jo="0180">
+<TITRE_TXT c_titre_court="Loi n° 94-665 du 4 août 1994" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000349929">LOI n° 94-665 du 4 août 1994 relative à l'emploi de la langue française (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 94-665 du 4 août 1994" debut="1994-08-05" fin="2999-01-01" id_txt="LEGITEXT000005616341">Loi n° 94-665 du 4 août 1994 relative à l'emploi de la langue française</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-08-05" etat="MODIFIE" fin="2014-03-19" id="LEGIARTI000006421226" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-19" etat="MODIFIE" fin="2016-07-01" id="LEGIARTI000028748475" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032235995" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les infractions aux dispositions des textes pris pour l'application de l'article 2 sont recherchées et constatées par les agents mentionnés                        aux articles L. 511-3 et L. 511-22 du code de la consommation, dans les conditions prévues au I de l'article L. 511-22 du même code.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000349929" datesignatexte="1994-08-04" id="LEGIARTI000006421227" naturetexte="LOI" nortexte="MCCX9400007L" num="17" numtexte="94-665" sens="cible" typelien="CITATION">Loi n° 94-665 du 4 août 1994 - art. 17 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000187000" datesignatexte="1995-03-03" id="LEGIARTI000006425440" naturetexte="DECRET" nortexte="MCCA9400665D" num="5" numtexte="95-240" sens="cible" typelien="CITATION">Décret n°95-240 du 3 mars 1995 - art. 5 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000187000" datesignatexte="1995-03-03" id="LEGIARTI000006425445" naturetexte="DECRET" nortexte="MCCA9400665D" num="7" numtexte="95-240" sens="cible" typelien="CITATION">Décret n°95-240 du 3 mars 1995 - art. 7 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="2016-03-14" id="LEGIARTI000032216167" naturetexte="ORDONNANCE" nortexte="EINC1602822R" num="29" numtexte="2016-301" sens="cible" typelien="MODIFIE">Ordonnance n°2016-301 du 14 mars 2016 - art. 29</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032225173" naturetexte="CODE" nortexte="" num="L511-13" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. L511-13 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032223011" naturetexte="CODE" nortexte="" num="L511-22" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L511-22</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032222965" naturetexte="CODE" nortexte="" num="L511-3" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L511-3</LIEN>
+</LIENS>
+</ARTICLE>

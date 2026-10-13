@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038339354</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/33/93/LEGIARTI000038339354.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-03-29</DATE_DEBUT>
+<DATE_FIN>2020-05-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036128734" date_publi="2017-12-03" date_signature="2017-11-30" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER1706923A" num="" num_parution_jo="0282">
+<TITRE_TXT c_titre_court="Arrêté du 30 novembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036128734">Arrêté du 30 novembre 2017 relatif à la prise en charge des coûts de raccordements aux réseaux publics d'électricité, en application de l'article L. 341-2 du code de l'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 novembre 2017" debut="2017-12-04" fin="2999-01-01" id_txt="LEGITEXT000036133484">Arrêté du 30 novembre 2017 relatif à la prise en charge des coûts de raccordements aux réseaux publics d'électricité, en application de l'article L. 341-2 du code de l'énergie</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2017-12-04" etat="TRANSFERE" fin="2019-03-29" id="LEGIARTI000036133498" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-03-29" etat="MODIFIE" fin="2020-05-28" id="LEGIARTI000038339354" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2020-05-28" etat="TRANSFERE" fin="2022-03-27" id="LEGIARTI000041922009" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045417554" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036128747" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les régions et territoires, où aucun schéma de raccordement au réseau des énergies renouvelables mentionné à l'article L. 321-7 ou L. 361-1 du code de l'énergie n'a été approuvé, les taux de réfaction tarifaire r et s, mentionnés à l'article 4 de l'arrêté du 28 août 2007, applicables aux coûts de raccordement des installations des producteurs d'électricité à partir de sources d'énergie renouvelable d'une puissance installée égale ou inférieure à cinq mégawatts, sont déterminés par le barème suivant :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Puissance de l'installation</th>
+<th>
+<br/>
+			Taux de réfaction r et s</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			P ≤ 1 MW</td>
+<td align="center">
+<br/>
+			r = s = 40 %</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			1 MW &lt; P ≤ 5MW</td>
+<td align="center">
+<br/>
+			r = s = 40 %-(P-1) x 10 %<br/>
+<br/>
+			où P est la puissance exprimée en MW</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			P &lt; 5 MW</td>
+<td align="center">
+<br/>
+			r = s = 0</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036128734" datesignatexte="2017-11-30" id="LEGIARTI000045417542" naturetexte="ARRETE" nortexte="TRER1706923A" num="4" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 30 novembre 2017 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000036128734" datesignatexte="2017-11-30" id="LEGIARTI000038339319" naturetexte="ARRETE" nortexte="TRER1706923A" num="6" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 30 novembre 2017 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000038277067" datesignatexte="2019-03-19" id="LEGIARTI000038280955" naturetexte="ARRETE" nortexte="TRER1834231A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 19 mars 2019 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

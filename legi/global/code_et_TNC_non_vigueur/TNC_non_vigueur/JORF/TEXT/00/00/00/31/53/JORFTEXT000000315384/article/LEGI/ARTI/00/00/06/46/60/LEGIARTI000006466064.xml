@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006466064</ID>
+<ANCIEN_ID>ACEARXXXXXX016AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/60/LEGIARTI000006466064.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1958-03-11</DATE_DEBUT>
+<DATE_FIN>1986-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000315384" date_publi="1957-03-14" date_signature="1957-03-11" ministere="" nature="LOI" nor="" num="57-298" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 57-298 du 11 mars 1957" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000315384">Loi n° 57-298 du 11 mars 1957 sur la propriété littéraire et artistique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°57-298 du 11 mars 1957" debut="1958-03-11" fin="1992-07-03" id_txt="LEGITEXT000006068170">Loi n°57-298 du 11 mars 1957 sur la propriété littéraire et artistique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-03-11" fin="1992-07-03" id="LEGISCTA000006092428">Des droits des auteurs.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1958-03-11" etat="MODIFIE" fin="1986-01-01" id="LEGIARTI000006466064" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-01" etat="ABROGE" fin="1992-07-03" id="LEGIARTI000006466065" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'oeuvre cinématographique est réputée achevée lorsque la première "copie standard" a été établie d'un commun accord entre le réalisateur ou éventuellement les coauteurs et le producteur.<br/>
+<br/>   Les droits propres des auteurs tels qu'ils sont définis à l'article 6 ne peuvent être exercés par eux que sur l'oeuvre cinématographique achevée, sauf éventuellement application de l'article 1382 du code civil à l'encontre de celui dont la faute aurait empêché l'achèvement du film.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000315384" datesignatexte="1957-03-11" id="JORFTEXT000000315384" naturetexte="LOI" nortexte="" num="" numtexte="57-298" sens="source" typelien="CREATION">Loi 57-298 1957-03-11 JORF 14 mars 1957 rectificatif JORF 19 avril 1957 en vigueur le 11 mars 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000000315384" datesignatexte="1957-03-11" id="LEGIARTI000006466052" naturetexte="LOI" nortexte="" num="6" numtexte="57-298" sens="source" typelien="CITATION">Loi n°57-298 du 11 mars 1957 - art. 6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000006278895" naturetexte="CODE" nortexte="" num="L121-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la propriété intellectuelle - art. L121-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000006278895" naturetexte="CODE" nortexte="" num="L121-5" numtexte="" sens="source" typelien="CONCORDE">Code de la propriété intellectuelle - art. L121-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006438819" naturetexte="CODE" nortexte="" num="1382" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1382 (V)</LIEN>
+</LIENS>
+</ARTICLE>

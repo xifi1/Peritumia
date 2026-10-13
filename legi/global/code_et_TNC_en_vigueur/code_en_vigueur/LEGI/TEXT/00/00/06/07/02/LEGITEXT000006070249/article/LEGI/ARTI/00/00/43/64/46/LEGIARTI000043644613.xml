@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043644613</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/64/46/LEGIARTI000043644613.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L123-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1994-12-06" fin="2999-01-01" id="LEGISCTA000006085909">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-12-06" fin="2999-01-01" id="LEGISCTA000006115525">LIVRE Ier : La Cour des comptes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-12-06" fin="2999-01-01" id="LEGISCTA000006134842">TITRE II : Dispositions statutaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-05-01" fin="2999-01-01" id="LEGISCTA000033238196">CHAPITRE III : Détachement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2006-07-02" etat="TRANSFERE" fin="2017-05-01" id="LEGIARTI000006357139" num="L123-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-05-01" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000033272922" num="L123-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043644613" num="L123-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 11 de l‘ordonnance n° 2021-702 du 2 juin 2021, ces dispositions entrent en vigueur le 1er janvier 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Peuvent être détachés dans le corps des magistrats de la Cour des comptes, dans des conditions fixées par décret en Conseil d'Etat, les magistrats de l'ordre judiciaire, les fonctionnaires appartenant à un corps recruté par la voie de l'Institut national du service public, les professeurs titulaires des universités, les administrateurs des postes et télécommunications et les fonctionnaires civils et militaires de même niveau de recrutement.</p>
+<p>Après avoir prêté le serment prévu à l'article L. 120-3, ils sont admis à exercer leurs fonctions dans les mêmes conditions que les magistrats de la Cour des comptes.</p>
+<p>Il ne peut être mis fin à leurs fonctions avant le terme du détachement que sur demande des intéressés ou pour motif disciplinaire.</p>
+<p>Peuvent être accueillis pour exercer les fonctions normalement dévolues aux magistrats de la Cour des comptes, dans les conditions prévues par leur statut, les fonctionnaires des assemblées parlementaires appartenant à des corps de même niveau de recrutement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043590607" datesignatexte="2021-06-02" id="LEGIARTI000043594095" naturetexte="ORDONNANCE" nortexte="TFPF2112601R" num="12" numtexte="2021-702" sens="source" typelien="MODIFICATION">Ordonnance n°2021-702 du 2 juin 2021 - art. 12</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000025493300" naturetexte="CODE" nortexte="" num="L112-7-1" numtexte="" sens="source" typelien="CONCORDANCE">Code des juridictions financières - art. L112-7-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000006357120" naturetexte="CODE" nortexte="" num="L120-3" numtexte="" sens="source" typelien="CITATION">Code des juridictions financières - art. L120-3 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000033238265" naturetexte="CODE" nortexte="" num="L124-1" numtexte="" sens="source" typelien="CONCORDE">Code des juridictions financières - art. L124-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000046788313" naturetexte="CODE" nortexte="" num="R112-14-1" numtexte="" sens="cible" typelien="CITATION">Code des juridictions financières - art. R112-14-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000034608109" naturetexte="CODE" nortexte="" num="R124-1" numtexte="" sens="cible" typelien="CITATION">Code des juridictions financières - art. R124-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

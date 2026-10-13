@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025029995</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/02/99/LEGIARTI000025029995.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-12-25</DATE_DEBUT>
+<DATE_FIN>2015-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000752492" date_publi="2000-06-20" date_signature="2000-05-10" ministere="MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DE L'ENVIRONNEMENT" nature="ARRETE" nor="ATEP0090167A" num="" num_parution_jo="0141">
+<TITRE_TXT c_titre_court="Arrêté du 10 mai 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000752492">Arrêté du 10 mai 2000 relatif à la prévention des accidents majeurs impliquant des substances ou des préparations dangereuses présentes dans certaines catégories d'installations classées pour la protection de l'environnement soumises à autorisation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 mai 2000" debut="2000-06-21" fin="2015-06-01" id_txt="LEGITEXT000020567178">Arrêté du 10 mai 2000 relatif à la prévention des accidents majeurs impliquant des substances ou des préparations dangereuses présentes dans certaines catégories d'installations classées pour la protection de l'environnement soumises à autorisation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-06-21" fin="2015-06-01" id="LEGISCTA000020568825">Chapitre II : Dispositions applicables à tous les établissements.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-06-21" etat="MODIFIE" fin="2005-10-08" id="LEGIARTI000020567185" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-10-08" etat="MODIFIE" fin="2011-12-25" id="LEGIARTI000020576201" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-12-25" etat="ABROGE" fin="2015-06-01" id="LEGIARTI000025029995" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001922371" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'exploitant procède au recensement régulier des substances, préparations ou mélanges dangereux susceptibles d'être présents dans son établissement et relevant d'une rubrique figurant dans la première colonne du tableau de l'annexe I au présent arrêté. </p>
+<p>La notification de ce recensement comprend les informations suivantes : </p>
+<p>1. Le nom ou la raison sociale de l'établissement : </p>
+<p>a) S'il s'agit d'une personne physique : nom, prénoms et domicile ; </p>
+<p>b) S'il s'agit d'une personne morale : dénomination ou raison sociale, forme juridique, adresse du siège social. </p>
+<p>2. L'adresse complète de l'établissement. </p>
+<p>3. Le nom, la fonction, les coordonnées téléphoniques, électroniques et la télécopie du responsable de l'établissement. </p>
+<p>4. Le numéro SIRET. </p>
+<p>5. Une adresse courriel à laquelle des messages pourront être envoyés. </p>
+<p>6. L'activité de l'établissement. </p>
+<p>7. Le code NAF de l'établissement. </p>
+<p>8. La liste des substances, mélanges, familles de substances ou familles de mélanges dangereux visés au tableau de l'annexe I susceptibles d'être présents dans l'établissement, classée par rubriques de la nomenclature des installations classées concernées. </p>
+<p>9. Pour chaque substance ou mélange, famille de substance ou famille de mélanges : la forme physique (liquide, solide, gaz) et la quantité maximale susceptible d'être présente. </p>
+<p>L'exploitant tient le préfet informé du résultat de ce recensement selon les modalités fixées à l'article 10.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025023529" datesignatexte="2011-12-14" id="LEGIARTI000025024412" naturetexte="ARRETE" nortexte="DEVP1133571A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 14 décembre 2011 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000029066509" datesignatexte="2014-05-26" id="LEGIARTI000029067241" naturetexte="ARRETE" nortexte="DEVP1316983A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 26 mai 2014 - art. 10 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834304" naturetexte="CODE" nortexte="" num="L515-8" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L515-8</LIEN>
+</LIENS>
+</ARTICLE>

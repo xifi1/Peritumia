@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006481001</ID>
+<ANCIEN_ID>ACHAYXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/48/10/LEGIARTI000006481001.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-09-21</DATE_DEBUT>
+<DATE_FIN>2007-03-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000505353" date_publi="1956-06-22" date_signature="1956-06-20" ministere="" nature="DECRET" nor="" num="56-612" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°56-612 du 20 juin 1956" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000505353">Décret n°56-612 du 20 juin 1956 PORTANT APPLICATION AUX ENTREPRISES DE TRANSPORTS PUBLICS ET DE LOCATION DE VEHICULES INDUSTRIELS DE LA LOI 56-277 DU 20-03-1956 RELATIVE A LA LOCATION-GERANCE DES FONDS DE COMMERCE ET DES ETABLISSEMENTS ARTISANAUX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°56-612 du 20 juin 1956" debut="1956-06-22" fin="2007-03-27" id_txt="LEGITEXT000006060775">Décret n°56-612 du 20 juin 1956 portant application aux entreprises de transports publics et de location de véhicules industriels des dispositions de la loi n° 56-277 du 20 mars 1956 relative à la location-gérance des fonds de commerce et des établissements artisanaux</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-06-22" etat="MODIFIE" fin="2000-09-21" id="LEGIARTI000006481000" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-09-21" etat="ABROGE" fin="2007-03-27" id="LEGIARTI000006481001" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque l'entrée en vigueur du contrat de location-gérance est subordonnée à une décision administrative en vertu des textes législatifs et réglementaires relatifs à la coordination des transports, le délai de quinzaine, fixé par le 2ème alinéa de l'article L. 144-2 du code de commerce, court de la date de notification par le préfet de ladite décision.<br/>
+<br/>   Cette notification est faite par lettre recommandée avec demande d'avis de réception ; elle fait également courir les délais impartis au locataire et au loueur par le code de commerce pour les inscriptions au registre du commerce.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000309811" datesignatexte="1956-03-20" id="JORFTEXT000000309811" naturetexte="LOI" nortexte="" num="" numtexte="56-277" sens="source" typelien="TXT_SOURCE">Loi 56-277 1956-03-20</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="MODIFICATION">Ordonnance 2000-912 2000-09-18 art. 4 XI JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000820567" datesignatexte="2007-03-25" id="LEGIARTI000006261692" naturetexte="DECRET" nortexte="JUSX0600197D" num="3" numtexte="2007-431" sens="source" typelien="ABROGATION">Décret n°2007-431 du 25 mars 2007 - art. 3 (V) JORF 27 mars 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006259658" naturetexte="CODE" nortexte="" num="D144-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code de commerce. - art. D144-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006259658" naturetexte="CODE" nortexte="" num="D144-3" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. D144-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006221262" naturetexte="CODE" nortexte="" num="L144-2" numtexte="" sens="source" typelien="CITATION">Code de commerce. - art. L144-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

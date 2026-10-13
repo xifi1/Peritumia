@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006576895</ID>
+<ANCIEN_ID>PXXXXXXXXXX0538L000AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/68/LEGIARTI000006576895.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>538</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1993-03-01</DATE_DEBUT>
+<DATE_FIN>2005-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121325">Livre II : Des juridictions de jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006138094">Titre III : Du jugement des contraventions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2005-04-01" id="LEGISCTA000006151906">Chapitre IV : De l'instruction définitive devant le tribunal de police</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-03-02" etat="MODIFIE" fin="1993-03-01" id="LEGIARTI000006576894" num="538" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-01" etat="MODIFIE" fin="2005-04-01" id="LEGIARTI000006576895" num="538" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-04-01" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000006576896" num="538" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024970607" num="538" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   S'il y a lieu à supplément d'information, il y est procédé par le juge du tribunal de police, conformément aux articles 114, 119, 120 et 121.<br/>
+<br/>   Les dispositions de l'article 463, alinéa 3, sont applicables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339261" datesignatexte="1958-12-23" id="JORFTEXT000000339261" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1296" sens="source" typelien="CODIFICATION">Ordonnance 58-1296 1958-12-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000178780" datesignatexte="1993-01-04" id="LEGIARTI000006492144" naturetexte="LOI" nortexte="JUSX9200023L" num="208" numtexte="93-2" sens="source" typelien="MODIFICATION">Loi n°93-2 du 4 janvier 1993 - art. 208 () JORF 5 janvier 1993 en vigueur le 1er mars 1993</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575524" naturetexte="CODE" nortexte="" num="114" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 114 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575546" naturetexte="CODE" nortexte="" num="119" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 119 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575552" naturetexte="CODE" nortexte="" num="120" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 120 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575298" naturetexte="CODE" nortexte="" num="121" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 121 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006576650" naturetexte="CODE" nortexte="" num="463" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 463 (M)</LIEN>
+</LIENS>
+</ARTICLE>

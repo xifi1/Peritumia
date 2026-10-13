@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023480446</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/48/04/LEGIARTI000023480446.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>113</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-01-01</DATE_DEBUT>
+<DATE_FIN>2014-05-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074237" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du domaine public fluvial et de la navigation intérieure" debut="1956-10-13" fin="2999-01-01" id_txt="LEGITEXT000006074237">Code du domaine public fluvial et de la navigation intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2999-01-01" id="LEGISCTA000006108730">Livre II : Des bateaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2999-01-01" id="LEGISCTA000006129172">Titre Ier : Régime juridique des bateaux de navigation intérieure</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2014-05-28" id="LEGISCTA000006144139">Chapitre IV : De la purge des hypothèques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-10-16" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000006846178" num="113" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-01-01" etat="ABROGE" fin="2014-05-28" id="LEGIARTI000023480446" num="113" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 9 de l'ordonnance n° 2010-1307 du 28 octobre 2010, l'article 113 abrogé par l'article 7 de ladite ordonnance est maintenu en vigueur jusqu'à la publication des dispositions réglementaires du code des transports. </p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'acquéreur d'un bateau hypothéqué qui veut se garantir des poursuites autorisées par l'article 112, est tenu, avant la poursuite ou dans le délai de quinzaine, de notifier à tous les créanciers inscrits sur le registre du greffe du tribunal de commerce, au domicile élu par eux dans leurs inscriptions :</p>
+<br/>
+<p>1° Un extrait de son titre indiquant seulement la date et la nature du titre, le nom et le numéro d'immatriculation, l'espèce et le tonnage du bateau, ainsi que les charges faisant partie du prix ;</p>
+<br/>
+<p>2° Un tableau sur trois colonnes dont la première contiendra la date des inscriptions, la seconde le nom des créanciers, la troisième le montant des créances inscrites ;</p>
+<br/>
+<p>3° La déclaration qu'il est prêt à acquitter sur le champ les dettes hypothécaires jusqu'à concurrence de leur prix, sans distinction des dettes exigibles ou non ;</p>
+<br/>
+<p>4° L'indication du lieu où le bateau se trouve et doit rester amarré jusqu'à l'expiration du délai donné aux créanciers pour requérir la mise aux enchères et, en outre, si cette mise aux enchères est requise, jusqu'à l'adjudication qui suivra ;</p>
+<br/>
+<p>5° Constitution d'un avocat près le tribunal de grande instance dans le ressort duquel se trouve le bateau.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000877840" datesignatexte="1956-10-13" id="JORFTEXT000000877840" naturetexte="DECRET" nortexte="" num="" numtexte="56-1033" sens="source" typelien="CODIFICATION">Décret n° 56-1033 du 13 octobre 1956</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1917-07-05 art. 28</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="cible" typelien="ABROGE">Ordonnance n° 2010-1307 du 28 octobre 2010 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000023474278" datesignatexte="2011-01-25" id="LEGIARTI000023475422" naturetexte="LOI" nortexte="JUSC0909345L" num="31" numtexte="2011-94" sens="cible" typelien="MODIFIE">LOI n°2011-94
+ du 25 janvier 2011 - art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000027232381" naturetexte="CODE" nortexte="" num="R4122-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R4122-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074237" datesignatexte="2999-01-01" id="LEGIARTI000006846177" naturetexte="CODE" nortexte="" num="112" numtexte="" sens="source" typelien="CITATION">Code du domaine public fluvial et de la navigation intérieure - art. 112</LIEN>
+</LIENS>
+</ARTICLE>

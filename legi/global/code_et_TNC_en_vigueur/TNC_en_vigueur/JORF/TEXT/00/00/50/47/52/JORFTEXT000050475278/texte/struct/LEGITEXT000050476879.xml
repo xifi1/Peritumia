@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000050476879</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/50/47/68/LEGITEXT000050476879.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000050475278</CID>
+<NUM/>
+<NUM_PARUTION>0265</NUM_PARUTION>
+<NUM_SEQUENCE>31</NUM_SEQUENCE>
+<NOR>ARMD2429893A</NOR>
+<DATE_PUBLI>2024-11-08</DATE_PUBLI>
+<DATE_TEXTE>2024-11-05</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2024-11-09</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0265 du 8 novembre 2024</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000050475278" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2024-11-09" fin="2999-01-01" id="LEGITEXT000050476879" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000050475290" debut="2024-11-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050476891" niv="1" url="/LEGI/SCTA/00/00/50/47/68/LEGISCTA000050476891.xml">Chapitre Ier : Dispositions modifiant l'arrêté du 22 décembre 2021 portant organisation de la direction de la maintenance aéronautique et modifiant divers arrêtés intéressant le ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050475291" debut="2024-11-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050476892" niv="1" url="/LEGI/SCTA/00/00/50/47/68/LEGISCTA000050476892.xml">Chapitre II : Dispositions modifiant l'arrêté du 18 avril 2018 relatif aux matériels aéronautiques de la défense, pris pour l'application de l'article R. 3241-26 du code de la défense</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047171464</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/17/14/LEGIARTI000047171464.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2023-02-17</DATE_DEBUT>
+<DATE_FIN>2023-08-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041869923" date_publi="2020-05-13" date_signature="2020-05-12" ministere="Ministère des solidarités et de la santé" nature="DECRET" nor="SSAX2011352D" num="2020-551" num_parution_jo="0117">
+<TITRE_TXT c_titre_court="Décret n°2020-551 du 12 mai 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041869923">Décret n° 2020-551 du 12 mai 2020 relatif aux systèmes d'information mentionnés à l'article 11 de la loi n° 2020-546 du 11 mai 2020 prorogeant l'état d'urgence sanitaire et complétant ses dispositions</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-551 du 12 mai 2020" debut="2020-05-13" fin="2023-08-02" id_txt="LEGITEXT000041871151">Décret n° 2020-551 du 12 mai 2020 relatif aux systèmes d'information mentionnés à l'article 11 de la loi n° 2020-546 du 11 mai 2020 prorogeant l'état d'urgence sanitaire et complétant ses dispositions</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-05-13" fin="2023-08-02" id="LEGISCTA000041871161">Chapitre II : Traitement « SI-DEP »</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-05-13" etat="MODIFIE" fin="2020-11-15" id="LEGIARTI000041871177" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-11-15" etat="MODIFIE" fin="2021-12-18" id="LEGIARTI000042523311" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-12-18" etat="MODIFIE" fin="2022-01-24" id="LEGIARTI000044511940" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-24" etat="MODIFIE" fin="2023-02-17" id="LEGIARTI000045064734" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-02-17" etat="ABROGE" fin="2023-08-02" id="LEGIARTI000047171464" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041869950" num="8" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En application de l'article 11 de la loi du 11 mai 2020 susvisée, il est autorisé, jusqu'à la date prévue au premier alinéa du I du même article 11, la création, d'un système d'information national de dépistage, dénommé SI-DEP , dont le responsable est le ministre chargé de la santé (direction générale de la santé) et dont l'Assistance publique-Hôpitaux de Paris assure, pour le compte de ce dernier, la gestion, en qualité de sous-traitant, dans les conditions prévues à l'article 28 du règlement (UE) du 27 avril 2016 susvisé.</p>
+<p>Ce traitement, mis en œuvre dans le cadre d'une mission d'intérêt public conformément aux dispositions du e du 1 de l'article 6 du même règlement et pour les motifs d'intérêt public mentionnés au i du 2 de son article 9, centralise les résultats d'examens de dépistage virologique ou sérologique de la covid-19 pour les finalités suivantes :<br/>
+<br/>
+ 1° Faciliter la surveillance épidémiologique aux niveaux national et local, ainsi que la recherche sur le virus et sur les moyens de lutter contre sa propagation ;<br/>
+<br/>
+ 2° Sous réserve du consentement des personnes concernées au partage à cette fin de leurs données à caractère personnel, générer et envoyer aux personnes concernées un justificatif d'absence de contamination par la covid-19 ou un certificat de rétablissement pouvant être présenté dans les cas mentionnés aux articles 6 et 7 du règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif au certificat COVID numérique de l'Union européenne, ainsi qu'aux articles 12 et 13 de la loi n° 2021-1040 du 5 août 2021 relative à la gestion de la crise sanitaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041746313" datesignatexte="2020-03-23" id="JORFARTI000041746321" naturetexte="LOI" nortexte="PRMX2007883L" num="4" numtexte="2020-290" sens="source" typelien="CITATION">LOI n°2020-290 du 23 mars 2020 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000041865244" datesignatexte="2020-05-11" id="JORFARTI000041865258" naturetexte="LOI" nortexte="PRMX2010645L" num="11" numtexte="2020-546" sens="source" typelien="CITATION">LOI n°2020-546 du 11 mai 2020 - art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000047141273" datesignatexte="2023-02-15" id="LEGIARTI000047142689" naturetexte="DECRET" nortexte="SPRP2237783D" num="1" numtexte="2023-99" sens="cible" typelien="MODIFIE">Décret n°2023-99 du 15 février 2023 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000047911698" datesignatexte="2023-07-31" id="LEGIARTI000047912632" naturetexte="DECRET" nortexte="SPRP2314858D" num="3" numtexte="2023-700" sens="cible" typelien="ABROGE">Décret n°2023-700 du 31 juillet 2023 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

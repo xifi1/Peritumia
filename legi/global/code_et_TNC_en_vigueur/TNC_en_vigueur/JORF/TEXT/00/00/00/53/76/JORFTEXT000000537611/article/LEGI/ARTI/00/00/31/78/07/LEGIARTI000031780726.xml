@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031780726</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/78/07/LEGIARTI000031780726.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>69-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2020-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000537611" date_publi="1991-07-13" date_signature="1991-07-10" ministere="" nature="LOI" nor="JUSX9100049L" num="91-647" num_parution_jo="0162">
+<TITRE_TXT c_titre_court="Loi n° 91-647 du 10 juillet 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000537611">Loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 91-647 du 10 juillet 1991" debut="1992-01-01" fin="2999-01-01" id_txt="LEGITEXT000006077779">Loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2012-03-25" id="LEGISCTA000006093974">Cinquième partie : Dispositions applicables en Polynésie française</TITRE_TM>
+<TITRE_TM debut="2012-03-25" fin="2016-01-01" id="LEGISCTA000025579252">Cinquième partie : Dispositions applicables en Polynésie française et à Mayotte</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2021-12-24" id="LEGISCTA000031780737">Sixième partie : Dispositions applicables en Polynésie française et à Mayotte</TITRE_TM>
+<TITRE_TM debut="2021-12-24" fin="2999-01-01" id="LEGISCTA000044570125">Sixième partie : Dispositions applicables en Polynésie française, à Mayotte et en Nouvelle-Calédonie</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-03-25" fin="2999-01-01" id="LEGISCTA000025563145">Titre Ier : Dispositions applicables en Polynésie française</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-23" etat="MODIFIE" fin="2012-03-25" id="LEGIARTI000006491328" num="69-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-25" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000025579237" num="69-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-01-01" etat="ABROGE" fin="2020-12-01" id="LEGIARTI000031780726" num="69-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au IV de l’article 243 de la loi n° 2019-1479 du 29 décembre 2019, ces dispositions sont abrogées à une date fixée par décret, et au plus tard le 1er décembre 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application du quatrième alinéa de l'article 4, la référence à l'allocation de solidarité aux personnes âgées ou au revenu de solidarité active est remplacée par la référence aux allocations de même nature attribuées localement, dans la limite du montant maximum des allocations allouées en métropole.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000537611" datesignatexte="1991-07-10" id="JORFTEXT000000537611" naturetexte="LOI" nortexte="JUSX9100049L" num="" numtexte="91-647" sens="source" typelien="CITATION">Loi n° 91-647 du 10 juillet 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000031732865" datesignatexte="2015-12-29" id="LEGIARTI000041469897" naturetexte="LOI" nortexte="FCPX1519907L" num="42" numtexte="2015-1785" sens="cible" typelien="MODIFIE">LOI n°2015-1785 du 29 décembre 2015 - art. 42 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000039683923" datesignatexte="2019-12-28" id="LEGIARTI000042195015" naturetexte="LOI" nortexte="CPAX1925229L" num="243" numtexte="2019-1479" sens="cible" typelien="ABROGE">LOI n° 2019-1479 du 28 décembre 2019 - art. 243 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -133,6 +133,10 @@ Documentation : [installation officielle Euro-Office](https://euro-office.github
 
 ## Openlegi
 
+Le dossier [`legi/`](legi/README.md) contient une base de données de droit français
+(corpus LEGI) dont les fichiers XML originaux sont suivis dans Git. Cet export de
+référence est distinct de la connexion MCP Openlegi configurée dans l'application.
+
 Un compte individuel fournit **sa propre connexion** ; dans un cabinet, **un administrateur configure la connexion commune** dans **Paramètres → Données & Openlegi** :
 
 1. Saisir l’URL du serveur MCP et, si nécessaire, le token personnel. Le champ token utilise une authentification Bearer ; pour d’autres en-têtes, importer une configuration JSON.

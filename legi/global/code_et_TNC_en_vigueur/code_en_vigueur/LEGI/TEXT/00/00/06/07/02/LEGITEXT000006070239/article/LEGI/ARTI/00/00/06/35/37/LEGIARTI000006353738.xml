@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006353738</ID>
+<ANCIEN_ID>MEAXXXXXXXX1X306L00AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/35/37/LEGIARTI000006353738.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L306</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-07-11</DATE_DEBUT>
+<DATE_FIN>2011-04-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085760">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006115457">Livre II : Election des sénateurs des départements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006134762">Titre IV : Election des sénateurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006148496">Chapitre V : Propagande</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1964-10-28" etat="MODIFIE" fin="2000-07-11" id="LEGIARTI000006353737" num="L306" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-07-11" etat="ABROGE" fin="2011-04-20" id="LEGIARTI000006353738" num="L306" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-12-24" etat="MODIFIE" fin="2020-06-30" id="LEGIARTI000037855668" num="L306" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-06-30" etat="MODIFIE" fin="2023-02-04" id="LEGIARTI000039446256" num="L306" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-02-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047088158" num="L306" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Des réunions électorales pour l'élection des sénateurs peuvent être tenues au cours des six semaines qui précèdent le jour du scrutin.<br/>
+<br/>   Les membres du collège électoral de la circonscription et leurs suppléants, ainsi que les candidats et leurs remplaçants, peuvent seuls assister à ces réunions.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000670066" datesignatexte="1964-10-27" id="JORFTEXT000000670066" naturetexte="DECRET" nortexte="" num="" numtexte="64-1086" sens="source" typelien="CODIFICATION">Décret 64-1086 1964-10-27 JORF 28 OCTOBRE 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000000751734" datesignatexte="2000-07-10" id="LEGIARTI000006355797" naturetexte="LOI" nortexte="INTX9900019L" num="14" numtexte="2000-641" sens="source" typelien="MODIFICATION">Loi n°2000-641 du 10 juillet 2000 - art. 14 () JORF 11 juillet 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000751734" datesignatexte="2000-07-10" id="LEGIARTI000006355800" naturetexte="LOI" nortexte="INTX9900019L" num="17" numtexte="2000-641" sens="source" typelien="SPEC_APPLI">Loi n°2000-641 du 10 juillet 2000 - art. 17 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000023877131" datesignatexte="2011-04-14" id="LEGIARTI000023878229" naturetexte="LOI" nortexte="IOCX1101461L" num="19" numtexte="2011-412" sens="cible" typelien="ABROGE">LOI n°2011-412
+ du 14 avril 2011 - art. 19</LIEN>
+
+
+
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354834" naturetexte="CODE" nortexte="" num="R154" numtexte="" sens="cible" typelien="CITATION">Code électoral - art. R154 (V)</LIEN>
+</LIENS>
+</ARTICLE>

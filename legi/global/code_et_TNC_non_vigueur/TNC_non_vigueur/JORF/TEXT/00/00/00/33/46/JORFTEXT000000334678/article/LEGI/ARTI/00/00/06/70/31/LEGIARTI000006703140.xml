@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006703140</ID>
+<ANCIEN_ID>SPHCQXXXXXX058AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/31/LEGIARTI000006703140.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>58</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2003-09-09</DATE_DEBUT>
+<DATE_FIN>2005-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000334678" date_publi="1985-03-31" date_signature="1985-03-29" ministere="" nature="DECRET" nor="" num="85-384" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°85-384 du 29 mars 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000334678">Décret n°85-384 du 29 mars 1985 PORTANT STATUT DES PRATICIENS EXERCANT LEUR ACTIVITE A TEMPS PARTIEL DANS LES ETABLISSEMENTS D'HOSPITALISATION PUBLICS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-384 du 29 mars 1985" debut="1985-03-31" fin="2005-07-26" id_txt="LEGITEXT000006064975">Décret n°85-384 du 29 mars 1985 portant statut des praticiens exerçant leur activité à temps partiel dans les établissements d'hospitalisation publics</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-03-31" fin="2005-07-26" id="LEGISCTA000006103953">TITRE X : Cessation de fonctions.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-03-31" etat="MODIFIE" fin="2003-09-09" id="LEGIARTI000006703139" num="58" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-09-09" etat="ABROGE" fin="2005-07-26" id="LEGIARTI000006703140" num="58" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque les besoins de l'activité hospitalière justifient la transformation en un poste à temps plein d'un poste de praticien à temps partiel pourvu par un praticien des hôpitaux à temps partiel nommé à titre permanent, l'intéressé peut :<br/>
+<br/>   - soit poser sa candidature au poste transformé en temps plein, dans les conditions fixées par l'article 15 du décret n° 84-131 du 24 février 1984 susvisé ;<br/>
+<br/>   - soit opter pour le maintien d'une activité à temps partiel.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000868588" datesignatexte="1984-02-24" id="LEGIARTI000006702744" naturetexte="DECRET" nortexte="" num="15" numtexte="84-131" sens="source" typelien="CITATION">Décret n°84-131 du 24 février 1984 - art. 15 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000334678" datesignatexte="1985-03-29" id="LEGIARTI000006703023" naturetexte="DECRET" nortexte="" num="15-1" numtexte="85-384" sens="cible" typelien="CITATION">Décret n°85-384 du 29 mars 1985 - art. 15-1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000597401" datesignatexte="2003-09-05" id="LEGIARTI000006223517" naturetexte="DECRET" nortexte="SANH0323142D" num="10" numtexte="2003-863" sens="source" typelien="MODIFICATION">Décret n°2003-863 du 5 septembre 2003 - art. 10 () JORF 9 septembre 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000000814956" datesignatexte="2005-07-20" id="LEGIARTI000006243154" naturetexte="DECRET" nortexte="SANP0522707D" num="5" numtexte="2005-840" sens="source" typelien="ABROGATION">Décret n°2005-840 du 20 juillet 2005 - art. 5 (V) JORF 26 juillet 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006918416" naturetexte="CODE" nortexte="" num="R6152-272" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R6152-272 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006918415" naturetexte="CODE" nortexte="" num="R6152-272" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R6152-272 (M)</LIEN>
+</LIENS>
+</ARTICLE>

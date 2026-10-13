@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005874422</ID>
+<ANCIEN_ID>PBHBX</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/87/44/LEGITEXT000005874422.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000236182</CID>
+<NUM>2004-1231</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRA0402101D</NOR>
+<DATE_PUBLI>2004-11-20</DATE_PUBLI>
+<DATE_TEXTE>2004-11-17</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2004-11-20</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000236182" num="2004-1230"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2004-11-20" fin="2999-01-01" id="LEGITEXT000005874422" num="2004-1231"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006089165" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006089165" niv="1" url="/LEGI/SCTA/00/00/06/08/91/LEGISCTA000006089165.xml">Chapitre Ier : Modification du décret n° 90-89 du 24 janvier 1990 relatif au statut particulier des conseillers principaux d'éducation des établissements d'enseignement agricole.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089166" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006089166" niv="1" url="/LEGI/SCTA/00/00/06/08/91/LEGISCTA000006089166.xml">Chapitre II : Modification du décret n° 90-90 du 24 janvier 1990 relatif au statut particulier des professeurs de lycée professionnel agricole.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089167" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006089167" niv="1" url="/LEGI/SCTA/00/00/06/08/91/LEGISCTA000006089167.xml">Chapitre III : Modification du décret n° 92-778 du 3 août 1992 modifié relatif au statut particulier des professeurs certifiés de l'enseignement agricole.</LIEN_SECTION_TA>
+<LIEN_ART debut="2004-11-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006412955" num="12" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

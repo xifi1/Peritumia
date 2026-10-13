@@ -1,0 +1,1181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047928958</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/92/89/LEGIARTI000047928958.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047927747" date_publi="2023-08-03" date_signature="2023-07-20" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREL2311731A" num="" num_parution_jo="0178">
+<TITRE_TXT c_titre_court="Arrêté du 20 juillet 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047927747">Arrêté du 20 juillet 2023 définissant les critères de certification des diagnostiqueurs intervenant dans le domaine du diagnostic de performance énergétique, de leurs organismes de formation et les exigences applicables aux organismes de certification et modifiant l'arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d'accréditation des organismes de certification</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 juillet 2023" debut="2024-07-01" fin="2999-01-01" id_txt="LEGITEXT000047928925">Arrêté du 20 juillet 2023 définissant les critères de certification des diagnostiqueurs intervenant dans le domaine du diagnostic de performance énergétique, de leurs organismes de formation et les exigences applicables aux organismes de certification et modifiant l'arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d'accréditation des organismes de certification</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-07-01" fin="2999-01-01" id="LEGISCTA000047928933">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047928958" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047927790" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE IV<br/>
+<br/>
+GRILLES DE CONTRÔLE</p>
+<p>
+<br/>
+1. Contrôle documentaire<br/>
+<br/>
+Pour les contrôles documentaires, l'organisme de certification doit vérifier l'ensemble des points à auditer et leur associer, le cas échéant, les écarts critiques et/ou non-critiques observés, selon la grille ci-dessous.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Points audités</th>
+<th>
+<br/>
+			Écarts non-critiques</th>
+<th>
+<br/>
+			Écarts critiques</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de visite / date de certification</td>
+<td align="left">
+<br/>
+			- absence de date de visite / date de certification.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Contrat de mission ou document équivalent informant le donneur d'ordre des actions pouvant être menées dans le cadre du diagnostic établi</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- absence du recueil de consentement de transmission des données personnelles à l'organisme de certification et à l'ADEME mentionné au 2.5.3 de l'annexe I.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION DE LA COHÉRENCE DES INFORMATIONS SAISIES</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la validité du rapport<br/>
+<br/>
+ https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- DPE non trouvé sur l'observatoire avec numéro ADEME.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la cohérence des informations présentes dans le rapport et sur l'observatoire DPE<br/>
+<br/>
+ https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE BRUT - XML Données brutes &amp;#187 ou &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+<td align="left">
+<br/>
+			- informations incohérentes, notamment nombre et caractéristiques des ponts thermiques et caractéristiques cohérents avec les surfaces déperditives saisies (par exemple, si un mur et un plancher à inertie lourde sont présents, alors un pont thermique doit leur être associé).</td>
+<td align="left">
+<br/>
+			- DPE trouvé sur l'observatoire mais des divergences entre le fichier xml ou sa traduction xlsx présent sur l'observatoire et le rapport fourni (fiche technique, indicateurs, etc.) ;<br/>
+<br/>
+			- informations incohérentes, notamment :<br/>
+<br/>
+			• adresse, zone géographique et altitude non cohérentes ;<br/>
+<br/>
+			• informations relatives aux murs déperditifs et aux menuiseries, notamment leur orientation.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			RECOMMANDATIONS DE TRAVAUX (cette section ne concerne pas les DPE des bâtiments neufs)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la cohérence des recommandations de travaux</td>
+<td align="left">
+<br/>
+			- recommandations ne respectant pas les contraintes du bien ;<br/>
+<br/>
+			- recommandations de travaux illogiques au vu du bien (recommandation d'installation d'une PAC alors qu'il y en a déjà une ou alors qu'il n'y a pas de possibilité d'installer l'unité en extérieur, recommandation d'installer un système individuel alors que l'appartement est chauffé par le biais d'un système collectif, etc.) ;<br/>
+<br/>
+			- recommandations ne respectant pas les règles des textes réglementaires (absence de recommandations, augmentation des émissions de gaz à effet de serre après travaux, etc.).</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION DU RAPPORT DPE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la saisie de commentaires personnalisés expliquant les résultats et / ou les données saisies</td>
+<td align="left">
+<br/>
+			- pas de commentaires saisis alors qu'une observation indirecte a été réalisée (indiquée dans la fiche technique).</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la saisie des documents justificatifs fournis pour établir le DPE</td>
+<td align="left">
+<br/>
+			- pas de liste de documents saisis dans la fiche technique alors qu'une justification &amp;#171 Document fourni &amp;#187 a été saisie.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la cohérence entre les documents justificatifs et les valeurs saisies</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- DPE incohérent avec les données présentes sur le document justificatif, si celui-ci a été joint au rapport ;<br/>
+<br/>
+			- document justificatif saisi non règlementaire.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATIONS SUPPLÉMENTAIRES POUR LES BÂTIMENTS COLLECTIFS (DPE appartement ou DPE immeuble)<br/>
+<br/>
+			Ces données sont à vérifier à partir du fichier xml :  https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas appartement ou bâtiment collectif d'habitation avec système collectif</td>
+<td align="left">
+<br/>
+			- absence de commentaire dans le cas où un des systèmes collectifs a été saisi par défaut.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas bâtiment collectif d'habitation</td>
+<td align="left">
+<br/>
+			- absence de saisie des appartements visités.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas appartement à partir des données de l'immeuble : vérifications supplémentaires</td>
+<td align="left">
+<br/>
+			- absence du numéro du DPE immeuble associé.</td>
+<td align="left">
+<br/>
+			- numéro de DPE immeuble saisi non valide ou présentant des incohérences avec l'appartement dont fait l'objet le DPE (situation géographique, etc.).</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATIONS SPÉCIFIQUES AUX BÂTIMENTS NON RÉSIDENTIELS<br/>
+<br/>
+			Ces données sont à vérifier à partir du fichier xml :  https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Méthode facture :<br/>
+<br/>
+			- recueil des factures des trois dernières années précédant le diagnostic ou sur la durée effective de fourniture de chauffage et de refroidissement pendant les trois années précédant le diagnostic ou, à défaut, sur la dernière année précédant le diagnostic ;<br/>
+<br/>
+			- relevé des consommations utiles à la réalisation du DPE au sein de ces factures.</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- les consommations relevées ne sont pas adaptées.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+2. Contrôle sur ouvrage en cours de diagnostic<br/>
+<br/>
+Pour les contrôles sur ouvrage en cours de diagnostic, l'organisme de certification doit vérifier l'ensemble des points à auditer et leur associer, le cas échéant, les écarts critiques et/ou non-critiques observés, selon la grille ci-dessous.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Points audités</th>
+<th>
+<br/>
+			Écarts non-critiques</th>
+<th>
+<br/>
+			Écarts critiques</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Équipements et outillage adaptés à la réalisation d'un DPE</td>
+<td align="left">
+<br/>
+			- les équipements et outillage ne sont pas adaptés à la réalisation d'un diagnostic (appareil photo, télémètre ou mètre ruban, boussole, vitromètre, etc.).</td>
+<td align="left">
+<br/>
+			- absence d'équipement et d'outillage.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Contrat de mission ou document équivalent informant le donneur d'ordre des actions pouvant être menées dans le cadre du diagnostic a été établi</td>
+<td align="left">
+<br/>
+			- absence de contrat de mission, devis, ordre de mission détaillant les informations précontractuelles obligatoires (L. 221-5 du code de la consommation), ou document équivalent.</td>
+<td align="left">
+<br/>
+			- absence du recueil de consentement de transmission des données personnelles à l'organisme de certification et à l'Ademe mentionné au 2.5.3 de l'annexe I.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Utilisation d'un logiciel validé et à jour</td>
+<td align="left">
+<br/>
+			- logiciel non mis à jour depuis plus de 6 mois.</td>
+<td align="left">
+<br/>
+			- logiciel non validé.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Investigation documentaire : demande de documents au commanditaire, étude des documents transmis</td>
+<td align="left">
+<br/>
+			- aucune demande de documents n'a été faite par le diagnostiqueur en amont de la visite.</td>
+<td align="left">
+<br/>
+			- aucune demande de documents n'a été faite par le diagnostiqueur pour la réalisation du DPE (ni en amont ni pendant la visite).</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			RELEVÉ D'INFORMATIONS GÉNÉRALES RELATIVES AU BIEN DIAGNOSTIQUÉ</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identification du type de bien diagnostiqué</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- erreur de type de bien (appartement, maison individuelle, neuf, existant, etc.).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identification / estimation de l'année de construction</td>
+<td align="left">
+<br/>
+			- année de construction saisie incohérente avec le type constructif.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Mesurage de la surface du bien</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- erreur sur la mesure de la surface &gt; 5 %.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Mesurage de la hauteur sous plafond (HSP)</td>
+<td align="left">
+<br/>
+			- erreur sur la mesure entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la mesure &gt; 10 %.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			RELEVÉ D'INFORMATIONS CONCERNANT LES DÉPERDITIONS</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux espaces adjacents et permettant le calcul du coefficient de réduction des déperditions (ce point ne concerne pas les DPE neufs)</td>
+<td align="left">
+<br/>
+			- erreur de collecte des données relatives aux espaces adjacents à une paroi déperditive (extérieur, local non chauffé, etc.) : le cas échéant, erreur dans les mesures des surfaces Aiu et Aue entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur de collecte des données relatives aux espaces adjacents à une paroi déperditive (extérieur, local non chauffé, etc.) :<br/>
+<br/>
+			• le cas échéant, erreur dans les mesures des surfaces Aiu et Aue &gt; 10 % ;<br/>
+<br/>
+			• le cas échéant, erreur sur l'état d'isolation du local non chauffé adjacent.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux murs déperditifs :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données :<br/>
+<br/>
+			• erreur de surface entre 5 et 10 % ;<br/>
+<br/>
+			• orientation, etc.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données :<br/>
+<br/>
+			• nombre de parois (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de mur (matériau et épaisseur) ;<br/>
+<br/>
+			• le cas échéant type d'isolation (résistance, épaisseur, année, etc.), enduit isolant ou doublage ;<br/>
+<br/>
+			• espace adjacent associé (les informations nécessaires au calcul du coefficient de réduction des déperditions sont déjà évaluées dans le premier item de cette section).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux planchers bas déperditifs :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs ;<br/>
+<br/>
+			- le cas échéant, visite le vide sanitaire et/ou le sous-sol afin d'en relever le système constructif et leur type d'isolation, etc.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données :<br/>
+<br/>
+			• erreur de surface entre 5 et 10 % ;<br/>
+<br/>
+			• le cas échéant, erreur de périmètre du plancher déperditif entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données :<br/>
+<br/>
+			• nombre de parois (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de plancher ;<br/>
+<br/>
+			• le cas échéant type d'isolation (résistance, épaisseur, année, etc.) ;<br/>
+<br/>
+			• le cas échéant, erreur de périmètre du plancher déperditif &gt; 10 % ;<br/>
+<br/>
+			• espace adjacent associé (les informations nécessaires au calcul du coefficient de réduction des déperditions sont déjà évaluées dans le premier item de cette section).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux planchers hauts déperditifs :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs ;<br/>
+<br/>
+			- le cas échéant, visite des combles et/ou le vide sanitaire et/ou le sous-sol afin d'en relever le système constructif et leur type d'isolation, etc.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données : erreur de surface entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données :<br/>
+<br/>
+			• nombre de parois (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de plancher ;<br/>
+<br/>
+			• le cas échéant type d'isolation (résistance, épaisseur, année, etc.) ;<br/>
+<br/>
+			• espace adjacent associé (les informations nécessaires au calcul du coefficient de réduction des déperditions sont déjà évaluées dans le premier item de cette section).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux menuiseries (parois vitrées et portes) :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données relatives aux menuiseries :<br/>
+<br/>
+			• le cas échéant, type de protection solaire ;<br/>
+<br/>
+			• erreur de surface entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données relatives aux menuiseries :<br/>
+<br/>
+			• nombre de menuiseries (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de vitrage (présence de gaz, épaisseur de lame, nombre de lames, traitement du vitrage, etc.) ;<br/>
+<br/>
+			• type de menuiserie (matériau, type d'ouverture, etc.) ;<br/>
+<br/>
+			• caractérisation des masques ;<br/>
+<br/>
+			• orientation.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux ponts thermiques :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données relatives aux ponts thermiques : erreur sur le linéaire entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la collecte des données relatives aux ponts thermiques :<br/>
+<br/>
+			• nombre (oubli ou ajout) ;<br/>
+<br/>
+			• erreur sur le linéaire &gt; 10 % ;<br/>
+<br/>
+			• caractéristiques (association entre parois), etc.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			RELEVÉS D'INFORMATIONS CONCERNANT LES SYSTÈMES</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux systèmes de chauffage :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés, le cas échéant ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- oubli ou erreur sur la collecte des données relatives à un système de chauffage :<br/>
+<br/>
+			• équipement d'intermittence ;<br/>
+<br/>
+			• type d'installation de chauffage ;<br/>
+<br/>
+			• le cas échéant, surface chauffée par l'installation ;<br/>
+<br/>
+			• caractéristiques de l'installation (génération, émission, distribution et régulation), etc.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux systèmes de production d'eau chaude sanitaire :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés, le cas échéant ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left">
+<br/>
+			- caractéristiques de l'installation (distribution, volume de stockage à 10 % près).</td>
+<td align="left">
+<br/>
+			- oubli ou erreur sur la collecte des données relatives à un système d'ECS :<br/>
+<br/>
+			• type d'installation ;<br/>
+<br/>
+			• année d'installation ;<br/>
+<br/>
+			• caractéristiques de l'installation : volume (à plus de 10 % près) et type de stockage, génération, etc.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux systèmes de climatisation :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés, le cas échéant ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left">
+<br/>
+			- caractéristiques de l'installation, notamment année d'installation, etc.</td>
+<td align="left">
+<br/>
+			- oubli ou erreur sur la collecte des données relatives à un système de climatisation :<br/>
+<br/>
+			• type d'installation ;<br/>
+<br/>
+			• surface concernée.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux systèmes de ventilation :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés, le cas échéant ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- oubli ou erreur sur la collecte des données relatives à un système de ventilation :<br/>
+<br/>
+			• type de ventilation ;<br/>
+<br/>
+			• année d'installation.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Relevé d'informations relatives aux systèmes de production d'électricité :<br/>
+<br/>
+			- mesures effectives et correctes avec les outils appropriés, le cas échéant ;<br/>
+<br/>
+			- collecte et utilisation appropriée des documents justificatifs, etc.</td>
+<td align="left">
+<br/>
+			- oubli de la mention d'un système de production d'électricité :<br/>
+<br/>
+			• par une éolienne ;<br/>
+<br/>
+			• par une cogénération.</td>
+<td align="left">
+<br/>
+			- erreur de saisie d'un système de production d'électricité :<br/>
+<br/>
+			• erreur sur la surface de panneaux photovoltaïques &gt; 5 % ;<br/>
+<br/>
+			- ou<br/>
+<br/>
+			• nombre de capteurs si la surface n'est pas connue et ne peut être mesurée.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATIONS SUPPLÉMENTAIRES POUR LES BÂTIMENTS COLLECTIFS (DPE appartement et DPE immeuble)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas appartement ou bâtiment collectif d'habitation avec système collectif</td>
+<td align="left">
+<br/>
+			- en cas d'impossibilité de visite du local comprenant le système collectif, oubli de saisie d'un commentaire expliquant la saisie d'une valeur par défaut.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas bâtiment collectif d'habitation</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- absence de saisie des appartements visités ;<br/>
+<br/>
+			- appartements visités non représentatifs (non-respect des règles d'échantillonnage).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas appartement à partir des données de l'immeuble : vérifications supplémentaires</td>
+<td align="left">
+<br/>
+			- absence du numéro du DPE immeuble associé.</td>
+<td align="left">
+<br/>
+			- règle d'homogénéité non respectée : la méthode n'aurait pas dû être employée ;<br/>
+<br/>
+			- numéro de DPE immeuble saisi non valide ou présentant des incohérences avec l'appartement dont fait l'objet le DPE (situation géographique, etc.).</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATIONS SPÉCIFIQUES AUX BÂTIMENTS NON RÉSIDENTIELS</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Méthode facture :<br/>
+<br/>
+			- recueil des factures des trois dernières années précédant le diagnostic ou sur la durée effective de fourniture de chauffage et de refroidissement pendant les trois années précédant le diagnostic ou, à défaut, sur la dernière année précédant le diagnostic ;<br/>
+<br/>
+			- relevé des consommations utiles à la réalisation du DPE au sein de ces factures.</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- aucune demande de document n'a été faite par le diagnostiqueur, sur place ou en amont de la visite ;<br/>
+<br/>
+			- les consommations relevées ne sont pas adaptées.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			RECOMMANDATIONS DE TRAVAUX (cette section ne concerne pas les DPE des bâtiments neufs)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la cohérence des recommandations de travaux</td>
+<td align="left">
+<br/>
+			- recommandations ne respectant pas les contraintes du bien (recommandation d'isolation par l'extérieur sur un bâtiment classé, etc.).</td>
+<td align="left">
+<br/>
+			- recommandations ne respectant pas les règles des textes réglementaires (absence de recommandations, augmentation des émissions de gaz à effet de serre après travaux pour le résidentiel, etc.) ;<br/>
+<br/>
+			- recommandations de travaux illogiques au vu du bien (recommandation d'installation d'une PAC alors qu'il y en a déjà une ou alors qu'il n'y a pas de possibilité d'installer l'unité en extérieur, recommandation d'installer un système individuel alors que l'appartement est chauffé par le biais d'un système collectif, etc.).</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION DU RAPPORT DPE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la validité du rapport produit suite à la visite</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- DPE non trouvé sur l'observatoire.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie dans le logiciel : les données saisies sont vérifiées pour leur cohérence avec les données collectées durant la visite<br/>
+<br/>
+			Vérification à réaliser sur la base sur fichier xml envoyé à l'observatoire :<br/>
+<br/>
+ https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+<td align="left">
+<br/>
+			- erreur de saisie de l'adresse du bien ou du lot concerné par le DPE.</td>
+<td align="left">
+<br/>
+			- erreur de saisie de la zone géographique ou de l'altitude du bien : les données saisies ne sont pas celles collectées sur terrain lors de la visite.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la saisie de commentaires personnalisés expliquant les résultats et / ou les données saisies</td>
+<td align="left">
+<br/>
+			- le cas échéant, pas de commentaire justifiant l'estimation de l'année de construction ;<br/>
+<br/>
+			- pas de commentaires saisis alors qu'une observation indirecte ou un sondage destructif a été réalisé.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la saisie des documents justificatifs fournis pour établir le DPE</td>
+<td align="left">
+<br/>
+			- pas de liste de documents saisis dans la fiche technique alors qu'une justification &amp;#171 Document fourni &amp;#187 a été saisie.</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+3. Contrôle sur ouvrage après élaboration du diagnostic<br/>
+<br/>
+Pour les contrôles sur ouvrage après élaboration du diagnostic de performance énergétique, l'organisme de certification doit vérifier l'ensemble des points à auditer et leur associer, le cas échéant, les écarts critiques et/ou non-critiques observés, selon la grille ci-dessous.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Points audités</th>
+<th>
+<br/>
+			Écarts non-critiques</th>
+<th>
+<br/>
+			Écarts critiques</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de visite / date de certification</td>
+<td align="left">
+<br/>
+			- absence de date de visite / date de certification.</td>
+<td align="left">
+<br/>
+			- le diagnostiqueur n'était pas certifié à la date de visite et / ou à la date d'envoi à l'observatoire DPE géré par l'ADEME.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Contrat de mission ou document équivalent informant le donneur d'ordre des actions pouvant être menées dans le cadre du diagnostic a été établi</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- absence du recueil de consentement de transmission des données personnelles à l'organisme de certification et à l'ADEME mentionné au 2.5.3 de l'annexe I.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION DE LA SAISIE DES INFORMATIONS GÉNÉRALES</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identification du type de bien diagnostiqué</td>
+<td align="left">
+<br/>
+			- erreur de saisie de l'adresse du bien ou du lot concerné par le DPE.</td>
+<td align="left">
+<br/>
+			- erreur de saisie de la zone géographique et de l'altitude ;<br/>
+<br/>
+			- erreur de type de bien (appartement, maisons individuelle, neuf, existant, etc.).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identification / estimation de l'année de construction</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- année de construction saisie incohérente avec le type constructif.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Mesurage de la surface du bien</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- erreur sur la mesure de la surface &gt; 5 %.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Mesurage de la hauteur sous plafond (HSP)</td>
+<td align="left">
+<br/>
+			- erreur sur la mesure entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la mesure &gt; 10 %.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			CONCERNANT LES DÉPERDITIONS<br/>
+<br/>
+			Ces données sont à vérifier à partir du fichier xml :  https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie d'informations relatives aux espaces adjacents et permettant le calcul du coefficient de réduction des déperditions (ce point ne concerne pas le DPE neuf)</td>
+<td align="left">
+<br/>
+			- erreur de saisie des données relatives aux espaces adjacents à une paroi déperditive (extérieur, local non chauffé, etc.) : le cas échéant, erreur dans les mesures des surfaces Aiu et Aue entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur de saisie des données relatives aux espaces adjacents à une paroi déperditive (extérieur, local non chauffé, etc.) :<br/>
+<br/>
+			• le cas échéant, erreur dans les mesures des surfaces Aiu et Aue &gt; 10 % ;<br/>
+<br/>
+			• le cas échéant, erreur sur l'état d'isolation du local non chauffé adjacent.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie d'informations relatives aux murs déperditifs</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données :<br/>
+<br/>
+			• erreur de surface entre 5 et 10 % ;<br/>
+<br/>
+			• orientation, etc.</td>
+<td align="left">
+<br/>
+			- erreur de saisie des données relatives aux murs déperditifs :<br/>
+<br/>
+			• nombre de parois (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de mur (matériau et épaisseur) ;<br/>
+<br/>
+			• le cas échéant type d'isolation (résistance, épaisseur, année, etc.), enduit isolant ou doublage ;<br/>
+<br/>
+			• espace adjacent associé (les informations nécessaires au calcul du coefficient de réduction des déperditions sont déjà évaluées dans le premier item de cette section).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie d'informations relatives aux planchers bas déperditifs</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données :<br/>
+<br/>
+			• erreur de surface entre 5 et 10 % ;<br/>
+<br/>
+			• le cas échéant, erreur de périmètre du plancher déperditif entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données :<br/>
+<br/>
+			• nombre de parois (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de plancher ;<br/>
+<br/>
+			• le cas échéant type d'isolation (résistance, épaisseur, année, etc.) ;<br/>
+<br/>
+			• le cas échéant, erreur de périmètre du plancher déperditif &gt; 10 % ;<br/>
+<br/>
+			• espace adjacent associé (les informations nécessaires au calcul du coefficient de réduction des déperditions sont déjà évaluées dans le premier item de cette section).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux planchers hauts déperditifs</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données : erreur de surface entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données :<br/>
+<br/>
+			• nombre de parois (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de plancher ;<br/>
+<br/>
+			• le cas échéant type d'isolation (résistance, épaisseur, année, etc.) ;<br/>
+<br/>
+			• espace adjacent associé (les informations nécessaires au calcul du coefficient de réduction des déperditions sont déjà évaluées dans le premier item de cette section).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux menuiseries (parois vitrées et portes)</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données relatives aux menuiseries :<br/>
+<br/>
+			• le cas échéant, type de protection solaire ;<br/>
+<br/>
+			• erreur de surface entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données relatives aux menuiseries :<br/>
+<br/>
+			• nombre de menuiseries (oubli ou ajout) ;<br/>
+<br/>
+			• erreur de surface &gt; 10 % ;<br/>
+<br/>
+			• type de vitrage (présence de gaz, épaisseur de lame, nombre de lames, traitement du vitrage, etc.) ;<br/>
+<br/>
+			• type de menuiserie (matériau, type d'ouverture, etc.) ;<br/>
+<br/>
+			• le cas échéant, caractérisation des masques ;<br/>
+<br/>
+			• orientation.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux ponts thermiques</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données relatives aux ponts thermiques : erreur sur le linéaire entre 5 et 10 %.</td>
+<td align="left">
+<br/>
+			- erreur sur la saisie des données relatives aux ponts thermiques :<br/>
+<br/>
+			• nombre (oubli ou ajout) ;<br/>
+<br/>
+			• erreur sur le linéaire &gt; 10 % ;<br/>
+<br/>
+			• caractéristiques (association entre parois), etc.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION DE LA SAISIE DES INFORMATIONS CONCERNANT LES SYSTÈMES<br/>
+<br/>
+			Ces données sont à vérifier à partir du fichier xml :  https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux systèmes de chauffage</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- oubli ou erreur de saisie des données relatives à un système de chauffage :<br/>
+<br/>
+			• équipement d'intermittence ;<br/>
+<br/>
+			• type d'installation de chauffage ;<br/>
+<br/>
+			• le cas échéant, surface chauffée par l'installation ;<br/>
+<br/>
+			• caractéristiques de l'installation (génération, émission, distribution et régulation), etc.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux systèmes de production d'eau chaude sanitaire</td>
+<td align="left">
+<br/>
+			- caractéristiques de l'installation (distribution, volume de stockage à 10 % près).</td>
+<td align="left">
+<br/>
+			- oubli ou erreur sur la saisie des données relatives à un système d'ECS :<br/>
+<br/>
+			• type d'installation ;<br/>
+<br/>
+			• année d'installation ;<br/>
+<br/>
+			• caractéristiques de l'installation (volume (à plus de 10 % près) et type de stockage, génération), etc.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux systèmes de climatisation</td>
+<td align="left">
+<br/>
+			- caractéristiques de l'installation, notamment année d'installation, etc.</td>
+<td align="left">
+<br/>
+			- oubli ou erreur de saisie des données relatives à un système de climatisation :<br/>
+<br/>
+			• type d'installation ;<br/>
+<br/>
+			• surface concernée.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux systèmes de ventilation</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- oubli ou erreur de saisie des données relatives à un système de ventilation :<br/>
+<br/>
+			• type de ventilation ;<br/>
+<br/>
+			• année d'installation.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Saisie des informations relatives aux systèmes de production d'électricité</td>
+<td align="left">
+<br/>
+			- oubli de la mention d'un système de production d'électricité :<br/>
+<br/>
+			• par une éolienne ;<br/>
+<br/>
+			• par une cogénération.</td>
+<td align="left">
+<br/>
+			- erreur dans la saisie d'un système de production d'électricité :<br/>
+<br/>
+			• erreur sur la surface de panneaux photovoltaïques &gt; 5 % ;<br/>
+<br/>
+			- ou<br/>
+<br/>
+			• nombre de capteurs si la surface n'est pas connue et ne peut être mesurée.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION SUPPLÉMENTAIRES DE LA SAISIE DES INFORMATIONS SPÉCIFIQUES AUX BÂTIMENTS COLLECTIFS<br/>
+<br/>
+			Ces données sont à vérifier à partir du fichier xml :  https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas appartement ou bâtiment collectif d'habitation avec système collectif</td>
+<td align="left">
+<br/>
+			- en cas d'impossibilité de visite du local comprenant le système collectif, oubli de saisie d'un commentaire expliquant la saisie d'une valeur par défaut.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas bâtiment collectif d'habitation</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- absence de saisie des appartements visités ;<br/>
+<br/>
+			- appartements visités non représentatifs (non-respect des règles d'échantillonnage).</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cas appartement à partir des données de l'immeuble : vérifications supplémentaires</td>
+<td align="left">
+<br/>
+			- absence du numéro du DPE immeuble associé.</td>
+<td align="left">
+<br/>
+			- règle d'homogénéité non respectée : la méthode n'aurait pas dû être employée ;<br/>
+<br/>
+			- numéro de DPE immeuble saisi non valide ou ne correspondant pas à la situation géographique de l'appartement dont fait l'objet le DPE.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION DE LA SAISIE DES INFORMATIONS SPÉCIFIQUES AUX BÂTIMENTS NON RÉSIDENTIELS<br/>
+<br/>
+			Ces données sont à vérifier à partir du fichier xml :  https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187 puis &amp;#171 Télécharger le DPE - XLSX Données explicites &amp;#187</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Méthode facture :<br/>
+<br/>
+			- recueil des factures des trois dernières années précédant le diagnostic ou sur la durée effective de fourniture de chauffage et de refroidissement pendant les trois années précédant le diagnostic ou, à défaut, sur la dernière année précédant le diagnostic ;<br/>
+<br/>
+			- relevé des consommations utiles à la réalisation du DPE au sein de ces factures.</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- les consommations relevées ne sont pas adaptées.</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			RECOMMANDATIONS DE TRAVAUX (cette section ne concerne pas les DPE des bâtiments neufs)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la cohérence des recommandations de travaux</td>
+<td align="left">
+<br/>
+			- recommandations ne respectant pas les contraintes du bien (recommandation d'isolation par l'extérieur sur un bâtiment classé, etc.).</td>
+<td align="left">
+<br/>
+			- recommandations ne respectant pas les règles des textes réglementaires (absence de recommandations, augmentation des émissions de gaz à effet de serre après travaux pour le résidentiel, etc.) ;<br/>
+<br/>
+			- recommandations de travaux illogiques au vu du bien (recommandation d'installation d'une PAC alors qu'il y en a déjà une ou alors qu'il n'y a pas de possibilité d'installer l'unité en extérieur, recommandation d'installer un système individuel alors que l'appartement est chauffé par le biais d'un système collectif, etc.).</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>
+			VÉRIFICATION DU RAPPORT DPE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la validité du rapport produit suite à la visite<br/>
+<br/>
+ https://observatoire-dpe.ademe.fr/accueil, rubrique &amp;#171 Trouver un DPE &amp;#187</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			- DPE non trouvé sur l'observatoire.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la saisie de commentaires personnalisés expliquant les résultats et / ou les données saisies</td>
+<td align="left">
+<br/>
+			- pas de commentaires saisis alors qu'une observation indirecte a été réalisée.</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Vérification de la saisie des documents justificatifs fournis pour établir le DPE</td>
+<td align="left">
+<br/>
+			- pas de liste de documents saisis dans la fiche technique alors qu'une justification &amp;#171 Document fourni &amp;#187 a été saisie.</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGITEXT000006069565" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la consommation</LIEN>
+</LIENS>
+</ARTICLE>

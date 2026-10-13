@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006853294</ID>
+<ANCIEN_ID>UPHDQXXXXXX013AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/32/LEGIARTI000006853294.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-01-04</DATE_DEBUT>
+<DATE_FIN>1989-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000701023" date_publi="1975-07-01" date_signature="1975-06-30" ministere="" nature="DECRET" nor="" num="75-542" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°75-542 du 30 juin 1975" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000701023">Décret n°75-542 du 30 juin 1975 DESTRUCTION DES RECOLTES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°75-542 du 30 juin 1975" debut="1975-07-01" fin="1989-11-04" id_txt="LEGITEXT000006062334">Décret n°75-542 du 30 juin 1975 relatif à l'application du paragraphe II de l'article 22 de la loi de finances rectificative pour 1974 et concernant l'indemnisation des dégats de gibier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-07-01" fin="1989-11-04" id="LEGISCTA000006109280">Conditions d'attribution de l'indemnisation pour dégâts de gibier</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1975-07-01" etat="MODIFIE" fin="1987-01-04" id="LEGIARTI000006853293" num="13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-01-04" etat="ABROGE" fin="1989-11-04" id="LEGIARTI000006853294" num="13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Des indemnités pour dégâts de grand gibier ne peuvent être attribuées par l'Office national de la chasse que lorsque les plans de chasse du grand gibier mentionnés à l'article 14-V de la loi du 27 décembre 1968 ont été exécutés sur le fonds d'où provient le grand gibier. Les plans de chasse sont ceux qui ont été attribués au titre de la dernière campagne accomplie avant la demande d'indemnité.<br/>
+<br/>   Ils sont, le cas échéant, considérés comme exécutés dès lors qu'il a été tué le nombre minimum de têtes de grand gibier fixé par les arrêtés qui les attribuent.<br/>
+<br/>   Lorsque, dans les départements où le plan de chasse a été institué en application de l'article 373 du code rural, la provenance ne peut être précisée de façon certaine, les indemnisations sont prises en charge par le compte d'indemnisation comme si les animaux provenaient d'un fonds où le plan de chasse a été réalisé.<br/>
+<br/>   L'indemnisation est également accordée pour les dégâts causés par les animaux des espèces soumises au plan de chasse lorsqu'ils proviennent d'une réserve approuvée, et notamment d'une réserve nationale de chasse, où ils font l'objet de reprises ou d'un plan de chasse, même en cas de réalisation partielle des reprises prévues ou du plan de chasse attribué. <br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 373</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural R226-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000693170" datesignatexte="1968-12-27" id="JORFTEXT000000693170" naturetexte="LOI" nortexte="" num="" numtexte="68-1172" sens="source" typelien="CITATION">Loi 68-1172 1968-12-27 art. 14 V</LIEN>
+<LIEN cidtexte="JORFTEXT000000693170" datesignatexte="1968-12-27" id="JORFARTI000001681291" naturetexte="LOI" nortexte="" num="14" numtexte="68-1172" sens="source" typelien="TXT_SOURCE">Loi n°68-1172 du 27 décembre 1968 - art. 14, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000333533" datesignatexte="1974-12-27" id="JORFARTI000002079496" naturetexte="LOI" nortexte="" num="22" numtexte="74-1114" sens="source" typelien="TXT_SOURCE">Loi n°74-1114 du 27 décembre 1974 - art. 22, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000700336" datesignatexte="1986-12-31" id="JORFTEXT000000700336" naturetexte="DECRET" nortexte="" num="" numtexte="86-1386" sens="source" typelien="MODIFICATION">Décret 86-1386 1986-12-31 art. 7 JORF 4 janvier 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000336191" datesignatexte="1989-10-27" id="LEGIARTI000006605371" naturetexte="DECRET" nortexte="PRME8961350D" num="2" numtexte="89-805" sens="source" typelien="ABROGATION">Décret n°89-805 du 27 octobre 1989 - art. 2 (V) JORF 4 novembre 1989</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026880880</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/88/08/LEGIARTI000026880880.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-12-30</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026855850" date_publi="2012-12-29" date_signature="2012-12-24" ministere="Ministère de l'égalité des territoires et du logement" nature="ARRETE" nor="ETLL1242680A" num="" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Arrêté du 24 décembre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026855850">Arrêté du 24 décembre 2012 relatif à la base de données introduite par le décret n° 2011-807 du 5 juillet 2011 relatif à la transmission des diagnostics de performance énergétique à l'Agence de l'environnement et de la maîtrise de l'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 décembre 2012" debut="2012-12-30" fin="2021-07-01" id_txt="LEGITEXT000026880865">Arrêté du 24 décembre 2012 relatif à la base de données introduite par le décret n° 2011-807 du 5 juillet 2011 relatif à la transmission des diagnostics de performance énergétique à l'Agence de l'environnement et de la maîtrise de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-12-30" fin="2021-07-01" id="LEGISCTA000026880868">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-12-30" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000026880880" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026855862" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+</p>
+<p>
+<br/>A N N E X E</p>
+<p>
+<br/> Le récapitulatif standardisé du diagnostic de performance énergétique est un fichier informatique au format XML, disponible auprès de l'Agence de l'environnement et de maîtrise de l'énergie, qui comporte l'intégralité des données renseignées par le diagnostiqueur et les données calculées pour la réalisation du diagnostic, soit notamment les éléments suivants :<br/> Chapitre 1er : les généralités, dont notamment les données administratives du bâtiment.<br/> Chapitre 2 : les caractéristiques de l'enveloppe du bâtiment (surfaces, orientation, caractéristiques thermiques, etc.).<br/> Chapitre 3 : les caractéristiques des systèmes techniques (types d'énergie, de générateur, d'émetteur, de ventilation, présence de rapport lié à la chaudière, etc.).<br/> Chapitre 4 : les indicateurs de la performance du bâtiment (frais annuels d'énergie, consommations énergétiques, émissions de gaz à effet de serre, etc.).<br/> Chapitre 5 : les recommandations d'amélioration et les commentaires (descriptif technique, nouvelle consommation, selon le cas économie, effort d'investissement, etc.).<br/> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043353381" datesignatexte="2021-03-31" id="LEGIARTI000043356288" naturetexte="ARRETE" nortexte="LOGL2106175A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 mars 2021 - art. 5 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

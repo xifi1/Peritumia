@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044288086</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/28/80/LEGIARTI000044288086.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE I</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000044287258" date_publi="2021-11-04" date_signature="2021-10-27" ministere="Ministère de la transition écologique" nature="ARRETE" nor="TRER2124256A" num="" num_parution_jo="0257">
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000044287258">Arrêté du 27 octobre 2021 relatif aux qualifications pour les études de conception, l'installation et la maintenance des infrastructures de recharge pour véhicules électriques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 2021" debut="2022-07-01" fin="2999-01-01" id_txt="LEGITEXT000044288075">Arrêté du 27 octobre 2021 relatif aux qualifications pour les études de conception, l'installation et la maintenance des infrastructures de recharge pour véhicules électriques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-07-01" fin="2999-01-01" id="LEGISCTA000044288080">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044288086" num="ANNEXE I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000044287276" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+CRITÈRES RELATIFS À LA QUALIFICATION DES PRESTATAIRES RÉALISANT DES INSTALLATIONS D'INFRASTRUCTURES DE RECHARGE POUR VÉHICULES ÉLECTRIQUES</p>
+<p>La présente annexe permet de définir les critères relatifs à la reconnaissance des compétences d'un prestataire pour la réalisation d'installations d'infrastructures de recharge pour véhicules électriques. Outre les exigences de la norme NF X 50-091 (ou équivalente), un prestataire doit répondre aux exigences spécifiques suivantes pour être qualifié.<br/>
+Moyens humains<br/>
+Une structure doit posséder au moins un référent technique par tranche de vingt collaborateurs œuvrant dans la réalisation d'installations d'infrastructures de recharge pour véhicules électriques. Chaque référent technique dispose :</p>
+<p>- d'une formation initiale et d'une expérience répondant aux exigences du tableau ci-dessous ;</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Niveau d'étude</th>
+<th>Niveau d'expérience exigé dans le domaine électrique</th>
+</tr>
+<tr>
+<td align="center">Niveau 7 (Ingénieur)</td>
+<td align="center">1 an</td>
+</tr>
+<tr>
+<td align="center">Niveau 6 et 5 (DUT / BTS)</td>
+<td align="center">2 ans</td>
+</tr>
+<tr>
+<td align="center">Niveau 4 et 3 (Bac)</td>
+<td align="center">3 ans</td>
+</tr>
+<tr>
+<td align="center">Autre (CAP / BEP)</td>
+<td align="center">4 ans</td>
+</tr>
+</tbody>
+</table>
+
+<p>Référence :  www.service-public.fr/particuliers/vosdroits/F199 ;</p>
+<p>- et d'une formation spécifique à l'infrastructure de recharge pour véhicules électriques.</p>
+<p>Le choix de la formation spécifique doit correspondre aux activités et aux niveaux de la qualification demandée tel que défini ci-dessous.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th> </th>
+<th>Qualification IRVE Niveau 1</th>
+<th>Qualification IRVE Niveau 2</th>
+<th>Qualification IRVE Niveau 3</th>
+</tr>
+<tr>
+<td align="center">Durée minimale de la formation</td>
+<td align="center">1 jour</td>
+<td align="center">2 jours (requis niveau 1)</td>
+<td align="center">2 jours (requis niveau 1)</td>
+</tr>
+</tbody>
+</table>
+
+<p>Objectifs de formation (selon niveau visé, niveaux P1, P2, P3) :</p>
+<p>- savoir prendre en compte le besoin du client ;<br/>
+- connaître les exigences réglementaires applicables, en particulier relatives à la sécurité ;<br/>
+- connaître les composants d'une infrastructure de recharge pour véhicules électriques, leur mise en œuvre, l'architecture d'une infrastructure de recharge pour véhicules électriques et son intégration dans l'installation électrique ;<br/>
+- maîtriser le fonctionnement du pilotage de la recharge (P2 et P3) ;<br/>
+- savoir paramétrer les matériels, le gestionnaire de l'installation (P2 et P3) dont les protocoles de communication.</p>
+<p>Cette formation comprend une part de formation sur matériel.<br/>
+Les référentiels P1, P2, P3 communs à ces formations sont publiés, notamment sur le site de l'Avere-France.<br/>
+Moyens techniques<br/>
+Une structure doit disposer des moyens techniques nécessaires à la bonne réalisation d'installations d'infrastructures de recharge. Ces moyens sont a minima les suivants :</p>
+<p>- mesureur de terre ;<br/>
+- vérificateur d'absence de tension ;<br/>
+- contrôleur universel ;<br/>
+- contrôleur de déclenchement différentiel ;<br/>
+- contrôleur de continuité et d'isolement ;<br/>
+- contrôleur de phases ;<br/>
+- moyens de vérification du bon fonctionnement de l'infrastructure de recharge.</p>
+<p>La possession ou l'utilisation de ces moyens est justifiée :</p>
+<p>- soit par la marque, le type et le numéro de licence ;<br/>
+- soit par les factures d'achat ou de location.</p>
+<p>Références de prestations<br/>
+Une structure doit produire deux références indépendantes d'installation d'infrastructure de recharge pour véhicules électriques achevées sur les quatre dernières années correspondant au niveau de la qualification demandée.<br/>
+A l'appui de chacune de ces références, le postulant fournit les informations permettant d'identifier le projet, les schémas unifilaires, les notes de calcul, l'attestation de conformité visée par Consuel ou le rapport d'un organisme de contrôle sans réserve, ou d'une attestation de bonne exécution signée par le client détaillant les points de contrôle réalisés conformément à l'article 23 du décret n° 2017-26 du 12 janvier 2017 susvisé.<br/>
+Une qualification probatoire peut être attribuée aux structures ne disposant pas de références ou des références en nombre insuffisant.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033860620" datesignatexte="2017-01-12" id="JORFARTI000033860674" naturetexte="DECRET" nortexte="DEVR1603472D" num="23" numtexte="2017-26" sens="source" typelien="CITATION">Décret n°2017-26 du 12 janvier 2017 - art. 23 (M)</LIEN>
+</LIENS>
+</ARTICLE>

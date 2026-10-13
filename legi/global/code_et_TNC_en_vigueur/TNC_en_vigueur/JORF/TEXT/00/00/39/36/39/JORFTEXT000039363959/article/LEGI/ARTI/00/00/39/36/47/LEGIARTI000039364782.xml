@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039364782</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/36/47/LEGIARTI000039364782.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000039363959" date_publi="2019-11-13" date_signature="2019-10-29" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAP1932161A" num="" num_parution_jo="0263">
+<TITRE_TXT c_titre_court="Arrêté du 29 octobre 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000039363959">Arrêté du 29 octobre 2019 relatif au fonctionnement de la base de données nationale des défibrillateurs automatisés externes (DAE)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 octobre 2019" debut="2020-01-01" fin="2999-01-01" id_txt="LEGITEXT000039364757">Arrêté du 29 octobre 2019 relatif au fonctionnement de la base de données nationale des défibrillateurs automatisés externes (DAE)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039364763">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039364782" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000039363985" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE 2<br/>LISTE DES DONNÉES COMPLÉMENTAIRES NON OBLIGATOIRES TRANSMISES PAR L'EXPLOITANT DU DÉFIBRILLATEUR</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th colspan="7">
+<br/>LISTE DES DONNÉES COMPLÉMENTAIRES NON OBLIGATOIRES</th>
+</tr>
+<tr>
+<td align="center" colspan="7" valign="middle">
+<br/>DONNÉES RELATIVES À L'IDENTIFICATION ET À LA LOCALISATION DU DAE</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="center" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>adr_num</td>
+<td align="center" valign="middle">
+<br/>Numéro de la voie et, le cas échéant, suffixe d'implantation du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Cette information suffixée peut être un indice de répétition ('bis', 'ter', 'qua', 'qui', etc. codés sur 3 caractères en minuscules) ou un complément comme le nom d'entrée d'immeuble ('a', 'b', 'c', 'a1', 'b2', 'lesmimosas', etc. codés en minuscules non accentuées, sans espace ni limite du nombre de caractères). Dans le cas des voies ou des lieux-dits sans adresse, la valeur '99999' est attendue. Dans le cas d'une adresse indiquant un intervalle entre deux numéros, ces derniers sont séparés par une barre oblique. Conformité au format Base Adresse Locale (BAL) en priorité et le cas échéant suivant les standards de la Base Adresse Nationale (BAN)</td>
+<td align="center" valign="middle">
+<br/>3bis 4b 21/25</td>
+<td align="center" valign="middle">
+<br/>Facultatif</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>adr_voie</td>
+<td align="center" valign="middle">
+<br/>Type et nom de la voie ou lieu-dit d'implantation du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères Champ libre</td>
+<td align="left" valign="middle">
+<br/>Champ libre à compléter en majuscules et minuscules accentuées. Maximum 255 caractères. Conformité au format Base Adresse Locale (BAL) en priorité et le cas échéant suivant les standards de la Base Adresse Nationale (BAN)</td>
+<td align="center" valign="middle">
+<br/>avenue Duquesne</td>
+<td align="center" valign="middle">
+<br/>Facultatif</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" colspan="7">
+<br/>DONNÉES RELATIVES AUX MODALITÉS D'ACCÈS DU DAE</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="left" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>acc_pcsec</td>
+<td align="center" valign="middle">
+<br/>Poste de sécurité</td>
+<td align="center" valign="middle">
+<br/>Booléen</td>
+<td align="left" valign="middle">
+<br/>Présence d'un poste de sécurité au sein du bâtiment. Un seul choix parmi les deux possibilités suivantes : OUI/NON</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>acc_acc</td>
+<td align="center" valign="middle">
+<br/>Présence d'un accueil public</td>
+<td align="center" valign="middle">
+<br/>Booléen</td>
+<td align="left" valign="middle">
+<br/>Présence de personnels d'accueil dans le bâtiment. Un seul choix parmi les deux possibilités suivantes : OUI/NON</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>acc_etg</td>
+<td align="center" valign="middle">
+<br/>Etage d'accessibilité du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères Champ libre</td>
+<td align="left" valign="middle">
+<br/>Etage du bâtiment dans lequel le DAE est accessible. L'étage est saisi en valeur numérique selon la convention suivante : 0 signifie rez-de chaussée, -1 signifie sous-sol, 1 signifie 1er étage, etc. Champ libre à compléter en majuscules et minuscules accentuées. Maximum 255 caractères</td>
+<td align="center" valign="middle">
+<br/>0 -1</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>acc_complt</td>
+<td align="center" valign="middle">
+<br/>Complément d'information sur l'accès au DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères Champ libre</td>
+<td align="left" valign="middle">
+<br/>Les informations sur la situation du DAE sont saisies de manière libre et sans limite de caractères, en veillant à être le plus clair possible et à utiliser des repères facilement identifiables (machines à café, extincteur, etc.). Champ libre à compléter en majuscules et minuscules accentuées.</td>
+<td align="center" valign="middle">
+<br/>Au bout du couloir gauche, dans un renfoncement à droite</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>photo1</td>
+<td align="center" valign="middle">
+<br/>Photo 1 du DAE dans son environnement</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Photo au format url. Il est préconisé un plan large pour que le DAE soit visible dans son environnement. La photo déposée devra être libre de droit, sous format Open Source.</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="center" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>photo2</td>
+<td align="left" valign="middle">
+<br/>Photo 2 du DAE dans son environnement</td>
+<td align="left" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Photo au format url. Il est préconisé un plan large pour que le DAE soit visible dans son environnement. La photo déposée devra être libre de droit, sous format Open Source.</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>disp_complt</td>
+<td align="left" valign="middle">
+<br/>Complément d'information sur la disponibilité du DAE</td>
+<td align="left" valign="middle">
+<br/>Chaîne de caractères Champ libre</td>
+<td align="left" valign="middle">
+<br/>Toutes informations complémentaires concernant la disponibilité jugées utiles au format OpenstreetMap. Champ libre à compléter en majuscules et minuscules accentuées. Maximum 255 caractères</td>
+<td align="left" valign="middle">
+<br/>Mo-Fr 08 : 00-09 : 00</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>tel2</td>
+<td align="left" valign="middle">
+<br/>Numéro 2 de téléphone sur le site d'implantation du DAE</td>
+<td align="left" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Numéro de téléphone de la personne à contacter sur le site d'implantation du DAE. Conformité au standard norme ITU E123 et E164. Aucun séparateur entre les chiffres ne doit être utilisé</td>
+<td align="left" valign="middle">
+<br/>+33102030405</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>site_email</td>
+<td align="left" valign="middle">
+<br/>Adresse email de contact du site où le DAE a été implanté</td>
+<td align="left" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Conformité au standard</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" colspan="7">
+<br/>DONNÉES RELATIVES AUX CARACTÉRISTIQUES TECHNIQUES DU DAE</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="left" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>date_instal</td>
+<td align="left" valign="middle">
+<br/>Date d'installation du DAE</td>
+<td align="left" valign="middle">
+<br/>Date</td>
+<td align="left" valign="middle">
+<br/>Les dates sont exprimées au format ISO 8601. La déclaration se fera selon le format suivant : AAAA-MM-JJ</td>
+<td align="center" valign="middle">
+<br/>2020-02-01</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>fab_siren</td>
+<td align="left" valign="middle">
+<br/>Numéro SIREN du fabricant du DAE</td>
+<td align="left" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Chaîne de 9 chiffres telle qu'elle est indiquée sur le registre du commerce</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>mnt_siren</td>
+<td align="left" valign="middle">
+<br/>Numéro SIREN du mainteneur du DAE</td>
+<td align="left" valign="middle">
+<br/>Champ numérique</td>
+<td align="left" valign="middle">
+<br/>Chaîne de 9 chiffres telle qu'elle est indiquée sur le registre du commerce</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="center" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>id_euro</td>
+<td align="center" valign="middle">
+<br/>Identifiant unique du dispositif (IUD européen)</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Numéro tel qu'il sera inscrit sur le DAE</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>lc_ped</td>
+<td align="center" valign="middle">
+<br/>Présence d'électrodes pédiatriques</td>
+<td align="center" valign="middle">
+<br/>Booléen</td>
+<td align="left" valign="middle">
+<br/>Indiquer la présence ou non d'électrodes pédiatriques avec l'appareil. Un seul choix parmi les deux possibilités suivantes : OUI/NON</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>dtpr_lcped</td>
+<td align="center" valign="middle">
+<br/>Date de péremption des électrodes pédiatriques</td>
+<td align="center" valign="middle">
+<br/>Date</td>
+<td align="left" valign="middle">
+<br/>Les dates sont exprimées au format ISO 8601. La déclaration se fera selon le format suivant : AAAA-MM-JJ</td>
+<td align="center" valign="middle">
+<br/>2020-02-01</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>dtpr_lcad</td>
+<td align="center" valign="middle">
+<br/>Date de péremption des électrodes adultes</td>
+<td align="center" valign="middle">
+<br/>Date</td>
+<td align="left" valign="middle">
+<br/>Les dates sont exprimées au format ISO 8601. La déclaration se fera selon le format suivant : AAAA-MM-JJ</td>
+<td align="center" valign="middle">
+<br/>2020-02-01</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>dtpr_bat</td>
+<td align="center" valign="middle">
+<br/>Date de péremption de la batterie</td>
+<td align="center" valign="middle">
+<br/>Date</td>
+<td align="left" valign="middle">
+<br/>Les dates sont exprimées au format ISO 8601. La déclaration se fera selon le format suivant : AAAA-MM-JJ</td>
+<td align="center" valign="middle">
+<br/>2020-02-01</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>freq_mnt</td>
+<td align="center" valign="middle">
+<br/>Fréquence de la maintenance</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères Champ libre</td>
+<td align="left" valign="middle">
+<br/>Echelle de temps entre deux interventions de maintenance sur un appareil. Champ libre à compléter en majuscules et minuscules accentuées. Maximum 255 caractères</td>
+<td align="center" valign="middle">
+<br/>2 fois par an 1 fois tous les deux mois</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>dispsurv</td>
+<td align="center" valign="middle">
+<br/>Dispositif de surveillance à distance du DAE</td>
+<td align="center" valign="middle">
+<br/>Booléen</td>
+<td align="left" valign="middle">
+<br/>Le DAE est-il équipé d'un dispositif connecté de surveillance à distance ? Un seul choix parmi les deux possibilités suivantes : OUI/NON</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" colspan="7">
+<br/>DONNÉES RELATIVES À L'EXPLOITANT</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="left" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>expt_tel2</td>
+<td align="center" valign="middle">
+<br/>Numéro de téléphone 2 de l'exploitant</td>
+<td align="center" valign="middle">
+<br/>Champ numérique</td>
+<td align="left" valign="middle">
+<br/>Conformité au standard norme ITU E123 et E164.<br/>Aucun séparateur entre les chiffres ne doit être utilisé</td>
+<td align="center" valign="middle">
+<br/>+33102030405</td>
+<td align="center" valign="middle">
+<br/>Facultative</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

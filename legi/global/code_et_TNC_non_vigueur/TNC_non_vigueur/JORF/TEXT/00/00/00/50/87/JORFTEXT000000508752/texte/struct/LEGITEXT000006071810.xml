@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006071810</ID>
+<ANCIEN_ID>RIEBG</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/18/LEGITEXT000006071810.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000508752</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1906-06-17</DATE_PUBLI>
+<DATE_TEXTE>1906-06-15</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000508752" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1906-06-17" fin="2016-01-01" id="LEGITEXT000006071810" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006100013" debut="1906-06-17" etat="ABROGE" fin="2011-06-01" id="LEGISCTA000006100013" niv="1" url="/LEGI/SCTA/00/00/06/10/00/LEGISCTA000006100013.xml">Titre Ier : Classification des distributions d'énergie électrique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100014" debut="1906-06-17" etat="ABROGE" fin="2011-06-01" id="LEGISCTA000006100014" niv="1" url="/LEGI/SCTA/00/00/06/10/00/LEGISCTA000006100014.xml">Titre III : Des ouvrages de transport et de distribution d'énergie établis sous le régime des permissions de voie.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100015" debut="1935-07-11" etat="ABROGE" fin="2011-06-01" id="LEGISCTA000006100015" niv="1" url="/LEGI/SCTA/00/00/06/10/00/LEGISCTA000006100015.xml">Titre II : Des ouvrages de transport et de distribution d'énergie électrique établis exclusivement sur des terrains privés sous le régime des autorisations.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100016" debut="1930-04-17" etat="ABROGE" fin="2012-01-01" id="LEGISCTA000006100016" niv="1" url="/LEGI/SCTA/00/00/06/10/00/LEGISCTA000006100016.xml">Titre IV : Régime des concessions simples sans déclaration d'utilité publique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100017" debut="1935-07-11" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006100017" niv="1" url="/LEGI/SCTA/00/00/06/10/00/LEGISCTA000006100017.xml">Titre V : Régime des concessions déclarées d'utilité publique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100018" debut="1906-06-17" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006100018" niv="1" url="/LEGI/SCTA/00/00/06/10/00/LEGISCTA000006100018.xml">Titre VI : Conditions communes à l'établissement et à l'exploitation des distributions sous le régime des permissions de voirie ou des concessions.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100019" debut="1906-06-17" etat="ABROGE" fin="2011-06-01" id="LEGISCTA000006100019" niv="1" url="/LEGI/SCTA/00/00/06/10/00/LEGISCTA000006100019.xml">Titre VII : Dispositions diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

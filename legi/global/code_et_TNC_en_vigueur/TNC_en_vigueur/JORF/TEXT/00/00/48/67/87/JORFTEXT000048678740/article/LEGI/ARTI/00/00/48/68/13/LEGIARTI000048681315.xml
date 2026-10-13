@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048681315</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/68/13/LEGIARTI000048681315.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-12-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000048678740" date_publi="2023-12-28" date_signature="2023-12-27" ministere="Ministère de l'économie, des finances et de la souveraineté industrielle et numérique" nature="ARRETE" nor="ECOI2319078A" num="" num_parution_jo="0300">
+<TITRE_TXT c_titre_court="Arrêté du 27 décembre 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000048678740">Arrêté du 27 décembre 2023 précisant les spécifications et informations relatives à la charge applicable à certaines catégories ou classes d'équipements radioélectriques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 décembre 2023" debut="2023-12-29" fin="2999-01-01" id_txt="LEGITEXT000048681311">Arrêté du 27 décembre 2023 précisant les spécifications et informations relatives à la charge applicable à certaines catégories ou classes d'équipements radioélectriques</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048681315" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000048678744" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Spécifications relatives aux capacités de chargement.<br/>I. - Dans la mesure où elles peuvent être rechargées au moyen d'une recharge filaire, les catégories ou classes d'équipements radioélectriques mentionnées au I de l'article R. 20-3-1 du code des postes et communications électroniques doivent :<br/>a) Etre équipées du connecteur USB Type-C, tel qu'il est décrit dans la norme NF EN IEC 62680-1-3 : 2022 « Interfaces de bus universel en série pour les données et l'alimentation électrique - Partie 1-3 : Composants communs - Spécification des câbles et connecteurs USB Type-C® », qui doit rester accessible et opérationnel à tout moment ;<br/>b) Pouvoir être chargées au moyen de câbles conformes à la norme NF EN IEC 62680-1-3 : 2022 « Interfaces de bus universel en série pour les données et l'alimentation électrique - Partie 1-3 : Composants communs - Spécification des câbles et connecteurs USB Type-C® ».<br/>II. - Dans la mesure où elles peuvent être rechargées au moyen d'une recharge filaire à des tensions supérieures à 5 Volts, à des courants supérieurs à 3 Ampères ou à une puissance supérieure à 15 Watts, les catégories ou classes d'équipements radioélectriques mentionnées au I de l'article R. 20-3-1 du code des postes et communications électroniques doivent :<br/>a) Intégrer la technologie d'alimentation électrique par port USB (« USB Power Delivery »), telle qu'elle est décrite dans la norme NF EN IEC 62680-1-2 : 2022 « Interfaces de bus universel en série pour les données et l'alimentation électrique - Partie 1-2 : Composants communs - Spécification de l'alimentation électrique par port USB » ;<br/>b) Garantir que tout protocole de charge supplémentaire permet la pleine fonctionnalité de l'alimentation électrique par port USB visée à l'alinéa précédent, quel que soit le dispositif de charge utilisé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">I de l'article R. 20-3-1 du code des postes et communications électroniques</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049604938</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/60/49/LEGIARTI000049604938.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1983-12-07</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000679672" date_publi="1983-12-07" date_signature="1983-12-01" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 1 décembre 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000679672">Arrêté du 1er décembre 1983 déterminant les conditions techniques et d’exploitation des stations radio-électriques d’amateur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 décembre 1983" debut="1983-12-07" fin="2999-01-01" id_txt="LEGITEXT000049601463">Arrêté du 1er décembre 1983 déterminant les conditions techniques et d’exploitation des stations radio-électriques d’amateur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-12-07" fin="2999-01-01" id="LEGISCTA000049602843">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1983-12-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049604938" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>L'évolution des caractéristiques techniques des différents modes de transmission fera l'objet d'examens périodiques entre l'administration et les associations de radioamateurs.</p>
+<p>La présente annexe a été publiée au Journal officiel, édition des Documents administratifs n° 143 en date du 31 décembre 1983.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">CONDITIONS TECHNIQUES</p>
+<p align="center">A. - Conditions générales.</p>
+<p align="center">1. STABILITÉ DES ÉMETTEURS</p>
+<p>La fréquence émise par les émetteurs, dans leurs conditions normales d'utilisation, doit être repérée et connue avec une précision de ± 2,5 kHz dans les bandes inférieures à 29,7 MHz, de 1.10<sup>-4</sup> dans les bandes de 29,7 à 1 260 MHz, et d'une précision équivalente dans les bandes supérieures à 1 260 MHz selon l'état de la technique du moment pour les stations de cette nature.</p>
+<p>La stabilité des fréquences émises doit être telle que la dérive de fréquence ne doit pas excéder 5.10<sup>-5</sup> de la valeur initiale au cours d'une période de fonctionnement continu de dix minutes, après trente minutes de mise sous tension ininterrompue.</p>
+<p>Les stations doivent être équipées d'un calibrateur à quartz dont la fréquence d'oscillation est connue avec une précision relative de 2.10<sup>-5</sup>.</p>
+<p>En limite de bande, il doit être tenu compte de la précision relative du repérage, de la dérive possible des oscillateurs ainsi que de la largeur de bande transmise.</p>
+<p align="center">2. BANDE OCCUPÉE</p>
+<p>Pour toutes classes d'émission et dans toutes les bandes, la largeur de bande transmise ne doit pas excéder celle nécessaire à une réception convenable. Dans ce but, la modulation de fréquence (classes F 2 A, F 3 E) ne doit pas produire une excursion de fréquence dépassant ± 3 kHz, dans les bandes inférieures à 29,7 MHz, ± 7,5 kHz de 29,7 à 440 MHz, et au-delà, compte tenu de l'état de la technique du moment pour les stations de cette nature.</p>
+<p>La modulation résiduelle en régime de porteuse non modulée ne doit pas être gênante.</p>
+<p>Les stations susceptibles de fonctionner dans les classes d'émission R 3 E, J 3 E, J 7 B seront munies obligatoirement d'un générateur deux tons.</p>
+<p align="center">3. RAYONNEMENTS NON ESSENTIELS</p>
+<p>Le niveau relatif des rayonnements non essentiels admissibles au-dessus de 40 MHz, mesuré à l'entrée de la ligne d'alimentation de l'antenne, sera :</p>
+<p>- d'au moins - 50 dB pour les émetteurs de puissance inférieure ou égale à 25 watts ;</p>
+<p>- d'au moins - 60 dB pour les émetteurs de puissance supérieure à 25 watts.</p>
+<p>Lorsque les circonstances locales l'imposeront, l'administration pourra exiger des réjections supplémentaires ; dans ce cas, elle fixera les niveaux d'atténuation nécessaires après examen in situ et en tenant compte de l'état de la technique du moment pour les stations de cette nature.</p>
+<p>En particulier, de telles réjections pourront être exigées dans la zone de service des émetteurs et réémetteurs du service de radiodiffusion.</p>
+<p>Le filtrage de l'alimentation de l'émetteur est obligatoire lorsque cette alimentation provient du réseau de distribution électrique ; en particulier, les tensions perturbatrices réinjectées dans le réseau, mesurées aux bornes d'un réseau fictif en V de 150 ohms, ne devront pas dépasser :</p>
+<p>2 mV pour des fréquences perturbatrices entre 0,15 et 0,5 MHz ;</p>
+<p>1 mV pour des fréquences perturbatrices entre 0,5 et 30 MHz,</p>
+<p>pour la mesure de ces valeurs, l'émetteur est connecté sur charge fictive et il n'est pas tenu compte de l'émission fondamentale.</p>
+<p align="center">4. INSTALLATION ET ANTENNE</p>
+<p>Sur la liaison entre l'émetteur et l'antenne, l'adaptation des impédances doit être assurée au mieux compte tenu des fréquences utilisées.</p>
+<p>Compte tenu de la structure du lieu d'implantation, les antennes d'émission des stations d'amateur doivent être installées aussi loin que possible de toutes les antennes de réception, y compris celles de la radiodiffusion sonore et visuelle.</p>
+<p>Dans les immeubles collectifs, la liaison de l'antenne à l'émetteur-récepteur doit être assurée par un câble coaxial ayant un facteur de recouvrement suffisant pour prévenir les risques de brouillage ; cette disposition est applicable aux nouvelles installations dès l'entrée en vigueur du présent arrêté.</p>
+<p>En cas de brouillage ou de perturbation ayant pour origine l'insuffisance du blindage du câble coaxial assurant la liaison de l'émetteur à l'antenne, l'administration des P.T.T. pourra exiger, pour toute installation en cause, l'utilisation d'un câble présentant un effet d'écran suffisant pour supprimer ledit brouillage.</p>
+<p>Le demandeur d'une licence d'amateur doit obtenir, dans certains cas, auprès des administrations intéressées (services de la navigation aérienne, des sites, de l'équipement, des municipalités, etc.) les autorisations nécessaires à l'édification des stations et à l'exécution des pylônes.</p>
+<p align="center">B. - Conditions particulières.</p>
+<p align="center">1. TRANSMISSION DE SIGNAUX EN TÉLÉGRAPHIE ARYTHMIQUE</p>
+<p>L'emploi d'appareils à télégraphie arythmique est soumis aux conditions complémentaires suivantes :</p>
+<p>a) Les alphabets télégraphiques internationaux figurant au règlement télégraphique doivent seuls être utilisés ;</p>
+<p>b) Déplacement de fréquence compris entre 70 et 400 Hz ;</p>
+<p>c) Classes d'émissions j : A 1 A, A 2 A, F 1 A, F 2 A.</p>
+<p align="center">2. TRANSMISSION DE SIGNAUX &amp;laquo; FAC-SIMILÉS &amp;raquo;</p>
+<p>Utilisation des bandes attribuées au service d'amateur ;</p>
+<p>Bande passante maximale de 2 700 Hz ;</p>
+<p>Modulation de fréquence d'une sous-porteuse basse fréquence :</p>
+<p>Fréquence centrale : 1 900 Hz ;</p>
+<p>Fréquence correspondant au blanc : 1 500 Hz ;</p>
+<p>Fréquence correspondant au noir : 2 300 Hz :</p>
+<p>Caractéristiques d'exploration de l'image :</p>
+<p>a) Fac-similé en noir et blanc :</p>
+<p>Fréquence des lignes d'exploration : 120 par minute (ou à la rigueur 180) ; module de coopération : 264 ;</p>
+<p>b) Téléphotographie :</p>
+<p>Fréquence des lignes d'exploration : 60 par minute ; module de coopération : 352.</p>
+<p>Dans toute la mesure possible, la fréquence des lignes d'exploration ne doit pas s'écarter de sa valeur nominale de plus de 50 millionièmes.</p>
+<p>Le module de coopération est le rapport du diamètre de cylindre au pas d'exploration (distance entre deux lignes d'exploration consécutives).</p>
+<p>Dimensions maximales des documents : 21 cm X 29,7 cm.</p>
+<p>Dans le cas d'appareils à exploration à plat, la largeur du papier sera de 21 centimètres.</p>
+<p>Transmission du son : sur la même fréquence avant et après la transmission de l'image.</p>
+<p align="center">3. TRANSMISSION DE SIGNAUX DE TÉLÉVISION À BALAYAGE LENT</p>
+<p>Utilisation des bandes attribuées au service d'amateur ;</p>
+<p>Bande passante : 2 700 Hz ;</p>
+<p>Définition - nombre de lignes : 120 à 133,3 ;</p>
+<p>Durée de transmission d'une image : 8 secondes ;</p>
+<p>Niveau du blanc : 2 300 Hz ;</p>
+<p>Niveau du noir : 1 500 Hz ;</p>
+<p>Synchronisation lignes - fréquence sous-porteuse : 1 200 Hz : top de synchronisation : 5 ms ;</p>
+<p>Transmission du son : sur la même fréquence que l'image, avant et après la transmission de celle-ci.</p>
+<p>Synchronisation image - fréquence sous-porteuse : 1 200 Hz ; top de synchronisation : 30 ms.</p>
+<p align="center">4. TRANSMISSION DE SIGNAUX DE TÉLÉVISION</p>
+<p>Les bandes de fréquences autorisées sont :</p>
+<p>430 à 434 MHz (statut secondaire) ;</p>
+<p>434 à 440 MHz (statut primaire à égalité de droits) ;</p>
+<p>1 240 à 1 260 MHz (statut secondaire).</p>
+<p>Les antennes utilisées pour l'émission peuvent être à polarisation verticale ou horizontale mais elles doivent être à polarisation verticale dans la bande 1 240 - 1 260 MHz.</p>
+<p>Nombre de lignes par image : 625.</p>
+<p>Nombre d'images par seconde : 50 demi-images.</p>
+<p align="center">Classe d'émission par bandes.</p>
+<p>a) Bande 434 - 440 MHz.</p>
+<p>625 lignes par image :</p>
+<p>A 3 F (modulation d'amplitude) ;</p>
+<p>C 3 F (modulation d'amplitude avec bande latérale inférieure ou supérieure partiellement supprimée).</p>
+<p>b) Bande 1 240 - 1 260 MHz.</p>
+<p>625 lignes par image :</p>
+<p>A 3 F (modulation d'amplitude) ;</p>
+<p>C 3 F (modulation d'amplitude avec bande latérale inférieure ou supérieure partiellement supprimée). ;</p>
+<p>F 3 F (modulation de fréquence).</p>
+<p align="center">Fréquences de la porteuse image par bandes.</p>
+<p>a) Bande 434 - 440 MHz (tolérance de fréquence : 200.10<sup>-6</sup>) :</p>
+<p>Classe A 3 F (625 lignes) : 436,75 MHz ;</p>
+<p>Classe C 3 F (625 lignes) : 434,25 ou 438,5 MHz.</p>
+<p>b) Bande 1 240 - 1 260 MHz (tolérance de fréquence : 200.10<sup>-6</sup>) :</p>
+<p>Classe C 3 F : 1 252,5 MHz ;</p>
+<p>Classe A 3 F et F 3 F : 1 255 MHz.</p>
+<p>Polarité de la modulation : positive ou négative.</p>
+<p align="center">Transmission du son.</p>
+<p>La transmission du son pourra se faire selon les normes prévues par le C.C.I.R.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Annexe publiée aux Documents administratifs, édition n° 143 en date du 31 décembre 1983.</LIEN>
+<LIEN cidtexte="JORFTEXT000000679672" datesignatexte="1983-12-01" id="LEGIARTI000049601614" naturetexte="ARRETE" nortexte="" num="11" numtexte="" sens="cible" typelien="CITATION">Arrêté du 1 décembre 1983 - art. 11 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

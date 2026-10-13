@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039386127</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/38/61/LEGIARTI000039386127.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1459</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2999-01-01" id="LEGISCTA000006089134">Livre IV : L'arbitrage.</TITRE_TM>
+<TITRE_TM debut="1976-01-01" fin="1981-05-14" id="LEGISCTA000048519028">Livre IV : L'arbitrage.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2011-05-01" id="LEGISCTA000006117269">Titre Ier : Les conventions d'arbitrage.</TITRE_TM>
+<TITRE_TM debut="2011-05-01" fin="2999-01-01" id="LEGISCTA000023450934">Titre Ier : L'arbitrage interne.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2011-05-01" id="LEGISCTA000006135976">Chapitre II : Le compromis.</TITRE_TM>
+<TITRE_TM debut="2011-05-01" fin="2999-01-01" id="LEGISCTA000023450938">Chapitre II : Le tribunal arbitral</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-05-14" etat="MODIFIE" fin="2011-05-01" id="LEGIARTI000006412646" num="1459" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000023450912" num="1459" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039386127" num="1459" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>
+<font color="black">Conformément à l’article 9 du décret n° 2019-966 du 18 septembre 2019, les présentes dispositions entrent en vigueur le 1er janvier 2020.</font>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Le juge d'appui compétent est le président du tribunal judiciaire. </p>
+<p>Toutefois, si la convention d'arbitrage le prévoit expressément, le président du tribunal de commerce est compétent pour connaître des demandes formées en application des articles 1451 à 1454. Dans ce cas, il peut faire application de l'article 1455. </p>
+<p>Le juge territorialement compétent est celui désigné par la convention d'arbitrage ou, à défaut, celui dans le ressort duquel le siège du tribunal arbitral a été fixé. En l'absence de toute stipulation de la convention d'arbitrage, le juge territorialement compétent est celui du lieu où demeure le ou l'un des défendeurs à l'incident ou, si le défendeur ne demeure pas en France, du lieu où demeure le demandeur.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000518652" datesignatexte="1980-05-14" id="LEGIARTI000006482291" naturetexte="DECRET" nortexte="" num="19" numtexte="80-354" sens="source" typelien="CONCORDANCE">Décret n°80-354 du 14 mai 1980 - art. 19 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000039110244" datesignatexte="2019-09-18" id="LEGIARTI000039114120" naturetexte="DECRET" nortexte="JUSB1925944D" num="8" numtexte="2019-966" sens="source" typelien="MODIFICATION">Décret n°2019-966 du 18 septembre 2019 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000023450928" naturetexte="CODE" nortexte="" num="1451" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1451 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006412642" naturetexte="CODE" nortexte="" num="1455" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 1455 (V)</LIEN>
+</LIENS>
+</ARTICLE>

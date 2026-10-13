@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006299380</ID>
+<ANCIEN_ID>FAADXXXXXXX0324ASXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/29/93/LEGIARTI000006299380.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>324 R</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe III, CGIANIII." debut="1950-04-30" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe III</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-04-07" fin="2999-01-01" id="LEGISCTA000006114433">Deuxième partie : Impositions perçues au profit des collectivités locales et de divers organismes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133757">Titre premier : Impositions communales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006146853">Chapitre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162295">Section III bis : Règles d'évaluation de la valeur locative des biens imposables</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2018-06-30" id="LEGISCTA000006179415">II : Locaux d'habitation et locaux à usage professionnel</TITRE_TM>
+<TITRE_TM debut="2018-06-30" fin="2999-01-01" id="LEGISCTA000037128044">II : Locaux d'habitation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006191447">C : Tarifs d'évaluation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006197121">2 : Détermination de la surface pondérée</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1979-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006299380" num="324 R" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le coefficient de situation est égal à la somme algébrique de deux coefficients destinés à traduire, le premier, la situation générale dans la commune, le second, l'emplacement particulier :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="680">
+<tbody>
+<tr>
+<td width="378">
+<p align="center">APPRÉCIATION DE LA SITUATION<br/>(générale ou particulière)</p>
+</td>
+<td width="151">
+<p align="center">COEFFICIENT<br/>de situation générale</p>
+</td>
+<td width="151">
+<p align="center">COEFFICIENT<br/>de situation particulière</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="378">
+<p>Situation excellente, offrant des avantages notoires sans inconvénients marquants</p>
+</td>
+<td valign="top" width="151">
+<p align="center">+ 0,10</p>
+</td>
+<td valign="top" width="151">
+<p align="center">+ 0,10</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="378">
+<p>Situation bonne, offrant des avantages notoires en partie compensés par certains inconvénients</p>
+</td>
+<td valign="top" width="151">
+<p align="center">+ 0,05</p>
+</td>
+<td valign="top" width="151">
+<p align="center">+ 0,05</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="378">
+<p>Situation ordinaire, n'offrant ni avantages ni inconvénients ou dont les uns et les autres se compensent</p>
+</td>
+<td valign="top" width="151">
+<p align="center">0</p>
+</td>
+<td valign="top" width="151">
+<p align="center">0</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="378">
+<p>Situation médiocre, présentant des inconvénients notoires en partie compensés par certains avantages</p>
+</td>
+<td valign="top" width="151">
+<p align="center">- 0,05</p>
+</td>
+<td valign="top" width="151">
+<p align="center">- 0,05</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="378">
+<p>Situation mauvaise, présentant des inconvénients notoires sans avantages particuliers</p>
+</td>
+<td valign="top" width="151">
+<p align="center">- 0,10</p>
+</td>
+<td valign="top" width="151">
+<p align="center">-0,10</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Le coefficient de situation particulière tient compte notamment de la présence ou de l'absence de dépendances non bâties.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

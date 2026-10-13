@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030112605</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/11/26/LEGIARTI000030112605.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-01-01</DATE_DEBUT>
+<DATE_FIN>2017-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000425884" date_publi="2006-07-07" date_signature="2006-06-29" ministere="MINISTERE DE LA SANTE ET DES SOLIDARITES" nature="ARRETE" nor="SANH0622688A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 29 juin 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000425884">Arrêté du 29 juin 2006 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en psychiatrie et à la transmission d'informations issues de ce traitement dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 juin 2006" debut="2015-01-01" fin="2017-01-01" id_txt="LEGITEXT000030112599">Arrêté du 29 juin 2006 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en psychiatrie et à la transmission d'informations issues de ce traitement dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 juin 2006" debut="2006-07-08" fin="2015-01-01" id_txt="LEGITEXT000023441960">Arrêté du 29 juin 2006 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en psychiatrie et à la transmission d'informations issues de ce traitement dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-07-08" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000023441961" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-01-01" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000030112605" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001339503" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">I. - Pour chaque période trimestrielle, l'établissement de santé transmet à l'agence régionale de santé  les fichiers de données mentionnés à l'article 5. Ces fichiers sont issus de la plus récente version des programmes informatiques générateurs de RPSA-R3A. La transmission s'effectue par une méthode de télétransmission agréée par les services de l'Etat concernés. Ces fichiers de données cumulatives sont relatifs, pour le fichier des RPSA, aux séquences de séjours d'hospitalisation dont la date de fin de séquence est à l'intérieur du trimestre civil considéré et, pour le fichier des R3A, aux actes de consultation et soins externes réalisés au cours du trimestre civil considéré, augmenté respectivement des séquences et actes du ou des trimestres précédents de la même année civile. Ils sont transmis un mois au plus tard après la fin du trimestre concerné.</p>
+<p align="left"> </p>
+<p align="left">II. - Chaque agence régionale de santé  transmet tout ou partie de ces données à ceux des organismes de l'assurance maladie ou des services de l'Etat de la région qui apportent leur concours à son activité, dans le respect des modalités précisées dans l'autorisation accordée par la CNIL dans la décision susvisée.</p>
+<p align="left"> </p>
+<p align="left">En vue de la constitution de bases nationales de données, les agences régionales de santé  transmettent à l'agence technique de l'information sur l'hospitalisation, au plus tard deux mois après le trimestre civil considéré, des données validées, constituées de l'ensemble des informations qui leur sont transmises par les établissements de santé de la région au titre du trimestre ou des trimestres précédents de l'année civile.</p>
+<p align="left"> </p>
+<p align="left">III. - L'Etat peut communiquer ces données à tout organisme d'assurance maladie sous réserve que celui-ci ait été autorisé à les traiter par la Commission nationale de l'informatique et des libertés dans le cadre des dispositions du chapitre X de la loi du 6 janvier 1978 susvisée.</p>
+<p align="left"> </p>
+<p align="left">  IV. - Pour chaque établissement, le médecin chargé de l'information médicale sauvegarde les fichiers de RPS et de RAA qui sont à la source respectivement des fichiers de RPSA et des fichiers de R3A ainsi que l'ensemble des fichiers créés par le programme informatique générateur de RPSA-R3A, et assure la conservation de la copie produite pendant une durée de cinq ans.<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGISCTA000006095894" naturetexte="LOI" nortexte="" num="" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978</LIEN>
+<LIEN cidtexte="JORFTEXT000029958727" datesignatexte="2014-12-16" id="LEGIARTI000030064709" naturetexte="ARRETE" nortexte="AFSH1430090A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 16 décembre 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000033749025" datesignatexte="2016-12-23" id="LEGIARTI000033834842" naturetexte="ARRETE" nortexte="AFSH1638461A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 décembre 2016 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029529287</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/52/92/LEGIARTI000029529287.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-10-03</DATE_DEBUT>
+<DATE_FIN>2020-08-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000029527656" date_publi="2014-10-02" date_signature="2014-09-23" ministere="Ministère des affaires sociales, de la santé et des droits des femmes" nature="ARRETE" nor="AFSS1422606A" num="" num_parution_jo="0228">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 septembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000029527656">Arrêté du 23 septembre 2014 relatif aux conditions et modalités de mise en œuvre du vote électronique par internet pour l'élection des membres au conseil d'administration de la Caisse nationale de retraites des agents des collectivités locales</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 septembre 2014" debut="2014-10-03" fin="2020-08-30" id_txt="LEGITEXT000029529268">Arrêté du 23 septembre 2014 relatif aux conditions et modalités de mise en œuvre du vote électronique par internet pour l'élection des membres au conseil d'administration de la Caisse nationale de retraites des agents des collectivités locales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-10-03" fin="2020-08-30" id="LEGISCTA000029529283">Chapitre II : Opérations électorales et vote électronique par internet</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-10-03" fin="2020-08-30" id="LEGISCTA000029529280">Section 2 : Déroulement des opérations électorales</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-10-03" etat="ABROGE" fin="2020-08-30" id="LEGIARTI000029529287" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000029527691" num="17" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le vote électronique par internet s'effectue de la façon suivante : <br/>1° Pour se connecter au système de vote, l'électeur s'authentifie par l'identifiant de vote et le mot de passe mentionnés à l'article 11. Il devra également répondre à une question personnelle dont la réponse lui est connue. Ce moyen d'authentification permet au serveur de vérifier l'identité de l'électeur et interdit à quiconque de voter de nouveau pour le même scrutin avec le même moyen d'authentification ; <br/>2° Une fois l'authentification effectuée, l'électeur accède aux listes de candidats officiellement retenus et aux sigles des organisations candidates, lesquels doivent apparaître simultanément à l'écran ; <br/>3° L'électeur choisit une liste, de façon à ce que ce choix apparaisse clairement à l'écran, à l'exclusion de toute autre information. Il peut revenir sur ce choix ; <br/>4° Il valide ensuite son choix et saisit son mot de passe. Cette opération déclenche l'envoi du bulletin de vote dématérialisé vers le serveur des votes. La validation du vote par l'électeur le rend définitif et empêche toute modification. Le suffrage exprimé est anonyme et chiffré par le système et transmis au fichier " contenu de l'urne électronique " mentionné au II de l'article 4 où il est ainsi conservé jusqu'au dépouillement. Le bulletin de vote est chiffré sur le poste de l'électeur et stocké dans l'urne, en vue du dépouillement, sans avoir été déchiffré à aucun moment, même de manière transitoire ; <br/>5° La transmission du vote et l'émargement font l'objet d'un accusé de réception que l'électeur a la possibilité de conserver.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042283806" datesignatexte="2020-08-25" id="LEGIARTI000042285935" naturetexte="ARRETE" nortexte="MTRS2022639A" num="43" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 25 août 2020 - art. 43</LIEN>
+</LIENS>
+</ARTICLE>

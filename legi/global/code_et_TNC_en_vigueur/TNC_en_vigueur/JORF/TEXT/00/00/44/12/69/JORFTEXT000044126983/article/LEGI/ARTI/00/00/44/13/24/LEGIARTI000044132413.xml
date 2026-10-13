@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044132413</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/13/24/LEGIARTI000044132413.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-10-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000044126983" date_publi="2021-09-30" date_signature="2021-09-25" ministere="Ministère de l'économie, des finances et de la relance Petites et moyennes entreprises" nature="ARRETE" nor="PMEI2128857A" num="" num_parution_jo="0228">
+<TITRE_TXT c_titre_court="Arrêté du 25 septembre 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000044126983">Arrêté du 25 septembre 2021 portant création d'un système de vote électronique en vue des élections des membres des chambres de métiers et de l'artisanat devant se dérouler du 1er octobre au 14 octobre 2021</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 septembre 2021" debut="2021-10-01" fin="2999-01-01" id_txt="LEGITEXT000044132397">Arrêté du 25 septembre 2021 portant création d'un système de vote électronique en vue des élections des membres des chambres de métiers et de l'artisanat devant se dérouler du 1er octobre au 14 octobre 2021</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044132413" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000044126988" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Il est créé par les chambres de métiers et de l'artisanat mentionnées à l'annexe I du présent arrêté un traitement automatisé de données à caractère personnel, dénommé E-vote 2021, en vue de l'élection de leurs membres par voie électronique, se déroulant du 1er octobre au 14 octobre 2021.<br/>Un traitement, dénommé « fichier des électeurs », a pour finalité de gérer les listes des électeurs, délivrer à chaque électeur, à partir de la liste électorale de chaque chambre de métiers et de l'artisanat, un code identifiant et un mot de passe, d'identifier les électeurs lors du vote électronique, de gérer la liste d'émargement des électeurs ayant voté par voie électronique et de réaliser l'émargement pour l'ensemble du scrutin.<br/>Il est créé, de façon séparée, un traitement automatisé des informations dénommé « urne électronique », destiné à recueillir les votes des électeurs. Ce traitement garantit la confidentialité et l'anonymat du vote sans pouvoir le relier à une quelconque donnée identifiant l'électeur.<br/>Il est créé, de façon séparée, un traitement automatisé des informations dénommé « fichier des candidats », destiné à générer les bulletins de vote électronique, de générer le procès-verbal de proclamation des résultats.<br/>L'électeur exprime son vote à partir d'une plate-forme de vote accessible par internet. La maîtrise d'ouvrage de ces traitements est assurée par CMA France et la maîtrise d'œuvre est confiée à un prestataire technique spécialisé. Ce prestataire est tenu d'appliquer les mesures de sécurité prescrites par les articles 29-1 à 29-7 du décret n° 99-433 du 27 mai 1999 relatif à la composition des établissements du réseau des chambres de métiers et de l'artisanat et de leurs chambres de niveau départemental et à l'élection de leurs membres et par le présent arrêté, ainsi que toutes autres mesures nécessaires pour assurer la protection des données à caractère personnel.<br/>Le système de vote fait l'objet, d'une part, d'une expertise indépendante par un expert indépendant dont l'avis est rendu sous la forme d'un rapport détaillé transmis à la Commission nationale de l'informatique et des libertés et fait partie intégrante du dossier de déclaration et, d'autre part, d'une expertise en continu durant les opérations de vote. Les résultats d'expertise sont portés à la connaissance de la Commission visée à l'article 9.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000560464" datesignatexte="1999-05-27" id="LEGIARTI000006598455" naturetexte="DECRET" nortexte="ECOX9900037D" num="29-1" numtexte="99-433" sens="source" typelien="CITATION">Décret n°99-433 du 27 mai 1999 - art. 29-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

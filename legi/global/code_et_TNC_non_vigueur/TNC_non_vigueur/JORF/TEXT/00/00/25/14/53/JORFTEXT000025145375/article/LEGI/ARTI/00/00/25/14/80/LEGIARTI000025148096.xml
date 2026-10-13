@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025148096</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/14/80/LEGIARTI000025148096.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-01-15</DATE_DEBUT>
+<DATE_FIN>2019-05-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025145375" date_publi="2012-01-14" date_signature="2011-10-24" ministere="Ministère du travail, de l'emploi et de la santé" nature="ARRETE" nor="ETSP1129093A" num="" num_parution_jo="0012">
+<TITRE_TXT c_titre_court="Arrêté du 24 octobre 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025145375">Arrêté du 24 octobre 2011 relatif aux niveaux de référence diagnostiques en radiologie et en médecine nucléaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 octobre 2011" debut="2012-01-15" fin="2019-05-31" id_txt="LEGITEXT000025148063">Arrêté du 24 octobre 2011 relatif aux niveaux de référence diagnostiques en radiologie et en médecine nucléaire</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-01-15" etat="ABROGE" fin="2019-05-31" id="LEGIARTI000025148096" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025145382" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les niveaux de référence diagnostiques en radiologie, définis pour des examens courants, figurent en annexe 1 du présent arrêté. Ces niveaux ne doivent pas être dépassés, sauf circonstances médicales particulières pour les procédures courantes, dès lors que les bonnes pratiques en matière de diagnostic et de performance technique sont appliquées.<br/> La personne en charge de l'utilisation d'un dispositif médical de radiologie autorisé ou déclaré en application de l'article R. 1333-17 du code de la santé publique procède ou fait procéder, de façon régulière et au moins une fois par an, à une évaluation dosimétrique pour deux examens au moins réalisés couramment dans l'installation. Ces examens sont choisis parmi ceux dont les niveaux de référence figurent en annexe 1 du présent arrêté.<br/> Cette évaluation se fait sur des groupes de patients ou sur des fantômes, selon les critères et les protocoles élaborés en application de l'article R. 1333-69 du code de la santé publique.<br/> Lorsqu'elle est réalisée sur un groupe de patients, l'évaluation inclut aux moins 30 patients par type d'examen chez l'adulte sans considération de poids ni de taille. En pédiatrie, l'évaluation inclut au moins 30 patients de poids inférieur ou égal à 30 kilogrammes. Les données nécessaires à cette évaluation dosimétrique, définies à l'annexe 1, et les caractéristiques morphologiques (poids et taille) sont enregistrées au même titre que les paramètres radiologiques et les caractéristiques de l'installation concernée.<br/> Si un même type d'examen est pratiqué sur plusieurs installations, l'évaluation pour une année donnée ne concerne qu'une seule de ces installations. Si la pratique clinique habituelle le permet, les deux examens choisis et les installations concernées pour cette évaluation ne doivent pas être les mêmes pour deux années consécutives.<br/> La valeur moyenne de la grandeur dosimétrique résultant de cette évaluation est comparée au niveau de référence correspondant défini en annexe 1. Lorsque cette valeur moyenne dépasse, sans justification technique ou médicale, le niveau de référence de l'examen considéré, des actions correctives sont mises en œuvre pour réduire les expositions.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038529178" datesignatexte="2019-05-23" id="LEGIARTI000038533520" naturetexte="ARRETE" nortexte="SSAP1915191A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 mai 2019 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006909997" naturetexte="CODE" nortexte="" num="R1333-17" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1333-17</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006910179" naturetexte="CODE" nortexte="" num="R1333-69" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1333-69</LIEN>
+</LIENS>
+</ARTICLE>

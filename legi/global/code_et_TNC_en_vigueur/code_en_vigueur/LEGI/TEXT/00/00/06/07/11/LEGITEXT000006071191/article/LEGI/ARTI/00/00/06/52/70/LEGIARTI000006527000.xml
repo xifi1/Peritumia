@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006527000</ID>
+<ANCIEN_ID>PPAXXXXXXXX3X331D012XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/52/70/LEGIARTI000006527000.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D331-12</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-05-24</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071191" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'éducation" debut="2000-06-22" fin="2999-01-01" id_txt="LEGITEXT000006071191">Code de l'éducation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-07-17" fin="2999-01-01" id="LEGISCTA000006095806">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006120399">Livre III : L'organisation des enseignements scolaires.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006137643">Titre III : Les enseignements du second degré.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006151437">Chapitre Ier : Dispositions communes aux enseignements du second degré.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006166845">Section 2 : La formation en alternance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006182552">Sous-section 1 : Accueil d'élèves mineurs de moins de seize ans en milieu professionnel.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-05-24" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000006527000" num="D331-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045047681" num="D331-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Au cours des stages d'initiation, les élèves effectuent des activités pratiques variées et, sous surveillance, des travaux légers autorisés aux mineurs par le code du travail. <br/>
+<br/>Ils ne peuvent accéder aux machines, appareils ou produits dont l'usage est proscrit aux mineurs par les articles R. 234-11 à R. 234-21 du code du travail.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000431993" datesignatexte="2003-08-26" id="JORFARTI000002257550" naturetexte="DECRET" nortexte="MENE0301448D" num="12" numtexte="2003-812" sens="source" typelien="CONCORDANCE">Décret n°2003-812 du 26 août 2003 - art. 12, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000431993" datesignatexte="2003-08-26" id="LEGIARTI000006222958" naturetexte="DECRET" nortexte="MENE0301448D" num="12" numtexte="2003-812" sens="cible" typelien="CONCORDE">Décret n°2003-812 du 26 août 2003 - art. 12 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000607176" datesignatexte="2006-05-23" id="JORFTEXT000000607176" naturetexte="DECRET" nortexte="MENJ0601284D" num="" numtexte="2006-583" sens="source" typelien="CODIFICATION">Décret 2006-583 2006-05-23 JORF 24 mai 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000038386769" datesignatexte="2019-04-10" id="LEGIARTI000038387819" naturetexte="ARRETE" nortexte="MENE1908820A" num="5" numtexte="" sens="cible" typelien="CITATION">Arrêté du 10 avril 2019 - art. 5 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526949" naturetexte="CODE" nortexte="" num="D337-167" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. D337-167 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000038219346" naturetexte="CODE" nortexte="" num="D337-175" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. D337-175 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006807441" naturetexte="CODE" nortexte="" num="R234-11" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R234-11 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

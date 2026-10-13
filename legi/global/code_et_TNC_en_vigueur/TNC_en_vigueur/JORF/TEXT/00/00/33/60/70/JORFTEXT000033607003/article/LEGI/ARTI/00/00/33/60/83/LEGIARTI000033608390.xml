@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033608390</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/60/83/LEGIARTI000033608390.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>14</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033607003" date_publi="2016-12-15" date_signature="2016-12-09" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="ECFM1627978A" num="" num_parution_jo="0291">
+<TITRE_TXT c_titre_court="Arrêté du 9 décembre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033607003">Arrêté du 9 décembre 2016 relatif au développement de la facturation électronique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 décembre 2016" debut="2017-01-01" fin="2999-01-01" id_txt="LEGITEXT000033608354">Arrêté du 9 décembre 2016 relatif au développement de la facturation électronique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-01-01" fin="2999-01-01" id="LEGISCTA000033608361">Chapitre IV : Modalités de mise à disposition des émetteurs des informations relatives au traitement de leurs factures</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033608390" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033607028" num="14" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - L'Etat met à disposition des émetteurs de factures au travers de Chorus Pro les informations suivantes relatives au statut de traitement de leurs factures :<br/>1° La mise à disposition du destinataire ;<br/>2° La comptabilisation ;<br/>3° Le rejet ;<br/>4° La transmission du fichier de virement correspondant à la mise en paiement de la facture.<br/>II. - Les collectivités territoriales, leurs établissements publics et les établissements publics de santé dont la comptabilité est tenue dans l'application Hélios de la direction générale des finances publiques mettent à disposition des émetteurs au travers de Chorus Pro les informations suivantes relatives au statut de traitement de leurs factures :<br/>1° La suspension en l'attente de pièce complémentaire ;<br/>2° Le rejet.<br/>Les comptables publics utilisateurs de l'application Hélios mettent à disposition des émetteurs au travers de Chorus Pro les informations suivantes relatives au statut de traitement de la facture :<br/>1° La mise à disposition de la facture dans l'applicatif Hélios ;<br/>2° La transmission du fichier de virement correspondant à la mise en paiement de la facture.<br/>III. - Les destinataires de factures autres que ceux mentionnés aux I et II mettent à disposition des émetteurs au travers de Chorus Pro les informations suivantes relatives au statut de traitement de la facture :<br/>1° Lorsque ces informations sont transmises par le destinataire en mode « flux » ou « service » :<br/>a) La suspension ;<br/>b) Le rejet ;<br/>c) La transmission du fichier de virement correspondant à la mise en paiement de la facture ;<br/>2° Lorsque ces informations sont transmises par le destinataire en mode « portail » : le rejet de la facture.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

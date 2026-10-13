@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032495161</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/49/51/LEGIARTI000032495161.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-05-06</DATE_DEBUT>
+<DATE_FIN>2017-04-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032490334" date_publi="2016-05-05" date_signature="2016-04-13" ministere="Ministère des finances et des comptes publics" nature="ARRETE" nor="FCPE1606739A" num="" num_parution_jo="0105">
+<TITRE_TXT c_titre_court="Arrêté du 13 avril 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032490334">Arrêté du 13 avril 2016 relatif à la mise en service à la direction générale des finances publiques et à la Caisse nationale du régime social des indépendants d'une procédure automatisée de transfert des données fiscales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 avril 2016" debut="2016-05-06" fin="2999-01-01" id_txt="LEGITEXT000032495146">Arrêté du 13 avril 2016 relatif à la mise en service à la direction générale des finances publiques et à la Caisse nationale du régime social des indépendants d'une procédure automatisée de transfert des données fiscales</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-05-06" etat="MODIFIE" fin="2017-04-21" id="LEGIARTI000032495161" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-04-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034447927" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032490349" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les informations restituées par le traitement TDF sont :</p>
+<p>
+<br/>- un code « imposé » ou « affranchi » au regard des seuils mentionnés au 1° du III de l'article L. 136-8 du code de la sécurité sociale ;<br/>- un code « E » ou « R » au regard des seuils mentionnés au 2° du III de l'article L. 136-8 du même code ;<br/>- les rectifications apportées, par le contribuable ou les services fiscaux, aux mêmes rubriques, en cas d'émission de rôles supplémentaires et de dégrèvements ;<br/>- les éléments descriptifs de la restitution ;<br/>- le numéro d'ordre du traitement de l'imposition ;<br/>- le numéro du rôle d'émission ;<br/>- le numéro de liaison visé à l'article 3 ;<br/>- le numéro SIRET de l'organisme demandeur.</p>
+<p>
+<br/>Le système d'information de l'organisme demandeur est mis à jour sur la base des données transmises par la DGFiP.<br/>Les destinataires des informations sont les agents habilités du RSI.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740333" naturetexte="CODE" nortexte="" num="L136-8" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L136-8 (V)</LIEN>
+</LIENS>
+</ARTICLE>

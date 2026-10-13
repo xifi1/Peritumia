@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023821780</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/82/17/LEGIARTI000023821780.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>74-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-09-27</DATE_DEBUT>
+<DATE_FIN>2011-03-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000494091" date_publi="1985-09-18" date_signature="1985-09-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000494091">Arrêté du 13 septembre 1985 PORTANT REGLEMENT DU PARI MUTUEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2011-03-08" fin="2017-11-30" id_txt="LEGITEXT000023831675">Arrêté du 13 septembre 1985 portant règlement du pari mutuel urbain et sur les hippodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="1985-09-18" fin="2011-03-08" id_txt="LEGITEXT000023710733">Arrêté du 13 septembre 1985 portant règlement du pari mutuel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023711416">Titre II : Les paris</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-09-27" fin="2017-11-30" id="LEGISCTA000023821729">Chapitre IX bis : Pari Trio Ordre </TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-09-27" etat="MODIFIE" fin="2011-03-19" id="LEGIARTI000023821780" num="74-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-19" etat="MODIFIE" fin="2011-06-29" id="LEGIARTI000023829505" num="74-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-29" etat="MODIFIE" fin="2012-06-17" id="LEGIARTI000024289511" num="74-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-06-17" etat="MODIFIE" fin="2017-04-27" id="LEGIARTI000026039635" num="74-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-04-27" etat="ABROGE" fin="2017-11-30" id="LEGIARTI000034452985" num="74-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Calcul des rapports.<br/>
+<br/> Le montant des paris remboursés, des prélèvements sociaux et de la déduction proportionnelle sur enjeux est défalqué du total des enjeux.<br/>
+<br/> Après déduction du montant des paiements effectués sur les paris traités en paris "Simple gagnant" et en paris "Couplé Ordre" en application des articles 74.4 et 74.6, on obtient la masse à partager.<br/>
+<br/> Le calcul des rapports bruts s'effectue comme suit :<br/>
+<br/> 1. Cas d'arrivée normale.<br/>
+<br/> La masse à partager est répartie au prorata du nombre de mises sur la permutation payable.<br/>
+<br/> 2. Cas d'arrivée "dead-heat".<br/>
+<br/> Dans le cas de plusieurs permutations payables, le total des mises sur ces diverses permutations est retiré de la masse à partager. Le bénéfice à répartir ainsi obtenu est divisé en autant de parties égales qu'il y a de permutations payables différentes par les chevaux qui les composent. Chacune de ces parties est ensuite répartie au prorata du nombre de mises sur chaque permutation payable. Les quotients ainsi obtenus, augmentés de l'unité de mise, constituent les rapports bruts pour chacune des permutations payables.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000824913" datesignatexte="2007-09-10" id="JORFARTI000001331872" naturetexte="ARRETE" nortexte="AGRF0766059A" num="1" numtexte="" sens="source" typelien="CREATION">Arrêté du 10 septembre 2007 - art. 1, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

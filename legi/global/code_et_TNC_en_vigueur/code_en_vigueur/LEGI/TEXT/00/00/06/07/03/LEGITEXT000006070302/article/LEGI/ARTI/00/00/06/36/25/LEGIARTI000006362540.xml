@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006362540</ID>
+<ANCIEN_ID>MPAXXXXXXXX3X005D00AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/36/25/LEGIARTI000006362540.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1964-12-01</DATE_DEBUT>
+<DATE_FIN>2004-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070302" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des pensions civiles et militaires de retraite" debut="1952-07-01" fin="2999-01-01" id_txt="LEGITEXT000006070302">Code des pensions civiles et militaires de retraite</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-07-01" fin="2999-01-01" id="LEGISCTA000006086063">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-07-01" fin="2999-01-01" id="LEGISCTA000006115637">Livre Ier : Dispositions générales relatives au régime général des retraites.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-12-01" fin="2999-01-01" id="LEGISCTA000006134985">Titre II : Constitution du droit à la pension ou à la solde de réforme.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-12-01" fin="2999-01-01" id="LEGISCTA000006148871">Chapitre Ier : Fonctionnaires civils.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-12-01" fin="2999-01-01" id="LEGISCTA000006164382">Paragraphe II : Eléments constitutifs.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1964-12-01" etat="ABROGE" fin="2004-01-01" id="LEGIARTI000006362540" num="D5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049064677" num="D5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La rente viagère servie par la caisse nationale de prévoyance et non rachetée par elle est déductible du montant de la pension conformément aux dispositions de l'article D. 3 ; elle est calculée, pour les agents qui ont effectué des versements à capital réservé, comme si ces versements avaient été faits à capital aliéné.<br/>
+<br/>   Lorsque la jouissance intervient antérieurement à l'admission à la retraite de l'intéressé, cette rente viagère est ajournée, le cas échéant, dans les conditions prévues par le règlement de retraite qui le régissait précédemment.<br/>
+<br/>   La pension civile n'est réduite du montant de la rente viagère qu'à dater du jour de l'entrée en jouissance de cette rente.<br/>
+<br/>   En cas de prédécès du conjoint, la part de pension correspondant à la rente viagère acquise par lui est rétablie au profit de l'agent.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000429328" datesignatexte="2003-12-26" id="LEGIARTI000006227014" naturetexte="DECRET" nortexte="FPPA0300165D" num="27" numtexte="2003-1309" sens="source" typelien="ABROGATION">Décret n°2003-1309 du 26 décembre 2003 - art. 27 () JORF 30 décembre 2003 en vigueur le 1er janvier 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000049059894" datesignatexte="2024-01-30" id="LEGIARTI000049063763" naturetexte="DECRET" nortexte="ECOS2401640D" num="5" numtexte="2024-49" sens="cible" typelien="CITATION">Décret n°2024-49 du 30 janvier 2024 - art. 5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070302" datesignatexte="2999-01-01" id="LEGIARTI000006362536" naturetexte="CODE" nortexte="" num="D3" numtexte="" sens="source" typelien="CITATION">Code des pensions civiles et militaires de retrait - art. D3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070955" datesignatexte="1966-10-28" id="LEGITEXT000006070955" naturetexte="DECRET" nortexte="" num="" numtexte="66-810" sens="source" typelien="CODIFICATION">Décret 66-810 1966-10-28</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021767241</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/76/72/LEGIARTI000021767241.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>280</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-03-02</DATE_DEBUT>
+<DATE_FIN>2010-01-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000791277" date_publi="2007-03-01" date_signature="2007-02-20" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOT0614580A" num="" num_parution_jo="0051">
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000791277">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2007-03-02" fin="2021-08-02" id_txt="LEGITEXT000021766459">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021773173">TITRE VI : TRAITEMENT DU RISQUE DE CONTREPARTIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021766613">Chapitre V :   Méthode d'évaluation selon les modèles internes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021766494">Section 2 :   Calcul de la valeur exposée au risque</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-02" etat="MODIFIE" fin="2010-01-23" id="LEGIARTI000021767241" num="280" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-23" etat="MODIFIE" fin="2013-07-28" id="LEGIARTI000021779309" num="280" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-07-28" etat="ABROGE" fin="2021-08-02" id="LEGIARTI000027904005" num="280" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002109662" num="280" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>La valeur exposée au risque est calculée comme suit :<br/> E =  x EPE effective<br/> où :<br/> - E est la valeur exposée au risque ;<br/> - EPE effective, l'exposition positive attendue effective ;<br/> -  est égal à 1,4.<br/> La Commission bancaire peut exiger un facteur alpha supérieur à 1,4.<br/> L'exposition positive attendue effective est calculée comme suit :<br/> EPE effective = (EEt)<br/> où EEt est l'exposition moyenne à une date future t.<br/> Cette moyenne est calculée à partir de valeurs futures possibles déterminées à partir de facteurs de risques de marché pertinents.<br/> Le modèle produit des estimations à une série de dates futures.<br/> L'exposition attendue effective est calculée par récurrence, comme suit :<br/> EEtk effective = max(EEtk-1 effective ; EEtk)<br/> où :<br/> - EE effective est l'exposition attendue effective ;<br/> - t0, la date actuelle ;<br/> - EEto effective, l'exposition courante.<br/> L'exposition positive attendue effective est la valeur moyenne de l'exposition attendue effective calculée sur un horizon d'un an. Lorsque tous les contrats inclus dans l'ensemble de compensation arrivent à échéance à cet horizon, l'exposition positive attendue est égale à la moyenne des expositions attendues jusqu'à ce que tous ces contrats arrivent à échéance. L'exposition positive attendue effective est égale à la moyenne pondérée des expositions attendues effectives conformément à la formule suivante :</p>
+<div/>
+<p align="left">
+<br/>
+<br/>où les pondérations tk = tk- tk-1 permettent de tenir compte des cas où l'exposition future est estimée à des dates qui ne sont pas uniformément réparties dans le temps.<br/> Les mesures de l'exposition attendue ou de l'exposition maximale sont calculées sur la base d'une distribution des expositions tenant compte de l'éventuelle non-normalité de cette loi de distribution.<br/> Les établissements assujettis peuvent retenir pour chaque contrepartie une mesure plus prudente que celle calculée conformément à la formule de calcul de la valeur exposée au risque.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

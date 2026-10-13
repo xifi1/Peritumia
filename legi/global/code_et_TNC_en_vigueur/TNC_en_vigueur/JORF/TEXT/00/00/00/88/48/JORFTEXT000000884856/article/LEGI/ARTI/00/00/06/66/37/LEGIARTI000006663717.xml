@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006663717</ID>
+<ANCIEN_ID>SEHHKXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/66/37/LEGIARTI000006663717.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1987-02-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000884856" date_publi="1987-02-20" date_signature="1987-02-18" ministere="" nature="DECRET" nor="ASET8703110D" num="87-112" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°87-112 du 18 février 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000884856">Décret n°87-112 du 18 février 1987 FIXANT,EN APPLICATION DE L'ART. R513-30 DU CODE DU TRAVAIL,LES NORMES TECHNIQUES ET LES MODELES TECHNIQUES DES ETATS RELATIFS AUX DECLARATIONS NOMINATIVES DES SALARIES INVOLONTAIREMENT PRIVES D'EMPLOI EN VUE DE L'ETABLISSEMENT DES LISTES ELECTORALES PRUD'HOMALES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-112 du 18 février 1987" debut="1987-02-20" fin="2999-01-01" id_txt="LEGITEXT000006065806">Décret n°87-112 du 18 février 1987 fixant, en application de l'article R. 513-30 du code du travail, les normes techniques et les modèles des états relatifs aux déclarations nominatives des salariés et des employeurs et aux demandes des salariés involontairement privés d'emploi *chômeurs* en vue de l'établissement des listes électorales prud'homales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-02-20" fin="2999-01-01" id="LEGISCTA000006101778">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1987-02-20" fin="2999-01-01" id="LEGISCTA000006124156">NORMES TECHNIQUES DES DECLARATIONS SUR SUPPORT MAGNETIQUE (BANDE OU DISQUETTE) EN VUE DE L'ETABLISSEMENT DES LISTES ELECTORALES PRUD'HOMALES</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1987-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006663717" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Déclaration sur bande magnétique<br/>
+ Le support :<br/>
+ - Bandes 9 pistes (standard).<br/>
+ - Codification EBCDIC ou ASCII.<br/>
+ - Sans aucun label.<br/>
+ - Densité : 1 600 ou 6 250 bpi.<br/>
+ - Facteur de blocage inférieur à 10.<br/>
+ - Un seul fichier physique par bande.<br/>
+ - Les fichiers multi-volumes sont acceptés.<br/>
+ Structure du fichier :<br/>
+ Pour chaque établissement :<br/>
+ 1 enregistrement en tête (020).<br/>
+ N enregistrements détails (200).<br/>
+ 1 enregistrement fin (300).<br/>
+ Plusieurs établissements possibles par bande.<br/>
+ Dessins des enregistrements :<br/>
+ Lrecl : 300.<br/>
+ Organisation séquentielle.<br/>
+ Détail des formats dans le tableau ci-après.<br/>
+<br/>   Déclaration sur disquette 8 pouces<br/>
+ Le support :<br/>
+ - 8 pouces au format 3740.<br/>
+ - Double face, double densité.<br/>
+ - Label raison sociale.<br/>
+ - Un seul fichier physique par disquette.<br/>
+ Structure du fichier :<br/>
+ Pour chaque établissement :<br/>
+ 1 enregistrement en tête (020).<br/>
+ N enregistrements détails (200).<br/>
+ 1 enregistrement fin (300).<br/>
+ Tous ces enregistrements sont tronçonnés en 3 secteurs de 128 octets.<br/>
+ Chaque enregistrement est complété à 384 par ajout de 84 blancs qui se retrouvent en fin de 3e secteur.<br/>
+ Plusieurs établissements possibles par disquette.<br/>
+ Dessins des enregistrements :<br/>
+ Lrecl: 384.<br/>
+ Organisation séquentielle.<br/>
+ Détail des formats dans le tableau ci-après.<br/>
+<br/>   Déclaration sur disquette 5 pouces 1/4<br/>
+ Le support :<br/>
+ - 5J 1/4 au format IBM/PC ou vrai compatible.<br/>
+ - DOS 2.1. et au-dessus.<br/>
+ - Densité 360 Ko ou 120 Ko.<br/>
+ Structure du fichier :<br/>
+ Pour chaque établissement :<br/>
+ 1 enregistrement en tête (020).<br/>
+ N enregistrements détails (200).<br/>
+ 1 enregistrement fin (300).<br/>
+ Plusieurs établissements possibles par disquettes.<br/>
+ Dessins des enregistrements :<br/>
+ Lrecl : 300.<br/>
+ Organisation séquentielle.<br/>
+ Détail des formats dans le tableau ci-après.<br/>
+<br/>   Codification des informations spécifiques<br/>
+<br/>   pour les élections prud'homales<br/>
+ Suffixe de l'identifiant :<br/>
+<br/>   Pour le cas où l'identifiant de l'entreprise est commun à plusieurs établissements, distinguez chaque établissement à l'aide de ce suffixe, en adoptant une classification numérique et/ou alphabétique.<br/>
+ Type d'employeur :<br/>
+ Blanc : Etablissement.<br/>
+ 01 : Exploitation agricole.<br/>
+ 02 : Particulier.<br/>
+ 03 : Autres.<br/>
+ Collège électoral (pour chaque électeur) :<br/>
+ 1 : Salariés de l'encadrement et autres salariés.<br/>
+ 2 : Employeurs et salariés assimilés à des employeurs.<br/>
+ Section (pour chaque électeur) :<br/>
+ 1 : Industrie.<br/>
+ 2 : Commerce et services commerciaux.<br/>
+ 3 : Agriculture.<br/>
+ 4 : Activités diverses.<br/>
+ 5 : Encadrement.<br/>
+ Lieu de vote (pour chaque électeur) :<br/>
+ 1 : Commune de l'établissement.<br/>
+ 2 : Commune du domicile du salarié.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006805099" naturetexte="CODE" nortexte="" num="R513-30" numtexte="" sens="source" typelien="TXT_SOURCE">Code du travail - art. R513-30 (M)</LIEN>
+</LIENS>
+</ARTICLE>

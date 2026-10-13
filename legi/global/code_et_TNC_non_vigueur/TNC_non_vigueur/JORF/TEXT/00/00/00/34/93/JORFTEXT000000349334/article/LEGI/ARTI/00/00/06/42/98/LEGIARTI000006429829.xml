@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006429829</ID>
+<ANCIEN_ID>PCILDXXXXXXA06AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/98/LEGIARTI000006429829.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-03-20</DATE_DEBUT>
+<DATE_FIN>1995-02-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000349334" date_publi="1990-03-20" date_signature="1990-02-28" ministere="MINISTERE DE L'INDUSTRIE ET DE L'AMENAGEMENT DU TERRITOIRE" nature="ARRETE" nor="INDD9000113A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 28 février 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000349334">Arrêté du 28 février 1990 portant modification de l'arrêté du 6 mai 1988    fixant la norme de diffusion du système français de radiodiffusion par    satellite</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 février 1990" debut="1990-03-20" fin="1995-02-15" id_txt="LEGITEXT000006075559">Arrêté du 28 février 1990 portant modification de l'arrêté du 6 mai 1988 fixant la norme de diffusion du système français de radiodiffusion par satellite</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-03-20" fin="1995-02-15" id="LEGISCTA000006090228">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-03-20" fin="1995-02-15" id="LEGISCTA000006117908">ANNEXE I : RÈGLES D'EXPLOITATION POUR LA DEUXIÈME PHASE DE DIFFUSION DES SERVICES SELON LA NORME D2-MAC/PAQUET PAR LE SYSTÈME FRANçAIS DE RADIODIFFUSION DIRECTE PAR SATELLITE.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429823" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429824" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429825" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429829" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429827" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429828" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429826" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>7. Règles supplémentaires pour les services de télévision et de<br/>
+ radiodiffusion sonore ayant au moins une composante embrouillée<br/>
+ 7.1. Embrouillage<br/>
+<br/>      Les composantes image et sons des services de télévision et de radiodiffusion sonore peuvent être embrouillées conformément à la partie 6 de la spécification (réf. 1), en particulier à des fins d'accès conditionnel. L'embrouillage de tout ensemble de composantes d'un même service susceptibles d'être reçues simultanément doit être contrôlé par, au plus, deux séries de mots de contrôle indépendantes.<br/>
+<br/>   Par exemple, pour un service TV à quatre composantes : image, son principal, sons additionnels 1 et 2, les possibilités suivantes sont autorisées :<br/>
+<br/>   Les quatre composantes embrouillées avec la série de mots de contrôle MC1 ;<br/>
+<br/>   L'image embrouillée avec la série de mots de contrôle MC1, le son principal et les sons additionnels 1 et 2 embrouillés avec la série MC2 ;<br/>
+<br/>   L'image et le son principal embrouillés avec la série de mots de contrôle MC1, le son additionnel 1 embrouillé avec la série MC2 et le son additionnel 2 embrouillé avec la série MC3.<br/>
+<br/>   Les combinaisons suivantes sont interdites :<br/>
+<br/>   L'image embrouillée avec la série de mots de contrôle MC1, le son principal avec la série MC2 et au moins l'un des sons additionnels 1 ou 2 embrouillé avec la série MC3.<br/>
+ 7.2. Système d'accès conditionnel<br/>
+<br/>      Lorsque l'embrouillage est utilisé à des fins d'accès conditionnel, le système d'accès conditionnel mis en oeuvre est le système provisoirement dénommé Eurocrypt (réf. 2), identifié par la valeur hexadécimale 40 du code CA de la voie d'identification des services.<br/>
+<br/>   Les opérateurs des services à accès conditionnel pourront être amenés à utiliser plusieurs types d'algorithmes de chiffrement différents (signalés par la valeur du code CI des messages d'accès conditionnel) au cours de la vie du système. Un type d'algorithme pouvant être utilisé est celui qui est implanté dans la carte à mémoire PC2 (identifié par la valeur hexadécimale 20 du code CI), dont la description externe est annexée à la spécification provisoirement dénommée Eurocrypt.<br/>
+<br/>   Les titres d'accès aux services et les désembrouilleurs ou décodeurs désembrouilleurs pourront être commercialisés ou distribués indépendamment les uns des autres.<br/>
+ 7.3. Messagerie d'accès conditionnel<br/>
+<br/>      Lorsqu'une messagerie d'accès conditionnel est mise en oeuvre, la longueur de tous les messages d'accès conditionnel à format variable décrits dans la spécification provisoirement dénommée Eurocrypt (ECM, EMM-G, C et U) est limitée à une valeur telle qu'ils soient contenus dans deux paquets au maximum.<br/>
+<br/>   Dans une adresse ECM ou EMM donnée, les messages d'accès conditionnel correspondent tous au même type d'algorithme (identifié par une valeur du code C.I.).<br/>
+<br/>   Dans un canal, les messages de gestion des accès sont regroupés dans un service d'adressage sur antenne unique.<br/>
+<br/>   Le paramètre PI = A4 (adresse unique de l'usager UA) ne sera pas utilisé dans les messages de gestion des titres d'accès individualisés (EMM-U) radiodiffusés.<br/>
+<br/>   Réf. 1 : NF C 90-001 et addendum 1 : spécification du système D2-Mac/Paquet.<br/>
+<br/>   Réf. 2 : Système d'accès conditionnel pour la famille Mac/Paquet :<br/>
+ Eurocrypt.<br/>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Arrêté 1988-05-06</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1995-01-06 art. 5 JORF 15 fevrier 1995</LIEN>
+</LIENS>
+</ARTICLE>

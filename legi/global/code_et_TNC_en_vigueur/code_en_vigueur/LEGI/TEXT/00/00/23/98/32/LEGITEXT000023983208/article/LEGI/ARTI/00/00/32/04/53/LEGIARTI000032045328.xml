@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032045328</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/04/53/LEGIARTI000032045328.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D351-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-02-13</DATE_DEBUT>
+<DATE_FIN>2021-04-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748265">LIVRE III : LES DISPOSITIONS RELATIVES À L'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2016-02-13" id="LEGISCTA000031749165">TITRE V : LES DISPOSITIONS RELATIVES À L'UTILISATION DE L'ÉLECTRICITÉ</TITRE_TM>
+<TITRE_TM debut="2016-02-13" fin="2999-01-01" id="LEGISCTA000032045772">TITRE V : LES DISPOSITIONS RELATIVES À L'UTILISATION DE L'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-02-13" fin="2021-05-12" id="LEGISCTA000032045320">Chapitre unique : Consommateurs électro-intensifs </TITRE_TM>
+<TITRE_TM debut="2021-05-12" fin="2999-01-01" id="LEGISCTA000043491616">Chapitre Ier : Consommateurs électro-intensifs</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-02-13" etat="ABROGE" fin="2021-04-12" id="LEGIARTI000032045328" num="D351-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Pour l'application des articles D. 351-1 à D. 351-3 :</p>
+<p>- lorsqu'une entreprise possède un ou plusieurs sites électro-intensifs ou hyper-électro-intensifs au sens des articles D. 351-2 et D. 351-3, leur consommation annuelle d'électricité et la valeur ajoutée qu'ils produisent sont soustraits de celles de l'entreprise ;</p>
+<p>- lorsqu'un site ne réalise pas de chiffre d'affaires, au sens de l'article 1586 sexies du code général des impôts, la valeur ajoutée qu'il produit peut être établie par tous moyens à partir de sa comptabilité analytique ;</p>
+<p>- lorsqu'un site ne tient pas de comptabilité analytique permettant d'apprécier la valeur ajoutée qu'il produit, celle-ci est établie à partir des informations relatives à l'entité juridique dont il relève ;</p>
+<p>- si la valeur ajoutée d'une entreprise ou d'un site est négative ou égale à zéro, elle est fixée à 1 euro.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032036397" datesignatexte="2016-02-11" id="LEGIARTI000032040212" naturetexte="DECRET" nortexte="DEVR1529571D" num="1" numtexte="2016-141" sens="cible" typelien="CREE">Décret n°2016-141 du 11 février 2016 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043344630" datesignatexte="2021-04-10" id="LEGIARTI000043346931" naturetexte="DECRET" nortexte="TRER2110069D" num="8" numtexte="2021-420" sens="cible" typelien="ABROGE">Décret n°2021-420 du 10 avril 2021 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000021576734" naturetexte="CODE" nortexte="" num="1586 sexies" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1586 sexies</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000032045322" naturetexte="CODE" nortexte="" num="D351-1" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D351-1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000032045590" naturetexte="CODE" nortexte="" num="D351-2" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D351-2 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038724516</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/72/45/LEGIARTI000038724516.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L143-9</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-07-05</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128391">Livre Ier : Le contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-01-08" fin="2999-01-01" id="LEGISCTA000006142726">Titre IV : Les assurances de groupe</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-03-24" fin="2999-01-01" id="LEGISCTA000006157330">Chapitre III : Retraite professionnelle supplémentaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-07-05" fin="2999-01-01" id="LEGISCTA000038721700">Section II : Opérations pratiquées par les fonds de retraite professionnelle supplémentaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-24" etat="MODIFIE" fin="2010-01-23" id="LEGIARTI000006793738" num="L143-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-23" etat="MODIFIE" fin="2017-04-08" id="LEGIARTI000021724723" num="L143-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-04-08" etat="MODIFIE" fin="2019-07-05" id="LEGIARTI000034386709" num="L143-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-07-05" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000038724516" num="L143-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034389090" num="L143-9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Un décret en Conseil d'Etat précise les conditions d'application du présent chapitre, notamment les règles techniques et de garantie applicables aux opérations mentionnées à l'article L. 143-1, les modalités de constitution et de fonctionnement du comité de surveillance mentionné à l'article L. 143-2 et les possibilités d'inclusion du rapport mentionné à l'article L. 143-2-2 dans le rapport sur la solvabilité et la situation financière de l'entreprise d'assurance ou du fonds de retraite professionnelle supplémentaire concerné ainsi que les modalités de sa mise à disposition.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030137550" datesignatexte="2015-01-22" id="LEGITEXT000030140195" naturetexte="DECRET" nortexte="FCPT1426571D" num="" numtexte="2015-46" sens="cible" typelien="CITATION">DÉCRET n°2015-46 du 22 janvier 2015 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000038720909" datesignatexte="2019-07-03" id="LEGIARTI000038721557" naturetexte="ORDONNANCE" nortexte="SSAS1912739R" num="1" numtexte="2019-697" sens="cible" typelien="DEPLACE">Ordonnance n°2019-697 du 3 juillet 2019 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006793656" naturetexte="CODE" nortexte="" num="L143-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L143-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006793671" naturetexte="CODE" nortexte="" num="L143-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L143-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000034380276" naturetexte="CODE" nortexte="" num="L143-2-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L143-2-2 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

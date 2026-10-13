@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045066006</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/06/60/LEGIARTI000045066006.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2022-01-24</DATE_DEBUT>
+<DATE_FIN>2022-08-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043567200" date_publi="2021-06-01" date_signature="2021-05-31" ministere="" nature="LOI" nor="PRMX2111684L" num="2021-689" num_parution_jo="0125">
+<TITRE_TXT c_titre_court="LOI n°2021-689 du 31 mai 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043567200">LOI n° 2021-689 du 31 mai 2021 relative à la gestion de la sortie de crise sanitaire (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="LOI n°2021-689 du 31 mai 2021" debut="2021-06-02" fin="2999-01-01" id_txt="LEGITEXT000043570412">LOI n° 2021-689 du 31 mai 2021 relative à la gestion de la sortie de crise sanitaire (1)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-11-12" etat="MODIFIE" fin="2022-01-24" id="LEGIARTI000044316704" num="4-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-01-24" etat="ABROGE" fin="2022-08-01" id="LEGIARTI000045066006" num="4-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application à Wallis-et-Futuna de l'article 1er, dans sa rédaction résultant de la loi n° 2022-46 du 22 janvier 2022 renforçant les outils de gestion de la crise sanitaire et modifiant le code de la santé publique, le deuxième alinéa du J du II n'est pas applicable.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045062855" datesignatexte="2022-01-22" id="LEGIARTI000045064865" naturetexte="LOI" nortexte="PRMX2138186L" num="1" numtexte="2022-46" sens="cible" typelien="MODIFIE">LOI n°2022-46 du 22 janvier 2022 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000046114630" datesignatexte="2022-07-30" id="LEGIARTI000046116595" naturetexte="LOI" nortexte="PRMX2217909L" num="1" numtexte="2022-1089" sens="cible" typelien="ABROGE">LOI n°2022-1089 du 30 juillet 2022 - art. 1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

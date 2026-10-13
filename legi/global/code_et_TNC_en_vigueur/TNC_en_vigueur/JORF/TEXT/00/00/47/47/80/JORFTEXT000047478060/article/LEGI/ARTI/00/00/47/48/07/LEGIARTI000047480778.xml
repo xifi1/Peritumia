@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047480778</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/48/07/LEGIARTI000047480778.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-04-24</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047478060" date_publi="2023-04-23" date_signature="2023-04-18" ministere="Ministère de la transition énergétique" nature="ARRETE" nor="ENER2305372A" num="" num_parution_jo="0096">
+<TITRE_TXT c_titre_court="Arrêté du 18 avril 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047478060">Arrêté du 18 avril 2023 relatif à la référence de prix du gaz sur les marchés représentative des coûts d'approvisionnement des fournisseurs prévue à l'article 181 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 18 avril 2023" debut="2023-04-24" fin="2999-01-01" id_txt="LEGITEXT000047480775">Arrêté du 18 avril 2023 relatif à la référence de prix du gaz sur les marchés représentative des coûts d'approvisionnement des fournisseurs prévue à l'article 181 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-04-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047480778" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047478063" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La référence de prix du gaz sur les marchés représentative des coûts d'approvisionnement des fournisseurs pour leurs offres de marché à destination des consommateurs finals domestiques, des propriétaires uniques d'un immeuble à usage principal d'habitation et des syndicats des copropriétaires d'un tel immeuble prévue par l'article 181 de la loi du 30 décembre 2022 de finances pour 2023 susvisée est définie pour chaque mois comme suit :</p>
+<p>
+<br/>80% × MA2PEG + 20% × QAPEG</p>
+<p>
+<br/>où :</p>
+<p>
+<br/>- MA2PEG est le prix coté sur le PEG du contrat futur mensuel de gaz naturel, correspondant à la moyenne des cotations constatées, pour le mois de consommation considéré, sur la période d'un mois se terminant un mois avant le mois de livraison visé ;<br/>- QAPEG est le prix coté sur le PEG du contrat futur trimestriel de gaz naturel, correspondant à la moyenne des cotations constatées, pour le trimestre de consommation considéré, sur la période d'un mois se terminant un mois avant le trimestre de livraison visé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046845631" datesignatexte="2022-12-30" id="JORFARTI000046845823" naturetexte="LOI" nortexte="ECOX2225087L" num="181" numtexte="2022-1726" sens="source" typelien="CITATION">LOI n°2022-1726 du 30 décembre 2022 - art. 181 (V)</LIEN>
+</LIENS>
+</ARTICLE>

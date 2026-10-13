@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042091787</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/09/17/LEGIARTI000042091787.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>25-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000584248" date_publi="2000-08-20" date_signature="2000-07-13" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOI0000357A" num="" num_parution_jo="0192">
+<TITRE_TXT c_titre_court="Arrêté du 13 juillet 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000584248">Arrêté du 13 juillet 2000 portant règlement de sécurité de la distribution de gaz combustible par canalisations</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 juillet 2000" debut="2000-08-20" fin="2999-01-01" id_txt="LEGITEXT000005629797">Arrêté du 13 juillet 2000 portant règlement de sécurité de la distribution de gaz combustible par canalisations.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-08-20" fin="2999-01-01" id="LEGISCTA000006110981">TITRE V : DISPOSITIONS DIVERSES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-03-05" etat="MODIFIE" fin="2021-07-01" id="LEGIARTI000036670208" num="25-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042091787" num="25-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Les canalisations de distribution de gaz dont la pression maximale en service dépasse 10 bars si le diamètre nominal dépasse 200 ou dont la pression maximale en service dépasse 16 bars dans les autres cas sont soumises aux dispositions de l'arrêté du 5 mars 2014 susvisé, sous réserve des dispositions particulières suivantes :<br clear="none"/>
+<br clear="none"/>
+1° L'étude de dangers prévue à l' article R. 554-46 du code de l'environnement est établie et mise à jour conformément à un cahier des charges particulier ;<br clear="none"/>
+<br clear="none"/>
+2° Le plan de sécurité et d'intervention prévu à l' article R. 554-47 du code de l'environnement est établi et mis à jour conformément à un cahier des charges particulier ;<br clear="none"/>
+<br clear="none"/>
+3° Les dispositions techniques de surveillance et de maintenance prévues à l'article 20 de l'arrêté du 13 juillet 2000 susvisé font l'objet d'un cahier des charges particulier établi en accord avec les I, II, V et VI de l'article 18 de l'arrêté du 5 mars 2014  ;<br clear="none"/>
+<br clear="none"/>
+4° L'obligation de mise en place d'un système de gestion de la sécurité prévue à l'article 22 de l'arrêté du 5 mars 2014 susvisé n'est pas applicable .</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000584248" datesignatexte="2000-07-13" id="LEGIARTI000006871056" naturetexte="ARRETE" nortexte="ECOI0000357A" num="20" numtexte="" sens="source" typelien="CITATION">Arrêté du 13 juillet 2000 - art. 20</LIEN>
+<LIEN cidtexte="JORFTEXT000028770330" datesignatexte="2014-03-05" id="LEGIARTI000042091633" naturetexte="ARRETE" nortexte="DEVP1306197A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 5 mars 2014 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000028770330" datesignatexte="2014-03-05" id="JORFARTI000028770426" naturetexte="ARRETE" nortexte="DEVP1306197A" num="18" numtexte="" sens="source" typelien="CITATION">Arrêté du 5 mars 2014 - art. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000028770330" datesignatexte="2014-03-05" id="JORFARTI000028770439" naturetexte="ARRETE" nortexte="DEVP1306197A" num="22" numtexte="" sens="source" typelien="CITATION">Arrêté du 5 mars 2014 - art. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000042079556" datesignatexte="2020-07-03" id="LEGIARTI000042084135" naturetexte="ARRETE" nortexte="TREP1934069A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 juillet 2020 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000036016153" naturetexte="CODE" nortexte="" num="R554-46" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R554-46</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000036016155" naturetexte="CODE" nortexte="" num="R554-47" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R554-47</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">arrêté du 5 mars 2014 susvisé</LIEN>
+</LIENS>
+</ARTICLE>

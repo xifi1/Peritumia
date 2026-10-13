@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021698570</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/69/85/LEGIARTI000021698570.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe B</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-01-18</DATE_DEBUT>
+<DATE_FIN>2015-02-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021696604" date_publi="2010-01-17" date_signature="2010-01-15" ministere="Ministère de l'économie, de l'industrie et de l'emploi Industrie" nature="DECRET" nor="INDI1001452D" num="2010-57" num_parution_jo="0014">
+<TITRE_TXT c_titre_court="Décret n°2010-57 du 15 janvier 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021696604">Décret n° 2010-57 du 15 janvier 2010 relatif à la sécurité de la communication d'informations à l'Etat et aux collectivités territoriales sur les infrastructures et réseaux établis sur leur territoire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2010-57&#10; du 15 janvier 2010" debut="2010-01-18" fin="2999-01-01" id_txt="LEGITEXT000021698405">Décret n° 2010-57 du 15 janvier 2010 relatif à la sécurité de la communication d'informations à l'Etat et aux collectivités territoriales sur les infrastructures et réseaux établis sur leur territoire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2010-01-18" fin="2999-01-01" id="LEGISCTA000021698410">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-01-18" etat="ABROGE" fin="2015-02-28" id="LEGIARTI000021698570" num="Annexe B" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>TYPE DE RÉSEAU<br/>
+</th>
+<th>PÉRIMÈTRE PERTINENT POUR LA NON-COMMUNICATION DES INFORMATIONS RELATIVES<br/>aux systèmes de raccordement et aux emprises de desserte autour d'installations sensibles<br/>
+</th>
+</tr>
+<tr>
+<td align="center">Boucle locale cuivre<br/>
+</td>
+<td align="center">Zone de desserte du sous-répartiteur comprenant le point dont les coordonnées sont communiquées par le préfet.<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Boucle locale coaxiale<br/>
+</td>
+<td align="center">Zone de desserte du nœud optique-électrique comprenant le point dont les coordonnées sont communiquées par le préfet. En l'absence de nœud optique-électrique, le secteur du centre de distribution est considéré.<br/>Cette zone devra au minimum couvrir un cercle de 200 mètres de rayon autour du point désigné.<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Boucle locale optique résidentielle<br/>
+</td>
+<td align="center">Zone de desserte du point de mutualisation comprenant le point dont les coordonnées sont communiquées par le préfet.<br/>Cette zone devra au minimum couvrir un cercle de 200 mètres de rayon autour du point désigné.<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Boucle optique professionnelle<br/>
+</td>
+<td align="center">Zone couvrant les équipements passifs du réseau nécessaires à la desserte terminale des entreprises proches du point dont les coordonnées sont communiquées par le préfet.<br/>Cette zone devra au minimum couvrir un cercle de 200 mètres de rayon autour du point désigné ainsi que les infrastructures d'accueil géographiquement isolées et nécessaires à la desserte des sites à proximité immédiate de ce point.<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Boucles locales radioélectriques<br/>
+</td>
+<td align="center">Pas d'exclusion<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030290070" datesignatexte="2015-02-25" id="LEGIARTI000030292442" naturetexte="DECRET" nortexte="EINI1406585D" num="1" numtexte="2015-217" sens="cible" typelien="ABROGE">DÉCRET n°2015-217 du 25 février 2015 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

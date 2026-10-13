@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023799837</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/79/98/LEGIARTI000023799837.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>79</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2003-03-15</DATE_DEBUT>
+<DATE_FIN>2017-11-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000494091" date_publi="1985-09-18" date_signature="1985-09-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000494091">Arrêté du 13 septembre 1985 PORTANT REGLEMENT DU PARI MUTUEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2011-03-08" fin="2017-11-30" id_txt="LEGITEXT000023831675">Arrêté du 13 septembre 1985 portant règlement du pari mutuel urbain et sur les hippodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="1985-09-18" fin="2011-03-08" id_txt="LEGITEXT000023710733">Arrêté du 13 septembre 1985 portant règlement du pari mutuel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023711416">Titre II : Les paris</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023726067">Chapitre XI : Pari quarté</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-09-18" etat="MODIFIE" fin="2003-03-15" id="LEGIARTI000023726094" num="79" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-03-15" etat="ABROGE" fin="2017-11-30" id="LEGIARTI000023799837" num="79" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Chevaux non partants :</p>
+<p>a) Sont remboursées les combinaisons "quarté" dont les quatre chevaux n'ont pas pris part à la course.</p>
+<p>b) Lorsqu'une combinaison "quarté" comporte trois chevaux non partants parmi les quatre chevaux désignés, le pari est traité comme un pari "simple gagnant" sur ce quatrième cheval. Il est réglé à un rapport spécial défini à l'article 82 ci-dessous, sous réserve que ce cheval soit classé premier à l'arrivée de la course. En aucun cas un rapport spécial n'est réglé aux combinaisons comportant trois chevaux non-partants et un cheval faisant écurie avec l'un des chevaux classés premier.</p>
+<p>c) Toutefois, la règle énoncée au paragraphe b ci-dessus ne s'applique pas aux formules champ total et champ partiel prévues à l'article 86-8 dont la totalité des chevaux de base sont non partants. Dans ce cas, les formules correspondantes sont remboursées. </p>
+<p>d) Lorsqu'une combinaison "quarté" comporte un cheval non partant parmi les quatre chevaux désignés, le pari correspondant est traité comme un pari de combinaison à trois chevaux, sans ordre d'arrivée stipulé sur les trois chevaux ayant participé à la course. Il est réglé à un rapport spécial défini à l'article 82 ci-dessous, sous réserve que les trois chevaux aient été classés aux trois premières places de l'épreuve, sans tenir compte de leur ordre respectif d'arrivée.</p>
+<p>e) Toutefois, les règles de traitement énoncées aux paragraphes b, c et d ci-dessus ne s'appliquent pas aux formules "champ total de trois chevaux de base", "champ total de deux chevaux de base" et "champ total d'un cheval de base", prévues à l'article 83 ci-après et dont les chevaux de base sont tous non partants. Dans ces cas, les formules correspondantes sont remboursées.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000228414" datesignatexte="2003-02-20" id="JORFARTI000001823408" naturetexte="ARRETE" nortexte="AGRR0300391A" num="9" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 20 février 2003 - art. 9, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036108931" datesignatexte="2017-11-22" id="LEGIARTI000036110212" naturetexte="ARRETE" nortexte="AGRT1729145A" num="3" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 22 novembre 2017 - art. 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

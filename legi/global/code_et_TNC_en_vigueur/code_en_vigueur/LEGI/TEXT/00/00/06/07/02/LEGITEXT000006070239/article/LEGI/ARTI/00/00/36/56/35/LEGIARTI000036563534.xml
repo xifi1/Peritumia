@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036563534</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/56/35/LEGIARTI000036563534.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L395</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2018-02-02</DATE_DEBUT>
+<DATE_FIN>2018-12-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085760">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-22" fin="2999-01-01" id="LEGISCTA000006115465">Livre V : Dispositions applicables à la &#13;
+Nouvelle-Calédonie, à la Polynésie française et aux îles Wallis et Futuna</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-22" fin="2999-01-01" id="LEGISCTA000006134792">Titre II : Election des députés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-04-22" etat="MODIFIE" fin="2007-02-22" id="LEGIARTI000006354090" num="L395" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-02-22" etat="MODIFIE" fin="2011-04-20" id="LEGIARTI000006354091" num="L395" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-04-20" etat="MODIFIE" fin="2012-06-19" id="LEGIARTI000023883198" num="L395" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-06-19" etat="MODIFIE" fin="2018-02-02" id="LEGIARTI000020105565" num="L395" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-02-02" etat="MODIFIE" fin="2018-12-24" id="LEGIARTI000036563534" num="L395" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-12-24" etat="MODIFIE" fin="2024-11-15" id="LEGIARTI000037855998" num="L395" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-11-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050494294" num="L395" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Les dispositions du titre II du livre Ier du présent code, dans leur rédaction en vigueur à la date de promulgation de loi n° 2018-51 du 31 janvier 2018 relative aux modalités de dépôt de candidature aux élections, sont applicables à l'élection des députés en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna, à l'exception de l'article L. 175.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000338793" datesignatexte="1977-07-07" id="LEGIARTI000050494271" naturetexte="LOI" nortexte="" num="26" numtexte="77-729" sens="cible" typelien="CITATION">Loi n° 77-729 du 7 juillet 1977 - art. 26 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000023877131" datesignatexte="2011-04-14" id="JORFTEXT000023877131" naturetexte="LOI" nortexte="IOCX1101461L" num="" numtexte="2011-412" sens="source" typelien="CITATION">LOI n° 2011-412 du 14 avril 2011</LIEN>
+<LIEN cidtexte="JORFTEXT000036559728" datesignatexte="2018-01-31" id="JORFTEXT000036559728" naturetexte="LOI" nortexte="INTX1705111L" num="" numtexte="2018-51" sens="source" typelien="CITATION">LOI n° 2018-51 du 31 janvier 2018</LIEN>
+<LIEN cidtexte="JORFTEXT000036559728" datesignatexte="2018-01-31" id="LEGIARTI000036560555" naturetexte="LOI" nortexte="INTX1705111L" num="10" numtexte="2018-51" sens="cible" typelien="MODIFIE">LOI n°2018-51 du 31 janvier 2018 - art. 10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353418" naturetexte="CODE" nortexte="" num="L175" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L175</LIEN>
+</LIENS>
+</ARTICLE>

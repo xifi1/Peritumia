@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006412118</ID>
+<ANCIEN_ID>PBAXXXXXXXX5X1171AAAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/21/LEGIARTI000006412118.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1171</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1993-09-17</DATE_DEBUT>
+<DATE_FIN>2000-12-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1981-09-19" fin="2999-01-01" id="LEGISCTA000006089132">Livre III : Dispositions particulières à certaines matières</TITRE_TM>
+<TITRE_TM debut="1976-01-01" fin="1981-09-19" id="LEGISCTA000048519014">Livre III : Dispositions particulières à certaines matières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006117260">Titre Ier : Les personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006135952">Chapitre VIII : L'adoption</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006149749">Section II : La procédure d'adoption</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="1993-09-17" id="LEGIARTI000006412117" num="1171" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-09-17" etat="MODIFIE" fin="2000-12-23" id="LEGIARTI000006412118" num="1171" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2000-12-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006412119" num="1171" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le tribunal vérifie si les conditions légales de l'adoption sont remplies dans un délai de six mois à compter soit du dépôt de la requête, soit de sa transmission dans le cas prévu au second alinéa de l'article 1168. S'il y a lieu, il fait procéder à une enquête par toute personne qualifiée. Il peut commettre un médecin aux fins de procéder à tout examen qui lui paraîtrait nécessaire.<br/>
+<br/>   Il peut recueillir les renseignements relatifs à un pupille de l'Etat dans les conditions prévues à l'article 81 du code de la famille et de l'aide sociale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret 75-1123 1975-12-05 JORF 9 décembre 1975 rectificatif JORF 27 janvier 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000000727479" datesignatexte="1993-09-16" id="LEGIARTI000006497144" naturetexte="DECRET" nortexte="JUSC9320657D" num="16" numtexte="93-1091" sens="source" typelien="MODIFICATION">Décret n°93-1091 du 16 septembre 1993 - art. 16 () JORF 17 septembre 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000020380539" datesignatexte="2009-03-12" id="LEGIARTI000039346197" naturetexte="DECRET" nortexte="JUSC0819029D" num="1" numtexte="2009-285" sens="cible" typelien="CITATION">Décret n°2009-285
+ du 12 mars 2009 - art. 1 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000020380539" datesignatexte="2009-03-12" id="LEGIARTI000027907290" naturetexte="DECRET" nortexte="JUSC0819029D" num="12" numtexte="2009-285" sens="cible" typelien="CITATION">Décret n°2009-285
+ du 12 mars 2009 - art. 12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000047053198" naturetexte="CODE" nortexte="" num="695" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 695 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000028130314" naturetexte="CODE" nortexte="" num="A43-12" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. A43-12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072637" datesignatexte="2999-01-01" id="LEGITEXT000006072637" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la famille et de l'aide sociale L81</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Nouveau code de procédure civile 1168</LIEN>
+</LIENS>
+</ARTICLE>

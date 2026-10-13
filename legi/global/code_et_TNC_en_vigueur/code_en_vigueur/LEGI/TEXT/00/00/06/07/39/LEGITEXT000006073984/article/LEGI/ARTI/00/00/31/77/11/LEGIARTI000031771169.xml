@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031771169</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/77/11/LEGIARTI000031771169.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A343-3-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128179">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142570">Titre IV : Dispositions comptables et statistiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1995-08-27" fin="2016-01-01" id="LEGISCTA000006157006">Chapitre III : Plan comptable particulier à l'assurance et à la capitalisation.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031773114">Chapitre III : Plan et évaluations comptables particuliers à l'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031771165">Section III : Revenus des placements</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031771169" num="A343-3-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<div align="left">Lors de la vente ou de la conversion d'une obligation, l'opération est appliquée au titre le plus ancien du portefeuille. <br/>
+<br/>En cas de vente ou de conversion d'un titre, on se réfère à la date d'acquisition de ce titre, pour calculer, en fonction de son taux actuariel mentionné à l'article A. 343-3, sa valeur actuelle au jour de la vente ou de la conversion. <br/>
+<br/>Pour les obligations mentionnées au deuxième alinéa de l'article R. 343-9, la valeur actuelle ainsi calculée est multipliée par le rapport entre l'indice de référence à la date de la vente ou de la conversion et ce même indice à la date d'acquisition. <br/>
+<br/>Lorsque le prix de vente est supérieur à la valeur actuelle, diminuée le cas échéant de la dépréciation mentionnée au premier alinéa de l'article R. 343-9, l'excédent est versé à la réserve de capitalisation ; lorsqu'il est inférieur à la valeur actuelle, diminuée le cas échéant de la dépréciation mentionnée au premier alinéa de l'article R. 343-9, la différence est prélevée sur la réserve de capitalisation, dans la limite du montant de celle-ci. <br/>
+<br/>La charge ou le produit théorique d'impôts lié à la non-prise en compte, dans le résultat imposable de l'entreprise, des versements ou prélèvements mentionnées à l'alinéa précédent donne lieu à respectivement une reprise non technique sur la réserve de capitalisation ou à une dotation non technique à la réserve de capitalisation, pour un montant équivalent. Cette reprise ou cette dotation contribue au résultat non technique de l'entreprise.<br/>
+<br/>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031702029" datesignatexte="2015-12-28" id="LEGIARTI000031731970" naturetexte="ARRETE" nortexte="FCPT1529210A" num="2" numtexte="" sens="cible" typelien="CREE">Arrêté du 28 décembre 2015 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000031771167" naturetexte="CODE" nortexte="" num="A343-3" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. A343-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000030576289" naturetexte="CODE" nortexte="" num="R343-9" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R343-9 (V)</LIEN>
+</LIENS>
+</ARTICLE>

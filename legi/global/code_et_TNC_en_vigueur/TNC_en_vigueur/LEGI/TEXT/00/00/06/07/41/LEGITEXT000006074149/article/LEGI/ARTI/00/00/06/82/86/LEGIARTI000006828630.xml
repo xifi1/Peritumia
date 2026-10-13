@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828630</ID>
+<ANCIEN_ID>UCICAXXXXXX014AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/86/LEGIARTI000006828630.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe V</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1985-04-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074149" date_publi="2999-01-01" date_signature="1985-03-26" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 26 mars 1985" debut="1985-04-26" fin="2999-01-01" id_txt="LEGITEXT000006074149">Arrêté du 26 mars 1985 modifiant l'arrêté du 29 juillet 1977 relatif aux caractéristiques techniques et aux prix des logements neufs en accession à la propriété financés au moyen des prêts aidés par l'Etat.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-04-26" fin="2999-01-01" id="LEGISCTA000006108289">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-04-26" fin="2999-01-01" id="LEGISCTA000006128826">Coefficient d'importance de l'opération et de hauteur.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1985-04-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006828630" num="Annexe V" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Le coefficient d'importance et de hauteur de l'opération est donné par la relation :<br/>
+ b = b1 + b2.<br/>
+ dans laquelle :<br/>
+ V-1 b1 dépend du nombre de logements N constituant l'opération :<br/>
+ N supérieur à 0 et inférieur ou égal à 33.<br/>
+ b1 = b1 = 0,099 (60 - N) / 60.<br/>
+ N supérieur ou égal à 34 et inférieur ou égal à 100.<br/>
+ b1 = b1 = 0,06 (100 - N) / 100.<br/>
+ N supérieur à 100.<br/>
+ b1 = b1 = 0,03 (N - 100) / 100.<br/>
+   V-2 b2 dépend de la hauteur moyenne hm du bâtiment ou des bâtiments constituant l'opération, mesurée en nombre de niveaux habitables théoriques comme suit :<br/>
+    Pour une opération ne comprenant qu'un bâtiment, la hauteur moyenne est définie par le rapport de la surface hors oeuvre totale à la surface hors oeuvre du niveau habitable ayant la surface hors oeuvre maximale.<br/>
+ hm = S.H.O. totale / S.H.O. maximale.<br/>
+   Pour une opération comprenant plusieurs bâtiments la hauteur moyenne est définie par le rapport de la surface hors oeuvre total de l'opération au total des surfaces hors oeuvre des niveaux habitables de surface hors oeuvre maximale de chaque bâtiment :<br/>
+ hm = S.H.O. totale / S.H.O. maximale.<br/>
+   Pour le calcul des surfaces hors oeuvre visées ci-dessus, il n'est pas tenu compte de la superficie des terrasses, loggias, balcons et des garages éventuellement incorporés aux bâtiments ;<br/>
+    b2 est donné en fonction de hm par le tableau ci-dessous : hm étant pris égal à la plus proche des deux valeurs, inférieure ou supérieure, trouvée dans le tableau, ou, en cas d'équidistance, à la valeur supérieure :<br/>
+hm :<br/>
+ Immeuble sans ascenseur :<br/>
+ 2 = 0,07.<br/>
+ 2,5 = 0,06.<br/>
+ 3 = 0,05.<br/>
+ 3,5 = 0,04.<br/>
+ 4 = 0,03.<br/>
+ 4,5 = 0,02.<br/>
+ 5 = 0,01.<br/>
+ 6 = 0,00.<br/>
+ 7 = Néant.<br/>
+ 8 = Néant.<br/>
+<br/>
+ hm :<br/>
+ Immeuble avec ascenseur :<br/>
+ 2 = 0,11.<br/>
+ 2,5 = 0,11.<br/>
+ 3 = 0,09.<br/>
+ 3,5 = 0,07.<br/>
+ 4 = 0,05.<br/>
+ 4,5 = 0,04.<br/>
+ 5 = 0,03.<br/>
+ 6 = 0,02.<br/>
+ 7 = 0,00.<br/>
+ 8 = - 0,01.    Maisons individuelles isolées ou groupées b2 = 0,07.<br/>
+    Quand l'opération est composée d'immeubles pour lesquels il y a au maximum trois logements par palier b2 est majoré de :<br/>
+    - 0,01 pour les immeubles sans ascenseur ;<br/>
+    - 0,03 pour les immeubles avec ascenseur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

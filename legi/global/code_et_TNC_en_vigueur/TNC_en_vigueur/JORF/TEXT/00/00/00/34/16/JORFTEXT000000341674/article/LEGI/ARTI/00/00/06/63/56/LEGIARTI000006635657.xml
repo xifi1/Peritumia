@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006635657</ID>
+<ANCIEN_ID>RIIKMXXXXXX090AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/56/LEGIARTI000006635657.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE I</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2007-11-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000341674" date_publi="2007-11-14" date_signature="2007-11-08" ministere="MINISTERE DE L'ECOLOGIE, DU DEVELOPPEMENT ET DE L'AMENAGEMENT DURABLES" nature="ARRETE" nor="DEVE0768582A" num="" num_parution_jo="0264">
+<TITRE_TXT c_titre_court="Arrêté du 8 novembre 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000341674">Arrêté du 8 novembre 2007 pris en application de l'article 2 du décret n° 2006-1118 du 5 septembre 2006 relatif aux garanties d'origine de l'électricité produite à partir de sources d'énergie renouvelables ou par cogénération</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 novembre 2007" debut="2007-11-14" fin="2999-01-01" id_txt="LEGITEXT000006074020">Arrêté du 8 novembre 2007 pris en application de l'article 2 du décret n° 2006-1118 du 5 septembre 2006 relatif aux garanties d'origine de l'électricité produite à partir de sources d'énergie renouvelables ou par cogénération.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-11-14" fin="2999-01-01" id="LEGISCTA000006100481">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-11-14" fin="2999-01-01" id="LEGISCTA000006123290">CALCUL DE L'ÉLECTRICITÉ PRODUITE PAR COGÉNÉRATION.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-11-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006635657" num="ANNEXE I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le calcul de l'électricité produite par cogénération est déterminé comme suit sur la base de l'exploitation effective ou attendue de l'unité dans des conditions normales d'utilisation.</p>
+<p>1. La production d'électricité par cogénération est considérée comme égale à la production électrique totale de l'unité, mesurée à la sortie des principales génératrices :</p>
+<p>- dans les unités de cogénération des types a et c mentionnés à l'article 4 du présent arrêté, quand le rendement global annuel atteint 80 % ;</p>
+<p>- dans les autres unités de cogénération mentionnés à l'article 4 du présent arrêté, quand le rendement global annuel atteint 75 %.</p>
+<p>Le rendement global de la cogénération est déterminé sur la base des valeurs d'exploitation de l'unité en mode cogénération mesurées lors du fonctionnement de l'année entière qui précède l'année civile de la demande ou sur la base des valeurs attendues pour les installations nouvelles ou rénovées.</p>
+<p>2. Pour les unités de cogénération des types a et c, mentionnés à l'article 4 du présent arrêté, dont le rendement global annuel est inférieur à 80 % et pour les autres unités de cogénération inférieur à 75 %, l'électricité produite par cogénération est calculée selon la formule suivante : E = H*C.</p>
+<p>E étant la quantité d'électricité produite par cogénération, H étant la quantité de chaleur issue de la cogénération (calculée ici comme la production totale de chaleur moins la chaleur éventuellement produite par des chaudières séparées ou par l'extraction de vapeur vive du générateur de vapeur situé devant la turbine) et C le rapport électricité sur chaleur. La demande de garantie d'origine indique les quantités E et H ainsi que le rapport C.</p>
+<p>Le calcul de l'électricité issue de la cogénération doit se fonder sur le rapport électricité sur chaleur déterminé sur la base des valeurs d'exploitation de l'unité en mode cogénération mesurées lors du fonctionnement de l'année entière qui précède l'année civile de la demande ou sur la base des valeurs attendues pour les installations nouvelles ou rénovées.</p>
+<p>Si le rapport électricité sur chaleur mesuré ou attendu de l'unité de cogénération considérée n'est pas connu, les valeurs par défaut suivantes sont utilisées pour les unités des types a, b, c, d et e mentionnés à l'article 4 du présent arrêté, pour autant que l'électricité issue de la cogénération ainsi calculée soit inférieure ou égale à la production électrique totale de l'unité considérée :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td width="477">
+<p align="center">TYPE D'UNITÉ</p>
+</td>
+<td width="147">
+<p align="center">C</p>
+</td>
+</tr>
+<tr>
+<td width="477">
+<p>Turbine à gaz à cycle combiné avec récupération de chaleur</p>
+</td>
+<td width="147">
+<p align="center">0,95</p>
+</td>
+</tr>
+<tr>
+<td width="477">
+<p>Turbine à vapeur à contre-pression</p>
+</td>
+<td width="147">
+<p align="center">0,45</p>
+</td>
+</tr>
+<tr>
+<td width="477">
+<p>Turbine d'extraction à condensation de vapeur</p>
+</td>
+<td width="147">
+<p align="center">0,45</p>
+</td>
+</tr>
+<tr>
+<td width="477">
+<p>Turbine à gaz avec récupération de chaleur</p>
+</td>
+<td width="147">
+<p align="center">0,55</p>
+</td>
+</tr>
+<tr>
+<td width="477">
+<p>Moteur à combustion interne</p>
+</td>
+<td width="147">
+<p align="center">0,75</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>3. Lorsque les calculs prévus aux points 1 et 2 de la présente annexe font appel à une production de chaleur, le périmètre de la production thermique peut inclure, le cas échéant, les chaudières de récupération et la post-combustion.</p>
+<p>4. Lorsque la production d'électricité utilisée pour les calculs prévus aux points 1 et 2 de la présente annexe est mesurée au niveau du point d'injection dans le réseau, elle est corrigée, le cas échéant, de la consommation des auxiliaires, des pertes en ligne entre la sortie de la génératrice et le point d'injection dans le réseau et des pertes de transformation.</p>
+<p>5. Si une partie de la teneur énergétique de la consommation de combustible du processus de cogénération est récupérée sous forme de produits chimiques et recyclée, elle peut être soustraite de la consommation de combustible avant le calcul du rendement global visé aux points 1 et 2.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2007-11-08 art. 4, annexe</LIEN>
+</LIENS>
+</ARTICLE>

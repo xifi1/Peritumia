@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031748843</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/74/88/LEGIARTI000031748843.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R335-49</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2018-11-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748265">LIVRE III : LES DISPOSITIONS RELATIVES À L'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748669">TITRE III : LA COMMERCIALISATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2018-11-18" id="LEGISCTA000031748723">Chapitre V : La contribution des fournisseurs à la sécurité d'approvisionnement en électricité</TITRE_TM>
+<TITRE_TM debut="2018-11-18" fin="2999-01-01" id="LEGISCTA000037672511">Chapitre V : La contribution des acteurs obligés à la sécurité d'approvisionnement en électricité</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2018-11-18" id="LEGISCTA000031748837">Section 6 : Dispositif de sécurisation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2018-11-18" id="LEGIARTI000031748843" num="R335-49" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-11-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037672788" num="R335-49" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque l'analyse met en évidence un risque exceptionnel de déséquilibre entre l'offre et la demande sur une ou plusieurs des trois années de livraison étudiées, le ministre chargé de l'énergie peut décider du lancement d'un appel d'offres de nouvelles capacités pour ces années de livraison. </p>
+<p>Une situation de risque exceptionnel de déséquilibre se caractérise par l'identification, selon les différents scénarios mentionnés à l'article R. 335-48, d'un risque de défaillance particulièrement aigu au regard des bilans prévisionnels prévus à l'article L. 141-8.</p>
+<p> Le ministre chargé de l'énergie, s'il décide de lancer un appel d'offres, arrête, dans un délai de deux mois à compter de la réception du rapport du gestionnaire du réseau public de transport d'électricité, le montant de garanties de capacité à prendre en compte dans l'appel d'offres pour faire cesser la situation de risque exceptionnel identifiée. Il peut réserver la couverture d'une partie du besoin en vue d'éventuels appels d'offres de sécurisation ultérieurs concernant la même année de livraison, de manière à ne pas introduire de distorsion en faveur de capacités d'une nature particulière et à minimiser le coût de cette sécurisation ; il tient notamment compte du potentiel de développement des capacités d'effacement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743221" naturetexte="DECRET" nortexte="DEVR1510508D" num="" numtexte="2015-1823" sens="source" typelien="CODIFICATION">Décret n°2015-1823 du 30 décembre 2015 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743221" naturetexte="DECRET" nortexte="DEVR1510508D" num="" numtexte="2015-1823" sens="cible" typelien="CREE">Décret n°2015-1823 du 30 décembre 2015 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031055748" naturetexte="CODE" nortexte="" num="L141-8" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L141-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748753" naturetexte="CODE" nortexte="" num="R335-11" numtexte="" sens="cible" typelien="CONCORDE">Code de l'énergie - art. R335-11 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000037672810" naturetexte="CODE" nortexte="" num="R335-48" numtexte="" sens="cible" typelien="CITATION">Code de l'énergie - art. R335-48 (V)</LIEN>
+</LIENS>
+</ARTICLE>

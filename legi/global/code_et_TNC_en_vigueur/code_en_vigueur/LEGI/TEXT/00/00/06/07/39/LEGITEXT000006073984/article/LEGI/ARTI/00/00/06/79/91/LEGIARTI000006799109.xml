@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006799109</ID>
+<ANCIEN_ID>AHAXXXXXXXX1X345L01BXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/91/LEGIARTI000006799109.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L345-1-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-08-31</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128455">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142892">Titre IV : Dispositions comptables et statistiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-07-01" fin="2016-01-01" id="LEGISCTA000006157742">Chapitre V : Comptes consolidés.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000030461839">Chapitre V : Comptes consolidés et combinés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-06-29" etat="MODIFIE" fin="2001-08-31" id="LEGIARTI000006799108" num="L345-1-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-08-31" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006799109" num="L345-1-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'administration centrale des sociétés de groupe d'assurance définies à l'article L. 322-1-2 doit être située sur le territoire de la République française.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret n° 76-666 du 16 juillet 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000000772947" datesignatexte="2001-08-29" id="JORFTEXT000000772947" naturetexte="ORDONNANCE" nortexte="ECOX0100087R" num="" numtexte="2001-766" sens="source" typelien="SPEC_APPLI">Ordonnance 2001-766 2001-08-29 art. 11 *date d'effet pour la surveillance des comptes des exercices ouverts à compter du 1er janvier 2001*</LIEN>
+<LIEN cidtexte="JORFTEXT000000772947" datesignatexte="2001-08-29" id="LEGIARTI000006842944" naturetexte="ORDONNANCE" nortexte="ECOX0100087R" num="10" numtexte="2001-766" sens="source" typelien="MODIFICATION">Ordonnance n°2001-766 du 29 août 2001 - art. 10 () JORF 31 août 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000030430065" datesignatexte="2015-04-02" id="LEGIARTI000030431492" naturetexte="ORDONNANCE" nortexte="FCPX1431022R" num="7" numtexte="2015-378" sens="cible" typelien="ABROGE">ORDONNANCE n°2015-378 du 2 avril 2015 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006797395" naturetexte="CODE" nortexte="" num="L322-1-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L322-1-2</LIEN>
+</LIENS>
+</ARTICLE>

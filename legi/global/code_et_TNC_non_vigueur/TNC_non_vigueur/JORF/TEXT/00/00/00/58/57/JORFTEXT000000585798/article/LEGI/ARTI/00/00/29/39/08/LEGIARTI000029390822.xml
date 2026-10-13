@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029390822</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/39/08/LEGIARTI000029390822.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-08-11</DATE_DEBUT>
+<DATE_FIN>2018-07-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000585798" date_publi="2000-10-25" date_signature="2000-10-23" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOL0000078A" num="" num_parution_jo="0248">
+<TITRE_TXT c_titre_court="Arrêté du 23 octobre 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000585798">Arrêté du 23 octobre 2000 portant convention type relative aux opérations de transfert de données fiscales effectuées par des partenaires de la direction générale des impôts pour les échanges de données informatisés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 octobre 2000" debut="2000-10-25" fin="2018-07-12" id_txt="LEGITEXT000005630090">Arrêté du 23 octobre 2000 portant convention type relative aux opérations de transfert de données fiscales effectuées par des partenaires de la direction générale des impôts pour les échanges de données informatisés</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-10-25" etat="MODIFIE" fin="2014-08-11" id="LEGIARTI000006334629" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-08-11" etat="ABROGE" fin="2018-07-12" id="LEGIARTI000029390822" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Convention relative aux téléprocédures réalisées par la direction générale des finances publiques </p>
+<p>Entre </p>
+<p>La direction générale des finances publiques, représentée par M., </p>
+<p>directeur régional des finances publiques, domicilié à (adresse) </p>
+<p>D'une part, </p>
+<p>Et </p>
+<p>D'autre part, </p>
+<p>Il a été convenu ce qui suit : </p>
+<p>Article 1er </p>
+<p>Objet de la convention </p>
+<p>La présente convention définit les conditions de participation du partenaire pour les échanges de données informatisées (partenaire EDI) aux téléprocédures mises en œuvre par la direction générale des finances publiques (DGFiP). </p>
+<p>Article 2 </p>
+<p>Conditions d'exécution </p>
+<p>Pour chaque téléprocédure, un cahier des charges fixe les conditions d'exécution des travaux de mise en œuvre à la charge du partenaire EDI. Les cahiers des charges en vigueur au moment de la conclusion de la présente convention sont joints en annexe. </p>
+<p>Ces cahiers sont actualisés chaque année et consultables auprès de la direction générale des finances publiques. </p>
+<p>Ils pourront faire l'objet d'un avenant à tout moment en cas de modification législative. </p>
+<p>Article 3 </p>
+<p>Labellisation des logiciels </p>
+<p>Pour ses transmissions en langage normé EDIFACT, le partenaire EDI s'engage à n'utiliser que des outils ayant obtenu le label de qualité dans le cadre d'un contrôle technique, dont les modalités d'attribution sont décrites dans les cahiers des charges. </p>
+<p>Article 4 </p>
+<p>Utilisation des numéros d'identification </p>
+<p>Le partenaire EDI utilise les numéros SIRET ou SIREN suivant les modalités définies dans le cahier des charges. </p>
+<p>Article 5 </p>
+<p>Conditions de transmission des données à l'administration </p>
+<p>Le recours à un autre partenaire EDI agréé, dans le cadre d'un contrat de sous- traitance, est autorisé. La transmission dans les fichiers du numéro FRP sur 15 caractères (numéro d'identification propre à la direction générale des finances publiques) est autorisée entre acteurs concourant à la délivrance de données fiscales et comptables à destination de la DGFiP. </p>
+<p>Article 6 </p>
+<p>Conditions de transmission des données à des tiers </p>
+<p>En dehors du cadre prévu à l'article 5, le partenaire EDI peut transmettre à des tiers et sous les formats en vigueur définis pour les téléprocédures fiscales les données informatiques relatives aux renseignements comptables et fiscaux aux deux conditions suivantes :</p>
+<p>- la transmission doit avoir été autorisée expressément par le contribuable ;</p>
+<p>- le partenaire EDI doit s'assurer du respect des prescriptions de la loi n° 78- 17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés. </p>
+<p>Article 7 </p>
+<p>Transmission de données au partenaire EDI </p>
+<p>Pour les besoins de la mise à jour permanente des valeurs locatives des locaux professionnels, la DGFiP peut transmettre à l'entreprise déclarante, par l'intermédiaire du partenaire EDI dûment mandaté par l'entreprise, les données nécessaires à l'exécution de ses obligations prévues à l'article 1498 bis du code général des impôts :</p>
+<p>- identifiants fonctionnels du local ;</p>
+<p>- adresse foncière du local ;</p>
+<p>- nom du propriétaire du local ;</p>
+<p>- indication du taux d'occupation du local ;</p>
+<p>- indication du local en sous- sol ou stationnement. </p>
+<p>Les modalités de réception des informations sont décrites dans les cahiers des charges en vigueur. </p>
+<p>Le partenaire EDI est soumis au secret professionnel dans les conditions prévues à l'article L. 103 du livre des procédures fiscales. </p>
+<p>Article 8 </p>
+<p>Durée de la convention </p>
+<p>La présente convention est conclue pour une durée d'une année à compter de la date de signature par les parties contractantes et renouvelable par tacite reconduction ; toute modification fera l'objet d'un avenant. </p>
+<p>Article 9 </p>
+<p>Déclaration à la Commission nationale de l'informatique et des libertés </p>
+<p>Le partenaire EDI, conformément à la loi n° 78- 17 du 6 janvier 1978 modifiée, s'engage à déclarer à la Commission nationale de l'informatique et des libertés le traitement auquel il procède dans le cadre des téléprocédures mises en place par la DGFiP. </p>
+<p>Article 10 </p>
+<p>Clause de résiliation </p>
+<p>La convention peut être résiliée par :</p>
+<p>- la direction générale des finances publiques en cas de manquements aux engagements souscrits, de cessation d'activité ou de non- respect par le contractant de ses obligations fiscales au sens de l'article 54 du code des marchés publics ;</p>
+<p>- le partenaire EDI à la seule condition du dépôt préalable d'une demande de résiliation au moins quatre- vingt- dix jours avant la prise d'effet de sa décision. </p>
+<p>Article 11 </p>
+<p>Informations des tiers </p>
+<p>Le partenaire EDI s'engage à informer sa clientèle en cas de recours à la sous- traitance ou de résiliation, prévue à l'article 10. </p>
+<p>Article 12 </p>
+<p>Les articles 5,6,9 et 11 ne sont pas applicables aux partenaires EDI transmettant des données pour leur compte exclusif. </p>
+<p>Article 13 </p>
+<p>Clause exécutoire </p>
+<p>La présente convention devient exécutoire après avoir été revêtue de la signature des parties contractantes. </p>
+<p>Fait à..., le... </p>
+<p>en deux exemplaires originaux. </p>
+<p>L'autorité administrative compétente,. Le partenaire EDI,</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="JORFTEXT000000886460" naturetexte="LOI" nortexte="" num="" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978</LIEN>
+<LIEN cidtexte="JORFTEXT000029350377" datesignatexte="2014-08-01" id="LEGIARTI000029389889" naturetexte="ARRETE" nortexte="FCPE1403107A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 1er août 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000037172027" datesignatexte="2018-06-29" id="LEGIARTI000037176361" naturetexte="ARRETE" nortexte="CPAE1725784A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 juin 2018 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000023369027" naturetexte="CODE" nortexte="" num="1498 bis" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1498 bis</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315819" naturetexte="CODE" nortexte="" num="L103" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L103</LIEN>
+</LIENS>
+</ARTICLE>

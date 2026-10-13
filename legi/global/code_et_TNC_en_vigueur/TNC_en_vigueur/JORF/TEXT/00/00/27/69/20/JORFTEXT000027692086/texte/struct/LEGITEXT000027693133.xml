@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000027693133</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/27/69/31/LEGITEXT000027693133.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000027692086</CID>
+<NUM>2013-609</NUM>
+<NUM_PARUTION>0160</NUM_PARUTION>
+<NUM_SEQUENCE>6</NUM_SEQUENCE>
+<NOR>AFSH1307668D</NOR>
+<DATE_PUBLI>2013-07-12</DATE_PUBLI>
+<DATE_TEXTE>2013-07-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2013-07-13</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0160 du 12 juillet 2013</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000027692086" num="2013-609"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2013-07-13" fin="2999-01-01" id="LEGITEXT000027693133" num="2013-609"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000027692100" debut="2013-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027693147" niv="1" url="/LEGI/SCTA/00/00/27/69/31/LEGISCTA000027693147.xml">Chapitre Ier : Dispositions modifiant le décret n° 2005-921 du 2 août 2005 portant statut particulier des grades et emplois des personnels de direction des établissements mentionnés à l'article 2 (1° et 7°) de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027692101" debut="2013-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027693148" niv="1" url="/LEGI/SCTA/00/00/27/69/31/LEGISCTA000027693148.xml">Chapitre II : Dispositions modifiant le décret n° 2007-1930 du 26 décembre 2007 portant statut particulier du corps des directeurs d'établissements sanitaires, sociaux et médico-sociaux de la fonction publique hospitalière</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

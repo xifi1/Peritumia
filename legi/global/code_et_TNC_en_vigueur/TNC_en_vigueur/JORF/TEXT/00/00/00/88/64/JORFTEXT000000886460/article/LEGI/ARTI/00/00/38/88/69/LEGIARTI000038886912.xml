@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038886912</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/88/69/LEGIARTI000038886912.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>73</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886460" date_publi="1978-01-07" date_signature="1978-01-06" ministere="" nature="LOI" nor="" num="78-17" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 78-17 du 6 janvier 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886460">LOI n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 78-17 du 6 janvier 1978" debut="1978-01-07" fin="2999-01-01" id_txt="LEGITEXT000006068624">Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-06-01" fin="2999-01-01" id="LEGISCTA000037817521">Titre II : Traitements relevant du régime de protection des données à caractère personnel prévu par le règlement (UE) 2016/679 du 27 avril 2016</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-06-01" fin="2999-01-01" id="LEGISCTA000037817542">Chapitre III :  Obligations incombant au responsable du traitement et au sous-traitant</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-06-01" fin="2999-01-01" id="LEGISCTA000037817552">Section 3 :  Traitements de données à caractère personnel dans le domaine de la santé </TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-06-01" fin="2999-01-01" id="LEGISCTA000037817556">Sous-section 2 :  Dispositions particulières relatives aux traitements à des fins de recherche, d'étude ou d'évaluation dans le domaine de la santé</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-01" etat="MODIFIE" fin="2019-12-31" id="LEGIARTI000037809764" num="73" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038886912" num="73" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 41 XIII de la loi n° 2019-774 du 24 juillet 2019, ces dispositions entrent en vigueur à la date d'approbation de la convention constitutive de la Plateforme des données de santé, et au plus tard le 31 décembre 2019.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Au titre des référentiels mentionnés au II de l'article 66 de la présente loi, des méthodologies de référence sont homologuées et publiées par la Commission nationale de l'informatique et des libertés. Elles sont établies en concertation avec la Plateforme des données de santé mentionnée à l'article L. 1462-1 du code de la santé publique et des organismes publics et privés représentatifs des acteurs concernés.<br/>
+<br/>
+Lorsque le traitement est conforme à une méthodologie de référence, il peut être mis en œuvre, sans autorisation mentionnée à l'article 66 de la présente loi, à la condition que son responsable adresse préalablement à la Commission nationale de l'informatique et des libertés une déclaration attestant de cette conformité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038821260" datesignatexte="2019-07-24" id="LEGIARTI000038824880" naturetexte="LOI" nortexte="SSAX1900401L" num="41" numtexte="2019-774" sens="cible" typelien="MODIFIE">LOI n°2019-774 du 24 juillet 2019 - art. 41 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000041814597" datesignatexte="2020-04-22" id="LEGIARTI000042645749" naturetexte="ORDONNANCE" nortexte="ECOX2009794R" num="17" numtexte="2020-460" sens="cible" typelien="CITATION">Ordonnance n°2020-460 du 22 avril 2020 - art. 17 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000031923960" naturetexte="CODE" nortexte="" num="L1462-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1462-1</LIEN>
+</LIENS>
+</ARTICLE>

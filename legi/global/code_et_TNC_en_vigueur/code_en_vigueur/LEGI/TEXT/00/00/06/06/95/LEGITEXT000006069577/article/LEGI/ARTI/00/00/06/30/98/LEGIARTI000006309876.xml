@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006309876</ID>
+<ANCIEN_ID>FAAACGIXXXX0440AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/98/LEGIARTI000006309876.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>440</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>1979-03-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1959-01-09" fin="1982-12-30" id="LEGISCTA000006084250">ASSIETTE ET LIQUIDATION DE L'IMPOT</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-12-29" fin="1982-12-30" id="LEGISCTA000006114499">IMPOTS D'ETAT</TITRE_TM>
+<TM>
+<TITRE_TM debut="1968-12-29" fin="1988-12-30" id="LEGISCTA000006133867">CONTRIBUTIONS INDIRECTES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-03-11" fin="1988-12-30" id="LEGISCTA000006147133">BOISSONS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-03-11" fin="1988-03-02" id="LEGISCTA000006162833">VINS.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1950-04-30" etat="MODIFIE" fin="1979-03-01" id="LEGIARTI000048274881" num="440" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE_MORT_NE" fin="1979-03-11" id="LEGIARTI000006309876" num="440" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-03-11" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006309877" num="440" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="1993-02-01" id="LEGIARTI000006309878" num="440" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-02-01" etat="MODIFIE" fin="1995-10-27" id="LEGIARTI000006309879" num="440" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-10-27" etat="ABROGE" fin="1997-04-11" id="LEGIARTI000006309880" num="440" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>     Les vins dont le degré alcoolique acquis et en puissance excède 15 degrés sont soumis au régime fiscal des vins de liqueur sans appellation d'origine, avec minimum d'imposition de 15 degrés.<br/>
+<br/>    Toutefois, sont maintenus sous le régime fiscal des vins :<br/>
+<br/>    1° Les vins dont le degré alcoolique acquis n'excède pas 17 degrés, obtenus sans aucun enrichissement et ne contenant plus de sucre résiduel;<br/>
+<br/>    2° Dans la limite des quantités produites annuellement avant le 10 juillet 1970, date de publication de la loi n° 70-601 du 9 juillet 1970, les vins à appellation d'origine contrôlée doux ou liquoreux, connus comme présentant une force alcoolique totale supérieure à 15 degrés, à la condition que leur degré alcoolique acquis n'excède pas 18 degrés.<br/>
+<br/>    Des décrets pourront, en tant que de besoin, fixer dans la limite de quels volumes et dans quelles conditions le bénéfice des dispositions prévues à l'alinéa précédent pourra être étendu à des vins de qualité, produits dans des régions déterminées, originaires des pays de la Communauté économique européenne.<br/>
+<br/>    Les dispositions du présent article ne sont pas applicables aux vins doux naturels, tels qu'ils sont définis aux articles 416 et 417, à la condition que leur degré alcoolique acquis n'excède pas 18 degrés.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 416</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 417</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">EDITION 1979-07-01</LIEN>
+<LIEN cidtexte="JORFTEXT000000321626" datesignatexte="1970-07-09" id="JORFTEXT000000321626" naturetexte="LOI" nortexte="" num="" numtexte="70-601" sens="source" typelien="CITATION">LOI 70-601 1970-07-09</LIEN>
+</LIENS>
+</ARTICLE>

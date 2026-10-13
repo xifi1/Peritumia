@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042535599</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/53/55/LEGIARTI000042535599.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R261</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006115486">Livre V : Dispositions applicables à la Nouvelle-Calédonie, à la Polynésie française et aux îles  Wallis et Futuna</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006134834">Titre V : Dispositions applicables à l'élection des membres de l'assemblée territoriale des îles  Wallis et Futuna</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006148628">Chapitre III : Opérations de vote et recensement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-26" etat="MODIFIE" fin="2020-11-20" id="LEGIARTI000006355101" num="R261" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-11-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042535599" num="R261" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>N'entrent pas en compte dans le résultat du dépouillement et sont annexés au procès-verbal :</p>
+<p>1° Les bulletins non conformes aux dispositions de l'article L. 52-3 ;</p>
+<p>2° Les bulletins qui ne répondent pas aux dispositions de l'article R. 257 ;</p>
+<p>3° Les bulletins comportant adjonction ou suppression de nom ou modification de l'ordre de présentation des candidats ;</p>
+<p>4° Les bulletins qui ne sont pas imprimés en caractères noirs ;</p>
+<p>5° Les circulaires utilisées comme bulletin.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret n°64-1087 du 27 octobre 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000042532545" datesignatexte="2020-11-17" id="LEGIARTI000042534058" naturetexte="DECRET" nortexte="INTA2020157D" num="5" numtexte="2020-1397" sens="cible" typelien="MODIFIE">Décret n°2020-1397 du 17 novembre 2020 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006355095" naturetexte="CODE" nortexte="" num="R255" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R255</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006355096" naturetexte="CODE" nortexte="" num="R256" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R256</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006355097" naturetexte="CODE" nortexte="" num="R257" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R257</LIEN>
+</LIENS>
+</ARTICLE>

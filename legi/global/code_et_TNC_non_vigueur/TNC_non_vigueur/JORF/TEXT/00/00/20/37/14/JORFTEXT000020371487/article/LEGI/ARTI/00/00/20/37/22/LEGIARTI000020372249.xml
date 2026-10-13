@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020372249</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/37/22/LEGIARTI000020372249.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-12</DATE_DEBUT>
+<DATE_FIN>2010-05-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020371487" date_publi="2009-03-11" date_signature="2009-03-06" ministere="Ministère de l'intérieur, de l'outre-mer et des collectivités territoriales" nature="ARRETE" nor="IOCD0902687A" num="" num_parution_jo="0059">
+<TITRE_TXT c_titre_court="Arrêté du 6 mars 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020371487">Arrêté du 6 mars 2009 fixant les conditions de certification des installateurs de vidéosurveillance</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 mars 2009" debut="2009-03-12" fin="2010-05-05" id_txt="LEGITEXT000020372242">Arrêté du 6 mars 2009 fixant les conditions de certification des installateurs de vidéosurveillance</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-12" etat="ABROGE" fin="2010-05-05" id="LEGIARTI000020372249" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020371493" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'attestation préalable de conformité d'un dispositif de vidéosurveillance aux normes techniques définies par l'arrêté du 3 août 2007 susvisé établie par un installateur titulaire des certifications NF Service et APSAD (NF367-I82) délivrées conjointement par AFNOR Certification et le CNPP ou titulaire d'une certification équivalente tient lieu de justification au sens du 11° de l'article 1er du décret du 17 octobre 1996 susvisé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000563086" datesignatexte="1996-10-17" id="LEGIARTI000006542639" naturetexte="DECRET" nortexte="INTD9600265D" num="1" numtexte="96-926" sens="source" typelien="CITATION">Décret n°96-926 du 17 octobre 1996 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000649127" datesignatexte="2007-08-03" id="JORFTEXT000000649127" naturetexte="ARRETE" nortexte="IOCD0762353A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 3 août 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000022160399" datesignatexte="2010-04-29" id="LEGIARTI000022160970" naturetexte="ARRETE" nortexte="IOCD0928681A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 avril 2010 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006545332</ID>
+<ANCIEN_ID>PQIFVXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/54/53/LEGIARTI000006545332.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE I</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1992-06-07</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000344956" date_publi="1992-06-07" date_signature="1992-04-29" ministere="MINISTERE DU LOGEMENT DES TRANSPORTS ET DE LA MER" nature="ARRETE" nor="INDI9200233A" num="" num_parution_jo="0132">
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 1992" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000344956">Arrêté du 29 avril 1992    relatif à la terminologie des composants électroniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 1992" debut="1992-06-07" fin="2999-01-01" id_txt="LEGITEXT000006079205">Arrêté du 29 avril 1992 relatif à la terminologie des composants électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1992-06-07" fin="2999-01-01" id="LEGISCTA000006096619">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1992-06-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006545332" num="ANNEXE I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>assemblage,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : montage, n.m.<br/>
+<br/>   Définition : Action qui consiste à fixer une ou plusieurs puces dans un boîtier et à connecter leurs sorties à celles du boîtier.<br/>
+<br/>   Anglais : assembly.<br/>
+ bibliothèque de cellules,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Collection de fonctions électroniques prédéfinies sous forme de base de données informatisées, contenant des données relatives à la représentation graphique, aux résultats de simulation et à la topologie d'un circuit.<br/>
+<br/>   Note : Une bibliothèque de cellules se rapporte à une technologie donnée.<br/>
+<br/>   Anglais : cell library.<br/>
+ CAO électronique,n.f.<br/>
+<br/>   Abréviation : CAOE, n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Conception assistée par ordinateur (CAO) appliquée aux circuits électroniques.<br/>
+<br/>   Anglais : electronic computer aided design (ECAD).<br/>
+ CAOE,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : CAO électronique.<br/>
+ caractérisation,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Vérification de la conformité d'un produit à ses spécifications au moyen d'un ensemble de tests physiques ou électriques.<br/>
+<br/>   Anglais : characterization.<br/>
+ cellule,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Unité électronique fonctionnelle réalisant une fonction numérique ou analogique dont la topologie et les caractéristiques électriques sont entièrement spécifiées.<br/>
+<br/>   Anglais : cell.<br/>
+ cellule compilable,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Cellule élémentaire pouvant être modifiée dans sa topologie par application d'un sous-programme approprié.<br/>
+<br/>   Anglais : compilable cell.<br/>
+ centre de conception,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Service équipé en matériels et logiciels spécialisés dans la conception de composants.<br/>
+<br/>   Note : Un centre de conception peut proposer une assistance et des conseils à ses utilisateurs, et parfois la formation aux différentes techniques de conception de circuits.<br/>
+<br/>   Anglais : design centre.<br/>
+ circuit à la demande,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : circuit intégré à la demande.<br/>
+ circuit client,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : circuit intégré client.<br/>
+ circuit intégré à application spécifique,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : circuit intégré spécifique.<br/>
+ circuit intégré à la demande,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Circuit intégré dont la méthodologie de conception est basée sur un processus technologique dont les éléments et les caractéristiques sont optimisables en totalité.<br/>
+<br/>   Note : 1. Dans l'usage, on parle le plus souvent de circuit à la demande. 2. Le terme circuit full custom est à éviter en français.<br/>
+<br/>   Anglais : full custom circuit.<br/>
+ circuit intégré client,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Circuit intégré spécifique conçu et réalisé pour un client.<br/>
+<br/>   Note : Dans l'usage, on parle le plus souvent de circuit client.<br/>
+<br/>   Anglais : user specific integrated circuit (USIC), customer specific IC.<br/>
+ circuit intégré précaractérisé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : précaractérisé, n.m.<br/>
+<br/>   Définition : Circuit intégré dont la conception est basée sur l'utilisation d'une bibliothèque de cellules dont les éléments ont été préalablement caractérisés.<br/>
+<br/>   Note : Les termes circuit précaractérisé ou caractérisé sont, dans l'usage, les formes abrégées de circuit intégré précaractérisé.<br/>
+<br/>   Anglais : cell based circuit, cell based, standard cell.<br/>
+ circuit intégré prédiffusé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : prédiffusé, n.m.<br/>
+<br/>   Définition : Circuit intégré dont la conception est basée sur l'utilisation de réseaux de cellules dont les éléments ont été préalablement diffusés et dont seule l'interconnexion reste à réaliser.<br/>
+<br/>   Note : 1. Les termes circuit prédiffusé ou prédiffusé sont, dans l'usage, les formes abrégées de circuit intégré prédiffusé. 2. Le terme anglais gate array est réservé aux circuits prédiffusés numériques.<br/>
+<br/>   Voir aussi : diffusion<br/>
+<br/>   Anglais : cell array, gate array.<br/>
+ circuit intégré semi-personnalisé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : semi-personnalisé, n.m.<br/>
+<br/>   Définition : Circuit intégré dont la conception est basée sur l'utilisation de blocs prédéfinis ou préconstruits.<br/>
+<br/>   Note : 1. La notion de semi-personnalisé peut s'appliquer à un circuit précaractérisé ou à un circuit prédiffusé. 2. Les termes circuit semi-personnalisé ou semi-personnalisé sont, dans l'usage, les formes abrégées de circuit intégré semi-personnalisé. 3. Le terme circuit semi-custom est à éviter en français.<br/>
+<br/>   Anglais : semi-custom circuit.<br/>
+ circuit intégré spécifique,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Circuit intégré conçu et réalisé pour exécuter les fonctions contenues dans un cahier des charges défini pour une application donnée.<br/>
+<br/>   Note : 1. On peut parler dans l'usage de circuit spécifique, voire de spécifique. 2. Le terme circuit intégré spécifique est une forme abrégée de circuit intégré à application spécifique.<br/>
+<br/>   Anglais : ASIC (Application Specific Integrated Circuit).<br/>
+ circuit logique programmable effaçable,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Circuit intégré dont la technologie permet de réaliser une fonction programmable et effaçable par l'utilisateur.<br/>
+<br/>   Anglais : erasable programmable logic device (EPLD).<br/>
+ circuit semi-personnalisé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : circuit intégré semi-personnalisé.<br/>
+ compilateur de silicium,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Outil logiciel qui permet d'obtenir une topologie de circuits intégrés à partir d'une liste de fonctions de base par l'utilisation de cellules compilables.<br/>
+<br/>   Note : Dans l'usage, le terme compilateur de silicium demeure utilisé pour d'autres matériaux semiconducteurs que le silicium, l'arsénure de gallium par exemple.<br/>
+<br/>   Anglais : silicon compiler.<br/>
+ conception,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Ensemble des études préliminaires à la fabrication d'un produit.<br/>
+<br/>   Anglais : design.<br/>
+ conception en vue du test,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : testabilisation.<br/>
+ diffusion,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste à doper un semiconducteur positivement ou négativement par exposition des tranches du semiconducteur à des gaz dopants à température élevée.<br/>
+<br/>   Anglais : diffusion.<br/>
+ écriture directe,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste, à partir des données fournies par les outils de conception, à tracer directement le dessin du circuit sur une tranche de matériau semiconducteur avec, par exemple, un faisceau d'électrons ou un laser.<br/>
+<br/>   Note : Cette opération permet d'éliminer l'utilisation de masques.<br/>
+<br/>   Anglais : direct writing.<br/>
+ encapsulation,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : mise en boîtier, n.f.<br/>
+<br/>   Définition : Opération qui consiste à enfermer une ou plusieurs puces dans un boîtier.<br/>
+<br/>   Anglais : packaging, encapsulation.<br/>
+ épitaxie,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste à faire croître une couche de matériau semiconducteur sur un substrat, cette couche ayant la même orientation cristalline que le substrat.<br/>
+<br/>   Anglais : epitaxy.<br/>
+ fonderie de silicium,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Entreprise qui fabrique des circuits intégrés à partir de masques établis par des concepteurs.<br/>
+<br/>   Note : Le silicium peut être remplacé par d'autres matériaux semiconducteurs.<br/>
+<br/>   Anglais : silicon foundry.<br/>
+ fondeur de silicium,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Fabricant de circuits intégrés de silicium qui met ses lignes de production à la disposition des utilisateurs.<br/>
+<br/>   Anglais : silicon founder.<br/>
+ G.D.M.,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : générateur de dessin de masques.<br/>
+ générateur de dessin de masques,n.m.<br/>
+<br/>   Abréviation : G.D.M., n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Equipement qui permet d'exposer une résine photosensible sur une plaque de verre afin de réaliser des masques.<br/>
+<br/>   Anglais : mask pattern generator.<br/>
+ génération de vecteurs de test,n.f.<br/>
+<br/>   Abréviation : G.V.T., n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération automatisée qui consiste à réaliser les séquences permettant de vérifier le bon fonctionnement d'un circuit.<br/>
+<br/>   Note : En général, les générateurs de vecteurs de test vérifient que chacun des noeuds du circuit sera observable en vue de mettre au point une séquence de tests faite de vecteurs dont le cheminement à travers le circuit active tous ses noeuds et permet de propager les fautes jusqu'aux broches de sortie du composant.<br/>
+<br/>   Voir aussi : noeud, séquence de test, vecteur.<br/>
+<br/>   Anglais : test pattern generation (TPG).<br/>
+ gravure,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste à enlever, selon un dessin donné, une couche de matériau sur un substrat.<br/>
+<br/>   Note : La gravure peut être faite par voie chimique (gravure humide, wet etching), électronique (gravure sèche, dry etching), ou électrochimique.<br/>
+<br/>   Anglais : etching.<br/>
+ G.V.T.,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : génération de vecteurs de test.<br/>
+ liste d'interconnexions,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Enumération des connexions entre les différents composants ou blocs fonctionnels d'un circuit.<br/>
+<br/>   Anglais : netlist.<br/>
+ logiciel de vérification de schéma,n.m.<br/>
+<br/>   Abréviation : L.V.S, n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Logiciel permettant de comparer la topologie d'un circuit par rapport au schéma d'origine et de vérifier la continuité électrique.<br/>
+<br/>   Anglais : layout versus schematic (LVS).<br/>
+ L.V.S.,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : logiciel de vérification de schéma.<br/>
+ masque,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Plaque de verre ou de métal permettant d'imprimer un motif sur un substrat.<br/>
+<br/>   Note : Le masque de verre permet d'insoler un matériau photosensible avant une phase de gravure. Le masque de métal permet de déposer un métal par évaporation.<br/>
+<br/>   Anglais : mask.<br/>
+ mégacellule,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Cellule regroupant tous les éléments d'une fonction complexe spécifique, tels que mémoire ou microprocesseur.<br/>
+<br/>   Anglais : megacell.<br/>
+ mer de portes,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : mer de silicium, n.f.<br/>
+<br/>   Définition : Réseau prédiffusé dans lequel les portes élémentaires sont réparties sur toute la surface de la puce sans utilisation de canaux de routage spécifiques.<br/>
+<br/>   Note : On trouve également dans l'usage le terme océan de portes.<br/>
+<br/>   Voir aussi : réseau prédiffusé.<br/>
+<br/>   Anglais : sea of gates.<br/>
+ mer de silicium,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : mer de portes.<br/>
+ métallisation,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste à déposer une couche métallique sur une tranche de semiconducteur afin de réaliser des interconnexions.<br/>
+<br/>   Anglais : metallization.<br/>
+ mise en boîtier,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : encapsulation.<br/>
+ montage,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : assemblage.<br/>
+ motif,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Elément géométrique de la représentation topologique d'un circuit.<br/>
+<br/>   Anglais : pattern.<br/>
+ noeud,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Point de connexion d'une porte, d'une cellule ou d'un bloc fonctionnel.<br/>
+<br/>   Anglais : node.<br/>
+ océan de portes,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : mer de portes.<br/>
+ personnalisation,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste à graver des interconnexions métalliques sur une tranche de circuits prédiffusés afin de réaliser une fonction particulière.<br/>
+<br/>   Anglais : personalization.<br/>
+ placement,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste à définir l'emplacement de chaque élément d'un circuit.<br/>
+<br/>   Anglais : placement.<br/>
+ plan de masse,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Représentation de l'implantation physique des blocs fonctionnels constituant un circuit.<br/>
+<br/>   Note : Il convient de ne pas confondre le plan de masse (floorplan) avec le plan de masse (ground plan) référence des potentiels électriques d'un circuit.<br/>
+<br/>   Anglais : floorplan.<br/>
+ porte,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Unité de base d'une fonction logique combinatoire.<br/>
+<br/>   Anglais : gate.<br/>
+ post-processeur de test,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : traducteur de test, n.m.<br/>
+<br/>   Définition : Logiciel qui traduit automatiquement les vecteurs de test définis lors de la conception du circuit en commandes utilisables par le testeur.<br/>
+<br/>   Anglais : test postprocessor.<br/>
+ précaractérisé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : circuit intégré précaractérisé.<br/>
+ prédiffusé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : circuit intégré prédiffusé.<br/>
+ prédiffusé programmable,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Réseau logique programmable électriquement chez le client final.<br/>
+<br/>   Anglais : field programmable gate array (FPGA).<br/>
+réseau de portes,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : réseau prédiffusé.<br/>
+ réseau logique programmable,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Réseau de portes aux connexions matérialisées par des points d'interconnexion pouvant être ouverts par fusion ou court-circuités par apport de métal.<br/>
+<br/>   Anglais : programmable logic device (PLD), programmable logic array (PLA).<br/>
+ réseau prédiffusé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : réseau de portes, n.m.<br/>
+<br/>   Définition : Réseau ou matrice de portes non interconnectées dont la fabrication a été arrêtée avant métallisation pour permettre la personnalisation du circuit.<br/>
+<br/>   Voir aussi : personnalisation, métallisation.<br/>
+<br/>   Anglais : gate array.<br/>
+ routage,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération qui consiste à définir les interconnexions entre les éléments d'un circuit au niveau de sa topologie.<br/>
+<br/>   Voir aussi : topologie.<br/>
+<br/>   Anglais : routing.<br/>
+ routeur,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Outil logiciel permettant de définir les interconnexions entre les éléments d'un circuit au niveau de sa topologie.<br/>
+<br/>   Voir aussi : topologie.<br/>
+<br/>   Anglais : router.<br/>
+ saisie de schéma,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : saisie graphique, n.f.<br/>
+<br/>   Définition : Opération permettant de définir la fonction d'un circuit au moyen de représentations symboliques affichées à l'écran.<br/>
+<br/>   Anglais : schematic capture.<br/>
+ saisie graphique,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : saisie de schéma.<br/>
+ semi-personnalisé,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : circuit intégré semi-personnalisé.<br/>
+ séquence de test,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Ensemble des vecteurs de test permettant de stimuler un circuit afin de tester son comportement fonctionnel.<br/>
+<br/>   Note : Le terme pattern de test est à éviter en français.<br/>
+<br/>   Anglais : test pattern.<br/>
+ simulateur analogique,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Outil logiciel servant à simuler la fonction à partir de grandeurs d'entrées et/ou de sorties analogiques.<br/>
+<br/>   Anglais : analogue simulator.<br/>
+simulateur logique,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Outil logiciel permettant de connaître la réponse d'un circuit numérique à des signaux binaires.<br/>
+<br/>   Anglais : logic simulator.<br/>
+ simulation,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Opération informatisée au cours de laquelle on fait apparaître le comportement d'un circuit au moyen de modèles mathématiques ou physiques.<br/>
+<br/>   Note : La simulation peut être temporelle, thermique, fonctionnelle, numérique, analogique ou mixte.<br/>
+<br/>   Anglais : simulation.<br/>
+ société de conception,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Société spécialisée dont l'activité est celle d'un centre de conception.<br/>
+<br/>   Voir aussi : centre de conception.<br/>
+<br/>   Anglais : design house.<br/>
+ stimulus,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Signal appliqué à l'entrée d'un système en vue de provoquer sa réponse.<br/>
+<br/>   Anglais : stimulus.<br/>
+ substrat,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Matériau sur lequel ou dans lequel sont fabriqués les éléments d'un dispositif ou d'un circuit électronique.<br/>
+<br/>   Note : Un substrat peut être métallique, isolant, ou semiconducteur.<br/>
+<br/>   Anglais : substrate.<br/>
+ test dynamique,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Test d'un circuit par lequel les vecteurs de test sont appliqués à un rythme suffisamment rapide pour tenir compte des temps de propagation des signaux à l'intérieur du circuit.<br/>
+<br/>   Voir aussi : test statique.<br/>
+<br/>   Anglais : dynamic test.<br/>
+ test fonctionnel,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Test destiné à vérifier, pour une spécification donnée, le comportement fonctionnel d'un circuit.<br/>
+<br/>   Anglais : functional test.<br/>
+ test intégré,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Test réalisé au moyen de cellules introduites dans un circuit, permettant l'analyse des noeuds d'interconnexion.<br/>
+<br/>   Anglais : built-in self test.<br/>
+ test statique,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Test d'un circuit par lequel les vecteurs de test sont appliqués à un rythme suffisamment lent pour assurer que le circuit a bien atteint un état stable avant l'application du prochain vecteur de test.<br/>
+<br/>   Voir aussi : test dynamique.<br/>
+<br/>   Anglais : static test.<br/>
+ test structurel,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Test conçu pour vérifier chaque étape du procédé de fabrication d'une tranche de semiconducteur.<br/>
+<br/>   Anglais : structural test.<br/>
+ testabilisation,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : conception en vue du test, n.f.<br/>
+<br/>   Définition : Technique de conception optimisée en vue d'améliorer la testabilité d'un circuit intégré.<br/>
+<br/>   Anglais : design for testability (DFT).<br/>
+ testabilité,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Capacité à contrôler et observer les états internes d'un circuit en vue d'évaluer son intégrité fonctionnelle.<br/>
+<br/>   Anglais : testability.<br/>
+ testeur,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Equipement qui permet d'appliquer une séquence de tests sur les entrées d'un circuit et qui mesure les états de sorties afin de vérifier leur conformité aux spécifications.<br/>
+<br/>   Anglais : tester.<br/>
+ testeur de prototype,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : vérificateur de prototype.<br/>
+ topologie,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Représentation de l'implantation physique d'un circuit obtenue à l'issue des phases de placement et de routage, par opposition à sa fonction électrique définie par un schéma.<br/>
+<br/>   Anglais : layout.<br/>
+ traducteur de test,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : post-processeur de test.<br/>
+ V.R.C.,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : vérification des règles de conception.<br/>
+ V.R.D.,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Voir : vérification des règles de dessin.<br/>
+ vecteur de test,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Ensemble de stimulus appliqués aux entrées d'un circuit.<br/>
+<br/>   Voir aussi : séquence de test, stimulus<br/>
+<br/>   Anglais : test vector.<br/>
+ vérificateur de prototype,n.m.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Synonyme : testeur de prototype, n.m.<br/>
+<br/>   Définition : Equipement de test manuel utilisé pour vérifier la fonctionnalité d'un prototype.<br/>
+<br/>   Note : Ce type d'équipement permet également l'analyse de<br/>
+défaillance, l'évaluation et la caractérisation des circuits intégrés.<br/>
+<br/>   Anglais : bench tester.<br/>
+ vérification des règles de conception,n.f.<br/>
+<br/>   Abréviation : V.R.C., n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Vérification effectuée par logiciel des règles de dessin et des règles d'interconnexion.<br/>
+<br/>   Anglais : DRC/ERC.<br/>
+ vérification des règles de dessin,n.f.<br/>
+<br/>   Abréviation : V.R.D., n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Vérification effectuée par logiciel des dimensions géométriques d'un circuit imposées par sa technologie de fabrication.<br/>
+<br/>   Anglais : design rule checking (DRC).<br/>
+ vérification des règles d'interconnexion,n.f.<br/>
+<br/>   Domaine : Electronique/Composants électroniques.<br/>
+<br/>   Définition : Vérification effectuée par logiciel des interconnexions électriques.<br/>
+<br/>   Anglais : electrical rule checking (ERC).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

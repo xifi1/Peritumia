@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045417327</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/41/73/LEGIARTI000045417327.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2022-03-01</DATE_DEBUT>
+<DATE_FIN>2023-12-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000034634643" date_publi="2017-05-10" date_signature="2017-05-05" ministere="Ministère des affaires sociales et de la santé" nature="ARRETE" nor="AFSH1713775A" num="" num_parution_jo="0109">
+<TITRE_TXT c_titre_court="Arrêté du 5 mai 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000034634643">Arrêté du 5 mai 2017 relatif à la classification et à la prise en charge des prestations d'hospitalisation pour les activités de soins de suite et de réadaptation exercées par les établissements mentionnés à l'article L. 162-22-6 du code de la sécurité sociale et pris pour l'application de l'article R. 162-34-1 du même code</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 mai 2017" debut="2017-05-11" fin="2023-12-07" id_txt="LEGITEXT000034796860">Arrêté du 5 mai 2017 relatif à la classification et à la prise en charge des prestations d'hospitalisation pour les activités de soins de suite et de réadaptation exercées par les établissements mentionnés à l'article L. 162-22-6 du code de la sécurité sociale et pris pour l'application de l'article R. 162-34-1 du même code</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-05-11" fin="2023-12-07" id="LEGISCTA000034796870">Chapitre 2 : Règles relatives à la facturation des prestations d'hospitalisation</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-05-11" etat="MODIFIE" fin="2022-03-01" id="LEGIARTI000034796877" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-03-01" etat="ABROGE" fin="2023-12-07" id="LEGIARTI000045417327" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000034634661" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 8 de l'arrêté du 1er mars 2022 (NOR : SSAH2207516A), ces dispositions entrent en vigueur le 1er mars 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Quatre types de GMT coexistent :</p>
+<p>
+<br/>
+-les GMT sans zone forfaitaire (ZF) ;<br/>
+<br/>
+-les GMT dont le début de la zone forfaitaire est égal à la fin de la zone forfaitaire. Dans ce cas, un seul tarif correspond à la zone forfaitaire ;<br/>
+<br/>
+-les GMT dont la zone forfaitaire correspond à 7 journées de présence. Dans ce cas, un seul tarif correspond à la zone forfaitaire ;<br/>
+<br/>
+-les GMT dont la zone forfaitaire correspond à 21 journées de présence. Dans ce cas, la ZF est découpée en trois périodes de 7 journées de présence, correspondant chacune à un tarif.</p>
+<p>
+<br/>
+ II.-Les modalités de facturation des GMT sont les suivantes :<br/>
+<br/>
+ 1° Pour les GMT sans zone forfaitaire tels que définis au I, chaque journée de présence est valorisée par le tarif de la zone forfaitaire (TZF1).<br/>
+<br/>
+ 2° Pour les GMT dont la zone forfaitaire correspond à 21 journées de présence tels que définis au I :</p>
+<p>
+<br/>
+-lorsque le nombre de journées de présence du séjour du patient se situe dans la première période de la zone forfaitaire, la valorisation du séjour est fondée sur le tarif de la première période de la zone forfaitaire (TZF1) ;<br/>
+<br/>
+-lorsque le nombre de journées de présence du séjour du patient se situe dans la deuxième période de la zone forfaitaire, la valorisation du séjour est fondée sur le tarif de la deuxième période de la zone forfaitaire (TZF2) ;<br/>
+<br/>
+-lorsque le nombre de journées de présence du séjour du patient se situe dans la troisième période de la zone forfaitaire, la valorisation du séjour est fondée sur le tarif de la troisième période de la zone forfaitaire (TZF3).</p>
+<p>
+<br/>
+ 3° Pour tous les autres cas tels que définis au I, lorsque le nombre de journées de présence du séjour du patient se situe dans la zone forfaitaire, la valorisation se fonde sur le tarif zone forfaitaire (TZF1) correspondant.<br/>
+<br/>
+ 4° Lorsque le nombre de journées de présence du séjour du patient se situe dans la zone basse, la valorisation se fonde sur :</p>
+<p>
+<br/>
+-le tarif zone basse (TZB) correspondant au premier jour de présence ;<br/>
+<br/>
+-le supplément journalier zone basse (SZB) pour chaque journée de présence au-delà du premier jour.</p>
+<p>
+<br/>
+ 5° Lorsque le nombre de journées de présence du séjour du patient se situe dans la zone haute, le supplément journalier zone haute (SZH) correspondant est valorisé en sus du tarif de la dernière période de la zone forfaitaire mentionné aux 2° et 3° par journée de présence au-delà de la fin de la zone forfaitaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045412492" datesignatexte="2022-03-01" id="LEGIARTI000045415081" naturetexte="ARRETE" nortexte="SSAH2207516A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 1er mars 2022 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000048514487" datesignatexte="2023-12-04" id="LEGIARTI000048516283" naturetexte="ARRETE" nortexte="SPRH2333045A" num="11" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 4 décembre 2023 - art. 11</LIEN>
+</LIENS>
+</ARTICLE>

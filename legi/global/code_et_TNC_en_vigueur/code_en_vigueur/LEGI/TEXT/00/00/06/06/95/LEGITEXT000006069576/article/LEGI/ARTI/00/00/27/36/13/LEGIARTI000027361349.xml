@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027361349</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/36/13/LEGIARTI000027361349.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>41 septies</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-04-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069576" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe IV, CGIANIV." debut="1975-12-31" fin="2999-01-01" id_txt="LEGITEXT000006069576">Code général des impôts, annexe IV</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-12-31" fin="2999-01-01" id="LEGISCTA000006084212">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-03-11" fin="2999-01-01" id="LEGISCTA000006114464">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133784">Titre II : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006146904">Chapitre premier : Taxe sur la valeur ajoutée</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162390">Section V : Obligations des redevables</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006179489">I : Obligations générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-03-31" fin="2013-04-27" id="LEGISCTA000006191501">D : Factures transmises par voie télématique</TITRE_TM>
+<TITRE_TM debut="2013-04-27" fin="2999-01-01" id="LEGISCTA000028683316">D : Factures transmises par voie électronique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-03-31" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006300385" num="41 septies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-31" etat="MODIFIE" fin="2003-07-20" id="LEGIARTI000006300386" num="41 septies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-08-31" etat="MODIFIE" fin="2013-04-27" id="LEGIARTI000006300387" num="41 septies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-04-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027361349" num="41 septies" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les systèmes de télétransmission des factures utilisés par les entreprises dans les conditions prévues par l'article 96 G de l'annexe III au code général des impôts doivent respecter les spécifications suivantes :</p>
+<p>I. – Sont considérés comme utilisateurs les entreprises, fournisseurs ou clients qui émettent des factures télétransmises par eux-mêmes, ou par un tiers ou un client mandaté à cet effet, ou qui reçoivent des factures télétransmises, et ce quelle que soit la personne qui les a reçues en son nom et pour son compte.</p>
+<p>II. – Le système de télétransmission utilisé doit assurer au minimum les fonctions suivantes :</p>
+<p>a) La vérification en émission et en réception de la conformité de la structure du message par rapport aux mentions obligatoires devant figurer sur une facture ;</p>
+<p>b) La constitution quotidienne et l'archivage d'une liste récapitulative séquentielle et exhaustive des messages émis et/ ou reçus et des anomalies éventuelles détectées lors des contrôles ;</p>
+<p>c) L'archivage des factures émises et reçues ;</p>
+<p>d) La restitution sur écran ou tout support informatique, en langage clair, à la demande de l'administration, de la facture et de la liste récapitulative.</p>
+<p>e) L'accessibilité immédiate aux données dématérialisées en cas de demande de l'administration.</p>
+<p>III. – 1. Les logiciels de télétransmission des factures peuvent mettre en oeuvre une ou plusieurs structures de messages et ne doivent ni les modifier ni les altérer.</p>
+<p>Le message doit comporter l'ensemble des mentions obligatoires constitutives d'une facture prévues par les textes législatifs ou réglementaires en vigueur.</p>
+<p>L'utilisation de codes stables désignant, par exemple, des produits ou des personnes est possible si la codification est déchiffrée automatiquement à l'aide d'une table de correspondance intégrée à la fonction de restitution.</p>
+<p>2. Les messages factures doivent être restituables sur écran, sur support informatique ou sur papier à la demande de l'administration. La restitution porte sur l'intégralité des informations émises et reçues, qu'elles soient obligatoires ou facultatives.</p>
+<p>La restitution doit pouvoir être opérée de manière sélective, notamment en fonction des informations que la liste récapitulative doit comporter.</p>
+<p>Les données sont restituées lisiblement en mode caractères, en langage clair et intelligible.</p>
+<p>3. Le système doit contrôler, en émission et en réception, la conformité de la structure du message par rapport aux mentions obligatoires.</p>
+<p>En phase d'émission, en cas d'anomalie, le message rejeté ne sera ni émis, ni archivé, ni tracé sur la liste récapitulative.</p>
+<p>En phase de réception, toute anomalie sera retracée dans la liste récapitulative, et les messages concernés seront archivés.</p>
+<p>IV. – 1. La liste récapitulative mentionnée au III de l'article 96 G de l'annexe III au code général des impôts est constituée sous forme informatique au fur et à mesure lors de l'émission ou de la réception de chaque message.</p>
+<p>Elle comprend au minimum les informations suivantes :</p>
+<p>a) Le numéro et la date de la facture ;</p>
+<p>b) La date et l'heure de constitution du message ;</p>
+<p>c) Les montants hors taxes et toutes taxes de la transaction ainsi que le code monnaie lorsque la facture n'est pas libellée en euros ;</p>
+<p>d) Les éléments d'identification de l'émetteur ou du récepteur donnés par le système de télétransmission (code, nom ou dénomination sociale, numéro SIRET, adresse, qualité de fournisseur ou de client) ;</p>
+<p>e) Les libellés des éventuelles anomalies intervenues lors de chaque transmission ;</p>
+<p>f) La version du logiciel utilisé.</p>
+<p>2. Abrogé</p>
+<p>V. – Les entreprises, fournisseurs et clients doivent constituer un fichier des partenaires avec lesquels elles échangent des factures par voie télématique.</p>
+<p>Pour chaque partenaire, le fichier comporte les informations suivantes :</p>
+<p>a) La qualité d'émetteur et/ ou de récepteur ;</p>
+<p>b) L'archivage des factures dématérialisées ou l'archivage des factures papier ;</p>
+<p>c) La (les) date (s) d'entrée en phase de dématérialisation avec le partenaire, et, le cas échéant, la (les) date (s) de sortie.</p>
+<p>VI. – 1. Les messages factures émis par l'entreprise, par un tiers ou un client mandaté à cet effet ainsi que la liste récapitulative et le fichier des partenaires doivent être accessibles et conservés dans leur forme et contenu originels et dans l'ordre chronologique de leur émission.</p>
+<p>Les messages factures reçus, quelle que soit la personne qui les a reçus en son nom et pour son compte, ainsi que la liste récapitulative et le fichier des partenaires doivent être accessibles et conservés dans leur forme et contenu originels et dans l'ordre chronologique de leur réception.</p>
+<p>2. Les fichiers informatiques dans lesquels sont conservés les messages factures, la liste récapitulative et le fichier des partenaires doivent être alimentés automatiquement par le système de télétransmission des seules informations qui en sont directement issues.</p>
+<p>3. La documentation relative aux conditions d'utilisation (guide utilisateur) du logiciel de télétransmission doit être conservée par l'entreprise et consultable par les agents de l'administration sur le lieu de la dématérialisation.</p>
+<p>En outre, l'entreprise doit prendre toutes dispositions pour garantir aux agents de l'administration l'accès à la documentation informatique concernant notamment le développement de son architecture, de son analyse fonctionnelle et organique et l'exploitation du logiciel de télétransmission.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027357018" datesignatexte="2013-04-25" id="LEGIARTI000027357673" naturetexte="ARRETE" nortexte="BUDE1309389A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 25 avril 2013 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000006298744" naturetexte="CODE" nortexte="" num="96 G" numtexte="" sens="source" typelien="CITATION">Code général des impôts, annexe III, CGIANIII. - art. 96 G</LIEN>
+</LIENS>
+</ARTICLE>

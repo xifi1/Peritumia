@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022890081</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/89/00/LEGIARTI000022890081.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>836</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-12-01</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2017-07-01" id="LEGISCTA000006117252">Titre II : Dispositions particulières au tribunal d'instance et à la juridiction de proximité.</TITRE_TM>
+<TITRE_TM debut="2017-07-01" fin="2020-01-01" id="LEGISCTA000034565649">Titre II : Dispositions particulières au tribunal d'instance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2020-01-01" id="LEGISCTA000006135920">Sous-titre Ier : La procédure ordinaire.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2020-01-01" id="LEGISCTA000006149793">Chapitre Ier : La tentative préalable de conciliation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-12-01" fin="2020-01-01" id="LEGISCTA000022890085">Section III : La demande aux fins de jugement  en cas d'échec de la conciliation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="2003-09-15" id="LEGIARTI000006411375" num="836" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-09-15" etat="MODIFIE" fin="2010-12-01" id="LEGIARTI000006411376" num="836" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-12-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000022890081" num="836" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039623735" num="836" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas d'échec total ou partiel de la tentative préalable de conciliation, le demandeur peut saisir la juridiction aux fins de jugement de tout ou partie de ses prétentions initiales. </p>
+<p>
+<br/>
+</p>
+<p>La saisine de la juridiction est faite selon les modalités prévues par l'article 829. </p>
+<p>
+<br/>
+</p>
+<p>La demande qui n'entre pas dans le champ d'application de l'article 843 peut également être faite par déclaration au greffe lorsqu'elle est formée dans le mois suivant la réunion ou l'audience à l'issue de laquelle a été constaté l'échec de la tentative de conciliation. Toutefois, dans ce cas, le tribunal peut renvoyer le demandeur à mieux se pourvoir, s'il lui apparaît que l'affaire ne relève pas de sa compétence, ou à le saisir autrement, si la déclaration est tardive ou ne mentionne pas son fondement juridique. Cette décision est une mesure d'administration judiciaire qui peut être prise par simple mention au dossier.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022876459" datesignatexte="2010-10-01" id="LEGIARTI000022877465" naturetexte="DECRET" nortexte="JUSC0902163D" num="6" numtexte="2010-1165" sens="cible" typelien="MODIFIE">Décret n°2010-1165
+ du 1er octobre 2010 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411330" naturetexte="CODE" nortexte="" num="829" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 829</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000042597284" naturetexte="CODE" nortexte="" num="835" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 835 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411392" naturetexte="CODE" nortexte="" num="843" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 843</LIEN>
+</LIENS>
+</ARTICLE>

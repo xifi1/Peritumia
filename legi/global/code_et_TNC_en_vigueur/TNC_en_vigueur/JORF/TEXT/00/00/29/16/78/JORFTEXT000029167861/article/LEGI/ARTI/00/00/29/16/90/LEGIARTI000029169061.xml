@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029169061</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/16/90/LEGIARTI000029169061.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-10-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000029167861" date_publi="2014-07-01" date_signature="2014-06-16" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVR1412193A" num="" num_parution_jo="0150">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 16 juin 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000029167861">Arrêté du 16 juin 2014 relatif à la détermination des obligations de fourniture de gaz naturel dans le cas d'une température extrêmement basse pendant trois jours consécutifs et à l'estimation de la consommation journalière lors d'une pointe de froid au risque 2 %</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 16 juin 2014" debut="2014-10-01" fin="2999-01-01" id_txt="LEGITEXT000029169054">Arrêté du 16 juin 2014 relatif à la détermination des obligations de fourniture de gaz naturel dans le cas d'une température extrêmement basse pendant trois jours consécutifs et à l'estimation de la consommation journalière lors d'une pointe de froid au risque 2 %</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-10-01" fin="2999-01-01" id="LEGISCTA000029169058">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029169061" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000029167873" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Détermination des températures de pointe de froid au risque 2 % </p>
+<p>1° La consommation journalière de gaz naturel dépend de la température du jour, mais aussi de celles de la veille et de l'avant-veille. Cette dépendance peut être représentée par une relation de proportionnalité entre la consommation du jour J et la température efficace du jour J, qui est une combinaison linéaire des températures des jours J, J-1 et J-2 ; </p>
+<p>2° Les températures de pointe de froid au risque 2 % nécessaires au calcul de la consommation prévue à l'article 1er du présent arrêté sont des températures efficaces telles qu'il s'en produit tous les cinquante ans. Elles sont déterminées par les gestionnaires de réseaux de transport et de distribution et sont publiées sur le site internet du groupe de travail gaz 2007 ( http :// www. gtg2007. com) ; </p>
+<p>3° En concertation avec les fournisseurs de gaz naturel, les gestionnaires de réseaux de transport et de distribution étudient l'opportunité d'une mise à jour de ces températures, en termes de base climatique de référence et de coefficients visant à déterminer la température de référence, à la date de publication du présent arrêté, puis a minima tous les cinq ans. </p>
+<p>II.-Estimation de la consommation journalière lors d'une pointe de froid des clients raccordés au réseau de distribution </p>
+<p>La méthodologie décrite dans cette section repose sur le système de souscriptions normalisées de capacités de livraison aux PITD, prévu par la délibération de la Commission de régulation de l'énergie du 13 décembre 2012 portant décision sur le tarif d'utilisation des réseaux de transport de gaz naturel, qui définit notamment des clients à souscription et des clients non à souscription sur le réseau de distribution. </p>
+<p>A.-Estimation de la pointe pour les clients non à souscription </p>
+<p>1° Pour chaque client non à souscription raccordé aux réseaux de distribution, l'estimation de la consommation journalière lors d'une pointe de froid du jour J de l'année N est déterminée à l'aide de la formule suivante : </p>
+<p>P* CAR/ 365* CNTR (J) <br/>Formule dans laquelle : <br/>
+<br/>P est le coefficient de bouclage pour une pointe de froid au risque 2 %, calculé selon les modalités prévues au C de la présente section (dépendant de la zone d'équilibrage et du réseau de distribution) ; <br/>
+<br/>CAR est la consommation annuelle de référence applicable à la date du calcul de l'estimation, communiquée par le gestionnaire de réseau de distribution auquel est raccordé le client ; <br/>
+<br/>CNTR (J) est la consommation normée à température au risque 2 % pour le jour J (Tpointe (J)) du client lors d'une pointe de froid (dépendant du profil de consommation du client, de la station météo et du jour), avec : <br/>
+<br/>CNTR (J) = CNTref (J) + e (J) * (Tpointe (J)-Tref (J)) <br/>
+<br/>CNTref (J) est la consommation normée à température efficace de référence pour le jour J (dépendant du profil en vigueur le jour J, de la station météo et du jour) ; <br/>
+<br/>e (J) est le coefficient d'ajustement climatique (dépendant du profil en vigueur le jour J, de la zone climatique et du jour) ; <br/>
+<br/>Tref (J) est la température efficace de référence pour le jour J (dépendant du jour) ; <br/>
+<br/>Tpointe (J) est la température efficace au risque froid 2 % pour le jour J (dépendant de la station météo et du jour), égale, du 1er novembre au 1er février, à la température efficace de pointe de froid au risque 2 % annuel et, du 1er février au 31 mars, à la température interpolée linéairement entre la température efficace de pointe de froid au risque 2 % annuel, positionnée au 1er février, et la température efficace de la pointe de froid au risque 2 % d'un mois d'avril, positionnée au 15 avril ; </p>
+<p>2° Afin de déterminer CNTR (J), le fournisseur utilise les coefficients et les températures de pointe de froid au risque 2 % publiés sur le site du groupe de travail gaz 2007 (http :// www. gtg2007. com). </p>
+<p>B.-Estimation de la pointe pour les clients " à souscription " </p>
+<p>1° Pour déterminer l'estimation de la consommation journalière lors d'une pointe de froid au risque 2 % de chaque client à souscription raccordé au réseau de distribution, le fournisseur retient la valeur maximale entre l'estimation de la consommation de pointe au risque 2 % pour l'hiver précédent, fournie par le gestionnaire de réseau de distribution, et la souscription de capacités journalières d'acheminement (CJA) la plus élevée sur l'hiver pour lequel l'estimation est déterminée ; </p>
+<p>2° Pour chaque client " à souscription " raccordé à son réseau, le gestionnaire de réseau de distribution transmet au fournisseur de ce client l'estimation de la consommation de pointe au risque 2 % pour l'hiver précédent. Pour déterminer cette estimation, le gestionnaire de réseau de distribution retient le maximum entre la souscription de capacités journalières d'acheminement (CJA) la plus élevée sur l'hiver précédent et la consommation journalière la plus forte constatée sur le même hiver. </p>
+<p>C.-Estimation du coefficient de bouclage P </p>
+<p>Pour chaque zone d'équilibrage et pour chaque réseau de distribution, P est calculé annuellement afin de garantir que le maximum de la somme des estimations de consommation lors d'une pointe de froid de tous les consommateurs " non à souscription " raccordés aux réseaux de distribution sur ce périmètre est égal aux prévisions de consommation lors d'une pointe de froid au risque 2 % annuel établies par le gestionnaire de réseau de transport sur ce même périmètre. </p>
+<p>P est déterminé par les gestionnaires de réseau de transport, conjointement avec les gestionnaires de réseau de distribution, et est publié sur le site du groupe de travail gaz 2007 (http ://www. gtg2007.com). <br/>
+<br/>Si les gestionnaires de réseau de transport ne disposent pas, sur un réseau de distribution donné, d'un niveau d'informations suffisant pour calculer P, la valeur de ce coefficient est fixée normativement à 1. </p>
+<p>III.-Estimation de la consommation journalière lors d'une pointe de froid au risque 2 % des clients raccordés au réseau de transport </p>
+<p>1° Pour déterminer l'estimation de la consommation journalière lors d'une pointe de froid au risque 2 % de chaque client raccordé au réseau de transport, le fournisseur retient la valeur maximale entre l'estimation de la consommation de pointe au risque 2 % pour l'hiver précédent, fournie par le gestionnaire de réseau de transport, et la souscription de capacités la plus élevée sur l'hiver pour lequel l'estimation est déterminée ; </p>
+<p>2° Pour chaque client raccordé à son réseau, le gestionnaire de réseau de transport transmet au fournisseur de ce client l'estimation de la consommation de pointe au risque 2 % pour l'hiver précédent. Cette estimation est déterminée à l'aide de la méthodologie suivante :</p>
+<p>-si la consommation du client dépend de la température, le gestionnaire de réseau de transport établit une corrélation entre la consommation de gaz et les conditions climatiques observées, afin de pouvoir prédire la consommation du client lors d'une température égale à la température de pointe de froid au risque 2 % annuel ;<br/>
+<br/>-si la consommation du client ne dépend pas de la température, le gestionnaire de réseau de transport retient le maximum entre la souscription de capacités la plus élevée sur l'hiver précédent et la consommation journalière la plus forte constatée sur le même hiver. </p>
+<p>Pour établir cette estimation, le gestionnaire de réseau de transport se fonde sur la méthodologie utilisée pour adapter le dimensionnement de son réseau afin de satisfaire à ses obligations relatives à la continuité de l'acheminement prévues par l'article 9 du décret n° 2004-251 du 19 mars 2004 susvisé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000248518" datesignatexte="2004-03-19" id="LEGIARTI000006632344" naturetexte="DECRET" nortexte="INDI0402494D" num="9" numtexte="2004-251" sens="source" typelien="CITATION">Décret n°2004-251 du 19 mars 2004 - art. 9 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000029190479" datesignatexte="2014-06-16" id="JORFTEXT000029190479" naturetexte="ARRETE" nortexte="DEVR1412193Z" num="" numtexte="" sens="source" typelien="RECTIFICATION">ARRÊTÉ du 16 juin 2014, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

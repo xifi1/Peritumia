@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030407862</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/40/78/LEGIARTI000030407862.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-03-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030405377" date_publi="2015-03-28" date_signature="2015-03-26" ministere="Ministère des affaires sociales, de la santé et des droits des femmes" nature="DECRET" nor="AFSE1425897D" num="2015-343" num_parution_jo="0074">
+<TITRE_TXT c_titre_court="DÉCRET n°2015-343 du 26 mars 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030405377">Décret n° 2015-343 du 26 mars 2015 portant création d'un traitement automatisé de données à caractère personnel dénommé « capacités, aides et ressources des seniors (CARE) »</TITRE_TXT>
+<TITRE_TXT c_titre_court="DÉCRET n°2015-343 du 26 mars 2015" debut="2015-03-29" fin="2999-01-01" id_txt="LEGITEXT000030407851">Décret n° 2015-343 du 26 mars 2015 portant création d'un traitement automatisé de données à caractère personnel dénommé « capacités, aides et ressources des seniors (CARE) »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-03-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030407862" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030405387" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Le numéro d'inscription au répertoire national d'identification des personnes physiques (NIR) des personnes enquêtées et des assurés sociaux dont les personnes enquêtées sont ayants droit est utilisé pour :<br/>1° Effectuer un rapprochement des informations collectées avec les données de consommation médicale présentes au cours des douze mois précédant le début de la collecte des données, dans le système national d'information interrégimes de l'assurance maladie (SNIIR-AM) visé à l'article L. 161-28-1 du code de la sécurité sociale concernant :<br/>a) Des données relatives au bénéficiaire (régime, couverture maladie universelle) ;<br/>b) Des données sur les pathologies, notamment les affections de longue durée ;<br/>c) Des données sur les dépenses de santé et le recours aux soins ;<br/>2° Effectuer un rapprochement des informations collectées avec les données présentes dans les fichiers des organismes d'assurance vieillesse concernant l'action sociale et les éléments de pension et d'allocations versées aux titulaires de pension de retraite et de réversion ;<br/>3° Suivre la mortalité des personnes enquêtées grâce à la consultation régulière du répertoire national d'identification des personnes physiques.<br/>II. - Les noms, prénoms, sexe, date et lieu de naissance des personnes enquêtées sont utilisés pour :<br/>1° Effectuer un rapprochement des informations collectées avec les données fiscales et sociales présentes dans les fichiers fournis par la direction générale des finances publiques et la Caisse nationale des allocations familiales à l'INSEE ;<br/>2° Effectuer un rapprochement des informations collectées avec les données concernant les allocations et prestations présentes dans les fichiers des départements.<br/>III. - Afin d'effectuer le rapprochement des informations collectées par enquête avec les données administratives, le fichier contenant les données identifiantes est, pour garantir la confidentialité lors des transferts, chiffré avant transmission aux partenaires concernés. Pour le rapprochement avec les données de consommation médicale, ce chiffrement sera suivi par un double hachage du NIR.<br/>IV. - A l'issue des rapprochements d'informations précités, les données directement identifiantes sont séparées des données rapprochées. La traçabilité des données directement identifiantes est assurée par la direction de la recherche, des études, de l'évaluation et des statistiques.<br/>V. - Sont transmis à la direction de la recherche, des études, de l'évaluation et des statistiques des fichiers de données individuelles issues des opérations décrites au présent article ne permettant aucune identification directe des personnes auprès desquelles l'enquête a été réalisée. Ces fichiers contiennent les données indiquées aux 4°, 5°, 6°, 7°, 8° et 9° du I de l'article 3 ainsi que les données indiquées aux 2° et 3° du II du même article.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741264" naturetexte="CODE" nortexte="" num="L161-28-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L161-28-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

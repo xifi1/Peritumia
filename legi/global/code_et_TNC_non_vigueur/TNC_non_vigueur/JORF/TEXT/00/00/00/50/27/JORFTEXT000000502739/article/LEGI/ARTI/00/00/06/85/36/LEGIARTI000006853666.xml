@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006853666</ID>
+<ANCIEN_ID>UPHEQXXXXXX042AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/36/LEGIARTI000006853666.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>42</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-01-07</DATE_DEBUT>
+<DATE_FIN>1989-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000502739" date_publi="1961-11-04" date_signature="1961-10-31" ministere="" nature="DECRET" nor="" num="61-1195" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°61-1195 du 31 octobre 1961" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000502739">Décret n°61-1195 du 31 octobre 1961 PORTANT RAP. POUR APPLICATION DE LA LOI 60708 DU 22-07-1960</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°61-1195 du 31 octobre 1961" debut="1961-11-04" fin="1989-11-04" id_txt="LEGITEXT000006061003">Décret n°61-1195 du 31 octobre 1961 portant règlement d'administration publique pour l'application de la loi n° 60-708 du 22 juillet 1960 relative à la création de parcs nationaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1961-11-04" fin="1989-11-04" id="LEGISCTA000006109307">Dispositions pénales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1961-11-04" etat="MODIFIE" fin="1989-01-07" id="LEGIARTI000006853665" num="42" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-01-07" etat="ABROGE" fin="1989-11-04" id="LEGIARTI000006853666" num="42" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   " En cas de condamnation prononcée pour une infraction prévue au 1° de l'article 36, aux 3° et 4° de l'article 37, aux articles 38, 39 et 40, le juge pourra ordonner... soit la restitution, soit la remise à l'établissement des animaux, végétaux et objets de quelque nature que ce soit enlevés frauduleusement dans les parcs nationaux.<br/>
+<br/>   " Dans les mêmes cas, il pourra ordonner la confiscation des engins et instruments dont les contrevenants se seront servis et des véhicules qu'ils auront utilisés pour commettre l'infraction.<br/>
+<br/>   Il pourra, au cas de condamnation prononcée pour l'un des motifs énoncés aux 5° et 6° de l'article 39 ci-dessus et au 3° de l'article 40 ci-dessus, ordonner la démolition des constructions, affiches et inscriptions interdites, en vue du rétablissement des lieux dans leur état antérieur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural R241-68</LIEN>
+<LIEN cidtexte="JORFTEXT000000512209" datesignatexte="1960-07-22" id="JORFTEXT000000512209" naturetexte="LOI" nortexte="" num="" numtexte="60-708" sens="source" typelien="TXT_SOURCE">LOI 60-708 1960-07-22</LIEN>
+<LIEN cidtexte="JORFTEXT000000502739" datesignatexte="1961-10-31" id="JORFTEXT000000502739" naturetexte="DECRET" nortexte="" num="" numtexte="61-1195" sens="source" typelien="CITATION">Décret 61-1195 1961-10-31 ART. 39 et ART. 40</LIEN>
+<LIEN cidtexte="JORFTEXT000000885993" datesignatexte="1989-01-03" id="JORFTEXT000000885993" naturetexte="DECRET" nortexte="PRME8861163D" num="" numtexte="89-6" sens="source" typelien="MODIFICATION">Décret 89-6 1989-01-03 art. 8 I, II, III JORF 7 janvier 1989</LIEN>
+<LIEN cidtexte="JORFTEXT000000336191" datesignatexte="1989-10-27" id="LEGIARTI000006605371" naturetexte="DECRET" nortexte="PRME8961350D" num="2" numtexte="89-805" sens="source" typelien="ABROGATION">Décret n°89-805 du 27 octobre 1989 - art. 2 (V) JORF 4 novembre 1989</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006590597" naturetexte="CODE" nortexte="" num="R*241-68" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. R*241-68 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

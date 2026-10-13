@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006052816</ID>
+<ANCIEN_ID>AAFAU</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/28/LEGITEXT000006052816.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000636232</CID>
+<NUM>2005-1516</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ECOX0500286R</NOR>
+<DATE_PUBLI>2005-12-09</DATE_PUBLI>
+<DATE_TEXTE>2005-12-08</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-10-06</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000636232" num="2005-1516"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2005-12-09" fin="2999-01-01" id="LEGITEXT000006052816" num="2005-1516"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006084479" debut="2005-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084479" niv="1" url="/LEGI/SCTA/00/00/06/08/44/LEGISCTA000006084479.xml">Chapitre Ier : Définitions.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084483" debut="2005-12-09" etat="MODIFIE" fin="2014-11-08" id="LEGISCTA000006084483" niv="1" url="/LEGI/SCTA/00/00/06/08/44/LEGISCTA000006084483.xml">Chapitre II : Dispositions relatives à la simplification des démarches administratives accomplies par voie électronique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084483" debut="2014-11-08" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029720580" niv="1" url="/LEGI/SCTA/00/00/29/72/05/LEGISCTA000029720580.xml">Chapitre II : Dispositions relatives à la simplification des démarches administratives accomplies par le recours à la voie électronique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084491" debut="2005-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084491" niv="1" url="/LEGI/SCTA/00/00/06/08/44/LEGISCTA000006084491.xml">Chapitre III : Dispositions relatives à la signature électronique des actes administratifs.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084494" debut="2005-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084494" niv="1" url="/LEGI/SCTA/00/00/06/08/44/LEGISCTA000006084494.xml">Chapitre IV : Dispositions relatives à la sécurité des informations échangées par voie électronique entre les usagers et les autorités administratives et entre les autorités administratives.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084495" debut="2005-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084495" niv="1" url="/LEGI/SCTA/00/00/06/08/44/LEGISCTA000006084495.xml">Chapitre V : Dispositions relatives à l'interopérabilité des services offerts par voie électronique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084496" debut="2005-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084496" niv="1" url="/LEGI/SCTA/00/00/06/08/44/LEGISCTA000006084496.xml">Chapitre VI : Dispositions diverses et finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="2005-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006317115" num="17" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

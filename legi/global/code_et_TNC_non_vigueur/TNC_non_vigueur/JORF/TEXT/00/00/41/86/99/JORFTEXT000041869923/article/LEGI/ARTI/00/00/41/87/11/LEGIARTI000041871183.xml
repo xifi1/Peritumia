@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041871183</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/87/11/LEGIARTI000041871183.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-05-13</DATE_DEBUT>
+<DATE_FIN>2020-11-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041869923" date_publi="2020-05-13" date_signature="2020-05-12" ministere="Ministère des solidarités et de la santé" nature="DECRET" nor="SSAX2011352D" num="2020-551" num_parution_jo="0117">
+<TITRE_TXT c_titre_court="Décret n°2020-551 du 12 mai 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041869923">Décret n° 2020-551 du 12 mai 2020 relatif aux systèmes d'information mentionnés à l'article 11 de la loi n° 2020-546 du 11 mai 2020 prorogeant l'état d'urgence sanitaire et complétant ses dispositions</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-551 du 12 mai 2020" debut="2020-05-13" fin="2023-08-02" id_txt="LEGITEXT000041871151">Décret n° 2020-551 du 12 mai 2020 relatif aux systèmes d'information mentionnés à l'article 11 de la loi n° 2020-546 du 11 mai 2020 prorogeant l'état d'urgence sanitaire et complétant ses dispositions</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-05-13" fin="2023-08-02" id="LEGISCTA000041871161">Chapitre II : Traitement « SI-DEP »</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-05-13" etat="MODIFIE" fin="2020-11-15" id="LEGIARTI000041871183" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-11-15" etat="MODIFIE" fin="2021-08-09" id="LEGIARTI000042523296" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-08-09" etat="MODIFIE" fin="2021-12-18" id="LEGIARTI000043917352" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-12-18" etat="ABROGE" fin="2023-08-02" id="LEGIARTI000044511928" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041869956" num="11" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Sous réserve du II, les données à caractère personnel contenues dans le traitement « SI-DEP » ne peuvent être conservées à l'issue d'une durée de trois mois après leur collecte. Elles ne peuvent davantage être conservées au-delà de la durée maximale pendant laquelle ces données peuvent être traitées et partagées en application du premier alinéa du I de l'article 11 de la loi du 11 mai 2020 susvisée.<br/>II. - Les opérations de mise à jour, de suppression et de consultation du traitement font l'objet d'un enregistrement, qui est conservé pendant une durée maximale de six mois à compter de la fin de l'état d'urgence sanitaire déclaré par l'article 4 de la loi du 23 mars 2020 susvisée.<br/>Cet enregistrement comporte l'identification de l'utilisateur ainsi que les données de traçabilité, notamment la date, l'heure et la nature de l'intervention dans le traitement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041746313" datesignatexte="2020-03-23" id="JORFARTI000041746321" naturetexte="LOI" nortexte="PRMX2007883L" num="4" numtexte="2020-290" sens="source" typelien="CITATION">LOI n°2020-290 du 23 mars 2020 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000041865244" datesignatexte="2020-05-11" id="JORFARTI000041865258" naturetexte="LOI" nortexte="PRMX2010645L" num="11" numtexte="2020-546" sens="source" typelien="CITATION">LOI n°2020-546 du 11 mai 2020 - art. 11 (V)</LIEN>
+</LIENS>
+</ARTICLE>

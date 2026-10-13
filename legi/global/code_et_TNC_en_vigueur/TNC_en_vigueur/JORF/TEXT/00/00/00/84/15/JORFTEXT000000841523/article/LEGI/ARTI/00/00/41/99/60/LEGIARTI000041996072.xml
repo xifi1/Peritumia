@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041996072</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/99/60/LEGIARTI000041996072.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>175-03</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086624">Livre Ier : Moyens et procèdures</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086661">Division 175 : Enregistrment des balises 406MHz.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-15" fin="2999-01-01" id="LEGISCTA000041994789">Section 1 : Généralités </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-02-28" etat="MODIFIE" fin="2020-06-15" id="LEGIARTI000021087256" num="175-03" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041996072" num="175-03" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Obligation d'enregistrement des balises 406 MHz</p>
+<p align="left">L'armateur, le propriétaire ou l'exploitant du navire doit s'assurer que chaque balise 406 MHz embarquée est enregistrée auprès de l'organisme compétent selon les modalités définies aux sections ci-après selon le type de balise et que les renseignements transmis sont corrects.<br/>
+La preuve de cet enregistrement doit se trouver à bord en permanence.<br/>
+Pour l'enregistrement des RLS et des PLB maritimes codées avec un MMSI, les renseignements à fournir sont les suivants :<br/>
+1. Nom du navire ;<br/>
+2. Identité du service mobile maritime (MMSI) ;<br/>
+3. Indicatif d'appel radioélectrique (le cas échéant) ;<br/>
+4. Numéro d'identification du navire (numéro OMI ou numéro national d'immatriculation) ;</p>
+<p align="left">5. Brève description du navire (type, longueur et jauge brute) ;</p>
+<p align="left">6. Nom, adresse, numéro de téléphone et le cas échéant numéro de télécopieur de la personne qu'il convient de contacter à terre, en cas d'urgence ;</p>
+<p align="left">7. Autre numéro de téléphone pouvant être utilisé en cas d'urgence 24 heures sur 24 (autre personne pouvant être contactée à terre) ;</p>
+<p align="left">8. Description des installations radioélectriques à bord ;</p>
+<p align="left">9. Numéros d'identification de tous les systèmes radioélectriques disponibles.</p>
+<p align="left">Pour l'enregistrement des PLB maritimes codées avec un numéro de série, les renseignements à fournir sont les suivants :</p>
+<p align="left">1. Nom du navire ;</p>
+<p align="left"> </p>
+<p align="left">2. Immatriculation ou indicatif radio du navire ;</p>
+<p align="left"> </p>
+<p align="left">3. Code id 15hex de la PLB ;</p>
+<p align="left"> </p>
+<p align="left">4. Brève description du navire (type et jauge brute ou longueur) ;</p>
+<p align="left"> </p>
+<p align="left">5. Nom, adresse, numéro de téléphone et (le cas échéant) numéro de télécopieur de la personne qu'il convient de contacter à terre, en cas d'urgence ;</p>
+<p align="left"> </p>
+<p align="left">6. Autre numéro de téléphone pouvant être utilisé en cas d'urgence 24 heures sur 24 (autre personne pouvant être contactée à terre).</p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041990983" datesignatexte="2020-06-03" id="LEGIARTI000041994488" naturetexte="ARRETE" nortexte="TRET1934133A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 juin 2020 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

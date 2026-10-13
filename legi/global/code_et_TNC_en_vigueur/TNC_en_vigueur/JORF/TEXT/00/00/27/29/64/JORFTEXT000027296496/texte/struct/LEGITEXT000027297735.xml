@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000027297735</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/27/29/77/LEGITEXT000027297735.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000027296496</CID>
+<NUM/>
+<NUM_PARUTION>0086</NUM_PARUTION>
+<NUM_SEQUENCE>25</NUM_SEQUENCE>
+<NOR>MCCB1307631A</NOR>
+<DATE_PUBLI>2013-04-12</DATE_PUBLI>
+<DATE_TEXTE>2013-04-02</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2024-06-14</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0086 du 12 avril 2013</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000027296496" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2024-06-14" fin="2999-01-01" id="LEGITEXT000049704064" num=""/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2013-04-13" fin="2024-06-14" id="LEGITEXT000027297735" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000027296503" debut="2013-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027297742" niv="1" url="/LEGI/SCTA/00/00/27/29/77/LEGISCTA000027297742.xml">Chapitre Ier : Dispositions communes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027296504" debut="2013-04-13" etat="MODIFIE" fin="2024-06-14" id="LEGISCTA000027297743" niv="1" url="/LEGI/SCTA/00/00/27/29/77/LEGISCTA000027297743.xml">Chapitre II : Examen professionnel pour l'accès au grade de secrétaire administratif(ve)  de classe supérieure du ministère chargé de la culture et de la communication</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027296504" debut="2024-06-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000049704058" niv="1" url="/LEGI/SCTA/00/00/49/70/40/LEGISCTA000049704058.xml">Chapitre II : Examen professionnel pour l'accès au grade de secrétaire administratif  de classe supérieure du ministère chargé de la culture et de la communication</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027296505" debut="2013-04-13" etat="MODIFIE" fin="2024-06-14" id="LEGISCTA000027297744" niv="1" url="/LEGI/SCTA/00/00/27/29/77/LEGISCTA000027297744.xml">Chapitre III : Examen professionnel pour l'accès au grade de secrétaire administratif(ve)  de classe exceptionnelle du ministère de la culture et de la communication</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027296505" debut="2024-06-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000049704056" niv="1" url="/LEGI/SCTA/00/00/49/70/40/LEGISCTA000049704056.xml">Chapitre III : Examen professionnel pour l'accès au grade de secrétaire administratif  de classe exceptionnelle du ministère de la culture et de la communication</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027296506" debut="2013-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027297745" niv="1" url="/LEGI/SCTA/00/00/27/29/77/LEGISCTA000027297745.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

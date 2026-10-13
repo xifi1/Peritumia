@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006627455</ID>
+<ANCIEN_ID>RIAXXXXXXXX5X00144AAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/62/74/LEGIARTI000006627455.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>144</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2011-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071785" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code minier" debut="1956-08-21" fin="2999-01-01" id_txt="LEGITEXT000006071785">Code minier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1956-08-21" fin="2999-01-01" id="LEGISCTA000006099941">Livre Ier : Régime général</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-08-21" fin="2999-01-01" id="LEGISCTA000006122822">Titre X : De la constatation des infractions et des pénalités.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-08-21" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006627454" num="144" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2011-03-01" id="LEGIARTI000006627455" num="144" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le tribunal peut ordonner l'affichage ou la diffusion intégrale ou partielle de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000877398" datesignatexte="1956-08-16" id="JORFTEXT000000877398" naturetexte="DECRET" nortexte="" num="" numtexte="56-838" sens="source" typelien="CODIFICATION">Décret 56-838 1956-08-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491727" naturetexte="LOI" nortexte="JUSX9200040L" num="199" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 199 () JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000023478661" datesignatexte="2011-01-20" id="LEGIARTI000023481397" naturetexte="ORDONNANCE" nortexte="INDI1009820R" num="17" numtexte="2011-91" sens="cible" typelien="ABROGE">Ordonnance n°2011-91
+ du 20 janvier 2011 - art. 17 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417308" naturetexte="CODE" nortexte="" num="131-35" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 131-35</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023505885" naturetexte="CODE" nortexte="" num="L512-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code minier (nouveau) - art. L512-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

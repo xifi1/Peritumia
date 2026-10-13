@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045730847</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/73/08/LEGIARTI000045730847.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R232-21</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000025503132" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité intérieure" debut="2012-05-01" fin="2999-01-01" id_txt="LEGITEXT000025503132">Code de la sécurité intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287679">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287394">LIVRE II : ORDRE ET SÉCURITÉ PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287319">TITRE III : TRAITEMENTS AUTOMATISÉS DE DONNÉES  PERSONNELLES ET ENQUÊTES ADMINISTRATIVES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287293">Chapitre II : Traitements automatisés de données recueillies  à l'occasion de déplacements internationaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-09-29" fin="2999-01-01" id="LEGISCTA000029507135">Section 4 : Le traitement de données à caractère personnel "système API-PNR France"</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-08-09" etat="MODIFIE" fin="2022-07-01" id="LEGIARTI000037303111" num="R232-21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045730847" num="R232-21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 6 du décret n° 2022-751 du 29 avril 2022, ces dispositions entrent en vigueur le 1er juillet 2022. Les dispositions applicables dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises entrent en vigueur à la même date.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Toutes opérations, notamment la collecte, la consultation, la communication et l'effacement des données à caractère personnel et des informations mentionnées à l'article R. 232-14, effectuées sur le traitement font l'objet d'enregistrements comprenant :</p>
+<p>
+<br/>
+-les demandes formulées par les autorités compétentes et les Unités Information Passagers des autres Etats membres de l'Union européenne ;<br/>
+<br/>
+-les demandes et les transferts vers des Etats non membres de l'Union européenne ;<br/>
+<br/>
+-la finalité de la demande, de la communication et de la consultation ;<br/>
+<br/>
+-la date et l'heure de ces opérations ;<br/>
+<br/>
+-l'identifiant de l'agent à l'origine de la demande ;<br/>
+<br/>
+-l'identifiant de l'agent ayant validé la demande ;<br/>
+<br/>
+-l'identifiant de celui ayant validé les résultats et les ayant transmis.</p>
+<p>
+<br/>
+Sont également enregistrés dans un registre les noms et coordonnées des agents de l'agence nationale des données de voyage chargés du traitement des données et informations mentionnées à l'article R. 232-14 ainsi que leur niveau d'autorisation d'accès.<br/>
+<br/>
+Ces informations sont utilisées uniquement à des fins de vérification, d'autocontrôle, de garantie de l'intégrité et de la sécurité des données ou d'audit.<br/>
+<br/>
+Ces informations sont mises à la disposition de la Commission nationale de l'informatique et des libertés, à sa demande.<br/>
+<br/>
+Ces informations sont conservées pendant cinq ans.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045726343" datesignatexte="2022-04-29" id="LEGIARTI000045728418" naturetexte="DECRET" nortexte="INTC2135858D" num="3" numtexte="2022-751" sens="cible" typelien="MODIFIE">Décret n°2022-751 du 29 avril 2022 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000029507401" naturetexte="CODE" nortexte="" num="R232-14" numtexte="" sens="source" typelien="CITATION">Code de la sécurité intérieure - art. R232-14</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000029507626" naturetexte="CODE" nortexte="" num="R232-17" numtexte="" sens="cible" typelien="CONCORDE">Code de la sécurité intérieure - art. R232-17 (T)</LIEN>
+</LIENS>
+</ARTICLE>

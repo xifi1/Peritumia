@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037290202</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/29/02/LEGIARTI000037290202.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L411-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-08-06</DATE_DEBUT>
+<DATE_FIN>2020-12-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074067" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la mutualité" debut="1985-07-26" fin="2999-01-01" id_txt="LEGITEXT000006074067">Code de la mutualité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-07-26" fin="2999-01-01" id="LEGISCTA000006107969">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-04-22" fin="2999-01-01" id="LEGISCTA000006128411">Livre IV : Relations avec l'Etat et les autres collectivités publiques.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-04-22" fin="2020-12-09" id="LEGISCTA000006142688">Titre Ier : Organes administratifs de la mutualité.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-04-22" fin="2020-12-09" id="LEGISCTA000006157249">Chapitre Ier : Conseil supérieur de la mutualité.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-07-26" etat="ABROGE" fin="2001-04-22" id="LEGIARTI000006792482" num="L411-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-04-22" etat="MODIFIE" fin="2012-03-16" id="LEGIARTI000006792483" num="L411-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-16" etat="MODIFIE" fin="2018-08-06" id="LEGIARTI000025516621" num="L411-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-08-06" etat="ABROGE" fin="2020-12-09" id="LEGIARTI000037290202" num="L411-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le Conseil supérieur de la mutualité est présidé par le ministre chargé de la mutualité ou, en son absence, par son représentant qui en est membre de droit.</p>
+<p>Le Conseil supérieur de la mutualité est composé en majorité de représentants des mutuelles, unions et fédérations désignés par les fédérations les plus représentatives du secteur. Il comprend également parmi ses membres un député et un sénateur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000580325" datesignatexte="2001-04-19" id="JORFTEXT000000580325" naturetexte="ORDONNANCE" nortexte="MESX0100030R" num="" numtexte="2001-350" sens="source" typelien="CODIFICATION">Ordonnance n° 2001-350 du 19 avril 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000000580325" datesignatexte="2001-04-19" id="LEGIARTI000006759877" naturetexte="ORDONNANCE" nortexte="MESX0100030R" num="5" numtexte="2001-350" sens="cible" typelien="CITATION">Rapport - art. 5 (V)</LIEN>
+
+
+
+<LIEN cidtexte="JORFTEXT000037284338" datesignatexte="2018-08-03" id="LEGIARTI000037285975" naturetexte="LOI" nortexte="PRMX1809684L" num="64" numtexte="2018-699" sens="cible" typelien="MODIFIE">LOI n°2018-699 du 3 août 2018 - art. 64</LIEN>
+<LIEN cidtexte="JORFTEXT000042619877" datesignatexte="2020-12-07" id="LEGIARTI000042624478" naturetexte="LOI" nortexte="ECOX1935404L" num="17" numtexte="2020-1525" sens="cible" typelien="ABROGE">LOI n°2020-1525 du 7 décembre 2020 - art. 17</LIEN>
+</LIENS>
+</ARTICLE>

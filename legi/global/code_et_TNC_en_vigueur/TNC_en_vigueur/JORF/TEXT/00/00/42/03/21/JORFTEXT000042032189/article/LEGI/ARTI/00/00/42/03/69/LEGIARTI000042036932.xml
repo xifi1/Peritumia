@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042036932</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/69/LEGIARTI000042036932.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2021-06-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036842">Titre IER : PRESCRIPTIONS TECHNIQUES DE CONCEPTION ET DE FONCTIONNEMENT POUR LE RACCORDEMENT AU RÉSEAU PUBLIC D'ÉLECTRICITÉ D'UNE INSTALLATION DE PRODUCTION D'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036823">Chapitre Ier : Dispositions générales applicables à toute installation de production d'électricité</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036826">Section 1 : Prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'électricité d'une installation de production d'électricité</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036832">Sous-section 2 : Fonctionnalités et performances des installations de production</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-06-26" etat="MODIFIE" fin="2021-06-17" id="LEGIARTI000042036932" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-06-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043666438" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032278" num="12" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Afin de préserver la sécurité des personnes et des biens, toute installation de production comprend un dispositif de fixation du potentiel du neutre HTB par rapport à la terre. Le gestionnaire du réseau est responsable de la définition des règles de gestion du régime de neutre sur le réseau public de transport.<br/>Toutefois, lorsque la mise à la terre du neutre ne permet d'obtenir les effets attendus sur le réseau, un fonctionnement à neutre isolé peut être étudié par le producteur, et être soumis à l'accord du gestionnaire de réseau. Une telle pratique est réservée au réseau HTB1, et doit être motivée par des contraintes exceptionnelles. Dans ce cas, le gestionnaire de réseau de transport précise au producteur ses exigences en matière de mise à la terre du neutre et lui communique, le cas échéant, les caractéristiques que doit respecter l'impédance homopolaire au point de raccordement de son installation ou à défaut celle du courant homopolaire en ce point de façon cohérente avec les règles d'exploitation et le plan de protection du réseau public de transport.<br/>Les exigences du gestionnaire du réseau sont précisées au producteur dans le cahier des charges du système de protection. Le producteur est responsable de la conception et de la mise en œuvre des moyens nécessaires au respect de ces exigences, afin de préserver la sécurité des personnes et des biens.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

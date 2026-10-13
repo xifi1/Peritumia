@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006431027</ID>
+<ANCIEN_ID>PCIRYXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/10/LEGIARTI000006431027.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1992-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000179254" date_publi="1992-12-31" date_signature="1992-12-30" ministere="MINISTERE DU COMMERCE EXTERIEUR" nature="ARRETE" nor="PTTR9200691A" num="" num_parution_jo="0304">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 1992" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000179254">Arrêté du 30 décembre 1992 pris en application de l'article R. 9-1 du code    des postes et télécommunications déterminant les conditions générales de    fourniture des services-supports</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 1992" debut="1992-12-31" fin="2999-01-01" id_txt="LEGITEXT000006080699">Arrêté du 30 décembre 1992 pris en application de l'article R. 9-1 du code des postes et télécommunications déterminant les conditions générales de fourniture des services-supports</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1992-12-31" fin="2999-01-01" id="LEGISCTA000006090294">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1992-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006431027" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>INDICATEURS DE PERMANENCE, DE DISPONIBILITÉ<br/>
+ ET DE QUALITÉ DES SERVICES-SUPPORTS<br/>
+<br/>      Les indicateurs de référence pertinents visés au paragraphe 2.1 de l'article 1er du présent arrêté en matière de permanence, de disponibilité et de qualité de service sont les suivants :<br/>
+<br/>   Le délai type de raccordement, c'est-à-dire le délai maximum, exprimé en jours calendaires, qui, dans 80 p. 100 des cas, s'écoule entre une demande de raccordement et sa mise en service.<br/>
+ Dr = Max [(D1-Dc)]<br/>
+<br/>      Dr = Délai de raccordement.<br/>
+<br/>   D1 = Date de " livraison " ou date à partir de laquelle la disponibilité peut être mesurée.<br/>
+<br/>   Dc = Date de commande par le client.<br/>
+<br/>   Cet indicateur est calculé sur la base de l'intégralité des demandes de raccordement satisfaites.<br/>
+<br/>   La disponibilité de l'accès au service, c'est-à-dire le pourcentage du temps pendant lequel le service est disponible, pour l'utilisateur.<br/>
+ Ds = 1-(Tf/Tr)<br/>
+<br/>      Ds = Disponibilité de l'accès au service.<br/>
+<br/>   Tf = Temps d'indisponibilité dû au fournisseur pendant la durée de référence.<br/>
+<br/>   Tr = Durée de référence pendant laquelle l'indicateur est calculé.<br/>
+<br/>   Cet indicateur est calculé sur la base de l'ensemble des accès au réseau.<br/>
+<br/>   La durée type d'interruption, c'est-à-dire le délai maximum exprimé en heures, dans lequel 80 p. 100 des interruptions signalées par un client sont rétablies.<br/>
+ Dmi = Max [(Drf-Ddi)]<br/>
+<br/>      Dmi = Durée moyenne d'interruption.<br/>
+<br/>   Drf = Date et heure de remise en fonction.<br/>
+<br/>   Ddi = Date et heure de début d'indisponibilité.<br/>
+<br/>   Cet indicateur est calculé sur la base de l'ensemble des interruptions.<br/>
+<br/>   L'espérance de vie d'une communication, c'est-à-dire le temps pendant lequel une communication est maintenue sans faire l'objet d'une coupure due au fournisseur.<br/>
+ Ev = S(DC)/nr<br/>
+<br/>      Le résultat est exprimé en heures.<br/>
+<br/>   Ce paramètre ne s'applique qu'aux services en mode connecté.<br/>
+<br/>   Ev = Espérance de vie d'une communication.<br/>
+<br/>   S(DC) = Somme des durées de communication effectuées par le client pendant la période de référence donnée.<br/>
+<br/>   nr = Nombre de coupures de communications dues au fournisseur pendant la période de référence donnée.<br/>
+<br/>   Cet indicateur est calculé sur la base de l'ensemble des communications.<br/>
+<br/>   Les indicateurs décrits ci-dessus sont mesurés sur une base trimestrielle et sont rendus disponibles au début de chaque trimestre suivant cette mesure. Ils restent accessibles à toute personne qui en fait la demande pendant une période de quatre trimestres.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1992-12-30 art. 1</LIEN>
+</LIENS>
+</ARTICLE>

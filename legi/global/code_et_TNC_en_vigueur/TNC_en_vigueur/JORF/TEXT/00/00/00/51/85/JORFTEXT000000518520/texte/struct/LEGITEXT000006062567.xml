@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006062567</ID>
+<ANCIEN_ID>UPHAP</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/25/LEGITEXT000006062567.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000518520</CID>
+<NUM>77-1133</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1977-10-08</DATE_PUBLI>
+<DATE_TEXTE>1977-09-21</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2007-10-16</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000518520" num="77-1133"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1977-10-08" fin="2999-01-01" id="LEGITEXT000006062567" num="77-1133"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006109183" debut="1994-06-12" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006109183" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109183.xml">TITRE Ier : Dispositions applicables aux installations soumises à autorisation</LIEN_SECTION_TA>
+<LIEN_ART debut="1994-06-12" etat="MODIFIE" fin="1996-01-11" id="LEGIARTI000006852177" num="1" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852176" num="1" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852175" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006109182" debut="1977-10-08" etat="ABROGE" fin="2002-02-01" id="LEGISCTA000006109182" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109182.xml">Dispositions applicables aux installations soumises à autorisation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109184" debut="1989-11-16" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006109184" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109184.xml">TITRE Ier bis : Dispositions applicables aux installations susceptibles de donner lieu à servitudes d'utilité publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109185" debut="1977-10-08" etat="ABROGE" fin="1996-01-11" id="LEGISCTA000006109185" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109185.xml">Dispositions applicables aux installations soumises à déclaration</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109192" debut="1994-06-12" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006109192" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109192.xml">TITRE II : Dispositions applicables aux installations soumises à déclaration</LIEN_SECTION_TA>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-12-12" id="LEGIARTI000006852180" num="33" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852179" num="33" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006109186" debut="1994-06-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006109186" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109186.xml">TITRE III : Dispositions communes à toutes les installations classées</LIEN_SECTION_TA>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852186" num="34" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852185" num="34" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852188" num="35" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852189" num="35" origine="LEGI"/>
+<LIEN_ART debut="1992-01-17" etat="ABROGE" fin="1994-06-12" id="LEGIARTI000006852193" num="36" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1992-07-17" id="LEGIARTI000006852192" num="36" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852191" num="36" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852196" num="37" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852195" num="37" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1986-12-23" id="LEGIARTI000006852198" num="38" origine="LEGI"/>
+<LIEN_ART debut="1994-06-12" etat="MODIFIE" fin="2000-03-22" id="LEGIARTI000006852201" num="38" origine="LEGI"/>
+<LIEN_ART debut="1986-12-23" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852199" num="38" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852200" num="38" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852203" num="39" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852204" num="39" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852206" num="40" origine="LEGI"/>
+<LIEN_ART debut="1994-06-12" etat="MODIFIE" fin="2001-02-17" id="LEGIARTI000006852208" num="40" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852207" num="40" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852211" num="41" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852210" num="41" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852214" num="42" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852213" num="42" origine="LEGI"/>
+<LIEN_ART debut="1994-06-12" etat="MODIFIE" fin="1996-01-11" id="LEGIARTI000006852219" num="43" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1986-12-23" id="LEGIARTI000006852216" num="43" origine="LEGI"/>
+<LIEN_ART debut="1986-12-23" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852217" num="43" origine="LEGI"/>
+<LIEN_ART debut="1996-01-11" etat="MODIFIE" fin="2000-03-22" id="LEGIARTI000006852220" num="43" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852218" num="43" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006109187" debut="2000-09-21" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006109187" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109187.xml">Titre III bis : Dispositions relatives aux opérations soumises à l'agrément institué par le quatrième alinéa de l'article L. 515-13 du code de l'environnement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109188" debut="1994-09-21" etat="ABROGE" fin="1997-07-01" id="LEGISCTA000006109188" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109188.xml">TITRE III ter : Dispositions relatives aux installations soumises à agrément en application de l'article 9 de la loi n° 75-633 du 15 juillet 1975 modifiée relative à l'élimination des déchets et à la récupération des matériaux</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109191" debut="2000-09-21" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006109191" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109191.xml">TITRE III ter : Dispositions relatives aux installations soumises à agrément en application de l'article L. 541-22 du code de l'environnement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109194" debut="1994-06-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006109194" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109194.xml">TITRE IV : Dispositions transitoires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109189" debut="1977-10-08" etat="ABROGE" fin="1994-06-12" id="LEGISCTA000006109189" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109189.xml">Dispositions transitoires</LIEN_SECTION_TA>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852224" num="46" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852225" num="46" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006109195" debut="1994-06-12" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006109195" niv="1" url="/LEGI/SCTA/00/00/06/10/91/LEGISCTA000006109195.xml">TITRE V : Dispositions diverses</LIEN_SECTION_TA>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852227" num="47" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852228" num="47" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852230" num="49" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852231" num="49" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="MODIFIE" fin="1987-04-23" id="LEGIARTI000006852172" num="50" origine="LEGI"/>
+<LIEN_ART debut="1987-04-23" etat="MODIFIE" fin="1994-06-12" id="LEGIARTI000006852173" num="50" origine="LEGI"/>
+<LIEN_ART debut="1977-10-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006852171" num="50" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

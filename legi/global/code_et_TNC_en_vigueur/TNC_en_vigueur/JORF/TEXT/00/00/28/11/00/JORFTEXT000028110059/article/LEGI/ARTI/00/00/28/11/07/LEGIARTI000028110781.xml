@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028110781</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/11/07/LEGIARTI000028110781.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2013-10-25</DATE_DEBUT>
+<DATE_FIN>2016-12-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028110059" date_publi="2013-10-24" date_signature="2013-07-01" ministere="Ministère de l'économie et des finances Budget" nature="ARRETE" nor="BUDE1235639A" num="" num_parution_jo="0248">
+<TITRE_TXT c_titre_court="Arrêté du 1er juillet 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028110059">Arrêté du 1er juillet 2013  relatif à la mise en service à la direction générale des finances publiques et à la Caisse nationale d'assurance vieillesse des travailleurs salariés d'une procédure automatisée de transfert des données fiscales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er juillet 2013" debut="2013-10-25" fin="2999-01-01" id_txt="LEGITEXT000028110766">Arrêté du 1er juillet 2013  relatif à la mise en service à la direction générale des finances publiques et à la Caisse nationale d'assurance vieillesse des travailleurs salariés d'une procédure automatisée de transfert des données fiscales</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-10-25" etat="MODIFIE" fin="2016-12-08" id="LEGIARTI000028110781" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-12-08" etat="MODIFIE" fin="2017-02-10" id="LEGIARTI000033552270" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-02-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034018633" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000028110073" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les informations restituées par le traitement TDF sont :<br/> a) Pour les personnes bénéficiant des prestations visées au a de l'article 2 :<br/> ― un code « imposé » ou « affranchi » au regard des I, III et IV de l'article 1417 du code général des impôts ;<br/> ― un code « exonéré » ou « recouvré » au regard du montant visé au 1 bis de l'article 1657 du code général des impôts ;<br/> ― les rectifications apportées par le contribuable ou les services fiscaux aux mêmes rubriques, en cas d'émission de rôles supplémentaires et de dégrèvements ;<br/> ― les éléments descriptifs de la restitution ;<br/> ― le numéro d'ordre du traitement de l'imposition ;<br/> ― le numéro du rôle d'émission ;<br/> ― un numéro de liaison séquentiel transmis par l'organisme demandeur ;<br/> ― le numéro SIRET de l'organisme demandeur ;<br/> b) Pour les personnes bénéficiant des prestations mentionnées au b de l'article 2 :<br/> ― le revenu brut global du foyer fiscal ;<br/> ― la situation de famille du foyer fiscal.<br/> Les systèmes d'information de l'organisme demandeur sont mis à jour sur la base des données transmises par la DGFiP.<br/> La CNAVTS assure la transmission à son réseau des informations reçues relatives aux personnes dont elle gère les droits.<br/> Les destinataires des informations sont les agents habilités de l'organisme payeur des prestations.<br/> Ces informations sont conservées au maximum trois ans à partir de l'exercice de paiement.<br/> Les fichiers de restitution des données fiscales ne sont conservés dans les centres informatiques que le temps nécessaire à la réalisation des traitements.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006306111" naturetexte="CODE" nortexte="" num="1417" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1417</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006312650" naturetexte="CODE" nortexte="" num="1657" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1657</LIEN>
+</LIENS>
+</ARTICLE>

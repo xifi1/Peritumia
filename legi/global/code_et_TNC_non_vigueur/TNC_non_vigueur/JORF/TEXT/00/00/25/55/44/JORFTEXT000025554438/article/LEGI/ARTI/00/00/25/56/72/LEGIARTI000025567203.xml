@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025567203</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/56/72/LEGIARTI000025567203.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-03-24</DATE_DEBUT>
+<DATE_FIN>2023-01-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025554438" date_publi="2012-03-23" date_signature="2012-02-16" ministere="Ministère de l'éducation nationale, de la jeunesse et de la vie associative" nature="ARRETE" nor="MENG1135335A" num="" num_parution_jo="0071">
+<TITRE_TXT c_titre_court="Arrêté du 16 février 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025554438">Arrêté du 16 février 2012 portant création d'un traitement dénommé « répertoire national des identifiants élèves, étudiants et apprentis »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 février 2012" debut="2012-03-24" fin="2023-01-05" id_txt="LEGITEXT000025567147">Arrêté du 16 février 2012 portant création d'un traitement dénommé « répertoire national des identifiants élèves, étudiants et apprentis »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-03-24" etat="ABROGE" fin="2023-01-05" id="LEGIARTI000025567203" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025554446" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Il est créé un traitement de données à caractère personnel dénommé « répertoire national des identifiants élèves, étudiants et apprentis », dont la finalité est l'attribution d'un identifiant national (INE) à chaque élève, étudiant ou apprenti au moyen d'une procédure automatisée.<br/> Cet identifiant unique a vocation à faciliter la gestion du système éducatif et à permettre le suivi statistique des élèves, des étudiants et des apprentis.<br/> Le service statistique ministériel éducation, mentionné dans l'annexe du décret du 3 mars 2009 susvisé, est chargé de l'administration nationale du répertoire national des identifiants élèves, étudiants et apprentis.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020343162" datesignatexte="2009-03-03" id="JORFTEXT000020343162" naturetexte="DECRET" nortexte="ECES0826529D" num="" numtexte="2009-250" sens="source" typelien="CITATION">Décret n°2009-250 du 3 mars 2009</LIEN>
+<LIEN cidtexte="JORFTEXT000046891661" datesignatexte="2022-10-18" id="LEGIARTI000046896529" naturetexte="ARRETE" nortexte="MENP2219332A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 octobre 2022 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

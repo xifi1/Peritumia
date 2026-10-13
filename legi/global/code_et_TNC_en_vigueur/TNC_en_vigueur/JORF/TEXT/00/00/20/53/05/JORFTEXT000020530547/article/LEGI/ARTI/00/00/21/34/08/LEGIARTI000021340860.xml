@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021340860</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/34/08/LEGIARTI000021340860.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2009-04-20</DATE_DEBUT>
+<DATE_FIN>2016-01-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020530547" date_publi="2009-04-19" date_signature="2009-04-17" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVU0906148A" num="" num_parution_jo="0092">
+<TITRE_TXT c_titre_court="Arrêté du 17 avril 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020530547">Arrêté du 17 avril 2009 définissant les caractéristiques thermiques minimales des bâtiments d'habitation neufs dans les départements de la Guadeloupe, de la Martinique, de la Guyane et de La Réunion</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 avril 2009" debut="2009-04-20" fin="2999-01-01" id_txt="LEGITEXT000020532735">Arrêté du 17 avril 2009 définissant les caractéristiques thermiques minimales des bâtiments d'habitation neufs dans les départements de la Guadeloupe, de la Martinique, de la Guyane et de La Réunion</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-04-20" fin="2999-01-01" id="LEGISCTA000020532744">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-04-20" etat="MODIFIE" fin="2016-01-14" id="LEGIARTI000021340860" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031888247" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">Coefficient de transmission surfacique des parois</p>
+<p align="center">Détermination du coefficient de transmission surfacique d'une paroi :</p>
+<p align="center">1. Le coefficient de transmission surfacique U d'une paroi est calculé avec la formule [1]</p>
+<p>U =1/R + 0,20 formule [1 ]</p>
+<p>où R est la résistance thermique de la paroi en m<sup>2</sup>.K/W.</p>
+<p>2. Pour une paroi composée d'un ensemble d'éléments de parois de même orientation et inclinaison, la valeur de U pour l'ensemble se calcule par pondération surfacique des différents éléments de paroi :</p>
+<p>U =ΣU<sub>i</sub> *A<sub>i</sub>/ΣA<sub>i</sub> formule [2 ]</p>
+<p>où</p>
+<p>U<sub>i</sub> est coefficient de transmission surfacique de l'élément de paroi i en W/m<sup>2</sup>.K calculé en appliquant la formule [1] ;</p>
+<p>A<sub>i</sub> est la surface de l'élément de paroi i en m<sup>2</sup>.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

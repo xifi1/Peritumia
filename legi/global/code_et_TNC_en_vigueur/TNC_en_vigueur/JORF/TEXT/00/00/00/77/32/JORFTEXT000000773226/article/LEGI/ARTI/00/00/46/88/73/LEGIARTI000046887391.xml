@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046887391</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/88/73/LEGIARTI000046887391.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000773226" date_publi="2001-10-06" date_signature="2001-10-04" ministere="MINISTERE DE L'EQUIPEMENT, DES TRANSPORTS ET DU LOGEMENT" nature="ARRETE" nor="EQUU0100060A" num="" num_parution_jo="0232">
+<TITRE_TXT c_titre_court="Arrêté du 4 octobre 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000773226">Arrêté du 4 octobre 2001  relatif aux conditions d'octroi des prêts conventionnés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 octobre 2001" debut="2001-10-06" fin="2999-01-01" id_txt="LEGITEXT000005631532">Arrêté du 4 octobre 2001 relatif aux conditions d'octroi des prêts conventionnés.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-10-06" fin="2999-01-01" id="LEGISCTA000006108560">TITRE III : CONDITIONS FINANCIÈRES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-10-06" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000006832508" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046887391" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque les prêts sont à taux révisable ou en cas de prêts mixtes définis au deuxième alinéa de l'article D. 331-73 :</p>
+<p>- pour l'application du 3° a de l'article D. 331-75, la variation maximale à la hausse du taux par rapport au taux initial est fixée à 300 points de base ;</p>
+<p>- pour l'application des 3° b et 3° c du même article, l'augmentation annuelle des échéances de remboursement ne peut excéder la variation annuelle de l'indice INSEE des prix à la consommation hors tabac et l'allongement de la durée est plafonné à 20 % de la durée initiale du prêt ; si le montant de l'échéance est resté constant pendant une durée supérieure à un an, cette augmentation ne pourra excéder la variation sur la même durée de l'indice INSEE des prix à la consommation hors tabac, plafonnée à 12 % de l'échéance précédente.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046848103" datesignatexte="2022-12-27" id="LEGIARTI000046885939" naturetexte="ARRETE" nortexte="TREL2234426A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 27 décembre 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006898734" naturetexte="CODE" nortexte="" num="R331-73" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R331-73</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006898743" naturetexte="CODE" nortexte="" num="R331-75" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R331-75</LIEN>
+</LIENS>
+</ARTICLE>

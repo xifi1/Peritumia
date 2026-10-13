@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070519</ID>
+<ANCIEN_ID>MSIIK</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/05/LEGITEXT000006070519.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006070519</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE>1958-10-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1982-08-27</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1958-11-06" fin="2999-01-01" id="LEGITEXT000006070519" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1958-11-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006381796" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006087515" debut="1958-11-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087515" niv="1" url="/LEGI/SCTA/00/00/06/08/75/LEGISCTA000006087515.xml">Constitution de la commission et règles générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087516" debut="1958-11-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087516" niv="1" url="/LEGI/SCTA/00/00/06/08/75/LEGISCTA000006087516.xml">Dispositions spéciales relatives à l'application du règlement de la caisse nationale de retraites des agents des collectivités locales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087517" debut="1958-11-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087517" niv="1" url="/LEGI/SCTA/00/00/06/08/75/LEGISCTA000006087517.xml">Dispositions spéciales relatives à l'application du livre IV du code de l'administration communale concernant le personnel des communes et des établissements publics communaux, du décret du 7 mars 1953 portant statut des sapeurs-pompiers, du décret du 13 octobre 1954 portant statut du personnel des offices publics d'habitations à loyer modéré et du livre IX du code de la santé publique portant statut du personnel des établissements d'hospitalisation, de soins ou de cure publics.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087519" debut="1958-11-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087519" niv="1" url="/LEGI/SCTA/00/00/06/08/75/LEGISCTA000006087519.xml">Dispositions diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

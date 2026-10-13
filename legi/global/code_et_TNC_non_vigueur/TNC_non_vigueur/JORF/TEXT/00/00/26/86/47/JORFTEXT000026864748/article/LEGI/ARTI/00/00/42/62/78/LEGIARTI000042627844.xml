@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042627844</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/62/78/LEGIARTI000042627844.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-01-01</DATE_DEBUT>
+<DATE_FIN>2021-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026864748" date_publi="2012-12-30" date_signature="2012-12-21" ministere="Ministère de la culture et de la communication" nature="ARRETE" nor="MCCE1240070A" num="" num_parution_jo="0304">
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026864748">Arrêté du 21 décembre 2012  relatif au tarif annuel et aux modalités de publication des annonces judiciaires et légales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2012" debut="2012-12-31" fin="2021-12-31" id_txt="LEGITEXT000026909765">Arrêté du 21 décembre 2012  relatif au tarif annuel et aux modalités de publication des annonces judiciaires et légales</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-01-01" etat="ABROGE" fin="2021-12-31" id="LEGIARTI000042627844" num="2-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation aux dispositions de l'article 1er, le tarif des annonces légales relatives à la constitution de sociétés commerciales prévues par l'article R. 210-3 du code de commerce et à la constitution de sociétés civiles prévues par l'article 22 du décret n° 78-704 du 3 juillet 1978 relatif à l'application de la loi n° 78-9 du 4 janvier 1978 modifiant le titre IX du livre III du code civil est déterminé de manière forfaitaire, selon les modalités fixées à l'annexe VIII. Le tarif des annonces légales relatives à la constitution de sociétés dont la forme n'est pas mentionnée à cette même annexe VIII demeure déterminé conformément aux dispositions de l'article 1er.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886567" datesignatexte="1978-01-04" id="JORFTEXT000000886567" naturetexte="LOI" nortexte="" num="" numtexte="78-9" sens="source" typelien="CITATION">Loi n°78-9 du 4 janvier 1978</LIEN>
+<LIEN cidtexte="JORFTEXT000000696176" datesignatexte="1978-07-03" id="LEGIARTI000006569247" naturetexte="DECRET" nortexte="" num="22" numtexte="78-704" sens="source" typelien="CITATION">Décret n° 78-704 du 3 juillet 1978 - art. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000042625530" datesignatexte="2020-12-07" id="LEGIARTI000042627709" naturetexte="ARRETE" nortexte="MICE2027093A" num="3" numtexte="" sens="cible" typelien="CREE">Arrêté du 7 décembre 2020 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000044378066" datesignatexte="2021-11-19" id="LEGIARTI000044380108" naturetexte="ARRETE" nortexte="MICE2130071A" num="9" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 19 novembre 2021 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006260042" naturetexte="CODE" nortexte="" num="R210-3" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. R210-3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">titre IX du livre III du code civil</LIEN>
+</LIENS>
+</ARTICLE>

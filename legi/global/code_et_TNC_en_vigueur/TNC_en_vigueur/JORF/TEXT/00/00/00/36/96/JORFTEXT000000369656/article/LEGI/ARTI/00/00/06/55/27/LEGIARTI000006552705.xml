@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006552705</ID>
+<ANCIEN_ID>PRIDRXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/55/27/LEGIARTI000006552705.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1995-02-18</DATE_DEBUT>
+<DATE_FIN>2005-06-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000369656" date_publi="1995-02-18" date_signature="1995-02-09" ministere="MINISTERE DU BUDGET" nature="ARRETE" nor="BUDL9500016A" num="" num_parution_jo="0042">
+<TITRE_TXT c_titre_court="Arrêté du 9 février 1995" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000369656">Arrêté du 9 février 1995 autorisant le traitement automatisé relatif à la    tenue du fichier des redevables professionnels et à la gestion des opérations    de recouvrement de la direction générale des impôts dénommé MEDOC</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 février 1995" debut="1995-02-18" fin="2999-01-01" id_txt="LEGITEXT000005617803">Arrêté du 9 février 1995 autorisant le traitement automatisé relatif à la tenue du fichier des redevables professionnels et à la gestion des opérations de recouvrement de la direction générale des impôts dénommé MEDOC</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-02-18" etat="MODIFIE" fin="2005-06-21" id="LEGIARTI000006552705" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-06-21" etat="MODIFIE" fin="2008-01-16" id="LEGIARTI000006552706" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2008-01-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000017989936" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   1. - Interconnexions de fichiers :<br/>
+<br/>   - SPI délivre un numéro fiscal pour chaque personne physique ou morale inscrite au FRP ;<br/>
+<br/>   - MEDOC peut interroger le répertoire informatique géré par SPI ;<br/>
+<br/>   - un extrait du FRP est transmis au traitement bénéfices agricoles réels en vue de la réalisation de statistiques et de simulations fiscales ;<br/>
+<br/>   - l'initialisation des traitements BIC (bénéfices industriels et commerciaux), BNC (bénéfices non commerciaux) et RFA (remboursement forfaitaire agricole) est réalisée à partir d'une extraction du FRP ;<br/>
+<br/>   - l'initialisation des traitements AMIS (aide micro aux inspections spécialisées) et GEREP (gestion des redevables de la fiscalité professionnelle) est réalisée à partir d'une extraction du FRP ;<br/>
+<br/>   - un extrait du FRP est transmis à l'application taxe professionnelle pour identifier les redevables de ce fichier ;<br/>
+<br/>   - l'application MEDOC fournit à l'application MADERE (module d'accélération de la délivrance des renseignements fonciers) les informations extraites du registre de dépôt.<br/>
+<br/>   2. Cessions de fichiers à des organismes extérieurs :<br/>
+<br/>   a) La direction générale des impôts communique périodiquement :<br/>
+<br/>   - à l'Institut national de la statistique et des études économiques (I.N.S.E.E.), à des fins statistiques, les renseignements suivants extraits du FRP concernant les entreprises imposées selon le régime du chiffre d'affaires réel :<br/>
+<br/>      - numéro d'identification au FRP du redevable pris en compte ;<br/>
+<br/>      - activité ou profession (codification I.N.S.E.E.) ;<br/>
+<br/>      - régime d'imposition aux taxes sur le chiffre d'affaires ;<br/>
+<br/>      - forme juridique de l'entreprise ;<br/>
+<br/>      - chiffre d'affaires imposable ;<br/>
+<br/>      - nombre de déclarations déposées par l'entreprise au cours de l'année ;<br/>
+<br/>      - numéro SIREN ;<br/>
+<br/>      - date de création de l'entreprise ;<br/>
+<br/>      - date de cessation de l'entreprise, le cas échéant.<br/>
+<br/>      Au vu de ces données, l'I.N.S.E.E. définit un échantillon d'entreprises. Les données comptables brutes concernant les entreprises ainsi échantillonnées sont également transmises à l'I.N.S.E.E. ;<br/>
+<br/>   - aux organismes chargés de tenir la comptabilité de leurs adhérents et aux organismes intervenant dans le traitement Transfert des données fiscales et comptables (TDFC), le numéro d'identification au FRP. Les conditions de transfert des données et d'utilisation de ce numéro sont définies dans une convention établie entre la D.G.I. et ces organismes.<br/>
+<br/>   b) Dans le cadre de la gestion de la taxe sur la valeur ajoutée intracommunautaire, la direction générale des impôts :<br/>
+<br/>   1. Transmet périodiquement à la direction générale des douanes et droits indirects :<br/>
+<br/>   - un fichier des assujettis français à la taxe sur la valeur ajoutée intracommunautaire ;<br/>
+<br/>   - le fichier des opérateurs intracommunautaires précité ;<br/>
+<br/>   2. Met à la disposition des autorités administratives des Etats membres de l'Union européenne directement concernées par l'assiette, la perception ou le contrôle administratif des impôts, afin d'en assurer l'établissement, les informations enregistrées dans la base de données des assujettis français et monégasques.<br/>
+<br/>   Les informations sont utilisées à des fins de contrôle fiscal et pour permettre aux autorités administratives des Etats membres de vérifier pour le compte des opérateurs intracommunautaires de leur ressort la validité des éléments d'identification de leurs clients français et monégasques.<br/>
+<br/>   Par ailleurs, les redevables français sont informés de leur numéro d'identification à la taxe sur la valeur ajoutée ;<br/>
+<br/>   3. En dehors des agents de la direction générale des impôts qui y sont habilités, les informations enregistrées dans la base de données des assujettis français et monégasques sont mises à la disposition, via le serveur télématique INTRACOM :<br/>
+<br/>   - des agents habilités de la direction générale des douanes et droits indirects ;<br/>
+<br/>   - des agents du service commun de la direction générale des impôts et de la direction générale des douanes et droits indirects comprenant le bureau central de liaison et l'observatoire des échanges intracommunautaires ;<br/>
+<br/>   - des agents des services fiscaux monégasques.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

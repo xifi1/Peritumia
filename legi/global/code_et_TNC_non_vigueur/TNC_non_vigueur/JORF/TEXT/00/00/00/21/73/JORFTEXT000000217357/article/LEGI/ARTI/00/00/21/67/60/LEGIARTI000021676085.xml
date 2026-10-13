@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021676085</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/67/60/LEGIARTI000021676085.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2000-07-21</DATE_DEBUT>
+<DATE_FIN>2009-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000217357" date_publi="2000-07-20" date_signature="2000-06-22" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOR0007048A" num="" num_parution_jo="0166">
+<TITRE_TXT c_titre_court="Arrêté du 22 juin 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000217357">Arrêté du 22 juin 2000 portant création d'un traitement automatisé relatif à la gestion des informations de recouvrement (GIR)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 juin 2000" debut="2000-07-21" fin="2014-03-28" id_txt="LEGITEXT000021676080">Arrêté du 22 juin 2000 portant création d'un traitement automatisé relatif à la gestion des informations de recouvrement (GIR)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-07-21" etat="MODIFIE" fin="2009-12-30" id="LEGIARTI000021676085" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-12-30" etat="ABROGE" fin="2014-03-28" id="LEGIARTI000021677268" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001639087" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">L'intégration des impositions est effectuée à partir des informations provenant de la direction générale des impôts, y compris pour les personnes exonérées :</p>
+<p align="left">    - identifiant (SPI pour les personnes physiques, SIRET pour les personnes morales, identifiants fiscaux sectoriels) ;</p>
+<p align="left">    - nom, prénoms, ou raison sociale, civilité, sexe, date et lieu de naissance, adresse principale, situation de famille au regard de la législation fiscale (nombre de personnes à charge, situation matrimoniale) ;</p>
+<p align="left">    - imposition : centre des impôts et poste comptable de rattachement, nature de l'impôt (impôt sur le revenu, CSG, CRDS, taxe d'habitation, taxe professionnelle, taxes foncières, taxe sur les locaux vacants, taxe de balayage, impôt sur les sociétés, imposition forfaitaire annuelle...), numéro de rôle, montant, année et exercice d'imposition, adresse du lieu d'imposition, dates de mise en recouvrement et d'exigibilité.</p>
+<p align="left">    Des informations sont intégrées par les agents de la direction générale de la comptabilité publique au sein de GIR ou en provenance des départements informatiques du Trésor :</p>
+<p align="left">    - impositions : montant des acomptes provisionnels ou mensuels, pénalités, majorations et frais de poursuite ;</p>
+<p align="left">    - versements effectués : montant total, solde dû, détail du dernier versement ;</p>
+<p align="left">    - adresses successives ;</p>
+<p align="left">    - date de basculement contentieux, code délais, publication du privilège (code, montant), montant admis en non-valeur ;</p>
+<p align="left">    - liens entre les personnes physiques (en cas de solidarité ou d'indivision) : identifiant, nom et adresse des codébiteurs et tiers solidaires ;</p>
+<p align="left">    - identifiant, nom et adresse des tiers détenteurs de fonds appartenant ou destinés au redevable (employeurs, organismes bancaires, officiers ministériels) ;</p>
+<p align="left">    - références des comptes bancaires ou postaux susceptibles d'être utilisés pour le recouvrement contentieux ;</p>
+<p align="left">    - informations sur la situation financière du contribuable : existence d'une procédure collective (nature, date d'ouverture, date de publication, clôture pour insuffisance d'actif) ; situation de surendettement du redevable ;</p>
+<p align="left">    - pour les adhérents aux services télégérés : nom du titulaire du compte, références du compte bancaire ou postal de prélèvement et modifications du contrat (adresse, modes de paiement mensualisation, prélèvement à la date limite de paiement, inscription au télérèglement, télévirement référencé..., base annuelle de calcul, notamment du prélèvement, date limite de paiement, montant à prélever), identifiant et mot de passe, numéro d'enregistrement des modifications de contrat et certificats de prise en compte de l'ordre de paiement, adresse mél. (pour les redevables souhaitant un accusé de réception électronique).</p>
+<p align="left">    L'ensemble des informations est conservé suivant les règles applicables aux applications dont elles proviennent : s'agissant des impositions soldées, les informations sont enregistrées jusqu'à l'émission des rôles de l'année suivante ; pour les créances ayant donné lieu à l'ouverture d'une procédure de recouvrement contentieux, les informations sont conservées au maximum pendant un an après leur solde ou la prescription de l'action en recouvrement ; pour les créances admises en non-valeur, le délai de conservation est de quatre ans après leur admission. L'adresse mél. n'est pas conservée au-delà de l'envoi de l'accusé de réception électronique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

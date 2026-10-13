@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006576878</ID>
+<ANCIEN_ID>PXXXXXXXXXX0533L000AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/68/LEGIARTI000006576878.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>533</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1983-09-01</DATE_DEBUT>
+<DATE_FIN>1993-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121325">Livre II : Des juridictions de jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006138094">Titre III : Du jugement des contraventions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2005-04-01" id="LEGISCTA000006151905">Chapitre III : De la saisine du tribunal de police</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-09-01" etat="MODIFIE" fin="1993-03-01" id="LEGIARTI000006576878" num="533" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-01" etat="MODIFIE" fin="1994-02-02" id="LEGIARTI000006576879" num="533" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-02-02" etat="MODIFIE" fin="2005-04-01" id="LEGIARTI000006576880" num="533" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-04-01" etat="MODIFIE" fin="2014-06-02" id="LEGIARTI000006576881" num="533" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-06-02" etat="MODIFIE" fin="2017-07-01" id="LEGIARTI000029000928" num="533" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029526642" num="533" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les articles 385-1, 385-2, 388-1, 388-2, 388-3 et 390 à 392 sont applicables devant le tribunal de police.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339261" datesignatexte="1958-12-23" id="JORFTEXT000000339261" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1296" sens="source" typelien="CODIFICATION">Ordonnance 58-1296 1958-12-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000320416" datesignatexte="1983-07-08" id="JORFARTI000002469296" naturetexte="LOI" nortexte="" num="23" numtexte="83-608" sens="source" typelien="SPEC_APPLI">Loi n°83-608 du 8 juillet 1983 - art. 23, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000320416" datesignatexte="1983-07-08" id="JORFTEXT000000320416" naturetexte="LOI" nortexte="" num="" numtexte="83-608" sens="source" typelien="MODIFICATION">loi 83-608 1983-07-08 art. 41 JORF 9 juillet 1983 en vigueur le 1er septembre 1983</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006576396" naturetexte="CODE" nortexte="" num="385-1" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 385-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006576397" naturetexte="CODE" nortexte="" num="385-2" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 385-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGITEXT000006071154" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale 385-1, 385-2, 388-1 à 388-3, 390 à 392</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006866538</ID>
+<ANCIEN_ID>UQHEMXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/65/LEGIARTI000006866538.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-03-13</DATE_DEBUT>
+<DATE_FIN>2007-03-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000739635" date_publi="1998-09-13" date_signature="1998-09-11" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="DECRET" nor="ECOI9800600D" num="98-817" num_parution_jo="0212">
+<TITRE_TXT c_titre_court="Décret n°98-817 du 11 septembre 1998" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000739635">Décret no 98-817 du 11 septembre 1998 relatif aux rendements minimaux et à l'équipement des chaudières de puissance comprise entre 400 kW et 50 MW</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°98-817 du 11 septembre 1998" debut="2000-03-13" fin="2007-03-23" id_txt="LEGITEXT000005626574">Décret n°98-817 du 11 septembre 1998 relatif aux rendements minimaux et à l'équipement des chaudières de puissance comprise entre 400 kW et 50 MW</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-03-13" fin="2007-03-23" id="LEGISCTA000006110525">TITRE II : ÉQUIPEMENT DES CHAUDIÈRES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-03-13" etat="ABROGE" fin="2007-03-23" id="LEGIARTI000006866538" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sous réserve des exceptions prévues à l'article 8 du présent décret, l'exploitant d'une chaudière doit disposer des appareils de contrôle suivants, en état de bon fonctionnement :<br/>
+<br/>   - un indicateur de la température des gaz de combustion à la sortie de la chaudière ;<br/>
+<br/>   - un analyseur portatif des gaz de combustion donnant la teneur en dioxyde de carbone ou en dioxygène, pour une chaudière d'une puissance nominale supérieure à 400 kW et inférieure à 10 MW, automatique dans les autres cas ;<br/>
+<br/>   - un appareil manuel de mesure de l'indice de noircissement, pour une chaudière d'une puissance nominale supérieure à 400 kW et inférieure à 10 MW, en continu dans les autres cas ;<br/>
+<br/>   - un déprimomètre indicateur pour une chaudière de puissance nominale supérieure à 400 kW et inférieure à 2 MW, enregistreur dans les autres cas ;<br/>
+<br/>   - un indicateur permettant d'estimer l'allure de fonctionnement, pour une chaudière dont la puissance nominale est supérieure à 400 kW et inférieure à 2 MW, un indicateur du débit de combustible ou de fluide caloporteur dans les autres cas ;<br/>
+<br/>   - un enregistreur de pression de vapeur, pour une chaudière de puissance nominale supérieure à 2 MW ;<br/>
+<br/>   - un indicateur de température du fluide caloporteur, pour une chaudière d'une puissance nominale comprise entre 400 kW et 2 MW, enregistreur dans les autres cas.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000739635" datesignatexte="1998-09-11" id="LEGIARTI000006866545" naturetexte="DECRET" nortexte="ECOI9800600D" num="12" numtexte="98-817" sens="cible" typelien="CITATION">Décret n°98-817 du 11 septembre 1998 - art. 12 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000739635" datesignatexte="1998-09-11" id="LEGIARTI000006866539" naturetexte="DECRET" nortexte="ECOI9800600D" num="8" numtexte="98-817" sens="source" typelien="CITATION">Décret n°98-817 du 11 septembre 1998 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000248208" datesignatexte="2007-03-22" id="LEGIARTI000006868687" naturetexte="DECRET" nortexte="DEVG0710017D" num="4" numtexte="2007-397" sens="source" typelien="ABROGATION">Décret n°2007-397 du 22 mars 2007 - art. 4 (V) JORF 23 mars 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837155" naturetexte="CODE" nortexte="" num="R224-26" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'environnement - art. R224-26 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837155" naturetexte="CODE" nortexte="" num="R224-26" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement - art. R224-26 (V)</LIEN>
+</LIENS>
+</ARTICLE>

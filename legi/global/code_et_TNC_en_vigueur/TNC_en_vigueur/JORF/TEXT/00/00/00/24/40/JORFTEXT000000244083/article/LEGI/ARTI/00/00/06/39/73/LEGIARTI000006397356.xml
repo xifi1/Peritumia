@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006397356</ID>
+<ANCIEN_ID>AAIJXXXXXXX016AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/39/73/LEGIARTI000006397356.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2003-08-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000244083" date_publi="2003-08-31" date_signature="2003-07-04" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301719A" num="" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000244083">Arrêté du 4 juillet 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2003" debut="2003-08-31" fin="2999-01-01" id_txt="LEGITEXT000005644870">Arrêté du 4 juillet 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'une installation de production d'énergie électrique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-31" fin="2999-01-01" id="LEGISCTA000006088028">Chapitre III : Capacités constructives des installations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2003-08-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006397356" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Arrêté du 23 avril 2008 JORF 25 avril 2008 art. 34 : L'arrêté du 23 avril 2008 annule et remplace l'arrêté du 4 juillet 2003 qui est abrogé, sauf en tant qu'il concerne:<br/>a) Des demandes de raccordement en haute tension (HTB) à un réseau public d'électricité autre que le réseau public de transport d'électricité ;<br/>b) Des modifications substantielles apportées à des installations de production déjà raccordées en haute tension (HTB) à un réseau public d'électricité autre que le réseau public de transport d'électricité ;<br/>c) Des demandes de raccordement sur le réseau public de transport d'électricité et des modifications substantielles apportées à des installations de production déjà raccordées à ce réseau, pour lesquelles le pétitionnaire dispose d'une proposition technique et financière du gestionnaire du réseau public de transport d'électricité en cours de validité au 25 avril 2008.<br/>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'installation doit pouvoir fonctionner sans limitation de durée dans son domaine normal de fonctionnement délimité par le polygone U, Q illustré à la figure de l'article 8. Ce domaine ne doit pa s être tronqué par des limitations liées au fonctionnement des auxiliaires.<br/>
+<br/>   En dehors du polygone, l'installation fonctionne dans un domaine exceptionnel de tension. On peut distinguer alors les situations de fonctionnement suivantes, illustrées par les figures :<br/>
+<br/>   (Schéma non reproduit, cf. Journal officiel du 31 août 2003).<br/>
+<br/>   1. Fonctionnement dans le domaine exceptionnel de tension haute (Dh), situé dans la partie du trapèze U, Q de l'installation au-delà du domaine normal du réseau et limité éventuellement par la tension exceptionnelle maximale :<br/>
+<br/>   Au cours de ce fonctionnement, qui peut durer autant qu'indiqué en annexe du présent arrêté, l'installation doit être capable de rester couplée au réseau en fournissant, a minima, 95 % de sa puissance active.<br/>
+<br/>   2. Fonctionnement dans le domaine exceptionnel en tension basse (Db1) situé dans la partie du trapèze U, Q de l'installation en dessous du domaine normal et limité éventuellement par le seuil 0,85 Un :<br/>
+<br/>   Au cours de ce fonctionnement, qui peut durer autant qu'indiqué en annexe du présent arrêté, l'installation doit être capable de rester couplée au réseau en fournissant, a minima, 95 % de sa puissance active.<br/>
+<br/>   3. Fonctionnement dans le domaine exceptionnel de tension basse (Db2) situé en dehors du trapèze U, Q de l'installation, et limité par le seuil 0,85 Un :<br/>
+<br/>   Au cours de ce fonctionnement en limitation de courant rotor et stator, l'installation doit rester connectée au réseau en fournissant sa puissance réactive maximale, et, si nécessaire, en réduisant sa production de puissance active, compte tenu de ses capacités constructives et des consignes données par le gestionnaire du réseau.<br/>
+<br/>   4. Fonctionnement en effondrement lent de la tension dans le domaine exceptionnel de tension basse (Db3) situé en dessous de 0,85 Un :<br/>
+<br/>   Dans une telle situation, un fonctionnement exceptionnel sera recherché en coordination avec le gestionnaire du réseau afin que l'installation reste connectée au réseau le plus longtemps en suivant, compte tenu de ses capacités constructives, les consignes données par le gestionnaire du réseau.<br/>
+<br/>   Les groupes de production doivent disposer de protections sur tension basse réglées de façon à entraîner leur repli dans une situation de disponibilité permettant leur recouplage rapide au réseau ainsi que précisé à l'article 19. Le producteur doit prendre les mesures nécessaires (choix du rapport du transformateur des auxiliaires, choix de la tension assignée des auxiliaires et de leurs équipements, réglage des protections...) pour que cet îlotage ne puisse se produire que dans des conditions où la tension du réseau devient inférieure à 0,8 Un pendant au moins 2 secondes. Le réglage des différentes protections en tension de l'installation sera ajusté par le producteur dans le but de respecter cette prescription. Aucune protection directe sur critère "tension réseau" ne doit entraîner le déclenchement de l'unité de production ou de ses auxiliaires avant que la tension réseau n'ait atteint le seuil précédent.<br/>
+<br/>   (Schéma non reproduit, cf. Journal officiel du 31 août 2003).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2003-07-04 art. 8, annexe, art. 19</LIEN>
+</LIENS>
+</ARTICLE>

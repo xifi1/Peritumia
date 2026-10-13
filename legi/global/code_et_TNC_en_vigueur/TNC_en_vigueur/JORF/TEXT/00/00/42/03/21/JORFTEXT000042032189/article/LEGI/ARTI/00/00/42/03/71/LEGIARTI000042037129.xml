@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037129</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/71/LEGIARTI000042037129.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>143</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359465">Titre III : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES INSTALLATIONS DE CONSOMMATION ET DES RACCORDEMENTS ENTRE RÉSEAUX PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359484">Chapitre Ier : Dispositions générales applicables à tous les utilisateurs de réseaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359802">Section 4 : Prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359847">Sous-section 2 : Prescriptions générales aux réseaux publics de distribution</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037129" num="143" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032387" num="143" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Des échanges d'informations entre le gestionnaire du réseau public de distribution et le gestionnaire du réseau public de transport sont nécessaires pour assurer l'exploitation du système électrique, gérer les délestages en régime d'exploitation perturbé du réseau et assurer le comptage et la mesure de la qualité de l'électricité.<br/>Les informations à échanger dépendent de la structure du raccordement, de son importance par rapport à la conduite du réseau public de transport et des limites d'exploitation entre les réseaux.<br/>Afin d'assurer convenablement ces échanges selon les dispositions du cahier des charges fonctionnel du système de communication fourni par le gestionnaire du réseau public de transport, le gestionnaire du réseau public de distribution installe les équipements de communication (téléphonique, informatique, messagerie...) qui sont nécessaires pour assurer la liaison entre ses installations et le centre de conduite du réseau public de transport. Ces équipements doivent être compatibles avec le système de communication du gestionnaire du réseau public de transport et conformes aux prescriptions du cahier des charges fonctionnel du système de communication précisées dans le référentiel technique du gestionnaire du réseau public de transport.<br/>Si, en cours de vie de l'installation, il s'avère nécessaire de modifier le système de communication, de telles modifications et leurs échéances de mise en œuvre doivent être définies par accord entre le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution.<br/>Des équipements spécifiques peuvent aussi être installés dans les postes sources et les centres de conduite du gestionnaire du réseau public de distribution ou être connectés à ses équipements pour transmettre de façon automatisée au système de conduite du gestionnaire du réseau public de transport des informations nécessaires à la conduite du système électrique.<br/>Le centre de conduite du gestionnaire du réseau public de distribution, ou l'organisation mise en place pour assurer cette fonction, doit être équipé d'un système de réception d'ordres permettant au centre de conduite du gestionnaire du réseau public de transport de lui communiquer d'une manière instantanée des messages d'alerte informant les équipes de conduite de l'occurrence d'un régime exceptionnel ou d'un régime d'exploitation perturbé, puis de son évolution, ainsi que des ordres de délestage ou de réglage de tension à exécution immédiate. En l'absence d'automate permettant au gestionnaire du réseau public de transport de mettre en œuvre ces ordres à distance, un opérateur doit être joignable pour prendre en compte les ordres transmis dans un délai inférieur à dix minutes.<br/>Le gestionnaire du réseau public de transport est responsable de l'acheminement des informations depuis les interfaces de communication installées par le gestionnaire du réseau public de distribution jusqu'à ses centres de conduite. Il est responsable de l'exploitation et de la maintenance du système de transmission d'ordres.<br/>Des mesures de protection contre les risques électriques qui peuvent être générés par le matériel de communication, notamment celles destinées à limiter une montée de potentiel dangereuse des masses sur le réseau de télécommunication en cas de défaut, doivent être prises dans les postes sources.<br/>La convention d'exploitation précise la nature des informations à échanger entre le gestionnaire du réseau public de distribution et le gestionnaire du réseau public de transport et les équipements à utiliser pour ces échanges ainsi que les conditions de mise en place et de maintien en condition opérationnelle des équipements connectés au système de communication du gestionnaire du réseau public de transport.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

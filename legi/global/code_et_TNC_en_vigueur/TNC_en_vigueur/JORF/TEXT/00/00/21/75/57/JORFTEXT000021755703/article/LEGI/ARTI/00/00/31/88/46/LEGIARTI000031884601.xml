@@ -1,0 +1,1439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031884601</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/88/46/LEGIARTI000031884601.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-01-10</DATE_DEBUT>
+<DATE_FIN>2017-12-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021755703" date_publi="2010-01-29" date_signature="2010-01-05" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVU0929020A" num="" num_parution_jo="0024">
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021755703">Arrêté du 5 janvier 2010 pris en application de l'article R. 411-3 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 2010" debut="2010-01-30" fin="2999-01-01" id_txt="LEGITEXT000021757512">Arrêté du 5 janvier 2010 pris en application de l'article R. 411-3 du code de la construction et de l'habitation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-30" etat="MODIFIE" fin="2012-10-05" id="LEGIARTI000021757528" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-10-05" etat="MODIFIE" fin="2016-01-10" id="LEGIARTI000026457231" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-10" etat="MODIFIE" fin="2017-12-23" id="LEGIARTI000031884601" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-12-23" etat="MODIFIE" fin="2020-01-31" id="LEGIARTI000036265744" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-31" etat="MODIFIE" fin="2022-02-12" id="LEGIARTI000041553746" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-02-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045159263" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000021755710" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le fichier transmis au format texte avec séparateur "point-virgule" est constitué obligatoirement d'une ligne d'en-tête unique comprenant les informations relatives au bailleur et d'une ligne supplémentaire pour chaque logement, les enregistrements logement étant séparés les uns des autres par un saut de ligne. <br/>
+<br/>Le format de la ligne d'en-tête est décrit dans le tableau 1 ci-dessous. </p>
+<p>
+<br/>Tableau 1 <br/>
+<br/>Format de la ligne d'en-tête </p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>N° DE POSITION <br/>
+</th>
+<th>
+<br/>NATURE DE L'INFORMATION <br/>
+</th>
+<th>
+<br/>FORMAT <br/>
+</th>
+<th>
+<br/>OBLIGATOIRE <br/>
+</th>
+<th>
+<br/>LONGUEUR <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td>
+<br/>Année de l'enquête de mise à jour du répertoire <br/>
+</td>
+<td align="center">
+<br/>Date (aaaa) <br/>
+</td>
+<td align="center">
+<br/>O <br/>
+</td>
+<td align="center">
+<br/>4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td>
+<br/>Numéro interne au MEDDE de l'organisme propriétaire <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="center">
+<br/>O <br/>
+</td>
+<td align="center">
+<br/>9 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td>
+<br/>Raison sociale du propriétaire <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="center">
+<br/>O <br/>
+</td>
+<td align="center">
+<br/>Max 100 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td>
+<br/>Enseigne du propriétaire (le cas échéant, si l'enseigne est différente de la raison sociale) <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 50 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td>
+<br/>Adresse du propriétaire : complément d'identification du destinataire <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 38 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td>
+<br/>Adresse du propriétaire : complément d'identification du point géographique <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 38 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td>
+<br/>Adresse du propriétaire : numéro et libellé de voie <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 38 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td>
+<br/>Adresse du propriétaire : lieudit ou service particulier de distribution <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 38 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td>
+<br/>Adresse du propriétaire : code postal et localité de destination <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 38 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td>
+<br/>SIRET de l'organisme propriétaire <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="center">
+<br/>O <br/>
+</td>
+<td align="center">
+<br/>14 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>11 <br/>
+</td>
+<td>
+<br/>Nombre d'enregistrements logement du fichier <br/>
+</td>
+<td align="center">
+<br/>Numérique, entier <br/>
+</td>
+<td align="center">
+<br/>O <br/>
+</td>
+<td align="center">
+<br/>Max 6 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>12 <br/>
+</td>
+<td>
+<br/>Commentaires <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 200 <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>Le format des lignes est décrit dans le tableau 2 ci-dessous. </p>
+<p>
+<br/>TABLEAU 2 <br/>
+<br/>Format des enregistrements " logement " </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>N° DE POSITION <br/>
+</th>
+<th>
+<br/>NATURE DE L'INFORMATION <br/>
+</th>
+<th>
+<br/>FORMAT <br/>
+</th>
+<th>
+<br/>MODALITÉS POSSIBLES <br/>
+</th>
+<th>
+<br/>LONGUEUR <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td>
+<br/>Identifiant du logement au répertoire (si le logement existait déjà au 1er janvier de l'année précédente) <br/>
+</td>
+<td>
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>10 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td>
+<br/>Identifiant du logement dans le système d'information du bailleur <br/>
+</td>
+<td>
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 100 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td>
+<br/>Type de droit du bailleur sur le logement <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : pleine propriété <br/>
+<br/>2 : bail à réhabilitation <br/>
+<br/>3 : bail emphytéotique <br/>
+<br/>4 : usufruit <br/>
+<br/>5 : bail à construction <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td>
+<br/>Code de la commune où est situé le logement en référence au code officiel géographique <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td>
+<br/>Code postal de l'adresse du logement <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td>
+<br/>Libellé de la commune où est situé le logement <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>Max 50 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td>
+<br/>Numéro de voirie <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>Max 5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td>
+<br/>Indice de répétition <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Bis, ter ... <br/>
+</td>
+<td align="center">
+<br/>Max 5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td>
+<br/>Type de voie <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Rue, place, avenue ... <br/>
+</td>
+<td align="center">
+<br/>Max 15 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td>
+<br/>Nom de voie <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>Max 60 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>11 <br/>
+</td>
+<td>
+<br/>Complément d'identification du logement : numéro d'appartement <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Numéro d'appartement <br/>
+</td>
+<td align="center">
+<br/>Max 5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>12 <br/>
+</td>
+<td>
+<br/>Complément d'identification du logement : numéro de boîte aux lettres <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Numéro de boîte à lettres <br/>
+</td>
+<td align="center">
+<br/>Max 5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>13 <br/>
+</td>
+<td>
+<br/>Complément d'identification du logement : escalier <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Numéro ou lettre d'escalier <br/>
+</td>
+<td align="center">
+<br/>Max 3 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>14 <br/>
+</td>
+<td>
+<br/>Complément d'identification du logement : couloir <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Numéro ou lettre de couloir <br/>
+</td>
+<td align="center">
+<br/>Max 3 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>15 <br/>
+</td>
+<td>
+<br/>Complément d'identification du logement : étage <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Numéro d'étage <br/>
+</td>
+<td align="center">
+<br/>Max 2 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>16 <br/>
+</td>
+<td>
+<br/>Complément d'identification du logement (en cas d'impossibilité de renseigner les champs précédents) <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Numéro d'appartement, numéro de boîte aux lettres, escalier, couloir, étage <br/>
+</td>
+<td align="center">
+<br/>Max 50 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>17 <br/>
+</td>
+<td>
+<br/>Complément d'identification du bâtiment : entrée <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Numéro ou lettre d'entrée du bâtiment <br/>
+</td>
+<td align="center">
+<br/>Max 3 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>18 <br/>
+</td>
+<td>
+<br/>Complément d'identification du bâtiment : bâtiment <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Code ou nom du bâtiment <br/>
+</td>
+<td align="center">
+<br/>Max 50 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>19 <br/>
+</td>
+<td>
+<br/>Complément d'identification du bâtiment : immeuble <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Code ou nom de l'immeuble <br/>
+</td>
+<td align="center">
+<br/>Max 50 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>20 <br/>
+</td>
+<td>
+<br/>Nom du programme immobilier <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>Max 100 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>21 <br/>
+</td>
+<td>
+<br/>Lieudit <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>Max 60 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>22 <br/>
+</td>
+<td>
+<br/>Logement situé dans un quartier prioritaire de la politique de la ville <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : oui <br/>
+<br/>2 : non <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>23 <br/>
+</td>
+<td>
+<br/>Type de construction <br/>
+</td>
+<td align="center">
+<br/>Alphabétique majuscule <br/>
+</td>
+<td align="left" valign="middle">
+<br/>C : collectif <br/>
+<br/>E : logement étudiant <br/>
+<br/>I : individuel <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>24 <br/>
+</td>
+<td>
+<br/>Nombre de pièces principales du logement <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entre 1 et 9 <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>25 <br/>
+</td>
+<td>
+<br/>Surface habitable (m2) <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi au mètre carré <br/>
+</td>
+<td align="center">
+<br/>Max 3 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>26 <br/>
+</td>
+<td>
+<br/>Année d'achèvement de la construction <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>27 <br/>
+</td>
+<td>
+<br/>Année de la première mise en location du logement dans le parc locatif social <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>28 <br/>
+</td>
+<td>
+<br/>Année d'entrée du logement dans le patrimoine du bailleur <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>29 <br/>
+</td>
+<td>
+<br/>Mode d'entrée du logement dans le patrimoine du bailleur <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : construction par l'organisme <br/>
+<br/>2 : acquisition avec travaux <br/>
+<br/>3 : acquisition sans travaux <br/>
+<br/>4 : acquisition en Vefa <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>30 <br/>
+</td>
+<td>
+<br/>Raison sociale du précédant propriétaire si le logement a été acquis au cours de l'année civile précédant l'enquête ou au 1er janvier (mode d'entrée du logement dans le patrimoine = 2 ou 3) <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 100 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>31 <br/>
+</td>
+<td>
+<br/>SIRET du précédant propriétaire si le logement a été acquis au cours de l'année civile précédant l'enquête ou au 1er janvier (mode d'entrée du logement dans le patrimoine = 2 ou 3) <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>14 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>32 <br/>
+</td>
+<td>
+<br/>Financement initial du logement locatif social <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Avant 1977 (1983 dans les DOM) : <br/>
+<br/>50 : HBM <br/>
+<br/>51 : PLR/ PSR <br/>
+<br/>52 : HLM/ O <br/>
+<br/>53 : ILM <br/>
+<br/>54 : ILN <br/>
+<br/>55 : prêts spéciaux du CFF <br/>
+<br/>99 : autre financement <br/>
+<br/>A partir de 1977 (1983 dans les DOM) : <br/>
+<br/>10 : PLA d'intégration (LLTS dans les DOM) <br/>
+<br/>11 : PLA Loyer Minoré/ PLA Très Social/ PLA Insertion <br/>
+<br/>12 : PLA ordinaire <br/>
+<br/>13 : PLUS (LLS dans les DOM) <br/>
+<br/>14 : PLS/ PPLS/ PCLS/ PLA CFF <br/>
+<br/>15 : PAP locatif <br/>
+<br/>16 : PLI <br/>
+<br/>17 : PCL (conventionné ou non) <br/>
+<br/>49 : autre financement <br/>
+</td>
+<td align="center">
+<br/>2 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>33 <br/>
+</td>
+<td>
+<br/>Si financement autre, libellé de ce financement <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Fonds propres, ... <br/>
+</td>
+<td align="center">
+<br/>Max 30 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>34 <br/>
+</td>
+<td>
+<br/>Conventionnement du logement à l'APL <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : oui <br/>
+<br/>2 : non <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>35 <br/>
+</td>
+<td>
+<br/>Si logement conventionné à l'APL, numéro de la convention <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center">
+<br/>Max 35 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>36 <br/>
+</td>
+<td>
+<br/>Si logement conventionné à l ‘ APL, date de prise d'effet de la convention <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>jj/ mm/ aaaa <br/>
+</td>
+<td align="center">
+<br/>10 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>37 <br/>
+</td>
+<td>
+<br/>Le cas échéant, motif de sortie du patrimoine du bailleur au cours de l'année civile précédant l'enquête <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : vente à l'occupant <br/>
+<br/>2 : vente à un autre bailleur social <br/>
+<br/>3 : autre vente <br/>
+<br/>4 : démolition <br/>
+<br/>5 : autre motif <br/>
+<br/>9 : sans objet (pas de sortie) <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>38 <br/>
+</td>
+<td>
+<br/>Le cas échéant, si le logement n'existe plus au 1er janvier de l'année de l'enquête mais que la surface correspondante est toujours dans le patrimoine du bailleur à cette date <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : changement d'usage du logement <br/>
+<br/>2 : logement fusionné avec un autre logement, ou scindé pour créer deux logements ou plus <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>39 <br/>
+</td>
+<td>
+<br/>Le cas échéant, si le logement n'existait pas au 1er janvier de l'année précédant l'enquête mais que la surface correspondante était déjà dans le patrimoine du bailleur à cette date <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : logement créé à partir de locaux antérieurement affectés à un autre usage <br/>
+<br/>2 : logement créé par fusion ou éclatement de logements existants <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>40 <br/>
+</td>
+<td>
+<br/>Mode d'occupation au 1er janvier de l'année en cours <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : loué avec contrat de location (hors bail professionnel), <br/>
+<br/>2 : proposé à la location mais vacant <br/>
+<br/>3 : vide (en cours ou en attente de gros travaux, de vente ou de démolition) <br/>
+<br/>4 : logement pris en charge par une association <br/>
+<br/>5 : logement occupé avec/ sans contrepartie financière (dont logement de gardien) <br/>
+<br/>9 : sans objet (sorti du parc) <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>41 <br/>
+</td>
+<td>
+<br/>Si le logement est occupé avec contrat de location au 1er janvier de l'année de l'enquête, date de prise d'effet du bail en cours <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>mm/ aaaa <br/>
+</td>
+<td align="center">
+<br/>7 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>42 <br/>
+</td>
+<td>
+<br/>Si le logement est occupé avec contrat de location au 1er janvier de l'année de l'enquête, mode d'évaluation de la surface retenu pour le calcul du loyer <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : utile <br/>
+<br/>2 : corrigée <br/>
+<br/>3 : habitable <br/>
+<br/>9 : sans objet <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>43 <br/>
+</td>
+<td>
+<br/>Si le logement est occupé avec contrat de location au 1er janvier de l'année de l'enquête, surface totale dans le mode retenu pour l'application du loyer (m2) <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi au mètre carré <br/>
+<br/>999 : sans objet <br/>
+</td>
+<td align="center">
+<br/>Max 3 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>44 <br/>
+</td>
+<td>
+<br/>Si le logement est occupé avec contrat de location au 1er janvier de l'année de l'enquête, montant du loyer en principal (€) quittancé au titre du mois de janvier de l'année en cours <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi à l'euro <br/>
+<br/>9999 : sans objet <br/>
+</td>
+<td align="center">
+<br/>Max 4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>45 <br/>
+</td>
+<td>
+<br/>Si le logement est occupé avec contrat de location au 1er janvier de l'année de l'enquête, montants des loyers accessoires (€) quittancés au titre du mois de janvier de l'année en cours <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi à l'euro <br/>
+<br/>999 : sans objet <br/>
+</td>
+<td align="center">
+<br/>Max 3 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>46 <br/>
+</td>
+<td>
+<br/>Contribution pour le partage d'économie de charges (€) quittancée au titre du mois de janvier de l'année en cours <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi à l'euro <br/>
+<br/>999 : sans objet <br/>
+</td>
+<td align="center">
+<br/>Max 3 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>47 <br/>
+</td>
+<td>
+<br/>Le cas échéant, plafond de ressources correspondant au titre de la CUS <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>10-PLAI <br/>
+<br/>13-PLUS <br/>
+<br/>14-PLS <br/>
+<br/>16-PLI <br/>
+</td>
+<td align="center">
+<br/>2 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>48 <br/>
+</td>
+<td>
+<br/>Date d'établissement du dernier diagnostic de performance énergétique <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>mm/ aaaa <br/>
+<br/>01/1900 : diagnostic non réalisé <br/>
+</td>
+<td align="center">
+<br/>7 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>49 <br/>
+</td>
+<td>
+<br/>Si un diagnostic de performance énergétique a été réalisé, classe de consommation d'énergie <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>A à G <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>50 <br/>
+</td>
+<td>
+<br/>Si un diagnostic de performance énergétique a été réalisé, classe de l'impact des consommations d'énergie sur l'effet de serre <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>A à G <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>51 <br/>
+</td>
+<td>
+<br/>Si logement ordinaire concerné par l'inventaire des logements sociaux, articles L. 302-5 et L. 302-6 du CCH, année d'expiration de la convention <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>52 <br/>
+</td>
+<td>
+<br/>Si logement ordinaire concerné par l'inventaire des logements sociaux, articles L. 302-5 et L. 302-6 du CCH, alinéa d'affectation du logement <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 à 3 <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>53 <br/>
+</td>
+<td>
+<br/>Le cas échéant, numéro interne au MEDDE de l'organisme gestionnaire <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>9 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>54 <br/>
+</td>
+<td>
+<br/>Le cas échéant, code identifiant le segment de patrimoine de la convention d'utilité sociale <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 20 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>55 <br/>
+</td>
+<td>
+<br/>Le cas échéant, libellé court du segment de patrimoine défini dans la convention d'utilité sociale <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>Max 50 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>56 <br/>
+</td>
+<td>
+<br/>Si logement conventionné à l'APL, montant actualisé du loyer mensuel maximal (€) résultant de la convention APL <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi à l'euro <br/>
+</td>
+<td align="center">
+<br/>Max 4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>57 <br/>
+</td>
+<td>
+<br/>Le cas échéant, si loyer des immeubles régi par la convention d'utilité sociale, montant actualisé du loyer mensuel maximal (€) résultant de la convention d'utilité sociale <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi à l'euro <br/>
+</td>
+<td align="center">
+<br/>Max 4 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>58 <br/>
+</td>
+<td>
+<br/>Si le logement a été vendu au cours de l'année civile précédant l'enquête, type de vente <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>01 : vente à un locataire occupant <br/>
+<br/>02 : vente à un conjoint, ascendant, descendant du locataire occupant <br/>
+<br/>03 : vente à un locataire de l'organisme <br/>
+<br/>04 : vente à un gardien d'immeuble <br/>
+<br/>05 : vente à une autre personne physique <br/>
+<br/>06 : vente à un organisme HLM <br/>
+<br/>07 : vente à une SEM <br/>
+<br/>08 : vente à une collectivité territoriale <br/>
+<br/>09 : vente à un organisme qui bénéficie de l'agrément prévu à l'article L. 365-2 <br/>
+<br/>10 : vente à une autre personne morale <br/>
+</td>
+<td align="center">
+<br/>2 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>59 <br/>
+</td>
+<td>
+<br/>Si logement relevant des dispositions de l'article L. 443-11, mise en commercialisation effective au cours de l'année civile précédant l'enquête (hors cession de logements entre bailleurs sociaux) <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : oui <br/>
+<br/>2 : non <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>60 <br/>
+</td>
+<td>
+<br/>Si logement relevant des dispositions de l'article L. 443-11 et vendu au cours de l'année civile précédant l'enquête, prix de vente du logement <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi à <br/>
+<br/>l'euro <br/>
+</td>
+<td align="center">
+<br/>Max 7 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>61 <br/>
+</td>
+<td>
+<br/>Si logement relevant des dispositions de l'article L. 443-11 et vendu au cours de l'année civile précédant l'enquête, produit financier net <br/>
+</td>
+<td align="center">
+<br/>Numérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>Entier, arrondi à <br/>
+<br/>l'euro <br/>
+</td>
+<td align="center">
+<br/>Max 6 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>62 <br/>
+</td>
+<td>
+<br/>Dernière date à laquelle le logement a pu être offert à la location, date de fin du précédent bail <br/>
+</td>
+<td align="center">
+<br/>Date <br/>
+</td>
+<td align="left" valign="middle">
+<br/>mm/ aaaa <br/>
+</td>
+<td align="center">
+<br/>7 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>63 <br/>
+</td>
+<td>
+<br/>Pour les logements relevant de l'article L. 441-1, contingent d'appartenance pour les logements réservés au sens de l'article R. 441-5. <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left" valign="middle">
+<br/>1 : Etat fonctionnaires et agents publics <br/>
+<br/>2 : Etat prioritaire au sens de l'article L. 441-1 <br/>
+<br/>3 : Employeur et organismes collecteurs du 1 %-Logement <br/>
+<br/>4 : collectivités territoriales, leurs établissements publics et EPCI <br/>
+<br/>5 : réservation de l'Etat pour le logement des fonctionnaires au moyen des conventions prévues aux articles R. 314-4, R. 314-16 ou R. 314-21 <br/>
+<br/>6 : autres réservataires <br/>
+<br/>7 : non réservé <br/>
+</td>
+<td align="center">
+<br/>1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>64 <br/>
+</td>
+<td>
+<br/>Commentaire <br/>
+</td>
+<td align="center">
+<br/>Alphanumérique <br/>
+</td>
+<td align="left"/>
+<td align="center">
+<br/>200<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031800332" datesignatexte="2016-01-04" id="LEGIARTI000031880141" naturetexte="ARRETE" nortexte="ETLL1529386A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 4 janvier 2016 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

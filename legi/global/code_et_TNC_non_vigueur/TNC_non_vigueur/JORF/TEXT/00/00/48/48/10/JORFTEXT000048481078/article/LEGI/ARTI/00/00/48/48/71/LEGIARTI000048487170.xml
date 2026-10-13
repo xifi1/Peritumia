@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048487170</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/48/71/LEGIARTI000048487170.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2023-12-01</DATE_DEBUT>
+<DATE_FIN>2024-06-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000048481078" date_publi="2023-11-30" date_signature="2023-11-28" ministere="Ministère de la santé et de la prévention" nature="ARRETE" nor="SPRS2326052A" num="" num_parution_jo="0277">
+<TITRE_TXT c_titre_court="Arrêté du 28 novembre 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000048481078">Arrêté du 28 novembre 2023 fixant la liste des médicaments pour lesquels il peut être recouru à une ordonnance de dispensation conditionnelle et les mentions à faire figurer sur cette ordonnance</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 novembre 2023" debut="2023-12-01" fin="2024-06-19" id_txt="LEGITEXT000048487167">Arrêté du 28 novembre 2023 fixant la liste des médicaments pour lesquels il peut être recouru à une ordonnance de dispensation conditionnelle et les mentions à faire figurer sur cette ordonnance</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-12-01" etat="ABROGE" fin="2024-06-19" id="LEGIARTI000048487170" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000048481080" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>En application des dispositions de l'article R. 5132-5-1 du code de la santé publique et dans le respect des dispositions de l'article R. 5123-1 du même code, le prescripteur peut recourir à une ordonnance de dispensation conditionnelle pour la prescription de médicaments :<br/>a) De la classe des antibiotiques dans la suspicion d'angine bactérienne à streptocoque du groupe A. La liste des principes actifs entrant dans la composition des médicaments relevant de cette situation médicale est fixée dans l'annexe au présent arrêté.<br/>Cette ordonnance conditionne la délivrance de l'antibiotique à la réalisation d'un test oro-pharyngé d'orientation diagnostique (TROD) des angines à streptocoque beta-hémolytique du groupe A dont le résultat est positif. Cette ordonnance devient caduque dans un délai maximum de 7 jours, dont le premier jour correspond à la date de rédaction de l'ordonnance.<br/>La mention à faire figurer sur l'ordonnance, rattachée à la dénomination commune du médicament, est la suivante : « si TROD angine positif, sous 7 jours calendaires à compter de ce jour ».<br/>b) De la classe des antibiotiques dans la suspicion d'une cystite aigüe non compliquée chez la femme. La liste des principes actifs entrant dans la composition des médicaments relevant de cette situation médicale est fixée dans l'annexe au présent arrêté.<br/>Cette ordonnance conditionne la délivrance de l'antibiotique à la réalisation d'un test urinaire de recherche a minima de nitriturie et de leucocyturie, dont le résultat est positif.<br/>La mention à faire figurer sur l'ordonnance, rattachée à la dénomination commune du médicament, est la suivante : « si BU positive ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049734400" datesignatexte="2024-06-17" id="LEGIARTI000049735283" naturetexte="ARRETE" nortexte="TSSP2414784A" num="9" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 17 juin 2024 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000044483713" naturetexte="CODE" nortexte="" num="R5132-5-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5132-5-1</LIEN>
+</LIENS>
+</ARTICLE>

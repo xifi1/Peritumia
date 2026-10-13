@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006635241</ID>
+<ANCIEN_ID>RIIGYXXXXXX015AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/52/LEGIARTI000006635241.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2003-05-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000783973" date_publi="2003-04-19" date_signature="2003-03-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301276A" num="" num_parution_jo="0093">
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000783973">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2003-05-19" fin="2999-01-01" id_txt="LEGITEXT000005634282">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'une installation de production d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-05-19" fin="2999-01-01" id="LEGISCTA000006100441">Chapitre II : Dispositions particulières pour les installations non reliées au réseau interconnecté.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2003-05-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006635241" num="15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Arrêté du 23 avril 2008 JORF du 25 avril 2008 art. 25 : L'arrêté du 17 mars 2003 est abrogé sauf en tant qu'il concerne des demandes de raccordement et des modifications substantielles pour lesquelles le gestionnaire du réseau public de distribution d'électricité concerné a transmis au pétitionnaire une offre de raccordement antérieurement au 25 avril 2008.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les installations de production raccordées à un réseau public de distribution non relié à un grand réseau interconnecté et dont la puissance apparente dépasse 1 % de la puissance minimale tournante du réseau doivent participer à la sûreté du système électrique.<br/>
+<br/>   Les groupes de production, à l'exception des génératrices asynchrones, doivent dans cette optique avoir les caractéristiques suivantes :<br/>
+<br/>   Tenue en régime normal.<br/>
+<br/>   1. Puissances fournies : Pour la fréquence nominale de 50 Hz, lorsque la tension stator ou pour les machines équipées d'électronique la tension en sortie de l'onduleur est comprise entre 95 % et 105 % de la tension nominale, le groupe doit pouvoir fournir une puissance active (Pn) égale à 0,8 fois la puissance apparente normale (Sn) et fournir une puissance réactive (Qn1) jusqu'à 0,6 Sn et absorber une puissance réactive (Qn2) jusqu'à 0,1 Sn. La puissance apparente normale (Sn) est mesurée aux bornes du stator de l'alternateur.<br/>
+<br/>   2. Marche en continu : Dans la plage de fréquence de 48 à 52 Hz et dans la plage de tension de 95 % à 105 % de la tension nominale, le groupe doit pouvoir régler la puissance active fournie et la puissance réactive fournie ou absorbée dans les limites de plus ou moins 5 % autour de Pn et de Qn1 et Qn2 précédemment définis.<br/>
+<br/>   3. Marche transitoire en durée limitée : Le groupe doit pouvoir fonctionner pendant une durée limitée dans des plages de fréquence et de tension plus large que celle indiquée ci-avant. Les performances des groupes de puissance peuvent alors être inférieures à celles demandées en marche continue. Ces possibilités doivent être indiquées par le producteur. Le groupe devra au moins pouvoir fonctionner pendant une durée de 3 minutes dans la plage fréquence de 46 à 48 Hz.<br/>
+<br/>   Tenue en régime perturbé.<br/>
+<br/>   1. Variations rapides de fréquence : Le groupe doit pouvoir supporter des variations rapides de fréquence en restant connecté au réseau dans les limites suivantes :<br/>
+<br/>   - dans la plage 44-46 Hz pendant au moins 30 secondes ;<br/>
+<br/>   - dans la plage 52-54 Hz pendant au moins 5 secondes.<br/>
+<br/>   2. Baisse rapide de tension : Le groupe doit pouvoir supporter, en restant connecté au réseau, des creux de tension affectant une, deux ou trois phases du réseau tels que la tension restante au point de livraison soit de 0,3 fois la tension nominale du réseau (Un) pendant 0,6 s et à 0,7 fois Un pendant 2,5 secondes.<br/>
+<br/>   3. Stabilité : Le producteur doit vérifier la stabilité de son installation, préalablement à son raccordement, par des études sur logiciels dont il doit communiquer les résultats au gestionnaire du réseau. Le gestionnaire du réseau communique au producteur :<br/>
+<br/>   - les caractéristiques du réseau qui lui sont nécessaires pour mener à bien ces études, conformément à l'état de l'art en la matière ;<br/>
+<br/>   - les schémas génériques d'études, les critères et marges de stabilité à respecter.<br/>
+<br/>   Pour les réseaux insulaires fonctionnant à une fréquence nominale différente de 50 Hz, les valeurs des plages de fréquence ci-dessus seront adaptées en conséquence.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

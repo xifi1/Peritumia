@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039343913</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/34/39/LEGIARTI000039343913.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R752-16</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-22" fin="2999-01-01" id="LEGISCTA000006121479">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-22" fin="2999-01-01" id="LEGISCTA000006138449">Titre V : Accidents du travail et maladies professionnelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-01-01" fin="2999-01-01" id="LEGISCTA000006152686">Chapitre II : Assurance contre les accidents du travail et les maladies professionnelles des non-salariés agricoles et des personnes mentionnées à l'article L731-23</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-01-01" fin="2999-01-01" id="LEGISCTA000006168789">Section 2 : Prestations.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-04-22" etat="MODIFIE" fin="2008-01-01" id="LEGIARTI000006598074" num="R752-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-01-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006598075" num="R752-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039343913" num="R752-16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 9 du décret n° 2019-966 du 18 septembre 2019, les présentes dispositions entrent en vigueur le 1er janvier 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Les personnes ayant adhéré volontairement à la législation sur les accidents du travail applicable aux salariés agricoles antérieurement au 1er juillet 1973, bénéficiaires des dispositions de l'article L. 752-27 dans sa rédaction antérieure à la loi n° 2001-1128 du 30 novembre 2001, obtiennent les allocations et majorations prévues aux articles L. 751-43 et L. 751-44 dans les conditions fixées par la section 7 du chapitre Ier du présent titre. Toutefois, les recours contre les décisions relatives aux demandes d'allocations sont de la compétence du   tribunal judiciaire.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000412281" datesignatexte="2002-03-29" id="JORFTEXT000000412281" naturetexte="DECRET" nortexte="AGRS0200470D" num="" numtexte="2002-429" sens="source" typelien="CONCORDANCE">Décret 2002-429 2002-03-29 art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000000257037" datesignatexte="2005-04-19" id="JORFTEXT000000257037" naturetexte="DECRET" nortexte="AGRD0500695D" num="" numtexte="2005-368" sens="source" typelien="CODIFICATION">Décret n° 2005-368 du 19 avril 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000039110244" datesignatexte="2019-09-18" id="LEGIARTI000039114120" naturetexte="DECRET" nortexte="JUSB1925944D" num="8" numtexte="2019-966" sens="cible" typelien="MODIFIE">Décret n°2019-966 du 18 septembre 2019 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585822" naturetexte="CODE" nortexte="" num="L751-43" numtexte="" sens="source" typelien="CITATION">Code rural - art. L751-43</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585824" naturetexte="CODE" nortexte="" num="L751-44" numtexte="" sens="source" typelien="CITATION">Code rural - art. L751-44</LIEN>
+</LIENS>
+</ARTICLE>

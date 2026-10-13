@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032546325</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/54/63/LEGIARTI000032546325.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R312-3</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2016-07-01</DATE_DEBUT>
+<DATE_FIN>2016-06-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006084139">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006114380">Livre III : Endettement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006133645">Titre Ier : Crédit</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2016-07-01" id="LEGISCTA000006146623">Chapitre II : Crédit immobilier</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2016-07-01" id="LEGISCTA000006161939">Section 5 : Remboursement anticipé du crédit et défaillance de l'emprunteur</TITRE_TM>
+<TITRE_TM debut="2016-07-01" fin="2016-06-30" id="LEGISCTA000032546335">Section 5 : Exécution du contrat de crédit</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2016-07-01" id="LEGISCTA000006179149">Sous-section 2 : Défaillance de l'emprunteur.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-04-03" etat="MODIFIE" fin="1999-06-23" id="LEGIARTI000006293028" num="R312-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-06-23" etat="MODIFIE" fin="2016-07-01" id="LEGIARTI000006293029" num="R312-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE_MORT_NE" fin="2016-06-30" id="LEGIARTI000032546325" num="R312-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas de défaillance de l'emprunteur et lorsque le remboursement immédiat du capital n'est pas demandé, la majoration de taux prévue à l'article L. 312-22 ne peut excéder trois points d'intérêt. </p>
+<p>Pour les avances prévues aux articles R. 317-1 et suivants du code de la construction et de l'habitation, il est appliqué un intérêt qui ne peut excéder le plus élevé des taux d'intérêts maximaux des prêts conventionnés garantis par l'Etat en application de l'article R. 312-3-1 du code de la construction et de l'habitation applicable au moment de l'offre d'avance. </p>
+<p>L'indemnité prévue en cas de résolution du contrat de crédit ne peut dépasser 7 % des sommes dues au titre du capital restant dû ainsi que des intérêts échus et non versés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000696622" datesignatexte="1980-06-28" id="LEGIARTI000006492769" naturetexte="DECRET" nortexte="" num="3" numtexte="80-473" sens="source" typelien="CONCORDANCE">Décret n°80-473 du 28 juin 1980 - art. 3 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000383100" datesignatexte="1997-03-27" id="JORFTEXT000000383100" naturetexte="DECRET" nortexte="FCEC9600048D" num="" numtexte="97-298" sens="source" typelien="CODIFICATION">Décret n° 97-298 du 27 mars 1997</LIEN>
+<LIEN cidtexte="JORFTEXT000032528180" datesignatexte="2016-05-13" id="LEGIARTI000032529764" naturetexte="DECRET" nortexte="FCPT1520258D" num="2" numtexte="2016-607" sens="cible" typelien="MODIFIE">Décret n°2016-607 du 13 mai 2016 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000032797752" datesignatexte="2016-06-29" id="LEGIARTI000032803154" naturetexte="DECRET" nortexte="EINC1608218D" num="8" numtexte="2016-884" sens="cible" typelien="ABROGE">Décret n°2016-884 du 29 juin 2016 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000006292464" naturetexte="CODE" nortexte="" num="L312-22" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-22</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032807576" naturetexte="CODE" nortexte="" num="R313-26" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. R313-26 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032807578" naturetexte="CODE" nortexte="" num="R313-27" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. R313-27 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032807580" naturetexte="CODE" nortexte="" num="R313-28" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. R313-28 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000030773471" naturetexte="CODE" nortexte="" num="R315-2" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. R315-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896838" naturetexte="CODE" nortexte="" num="R312-3-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R312-3-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006897056" naturetexte="CODE" nortexte="" num="R317-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R317-1</LIEN>
+</LIENS>
+</ARTICLE>

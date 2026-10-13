@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018384836</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/38/48/LEGIARTI000018384836.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-03-20</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000386372" date_publi="2000-01-19" date_signature="2000-01-17" ministere="MINISTERE DE L'EMPLOI ET DE LA SOLIDARITE" nature="DECRET" nor="MESS9923862D" num="2000-35" num_parution_jo="0015">
+<TITRE_TXT c_titre_court="Décret n° 2000-35 du 17 janvier 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000386372">Décret n° 2000-35 du 17 janvier 2000 portant rattachement de certaines activités au régime général</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2000-35 du 17 janvier 2000" debut="2000-08-01" fin="2016-01-01" id_txt="LEGITEXT000005629016">Décret n°2000-35 du 17 janvier 2000 portant rattachement de certaines activités au régime général</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-08-01" etat="MODIFIE" fin="2008-03-20" id="LEGIARTI000006779296" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-03-20" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000018384836" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les personnes qui exercent une activité non salariée non agricole relevant de l'article L. 621-3 du code de la sécurité sociale peuvent demander le rattachement des rémunérations perçues au titre des activités mentionnées à l'article 1er ci-dessus aux revenus tirés de cette activité non salariée. </p>
+<p>La production par les personnes mentionnées ci-dessus de l'attestation, par le régime d'assurance maladie-maternité des travailleurs non salariés des professions non agricoles, du service des prestations de ce régime auxdites personnes, vaut demande écrite auprès des personnes morales citées au dernier alinéa de l'article 1er ci-dessus. Cette demande prend effet à la date de la présentation de l'attestation susvisée auxdites personnes morales. Elle vaut jusqu'au 30 juin suivant. Sauf dénonciation par l'assuré avant cette dernière date, elle est tacitement reconduite. La dénonciation prend effet au 30 juin suivant sa réception. </p>
+<p>Les personnes morales concernées informent de cette demande les organismes de sécurité sociale des personnes mentionnées ci-dessus et leur indiquent les montants bruts des sommes versées à ce titre une fois par an, et au plus tard le 31 janvier de l'année suivant celle de leur versement. </p>
+<p>Ces montants doivent figurer dans la déclaration unique de revenus mentionnée à l'article R. 115-5 du code de la sécurité sociale. </p>
+<p>Les personnes qui ont fait la demande visée ci-dessus sont affiliées et cotisent sur l'ensemble des revenus et rémunérations perçus au titre de l'activité principale et de l'activité mentionnée à l'article 1er ci-dessus au régime de sécurité sociale de leur activité non salariée non agricole.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000386372" datesignatexte="2000-01-17" id="LEGIARTI000006779291" naturetexte="DECRET" nortexte="MESS9923862D" num="1" numtexte="2000-35" sens="cible" typelien="CITATION">Décret n°2000-35 du 17 janvier 2000 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000018383396" datesignatexte="2008-03-18" id="LEGIARTI000018383761" naturetexte="DECRET" nortexte="BCFS0805045D" num="5" numtexte="2008-267" sens="cible" typelien="MODIFIE">Décret n°2008-267
+ du 18 mars 2008 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000031740692" datesignatexte="2015-12-30" id="LEGIARTI000031797249" naturetexte="DECRET" nortexte="AFSS1528192D" num="3" numtexte="2015-1869" sens="cible" typelien="ABROGE">Décret n°2015-1869 du 30 décembre 2015 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006743650" naturetexte="CODE" nortexte="" num="L621-3" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L621-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006746838" naturetexte="CODE" nortexte="" num="R115-5" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. R115-5</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022406299</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/40/62/LEGIARTI000022406299.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2010-07-01</DATE_DEBUT>
+<DATE_FIN>2222-02-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000418078" date_publi="2003-02-04" date_signature="2003-02-03" ministere="MINISTERE DE L'AGRICULTURE, DE L'ALIMENTATION, DE LA PECHE ET DES AFFAIRES RURALES" nature="ARRETE" nor="AGRA0300119A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 février 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000418078">Arrêté du 3 février 2003 portant institution des comités techniques paritaires au ministère de l'agriculture, de l'alimentation, de la pêche et des affaires rurales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 février 2003" debut="2009-03-12" fin="2222-02-22" id_txt="LEGITEXT000020374215">Arrêté du 3 février 2003 portant institution des comités techniques paritaires au ministère                de l'agriculture et de la pêche</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 février 2003" debut="2003-02-05" fin="2009-03-12" id_txt="LEGITEXT000019657242">Arrêté du 3 février 2003 portant institution des comités techniques paritaires au ministère de l'agriculture, de l'alimentation, de la pêche et des affaires rurales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-02-05" fin="2222-02-22" id="LEGISCTA000019657252">TITRE IV :   COMITÉS TECHNIQUES PARITAIRES RÉGIONAUX   ET DÉPARTEMENTAUX</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-02-05" etat="MODIFIE" fin="2010-07-01" id="LEGIARTI000019657271" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2010-07-01" etat="ABROGE_DIFF" fin="2222-02-22" id="LEGIARTI000022406299" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001529729" num="17" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Le comité technique paritaire régional et interdépartemental commun institué par le 3° de l'article 4 du décret du 3 février 2003 susvisé auprès du           directeur régional et interdépartemental de l'alimentation, de l'agriculture et de la forêt d'Ile-de-France a compétence pour connaître, dans le cadre des dispositions du titre III du décret du 28 mai 1982 susvisé, de toutes les questions intéressant les services de la direction régionale et interdépartementale de l'alimentation, de l'agriculture et de la forêt et des quatre directions des services vétérinaires des départements de Paris, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne, à l'exception des établissements d'enseignement agricole. <br/>Conformément au 3° de l'article 5 du décret du 3 février 2003 susvisé, la présidence de ce comité technique régional et interdépartemental commun est assurée par le directeur régional et interdépartemental d'Ile-de-France. <br/>Le secrétaire général de la direction régionale et interdépartementale d'Ile-de-France assure le secrétariat permanent de ce comité technique paritaire régional et interdépartemental commun.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000879674" datesignatexte="1982-05-28" id="JORFTEXT000000879674" naturetexte="DECRET" nortexte="" num="" numtexte="82-452" sens="source" typelien="CITATION">Décret n° 82-452 du 28 mai 1982</LIEN>
+<LIEN cidtexte="JORFTEXT000000235022" datesignatexte="2003-02-03" id="JORFARTI000001855641" naturetexte="DECRET" nortexte="AGRA0200118D" num="4" numtexte="2003-89" sens="source" typelien="CITATION">Décret n°2003-89 du 3 février 2003 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000235022" datesignatexte="2003-02-03" id="JORFARTI000002043895" naturetexte="DECRET" nortexte="AGRA0200118D" num="5" numtexte="2003-89" sens="source" typelien="CITATION">Décret n°2003-89 du 3 février 2003 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000022388971" datesignatexte="2010-06-24" id="LEGIARTI000022390689" naturetexte="DECRET" nortexte="IOCX1012575D" num="48" numtexte="2010-687" sens="cible" typelien="MODIFIE">Décret n°2010-687 du 24 juin 2010 - art. 48</LIEN>
+<LIEN cidtexte="JORFTEXT000024287350" datesignatexte="2011-06-27" id="LEGIARTI000024288109" naturetexte="ARRETE" nortexte="AGRS1117335A" num="11" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 juin 2011 - art. 11</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,2867 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049821481</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/82/14/LEGIARTI000049821481.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I (suite)</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000022913624" date_publi="2010-10-13" date_signature="2010-09-13" ministere="Ministère du travail, de la solidarité et de la fonction publique" nature="ARRETE" nor="MTSA1022020A" num="" num_parution_jo="0238">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000022913624">Arrêté du 13 septembre 2010 relatif au calendrier de transmission et au format des données transmises par les maisons départementales des personnes handicapées au système national d'information prévu à l'article D. 247-2 du code de l'action sociale et des familles</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 2010" debut="2010-10-14" fin="2999-01-01" id_txt="LEGITEXT000022914716">Arrêté du 13 septembre 2010 relatif au calendrier de transmission et au format des données transmises par les maisons départementales des personnes handicapées au système national d'information prévu à l'article D. 247-2 du code de l'action sociale et des familles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2010-10-14" fin="2999-01-01" id="LEGISCTA000022914722">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-10-14" etat="MODIFIE" fin="2015-03-22" id="LEGIARTI000022914759" num="Annexe I (suite)" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-03-22" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000028252243" num="Annexe I (suite)" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-01-01" etat="MODIFIE" fin="2024-07-01" id="LEGIARTI000033417451" num="Annexe I (suite)" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049821481" num="Annexe I (suite)" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>II. 18. TYPDEM2 Description : type de la demande niveau 2.<br/>
+<br/>
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Allocation aux adultes handicapés (AAH)</td>
+</tr>
+<tr>
+<td align="center">1.1</td>
+<td align="center">AAH sans précision</td>
+</tr>
+<tr>
+<td align="center">1.2</td>
+<td align="center">AAH L. 821-1</td>
+</tr>
+<tr>
+<td align="center">1.3</td>
+<td align="center">AAH L. 821-1 + complément de ressources (CPR)</td>
+</tr>
+<tr>
+<td align="center">1.4</td>
+<td align="center">AAH L. 821-1 + majoration vie autonomie (MVA)</td>
+</tr>
+<tr>
+<td align="center">1.5</td>
+<td align="center">AAH L. 821-2</td>
+</tr>
+<tr>
+<td align="center">1.6</td>
+<td align="center">Complément de ressources pour bénéficiaires de l'allocation supplémentaire invalidité (ASI)</td>
+</tr>
+<tr>
+<td align="center">1.7</td>
+<td align="center">Majoration vie autonome pour bénéficiaires de l'allocation supplémentaire invalidité (ASI)</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Allocation d'éducation de l'enfant handicapée (AEEH)</td>
+</tr>
+<tr>
+<td align="center">2.1</td>
+<td align="center">AEEH sans précision (y compris sans compléments précisés)</td>
+</tr>
+<tr>
+<td align="center">2.2</td>
+<td align="center">AEEH de base</td>
+</tr>
+<tr>
+<td align="center">2.3</td>
+<td align="center">AEEH + complément 1</td>
+</tr>
+<tr>
+<td align="center">2.4</td>
+<td align="center">AEEH + complément 2</td>
+</tr>
+<tr>
+<td align="center">2.5</td>
+<td align="center">AEEH + complément 3</td>
+</tr>
+<tr>
+<td align="center">2.6</td>
+<td align="center">AEEH + complément 4</td>
+</tr>
+<tr>
+<td align="center">2.7</td>
+<td align="center">AEEH + complément 5</td>
+</tr>
+<tr>
+<td align="center">2.8</td>
+<td align="center">AEEH + complément 6</td>
+</tr>
+<tr>
+<td align="center">2.9</td>
+<td align="center">Majoration parent isolé</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Allocation compensatrice</td>
+</tr>
+<tr>
+<td align="center">3.1</td>
+<td align="center">Allocation compensatrice sans précision</td>
+</tr>
+<tr>
+<td align="center">3.2</td>
+<td align="center">Allocation compensatrice pour frais professionnel (ACFP) sans précision</td>
+</tr>
+<tr>
+<td align="center">3.2.1</td>
+<td align="center">ACFP 5 %</td>
+</tr>
+<tr>
+<td align="center">3.2.2</td>
+<td align="center">ACFP 10 %</td>
+</tr>
+<tr>
+<td align="center">3.2.3</td>
+<td align="center">ACFP 15 %</td>
+</tr>
+<tr>
+<td align="center">3.2.4</td>
+<td align="center">ACFP 20 %</td>
+</tr>
+<tr>
+<td align="center">3.2.5</td>
+<td align="center">ACFP 25 %</td>
+</tr>
+<tr>
+<td align="center">3.2.6</td>
+<td align="center">ACFP 30 %</td>
+</tr>
+<tr>
+<td align="center">3.2.7</td>
+<td align="center">ACFP 35 %</td>
+</tr>
+<tr>
+<td align="center">3.2.8</td>
+<td align="center">ACFP 40 %</td>
+</tr>
+<tr>
+<td align="center">3.2.9</td>
+<td align="center">ACFP 45 %</td>
+</tr>
+<tr>
+<td align="center">3.2.10</td>
+<td align="center">ACFP 50 %</td>
+</tr>
+<tr>
+<td align="center">3.2.11</td>
+<td align="center">ACFP 55 %</td>
+</tr>
+<tr>
+<td align="center">3.2.12</td>
+<td align="center">ACFP 60 %</td>
+</tr>
+<tr>
+<td align="center">3.2.13</td>
+<td align="center">ACFP 65 %</td>
+</tr>
+<tr>
+<td align="center">3.2.14</td>
+<td align="center">ACFP 70 %</td>
+</tr>
+<tr>
+<td align="center">3.2.15</td>
+<td align="center">ACFP 75 %</td>
+</tr>
+<tr>
+<td align="center">3.2.16</td>
+<td align="center">ACFP 80 %</td>
+</tr>
+<tr>
+<td align="center">3.3</td>
+<td align="center">Allocation compensatrice pour tierce personne (ACTP) sans précision</td>
+</tr>
+<tr>
+<td align="center">3.3.1</td>
+<td align="center">ACTP 40 %</td>
+</tr>
+<tr>
+<td align="center">3.3.2</td>
+<td align="center">ACTP 45 %</td>
+</tr>
+<tr>
+<td align="center">3.3.3</td>
+<td align="center">ACTP 50 %</td>
+</tr>
+<tr>
+<td align="center">3.3.4</td>
+<td align="center">ACTP 55 %</td>
+</tr>
+<tr>
+<td align="center">3.3.5</td>
+<td align="center">ACTP 60 %</td>
+</tr>
+<tr>
+<td align="center">3.3.6</td>
+<td align="center">ACTP 65 %</td>
+</tr>
+<tr>
+<td align="center">3.3.7</td>
+<td align="center">ACTP 70 %</td>
+</tr>
+<tr>
+<td align="center">3.3.8</td>
+<td align="center">ACTP 75 %</td>
+</tr>
+<tr>
+<td align="center">3.3.9</td>
+<td align="center">ACTP 80 %</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Prestation de compensation (PCH)</td>
+</tr>
+<tr>
+<td align="center">4.1</td>
+<td align="center">PCH sans précision</td>
+</tr>
+<tr>
+<td align="center">4.2</td>
+<td align="center">PCH élément 1</td>
+</tr>
+<tr>
+<td align="center">4.2.1</td>
+<td align="center">PCH élément 1 sans précision</td>
+</tr>
+<tr>
+<td align="center">4.2.2</td>
+<td align="center">PCH élément 1/ Actes essentiels</td>
+</tr>
+<tr>
+<td align="center">4.2.3</td>
+<td align="center">PCH élément 1/ Entretien personnel</td>
+</tr>
+<tr>
+<td align="center">4.2.4</td>
+<td align="center">PCH élément 1/ Déplacements</td>
+</tr>
+<tr>
+<td align="center">4.2.5</td>
+<td align="center">PCH élément 1/ Participation à la vie sociale</td>
+</tr>
+<tr>
+<td align="center">4.2.6</td>
+<td align="center">PCH élément 1/ Besoins éducatifs</td>
+</tr>
+<tr>
+<td align="center">4.2.7</td>
+<td align="center">PCH élément 1/ Surveillance</td>
+</tr>
+<tr>
+<td align="center">4.2.8</td>
+<td align="center">PCH élément 1/ Surveillance régulière</td>
+</tr>
+<tr>
+<td align="center">4.2.9</td>
+<td align="center">PCH élément 1/ Combinaison aide et surveillance seule</td>
+</tr>
+<tr>
+<td align="center">4.2.10</td>
+<td align="center">PCH élément 1/ Combinaison aide totale et présence constante</td>
+</tr>
+<tr>
+<td align="center">4.2.11</td>
+<td align="center">PCH élément 1/ Frais professionnels ou fonctions électives</td>
+</tr>
+<tr>
+<td align="center">4.2.12</td>
+<td align="center">PCH élément 1/ Forfait cécité</td>
+</tr>
+<tr>
+<td align="center">4.2.13</td>
+<td align="center">PCH élément 1/ Forfait surdité</td>
+</tr>
+<tr>
+<td align="center">4.3</td>
+<td align="center">PCH élément 2/ Aides techniques</td>
+</tr>
+<tr>
+<td align="center">4.3.1</td>
+<td align="center">PCH élément 2/ Aides techniques inscrites dans la LPP</td>
+</tr>
+<tr>
+<td align="center">4.3.1.1</td>
+<td align="center">PCH élément 2/ Lits médicaux</td>
+</tr>
+<tr>
+<td align="center">4.3.1.2</td>
+<td align="center">PCH élément 2/ Accessoires de lits médicaux</td>
+</tr>
+<tr>
+<td align="center">4.3.1.3</td>
+<td align="center">PCH élément 2/ Compresseur pour surmatelas pneumatique à air statique et à pression alternée</td>
+</tr>
+<tr>
+<td align="center">4.3.1.4</td>
+<td align="center">PCH élément 2/ Coussins d'aide à la prévention des escarres</td>
+</tr>
+<tr>
+<td align="center">4.3.1.5</td>
+<td align="center">PCH élément 2/ Coussins ischiatiques sur mesure</td>
+</tr>
+<tr>
+<td align="center">4.3.1.6</td>
+<td align="center">PCH élément 2/ Accessoires pour coussins</td>
+</tr>
+<tr>
+<td align="center">4.3.1.7</td>
+<td align="center">PCH élément 2/ Matelas ou sur matelas d'aide à la prévention d'escarres de classe I</td>
+</tr>
+<tr>
+<td align="center">4.3.1.8</td>
+<td align="center">PCH élément 2/ Accessoires de protection du matelas ou surmatelas</td>
+</tr>
+<tr>
+<td align="center">4.3.1.9</td>
+<td align="center">PCH élément 2/ Appareil modulaire de verticalisation</td>
+</tr>
+<tr>
+<td align="center">4.3.1.10</td>
+<td align="center">PCH élément 2/ Cannes et béquilles</td>
+</tr>
+<tr>
+<td align="center">4.3.1.11</td>
+<td align="center">PCH élément 2/ Coussins de série de positionnement des hanches et des genoux, pour patients polyhandicapés, en position allongée</td>
+</tr>
+<tr>
+<td align="center">4.3.1.12</td>
+<td align="center">PCH élément 2/ Déambulateurs et prestation de livraison</td>
+</tr>
+<tr>
+<td align="center">4.3.1.13</td>
+<td align="center">PCH élément 2/ Fauteuil roulant à la location et prestation de livraison</td>
+</tr>
+<tr>
+<td align="center">4.3.1.14</td>
+<td align="center">PCH élément 2/ Sièges pouvant être adaptés sur un châssis à roulettes</td>
+</tr>
+<tr>
+<td align="center">4.3.1.15</td>
+<td align="center">PCH élément 2/ Appareils destinés au soulèvement du malade</td>
+</tr>
+<tr>
+<td align="center">4.3.1.16</td>
+<td align="center">PCH élément 2/ Appareils divers d'aide à la vie</td>
+</tr>
+<tr>
+<td align="center">4.3.1.17</td>
+<td align="center">PCH élément 2/ Appareils électroniques correcteurs de surdité pour les patients non atteints de cécité et dont la perte auditive est inférieure ou égale à 70 db</td>
+</tr>
+<tr>
+<td align="center">4.3.1.18</td>
+<td align="center">PCH élément 2/ Appareils électroniques correcteurs de surdité pour les patients non atteints de cécité et dont la perte auditive est supérieure à 70 db</td>
+</tr>
+<tr>
+<td align="center">4.3.1.19</td>
+<td align="center">PCH élément 2/ Appareils électroniques correcteurs de surdité pour les patients jusqu'au 20e anniversaire ou atteints de cécité</td>
+</tr>
+<tr>
+<td align="center">4.3.1.20</td>
+<td align="center">PCH élément 2/ Fauteuils roulants à propulsion manuelle</td>
+</tr>
+<tr>
+<td align="center">4.3.1.21</td>
+<td align="center">PCH élément 2/ Fauteuils roulants à propulsion par moteur électrique</td>
+</tr>
+<tr>
+<td align="center">4.3.1.22</td>
+<td align="center">PCH élément 2/ Fauteuils roulants verticalisateurs</td>
+</tr>
+<tr>
+<td align="center">4.3.1.23</td>
+<td align="center">PCH élément 2/ Fauteuil roulant électrique monte-marches</td>
+</tr>
+<tr>
+<td align="center">4.3.1.24</td>
+<td align="center">PCH élément 2/ Poussettes et fauteuils roulants à pousser</td>
+</tr>
+<tr>
+<td align="center">4.3.1.25</td>
+<td align="center">PCH élément 2/ Tricycles à propulsion manuelle ou podale</td>
+</tr>
+<tr>
+<td align="center">4.3.1.26</td>
+<td align="center">PCH élément 2/ Options et accessoires applicables aux fauteuils roulants</td>
+</tr>
+<tr>
+<td align="center">4.3.1.27</td>
+<td align="center">PCH élément 2/ Options et accessoires applicables aux véhicules divers</td>
+</tr>
+<tr>
+<td align="center">4.3.1.28</td>
+<td align="center">PCH élément 2/ Aides visuelles optiques</td>
+</tr>
+<tr>
+<td align="center">4.3.1.29</td>
+<td align="center">PCH élément 2/ Aides visuelle électroniques</td>
+</tr>
+<tr>
+<td align="center">4.3.1.30</td>
+<td align="center">PCH élément 2/ Autres aides techniques inscrites dans la LPP</td>
+</tr>
+<tr>
+<td align="center">4.3.2</td>
+<td align="center">PCH élément 2/ Aides techniques non inscrites dans la LPP</td>
+</tr>
+<tr>
+<td align="center">4.3.2.1</td>
+<td align="center">PCH élément 2/ Aides à la protection portées sur le corps</td>
+</tr>
+<tr>
+<td align="center">4.3.2.2</td>
+<td align="center">PCH élément 2/ Aides à l'habillage et au déshabillage</td>
+</tr>
+<tr>
+<td align="center">4.3.2.3</td>
+<td align="center">PCH élément 2/ Aides à l'hygiène</td>
+</tr>
+<tr>
+<td align="center">4.3.2.4</td>
+<td align="center">PCH élément 2/ Aides permettant de se laver, se baigner et se doucher</td>
+</tr>
+<tr>
+<td align="center">4.3.2.5</td>
+<td align="center">PCH élément 2/ Cyclomoteurs et motocyclettes</td>
+</tr>
+<tr>
+<td align="center">4.3.2.6</td>
+<td align="center">PCH élément 2/ Cycles</td>
+</tr>
+<tr>
+<td align="center">4.3.2.7</td>
+<td align="center">PCH élément 2/ Accessoires de fauteuils roulants</td>
+</tr>
+<tr>
+<td align="center">4.3.2.8</td>
+<td align="center">PCH élément 2/ Aides au transfert</td>
+</tr>
+<tr>
+<td align="center">4.3.2.9</td>
+<td align="center">PCH élément 2/ Aides à la préparation de la nourriture et des boissons</td>
+</tr>
+<tr>
+<td align="center">4.3.2.10</td>
+<td align="center">PCH élément 2/ Aides pour manger et boire</td>
+</tr>
+<tr>
+<td align="center">4.3.2.11</td>
+<td align="center">PCH élément 2/ Tables</td>
+</tr>
+<tr>
+<td align="center">4.3.2.12</td>
+<td align="center">PCH élément 2/ Mobilier d'assise (surcoût)</td>
+</tr>
+<tr>
+<td align="center">4.3.2.13</td>
+<td align="center">PCH élément 2/ Aides pour régler la hauteur du mobilier</td>
+</tr>
+<tr>
+<td align="center">4.3.2.14</td>
+<td align="center">PCH élément 2/ Equipement de sécurité pour la maison et autres locaux</td>
+</tr>
+<tr>
+<td align="center">4.3.2.15</td>
+<td align="center">PCH élément 2/ Aides optiques</td>
+</tr>
+<tr>
+<td align="center">4.3.2.16</td>
+<td align="center">PCH élément 2/ Dispositifs de sortie pour ordinateurs, machine à écrire et équipement électronique</td>
+</tr>
+<tr>
+<td align="center">4.3.2.17</td>
+<td align="center">PCH élément 2/ Machines à écrire et de traitement de texte</td>
+</tr>
+<tr>
+<td align="center">4.3.2.18</td>
+<td align="center">PCH élément 2/ Aides pour dessiner et écrire</td>
+</tr>
+<tr>
+<td align="center">4.3.2.19</td>
+<td align="center">PCH élément 2/ Aides à la lecture non optique</td>
+</tr>
+<tr>
+<td align="center">4.3.2.20</td>
+<td align="center">PCH élément 2/ Téléphones et aides pour téléphoner</td>
+</tr>
+<tr>
+<td align="center">4.3.2.21</td>
+<td align="center">PCH élément 2/ Aides à la communication face à face</td>
+</tr>
+<tr>
+<td align="center">4.3.2.22</td>
+<td align="center">PCH élément 2/ Systèmes d'alarme</td>
+</tr>
+<tr>
+<td align="center">4.3.2.23</td>
+<td align="center">PCH élément 2/ Aides pour compenser et/ ou remplacer la fonction du bras et/ ou de la main et/ ou des doigts</td>
+</tr>
+<tr>
+<td align="center">4.3.2.24</td>
+<td align="center">PCH élément 2/ Aides à la saisie à distance</td>
+</tr>
+<tr>
+<td align="center">4.3.2.25</td>
+<td align="center">PCH élément 2/ Aides pour porter et transporter</td>
+</tr>
+<tr>
+<td align="center">4.3.2.26</td>
+<td align="center">PCH élément 2/ Autres aides techniques non inscrites dans la LPP et dans l'arrêté des tarifs (tarif = 75 % du prix)</td>
+</tr>
+<tr>
+<td align="center">4.4</td>
+<td align="center">PCH élément 3</td>
+</tr>
+<tr>
+<td align="center">4.4.1</td>
+<td align="center">PCH élément 3 sans précision</td>
+</tr>
+<tr>
+<td align="center">4.4.2</td>
+<td align="center">PCH élément 3/ Aménagement du logement</td>
+</tr>
+<tr>
+<td align="center">4.4.2.1</td>
+<td align="center">PCH élément 3/ Aménagement du logement sans précision</td>
+</tr>
+<tr>
+<td align="center">4.4.2.2</td>
+<td align="center">PCH élément 3/ Aménagement accès extérieur</td>
+</tr>
+<tr>
+<td align="center">4.4.2.3</td>
+<td align="center">PCH élément 3/ Aménagement circulations intérieures sans précision</td>
+</tr>
+<tr>
+<td align="center">4.4.2.4</td>
+<td align="center">PCH élément 3/ Aménagement circulations intérieures horizontales</td>
+</tr>
+<tr>
+<td align="center">4.4.2.5</td>
+<td align="center">PCH élément 3/ Aménagement circulations intérieures verticales</td>
+</tr>
+<tr>
+<td align="center">4.4.2.6</td>
+<td align="center">PCH élément 3/ Aménagement chambre</td>
+</tr>
+<tr>
+<td align="center">4.4.2.7</td>
+<td align="center">PCH élément 3/ Aménagement séjour</td>
+</tr>
+<tr>
+<td align="center">4.4.2.8</td>
+<td align="center">PCH élément 3/ Aménagement cuisine</td>
+</tr>
+<tr>
+<td align="center">4.4.2.9</td>
+<td align="center">PCH élément 3/ Aménagement salle de bains</td>
+</tr>
+<tr>
+<td align="center">4.4.2.10</td>
+<td align="center">PCH élément 3/ Aménagement toilettes</td>
+</tr>
+<tr>
+<td align="center">4.4.2.11</td>
+<td align="center">PCH élément 3/ Aménagement pièce pour exercer une activité professionnelle ou de loisir</td>
+</tr>
+<tr>
+<td align="center">4.4.2.12</td>
+<td align="center">PCH élément 3/ Autre pièce PCH</td>
+</tr>
+<tr>
+<td align="center">4.4.2.13</td>
+<td align="center">PCH élément 3/ Domotique</td>
+</tr>
+<tr>
+<td align="center">4.4.2.14</td>
+<td align="center">PCH élément 3/ Extension</td>
+</tr>
+<tr>
+<td align="center">4.4.2.15</td>
+<td align="center">PCH élément 3/ Construction neuve</td>
+</tr>
+<tr>
+<td align="center">4.4.2.16</td>
+<td align="center">PCH élément 3/ Déménagement</td>
+</tr>
+<tr>
+<td align="center">4.4.3</td>
+<td align="center">PCH élément 3/ Aménagement du véhicule</td>
+</tr>
+<tr>
+<td align="center">4.4.3.1</td>
+<td align="center">PCH élément 3/ Aménagements du véhicule sans précision</td>
+</tr>
+<tr>
+<td align="center">4.4.3.2</td>
+<td align="center">PCH élément 3/ Aménagement du poste de conduite</td>
+</tr>
+<tr>
+<td align="center">4.4.3.3</td>
+<td align="center">PCH élément 3/ Aménagement du poste passager</td>
+</tr>
+<tr>
+<td align="center">4.4.3.4</td>
+<td align="center">PCH élément 3/ Autres aménagements du véhicule</td>
+</tr>
+<tr>
+<td align="center">4.4.4</td>
+<td align="center">PCH élément 3/ Surcoûts liés au transport</td>
+</tr>
+<tr>
+<td align="center">4.5</td>
+<td align="center">PCH élément 4</td>
+</tr>
+<tr>
+<td align="center">4.5.1</td>
+<td align="center">PCH élément 4 sans précision</td>
+</tr>
+<tr>
+<td align="center">4.5.2</td>
+<td align="center">PCH élément 4/ Aides spécifiques</td>
+</tr>
+<tr>
+<td align="center">4.5.3</td>
+<td align="center">PCH élément 4/ Aides exceptionnelles</td>
+</tr>
+<tr>
+<td align="center">4.6</td>
+<td align="center">PCH élément 5/ Aides animalières</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Reconnaissance de la qualité de travailleur handicapé (RQTH)</td>
+</tr>
+<tr>
+<td align="center">5.1</td>
+<td align="center">Reconnaissance de la qualité de travailleur handicapé (RQTH)</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">Carte d'invalidité ou de priorité</td>
+</tr>
+<tr>
+<td align="center">6.1</td>
+<td align="center">Carte de priorité</td>
+</tr>
+<tr>
+<td align="center">6.2</td>
+<td align="center">Carte d'invalidité</td>
+</tr>
+<tr>
+<td align="center">6.2.1</td>
+<td align="center">Carte d'invalidité sans précision</td>
+</tr>
+<tr>
+<td align="center">6.2.2</td>
+<td align="center">Carte d'invalidité sans mention</td>
+</tr>
+<tr>
+<td align="center">6.2.3</td>
+<td align="center">Carte d'invalidité avec mention besoin d'accompagnement</td>
+</tr>
+<tr>
+<td align="center">6.2.4</td>
+<td align="center">Carte d'invalidité avec mention besoin d'accompagnement et cécité</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">Carte de stationnement</td>
+</tr>
+<tr>
+<td align="center">7.1</td>
+<td align="center">Carte de stationnement</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Affiliation à l'assurance vieillesse des parents au foyer</td>
+</tr>
+<tr>
+<td align="center">8.1</td>
+<td align="center">Affiliation à l'assurance vieillesse des parents au foyer</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">Orientation et accompagnement vers un dispositif jeune</td>
+</tr>
+<tr>
+<td align="center">9.1</td>
+<td align="center">Orientation vers un dispositif jeune sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2</td>
+<td align="center">Orientation vers un dispositif médico-social jeune</td>
+</tr>
+<tr>
+<td align="center">9.2.1</td>
+<td align="center">Accueil médico-social de jour enfant</td>
+</tr>
+<tr>
+<td align="center">9.2.1.1</td>
+<td align="center">Accueil médico-social de jour enfant sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.1.2</td>
+<td align="center">Institut médico-éducatif (IME)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.2.1</td>
+<td align="center">IME pour déficience intellectuelle sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.1.2.2</td>
+<td align="center">IME pour enfant polyhandicapé</td>
+</tr>
+<tr>
+<td align="center">9.2.1.2.3</td>
+<td align="center">IME section d'éducation pour enfants avec handicaps associés (SEHA)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.2.4</td>
+<td align="center">IME section d'éducation et d'enseignement spécialisés (SEES)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.2.5</td>
+<td align="center">IME section d'initiation et de première formation professionnelle (SIPFPro)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.3</td>
+<td align="center">Institut d'éducation motrice (IEM)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.3.1</td>
+<td align="center">IEM sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.1.3.2</td>
+<td align="center">IEM sections de préparation à la vie sociale (SPVS)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.3.3</td>
+<td align="center">IEM section d'éducation pour enfants avec handicaps associés (SEHA)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.3.4</td>
+<td align="center">IEM section d'éducation et d'enseignement spécialisés (SEES)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.3.5</td>
+<td align="center">IEM section d'initiation et de première formation professionnelle (SIPFPro)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4</td>
+<td align="center">Institut d'éducation sensorielle (IES)</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4.1</td>
+<td align="center">IES sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4.2</td>
+<td align="center">IES section d'éducation et d'enseignement spécialisés (SEES) déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4.3</td>
+<td align="center">IES section d'éducation et d'enseignement spécialisés (SEES) déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4.4</td>
+<td align="center">IES section d'éducation pour enfants avec handicaps associés (SEHA) déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4.5</td>
+<td align="center">IES section d'éducation pour enfants avec handicaps associés (SEHA) déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4.6</td>
+<td align="center">IES section d'initiation et de première formation professionnelle (SIPFPro) déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.2.1.4.7</td>
+<td align="center">IES section d'initiation et de première formation professionnelle (SIPFPro) déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.1.5</td>
+<td align="center">Institut éducatif, thérapeutique et pédagogique (ITEP)</td>
+</tr>
+<tr>
+<td align="center">9.2.2</td>
+<td align="center">Accompagnement médico-social de jour enfant</td>
+</tr>
+<tr>
+<td align="center">9.2.2.1</td>
+<td align="center">Accompagnement médico-social de jour enfant sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.2.2</td>
+<td align="center">Service d'éducation spéciale et de soins à domicile (SESSAD)</td>
+</tr>
+<tr>
+<td align="center">9.2.2.2.1</td>
+<td align="center">SESSAD polyvalent</td>
+</tr>
+<tr>
+<td align="center">9.2.2.2.2</td>
+<td align="center">SESSAD pour déficience intellectuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.2.2.3</td>
+<td align="center">SESSAD pour déficience motrice</td>
+</tr>
+<tr>
+<td align="center">9.2.2.2.4</td>
+<td align="center">SESSAD pour troubles du comportement</td>
+</tr>
+<tr>
+<td align="center">9.2.2.3</td>
+<td align="center">Service d'accompagnement familial et d'éducation précoce (SAFEP) déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.2.2.4</td>
+<td align="center">Service d'accompagnement familial et d'éducation précoce (SAFEP) déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.2.5</td>
+<td align="center">Service de soutien à l'éducation familiale et à l'intégration scolaire (SSEFIS)</td>
+</tr>
+<tr>
+<td align="center">9.2.2.6</td>
+<td align="center">Service d'aide à l'acquisition de l'autonomie et à l'intégration scolaire (SAAAIS)</td>
+</tr>
+<tr>
+<td align="center">9.2.2.7</td>
+<td align="center">Service de soins et d'aide à domicile (SSAD)</td>
+</tr>
+<tr>
+<td align="center">9.2.3</td>
+<td align="center">Hébergement</td>
+</tr>
+<tr>
+<td align="center">9.2.3.1</td>
+<td align="center">Hébergement médico-social de nuit enfant</td>
+</tr>
+<tr>
+<td align="center">9.2.3.2</td>
+<td align="center">Internat médico-social</td>
+</tr>
+<tr>
+<td align="center">9.2.3.3</td>
+<td align="center">Centre d'accueil familial spécialisé (CAFS)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.4</td>
+<td align="center">Institut médico-éducatif (IME)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.4.1</td>
+<td align="center">IME pour déficience intellectuelle sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.3.4.2</td>
+<td align="center">IME pour enfant polyhandicapé</td>
+</tr>
+<tr>
+<td align="center">9.2.3.4.3</td>
+<td align="center">IME Section d'éducation pour enfants avec handicaps associés (SEHA)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.4.4</td>
+<td align="center">IME Section d'éducation et d'enseignement spécialisés (SEES)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.4.5</td>
+<td align="center">IME Section d'initiation et de première formation professionnelle (SIPFPro)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.5</td>
+<td align="center">Institut d'éducation motrice (IEM)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.5.1</td>
+<td align="center">IEM sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.3.5.2</td>
+<td align="center">IEM sections de préparation à la Vie Sociale (SPVS)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.5.3</td>
+<td align="center">IEM section d'éducation pour enfants avec handicaps associés (SEHA)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.5.4</td>
+<td align="center">IEM section d'éducation et d'enseignement spécialisés (SEES)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.5.5</td>
+<td align="center">IEM section d'initiation et de première formation professionnelle (SIPFPro)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6</td>
+<td align="center">Institut d'éducation sensorielle (IES)</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6.1</td>
+<td align="center">IES sans précision</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6.2</td>
+<td align="center">IES section d'éducation et d'enseignement spécialisés (SEES) déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6.3</td>
+<td align="center">IES section d'éducation et d'enseignement spécialisés (SEES) déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6.4</td>
+<td align="center">IES section d'éducation pour enfants avec handicaps associés (SEHA) déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6.5</td>
+<td align="center">IES section d'éducation pour enfants avec handicaps associés (SEHA) déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6.6</td>
+<td align="center">IES section d'initiation et de première formation professionnelle (SIPFPro) déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.2.3.6.7</td>
+<td align="center">IES section d'initiation et de première formation professionnelle (SIPFPro) déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.2.3.7</td>
+<td align="center">Institut éducatif, thérapeutique et pédagogique (ITEP)</td>
+</tr>
+<tr>
+<td align="center">9.3</td>
+<td align="center">Préconisation vers un dispositif jeune</td>
+</tr>
+<tr>
+<td align="center">9.3.1</td>
+<td align="center">Centre d'action médico sociale précoce (CAMSP)</td>
+</tr>
+<tr>
+<td align="center">9.3.2</td>
+<td align="center">CAMSP polyvalents</td>
+</tr>
+<tr>
+<td align="center">9.3.3</td>
+<td align="center">CAMSP spécialisés</td>
+</tr>
+<tr>
+<td align="center">9.3.4</td>
+<td align="center">Centre médico-psycho-pédagogique (CMPP)</td>
+</tr>
+<tr>
+<td align="center">9.3.5</td>
+<td align="center">Bureau d'aide psychologique universitaire (BAPU)</td>
+</tr>
+<tr>
+<td align="center">9.4</td>
+<td align="center">Scolarité</td>
+</tr>
+<tr>
+<td align="center">9.4.1</td>
+<td align="center">Accueil en milieu scolaire ordinaire</td>
+</tr>
+<tr>
+<td align="center">9.4.2</td>
+<td align="center">Classe ordinaire de 1er degré</td>
+</tr>
+<tr>
+<td align="center">9.4.2.1</td>
+<td align="center">Classe préélémentaire</td>
+</tr>
+<tr>
+<td align="center">9.4.2.2</td>
+<td align="center">Classe élémentaire</td>
+</tr>
+<tr>
+<td align="center">9.4.3</td>
+<td align="center">Classe ordinaire de 2e degré</td>
+</tr>
+<tr>
+<td align="center">9.4.3.1</td>
+<td align="center">Collège</td>
+</tr>
+<tr>
+<td align="center">9.4.3.2</td>
+<td align="center">Lycée général ou technologique</td>
+</tr>
+<tr>
+<td align="center">9.4.3.3</td>
+<td align="center">Lycée général ou technologique avant terminale (2de-1re)</td>
+</tr>
+<tr>
+<td align="center">9.4.3.4</td>
+<td align="center">Lycée général ou technologique terminale</td>
+</tr>
+<tr>
+<td align="center">9.4.3.5</td>
+<td align="center">Lycée professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.3.6</td>
+<td align="center">Lycée professionnel CAP-BEP</td>
+</tr>
+<tr>
+<td align="center">9.4.3.7</td>
+<td align="center">Lycée professionnel baccalauréat professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.4</td>
+<td align="center">Enseignement supérieur</td>
+</tr>
+<tr>
+<td align="center">9.4.5</td>
+<td align="center">Enseignement par le CNED</td>
+</tr>
+<tr>
+<td align="center">9.4.5.1</td>
+<td align="center">Enseignement à domicile par le CNED</td>
+</tr>
+<tr>
+<td align="center">9.4.5.2</td>
+<td align="center">Enseignement à distance par le CNED</td>
+</tr>
+<tr>
+<td align="center">9.4.6</td>
+<td align="center">Enseignement à domicile</td>
+</tr>
+<tr>
+<td align="center">9.4.6.1</td>
+<td align="center">Enseignement à domicile par le SAPAD</td>
+</tr>
+<tr>
+<td align="center">9.4.6.2</td>
+<td align="center">Enseignement à domicile autre</td>
+</tr>
+<tr>
+<td align="center">9.4.7</td>
+<td align="center">Classe pour l'inclusion scolaire (CLIS)</td>
+</tr>
+<tr>
+<td align="center">9.4.7.1</td>
+<td align="center">CLIS 1</td>
+</tr>
+<tr>
+<td align="center">9.4.7.2</td>
+<td align="center">CLIS 2</td>
+</tr>
+<tr>
+<td align="center">9.4.7.3</td>
+<td align="center">CLIS 3</td>
+</tr>
+<tr>
+<td align="center">9.4.7.4</td>
+<td align="center">CLIS 4</td>
+</tr>
+<tr>
+<td align="center">9.4.8</td>
+<td align="center">Unité localisée pour l'inclusion scolaire (ULIS)</td>
+</tr>
+<tr>
+<td align="center">9.4.8.10</td>
+<td align="center">ULIS TFC</td>
+</tr>
+<tr>
+<td align="center">9.4.8.11</td>
+<td align="center">ULIS TFC/ Collège</td>
+</tr>
+<tr>
+<td align="center">9.4.8.12</td>
+<td align="center">ULIS TFC/ Lycée général ou technologique</td>
+</tr>
+<tr>
+<td align="center">9.4.8.13</td>
+<td align="center">ULIS TFC/ Lycée général ou technologique avant terminale (2de-1re)</td>
+</tr>
+<tr>
+<td align="center">9.4.8.14</td>
+<td align="center">ULIS TFC/ Lycée général ou technologique terminale</td>
+</tr>
+<tr>
+<td align="center">9.4.8.15</td>
+<td align="center">ULIS TFC/ Lycée professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.16</td>
+<td align="center">ULIS TFC/ Lycée professionnel CAP-BEP</td>
+</tr>
+<tr>
+<td align="center">9.4.8.17</td>
+<td align="center">ULIS TFC/ Lycée professionnel baccalauréat professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.20</td>
+<td align="center">ULIS TED</td>
+</tr>
+<tr>
+<td align="center">9.4.8.21</td>
+<td align="center">ULIS TED/ Collège</td>
+</tr>
+<tr>
+<td align="center">9.4.8.22</td>
+<td align="center">ULIS TED/ Lycée général ou technologique</td>
+</tr>
+<tr>
+<td align="center">9.4.8.23</td>
+<td align="center">ULIS TED/ Lycée général ou technologique avant terminale (2nde-1re)</td>
+</tr>
+<tr>
+<td align="center">9.4.8.24</td>
+<td align="center">ULIS TED/ Lycée général ou technologique terminale</td>
+</tr>
+<tr>
+<td align="center">9.4.8.25</td>
+<td align="center">ULIS TED/ Lycée professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.26</td>
+<td align="center">ULIS TED/ Lycée professionnel CAP-BEP</td>
+</tr>
+<tr>
+<td align="center">9.4.8.27</td>
+<td align="center">ULIS TED/ Lycée professionnel baccalauréat professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.30</td>
+<td align="center">ULIS TFM</td>
+</tr>
+<tr>
+<td align="center">9.4.8.31</td>
+<td align="center">ULIS TFM/ Collège</td>
+</tr>
+<tr>
+<td align="center">9.4.8.32</td>
+<td align="center">ULIS TFM/ Lycée général ou technologique</td>
+</tr>
+<tr>
+<td align="center">9.4.8.33</td>
+<td align="center">ULIS TFM/ Lycée général ou technologique avant terminale (2nde-1re)</td>
+</tr>
+<tr>
+<td align="center">9.4.8.34</td>
+<td align="center">ULIS TFM/ Lycée général ou technologique terminale</td>
+</tr>
+<tr>
+<td align="center">9.4.8.35</td>
+<td align="center">ULIS TFM/ Lycée professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.36</td>
+<td align="center">ULIS TFM/ Lycée professionnel CAP-BEP</td>
+</tr>
+<tr>
+<td align="center">9.4.8.37</td>
+<td align="center">ULIS TFM/ Lycée professionnel baccalauréat professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.40</td>
+<td align="center">ULIS TFA</td>
+</tr>
+<tr>
+<td align="center">9.4.8.41</td>
+<td align="center">ULIS TFA/ Collège</td>
+</tr>
+<tr>
+<td align="center">9.4.8.42</td>
+<td align="center">ULIS TFA/ Lycée général ou technologique</td>
+</tr>
+<tr>
+<td align="center">9.4.8.43</td>
+<td align="center">ULIS TFA/ Lycée général ou technologique avant terminale (2de-1re)</td>
+</tr>
+<tr>
+<td align="center">9.4.8.44</td>
+<td align="center">ULIS TFA/ Lycée général ou technologique terminale</td>
+</tr>
+<tr>
+<td align="center">9.4.8.45</td>
+<td align="center">ULIS TFA/ Lycée professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.46</td>
+<td align="center">ULIS TFA/ Lycée professionnel CAP-BEP</td>
+</tr>
+<tr>
+<td align="center">9.4.8.47</td>
+<td align="center">ULIS TFA/ Lycée professionnel baccalauréat professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.50</td>
+<td align="center">ULIS TFV</td>
+</tr>
+<tr>
+<td align="center">9.4.8.51</td>
+<td align="center">ULIS TFV/ Collège</td>
+</tr>
+<tr>
+<td align="center">9.4.8.52</td>
+<td align="center">ULIS TFV/ Lycée général ou technologique</td>
+</tr>
+<tr>
+<td align="center">9.4.8.53</td>
+<td align="center">ULIS TFV/ Lycée général ou technologique avant terminale (2de-1re)</td>
+</tr>
+<tr>
+<td align="center">9.4.8.54</td>
+<td align="center">ULIS TFV/ Lycée général ou technologique terminale</td>
+</tr>
+<tr>
+<td align="center">9.4.8.55</td>
+<td align="center">ULIS TFV/ Lycée professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.56</td>
+<td align="center">ULIS TFV/ Lycée professionnel CAP-BEP</td>
+</tr>
+<tr>
+<td align="center">9.4.8.57</td>
+<td align="center">ULIS TFV/ Lycée professionnel baccalauréat professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.60</td>
+<td align="center">ULIS TMA</td>
+</tr>
+<tr>
+<td align="center">9.4.8.61</td>
+<td align="center">ULIS TMA/ Collège</td>
+</tr>
+<tr>
+<td align="center">9.4.8.62</td>
+<td align="center">ULIS TMA/ Lycée général ou technologique</td>
+</tr>
+<tr>
+<td align="center">9.4.8.63</td>
+<td align="center">ULIS TMA/ Lycée général ou technologique avant terminale (2nde-1re)</td>
+</tr>
+<tr>
+<td align="center">9.4.8.64</td>
+<td align="center">ULIS TMA/ Lycée général ou technologique terminale</td>
+</tr>
+<tr>
+<td align="center">9.4.8.65</td>
+<td align="center">ULIS TMA/ Lycée professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.8.66</td>
+<td align="center">ULIS TMA/ Lycée professionnel CAP-BEP</td>
+</tr>
+<tr>
+<td align="center">9.4.8.67</td>
+<td align="center">ULIS TMA/ Lycée professionnel baccalauréat professionnel</td>
+</tr>
+<tr>
+<td align="center">9.4.9</td>
+<td align="center">Centre de formation d'apprentis spécialisé (CFAS)</td>
+</tr>
+<tr>
+<td align="center">9.4.10</td>
+<td align="center">Unité d'enseignement</td>
+</tr>
+<tr>
+<td align="center">9.5</td>
+<td align="center">Aménagement et accompagnement pour la scolarité</td>
+</tr>
+<tr>
+<td align="center">9.5.1</td>
+<td align="center">Matériel pédagogique</td>
+</tr>
+<tr>
+<td align="center">9.5.1.1</td>
+<td align="center">Matériel pédagogique pour déficience visuelle</td>
+</tr>
+<tr>
+<td align="center">9.5.1.2</td>
+<td align="center">Matériel pédagogique pour déficience auditive</td>
+</tr>
+<tr>
+<td align="center">9.5.1.3</td>
+<td align="center">Matériel informatique et audiovisuel adapté</td>
+</tr>
+<tr>
+<td align="center">9.5.1.4</td>
+<td align="center">Matériel pédagogique adapté autre</td>
+</tr>
+<tr>
+<td align="center">9.5.2</td>
+<td align="center">Mobilier adapté</td>
+</tr>
+<tr>
+<td align="center">9.5.3</td>
+<td align="center">Préconisation scolaire</td>
+</tr>
+<tr>
+<td align="center">9.5.4</td>
+<td align="center">Avis d'aménagement des conditions d'examens ou de concours</td>
+</tr>
+<tr>
+<td align="center">9.5.4.1</td>
+<td align="center">Avis d'aménagement des conditions d'examens ou de concours sans précision</td>
+</tr>
+<tr>
+<td align="center">9.5.4.2</td>
+<td align="center">Avis d'aménagement des conditions d'examens ou de concours de l'enseignement scolaire ou supérieur</td>
+</tr>
+<tr>
+<td align="center">9.5.4.3</td>
+<td align="center">Avis d'aménagement des conditions d'examens ou de concours hors l'enseignement scolaire ou supérieur</td>
+</tr>
+<tr>
+<td align="center">9.5.5</td>
+<td align="center">Auxiliaire de vie scolaire</td>
+</tr>
+<tr>
+<td align="center">9.6</td>
+<td align="center">Choix pour le parcours scolaire des jeunes sourds, d'un mode de communication</td>
+</tr>
+<tr>
+<td align="center">9.6.1</td>
+<td align="center">Communication bilingue : langue des signes et langue française</td>
+</tr>
+<tr>
+<td align="center">9.6.2</td>
+<td align="center">Communication en langue française</td>
+</tr>
+<tr>
+<td align="center">9.7</td>
+<td align="center">Transport scolaire</td>
+</tr>
+<tr>
+<td align="center">9.7.1</td>
+<td align="center">Transport scolaire sans précision</td>
+</tr>
+<tr>
+<td align="center">9.7.2</td>
+<td align="center">Ambulance</td>
+</tr>
+<tr>
+<td align="center">9.7.3</td>
+<td align="center">Véhicule sanitaire léger</td>
+</tr>
+<tr>
+<td align="center">9.7.4</td>
+<td align="center">Véhicule aménagé</td>
+</tr>
+<tr>
+<td align="center">9.7.5</td>
+<td align="center">Taxi</td>
+</tr>
+<tr>
+<td align="center">9.7.6</td>
+<td align="center">Véhicule de la famille</td>
+</tr>
+<tr>
+<td align="center">9.7.7</td>
+<td align="center">Transport en commun</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">Orientation et accompagnement vers un dispositif adulte</td>
+</tr>
+<tr>
+<td align="center">10.1</td>
+<td align="center">Orientation vers un dispositif médico-social adulte</td>
+</tr>
+<tr>
+<td align="center">10.1.1</td>
+<td align="center">Orientation vers un dispositif médico-social adulte sans précision</td>
+</tr>
+<tr>
+<td align="center">10.1.2</td>
+<td align="center">Accueil médico-social de jour adulte sans précision</td>
+</tr>
+<tr>
+<td align="center">10.1.2.1</td>
+<td align="center">Accompagnement médico-social ambulatoire adulte</td>
+</tr>
+<tr>
+<td align="center">10.1.2.2</td>
+<td align="center">Maison d'accueil spécialisée (MAS)</td>
+</tr>
+<tr>
+<td align="center">10.1.2.3</td>
+<td align="center">Foyer d'accueil médicalisé (FAM)</td>
+</tr>
+<tr>
+<td align="center">10.1.2.4</td>
+<td align="center">Unité d'évaluation, de réentraînement et d'orientation socioprofessionnelle (UEROS)</td>
+</tr>
+<tr>
+<td align="center">10.1.2.5</td>
+<td align="center">Foyer de vie/ occupationnel</td>
+</tr>
+<tr>
+<td align="center">10.1.3</td>
+<td align="center">Accompagnement médico-social de jour adulte</td>
+</tr>
+<tr>
+<td align="center">10.1.3.1</td>
+<td align="center">Service d'accompagnement médico-social pour adultes handicapés (SAMSAH)</td>
+</tr>
+<tr>
+<td align="center">10.1.3.2</td>
+<td align="center">Service d'accompagnement à la vie sociale (SAVS)</td>
+</tr>
+<tr>
+<td align="center">10.1.4</td>
+<td align="center">Hébergement médico-social de nuit adulte</td>
+</tr>
+<tr>
+<td align="center">10.1.4.1</td>
+<td align="center">Maison d'accueil spécialisée (MAS)</td>
+</tr>
+<tr>
+<td align="center">10.1.4.2</td>
+<td align="center">Foyer d'accueil Médicalisé (FAM)</td>
+</tr>
+<tr>
+<td align="center">10.1.4.3</td>
+<td align="center">Unité d'évaluation, de réentraînement et d'orientation socioprofessionnelle (UEROS)</td>
+</tr>
+<tr>
+<td align="center">10.1.4.4</td>
+<td align="center">Foyer de vie/ occupationnel</td>
+</tr>
+<tr>
+<td align="center">10.1.4.5</td>
+<td align="center">Foyer d'hébergement pour personnes handicapées</td>
+</tr>
+<tr>
+<td align="center">10.1.4.6</td>
+<td align="center">Foyer d'hébergement pour personnes âgées</td>
+</tr>
+<tr>
+<td align="center">10.2</td>
+<td align="center">Préconisation vers un dispositif médico-social adulte</td>
+</tr>
+<tr>
+<td align="center">10.2.1</td>
+<td align="center">Hébergement par accueillant familial à titre onéreux</td>
+</tr>
+<tr>
+<td align="center">10.2.2</td>
+<td align="center">Hébergement par lieu de vie et d'accueil pour adultes</td>
+</tr>
+<tr>
+<td align="center">10.2.3</td>
+<td align="center">Service de soins infirmier à domicile (SSIAD)</td>
+</tr>
+<tr>
+<td align="center">10.2.4</td>
+<td align="center">Service d'aide et d'accompagnement à domicile (SAAD)</td>
+</tr>
+<tr>
+<td align="center">10.2.5</td>
+<td align="center">Services polyvalents de soins et d'aide à domicile (SPASAD)</td>
+</tr>
+<tr>
+<td align="center">10.3</td>
+<td align="center">Orientation professionnelle</td>
+</tr>
+<tr>
+<td align="center">10.3.1</td>
+<td align="center">Orientation professionnelle sans précision</td>
+</tr>
+<tr>
+<td align="center">10.3.2</td>
+<td align="center">Orientation professionnelle en milieu ordinaire</td>
+</tr>
+<tr>
+<td align="center">10.3.2.1</td>
+<td align="center">Centre de reclassement professionnel (CRP)</td>
+</tr>
+<tr>
+<td align="center">10.3.2.2</td>
+<td align="center">Centre de préorientation (CPO)</td>
+</tr>
+<tr>
+<td align="center">10.3.3</td>
+<td align="center">Orientation professionnelle en établissement et service d'aide par le travail (ESAT)</td>
+</tr>
+<tr>
+<td align="center">10.3.4</td>
+<td align="center">Aide à l'insertion professionnelle</td>
+</tr>
+<tr>
+<td align="center">10.3.4.1</td>
+<td align="center">Prime de reclassement</td>
+</tr>
+<tr>
+<td align="center">10.3.4.2</td>
+<td align="center">Subvention d'installation</td>
+</tr>
+<tr>
+<td align="center">10.3.5</td>
+<td align="center">Centre de formation d'apprentis (CFA)</td>
+</tr>
+<tr>
+<td align="center">10.3.6</td>
+<td align="center">Centre de formation d'apprentis spécialisé (CFAS)</td>
+</tr>
+<tr>
+<td align="center">10.4</td>
+<td align="center">Préconisation pour l'insertion professionnelle</td>
+</tr>
+<tr>
+<td align="center">10.4.1</td>
+<td align="center">Orientation vers un CAP Emploi</td>
+</tr>
+<tr>
+<td align="center">10.4.2</td>
+<td align="center">Entreprise adaptée</td>
+</tr>
+<tr>
+<td align="center">10.4.3</td>
+<td align="center">Formation professionnelle</td>
+</tr>
+<tr>
+<td align="center">10.4.3.1</td>
+<td align="center">Formation en milieu ordinaire</td>
+</tr>
+<tr>
+<td align="center">10.4.3.2</td>
+<td align="center">Formation aménagée (par exemple tutorat)</td>
+</tr>
+<tr>
+<td align="center">10.4.3.3</td>
+<td align="center">Reclassement professionnel</td>
+</tr>
+<tr>
+<td align="center">10.4.3.4</td>
+<td align="center">Aides humaines</td>
+</tr>
+<tr>
+<td align="center">10.4.3.5</td>
+<td align="center">Adaptation du poste de travail</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">Autres préconisations</td>
+</tr>
+<tr>
+<td align="center">11.1</td>
+<td align="center">Aides humaines</td>
+</tr>
+<tr>
+<td align="center">11.1.1</td>
+<td align="center">Accompagnement pour la vie sociale (loisirs, sports, culture, vie associative, citoyenneté)</td>
+</tr>
+<tr>
+<td align="center">11.1.2</td>
+<td align="center">Aides à domicile pour la vie domestique</td>
+</tr>
+<tr>
+<td align="center">11.1.3</td>
+<td align="center">Aides à la parentalité</td>
+</tr>
+<tr>
+<td align="center">11.1.4</td>
+<td align="center">Interprète en langue des signes française (LSF)</td>
+</tr>
+<tr>
+<td align="center">11.1.5</td>
+<td align="center">Codeur en langage parlé complété (LPC)</td>
+</tr>
+<tr>
+<td align="center">11.1.6</td>
+<td align="center">Autre dispositif de communication adapté nécessitant une aide humaine</td>
+</tr>
+<tr>
+<td align="center">11.2</td>
+<td align="center">Aides techniques (hors prestation de compensation)</td>
+</tr>
+<tr>
+<td align="center">11.3</td>
+<td align="center">Logement</td>
+</tr>
+<tr>
+<td align="center">11.3.1</td>
+<td align="center">Aménagement du logement</td>
+</tr>
+<tr>
+<td align="center">11.3.2</td>
+<td align="center">Recherche de logement adapté</td>
+</tr>
+<tr>
+<td align="center">11.3.3</td>
+<td align="center">Logement supervisé</td>
+</tr>
+<tr>
+<td align="center">11.3.4</td>
+<td align="center">Logement regroupé</td>
+</tr>
+<tr>
+<td align="center">11.4</td>
+<td align="center">Préconisation pour autres éléments de vie sociale</td>
+</tr>
+<tr>
+<td align="center">11.4.1</td>
+<td align="center">Crèche</td>
+</tr>
+<tr>
+<td align="center">11.4.2</td>
+<td align="center">Jardin d'enfant spécialisé</td>
+</tr>
+<tr>
+<td align="center">11.4.3</td>
+<td align="center">Assistante maternelle agréée</td>
+</tr>
+<tr>
+<td align="center">11.4.4</td>
+<td align="center">Centre de loisirs</td>
+</tr>
+<tr>
+<td align="center">11.4.5</td>
+<td align="center">Centre de loisirs adapté</td>
+</tr>
+<tr>
+<td align="center">11.4.6</td>
+<td align="center">Autres loisirs</td>
+</tr>
+<tr>
+<td align="center">11.4.7</td>
+<td align="center">Citoyenneté</td>
+</tr>
+<tr>
+<td align="center">11.4.8</td>
+<td align="center">Culture</td>
+</tr>
+<tr>
+<td align="center">11.4.9</td>
+<td align="center">Sport adapté</td>
+</tr>
+<tr>
+<td align="center">11.4.10</td>
+<td align="center">Vacances adaptées</td>
+</tr>
+<tr>
+<td align="center">11.4.11</td>
+<td align="center">Permis de conduire adapté</td>
+</tr>
+<tr>
+<td align="center">11.5</td>
+<td align="center">Autres accompagnements</td>
+</tr>
+<tr>
+<td align="center">11.5.1</td>
+<td align="center">Groupe d'entraide mutuelle (GEM)</td>
+</tr>
+<tr>
+<td align="center">11.5.2</td>
+<td align="center">Soutien psychologique</td>
+</tr>
+<tr>
+<td align="center">11.6</td>
+<td align="center">Soins</td>
+</tr>
+<tr>
+<td align="center">11.6.1</td>
+<td align="center">Garde de nuit</td>
+</tr>
+<tr>
+<td align="center">11.6.2</td>
+<td align="center">Hospitalisation à domicile (HAD)</td>
+</tr>
+<tr>
+<td align="center">11.6.3</td>
+<td align="center">Hébergement par accueil familial thérapeutique</td>
+</tr>
+<tr>
+<td align="center">11.6.4</td>
+<td align="center">Hospitalisation pour soins psychiatriques complète</td>
+</tr>
+<tr>
+<td align="center">11.6.5</td>
+<td align="center">Hospitalisation pour soins somatiques complète</td>
+</tr>
+<tr>
+<td align="center">11.6.6</td>
+<td align="center">Hospitalisation pour soins psychiatriques de jour</td>
+</tr>
+<tr>
+<td align="center">11.6.7</td>
+<td align="center">Hospitalisation pour soins somatiques de jour</td>
+</tr>
+<tr>
+<td align="center">11.6.8</td>
+<td align="center">Hospitalisation pour soins psychiatriques de nuit</td>
+</tr>
+<tr>
+<td align="center">11.6.9</td>
+<td align="center">Hospitalisation pour soins somatiques de nuit</td>
+</tr>
+<tr>
+<td align="center">11.6.10</td>
+<td align="center">Suivi ambulatoire</td>
+</tr>
+<tr>
+<td align="center">11.6.11</td>
+<td align="center">Centre médico-psychologique (CMP)</td>
+</tr>
+<tr>
+<td align="center">11.6.12</td>
+<td align="center">Centre de référence maladies rares</td>
+</tr>
+<tr>
+<td align="center">11.6.13</td>
+<td align="center">Consultation autres spécialités</td>
+</tr>
+<tr>
+<td align="center">11.6.14</td>
+<td align="center">Centre de référence des troubles du langage</td>
+</tr>
+<tr>
+<td align="center">11.7</td>
+<td align="center">Protection juridique</td>
+</tr>
+<tr>
+<td align="center">11.7.1</td>
+<td align="center">Autres mesures de protection juridique</td>
+</tr>
+<tr>
+<td align="center">11.7.2</td>
+<td align="center">Curatelle</td>
+</tr>
+<tr>
+<td align="center">11.7.3</td>
+<td align="center">Tutelle</td>
+</tr>
+<tr>
+<td align="center">11.8</td>
+<td align="center">Accès aux droits</td>
+</tr>
+<tr>
+<td align="center">11.8.1</td>
+<td align="center">Allocation de présence parentale</td>
+</tr>
+<tr>
+<td align="center">11.8.2</td>
+<td align="center">Accès aux autres droits (pension d'invalidité, maladie professionnelle, retraite anticipée...)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 19. TYPPROC Description : type de procédure lié à la demande.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Normale</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Urgente</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 20. INITACT Description : initiateur de l'action (demande, suivi...).</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Personne handicapée</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Président du conseil départemental</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Etablissement médico-social</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Etablissement scolaire</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Etablissement professionnel</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">Caisse d'allocation familiale (CAF)</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">Mutualité sociale agricole (MSA)</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Représentant légal</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">Aidant</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">Préfet</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">Autre</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 21. TATDEM Description : statut de la demande.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Déposé</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Recevable (lorsque la demande comprend toute les pièces obligatoires)</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Recevable à compléter (demande de pièce complémentaire par la MDPH)</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Annulé</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 22. STATEVA Description : stade de l'évaluation.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">A faire</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">En cours</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Conclusive</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 23. MODEVAL Description : type de modalités d'évaluation.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Visite à domicile</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Analyse par l'équipe pluridisciplinaire</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Avis d'expert</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Bilan, document, compte rendu</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Autre modalité</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 24. LIEUEVAL Description : lieu évaluation.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Domicile de la personne handicapée</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Maison départementale des personnes handicapées (MDPH)</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Etablissement</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Autre</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 25. FONCPLURI Description : fonctions de l'équipe pluridisciplinaire.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Médecin généraliste</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Médecin de médecine physique et réadaptation (MPR)</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Médecin du travail</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Psychiatre</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Autre médecin</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">Infirmier (e)</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">Ergothérapeute</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Autre paramédical</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">Psychologue</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">Assistante sociale</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">Conseiller en économie sociale et familiale (CESF)</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">Educateur spécialisé</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center">Autre travailleur social</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center">Enseignant</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">Référent insertion professionnelle</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center">Personnel administratif</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center">Technicien du bâti</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center">Autre</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 26. TYPEQUIP Description : type d'appartenance.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Interne</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Externe</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 27. TYPAID Description : type d'aide extérieure.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Intervenant isolé</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Equipe externe conventionnée</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Centre de référence maladie rare</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Centre de ressource handicap</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">L'opérateur France Travail et ses cotraitants (Cap emploi)</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">établissement mentionné à l'article L. 5315-1 du code du travail</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">Centre de préorientation professionnelle</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Autre</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 28. COMPPC Description : formulation de commentaire sur le plan personnalisé de compensation.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Pas d'avis exprimé au bout du délai de quinze jours</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Avis global positif sans commentaire</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Avis global positif avec commentaire</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Avis global négatif</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 29. STATPPC Description : statut du plan personnalisé de compensation.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">En cours d'élaboration</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Transmis à la personne handicapée</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Retour à la maison départementale des personnes handicapées par la personne handicapée</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Présenté à la Commission des droits et de l'autonomie des personnes handicapées (CDAPH)</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Mise à jour après décision CDAPH</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 30. TYPPROP Description : type de proposition.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Aide</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Orientation</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Préconisation</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 31. TYPPRECO Description : type de préconisation.</p>
+<p>Cette nomenclature est identique à la nomenclature mentionnée au II. 17 : type _ TYPDEM2.</p>
+<p>II. 32. MOTPROP Description : proposition de décision de l'équipe pluri disciplinaire.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Rejet</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Attribution</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 33. MODAL Description : modalité.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Frais</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">ETP 20 %</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">ETP 50 %</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">ETP 20 % Frais</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">ETP 100 %</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">ETP 50 % Frais</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">ETP 100 % Frais</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Présence permanente</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">Prestataire</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">Mandataire</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">Gré à gré</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">Aidant familial avec renoncement</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center">Aidant familial sans renoncement</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center">Forfait cécité</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">Forfait surdité</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center">Entretien personnel</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center">Déplacement</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center">Participation vie sociale</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center">Participation vie familiale</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 34. QUANTTYP Description : type de quantification.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">-1</td>
+<td align="center">Non renseigné</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Hors contrainte de l'offre (HCO)</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Sous contrainte de l'offre (SCO)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 35. QUANTCAR Description : caractérisation de la quantification.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Montant</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Durée</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Quotité</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Nombre d'heures</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 36. TYPCDA Description : type de commission des droits et de l'autonomie.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Plénière</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Simplifiée</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 37. TYPDEC Description : type de décision.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Attribution</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Rejet</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Sursis</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 38. MOTIDEC Description : motivation de la décision.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Taux incapacité</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Critère administratif</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 39. ORGADEC Description : organisme décideur.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Président du conseil départemental</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Préfet</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Commission des droits et de l'autonomie des personnes handicapées (CDAPH)</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Autorité académique</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Caisse d'allocation familiale (CAF) ou Mutualité sociale agricole (MSA)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 40. STATDEC Description : statut de la décision.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Effective</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Echue</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 41. TYPREC Description : type de contestation.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Conciliation</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Recours gracieux</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Recours contentieux</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 42. ORGAREC Description : organisme de recours.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">TA</td>
+<td align="center">Tribunal administratif</td>
+</tr>
+<tr>
+<td align="center">TCI</td>
+<td align="center">Tribunal du contentieux de l'incapacité</td>
+</tr>
+<tr>
+<td align="center">CNIT</td>
+<td align="center">Cours nationale d'incapacité et de la tarification</td>
+</tr>
+<tr>
+<td align="center">CAA</td>
+<td align="center">Cours administrative d'appel</td>
+</tr>
+<tr>
+<td align="center">CE</td>
+<td align="center">Conseil d'Etat</td>
+</tr>
+<tr>
+<td align="center">CC</td>
+<td align="center">Cour de Cassation</td>
+</tr>
+<tr>
+<td align="center">AUT</td>
+<td align="center">Autres</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 43. CONCREC Description : type de conclusion du recours.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Validation décision Commission des droits et de l'autonomie des personnes handicapées (CDAPH)</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Décision CDAPH cassée et nouvelle décision</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 44. STATREC Description : statut du recours.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Notifié</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Décidé</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 45. STATSMO Description : statut du suivi de mise en œuvre.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Effectif</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Non effectif</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">En attente</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Suspendu</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 46. MOTSMO Description : motif associé au suivi de la mise en œuvre.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Liste d'attente</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Admission</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Non-réalisation, refus de la personne handicapée</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Non-réalisation, refus de l'établissement</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 47. STATAIDANT Description : statut aidant.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">-1</td>
+<td align="center">Non renseigné</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Emploi direct</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Service mandataire</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Aidant familial</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Service prestataire</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 48. TYPATTRIB Description : type attribution.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">-1</td>
+<td align="center">Non renseigné</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Mensuel</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Ponctuel</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 49. UNITE Description : unité de valorisation de la décision.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">-1</td>
+<td align="center">Non renseigné</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Euros</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Jours</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Heures</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Années</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 50. ETBFONC Description : mode de fonctionnement de l'établissement.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">-1</td>
+<td align="center">Non renseigné</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Internat/ hébergement</td>
+</tr>
+<tr>
+<td align="center">1.1</td>
+<td align="center">Internat de semaine</td>
+</tr>
+<tr>
+<td align="center">1.2</td>
+<td align="center">Internat</td>
+</tr>
+<tr>
+<td align="center">1.3</td>
+<td align="center">Accueil de nuit</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Externat</td>
+</tr>
+<tr>
+<td align="center">2.1</td>
+<td align="center">Externat</td>
+</tr>
+<tr>
+<td align="center">2.2</td>
+<td align="center">Semi-internat</td>
+</tr>
+<tr>
+<td align="center">2.3</td>
+<td align="center">Accueil de jour</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Milieu ordinaire</td>
+</tr>
+<tr>
+<td align="center">3.1</td>
+<td align="center">Accompagnement milieu ordinaire</td>
+</tr>
+<tr>
+<td align="center">3.2</td>
+<td align="center">Soins ambulatoires</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Placement familial</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+II. 51. ETBTEMP Description : temporalité de l'accueil.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CODE</th>
+<th>LIBELLÉ</th>
+</tr>
+<tr>
+<td align="center">-1</td>
+<td align="center">Non renseigné</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Accueil permanent</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Accueil temporaire</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049790576" datesignatexte="2024-06-26" id="LEGIARTI000049792041" naturetexte="DECRET" nortexte="TSSD2410379D" num="20" numtexte="2024-606" sens="cible" typelien="MODIFIE">Décret n°2024-606 du 26 juin 2024 - art. 20</LIEN>
+</LIENS>
+</ARTICLE>

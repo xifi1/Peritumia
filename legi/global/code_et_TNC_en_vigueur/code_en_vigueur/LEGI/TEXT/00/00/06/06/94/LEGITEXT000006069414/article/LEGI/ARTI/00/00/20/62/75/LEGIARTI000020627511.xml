@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020627511</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/62/75/LEGIARTI000020627511.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L133-4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-01-01</DATE_DEBUT>
+<DATE_FIN>2016-12-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069414" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la propriété intellectuelle" debut="1992-07-03" fin="2999-01-01" id_txt="LEGITEXT000006069414">Code de la propriété intellectuelle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1992-07-03" fin="2999-01-01" id="LEGISCTA000006083673">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-03" fin="2999-01-01" id="LEGISCTA000006114031">Première partie : La propriété littéraire et artistique</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-03" fin="2999-01-01" id="LEGISCTA000006133323">Livre Ier : Le droit d'auteur</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-03" fin="2999-01-01" id="LEGISCTA000006146350">Titre III : Exploitation des droits</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-08-01" fin="2999-01-01" id="LEGISCTA000006161641">Chapitre III : Rémunération au titre du prêt en bibliothèque</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-08-01" etat="MODIFIE" fin="2010-01-01" id="LEGIARTI000006279020" num="L133-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-01" etat="MODIFIE" fin="2016-12-24" id="LEGIARTI000020627511" num="L133-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033688121" num="L133-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La rémunération au titre du prêt en bibliothèque est répartie dans les conditions suivantes : </p>
+<p>1° Une première part est répartie à parts égales entre les auteurs et leurs éditeurs à raison du nombre d'exemplaires des livres achetés chaque année, pour leurs bibliothèques accueillant du public pour le prêt, par les personnes morales mentionnées au troisième alinéa (2°) de l'article 3 de la loi n° 81-766 du 10 août 1981 précitée, déterminé sur la base des informations que ces personnes et leurs fournisseurs communiquent à la ou aux sociétés mentionnées à l'article L. 133-2 ; </p>
+<p>2° Une seconde part, qui ne peut excéder la moitié du total, est affectée à la prise en charge d'une fraction des cotisations dues au titre de la retraite complémentaire par les personnes visées aux troisième et quatrième alinéas de l'article L. 382-12 du code de la sécurité sociale.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000517179" datesignatexte="1981-08-10" id="LEGIARTI000006510840" naturetexte="LOI" nortexte="" num="3" numtexte="81-766" sens="source" typelien="CITATION">Loi n°81-766 du 10 août 1981 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000020604162" datesignatexte="2009-05-12" id="LEGIARTI000020606458" naturetexte="LOI" nortexte="BCFX0824886L" num="45" numtexte="2009-526" sens="cible" typelien="MODIFIE">LOI n°2009-526
+ du 12 mai 2009 - art. 45 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000006279017" naturetexte="CODE" nortexte="" num="L133-1" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. L133-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000006279018" naturetexte="CODE" nortexte="" num="L133-2" numtexte="" sens="source" typelien="CITATION">Code de la propriété intellectuelle - art. L133-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000006279912" naturetexte="CODE" nortexte="" num="R133-1" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. R133-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000023034216" naturetexte="CODE" nortexte="" num="L382-12" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L382-12 (V)</LIEN>
+</LIENS>
+</ARTICLE>

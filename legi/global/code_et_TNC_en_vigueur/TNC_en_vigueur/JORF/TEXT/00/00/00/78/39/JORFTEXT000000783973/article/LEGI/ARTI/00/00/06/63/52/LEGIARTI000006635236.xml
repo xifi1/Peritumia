@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006635236</ID>
+<ANCIEN_ID>RIIGYXXXXXX011AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/52/LEGIARTI000006635236.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2003-05-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000783973" date_publi="2003-04-19" date_signature="2003-03-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301276A" num="" num_parution_jo="0093">
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000783973">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2003-05-19" fin="2999-01-01" id_txt="LEGITEXT000005634282">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'une installation de production d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-05-19" fin="2999-01-01" id="LEGISCTA000006100440">Chapitre Ier : Prescriptions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2003-05-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006635236" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Arrêté du 23 avril 2008 JORF du 25 avril 2008 art. 25 : L'arrêté du 17 mars 2003 est abrogé sauf en tant qu'il concerne des demandes de raccordement et des modifications substantielles pour lesquelles le gestionnaire du réseau public de distribution d'électricité concerné a transmis au pétitionnaire une offre de raccordement antérieurement au 25 avril 2008.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les installations de production doivent être mises à la terre dans les conditions suivantes :<br/>
+<br/>   1° Pour les installations raccordées sur le réseau BT : de manière générale, le neutre du réseau public BT ne doit pas être relié à la terre dans l'installation de production tant qu'elle est reliée au réseau. Si elle doit l'être en fonctionnement en réseau séparé, un asservissement doit être installé entre la mise à la terre du neutre et le couplage. Toutefois, si le réseau électrique le permet, la connexion du neutre du réseau BT à la terre dans l'installation de production est possible, après accord du gestionnaire du réseau de distribution ;<br/>
+<br/>   2° Pour les installations raccordées sur le réseau HTA : aucun régime de neutre HTA ne doit être créé (même par un générateur homopolaire) dans l'installation de production lorsque celle-ci est couplée au réseau. Les écrans du câble souterrain desservant éventuellement l'installation sont reliés entre eux et aux masses du poste. Si l'installation est contiguë au poste HTB/HTA, il est nécessaire d'interconnecter les masses de l'installation et celles du poste. Les conducteurs d'interconnexion doivent être dimensionnés en fonction de la valeur des courants de défauts qui peuvent les parcourir.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

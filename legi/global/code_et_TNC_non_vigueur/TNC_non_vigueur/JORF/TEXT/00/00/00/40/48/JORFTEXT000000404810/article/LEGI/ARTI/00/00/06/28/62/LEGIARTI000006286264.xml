@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006286264</ID>
+<ANCIEN_ID>ARHCGXXXXXX006AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/62/LEGIARTI000006286264.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-03-31</DATE_DEBUT>
+<DATE_FIN>2017-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000404810" date_publi="2001-03-31" date_signature="2001-03-30" ministere="MINISTERE DE LA JUSTICE" nature="DECRET" nor="JUSC0120141D" num="2001-272" num_parution_jo="0077">
+<TITRE_TXT c_titre_court="Décret n° 2001-272 du 30 mars 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000404810">Décret n° 2001-272 du 30 mars 2001 pris pour l'application de l'article 1316-4 du code civil et relatif à la signature électronique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-272 du 30 mars 2001" debut="2001-03-31" fin="2017-10-01" id_txt="LEGITEXT000005630796">Décret n°2001-272 du 30 mars 2001 pris pour l'application de l'article 1316-4 du code civil et relatif à la signature électronique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-03-31" fin="2017-10-01" id="LEGISCTA000006083955">Chapitre III : Des certificats électroniques qualifiés et des prestataires de services de certification électronique.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-03-31" etat="ABROGE" fin="2017-10-01" id="LEGIARTI000006286264" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Un certificat électronique ne peut être regardé comme qualifié que s'il comporte les éléments énumérés au I et que s'il est délivré par un prestataire de services de certification électronique satisfaisant aux exigences fixées au II.<br/>
+<br/>   I. - Un certificat électronique qualifié doit comporter :<br/>
+<br/>   a) Une mention indiquant que ce certificat est délivré à titre de certificat électronique qualifié ;<br/>
+<br/>   b) L'identité du prestataire de services de certification électronique ainsi que l'Etat dans lequel il est établi ;<br/>
+<br/>   c) Le nom du signataire ou un pseudonyme, celui-ci devant alors être identifié comme tel ;<br/>
+<br/>   d) Le cas échéant, l'indication de la qualité du signataire en fonction de l'usage auquel le certificat électronique est destiné ;<br/>
+<br/>   e) Les données de vérification de signature électronique qui correspondent aux données de création de signature électronique ;<br/>
+<br/>   f) L'indication du début et de la fin de la période de validité du certificat électronique ;<br/>
+<br/>   g) Le code d'identité du certificat électronique ;<br/>
+<br/>   h) La signature électronique sécurisée du prestataire de services de certification électronique qui délivre le certificat électronique ;<br/>
+<br/>   i) Le cas échéant, les conditions d'utilisation du certificat électronique, notamment le montant maximum des transactions pour lesquelles ce certificat peut être utilisé.<br/>
+<br/>   II. - Un prestataire de services de certification électronique doit satisfaire aux exigences suivantes :<br/>
+<br/>   a) Faire preuve de la fiabilité des services de certification électronique qu'il fournit ;<br/>
+<br/>   b) Assurer le fonctionnement, au profit des personnes auxquelles le certificat électronique est délivré, d'un service d'annuaire recensant les certificats électroniques des personnes qui en font la demande ;<br/>
+<br/>   c) Assurer le fonctionnement d'un service permettant à la personne à qui le certificat électronique a été délivré de révoquer sans délai et avec certitude ce certificat ;<br/>
+<br/>   d) Veiller à ce que la date et l'heure de délivrance et de révocation d'un certificat électronique puissent être déterminées avec précision ;<br/>
+<br/>   e) Employer du personnel ayant les connaissances, l'expérience et les qualifications nécessaires à la fourniture de services de certification électronique ;<br/>
+<br/>   f) Appliquer des procédures de sécurité appropriées ;<br/>
+<br/>   g) Utiliser des systèmes et des produits garantissant la sécurité technique et cryptographique des fonctions qu'ils assurent ;<br/>
+<br/>   h) Prendre toute disposition propre à prévenir la falsification des certificats électroniques ;<br/>
+<br/>   i) Dans le cas où il fournit au signataire des données de création de signature électronique, garantir la confidentialité de ces données lors de leur création et s'abstenir de conserver ou de reproduire ces données ;<br/>
+<br/>   j) Veiller, dans le cas où sont fournies à la fois des données de création et des données de vérification de la signature électronique, à ce que les données de création correspondent aux données de vérification ;<br/>
+<br/>   k) Conserver, éventuellement sous forme électronique, toutes les informations relatives au certificat électronique qui pourraient s'avérer nécessaires pour faire la preuve en justice de la certification électronique.<br/>
+<br/>   l) Utiliser des systèmes de conservation des certificats électroniques garantissant que :<br/>
+<br/>   - l'introduction et la modification des données sont réservées aux seules personnes autorisées à cet effet par le prestataire ;<br/>
+<br/>   - l'accès du public à un certificat électronique ne peut avoir lieu sans le consentement préalable du titulaire du certificat ;<br/>
+<br/>   - toute modification de nature à compromettre la sécurité du système peut être détectée ;<br/>
+<br/>   m) Vérifier, d'une part, l'identité de la personne à laquelle un certificat électronique est délivré, en exigeant d'elle la présentation d'un document officiel d'identité, d'autre part, la qualité dont cette personne se prévaut et conserver les caractéristiques et références des documents présentés pour justifier de cette identité et de cette qualité ;<br/>
+<br/>   n) S'assurer au moment de la délivrance du certificat électronique :<br/>
+<br/>   - que les informations qu'il contient sont exactes ;<br/>
+<br/>   - que le signataire qui y est identifié détient les données de création de signature électronique correspondant aux données de vérification de signature électronique contenues dans le certificat ;<br/>
+<br/>   o) Avant la conclusion d'un contrat de prestation de services de certification électronique, informer par écrit la personne demandant la délivrance d'un certificat électronique :<br/>
+<br/>   - des modalités et des conditions d'utilisation du certificat ;<br/>
+<br/>   - du fait qu'il s'est soumis ou non au processus de qualification volontaire des prestataires de services de certification électronique mentionnée à l'article 7 ;<br/>
+<br/>   - des modalités de contestation et de règlement des litiges ;<br/>
+<br/>   p) Fournir aux personnes qui se fondent sur un certificat électronique les éléments de l'information prévue au o qui leur sont utiles.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000533747" datesignatexte="1990-12-29" id="JORFTEXT000000533747" naturetexte="LOI" nortexte="PTTX9000123L" num="" numtexte="90-1170" sens="source" typelien="TXT_SOURCE">Loi 90-1170 1990-12-29 art. 28</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="JORFTEXT000000404810" naturetexte="DECRET" nortexte="JUSC0120141D" num="" numtexte="2001-272" sens="source" typelien="SPEC_APPLI">Décret 2001-272 2001-03-30 art. 10 (champ d'application)</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="LEGIARTI000006286256" naturetexte="DECRET" nortexte="JUSC0120141D" num="1" numtexte="2001-272" sens="cible" typelien="CITATION">Décret n°2001-272 du 30 mars 2001 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="LEGIARTI000006286266" naturetexte="DECRET" nortexte="JUSC0120141D" num="7" numtexte="2001-272" sens="cible" typelien="CITATION">Décret n°2001-272 du 30 mars 2001 - art. 7 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="LEGIARTI000006286267" naturetexte="DECRET" nortexte="JUSC0120141D" num="8" numtexte="2001-272" sens="cible" typelien="CITATION">Décret n°2001-272 du 30 mars 2001 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="LEGIARTI000020879096" naturetexte="DECRET" nortexte="JUSC0120141D" num="9" numtexte="2001-272" sens="cible" typelien="CITATION">Décret n°2001-272 du 30 mars 2001 - art. 9 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000035676246" datesignatexte="2017-09-28" id="LEGIARTI000035678048" naturetexte="DECRET" nortexte="JUSC1716705D" num="2" numtexte="2017-1416" sens="cible" typelien="ABROGE">Décret n°2017-1416 du 28 septembre 2017 - art. 2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGITEXT000006070721" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code civil 1316 à 1316-4</LIEN>
+</LIENS>
+</ARTICLE>

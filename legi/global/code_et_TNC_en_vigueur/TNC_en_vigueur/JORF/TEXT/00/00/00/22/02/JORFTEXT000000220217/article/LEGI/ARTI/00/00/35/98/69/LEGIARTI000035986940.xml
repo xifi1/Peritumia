@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035986940</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/98/69/LEGIARTI000035986940.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe V</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2000-12-01</DATE_DEBUT>
+<DATE_FIN>2004-02-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000220217" date_publi="2000-11-30" date_signature="2000-11-29" ministere="MINISTERE DE L'EQUIPEMENT, DES TRANSPORTS ET DU LOGEMENT" nature="ARRETE" nor="EQUU0000805A" num="" num_parution_jo="0277">
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000220217">Arrêté du 29 novembre 2000 relatif aux caractéristiques thermiques des bâtiments nouveaux et des parties nouvelles de bâtiments</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 2000" debut="2000-12-01" fin="2999-01-01" id_txt="LEGITEXT000035982987">Arrêté du 29 novembre 2000 relatif aux caractéristiques thermiques des bâtiments nouveaux et des parties nouvelles de bâtiments</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-01" fin="2999-01-01" id="LEGISCTA000035986843">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-12-01" etat="MODIFIE" fin="2004-02-08" id="LEGIARTI000035986940" num="Annexe V" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-02-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035996718" num="Annexe V" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center"> </p>
+<p align="center">FACTEUR SOLAIRE MOYEN DES BAIES</p>
+<p align="left">Le facteur solaire moyen des baies Smb d'un bâtiment est défini par :</p>
+<p align="center">S<sub>mb =</sub> (∑ (A<sub>baie</sub> x S<sub>baie</sub>))/( ∑A<sub>baie</sub>)</p>
+<p align="left">où :</p>
+<p align="left">A<sub>baie</sub> est la surface de baie et S<sub>baie</sub> son facteur solaire.</p>
+<p align="center">RATIO D'OUVERTURE SOLAIRE EQUIVALENTE</p>
+<p align="left">Le ratio d'ouverture solaire équivalente Rose est défini par :</p>
+<p align="left">Rose = ( ∑ (A<sub>baievert</sub> x S<sub>baievert</sub> x F<sub>ma</sub>))/( ∑ A<sub>façade</sub>) + 2 x ( ∑ (A<sub>baiehor</sub> x S<sub>baiehor</sub>))/( ∑ A<sub>toit</sub>).</p>
+<p align="left">La sommation sur les baies s'effectue sur toutes les baies du bâtiment à l'exception des baies verticales orientées au nord (orientations du nord-ouest au nord-est).</p>
+<p align="left">Le coefficient de masque architectural F<sub>ma</sub> est donné dans le tableau suivant :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td>
+<p>Type de masque</p>
+</td>
+<td>
+<p align="center">F<sub>ma</sub>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Pas de masque ou valeur par défaut</p>
+</td>
+<td>
+<p align="center">1,0</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Débord de toit, pare-soleil ou auvent orienté au sud (SE à S0): d &gt; 0,25 x h protégée</p>
+</td>
+<td>
+<p align="center">0,75</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Balcon loggia ou auvent de grande portée orienté au sud (SE à SO): d &gt; 0,50 x h protégée</p>
+</td>
+<td>
+<p align="center">0,70</p>
+</td>
+</tr>
+</tbody>
+</table>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

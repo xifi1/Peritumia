@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006787601</ID>
+<ANCIEN_ID>AHAXXXXXXXX4X322A03AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/76/LEGIARTI000006787601.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A322-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1976-07-21</DATE_DEBUT>
+<DATE_FIN>1993-03-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128179">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142562">Titre II : Régime administratif</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006156992">Chapitre II : Règles de constitution et de fonctionnement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1993-03-20" id="LEGISCTA000006173849">Section III : Entreprises nationales d'assurance et de capitalisation et sociétés centrales d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1993-03-20" id="LEGISCTA000006186867">Paragraphe 3 : Distribution et cession des actions des sociétés centrales d'assurance.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-07-21" etat="ABROGE" fin="1993-03-20" id="LEGIARTI000006787601" num="A322-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-08-08" etat="MODIFIE" fin="2007-04-28" id="LEGIARTI000006787602" num="A322-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-04-28" etat="ABROGE" fin="2009-10-31" id="LEGIARTI000006787603" num="A322-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sont agréés, en application de l'article R. 322-33, les organismes de retraite et de prévoyance relevant de l'article L. 4 du code de la sécurité sociale, ou du décret n° 68-300 du 29 mars 1968.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Arrêté 1973-07-26 art. 8</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1976-07-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1993-03-19 art. 1 JORF 20 mars 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000702636" datesignatexte="1968-03-29" id="JORFTEXT000000702636" naturetexte="DECRET" nortexte="" num="" numtexte="68-300" sens="source" typelien="CITATION">Décret 68-300 1968-03-29</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale L4</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006813148" naturetexte="CODE" nortexte="" num="R*322-33" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code des assurances - art. R*322-33 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGITEXT000006073984" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des assurances R322-33</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGITEXT000006073984" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code des assurances R322-33</LIEN>
+</LIENS>
+</ARTICLE>

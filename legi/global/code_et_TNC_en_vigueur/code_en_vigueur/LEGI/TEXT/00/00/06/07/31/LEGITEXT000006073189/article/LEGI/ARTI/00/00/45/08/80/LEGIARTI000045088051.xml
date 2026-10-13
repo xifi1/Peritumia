@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045088051</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/08/80/LEGIARTI000045088051.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D168-13</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106031">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006126846">Livre I : Généralités - Dispositions communes à tout ou partie des régimes de base</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006141507">Titre VI : Dispositions relatives aux prestations et aux soins - Contrôle médical - Tutelle aux prestations sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-09-30" fin="2999-01-01" id="LEGISCTA000042388709">Chapitre 8 bis : Allocation journalière du proche aidant </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-09-30" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000042388763" num="D168-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045088051" num="D168-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 2 du décret n° 2022-88 du 28 janvier 2022, les présentes dispositions sont applicables aux versements des allocations journalières du proche aidant et de présence parentale dus à compter du 1er janvier 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Le montant de l'allocation journalière du proche aidant est calculé selon la formule suivante : <br/>
+<br/>A = (7 * shn)/ [1-(a + b)] <br/>
+<br/>où : <br/>
+<br/>a) “ A ” représente le montant de l'allocation journalière. Ce montant est arrondi au centième d'euro ; <br/>
+<br/>b) “ shn ” représente le montant horaire du salaire minimum de croissance mentionné à l'article L. 3231-2 du code du travail, en vigueur au 1er janvier de l'année civile au cours de laquelle l'allocation est due, après déduction des cotisations et contributions sociales d'origine légale ou conventionnelle prévues par la loi et arrondi à la deuxième décimale ; <br/>
+<br/>c) “ a ” représente le taux de la contribution mentionnée à l'article 14 de l'ordonnance du 24 janvier 1996 relative au remboursement de la dette sociale ; <br/>
+<br/>d) “ b ” représente le taux de la contribution mentionné au II de l'article L. 136-8. <br/>
+<br/>A l'exception des personnes mentionnées à l'article L. 5421-1 du code du travail, l'allocation journalière du proche aidant peut être versée par demi-journée. Dans ce cas, le montant de l'allocation journalière du proche aidant correspondant à une demi-journée est égal à la moitié du montant mentionné au premier alinéa. <br/>
+<br/>II.-L'allocation journalière du proche aidant est versée après déduction des contributions et des prélèvements sociaux dans les conditions suivantes : <br/>
+<br/>1° Le montant de la contribution mentionnée à l'article 14 de l'ordonnance du 24 janvier 1996 relative au remboursement de la dette sociale déduit de cette allocation est tronqué au centième d'euro ; <br/>
+<br/>2° Le montant de la contribution mentionnée au II de l'article L. 136-8 déduit de cette allocation journalière est arrondi au centième d'euro.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000227447" datesignatexte="2002-03-29" id="LEGIARTI000046414632" naturetexte="DECRET" nortexte="MESS0220838D" num="20-1" numtexte="2002-423" sens="cible" typelien="CITATION">Décret n°2002-423 du 29 mars 2002 - art. 20-1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000045084510" datesignatexte="2022-01-28" id="LEGIARTI000045086576" naturetexte="DECRET" nortexte="SSAS2201213D" num="1" numtexte="2022-88" sens="cible" typelien="MODIFIE">Décret n°2022-88 du 28 janvier 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902832" naturetexte="CODE" nortexte="" num="L3231-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L3231-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006903819" naturetexte="CODE" nortexte="" num="L5421-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L5421-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740333" naturetexte="CODE" nortexte="" num="L136-8" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L136-8</LIEN>
+</LIENS>
+</ARTICLE>

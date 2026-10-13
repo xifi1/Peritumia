@@ -1,0 +1,792 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049506534</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/50/65/LEGIARTI000049506534.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-05-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000049502288" date_publi="2024-05-04" date_signature="2024-04-29" ministere="Ministère de l'intérieur et des outre-mer" nature="ARRETE" nor="IOMS2411531A" num="" num_parution_jo="0104">
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000049502288">Arrêté du 29 avril 2024 portant cahier des charges pour l'organisation des épreuves théoriques du permis de conduire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 2024" debut="2024-05-05" fin="2999-01-01" id_txt="LEGITEXT000049506485">Arrêté du 29 avril 2024 portant cahier des charges pour l'organisation des épreuves théoriques du permis de conduire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-05-05" fin="2999-01-01" id="LEGISCTA000049506498">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-05-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049506534" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000049502346" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE VI<br/>SPÉCIFICATIONS FONCTIONNELLES DÉTAILLÉES DU WS-ETG</p>
+<p>
+<br/>Nota bene<br/>Ce document contient les spécifications fonctionnelles du Webservice ETG (WS-ETG) que le ministère de l'intérieur met à disposition des organismes agréés dans le cadre de l'externalisation de l'épreuve théorique générale du permis de conduire. Ces spécifications n'ont pas un caractère définitif, elles peuvent évoluer dans le cadre d'un processus d'amélioration continnue.</p>
+<p>
+<br/>Service web de gestion des épreuves théoriques générales du permis de conduire<br/>Spécifications fonctionnelles détaillées</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Sommaire</p>
+<p>
+<br/>1. WEBSERVICE ETG<br/>1.1. Contexte<br/>1.1.1. La Délégation à la sécurité routière<br/>1.1.2. La sous-direction de l'éducation routière et du permis de conduire<br/>1.1.3. Système d'information de l'éducation routière et du permis de conduire (SI ERPC)<br/>1.2. La loi Macron<br/>1.3. Schéma d'ensemble<br/>1.4. Diagramme des cas d'utilisation<br/>1.5. Règles de gestion générales<br/>1.6. Glossaire<br/>2. INSCRIPTION<br/>2.1. S'inscrire chez l'OA [SI OA] - Contrôler l'inscription du candidat [WS-ETG]<br/>2.1.1. Objectifs<br/>2.1.2. Utilisateurs<br/>2.1.3. Description<br/>2.1.4. Règles de gestion<br/>2.2. S'inscrire chez l'OA [SI OA] - Contrôler le droit SNU [WS-ETG]<br/>2.2.1. Objectifs<br/>2.2.2. Utilisateurs<br/>2.2.3. Description<br/>2.2.4. Règles de gestion<br/>2.3. S'inscrire chez l'OA [SI OA] - Mettre à jour le droit SNU [WS-ETG]<br/>2.3.1. Objectifs<br/>2.3.2. Utilisateurs<br/>2.3.3. Description<br/>2.3.4. Règles de gestion<br/>2.4. Rechercher une auto-école [SI OA] - Télécharger la liste des EECA [WS-ETG]<br/>2.4.1. Objectifs<br/>2.4.2. Utilisateurs<br/>2.4.3. Description<br/>2.4.4. Règles de gestion<br/>3. EXAMEN<br/>3.1. Vérifier l'identité et le dossier du candidat [SI OA]<br/>3.1.1. Objectifs<br/>3.1.2. Utilisateurs<br/>3.1.3. Description<br/>3.1.4. Règles de gestion<br/>3.2. Tirer N diapositives [WS-ETG] - Associer un tirage [SI OA]<br/>3.2.1. Objectifs<br/>3.2.2. Utilisateurs<br/>3.2.3. Description<br/>3.2.4. Règles de gestion<br/>3.3. Demander un résultat pour un candidat [WS-ETG]<br/>3.3.1. Objectifs<br/>3.3.2. Utilisateurs<br/>3.3.3. Description<br/>3.3.4. Règles de gestion<br/>4. PARAMÈTRES</p>
+<p>
+<br/>1. WEBSERVICE ETG<br/>1.1. Contexte<br/>1.1.1. La Délégation à la sécurité routière</p>
+<p>
+<br/>Au ministère de l'intérieur et des outre-mer, l'élaboration et la mise en œuvre de la politique de lutte contre l'insécurité routière relèvent de la délégation à la sécurité routière (DSR).<br/>Créée en 1982 au sein du ministère de l'équipement, la DSR a été rattachée au ministre de l'intérieur et des outre-mer en 2012.<br/>Ses principales missions sont :</p>
+<p>
+<br/>- le code de la route : coordination des travaux législatifs et réglementaires en la matière ;<br/>- l'éducation routière : définition des règles et conditions d'organisation des examens du permis de conduire ainsi que des dispositions relatives à l'enseignement de la conduite et de la sécurité routière, animation des réseaux professionnels de l'enseignement de la conduite et de la sécurité routière ;<br/>- l'animation de la politique de sécurité routière au plan national et au plan local, mise en œuvre de partenariats au niveau national ;<br/>- le contrôle et sanction automatisé des infractions routières : conception et mise en œuvre des systèmes de contrôle et de traitement automatisé des infractions routières, exercice de la tutelle de l'Agence nationale de traitement automatisé des infractions (ANTAI) ;<br/>- la communication et l'information en matière de sécurité routière ;<br/>- les études et expérimentations dans le domaine de la sécurité routière, avec le concours de l'Observatoire national interministériel de la sécurité routière (ONISR) ;<br/>- la mise en œuvre du traitement automatisé dénommé « système national du permis de conduire » (permis de conduire) et du traitement automatisé dénommé « système d'immatriculation des véhicules » (certificat d'immatriculation) ;<br/>- la préparation et la mise en œuvre des textes législatifs et réglementaires relatifs aux fourrières et aux transports réalisés par taxis ou voitures de petite remise.</p>
+<p>
+<br/>1.1.2. La sous-direction de l'éducation routière et du permis de conduire</p>
+<p>
+<br/>La sous-direction de l'éducation routière et du permis de conduire (ERPC), une des sous-directions de la DSR, a pour mission de :</p>
+<p>
+<br/>- définir, piloter et évaluer les politiques touchant à l'éducation et à la formation des usagers de la route ;<br/>- réglementer le permis de conduire et le secteur professionnel de l'enseignement de la conduite et de la sécurité routière ;<br/>- animer les réseaux professionnels de l'enseignement et de l'évaluation de la conduite et de la sécurité routière ;<br/>- participer à la préparation et à la transcription des directives communautaires et des travaux menés au niveau international en matière d'éducation routière.</p>
+<p>
+<br/>1.1.3. Système d'information de l'éducation routière et du permis de conduire (SI ERPC)</p>
+<p>
+<br/>Pour assurer sa mission, la sous-direction ERPC s'appuie sur un système d'information (le SI ERPC) développé sous la maîtrise d'œuvre du ministère de l'intétrieur et des outre-mer et composé de :</p>
+<p>
+<br/>- RDVP : Application web centrale de gestion de l'activité des inspecteurs, des résultats des examens théoriques et pratiques et du suivi des candidats ;<br/>- RAFAEL : Registre national des agréments pour l'exploitation des établissements, des centres de formation des enseignants de la conduite et des autorisations d'enseigner la conduite et la sécurité routière, des auto-écoles, des OA et centres examens OA ;<br/>- APEP : Application de gestion de l'épreuve pratique du permis de conduire (conduite) ;<br/>- GNDC : Application de gestion des dossiers des candidats aux épreuves du permis de conduire ;<br/>- ETGOA : Gestion examens théoriques du permis de conduire. (code).</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Figure 1 - Système d'Information ERPC (vue partielle SI ERPC)</p>
+<p>
+<br/>1.2. La loi Macron</p>
+<p>
+<br/>La loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, dite loi Macron, ouvre la possibilité à des personnes agréées par l'Administration d'organiser :</p>
+<p>
+<br/>- « Toute épreuve théorique du permis de conduire » ;<br/>- « Toute épreuve pratique des diplômes et titres professionnels du permis de conduire d'une catégorie de véhicule du groupe lourd ».</p>
+<p>
+<br/>1.3. Schéma d'ensemble</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Figure 2 - Schéma d'interconnexions<br/>Les organismes agréés (OA) pour l'organisation de l'ETG disposent de leur propre système d'information (SI OA) leur permettant :</p>
+<p>
+<br/>- d'inscrire les candidats ;<br/>- de planifier des sessions d'examen ;<br/>- de diffuser pour chacun des candidats une séquence aléatoire de 40 diapositives questions ;<br/>- de récupérer les réponses des candidats ;<br/>- de transmettre leurs réponses à l'administration ;<br/>- de recevoir de l'administration les résultats des candidats ;<br/>- de gérer le SNU pour les mineurs de 15 et 16 ans.</p>
+<p>
+<br/>Pour assurer ces fonctions, le SI OA devra s'interfacer avec le SI ERPC. Celui-ci restera maître des dossiers des candidats, de l'algorithme de tirage aléatoire de 40 diapositives, des solutions de réponses aux diapositives, du calcul du résultat pour un candidat.<br/>Le service web ETG (WS-ETG) objet de ces spécifications a pour but de concentrer les échanges entre le SI ERPC et le SI OA.<br/>Le WS-ETG communiquera avec un serveur central du SI de l'OA. Ce dernier prendra en charge la communication avec l'ensemble de ses centres d'examen comme le montre la figure 2.</p>
+<p>
+<br/>1.4. Diagramme des cas d'utilisation</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Figure 3 - Diagramme des cas d'utilisation<br/>Les cas d'utilisation « Inscription » et « Examen » sont développés dans la suite du document.</p>
+<p>
+<br/>1.5. Règles de gestion générales</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_GEN_001</td>
+<td align="justify">
+<br/>Un organisme agréé comprend un ou plusieurs centres d'examen.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_GEN_002</td>
+<td align="justify">
+<br/>Un centre d'examen est rattaché à un organisme agréé.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_GEN_003</td>
+<td align="justify">
+<br/>L'administration offre un point d'accès unique (le webservice ETG) pour tous les organismes agréés.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_GEN_004</td>
+<td align="justify">
+<br/>Chaque organisme agréé est tenu de fournir un point d'accès unique centralisé pour les échanges avec l'administration.</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>1.6. Glossaire</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Sigle, terme, abréviation</th>
+<th>
+<br/>Désignation</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>AE</td>
+<td align="justify">
+<br/>Auto-école</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>ANTAI</td>
+<td align="justify">
+<br/>Agence nationale de traitement automatisé des infractions</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>DER</td>
+<td align="justify">
+<br/>Délégué à l'éducation routière</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>DSR</td>
+<td align="justify">
+<br/>Délégation à la sécurité routière</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>DTNUM</td>
+<td align="justify">
+<br/>Direction de la Transformation Numérique</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>EECA</td>
+<td align="justify">
+<br/>Établissement d'Enseignement de la Conduite Automobile (Auto-école).</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>ERPC</td>
+<td align="justify">
+<br/>Éducation routière et permis de conduire</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>ETG</td>
+<td align="justify">
+<br/>Épreuve théorique générale (code)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>IPCSR</td>
+<td align="justify">
+<br/>Inspecteur du permis de conduire et de la sécurité routière</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>JSON</td>
+<td align="justify">
+<br/>JavaScript Object Notation</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>OA</td>
+<td align="justify">
+<br/>Organisme agréé</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>ONISR</td>
+<td align="justify">
+<br/>Observatoire national interministériel de la sécurité routière</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>MIOM</td>
+<td align="justify">
+<br/>Ministère de l'intérieur et des Outre-mer</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>NEPH</td>
+<td align="justify">
+<br/>Numéro d'Enregistrement Préfectoral Harmonisé : numéro de dossier unique attribué à un candidat lors de sa primo inscription à une épreuve du permis de conduire, ce même numéro est utilisé pour référencer le titre sécurisé après réussite aux épreuves.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>SI</td>
+<td align="justify">
+<br/>Système d'information</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>URI</td>
+<td align="justify">
+<br/>Uniform Resource Identifier soit l'identifiant uniforme de ressource</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>WS-ETG</td>
+<td align="justify">
+<br/>Webservice ETG</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Figure 4 - Workflow Inscription (cas nominal)</p>
+<p>
+<br/>2. INSCRIPTION<br/>2.1. S'inscrire chez l'OA [SI OA] - Contrôler l'inscription du candidat [WS-ETG]</p>
+<p>
+<br/>2.1.1. Objectifs</p>
+<p>
+<br/>Pour pouvoir passer les examens du permis de conduire, un candidat doit :</p>
+<p>
+<br/>• soit s'inscrire auprès d'une auto-école qui dépose pour lui une demande d'inscription à l'examen du permis de conduire auprès du CERT compétent via la plateforme numérique de l'ANTS ;<br/>• soit s'inscrire directement à l'examen, en candidat libre, auprès du CERT compétent via la plateforme numérique de l'ANTS.</p>
+<p>
+<br/>L'objectif de la fonction « Contrôler l'inscription du candidat » est de permettre à un OA de vérifier la présence d'un dossier « GNDC » avec un retour de(s) catégorie(s) disponible(s) au moment de son inscription.</p>
+<p>
+<br/>2.1.2. Utilisateurs</p>
+<p>
+<br/>La vérification des candidats est faite par l'OA au moment de l'inscription. Elle est donc associée à une fonction « Inscription » du système de l'OA. Néanmoins, le webservice reste accessible pour l'OA et peut être sollicité à tout moment, avant l'épreuve.</p>
+<p>
+<br/>2.1.3. Description</p>
+<p>
+<br/>Le SI de l'OA sollicite le WS-ETG en lui transmettant les informations suivantes :</p>
+<p>
+<br/>- nom du candidat ;<br/>- date de naissance du candidat ;<br/>- numéro NEPH du candidat.</p>
+<p>
+<br/>Si le dossier recherché est bien enregistré dans la base GNDC (correspondance exacte sur les trois champs), le WS-ETG renvoie un message de confirmation au SI OA Sinon le WS-ETG informe le SI OA de l'absence du dossier en précisant les champs en erreur.<br/>Le contrôle des inscriptions par lot peuvent être effectués par une méthode spécifique dans la limite de N_max_inscription par appel.</p>
+<p>
+<br/>2.1.4. Règles de gestion</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_INS_001</td>
+<td align="justify">
+<br/>En cas de similitude entre les informations envoyées par l'utilisateur et un dossier GNDC existant, le WS-ETG, en renvoyant la liste des champs en erreur, permet à l'utilisateur de vérifier soit sa saisie, soit son dossier déposé auprès du CERT compétent<br/>.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_INS_002</td>
+<td align="justify">
+<br/>Le WS-ETG n'enregistre pas les inscriptions chez l'OA.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_INS_003</td>
+<td align="justify">
+<br/>Un délai de 48 h après le dépôt de la demande de permis au CERT via l'ANTS doit être observé par un candidat avant de pouvoir s'inscrire auprès d'un organisme agréé pour passer l'épreuve théorique générale. Si la demande date de plus de 6 ans, le candidat doit se rapprocher du CERT via l'ANTS pour faire réactiver son dossier avant de s'inscrire pour l'ETG.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_INS_004</td>
+<td align="justify">
+<br/>Il appartient à l'organisme agréé de vérifier la validité du dossier du candidat avant l'épreuve et ce en comparant les informations d'inscription sur le portail avec une pièce d'identité valide du candidat ainsi que la validité de la catégorie de permis pour laquelle il s'est inscrit<br/>.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_INS_005</td>
+<td align="justify">
+<br/>Avant son inscription sur le portail de l'opérateur agréé, le candidat doit vérifier les informations concernant son identité sur le formulaire de demande de permis délivré par le CERT compétent (AIPC). S'il constate une erreur il doit contacter le CERT via l'ANTS pour corriger l'erreur avant toute inscription pour l'ETG.Le candidat ne doit en aucun cas s'inscrire pour l'ETG avec des informations erronées.</td>
+</tr>
+</table>
+
+</div>
+</div>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<td align="justify">
+<br/>RG_INS_006</td>
+<td align="justify">
+<br/>A partir des catégories A, B ou vide transmise, l'OA doit présenter au candidat le détails de catégories auxquelles il peut s'inscrire</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>2.2. S'inscrire chez l'OA [SI OA] - Contrôler le droit SNU [WS-ETG]<br/>2.2.1. Objectifs</p>
+<p>
+<br/>L'objectif de la fonction « Consulter droit SNU du candidat » est de permettre à un OA de vérifier la « validité » du droit SNU du candidat au moment de son inscription et durant les étapes de réalisation de l'examen.-Il ne concerne que la catégorie B pour un passage gratuit (unique) à l'ETG</p>
+<p>
+<br/>2.2.1. Utilisateurs</p>
+<p>
+<br/>la vérification du droit SNU du candidat est faite par l'OA au moment de l'inscription mais le service peut être sollicité à tout moment.</p>
+<p>
+<br/>2.2.2. Description</p>
+<p>
+<br/>Le SI de l'OA sollicite le WS-ETG en lui transmettant les informations suivantes :<br/>NEPH du candidat.<br/>Date de session du candidat.<br/>Si le dossier recherché est bien enregistré dans la base GNDC, le WS-ETG renvoie un message de confirmation de l'état SNU du candidat au SI OA.</p>
+<p>
+<br/>2.2.4. Règles de gestion</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_001</td>
+<td align="justify">
+<br/>Lors de son inscription sur le portail de l'ANTS, le candidat peut déclarer avoir participé au SNU et dans ce cas doit joindre les certificats (cohésion / intérêt général ) + saisies des dates de fin de phase, pour que l'agent du CERT étudie le dossier et confirme le droit SNU<br/>.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_002</td>
+<td align="justify">
+<br/>Les informations SNU sont rattachées au NEPH du candidat</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_003</td>
+<td align="justify">
+<br/>Quelque soit sa validité, le droit SNU est transmis systématiquement par le GNDC</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_004</td>
+<td align="justify">
+<br/>Si le candidat s'est inscrit à une autre catégorie que le B, le droit SNU est transmis par le GNDC comme invalide.<br/>.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_005</td>
+<td align="justify">
+<br/>La validité finale du droit SNU est conditionnée par sa date de départ (date de cohésion ou date mission intérêt général (par défaut ) ) et sa durée.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_006</td>
+<td align="justify">
+<br/>Le droit SNU qui est considéré comme valide ne peut être affecté qu'à un seul OA simultanément</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>2.3. S'inscrire chez l'OA [SI OA] - Mettre à jour le droit SNU [WS-ETG]<br/>2.3.1. Objectifs</p>
+<p>
+<br/>L'objectif de la fonction « Modifier droit SNU du candidat » est de permettre à un OA de modifier la « validité » du droit SNU du candidat selon état en cours au moment de son inscription et durant les étapes de réalisation de l'examen.</p>
+<p>
+<br/>2.3.2. Utilisateurs</p>
+<p>
+<br/>la modification du droit SNU du candidat est faite par l'OA au moment de l'inscription et de l'examen.<br/>Si le dossier recherché est bien enregistré dans la base GNDC, le WS-ETG renvoie un message de confirmation de l'état SNU mise à jour du candidat au SI OA.</p>
+<p>
+<br/>2.3.3. Description</p>
+<p>
+<br/>Le SI de l'OA sollicite le WS-ETG en lui transmettant les informations suivantes :<br/>NEPH du candidat.<br/>Date de session du candidat.<br/>Etat du droit SNU à modifier.</p>
+<p>
+<br/>2.3.4. Règles de gestion</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_001</td>
+<td align="justify">
+<br/>Le droit SNU en cours d'utilisation ne peut être modifié que par OA qui a fait la réservation<br/>.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_SNU_002</td>
+<td align="justify">
+<br/>En cas d'annulation du candidat selon les CG OA et en conséquence du droit SNU, il est considéré de nouveau comme « valide » dans la limite de la durée de validité</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>2.4. Rechercher une auto-école [SI OA] - Télécharger la liste des EECA [WS-ETG]<br/>2.4.1. Objectifs</p>
+<p>
+<br/>Avant de passer l'épreuve, le candidat doit renseigner son auto-école. Le ministère qui dispose de la base nationale des auto-écoles met à disposition de l'OA un webservice permettant de télécharger la liste de toutes les auto-écoles.</p>
+<p>
+<br/>2.4.2. Utilisateurs</p>
+<p>
+<br/>La fonction « Rechercher une auto-école » peut être utilisée par Le candidat lors de son inscription chez l'OA.<br/>La récupération de la liste des auto-écoles peut être automatisée, le SI OA peut appeler le webservice tous les soirs pour rafraîchir sa propre base de données.</p>
+<p>
+<br/>2.4.3. Description</p>
+<p>
+<br/>Le SI OA permet à l'utilisateur de naviguer dans le référentiel des auto-écoles actives en fournissant des critères tels que le département, la commune, le code postal, l'adresse, la raison sociale. L'usage doit permettre au candidat de trouver rapidement son auto-école.<br/>Le SI OA doit permettre à un candidat de sélectionner la valeur « Candidat libre », s'il se présente à l'examen sans auto-école ou s'il ne trouve pas son auto-école dans la liste proposée.</p>
+<p>
+<br/>2.4.4. Règles de gestion</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_RAE_001</td>
+<td align="justify">
+<br/>Seules les auto-écoles actives sont transmises par le WS-ETG au SI OA.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_RAE_002</td>
+<td align="justify">
+<br/>Le SI OA doit permettre à un candidat de sélectionner la valeur « Candidat libre », s'il se présente à l'examen sans auto-école ou s'il ne trouve pas son auto-école dans la liste proposée.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_RAE_003</td>
+<td align="justify">
+<br/>L'information « Auto-école » du candidat est enregistrée par le SI OA et transmise au WS-ETG avec le flux « Réponses » à l'issue de l'examen. Elle n'est pas requise avant.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_RAE_004</td>
+<td align="justify">
+<br/>Le candidat doit obligatoirement renseigner le département de son auto-école. Cette obligation vaut aussi pour le cas où le candidat ne trouverait pas son auto-école dans la liste proposée. Si le candidat se présente sans auto-école il doit renseigner le département correspondant au lieu de passage de l'épreuve pratique.</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Figure 5 - Workflow Examen (cas nominal)</p>
+<p>
+<br/>3. EXAMEN<br/>3.1. Vérifier l'identité et le dossier du candidat [SI OA]<br/>3.1.1. Objectifs</p>
+<p>
+<br/>Avant de démarrer une session d'examen, l'examinateur de l'opérateur agréé vérifie l'identité de chaque candidat, et la concordance entre cette identité et le dossier d'inscription du candidat chez l'OA.</p>
+<p>
+<br/>3.1.2. Utilisateurs</p>
+<p>
+<br/>La vérification de l'identité du candidat est assurée par l'examinateur de l'opérateur agréé.</p>
+<p>
+<br/>3.1.3. Description</p>
+<p>
+<br/>L'examinateur doit vérifier l'identité de chaque candidat se présentant à la session d'examen. La vérification se fait en comparant les informations d'identité de la pièce d'identité valide du candidat aux informations enregistrées par l'organisme agréé lors de l'inscription du candidat.</p>
+<p>
+<br/>3.1.4. Règles de gestion</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_EXA_001</td>
+<td align="justify">
+<br/>Il appartient à l'organisme agréé de vérifier la validité du dossier du candidat avant l'épreuve et ce en comparant les informations d'inscription sur le portail avec une pièce d'identité valide du candidat.</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>3.2. Tirer N diapositives [WS-ETG] - Associer un tirage [SI OA]<br/>3.2.1. Objectifs</p>
+<p>
+<br/>Chaque organisme agréé reçoit de la part de la DSR une banque de diapositives de catégorie A et B, constituant les questions de l'épreuve sans les réponses, qu'il stocke sur son système de manière sécurisé. Pour chaque candidat, un tirage aléatoire de 40 diapositives est proposé au lancement de l'examen.<br/>Le calcul des séquences aléatoires de 40 diapositives est fait par le ministère de l'intérieur. Le WS-ETG permet à chaque organisme agréé de télécharger des lots de tirage aléatoires. L'association d'un tirage à un candidat est faite par l'organisme agréé au démarrage de l'examen en puisant dans les tirages transmis au préalable par le WS-ETG.</p>
+<p>
+<br/>3.2.2. Utilisateurs</p>
+<p>
+<br/>L'initialisation d'une épreuve pour un candidat, l'affichage successif des 40 diapositives et l'enregistrement des réponses du candidat sont assurés par le SI OA. Le calcul des séquences aléatoires (tirages) est assuré par le ministère de l'intérieur. Le WS-ETG permet à l'OA de télécharger tous les jours un nombre N_max_tirages de tirages.</p>
+<p>
+<br/>3.2.3. Description</p>
+<p>
+<br/>Le tirage est calculé de manière aléatoire, il s'agit d'une combinaison de 40 diapositives parmi celles constituant la banque ETG. Cette combinaison doit respecter certains critères d'hétérogénéité, de compatibilité, de forme pédagogique, de difficulté et d'ordre de diffusion définis par la DSR.<br/>Au lancement de l'examen, le SI de l'OA associe aléatoirement un tirage à chaque candidat en puisant dans les tirages obtenus de la part du ministère de l'intérieur. L'association entre le candidat et le tirage est horodatée par l'OA. Le début de l'épreuve est aussi horodaté par l'OA.<br/>Le SI de l'OA sollicite le WS-ETG pour le tirage en lui transmettant les informations suivantes :</p>
+<p>
+<br/>- nombre de tirage ;<br/>- la catégorie de permis associée au tirage demandé.</p>
+<p>
+<br/>3.2.4. Règles de gestion</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_TIR_001</td>
+<td align="justify">
+<br/>L'organisme agréé précise le nombre N de tirages souhaité pour une catégorie de permis donnée, soit A ou B. Le nombre de tirages par appel ne peut pas dépasser la valeur « N_max_tirages ».</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_TIR_002</td>
+<td align="justify">
+<br/>La demande de tirages est refusée pour un organisme dont l'agrément est suspendu ou annulé.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_TIR_003</td>
+<td align="justify">
+<br/>Les tirages sont identifiés par un identifiant tirage créé par le WS-ETG. La transmission d'un tirage est datée, l'organisme agréé destinataire du tirage est enregistré.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>RG_TIR_004</td>
+<td align="justify">
+<br/>Les tirages envoyés par le WS-ETG ont une durée de vie limitée « Duree_vie_tirage ».</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>3.3. Demander un résultat pour un candidat [WS-ETG]<br/>3.3.1. Objectifs</p>
+<p>
+<br/>La fin de l'épreuve est horodatée par l'organisme agréé. Celui-ci collecte les réponses du candidat aux quarante diapositives et les transmet au WS-ETG. Ce dernier calcule le résultat, le met à la disposition de l'organisme agréé et le transmet au SI ERPC.</p>
+<p>
+<br/>3.3.2. Utilisateurs</p>
+<p>
+<br/>Le calcul d'un résultat sera demandé par l'organisme agréé pour chaque candidat ayant passé l'examen dans un de ses centres.</p>
+<p>
+<br/>3.3.3. Description</p>
+<p>
+<br/>Un examen est constitué de 40 diapositives successives correspondant au tirage envoyé par le WS-ETG. A chaque diapositive, le candidat répond par une combinaison de 0 à 4 lettres parmi A, B, C et D. Le SI de l'OA collecte l'ensemble des réponses pour un candidat et les transmet au WS-ETG. Celui-ci vérifie le dossier du candidat, calcule le résultat et le renvoie à l'OA.<br/>Le SI de l'OA sollicite le WS-ETG pour le calcul du résultat en lui transmettant les informations suivantes :</p>
+<p>
+<br/>- centre examen ;<br/>- nom, date naissance, NEPH du candidat ;<br/>- auto-école ;<br/>- horodatage (association/début/fin) examen du candidat ;<br/>- état examen (valide ou fraude) ;<br/>- numéro du tirage ;<br/>- références des 40 diapositives ;<br/>- réponses du candidat sur les 40 diapositives.</p>
+<p>
+<br/>Si le résultat est demandé par OA dans un délai inférieur à « Delai_resultat » depuis la fin de l'examen, le WS-ETG renvoie une erreur sinon le résultat.<br/>Les demandes des résultats par lot peuvent être effectuées par une méthode spécifique dans la limite de N_max_resultat par appel.</p>
+<p>
+<br/>3.3.4. Règles de gestion</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Code RG</th>
+<th>
+<br/>Énoncé</th>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_001</td>
+<td align="left">
+<br/>L'association d'un tirage à un candidat est horodatée par l'organisme agréé. Cet horodatage doit être transmis au ministère de l'intérieur avec les réponses du candidat.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_002</td>
+<td align="left">
+<br/>Le tirage associé au candidat est précisé dans le flux réponses du candidat. Ce tirage doit être en cours de validité (non échu). La durée prise en compte pour le calcul de la validité du tirage est celle séparant l'horodatage de l'envoi du tirage par le ministère de l'intérieur de l'horodatage de l'association du tirage au candidat par l'organisme agréé.<br/>D = Date/heure d'association du tirage - Date/heure d'envoi du tirage par le MI.<br/>D&lt;= Duree_vie_tirage.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_003</td>
+<td align="left">
+<br/>Le début de l'épreuve est horodaté par l'organisme agréé. Cet horodatage doit être transmis au WS-ETG avec les réponses du candidat.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_004</td>
+<td align="left">
+<br/>Le délai entre l'association d'un tirage au candidat et le début de l'épreuve ne doit pas dépasser le délai maximum « Délai_association_début ».</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_005</td>
+<td align="left">
+<br/>Le délai entre le début de l'épreuve et la fin de l'épreuve ne doit pas dépasser le délai maximum « Duree_epreuve ».</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_006</td>
+<td align="left">
+<br/>Le nombre de réponses remontées doit être égal à 40. La réponse vide est acceptée et doit correspondre à l'absence de réponse à une diapositive.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_007</td>
+<td align="left">
+<br/>L'examinateur est tenu de signaler les fraudes constatées. L'épreuve du candidat fraudeur doit être interrompue et l'information fraude doit être associée à la remontée des réponses du candidat.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_008</td>
+<td align="left">
+<br/>Aucun résultat n'est calculé si le nombre de réponses est différent de 40.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_009</td>
+<td align="left">
+<br/>Aucun résultat n'est calculé si le dossier GNDC du candidat n'est pas valide.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_010</td>
+<td align="left">
+<br/>Les réponses partielles consécutives à une interruption de l'épreuve (problèmes techniques, évacuation de la salle, etc.) ne doivent pas être remontées au WS-ETG.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>RG_RES_011</td>
+<td align="left">
+<br/>Le résultat du candidat est disponible dans un délai « Delai_resultat » depuis la fin de l'examen.</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>4. PARAMÈTRES</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Constante</th>
+<th>
+<br/>Valeur</th>
+<th>
+<br/>Usage</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>N_max_tirages</td>
+<td align="center" valign="middle">
+<br/>10 000</td>
+<td align="center" valign="middle">
+<br/>Nombre de tirages maximum que l'organisme agréé peut demander par appel</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>N_max_demandes_tirages</td>
+<td align="center" valign="middle">
+<br/>60 000</td>
+<td align="center" valign="middle">
+<br/>Nombre de tirages maximum que l'organisme agréé peut demander par jour</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Delai_association_debut</td>
+<td align="center" valign="middle">
+<br/>30 minutes</td>
+<td align="center" valign="middle">
+<br/>Délai maximum entre l'association d'un tirage à un candidat et le début de son examen</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Duree_epreuve</td>
+<td align="center" valign="middle">
+<br/>45 minutes</td>
+<td align="center" valign="middle">
+<br/>Délai maximum entre le début de l'épreuve et la fin de l'épreuve</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Duree_vie_tirage</td>
+<td align="center" valign="middle">
+<br/>216 heures</td>
+<td align="center" valign="middle">
+<br/>Durée de vie d'un tirage à partir de sa date de transmission à un OA</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>N_max_inscription</td>
+<td align="center" valign="middle">
+<br/>500</td>
+<td align="center" valign="middle">
+<br/>Nombre maximum de contrôles d'inscription demandés par appel</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>N_max_resultats</td>
+<td align="center" valign="middle">
+<br/>500</td>
+<td align="center" valign="middle">
+<br/>Nombre maximum de résultats demandés par appel</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Delai_resultat</td>
+<td align="center">
+<br/>24 H</td>
+<td align="center">
+<br/>Délai de disponibilité du résultat</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030978561" datesignatexte="2015-08-06" id="JORFTEXT000030978561" naturetexte="LOI" nortexte="EINX1426821L" num="" numtexte="2015-990" sens="source" typelien="CITATION">LOI n° 2015-990 du 6 août 2015</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la route.</LIEN>
+</LIENS>
+</ARTICLE>

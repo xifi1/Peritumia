@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025495522</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/49/55/LEGIARTI000025495522.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>52</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-03-14</DATE_DEBUT>
+<DATE_FIN>2017-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000512459" date_publi="1986-01-11" date_signature="1986-01-09" ministere="" nature="LOI" nor="" num="86-33" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 86-33 du 9 janvier 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000512459">LOI n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 86-33 du 9 janvier 1986" debut="1986-01-11" fin="2999-01-01" id_txt="LEGITEXT000006068965">Loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-11" fin="2999-01-01" id="LEGISCTA000006103456">Chapitre 4 : Positions.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-11" fin="2022-03-01" id="LEGISCTA000006125418">Section 2 : Détachement.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-11" etat="MODIFIE" fin="2012-03-14" id="LEGIARTI000006695934" num="52" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-14" etat="MODIFIE" fin="2017-04-15" id="LEGIARTI000025495522" num="52" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-04-15" etat="ABROGE" fin="2022-03-01" id="LEGIARTI000034424014" num="52" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le fonctionnaire détaché est soumis aux règles régissant la fonction qu'il exerce par l'effet de son détachement, à l'exception des dispositions des articles L. 1234-9, L. 1243-1 à L. 1243-4 et L. 1243-6 du code du travail ou de toute disposition législative, réglementaire ou conventionnelle prévoyant le versement d'indemnité de licenciement ou de fin de carrière.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025489865" datesignatexte="2012-03-12" id="LEGIARTI000025491990" naturetexte="LOI" nortexte="MFPF1116839L" num="72" numtexte="2012-347" sens="cible" typelien="MODIFIE">LOI n°2012-347
+ du 12 mars 2012 - art. 72</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901122" naturetexte="CODE" nortexte="" num="L1234-9" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1234-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901212" naturetexte="CODE" nortexte="" num="L1243-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1243-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901217" naturetexte="CODE" nortexte="" num="L1243-6" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1243-6</LIEN>
+</LIENS>
+</ARTICLE>

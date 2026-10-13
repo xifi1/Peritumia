@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000017840420</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/17/84/04/LEGIARTI000017840420.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-12-29</DATE_DEBUT>
+<DATE_FIN>2013-08-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000798761" date_publi="2004-01-07" date_signature="2003-12-06" ministere="MINISTERE DES AFFAIRES SOCIALES, DU TRAVAIL ET DE LA SOLIDARITE" nature="ARRETE" nor="SOCT0311946A" num="" num_parution_jo="0005">
+<TITRE_TXT c_titre_court="Arrêté du 6 décembre 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000798761">Arrêté du 6 décembre 2003 relatif aux conditions de délivrance du certificat et de l'agrément pour les organismes en charge de la surveillance individuelle de l'exposition des travailleurs aux rayonnements ionisants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 décembre 2003" debut="2004-01-07" fin="2013-08-07" id_txt="LEGITEXT000005763457">Arrêté du 6 décembre 2003 relatif aux conditions de délivrance du certificat et de l'agrément pour les organismes en charge de la surveillance individuelle de l'exposition des travailleurs aux rayonnements ionisants</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-01-07" fin="2013-08-07" id="LEGISCTA000006103046">TITRE III : PROCÉDURES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-01-07" etat="MODIFIE" fin="2006-08-23" id="LEGIARTI000006680415" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-08-23" etat="MODIFIE" fin="2007-12-29" id="LEGIARTI000006680416" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-12-29" etat="ABROGE" fin="2013-08-07" id="LEGIARTI000017840420" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Le dossier de demande d'agrément est déposé à l'Autorité de sûreté nucléaire au moins trois mois avant le début de la période pour laquelle l'agrément ou le renouvellement de l'agrément est sollicité. </p>
+<p>Le dossier de demande d'agrément comprend les pièces suivantes :</p>
+<p>- la portée de l'agrément demandé ;</p>
+<p>- l'identification de l'organisme agréé ou du laboratoire d'analyses de biologie médicale et, le cas échéant, de l'organisation dont il fait partie ;</p>
+<p>- l'attestation d'accréditation ou le courrier de notification, ainsi que les rapports d'audit ;</p>
+<p>- les résultats de caractérisation, ainsi que l'avis de l'Institut de radioprotection et de sûreté nucléaire, mentionnés à l'article 2 du présent arrêté ;</p>
+<p>- l'avis de l'Institut de radioprotection et de sûreté nucléaire sur les résultats obtenus à l'intercomparaison mentionnée à l'article 4 du présent arrêté ;</p>
+<p>- le descriptif des services proposés, ainsi que leurs tarifs.</p>
+<p>II. - Conformément à l'article R. 231-93 du code du travail, l'agrément est délivré par décision de l'Autorité de sûreté nucléaire. <br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000017755964" datesignatexte="2007-12-21" id="LEGIARTI000017790159" naturetexte="ARRETE" nortexte="MTST0773813A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 21 décembre 2007 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000027806070" datesignatexte="2013-06-21" id="LEGIARTI000027808368" naturetexte="ARRETE" nortexte="ETST1314141A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 21 juin 2013 - art. 10 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006806765" naturetexte="CODE" nortexte="" num="R231-93" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R231-93</LIEN>
+</LIENS>
+</ARTICLE>

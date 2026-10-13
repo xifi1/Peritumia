@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006886764</ID>
+<ANCIEN_ID>UTIAJXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/67/LEGIARTI000006886764.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-08-18</DATE_DEBUT>
+<DATE_FIN>1991-04-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006075008" date_publi="2999-01-01" date_signature="1986-12-22" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 1986" debut="1987-01-17" fin="1991-04-17" id_txt="LEGITEXT000006075008">Arrêté du 22 décembre 1986 relatif aux conditions d'homologation et d'utilisation d'un aérodrome pour l'exécution de procédures d'approche de précision</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-01-17" etat="MODIFIE" fin="1989-08-11" id="LEGIARTI000006886763" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-08-18" etat="ABROGE" fin="1991-04-17" id="LEGIARTI000006886764" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>    Les procédures d'approche de précision sont des procédures d'approche directe aux instruments utilisant des informations en azimut, en site et en distances fournies par une installation électronique au sol (ILS, MLS, PAR...).<br/>
+<br/>   " Elles sont classées en trois catégories, compte tenu notamment de la hauteur de décision associée :<br/>
+<br/>   " - 60 mètres (200 pieds) minimum en catégorie I ;<br/>
+<br/>   " - 30 mètres (100 pieds) minimum et inférieure à 60 mètres (200 pieds) en catégorie II ;<br/>
+<br/>   " - inférieure à 30 mètres (100 pieds) en catégorie III. "<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1989-07-25 art. 1 JORF 11 août 1989</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1989-07-25 art. 2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1991-03-15 art. 8 JORF 17 avril 1991</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGITEXT000006074234" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de l'aviation civile D131-1 à D131-10</LIEN>
+</LIENS>
+</ARTICLE>

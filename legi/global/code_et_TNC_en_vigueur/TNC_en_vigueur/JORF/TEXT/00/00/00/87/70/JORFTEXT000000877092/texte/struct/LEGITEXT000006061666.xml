@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006061666</ID>
+<ANCIEN_ID>SPHK3</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/16/LEGITEXT000006061666.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000877092</CID>
+<NUM>69-662</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1969-06-21</DATE_PUBLI>
+<DATE_TEXTE>1969-06-13</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2022-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000877092" num="69-662"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1977-03-28" fin="2999-01-01" id="LEGITEXT000006061666" num="69-662"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006104234" debut="1969-06-21" etat="ABROGE" fin="1975-10-16" id="LEGISCTA000006104234" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104234.xml">Titre Ier : De la composition du cadre du personnel de direction des établissements d'hospitalisation, de soins et de cure publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104241" debut="1975-10-16" etat="ABROGE" fin="1985-05-10" id="LEGISCTA000006104241" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104241.xml">Titre Ier : De la composition du cadre du personnel de direction des établissements d'hospitalisation publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104243" debut="1985-05-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006104243" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104243.xml">Titre 1er : De la composition du cadre du personnel de direction des établissements énumérés par l'article L. 792 (1°, 2°, 3°) du code de la santé publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104242" debut="1975-10-16" etat="ABROGE" fin="1986-03-16" id="LEGISCTA000006104242" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104242.xml">Titre 1er : De la composition du cadre du personnel de direction des établissements d'hospitalisation publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104235" debut="1969-06-21" etat="ABROGE" fin="1986-03-16" id="LEGISCTA000006104235" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104235.xml">Titre 1er : De la composition du cadre du personnel de direction des établissements d'hospitalisation de soins et de cure publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104244" debut="1985-05-10" etat="ABROGE" fin="1986-03-16" id="LEGISCTA000006104244" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104244.xml">Titre 1er : De la composition du cadre du personnel de direction des établissements énumérés par l'article L. 972 (1°,2°,3°) du code de la santé publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104236" debut="1969-06-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006104236" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104236.xml">Titre II : De la nomination</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104237" debut="1969-06-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006104237" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104237.xml">Titre III : De l'avancement et du classement dans les échelons</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104238" debut="1975-10-16" etat="ABROGE" fin="2012-12-30" id="LEGISCTA000006104238" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104238.xml">Titre III bis : De la désignation des secrétaires généraux de syndicats interhospitaliers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104239" debut="1975-10-16" etat="ABROGE" fin="2012-12-30" id="LEGISCTA000006104239" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104239.xml">Titre III bis : De la désignation de secrétaires généraux de syndicats interhospitaliers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104240" debut="1969-06-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006104240" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104240.xml">Titre IV : Dispositions transitoires</LIEN_SECTION_TA>
+<LIEN_ART debut="1977-03-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006707703" num="46" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

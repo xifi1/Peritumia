@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006677457</ID>
+<ANCIEN_ID>SHIDWXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/74/LEGIARTI000006677457.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>1989-01-01</DATE_DEBUT>
+<DATE_FIN>1986-03-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072487" date_publi="2999-01-01" date_signature="1981-02-14" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 14 février 1981" debut="1981-03-11" fin="1986-03-12" id_txt="LEGITEXT000006072487">Arrêté du 14 février 1981 relatif à une dérogation aux dispositions de l'article 9 (paragraphe 1er) du décret du 14 novembre 1962 en ce qui concerne l'utilisation de dispositifs de séparation omnipolaires.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-03-11" etat="MODIFIE" fin="1989-01-01" id="LEGIARTI000006677456" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1989-01-01" etat="PERIME" fin="1986-03-12" id="LEGIARTI000006677457" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>Arrêté du 7 avril 1981 : application aux établissements agricoles. <br/>
+<br/>Arrêté du 14 mai 1987 art. 1 : prorogation. <br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Par dérogation aux dispositions du paragraphe 1er de l'article 9 du décret du 14 novembre 1962 susvisé qui imposent des dispositifs permettant d'effectuer la séparation simultanée de tous les conducteurs actifs, les chefs d'établissement sont autorisés : <br/>
+<br/>   1° Dans les installations nouvelles, à utiliser des dispositifs de séparation unipolaires, lorsque le produit du courant nominal (exprimé en ampères) par le nombre de conducteurs actifs dépasse 6400 dans les classes Basse tension et Moyenne tension ou 7500 en classe Haute tension (en courant alternatif ou continu). <br/>
+<br/>   2° Dans les installations existantes : <br/>
+<br/>   A utiliser des dispositifs de séparation unipolaires, lorsque le produit courant nominal (exprimé en ampères) par le nombre de conducteurs actifs dépasse 6400 dans les classes Basse tension et Moyenne tension ou 7500 en classe Haute tension (en courant alternatif ou continu) ; <br/>
+<br/>   A ne remplacer par des dispositifs de séparation omnipolaires les dispositifs de séparation unipolaires qu'au fur et à mesure des travaux de renouvellement ou de modifications : <br/>
+<br/>   En classe Basse tension en courant continu, lorsque les intensités nominales dépassent 1000 ampères par conducteur actif ; <br/>
+<br/>   En classe Moyenne tension ou Haute tension (en courant continu ou alternatif), lorsque les intensités nominales dépassent 200 ampères par conducteur actif.<br/>
+<br/>   Ces dérogations sont accordées à condition que la manoeuvre de ces appareils soit réservée exclusivement au personnel qualifié spécialement désigné à cet effet par le chef d'établissement et que soient réalisées sur les circuits séparés les mesures compensatrices de sécurité ci-après : <br/>
+<br/>   a) Pour les installations de classe Basse tension : <br/>
+<br/>   Condamnation des appareils de sectionnement et consignation des installations ou parties d'installations concernées pendant toute la durée de l'intervention ; <br/>
+<br/>   Vérification de l'absence de tension avant le commencement des travaux ; <br/>
+<br/>   b) Pour les installations de classe Moyenne tension ou Haute tension : outre la mise en oeuvre des mesures figurant au paragraphe a ci-dessus et de celles prévues au paragraphe 2 de l'article 49 du décret, mise à la terre et en court-circuit des conducteurs actifs avant tout travail sur le circuit séparé.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1981-04-07</LIEN>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="JORFTEXT000000866441" naturetexte="DECRET" nortexte="TEFT8804060D" num="" numtexte="88-1056" sens="source" typelien="CITATION">Décret 88-1056 1988-11-14</LIEN>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="JORFTEXT000000866441" naturetexte="DECRET" nortexte="TEFT8804060D" num="" numtexte="88-1056" sens="source" typelien="TXT_SOURCE">Décret 88-1056 1988-11-14</LIEN>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="LEGIARTI000006675660" naturetexte="DECRET" nortexte="TEFT8804060D" num="59" numtexte="88-1056" sens="source" typelien="MODIFICATION">Décret n°88-1056 du 14 novembre 1988 - art. 59 (V) JORF 24 novembre 1988 en vigueur le 1er janvier 1989</LIEN>
+</LIENS>
+</ARTICLE>

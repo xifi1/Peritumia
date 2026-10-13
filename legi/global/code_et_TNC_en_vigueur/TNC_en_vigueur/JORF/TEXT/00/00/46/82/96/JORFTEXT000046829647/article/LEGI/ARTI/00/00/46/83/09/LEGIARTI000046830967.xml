@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046830967</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/83/09/LEGIARTI000046830967.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-12-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046829647" date_publi="2022-12-29" date_signature="2022-12-23" ministere="Ministère de la transition énergétique" nature="ARRETE" nor="ENER2226358A" num="" num_parution_jo="0301">
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046829647">Arrêté du 23 décembre 2022 pris en application de l'article R. 171-13 du code de la construction et de l'habitation et relatif aux modalités de calcul du niveau des émissions de gaz à effet de serre pour les pompes à chaleur hybrides</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2022" debut="2022-12-30" fin="2999-01-01" id_txt="LEGITEXT000046830953">Arrêté du 23 décembre 2022 pris en application de l'article R. 171-13 du code de la construction et de l'habitation et relatif aux modalités de calcul du niveau des émissions de gaz à effet de serre pour les pompes à chaleur hybrides</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046830967" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046829653" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Pour l'application de l'article R. 171-13 du code de la construction et de l'habitation, le niveau des émissions de gaz à effet de serre d'une pompe à chaleur comportant un dispositif d'appoint utilisant un combustible liquide ou gazeux et une régulation qui assure le pilotage des deux générateurs est calculé conformément aux modalités définies en annexe au présent arrêté, lorsque le niveau des émissions de gaz à effet de serre du combustible liquide ou gazeux en gCO2eq/kWh PCI dépasse la valeur maximale fixée à l'article R. 171-13.<br/>Le professionnel réalisant l'installation de la pompe à chaleur hybride remet au maître d'ouvrage une note de dimensionnement de la pompe à chaleur. Lorsque la pompe à chaleur hybride assure le chauffage des locaux, le dimensionnement est réalisé par rapport aux déperditions calculées à la température extérieure de base définie par la norme NF EN 12 831.<br/>II. - La note de dimensionnement indique le niveau des émissions de gaz à effet de serre mentionné au I ainsi que les éléments suivants tels que mentionnés en annexe au présent arrêté :<br/>1° Usages couverts par la pompe à chaleur hybride : chauffage seul ; eau chaude sanitaire seule ; chauffage et eau chaude sanitaire ;<br/>2° Mode de régulation choisi par le professionnel réalisant l'installation ;<br/>3° S'agissant d'une pompe à chaleur hybride assurant uniquement le chauffage des locaux ou assurant à la fois le chauffage des locaux et la production d'eau chaude sanitaire :<br/>a) besoins annuels de chaleur pour le chauffage des locaux couverts par la pompe à chaleur hors appoint ;<br/>b) besoins annuels de chaleur pour le chauffage des locaux couverts par l'ensemble de la pompe à chaleur hybride ;<br/>c) besoins annuels de chaleur pour le chauffage des locaux et la production d'eau chaude sanitaire ;<br/>d) coefficient de performance saisonnier (SCOP) du dispositif de chauffage des locaux par la pompe à chaleur hors appoint ;<br/>e) facteur d'émission de l'électricité pour l'usage « chauffage » (FEélec., chauffage) ;<br/>f) facteur d'émission du combustible liquide ou gazeux (FEappoint).<br/>4° S'agissant d'une pompe à chaleur hybride assurant uniquement la production d'eau chaude sanitaire :<br/>a) besoins annuels de chaleur pour la production d'eau chaude sanitaire couverts par la pompe à chaleur hors appoint ;<br/>b) besoins annuels de chaleur pour la production d'eau chaude sanitaire couverts par l'ensemble de la pompe à chaleur hybride ;<br/>c) coefficient de performance (COP) du chauffe-eau thermodynamique ;<br/>d) facteur d'émission de l'électricité pour l'usage « production d'eau chaude sanitaire » (FEélec., ECS) ;<br/>e) facteur d'émission du combustible liquide ou gazeux (FEappoint).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000044893796" naturetexte="CODE" nortexte="" num="R171-13" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R171-13 (V)</LIEN>
+</LIENS>
+</ARTICLE>

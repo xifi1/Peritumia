@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006842029</ID>
+<ANCIEN_ID>UFAXXXXXXXX2X330R003XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/84/20/LEGIARTI000006842029.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R330-3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-06-01</DATE_DEBUT>
+<DATE_FIN>2018-05-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074228" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la route." debut="2001-05-27" fin="2999-01-01" id_txt="LEGITEXT000006074228">Code de la route</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-05-27" fin="2999-01-01" id="LEGISCTA000006108688">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-05-27" fin="2999-01-01" id="LEGISCTA000006129091">Livre III : Le véhicule.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-06-01" fin="2999-01-01" id="LEGISCTA000006143857">Titre III : Enregistrement et communication des informations relatives à la circulation des véhicules.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-06-01" etat="MODIFIE" fin="2018-05-26" id="LEGIARTI000006842029" num="R330-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-05-26" etat="MODIFIE" fin="2020-12-24" id="LEGIARTI000036942330" num="R330-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-12-24" etat="MODIFIE" fin="2021-03-18" id="LEGIARTI000042724797" num="R330-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-03-18" etat="MODIFIE" fin="2022-04-09" id="LEGIARTI000043259635" num="R330-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-04-09" etat="MODIFIE" fin="2024-01-01" id="LEGIARTI000045534125" num="R330-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048822431" num="R330-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>La communication des informations visées à l'article L. 330-2 aux fonctionnaires habilités à constater des infractions aux dispositions du présent code, autres que ceux déjà cités à l'article R. 330-2, est effectuée par les services de la police nationale ou de la gendarmerie territorialement compétents.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000578193" datesignatexte="2001-03-22" id="JORFTEXT000000578193" naturetexte="DECRET" nortexte="EQUS0100055D" num="" numtexte="2001-251" sens="source" typelien="CODIFICATION">Décret 2001-251 2001-03-22 JORF 25 mars 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000043258386" datesignatexte="2021-03-16" id="LEGITEXT000043259209" naturetexte="DECRET" nortexte="INTS2018457D" num="" numtexte="2021-285" sens="cible" typelien="CITATION">Décret n°2021-285 du 16 mars 2021 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000048734925" datesignatexte="2023-12-29" id="LEGITEXT000048803424" naturetexte="DECRET" nortexte="IOMD2320648D" num="" numtexte="2023-1387" sens="cible" typelien="CITATION">Décret n°2023-1387 du 29 décembre 2023 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000048734925" datesignatexte="2023-12-29" id="LEGIARTI000048803430" naturetexte="DECRET" nortexte="IOMD2320648D" num="1" numtexte="2023-1387" sens="cible" typelien="CITATION">Décret n°2023-1387 du 29 décembre 2023 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074947" datesignatexte="2999-01-01" id="LEGIARTI000006876055" naturetexte="CODE" nortexte="" num="R247-8" numtexte="" sens="cible" typelien="CONCORDE">Code de la route - art. R247-8 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code de la route R247-8</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006841194" naturetexte="CODE" nortexte="" num="L330-2" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. L330-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

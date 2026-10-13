@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006662512</ID>
+<ANCIEN_ID>AELXXXXXXXX726L002AXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/66/25/LEGIARTI000006662512.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L726-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-05-07</DATE_DEBUT>
+<DATE_FIN>2010-01-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006101336">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2022-02-26" id="LEGISCTA000006124131">Livre VII : Régime de l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-07" fin="2022-02-26" id="LEGISCTA000006140246">Titre II : Dispositions spécifiques à Saint-Pierre-et-Miquelon</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-07" fin="2010-01-23" id="LEGISCTA000006154823">Chapitre VI : Les institutions en matière bancaire et financière</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-07" fin="2010-01-23" id="LEGISCTA000006170924">Section 2 : La commission bancaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2004-10-22" id="LEGIARTI000006662510" num="L726-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-10-22" etat="MODIFIE" fin="2005-05-07" id="LEGIARTI000006662511" num="L726-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-05-07" etat="ABROGE" fin="2010-01-23" id="LEGIARTI000006662512" num="L726-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les articles L. 613-12 à L. 613-14, L. 613-31-1 à L. 613-31-10 et L. 613-33 ne sont pas applicables à Saint-Pierre-et-Miquelon.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504724" datesignatexte="1984-01-24" id="JORFTEXT000000504724" naturetexte="LOI" nortexte="" num="" numtexte="84-46" sens="source" typelien="CONCORDANCE">Loi 84-46 1984-01-24 art. 101 II</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="CODIFICATION">Ordonnance 2000-1223 2000-12-14 JORF 16 décembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31 I JORF 3 juillet 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000000424044" datesignatexte="2005-05-06" id="LEGIARTI000006718387" naturetexte="ORDONNANCE" nortexte="ECOX0400249R" num="86" numtexte="2005-429" sens="source" typelien="MODIFICATION">Ordonnance n°2005-429 du 6 mai 2005 - art. 86 () JORF 7 mai 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000021719945" datesignatexte="2010-01-21" id="LEGIARTI000021721325" naturetexte="ORDONNANCE" nortexte="ECEX0929065R" num="20" numtexte="2010-76" sens="cible" typelien="ABROGE">Ordonnance n°2010-76
+ du 21 janvier 2010 - art. 20</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGITEXT000006072026" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006660033" naturetexte="CODE" nortexte="" num="L613-33" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L613-33</LIEN>
+</LIENS>
+</ARTICLE>

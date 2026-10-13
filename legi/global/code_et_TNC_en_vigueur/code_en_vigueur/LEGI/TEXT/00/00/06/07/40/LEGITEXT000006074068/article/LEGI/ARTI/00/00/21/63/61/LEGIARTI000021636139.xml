@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021636139</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/63/61/LEGIARTI000021636139.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A111</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-01-01</DATE_DEBUT>
+<DATE_FIN>2018-12-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074068" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des pensions militaires d'invalidité et des victimes de la guerre." debut="1951-04-26" fin="2017-01-01" id_txt="LEGITEXT000006074068">Code des pensions militaires d'invalidité et des victimes de la guerre</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code des pensions militaires d'invalidité et des victimes de guerre." debut="2017-01-01" fin="2999-01-01" id_txt="LEGITEXT000031712069">Code des pensions militaires d'invalidité et des victimes de guerre</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1951-04-29" fin="2999-01-01" id="LEGISCTA000006107972">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1951-04-29" fin="2018-12-09" id="LEGISCTA000006128423">Livre II : Régimes rattachés au régime général et régimes spéciaux.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1951-04-29" fin="2018-12-09" id="LEGISCTA000006142714">Titre Ier : Régimes applicables à certains personnels militaires et assimilés.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1951-04-29" fin="2018-12-09" id="LEGISCTA000006157291">Chapitre III : Affectés spéciaux de la défense passive.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1951-04-29" etat="MODIFIE" fin="2010-01-01" id="LEGIARTI000006793182" num="A111" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-01-01" etat="ABROGE" fin="2018-12-09" id="LEGIARTI000021636139" num="A111" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les pays d'outre-mer, les recours contre les décisions du fonctionnaire délégataire ou, le cas échéant, du       ministre chargé des anciens combattants et victimes de guerre sont portés devant les juridictions prévues aux articles R. 118 à R. 140. Les frais qu'entraînent ces recours sont réglés au taux et dans les formes prévus par les articles R. 141 à R. 145.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021572864" datesignatexte="2009-12-30" id="LEGIARTI000021576318" naturetexte="DECRET" nortexte="DEFD0922993D" num="17" numtexte="2009-1755" sens="cible" typelien="MODIFIE">Décret n°2009-1755
+ du 30 décembre 2009 - art. 17</LIEN>
+<LIEN cidtexte="JORFTEXT000037779606" datesignatexte="2018-12-03" id="LEGIARTI000037783920" naturetexte="ARRETE" nortexte="ARMD1827216A" num="40" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 3 décembre 2018 - art. 40 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGITEXT000006074068" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des victimes de la guerre.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006795176" naturetexte="CODE" nortexte="" num="R141" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des victimes de la guerre. - art. R141</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006795177" naturetexte="CODE" nortexte="" num="R142" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des victimes de la guerre. - art. R142</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006795180" naturetexte="CODE" nortexte="" num="R143" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des victimes de la guerre. - art. R143</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006795181" naturetexte="CODE" nortexte="" num="R144" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des victimes de la guerre. - art. R144</LIEN>
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006795182" naturetexte="CODE" nortexte="" num="R145" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des victimes de la guerre. - art. R145</LIEN>
+</LIENS>
+</ARTICLE>

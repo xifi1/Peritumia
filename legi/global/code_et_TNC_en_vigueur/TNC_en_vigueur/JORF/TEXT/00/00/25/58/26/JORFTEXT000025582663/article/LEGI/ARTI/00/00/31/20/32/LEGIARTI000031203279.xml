@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031203279</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/20/32/LEGIARTI000031203279.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>77</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-09-13</DATE_DEBUT>
+<DATE_FIN>2021-12-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025582663" date_publi="2012-03-28" date_signature="2012-03-19" ministere="Ministère de l'écologie, du développement durable, des transports et du logement Transports" nature="ARRETE" nor="TRAT1208556A" num="" num_parution_jo="0075">
+<TITRE_TXT c_titre_court="Arrêté du 19 mars 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025582663">Arrêté du 19 mars 2012 fixant les objectifs, les méthodes, les indicateurs de sécurité et la réglementation technique de sécurité et d'interopérabilité applicables sur le réseau ferré national</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 mars 2012" debut="2012-03-29" fin="2999-01-01" id_txt="LEGITEXT000025584149">Arrêté du 19 mars 2012 fixant les objectifs, les méthodes, les indicateurs de sécurité et la réglementation technique de sécurité et d'interopérabilité applicables sur le réseau ferré national</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-03-29" fin="2021-12-20" id="LEGISCTA000025584201">TITRE V : EXIGENCES RELATIVES À L'EXPLOITATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-03-29" fin="2021-12-20" id="LEGISCTA000025584169">Chapitre III : Gestion des circulations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-03-29" fin="2021-12-20" id="LEGISCTA000025584187">Section 1 : Organisation de la gestion des circulations</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-29" etat="MODIFIE" fin="2015-09-13" id="LEGIARTI000025584385" num="77" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-09-13" etat="ABROGE" fin="2021-12-20" id="LEGIARTI000031203279" num="77" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025582823" num="77" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p> 					La documentation d'exploitation fixe les caractéristiques d'exploitation de chaque ligne ou section de ligne et de chaque établissement, et notamment :</p>
+<p>
+<br/> 					 a) Le ou les sens de circulation des trains sur chacune des voies en mode nominal et les dispositions relatives à l'espacement et l'aiguillage des trains et à la protection de certaines installations ;</p>
+<p>
+<br/> 					 b) Les dispositions relatives au départ et à la réception des trains, à la desserte des établissements, à la cessation et la reprise du service de la circulation dans les établissements, à la fermeture et à l'ouverture d'une ligne à la circulation ;</p>
+<p>
+<br/> 					 c) Les zones d'action des établissements en indiquant leurs particularités d'exploitation (présence permanente ou temporaire ou non d'un agent habilité à la tâche essentielle pour la sécurité " Assurer le service de la circulation ferroviaire ", établissements télécommandés, voies de service...) ;</p>
+<p>
+<br/> 					 d) Les conditions d'exploitation de chaque secteur géographique de voies de service par un unique agent d'un exploitant ferroviaire ;</p>
+<p>
+<br/> 					 e) Les conditions de changement de sens de circulation des trains sur une voie et, le cas échéant, les installations de contresens utilisées, lorsque les circonstances imposent de ne plus utiliser le sens normal, notamment en cas de travaux ou d'incident ; les personnels concernés sont informés en temps utile de la modification de configuration et des conditions de circulation des trains ;</p>
+<p>
+<br/> 					 f) Les dispositions garantissant la protection des trains contre le risque de collision par rattrapage notamment pour des usages particuliers, des exploitations spécifiques ne faisant pas intervenir la notion d'espacement, des circulations ne faisant pas fonctionner correctement les installations d'espacement ou dont les conditions de circulation ne permettent pas d'assurer l'espacement ;</p>
+<p>
+<br/> 					 g) Les équipements compris dans l'infrastructure ferroviaire mis à disposition des exploitants ferroviaires, notamment les installations de sécurité désignées comme simples en application du II de l'article 76 du présent arrêté et les moyens pour l'échange des communications nécessaires à l'exploitation mentionnées à l'article 17 du présent arrêté, leurs modalités et contraintes d'utilisation.<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031146711" datesignatexte="2015-08-25" id="LEGIARTI000031148795" naturetexte="ARRETE" nortexte="DEVT1503848A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 25 août 2015 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000044518504" datesignatexte="2021-12-09" id="LEGIARTI000044533788" naturetexte="ARRETE" nortexte="TRAT2135423A" num="49" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 décembre 2021 - art. 49</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039392911</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/39/29/LEGIARTI000039392911.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>130.9.2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-11-17</DATE_DEBUT>
+<DATE_FIN>2023-08-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086624">Livre Ier : Moyens et procèdures</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086628">Division 130 : Délivrance des titres de sécurité.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-04-07" fin="2023-08-25" id="LEGISCTA000025638890">Chapitre III : Permis de navigation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-04-07" etat="MODIFIE" fin="2019-11-17" id="LEGIARTI000034373413" num="130.9.2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-11-17" etat="ABROGE" fin="2023-08-25" id="LEGIARTI000039392911" num="130.9.2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Périodicité de renouvellement du permis de navigation des navires de plaisance à utilisation commerciale de longueur de coque (Lh) inférieure ou égale à 24 mètres</p>
+<br/>
+<p>Lors de la première visite périodique après le 31 mars 2017, la périodicité de renouvellement du permis de navigation des navires de plaisance à utilisation commerciale de longueur de coque inférieure ou égale à 24 mètres peut être définie selon les modalités suivantes :<br/>
+<br/>
+1. Tout navire faisant l'objet d'un changement de propriétaire fait l'objet d'une visite spéciale dans un délai de 3 mois après l'enregistrement de la déclaration par le centre de sécurité des navires compétent.<br/>
+<br/>
+2. La durée de validité du permis de navigation est déterminée en fonction d'un critère d'évaluation.<br/>
+<br/>
+3. Le critère d'évaluation utilise les paramètres suivants :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			RÉF</th>
+<th>
+<br/>
+			PARAMÈTRES</th>
+<th>
+<br/>
+			CRITÈRES</th>
+<th>
+<br/>
+			VALEURS D'ÉVALUATION</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			1</td>
+<td align="left">
+<br/>
+			Type de navires.<br/>
+<br/>
+			Ces valeurs ne sont pas cumulables. Le cas échéant, la plus élevée est à retenir.</td>
+<td align="center">
+<br/>
+			Moteur P &lt; 250 Kw<br/>
+<br/>
+			Moteur P ≥ 250Kw<br/>
+<br/>
+			Voilier</td>
+<td align="center">
+<br/>
+			2<br/>
+<br/>
+			3<br/>
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			2</td>
+<td align="left">
+<br/>
+			Catégorie de conception (pour les navires CE)</td>
+<td align="center">
+<br/>
+			Module A, A bis ou PCA<br/>
+<br/>
+			Module B + C<br/>
+<br/>
+			Modules B + D, B + E, B + F, G ou H</td>
+<td align="center">
+<br/>
+			1<br/>
+<br/>
+			0<br/>
+<br/>
+			-1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			3</td>
+<td align="left">
+<br/>
+			Âge du navire</td>
+<td align="center">
+<br/>
+			A ≤ 10<br/>
+<br/>
+			A &gt; 10</td>
+<td align="center">
+<br/>
+			0<br/>
+<br/>
+			2</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			4</td>
+<td align="left">
+<br/>
+			Catégorie de navigation</td>
+<td align="center">
+<br/>
+			1re et 2 ᵉ<br/>
+<br/>
+			3 ᵉ<br/>
+<br/>
+			4 ᵉ et 5 ᵉ</td>
+<td align="center">
+<br/>
+			4<br/>
+<br/>
+			2<br/>
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			5</td>
+<td align="left" colspan="2">
+<br/>
+			Navigation internationale (valeur cumulable avec celle liée à la catégorie de navigation susvisée)</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			6</td>
+<td align="left">
+<br/>
+			Nombre de passagers</td>
+<td align="center">
+<br/>
+			n &lt; 6<br/>
+<br/>
+			6 ≤ n ≤ 12<br/>
+<br/>
+			n &gt; 12</td>
+<td align="center">
+<br/>
+			0<br/>
+<br/>
+			2<br/>
+<br/>
+			5</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			7</td>
+<td align="left">
+<br/>
+			Nombre de prescription (s) émises lors de la dernière visite</td>
+<td align="center">
+<br/>
+			n = 0<br/>
+<br/>
+			1 ≤ n ≤ 5<br/>
+<br/>
+			n &gt; 5</td>
+<td align="center">
+<br/>
+			0<br/>
+<br/>
+			1<br/>
+<br/>
+			3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			8</td>
+<td align="left">
+<br/>
+			Nombre (n) d'accident (s) du travail, ayant fait l'objet d'une déclaration, sur 5 années</td>
+<td align="center">
+<br/>
+			n</td>
+<td align="center">
+<br/>
+			n</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9</td>
+<td align="left">
+<br/>
+			Nombre (n) d'avarie (s) à la mer dont a fait l'objet le navire sur cinq années</td>
+<td align="center">
+<br/>
+			n</td>
+<td align="center">
+<br/>
+			n</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			10</td>
+<td align="left">
+<br/>
+			Nombre (n) de retrait (s) et de suspension (s) du permis de navigation dont a fait l'objet le navire sur cinq années</td>
+<td align="center">
+<br/>
+			n</td>
+<td align="center">
+<br/>
+			n</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			11</td>
+<td align="left" colspan="2">
+<br/>
+			Précédente délivrance du permis de navigation avec une validité<br/>
+<br/>
+			inférieure à la validité maximum (1)</td>
+<td align="center">
+<br/>
+			2</td>
+</tr>
+<tr>
+<td colspan="4">(1) La non-réalisation de prescriptions dans les délais impartis illustre ce critère.</td>
+</tr>
+</tbody>
+</table>
+
+<p>4. Le critère d'évaluation est la somme des 11 valeurs d'évaluation.<br/>
+<br/>
+5. Le critère d'évaluation est calculé au jour de la visite périodique.<br/>
+<br/>
+6. La périodicité est définie de la manière suivante :</p>
+<p>-navire ayant un critère d'évaluation inférieur ou égal à 5. La durée de validité du permis de navigation est de 5 ans maximum ;<br/>
+<br/>
+-navire ayant un critère d'évaluation compris entre 6 inclus et 9 inclus. La durée de validité du permis de navigation est de 2,5 ans maximum ;<br/>
+<br/>
+-navire ayant un critère d'évaluation supérieur ou égal à 10. La durée de validité du permis de navigation est de 1 an maximum.</p>
+<p>7. Il revient à l'exploitant du navire de solliciter le centre de sécurité des navires, pour la réalisation de la visite périodique, au minimum 1 mois avant l'échéance du permis de navigation.<br/>
+<br/>
+8. Lorsqu'un navire effectue plusieurs types d'exploitation différents, le cas le plus exigeant est choisi par l'administration.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000039384316" datesignatexte="2019-11-04" id="LEGIARTI000039385760" naturetexte="ARRETE" nortexte="TRET1930390A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 4 novembre 2019 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000047988674" datesignatexte="2023-07-27" id="LEGIARTI000047990113" naturetexte="ARRETE" nortexte="PRMM2321138A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 juillet 2023 - art. 2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

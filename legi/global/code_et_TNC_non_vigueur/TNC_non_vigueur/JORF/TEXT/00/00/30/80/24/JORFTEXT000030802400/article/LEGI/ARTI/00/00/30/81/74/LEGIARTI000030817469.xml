@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030817469</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/81/74/LEGIARTI000030817469.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-07-01</DATE_DEBUT>
+<DATE_FIN>2016-07-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030802400" date_publi="2015-06-30" date_signature="2015-06-24" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVR1511357A" num="" num_parution_jo="0149">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 24 juin 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030802400">Arrêté du 24 juin 2015 relatif aux tarifs réglementés de vente du gaz naturel de la Régie municipale de Bonneville</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 24 juin 2015" debut="2015-07-01" fin="2016-07-04" id_txt="LEGITEXT000030817462">Arrêté du 24 juin 2015 relatif aux tarifs réglementés de vente du gaz naturel de la Régie municipale de Bonneville</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-07-01" etat="ABROGE" fin="2016-07-04" id="LEGIARTI000030817469" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030802405" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'évolution du terme représentant les coûts d'approvisionnement en gaz naturel est fonction :</p>
+<p>
+<br/>- du taux de change dollar US contre euro, constaté sur la période de trois mois se terminant un mois avant la date du mouvement tarifaire ;<br/>- des prix, convertis en euros et constatés sur la période de trois mois se terminant un mois avant la date du mouvement tarifaire, d'un panier de produits pétroliers ;<br/>- du prix du gaz naturel du contrat futur trimestriel coté aux Pays-Bas constaté sur la période d'un mois se terminant un mois avant la date du mouvement tarifaire.<br/>- du prix coté aux Pays-Bas du contrat futur annuel de gaz naturel, correspondant à l'année gazière du mouvement, tel qu'il est constaté sur la période de onze mois se terminant un mois avant l'année gazière du mouvement, l'année gazière étant définie comme la période s'étendant d'octobre à septembre.</p>
+<p>
+<br/>Elle s'établit selon la formule suivante :<br/>Δ m = Δ FOD€/t* 0,00546 + Δ FOL€/t* 0,00431 + Δ BRENT€/bl* 0,05597 + Δ TTFQ€/MWh* 0,56864 + Δ TTFA€/MWh* 0,02936 + Δ USDEUR* 1,16332<br/>où :<br/>Δ m représente l'évolution du terme représentant les coûts d'approvisionnement en gaz naturel en € par MWh ;<br/>∆ FOD€/t représente l'évolution de la cotation du fioul domestique à 0,1 % en € par tonne ;<br/>∆ FOL€/t représente l'évolution de la cotation du fioul lourd basse teneur en soufre en € par tonne ;<br/>∆ BRENT€/bl représente l'évolution de la cotation du baril de pétrole en € par baril ;<br/>∆ TTFQ€/MWh représente l'évolution de la cotation des contrats futurs trimestriels de gaz naturel en € par MWh ;<br/>∆ TTFA€/MWh représente l'évolution de la cotation des contrats futurs annuels de gaz naturel en euros par MWh ;<br/>∆ USDEUR représente l'évolution du taux de change dollar US contre euro.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032825719" datesignatexte="2016-06-29" id="LEGIARTI000037176475" naturetexte="ARRETE" nortexte="DEVR1615693A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 juin 2016 - art. 6</LIEN>
+</LIENS>
+</ARTICLE>

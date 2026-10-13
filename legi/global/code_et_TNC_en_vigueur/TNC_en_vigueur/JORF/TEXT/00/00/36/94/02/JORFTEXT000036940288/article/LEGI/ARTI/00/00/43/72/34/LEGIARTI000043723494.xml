@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043723494</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/72/34/LEGIARTI000043723494.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036940288" date_publi="2018-05-25" date_signature="2018-05-24" ministere="Ministère des solidarités et de la santé" nature="DECRET" nor="SSAS1805393D" num="2018-390" num_parution_jo="0118">
+<TITRE_TXT c_titre_court="Décret n°2018-390 du 24 mai 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036940288">Décret n° 2018-390 du 24 mai 2018 relatif à un traitement de données à caractère personnel dénommé « système national de gestion des identifiants »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2018-390 du 24 mai 2018" debut="2018-05-26" fin="2999-01-01" id_txt="LEGITEXT000036943029">Décret n° 2018-390 du 24 mai 2018 relatif à un traitement de données à caractère personnel dénommé « système national de gestion des identifiants »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-05-26" etat="MODIFIE" fin="2021-07-01" id="LEGIARTI000036943037" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043723494" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036940296" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La Caisse nationale d'assurance vieillesse est autorisée à mettre en œuvre un traitement de données à caractère personnel dénommé système national de gestion des identifiants (SNGI), dont le directeur de la caisse est la personne responsable, et qui a pour finalités :<br/>
+<br/>
+1° D'identifier tous les assurés sociaux ;<br/>
+<br/>
+2° De certifier leur identité ;<br/>
+<br/>
+3° D'immatriculer les personnes nées à l'étranger et dans les collectivités d'outre-mer ;<br/>
+<br/>
+4° De vérifier l'existence des assurés sociaux ;<br/>
+<br/>
+5° De permettre la consultation et la communication, entre les organismes de protection sociale obligatoire ainsi que les mutuelles, unions ou fédérations relevant du code de la mutualité, les entreprises ou sociétés d'assurance régies par le code des assurances, les institutions de prévoyance régies par le code de la sécurité sociale et les organismes habilités concernés, des informations utiles relatives à l'identité, à l'immatriculation et au décès des assurés qui leur sont rattachés ;<br/>
+<br/>
+6° De contribuer à lutter contre la fraude ;<br/>
+<br/>
+7° De permettre la réalisation de statistiques par les services statistiques de la Caisse nationale d'assurance vieillesse ;<br/>
+<br/>
+8° De reconstituer le numéro d'inscription au répertoire national d'identification des personnes physiques aux fins de la constitution du système national des données de santé et de la réalisation d'appariements pour la mise en œuvre de traitements de données concernant la santé dans le respect des dispositions prévues par le code de la santé publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043715694" datesignatexte="2021-06-29" id="LEGIARTI000043717581" naturetexte="DECRET" nortexte="SSAE2016998D" num="4" numtexte="2021-848" sens="cible" typelien="MODIFIE">Décret n°2021-848 du 29 juin 2021 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000043723433" naturetexte="CODE" nortexte="" num="R1461-3" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R1461-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale.</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGITEXT000006073984" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des assurances</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGITEXT000006074067" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la mutualité</LIEN>
+</LIENS>
+</ARTICLE>

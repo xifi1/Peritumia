@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026511202</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/51/12/LEGIARTI000026511202.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-10-19</DATE_DEBUT>
+<DATE_FIN>2013-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000225186" date_publi="2002-05-03" date_signature="2002-04-05" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOL0200031A" num="" num_parution_jo="0103">
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000225186">Arrêté du 5 avril 2002 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé « accès au dossier fiscal des particuliers (ADONIS) »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2002" debut="2009-04-01" fin="2999-01-01" id_txt="LEGITEXT000020469729">Arrêté du 5 avril 2002 portant création par la direction générale des finances publiques d'un traitement automatisé d'informations nominatives dénommé « accès au dossier fiscal des particuliers (ADONIS) »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2002" debut="2002-05-04" fin="2009-04-01" id_txt="LEGITEXT000020462975">Arrêté du 5 avril 2002 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé « accès au dossier fiscal des particuliers (ADONIS) »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-05-04" etat="MODIFIE" fin="2003-02-08" id="LEGIARTI000020462983" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-02-08" etat="MODIFIE" fin="2009-04-01" id="LEGIARTI000020463002" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-04-01" etat="MODIFIE" fin="2012-10-19" id="LEGIARTI000020469723" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-10-19" etat="MODIFIE" fin="2013-11-04" id="LEGIARTI000026511202" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-11-04" etat="MODIFIE" fin="2014-03-12" id="LEGIARTI000028154181" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-03-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028712301" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001244220" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">I.-Sont enregistrées dans la base ADONIS, les informations ou catégories d'informations relatives aux contribuables et se rapportant à l'impôt sur le revenu, aux taxes sociales (CSG, CRDS), à la taxe d'habitation et aux taxes foncières :</p>
+<p>-identification et composition du foyer fiscal : numéro FIP ;<br/>
+<br/>-identification du (des) contribuable (s) : titre, noms, prénoms, complément de nom, date et lieu de naissance, numéro fiscal SPI ;<br/>
+<br/>-identification des enfants et autres personnes à charge : nom, prénoms, date de naissance ;<br/>
+<br/>-situation fiscale-marié, célibataire, divorcé ou séparé, veuf, partenaire d'un pacte civil de solidarité-, date et motif de changement de situation fiscale, du (des) contribuable (s) ;<br/>
+<br/>-adresse d'imposition, adresse d'envoi des déclarations, nouvelle adresse en cas de déménagement, le cas échéant, numéro de téléphone ;<br/>
+<br/>-coordonnées des services des impôts et des postes comptables de rattachement ;<br/>
+<br/>-ensemble des données portées sur les télédéclarations d'impôt sur le revenu transmises, date et heure des dépôts de déclaration, numéros d'accusé de réception ;<br/>
+<br/>-données des déclarations papier d'ensemble des revenus communiquées par l'application ILIAD ;<br/>
+<br/>-ensemble des données figurant sur les avis d'imposition et de taxation ;<br/>
+<br/>-données de gestion relatives aux réclamations, aux paiements des impositions supplémentaires et aux dégrèvements. </p>
+<p>II.-Les interrogations de la base ADONIS effectuées         par les agents de la direction générale des finances publiques et de la cellule de renseignement nationale font l'objet d'une journalisation qui se traduit par la conservation, pour chaque connexion, des éléments d'identification de l'auteur, des références du dossier fiscal consulté ainsi que des date et heure de la consultation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026503979" datesignatexte="2012-10-02" id="LEGIARTI000026504421" naturetexte="ARRETE" nortexte="BUDE1236365A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 2 octobre 2012 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

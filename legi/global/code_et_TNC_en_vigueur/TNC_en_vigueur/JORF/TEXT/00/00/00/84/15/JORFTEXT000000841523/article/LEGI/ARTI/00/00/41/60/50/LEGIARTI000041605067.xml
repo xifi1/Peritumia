@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041605067</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/60/50/LEGIARTI000041605067.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>221-IV/07</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-01-12</DATE_DEBUT>
+<DATE_FIN>2025-05-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021247583">Division 221 : Navires à passagers effectuant des voyages internationaux et navires de charge de jauge brute égale ou supérieure à 500</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021279833">Chapitre 221-IV : Radiocommunications.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021279943">Partie C : Prescriptions applicables aux navires.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-02-28" etat="MODIFIE" fin="2010-08-08" id="LEGIARTI000021279973" num="221-IV/07" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-08-08" etat="MODIFIE" fin="2020-01-12" id="LEGIARTI000022699494" num="221-IV/07" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-12" etat="MODIFIE" fin="2025-05-03" id="LEGIARTI000041605067" num="221-IV/07" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-05-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051567263" num="221-IV/07" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p align="left">(1) Certains navires peuvent être exemptés de l'application de cette prescription (voir l'article 221-IV/09.4).</p>
+<p align="left">(2) Certains navires peuvent être exemptés de l'application de cette prescription (voir l'article 221-IV/09.4).</p>
+<p align="left">(3) Se reporter à la résolution A.701(17) relative à la présence à bord de récepteurs d'appels de groupe améliorés SafetyNET d'INMARSAT dans le cadre du SMDSM.</p>
+<p align="left">(4) Se reporter à la recommandation relative à la diffusion de renseignements sur la sécurité maritime que l'Organisation a adoptée par sa résolution A.705(17).</p>
+<p align="left">(5) Se reporter à la résolution A.616(15) relative au radio-ralliement dans le cadre de la recherche et du sauvetage.</p>
+<p align="left">(6) Sous réserve que des installations appropriées de réception et de traitement à terre soient disponibles pour chaque région océanique couverte par les satellites d'INMARSAT.</p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Matériel radioélectrique - Dispositions générales</p>
+<p align="left">1 Tout navire doit être pourvu :</p>
+<p align="left">.1 d'une installation radioélectrique à ondes métriques permettant d'émettre et de recevoir :</p>
+<p align="left">.1.1 par ASN sur la fréquence 156,525 MHz (voie 70). Il doit être possible de déclencher sur la voie 70 l'émission d'alertes de détresse depuis le poste de navigation habituel du navire (1) ; et</p>
+<p align="left">.1.2 en radiotéléphonie sur les fréquences 156,300 MHz (voie 6), 156,650 MHz (voie 13) et 156,800 MHz (voie 16) ;</p>
+<p align="left">.1.bis en outre, d'un deuxième émetteur-récepteur fixe de radiotéléphonie VHF ASN ; cette deuxième installation peut être considérée comme élément de duplication dans le cas du choix de cette possibilité telle que prévue à l'article 221-IV/15 quinquies ;</p>
+<p align="left">.2 d'une installation radioélectrique permettant de maintenir une veille permanente par ASN sur la voie 70 en ondes métriques, qui peut être distincte de celle prescrite au paragraphe .1.1 ou y être<br/>
+incorporée (2) ;</p>
+<p align="left">.3 d'un dispositif de localisation pour la recherche et le sauvetage pouvant fonctionner dans la bande des 9 GHz ou sur des fréquences réservées à l'AIS :</p>
+<p align="left">.3.1 qui doit être arrimé de manière à pouvoir être utilisé facilement ; et</p>
+<p align="left">.3.2 qui peut être l'un de ceux prescrits à l'article 221-III/6.2.2 pour les embarcations et radeaux de sauvetage ;</p>
+<p align="left">.4 d'un récepteur permettant de recevoir les messages diffusés dans le cadre du service NAVTEX international, si le navire effectue des voyages dans une zone où un service NAVTEX international est assuré ;</p>
+<p align="left">.5 d'un dispositif radioélectrique permettant de recevoir les renseignements sur la sécurité maritime diffusés dans le cadre du système d'appel de groupe amélioré d'un service mobile par satellite agréé, si le navire effectue des voyages dans la zone océanique A1, A2, ou A3 mais où un service NAVTEX international n'est pas assuré. Peuvent toutefois être exemptés de l'application de cette prescription les navires qui effectuent des voyages exclusivement dans des zones où est assuré un service de diffusion télégraphique à impression directe, sur ondes décamétriques, de renseignements sur la sécurité maritime et qui sont équipés de matériel permettant de recevoir ces émissions.</p>
+<p align="left">.6 sous réserve des dispositions de l'article 221-IV/08.3, d'une radiobalise de localisation des sinistres par satellite (RLS par satellite) (5) qui doit :</p>
+<p align="left">.6.1 pouvoir émettre une alerte de détresse dans le cadre du service par satellites sur orbite polaire fonctionnant dans la bande des 406 MHz. (6) ;</p>
+<p align="left">.6.2 être installée dans un endroit d'accès aisé ;</p>
+<p align="left">.6.3 pouvoir être facilement dégagée à la main et être portée par une seule personne à bord d'une embarcation ou d'un radeau de sauvetage ;</p>
+<p align="left">.6.4 pouvoir se dégager librement si le navire coule et se déclencher automatiquement quand elle flotte ; et</p>
+<p align="left">.6.5 pouvoir être déclenchée manuellement.</p>
+<p align="left">2 Tout navire à passagers doit être pourvu d'installations permettant d'émettre et de recevoir des radiocommunications sur place, aux fins de la recherche et du sauvetage, sur les fréquences aéronautiques 121,5 MHz et 123,1 MHz, depuis le poste de navigation habituel du navire.</p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000039810272" datesignatexte="2019-12-30" id="LEGIARTI000041484263" naturetexte="ARRETE" nortexte="TRET1937917A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 décembre 2019 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

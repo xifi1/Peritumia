@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018945805</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/94/58/LEGIARTI000018945805.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-06-13</DATE_DEBUT>
+<DATE_FIN>2022-11-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000864052" date_publi="1989-11-23" date_signature="1989-10-27" ministere="" nature="ARRETE" nor="INDD8900819A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000864052">Arrêté du 27 octobre 1989 RELATIF A LA CONSTRUCTION ET AU CONTROLE DES SONOMETRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 1989" debut="1989-11-23" fin="2999-01-01" id_txt="LEGITEXT000006059292">Arrêté du 27 octobre 1989 relatif à la construction et au contrôle des sonomètres</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1989-11-23" fin="2999-01-01" id="LEGISCTA000006083423">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1989-11-23" fin="2999-01-01" id="LEGISCTA000006113868">Spécifications hors normes.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-11-23" etat="MODIFIE" fin="2008-06-13" id="LEGIARTI000006276564" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-06-13" etat="MODIFIE" fin="2022-11-27" id="LEGIARTI000018945805" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-11-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046645221" num="Annexe I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Caractéristiques du ou des microphones :</p>
+<p>1.1. Chaque microphone doit être livré avec une fiche d'étalonnage individuelle comprenant notamment la courbe de réponse en fréquence et la sensibilité à une fréquence déterminée, correspondant à l'excitation en champ libre ainsi qu'avec ses coefficients de correction.</p>
+<p>1.2. Sur chaque microphone doivent être marqués en caractères indélébiles :</p>
+<p>- un signe ou un sigle permettant d'identifier le fabricant ;</p>
+<p>- le type du microphone ;</p>
+<p>- le numéro de série du microphone.</p>
+<p>Les éléments amovibles doivent être identifiés lorsque la production de série de ces éléments ne permet pas leur interchangeabilité sans modification significative des caractéristiques métrologiques.</p>
+<p>2. Caractéristiques du dispositif indicateur.</p>
+<p>2.1. Sur toute l'étendue de mesure du dispositif indicateur, l'échelon doit avoir pour valeur soit 0,1, soit 0,2, soit 0,5, soit 1 dB. Cette disposition ne s'applique pas au calibrage.</p>
+<p>2.2. Dans le cas d'un dispositif indicateur analogique comprenant un cadran et une aiguille, celle-ci doit recouvrir de façon visible au moins le tiers du trait le plus court. Les traits constituant les repères doivent être de même épaisseur. La partie de l'aiguille recouvrant la graduation doit avoir une épaisseur au plus égale au quart de la longueur de l'échelon le plus court et sensiblement égale à celle des traits.</p>
+<p>2.3. Dans le cas d'un dispositif indicateur numérique, la hauteur minimale des chiffres est égale à 4 millimètres.</p>
+<p>2.4. Les sonomètres peuvent être munis d'un système permettant le maintien de l'indication du niveau de pression acoustique maximal. Celui-ci ne doit pas introduire d'erreur supérieure à 0,2 dB pendant une durée spécifiée par le fabricant.</p>
+<p>3. Caractéristiques du dispositif de traitement du signal.</p>
+<p>Les instruments qui possèdent uniquement la fonction sonomètre classique doivent posséder les deux caractéristiques temporelles S et F ainsi que la pondération fréquentielle A telles qu'elles sont définies par la norme NF EN 61672-1.</p>
+<p>4. Influence de l'environnement sur le sonomètre seul (calibreur non compris).</p>
+<p>Le sonomètre doit être considéré comme destiné à un usage général et doit donc satisfaire aux spécifications des paragraphes 5. 18 et 6 de la norme NF EN 61672-1. </p>
+<p>Sous réserve de restrictions d'emploi figurant clairement sur l'instrument, la notice d'utilisation et les documents publicitaires le concernant, cette spécification peut ne pas s'appliquer aux parties du sonomètre exécutant un traitement exclusivement numérique des données délivrées par un dispositif mesureur de niveau de pression acoustique. La longueur maximale de la liaison entre ces parties et le microphone doit alors être clairement mentionnée dans la notice d'utilisation et les documents publicitaires.</p>
+<p>5. Effet et précision de lecture du dispositif de calibrage du sonomètre.</p>
+<p>Le dispositif de calibrage ne doit pas permettre de procéder au réglage de l'instrument dans une plage supérieure à :</p>
+<p>- 3 dB pour la classe 1 ;</p>
+<p>- 4 dB pour la classe 2.</p>
+<p>Le calibrage doit pouvoir être constaté à plus ou moins :</p>
+<p>- 0,1 dB pour la classe 1 ;</p>
+<p>- 0,5 dB pour la classe 2.</p>
+<p>6. Indications signalétiques.</p>
+<p>Le boîtier du dispositif de traitement du signal et du dispositif indicateur, ou, dans le cas où ils forment deux éléments séparés, chacun des boîtiers de chaque dispositif, reçoit de manière apparente une plaque signalétique portant en caractères indélébiles les indications suivantes :</p>
+<p>- le nom ou la raison sociale et l'adresse du fabricant ou de son représentant, ou sa marque attribuée par le préfet ;</p>
+<p>- le type du dispositif ;</p>
+<p>- le numéro de série du dispositif ;</p>
+<p>- le numéro et la date de la décision d'approbation de modèle du sonomètre ;</p>
+<p>- la classe de précision.</p>
+<p>Les inscriptions doivent être composées de lettres ayant au moins deux millimètres de hauteur.</p>
+<p>La marque de vérification primitive est apposée sur cette plaque ou sur une plaque de poinçonnage séparée.</p>
+<p>Sur le boîtier du calibreur doit être fixée de manière apparente une plaque signalétique portant en caractères indélébiles les indications suivantes :</p>
+<p>- le nom ou la raison sociale et l'adresse du fabricant ou de son représentant, ou sa marque attribuée par le préfet ;</p>
+<p>- le type du calibreur ;</p>
+<p>- le numéro de série du calibreur ;</p>
+<p>- le numéro et la date de la décision d'approbation du modèle ;</p>
+<p>- la classe de précision.</p>
+<p>Les plaques signalétiques et de poinçonnage doivent être fixées de façon inamovible, ou de telle façon que leur retrait entraîne leur propre destruction. Elles peuvent être constituées par une étiquette autocollante.</p>
+<p>7. Caractéristiques du carnet métrologique.</p>
+<p>Ce carnet, fourni par le fabricant ou son représentant, ou éventuellement par un laboratoire agréé, porte notamment les indications suivantes :</p>
+<p>- le nom ou la raison sociale et l'adresse du fabricant ou de son représentant ;</p>
+<p>- le numéro et la date de la décision d'approbation du modèle de sonomètre, ou, le cas échéant, de chacun de ses éléments ;</p>
+<p>- le type et le numéro de série du sonomètre, ou, le cas échéant, de chacune de ses parties constituantes ;</p>
+<p>- la liste des accessoires nécessaires au fonctionnement réglementaire du sonomètre ;</p>
+<p>- le type et le numéro de série de chacun des microphones du sonomètre ;</p>
+<p>- le type et le numéro de série du calibreur ;</p>
+<p>- la ou les fréquences délivrées par le calibreur ;</p>
+<p>- pour chaque fréquence, les niveaux nominaux de pressions acoustiques délivrées par le calibreur correspondant aux diverses adaptations des microphones ;</p>
+<p>- les courbes d'étalonnage des différents microphones.</p>
+<p>Le carnet doit également comporter :</p>
+<p>- la liste des essais à effectuer lors des vérifications métrologiques réglementaires ;</p>
+<p>- les dates de ces vérifications et des réparations ou modifications subies par l'appareil ;</p>
+<p>- les noms des organismes ayant effectué ces vérifications ou réparations ou modifications ;</p>
+<p>- les conclusions des contrôles et le détail des réparations ou modifications effectuées.</p>
+<p>La marque de l'organisme ayant effectué une réparation ou une modification doit être apposée sur le carnet métrologique lorsqu'il n'est pas prévu de plaque de poinçonnage.</p>
+<p>Les indications contenues dans le carnet métrologique ne peuvent être modifiées que par le constructeur ou son représentant ou par un laboratoire agréé, ou par un agent de l'Etat chargé du contrôle des instruments de mesure.</p>
+<p>8. Influence d'accessoires.</p>
+<p>Le sonomètre avec chacun de ses accessoires doit respecter les tolérances spécifiées par la norme NF EN 61672-1 (éventuellement après corrections ou compte tenu de restrictions d'emploi spécifiées par le constructeur) lorsque l'instrument est placé dans un champ acoustique constitué d'ondes planes progressives arrivant sur le microphone dans la direction de référence, à la fréquence et au niveau de référence, le signal étant sinusoïdal à faible taux de distorsion.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018944509" datesignatexte="2008-05-30" id="LEGIARTI000018944915" naturetexte="ARRETE" nortexte="ECEQ0812750A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 mai 2008 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047298115</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/29/81/LEGIARTI000047298115.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L111-31</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-03-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-03-27" fin="2999-01-01" id="LEGISCTA000006107992">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031212669">Livre Ier : Réglementation de l'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031212597">Titre Ier : Règles applicables sur l'ensemble du territoire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031212595">Chapitre Ier : Règlement national d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="2023-03-12" fin="2999-01-01" id="LEGISCTA000047298099">Section 9 : Installations de production d'énergie photovoltaïque sur des terrains agricoles, naturels et forestiers</TITRE_TM>
+<TM>
+<TITRE_TM debut="2023-03-12" fin="2999-01-01" id="LEGISCTA000047298113">Sous-section 3 : Dispositions communes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-03-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047298115" num="L111-31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les ouvrages de production d'électricité à partir de l'énergie solaire mentionnés aux articles L. 111-27 à L. 111-29 implantés sur les sols des espaces naturels, agricoles et forestiers sont autorisés sur avis conforme de la commission départementale de la préservation des espaces naturels, agricoles et forestiers prévue à l'article L. 112-1-1 du code rural et de la pêche maritime, à l'exception des ouvrages mentionnés au deuxième alinéa de l'article L. 111-29 du présent code, qui font l'objet d'un avis simple. Cet avis vaut pour toutes les procédures administratives nécessaires aux projets d'installations agrivoltaïques au sens de l'article L. 314-36 du code de l'énergie. Avant de rendre son avis, la commission départementale de préservation des espaces naturels, agricoles et forestiers prévue à l'article L. 112-1-1 du code rural et de la pêche maritime auditionne le pétitionnaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047294244" datesignatexte="2023-03-10" id="LEGIARTI000047296505" naturetexte="LOI" nortexte="ENER2223572L" num="54" numtexte="2023-175" sens="cible" typelien="CREE">LOI n°2023-175 du 10 mars 2023 - art. 54</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000022524799" naturetexte="CODE" nortexte="" num="L112-1-1" numtexte="" sens="source" typelien="CITATION">Code rural - art. L112-1-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000047298103" naturetexte="CODE" nortexte="" num="L111-27" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L111-27</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000047298109" naturetexte="CODE" nortexte="" num="L111-29" numtexte="" sens="cible" typelien="CITATION">Code de l'urbanisme - art. L111-29 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000047298015" naturetexte="CODE" nortexte="" num="L314-36" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L314-36</LIEN>
+</LIENS>
+</ARTICLE>

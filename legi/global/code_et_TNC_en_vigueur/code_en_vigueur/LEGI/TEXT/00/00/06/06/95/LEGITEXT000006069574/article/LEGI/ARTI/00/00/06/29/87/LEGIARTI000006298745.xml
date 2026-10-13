@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006298745</ID>
+<ANCIEN_ID>FAADXXXXXXX0096AIXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/29/87/LEGIARTI000006298745.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>96 H</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1991-06-24</DATE_DEBUT>
+<DATE_FIN>1999-05-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe III, CGIANIII." debut="1950-04-30" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe III</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133752">Titre II : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006146820">Chapitre premier : Taxe sur la valeur ajoutée</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162250">Section VI : Obligations des redevables</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-06-24" fin="2013-04-27" id="LEGISCTA000006179370">2° : Factures transmises par voie télématique</TITRE_TM>
+<TITRE_TM debut="2013-04-27" fin="2999-01-01" id="LEGISCTA000028683318">2° : Factures transmises par voie électronique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-06-24" etat="MODIFIE" fin="1999-05-04" id="LEGIARTI000006298745" num="96 H" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-03-31" etat="MODIFIE" fin="2013-04-27" id="LEGIARTI000006298746" num="96 H" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-04-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027361038" num="96 H" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La liste récapitulative des messages prévue au III de l'article 289 bis du code général des impôts comporte au minimum les mentions suivantes :<br/>
+<br/>   a) Pour ce qui concerne les informations relatives aux factures :<br/>
+<br/>   La date et le numéro de la facture ;<br/>
+<br/>   La date et l'heure d'émission ou de réception de la facture ;<br/>
+<br/>   Un numéro de réception ;<br/>
+<br/>   Les montants hors taxes et toutes taxes de la transaction ainsi que le code monnaie lorsque la facture n'est pas libellée en francs français ;<br/>
+<br/>   Les identifiants de l'émetteur et du récepteur donnés par le système de télétransmission ;<br/>
+<br/>   b) Pour ce qui concerne les informations relatives au système de télétransmission :<br/>
+<br/>   La date d'édition de la liste ;<br/>
+<br/>   La version du logiciel utilisée.<br/>
+<br/>   L'édition de cette liste intervient lors de chaque télétransmission ou au moins une fois par jour lorsqu'il y a eu télétransmission.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 289 bis</LIEN>
+<LIEN cidtexte="JORFTEXT000000870209" datesignatexte="1991-06-20" id="LEGIARTI000006326360" naturetexte="DECRET" nortexte="BUDF9100018D" num="3" numtexte="91-579" sens="source" typelien="CREATION">Décret n°91-579 du 20 juin 1991 - art. 3 (V) JORF 22 juin 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000000720158" datesignatexte="1991-09-09" id="JORFTEXT000000720158" naturetexte="DECRET" nortexte="BUDF9100023D" num="" numtexte="91-883" sens="source" typelien="CODIFICATION">Décret 91-883 1991-09-09</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 24 juin 1991</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043324722</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/32/47/LEGIARTI000043324722.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-04-03</DATE_DEBUT>
+<DATE_FIN>2024-08-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000383179" date_publi="1997-08-23" date_signature="1997-08-07" ministere="MINISTERE DE LA JEUNESSE ET DES SPORTS" nature="ARRETE" nor="MJSK9770094A" num="" num_parution_jo="0195">
+<TITRE_TXT c_titre_court="Arrêté du 7 août 1997" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000383179">Arrêté du 7 août 1997 relatif à la gestion par le ministère de la jeunesse et    des sports d'un fichier des activités physiques et sportives concernant les    éducateurs et les établissements</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 août 1997" debut="1997-08-23" fin="2024-08-02" id_txt="LEGITEXT000005624124">Arrêté du 7 août 1997 relatif à la gestion par le ministère de la jeunesse et des sports d'un fichier des activités physiques et sportives concernant les éducateurs et les établissements</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-08-23" etat="MODIFIE" fin="2014-03-15" id="LEGIARTI000006558185" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-15" etat="MODIFIE" fin="2021-04-03" id="LEGIARTI000028726881" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-04-03" etat="ABROGE" fin="2024-08-02" id="LEGIARTI000043324722" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il est créé au ministère chargé des sports un traitement informatisé d'informations nominatives dont l'objet est la gestion du fichier des activités physiques et sportives (APS) concernant les éducateurs et les établissements ainsi que la gestion de la liste des personnes faisant l'objet d'une mesure administrative d'interdiction d'exercer, ou d'injonction de cesser d'exercer, prise en application de l'article L. 212-13 du code du sport (dénommée " base des encadrants interdits dans le domaine du sport").</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043317715" datesignatexte="2021-03-31" id="LEGIARTI000043323076" naturetexte="ARRETE" nortexte="SPOV2106200A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 31 mars 2021 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000050064681" datesignatexte="2024-06-21" id="LEGIARTI000050065603" naturetexte="ARRETE" nortexte="SPOV2418291A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 21 juin 2024 - art. 10</LIEN>
+<LIEN cidtexte="LEGITEXT000006071318" datesignatexte="2999-01-01" id="LEGIARTI000006547579" naturetexte="CODE" nortexte="" num="L212-13" numtexte="" sens="source" typelien="CITATION">Code du sport. - art. L212-13</LIEN>
+</LIENS>
+</ARTICLE>

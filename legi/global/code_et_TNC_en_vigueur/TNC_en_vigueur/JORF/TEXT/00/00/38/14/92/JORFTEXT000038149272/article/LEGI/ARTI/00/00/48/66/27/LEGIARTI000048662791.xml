@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048662791</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/66/27/LEGIARTI000048662791.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1 bis</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-02-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038149272" date_publi="2019-02-21" date_signature="2019-02-20" ministere="Ministère de la transition écologique et solidaire" nature="DECRET" nor="TRER1904455D" num="2019-114" num_parution_jo="0044">
+<TITRE_TXT c_titre_court="Décret n°2019-114 du 20 février 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038149272">Décret n° 2019-114 du 20 février 2019 relatif aux aides financières mentionnées au II de l'article 183 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2019-114 du 20 février 2019" debut="2019-02-22" fin="2999-01-01" id_txt="LEGITEXT000048662754">Décret n° 2019-114 du 20 février 2019 relatif aux aides financières mentionnées au II de l'article 183 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048662791" num="1 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 2 du décret n° 2023-1237 du 21 décembre 2023, ces dispositions entrent en vigueur le premier jour du deuxième mois suivant celui de sa publication au Journal officiel de la République française, à savoir le 1er février 2024.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Suite à l'identification d'un appareil ou équipement gazier d'une puissance supérieure à 70 kilowatts, utilisé pour le chauffage ou la fourniture d'eau chaude sanitaire d'un local à usage d'habitation, dont l'impossibilité d'adaptation ou de réglage a été vérifiée dans le cadre des opérations de contrôle mentionnées à l'article L. 432-13 du code de l'énergie, le gestionnaire du réseau de distribution auquel l'appareil est raccordé demande au propriétaire de l'appareil ou équipement gazier de lui fournir des devis estimatifs pour l'acquisition et l'installation d'un appareil de remplacement ou le raccordement à un réseau de chaleur. </p>
+<p>Sur la base de ces devis, le gestionnaire de réseau de distribution contrôle la cohérence de l'opération de remplacement et fixe le montant de l'aide permettant de financer l'achat et l'installation d'un appareil de remplacement dans la limite d'un montant N défini ci-après : </p>
+<p>N = B * IPC/ IPC0 </p>
+<p>formule dans laquelle : </p>
+<p>1° B est fonction de la puissance de l'appareil à remplacer :</p>
+<p>-160 € par kilowatt pour les appareils dont la puissance est de 70 kilowatts ;</p>
+<p>-110 € par kilowatt pour les appareils dont la puissance est supérieure à 300 kilowatts ;</p>
+<p>-un montant exprimé en euro par kilowatt et calculé par interpolation linéaire entre les montants correspondant à des puissances de 70 kilowatts et 300 kilowatts pour les appareils dont la puissance est comprise entre 70 kilowatts et 300 kilowatts ; </p>
+<p>2° IPC est la dernière valeur connue au 1er janvier de chaque année de l'indice des prix à la consommation hors tabac publié par l'Institut national de la statistique et des études économiques ; </p>
+<p>3° IPC0 est la dernière valeur connue au 1er janvier 2023 de l'indice des prix à la consommation hors tabac publié par l'Institut national de la statistique et des études économiques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048658300" datesignatexte="2023-12-21" id="LEGIARTI000048662725" naturetexte="DECRET" nortexte="ENER2331149D" num="1" numtexte="2023-1237" sens="cible" typelien="CREE">Décret n°2023-1237 du 21 décembre 2023 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031055188" naturetexte="CODE" nortexte="" num="L432-13" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L432-13</LIEN>
+</LIENS>
+</ARTICLE>

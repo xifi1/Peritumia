@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006721122</ID>
+<ANCIEN_ID>SPIQVXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/72/11/LEGIARTI000006721122.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1971-06-11</DATE_DEBUT>
+<DATE_FIN>1995-10-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073055" date_publi="2999-01-01" date_signature="1956-01-23" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 janvier 1956" debut="1956-01-25" fin="1995-10-15" id_txt="LEGITEXT000006073055">Arrêté du 23 janvier 1956 portant création d'un certificat d'aptitude aux fonctions d'aide soignant et d'aide soignante dans les hôpitaux et hospices publics ou privés.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-01-25" etat="MODIFIE" fin="1971-06-11" id="LEGIARTI000006721121" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1971-06-11" etat="ABROGE" fin="1995-10-15" id="LEGIARTI000006721122" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La formation d'aide soignant est organisée dans des établissements hospitaliers publics ou privés agréés à cette fin par le médecin inspecteur régional de la santé.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1994-07-22 art. 74 JORF 24 juillet 1994 en vigueur le 15 octobre 1995</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGITEXT000006072665" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la santé publique 477, 478</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034310785</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/31/07/LEGIARTI000034310785.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE III</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108615">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2018-01-01" id="LEGISCTA000006128981">DÉFINITIONS ET MODALITÉS DE CALCUL DE LA RÉSISTANCE THERMIQUE.</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000035303300">Prise en compte de la résistance thermique additionnelle d'une fermeture dans le calcul de la performance d'une paroi vitrée</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832751" num="ANNEXE III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034310785" num="ANNEXE III" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La performance de l'ensemble composé d'une fenêtre et de sa fermeture est caractérisée par le coefficient U moyen jour-nuit, défini comme suivant :</p>
+<p>U<sub>jn</sub> = U<sub>w</sub> + U<sub>ws</sub>/2</p>
+<p>où</p>
+<p>Uw est le coefficient de la paroi vitrée nue, en W/(m2.K)</p>
+<p>Uws est le coefficient de la paroi vitrée avec fermeture, en W/(m2.K), donnée par la relation :</p>
+<p>U<sub>ws</sub>=1/(1/U<sub>w</sub> + ΔR)</p>
+<p>Avec ΔR la résistance thermique additionnelle, en m2.K/W, apportée par la fermeture.</p>
+<p>Lorsque le rôle de la fermeture est pris en compte, l'exigence de l'article 7 s'exprime donc en Ujn plutôt qu'en Uw.</p>
+<p>A défaut de valeur fournies par le fabricant, les valeurs de ΔR du tableau suivant peuvent être utilisées :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td>
+<p align="center">FERMETURES</p>
+</td>
+<td>
+<p align="center">TYPE</p>
+</td>
+<td>
+<p align="center">ΔR</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Jalousie accordéon, fermeture à lames orientables, y compris les vénitiens extérieurs tout métal, volets battants ou persiennes avec ajours fixes</p>
+</td>
+<td>
+<p align="center">A</p>
+</td>
+<td>
+<p align="center">0,08</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Fermeture sans ajours en position déployée, volets roulants Alu</p>
+</td>
+<td>
+<p align="center">B</p>
+</td>
+<td>
+<p align="center">0,14</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Volet roulant PVC (e ≤ 12 mm), persienne coulissante ou volet battant PVC, volet battant bois, (e ≤ 22 mm)</p>
+</td>
+<td>
+<p align="center">C</p>
+</td>
+<td>
+<p align="center">0,19</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Persienne coulissante PVC et volet battant bois, (e &gt; 2 mm) - Volet roulant PVC (e &gt; 2 mm)</p>
+</td>
+<td>
+<p align="center">D</p>
+</td>
+<td>
+<p align="center">0,25</p>
+</td>
+</tr>
+</tbody>
+</table>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000822199" datesignatexte="2007-05-03" id="LEGIARTI000034310788" naturetexte="ARRETE" nortexte="SOCU0751906A" num="ANNEXE II" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 3 mai 2007 - art. ANNEXE II (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000000822199" datesignatexte="2007-05-03" id="LEGIARTI000006832752" naturetexte="ARRETE" nortexte="SOCU0751906A" num="ANNEXE IV" numtexte="" sens="cible" typelien="CONCORDE">Arrêté du 3 mai 2007 - art. ANNEXE IV (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000034271631" datesignatexte="2017-03-22" id="LEGIARTI000034280661" naturetexte="ARRETE" nortexte="LHAL1614615A" num="10" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 mars 2017 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

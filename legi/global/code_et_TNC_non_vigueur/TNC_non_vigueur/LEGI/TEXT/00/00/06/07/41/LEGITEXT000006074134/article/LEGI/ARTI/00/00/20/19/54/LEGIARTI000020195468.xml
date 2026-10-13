@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020195468</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/19/54/LEGIARTI000020195468.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-02-01</DATE_DEBUT>
+<DATE_FIN>2011-03-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074134" date_publi="2999-01-01" date_signature="1986-03-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 mars 1986" debut="2001-03-03" fin="2011-03-21" id_txt="LEGITEXT000006074135">Arrêté du 13 mars 1986 déterminant le prix du loyer des logements locatifs sociaux construits dans les départements d'outre-mer</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 mars 1986" debut="1986-03-15" fin="2001-03-03" id_txt="LEGITEXT000006074134">Arrêté du 13 mars 1986 déterminant le prix du loyer des logements locatifs sociaux construits dans les départements d'outre-mer</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-03-15" etat="MODIFIE" fin="1995-05-07" id="LEGIARTI000006828383" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-05-07" etat="MODIFIE" fin="2001-03-03" id="LEGIARTI000006828384" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-03-03" etat="MODIFIE" fin="2006-12-30" id="LEGIARTI000006828385" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-12-30" etat="MODIFIE" fin="2009-02-01" id="LEGIARTI000006828386" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-02-01" etat="ABROGE" fin="2011-03-21" id="LEGIARTI000020195468" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>a) La valeur maximale du loyer mensuel au mètre carré de surface financée (LM) des logements locatifs sociaux visés au premier alinéa de l'article R. 372-7 du code de la construction et de l'habitation est déterminée pour chaque programme par la formule suivante : </p>
+<p>LM = LMDom × CS Dom </p>
+<p>où : </p>
+<p>LMDom est le loyer mensuel maximum en € / m ² dans le département. </p>
+<p>CS Dom est le coefficient de structure. Il est défini pour chaque programme par la formule suivante : </p>
+<p>CS Dom = 0, 685 (31N + SF) / SF </p>
+<p>dans laquelle : </p>
+<p>N est le nombre de logements ; </p>
+<p>SF est la surface financée, telle que définie à l'article 7 de l'arrêté du 13 mars 1986 modifié relatif aux caractéristiques techniques et de prix de revient des logements locatifs sociaux dans les départements d'outre-mer.</p>
+<p>A l'entrée en vigueur du présent arrêté, LM Dom est fixé comme suit dans chacun des départements d'outre-mer : </p>
+<p>6, 31 € par m ² de surface financée dans le département de la Réunion ; </p>
+<p>6, 09 € par m ² de surface financée dans les départements de la Guadeloupe et de la Martinique ; </p>
+<p>5, 93 € par m ² de surface financée dans le département de la Guyane. </p>
+<p>b) Le taux de 80 % prévu au dernier alinéa de l'article R. 372-7 du code précité pour déterminer les loyers des logements adaptés aux besoins de ménages qui rencontrent des difficultés d'insertion particulières est appliqué à la valeur maximale définie au a ci-dessus. </p>
+<p>Les valeurs maximales définies au a et au b, ainsi que les loyers prévisionnels de mise en service déclarés par l'organisme au moment du dépôt du dossier de demande de subvention, figurent en annexe de la convention de financement établie par le représentant de l'Etat dans le département. </p>
+<p>Les montants définis au a et au b sont révisés le 1er juillet de chaque année en fonction des variations de l'indice de référence des loyers publié par l'INSEE. La date de l'indice de référence est celle du quatrième trimestre de l'année précédente. </p>
+<p>Au plus tard à la date de déclaration d'achèvement des travaux, l'organisme bailleur notifie au représentant de l'Etat dans le département le loyer de mise en service pratiqué. Ce loyer ainsi notifié est conforme au loyer de mise en service prévu par la convention de subvention, révisé en fonction des variations de l'indice de référence des loyers publié par l'INSEE entre la date de la convention et la notification.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020175956" datesignatexte="2009-01-30" id="LEGIARTI000020191170" naturetexte="ARRETE" nortexte="IOCO0829030A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 janvier 2009 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000023728961" datesignatexte="2011-03-14" id="LEGIARTI000023731389" naturetexte="ARRETE" nortexte="OMEO1104760A" num="17" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 14 mars 2011 - art. 17 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006898078" naturetexte="CODE" nortexte="" num="R372-7" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R372-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006074131" datesignatexte="1986-03-13" id="LEGIARTI000006828340" naturetexte="ARRETE" nortexte="" num="7" numtexte="" sens="source" typelien="CITATION">Arrêté du 13 mars 1986 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006283195</ID>
+<ANCIEN_ID>ARAXXXXXXXX5X00008AAXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/31/LEGIARTI000006283195.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-02-13</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069441" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="1807-09-20" fin="2000-09-21" id_txt="LEGITEXT000006069441">Code de commerce (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1807-09-20" fin="2000-09-21" id="LEGISCTA000006083845">Livre I : Du commerce en général</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-05-03" fin="2000-09-21" id="LEGISCTA000006114095">Titre II : De la comptabilité des commerçants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-02-13" fin="2000-09-21" id="LEGISCTA000006133400">Section I : Des obligations comptables applicables à tous les commerçants.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1953-09-23" etat="MODIFIE" fin="1983-05-03" id="LEGIARTI000006283192" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-05-03" etat="MODIFIE" fin="1990-01-02" id="LEGIARTI000006283193" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-01-02" etat="MODIFIE" fin="1994-02-13" id="LEGIARTI000006283194" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-02-13" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006283195" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Toute personne physique ou morale ayant la qualité de commerçant doit procéder à l'enregistrement comptable des mouvements affectant le patrimoine de son entreprise ; ces mouvements sont enregistrés chronologiquement.<br/>
+<br/>   Elle doit contrôler par inventaire, au moins une fois tous les douze mois, l'existence et la valeur des éléments actifs et passifs du patrimoine de l'entreprise.<br/>
+<br/>   Elle doit établir des comptes annuels à la clôture de l'exercice au vu des enregistrements comptables et de l'inventaire. Ces comptes annuels comprennent le bilan, le compte de résultat et une annexe :<br/>
+ ils forment un tout indissociable.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504454" datesignatexte="1983-04-30" id="JORFTEXT000000504454" naturetexte="LOI" nortexte="" num="" numtexte="83-353" sens="source" typelien="SPEC_APPLI">Loi 83-353 1983-04-30 *mise en harmonie des obligations comptables des commerçants et de certaines sociétés avec la IVe directive adoptée par le conseil des communautés européennes le 25 juillet 1978*</LIEN>
+<LIEN cidtexte="JORFTEXT000000165840" datesignatexte="1994-02-11" id="JORFTEXT000000165840" naturetexte="LOI" nortexte="COMX9300154L" num="" numtexte="94-126" sens="source" typelien="MODIFICATION">Loi 94-126 1994-02-11 art. 20 I, III JORF 13 février 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000165840" datesignatexte="1994-02-11" id="LEGIARTI000006314579" naturetexte="LOI" nortexte="COMX9300154L" num="20" numtexte="94-126" sens="source" typelien="MODIFICATION">Loi n°94-126 du 11 février 1994 - art. 20 () JORF 13 février 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006219304" naturetexte="CODE" nortexte="" num="L123-12" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L123-12 (V)</LIEN>
+</LIENS>
+</ARTICLE>

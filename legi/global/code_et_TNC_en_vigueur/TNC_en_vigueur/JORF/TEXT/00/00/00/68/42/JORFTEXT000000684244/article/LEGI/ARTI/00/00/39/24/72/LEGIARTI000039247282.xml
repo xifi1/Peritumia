@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039247282</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/24/72/LEGIARTI000039247282.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-10-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684244" date_publi="1947-04-03" date_signature="1947-04-02" ministere="" nature="LOI" nor="" num="47-585" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 47-585 du 2 avril 1947" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000684244">LOI n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 47-585 du 2 avril 1947" debut="1947-04-03" fin="2999-01-01" id_txt="LEGITEXT000006068035">Loi n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1947-04-03" fin="2019-10-20" id="LEGISCTA000006089711">Titre Ier : Statut des sociétés coopératives de messageries de presse.</TITRE_TM>
+<TITRE_TM debut="2019-10-20" fin="2999-01-01" id="LEGISCTA000039247288">Titre Ier : La distribution de la presse imprimée</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-10-20" fin="2999-01-01" id="LEGISCTA000039243398"> Chapitre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1947-04-03" etat="MODIFIE" fin="2019-10-20" id="LEGIARTI000006419890" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-10-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039247282" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les journaux ou publications périodiques au sens du présent titre sont les publications de presse telles que définies au premier alinéa de l'article 1er de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684244" datesignatexte="1947-04-02" id="LEGIARTI000039247205" naturetexte="LOI" nortexte="" num="21" numtexte="47-585" sens="cible" typelien="CITATION">Loi n° 47-585 du 2 avril 1947 - art. 21 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000687451" datesignatexte="1986-08-01" id="JORFTEXT000000687451" naturetexte="LOI" nortexte="" num="" numtexte="86-897" sens="source" typelien="CITATION">Loi n° 86-897 du 1er août 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000039241255" datesignatexte="2019-10-18" id="LEGIARTI000039242943" naturetexte="LOI" nortexte="MICE1906427L" num="1" numtexte="2019-1063" sens="cible" typelien="MODIFIE">LOI n°2019-1063 du 18 octobre 2019 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000039241255" datesignatexte="2019-10-18" id="LEGIARTI000039242943" naturetexte="LOI" nortexte="MICE1906427L" num="1" numtexte="2019-1063" sens="cible" typelien="ABROGE">LOI n°2019-1063 du 18 octobre 2019 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

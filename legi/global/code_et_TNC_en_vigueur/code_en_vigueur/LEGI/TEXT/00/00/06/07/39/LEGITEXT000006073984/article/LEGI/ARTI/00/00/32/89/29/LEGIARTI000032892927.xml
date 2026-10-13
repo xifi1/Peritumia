@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032892927</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/89/29/LEGIARTI000032892927.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A134-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-07-15</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128160">Livre Ier : Le contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-12-26" fin="2999-01-01" id="LEGISCTA000006142539">Titre III : Règles relatives aux assurances de personnes et aux opérations de capitalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-09-14" fin="2999-01-01" id="LEGISCTA000029450467">Chapitre IV : Engagements donnant lieu à constitution d'une provision de diversification &#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-09-14" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000029450469" num="A134-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2016-07-15" id="LEGIARTI000031773731" num="A134-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-15" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000032892927" num="A134-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039801782" num="A134-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Pour l'application de l'article R. 134-1 et du I de l'article R. 134-9 : </p>
+<br/>
+<p>a) Par dérogation à l'article 142-3 du règlement n° 2015-11 du 26 novembre 2015 de l'Autorité des normes comptables relatif au cadre comptable des entreprises d'assurance les provisions mathématiques sont calculées, pour chaque inventaire, d'après un taux au plus égal à : </p>
+<p>1° Pour chacun des engagements, 90 % du dernier indice TECn publié par la Banque de France, où n correspond à l'échéance de la garantie du souscripteur ou de l'adhérent. Lorsque l'échéance de la garantie du souscripteur ou de l'adhérent ne correspond pas à un indice TECn disponible, une interpolation linéaire est réalisée entre les deux indices TECn disponibles encadrant le plus directement l'échéance ; </p>
+<p>2° Par défaut, 90 % du dernier indice TECn publié par la Banque de France, où n correspond à la duration des engagements au passif de la comptabilité auxiliaire d'affectation. Lorsque cette duration ne correspond pas à un indice TECn disponible, une interpolation linéaire est réalisée entre les deux indices TECn disponibles encadrant le plus directement la duration. </p>
+<p>Pour une échéance ou une duration supérieure à la durée maximale disponible pour le TECn, le taux retenu est celui du TEC de durée maximale. </p>
+<p>Le choix de la méthode est fait par l'entreprise d'assurance pour chaque comptabilité auxiliaire d'affectation. Lorsqu'elle choisit la méthode prévue en 1, ce choix n'est pas réversible. </p>
+<p>Le taux retenu par l'entreprise d'assurance ne peut être négatif. Si, en application de la méthode qu'elle a choisie, le taux à retenir pour le calcul des provisions mathématiques est négatif, l'entreprise retient le taux de 0 %. </p>
+<p>b) Les tarifs sont pratiqués conformément à l'article A. 132-18 ; </p>
+<p>c) Les provisions mathématiques peuvent être calculées d'après un taux différent de celui retenu pour l'établissement du tarif.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032891675" datesignatexte="2016-07-13" id="LEGIARTI000032892741" naturetexte="ARRETE" nortexte="FCPT1611957A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 13 juillet 2016 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000031757241" naturetexte="CODE" nortexte="" num="A132-18" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. A132-18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000029426880" naturetexte="CODE" nortexte="" num="R134-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R134-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000029426896" naturetexte="CODE" nortexte="" num="R134-9" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R134-9</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047939945</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/93/99/LEGIARTI000047939945.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2023-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031113397" date_publi="2015-08-30" date_signature="2015-08-28" ministere="Ministère de l'éducation nationale, de l'enseignement supérieur et de la recherche" nature="ARRETE" nor="MENH1513941A" num="" num_parution_jo="0200">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 28 août 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031113397">Arrêté du 28 août 2015 fixant le taux annuel de l'indemnité d'enseignement en milieu pénitentiaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 28 août 2015" debut="2015-09-01" fin="2999-01-01" id_txt="LEGITEXT000046499101">Arrêté du 28 août 2015 fixant le taux annuel de l'indemnité d'enseignement en milieu pénitentiaire</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-09-01" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000046499103" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-01" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000046499309" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-01-01" etat="MODIFIE" fin="2023-09-01" id="LEGIARTI000047939945" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047942260" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031113399" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 2 de l'arrêté du 18 janvier 2023 (NOR : MENH2233419A), ces dispositions entrent en vigueur le 1er janvier 2023.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le taux de base de l'indemnité prévue à l'article 2 du décret du 18 août 1971 susvisé est fixé à 2 780,63 €.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000677173" datesignatexte="1971-08-18" id="LEGIARTI000006503119" naturetexte="DECRET" nortexte="" num="2" numtexte="71-685" sens="source" typelien="CITATION">Décret n°71-685 du 18 août 1971 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000047077463" datesignatexte="2023-01-18" id="LEGIARTI000047939930" naturetexte="ARRETE" nortexte="MENH2233419A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 janvier 2023 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

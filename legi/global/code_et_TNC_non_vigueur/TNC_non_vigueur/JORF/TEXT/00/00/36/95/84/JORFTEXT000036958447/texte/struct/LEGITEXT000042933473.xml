@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000042933473</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/42/93/34/LEGITEXT000042933473.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036958447</CID>
+<NUM>2018-406</NUM>
+<NUM_PARUTION>0122</NUM_PARUTION>
+<NUM_SEQUENCE>35</NUM_SEQUENCE>
+<NOR>MENH1807864D</NOR>
+<DATE_PUBLI>2018-05-30</DATE_PUBLI>
+<DATE_TEXTE>2018-05-29</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036958447" num="2018-406"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2021-01-01" fin="2023-01-01" id="LEGITEXT000042933473" num="2018-406"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2018-05-31" fin="2021-01-01" id="LEGITEXT000036959767" num="2018-406"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000036958454" debut="2018-05-31" etat="MODIFIE" fin="2021-01-01" id="LEGISCTA000036959774" niv="1" url="/LEGI/SCTA/00/00/36/95/97/LEGISCTA000036959774.xml">Chapitre Ier : Dispositions relatives au comité technique ministériel de l'éducation nationale et au comité technique ministériel placé auprès des ministres chargés de la jeunesse et des sports</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036958454" debut="2021-01-01" etat="ABROGE" fin="2023-01-01" id="LEGISCTA000042933470" niv="1" url="/LEGI/SCTA/00/00/42/93/34/LEGISCTA000042933470.xml">Chapitre Ier : Dispositions relatives au comité technique ministériel de l'éducation nationale de la jeunesse et des sports</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036958455" debut="2018-05-31" etat="ABROGE" fin="2023-01-01" id="LEGISCTA000036959775" niv="1" url="/LEGI/SCTA/00/00/36/95/97/LEGISCTA000036959775.xml">Chapitre II : Dispositions relatives au comité d'hygiène, de sécurité et des conditions de travail ministériel de l'éducation nationale et au comité d'hygiène, de sécurité et des conditions de travail ministériel unique placé auprès des ministres chargés des affaires sociales, de la santé, de la jeunesse et des sports</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036958456" debut="2018-05-31" etat="ABROGE" fin="2021-01-01" id="LEGISCTA000036959776" niv="1" url="/LEGI/SCTA/00/00/36/95/97/LEGISCTA000036959776.xml">Chapitre III : Dispositions relatives au comité technique unique d'administration centrale des ministères chargés de l'éducation nationale et de l'enseignement supérieur et de la recherche et au comité technique unique d'administration centrale institué dans les départements ministériels relevant des ministres chargés des affaires sociales et de la santé, du travail, de l'emploi, de la jeunesse et des sports</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036958457" debut="2018-05-31" etat="ABROGE" fin="2021-01-01" id="LEGISCTA000036959777" niv="1" url="/LEGI/SCTA/00/00/36/95/97/LEGISCTA000036959777.xml">Chapitre IV : Dispositions relatives au comité d'hygiène, de securité et des conditions de travail unique d'administration centrale des ministères chargés de l'éducation nationale et de l'enseignement supérieur et au comité d'hygiène, de sécurité et des conditions de travail unique d'administration centrale institué dans les départements ministériels relevant des ministres chargés des affaires sociales et de la santé, du travail et de l'emploi, de la jeunesse et des sports</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036958458" debut="2018-05-31" etat="ABROGE" fin="2023-01-01" id="LEGISCTA000036959778" niv="1" url="/LEGI/SCTA/00/00/36/95/97/LEGISCTA000036959778.xml">Chapitre V : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

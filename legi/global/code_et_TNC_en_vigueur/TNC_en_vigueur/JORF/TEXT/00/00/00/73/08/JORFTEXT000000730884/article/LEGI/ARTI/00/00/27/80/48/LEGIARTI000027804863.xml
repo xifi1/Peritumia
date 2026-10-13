@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027804863</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/80/48/LEGIARTI000027804863.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000730884" date_publi="1996-06-28" date_signature="1996-05-30" ministere="MINISTERE DE L'ENVIRONNEMENT" nature="ARRETE" nor="ENVP9650195A" num="" num_parution_jo="0149">
+<TITRE_TXT c_titre_court="Arrêté du 30 mai 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000730884">Arrêté du 30 mai 1996 relatif aux modalités de classement des infrastructures    de transports terrestres et à l'isolement acoustique des bâtiments    d'habitation dans les secteurs affectés par le bruit</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 mai 1996" debut="1996-06-28" fin="2999-01-01" id_txt="LEGITEXT000005621246">Arrêté du 30 mai 1996 relatif aux modalités de classement des infrastructures de transports terrestres et à l'isolement acoustique des bâtiments d'habitation dans les secteurs affectés par le bruit</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1996-06-28" fin="2014-01-01" id="LEGISCTA000006110848">TITRE II : DÉTERMINATION DE L'ISOLEMENT ACOUSTIQUE MINIMAL DES BÂTIMENTS D'HABITATION CONTRE LES BRUITS DES TRANSPORTS TERRESTRES PAR LE MAÎTRE D'OUVRAGE DU BÂTIMENT.</TITRE_TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000027804848">TITRE II : DÉTERMINATION DE L'ISOLEMENT ACOUSTIQUE MINIMAL DES BÂTIMENTS D'HABITATION CONTRE LES BRUITS DES TRANSPORTS TERRESTRES ET AERIENS PAR LE MAÎTRE D'OUVRAGE DU BÂTIMENT.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-06-28" etat="MODIFIE" fin="2014-01-01" id="LEGIARTI000006869354" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027804863" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+<p>Arrêté du 23 juillet 2013 art. 14 : les présentes dispositions sont applicables aux bâtiments d'habitation faisant l'objet d'une demande de permis de construire déposée à compter du 1er janvier 2014.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas de zones exposées à la fois au bruit des infrastructures de transports terrestres et aériens, la valeur minimale de l'isolement acoustique standardisé pondéré DnT, A, tr des locaux vis-à-vis de l'espace extérieur est calculée en prenant en compte les différentes sources de bruit de transports (terrestres et aériens). </p>
+<div>
+<br/>
+<br/>La valeur minimale de l'isolement acoustique est déterminée à partir des deux valeurs calculées pour les infrastructures de transports terrestres et pour le trafic aérien. Pour la valeur concernant les infrastructures de transports terrestres, il s'agit de la valeur calculée selon les articles 6 ou 7 qui peut être inférieure à 30 dB. Pour le trafic aérien, il s'agit de la valeur définie à l'article 8. Ces deux valeurs sont comparées. La valeur minimale de l'isolement est la valeur la plus élevée des deux, augmentée de la correction figurant dans le tableau ci-dessous : <br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>ÉCART ENTRE DEUX VALEURS <br/>
+<br/>
+</th>
+<th>
+<br/>CORRECTION <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>Ecart de 0 à 1 dB <br/>
+</td>
+<td align="center">
+<br/>+ 3 dB <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Ecart de 2 à 3 dB <br/>
+</td>
+<td align="center">
+<br/>+ 2 dB <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Ecart de 4 à 9 dB <br/>
+</td>
+<td align="center">
+<br/>+ 1 dB <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Ecart &gt; 9 dB <br/>
+</td>
+<td align="center">
+<br/>0 dB<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027787903" datesignatexte="2013-07-23" id="LEGIARTI000027789318" naturetexte="ARRETE" nortexte="ETLL1303418A" num="11" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 23 juillet 2013 - art. 11</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005616904</ID>
+<ANCIEN_ID>PHHGL</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/61/69/LEGITEXT000005616904.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000733259</CID>
+<NUM>94-955</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRA9401650D</NOR>
+<DATE_PUBLI>1994-11-05</DATE_PUBLI>
+<DATE_TEXTE>1994-11-03</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000733259" num="94-955"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2007-05-03" fin="2999-01-01" id="LEGITEXT000005616905" num="94-955"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1990-08-01" fin="2007-05-03" id="LEGITEXT000005616904" num="94-955"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2006-01-17" etat="MODIFIE" fin="2007-05-03" id="LEGIARTI000006479072" num="1" origine="LEGI"/>
+<LIEN_ART debut="2007-05-03" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000006479073" num="1" origine="LEGI"/>
+<LIEN_ART debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033043984" num="1" origine="LEGI"/>
+<LIEN_ART debut="1990-08-01" etat="MODIFIE" fin="2001-01-13" id="LEGIARTI000006479070" num="1" origine="LEGI"/>
+<LIEN_ART debut="2001-01-13" etat="MODIFIE" fin="2006-01-17" id="LEGIARTI000006479071" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006093264" debut="2007-05-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093264" niv="1" url="/LEGI/SCTA/00/00/06/09/32/LEGISCTA000006093264.xml">Titre Ier : Dispositions statutaires applicables au corps des adjoints techniques des établissements d'enseignement agricole publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093263" debut="1990-08-01" etat="ABROGE" fin="2007-05-03" id="LEGISCTA000006093263" niv="1" url="/LEGI/SCTA/00/00/06/09/32/LEGISCTA000006093263.xml">Titre Ier : Dispositions statutaires applicables au corps des ouvriers d'entretien et d'accueil des établissements d'enseignement agricole publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093265" debut="1990-08-01" etat="ABROGE" fin="2007-05-03" id="LEGISCTA000006093265" niv="1" url="/LEGI/SCTA/00/00/06/09/32/LEGISCTA000006093265.xml">Titre II : Dispositions statutaires relatives au corps des ouvriers professionnels des établissements d'enseignement agricole publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093266" debut="1990-08-01" etat="ABROGE" fin="2007-05-03" id="LEGISCTA000006093266" niv="1" url="/LEGI/SCTA/00/00/06/09/32/LEGISCTA000006093266.xml">Titre III : Dispositions statutaires relatives au corps des maîtres ouvriers des établissements d'enseignement agricole publics</LIEN_SECTION_TA>
+<LIEN_ART debut="2007-05-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006479069" num="57" origine="LEGI"/>
+<LIEN_ART debut="1990-08-01" etat="MODIFIE" fin="2007-05-03" id="LEGIARTI000006479068" num="57" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027808390</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/80/83/LEGIARTI000027808390.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-07-01</DATE_DEBUT>
+<DATE_FIN>2020-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027806111" date_publi="2013-08-06" date_signature="2013-07-17" ministere="Ministère du travail, de l'emploi, de la formation professionnelle et du dialogue social" nature="ARRETE" nor="ETST1314133A" num="" num_parution_jo="0181">
+<TITRE_TXT c_titre_court="Arrêté du 17 juillet 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027806111">Arrêté du 17 juillet 2013 relatif à la carte de suivi médical et au suivi dosimétrique des travailleurs exposés aux rayonnements ionisants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 juillet 2013" debut="2014-07-01" fin="2020-07-01" id_txt="LEGITEXT000027808377">Arrêté du 17 juillet 2013 relatif à la carte de suivi médical et au suivi dosimétrique des travailleurs exposés aux rayonnements ionisants</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-07-01" fin="2020-07-01" id="LEGISCTA000027808383">TITRE Ier : MODALITÉS DE DÉLIVRANCE ET CONTENU  DE LA CARTE INDIVIDUELLE DE SUIVI MÉDICAL</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-07-01" etat="ABROGE" fin="2020-07-01" id="LEGIARTI000027808390" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000027806131" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Aux fins de suivi médical et dosimétrique des travailleurs exposés aux rayonnements ionisants, et d'établissement de la carte individuelle de suivi médical, les informations suivantes sont transmises à SISERI : <br/>a) Le nom, le prénom, le sexe, la date et le lieu de naissance ; <br/>b) Le statut d'emploi (travailleur en contrat à durée déterminée, contrat à durée indéterminée, contrat de travail temporaire ou travailleur non salarié) et la quotité de travail ; <br/>c) Le secteur d'activité et le métier conformément aux nomenclatures prévues en annexe VI et aussi précisément que possible ; <br/>d) Le numéro d'enregistrement du travailleur au registre national d'identification des personnes physiques ; <br/>e) Le classement du travailleur prévu aux articles R. 4451-44 et R. 4451-46 ; <br/>f) Le nom, le prénom et l'adresse de l'employeur ou de son représentant légal ; <br/>g) La désignation de l'établissement auquel est rattaché le travailleur, son nom, sa raison sociale, son numéro de SIRET et son adresse ; <br/>h) Le nom, le prénom et l'adresse du médecin du travail en charge du suivi médical du travailleur ; <br/>i) La date du dernier examen médical prévu aux articles R. 4451-82 et R. 4451-84 ; <br/>j) Le nom, le prénom et l'adresse professionnelle de la personne compétente en radioprotection ; <br/>k) Le numéro d'enregistrement attribué par SISERI si celui-ci a déjà été attribué.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038716084" datesignatexte="2019-06-26" id="LEGIARTI000038718785" naturetexte="ARRETE" nortexte="MTRT1901273A" num="34" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 26 juin 2019 - art. 34</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000022435963" naturetexte="CODE" nortexte="" num="R4451-44" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R4451-44</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000022435976" naturetexte="CODE" nortexte="" num="R4451-46" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R4451-46</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000022436444" naturetexte="CODE" nortexte="" num="R4451-82" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R4451-82</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000022436454" naturetexte="CODE" nortexte="" num="R4451-84" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R4451-84</LIEN>
+</LIENS>
+</ARTICLE>

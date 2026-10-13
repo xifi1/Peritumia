@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020959595</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/95/95/LEGIARTI000020959595.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-08-07</DATE_DEBUT>
+<DATE_FIN>2011-11-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000817083" date_publi="2006-12-21" date_signature="2006-11-29" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="ARRETE" nor="DEVO0630201A" num="" num_parution_jo="0295">
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000817083">Arrêté du 29 novembre 2006 portant modalités d'agrément des laboratoires effectuant des analyses dans le domaine de l'eau et des milieux aquatiques au titre du code de l'environnement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 novembre 2006" debut="2007-08-01" fin="2011-11-10" id_txt="LEGITEXT000020955908">Arrêté du 29 novembre 2006 portant modalités d'agrément des laboratoires effectuant des analyses dans le domaine de l'eau et des milieux aquatiques au titre du code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-08-01" fin="2011-11-10" id="LEGISCTA000020956017">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-08-01" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000020955921" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-08-07" etat="ABROGE" fin="2011-11-10" id="LEGIARTI000020959595" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001688548" num="Annexe" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<b>CONDITIONS TECHNIQUES DE RÉALISATION DES ANALYSES </b>
+</p>
+<p align="left">Pour les substances pertinentes établies en application du décret n° 2005-378 du 20 avril 2005 relatif au programme national d'action contre la pollution des milieux aquatiques par certaines substances dangereuses et des arrêtés d'application du 20 avril 2005 et du 30 juin 2005 modifiés non visées dans le tableau ci-dessous, la limite de quantification (LQ) calculée selon la norme XP T90-210 point 5. 1. 3. 3 ne doit pas excéder 30 % de la norme de qualité environnementale ; le laboratoire, sur justifications techniques, peut proposer pour certaines substances une limite de quantification supérieure, cette limite de quantification étant dans tous les cas inférieure ou égale à la norme de qualité environnementale. <br/>Pour les autres paramètres visés ci-dessous selon la matrice considérée, les conditions à respecter, en termes de méthode d'analyse et / ou de limite de quantification lorsqu'elles sont indiquées, sont les suivantes : </p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td width="236">
+<p align="center">PARAMÈTRES</p>
+</td>
+<td width="58">
+<p align="center">CODE<br/>Sandre</p>
+</td>
+<td width="96">
+<p align="center">EAUX<br/>douces</p>
+</td>
+<td width="96">
+<p align="center">EAUX<br/>résiduaires</p>
+</td>
+<td width="96">
+<p align="center">EAUX<br/>salines</p>
+</td>
+<td width="99">
+<p align="center">SÉDIMENTS</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Azote Kjeldahl.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1319</p>
+</td>
+<td width="96">
+<p align="center">LQ = 1 mg/l</p>
+</td>
+<td width="96">
+<p align="center">LQ = 1 mg/l</p>
+</td>
+<td width="96">
+<p align="center">-</p>
+</td>
+<td width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Ammonium.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1335</p>
+</td>
+<td width="96">
+<p align="center">LQ = 0,05 mg<br/>NH<sub>4</sub>/l</p>
+</td>
+<td width="96">
+<p align="center">LQ = 1 mg NH<sub>4</sub>/l</p>
+</td>
+<td width="96">
+<p align="center">(1)<br/>LQ = 0,5 µmol/l</p>
+</td>
+<td width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Demande biochimique en oxygène après n jours.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1313</p>
+</td>
+<td width="96">
+<p align="center">NF EN 1899-1<br/>NF EN 1899-2<br/>LQ = 3 mg/l</p>
+</td>
+<td width="96">
+<p align="center">NF EN 1899-1<br/>NF EN 1899-2<br/>LQ = 5 mg/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Demande chimique en oxygène.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1314</p>
+</td>
+<td width="96">
+<p align="center">NF T 90-101<br/>LQ = 30 mg/l   </p>
+<p align="center">NF EN ISO 15705</p>
+</td>
+<td width="96">
+<p align="center">NF T 90-101<br/>LQ = 30 mg/l   </p>
+<p align="center">NF EN ISO 15705</p>
+</td>
+<td valign="top" width="96">
+<p align="center">--</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Carbone organique dissous.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1841</p>
+</td>
+<td width="96">
+<p align="center">NF EN 1484<br/>LQ = 0,5 mg/l</p>
+</td>
+<td width="96">
+<p align="center">NF EN 1484<br/>LQ = 0,5 mg/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">(1)</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Matières en suspension.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1305</p>
+</td>
+<td width="96">
+<p align="center">NF EN 872<br/>LQ = 2 mg/l</p>
+</td>
+<td width="96">
+<p align="center">NF EN 872<br/>NF T 90-105-2<br/>LQ = 2 mg/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">(1)</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>AOX.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1106</p>
+</td>
+<td width="96">
+<p align="center">NF EN 9562<br/>LQ = 10 µg/l</p>
+</td>
+<td width="96">
+<p align="center">NF EN 9562<br/>LQ = 50 µg/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Agents de surface anioniques.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1444</p>
+</td>
+<td width="96">
+<p align="center">NF EN 903<br/>LQ = 0,10 mg/l</p>
+</td>
+<td width="96">
+<p align="center">NF EN 903<br/>LQ = 0,20 mg/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Nitrate.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1340</p>
+</td>
+<td valign="top" width="96">
+<p align="center">LQ = 1 mg NO<sub>3</sub>/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">LQ = 3 mg NO<sub>3</sub>/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">(1)<br/>LQ = 2 µmol/l</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Nitrite.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1339</p>
+</td>
+<td width="96">
+<p align="center">LQ = 0,05 mg<br/>NO<sub>2</sub>/l</p>
+</td>
+<td width="96">
+<p align="center">LQ = 0,10 mg<br/>NO<sub>2</sub>/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">(1)<br/>LQ = 0,5 µmol/l</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Orthophosphate.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1433</p>
+</td>
+<td valign="top" width="96">
+<p align="center">LQ = 0,10 mg PO<sub>4</sub>/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">(1)<br/>LQ = 0,5 µmol/l</p>
+</td>
+<td valign="top" width="99"> </td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Phosphore total.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1350</p>
+</td>
+<td valign="top" width="96">
+<p align="center">LQ = 0,05 mg P/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">LQ = 1 mg P/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Pesticides.</p>
+</td>
+<td valign="top" width="58"> </td>
+<td valign="top" width="96">
+<p align="center">LQ = 0,05 µg/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Salinité.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1842</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">(1)</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Entérocoques.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1450</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 7899-1</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 7899-1</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 7899-1</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Escherichia coli.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1449</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 9308-3</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 9308-3</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 9308-3</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Salmonella.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1451</p>
+</td>
+<td valign="top" width="96">
+<p align="center">ISO 6340</p>
+</td>
+<td valign="top" width="96">
+<p align="center">ISO 6340</p>
+</td>
+<td valign="top" width="96">
+<p align="center">ISO 6340</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Indice biologique global normalisé (IBGN).</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1000</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF T 90-350</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Indice biologique diatomées (IBD).</p>
+</td>
+<td valign="top" width="58">
+<p align="center">5856</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF T 90 354</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Indice biologique macrophytique en rivière (IBMR).</p>
+</td>
+<td valign="top" width="58">
+<p align="center">2928</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF T 90 395</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Indice oligochètes de bio-indication des sédiments (IOBS).</p>
+</td>
+<td valign="top" width="58">
+<p align="center">2543</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">NF T 90 390</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Indice poisson rivière (IPR).</p>
+</td>
+<td valign="top" width="58">
+<p align="center">2964</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF T 90 344</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Indice oligochètes biologique lacustre (IOBL).</p>
+</td>
+<td valign="top" width="58">
+<p align="center">3380</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">NF T 90 391</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Indice phéopigments et chlorophylle a.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1436<br/>et 1439</p>
+</td>
+<td valign="top" width="96">
+<p align="center">LQ = 10 µg/l</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="96">
+<p align="center">(1)</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="236">
+<p>Test toxicité aiguë.</p>
+</td>
+<td valign="top" width="58">
+<p align="center">1356</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 6341</p>
+</td>
+<td valign="top" width="96">
+<p align="center">NF EN ISO 6341</p>
+</td>
+<td valign="top" width="96">
+<p align="center">-</p>
+</td>
+<td valign="top" width="99">
+<p align="center">-</p>
+</td>
+</tr>
+<tr>
+<td colspan="6" valign="top" width="680">
+<p>(1) Aminot A. &amp; Kerouel R., 2004, Hydrologie des systèmes marins. - Paramètres et analyses. - Edition Ifremer 336 p.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Nota.-Dans certains cas, la congélation des échantillons peut être envisagée notamment du fait de contraintes logistiques ; le laboratoire fait la preuve (une référence bibliographique, sauf normative, n'est pas suffisante) que la congélation n'entraîne pas la dégradation des substances à analyser. </p>
+<p align="center"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000259598" datesignatexte="2005-04-20" id="JORFTEXT000000259598" naturetexte="DECRET" nortexte="DEVO0530000D" num="" numtexte="2005-378" sens="source" typelien="CITATION">Décret n°2005-378 du 20 avril 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000000259768" datesignatexte="2005-04-20" id="JORFTEXT000000259768" naturetexte="ARRETE" nortexte="DEVO0540125A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 20 avril 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000020954771" datesignatexte="2009-07-10" id="LEGIARTI000020958257" naturetexte="ARRETE" nortexte="DEVO0915086A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 10 juillet 2009 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000021028200" datesignatexte="2009-07-07" id="LEGIARTI000021028930" naturetexte="ARRETE" nortexte="DEVP0915436A" num="4" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 7 juillet 2009 - art. 4 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000024767945" datesignatexte="2011-10-27" id="LEGIARTI000024769066" naturetexte="ARRETE" nortexte="DEVL1128052A" num="11" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 octobre 2011 - art. 11</LIEN>
+</LIENS>
+</ARTICLE>

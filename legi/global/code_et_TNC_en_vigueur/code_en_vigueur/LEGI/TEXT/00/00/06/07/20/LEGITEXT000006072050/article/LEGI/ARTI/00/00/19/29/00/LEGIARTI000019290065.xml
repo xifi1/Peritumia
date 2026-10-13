@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019290065</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/29/00/LEGIARTI000019290065.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L1273-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-04-01</DATE_DEBUT>
+<DATE_FIN>2015-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006112874">Partie législative  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006132321">Première partie : Les relations individuelles de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006145393">Livre II : Le contrat de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006160714">Titre VII : Chèques et titres simplifiés de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2009-04-01" id="LEGISCTA000006177882">Chapitre III : Titre emploi-entreprise.</TITRE_TM>
+<TITRE_TM debut="2009-04-01" fin="2999-01-01" id="LEGISCTA000019290071">Chapitre III : Titre Emploi-Service Entreprise.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-05-01" etat="MODIFIE" fin="2009-04-01" id="LEGIARTI000006901413" num="L1273-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-04-01" etat="ABROGE" fin="2015-07-01" id="LEGIARTI000019290065" num="L1273-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Toute entreprise, autre que celles mentionnées à l'article L. 7122-22 ou dont les salariés relèvent du régime des salariés agricoles, répondant aux conditions fixées à l'article L. 1273-2, peut adhérer à un service d'aide à l'accomplissement de ses obligations en matière sociale, proposé par l'organisme habilité par décret et dénommé " Titre Emploi-Service Entreprise ".</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000019283050" datesignatexte="2008-08-04" id="LEGIARTI000019285045" naturetexte="LOI" nortexte="ECEX0808477L" num="55" numtexte="2008-776" sens="cible" typelien="MODIFIE">LOI n°2008-776
+ du 4 août 2008 - art. 55 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020446437" datesignatexte="2009-03-27" id="LEGITEXT000020451580" naturetexte="DECRET" nortexte="BCFS0829475D" num="" numtexte="2009-342" sens="cible" typelien="CITATION">Décret n°2009-342 du 27 mars 2009 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020676146" datesignatexte="2009-05-26" id="LEGIARTI000025127949" naturetexte="ARRETE" nortexte="MTSS0911937A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 26 mai 2009 - art. 1 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000030746907" datesignatexte="2015-06-18" id="LEGIARTI000030747780" naturetexte="ORDONNANCE" nortexte="AFSS1510195R" num="8" numtexte="2015-682" sens="cible" typelien="ABROGE">ORDONNANCE n°2015-682 du 18 juin 2015 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000020461757" naturetexte="CODE" nortexte="" num="D133-5" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. D133-5 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000020461866" naturetexte="CODE" nortexte="" num="D1273-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D1273-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901414" naturetexte="CODE" nortexte="" num="L1273-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1273-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904586" naturetexte="CODE" nortexte="" num="L7122-22" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L7122-22</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code de la sécurité sociale L133-5-3 alinéa 1 début</LIEN>
+</LIENS>
+</ARTICLE>

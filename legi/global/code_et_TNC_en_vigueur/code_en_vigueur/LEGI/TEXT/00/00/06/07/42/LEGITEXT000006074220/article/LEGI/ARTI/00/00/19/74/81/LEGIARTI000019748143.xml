@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019748143</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/74/81/LEGIARTI000019748143.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R221-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-11-10</DATE_DEBUT>
+<DATE_FIN>2010-10-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006129031">Livre II : Milieux physiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006143775">Titre II : Air et atmosphère</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006159382">Chapitre Ier : Surveillance de la qualité de l'air et information du public</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006177053">Section 2 : Information sur la qualité de l'air</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-08-07" etat="ABROGE" fin="2005-08-05" id="LEGIARTI000006835553" num="R*221-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-23" etat="MODIFIE" fin="2008-11-10" id="LEGIARTI000006835554" num="R221-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-11-10" etat="MODIFIE" fin="2010-10-24" id="LEGIARTI000019748143" num="R221-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-10-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022964547" num="R221-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'information comprend :</p>
+<br/>
+<p>1° Les derniers niveaux de concentration de polluants dans l'atmosphère mesurés et validés ;</p>
+<br/>
+<p>2° Pour chaque polluant surveillé, une comparaison du niveau de concentration constaté avec les seuils de recommandation et d'information et les seuils d'alerte, s'ils existent, avec les niveaux de concentration constatés dans le passé ainsi qu'avec les valeurs limites et les valeurs cibles relatives aux périodes figurant au tableau annexé à l'article R. 221-1 ;</p>
+<br/>
+<p>3° Des résultats agrégés sous la forme d'un indice de qualité de l'air ; un arrêté du ministre chargé de l'environnement précise les modalités de calcul de cet indice.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code rural R221-5</LIEN>
+<LIEN cidtexte="JORFTEXT000000374323" datesignatexte="1998-05-06" id="JORFTEXT000000374323" naturetexte="DECRET" nortexte="ATEX9800046D" num="" numtexte="98-360" sens="source" typelien="CONCORDANCE">Décret 98-360 1998-05-06 art. 7 (alinéas 2 à 5)</LIEN>
+<LIEN cidtexte="JORFTEXT000019735657" datesignatexte="2008-11-07" id="LEGIARTI000019745786" naturetexte="DECRET" nortexte="DEVE0824243D" num="2" numtexte="2008-1152" sens="cible" typelien="MODIFIE">Décret n°2008-1152 du 7 novembre 2008 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006835542" naturetexte="CODE" nortexte="" num="R*221-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R*221-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000022964543" naturetexte="CODE" nortexte="" num="R221-6" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R221-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006589033" naturetexte="CODE" nortexte="" num="R*221-5" numtexte="" sens="cible" typelien="CONCORDE">Code rural - art. R*221-5 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044929486</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/92/94/LEGIARTI000044929486.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000691771" date_publi="1966-05-04" date_signature="1966-04-22" ministere="" nature="DECRET" nor="" num="66-270" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°66-270 du 22 avril 1966" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000691771">Décret n°66-270 du 22 avril 1966 RELATIF A L'HYPOTHEQUE LEGALE SUR LES BIENS DES COMPTABLES PUBLICS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°66-270 du 22 avril 1966" debut="1966-05-04" fin="2023-01-01" id_txt="LEGITEXT000006061352">Décret n°66-270 du 22 avril 1966 relatif à l'hypothèque légale sur les biens des comptables publics</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1966-05-04" etat="MODIFIE" fin="2006-03-24" id="LEGIARTI000006285316" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-24" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006285317" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000039345731" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-01-01" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000044929486" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au premier alinéa du I de l'article 7 du décret n° 2021-1888 du 29 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas d'aliénation d'un bien sur lequel subsiste l'inscription d'hypothèque légale, l'autorité désignée à l'article 3 ci-dessus dispose d'un délai de trois mois à compter de la notification qui lui sera faite aux termes de l'article 2464 du Code civil pour déposer au greffe du tribunal judiciaire, dans le ressort duquel se trouve le bien aliéné, un certificat constatant la situation du comptable à l'égard de l'organisme public.</p>
+<p>Si le délai expire sans que le certificat ait été déposé ou si ce certificat constate que le comptable n'est pas débiteur envers l'organisme public, la mainlevée de l'inscription a lieu de droit et sans qu'il soit besoin de jugement. La radiation est opérée sur le dépôt soit d'une attestation du greffier en chef constatant la non-production du certificat dans le délai prévu ci-dessus, soit d'une copie collationnée du certificat délivrée par le même greffier en chef.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000691771" datesignatexte="1966-04-22" id="LEGIARTI000006285313" naturetexte="DECRET" nortexte="" num="3" numtexte="66-270" sens="source" typelien="CITATION">Décret n°66-270 du 22 avril 1966 - art. 3 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000691771" datesignatexte="1966-04-22" id="LEGIARTI000006285315" naturetexte="DECRET" nortexte="" num="5" numtexte="66-270" sens="cible" typelien="CITATION">Décret n°66-270 du 22 avril 1966 - art. 5 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000044615412" datesignatexte="2021-12-29" id="LEGIARTI000044858965" naturetexte="DECRET" nortexte="JUSC2134770D" num="5" numtexte="2021-1888" sens="cible" typelien="MODIFIE">Décret n°2021-1888 du 29 décembre 2021 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000046778725" datesignatexte="2022-12-22" id="LEGIARTI000046781780" naturetexte="DECRET" nortexte="ECOX2230363D" num="63" numtexte="2022-1605" sens="cible" typelien="ABROGE">Décret n°2022-1605 du 22 décembre 2022 - art. 63 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006450442" naturetexte="CODE" nortexte="" num="2478" numtexte="" sens="source" typelien="CITATION">Code civil - art. 2478</LIEN>
+</LIENS>
+</ARTICLE>

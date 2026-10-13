@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019412318</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/41/23/LEGIARTI000019412318.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-11-10</DATE_DEBUT>
+<DATE_FIN>2010-02-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000824212" date_publi="2007-11-09" date_signature="2007-09-05" ministere="MINISTERE DE L'INTERIEUR, DE L'OUTRE-MER ET DES COLLECTIVITES TERRITORIALES" nature="ARRETE" nor="IOCB0760739A" num="" num_parution_jo="0260">
+<TITRE_TXT c_titre_court="Arrêté du 5 septembre 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000824212">Arrêté du 5 septembre 2007 fixant la liste des indicateurs contenus dans le rapport sur l'état de la collectivité prévu par l'article 33 de la loi n° 84-53 du 26 janvier 1984 modifiée portant dispositions statutaires relatives à la fonction publique territoriale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 septembre 2007" debut="2007-11-10" fin="2010-02-11" id_txt="LEGITEXT000019412313">Arrêté du 5 septembre 2007 fixant la liste des indicateurs contenus dans le rapport sur l'état de la collectivité prévu par l'article 33 de la loi n° 84-53 du 26 janvier 1984 modifiée portant dispositions statutaires relatives à la fonction publique territoriale</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-11-10" etat="ABROGE" fin="2010-02-11" id="LEGIARTI000019412318" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001695268" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>
+L'arrêté du 5 octobre 2005 fixant la liste des indicateurs contenus dans le rapport pris en application de l'avant-dernier alinéa de l'article 33 de la loi n° 84-53 du 26 janvier 1984 modifiée portant dispositions statutaires relatives à la fonction publique territoriale est abrogé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366712" naturetexte="LOI" nortexte="" num="33" numtexte="84-53" sens="source" typelien="CITATION">LOI n° 84-53 du 26 janvier 1984 - art. 33</LIEN>
+<LIEN cidtexte="JORFTEXT000000606090" datesignatexte="2005-10-05" id="JORFTEXT000000606090" naturetexte="ARRETE" nortexte="INTB0500560A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 5 octobre 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000000606090" datesignatexte="2005-10-05" id="LEGITEXT000019423952" naturetexte="ARRETE" nortexte="INTB0500560A" num="" numtexte="" sens="cible" typelien="ABROGATION">Arrêté du 5 octobre 2005 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000606090" datesignatexte="2005-10-05" id="LEGIARTI000019423955" naturetexte="ARRETE" nortexte="INTB0500560A" num="1" numtexte="" sens="cible" typelien="ABROGATION">Arrêté du 5 octobre 2005 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000606090" datesignatexte="2005-10-05" id="LEGIARTI000019423953" naturetexte="ARRETE" nortexte="INTB0500560A" num="2" numtexte="" sens="cible" typelien="ABROGATION">Arrêté du 5 octobre 2005 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000606090" datesignatexte="2005-10-05" id="LEGIARTI000019423954" naturetexte="ARRETE" nortexte="INTB0500560A" num="Annexe I" numtexte="" sens="cible" typelien="ABROGATION">Arrêté du 5 octobre 2005 - art. Annexe I (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000606090" datesignatexte="2005-10-05" id="LEGIARTI000019424079" naturetexte="ARRETE" nortexte="INTB0500560A" num="Annexe II" numtexte="" sens="cible" typelien="ABROGATION">Arrêté du 5 octobre 2005 - art. Annexe II (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000021801739" datesignatexte="2010-01-29" id="LEGIARTI000021803103" naturetexte="ARRETE" nortexte="IOCB0923730A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 janvier 2010 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030493584</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/49/35/LEGIARTI000030493584.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R112-15</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-07-01</DATE_DEBUT>
+<DATE_FIN>2016-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006084139">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006114378">Livre Ier : Information des consommateurs et formation des contrats</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006133639">Titre Ier : Information des consommateurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2014-12-13" id="LEGISCTA000006146604">Chapitre II : Modes de présentation et inscriptions</TITRE_TM>
+<TITRE_TM debut="2014-12-13" fin="2016-07-01" id="LEGISCTA000029891674">Chapitre II : Modes de présentation et inscriptions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-07-01" fin="2016-07-01" id="LEGISCTA000030492792">Section 4 : Dispositions relatives aux denrées non préemballées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-07-01" fin="2016-07-01" id="LEGISCTA000030492797">Sous-section 2 : Information relative à la présence de substances ou produits provoquant des allergies ou intolérances</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-04-03" etat="MODIFIE" fin="1998-10-02" id="LEGIARTI000006292793" num="R112-15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-10-02" etat="MODIFIE" fin="2005-11-25" id="LEGIARTI000006292794" num="R112-15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-11-25" etat="MODIFIE" fin="2015-07-01" id="LEGIARTI000006292795" num="R112-15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-07-01" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000030493584" num="R112-15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Chaque livraison de denrées alimentaires à des établissements de restauration est accompagnée d'un document portant l'information mentionnée à l'article R. 112-11.</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000885685" datesignatexte="1984-12-07" id="JORFTEXT000000885685" naturetexte="DECRET" nortexte="" num="" numtexte="84-1147" sens="source" typelien="CONCORDANCE">Décret 84-1147 1984-12-07 art. 11 al. 1, al. 2, annexe I</LIEN>
+<LIEN cidtexte="JORFTEXT000000383100" datesignatexte="1997-03-27" id="JORFTEXT000000383100" naturetexte="DECRET" nortexte="FCEC9600048D" num="" numtexte="97-298" sens="source" typelien="CODIFICATION">Décret n° 97-298 du 27 mars 1997</LIEN>
+<LIEN cidtexte="JORFTEXT000030491684" datesignatexte="2015-04-17" id="LEGIARTI000030492266" naturetexte="DECRET" nortexte="EINC1431134D" num="1" numtexte="2015-447" sens="cible" typelien="MODIFIE">DÉCRET n°2015-447 du 17 avril 2015 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000032797752" datesignatexte="2016-06-29" id="LEGIARTI000032803154" naturetexte="DECRET" nortexte="EINC1608218D" num="8" numtexte="2016-884" sens="cible" typelien="ABROGE">Décret n°2016-884 du 29 juin 2016 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000006292782" naturetexte="CODE" nortexte="" num="R112-11" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. R112-11</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032807858" naturetexte="CODE" nortexte="" num="R412-16" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. R412-16 (V)</LIEN>
+</LIENS>
+</ARTICLE>

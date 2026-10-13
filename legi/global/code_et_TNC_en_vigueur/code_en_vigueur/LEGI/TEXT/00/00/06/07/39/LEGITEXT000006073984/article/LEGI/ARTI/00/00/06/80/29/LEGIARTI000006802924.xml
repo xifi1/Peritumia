@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006802924</ID>
+<ANCIEN_ID>AHAXXXXXXXX1X433L07AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/29/LEGIARTI000006802924.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L433-7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1976-07-21</DATE_DEBUT>
+<DATE_FIN>1992-07-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128472">Livre IV : Organisations et régimes particuliers d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142920">Titre III : Organismes particuliers d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1992-07-17" id="LEGISCTA000006157837">Chapitre III : La caisse nationale de prévoyance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1992-07-17" id="LEGISCTA000006174675">Section IV : Dispositions particulières.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-07-21" etat="ABROGE" fin="1992-07-17" id="LEGIARTI000006802924" num="L433-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les rentes viagères constituées auprès de la caisse nationale de prévoyance en matière d'accidents du travail sont incessibles et insaisissables.<br/>
+<br/>   Les autres rentes viagères constituées et à constituer par la caisse nationale de prévoyance sont incessibles et insaisissables jusqu'à concurrence d'un montant fixé par décret.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret 76-666 1976-07-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000175680" datesignatexte="1992-07-16" id="JORFTEXT000000175680" naturetexte="LOI" nortexte="ECOX9100182L" num="" numtexte="92-665" sens="source" typelien="SPEC_APPLI">Loi 92-665 1992-07-16 art. 10 *date d'effet*</LIEN>
+<LIEN cidtexte="JORFTEXT000000175680" datesignatexte="1992-07-16" id="LEGIARTI000006840864" naturetexte="LOI" nortexte="ECOX9100182L" num="6" numtexte="92-665" sens="source" typelien="ABROGATION">Loi n°92-665 du 16 juillet 1992 - art. 6 (V) JORF 17 juillet 1992</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006823190" naturetexte="CODE" nortexte="" num="R*433-11" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. R*433-11 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006823190" naturetexte="CODE" nortexte="" num="R*433-11" numtexte="" sens="cible" typelien="TXT_SOURCE">Code des assurances - art. R*433-11 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006823186" naturetexte="CODE" nortexte="" num="R433-9" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. R433-9 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006823186" naturetexte="CODE" nortexte="" num="R433-9" numtexte="" sens="cible" typelien="TXT_SOURCE">Code des assurances - art. R433-9 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006823185" naturetexte="CODE" nortexte="" num="R433-9" numtexte="" sens="source" typelien="TXT_ASSOCIE">Code des assurances - art. R433-9 (T)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1868-07-11 art. 13</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1886-07-20 art. 8</LIEN>
+</LIENS>
+</ARTICLE>

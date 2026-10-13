@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006553206</ID>
+<ANCIEN_ID>PRIHNXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/55/32/LEGIARTI000006553206.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1995-05-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000736186" date_publi="1995-05-05" date_signature="1995-04-26" ministere="MINISTERE DU BUDGET" nature="ARRETE" nor="BUDL9500038A" num="" num_parution_jo="0106">
+<TITRE_TXT c_titre_court="Arrêté du 26 avril 1995" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000736186">Arrêté du 26 avril 1995 relatif à la mise à disposition des services des    impôts des moyens informatiques assurant la gestion du Plan cadastral    informatisé</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 avril 1995" debut="1995-05-05" fin="2999-01-01" id_txt="LEGITEXT000005618524">Arrêté du 26 avril 1995 relatif à la mise à disposition des services des impôts des moyens informatiques assurant la gestion du Plan cadastral informatisé</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1995-05-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006553206" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'application Majic 2 fournit à l'application P.C.I. les informations littérales lors de l'initialisation des bases et au fur et à mesure des mises à jour, par transfert par réseau.<br/>
+<br/>   Les résultats des opérations de remaniement cadastral sont communiqués au traitement Majic 2, sur support magnétique (données littérales).<br/>
+<br/>   Le P.C.I. est initialisé à partir des plans numérisés provenant de sources internes (remaniement) ou externes :<br/>
+<br/>   - banques de données urbaines constituées par les collectivités locales ;<br/>
+<br/>   - résultats de remembrements communiqués par les services du ministère chargé de l'agriculture.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828362</ID>
+<ANCIEN_ID>UCIBGXXXXXX006AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/83/LEGIARTI000006828362.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1986-03-15</DATE_DEBUT>
+<DATE_FIN>1995-08-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074133" date_publi="2999-01-01" date_signature="1986-03-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 mars 1986" debut="1995-08-01" fin="1996-04-05" id_txt="LEGITEXT000006074133">Arrêté du 13 mars 1986 relatif aux prêts aidés par l'Etat et aux subventions de l'Etat aux organismes réalisant des logements locatifs sociaux dans les départements d'outre-mer</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-03-15" fin="1996-04-05" id="LEGISCTA000006108270">Section I. - Prêts aidés par l'Etat.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-03-15" etat="MODIFIE" fin="1995-08-01" id="LEGIARTI000006828362" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-08-01" etat="ABROGE" fin="1996-04-05" id="LEGIARTI000006828363" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les prêts aidés par l'Etat sont accordés aux organismes par la Caisse des dépôts et consignations aux conditions suivantes :<br/>
+<br/>   1° Durée du prêt : 34 ans. Différé d'amortissement : 2 ans et 6 mois. Différé de paiement des intérêts : 2 ans et 6 mois.<br/>
+<br/>   Les annuités à la charge des emprunteurs sont payées annuellement à terme échu.<br/>
+<br/>   2° Sous  réserve  de  l'effet  des  clauses  de  révision  prévues  au 3° ci-dessous :<br/>
+<br/>   - le taux d'intérêt est de 3,905 p. 100. Il correspond au taux actuariel théorique d'un prêt d'une durée de trente-quatre ans et réalisé entièrement en une seule fois ;<br/>
+<br/>   - les annuités progressent de 2,6 p. 100 l'an ;<br/>
+<br/>   - les première et deuxième annuités de la période amortissable sont respectivement de 2,158 p. 100 et de 4,429 p. 100 du nominal.<br/>
+<br/>   3° A chaque date anniversaire du contrat, le taux d'intérêt (I) du prêt et le taux de progressivité (P) des annuités sont révisés en fonction d'un coefficient (R) dans les conditions ci-dessous :<br/>
+<br/>   - le coefficient de révision (R) est déterminé par la formule : <br/>
+<br/>
+ R = I +    DT/1,0730   <br/>
+<br/>
+ où DT désigne la différence positive ou négative constatée entre le taux de rémunération servie aux titulaires des premiers livrets de caisse d'épargne en vigueur à la date anniversaire précitée et celui en vigueur à la date de signature du contrat ;<br/>
+<br/>   - le taux d'intérêt (I) est déterminé selon la formule :<br/>
+ I = (1,03905  R) - 1<br/>
+<br/>   Le taux ainsi calculé correspond au taux actuariel pour la durée du prêt restant à courir. Il s'applique au capital restant dû et à la part des intérêts dont le règlement a été différé.<br/>
+<br/>   Le taux de progressivité des annuités (P) est déterminé selon la formule :<br/>
+ P = (1,026  R) - 1<br/>
+<br/>   Ce taux s'applique au calcul des annuités relatives à la période d'amortissement restant à courir.<br/>
+<br/>   4° L'aide de l'Etat est versée à la Caisse des dépôts et consignations sous forme de subvention.<br/>
+<br/>   5° Le prêt est versé à l'organisme par la Caisse des dépôts et consignations jusqu'à concurrence du montant figurant à la décision favorable d'octroi du prêt, par fractions au fur et à mesure de l'exécution des travaux.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation livre IV</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825553" naturetexte="CODE" nortexte="" num="L472-1" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation. - art. L472-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825750" naturetexte="CODE" nortexte="" num="L472-1-1" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation. - art. L472-1-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

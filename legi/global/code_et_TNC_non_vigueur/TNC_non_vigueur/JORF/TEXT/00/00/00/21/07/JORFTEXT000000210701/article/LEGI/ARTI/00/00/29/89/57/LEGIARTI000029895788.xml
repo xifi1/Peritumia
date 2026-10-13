@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029895788</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/89/57/LEGIARTI000029895788.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-12-14</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000210701" date_publi="2001-04-28" date_signature="2001-04-26" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="DECRET" nor="ECOI0100077D" num="2001-365" num_parution_jo="0100">
+<TITRE_TXT c_titre_court="Décret n°2001-365 du 26 avril 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000210701">Décret no 2001-365 du 26 avril 2001 relatif aux tarifs d'utilisation des réseaux publics de transport et de distribution d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-365 du 26 avril 2001" debut="2001-04-28" fin="2016-01-01" id_txt="LEGITEXT000005630900">Décret n°2001-365 du 26 avril 2001 relatif aux tarifs d'utilisation des réseaux publics de transport et de distribution d'électricité</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-04-28" etat="MODIFIE" fin="2014-12-14" id="LEGIARTI000006599784" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-12-14" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000029895788" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les tarifs d'utilisation des réseaux publics de transport et de distribution permettent de répartir de façon non discriminatoire les coûts mentionnés à l'article L. 341-2 du code de l'énergie entre : </p>
+<br/>
+<p>1° Les consommateurs d'électricité qui sont raccordés aux réseaux publics et qui prélèvent de l'électricité sur ces réseaux ; </p>
+<br/>
+<p>2° Les producteurs qui sont raccordés aux réseaux publics et qui injectent de l'électricité sur ces réseaux ; </p>
+<br/>
+<p>3° Les producteurs ou les consommateurs qui ont recours aux services de réglage et d'équilibrage mis en oeuvre par les gestionnaires des réseaux publics, en particulier pour assurer le maintien de la tension et de la fréquence.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000210701" datesignatexte="2001-04-26" id="LEGIARTI000006599786" naturetexte="DECRET" nortexte="ECOI0100077D" num="4" numtexte="2001-365" sens="cible" typelien="CITATION">Décret n°2001-365 du 26 avril 2001 - art. 4 (Ab)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000029892576" datesignatexte="2014-12-11" id="LEGIARTI000029894568" naturetexte="DECRET" nortexte="DEVR1413663D" num="1" numtexte="2014-1492" sens="cible" typelien="MODIFIE">DÉCRET n°2014-1492 du 11 décembre 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743213" naturetexte="DECRET" nortexte="DEVR1510508D" num="6" numtexte="2015-1823" sens="cible" typelien="ABROGE">Décret n°2015-1823 du 30 décembre 2015 - art. 6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986728" naturetexte="CODE" nortexte="" num="L341-2" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L341-2</LIEN>
+</LIENS>
+</ARTICLE>

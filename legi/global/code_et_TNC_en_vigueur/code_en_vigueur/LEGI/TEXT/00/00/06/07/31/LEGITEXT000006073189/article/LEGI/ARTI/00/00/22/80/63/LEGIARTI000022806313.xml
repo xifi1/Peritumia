@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022806313</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/80/63/LEGIARTI000022806313.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R162-64</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-09-03</DATE_DEBUT>
+<DATE_FIN>2012-02-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1961-01-12" fin="2999-01-01" id="LEGISCTA000006106085">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006126950">Livre I : Généralités - Dispositions communes à tout ou partie des régimes de base</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006141849">Titre VI : Dispositions relatives aux prestations et aux soins - Contrôle médical - Tutelle aux prestations sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006156529">Chapitre 2 : Dispositions générales relatives aux soins</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2999-01-01" id="LEGISCTA000006173274">Section 10 : Organisation des soins</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2012-02-29" id="LEGISCTA000006186732">Sous-section 1 : Réseaux</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-10-27" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006747645" num="R162-64" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2010-09-03" id="LEGIARTI000006747646" num="R162-64" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-09-03" etat="ABROGE" fin="2012-02-29" id="LEGIARTI000022806313" num="R162-64" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-02-19" etat="MODIFIE" fin="2023-12-25" id="LEGIARTI000045186854" num="R162-64" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-12-25" etat="MODIFIE" fin="2025-05-16" id="LEGIARTI000048663551" num="R162-64" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-05-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051596535" num="R162-64" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'abrogation de la décision de financement est prononcée, selon le cas, par le directeur général de l'agence régionale de santé ou par le comité national de gestion du fonds mentionné à l'article L. 221-1-1 en cas de violation des dispositions législatives, réglementaires ou conventionnelles applicables ou de non-respect des engagements souscrits par les promoteurs.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000593843" datesignatexte="2002-10-25" id="LEGIARTI000006214860" naturetexte="DECRET" nortexte="SANH0222527D" num="3" numtexte="2002-1298" sens="cible" typelien="CITATION">Décret n°2002-1298 du 25 octobre 2002 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000022765370" datesignatexte="2010-08-30" id="LEGIARTI000022779665" naturetexte="DECRET" nortexte="SASS1012773D" num="1" numtexte="2010-1027" sens="cible" typelien="MODIFIE">Décret n°2010-1027
+ du 30 août 2010 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000025411455" datesignatexte="2012-02-27" id="LEGIARTI000025412367" naturetexte="DECRET" nortexte="ETSZ1134794D" num="2" numtexte="2012-271" sens="cible" typelien="ABROGE">Décret n°2012-271
+ du 27 février 2012 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006742266" naturetexte="CODE" nortexte="" num="L221-1-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L221-1-1</LIEN>
+</LIENS>
+</ARTICLE>

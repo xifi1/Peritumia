@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023260888</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/26/08/LEGIARTI000023260888.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L731-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-03-31</DATE_DEBUT>
+<DATE_FIN>2011-05-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-31" fin="2999-01-01" id="LEGISCTA000006091521">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118214">Livre VII : Le jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-10" fin="2999-01-01" id="LEGISCTA000006136459">Titre III : La tenue de l'audience</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-12-10" etat="MODIFIE" fin="2011-03-31" id="LEGIARTI000006449375" num="L731-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-05-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024042683" num="L731-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-31" etat="MODIFIE" fin="2011-05-19" id="LEGIARTI000023260888" num="L731-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation aux dispositions de l'article L. 6, le président de la formation de jugement peut, à titre exceptionnel, décider que l'audience aura lieu ou se poursuivra hors la présence du public, si la sauvegarde de l'ordre public ou le respect de l'intimité des personnes ou de secrets protégés par la loi l'exige.</p>
+<p>Les dispositions du précédent alinéa sont applicables à Saint-Pierre-et-Miquelon, à la Nouvelle-Calédonie, à la Polynésie française et aux îles Wallis et Futuna.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000217071" datesignatexte="2999-01-01" id="JORFTEXT000000217071" naturetexte="RAPPORT" nortexte="JUSX0000016P" num="" numtexte="" sens="source" typelien="CODIFICATION">Rapport relatif à la partie Législative du code de justice administrative</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">LOI n° 2003-591 du 2 juillet 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000023174577" datesignatexte="2010-12-07" id="LEGIARTI000023176261" naturetexte="LOI" nortexte="IOCX1014249L" num="14" numtexte="2010-1487" sens="cible" typelien="MODIFIE">LOI n°2010-1487
+ du 7 décembre 2010 - art. 14</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006449160" naturetexte="CODE" nortexte="" num="L6" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. L6</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000033340950" naturetexte="CODE" nortexte="" num="R741-2" numtexte="" sens="cible" typelien="CITATION">Code de justice administrative - art. R741-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000034164102" naturetexte="CODE" nortexte="" num="R775-4" numtexte="" sens="cible" typelien="CITATION">Code de justice administrative - art. R775-4 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

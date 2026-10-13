@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006809767</ID>
+<ANCIEN_ID>TXXXXXXXXXX0351R0200XX0C</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/97/LEGIARTI000006809767.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R351-20</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1984-11-23</DATE_DEBUT>
+<DATE_FIN>1993-03-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128496">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-04" fin="2008-05-01" id="LEGISCTA000006143030">Titre V : Travailleurs privés d'emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-04" fin="2008-05-01" id="LEGISCTA000006158072">Chapitre Ier : Garanties de ressources des travailleurs privés d'emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-04" fin="2008-05-01" id="LEGISCTA000018514376">Section 1 : Privation totale d'emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-11-23" fin="2008-05-01" id="LEGISCTA000018514318">Sous-section 3 : Régimes particuliers.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1979-10-04" id="LEGIARTI000006809765" num="R351-20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1979-10-04" etat="TRANSFERE" fin="1984-11-23" id="LEGIARTI000006809766" num="R351-20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-11-23" etat="MODIFIE" fin="1993-03-28" id="LEGIARTI000006809767" num="R351-20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-28" etat="MODIFIE" fin="2003-09-25" id="LEGIARTI000006809768" num="R351-20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-09-25" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018514154" num="R351-20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   La charge de l'indemnisation d'un travailleur privé d'emploi incombe soit à l'employeur avec lequel ce travailleur était lié par le dernier contrat de travail ou engagement à la fin duquel les droits à indemnisation peuvent être ouverts lorsque celui-ci relève de l'article L. 351-12, soit aux institutions gestionnaires du régime d'assurance lorsque cet employeur y était affilié.<br/>
+    Pour l'ouverture des droits à indemnisation, la durée totale des activités salariées accomplies par un même travailleur pour le compte d'employeurs relevant soit de l'article L. 351-4, soit de l'article L. 351-12 est prise en compte.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000699354" datesignatexte="1984-11-22" id="LEGIARTI000006272264" naturetexte="DECRET" nortexte="" num="1" numtexte="84-1026" sens="source" typelien="MODIFICATION">Décret n°84-1026 du 22 novembre 1984 - art. 1 () JORF 23 novembre 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000361879" datesignatexte="1993-03-27" id="LEGITEXT000006081854" naturetexte="DECRET" nortexte="TEFE9300394D" num="" numtexte="93-634" sens="cible" typelien="TXT_ASSOCIE">Décret n°93-634 du 27 mars 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000361879" datesignatexte="1993-03-27" id="LEGIARTI000006930403" naturetexte="DECRET" nortexte="TEFE9300394D" num="3" numtexte="93-634" sens="cible" typelien="TXT_ASSOCIE">Décret n°93-634 du 27 mars 1993 - art. 3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648928" naturetexte="CODE" nortexte="" num="L351-12" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-12 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648865" naturetexte="CODE" nortexte="" num="L351-4" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514151" naturetexte="CODE" nortexte="" num="R351-21" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R351-21 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809918" naturetexte="CODE" nortexte="" num="R351-52" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. R351-52 (P)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514057" naturetexte="CODE" nortexte="" num="R351-52" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R351-52 (V)</LIEN>
+
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 67-806 1967-09-25 ART. 23</LIEN>
+</LIENS>
+</ARTICLE>

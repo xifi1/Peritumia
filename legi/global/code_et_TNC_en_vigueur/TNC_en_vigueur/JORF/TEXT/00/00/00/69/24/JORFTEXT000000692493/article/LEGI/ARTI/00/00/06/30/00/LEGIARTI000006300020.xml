@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006300020</ID>
+<ANCIEN_ID>AAEBXXXXXXX026AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/00/LEGIARTI000006300020.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>26</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1992-07-14</DATE_DEBUT>
+<DATE_FIN>2023-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000692493" date_publi="1983-07-21" date_signature="1983-07-20" ministere="" nature="LOI" nor="" num="83-657" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 83-657 du 20 juillet 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000692493">Loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-657 du 20 juillet 1983" debut="1983-07-21" fin="2999-01-01" id_txt="LEGITEXT000006068815">Loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-07-21" fin="2023-07-01" id="LEGISCTA000006084200">Titre Ier : Statut des coopératives artisanales et de leurs unions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-07-21" fin="2023-07-01" id="LEGISCTA000006114453">Chapitre IV : Dispositions financières.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-07-21" etat="MODIFIE" fin="1992-07-14" id="LEGIARTI000006300019" num="26" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1992-07-14" etat="ABROGE" fin="2023-07-01" id="LEGIARTI000006300020" num="26" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'assemblée des associés ou l'assemblée générale peut décider la transformation en parts sociales de tout ou partie des ristournes distribuables aux associés.<br/>
+<br/>   Les deux derniers alinéas de l'article 16 de la loi n° 47-1775 du 10 septembre 1947 précitée ne sont pas applicables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684004" datesignatexte="1947-09-10" id="LEGIARTI000006288779" naturetexte="LOI" nortexte="" num="16" numtexte="47-1775" sens="source" typelien="CITATION">Loi n° 47-1775 du 10 septembre 1947 - art. 16</LIEN>
+<LIEN cidtexte="JORFTEXT000000710374" datesignatexte="1992-07-13" id="LEGIARTI000006314459" naturetexte="LOI" nortexte="SPSX9100064L" num="37" numtexte="92-643" sens="source" typelien="MODIFICATION">Loi n°92-643 du 13 juillet 1992 - art. 37 () JORF 14 juillet 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000047358025" datesignatexte="2023-03-28" id="LEGIARTI000047361634" naturetexte="ORDONNANCE" nortexte="ECOI2234224R" num="5" numtexte="2023-208" sens="cible" typelien="ABROGE">Ordonnance n°2023-208 du 28 mars 2023 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006075116" datesignatexte="2999-01-01" id="LEGIARTI000047362360" naturetexte="CODE" nortexte="" num="L134-26" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'artisanat - art. L134-26 (V)</LIEN>
+</LIENS>
+</ARTICLE>

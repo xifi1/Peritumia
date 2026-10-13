@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026263281</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/26/32/LEGIARTI000026263281.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R20-44-44</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-08-06</DATE_DEBUT>
+<DATE_FIN>2015-10-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-05-21" fin="2999-01-01" id="LEGISCTA000006118613">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-29" fin="2999-01-01" id="LEGISCTA000006136657">TITRE II : Ressources et police</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-29" fin="2999-01-01" id="LEGISCTA000006150703">Chapitre II : Numérotation et adressage.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-02-08" fin="2011-08-04" id="LEGISCTA000006165969">Section 2 : Attribution et gestion des noms de domaine de l'internet.</TITRE_TM>
+<TITRE_TM debut="2011-08-04" fin="2999-01-01" id="LEGISCTA000024436377">Section 2 : Gestion des domaines de premier niveau du système d'adressage par domaines de l'internet correspondant aux codes pays du territoire national ou d'une partie de celui-ci</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-02-08" etat="MODIFIE" fin="2011-08-04" id="LEGIARTI000006466483" num="R20-44-44" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2011-08-04" etat="TRANSFERE" fin="2012-08-06" id="LEGIARTI000024436328" num="R20-44-44" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-08-06" etat="MODIFIE" fin="2015-10-23" id="LEGIARTI000026263281" num="R20-44-44" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-10-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031350504" num="R20-44-44" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La demande d'accréditation est adressée à l'office d'enregistrement du domaine de l'internet correspondant. Elle comporte les éléments permettant à l'office d'enregistrement d'apprécier le respect par le demandeur des conditions fixées aux articles R. 20-44-39 et R. 20-44-40.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026258526" datesignatexte="2012-08-01" id="LEGIARTI000026260063" naturetexte="DECRET" nortexte="PROI1131651D" num="1" numtexte="2012-951" sens="cible" typelien="MODIFIE">Décret n°2012-951
+ du 1er août 2012 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070763" datesignatexte="1962-03-12" id="LEGITEXT000006070763" naturetexte="DECRET" nortexte="" num="" numtexte="62-274" sens="source" typelien="CODIFICATION">Décret n°62-274 du 12 mars 1962</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000024436342" naturetexte="CODE" nortexte="" num="R20-44-41" numtexte="" sens="cible" typelien="CONCORDE">Code des postes et des communications électroni... - art. R20-44-41 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000026263297" naturetexte="CODE" nortexte="" num="R20-44-47" numtexte="" sens="source" typelien="CONCORDE">Code des postes et des communications électroni... - art. R20-44-47 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006466478" naturetexte="CODE" nortexte="" num="R20-44-39" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. R20-44-39</LIEN>
+</LIENS>
+</ARTICLE>

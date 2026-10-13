@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006628944</ID>
+<ANCIEN_ID>RIHAJXXXXXX001AAXXXXXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/62/89/LEGIARTI000006628944.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-04-16</DATE_DEBUT>
+<DATE_FIN>2007-07-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000358306" date_publi="1992-07-02" date_signature="1992-06-26" ministere="MINISTERE DU LOGEMENT DES TRANSPORTS ET DE LA MER" nature="DECRET" nor="INDD9200429D" num="92-587" num_parution_jo="0152">
+<TITRE_TXT c_titre_court="Décret n°92-587 du 26 juin 1992" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000358306">Décret  no 92-587 du 26 juin 1992 relatif à la comptabilité électromagnétique    des appareils électriques et électroniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°92-587 du 26 juin 1992" debut="1992-07-02" fin="2007-07-20" id_txt="LEGITEXT000006079358">Décret n°92-587 du 26 juin 1992 relatif à la compatibilité électromagnétique des appareils électriques et électroniques</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-07-02" etat="MODIFIE" fin="1995-04-01" id="LEGIARTI000006628941" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-04-01" etat="MODIFIE" fin="1996-03-21" id="LEGIARTI000006628942" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-03-21" etat="MODIFIE" fin="2006-04-16" id="LEGIARTI000006628943" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-04-16" etat="ABROGE" fin="2007-07-20" id="LEGIARTI000006628944" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dispositions du présent décret s'appliquent aux appareils susceptibles de créer des perturbations électromagnétiques ainsi qu'à ceux dont le fonctionnement est susceptible d'être affecté par ces perturbations.<br/>
+<br/>   Les équipements destinés exclusivement au service de radio-communication d'amateurs non disponibles dans le commerce, les équipements terminaux destinés à être connectés au réseau public des télécommunications ne sont, par contre, pas soumis à ces dispositions.<br/>
+<br/>    A compter du 1er janvier 1996 et jusqu'au 14 juin 1998, les appareils et dispositifs médicaux sur lesquels le marquage CE prévu par le décret du 16 mars 1995 susvisé n'a pas été apposé doivent alors satisfaire aux prescriptions du décret du 26 juin 1992 modifié susvisé.<br/>
+<br/>   Les instruments de mesure relevant de la réglementation transposant la directive 2004/22/CE du Parlement européen et du Conseil du 31 mars 2004 sur les instruments de mesure ne sont plus soumis, à compter de l'entrée en vigueur de cette réglementation, aux dispositions du présent décret relatives à l'immunité électromagnétique des appareils. Les dispositions du présent décret relatives à l'émission électromagnétique des appareils leur demeurent applicables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000031118792" naturetexte="CODE" nortexte="" num="R20-13" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électroni... - art. R20-13 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Directive 2004-22 CE 2004-03-31</LIEN>
+<LIEN cidtexte="JORFTEXT000000358306" datesignatexte="1992-06-26" id="JORFTEXT000000358306" naturetexte="DECRET" nortexte="INDD9200429D" num="" numtexte="92-587" sens="source" typelien="CITATION">Décret 92-587 1992-06-26</LIEN>
+<LIEN cidtexte="JORFTEXT000000350606" datesignatexte="1995-03-16" id="JORFTEXT000000350606" naturetexte="DECRET" nortexte="SPSH9500005D" num="" numtexte="95-292" sens="source" typelien="CITATION">Décret 95-292 1995-03-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000423249" datesignatexte="2006-04-12" id="LEGIARTI000006250767" naturetexte="DECRET" nortexte="INDI0607224D" num="18" numtexte="2006-447" sens="source" typelien="MODIFICATION">Décret n°2006-447 du 12 avril 2006 - art. 18 () JORF 16 avril 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000427556" datesignatexte="2006-10-18" id="LEGIARTI000006255757" naturetexte="DECRET" nortexte="INDI0630009D" num="16" numtexte="2006-1278" sens="source" typelien="ABROGATION">Décret n°2006-1278 du 18 octobre 2006 - art. 16 (VT) JORF 20 octobre 2006 en vigueur le 20 juillet 2007</LIEN>
+</LIENS>
+</ARTICLE>

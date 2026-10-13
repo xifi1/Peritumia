@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006464582</ID>
+<ANCIEN_ID>PGAXXXXXXXX3X333D00AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/45/LEGIARTI000006464582.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D333</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1987-05-14</DATE_DEBUT>
+<DATE_FIN>1991-07-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092417">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1995-02-03" id="LEGISCTA000006118592">LIVRE II : Le service des télécommunications</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1995-02-03" id="LEGISCTA000006136595">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-07-12" id="LEGISCTA000006150594">CHAPITRE IV : Téléphone</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-07-12" id="LEGISCTA000006165821">SECTION 3 : Des abonnements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-12-30" fin="1991-07-12" id="LEGISCTA000006181906">Paragraphe 4 : Abonnements supplémentaires permanents.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-05-14" etat="MODIFIE" fin="1991-07-12" id="LEGIARTI000006464582" num="D333" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-07-12" etat="ABROGE" fin="2004-11-30" id="LEGIARTI000006464583" num="D333" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Un poste supplémentaire téléphonique ou télex est desservi par une ligne supplémentaire, laquelle peut être reliée au réseau général.<br/>
+<br/>   Une ligne supplémentaire est destinée au service exclusif du titulaire de l'abonnement principal. Elle doit être entièrement contenue dans la zone desservie par le centre téléphonique auquel la ligne d'abonnement principal est normalement rattachée.<br/>
+<br/>   Les deux extrémités d'une ligne supplémentaire doivent être situées dans la même circonscription tarifaire téléphonique.<br/>
+<br/>   En aucun cas une ligne supplémentaire ne peut être réalisée si le système d'abonné constitué par le poste supplémentaire, la ligne supplémentaire et l'installation reliée au réseau général ne satisfait pas, sans adjonction d'amplificateur ni de dispositifs particuliers d'alimentation, aux normes de transmission fixées par l'administration des P.T.T.<br/>
+<br/>   Les lignes supplémentaires sont dites intérieures ou extérieures selon leur constitution.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000669032" datesignatexte="1962-03-12" id="JORFTEXT000000669032" naturetexte="DECRET" nortexte="" num="" numtexte="62-275" sens="source" typelien="CODIFICATION">Décret 62-275 1962-03-12</LIEN>
+<LIEN cidtexte="JORFTEXT000000669032" datesignatexte="1962-03-12" id="JORFTEXT000000669032" naturetexte="DECRET" nortexte="" num="" numtexte="62-275" sens="source" typelien="CREATION">Décret 62-275 1962-03-12 JORF 14 mars 1962 rectificatif JORF 30 mars 1962 et JORF 8 avril 1962</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006464588" naturetexte="CODE" nortexte="" num="D333-2" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électronique - art. D333-2 (Ab)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Décret 75-1275 1975-12-26 art. 1 JORF 30 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000000697501" datesignatexte="1977-03-28" id="JORFTEXT000000697501" naturetexte="DECRET" nortexte="" num="" numtexte="77-351" sens="source" typelien="MODIFICATION">Décret 77-351 1977-03-28 art. 1 JORF 1er avril 1977</LIEN>
+<LIEN cidtexte="JORFTEXT000000700363" datesignatexte="1987-05-13" id="LEGIARTI000006422960" naturetexte="DECRET" nortexte="" num="1" numtexte="87-326" sens="source" typelien="MODIFICATION">Décret n°87-326 du 13 mai 1987 - art. 1 () JORF 14 mai 1987</LIEN>
+</LIENS>
+</ARTICLE>

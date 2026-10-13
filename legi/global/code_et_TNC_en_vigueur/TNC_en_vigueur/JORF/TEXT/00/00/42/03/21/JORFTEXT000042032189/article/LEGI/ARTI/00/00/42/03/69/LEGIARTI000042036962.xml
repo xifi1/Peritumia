@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042036962</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/69/LEGIARTI000042036962.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>73</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036842">Titre IER : PRESCRIPTIONS TECHNIQUES DE CONCEPTION ET DE FONCTIONNEMENT POUR LE RACCORDEMENT AU RÉSEAU PUBLIC D'ÉLECTRICITÉ D'UNE INSTALLATION DE PRODUCTION D'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036825">Chapitre III : Dispositions complémentaires applicables aux utilisateurs non soumis aux codes de réseaux européens</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036830">Section 3 : Prescriptions techniques particulières applicables aux installations de production situées dans une zone du territoire non interconnectée au réseau métropolitain continental et raccordées en HTB</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036837">Sous-section 2 : Fonctionnalités et performances des installations de production</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042036962" num="73" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032308" num="73" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les installations de production doivent pouvoir, en complément du réglage primaire de la fréquence, participer au réglage secondaire. A cette fin, ces installations de production doivent être conçues dans le respect des prescriptions ci-après :</p>
+<p>
+<br/>- à partir de n'importe quel point de fonctionnement initial en régime établi compris entre Pmin (puissance minimale à laquelle l'installation de production peut fonctionner de manière permanente sans limitation de durée) et Pinstallée, l'installation de production doit être capable, de recevoir et traiter automatiquement une consigne de modification de son point de fonctionnement à 50 Hz, P0, afin de pouvoir atteindre tout point de fonctionnement compris entre Pinstallée et Pmin ;<br/>- la vitesse de variation (Vitesse Réglage Secondaire VRS) est au moins égale en valeur absolue à 10 % de Pbrute max/minute ;<br/>- la période minimale de rafraichissement de la valeur de consigne est de 1 seconde.</p>
+<p>
+<br/>La fonction de régulation est mise en œuvre par l'intermédiaire de l'un des équipements mentionnés article 81 du présent arrêté.<br/>Les caractéristiques fonctionnelles et les performances des fonctions de régulation visées à cet article sont précisées dans la documentation technique de référence du gestionnaire du réseau ainsi que les éventuelles conditions d'exemption à cette exigence.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

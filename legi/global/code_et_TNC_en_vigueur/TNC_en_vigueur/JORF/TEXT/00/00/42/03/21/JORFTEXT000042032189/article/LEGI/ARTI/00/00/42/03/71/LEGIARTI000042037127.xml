@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037127</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/71/LEGIARTI000042037127.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>142</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359465">Titre III : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES INSTALLATIONS DE CONSOMMATION ET DES RACCORDEMENTS ENTRE RÉSEAUX PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359484">Chapitre Ier : Dispositions générales applicables à tous les utilisateurs de réseaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359802">Section 4 : Prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359847">Sous-section 2 : Prescriptions générales aux réseaux publics de distribution</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037127" num="142" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032386" num="142" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>En tenant compte des obligations résultant du service prioritaire, défini en application de l'arrêté du 5 juillet 1990 modifié, le gestionnaire du réseau public de distribution organise les départs HTA situés à l'aval du poste source pour constituer des échelons de délestage sélectif, autant que possible équilibrés. Il équipe ces départs d'organes de manœuvre et d'automates conçus pour pouvoir actionner les échelons de délestage aussi bien lorsqu'un ordre d'ouverture est transmis par le gestionnaire du réseau public de transport que lorsque des critères de fréquences basses sont atteints. Les caractéristiques fonctionnelles des relais fréquencemétriques de délestage doivent respecter les spécifications du gestionnaire du réseau public de transport.<br/>Les installations de production raccordées sur des départs dédiés ne doivent toutefois pas être incluses dans les échelons de délestage afin qu'elles puissent contribuer au soutien du système électrique le plus longtemps possible en régimes exceptionnels.<br/>Le gestionnaire du réseau public de distribution équipe aussi la régulation de tension du poste source de dispositifs qui permettent de commander à distance le blocage du régleur sur la position courante et la baisse de la consigne de tension HTA d'une valeur programmée.<br/>De même, si le gestionnaire du réseau public de transport lui en fait la demande, il installe des automates qui actionnent, en cas de manque de tension, des organes de manœuvres dans le but de délester ou de basculer des charges.<br/>Lorsqu'il a connaissance d'un risque de délestage, le gestionnaire du réseau public de transport en informe le gestionnaire du réseau public de distribution. Certains événements exceptionnels peuvent cependant l'obliger à recourir à des actions de délestage rapide. Les dispositifs de délestage et les dispositifs de commande du régleur en charge du poste source, mentionnés précédemment, doivent donc être conçus pour pouvoir être commandés par des ordres transmis par le centre de conduite du gestionnaire du réseau public de transport au moyen du système de communication mentionné à l'article 143 du présent arrêté.<br/>Les conditions de mise en œuvre des procédures de délestage sont établies en concertation entre le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution. Elles tiennent compte des dispositions prévues pour l'application de l'article 143.<br/>Dans le cas où le réseau d'un gestionnaire de réseau public de distribution raccordé au réseau public de transport alimenterait le réseau d'un autre gestionnaire de réseau public de distribution, le premier gestionnaire doit examiner avec le second les dispositions appropriées pour satisfaire aux prescriptions du présent article.<br/>Les modalités générales d'application du présent article sont précisées dans le référentiel technique du gestionnaire du réseau public de transport. Elles sont détaillées de façon spécifique dans le cas de chaque raccordement dans les conventions de raccordement et d'exploitation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

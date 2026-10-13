@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006719957</ID>
+<ANCIEN_ID>AFGAAXXXXXX066AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/71/99/LEGIARTI000006719957.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>66</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1935-10-31</DATE_DEBUT>
+<DATE_FIN>1976-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000295221" date_publi="1935-10-31" date_signature="1935-10-30" ministere="" nature="DECRET_LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret-loi du 30 octobre 1935" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000295221">Décret-loi du 30 octobre 1935 unifiant le droit en matière de chèques </TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret-loi du 30 octobre 1935" debut="1992-01-01" fin="2006-04-01" id_txt="LEGITEXT000006072897">Décret-loi du 30 octobre 1935 unifiant le droit en matière de chèques et relatif aux cartes de paiement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1935-10-31" fin="2006-04-01" id="LEGISCTA000006105014">Chapitre XI : Dispositions générales et pénales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1935-10-31" etat="MODIFIE" fin="1976-01-01" id="LEGIARTI000006719957" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="1992-01-01" id="LEGIARTI000006719958" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-01-01" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006719959" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006719960" num="66" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sont passibles des peines de l'escroquerie prévues par l'article 405 (alinéa 1er) du code pénal, lorsque le montant du chèque est égal ou supérieur à 1.000 F :<br/>
+<br/>   1° Ceux qui émettent frauduleusement un chèque sans provision préalable, suffisante et disponible ;<br/>
+<br/>   2° Sous réserve de l'application de l'article 74, ceux qui ont émis un chèque dont la provision est, au jour de la présentation, du fait des titulaires du compte ou de leurs mandataires, inexistante, insuffisante ou indisponible ;<br/>
+<br/>   3° Ceux qui ont émis un chèque pour lequel la provision, constituée ou complétée dans les conditions prévues à l'article 74 (alinéa 1°), est rendue, après l'expiration du délai fixé par cet article, du fait des titulaires du compte ou de leurs mandataires, inexistante, insuffisante ou indisponible alors que le chèque est demeuré impayé et que le porteur peut le présenter à nouveau :<br/>
+<br/>   4° Ceux qui, en connaissance de cause, acceptent de recevoir ou endossent un chèque émis dans les conditions définies au 1° du présent article.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000508813" datesignatexte="1972-01-03" id="JORFTEXT000000508813" naturetexte="LOI" nortexte="" num="" numtexte="72-10" sens="source" typelien="CITATION">Loi 72-10 1972-01-03 art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGITEXT000006070719" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code pénal 405, 474</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578285" naturetexte="CODE" nortexte="" num="768" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 768 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006646060" naturetexte="CODE" nortexte="" num="L163-2" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L163-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000038314950" naturetexte="CODE" nortexte="" num="837" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 837 (VD)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Décret-loi 1935-10-30 art. 68 *prononcé obligatoire de l'amende*, art. 70 *interdiction judiciaire de chèques*, art. 72 *récidive*</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret-loi 1935-10-30 art. 74</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Loi 1944-01-31 JORF 13 février 1944 rectificatif JORF 16 février 1944</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045490920</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/49/09/LEGIARTI000045490920.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D775-7</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2022-05-01</DATE_DEBUT>
+<DATE_FIN>2022-04-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000045476241" date_publi="2022-04-06" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénitentiaire" debut="2022-05-01" fin="2999-01-01" id_txt="LEGITEXT000045476241">Code pénitentiaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045494553">PARTIE RÉGLEMENTAIRE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491515">Livre VII : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491073">Titre VII : DISPOSITIONS APPLICABLES EN NOUVELLE-CALÉDONIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045490934">Chapitre V : DISPOSITIONS SPÉCIFIQUES RELATIVES AU LIVRE IV</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2022-05-01" etat="MODIFIE_MORT_NE" fin="2022-04-27" id="LEGIARTI000045490920" num="D775-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045680917" num="D775-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour son application en Nouvelle-Calédonie, à l'alinéa 2 de l'article D. 414-8, les mots : " services compétents des ministères chargés de l'éducation nationale et de la jeunesse et des sports " sont remplacés par les mots : " services localement compétents ".</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045471364" datesignatexte="2022-03-30" id="LEGIARTI000045481795" naturetexte="DECRET" nortexte="JUSK2200877D" num="" numtexte="2022-479" sens="cible" typelien="CREE">Décret n°2022-479 du 30 mars 2022 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045489544" naturetexte="CODE" nortexte="" num="D414-8" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. D414-8 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045680758" naturetexte="CODE" nortexte="" num="D775-6" numtexte="" sens="source" typelien="CONCORDE">Code pénitentiaire - art. D775-6 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000045653615" datesignatexte="2022-04-25" id="LEGIARTI000045655268" naturetexte="DECRET" nortexte="JUSK2207278D" num="8" numtexte="2022-655" sens="cible" typelien="TRANSFERE">Décret n°2022-655 du 25 avril 2022 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

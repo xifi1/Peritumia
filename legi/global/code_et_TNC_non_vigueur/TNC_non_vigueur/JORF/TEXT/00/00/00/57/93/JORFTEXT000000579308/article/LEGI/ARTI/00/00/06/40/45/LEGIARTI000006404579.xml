@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006404579</ID>
+<ANCIEN_ID>PAEAMXXXXXX011AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/40/45/LEGIARTI000006404579.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-04-19</DATE_DEBUT>
+<DATE_FIN>2007-03-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000579308" date_publi="1999-10-23" date_signature="1999-10-22" ministere="" nature="LOI" nor="DEFX9800173L" num="99-894" num_parution_jo="0247">
+<TITRE_TXT c_titre_court="Loi n°99-894 du 22 octobre 1999" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000579308">LOI no 99-894 du 22 octobre 1999 portant organisation de la réserve militaire et du service de défense (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°99-894 du 22 octobre 1999" debut="1999-10-23" fin="2007-03-30" id_txt="LEGITEXT000005628653">Loi n°99-894 du 22 octobre 1999 portant organisation de la réserve militaire et du service de défense</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1999-10-23" fin="2007-03-30" id="LEGISCTA000006088690">TITRE Ier : La réserve militaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-10-23" fin="2007-03-30" id="LEGISCTA000006116996">Chapitre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-10-23" fin="2007-03-30" id="LEGISCTA000006135769">Section 2 : Dispositions relatives aux volontaires pour servir dans la réserve opérationnelle.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-10-23" etat="MODIFIE" fin="2006-04-19" id="LEGIARTI000006404578" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-04-19" etat="ABROGE" fin="2007-03-30" id="LEGIARTI000006404579" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque l'employeur maintient tout ou partie de la rémunération du réserviste pendant son absence pour formation suivie dans le cadre de la réserve opérationnelle, la rémunération et les prélèvements sociaux afférents à cette absence sont admis au titre de la participation des employeurs au financement de la formation professionnelle continue prévue à l'article L. 950-1 du code du travail.<br/>
+<br/>   Le réserviste qui suit une formation au titre de l'article L. 900-2 du même code durant ses activités dans la réserve opérationnelle n'est pas tenu de solliciter l'accord préalable mentionné à l'article 10 de la présente loi.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000579308" datesignatexte="1999-10-22" id="LEGIARTI000006404577" naturetexte="LOI" nortexte="DEFX9800173L" num="10" numtexte="99-894" sens="cible" typelien="CITATION">Loi n°99-894 du 22 octobre 1999 - art. 10 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000789339" datesignatexte="2006-04-18" id="LEGIARTI000006405127" naturetexte="LOI" nortexte="DEFX0500010L" num="7" numtexte="2006-449" sens="source" typelien="MODIFICATION">Loi n°2006-449 du 18 avril 2006 - art. 7 () JORF 19 avril 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000466960" datesignatexte="2007-03-29" id="JORFTEXT000000466960" naturetexte="ORDONNANCE" nortexte="DEFX0600194R" num="" numtexte="2007-465" sens="source" typelien="ABROGATION">Ordonnance 2007-465 2007-03-29 art. 13 20° JORF 30 mars 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006540371" naturetexte="CODE" nortexte="" num="L4221-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la défense. - art. L4221-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006540371" naturetexte="CODE" nortexte="" num="L4221-5" numtexte="" sens="source" typelien="CONCORDE">Code de la défense. - art. L4221-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651251" naturetexte="CODE" nortexte="" num="L900-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L900-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651162" naturetexte="CODE" nortexte="" num="L950-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L950-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

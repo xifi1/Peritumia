@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024722740</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/72/27/LEGIARTI000024722740.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-10-29</DATE_DEBUT>
+<DATE_FIN>2014-01-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023897356" date_publi="2011-04-24" date_signature="2011-04-21" ministere="Ministère du travail, de l'emploi et de la santé" nature="ARRETE" nor="ETSP1109113A" num="" num_parution_jo="0097">
+<TITRE_TXT c_titre_court="Arrêté du 21 avril 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023897356">Arrêté du 21 avril 2011 relatif à la recommandation d'une vaccination contre les infections invasives à méningocoque B :14 :P1-7,16 en Seine-Maritime, dans la Somme et dans la Manche et aux modalités d'organisation de cette vaccination</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 avril 2011" debut="2011-04-25" fin="2014-01-19" id_txt="LEGITEXT000023905408">Arrêté du 21 avril 2011 relatif à la recommandation d'une vaccination contre les infections invasives à méningocoque B :14 :P1-7,16 en Seine-Maritime, dans la Somme et dans la Manche et aux modalités d'organisation de cette vaccination</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-04-25" etat="MODIFIE" fin="2011-10-29" id="LEGIARTI000023905420" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-10-29" etat="ABROGE" fin="2014-01-19" id="LEGIARTI000024722740" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023897363" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation à l'article L. 5126-1 du code de la santé publique, les pharmacies à usage intérieur du centre hospitalier de Dieppe, du centre hospitalier universitaire d'Amiens et du centre hospitalier de Saint-Lô sont autorisées à réaliser le stockage des doses de vaccin nécessaires à la campagne de vaccination par le MenBvac et à les distribuer aux services ou centres procédant à des vaccinations collectives ou, le cas échéant, aux collectivités territoriales et aux professionnels de santé, sous réserve, dans ces deux derniers cas, qu'ils disposent de lieux spécifiquement adaptés, placés sous la responsabilité d'un professionnel de santé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024720562" datesignatexte="2011-10-20" id="LEGIARTI000024721201" naturetexte="ARRETE" nortexte="ETSP1128467A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 20 octobre 2011 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000028478556" datesignatexte="2014-01-14" id="LEGIARTI000028479689" naturetexte="ARRETE" nortexte="AFSP1401127A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 14 janvier 2014 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006690064" naturetexte="CODE" nortexte="" num="L5126-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5126-1</LIEN>
+</LIENS>
+</ARTICLE>

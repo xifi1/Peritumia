@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861841</ID>
+<ANCIEN_ID>UPIIGXXXXXX008AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/18/LEGIARTI000006861841.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1986-01-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000676022" date_publi="1979-08-18" date_signature="1979-07-03" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 juillet 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000676022">Arrêté du 3 juillet 1979 GENERAL DE MESURE RELATIF AU BRUIT AERIEN EMIS PAR LES MATERIELS ET ENGINS DE CHANTIER</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 juillet 1979" debut="1979-08-18" fin="2999-01-01" id_txt="LEGITEXT000006074524">Arrêté du 3 juillet 1979 fixant le code général de mesure relatif au bruit aérien émis par les matériels et engins de chantier.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-08-18" fin="2999-01-01" id="LEGISCTA000006110146">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-08-18" fin="2999-01-01" id="LEGISCTA000021064645">Annexe I</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-08-18" etat="MODIFIE" fin="1986-01-26" id="LEGIARTI000006861840" num="ANNEXE I ART. 5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1986-01-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006861841" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<b>5. Appareillage de mesure.</b>
+</p>
+<br/>
+<br/>
+<p>   5.1 Généralités.</p>
+<br/>
+<p>   L'appareillage doit être conçu pour mesurer le niveau pondéré A de la pression acoustique quadratique moyenne. Le niveau de la moyenne quadratique temporelle pour un point de mesure s'obtient soit par lecture directe sur l'instrument, soit par calcul conformément au point 1.1.</p>
+<br/>
+<p>   5.2 Instrument de mesure.</p>
+<br/>
+<p>   Pour satisfaire à la condition précédente, on peut utiliser :</p>
+<br/>
+<p>   a) Un sonomètre qui satisfait au moins aux conditions de la norme Afnor NF S 31-009 de décembre 1981 pour le type d'instruments de la classe 1. L'instrument doit être utilisé en réponse "S".</p>
+<br/>
+<p>   b) Un intégrateur effectuant une intégration analogique ou digitale du signal élevé au carré dans un intervalle de temps donné.</p>
+<br/>
+<p>   Remarque.</p>
+<br/>
+<p>   Si, pour toute mesure, on utilise des instruments autres que le sonomètre de précision ou des combinaisons d'instruments tels que les intégrateurs, toutes les spécifications de ceux-ci doivent répondre aux exigences correspondantes de la Norme Afnor NF S 31-009 de décembre 1981.</p>
+<br/>
+<p>   5.3 Microphone et son câble associé.</p>
+<br/>
+<p>   On utilise un microphone associé à son câble, conforme à la norme Afnor NF S 31-009 de décembre 1981, et étalonné pour les mesures en champ libre.</p>
+<br/>
+<p>   5.4. Réseau de pondération.</p>
+<br/>
+<p>   On utilise un réseau de pondération A conforme aux spécifications de la norme Afnor NF S 31-009 de décembre 1981.</p>
+<br/>
+<p>   5.5 Contrôle de l'appareillage de mesure.</p>
+<br/>
+<p>   5.5.1 Avant les essais, un contrôle de la qualité acoustique de l'appareillage complet (instruments de mesure, y compris microphone et câble) doit être effectué avec une source sonore étalon dont la précision est d'au moins 0,5 dB (par exemple un pistonphone) ; l'appareillage doit être de nouveau contrôlé immédiatement après chaque série de mesures.</p>
+<br/>
+<p>   5.5.2 Ces contrôles sur place doivent être complétés au moins tous les ans par des étalonnages plus approfondis dans un laboratoire spécialement équipé à cet effet.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1979-07-03 annexe (1)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1986-01-02 art. 1 JORF 26 janvier 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000500110" datesignatexte="1969-04-18" id="JORFTEXT000000500110" naturetexte="DECRET" nortexte="" num="" numtexte="69-380" sens="source" typelien="TXT_SOURCE">Décret 69-380 1969-04-18</LIEN>
+</LIENS>
+</ARTICLE>

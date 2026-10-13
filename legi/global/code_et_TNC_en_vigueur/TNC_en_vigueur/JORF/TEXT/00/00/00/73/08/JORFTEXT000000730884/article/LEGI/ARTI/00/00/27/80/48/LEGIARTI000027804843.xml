@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027804843</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/80/48/LEGIARTI000027804843.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-08-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000730884" date_publi="1996-06-28" date_signature="1996-05-30" ministere="MINISTERE DE L'ENVIRONNEMENT" nature="ARRETE" nor="ENVP9650195A" num="" num_parution_jo="0149">
+<TITRE_TXT c_titre_court="Arrêté du 30 mai 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000730884">Arrêté du 30 mai 1996 relatif aux modalités de classement des infrastructures    de transports terrestres et à l'isolement acoustique des bâtiments    d'habitation dans les secteurs affectés par le bruit</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 mai 1996" debut="1996-06-28" fin="2999-01-01" id_txt="LEGITEXT000005621246">Arrêté du 30 mai 1996 relatif aux modalités de classement des infrastructures de transports terrestres et à l'isolement acoustique des bâtiments d'habitation dans les secteurs affectés par le bruit</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1996-06-28" fin="2999-01-01" id="LEGISCTA000006110847">TITRE Ier : CLASSEMENT DES INFRASTRUCTURES DE TRANSPORTS TERRESTRES PAR LE PRÉFET.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-06-28" etat="MODIFIE" fin="2013-08-02" id="LEGIARTI000006869348" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027804843" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Les niveaux sonores de référence visés à l'article précédent sont évalués :</p>
+<br/>
+<br/>
+<p>- pour les infrastructures en service, dont la croissance prévisible ou possible du trafic ne conduit pas à modifier le niveau sonore de plus de 3 dB (A), par calcul ou mesures sur site à partir d'hypothèses de trafic correspondant aux conditions de circulation moyennes représentatives de l'ensemble de l'année ;</p>
+<br/>
+<br/>
+<p>- pour les infrastructures en service, dont la croissance prévisible ou possible du trafic peut conduire à modifier le niveau sonore de plus de 3 dB (A), par calcul à partir d'hypothèses de trafic correspondant à la situation à terme ;</p>
+<br/>
+<br/>
+<p>- pour les infrastructures en projet, qui ont donné lieu à l'une des mesures prévues à l'article R. 571-32 du code de l'environnement, par calcul à partir des hypothèses de trafic retenues dans les études d'impact ou les études préalables à l'une de ces mesures. </p>
+<br/>
+<br/>
+<p>Les calculs sont réalisés en considérant un sol réfléchissant, un angle de vue de 180°, un profil en travers au niveau du terrain naturel, sans prendre en compte les obstacles situés le long de l'infrastructure, et, pour les infrastructures routières, en prenant en compte une allure stabilisée ou accélérée. </p>
+<br/>
+<br/>
+<p>En l'absence de données de trafic, des valeurs forfaitaires par file de circulation peuvent être utilisées. Le cas échéant, les mesures sont réalisées aux points de référence, conformément aux normes NF S 31-088 pour le bruit dû au trafic ferroviaire et NF S 31-085, pour le bruit routier, dans les conditions définies à l'article 2 ci-dessus.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027787903" datesignatexte="2013-07-23" id="LEGIARTI000027789294" naturetexte="ARRETE" nortexte="ETLL1303418A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 23 juillet 2013 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006839586" naturetexte="CODE" nortexte="" num="R571-32" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R571-32</LIEN>
+</LIENS>
+</ARTICLE>

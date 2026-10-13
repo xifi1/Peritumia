@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037079</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/70/LEGIARTI000042037079.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>102</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359359">Titre II : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES SYSTÈMES EN COURANT CONTINU À HAUTE TENSION ET DES PARCS NON SYNCHRONES DE GÉNÉRATEURS RACCORDÉS EN COURANT CONTINU</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359366">Chapitre unique : Dispositions applicables aux utilisateurs soumis aux codes de réseaux européens</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037079" num="102" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032339" num="102" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour la mise en œuvre de l'article 34 du règlement UE n° 2016/1447, le gestionnaire de réseau de transport précise dans sa documentation technique de référence les exigences en matière de protection électrique et les réglages correspondants devant être respectés par l'installation.<br/>
+<br/>
+Pour la mise en œuvre des exigences de l'article 54 et 56 du règlement UE n° 2016/1447, le propriétaire des systèmes HVDC doit fournir au gestionnaire de réseau de transport les modèles de simulation des systèmes HVDC qui seront précisés dans la documentation technique de référence.<br/>
+<br/>
+Le propriétaire doit aussi fournir au gestionnaire de réseau de transport les répliques exactes du contrôle commande. Les précisions concernant ces répliqués sont indiquées dans la documentation technique de référence.<br/>
+<br/>
+A minima les données suivantes seront demandées :<br/>
+<br/>
+- Un diagramme détaillé, sous la forme de schémas blocs avec les valeurs de tous les paramètres utilisés, incluant une description du système physique, ses boucles de réglages et des limitations qui ont un impact sur la dynamique lente du réseau (transitoires électromécaniques, &gt;1ms, dit modèle phaseur). Ce modèle doit permettre de représenter fidèlement le comportement de la liaison pour des défauts symétriques et dissymétriques.<br/>
+<br/>
+- Un document décrivant l'ensemble des données des équipements électriques devant être modélisés pour la réalisation d'études de transitoires électromagnétiques. A minima toutes les données nécessaires à modélisation des transformateurs (incluant les données de saturation), les filtres AC ou DC, les disjoncteurs, parafoudres, résistances d'insertion, matériels de mise à la terre, assemblages de semi-conducteurs sous la forme de valves, inductances, capacités, câbles et lignes AC et DC seront fournies.<br/>
+<br/>
+- Un modèle du système de contrôle commande de l'installation HVDC incluant toutes les protections ayant un impact sur le comportement dynamique du système. Ce modèle devra être compatible avec la réalisation d'études de transitoires électromagnétiques. Pour des questions de confidentialité, il est possible qu'une partie du modèle de contrôle commande soit crypté ou fourni sous la forme de code compilé. Pour des raisons de traçabilité et de validité du modèle, ce modèle doit avoir été généré à partir du code source utilisé dans le système de contrôle commande et de protections installées sur site ou à partir du logiciel utilisé pour réaliser la conception de ce système. Un ensemble de paramètres du système de contrôle commande et de protection doit être accessible. La liste de ces paramètres doit être identique aux paramètres principaux disponibles aux opérateurs sur site à travers l'IHM du système HVDC. RTE est en charge de l'implémentation de ces modèles dans les logiciels de simulation de transitoires électromagnétiques utilisés par RTE<br/>
+<br/>
+- Une documentation permettant d'utiliser le modèle de contrôle commande précité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

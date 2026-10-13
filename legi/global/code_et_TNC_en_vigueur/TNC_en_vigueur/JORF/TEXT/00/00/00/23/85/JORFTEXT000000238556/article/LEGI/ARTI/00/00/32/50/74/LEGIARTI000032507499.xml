@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032507499</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/50/74/LEGIARTI000032507499.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-05-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000238556" date_publi="2005-09-15" date_signature="2005-08-03" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE BUDGET ET REFORME DE L'ETAT" nature="ARRETE" nor="BUDR0507073A" num="" num_parution_jo="0215">
+<TITRE_TXT c_titre_court="Arrêté du 3 août 2005" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000238556">Arrêté du 3 août 2005 portant création d'un traitement de données à caractère personnel dénommé HELIOS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 août 2005" debut="2005-09-16" fin="2999-01-01" id_txt="LEGITEXT000032499344">Arrêté du 3 août 2005 portant création d'un traitement de données à caractère personnel dénommé HELIOS</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-09-16" etat="MODIFIE" fin="2016-05-08" id="LEGIARTI000032499345" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-05-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032507499" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001076061" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les informations traitées sont :<br/>Pour l'identification des tiers :<br/>- numéro interne Hélios, référence ordonnateur, numéro des finances publiques (n° SPI), adresses, numéros de téléphone, adresse électronique ; <br/>- coordonnées bancaires ;<br/>- en ce qui concerne les personnes physiques : la nature juridique, la catégorie, la civilité, les noms (nom de naissance, nom d'usage, nom du conjoint), les prénoms, la date et le lieu de naissance, le cas échéant la date de décès ;<br/>- en ce qui concerne les personnes morales : la catégorie, la raison sociale, les nature et forme juridiques, le numéro SIRET et FINESS (pour les hôpitaux), les code pays, APE (activité principale de l'entreprise) et PME (petites et moyennes entreprises), le cas échéant la date de cessation d'activité ;</p>
+<p>Pour la signature électronique des ordonnateurs et leurs délégataires :</p>
+<p>
+<br/>- identification, rôle ou qualité du signataire ;</p>
+<p>- informations relatives à la signature (date, lieu). </p>
+<p>Pour le suivi du recouvrement des titres de recette :</p>
+<p>
+<br/>- caractéristiques du titre, suivi des encaissements et du recouvrement ;<br/>- identification du débiteur ;</p>
+<p>- identification des créanciers d'aliments ;<br/>- numéro d'allocataire CAF (dans le cadre du contentieux et des saisies auprès des CAF) ;<br/>- identification de l'employeur du débiteur, identification de l'huissier, le cas échéant ;<br/>- pour le secteur hospitalier :<br/>- identification du malade et son numéro d'entrée ;<br/>- identification et numéro de sécurité sociale de l'assuré social et un code indiquant ou non l'identité entre le débiteur et l'assuré social (pour les créances hospitalières) ;<br/>- identification de l'employeur de l'assuré social (pour les accidents du travail).<br/>Pour les dépenses :<br/>- caractéristiques du mandat, suivi des paiements et des cessions-oppositions éventuelles ;<br/>- identification et références bancaires des fournisseurs et, le cas échéant, du tiers opposé et du tiers opposant ;<br/>- caractéristiques des marchés, identification des titulaire, sous-traitant, cotraitant, personne responsable du marché.<br/>Pour le suivi des régies :<br/>- informations relatives à la régie, au régisseur et à ses mandataires.<br/>La gestion des ressources des personnes hébergées :<br/>- identification de la personne hébergée (dont catégorie de la personne hébergée, code incapacité, le cas échéant, identification du tuteur) ;<br/>- gestion des séjours, des recettes, des dépenses et de l'argent de poche.<br/>Les zones blocs-notes ne comportent que des données de nature objective, correspondant à l'une des catégories de données visées à cet article et liées aux opérations pour lesquelles ces blocs-notes sont prévus.<br/>N'étant l'exercice courant, toutes les données comptables et budgétaires qui se rapportent à l'exercice N - 1 sont apurées de la base active (qui permet la consultation et le maniement des données en ligne) à l'initialisation de l'exercice N + 2 pour un même budget-collectivité. Les données sont alors basculées dans une base archive.</p>
+<p>
+<br/>Concernant les tiers, le délai d'apurement est de un an à partir de la date d'apurement du dernier mouvement (lorsque le compte est clôturé) sur le tiers.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032495778" datesignatexte="2016-04-22" id="LEGIARTI000032499287" naturetexte="ARRETE" nortexte="FCPE1611482A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 avril 2016 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

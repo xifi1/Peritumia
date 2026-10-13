@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050039894</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/03/98/LEGIARTI000050039894.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-07-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000050036675" date_publi="2024-07-20" date_signature="2024-07-19" ministere="Premier ministre" nature="DECRET" nor="PRMD2416738D" num="2024-847" num_parution_jo="0172">
+<TITRE_TXT c_titre_court="Décret n°2024-847 du 19 juillet 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000050036675">Décret n° 2024-847 du 19 juillet 2024 relatif au traitement automatisé de données à caractère personnel dénommé « Données opérationnelles de cyberdéfense »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2024-847 du 19 juillet 2024" debut="2024-07-20" fin="2999-01-01" id_txt="LEGITEXT000050039867">Décret n° 2024-847 du 19 juillet 2024 relatif au traitement automatisé de données à caractère personnel dénommé « Données opérationnelles de cyberdéfense »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050039894" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000050036702" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Peuvent être enregistrées dans le traitement mentionné au I de l'article 1er les catégories de données à caractère personnel suivantes :<br/>1° Au titre de l'évaluation et de l'amélioration du niveau de sécurité des systèmes d'information, dans le périmètre de systèmes d'information défini entre l'Agence nationale de la sécurité des systèmes d'information et les bénéficiaires de ses services et dans la stricte mesure de cette finalité :<br/>a) Données relatives aux personnes physiques interrogées dans le cadre des audits de sécurité ou des contrôles d'évaluation de la sécurité du système d'information :<br/>i) Nom, nom marital, prénoms, surnom, alias ;<br/>ii) Fonction ;<br/>iii) Adresse professionnelle ;<br/>iv) Adresse de courrier électronique professionnelle ;<br/>v) Numéro de téléphone professionnel ;<br/>b) Données relatives aux personnes physiques liées à un bénéficiaire d'un service d'expertise automatisé :<br/>i) Nom, nom marital, prénoms, surnom, alias ;<br/>ii) Fonction ;<br/>iii) Adresse de courrier électronique professionnelle ;<br/>iv) Numéro de téléphone professionnel ;<br/>c) Documents fournis par l'entité contrôlée ou auditée ;<br/>d) Données relatives à la configuration des équipements de l'entité contrôlée ou auditée ;<br/>e) Données relatives aux annuaires informatiques de l'entité contrôlée ou auditée ;<br/>2° Au titre de la supervision et de l'analyse des événements affectant ou susceptibles d'affecter la sécurité des systèmes d'information, dans le périmètre de systèmes d'information défini entre l'Agence nationale de la sécurité des systèmes d'information et les bénéficiaires de ses services et dans la stricte mesure de cette finalité :<br/>a) Adresses IP ou url ;<br/>b) Données techniques d'authentification ;<br/>c) Données de navigation ;<br/>d) Données de messagerie ;<br/>e) Données d'activités des réseaux ou des systèmes supervisés ;<br/>f) Données de communications réseau reliées à une menace ;<br/>g) Traces d'activité sur le système ;<br/>3° Au titre de la qualification, du traitement et de l'analyse d'un incident de sécurité affectant les systèmes d'information dans le périmètre de systèmes d'information défini entre l'Agence nationale de la sécurité des systèmes d'information et les bénéficiaires de ses services et dans la stricte mesure de cette finalité :<br/>a) Données relatives aux personnes physiques impliquées dans l'incident :<br/>i) Nom, nom marital, prénoms, surnom, alias ;<br/>ii) Fonction ;<br/>iii) Adresse de courrier électronique professionnelle ;<br/>iv) Numéro de téléphone professionnel ;<br/>b) Données relatives aux journaux de connexion du bénéficiaire ;<br/>c) Données relatives aux paramètres de configuration du bénéficiaire ;<br/>d) Données relatives aux annuaires informatiques du bénéficiaire ;<br/>e) Données de navigation ;<br/>f) Données présentes sur les systèmes compromis ou susceptibles de l'être qui sont collectées lors d'investigation numérique ;<br/>g) Données relatives au traitement de l'incident ;<br/>4° Au titre de la prévention et l'analyse des activités malveillantes affectant ou susceptibles d'affecter la sécurité des systèmes d'information :<br/>a) Communications électroniques liées aux activités de l'attaquant en application de l'article L. 2321-2-1 du code de la défense ;<br/>b) Données système liées à l'attaquant en application de l'article L. 2321-2-1 du code de la défense ;<br/>c) Communications électroniques à destination d'un nom de domaine redirigé vers un serveur sécurisé de l'Agence nationale de la sécurité des systèmes d'information en application de l'article L. 2321-2-3 du code de la défense ;<br/>d) Informations transmises par les opérateurs de communications électroniques mentionnées aux articles R. 9-12-3 et R. 10-15 du code des postes et des communications électroniques ;<br/>e) Fichiers utiles à la prévention et la caractérisation de la menace, soumis dans le cadre de services opérés par l'Agence nationale de la sécurité des systèmes d'information.<br/>Les données mentionnées au a à e du 4° peuvent contenir des données techniques d'identification de victimes.<br/>II. - Les données intéressant la sûreté de l'Etat et la défense, de façon isolée ou groupée, font l'objet d'une identification dans le traitement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006466371" naturetexte="CODE" nortexte="" num="R10-15" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. R10-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000037811122" naturetexte="CODE" nortexte="" num="R9-12-3" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. R9-12-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000037196293" naturetexte="CODE" nortexte="" num="L2321-2-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L2321-2-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000047920539" naturetexte="CODE" nortexte="" num="L2321-2-3" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L2321-2-3</LIEN>
+</LIENS>
+</ARTICLE>

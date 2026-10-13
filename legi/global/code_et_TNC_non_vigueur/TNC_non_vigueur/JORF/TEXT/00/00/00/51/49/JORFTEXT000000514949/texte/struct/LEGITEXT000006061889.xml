@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006061889</ID>
+<ANCIEN_ID>SPHBT</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/18/LEGITEXT000006061889.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000514949</CID>
+<NUM>72-1079</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1972-12-07</DATE_PUBLI>
+<DATE_TEXTE>1972-12-06</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1992-05-20</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000514949" num="72-1079"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1990-10-27" fin="1992-05-20" id="LEGITEXT000006061890" num="72-1079"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1972-12-07" fin="1992-05-20" id="LEGITEXT000006061889" num="72-1079"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006103857" debut="1972-12-07" etat="ABROGE" fin="1992-05-20" id="LEGISCTA000006103857" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103857.xml">Chapitre Ier : De la composition des commissions médicales consultatives des centres hospitaliers régionaux faisant partie de centres hospitaliers et universitaires *CHU*.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103858" debut="1986-11-09" etat="ABROGE" fin="1990-10-27" id="LEGISCTA000006103858" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103858.xml">Chapitre II : De la composition des commissions médicales consultatives des centres hospitaliers régionaux ne faisant pas partie de centres hospitaliers et universitaires, des centres hospitaliers généraux ou spécialisés, des centres de convalescence, réadaptation ou cure *CHU*.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103864" debut="1990-10-27" etat="ABROGE" fin="1992-05-20" id="LEGISCTA000006103864" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103864.xml">Chapitre II : De la composition des commissions médicales d'établissements d'hospitalisation publics autres que les centres hospitaliers régionaux faisant partie de centres hospitaliers et universitaires et les hôpitaux locaux</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103865" debut="1986-11-09" etat="ABROGE" fin="1990-10-27" id="LEGISCTA000006103865" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103865.xml">Chapitre II : De la composition de commissions médicales consultatives des centres hospitaliers régionaux ne faisant pas partie de centres hospitaliers et universitaires ou spécialisés, des centres de convalescence, réadaptation ou cure.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103859" debut="1972-12-07" etat="ABROGE" fin="1990-10-27" id="LEGISCTA000006103859" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103859.xml">Chapitre II : De la composition de commissions médicales consultatives des centres hospitaliers régionaux ne faisant pas partie de centres hospitaliers et universitaires, des centres hospitaliers généraux ou spécialisés, des centres de convalescence, réadaptation ou cure.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103866" debut="1986-11-09" etat="ABROGE" fin="1990-10-27" id="LEGISCTA000006103866" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103866.xml">Chapitre II : De la composition des commissions médicales consultatives des centres hospitaliers régionaux ne faisant pas partie de centres hospitaliers et universitaires *CHU*, des centres hospitaliers généraux ou spécialisés, des centres de convalescence, réadaptation ou cure.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103860" debut="1975-12-16" etat="ABROGE" fin="1990-10-27" id="LEGISCTA000006103860" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103860.xml">Chapitre III : De la composition des commissions médicales consultatives des hôpitaux locaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103867" debut="1990-10-27" etat="ABROGE" fin="1992-05-20" id="LEGISCTA000006103867" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103867.xml">Chapitre III : De la composition des commissions médicales d'établissement des hôpitaux locaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103868" debut="1990-10-27" etat="ABROGE" fin="1992-05-20" id="LEGISCTA000006103868" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103868.xml">Chapitre IV : Dispositions communes relatives aux commissions médicales d'établissement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103861" debut="1972-12-07" etat="ABROGE" fin="1990-10-27" id="LEGISCTA000006103861" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103861.xml">Chapitre IV : Dispositions communes relatives aux commissions médicales consultatives.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103862" debut="1972-12-07" etat="ABROGE" fin="1992-05-20" id="LEGISCTA000006103862" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103862.xml">Chapitre V : Dispositions diverses</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103863" debut="1972-12-07" etat="ABROGE" fin="1992-05-20" id="LEGISCTA000006103863" niv="1" url="/LEGI/SCTA/00/00/06/10/38/LEGISCTA000006103863.xml">Chapitre VI : Dispositions transitoires.</LIEN_SECTION_TA>
+<LIEN_ART debut="1972-12-07" etat="ABROGE" fin="1992-05-20" id="LEGIARTI000006701899" num="41" origine="LEGI"/>
+<LIEN_ART debut="1990-10-27" etat="ABROGE" fin="1992-05-20" id="LEGIARTI000006701900" num="41" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

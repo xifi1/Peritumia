@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006332286</ID>
+<ANCIEN_ID>FBIIYXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/22/LEGIARTI000006332286.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1993-03-24</DATE_DEBUT>
+<DATE_FIN>2007-10-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000711316" date_publi="1993-03-24" date_signature="1993-03-08" ministere="" nature="ARRETE" nor="BUDF9300014A" num="" num_parution_jo="70">
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000711316">Arrêté du 8 mars 1993 relatif aux conditions d'utilisation de systèmes informatisés de billetterie par les exploitants de salles de spectacles visés à l'article 290 quater du code général des impôts ou par les organisateurs de réunions sportives et les exploitants d'établissements de spectacles visés à l'article 1559 du code précité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 1993" debut="1993-03-24" fin="2999-01-01" id_txt="LEGITEXT000006081548">Arrêté du 8 mars 1993 relatif aux conditions d'utilisation de systèmes informatisés de billetterie par les exploitants de salles de spectacles visés à l'article 290 quater du code général des impôts ou par les organisateurs de réunions sportives et les exploitants d'établissements de spectacles visés à l'article 1559 du code précité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-03-24" fin="2999-01-01" id="LEGISCTA000006085015">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-24" etat="MODIFIE" fin="2007-10-07" id="LEGIARTI000006332286" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-10-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006332287" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>CAHIER DES CHARGES DES SYSTÈMES DE BILLETTERIES INFORMATISÉES À USAGE DES ÉTABLISSEMENTS DE SPECTACLES VISÉS AU I DE L'ARTICLE 290 QUATER DU CODE GÉNÉRAL DES IMPÔTS ET À USAGE DES ORGANISATEURS DE RÉUNIONS SPORTIVES ET DES EXPLOITANTS D'ÉTABLISSEMENTS DE SPECTACLES VISÉS À L'ARTICLE 1559 DU CODE GÉNÉRAL DES IMPÔTS<br/>
+<br/>      Le présent cahier des charges définit les conditions auxquelles doivent répondre les systèmes informatisés de billetterie utilisés par les exploitants de salles de spectacles visés au I de l'article 290 quater du code général des impôts. Il ne concerne pas les caisses enregistreuses automatisées dont les conditions d'utilisation par les exploitants de salles de spectacles cinématographiques, ont été fixées par un arrêté du 14 mars 1986, codifié aux articles 50 sexies B et 50 sexies E de l'annexe IV du code général des impôts.<br/>
+<br/>   Il définit, également, les conditions auxquelles doivent répondre les systèmes informatisés de billetterie utilisés par les organisateurs de réunions sportives et les exploitants d'établissements de spectacles visés aux articles 1559 et suivants du code général des impôts.<br/>
+ I. - Fonctions assurées par le système informatisé<br/>
+<br/>      1. Billets d'entrée :<br/>
+<br/>   Le système doit assurer l'édition de billets sur support papier et enregistrer automatiquement chacune des opérations liées à la billetterie pour en conserver la trace.<br/>
+<br/>   Chaque billet doit être identifié par un numéro qui correspond à celui de l'opération mémorisée par le système.<br/>
+<br/>   2. Enregistrement chronologique des opérations :<br/>
+<br/>   Toutes les opérations de billetterie (édition des billets et des coupons de gestion en cas d'annulation par exemple) ainsi que les recettes résultant du paiement d'un droit d'entrée doivent être mémorisées.<br/>
+<br/>   Ces opérations sont enregistrées chronologiquement et clairement identifiées par un numéro d'opération qui est celui de l'événement générateur (vente, annulation...) de l'enregistrement conservé dans le fichier. Cet enregistrement servira de base au calcul des recettes et à l'édition de l'état correspondant.<br/>
+<br/>   Elles sont ventilées par établissement, spectacle, séance et catégorie de places.<br/>
+<br/>   3. Edition d'un relevé de recettes :<br/>
+<br/>   Le système doit éditer à la fin de chaque journée ou représentation un état précisant par catégorie de places : le prix unitaire, le nombre d'entrées ainsi que la recette et l'emploi des billets ou coupons de gestion correspondants.<br/>
+<br/>   Chaque état doit en outre comporter les éléments d'identification suivants : date, et heure s'il y a lieu, de la journée ou de la représentation, numéro séquentiel de chaque état attribué automatiquement par le système, date et heure d'édition de l'état.<br/>
+<br/>   4. Dispositions en vue de l'exercice du contrôle :<br/>
+<br/>   Tous les documents susceptibles de justifier les informations ci-dessus devront être tenus à la disposition des agents de l'administration.<br/>
+<br/>   Le système doit comporter des fonctions d'interrogation en temps réel afin de permettre à ces agents de visualiser et/ou éditer à tout moment les informations nécessaires à la vérification de la cohérence entre les trois éléments suivants :<br/>
+<br/>   1° Les fichiers informatiques se rapportant au traitement mis en oeuvre pour l'application de la réglementation de la billetterie ;<br/>
+<br/>   2° Les éditions ;<br/>
+<br/>   3° L'utilisation des billets.<br/>
+<br/>   Si les billets comportent des mentions codées, le système doit permettre de restituer les informations en clair.<br/>
+ II. - Sécurités<br/>
+<br/>      1. Toutes les opérations gérées par le système automatisé de billetterie doivent être assorties de procédures permettant d'en garantir l'authenticité.<br/>
+<br/>   2. Des protections sont mises en place de façon à ce que seuls les utilisateurs dûment habilités aient accès au système. Divers degrés d'habilitation seront définis en tant que de besoin en fonction de la qualité de l'utilisateur.<br/>
+<br/>   En toute hypothèse, lors d'un contrôle, les agents de l'administration disposent des fonctions correspondant à leur niveau d'habilitation maximal.<br/>
+<br/>   3. Une opération ne peut être modifiée sans qu'il en soit conservé trace dans le système.<br/>
+<br/>   4. Le système doit comporter des procédures de sauvegarde et de reprise afin de préserver les informations en cas d'incident, de panne, de dysfonctionnement d'un élément du système ou de rupture de l'alimentation électrique.<br/>
+ III. - Conservation des informations<br/>
+<br/>      Toutes les informations ayant concouru, directement ou indirectement, à l'établissement des relevés de recettes visé au 3 du I ci-dessus sont conservées dans leur contenu originel et dans l'ordre chronologique de leur émission selon les conditions et délais fixés par l'article L. 102 B du livre des procédures fiscales.<br/>
+<br/>   En cas de changement d'un élément matériel ou logiciel du système informatique, toutes les mesures utiles doivent être prises pour permettre la conservation et la restitution des informations.<br/>
+ IV. - Dispositions particulières<br/>
+ concernant les billets et coupons<br/>
+<br/>      1. Généralités :<br/>
+<br/>   Chaque billet ne devra correspondre qu'à l'entrée d'un seul spectateur. Par ailleurs, tout billet ou coupon de gestion devra retracer une transaction ou la non-réalisation de celle-ci.<br/>
+<br/>   2. Configuration des billets et coupons :<br/>
+<br/>   Ces billets ou coupons, qu'ils soient représentatifs d'un droit d'entrée dans une salle de spectacle ou d'une autre opération de gestion (annulation d'une réservation, début d'une session de vente, édition d'états récapitulatifs divers...) doivent comporter deux parties nettement identifiables et prénumérotées.<br/>
+<br/>         Mentions :<br/>
+<br/>   Chaque partie du billet, dont l'une est remise au spectateur et l'autre retenue au contrôle, comporte les mentions suivantes :<br/>
+<br/>   1° Le nom du fabricant, de l'importateur ou du marchand ;<br/>
+<br/>   2° Le numéro pré-imprimé porté par l'imprimeur ;<br/>
+<br/>   3° L'identification de l'établissement ;<br/>
+<br/>   4° Le nom du spectacle et, le cas échéant, le numéro de la séance à laquelle il donne droit ;<br/>
+<br/>   5° La catégorie de places à laquelle il donne droit ;<br/>
+<br/>   6° Le prix global payé par le spectateur ou la mention de gratuité ;<br/>
+<br/>   7° Le numéro d'opération attribué automatiquement par le système de billetterie ;<br/>
+<br/>   8° En cas de prévente, l'identification de la séance pour laquelle il est valable ainsi que celle de la date et du lieu de vente.<br/>
+<br/>         Coupons de gestion :<br/>
+<br/>   Ce sont les fonds de billets qui ne matérialisent pas un droit d'entrée dans une salle mais retracent une opération de gestion (annulation d'une réservation, édition d'états récapitulatifs divers...).<br/>
+<br/>   En tout état de cause, ils doivent être aisément distingués des billets d'entrée et être le reflet d'une transaction déterminée gérée par le système de billetterie.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">CGI 1559</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">CGI 290 quater</LIEN>
+</LIENS>
+</ARTICLE>

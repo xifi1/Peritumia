@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039280440</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/28/04/LEGIARTI000039280440.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000522684" date_publi="1923-12-29" date_signature="1923-12-27" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 27 décembre 1923" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000522684">Loi du 27 décembre 1923 SUPPLEANCE DES HUISSIERS BLESSES ET CREATION DE CLERCS ASSERMENTES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 27 décembre 1923" debut="1923-12-29" fin="2999-01-01" id_txt="LEGITEXT000006071036">Loi du 27 décembre 1923 relative à la suppléance des huissiers blessés et à la création des clercs assermentés.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1923-12-29" fin="2999-01-01" id="LEGISCTA000006094062">CHAPITRE III.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1960-01-03" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006492955" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000039280440" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2025-01-01" etat="ABROGE" fin="2025-04-01" id="LEGIARTI000050659081" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les clercs assermentés prêteront serment, sans frais, devant le juge du tribunal judiciaire dans le ressort duquel réside le titulaire de l'étude à laquelle ils sont attachés.</p>
+<p>L'article 441-4 du code pénal sera applicable aux clercs assermentés sans qu'ils soient pour cela assimilés à des officiers publics, comme aussi aux huissiers suppléants.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Nouveau code pénal 441-4</LIEN>
+<LIEN cidtexte="JORFTEXT000039110186" datesignatexte="2019-09-18" id="LEGIARTI000039110945" naturetexte="ORDONNANCE" nortexte="JUSB1917648R" num="35" numtexte="2019-964" sens="cible" typelien="MODIFIE">Ordonnance n°2019-964 du 18 septembre 2019 - art. 35 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGITEXT000006070719" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code pénal</LIEN>
+</LIENS>
+</ARTICLE>

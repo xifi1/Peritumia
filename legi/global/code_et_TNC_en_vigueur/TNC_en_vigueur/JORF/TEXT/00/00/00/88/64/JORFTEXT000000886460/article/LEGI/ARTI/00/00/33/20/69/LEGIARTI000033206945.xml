@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033206945</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/20/69/LEGIARTI000033206945.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>43 bis</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-10-09</DATE_DEBUT>
+<DATE_FIN>2018-05-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886460" date_publi="1978-01-07" date_signature="1978-01-06" ministere="" nature="LOI" nor="" num="78-17" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 78-17 du 6 janvier 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886460">LOI n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 78-17 du 6 janvier 1978" debut="1978-01-07" fin="2999-01-01" id_txt="LEGITEXT000006068624">Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-08-07" fin="2019-06-01" id="LEGISCTA000006095901">Chapitre V : Obligations incombant aux responsables de traitements et droits des personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-08-07" fin="2019-06-01" id="LEGISCTA000006120416">Section 2 : Droits des personnes à l'égard des traitements de données à caractère personnel.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-10-09" etat="ABROGE" fin="2018-05-25" id="LEGIARTI000033206945" num="43 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<div align="left">Sauf dans le cas prévu au 1° du I de l'article 26, si le responsable de traitement a collecté par voie électronique des données à caractère personnel, il permet à toute personne d'exercer par voie électronique les droits prévus au présent chapitre lorsque cela est possible. <br/>
+<br/>Lorsque le responsable du traitement est une autorité administrative au sens du I de l'article 1er de l'ordonnance n° 2005-1516 du 8 décembre 2005 relative aux échanges électroniques entre les usagers et les autorités administratives et entre les autorités administratives, le principe énoncé au premier alinéa du présent article est mis en œuvre dans les conditions fixées aux articles L. 112-7 et suivants du code des relations entre le public et l'administration.</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000636232" datesignatexte="2005-12-08" id="LEGIARTI000006317133" naturetexte="ORDONNANCE" nortexte="ECOX0500286R" num="1" numtexte="2005-1516" sens="source" typelien="CITATION">Ordonnance n° 2005-1516 du 8 décembre 2005 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000033202746" datesignatexte="2016-10-07" id="LEGIARTI000033205200" naturetexte="LOI" nortexte="ECFI1524250L" num="58" numtexte="2016-1321" sens="cible" typelien="CREE">LOI n°2016-1321 du 7 octobre 2016 - art. 58</LIEN>
+<LIEN cidtexte="JORFTEXT000033202746" datesignatexte="2016-10-07" id="LEGIARTI000033205200" naturetexte="LOI" nortexte="ECFI1524250L" num="58" numtexte="2016-1321" sens="cible" typelien="ABROGE">LOI n°2016-1321 du 7 octobre 2016 - art. 58</LIEN>
+<LIEN cidtexte="LEGITEXT000031366350" datesignatexte="2999-01-01" id="LEGIARTI000033219677" naturetexte="CODE" nortexte="" num="L112-10" numtexte="" sens="cible" typelien="CITATION">Code des relations entre le public et l'adminis... - art. L112-10 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000031366350" datesignatexte="2999-01-01" id="LEGIARTI000031367344" naturetexte="CODE" nortexte="" num="L112-7" numtexte="" sens="source" typelien="CITATION">Code des relations entre le public et l'adminis... - art. L112-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

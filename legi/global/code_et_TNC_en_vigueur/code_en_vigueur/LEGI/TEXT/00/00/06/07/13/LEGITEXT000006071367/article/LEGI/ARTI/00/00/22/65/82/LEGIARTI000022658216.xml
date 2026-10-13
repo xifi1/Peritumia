@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022658216</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/65/82/LEGIARTI000022658216.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L311-3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-07-29</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-12-01" fin="2999-01-01" id="LEGISCTA000006098262">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-23" fin="2999-01-01" id="LEGISCTA000006121420">Livre III : Exploitation agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-23" fin="2999-01-01" id="LEGISCTA000006138327">Titre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-23" fin="2999-01-01" id="LEGISCTA000006152225">Chapitre Ier : Les activités agricoles.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-07-10" etat="ABROGE" fin="2003-07-25" id="LEGIARTI000006583309" num="L311-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-01-06" etat="MODIFIE" fin="2010-07-29" id="LEGIARTI000006583310" num="L311-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-07-29" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000022658216" num="L311-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038595959" num="L311-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le fonds exploité dans l'exercice de l'activité agricole définie à l'article L. 311-1, dénommé " fonds agricole ", peut être créé par l'exploitant. Cette décision fait l'objet d'une déclaration au centre de formalités des entreprises de la chambre d'agriculture compétente. </p>
+<p>Ce fonds, qui présente un caractère civil, peut faire l'objet d'un nantissement dans les conditions et selon les formalités prévues par les chapitres II et III du titre IV du livre Ier du code de commerce. </p>
+<p>Sont seuls susceptibles d'être compris dans le nantissement du fonds agricole le cheptel mort et vif, les stocks et, s'ils sont cessibles, les contrats et les droits incorporels servant à l'exploitation du fonds, ainsi que l'enseigne, le nom d'exploitation, les dénominations, la clientèle, les brevets et autres droits de propriété industrielle qui y sont attachés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+
+<LIEN cidtexte="JORFTEXT000022521587" datesignatexte="2010-07-27" id="LEGIARTI000022522825" naturetexte="LOI" nortexte="AGRS0928330L" num="54" numtexte="2010-874" sens="cible" typelien="MODIFIE">LOI n°2010-874
+ du 27 juillet 2010 - art. 54</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000022329753" naturetexte="CODE" nortexte="" num="1647-00 bis" numtexte="" sens="cible" typelien="CITATION">CODE GENERAL DES IMPOTS, CGI. - art. 1647-00 bis (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000025041469" naturetexte="CODE" nortexte="" num="D815-5" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. D815-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000042911235" naturetexte="CODE" nortexte="" num="732" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 732 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006583302" naturetexte="CODE" nortexte="" num="L311-1" numtexte="" sens="source" typelien="CITATION">Code rural - art. L311-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000043292664" naturetexte="CODE" nortexte="" num="D311-3" numtexte="" sens="cible" typelien="CITATION">Code rural et de la pêche maritime - art. D311-3 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

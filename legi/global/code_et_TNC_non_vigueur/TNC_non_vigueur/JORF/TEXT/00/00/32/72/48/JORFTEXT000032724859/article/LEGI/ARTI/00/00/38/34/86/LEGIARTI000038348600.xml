@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038348600</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/34/86/LEGIARTI000038348600.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-03-22</DATE_DEBUT>
+<DATE_FIN>2025-03-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032724859" date_publi="2016-06-19" date_signature="2016-05-23" ministere="Ministère de la défense" nature="ARRETE" nor="DEFH1616728A" num="" num_parution_jo="0142">
+<TITRE_TXT c_titre_court="Arrêté du 23 mai 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032724859">Arrêté du 23 mai 2016 fixant les conditions de déroulement de la période de formation initiale des militaires engagés en qualité d'élèves gendarmes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 mai 2016" debut="2016-06-20" fin="2025-03-30" id_txt="LEGITEXT000032725765">Arrêté du 23 mai 2016 fixant les conditions de déroulement de la période de formation initiale des militaires engagés en qualité d'élèves gendarmes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-06-20" fin="2025-03-30" id="LEGISCTA000032725773">Chapitre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-06-20" etat="MODIFIE" fin="2019-03-22" id="LEGIARTI000032725784" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-03-22" etat="ABROGE" fin="2025-03-30" id="LEGIARTI000038348600" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032724871" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>La durée de la période probatoire est celle du suivi effectif de la formation initiale.<br/>
+<br/>
+Durant la période probatoire, le contrat peut être dénoncé unilatéralement par chacune des parties.</p>
+<p>L'absence motivée de l'élève gendarme, notamment en raison de l'un des congés prévus aux articles L. 4138-2 et L. 4138-11 du code de la défense, et qui ne résulte pas d'une sanction disciplinaire, suspend la période probatoire.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038252055" datesignatexte="2019-03-14" id="LEGIARTI000038253702" naturetexte="ARRETE" nortexte="ARMH1907777A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 14 mars 2019 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000051391377" datesignatexte="2025-03-26" id="LEGIARTI000051396257" naturetexte="ARRETE" nortexte="ARMH2509824A" num="20" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 26 mars 2025 - art. 20</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006540316" naturetexte="CODE" nortexte="" num="L4138-11" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L4138-11</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006540306" naturetexte="CODE" nortexte="" num="L4138-2" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L4138-2</LIEN>
+</LIENS>
+</ARTICLE>

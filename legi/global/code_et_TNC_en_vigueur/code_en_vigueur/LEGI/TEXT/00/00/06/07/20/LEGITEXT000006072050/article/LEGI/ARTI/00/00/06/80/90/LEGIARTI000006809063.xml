@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006809063</ID>
+<ANCIEN_ID>TXXXXXXXXXX0312R0130XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/90/LEGIARTI000006809063.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R312-13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-06-25</DATE_DEBUT>
+<DATE_FIN>2007-05-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128496">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018515760">Titre Ier : Placement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018515756">Chapitre II : Placement privé</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2007-05-15" id="LEGISCTA000006175100">Section 2 : Placement payant.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1987-06-25" id="LEGIARTI000006809062" num="R312-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-06-25" etat="ABROGE" fin="2007-05-15" id="LEGIARTI000006809063" num="R312-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Dans chaque département tout bureau de placement payant est tenu de faire parvenir chaque semaine, dans des conditions fixées par le préfet du département, au directeur départemental du travail et de l'emploi la statistique des offres et demandes d'emploi et celle des placements effectués.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000332792" datesignatexte="1987-06-24" id="JORFTEXT000000332792" naturetexte="DECRET" nortexte="ASEE8703462D" num="" numtexte="87-442" sens="source" typelien="MODIFICATION">Décret 87-442 1987-06-24 art. 3 JORF 25 juin 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000332792" datesignatexte="1987-06-24" id="LEGIARTI000006663635" naturetexte="DECRET" nortexte="ASEE8703462D" num="3" numtexte="87-442" sens="cible" typelien="CITATION">Décret n°87-442 du 24 juin 1987 - art. 3 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000241630" datesignatexte="2007-05-14" id="LEGIARTI000006264765" naturetexte="DECRET" nortexte="SOCF0751102D" num="2" numtexte="2007-851" sens="source" typelien="ABROGATION">Décret n°2007-851 du 14 mai 2007 - art. 2 () JORF 15 mai 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail 81 a</LIEN>
+</LIENS>
+</ARTICLE>

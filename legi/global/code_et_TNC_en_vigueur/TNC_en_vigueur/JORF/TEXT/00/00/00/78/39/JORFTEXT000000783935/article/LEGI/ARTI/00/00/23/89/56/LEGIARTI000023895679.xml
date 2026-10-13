@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023895679</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/89/56/LEGIARTI000023895679.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-04-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000783935" date_publi="2003-04-19" date_signature="2003-04-02" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOL0300050A" num="" num_parution_jo="0093">
+<TITRE_TXT c_titre_court="Arrêté du 2 avril 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000783935">Arrêté du 2 avril 2003 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé « serveur professionnel de données cadastrales (SPDC) »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 avril 2003" debut="2011-04-23" fin="2999-01-01" id_txt="LEGITEXT000023895688">Arrêté du 2 avril 2003 portant création par la   direction générale des finances publiques  d'un traitement automatisé d'informations nominatives dénommé " serveur professionnel de données cadastrales (SPDC) "</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 avril 2003" debut="2003-04-20" fin="2011-04-23" id_txt="LEGITEXT000023895488">Arrêté du 2 avril 2003 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé "serveur professionnel de données cadastrales (SPDC)"</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-20" etat="MODIFIE" fin="2007-12-28" id="LEGIARTI000023895494" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-12-28" etat="MODIFIE" fin="2011-04-23" id="LEGIARTI000023895517" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-04-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023895679" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002048476" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="left">I. - Les informations traitées, relatives aux données cadastrales et issues de l'application MAJIC 3, sont les suivantes :<br/>  1. Pour la localisation de la requête :<br/>  - le code INSEE du département ou son libellé ;<br/>  - le code INSEE de la commune ou son libellé.</p>
+<p align="left">
+<br/>  2. Pour la parcelle :<br/>  - les références cadastrales : préfixe de section, section et numéro de plan ;<br/>  - la contenance cadastrale ;<br/>  - la nature de culture ;<br/>  - l'adresse de la parcelle ;<br/>  - l'identification des personnes physiques ou morales titulaires de droits ;<br/>  - éventuellement, le numéro d'un document d'arpentage la concernant en cours de publication ;<br/>  - la filiation descendante lorsqu'un document d'arpentage est en cours de publication.</p>
+<p align="left">
+<br/>  3. Pour le lot :<br/>  - les références cadastrales : préfixe de section, section, numéro de plan, numéro de lot ;<br/>  - le type de lot (bâti, non bâti ou mixte) ;<br/>  - la quote-part ;<br/>  - l'identification des personnes physiques ou morales, titulaires de droits.<br/>
+<br/>  4. Pour la personne physique :<br/>  - nom patronymique ;<br/>  - prénom(s) ;<br/>  - sexe ;<br/>  - date et lieu de naissance ;<br/>  - nom et prénom du conjoint ;<br/>  - nature du droit ;<br/>  - identifiant foncier (numéro d'identification dans l'application MAJIC 3 utilisé pour la requête uniquement) ;</p>
+<p align="left">- adresse postale du ou des titulaire(s) de droits. </p>
+<p align="left">
+<br/>  5. Pour la personne morale :<br/>  - raison sociale ;<br/>  - sigle ;<br/>  - code SIREN ;<br/>  - nature du droit ;<br/>  - identifiant foncier (numéro d'identification dans l'application MAJIC 3 utilisé pour la requête uniquement) ;</p>
+<p align="left">- adresse postale du ou des titulaire(s) de droits. </p>
+<p align="left">
+<br/>  II. - L'accès des utilisateurs au serveur s'effectue après identification auprès de l'annuaire de la direction générale des finances publiques.</p>
+<p align="left">
+<br/>
+</p>
+<p>Pour les notaires, les géomètres experts et les géomètres topographes agréés ainsi que leurs collaborateurs, les données transmises à l'annuaire sont : le nom, le prénom, l'adresse électronique, la nature de la profession et ses conditions et lieu d'exercice. </p>
+<br/>
+<br/>
+<br/>
+<p align="left">
+<br/>  III. - L'annuaire enregistre les informations relatives à la nature et aux conditions d'accès à SPDC. Les informations relatives à l'identité et à la localisation des professionnels connectés peuvent être consultées par l'application de gestion des populations externes au sein de l'annuaire. Le nom de la structure ayant confectionné un extrait cadastral modèle 1 figure sur celui-ci.</p>
+<p align="left">
+<br/>  IV. - Les utilisateurs du SPDC peuvent adresser des courriers électroniques à un service d'assistance afin de signaler les erreurs dans les données foncières et les difficultés d'utilisation concernant l'application SPDC.</p>
+<p align="left">
+<br/>Les informations traitées se limitent à l'adresse électronique, au nom de l'office, du bureau ou du cabinet, au nom de l'utilisateur et à son identifiant de connexion.<br/>
+</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023894123" datesignatexte="2011-04-04" id="LEGIARTI000023895570" naturetexte="ARRETE" nortexte="BCRE1110198A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 4 avril 2011 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

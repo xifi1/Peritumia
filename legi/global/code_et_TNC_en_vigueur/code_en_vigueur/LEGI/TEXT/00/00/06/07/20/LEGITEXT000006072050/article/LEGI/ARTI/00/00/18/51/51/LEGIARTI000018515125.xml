@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018515125</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/51/51/LEGIARTI000018515125.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R323-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-02-10</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128496">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018515576">Titre II : Emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018515449">Chapitre III : Dispositions régissant l'emploi de certaines catégories de travailleurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-01-23" fin="2008-05-01" id="LEGISCTA000018515133">Section 1 : Obligation d'emploi des travailleurs handicapés, des mutilés de guerre et assimilés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-01-23" fin="2008-05-01" id="LEGISCTA000018515131">Sous-section 1 : Exonération partielle de l'obligation d'emploi.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1988-01-23" id="LEGIARTI000006809540" num="R323-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-01-23" etat="MODIFIE" fin="1992-11-07" id="LEGIARTI000006809541" num="R323-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-11-07" etat="MODIFIE" fin="2000-12-23" id="LEGIARTI000006809542" num="R323-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-12-23" etat="MODIFIE" fin="2006-02-10" id="LEGIARTI000006809543" num="R323-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-02-10" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018515125" num="R323-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La passation par les employeurs mentionnés à l'article L. 323-1 de contrats de fournitures, de sous-traitance ou de prestations de services ne donne lieu à l'exonération partielle de l'obligation d'emploi prévue par l'article L. 323-8 que si ces contrats ont été conclus :<br/>
+<br/>   - soit avec des entreprises adaptées ou des centres de distribution de travail à domicile créés et agréés dans les conditions prévues par l'article L. 323-31 ;<br/>
+<br/>   - soit avec des établissements ou services d'aide par le travail mentionnés à l'article L. 344-2 du code de l'action sociale et des familles et autorisés dans les conditions prévues par les articles L. 313-1 à L. 313-9 du même code.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648788" naturetexte="CODE" nortexte="" num="L323-31" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L323-31</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648668" naturetexte="CODE" nortexte="" num="L323-8" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L323-8</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648305" naturetexte="CODE" nortexte="" num="L323-8-8" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. L323-8-8 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809282" naturetexte="CODE" nortexte="" num="R323-58-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-58-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018526151" naturetexte="CODE" nortexte="" num="R5212-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R5212-5 (M)</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGITEXT000006074069" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006797692" naturetexte="CODE" nortexte="" num="L344-2" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L344-2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 62-1511 1962-12-14 ART. 1 (PARTIE)</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000814784" datesignatexte="2006-02-09" id="LEGIARTI000006249200" naturetexte="DECRET" nortexte="SOCF0610308D" num="1" numtexte="2006-135" sens="source" typelien="MODIFICATION">Décret n°2006-135 du 9 février 2006 - art. 1 () JORF 10 février 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">LOI 1924-04-26</LIEN>
+</LIENS>
+</ARTICLE>

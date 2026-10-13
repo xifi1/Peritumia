@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006429187</ID>
+<ANCIEN_ID>PCIGZXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/91/LEGIARTI000006429187.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1990-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000863518" date_publi="1987-10-31" date_signature="1987-10-30" ministere="" nature="ARRETE" nor="PTTT8700784A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000863518">Arrêté du 30 octobre 1987 RELATIF A LA FIXATION DES TARIFS DU SERVICE PUBLIC DE TRANSMISSION DE DONNEES INTERNATIONAL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 1987" debut="1987-11-01" fin="2999-01-01" id_txt="LEGITEXT000006057818">Arrêté du 30 octobre 1987 relatif à la fixation des tarifs du service public de transmission de données international</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-11-01" etat="MODIFIE" fin="1990-01-01" id="LEGIARTI000006429186" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1990-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006429187" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les tarifs hors taxes exprimés en francs sont fixés comme suit :<br/>
+<br/>
+ Tarif du service international de transmission de données<br/>
+<br/>   N : tarif normal.<br/>
+<br/>   R : tarif réduit (de 21 h à 7 h).<br/>
+<br/>
+ DESTINATIONS :<br/>
+ - Europe<br/>
+ - Maghreb<br/>
+ - Etats-Unis T.O.M.<br/>
+ - Autres pays<br/>
+<br/>
+<br/>
+ Tarif à la durée selon le type d'accès (en F H.T./mn)<br/>
+ Liaison spécialisée sur Transpac<br/>
+ DESTINATIONS :<br/>
+ - Europe Maghreb : N/R 0,22/0,176<br/>
+ - Etats-Unis T.O.M : N 0,60<br/>
+ - Autres pays : N 0,90.<br/>
+<br/>
+ Réseau téléphonique<br/>
+ - Asynchrone :<br/>
+   A 300 bits/s<br/>
+ DESTINATIONS :<br/>
+ - Europe Maghreb : 0,40/0,32<br/>
+ - Etats-Unis T.O.M : 0,70<br/>
+ - Autres pays : 1,10.<br/>
+<br/>
+   A 1200 bits/s.<br/>
+ DESTINATIONS :<br/>
+ - Europe Maghreb : 0,50/0,40<br/>
+ - Etats-Unis T.O.M : 0,90<br/>
+ - Autres pays : 1,25.<br/>
+<br/>
+   A 2400 bits/s.<br/>
+ DESTINATIONS :<br/>
+ - Europe Maghreb : 0,60/0,48<br/>
+ - Etats-Unis T.O.M : 1,00<br/>
+ - Autres pays : 1,35.<br/>
+<br/>
+ Synchrone (1) à 2 400, 4 800, 9 600 bits/s et Numeris <br/>
+ DESTINATIONS :<br/>
+ - Europe Maghreb : 0,75/0,60<br/>
+ - Etats-Unis T.O.M : 1,10<br/>
+ - Autres pays : 1,50.<br/>
+<br/>
+ Tarif au volume (en F H.T. par kilosegment, soit 64 000 octets)<br/>
+ DESTINATIONS :<br/>
+ - Europe Maghreb : N/R 20,16<br/>
+ - Etats-Unis T.O.M : N 38<br/>
+ - Autres pays : N 43.<br/>
+<br/>   (1) Pour l'utilisation de la passerelle Transpac entre le réseau téléphonique et le réseau Transpac, il convient d'ajouter le montant (H.T.) suivant commun aux circuits virtuels d'un même abonné empruntant simultanément cette passerelle pour des communications aussi bien nationales qu'internationales :<br/>
+<br/>   - 0,40 F par minute pour les débits 2 400, 4 800 bits/s ;<br/>
+<br/>   - 0,45 F par minute pour le débit 9 600 bits/s.<br/>
+<br/>   Pour l'utilisation de la passerelle Transpac entre Numeris et le réseau Transpac, il convient d'ajouter le montant (H.T.) suivant commun aux circuits virtuels d'un même abonné empruntant simultanément cette passerelle pour des communications aussi bien nationales qu'internationales : 0,60 F par minute.<br/>
+<br/>
+<br/>   Tarif de tentative d'appel : 0,30 F H.T.<br/>
+<br/>   Tarif minimal par appel : 0,60 F H.T.<br/>
+<br/>   Tarif mensuel de location du NUI (numéro d'utilisateur international) : 80 F H.T.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1989-12-27 art. 1 JORF 29 décembre 1989 en vigueur le 1er janvier 1990</LIEN>
+</LIENS>
+</ARTICLE>

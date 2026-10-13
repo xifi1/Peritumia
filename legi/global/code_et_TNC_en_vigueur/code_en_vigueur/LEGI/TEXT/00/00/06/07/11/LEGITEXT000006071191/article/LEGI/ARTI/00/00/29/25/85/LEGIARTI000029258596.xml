@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029258596</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/25/85/LEGIARTI000029258596.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L781-6</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-07-19</DATE_DEBUT>
+<DATE_FIN>2015-06-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071191" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'éducation" debut="2000-06-22" fin="2999-01-01" id_txt="LEGITEXT000006071191">Code de l'éducation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006095794">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2020-12-27" id="LEGISCTA000006120391">Troisième partie : Les enseignements supérieurs</TITRE_TM>
+<TITRE_TM debut="2020-12-27" fin="2999-01-01" id="LEGISCTA000042813280">Troisième partie : Les enseignements supérieurs et la recherche</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006137628">Livre VII : Les établissements d'enseignement supérieur</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-02-11" fin="2022-01-01" id="LEGISCTA000018075493">Titre VIII : Dispositions applicables aux universités implantées dans une ou plusieurs régions et départements d'outre-mer.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-02-11" fin="2015-06-28" id="LEGISCTA000018075472">Chapitre unique : Dispositions applicables à l'université des Antilles et de la Guyane.</TITRE_TM>
+<TITRE_TM debut="2015-06-28" fin="2022-01-01" id="LEGISCTA000030801122">Chapitre unique : Dispositions applicables à l'université des Antilles.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-02-11" etat="MODIFIE" fin="2010-05-20" id="LEGIARTI000018075474" num="L781-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-05-20" etat="MODIFIE" fin="2014-07-19" id="LEGIARTI000022232414" num="L781-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-07-19" etat="MODIFIE" fin="2015-06-28" id="LEGIARTI000029258596" num="L781-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-06-28" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000030801089" num="L781-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ne sont pas applicables à l'université des Antilles et de la Guyane : </p>
+<p>1° La deuxième phrase du troisième alinéa et le quatrième alinéa de l'article L. 712-4 ; </p>
+<p>2° A l'article L. 719-1 : </p>
+<p>a) S'agissant des enseignants-chercheurs et personnels assimilés en exercice dans l'université, la deuxième phrase du premier alinéa et les deuxième et troisième phrases du cinquième alinéa ; </p>
+<p>b) Le huitième alinéa.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029256904" datesignatexte="2014-07-17" id="LEGIARTI000029258017" naturetexte="ORDONNANCE" nortexte="MENJ1412979R" num="2" numtexte="2014-806" sens="cible" typelien="MODIFIE">ORDONNANCE n°2014-806 du 17 juillet 2014 - art. 2</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006525343" naturetexte="CODE" nortexte="" num="L712-4" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L712-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006525385" naturetexte="CODE" nortexte="" num="L719-1" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L719-1</LIEN>
+</LIENS>
+</ARTICLE>

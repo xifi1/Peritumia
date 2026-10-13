@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046012282</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/01/22/LEGIARTI000046012282.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4 bis</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-08-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000022941755" date_publi="2010-10-24" date_signature="2010-10-22" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVP1015475A" num="" num_parution_jo="0248">
+<TITRE_TXT c_titre_court="Arrêté du 22 octobre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000022941755">Arrêté du 22 octobre 2010 relatif à la classification et aux règles de construction parasismique applicables aux bâtiments de la classe dite « à risque normal »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 octobre 2010" debut="2010-10-25" fin="2999-01-01" id_txt="LEGITEXT000022958176">Arrêté du 22 octobre 2010 relatif à la classification et aux règles de construction parasismique applicables aux bâtiments de la classe dite « à risque normal »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046012282" num="4 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>En application de l’article 4 de l’arrêté du 17 juin 2022 (TREP2207071A), ces dispositions entrent en vigueur le premier jour du mois suivant celui de sa publication.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>I.-En lieu et place des dispositions du II de l'article 4 et sous réserve de celles du III du présent article, il est possible, dans les communes et collectivités suivantes :</p>
+<p>- pour la Martinique : Rivière-salée, Trois-Ilets, Le François, Trinité, Vauclin, Robert ;<br/>
+<br/>
+- pour la Guadeloupe : Lamentin, Petit-Bourg, Goyave, Capesterre Belle-Eau, Trois-Rivières, Abymes, Morne à l'eau, Gosier, Sainte-Anne, Saint-François, Le Moule ;<br/>
+<br/>
+- la collectivité d'outre-mer de Saint-Martin,</p>
+<p>
+<br/>
+et selon l'implantation de la construction envisagée dans lesdites communes, de déterminer le spectre de réponse élastique caractéristique du mouvement du sol dû au séisme en se référant aux études spécifiques de microzonage sismique (cartographies de microzonage disponibles sur le site Géorisques, à l'adresse https :// www. georisques. gouv. fr/ articles-risques/ seismes/ alea-et-risque-sismique).<br/>
+<br/>
+Le spectre de réponse élastique exprimé en mètre par seconde au carré pour les composantes horizontales est défini localement pour les périodes de vibration exprimées en seconde comprises entre :<br/>
+<br/>
+i) 0, ce qui correspond au point A sur le spectre de la réponse élastique représenté sur la figure ci-dessous ;<br/>
+<br/>
+ii) TB, ce qui correspond au point B sur le spectre de la réponse élastique représenté sur la figure ci-dessous ;<br/>
+<br/>
+iii) TC, ce qui correspond au point C sur le spectre de la réponse élastique, représenté sur la figure ci-dessous ;<br/>
+<br/>
+iv) TD, ce qui correspond au point D sur le spectre de la réponse élastique représenté sur la figure ci-dessous,<br/>
+<br/>
+par les équations suivantes :<br/>
+<br/>
+Pour 0 T TB, Se (T) = RA (1 + (T/ TB) * (RM/ RA-1)) ;<br/>
+<br/>
+Pour TB T TC, Se (T) = RM ;<br/>
+<br/>
+Pour TC T TD, Se (T) = RM * (TC/ T) ;<br/>
+<br/>
+Pour TD T 4s, Se (T) = RM * (TC/ T) * (TD/ T).</p>
+<div>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à cette adresse :</p>
+</div>
+<p>
+ https://www.legifrance.gouv.fr/download/pdf?id=qR77SE5nRNtln8ZwLKqPlu7mT0ji9z3kMMVYU8Jy7sc=
+</p>
+<div>
+<p>
+<br/>
+II.-Les informations disponibles sur le site Géorisques telles que mentionnées au I sont présentées de la manière suivante :<br/>
+<br/>
+Nom de la commune ou de la collectivité ;<br/>
+<br/>
+Identifiant sur un plan de masse à l'échelle 1 : 25000 de la zone du microzonage au sein de la commune et indication de sa classification dans la représentation cartographique ;<br/>
+<br/>
+Référence des sources de données disponibles sur les études spécifiques de microzonages sismiques ;<br/>
+<br/>
+Point A : [0 ; valeur locale de l'accélération de référence RA, équivalent à agr, exprimée en mètre par seconde au carré] ;<br/>
+<br/>
+Point B : [valeur locale de TB exprimée en seconde ; valeur locale du plateau en accélération RM exprimée en mètre par seconde au carré] ;<br/>
+<br/>
+Point C : [valeur locale de TC exprimée en seconde ; valeur locale du plateau en accélération RM exprimée en mètre par seconde au carré] ;<br/>
+<br/>
+Point D : [valeur locale de TD exprimée en seconde].<br/>
+<br/>
+III.-Lorsque la parcelle cadastrale sur laquelle la construction est envisagée n'est pas intégralement localisée à l'intérieur d'une unique zone du microzonage qui a été identifiée en application des I et II qui précèdent ainsi que dans les cas où la précision de l'information cartographique relative à cette zone est insuffisante pour garantir une telle localisation de ladite parcelle cadastrale :<br/>
+<br/>
+a) Soit il est renoncé à l'application des dispositions du présent article 4 bis au profit des dispositions de l'article 4 ;<br/>
+<br/>
+b) Soit il est recouru, pour la détermination du spectre de réponse élastique qui est caractéristique du mouvement du sol dû au séisme, à un spectre enveloppe construit en prenant pour toute valeur de période, le maximum des accélérations données par les spectres de chacune des zones susceptibles d'être concernées.</p>
+</div>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046003731" datesignatexte="2022-06-17" id="LEGIARTI000046008403" naturetexte="ARRETE" nortexte="TREP2207071A" num="2" numtexte="" sens="cible" typelien="CREE">Arrêté du 17 juin 2022 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

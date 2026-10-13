@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006072014</ID>
+<ANCIEN_ID>RLIAY</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/20/LEGITEXT000006072014.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006072014</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE>1974-05-15</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-12-30</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1974-06-26" fin="2009-12-30" id="LEGITEXT000006072014" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1974-06-26" etat="ABROGE" fin="2009-12-30" id="LEGIARTI000006638852" num="1" origine="LEGI"/>
+<LIEN_ART debut="1985-02-10" etat="ABROGE" fin="2009-12-30" id="LEGIARTI000006638854" num="2" origine="LEGI"/>
+<LIEN_ART debut="1974-06-26" etat="MODIFIE" fin="1985-02-10" id="LEGIARTI000006638853" num="2" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006100771" debut="1974-06-26" etat="ABROGE" fin="2009-12-30" id="LEGISCTA000006100771" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100771.xml">Titre Ier : Estampillage sanitaire dans les abattoirs.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100772" debut="1974-06-26" etat="ABROGE" fin="2009-12-30" id="LEGISCTA000006100772" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100772.xml">Titre II : Estampilles et marques sanitaires dans les ateliers de découpage.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100773" debut="1974-06-26" etat="ABROGE" fin="1993-03-20" id="LEGISCTA000006100773" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100773.xml">Titre III : Estampillage sanitaire dans les ateliers de préparation de viandes hachées à l'avance crues ou précuites conditionnées, ou de produits à base de viandes hachées à l'avance crues ou précuites conditionnés.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100778" debut="1993-03-20" etat="ABROGE" fin="2009-12-30" id="LEGISCTA000006100778" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100778.xml">Titre III : Estampillage sanitaire dans les ateliers de préparation de viandes hachées à l'avance, de morceaux de moins de 100 grammes et de préparations de viandes.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100774" debut="1974-06-26" etat="ABROGE" fin="1981-03-25" id="LEGISCTA000006100774" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100774.xml">Titre IV : Estampillage sanitaire dans les ateliers de transformation (à l'exclusion de ceux visés aux articles 13 à 15).</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100775" debut="1974-06-26" etat="ABROGE" fin="2009-12-30" id="LEGISCTA000006100775" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100775.xml">Titre V : Estampilles particulières.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100776" debut="1974-06-26" etat="ABROGE" fin="2009-12-30" id="LEGISCTA000006100776" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100776.xml">Titre VI : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100777" debut="1989-10-27" etat="ABROGE" fin="1993-03-20" id="LEGISCTA000006100777" niv="1" url="/LEGI/SCTA/00/00/06/10/07/LEGISCTA000006100777.xml">Titre VII : Estampillage sanitaire dans les ateliers de fabrication des viandes hachées, des préparations de viandes et des morceaux de moins de cent grammes destinés à l'exportation vers les Etats membres de la C.E.E..</LIEN_SECTION_TA>
+<LIEN_ART debut="1974-06-26" etat="ABROGE" fin="2009-12-30" id="LEGIARTI000006638851" num="26" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

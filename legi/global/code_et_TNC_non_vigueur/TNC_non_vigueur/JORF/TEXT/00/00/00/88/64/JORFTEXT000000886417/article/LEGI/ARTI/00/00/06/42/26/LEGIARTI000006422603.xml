@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006422603</ID>
+<ANCIEN_ID>PCHDIXXXXXX006AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/26/LEGIARTI000006422603.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1991-03-30</DATE_DEBUT>
+<DATE_FIN>1993-03-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886417" date_publi="1984-10-25" date_signature="1984-10-24" ministere="" nature="DECRET" nor="" num="84-940" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°84-940 du 24 octobre 1984" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886417">Décret n°84-940 du 24 octobre 1984 RELATIF AU SERVICE PUBLIC DES BASES ET BANQUES DE DONNEES JURIDIQUES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°84-940 du 24 octobre 1984" debut="1984-10-25" fin="1997-01-01" id_txt="LEGITEXT000006064639">Décret n°84-940 du 24 octobre 1984 relatif au service public des bases et banques de données juridiques.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1984-10-25" fin="1993-03-24" id="LEGISCTA000006089830">DU CENTRE NATIONAL D'INFORMATIQUE JURIDIQUE *CNIJ*</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-10-25" etat="MODIFIE" fin="1991-03-30" id="LEGIARTI000006422602" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-03-30" etat="ABROGE" fin="1993-03-24" id="LEGIARTI000006422603" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le conseil scientifique et technique est composé, selon des modalités définies par arrêté du Premier ministre, de :<br/>
+<br/>   Six représentants, désignés par arrêté du Premier ministre des administrations, juridictions, établissements publics et autres organismes publics associés à la production des bases et banques de données juridiques ;<br/>
+<br/>   Six représentants, désignés par arrêté du Premier ministre, des utilisateurs publics et privés desdites bases et banques de données ;<br/>
+<br/>   Un représentant du concessionnaire mentionné à l'article 2.<br/>
+<br/>   Deux personnalités qualifiées désignées par arrêté du Premier ministre.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886417" datesignatexte="1984-10-24" id="LEGIARTI000006422592" naturetexte="DECRET" nortexte="" num="2" numtexte="84-940" sens="source" typelien="CITATION">Décret n°84-940 du 24 octobre 1984 - art. 2 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886417" datesignatexte="1984-10-24" id="LEGIARTI000006422605" naturetexte="DECRET" nortexte="" num="8" numtexte="84-940" sens="cible" typelien="CITATION">Décret n°84-940 du 24 octobre 1984 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000719005" datesignatexte="1991-03-28" id="LEGIARTI000006424272" naturetexte="DECRET" nortexte="PRMX9105032D" num="3" numtexte="91-326" sens="source" typelien="MODIFICATION">Décret n°91-326 du 28 mars 1991 - art. 3 () JORF 30 mars 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000000361694" datesignatexte="1993-03-22" id="LEGIARTI000006928771" naturetexte="DECRET" nortexte="PRMX9300126D" num="1" numtexte="93-415" sens="source" typelien="ABROGATION">Décret n°93-415 du 22 mars 1993 - art. 1 () JORF 24 mars 1993</LIEN>
+<LIEN cidtexte="LEGITEXT000006070869" datesignatexte="1985-01-21" id="LEGITEXT000006070869" naturetexte="ARRETE" nortexte="" num="" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 21 janvier 1985</LIEN>
+<LIEN cidtexte="LEGITEXT000006070869" datesignatexte="1985-01-21" id="LEGIARTI000006428897" naturetexte="ARRETE" nortexte="" num="1" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 21 janvier 1985 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070869" datesignatexte="1985-01-21" id="LEGIARTI000006428899" naturetexte="ARRETE" nortexte="" num="2" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 21 janvier 1985 - art. 2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070869" datesignatexte="1985-01-21" id="LEGIARTI000006428900" naturetexte="ARRETE" nortexte="" num="3" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 21 janvier 1985 - art. 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

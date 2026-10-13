@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019985952</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/98/59/LEGIARTI000019985952.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II : Appendice 5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-05-04</DATE_DEBUT>
+<DATE_FIN>2023-11-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074234" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'aviation civile" debut="1967-04-09" fin="2999-01-01" id_txt="LEGITEXT000006074234">Code de l'aviation civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1992-04-12" fin="2023-11-01" id="LEGISCTA000006108718">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-04-02" fin="2023-11-01" id="LEGISCTA000019906322">Annexe II à la section I du chapitre Ier du titre III du livre Ier de la troisième partie du code de l'aviation civile (art. D131-1 à D131-10)</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-04-02" fin="2023-11-01" id="LEGISCTA000019906323">SERVICES DE LA CIRCULATION AERIENNE</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-05-04" etat="ABROGE" fin="2023-11-01" id="LEGIARTI000019985952" num="Annexe II : Appendice 5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Spécifications de qualité des données aéronautiques </p>
+<p align="center">Tableau 1. Latitude et longitude</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="327">
+<p align="center">Latitude et longitude</p>
+</td>
+<td width="152">
+<p align="center">Précision</p>
+<p align="center">Type de données</p>
+</td>
+<td width="135">
+<p align="center">Intégrité</p>
+<p align="center">Classification</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Points de limite de région d'information de vol</p>
+</td>
+<td width="152">
+<p align="center">2 km (1 NM) déclarées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Points de limite de zone interdite, réglementée ou dangereuse (hors région/zone de contrôle)</p>
+</td>
+<td width="152">
+<p align="center">2 km (1 NM) déclarées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Points de limite de zone interdite, réglementée ou dangereuse (dans région/zone de contrôle)</p>
+</td>
+<td width="152">
+<p align="center">100 m calculées</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Points de limite de région/zone de contrôle</p>
+</td>
+<td width="152">
+<p align="center">100 m calculées</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td valign="bottom" width="327">
+<p>Aides de navigation et repères en route, points d'attente, points STAR/SID</p>
+</td>
+<td width="152">
+<p align="center">100 m mesurées/calculées</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Obstacles en route</p>
+</td>
+<td width="152">
+<p align="center">100 m mesurées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Points/repères d'approche finale et autres points/repères essentiels utilisés dans des procédures d'approche aux instruments</p>
+</td>
+<td width="152">
+<p align="center">3 m mesurées/calculées</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center"> </p>
+<p>
+<font size="1"/>
+</p>
+<p align="center">Tableau 2. Altitude/hauteur</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="327">
+<p align="center">Altitude/hauteur</p>
+</td>
+<td width="152">
+<p align="center">Précision</p>
+<p align="center">Type de données</p>
+</td>
+<td width="135">
+<p align="center">Intégrité</p>
+<p align="center">Classification</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Hauteur de franchissement de seuil, approches de précision</p>
+</td>
+<td width="152">
+<p align="center">0,5 m ou 1 ft calculées</p>
+</td>
+<td width="135">
+<p align="center">critiques</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Altitude/hauteur de franchissement d'obstacles (OCA/H)</p>
+</td>
+<td width="152">
+<p align="center">conforme aux spécifications des PANS-OPS (Doc 8168)</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Obstacles en route</p>
+</td>
+<td width="152">
+<p align="center">3 m (10 ft)mesurées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Équipement de mesure de distance (DME)</p>
+</td>
+<td width="152">
+<p align="center">30 m (100 ft)mesurées</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Altitudes de procédures d'approche aux instruments </p>
+</td>
+<td width="152">
+<p align="center">conforme aux spécifications des PANS-OPS (Doc 8168)</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Altitudes minimales</p>
+</td>
+<td width="152">
+<p align="center">50 m ou 100 ft calculées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">Tableau 3. Déclinaison et déclinaison magnétique</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="326">
+<p align="center">Déclinaison/déclinaison magnétique</p>
+</td>
+<td width="148">
+<p align="center">Précision</p>
+<p align="center">Type de données</p>
+</td>
+<td width="131">
+<p align="center">Intégrité</p>
+<p align="center">Classification</p>
+</td>
+</tr>
+<tr>
+<td width="326">
+<p>Déclinaison de station d'aide de navigation VHF utilisée pour l'alignement technique</p>
+</td>
+<td width="148">
+<p align="center">1 degré mesurées</p>
+</td>
+<td width="131">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td width="326">
+<p>Déclinaison magnétique d'aide de navigation NDB</p>
+</td>
+<td width="148">
+<p align="center">1 degré mesurées</p>
+</td>
+<td width="131">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">Tableau 4. Relèvement/orientation </p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="327">
+<p align="center">Relèvement/orientation</p>
+</td>
+<td width="152">
+<p align="center">Précision</p>
+<p align="center">Type de données</p>
+</td>
+<td width="135">
+<p align="center">Intégrité Classification</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Tronçons de voie aérienne</p>
+</td>
+<td width="152">
+<p align="center">1/10 de degré calculées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Points de repère de route et de région terminale</p>
+</td>
+<td width="152">
+<p align="center">1/10 de degré calculées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Tronçons de route d'arrivée/de départ de région terminale</p>
+</td>
+<td width="152">
+<p align="center">1/10 de degré calculées</p>
+</td>
+<td width="135">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="327">
+<p>Points de repère de procédure d'approche aux instruments</p>
+</td>
+<td width="152">
+<p align="center">1/100 de degré calculées</p>
+</td>
+<td width="135">
+<p align="center">essentielles</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">
+<font size="1">Tableau 5. Longueur/distance/autres dimensions</font>
+</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="322">
+<p align="center">Longueur/distance/autres dimensions</p>
+</td>
+<td width="149">
+<p align="center">Précision</p>
+<p align="center">Type de données</p>
+</td>
+<td width="134">
+<p align="center">Intégrité Classification</p>
+</td>
+</tr>
+<tr>
+<td width="322">
+<p>Longueur de tronçon de voie aérienne</p>
+</td>
+<td width="149">
+<p align="center">1/10 de km ou1/10 de NM calculées</p>
+</td>
+<td width="134">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="322">
+<p>Distance de points de repère de route</p>
+</td>
+<td width="149">
+<p align="center">1/10 de km ou1/10 de NM calculées</p>
+</td>
+<td width="134">
+<p align="center">ordinaires</p>
+</td>
+</tr>
+<tr>
+<td width="322">
+<p>Longueur de tronçon de route d'arrivée/de départ de région terminale</p>
+</td>
+<td width="149">
+<p align="center">1/100 de km ou 1/100 de NM calculées</p>
+</td>
+<td width="134">
+<p align="center">essentielles</p>
+</td>
+</tr>
+<tr>
+<td width="322">
+<p>Distance de points de repère de procédure d'approche aux instruments et de région terminale</p>
+</td>
+<td width="149">
+<p align="center">1/100 de km ou 1/100 de NM calculées</p>
+</td>
+<td width="134">
+<p align="center">essentielles</p>
+</td>
+</tr>
+</tbody>
+</table>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000814781" datesignatexte="2006-03-03" id="JORFARTI000001108503" naturetexte="ARRETE" nortexte="EQUA0501901A" num="1" numtexte="" sens="source" typelien="CREATION">Arrêté du 3 mars 2006 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000048313483" datesignatexte="2023-10-31" id="LEGIARTI000048316697" naturetexte="DECRET" nortexte="TREA2231695D" num="5" numtexte="2023-1008" sens="cible" typelien="ABROGE">Décret n°2023-1008 du 31 octobre 2023 - art. 5 (V)</LIEN>
+</LIENS>
+</ARTICLE>

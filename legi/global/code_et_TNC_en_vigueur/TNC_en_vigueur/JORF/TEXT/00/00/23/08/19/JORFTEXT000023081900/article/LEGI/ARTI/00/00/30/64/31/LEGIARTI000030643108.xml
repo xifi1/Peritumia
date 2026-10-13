@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030643108</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/64/31/LEGIARTI000030643108.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2015-05-29</DATE_DEBUT>
+<DATE_FIN>2015-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023081900" date_publi="2010-11-16" date_signature="2010-10-04" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVP1025930A" num="" num_parution_jo="0265">
+<TITRE_TXT c_titre_court="Arrêté du 4 octobre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023081900">Arrêté du 4 octobre 2010 relatif à la prévention des risques accidentels au sein des installations classées pour la protection de l'environnement soumises à autorisation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 octobre 2010" debut="2010-11-17" fin="2999-01-01" id_txt="LEGITEXT000023102368">Arrêté du 4 octobre 2010 relatif à la prévention des risques accidentels au sein des installations classées pour la protection de l'environnement soumises à autorisation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-04-01" fin="2999-01-01" id="LEGISCTA000023796730">SECTION II : DISPOSITIONS RELATIVES AUX REGLES PARASISMIQUES APPLICABLES A CERTAINES INSTALLATIONS</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2010-11-17" etat="TRANSFERE" fin="2011-04-01" id="LEGIARTI000023102381" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-04-01" etat="MODIFIE" fin="2015-05-29" id="LEGIARTI000023819781" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-05-29" etat="MODIFIE" fin="2015-06-01" id="LEGIARTI000030643108" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-06-01" etat="MODIFIE" fin="2018-03-04" id="LEGIARTI000030706446" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-03-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036671728" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023081920" num="9" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dispositions de l'article 11 s'appliquent à l'ensemble des installations classées soumises à autorisation. </p>
+<p>Les dispositions des articles 12 à 15 s'appliquent aux seuls équipements au sein d'installations classées soumises à l'arrêté du 10 mai 2000 susvisé jusqu'au 31 mai 2015, et à l'arrêté du 26 mai 2014 relatif à la prévention des accidents majeurs dans les installations classées mentionnées à la section 9, chapitre V, titre Ier, du livre V du code de l'environnement à partir du 1er juin 2015, susceptibles de conduire, en cas de séisme, à un ou plusieurs phénomènes dangereux dont les zones des dangers graves pour la vie humaine au sens de l'arrêté ministériel du 29 septembre 2005 susvisé dépassent les limites du site sur lequel elles sont implantées, sauf si les zones de dangers graves ainsi déterminées pour ces équipements ne concernent, hors du site, que des zones sans occupation humaine permanente.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000752492" datesignatexte="2000-05-10" id="JORFTEXT000000752492" naturetexte="ARRETE" nortexte="ATEP0090167A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 10 mai 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000023081900" datesignatexte="2010-10-04" id="LEGIARTI000023796601" naturetexte="ARRETE" nortexte="DEVP1025930A" num="16" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 4 octobre 2010 - art. 16 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000030642024" datesignatexte="2015-05-19" id="LEGIARTI000030642746" naturetexte="ARRETE" nortexte="DEVP1415856A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 19 mai 2015 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

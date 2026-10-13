@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006769328</ID>
+<ANCIEN_ID>SSHAU1XXXXX042AXXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/76/93/LEGIARTI000006769328.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Tableau 40</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-08-21</DATE_DEBUT>
+<DATE_FIN>2005-04-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000869963" date_publi="1955-06-21" date_signature="1955-06-17" ministere="" nature="DECRET" nor="" num="55-806" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°55-806 du 17 juin 1955" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000869963">Décret n°55-806 du 17 juin 1955 RUR. TABLEAU DES MALADIES PROFESSIONNELLES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°55-806 du 17 juin 1955" debut="1955-06-21" fin="2005-04-22" id_txt="LEGITEXT000006060751">Décret n°55-806 du 17 juin 1955 portant règlement d'administration publique pour l'application de l'article 1146 du code rural</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-01-15" fin="2005-04-22" id="LEGISCTA000006107084">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-01-15" fin="2005-04-22" id="LEGISCTA000006127777">Tableaux des maladies professionnelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-27" fin="2005-04-22" id="LEGISCTA000006142296">40° Intoxication professionnelle par l'oxyde de carbone</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-27" etat="MODIFIE" fin="1993-08-21" id="LEGIARTI000006769327" num="Tableau 40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-08-21" etat="ABROGE" fin="2005-04-22" id="LEGIARTI000006769328" num="Tableau 40" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>DÉSIGNATION DE LA MALADIE<br/>
+ Syndrome associant céphalées, asthénie, vertiges, nausées, confirmé par la présence dans le sang d'un taux d'oxyde de carbone supérieur à 1,5 millilitre pour 100 millilitres de sang.<br/>
+ DÉLAI de prise en charge<br/>
+ 30 jours<br/>
+ LISTE INDICATIVE DES PRINCIPAUX TRAVAUX susceptibles de provoquer la maladie<br/>
+ Travaux exposant aux émanations d'oxyde de carbone provenant d'origines diverses, notamment de foyers industriels, de gazogènes, d'appareils de chauffage ou de moteurs à allumage commandé tels que par exemple dans les champignonnières.<br/>
+ Sont exclus les travaux effectués dans des locaux comportant des installations de ventilation telles que la teneur en oxyde de carbone vérifiée à hauteur des voies respiratoires est, de façon habituelle, inférieure à 50 cm3 par mètre cube, lorsque ces installations sont maintenues en état de bon fonctionnement et contrôlées au moins une fois par an par un organisme agréé dans les conditions prévues par l'article R. 231-55 du code du travail.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code rural 1146</LIEN>
+<LIEN cidtexte="JORFTEXT000000530120" datesignatexte="1993-08-19" id="LEGIARTI000006933386" naturetexte="DECRET" nortexte="AGRS9301188D" num="1" numtexte="93-1010" sens="source" typelien="MODIFICATION">Décret n°93-1010 du 19 août 1993 - art. 1 () JORF 21 août 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000257037" datesignatexte="2005-04-19" id="JORFTEXT000000257037" naturetexte="DECRET" nortexte="AGRD0500695D" num="" numtexte="2005-368" sens="source" typelien="ABROGATION">Décret 2005-368 2005-04-19 art. 3 JORF 22 avril 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006806537" naturetexte="CODE" nortexte="" num="R231-55" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R231-55 (T)</LIEN>
+</LIENS>
+</ARTICLE>

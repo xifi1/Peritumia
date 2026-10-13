@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006701715</ID>
+<ANCIEN_ID>AFEBPXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/17/LEGIARTI000006701715.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1984-06-16</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000888297" date_publi="1975-07-13" date_signature="1975-07-11" ministere="" nature="LOI" nor="" num="75-628" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°75-628 du 11 juillet 1975" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000888297">Loi n°75-628 du 11 juillet 1975 RELATIVE AU CREDIT MARITIME MUTUEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 75-628 du 11 juillet 1975" debut="1975-07-13" fin="2022-02-16" id_txt="LEGITEXT000006068527">Loi n° 75-628 du 11 juillet 1975 relative au crédit maritime mutuel</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1975-07-13" etat="MODIFIE" fin="1984-06-16" id="LEGIARTI000006701714" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1984-06-16" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006701715" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le crédit maritime mutuel est pratiqué par trois catégories d'établissements de crédit, soumis aux dispositions de la loi n° 84-46 du 24 janvier 1984 relative à l'activité et au contrôle des établissements de crédit :<br/>
+<br/>   - des caisses régionales de crédit maritime mutuel ;<br/>
+<br/>   - des unions de crédit maritime mutuel que des caisses régionales peuvent former entre elles avec, éventuellement, des groupements tels que ceux qui sont définis à l'article 9 de la présente loi ;<br/>
+<br/>   - une société centrale de crédit maritime mutuel.<br/>
+<br/>   La composition et la répartition du capital social de la société centrale de crédit maritime mutuel sont régies par les dispositions de l'article 5 modifié de la loi n° 47-1775 du 10 septembre 1947 relative aux unions d'économie sociale. Les caisse régionales et les unions de crédit maritime mutuel doivent détenir la majorité du capital et des droits de vote de cette société, dont les statuts sont soumis à approbation ministérielle.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684004" datesignatexte="1947-09-10" id="LEGIARTI000006288647" naturetexte="LOI" nortexte="" num="5" numtexte="47-1775" sens="source" typelien="CITATION">Loi n°47-1775 du 10 septembre 1947 - art. 5 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000888297" datesignatexte="1975-07-11" id="JORFTEXT000000888297" naturetexte="LOI" nortexte="" num="" numtexte="75-628" sens="source" typelien="TXT_ASSOCIE">Loi 75-628 1975-07-11 art. 3 *formalités de publicité*</LIEN>
+<LIEN cidtexte="JORFTEXT000000888297" datesignatexte="1975-07-11" id="LEGIARTI000006701722" naturetexte="LOI" nortexte="" num="3" numtexte="75-628" sens="cible" typelien="CITATION">Loi n°75-628 du 11 juillet 1975 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000504724" datesignatexte="1984-01-24" id="JORFTEXT000000504724" naturetexte="LOI" nortexte="" num="" numtexte="84-46" sens="source" typelien="CITATION">Loi 84-46 1984-01-24</LIEN>
+<LIEN cidtexte="JORFTEXT000000878038" datesignatexte="1984-06-15" id="JORFTEXT000000878038" naturetexte="LOI" nortexte="" num="" numtexte="84-454" sens="source" typelien="MODIFICATION">Loi 84-454 1984-06-15 art. 2 JORF 16 juin 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="ABROGATION">Ordonnance 2000-1223 2000-12-14 art. 4 JORF 16 décembre 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006655630" naturetexte="CODE" nortexte="" num="L512-69" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L512-69 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006064936</ID>
+<ANCIEN_ID>AAHKJ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/49/LEGITEXT000006064936.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000516041</CID>
+<NUM>85-295</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1985-03-05</DATE_PUBLI>
+<DATE_TEXTE>1985-03-01</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-05-22</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000516041" num="85-295"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1985-03-05" fin="2999-01-01" id="LEGITEXT000006064936" num="85-295"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006272335" num="1" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006272336" num="2" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355746" num="3" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006272337" num="4" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355760" num="5" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006272338" num="6" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355780" num="7" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355790" num="8" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006272339" num="9" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355809" num="10" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355819" num="11" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355827" num="12" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355837" num="13" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006272340" num="14" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355852" num="15" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355862" num="16" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006272341" num="17" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006355870" num="18" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006085842" debut="1985-03-05" etat="ABROGE" fin="2007-03-27" id="LEGISCTA000006085842" niv="1" url="/LEGI/SCTA/00/00/06/08/58/LEGISCTA000006085842.xml">Chapitre II : Dispositions applicables aux groupements d'intérêt économique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006085845" debut="1985-03-05" etat="ABROGE" fin="2006-01-01" id="LEGISCTA000006085845" niv="1" url="/LEGI/SCTA/00/00/06/08/58/LEGISCTA000006085845.xml">Chapitre III : Dispositions applicables aux personnes morales de droit privé non commerçantes ayant une activité économique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006085854" debut="1985-03-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085854" niv="1" url="/LEGI/SCTA/00/00/06/08/58/LEGISCTA000006085854.xml">Chapitre IV : Dispositions applicables à certaines entreprises publiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006085857" debut="1994-10-22" etat="ABROGE" fin="2006-01-01" id="LEGISCTA000006085857" niv="1" url="/LEGI/SCTA/00/00/06/08/58/LEGISCTA000006085857.xml">Chapitre V : Prévention des difficultés et règlement amiable.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006085861" debut="1985-03-05" etat="ABROGE" fin="1994-10-22" id="LEGISCTA000006085861" niv="1" url="/LEGI/SCTA/00/00/06/08/58/LEGISCTA000006085861.xml">Chapitre V : Règlement amiable.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006085862" debut="1985-03-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006085862" niv="1" url="/LEGI/SCTA/00/00/06/08/58/LEGISCTA000006085862.xml">Chapitre VIII : Dispositions diverses et transitoires.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

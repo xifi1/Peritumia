@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036373549</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/37/35/LEGIARTI000036373549.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L640-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2018-06-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106050">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2018-01-01" id="LEGISCTA000006126901">Livre 6 : Régimes des travailleurs non salariés</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036391028">Livre VI : Dispositions applicables aux travailleurs indépendants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2018-06-14" id="LEGISCTA000006141672">Titre 4 : Assurance vieillesse et invalidité-décès des professions libérales</TITRE_TM>
+<TITRE_TM debut="2018-06-14" fin="2999-01-01" id="LEGISCTA000037062334">Titre IV : Dispositions applicables aux professions libérales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-01-01" fin="2999-01-01" id="LEGISCTA000033690390">Chapitre préliminaire : Champ d'application </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-01-01" etat="ABROGE" fin="2018-06-14" id="LEGIARTI000036373549" num="L640-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044626472" num="L640-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le 1° de l'article L. 640-1 est applicable aux étudiants mentionnés au 4° de l'article L. 722-1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036339090" datesignatexte="2017-12-30" id="LEGIARTI000036358542" naturetexte="LOI" nortexte="CPAX1725580L" num="25" numtexte="2017-1836" sens="cible" typelien="CREE">LOI n°2017-1836 du 30 décembre 2017 - art. 25</LIEN>
+<LIEN cidtexte="JORFTEXT000037051001" datesignatexte="2018-06-12" id="LEGIARTI000037051643" naturetexte="ORDONNANCE" nortexte="SSAS1810700R" num="2" numtexte="2018-470" sens="cible" typelien="ABROGE">Ordonnance n°2018-470 du 12 juin 2018 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000044553428" datesignatexte="2021-12-23" id="LEGIARTI000046804987" naturetexte="LOI" nortexte="ECOX2126627L" num="12" numtexte="2021-1754" sens="cible" typelien="MODIFIE">LOI n°2021-1754 du 23 décembre 2021 - art. 12 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000033689918" naturetexte="CODE" nortexte="" num="L640-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L640-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006744316" naturetexte="CODE" nortexte="" num="L722-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L722-1</LIEN>
+</LIENS>
+</ARTICLE>

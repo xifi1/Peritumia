@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006062109</ID>
+<ANCIEN_ID>AKHBT</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/21/LEGITEXT000006062109.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000858252</CID>
+<NUM>73-541</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1973-06-23</DATE_PUBLI>
+<DATE_TEXTE>1973-06-19</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-07-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000858252" num="73-541"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1973-07-15" fin="2023-07-01" id="LEGITEXT000006062109" num="73-541"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006922367" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006113101" debut="1973-07-15" etat="MODIFIE" fin="1973-07-15" id="LEGISCTA000006113101" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113101.xml">Titre Ier : Conditions générales d'aptitude aux fonctions de commissaire-priseur.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113101" debut="1973-07-15" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000045992169" niv="1" url="/LEGI/SCTA/00/00/45/99/21/LEGISCTA000045992169.xml">Titre Ier : Conditions générales d'aptitude aux fonctions de commissaire-priseur.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113108" debut="2001-10-01" etat="MODIFIE" fin="2001-10-01" id="LEGISCTA000006113108" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113108.xml">Titre II : Dispositions applicables aux ressortissants d'un état membre de la communauté européenne ou partie à l'accord sur l'espace économique européen exerçant l'activité de vente judiciaire de meubles aux enchères publiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113108" debut="2001-10-01" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000045992131" niv="1" url="/LEGI/SCTA/00/00/45/99/21/LEGISCTA000045992131.xml">Titre II : Dispositions applicables aux ressortissants d'un état membre de la communauté européenne ou partie à l'accord sur l'espace économique européen exerçant l'activité de vente judiciaire de meubles aux enchères publiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113102" debut="1973-07-15" etat="ABROGE" fin="2001-10-01" id="LEGISCTA000006113102" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113102.xml">Titre II : Le stage.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113103" debut="1973-07-15" etat="ABROGE" fin="1988-01-01" id="LEGISCTA000006113103" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113103.xml">Titre III : L'examen professionnel.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113103" debut="2012-01-01" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000024630961" niv="1" url="/LEGI/SCTA/00/00/24/63/09/LEGISCTA000024630961.xml">Titre III : La formation professionnelle continue des commissaires-priseurs judiciaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113106" debut="1988-01-01" etat="ABROGE" fin="2001-10-01" id="LEGISCTA000006113106" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113106.xml">Titre III : L'examen d'aptitude à la profession de commissaire-priseur.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113104" debut="1973-07-15" etat="ABROGE" fin="2022-07-01" id="LEGISCTA000006113104" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113104.xml">Titre IV : Nomination aux offices de commissaires-priseurs.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000032581139" debut="2016-08-01" etat="ABROGE" fin="2022-07-01" id="LEGISCTA000032586654" niv="1" url="/LEGI/SCTA/00/00/32/58/66/LEGISCTA000032586654.xml">Titre IV bis : Prolongation d'activité</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113105" debut="1973-07-15" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000006113105" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113105.xml">Titre V : Dispositions transitoires et diverses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006113107" debut="1987-07-26" etat="ABROGE" fin="1999-12-21" id="LEGISCTA000006113107" niv="1" url="/LEGI/SCTA/00/00/06/11/31/LEGISCTA000006113107.xml">Titre V : Dispositions diverses et transitoires.</LIEN_SECTION_TA>
+<LIEN_ART debut="1973-07-15" etat="ABROGE" fin="2023-07-01" id="LEGIARTI000006922366" num="40" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

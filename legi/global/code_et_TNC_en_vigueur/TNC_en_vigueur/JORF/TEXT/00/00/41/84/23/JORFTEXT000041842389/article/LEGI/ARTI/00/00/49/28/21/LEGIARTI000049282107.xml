@@ -1,0 +1,4310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049282107</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/28/21/LEGIARTI000049282107.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe III</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2024-03-15</DATE_DEBUT>
+<DATE_FIN>2024-07-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041842389" date_publi="2020-05-03" date_signature="2020-04-10" ministere="Ministère de la cohésion des territoires et des relations avec les collectivités territoriales Ville et logement" nature="ARRETE" nor="LOGL2005904A" num="" num_parution_jo="0108">
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041842389">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2022-04-25" fin="2999-01-01" id_txt="LEGITEXT000045682065">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2020-05-04" fin="2022-04-25" id_txt="LEGITEXT000041844095">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-05-04" fin="2999-01-01" id="LEGISCTA000041844104">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-01-18" etat="MODIFIE" fin="2022-04-25" id="LEGIARTI000043055200" num="Annexe III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-04-25" etat="MODIFIE" fin="2024-03-15" id="LEGIARTI000045682135" num="Annexe III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-03-15" etat="MODIFIE" fin="2024-07-13" id="LEGIARTI000049282107" num="Annexe III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049960221" num="Annexe III" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>AJUSTEMENT DES DONNÉES DE CONSOMMATION D'ÉNERGIE FINALE EN FONCTION DES VARIATIONS CLIMATIQUES<br/>
+<br/>
+Liste des stations météorologiques</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Com Part<br/>
+<br/>
+			Géomorphologie</th>
+<th>
+<br/>
+			Numéro</th>
+<th>
+<br/>
+			Stat_Meteo_Dep</th>
+<th>
+<br/>
+			Départ</th>
+<th>
+<br/>
+			Alt_Stat_Meteo</th>
+<th>
+<br/>
+			Lat</th>
+<th>
+<br/>
+			Long</th>
+<th>
+<br/>
+			Zclim</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			1089001</td>
+<td align="left">
+<br/>
+			Ambérieu-en-Bugey</td>
+<td align="center">
+<br/>
+			01</td>
+<td align="center">
+<br/>
+			251</td>
+<td align="right">
+<br/>
+			45,976</td>
+<td align="right">
+<br/>
+			5,329</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			1414001</td>
+<td align="left">
+<br/>
+			Sutrieu</td>
+<td align="center">
+<br/>
+			01</td>
+<td align="center">
+<br/>
+			878</td>
+<td align="right">
+<br/>
+			45,916</td>
+<td align="right">
+<br/>
+			5,625</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			2320001</td>
+<td align="left">
+<br/>
+			Saint Quentin</td>
+<td align="center">
+<br/>
+			02</td>
+<td align="center">
+<br/>
+			98</td>
+<td align="right">
+<br/>
+			49,818</td>
+<td align="right">
+<br/>
+			3,206</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			3060001</td>
+<td align="left">
+<br/>
+			Vichy-Charmeil</td>
+<td align="center">
+<br/>
+			03</td>
+<td align="center">
+<br/>
+			249</td>
+<td align="right">
+<br/>
+			46,166</td>
+<td align="right">
+<br/>
+			3,398</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			3248001</td>
+<td align="left">
+<br/>
+			Saint-Nicolas</td>
+<td align="center">
+<br/>
+			03</td>
+<td align="center">
+<br/>
+			878</td>
+<td align="right">
+<br/>
+			45,916</td>
+<td align="right">
+<br/>
+			5,625</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			4049001</td>
+<td align="left">
+<br/>
+			Saint-Auban-sur-Durance</td>
+<td align="center">
+<br/>
+			04</td>
+<td align="center">
+<br/>
+			458</td>
+<td align="right">
+<br/>
+			44,062</td>
+<td align="right">
+<br/>
+			5,989</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			4019001</td>
+<td align="left">
+<br/>
+			Barcelonnette</td>
+<td align="center">
+<br/>
+			04</td>
+<td align="center">
+<br/>
+			1155</td>
+<td align="right">
+<br/>
+			44,391</td>
+<td align="right">
+<br/>
+			6,670</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			5046001</td>
+<td align="left">
+<br/>
+			Embrun</td>
+<td align="center">
+<br/>
+			05</td>
+<td align="center">
+<br/>
+			871</td>
+<td align="right">
+<br/>
+			44,566</td>
+<td align="right">
+<br/>
+			6,502</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			5183001</td>
+<td align="left">
+<br/>
+			Villar-Saint-Pancrace</td>
+<td align="center">
+<br/>
+			05</td>
+<td align="center">
+<br/>
+			1310</td>
+<td align="right">
+<br/>
+			44,880</td>
+<td align="right">
+<br/>
+			6,640</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			6088001</td>
+<td align="left">
+<br/>
+			Nice</td>
+<td align="center">
+<br/>
+			06</td>
+<td align="center">
+<br/>
+			2</td>
+<td align="right">
+<br/>
+			43,648</td>
+<td align="right">
+<br/>
+			7,209</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			6163007</td>
+<td align="left">
+<br/>
+			Tende_SAPC</td>
+<td align="center">
+<br/>
+			06</td>
+<td align="center">
+<br/>
+			636</td>
+<td align="right">
+<br/>
+			44,043</td>
+<td align="right">
+<br/>
+			7,586</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			6077006</td>
+<td align="left">
+<br/>
+			Peira Cava</td>
+<td align="center">
+<br/>
+			06</td>
+<td align="center">
+<br/>
+			1443</td>
+<td align="right">
+<br/>
+			43,929</td>
+<td align="right">
+<br/>
+			7,363</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			7131001</td>
+<td align="left">
+<br/>
+			Lanas - Syn</td>
+<td align="center">
+<br/>
+			07</td>
+<td align="center">
+<br/>
+			280</td>
+<td align="right">
+<br/>
+			44,538</td>
+<td align="right">
+<br/>
+			4,367</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			7068001</td>
+<td align="left">
+<br/>
+			Colombier-le-Jeune</td>
+<td align="center">
+<br/>
+			07</td>
+<td align="center">
+<br/>
+			566</td>
+<td align="right">
+<br/>
+			45,015</td>
+<td align="right">
+<br/>
+			4,671</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			7154005</td>
+<td align="left">
+<br/>
+			Mazan-l'Abbaye</td>
+<td align="center">
+<br/>
+			07</td>
+<td align="center">
+<br/>
+			1240</td>
+<td align="right">
+<br/>
+			44,734</td>
+<td align="right">
+<br/>
+			4,084</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			8105005</td>
+<td align="left">
+<br/>
+			Charleville-Mézières</td>
+<td align="center">
+<br/>
+			08</td>
+<td align="center">
+<br/>
+			147</td>
+<td align="right">
+<br/>
+			49,782</td>
+<td align="right">
+<br/>
+			4,643</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			9289001</td>
+<td align="left">
+<br/>
+			Saint-Girons - Antichan</td>
+<td align="center">
+<br/>
+			09</td>
+<td align="center">
+<br/>
+			414</td>
+<td align="right">
+<br/>
+			43,005</td>
+<td align="right">
+<br/>
+			1,106</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			9024004</td>
+<td align="left">
+<br/>
+			Aston</td>
+<td align="center">
+<br/>
+			09</td>
+<td align="center">
+<br/>
+			1781</td>
+<td align="right">
+<br/>
+			42,724</td>
+<td align="right">
+<br/>
+			1,691</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			10030001</td>
+<td align="left">
+<br/>
+			Troyes-Barberey</td>
+<td align="center">
+<br/>
+			10</td>
+<td align="center">
+<br/>
+			112</td>
+<td align="right">
+<br/>
+			48,324</td>
+<td align="right">
+<br/>
+			4,020</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			11069001</td>
+<td align="left">
+<br/>
+			Carcassonne - Salvaza</td>
+<td align="center">
+<br/>
+			11</td>
+<td align="center">
+<br/>
+			128</td>
+<td align="right">
+<br/>
+			43,215</td>
+<td align="right">
+<br/>
+			2,295</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			11262005</td>
+<td align="left">
+<br/>
+			Narbonne</td>
+<td align="center">
+<br/>
+			11</td>
+<td align="center">
+<br/>
+			110</td>
+<td align="right">
+<br/>
+			43,150</td>
+<td align="right">
+<br/>
+			2,956</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			12145001</td>
+<td align="left">
+<br/>
+			Millau - Soulobres</td>
+<td align="center">
+<br/>
+			12</td>
+<td align="center">
+<br/>
+			712</td>
+<td align="right">
+<br/>
+			44,118</td>
+<td align="right">
+<br/>
+			3,019</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			12254001</td>
+<td align="left">
+<br/>
+			Rodez</td>
+<td align="center">
+<br/>
+			12</td>
+<td align="center">
+<br/>
+			578</td>
+<td align="right">
+<br/>
+			44,410</td>
+<td align="right">
+<br/>
+			2,483</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			12014001</td>
+<td align="left">
+<br/>
+			Aurelle-Verlac_SAPC</td>
+<td align="center">
+<br/>
+			12</td>
+<td align="center">
+<br/>
+			1076</td>
+<td align="right">
+<br/>
+			44,534</td>
+<td align="right">
+<br/>
+			3,008</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Ref - Littoral</td>
+<td align="left">
+<br/>
+			13054001</td>
+<td align="left">
+<br/>
+			Marseille - Marignane</td>
+<td align="center">
+<br/>
+			13</td>
+<td align="center">
+<br/>
+			9</td>
+<td align="right">
+<br/>
+			43,437</td>
+<td align="right">
+<br/>
+			5,216</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Arrière Pays</td>
+<td align="left">
+<br/>
+			13103001</td>
+<td align="left">
+<br/>
+			Salon-de-Provence</td>
+<td align="center">
+<br/>
+			13</td>
+<td align="center">
+<br/>
+			58</td>
+<td align="right">
+<br/>
+			43,603</td>
+<td align="right">
+<br/>
+			5,104</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			14137001</td>
+<td align="left">
+<br/>
+			Caen - Carpiquet</td>
+<td align="center">
+<br/>
+			14</td>
+<td align="center">
+<br/>
+			67</td>
+<td align="right">
+<br/>
+			49,180</td>
+<td align="right">
+<br/>
+			-0,456</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			15014004</td>
+<td align="left">
+<br/>
+			Aurillac</td>
+<td align="center">
+<br/>
+			15</td>
+<td align="center">
+<br/>
+			639</td>
+<td align="right">
+<br/>
+			44,898</td>
+<td align="right">
+<br/>
+			2,421</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			15053001</td>
+<td align="left">
+<br/>
+			Coltines</td>
+<td align="center">
+<br/>
+			15</td>
+<td align="center">
+<br/>
+			979</td>
+<td align="right">
+<br/>
+			45,075</td>
+<td align="right">
+<br/>
+			2,991</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			15101004</td>
+<td align="left">
+<br/>
+			Le Lioran_SAPC</td>
+<td align="center">
+<br/>
+			15</td>
+<td align="center">
+<br/>
+			1238</td>
+<td align="right">
+<br/>
+			45,082</td>
+<td align="right">
+<br/>
+			2,751</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			16089001</td>
+<td align="left">
+<br/>
+			Cognac</td>
+<td align="center">
+<br/>
+			16</td>
+<td align="center">
+<br/>
+			30</td>
+<td align="right">
+<br/>
+			45,665</td>
+<td align="right">
+<br/>
+			-0,315</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Ref - Littoral</td>
+<td align="left">
+<br/>
+			17300009</td>
+<td align="left">
+<br/>
+			La Rochelle - Ile de Ré</td>
+<td align="center">
+<br/>
+			17</td>
+<td align="center">
+<br/>
+			20</td>
+<td align="right">
+<br/>
+			46,178</td>
+<td align="right">
+<br/>
+			-1,193</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Intérieur Terres</td>
+<td align="left">
+<br/>
+			17415003</td>
+<td align="left">
+<br/>
+			Saintes</td>
+<td align="center">
+<br/>
+			17</td>
+<td align="center">
+<br/>
+			38</td>
+<td align="right">
+<br/>
+			45,761</td>
+<td align="right">
+<br/>
+			-0,652</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			18033001</td>
+<td align="left">
+<br/>
+			Bourges</td>
+<td align="center">
+<br/>
+			18</td>
+<td align="center">
+<br/>
+			161</td>
+<td align="right">
+<br/>
+			47,059</td>
+<td align="right">
+<br/>
+			2,359</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			19031008</td>
+<td align="left">
+<br/>
+			Brive - La Roche</td>
+<td align="center">
+<br/>
+			19</td>
+<td align="center">
+<br/>
+			115</td>
+<td align="right">
+<br/>
+			45,148</td>
+<td align="right">
+<br/>
+			1,474</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			21473001</td>
+<td align="left">
+<br/>
+			Dijon - Longvic</td>
+<td align="center">
+<br/>
+			21</td>
+<td align="center">
+<br/>
+			219</td>
+<td align="right">
+<br/>
+			47,267</td>
+<td align="right">
+<br/>
+			5,088</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			22372001</td>
+<td align="left">
+<br/>
+			Saint-Brieuc</td>
+<td align="center">
+<br/>
+			22</td>
+<td align="center">
+<br/>
+			136</td>
+<td align="right">
+<br/>
+			48,534</td>
+<td align="right">
+<br/>
+			-2,852</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			23176001</td>
+<td align="left">
+<br/>
+			La Souterraine</td>
+<td align="center">
+<br/>
+			23</td>
+<td align="center">
+<br/>
+			370</td>
+<td align="right">
+<br/>
+			46,243</td>
+<td align="right">
+<br/>
+			1,452</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			24138004</td>
+<td align="left">
+<br/>
+			Coulounieix - Périgueux</td>
+<td align="center">
+<br/>
+			24</td>
+<td align="center">
+<br/>
+			213</td>
+<td align="right">
+<br/>
+			45,160</td>
+<td align="right">
+<br/>
+			0,677</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			25056001</td>
+<td align="left">
+<br/>
+			Besançon</td>
+<td align="center">
+<br/>
+			25</td>
+<td align="center">
+<br/>
+			307</td>
+<td align="right">
+<br/>
+			47,249</td>
+<td align="right">
+<br/>
+			5,988</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			25462001</td>
+<td align="left">
+<br/>
+			Pontarlier</td>
+<td align="center">
+<br/>
+			25</td>
+<td align="center">
+<br/>
+			831</td>
+<td align="right">
+<br/>
+			46,902</td>
+<td align="right">
+<br/>
+			6,341</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			26198001</td>
+<td align="left">
+<br/>
+			Montélimar</td>
+<td align="center">
+<br/>
+			26</td>
+<td align="center">
+<br/>
+			73</td>
+<td align="right">
+<br/>
+			44,581</td>
+<td align="right">
+<br/>
+			4,733</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			26168001</td>
+<td align="left">
+<br/>
+			Lus La Croix Haute</td>
+<td align="center">
+<br/>
+			26</td>
+<td align="center">
+<br/>
+			1059</td>
+<td align="right">
+<br/>
+			44,673</td>
+<td align="right">
+<br/>
+			5,711</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			27347001</td>
+<td align="left">
+<br/>
+			Evreux - Huest</td>
+<td align="center">
+<br/>
+			27</td>
+<td align="center">
+<br/>
+			138</td>
+<td align="right">
+<br/>
+			49,025</td>
+<td align="right">
+<br/>
+			1,221</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			28070001</td>
+<td align="left">
+<br/>
+			Chartres</td>
+<td align="center">
+<br/>
+			28</td>
+<td align="center">
+<br/>
+			155</td>
+<td align="right">
+<br/>
+			48,460</td>
+<td align="right">
+<br/>
+			1,501</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			29075001</td>
+<td align="left">
+<br/>
+			Brest - Guipavas</td>
+<td align="center">
+<br/>
+			29</td>
+<td align="center">
+<br/>
+			94</td>
+<td align="right">
+<br/>
+			48,444</td>
+<td align="right">
+<br/>
+			-4,412</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Référence (Terres)</td>
+<td align="left">
+<br/>
+			29216001</td>
+<td align="left">
+<br/>
+			Quimper</td>
+<td align="center">
+<br/>
+			29</td>
+<td align="center">
+<br/>
+			82</td>
+<td align="right">
+<br/>
+			47,973</td>
+<td align="right">
+<br/>
+			-4,160</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral - Ref</td>
+<td align="left">
+<br/>
+			20114002</td>
+<td align="left">
+<br/>
+			Figari</td>
+<td align="center">
+<br/>
+			2A</td>
+<td align="center">
+<br/>
+			20</td>
+<td align="center">
+<br/>
+			41,505</td>
+<td align="center">
+<br/>
+			9,103</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			20268001</td>
+<td align="left">
+<br/>
+			Sampolo</td>
+<td align="center">
+<br/>
+			2A</td>
+<td align="center">
+<br/>
+			837</td>
+<td align="right">
+<br/>
+			41,943</td>
+<td align="right">
+<br/>
+			9,123</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral - Ref</td>
+<td align="left">
+<br/>
+			20148001</td>
+<td align="left">
+<br/>
+			Bastia</td>
+<td align="center">
+<br/>
+			2B</td>
+<td align="center">
+<br/>
+			10</td>
+<td align="right">
+<br/>
+			42,540</td>
+<td align="right">
+<br/>
+			9,485</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			30189001</td>
+<td align="left">
+<br/>
+			Nîmes - Courbessac</td>
+<td align="center">
+<br/>
+			30</td>
+<td align="center">
+<br/>
+			59</td>
+<td align="right">
+<br/>
+			43,856</td>
+<td align="right">
+<br/>
+			4,406</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			30003001</td>
+<td align="left">
+<br/>
+			Aigues-Mortes</td>
+<td align="center">
+<br/>
+			30</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="right">
+<br/>
+			43,537</td>
+<td align="right">
+<br/>
+			4,207</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			30339001</td>
+<td align="left">
+<br/>
+			Val-d'Aigoual - Mont Aigoual</td>
+<td align="center">
+<br/>
+			30</td>
+<td align="center">
+<br/>
+			1567</td>
+<td align="right">
+<br/>
+			44,121</td>
+<td align="right">
+<br/>
+			3,582</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Référence</td>
+<td align="left">
+<br/>
+			31069001</td>
+<td align="left">
+<br/>
+			Toulouse - Blagnac</td>
+<td align="center">
+<br/>
+			31</td>
+<td align="center">
+<br/>
+			151</td>
+<td align="right">
+<br/>
+			43,621</td>
+<td align="right">
+<br/>
+			1,378</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			31042012</td>
+<td align="left">
+<br/>
+			Bagnères-de-Luchon</td>
+<td align="center">
+<br/>
+			31</td>
+<td align="center">
+<br/>
+			618</td>
+<td align="right">
+<br/>
+			42,802</td>
+<td align="right">
+<br/>
+			0,600</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			32013005</td>
+<td align="left">
+<br/>
+			Auch</td>
+<td align="center">
+<br/>
+			32</td>
+<td align="center">
+<br/>
+			122</td>
+<td align="right">
+<br/>
+			43,689</td>
+<td align="right">
+<br/>
+			0,601</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			33281001</td>
+<td align="left">
+<br/>
+			Bordeaux - Mérignac</td>
+<td align="center">
+<br/>
+			33</td>
+<td align="center">
+<br/>
+			47</td>
+<td align="right">
+<br/>
+			44,830</td>
+<td align="right">
+<br/>
+			-0,691</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			33529001</td>
+<td align="left">
+<br/>
+			La Teste-de-Buch - Cazaux</td>
+<td align="center">
+<br/>
+			33</td>
+<td align="center">
+<br/>
+			23</td>
+<td align="right">
+<br/>
+			44,534</td>
+<td align="right">
+<br/>
+			-1,132</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			34154001</td>
+<td align="left">
+<br/>
+			Montpellier</td>
+<td align="center">
+<br/>
+			34</td>
+<td align="center">
+<br/>
+			2</td>
+<td align="right">
+<br/>
+			43,577</td>
+<td align="right">
+<br/>
+			3,963</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude - Intérieur</td>
+<td align="left">
+<br/>
+			34205001</td>
+<td align="left">
+<br/>
+			Les Plans</td>
+<td align="center">
+<br/>
+			34</td>
+<td align="center">
+<br/>
+			846</td>
+<td align="right">
+<br/>
+			43,786</td>
+<td align="right">
+<br/>
+			3,246</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			35281001</td>
+<td align="left">
+<br/>
+			Rennes - St Jacques</td>
+<td align="center">
+<br/>
+			35</td>
+<td align="center">
+<br/>
+			36</td>
+<td align="right">
+<br/>
+			48,068</td>
+<td align="right">
+<br/>
+			-1,734</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			35228001</td>
+<td align="left">
+<br/>
+			Dinard</td>
+<td align="center">
+<br/>
+			35</td>
+<td align="center">
+<br/>
+			65</td>
+<td align="right">
+<br/>
+			48,585</td>
+<td align="right">
+<br/>
+			-2,076</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			36063001</td>
+<td align="left">
+<br/>
+			Châteauroux - Déols</td>
+<td align="center">
+<br/>
+			36</td>
+<td align="center">
+<br/>
+			158</td>
+<td align="right">
+<br/>
+			46,869</td>
+<td align="right">
+<br/>
+			1,741</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			37179001</td>
+<td align="left">
+<br/>
+			Tours</td>
+<td align="center">
+<br/>
+			37</td>
+<td align="center">
+<br/>
+			108</td>
+<td align="right">
+<br/>
+			47,444</td>
+<td align="right">
+<br/>
+			0,727</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			38384001</td>
+<td align="left">
+<br/>
+			Grenoble - Saint-Geoirs</td>
+<td align="center">
+<br/>
+			38</td>
+<td align="center">
+<br/>
+			384</td>
+<td align="right">
+<br/>
+			45,364</td>
+<td align="right">
+<br/>
+			5,313</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude (800-1200)</td>
+<td align="left">
+<br/>
+			38548001</td>
+<td align="left">
+<br/>
+			Villard-de-Lans</td>
+<td align="center">
+<br/>
+			38</td>
+<td align="center">
+<br/>
+			1027</td>
+<td align="right">
+<br/>
+			45,078</td>
+<td align="right">
+<br/>
+			5,561</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude (&gt;1200)</td>
+<td align="left">
+<br/>
+			38567002</td>
+<td align="left">
+<br/>
+			Chamrousse</td>
+<td align="center">
+<br/>
+			38</td>
+<td align="center">
+<br/>
+			1730</td>
+<td align="right">
+<br/>
+			45,128</td>
+<td align="right">
+<br/>
+			5,878</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			39362001</td>
+<td align="left">
+<br/>
+			Lons-le-Saunier</td>
+<td align="center">
+<br/>
+			39</td>
+<td align="center">
+<br/>
+			298</td>
+<td align="right">
+<br/>
+			46,413</td>
+<td align="right">
+<br/>
+			5,310</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			39413001</td>
+<td align="left">
+<br/>
+			La Pesse</td>
+<td align="center">
+<br/>
+			39</td>
+<td align="center">
+<br/>
+			1133</td>
+<td align="right">
+<br/>
+			46,303</td>
+<td align="right">
+<br/>
+			5,843</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Référence</td>
+<td align="left">
+<br/>
+			40192001</td>
+<td align="left">
+<br/>
+			Mont-de-Marsan</td>
+<td align="center">
+<br/>
+			40</td>
+<td align="center">
+<br/>
+			59</td>
+<td align="right">
+<br/>
+			43,909</td>
+<td align="right">
+<br/>
+			-0,500</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			40046001</td>
+<td align="left">
+<br/>
+			Biscarrosse</td>
+<td align="center">
+<br/>
+			40</td>
+<td align="center">
+<br/>
+			35</td>
+<td align="right">
+<br/>
+			44,250</td>
+<td align="right">
+<br/>
+			-1,140</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Référence a priori</td>
+<td align="left">
+<br/>
+			41097001</td>
+<td align="left">
+<br/>
+			Romorantin</td>
+<td align="center">
+<br/>
+			41</td>
+<td align="center">
+<br/>
+			83</td>
+<td align="right">
+<br/>
+			47,319</td>
+<td align="right">
+<br/>
+			1,687</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			42005001</td>
+<td align="left">
+<br/>
+			St Etienne - Bouthéon</td>
+<td align="center">
+<br/>
+			42</td>
+<td align="center">
+<br/>
+			400</td>
+<td align="right">
+<br/>
+			45,533</td>
+<td align="right">
+<br/>
+			4,293</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			42039003</td>
+<td align="left">
+<br/>
+			Chalmazel</td>
+<td align="center">
+<br/>
+			42</td>
+<td align="center">
+<br/>
+			990</td>
+<td align="right">
+<br/>
+			45,699</td>
+<td align="right">
+<br/>
+			3,844</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			43062001</td>
+<td align="left">
+<br/>
+			Le Puy - Loudes</td>
+<td align="center">
+<br/>
+			43</td>
+<td align="center">
+<br/>
+			833</td>
+<td align="right">
+<br/>
+			45,074</td>
+<td align="right">
+<br/>
+			3,764</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			43111002</td>
+<td align="left">
+<br/>
+			Landos-Charbon</td>
+<td align="center">
+<br/>
+			43</td>
+<td align="center">
+<br/>
+			1148</td>
+<td align="right">
+<br/>
+			44,858</td>
+<td align="right">
+<br/>
+			3,844</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			44020001</td>
+<td align="left">
+<br/>
+			Nantes - Bouguenais</td>
+<td align="center">
+<br/>
+			44</td>
+<td align="center">
+<br/>
+			26</td>
+<td align="right">
+<br/>
+			47,150</td>
+<td align="right">
+<br/>
+			-1,608</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			45055001</td>
+<td align="left">
+<br/>
+			Orléans</td>
+<td align="center">
+<br/>
+			45</td>
+<td align="center">
+<br/>
+			123</td>
+<td align="right">
+<br/>
+			47,990</td>
+<td align="right">
+<br/>
+			1,778</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			46127001</td>
+<td align="left">
+<br/>
+			Gourdon</td>
+<td align="center">
+<br/>
+			46</td>
+<td align="center">
+<br/>
+			260</td>
+<td align="right">
+<br/>
+			44,745</td>
+<td align="right">
+<br/>
+			1,396</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			47091001</td>
+<td align="left">
+<br/>
+			Agen</td>
+<td align="center">
+<br/>
+			47</td>
+<td align="center">
+<br/>
+			58</td>
+<td align="right">
+<br/>
+			44,172</td>
+<td align="right">
+<br/>
+			0,594</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			48095005</td>
+<td align="left">
+<br/>
+			Mende - Chabrits</td>
+<td align="center">
+<br/>
+			48</td>
+<td align="center">
+<br/>
+			932</td>
+<td align="right">
+<br/>
+			44,534</td>
+<td align="right">
+<br/>
+			3,454</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			48027003</td>
+<td align="left">
+<br/>
+			Mont Lozère et Goulet - Le Bleymard</td>
+<td align="center">
+<br/>
+			48</td>
+<td align="center">
+<br/>
+			1418</td>
+<td align="right">
+<br/>
+			44,452</td>
+<td align="right">
+<br/>
+			3,740</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			49020001</td>
+<td align="left">
+<br/>
+			Angers - Beaucouzé</td>
+<td align="center">
+<br/>
+			49</td>
+<td align="center">
+<br/>
+			50</td>
+<td align="right">
+<br/>
+			47,479</td>
+<td align="right">
+<br/>
+			-0,614</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			50209001</td>
+<td align="left">
+<br/>
+			Cherbourg - Maupertus</td>
+<td align="center">
+<br/>
+			50</td>
+<td align="center">
+<br/>
+			135</td>
+<td align="right">
+<br/>
+			49,650</td>
+<td align="right">
+<br/>
+			-1,480</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			51595002</td>
+<td align="left">
+<br/>
+			Bussy-Lettrée - aéroport Paris-Vatry</td>
+<td align="center">
+<br/>
+			51</td>
+<td align="center">
+<br/>
+			179</td>
+<td align="right">
+<br/>
+			48,777</td>
+<td align="right">
+<br/>
+			4,165</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			52269001</td>
+<td align="left">
+<br/>
+			Langres</td>
+<td align="center">
+<br/>
+			52</td>
+<td align="center">
+<br/>
+			466</td>
+<td align="right">
+<br/>
+			47,844</td>
+<td align="right">
+<br/>
+			5,337</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			52448001</td>
+<td align="left">
+<br/>
+			Saint-Dizier</td>
+<td align="center">
+<br/>
+			52</td>
+<td align="center">
+<br/>
+			139</td>
+<td align="right">
+<br/>
+			48,631</td>
+<td align="right">
+<br/>
+			4,903</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			53110002</td>
+<td align="left">
+<br/>
+			Grez-en-Brouère</td>
+<td align="center">
+<br/>
+			53</td>
+<td align="center">
+<br/>
+			93</td>
+<td align="right">
+<br/>
+			47,891</td>
+<td align="right">
+<br/>
+			-0,542</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			54526001</td>
+<td align="left">
+<br/>
+			Nancy - Essey</td>
+<td align="center">
+<br/>
+			54</td>
+<td align="center">
+<br/>
+			212</td>
+<td align="right">
+<br/>
+			48,687</td>
+<td align="right">
+<br/>
+			6,221</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			55386002</td>
+<td align="left">
+<br/>
+			Nonsard</td>
+<td align="center">
+<br/>
+			55</td>
+<td align="center">
+<br/>
+			230</td>
+<td align="right">
+<br/>
+			48,934</td>
+<td align="right">
+<br/>
+			5,764</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			55484001</td>
+<td align="left">
+<br/>
+			Septsarges</td>
+<td align="center">
+<br/>
+			55</td>
+<td align="center">
+<br/>
+			293</td>
+<td align="right">
+<br/>
+			49,276</td>
+<td align="right">
+<br/>
+			5,155</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			56185001</td>
+<td align="left">
+<br/>
+			Lorient - Lann Bihoue</td>
+<td align="center">
+<br/>
+			56</td>
+<td align="center">
+<br/>
+			45</td>
+<td align="right">
+<br/>
+			47,762</td>
+<td align="right">
+<br/>
+			-3,435</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			56243001</td>
+<td align="left">
+<br/>
+			Vannes-Sene</td>
+<td align="center">
+<br/>
+			56</td>
+<td align="center">
+<br/>
+			3</td>
+<td align="right">
+<br/>
+			47,605</td>
+<td align="right">
+<br/>
+			-2,714</td>
+<td align="center">
+<br/>
+			H2a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			57039001</td>
+<td align="left">
+<br/>
+			Metz - Frescaty</td>
+<td align="center">
+<br/>
+			57</td>
+<td align="center">
+<br/>
+			192</td>
+<td align="right">
+<br/>
+			49,069</td>
+<td align="right">
+<br/>
+			6,125</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			58160001</td>
+<td align="left">
+<br/>
+			Nevers - Marzy</td>
+<td align="center">
+<br/>
+			58</td>
+<td align="center">
+<br/>
+			175</td>
+<td align="right">
+<br/>
+			46,998</td>
+<td align="right">
+<br/>
+			3,112</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			59183001</td>
+<td align="left">
+<br/>
+			Dunkerque</td>
+<td align="center">
+<br/>
+			59</td>
+<td align="center">
+<br/>
+			11</td>
+<td align="right">
+<br/>
+			51,050</td>
+<td align="right">
+<br/>
+			2,340</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Intérieur</td>
+<td align="left">
+<br/>
+			59343001</td>
+<td align="left">
+<br/>
+			Lille - Lesquin</td>
+<td align="center">
+<br/>
+			59</td>
+<td align="center">
+<br/>
+			47</td>
+<td align="right">
+<br/>
+			50,570</td>
+<td align="right">
+<br/>
+			3,097</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			60639001</td>
+<td align="left">
+<br/>
+			Beauvais - Tillé</td>
+<td align="center">
+<br/>
+			60</td>
+<td align="center">
+<br/>
+			89</td>
+<td align="right">
+<br/>
+			49,446</td>
+<td align="right">
+<br/>
+			2,127</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			61001001</td>
+<td align="left">
+<br/>
+			Alençon</td>
+<td align="center">
+<br/>
+			61</td>
+<td align="center">
+<br/>
+			143</td>
+<td align="right">
+<br/>
+			48,445</td>
+<td align="right">
+<br/>
+			0,110</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			62160001</td>
+<td align="left">
+<br/>
+			Boulogne-sur-Mer</td>
+<td align="center">
+<br/>
+			62</td>
+<td align="center">
+<br/>
+			73</td>
+<td align="right">
+<br/>
+			50,730</td>
+<td align="right">
+<br/>
+			1,600</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Intérieur</td>
+<td align="left">
+<br/>
+			62298001</td>
+<td align="left">
+<br/>
+			Cambrai - Epinoy</td>
+<td align="center">
+<br/>
+			62</td>
+<td align="center">
+<br/>
+			76</td>
+<td align="right">
+<br/>
+			50,225</td>
+<td align="right">
+<br/>
+			3,163</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			63113001</td>
+<td align="left">
+<br/>
+			Clermont-Ferrand</td>
+<td align="center">
+<br/>
+			63</td>
+<td align="center">
+<br/>
+			331</td>
+<td align="right">
+<br/>
+			45,786</td>
+<td align="right">
+<br/>
+			3,149</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			63353003</td>
+<td align="left">
+<br/>
+			Saint-Germain-L'Herm</td>
+<td align="center">
+<br/>
+			63</td>
+<td align="center">
+<br/>
+			1070</td>
+<td align="right">
+<br/>
+			45,461</td>
+<td align="right">
+<br/>
+			3,533</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			63098001</td>
+<td align="left">
+<br/>
+			Chastreix</td>
+<td align="center">
+<br/>
+			63</td>
+<td align="center">
+<br/>
+			1385</td>
+<td align="right">
+<br/>
+			45,533</td>
+<td align="right">
+<br/>
+			2,775</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			64024001</td>
+<td align="left">
+<br/>
+			Biarritz - Anglet</td>
+<td align="center">
+<br/>
+			64</td>
+<td align="center">
+<br/>
+			71</td>
+<td align="right">
+<br/>
+			43,469</td>
+<td align="right">
+<br/>
+			-1,534</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			64549001</td>
+<td align="left">
+<br/>
+			Pau - Uzein</td>
+<td align="center">
+<br/>
+			64</td>
+<td align="center">
+<br/>
+			183</td>
+<td align="right">
+<br/>
+			43,385</td>
+<td align="right">
+<br/>
+			-0,416</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			64316003</td>
+<td align="left">
+<br/>
+			Larrau - Iraty</td>
+<td align="center">
+<br/>
+			64</td>
+<td align="center">
+<br/>
+			1427</td>
+<td align="right">
+<br/>
+			43,034</td>
+<td align="right">
+<br/>
+			-1,034</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			65344001</td>
+<td align="left">
+<br/>
+			Tarbes - Ossun</td>
+<td align="center">
+<br/>
+			65</td>
+<td align="center">
+<br/>
+			360</td>
+<td align="right">
+<br/>
+			43,188</td>
+<td align="right">
+<br/>
+			0,000</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude<br/>
+<br/>
+			(800-1200)</td>
+<td align="left">
+<br/>
+			65075001</td>
+<td align="left">
+<br/>
+			Bazus-Aure</td>
+<td align="center">
+<br/>
+			65</td>
+<td align="center">
+<br/>
+			767</td>
+<td align="right">
+<br/>
+			42,858</td>
+<td align="right">
+<br/>
+			0,349</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude (&gt;1200)</td>
+<td align="left">
+<br/>
+			65283001</td>
+<td align="left">
+<br/>
+			Loudervielle</td>
+<td align="center">
+<br/>
+			65</td>
+<td align="center">
+<br/>
+			1587</td>
+<td align="right">
+<br/>
+			42,797</td>
+<td align="right">
+<br/>
+			0,440</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			66136001</td>
+<td align="left">
+<br/>
+			Perpignan</td>
+<td align="center">
+<br/>
+			66</td>
+<td align="center">
+<br/>
+			42</td>
+<td align="right">
+<br/>
+			42,737</td>
+<td align="right">
+<br/>
+			2,872</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Interieur</td>
+<td align="left">
+<br/>
+			66194002</td>
+<td align="left">
+<br/>
+			Serralongue</td>
+<td align="center">
+<br/>
+			66</td>
+<td align="center">
+<br/>
+			700</td>
+<td align="right">
+<br/>
+			42,400</td>
+<td align="right">
+<br/>
+			2,558</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			67124001</td>
+<td align="left">
+<br/>
+			Strasbourg - Entzheim</td>
+<td align="center">
+<br/>
+			67</td>
+<td align="center">
+<br/>
+			150</td>
+<td align="right">
+<br/>
+			48,549</td>
+<td align="right">
+<br/>
+			7,640</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			68205001</td>
+<td align="left">
+<br/>
+			Colmar - Meyenheim</td>
+<td align="center">
+<br/>
+			68</td>
+<td align="center">
+<br/>
+			207</td>
+<td align="right">
+<br/>
+			47,928</td>
+<td align="right">
+<br/>
+			7,407</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			68247003</td>
+<td align="left">
+<br/>
+			Markstein Crête</td>
+<td align="center">
+<br/>
+			68</td>
+<td align="center">
+<br/>
+			1184</td>
+<td align="right">
+<br/>
+			47,923</td>
+<td align="right">
+<br/>
+			7,032</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			69029001</td>
+<td align="left">
+<br/>
+			Lyon - Bron</td>
+<td align="center">
+<br/>
+			69</td>
+<td align="center">
+<br/>
+			197</td>
+<td align="right">
+<br/>
+			45,726</td>
+<td align="right">
+<br/>
+			4,937</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			70473001</td>
+<td align="left">
+<br/>
+			Luxeuil</td>
+<td align="center">
+<br/>
+			70</td>
+<td align="center">
+<br/>
+			272</td>
+<td align="right">
+<br/>
+			47,787</td>
+<td align="right">
+<br/>
+			6,364</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			71105001</td>
+<td align="left">
+<br/>
+			Macon</td>
+<td align="center">
+<br/>
+			71</td>
+<td align="center">
+<br/>
+			216</td>
+<td align="right">
+<br/>
+			46,296</td>
+<td align="right">
+<br/>
+			4,798</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			72181001</td>
+<td align="left">
+<br/>
+			Le Mans</td>
+<td align="center">
+<br/>
+			72</td>
+<td align="center">
+<br/>
+			48</td>
+<td align="right">
+<br/>
+			47,940</td>
+<td align="right">
+<br/>
+			0,189</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Vallée</td>
+<td align="left">
+<br/>
+			73329001</td>
+<td align="left">
+<br/>
+			Chambery - Aix-les-Bains</td>
+<td align="center">
+<br/>
+			73</td>
+<td align="center">
+<br/>
+			235</td>
+<td align="right">
+<br/>
+			45,641</td>
+<td align="right">
+<br/>
+			5,878</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Moyenne altitude</td>
+<td align="left">
+<br/>
+			73054001</td>
+<td align="left">
+<br/>
+			Bourg-Saint-Maurice</td>
+<td align="center">
+<br/>
+			73</td>
+<td align="center">
+<br/>
+			865</td>
+<td align="right">
+<br/>
+			45,612</td>
+<td align="right">
+<br/>
+			6,763</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			73132003</td>
+<td align="left">
+<br/>
+			Hauteluce - Col des Saisies</td>
+<td align="center">
+<br/>
+			73</td>
+<td align="center">
+<br/>
+			1614</td>
+<td align="right">
+<br/>
+			45,755</td>
+<td align="right">
+<br/>
+			6,535</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Vallée</td>
+<td align="left">
+<br/>
+			74182001</td>
+<td align="left">
+<br/>
+			Annecy - Meythet</td>
+<td align="center">
+<br/>
+			74</td>
+<td align="center">
+<br/>
+			455</td>
+<td align="right">
+<br/>
+			45,550</td>
+<td align="right">
+<br/>
+			6,050</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Moyenne altitude</td>
+<td align="left">
+<br/>
+			74119003</td>
+<td align="left">
+<br/>
+			Evian</td>
+<td align="center">
+<br/>
+			74</td>
+<td align="center">
+<br/>
+			725</td>
+<td align="right">
+<br/>
+			46,382</td>
+<td align="right">
+<br/>
+			6,583</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			74191003</td>
+<td align="left">
+<br/>
+			Le Plenay</td>
+<td align="center">
+<br/>
+			74</td>
+<td align="center">
+<br/>
+			1515</td>
+<td align="right">
+<br/>
+			46,168</td>
+<td align="right">
+<br/>
+			6,693</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			75114001</td>
+<td align="left">
+<br/>
+			Paris - Montsouris</td>
+<td align="center">
+<br/>
+			75</td>
+<td align="center">
+<br/>
+			75</td>
+<td align="right">
+<br/>
+			48,821</td>
+<td align="right">
+<br/>
+			2,337</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			76481001</td>
+<td align="left">
+<br/>
+			Le Havre - Octeville</td>
+<td align="center">
+<br/>
+			76</td>
+<td align="center">
+<br/>
+			94</td>
+<td align="right">
+<br/>
+			49,533</td>
+<td align="right">
+<br/>
+			0,092</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			76116001</td>
+<td align="left">
+<br/>
+			Rouen - Boos</td>
+<td align="center">
+<br/>
+			76</td>
+<td align="center">
+<br/>
+			151</td>
+<td align="right">
+<br/>
+			49,383</td>
+<td align="right">
+<br/>
+			1,181</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			77306001</td>
+<td align="left">
+<br/>
+			Melun</td>
+<td align="center">
+<br/>
+			77</td>
+<td align="center">
+<br/>
+			91</td>
+<td align="right">
+<br/>
+			48,610</td>
+<td align="right">
+<br/>
+			2,679</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			78621001</td>
+<td align="left">
+<br/>
+			Trappes</td>
+<td align="center">
+<br/>
+			78</td>
+<td align="center">
+<br/>
+			167</td>
+<td align="right">
+<br/>
+			48,774</td>
+<td align="right">
+<br/>
+			2,010</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			79191005</td>
+<td align="left">
+<br/>
+			Niort</td>
+<td align="center">
+<br/>
+			79</td>
+<td align="center">
+<br/>
+			57</td>
+<td align="right">
+<br/>
+			46,315</td>
+<td align="right">
+<br/>
+			-0,400</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			80001001</td>
+<td align="left">
+<br/>
+			Abbeville</td>
+<td align="center">
+<br/>
+			80</td>
+<td align="center">
+<br/>
+			69</td>
+<td align="right">
+<br/>
+			50,136</td>
+<td align="right">
+<br/>
+			1,834</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			80523001</td>
+<td align="left">
+<br/>
+			Meaulte</td>
+<td align="center">
+<br/>
+			80</td>
+<td align="center">
+<br/>
+			107</td>
+<td align="right">
+<br/>
+			49,582</td>
+<td align="right">
+<br/>
+			2,421</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			81284001</td>
+<td align="left">
+<br/>
+			Albi</td>
+<td align="center">
+<br/>
+			81</td>
+<td align="center">
+<br/>
+			172</td>
+<td align="right">
+<br/>
+			43,914</td>
+<td align="right">
+<br/>
+			2,116</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			81192005</td>
+<td align="left">
+<br/>
+			Murat-sur-Vèbre</td>
+<td align="center">
+<br/>
+			81</td>
+<td align="center">
+<br/>
+			1022</td>
+<td align="right">
+<br/>
+			43,380</td>
+<td align="right">
+<br/>
+			2,493</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			82121002</td>
+<td align="left">
+<br/>
+			Montauban</td>
+<td align="center">
+<br/>
+			82</td>
+<td align="center">
+<br/>
+			106</td>
+<td align="right">
+<br/>
+			44,028</td>
+<td align="right">
+<br/>
+			1,376</td>
+<td align="center">
+<br/>
+			H2c</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Intérieur</td>
+<td align="left">
+<br/>
+			83031001</td>
+<td align="left">
+<br/>
+			Le Luc</td>
+<td align="center">
+<br/>
+			83</td>
+<td align="center">
+<br/>
+			80</td>
+<td align="right">
+<br/>
+			43,383</td>
+<td align="right">
+<br/>
+			6,386</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			83044003</td>
+<td align="left">
+<br/>
+			Comps-sur-Artuby</td>
+<td align="center">
+<br/>
+			83</td>
+<td align="center">
+<br/>
+			892</td>
+<td align="right">
+<br/>
+			43,393</td>
+<td align="right">
+<br/>
+			6,281</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			83137001</td>
+<td align="left">
+<br/>
+			Toulon</td>
+<td align="center">
+<br/>
+			83</td>
+<td align="center">
+<br/>
+			23</td>
+<td align="right">
+<br/>
+			43,103</td>
+<td align="right">
+<br/>
+			5,931</td>
+<td align="center">
+<br/>
+			H3</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			84031001</td>
+<td align="left">
+<br/>
+			Carpentras</td>
+<td align="center">
+<br/>
+			84</td>
+<td align="center">
+<br/>
+			99</td>
+<td align="right">
+<br/>
+			44,050</td>
+<td align="right">
+<br/>
+			5,031</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			84107002</td>
+<td align="left">
+<br/>
+			Saint Christol</td>
+<td align="center">
+<br/>
+			84</td>
+<td align="center">
+<br/>
+			836</td>
+<td align="right">
+<br/>
+			44,041</td>
+<td align="right">
+<br/>
+			5,493</td>
+<td align="center">
+<br/>
+			H2d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Littoral</td>
+<td align="left">
+<br/>
+			85060002</td>
+<td align="left">
+<br/>
+			Les Sables-d'Olonne - Château d'olonne</td>
+<td align="center">
+<br/>
+			85</td>
+<td align="center">
+<br/>
+			27</td>
+<td align="right">
+<br/>
+			46,284</td>
+<td align="right">
+<br/>
+			1,433</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			85191003</td>
+<td align="left">
+<br/>
+			La Roche-sur-Yon</td>
+<td align="center">
+<br/>
+			85</td>
+<td align="center">
+<br/>
+			90</td>
+<td align="right">
+<br/>
+			46,700</td>
+<td align="right">
+<br/>
+			-1,381</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			86027001</td>
+<td align="left">
+<br/>
+			Poitiers - Biard</td>
+<td align="center">
+<br/>
+			86</td>
+<td align="center">
+<br/>
+			123</td>
+<td align="right">
+<br/>
+			46,593</td>
+<td align="right">
+<br/>
+			0,314</td>
+<td align="center">
+<br/>
+			H2b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			87085006</td>
+<td align="left">
+<br/>
+			Limoges - Bellegarde</td>
+<td align="center">
+<br/>
+			87</td>
+<td align="center">
+<br/>
+			402</td>
+<td align="right">
+<br/>
+			45,861</td>
+<td align="right">
+<br/>
+			1,175</td>
+<td align="center">
+<br/>
+			H1c</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			88136001</td>
+<td align="left">
+<br/>
+			Epinal</td>
+<td align="center">
+<br/>
+			88</td>
+<td align="center">
+<br/>
+			317</td>
+<td align="right">
+<br/>
+			48,210</td>
+<td align="right">
+<br/>
+			6,450</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			89387002</td>
+<td align="left">
+<br/>
+			Sens</td>
+<td align="center">
+<br/>
+			89</td>
+<td align="center">
+<br/>
+			70</td>
+<td align="right">
+<br/>
+			48,168</td>
+<td align="right">
+<br/>
+			3,289</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			90052002</td>
+<td align="left">
+<br/>
+			Giromagny</td>
+<td align="center">
+<br/>
+			90</td>
+<td align="center">
+<br/>
+			473</td>
+<td align="right">
+<br/>
+			47,742</td>
+<td align="right">
+<br/>
+			6,835</td>
+<td align="center">
+<br/>
+			H1b</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			91027002</td>
+<td align="left">
+<br/>
+			Orly - Athis-Mons</td>
+<td align="center">
+<br/>
+			91</td>
+<td align="center">
+<br/>
+			86</td>
+<td align="right">
+<br/>
+			48,716</td>
+<td align="right">
+<br/>
+			2,384</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			75114001</td>
+<td align="left">
+<br/>
+			Paris - Montsouris</td>
+<td align="center">
+<br/>
+			92</td>
+<td align="center">
+<br/>
+			75</td>
+<td align="right">
+<br/>
+			48,821</td>
+<td align="right">
+<br/>
+			2,337</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			95527001</td>
+<td align="left">
+<br/>
+			Roissy</td>
+<td align="center">
+<br/>
+			93</td>
+<td align="center">
+<br/>
+			108</td>
+<td align="right">
+<br/>
+			49,005</td>
+<td align="right">
+<br/>
+			2,320</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			91027002</td>
+<td align="left">
+<br/>
+			Orly - Athis-Mons</td>
+<td align="center">
+<br/>
+			94</td>
+<td align="center">
+<br/>
+			89</td>
+<td align="right">
+<br/>
+			48,716</td>
+<td align="right">
+<br/>
+			2,384</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			95088001</td>
+<td align="left">
+<br/>
+			Paris - Le Bourget</td>
+<td align="center">
+<br/>
+			95</td>
+<td align="center">
+<br/>
+			49</td>
+<td align="right">
+<br/>
+			48,967</td>
+<td align="right">
+<br/>
+			2,427</td>
+<td align="center">
+<br/>
+			H1a</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97101015</td>
+<td align="left">
+<br/>
+			Les Abymes - Le Raizet</td>
+<td align="center">
+<br/>
+			971</td>
+<td align="center">
+<br/>
+			11</td>
+<td align="right">
+<br/>
+			16,270</td>
+<td align="right">
+<br/>
+			-61,520</td>
+<td align="center">
+<br/>
+			Guadeloupe</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97107002</td>
+<td align="left">
+<br/>
+			Capesterre Belle-eau Neufchateau</td>
+<td align="center">
+<br/>
+			971</td>
+<td align="center">
+<br/>
+			28</td>
+<td align="right">
+<br/>
+			16,040</td>
+<td align="right">
+<br/>
+			-61,570</td>
+<td align="center">
+<br/>
+			Guadeloupe</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97117013</td>
+<td align="left">
+<br/>
+			Le Moule</td>
+<td align="center">
+<br/>
+			971</td>
+<td align="center">
+<br/>
+			6</td>
+<td align="right">
+<br/>
+			16,330</td>
+<td align="right">
+<br/>
+			-61,350</td>
+<td align="center">
+<br/>
+			Guadeloupe</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97124006</td>
+<td align="left">
+<br/>
+			Saint Claude Matouba</td>
+<td align="center">
+<br/>
+			971</td>
+<td align="center">
+<br/>
+			607</td>
+<td align="right">
+<br/>
+			16,040</td>
+<td align="right">
+<br/>
+			-61,700</td>
+<td align="center">
+<br/>
+			Guadeloupe</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97213004</td>
+<td align="left">
+<br/>
+			Lamentin</td>
+<td align="center">
+<br/>
+			972</td>
+<td align="center">
+<br/>
+			5</td>
+<td align="right">
+<br/>
+			14,600</td>
+<td align="right">
+<br/>
+			-61,000</td>
+<td align="center">
+<br/>
+			Martinique</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			97208001</td>
+<td align="left">
+<br/>
+			Fond-Denis-Cadet</td>
+<td align="center">
+<br/>
+			972</td>
+<td align="center">
+<br/>
+			493</td>
+<td align="right">
+<br/>
+			14,735</td>
+<td align="right">
+<br/>
+			-61,145</td>
+<td align="center">
+<br/>
+			Martinique</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Intérieur</td>
+<td align="left">
+<br/>
+			97224004</td>
+<td align="left">
+<br/>
+			Saint-Joseph-Lézard</td>
+<td align="center">
+<br/>
+			972</td>
+<td align="center">
+<br/>
+			65</td>
+<td align="right">
+<br/>
+			14,659</td>
+<td align="right">
+<br/>
+			-60,999</td>
+<td align="center">
+<br/>
+			Martinique</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97307001</td>
+<td align="left">
+<br/>
+			Cayenne - Matoury</td>
+<td align="center">
+<br/>
+			973</td>
+<td align="center">
+<br/>
+			4</td>
+<td align="right">
+<br/>
+			4,492</td>
+<td align="right">
+<br/>
+			-52,215</td>
+<td align="center">
+<br/>
+			Guyane</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97308001</td>
+<td align="left">
+<br/>
+			Saint-Georges</td>
+<td align="center">
+<br/>
+			973</td>
+<td align="center">
+<br/>
+			6</td>
+<td align="right">
+<br/>
+			3,891</td>
+<td align="right">
+<br/>
+			-51,805</td>
+<td align="center">
+<br/>
+			Guyane</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97353001</td>
+<td align="left">
+<br/>
+			Maripasoula</td>
+<td align="center">
+<br/>
+			973</td>
+<td align="center">
+<br/>
+			106</td>
+<td align="right">
+<br/>
+			3,382</td>
+<td align="right">
+<br/>
+			-54,010</td>
+<td align="center">
+<br/>
+			Guyane</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97418110</td>
+<td align="left">
+<br/>
+			Saint Denis - Gillot</td>
+<td align="center">
+<br/>
+			974</td>
+<td align="center">
+<br/>
+			21</td>
+<td align="right">
+<br/>
+			-20,880</td>
+<td align="right">
+<br/>
+			55,520</td>
+<td align="center">
+<br/>
+			La Réunion</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97410238</td>
+<td align="left">
+<br/>
+			Saint-Benoît</td>
+<td align="center">
+<br/>
+			974</td>
+<td align="center">
+<br/>
+			43</td>
+<td align="right">
+<br/>
+			-21,050</td>
+<td align="center">
+<br/>
+			55,730</td>
+<td align="center">
+<br/>
+			La Réunion</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			97414409</td>
+<td align="left">
+<br/>
+			Plaine des Makes_SAPC</td>
+<td align="center">
+<br/>
+			974</td>
+<td align="center">
+<br/>
+			980</td>
+<td align="right">
+<br/>
+			-21,200</td>
+<td align="right">
+<br/>
+			55,409</td>
+<td align="center">
+<br/>
+			La Réunion</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Altitude</td>
+<td align="left">
+<br/>
+			97422440</td>
+<td align="left">
+<br/>
+			Le Tampon - Plaine des Caffres</td>
+<td align="center">
+<br/>
+			974</td>
+<td align="center">
+<br/>
+			1570</td>
+<td align="right">
+<br/>
+			-21,200</td>
+<td align="right">
+<br/>
+			55,580</td>
+<td align="center">
+<br/>
+			La Réunion</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">
+<br/>
+			98508001</td>
+<td align="left">
+<br/>
+			Pamandzi - Dzaoudzi</td>
+<td align="center">
+<br/>
+			976</td>
+<td align="center">
+<br/>
+			8</td>
+<td align="right">
+<br/>
+			-12,800</td>
+<td align="right">
+<br/>
+			45,280</td>
+<td align="center">
+<br/>
+			Mayotte</td>
+</tr>
+</tbody>
+</table>
+
+<p>Détermination des degrés jours</p>
+<p>Le degré jour unifié (DJU) est la différence entre la température moyenne extérieure et une température de référence qui permet de réaliser des estimations de consommations d'énergie thermique pour maintenir un bâtiment confortable en proportion de la rigueur de l'hiver ou de la chaleur de l'été.<br/>
+<br/>
+Sommés sur une période, ils permettent de calculer les besoins en chauffage et en refroidissement (ou rafraichissement) d'un bâtiment Ils sont également utilisés pour le suivi des consommations de chauffage et de rafraichissement des locaux ou l'ajustement de ces consommations en fonction des variations climatiques par rapport à des conditions climatiques de référence établies sur une base statistique.<br/>
+<br/>
+Méthode des professionnels de l'énergie .<br/>
+<br/>
+Le degré jour (DJ) est calculé à partir des températures météorologiques extrêmes du lieu et du jour J :</p>
+<p>- Tmin : Température minimale du Jour J mesurée à 2 m du sol sous abri et relevée entre J-1 (la veille) à 18 heures et J à 18 heures UTC - prise en compte du rafraîchissement nocturne ;<br/>
+<br/>
+- Tmax : Température maximale du Jour J mesurée à 2 m du sol sous abri et relevée entre J à 6 heures et J + 1 (le lendemain) à 6 heures UTC - prise en compte de l'ensoleillement diurne ;<br/>
+<br/>
+- S : Seuil de température de référence retenu est : S = 18 °C d'où l'expression DJ18 ;<br/>
+<br/>
+- Tmoy : Température moyenne de journée Tmoy = (Tmin + Tmax) / 2.</p>
+<p>Les degrés jour se divisent donc en degré-jour de chauffe (DJC ou DJChauf) et degré-jour froid (DJF ou DJRefroid).</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié à l'adresse suivante :  https://www.legifrance.gouv.fr/download/pdf?id=tT8Pn_noNUJrtHX0hN35x0kDKsw--9F4cO5LbLBvIoE=
+</p>
+<p>La méthode utilisée dans le dispositif Eco Energie Tertiaire est la méthode dite “Professionnel de l'énergie” qui s'approche le plus près de la réalité.<br/>
+<br/>
+Elle se distingue de la méthode simplifiée “Météo France” lorsque la température de référence est comprise entre les températures Tmin et Tmax (cas rencontrés notamment en “intersaisons” : printemps et automne).<br/>
+<br/>
+Calcul de déficit - Chauffage (Chauffagiste)</p>
+<p>- si S &gt; Tmax (cas fréquent en hiver) : DJ = S - Tmoy ;<br/>
+<br/>
+- si S ≤ Tmin (cas exceptionnel en début ou fin de saison de chauffe) : DJ = 0 ;<br/>
+<br/>
+- si Tmin &lt; S ≤ Tmax : affine méthode Météo DJ = (S - Tmin) * [0,08 + 0,42 *(S -Tmin) / (Tmax -Tmin)].</p>
+<p>Calcul d'excédent - Refroidissement (Climaticien - Frigoriste)</p>
+<p>- si S &gt; Tmax : DJ = 0 ;<br/>
+<br/>
+- si S ≤ Tmin : DJ = Tmoy - S ;<br/>
+<br/>
+- si Tmin &lt; S ≤ Tmax : affine méthode Météo DJ = (Tmax - S) * [0,08 + 0,42 *(Tmax - S) / (Tmax -Tmin)].</p>
+<p>La température de référence retenue pour les DJChauf (chauffage) et les DJRefroid (refroidissement) est 18 °C, d'où les références en DJ18.</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié à l'adresse suivante :  https://www.legifrance.gouv.fr/download/pdf?id=tT8Pn_noNUJrtHX0hN35x0kDKsw--9F4cO5LbLBvIoE=
+</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049273763" datesignatexte="2024-02-20" id="LEGIARTI000049275837" naturetexte="ARRETE" nortexte="TREL2326715A" num="11" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 20 février 2024 - art. 11</LIEN>
+</LIENS>
+</ARTICLE>

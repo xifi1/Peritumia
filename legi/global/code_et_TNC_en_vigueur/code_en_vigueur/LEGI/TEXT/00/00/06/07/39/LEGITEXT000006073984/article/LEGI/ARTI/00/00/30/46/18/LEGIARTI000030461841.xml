@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030461841</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/46/18/LEGIARTI000030461841.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L344-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128455">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142892">Titre IV : Dispositions comptables et statistiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-07-01" fin="2999-01-01" id="LEGISCTA000006157740">Chapitre IV : Catégories d'assurance et états à produire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-07-01" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000006799058" num="L344-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030461841" num="L344-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les entreprises pratiquant des opérations d'assurance vie ou de capitalisation, à la clôture de chaque exercice, incluent dans leur rapport de gestion la valeur des placements. Elles y incluent également la quote-part de ces placements correspondant aux engagements pris envers les assurés et bénéficiaires de contrats, telle qu'elle serait constatée en cas de transfert de portefeuille de contrats.</p>
+<p> Les règles de calcul de cette quote-part sont fixées par décret en Conseil d'Etat.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret n° 76-666 du 16 juillet 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000030430065" datesignatexte="2015-04-02" id="LEGIARTI000030431492" naturetexte="ORDONNANCE" nortexte="FCPX1431022R" num="7" numtexte="2015-378" sens="cible" typelien="MODIFIE">ORDONNANCE n°2015-378 du 2 avril 2015 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000031010614" naturetexte="CODE" nortexte="" num="L324-1" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. L324-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000027886132" naturetexte="CODE" nortexte="" num="L324-3" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. L324-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000036331919" naturetexte="CODE" nortexte="" num="R344-1" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. R344-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000036710423" naturetexte="CODE" nortexte="" num="R612-31-2" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. R612-31-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

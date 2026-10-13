@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024042098</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/04/20/LEGIARTI000024042098.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-05-19</DATE_DEBUT>
+<DATE_FIN>2013-07-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000691727" date_publi="1982-06-08" date_signature="1982-06-07" ministere="" nature="LOI" nor="" num="82-471" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 82-471 du 7 juin 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000691727">Loi n° 82-471 du 7 juin 1982 relative au Conseil supérieur des Français de l'étranger</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 82-471 du 7 juin 1982" debut="2004-08-11" fin="2999-01-01" id_txt="LEGITEXT000006068746">Loi n° 82-471 du 7 juin 1982 relative à l'Assemblée des Français de l'étranger</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°82-471 du 7 juin 1982" debut="1982-02-22" fin="2004-08-11" id_txt="LEGITEXT000006068745">Loi n°82-471 du 7 juin 1982 relative à l'Assemblée des Français de l'étranger</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-02-22" etat="MODIFIE" fin="2004-08-11" id="LEGIARTI000006528317" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-08-11" etat="MODIFIE" fin="2006-01-01" id="LEGIARTI000006528318" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2011-05-19" id="LEGIARTI000006528319" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-05-19" etat="ABROGE" fin="2013-07-24" id="LEGIARTI000024042098" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Les dispositions de l'article L. 330-6 du code électoral,  à l'exception de celles relatives à la commission prévue à l'article L.  166 du même code, sont applicables à l'élection des membres de  l'Assemblée des Français de l'étranger. <p>   Les interdictions des articles L. 49, L. 50 et L. 52-1 du code électoral, relatifs à certaines formes de propagande, sont applicables.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000691727" datesignatexte="1982-06-07" id="LEGIARTI000024042094" naturetexte="LOI" nortexte="" num="6" numtexte="82-471" sens="cible" typelien="CITATION">Loi n° 82-471 du 7 juin 1982 - art. 6 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000784841" datesignatexte="2003-04-29" id="LEGIARTI000006218820" naturetexte="DECRET" nortexte="MAEF0310019D" num="2" numtexte="2003-396" sens="cible" typelien="CITATION">Décret n°2003-396 du 29 avril 2003 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000024021430" datesignatexte="2011-05-17" id="LEGIARTI000024023436" naturetexte="LOI" nortexte="BCRX0929142L" num="174" numtexte="2011-525" sens="cible" typelien="MODIFIE">LOI n°2011-525
+ du 17 mai 2011 - art. 174</LIEN>
+<LIEN cidtexte="JORFTEXT000027734839" datesignatexte="2013-07-22" id="LEGIARTI000027736455" naturetexte="LOI" nortexte="MAEX1301702L" num="60" numtexte="2013-659" sens="cible" typelien="ABROGE">LOI n°2013-659
+ du 22 juillet 2013 - art. 60 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353094" naturetexte="CODE" nortexte="" num="L49" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L49</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353097" naturetexte="CODE" nortexte="" num="L50" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L50</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353102" naturetexte="CODE" nortexte="" num="L52-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L52-1</LIEN>
+</LIENS>
+</ARTICLE>

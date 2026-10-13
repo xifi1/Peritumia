@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022178515</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/17/85/LEGIARTI000022178515.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1840 W ter</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-05-01</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006114518">Chapitre II : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006133937">Section II : Dispositions particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2025-06-19" id="LEGISCTA000006147263">F : Contribution à l'audiovisuel public</TITRE_TM>
+<TITRE_TM debut="2025-06-19" fin="2999-01-01" id="LEGISCTA000051803184">F :</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2010-05-01" id="LEGIARTI000006314051" num="1840 W ter" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-05-01" etat="ABROGE" fin="2025-01-01" id="LEGIARTI000022178515" num="1840 W ter" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Les inexactitudes dans les déclarations prévues au 4° de l'article 1605 bis entraînent l'application d'une amende de 150 €. </p>
+<p>2. Les omissions ou inexactitudes dans les déclarations prévues aux 5° et 6° de l'article 1605 ter ou le défaut de souscription de ces déclarations dans les délais prescrits entraînent l'application d'une amende de 150 € par appareil récepteur de télévision ou dispositif assimilé. </p>
+<p>3. Le défaut de production dans les délais de la déclaration mentionnée à l'article 1605 quater entraîne l'application d'une amende de 150 €. Lorsque la déclaration n'a pas été déposée dans les trente jours d'une première mise en demeure, l'amende est de 150 € par appareil récepteur de télévision ou dispositif assimilé. Les omissions dans les déclarations entraînent l'application d'une amende de 150 € par appareil récepteur de télévision ou dispositif assimilé. </p>
+<p>4. La mise en oeuvre, le recouvrement et le contentieux des amendes prévues au 1 et au 2 sont régis par les mêmes règles que celles applicables à la taxe à laquelle elles se rattachent, c'est-à-dire les règles applicables en matière de taxe d'habitation pour la contribution à l'audiovisuel public due par les particuliers et celles applicables en matière de taxe sur le chiffre d'affaires pour la contribution à l'audiovisuel public due par les professionnels.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">CGI 1605 quinquies</LIEN>
+<LIEN cidtexte="JORFTEXT000022165701" datesignatexte="2010-04-27" id="LEGIARTI000022168131" naturetexte="ORDONNANCE" nortexte="ECEL1008571R" num="69" numtexte="2010-420" sens="cible" typelien="MODIFIE">Ordonnance n°2010-420  du 27 avril 2010 - art. 69</LIEN>
+<LIEN cidtexte="JORFTEXT000046186661" datesignatexte="2022-08-16" id="LEGIARTI000046188339" naturetexte="LOI" nortexte="ECOX2218099L" num="6" numtexte="2022-1157" sens="cible" typelien="ABROGE">LOI n°2022-1157 du 16 août 2022 - art. 6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006306568" naturetexte="CODE" nortexte="" num="1605 bis" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1605 bis</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006306572" naturetexte="CODE" nortexte="" num="1605 quater" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1605 quater</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006306569" naturetexte="CODE" nortexte="" num="1605 ter" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1605 ter</LIEN>
+</LIENS>
+</ARTICLE>

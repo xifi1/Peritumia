@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006811564</ID>
+<ANCIEN_ID>TXXXXXXXXXX0991R0070XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/15/LEGIARTI000006811564.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R991-7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-01-18</DATE_DEBUT>
+<DATE_FIN>2006-03-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018509081">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-10-19" fin="2008-05-01" id="LEGISCTA000018508168">Titre IX : Dispositions relatives au contrôle de la formation professionnelle continue et dispositions particulières aux départements d'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-10-19" fin="2008-05-01" id="LEGISCTA000018508166">Chapitre Ier : Du contrôle de la formation professionnelle continue</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-10-19" etat="MODIFIE" fin="2002-01-18" id="LEGIARTI000006811563" num="R991-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-18" etat="ABROGE" fin="2006-03-31" id="LEGIARTI000006811564" num="R991-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   Nota : Décret 91-1083 du 16 octobre 1991 art. 4 : les dispositions du présent article du code du travail sont applicables aux contrôles dont les avis mentionnés à l'article R. 991-2 du code du travail sont envoyés après sa date de publication.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le délai d'exécution de la mise en demeure mentionnée au dernier alinéa de l'article L. 991-2 ne peut être inférieur à quatre jours ni supérieur à trente jours.<br/>
+<br/>   Les décisions de résiliation de convention sont prises, suivant le cas, par le ministre chargé de la formation professionnelle ou par le préfet de région. Les décisions de retrait d'habilitation sont prononcées par le préfet de région. Ces décisions sont communiquées par le préfet au comité de coordination régional de l'emploi et de la formation professionnelle territorialement compétent.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000408905" datesignatexte="2002-01-17" id="LEGIARTI000006697304" naturetexte="LOI" nortexte="MESX0000077L" num="152" numtexte="2002-73" sens="source" typelien="MODIFICATION">Loi n°2002-73 du 17 janvier 2002 - art. 152 () JORF 18 janvier 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000264442" datesignatexte="2006-03-30" id="LEGIARTI000006250361" naturetexte="DECRET" nortexte="SOCF0610474D" num="4" numtexte="2006-383" sens="source" typelien="ABROGATION">Décret n°2006-383 du 30 mars 2006 - art. 4 (V) JORF 31 mars 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000264442" datesignatexte="2006-03-30" id="LEGIARTI000006250361" naturetexte="DECRET" nortexte="SOCF0610474D" num="4" numtexte="2006-383" sens="cible" typelien="CITATION">Décret n°2006-383 du 30 mars 2006 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651706" naturetexte="CODE" nortexte="" num="L991-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L991-2 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811557" naturetexte="CODE" nortexte="" num="R991-4" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R991-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811565" naturetexte="CODE" nortexte="" num="R991-8" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R991-8 (M)</LIEN>
+</LIENS>
+</ARTICLE>

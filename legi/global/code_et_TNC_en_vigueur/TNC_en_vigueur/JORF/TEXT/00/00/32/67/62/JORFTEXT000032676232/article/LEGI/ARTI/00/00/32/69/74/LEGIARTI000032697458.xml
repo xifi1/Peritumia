@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032697458</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/69/74/LEGIARTI000032697458.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-06-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032676232" date_publi="2016-06-11" date_signature="2016-06-09" ministere="Ministère de l'économie, de l'industrie et du numérique" nature="ARRETE" nor="EINI1610894A" num="" num_parution_jo="0135">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032676232">Arrêté du 9 juin 2016 fixant les modalités d'application du titre II du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2016" debut="2016-06-12" fin="2999-01-01" id_txt="LEGITEXT000032697377">Arrêté du 9 juin 2016 fixant les modalités d'application du titre II du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-06-12" fin="2999-01-01" id="LEGISCTA000032697404">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-06-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032697458" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032676306" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">COMPTEURS DE GAZ ET DISPOSITIFS DE CONVERSION DE VOLUME (MI-002)</p>
+<p>Les exigences pertinentes de l'annexe I, les exigences spécifiques de la présente annexe et les procédures d'évaluation de la conformité énumérées dans la présente annexe s'appliquent aux compteurs de gaz et dispositifs de conversion de volume définis ci-après et destinés à être utilisés en milieu résidentiel, commercial ou industriel léger.</p>
+<p>DEFINITIONS</p>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">Compteur de gaz</td>
+<td align="justify">Instrument conçu pour mesurer, mémoriser et afficher la quantité de gaz combustible (volume ou masse) passant par lui.</td>
+</tr>
+<tr>
+<td align="center">Dispositif de conversion</td>
+<td align="justify">Dispositif monté sur un compteur de gaz, qui convertit automatiquement la grandeur mesurée dans les conditions de mesurage en une grandeur dans les conditions de base.</td>
+</tr>
+<tr>
+<td align="center">Débit minimal (Qmin)</td>
+<td align="justify">Débit le plus faible auquel le compteur de gaz fournit des indications qui satisfont aux exigences relatives aux erreurs maximales tolérées (EMT).</td>
+</tr>
+<tr>
+<td align="center">Débit maximal (Qmax)</td>
+<td align="justify">Débit le plus élevé auquel le compteur de gaz fournit des indications qui satisfont aux exigences relatives aux EMT.</td>
+</tr>
+<tr>
+<td align="center">Débit de transition (Qt)</td>
+<td align="justify">Débit situé entre le débit maximal et le débit minimal, auquel l'étendue des débits est divisée en deux zones, la " zone supérieure " et la " zone inférieure ", chaque zone ayant une EMT caractéristique.</td>
+</tr>
+<tr>
+<td align="center">Débit de surcharge (Qr)</td>
+<td align="justify">Débit le plus élevé auquel le compteur fonctionne pendant une courte période de temps sans se détériorer.</td>
+</tr>
+<tr>
+<td align="center">Conditions de base</td>
+<td align="justify">Conditions spécifiées auxquelles la quantité de gaz mesurée est convertie.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>PARTIE I : EXIGENCES SPECIFIQUES RELATIVES AUX COMPTEURS DE GAZ</p>
+<p>1. Conditions assignées de fonctionnement</p>
+<p>Le fabricant doit spécifier les conditions assignées de fonctionnement du compteur de gaz, en tenant compte des éléments suivants :</p>
+<p>1.1. L'étendue des débits du gaz doit répondre au moins aux conditions suivantes :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">Classe</td>
+<td align="center">QMAX/QMIN</td>
+<td align="center">QMAX/QT</td>
+<td align="center">QR/QMAX</td>
+</tr>
+<tr>
+<td align="center">1,5</td>
+<td align="center">≥ 150</td>
+<td align="center">≥ 10</td>
+<td align="center">1,2</td>
+</tr>
+<tr>
+<td align="center">1,0</td>
+<td align="center">≥ 20</td>
+<td align="center">≥ 5</td>
+<td align="center">1,2</td>
+</tr>
+</tbody>
+</table>
+
+<p>1.2. L'étendue de température du gaz doit être au moins égale à 40 °C.</p>
+<p>1.3. Les conditions relatives aux gaz combustibles</p>
+<p>Le compteur doit être conçu pour l'éventail des gaz et des pressions d'alimentation du pays de destination. Le fabricant doit indiquer notamment :</p>
+<p>- la famille ou le groupe de gaz pour lequel le compteur est conçu,</p>
+<p>- sa pression maximale de fonctionnement.</p>
+<p>1.4. L'étendue de température pour l'environnement climatique doit être au moins égale à 50 °C.</p>
+<p>1.5. La valeur nominale de l'alimentation électrique en courant alternatif ou les limites de l'alimentation électrique en courant continu doivent être spécifiées.</p>
+<p>2. Erreurs maximales tolérées (EMT)</p>
+<p>2.1. Dans le cas d'un compteur de gaz indiquant le volume dans les conditions de mesurage ou la masse, les EMT, positive ou négative, sont données dans le tableau ci-dessous.</p>
+<p>Tableau 1</p>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">Classe</td>
+<td align="center">1,5</td>
+<td align="center">1,0</td>
+</tr>
+<tr>
+<td align="center">Qmin ≤ Q &lt; Qt</td>
+<td align="center">3 %</td>
+<td align="center">2 %</td>
+</tr>
+<tr>
+<td align="center">Qt ≤ Q ≤ Qmax</td>
+<td align="center">1,5 %</td>
+<td align="center">1 %</td>
+</tr>
+</tbody>
+</table>
+
+<p>Le compteur de gaz ne doit pas exploiter l'EMT ou favoriser systématiquement l'une des parties.</p>
+<p>2.2. Dans le cas d'un compteur qui indique seulement le volume converti en fonction de la température, la valeur absolue de l'EMT du compteur est augmentée de 0,5 % dans une étendue de 30 °C s'étendant symétriquement de part et d'autre d'une température spécifiée par le fabricant, qui se situe entre 15 °C et 25 °C. En dehors de cette étendue, une augmentation supplémentaire de 0,5 % est admise pour chaque intervalle de 10 °C.</p>
+<p>3. Effet toléré des perturbations</p>
+<p>3.1. Immunité électromagnétique</p>
+<p>3.1.1. L'effet d'une perturbation électromagnétique sur un compteur de gaz ou un dispositif de conversion du volume doit être tel que :</p>
+<p>- la variation du résultat du mesurage n'est pas supérieure à la variation critique définie au point 3.1.3 de la présente annexe, ou</p>
+<p>- l'indication du résultat du mesurage est telle qu'elle ne puisse pas être interprétée comme un résultat valide, telle une variation momentanée qui ne peut pas être interprétée, mise en mémoire ou transmise comme résultat de mesurage.</p>
+<p>3.1.2. Après avoir subi une perturbation électromagnétique le compteur de gaz doit :</p>
+<p>- se remettre à fonctionner dans les limites des EMT, et</p>
+<p>- sauvegarder toutes les fonctions de mesurage, et</p>
+<p>- permettre de récupérer toutes les données de mesurage présentes juste avant la perturbation.</p>
+<p>3.1.3. La variation critique est la plus petite des valeurs suivantes :</p>
+<p>- la moitié de la valeur absolue de l'EMT dans la zone supérieure de l'étendue du volume mesuré,</p>
+<p>- la valeur absolue de l'EMT applicable à la quantité correspondant à une minute au débit maximal.</p>
+<p>3.2. Effet des perturbations du débit</p>
+<p>L'effet des perturbations du débit, en amont et en aval du compteur dans les conditions d'installation spécifiées par le fabricant, ne doit pas dépasser un tiers de l'EMT.</p>
+<p>4. Durabilité</p>
+<p>Après qu'un essai adéquat a été réalisé en tenant compte d'une période estimée par le fabricant, les critères suivants doivent être satisfaits :</p>
+<p>4.1. Compteurs de classe 1,5</p>
+<p>4.1.1. Après l'essai de durabilité, la variation du résultat de mesurage par rapport au résultat du mesurage initial pour les débits dans l'étendue Qt à Qmax ne doit pas être supérieure à 2 %.</p>
+<p>4.1.2. L'erreur d'indication après l'essai de durabilité ne doit pas dépasser le double de l'EMT prévue au point 2.</p>
+<p>4.2. Compteurs de classe 1,0</p>
+<p>4.2.1. Après l'essai de durabilité, la variation du mesurage par rapport au mesurage initial ne doit pas être supérieure à un tiers de l'EMT prévue au point 2.</p>
+<p>4.2.2. L'erreur d'indication après l'essai de durabilité doit respecter les erreurs maximales tolérées prévues au point 2.</p>
+<p>5. Adéquation</p>
+<p>5.1. Un compteur de gaz alimenté par le secteur (courant alternatif ou continu) doit être équipé d'un dispositif d'alimentation électrique de secours ou d'autres moyens assurant la sauvegarde de toutes les fonctions de mesurage lors d'une défaillance de la source d'alimentation électrique principale.</p>
+<p>5.2. Une source d'énergie autonome doit avoir une durée de vie d'au moins cinq ans. Après 90 % de sa durée de vie, un avertissement approprié doit être affiché.</p>
+<p>5.3. Un dispositif indicateur doit avoir un nombre suffisant de chiffres pour que la quantité passant pendant 8 000 heures à Qmax ne ramène pas les chiffres à leurs valeurs initiales.</p>
+<p>5.4. Le compteur de gaz doit pouvoir être installé de telle manière qu'il puisse fonctionner dans n'importe quelle position déclarée par le fabricant dans ses instructions d'installation.</p>
+<p>5.5. Le compteur de gaz doit comporter un élément d'essai, qui permette de réaliser des essais dans un délai raisonnable.</p>
+<p>5.6. Le compteur de gaz doit respecter les erreurs maximales tolérées quelle que soit la direction du flux, ou uniquement dans la direction du flux lorsqu'elle est clairement indiquée.</p>
+<p>6. Unités</p>
+<p>La quantité mesurée doit être affichée en mètres cubes, symbole m3, ou en kilogrammes, symbole kg.</p>
+<p>PARTIE II : EXIGENCES SPECIFIQUES RELATIVES AUX DISPOSITIFS DE CONVERSION DE VOLUME</p>
+<p>Un dispositif de conversion de volume constitue un sous-ensemble lorsqu'il est associé à un instrument de mesure avec lequel il est compatible. Les exigences essentielles pertinentes applicables aux compteurs de gaz le sont également aux dispositifs de conversion du volume, qui doivent en outre satisfaire aux exigences suivantes :</p>
+<p>7. Conditions de base pour les quantités converties</p>
+<p>Le fabricant doit préciser les conditions de base pour les quantités converties.</p>
+<p>8. Erreurs maximales tolérées (EMT)</p>
+<p>Les EMT, positive ou négative, applicables aux dispositifs de conversion sont :</p>
+<p>- 0,5 % de la valeur mesurée à une température ambiante de 20 °C ± 3 °C, une humidité ambiante de 60 % ± 15 % et pour des valeurs nominales d'alimentation électrique,</p>
+<p>- 0,7 % de la valeur mesurée pour les dispositifs de conversion en fonction de la température uniquement dans les conditions assignées de fonctionnement,</p>
+<p>- 1 % de la valeur mesurée pour les autres dispositifs de conversion dans les conditions assignées de fonctionnement.</p>
+<p>Note : l'erreur du compteur de gaz n'est pas prise en compte.</p>
+<p>Le dispositif de conversion de volume ne doit pas exploiter les EMT ou favoriser systématiquement l'une des parties.</p>
+<p>9. Adéquation</p>
+<p>9.1. Un dispositif de conversion électronique doit être capable de détecter un fonctionnement en dehors de la ou des plages de fonctionnement indiquées par le fabricant pour les paramètres qui sont importants pour l'exactitude du mesurage. Le dispositif de conversion doit cesser d'intégrer la grandeur convertie et peut totaliser séparément la grandeur convertie pendant le temps où il est en dehors de la ou des plages de fonctionnement.</p>
+<p>9.2. Un dispositif de conversion électronique doit être capable d'afficher toutes les données pertinentes pour le mesurage sans équipement supplémentaire.</p>
+<p>PARTIE III : MISE EN SERVICE ET EVALUATION DE LA CONFORMITE</p>
+<p>10. Mise en service</p>
+<p>10. a) Un compteur à usage résidentiel doit soit appartenir à la classe 1,5, soit avoir un rapport Qmax/Qmin égal ou supérieur à 150 s'il est de la classe 1,0.</p>
+<p>10. b) Un compteur de classe 1,5 est suffisant pour les mesurages à usage commercial ou à usage industriel léger.</p>
+<p>10. c) Les conditions assignées de fonctionnement prévues aux points 1.2 et 1.3 de la présente annexe doivent être déterminées par le distributeur de gaz ou la personne légalement désignée pour l'installation du compteur, de telle sorte que le compteur soit apte à mesurer avec exactitude la consommation prévue ou prévisible.</p>
+<p>EVALUATION DE LA CONFORMITE</p>
+<p>Les procédures d'évaluation de la conformité parmi lesquelles le fabricant peut choisir sont :</p>
+<p>B + F ou B + D ou H1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

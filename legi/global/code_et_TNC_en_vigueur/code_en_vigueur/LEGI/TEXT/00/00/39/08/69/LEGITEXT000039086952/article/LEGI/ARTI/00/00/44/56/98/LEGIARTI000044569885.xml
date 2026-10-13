@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044569885</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/56/98/LEGIARTI000044569885.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L322-3</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2021-12-31</DATE_DEBUT>
+<DATE_FIN>2025-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000039086952" date_publi="2019-09-14" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la justice pénale des mineurs" debut="2021-09-30" fin="2999-01-01" id_txt="LEGITEXT000039086952">Code de la justice pénale des mineurs</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-09-30" fin="2999-01-01" id="LEGISCTA000039094134">Partie législative </TITRE_TM>
+<TM>
+<TITRE_TM debut="2021-09-30" fin="2999-01-01" id="LEGISCTA000039088077">LIVRE III : DISPOSITIONS COMMUNES AUX DIFFÉRENTES PHASES DE LA PROCÉDURE PÉNALE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2021-09-30" fin="2999-01-01" id="LEGISCTA000039088093">TITRE II : DES INVESTIGATIONS ET DE LA MESURE ÉDUCATIVE JUDICIAIRE PROVISOIRE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2021-09-30" fin="2999-01-01" id="LEGISCTA000039088099">Chapitre II : Des informations relatives à la personnalité du mineur</TITRE_TM>
+<TM>
+<TITRE_TM debut="2021-09-30" fin="2999-01-01" id="LEGISCTA000039088101">Section 1 : Des investigations sur la personnalité et la situation du mineur</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-09-30" etat="MODIFIE" fin="2021-12-31" id="LEGIARTI000039088107" num="L322-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2021-12-31" etat="ABROGE_DIFF" fin="2025-12-01" id="LEGIARTI000044569885" num="L322-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2025-12-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000051786048" num="L322-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au IX de l’article 59 de la loi n° 2021-1729 du 22 décembre 2021, ces dispositions entrent en vigueur le 31 décembre 2021.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>
+<br/>
+Le recueil de renseignements socio-éducatifs est une évaluation synthétique des éléments relatifs à la personnalité et à la situation du mineur. Il donne lieu à un rapport contenant tous renseignements utiles sur sa situation ainsi qu'une proposition éducative ou une proposition de mesures propres à favoriser son insertion sociale.<br/>
+<br/>
+Il est ordonné par le procureur de la République, le juge d'instruction et les juridictions de jugement spécialisées.</p>
+<p>Le mineur entendu par le service de la protection judiciaire de la jeunesse est informé, préalablement à l'entretien, de son droit de se taire sur les faits qui lui sont reprochés.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000517521" datesignatexte="1945-02-02" id="LEGIARTI000033460027" naturetexte="ORDONNANCE" nortexte="" num="12" numtexte="45-174" sens="source" typelien="CONCORDANCE">Ordonnance n° 45-174 du 2 février 1945 - art. 12, alinéa 1 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000039085102" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n° 2019-950 du 11 septembre 2019 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000039086952" datesignatexte="2999-01-01" id="LEGIARTI000043609667" naturetexte="CODE" nortexte="" num="D322-2" numtexte="" sens="cible" typelien="CITATION">Code de la justice pénale des mineurs - art. D322-2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000044545992" datesignatexte="2021-12-22" id="LEGIARTI000044549031" naturetexte="LOI" nortexte="JUSX2107763L" num="14" numtexte="2021-1729" sens="cible" typelien="MODIFIE">LOI n°2021-1729 du 22 décembre 2021 - art. 14 (V)</LIEN>
+
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000035440400</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/35/44/04/LEGITEXT000035440400.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000035439633</CID>
+<NUM/>
+<NUM_PARUTION>0194</NUM_PARUTION>
+<NUM_SEQUENCE>3</NUM_SEQUENCE>
+<NOR>JUSB1722863A</NOR>
+<DATE_PUBLI>2017-08-20</DATE_PUBLI>
+<DATE_TEXTE>2017-08-09</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2019-05-30</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0194 du 20 août 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000035439633" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2017-08-21" fin="2999-01-01" id="LEGITEXT000035440400" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000035439642" debut="2017-08-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035440409" niv="1" url="/LEGI/SCTA/00/00/35/44/04/LEGISCTA000035440409.xml">Chapitre Ier : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035439643" debut="2017-08-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035440410" niv="1" url="/LEGI/SCTA/00/00/35/44/04/LEGISCTA000035440410.xml">Chapitre II : Modalités d'organisation et d'évaluation de la formation des directeurs des services de greffe recrutés par concours et par la voie de l'obligation d'emploi mentionnée à l'article 27 de la loi du 11 janvier 1984</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035439644" debut="2017-08-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035440411" niv="1" url="/LEGI/SCTA/00/00/35/44/04/LEGISCTA000035440411.xml">Chapitre III : Modalités d'organisation et d'évaluation de la formation des directeurs des services de greffe recrutés sur liste d'aptitude</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035439645" debut="2017-08-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035440412" niv="1" url="/LEGI/SCTA/00/00/35/44/04/LEGISCTA000035440412.xml">Chapitre IV : Modalités d'organisation et d'évaluation de la formation des directeurs des services de greffe recrutés par voie de détachement ou de l'intégration</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035439646" debut="2017-08-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035440413" niv="1" url="/LEGI/SCTA/00/00/35/44/04/LEGISCTA000035440413.xml">Chapitre V : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

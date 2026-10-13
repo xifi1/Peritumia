@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038791098</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/79/10/LEGIARTI000038791098.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L665-3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2025-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-12-01" fin="2999-01-01" id="LEGISCTA000006098262">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-07-09" fin="2999-01-01" id="LEGISCTA000006121424">Livre VI : Production et marchés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-07-09" fin="2999-01-01" id="LEGISCTA000006138358">Titre VI : Les productions végétales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-05-08" fin="2999-01-01" id="LEGISCTA000022196930">Chapitre V : Les produits de la vigne.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-05-08" etat="MODIFIE" fin="2019-07-05" id="LEGIARTI000022197050" num="L665-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-07-05" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000038725757" num="L665-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2025-07-01" id="LEGIARTI000038791098" num="L665-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048654703" num="L665-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 30 de l'ordonnance n° 2019-738 du 17 juillet 2019, ces dispositions s'appliquent aux demandes introduites à compter du 1er janvier 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Le premier acheteur de boissons alcooliques passibles des droits de circulation prévus à l'article 438 du code général des impôts doit verser au vendeur ou à son subrogé, dans un délai de dix jours francs suivant la conclusion du contrat de vente, un acompte représentant au moins 15 % du montant de la commande. Le solde est réglé dans les conditions prévues au 4° du II de l'article L. 441-11 du code de commerce.</p>
+<p>Le premier alinéa s'applique à défaut d'accords interprofessionnels rendus obligatoires dans les conditions prévues par le chapitre II du titre III du présent livre ou de décisions prises dans ce domaine par les interprofessions mentionnées à l'article L. 632-9 ou par celles instituées par la loi du 12 avril 1941 portant création d'un comité interprofessionnel du vin de Champagne.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038777188" datesignatexte="2019-07-17" id="LEGIARTI000038778253" naturetexte="ORDONNANCE" nortexte="JUSC1917289R" num="11" numtexte="2019-738" sens="cible" typelien="MODIFIE">Ordonnance n°2019-738 du 17 juillet 2019 - art. 11</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000038411642" naturetexte="CODE" nortexte="" num="L441-11" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L441-11</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006309897" naturetexte="CODE" nortexte="" num="438" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 438</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000019286757" naturetexte="CODE" nortexte="" num="L664-8" numtexte="" sens="cible" typelien="CONCORDE">Code rural et  de la pêche maritime - art. L664-8 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071660" datesignatexte="1941-04-12" id="LEGITEXT000006071660" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi du 12 avril 1941</LIEN>
+</LIENS>
+</ARTICLE>

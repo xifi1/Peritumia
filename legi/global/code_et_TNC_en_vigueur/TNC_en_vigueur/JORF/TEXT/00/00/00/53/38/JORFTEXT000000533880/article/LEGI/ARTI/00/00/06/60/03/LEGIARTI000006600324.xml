@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006600324</ID>
+<ANCIEN_ID>RAEALXXXXXX021AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/60/03/LEGIARTI000006600324.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>21</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1995-02-03</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000533880" date_publi="1991-01-06" date_signature="1991-01-03" ministere="" nature="LOI" nor="AGRX9000138L" num="91-5" num_parution_jo="0005">
+<TITRE_TXT c_titre_court="Loi n°91-5 du 3 janvier 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000533880">LOI no 91-5 du 3 janvier 1991 modifiant diverses dispositions intéressant    l'agriculture et la forêt  (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 91-5 du 3 janvier 1991" debut="1991-01-06" fin="2999-01-01" id_txt="LEGITEXT000006077044">Loi n° 91-5 du 3 janvier 1991 modifiant diverses dispositions intéressant l'agriculture et la forêt</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1991-01-06" fin="2000-09-21" id="LEGISCTA000006098373">Titre II : Dispositions relatives aux forêts</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-01-06" fin="2000-09-21" id="LEGISCTA000006121537">Chapitre II : Autres dispositions relatives aux forêts.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-01-06" etat="MODIFIE" fin="1995-02-03" id="LEGIARTI000006600323" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-02-03" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006600324" num="21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Afin de définir les mesures de prévention à mettre en oeuvre dans les zones sensibles aux incendies de forêt, le préfet élabore, en concertation avec les conseils régionaux et conseils généraux interessés, un plan de prévention des risques naturels prévisibles institué par la loi n° 87-565 du 22 juillet 1987 relative à l'organisation de la sécurité civile, à la protection de la forêt contre l'incendie et à la prévention des risques majeurs.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000508820" datesignatexte="1987-07-22" id="JORFTEXT000000508820" naturetexte="LOI" nortexte="INTX8700095L" num="" numtexte="87-565" sens="source" typelien="CITATION">Loi 87-565 1987-07-22</LIEN>
+<LIEN cidtexte="JORFTEXT000000551804" datesignatexte="1995-02-02" id="LEGIARTI000006848437" naturetexte="LOI" nortexte="ENVX9400049L" num="21" numtexte="95-101" sens="source" typelien="MODIFICATION">Loi n°95-101 du 2 février 1995 - art. 21 () JORF 3 février 1995</LIEN>
+<LIEN cidtexte="JORFTEXT000000401865" datesignatexte="2000-09-18" id="LEGIARTI000006849354" naturetexte="ORDONNANCE" nortexte="ATEX0000087R" num="5" numtexte="2000-914" sens="source" typelien="ABROGATION">Ordonnance n°2000-914 du 18 septembre 2000 - art. 5 (V) JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000223691" datesignatexte="2001-07-09" id="LEGIARTI000006613821" naturetexte="LOI" nortexte="AGRX0000026L" num="72" numtexte="2001-602" sens="source" typelien="ABROGATION">Loi n°2001-602 du 9 juillet 2001 - art. 72 (V) JORF 11 juillet 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834582" naturetexte="CODE" nortexte="" num="L562-6" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. L562-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834585" naturetexte="CODE" nortexte="" num="L562-9" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement - art. L562-9 (V)</LIEN>
+</LIENS>
+</ARTICLE>

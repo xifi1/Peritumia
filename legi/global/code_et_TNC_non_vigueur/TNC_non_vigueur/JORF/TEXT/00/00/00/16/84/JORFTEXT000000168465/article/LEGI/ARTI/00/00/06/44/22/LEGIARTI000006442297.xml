@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006442297</ID>
+<ANCIEN_ID>PEHMGXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/44/22/LEGIARTI000006442297.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-11-04</DATE_DEBUT>
+<DATE_FIN>2006-05-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000168465" date_publi="1995-05-10" date_signature="1995-05-09" ministere="MINISTERE DE L'EDUCATION NATIONALE" nature="DECRET" nor="MENL9500769D" num="95-663" num_parution_jo="0109">
+<TITRE_TXT c_titre_court="Décret n°95-663 du 9 mai 1995" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000168465">Décret no 95-663 du 9 mai 1995 portant règlement général du baccalauréat    professionnel</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°95-663 du 9 mai 1995" debut="1995-05-10" fin="2006-05-24" id_txt="LEGITEXT000005618756">Décret n°95-663 du 9 mai 1995 portant règlement général du baccalauréat professionnel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1995-05-10" fin="2006-05-24" id="LEGISCTA000006091083">TITRE Ier : Définition du diplôme.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-05-10" etat="MODIFIE" fin="2004-11-04" id="LEGIARTI000006442296" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-11-04" etat="ABROGE" fin="2006-05-24" id="LEGIARTI000006442297" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La formation conduisant au baccalauréat professionnel comporte, en application de l'article L. 331-4 du code de l'éducation, des périodes de formation en milieu professionnel, organisées sous la responsabilité des établissements de formation.<br/>
+<br/>   Les modalités générales d'organisation de la formation et des périodes de formation en milieu professionnel sont précisées par arrêté du ministre chargé de l'éducation nationale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000168465" datesignatexte="1995-05-09" id="LEGIARTI000006442357" naturetexte="DECRET" nortexte="MENL9500769D" num="40" numtexte="95-663" sens="cible" typelien="CITATION">Décret n°95-663 du 9 mai 1995 - art. 40 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000787358" datesignatexte="2004-11-02" id="LEGIARTI000006235648" naturetexte="DECRET" nortexte="MENE0401680D" num="3" numtexte="2004-1166" sens="source" typelien="MODIFICATION">Décret n°2004-1166 du 2 novembre 2004 - art. 3 () JORF 4 novembre 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000000607176" datesignatexte="2006-05-23" id="JORFTEXT000000607176" naturetexte="DECRET" nortexte="MENJ0601284D" num="" numtexte="2006-583" sens="source" typelien="ABROGATION">Décret 2006-583 2006-05-23 art. 7 61° JORF 24 mai 2006</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526853" naturetexte="CODE" nortexte="" num="D337-54" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'éducation - art. D337-54 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526853" naturetexte="CODE" nortexte="" num="D337-54" numtexte="" sens="source" typelien="CONCORDE">Code de l'éducation - art. D337-54 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524803" naturetexte="CODE" nortexte="" num="L331-4" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L331-4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

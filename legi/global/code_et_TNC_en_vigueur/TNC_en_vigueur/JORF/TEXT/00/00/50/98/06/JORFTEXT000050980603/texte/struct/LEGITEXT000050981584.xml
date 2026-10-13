@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000050981584</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/50/98/15/LEGITEXT000050981584.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000050980603</CID>
+<NUM>2025-50</NUM>
+<NUM_PARUTION>0013</NUM_PARUTION>
+<NUM_SEQUENCE>24</NUM_SEQUENCE>
+<NOR>ATDT2400248D</NOR>
+<DATE_PUBLI>2025-01-16</DATE_PUBLI>
+<DATE_TEXTE>2025-01-15</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-01-17</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0013 du 16 janvier 2025</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000050980603" num="2025-50"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2025-01-17" fin="2999-01-01" id="LEGITEXT000050981584" num="2025-50"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050981607" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000050980619" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981598" niv="1" url="/LEGI/SCTA/00/00/50/98/15/LEGISCTA000050981598.xml">Chapitre Ier : Dispositions relatives aux sanctions applicables en matière de police de la navigation intérieure</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980620" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981599" niv="1" url="/LEGI/SCTA/00/00/50/98/15/LEGISCTA000050981599.xml">Chapitre II : Dispositions relatives aux sanctions encourues par les usagers de la voie d'eau pour consommation d'alcool ou usage de stupéfiants</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980621" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981600" niv="1" url="/LEGI/SCTA/00/00/50/98/16/LEGISCTA000050981600.xml">Chapitre III : Dispositions relatives aux conditions d'accès à la profession de transporteur fluvial de passagers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980622" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981601" niv="1" url="/LEGI/SCTA/00/00/50/98/16/LEGISCTA000050981601.xml">Chapitre IV : Dispositions relatives aux conditions d'accès à la profession de transporteur fluvial de marchandises</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980623" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981602" niv="1" url="/LEGI/SCTA/00/00/50/98/16/LEGISCTA000050981602.xml">Chapitre V : Dispositions relatives aux conditions d'accès a la profession de transporteur fluvial en Guyane</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980624" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981603" niv="1" url="/LEGI/SCTA/00/00/50/98/16/LEGISCTA000050981603.xml">Chapitre VI : Dispositions relatives à l'aménagement du temps de travail en navigation intérieure</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980625" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981604" niv="1" url="/LEGI/SCTA/00/00/50/98/16/LEGISCTA000050981604.xml">Chapitre VII : Dispositions relatives à l'agrément des organismes de contrôle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980626" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981605" niv="1" url="/LEGI/SCTA/00/00/50/98/16/LEGISCTA000050981605.xml">Chapitre VIII : Diverses dispositions relatives à la navigation intérieure</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050980627" debut="2025-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050981606" niv="1" url="/LEGI/SCTA/00/00/50/98/16/LEGISCTA000050981606.xml">Chapitre IX : Dispositions diverses, transitoires et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

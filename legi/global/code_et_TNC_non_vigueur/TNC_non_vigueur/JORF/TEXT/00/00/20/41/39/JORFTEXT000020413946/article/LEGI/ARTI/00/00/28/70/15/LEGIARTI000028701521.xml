@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028701521</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/70/15/LEGIARTI000028701521.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9.20</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-21</DATE_DEBUT>
+<DATE_FIN>2018-12-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020413946" date_publi="2009-03-20" date_signature="2008-12-30" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVT0828761A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020413946">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-11-11" fin="2018-12-07" id_txt="LEGITEXT000021248962">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-03-21" fin="2009-11-11" id_txt="LEGITEXT000020414683">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685169">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685178">Annexe 1 : Prescriptions techniques minimales applicables aux bâtiments titulaires d’un certificat communautaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685375">Partie II</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028701308">Chapitre 9 : Installations électriques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-21" etat="ABROGE" fin="2018-12-07" id="LEGIARTI000028701521" num="9.20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left"> </p>
+<p align="center">Installations électroniques </p>
+<p align="left">1. Généralités</p>
+<p align="left">Les conditions d'essai du paragraphe 2 ne sont applicables qu'aux appareils électroniques ainsi qu'à leurs appareils périphériques des installations de gouverne (installations de gouvernail) et des machines nécessaires à la propulsion du bâtiment. </p>
+<p align="left">2. Conditions d'essai </p>
+<p align="left">a) Les contraintes d'essai ci-après ne doivent pas occasionner de dommages ou de dysfonctionnements des appareils électroniques. Les essais conformes aux normes internationales (telles que la Publication CEI 60092-504: 2001) relatives doivent être réalisés l'appareil étant en marche, sauf pour l'essai de résistance au froid, l'essai consistant à vérifier le fonctionnement. </p>
+<p align="left">b) Variations de tension et de fréquence </p>
+<br/>
+<table border="0" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td rowspan="2" width="189">
+<br/>
+</td>
+<td rowspan="2" width="189">
+<br/>
+</td>
+<td colspan="2" width="302">
+<p align="center">Variations</p>
+</td>
+</tr>
+<tr>
+<td width="151">
+<p align="center">continuelles</p>
+</td>
+<td width="151">
+<p align="center">de courte durée</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="189">
+<p align="left">En général</p>
+</td>
+<td valign="top" width="189">
+<p align="left">fréquence</p>
+<p align="left">tension</p>
+</td>
+<td width="151">
+<p align="center">± 5 %</p>
+<p align="center">± 10 %</p>
+</td>
+<td width="151">
+<p align="center">± 10 % 5s</p>
+<p align="center">± 20 % 1,5 s</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="189">
+<p align="left">Fonctionnement avec batterie</p>
+</td>
+<td valign="top" width="189">
+<p align="left">tension</p>
+</td>
+<td width="151">
+<p align="center">+ 30 % / - 25 %</p>
+</td>
+<td width="151">
+<p align="center">-</p>
+</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<p align="left">c) Essai à la chaleur</p>
+<p align="left">L'échantillon est porté à une température de 55 °C dans l'intervalle d'une demi-heure ; après atteinte de cette température il y est maintenu pendant 16 heures. Il est procédé ensuite à un essai de fonctionnement. </p>
+<p align="left">d) Essai au froid</p>
+<p align="left">L'échantillon à l'état d'arrêt est refroidi à - 25 °C et maintenu à cette température pendant 2 heures. Ensuite la température est remontée à 0 °C et il est procédé à un essai de fonctionnement. </p>
+<p align="left">e) Essai de vibration</p>
+<p align="left">Les essais de vibration doivent être effectués à la fréquence de résonance des appareils ou pièces, dans les trois axes, pendant une durée de chaque fois 90 minutes. Si aucune résonance nette ne se dégage, l'essai de vibration a lieu à 30 Hz.</p>
+<p align="left">L'essai de vibration a lieu par oscillation sinusoïdale dans les limites suivantes :</p>
+<p align="left">En général :</p>
+<p align="left">f = 2,0 à 13,2 Hz ; a = ± 1 mm</p>
+<p align="left">(amplitude a = 1/2 largeur de vibration)</p>
+<p align="left">f = 13,2 Hz à 100 Hz ; accélération ± 0,7 g.</p>
+<p align="left">Des matériels destinés à être montés sur des moteurs Diesel ou des appareils à gouverner doivent être testés comme suit :</p>
+<p align="left">f = 2,0 à 25 Hz ; a = ± 1,6 mm</p>
+<p align="left">(amplitude a = 1/2 largeur de vibration)</p>
+<p align="left">f = 25 Hz à 100 Hz ; accélération ± 4 g.</p>
+<p align="left">Les capteurs destinés à être montés dans les tuyaux d'échappement de moteurs Diesel peuvent être soumis à des contraintes nettement supérieures. Il doit en être tenu compte lors des essais. </p>
+<p align="left">f) Les essais de compatibilité électromagnétique doivent être effectués sur la base des Publications CEI-61000-4-2: 1995, 61000-4-3: 2002, 61000-4-4: 1995, avec le degré d'essai 3. </p>
+<p align="left">g) La preuve que les appareils électroniques répondent à ces conditions d'essai est à fournir par le fabricant. Une attestation d'une société de classification est également considérée comme preuve.</p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037738393" datesignatexte="2018-11-05" id="LEGIARTI000037746825" naturetexte="ARRETE" nortexte="TRAT1826430A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 5 novembre 2018 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000031399134</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/31/39/91/LEGITEXT000031399134.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000031396885</CID>
+<NUM/>
+<NUM_PARUTION>0252</NUM_PARUTION>
+<NUM_SEQUENCE>30</NUM_SEQUENCE>
+<NOR>FCPT1524358A</NOR>
+<DATE_PUBLI>2015-10-30</DATE_PUBLI>
+<DATE_TEXTE>2015-10-27</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2024-06-07</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>20177</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>20181</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000031396885" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2015-10-31" fin="2999-01-01" id="LEGITEXT000031399134" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000031396889" debut="2015-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031399142" niv="1" url="/LEGI/SCTA/00/00/31/39/91/LEGISCTA000031399142.xml">Section 1 : Nature des contributions au fonds de garantie des dépôts et de résolution</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031396890" debut="2015-10-31" etat="MODIFIE" fin="2024-06-07" id="LEGISCTA000031399143" niv="1" url="/LEGI/SCTA/00/00/31/39/91/LEGISCTA000031399143.xml">Section 2 : Transfert au profit d'un mécanisme de garantie des dépôts d'un autre Etat membre</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031396890" debut="2024-06-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000049665382" niv="1" url="/LEGI/SCTA/00/00/49/66/53/LEGISCTA000049665382.xml">Section 2 : Transfert au profit d'un mécanisme de garantie des dépôts d'un autre Etat membre de l'Union européenne ou Etat partie à l'accord sur l'Espace économique européen</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031396891" debut="2015-10-31" etat="MODIFIE" fin="2024-06-07" id="LEGISCTA000031399144" niv="1" url="/LEGI/SCTA/00/00/31/39/91/LEGISCTA000031399144.xml">Section 3 : Mobilisation des ressources du fonds de garantie des dépôts et de résolution en cas d'intervention</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031396891" debut="2024-06-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000049665397" niv="1" url="/LEGI/SCTA/00/00/49/66/53/LEGISCTA000049665397.xml">Section 3 : Mobilisation des ressources du Fonds de garantie des dépôts et de résolution en cas d'intervention</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031396892" debut="2015-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031399145" niv="1" url="/LEGI/SCTA/00/00/31/39/91/LEGISCTA000031399145.xml">Section 4 : Création, absorption et cession d'activité</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031396893" debut="2015-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031399146" niv="1" url="/LEGI/SCTA/00/00/31/39/91/LEGISCTA000031399146.xml">Section 5 : Conditions d'emprunts et de prêt au titre du mécanisme de garantie des dépôts et du dispositif de financement de la résolution</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031396894" debut="2015-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031399147" niv="1" url="/LEGI/SCTA/00/00/31/39/91/LEGISCTA000031399147.xml">Section 6 : Dispositions transitoires et diverses</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

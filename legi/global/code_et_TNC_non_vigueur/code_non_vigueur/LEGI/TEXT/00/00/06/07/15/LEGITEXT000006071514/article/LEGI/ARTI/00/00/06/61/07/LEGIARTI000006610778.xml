@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006610778</ID>
+<ANCIEN_ID>RBAXXXXXXXX1X314L02AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/07/LEGIARTI000006610778.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L314-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1979-02-07</DATE_DEBUT>
+<DATE_FIN>1985-12-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099185">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121943">Livre III : Conservation et police des bois et forêts en général.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138687">Titre Ier : Défrichements.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2001-01-01" id="LEGISCTA000006152823">Chapitre IV : Taxe sur les défrichements.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1979-02-07" etat="ABROGE" fin="1985-12-05" id="LEGIARTI000006610778" num="L314-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-12-31" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006610779" num="L314-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sans préjudice de l'application des lois et règlements en vigueur, tout propriétaire assujetti aux obligations prévues aux articles L. 311-1 et suivants est passible de la taxe sur les défrichements instituée par l'article L. 314-1. Cette taxe est applicable aux collectivités ou personnes morales soumises aux disposition de l'article L. 312-1.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000693194" datesignatexte="1969-12-24" id="JORFTEXT000000693194" naturetexte="LOI" nortexte="" num="" numtexte="69-1160" sens="source" typelien="CONCORDANCE">Loi 69-1160 1969-12-24 art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000000880699" datesignatexte="1979-01-25" id="JORFTEXT000000880699" naturetexte="DECRET" nortexte="" num="" numtexte="79-113" sens="source" typelien="CODIFICATION">Décret 79-113 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000320896" datesignatexte="1985-12-04" id="LEGIARTI000006613693" naturetexte="LOI" nortexte="" num="49" numtexte="85-1273" sens="source" typelien="ABROGATION">Loi n°85-1273 du 4 décembre 1985 - art. 49 (VT) JORF 5 décembre 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000320896" datesignatexte="1985-12-04" id="LEGIARTI000006613693" naturetexte="LOI" nortexte="" num="49" numtexte="85-1273" sens="cible" typelien="CITATION">Loi n° 85-1273 du 4 décembre 1985 - art. 49 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610734" naturetexte="CODE" nortexte="" num="L311-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L311-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610752" naturetexte="CODE" nortexte="" num="L312-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L312-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610775" naturetexte="CODE" nortexte="" num="L314-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L314-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

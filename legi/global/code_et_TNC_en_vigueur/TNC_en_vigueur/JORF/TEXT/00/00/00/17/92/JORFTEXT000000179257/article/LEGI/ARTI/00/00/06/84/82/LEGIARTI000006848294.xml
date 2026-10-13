@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006848294</ID>
+<ANCIEN_ID>UPEFMXXXXXX016AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/84/82/LEGIARTI000006848294.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1993-01-01</DATE_DEBUT>
+<DATE_FIN>1995-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000179257" date_publi="1993-01-01" date_signature="1992-12-31" ministere="" nature="LOI" nor="ENVX9200186L" num="92-1444" num_parution_jo="1">
+<TITRE_TXT c_titre_court="Loi n°92-1444 du 31 décembre 1992" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000179257">LOI n° 92-1444 du 31 décembre 1992 relative à la lutte contre le bruit (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 92-1444 du 31 décembre 1992" debut="1993-01-01" fin="2999-01-01" id_txt="LEGITEXT000006080706">Loi n° 92-1444 du 31 décembre 1992 relative à la lutte contre le bruit</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-01-01" fin="2999-01-01" id="LEGISCTA000006108872">Titre III : Protection des riverains des grandes infrastructures</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-01-01" fin="2999-01-01" id="LEGISCTA000006129243">CHAPITRE II : Bruit des transports aériens.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-01-01" etat="MODIFIE" fin="1993-01-05" id="LEGIARTI000006848292" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-01-05" etat="MODIFIE" fin="1993-07-01" id="LEGIARTI000006848293" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-01-01" etat="MODIFIE" fin="1995-12-31" id="LEGIARTI000006848294" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-12-31" etat="MODIFIE" fin="1997-12-31" id="LEGIARTI000006848295" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-12-31" etat="MODIFIE" fin="1998-12-31" id="LEGIARTI000006848296" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-12-31" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006848297" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Il est institué, à compter du 1er janvier 1993, une taxe pour la mise en oeuvre des dispositions nécessaires à l'atténuation des nuisances sonores au voisinage des aérodromes. L'intégralité de ladite taxe est destinée à couvrir les dépenses d'aide aux riverains dans les conditions fixées par décret en Conseil d'Etat.<br/>
+<br/>   Cette taxe est due par les exploitants d'aéronefs, à l'exclusion des aéronefs appartenant à l'Etat et de ceux participant à des missions de protection civile ou de lutte contre l'incendie ou, à défaut, par leur propriétaire, à l'occasion de tout décollage d'aéronefs de masse maximale au décollage de plus de deux tonnes. Elle est assise sur le nombre de décollages effectués sur les aérodromes recevant du trafic public pour lesquels le nombre annuel des mouvements d'aéronefs de masse maximale au décollage supérieure ou égale à vingt tonnes est supérieur à 40 000.<br/>
+<br/>   Cette taxe est fondée sur les éléments suivants :<br/>
+<br/>   - la masse (M) de l'aéronef exprimée en tonnes, déterminée, pour chaque type d'aéronefs, par arrêté du ministre chargé des transports : cette masse intervient par son logarithme décimal ;<br/>
+<br/>   - le groupe acoustique de l'aéronef tel que défini en application des dispositions d'un arrêté du ministre chargé des transports ;<br/>
+<br/>   - un taux unitaire (t) exprimé en francs ; les aérodromes visés ci-dessus sont répartis en trois groupes affectés respectivement d'un taux unitaire spécifique correspondant aux caractéristiques de l'implantation de l'aérodrome dans les conditions fixées à l'article 17 ;<br/>
+<br/>   - l'heure de décollage exprimée en heure locale.<br/>
+<br/>   Le calcul de la taxe en fonction des paramètres ci-dessus est établi comme suit :<br/>
+<br/>
+ (1) GROUPE acoustique de l'aéronef<br/>
+ (2) TAUX (6 H - 22 H)<br/>
+ (3) TAUX (22 H - 6 H)<br/>
+ (F) = (t) X (log M) ([*) aéronefs non certifiés acoustiquement <br/>
+<br/>
+<table>
+<tr>
+<td> :------:----------:---------:</td>
+</tr>
+<tr>
+<td> : (1)  :    (2)   :  (3)    :</td>
+</tr>
+<tr>
+<td> :------:----------:---------:</td>
+</tr>
+<tr>
+<td> : 1 et :          :         :</td>
+</tr>
+<tr>
+<td> : (*])  : 24 X (F) : 36 X (F):</td>
+</tr>
+<tr>
+<td> :  2   :  6 X (F) :  9 X (F):</td>
+</tr>
+<tr>
+<td> :  3   :  3 X (F) :4,5 X (F):</td>
+</tr>
+<tr>
+<td> :  4   :  2 X (F) :2,4 X (F):</td>
+</tr>
+<tr>
+<td> :  4   :   (F)    :1,2 X (F):</td>
+</tr>
+<tr>
+<td> :------:----------:---------:</td>
+</tr>
+</table>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000179257" datesignatexte="1992-12-31" id="JORFTEXT000000179257" naturetexte="LOI" nortexte="ENVX9200186L" num="" numtexte="92-1444" sens="source" typelien="CITATION">Loi 92-1444 1992-12-31 art. 17</LIEN>
+<LIEN cidtexte="JORFTEXT000000179313" datesignatexte="1992-12-31" id="LEGIARTI000006318774" naturetexte="LOI" nortexte="BUDX9200212L" num="97" numtexte="92-1476" sens="source" typelien="MODIFICATION">Loi - art. 97 () JORF 5 janvier 1993 en vigueur le 1er juillet 1993</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834630" naturetexte="CODE" nortexte="" num="L571-14" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement - art. L571-14 (M)</LIEN>
+</LIENS>
+</ARTICLE>

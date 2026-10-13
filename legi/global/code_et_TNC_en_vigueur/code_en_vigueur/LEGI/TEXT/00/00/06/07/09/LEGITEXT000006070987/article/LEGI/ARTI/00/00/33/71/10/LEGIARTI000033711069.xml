@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033711069</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/71/10/LEGIARTI000033711069.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R20-38</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-12-29</DATE_DEBUT>
+<DATE_FIN>2021-09-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-05-21" fin="2999-01-01" id="LEGISCTA000006118613">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006136656">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-19" fin="2999-01-01" id="LEGISCTA000006150700">Chapitre III : Les obligations de service public.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-19" fin="2021-09-03" id="LEGISCTA000006166003">Section 2 : Financement du service universel des communications électroniques.</TITRE_TM>
+<TITRE_TM debut="2021-09-03" fin="2999-01-01" id="LEGISCTA000044015768">Section 3 : Financement du service universel des communications électroniques.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1997-05-14" etat="ABROGE" fin="2003-04-13" id="LEGIARTI000006466240" num="R20-38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-19" etat="MODIFIE" fin="2008-08-22" id="LEGIARTI000006466241" num="R20-38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-08-22" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000019348290" num="R20-38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-01" etat="MODIFIE" fin="2016-12-29" id="LEGIARTI000025622844" num="R20-38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-12-29" etat="MODIFIE" fin="2021-09-03" id="LEGIARTI000033711069" num="R20-38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-09-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044015708" num="R20-38" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les coûts nets des composantes ou des éléments des composantes décrites aux 1° et 2° du même article prennent en compte, le cas échéant, le coût net de l'offre mentionnée au 4° de l'article L. 35-1.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033702687" datesignatexte="2016-12-26" id="LEGIARTI000033704586" naturetexte="DECRET" nortexte="ECFI1614902D" num="4" numtexte="2016-1870" sens="cible" typelien="MODIFIE">Décret n°2016-1870 du 26 décembre 2016 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465416" naturetexte="CODE" nortexte="" num="L35-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. L35-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000044015729" naturetexte="CODE" nortexte="" num="R20-40" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électroni... - art. R20-40 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006276633</ID>
+<ANCIEN_ID>ANIBEXXXXXX004AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/66/LEGIARTI000006276633.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1989-12-23</DATE_DEBUT>
+<DATE_FIN>1992-02-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000499751" date_publi="1989-12-23" date_signature="1989-12-14" ministere="" nature="ARRETE" nor="INDD8900990A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 14 décembre 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000499751">Arrêté du 14 décembre 1989 MODIFIANT L'ARRETE DU 13-01-1978 MODIFIE RELATIF AU RENOUVELLEMENT DE L'EPREUVE DES BOUTEILLES EN ACIER UTILISEES A L'EMMAGASINAGE DE L'HYDROGENE OU D'UN GAZ DE L'AIR</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 décembre 1989" debut="1989-12-23" fin="2999-01-01" id_txt="LEGITEXT000006059360">Arrêté du 14 décembre 1989 modifiant l'arrêté du 13 janvier 1978 modifié relatif au renouvellement de l'épreuve des bouteilles en acier utilisées à l'emmagasinage de l'hydrogène ou d'un gaz de l'air</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 janvier 1978" debut="1993-06-11" fin="1996-08-09" id_txt="LEGITEXT000006059361">Arrêté du 13 janvier 1978 relatif au renouvellement de l'épreuve de bouteilles en alliage d'aluminium sans soudure utilisées à l'emmagasinage de gaz comprimés ou liquéfiés</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1978-02-10" etat="MODIFIE" fin="1989-12-23" id="LEGIARTI000006276631" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-08-08" etat="MODIFIE" fin="1989-12-23" id="LEGIARTI000006276632" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-12-23" etat="MODIFIE" fin="1992-02-26" id="LEGIARTI000006276633" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-02-26" etat="MODIFIE" fin="1993-06-11" id="LEGIARTI000006276634" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-06-11" etat="ABROGE" fin="1996-08-09" id="LEGIARTI000006276635" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   § 1 - Les résultats des essais exécutés en application de l'article 3 ci-dessus sont appréciés au regard des résultats homologues obtenus par le constructeur pour des bouteilles identiques à celles du lot considéré. Ces bouteilles doivent avoir été prélevées par l'expert au titre de l'application de l'article 5 (§ 1er) de l'arrêté du 12 novembre 1962 ou de l'article 33 (§ 2) de l'arrêté du 9 février 1982 et tous les résultats obtenus doivent avoir été jugés satisfaisants.<br/>
+<br/>   § 2 - L'instruction mentionnée à l'article 2 (§ 2) ci-dessus précise l'étendue de ces résultats d'essais exécutés sur bouteilles neuves, à partir desquels sont notamment déterminées ;<br/>
+<br/>   a) Les limites, l'une inférieure et notée I, l'autre supérieure et notée S, des intervalles unilatéraux dans lesquels la moyenne des pressions de rupture des bouteilles neuves a une probabilité égale à 0,99 de se trouver ;<br/>
+<br/>   b) Parmi les pressions obtenues, la valeur la plus basse N qui ne soit pas inférieure à 99 % de celles-ci.<br/>
+<br/>   § 3 - Sont calculées pour les pressions de rupture des bouteilles du lot : <br/>
+<br/>   a) L'estimation E de la moyenne ; <br/>
+<br/>   b) La limite L de l'intervalle statistique de dispersion unilatéral "à droite" pour un niveau de confiance de 95 p. 100 et une fraction de la population égale à 99 %.<br/>
+<br/>   § 4 - Les conditions à satisfaire sont les suivantes : <br/>
+<br/>   a) Avec un niveau de confiance de 99 % l'estimation E doit être supérieure à la limite S diminuée de I / 13.<br/>
+<br/>   b) La limite L doit n'être inférieure ni à N-I / 10, ni à 3 / 2 P, P désignant la pression d'épreuve des bouteilles.<br/>
+<br/>   § 5 - Si la condition figurant au a du paragraphe 4 ou à la première condition figurant au b du paragraphe 4 ci-dessus ne sont pas satisfaites, la condition unique ci-après doit être satisfaite :<br/>
+<br/>   La limite L ne doit pad être inférieure à 1,6 P, P désignant la pression d'épreuve des bouteilles.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1962-11-12 art. 5</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1978-01-13 art. 2, art. 3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1982-02-09 art. 33</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1989-12-14 art. 1 JORF 23 décembre 1989</LIEN>
+</LIENS>
+</ARTICLE>

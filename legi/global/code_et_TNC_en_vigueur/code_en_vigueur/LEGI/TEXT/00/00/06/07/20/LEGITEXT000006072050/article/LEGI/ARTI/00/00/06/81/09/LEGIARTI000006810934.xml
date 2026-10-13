@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006810934</ID>
+<ANCIEN_ID>TXXXXXXXXXX0831R0020XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/09/LEGIARTI000006810934.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R831-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1995-03-31</DATE_DEBUT>
+<DATE_FIN>1996-01-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2008-05-01" id="LEGISCTA000018509695">Livre VIII : Dispositions spéciales aux départements d'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018509365">Titre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1995-03-31" fin="2008-05-01" id="LEGISCTA000018509351">Chapitre Ier : Dispositions relatives aux contrats d'accès à l'emploi</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="1986-06-25" id="LEGIARTI000006810933" num="R831-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-03-31" etat="MODIFIE" fin="1996-01-09" id="LEGIARTI000006810934" num="R831-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-01-09" etat="MODIFIE" fin="2004-04-01" id="LEGIARTI000006810935" num="R831-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-04-01" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018509335" num="R831-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  <br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La durée minimum hebdomadaire de travail fixée au II de l'article L. 832-2 inclut, le cas échéant, le temps passé en formation.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684015" datesignatexte="1954-01-09" id="JORFTEXT000000684015" naturetexte="LOI" nortexte="" num="" numtexte="54-13" sens="source" typelien="CONCORDANCE">LOI 54-13 1954-01-09 ART. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000553337" datesignatexte="1995-03-29" id="JORFTEXT000000553337" naturetexte="DECRET" nortexte="DOME9500012D" num="" numtexte="95-340" sens="source" typelien="SPEC_APPLI">Décret 95-340 1995-03-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000553337" datesignatexte="1995-03-29" id="LEGIARTI000006666647" naturetexte="DECRET" nortexte="DOME9500012D" num="1" numtexte="95-340" sens="source" typelien="CREATION">Décret n°95-340 du 29 mars 1995 - art. 1 () JORF 31 mars 1995</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651004" naturetexte="CODE" nortexte="" num="L832-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L832-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018509083" naturetexte="CODE" nortexte="" num="R883-1" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. R883-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018509083" naturetexte="CODE" nortexte="" num="R883-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R883-1 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

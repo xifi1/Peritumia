@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026574433</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/57/44/LEGIARTI000026574433.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-11-05</DATE_DEBUT>
+<DATE_FIN>2013-11-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000421570" date_publi="2005-10-23" date_signature="2005-10-20" ministere="MINISTERE DE L'AGRICULTURE ET DE LA PECHE" nature="DECRET" nor="AGRP0502060D" num="" num_parution_jo="0248">
+<TITRE_TXT c_titre_court="Décret du 20 octobre 2005" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000421570">Décret du 20 octobre 2005 portant expérimentation du volume complémentaire individuel pour les appellations d'origine contrôlées « Petit Chablis », « Chablis », « Chablis premier cru » et « Chablis grand cru »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 20 octobre 2005" debut="2005-10-23" fin="2013-11-24" id_txt="LEGITEXT000006052591">Décret du 20 octobre 2005 portant expérimentation du volume complémentaire individuel pour les appellations d'origine contrôlées "Petit Chablis", "Chablis", "Chablis premier cru" et "Chablis grand cru"</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-10-23" etat="MODIFIE" fin="2007-12-01" id="LEGIARTI000006245979" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-12-01" etat="MODIFIE" fin="2012-11-05" id="LEGIARTI000017629673" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-11-05" etat="ABROGE" fin="2013-11-24" id="LEGIARTI000026574433" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002106257" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1° Un volume complémentaire individuel peut être constitué à condition qu'il n'excède pas un volume complémentaire annuel de 10 hectolitres de vin par hectare. Le volume complémentaire annuel peut être diminué conformément aux dispositions de l'article R. 642-7 du code rural et de la pêche maritime. </p>
+<p>Les volumes de vins stockés au titre du volume complémentaire individuel n'excèdent pas 25 hectolitres par hectare. </p>
+<p>Les producteurs ayant constitué ces volumes avant la récolte 2012 ont jusqu'au 15 décembre 2013 pour se mettre en conformité avec cette disposition. </p>
+<p>2° Les quantités produites au-delà du volume complémentaire annuel ou conduisant à des volumes stockés au titre du volume complémentaire individuel supérieurs à la limite fixée ci-dessus sont livrées en vue de leur distillation dans les conditions prévues à l'article D. 645-14 du code rural et de la pêche maritime.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026567958" datesignatexte="2012-11-02" id="LEGIARTI000026570572" naturetexte="DECRET" nortexte="AGRT1232970D" num="2" numtexte="2012-1224" sens="cible" typelien="MODIFIE">Décret n°2012-1224
+ du 2 novembre 2012 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000028224553" datesignatexte="2013-11-22" id="LEGIARTI000028225423" naturetexte="DECRET" nortexte="AGRT1310826D" num="9" numtexte="2013-1051" sens="cible" typelien="ABROGE">Décret n°2013-1051
+ du 22 novembre 2013 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000023124772" naturetexte="CODE" nortexte="" num="D645-14" numtexte="" sens="source" typelien="CITATION">Code rural - art. D645-14</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006595320" naturetexte="CODE" nortexte="" num="R*642-7" numtexte="" sens="source" typelien="CITATION">Code rural - art. R*642-7</LIEN>
+</LIENS>
+</ARTICLE>

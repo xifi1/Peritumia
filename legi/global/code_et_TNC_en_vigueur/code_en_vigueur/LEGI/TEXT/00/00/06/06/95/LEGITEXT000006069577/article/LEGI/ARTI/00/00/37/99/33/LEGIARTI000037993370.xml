@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037993370</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/99/33/LEGIARTI000037993370.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1790</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006114518">Chapitre II : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006133937">Section II : Dispositions particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006147259">B : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006163008">3 : Importation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1950-04-30" etat="MODIFIE" fin="1979-07-01" id="LEGIARTI000049245168" num="1790" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006313147" num="1790" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="2021-01-01" id="LEGIARTI000006313148" num="1790" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037993370" num="1790" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément aux dispositions du VI de l'article 193 de la loi n° 2018-1317 du 28 décembre 2018, les dispositions de l'article 1790 telles qu'elles résultent du 10° du II dudit article entrent en vigueur le 1er janvier 2020.</p>
+<p>Conformément au b du 3° du III de l’article 181 de la loi n° 2019-1479 du 29 décembre 2019, l'article 1790, dans sa rédaction résultant du 10° du II de l'article 193 de la loi n° 2018-1317 du 28 décembre 2018, entre en vigueur le 1er janvier 2021. Il est applicable aux opérations pour lesquelles l'exigibilité de la taxe sur la valeur ajoutée intervient à compter de cette même date.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les sanctions relatives aux infractions commises en matière de taxes recouvrées et contrôlées selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les droits de douanes sont définies par le code des douanes.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000701296" datesignatexte="1981-09-15" id="JORFTEXT000000701296" naturetexte="DECRET" nortexte="" num="" numtexte="81-866" sens="source" typelien="CODIFICATION">Décret n°81-866 du 15 septembre 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000037882341" datesignatexte="2018-12-28" id="LEGIARTI000041472068" naturetexte="LOI" nortexte="CPAX1823550L" num="193" numtexte="2018-1317" sens="cible" typelien="MODIFIE">LOI n° 2018-1317 du 28 décembre 2018 - art. 193 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGITEXT000006071570" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des douanes</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Livre des procédures fiscales L234 (al. 1 et al. 2 du CGI 1790)</LIEN>
+</LIENS>
+</ARTICLE>

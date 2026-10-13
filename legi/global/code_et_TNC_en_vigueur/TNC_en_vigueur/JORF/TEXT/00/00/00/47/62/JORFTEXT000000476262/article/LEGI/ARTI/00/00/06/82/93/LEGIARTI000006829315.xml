@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006829315</ID>
+<ANCIEN_ID>UCIERXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/93/LEGIARTI000006829315.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1988-04-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000476262" date_publi="1988-04-15" date_signature="1988-03-11" ministere="" nature="ARRETE" nor="INDS8700882A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 11 mars 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000476262">Arrêté du 11 mars 1988 RELATIF AUX EQUIPEMENTS ET AUX CARACTERISTIQUES THERMIQUES DANS LES BATIMENTS SANITAIRES ET SOCIAUX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 mars 1988" debut="1988-04-15" fin="2999-01-01" id_txt="LEGITEXT000006058215">Arrêté du 11 mars 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments sanitaires et sociaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-04-15" fin="2999-01-01" id="LEGISCTA000006108344">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-04-15" fin="2999-01-01" id="LEGISCTA000006128882">CALCUL DE L'INDICE SOLAIRE : ET DETERMINATION DE LA CLASSE D'INERTIE THERMIQUE.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1988-04-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006829315" num="ANNEXE II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Indice solaire<br/>
+<br/>   L'indice solaire d'un bâtiment ou d'une partie de bâtiment, exprimé par les lettres Is, est donné par la relation suivante :<br/>
+<br/>
+ Is =(Q(A S s))/V<br/>
+<br/>
+ Q<br/>
+<br/>      représente la somme du produit A.S.s pour chacune des parois transparentes ou translucides, verticales ou faisant avec le plan horizontal un angle supérieur à 60 ° ;<br/>
+ A<br/>
+<br/>      est la surface de la paroi comptée en tableau et exprimée en mètres carrés ;<br/>
+ S<br/>
+<br/>      est son facteur solaire, égal au rapport de l'énergie solaire transmise par cette paroi à l'énergie solaire incidente ;<br/>
+ R<br/>
+<br/>      est un coefficient dont la valeur est donnée dans le tableau ci-dessous en fonction de l'orientation de la paroi, de la hauteur moyenne des masques vus par celle-ci et de la catégorie des locaux ;<br/>
+ V<br/>
+<br/>      est le volume intérieur chauffé, exprimé en mètres cubes.<br/>
+        Coefficient R<br/>
+<br/>
+<table>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> : HAUTEUR moyenne des masques :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> : Inférieure à 15°            :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :   ORIENTATION DE LA PAROI   :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :  Sud   :    Est   :   Nord  :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :   1    :   0,6    :   0,3   :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :            Ouest            :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :     Locaux de catégorie     :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :      C       :      D       :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :      0,6     :     0,4      :</td>
+</tr>
+<tr>
+<td> :                             :</td>
+</tr>
+<tr>
+<td> </td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> : HAUTEUR moyenne des masques :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> : Egale ou supérieure à 15°   :</td>
+</tr>
+<tr>
+<td> : et inférieure à 25°         :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :   ORIENTATION DE LA PAROI   :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :  Sud   :    Est   :   Nord  :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :   0,6  :   0,4    :   0,2   :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :            Ouest            :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :     Locaux de catégorie     :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :      C       :      D       :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :      0,4     :     0,3      :</td>
+</tr>
+<tr>
+<td> :                             :</td>
+</tr>
+</table>
+<br/>
+<br/>
+<table>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td> : HAUTEUR moyenne des masques :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> : Egale ou supérieure à 25°   :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :   ORIENTATION DE LA PAROI   :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :  Sud   :    Est   :   Nord  :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :   0    :     0    :    0    :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :            Ouest            :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :     Locaux de catégorie     :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :      C       :      D       :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> :      0       :      0       :</td>
+</tr>
+<tr>
+<td> :                             :</td>
+</tr>
+</table>
+<br/>
+<br/>   Les orientations sont ainsi définies :<br/>   Sud : orientation comprise entre le Sud-Est et le Sud-Ouest ;<br/>   Est : orientation comprise entre le Nord-Est et le Sud-Est ;<br/>   Ouest : orientation comprise entre le Sud-Ouest et le Nord-Ouest ;<br/>   Nord : orientation comprise entre le Nord-Ouest et le Nord-Est.Classe d'inertie thermique<br/>
+<br/>   La classe d'inertie thermique d'un bâtiment ou d'une partie de bâtiment est fonction de la " masse utile " de ses parois, en contact avec l'air, donc sans interposition de revêtement isolant thermique. La masse utile est celle qui intervient dans les phénomènes transitoires de période vingt-quatre heures. Selon la valeur de cette masse, l'inertie est celle indiquée ci-dessous :<br/>
+<br/>
+<br/>
+<table>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> : MASSE UTILE EN    :         :</td>
+</tr>
+<tr>
+<td> : EN KILOGRAMMES    : INERTIE :</td>
+</tr>
+<tr>
+<td> : par mètre carré   :         :</td>
+</tr>
+<tr>
+<td> :  de plancher      :         :</td>
+</tr>
+<tr>
+<td> :-----------------------------:</td>
+</tr>
+<tr>
+<td> : Inférieure à 150  :  Faible :</td>
+</tr>
+<tr>
+<td> : Egale ou          :         :</td>
+</tr>
+<tr>
+<td> : supérieure à 150  : Moyenne :</td>
+</tr>
+<tr>
+<td> : et inférieure à   :         :</td>
+</tr>
+<tr>
+<td> :  400              :         :</td>
+</tr>
+<tr>
+<td> : Egale ou          :   Forte :</td>
+</tr>
+<tr>
+<td> : supérieure à 400  :         :</td>
+</tr>
+<tr>
+<td> :                             :</td>
+</tr>
+</table>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

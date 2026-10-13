@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027907317</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/90/73/LEGIARTI000027907317.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R395</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-08-29</DATE_DEBUT>
+<DATE_FIN>2014-05-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006095548">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-30" fin="2011-04-01" id="LEGISCTA000006120208">Livre VI : Dispositions applicables à l'outre-mer</TITRE_TM>
+<TITRE_TM debut="2011-04-01" fin="2999-01-01" id="LEGISCTA000023795799">Livre VI : Dispositions relatives à l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-30" fin="2011-04-01" id="LEGISCTA000006137433">Titre III : Dispositions applicables à Mayotte</TITRE_TM>
+<TITRE_TM debut="2011-04-01" fin="2999-01-01" id="LEGISCTA000023795797">Titre III : Dispositions particulières au Département de Mayotte</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-30" fin="2999-01-01" id="LEGISCTA000006151060">Chapitre VI : Des frais de justice</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-04-30" etat="MODIFIE" fin="2013-08-29" id="LEGIARTI000006518489" num="R395" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-08-29" etat="ABROGE" fin="2014-05-26" id="LEGIARTI000027907317" num="R395" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+L'article R. 93 s'applique à Mayotte sous réserve des adaptations suivantes : </p>
+<p>1° Au 6° du II, la référence à l'article R. 111-20 du code de l'entrée et du séjour des étrangers et du droit d'asile est remplacée par la référence à l'article 50 de l'ordonnance n° 2000-373 du 26 avril 2000 relative aux conditions d'entrée et de séjour des étrangers à Mayotte ; </p>
+<p>2° Le 9° du II est supprimé.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305974" datesignatexte="1959-02-23" id="JORFTEXT000000305974" naturetexte="DECRET" nortexte="" num="" numtexte="59-318" sens="source" typelien="CODIFICATION">Décret n° 59-318 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000000400039" datesignatexte="2000-04-26" id="LEGIARTI000006337016" naturetexte="ORDONNANCE" nortexte="INTX0000048R" num="50" numtexte="2000-373" sens="source" typelien="CITATION">Ordonnance n° 2000-373 du 26 avril 2000 - art. 50</LIEN>
+<LIEN cidtexte="JORFTEXT000027899612" datesignatexte="2013-08-26" id="LEGIARTI000027900259" naturetexte="DECRET" nortexte="JUSB1243698D" num="7" numtexte="2013-770" sens="cible" typelien="MODIFIE">Décret n°2013-770
+ du 26 août 2013 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000028970111" datesignatexte="2014-05-23" id="LEGIARTI000028971027" naturetexte="DECRET" nortexte="INTV1408229D" num="14" numtexte="2014-527" sens="cible" typelien="ABROGE">Décret n°2014-527
+ du 23 mai 2014 - art. 14</LIEN>
+<LIEN cidtexte="LEGITEXT000006070158" datesignatexte="2999-01-01" id="LEGIARTI000006335444" naturetexte="CODE" nortexte="" num="R111-20" numtexte="" sens="source" typelien="CITATION">Code de l'entrée et du séjour des étrangers et du droit d'asile. - art. R111-20</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517953" naturetexte="CODE" nortexte="" num="R93" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R93</LIEN>
+</LIENS>
+</ARTICLE>

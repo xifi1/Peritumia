@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043395099</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/39/50/LEGIARTI000043395099.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-04-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043388420" date_publi="2021-04-18" date_signature="2021-04-15" ministere="Ministère de la justice" nature="ARRETE" nor="JUSC2110681A" num="" num_parution_jo="0092">
+<TITRE_TXT c_titre_court="Arrêté du 15 avril 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043388420">Arrêté du 15 avril 2021 portant application des dispositions du titre XXI du livre Ier du code de procédure civile aux agents de la direction générale des finances publiques exerçant les fonctions d'huissier</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 avril 2021" debut="2021-04-19" fin="2999-01-01" id_txt="LEGITEXT000043395084">Arrêté du 15 avril 2021 portant application des dispositions du titre XXI du livre Ier du code de procédure civile aux agents de la direction générale des finances publiques exerçant les fonctions d'huissier</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-04-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043395099" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043388435" num="8" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les horodatages mis en œuvre par la plate-forme ESCALE V2 lors des transferts de fichiers correspondent à la fin de la transmission effective du fichier concerné (dernier octet transmis). Cela se traduit par :</p>
+<p>
+<br/>- dans le cas d'un dépôt, l'heure du dépôt sera l'heure de fin de téléchargement du fichier dans cette plate-forme par le déposant ;<br/>- dans le cas d'un téléchargement par le destinataire, l'heure à prendre en compte sera celle de fin de téléchargement du fichier par les systèmes du destinataire.</p>
+<p>
+<br/>Ces horodatages sont consultables sur l'interface de cette plate-forme par les émetteurs et destinataires concernés par la transmission et dans les journaux de cette plate-forme par le personnel autorisé du ministère de l'économie, des finances et de la relance.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

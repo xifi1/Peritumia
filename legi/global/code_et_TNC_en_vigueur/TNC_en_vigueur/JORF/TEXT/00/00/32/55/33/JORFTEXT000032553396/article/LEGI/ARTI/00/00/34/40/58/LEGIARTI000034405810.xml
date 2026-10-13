@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034405810</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/40/58/LEGIARTI000034405810.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-04-09</DATE_DEBUT>
+<DATE_FIN>2023-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032553396" date_publi="2016-05-22" date_signature="2016-05-20" ministere="Ministère des affaires sociales et de la santé" nature="DECRET" nor="AFSH1608370D" num="2016-650" num_parution_jo="0118">
+<TITRE_TXT c_titre_court="Décret n°2016-650 du 20 mai 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032553396">Décret n° 2016-650 du 20 mai 2016 portant encadrement de l'augmentation des tarifs de prestations servant de base au calcul de la participation de l'assuré aux frais d'hospitalisation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2016-650 du 20 mai 2016" debut="2016-05-23" fin="2999-01-01" id_txt="LEGITEXT000032575503">Décret n° 2016-650 du 20 mai 2016 portant encadrement de l'augmentation des tarifs de prestations servant de base au calcul de la participation de l'assuré aux frais d'hospitalisation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-05-23" etat="MODIFIE" fin="2017-04-09" id="LEGIARTI000032575508" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-04-09" etat="MODIFIE" fin="2023-06-01" id="LEGIARTI000034405810" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044965729" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032553401" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les limites maximales mentionnées au II de l'article 33 de la loi n° 2003-1199 du 18 décembre 2003 susvisée et au G du III de l'article 78 de la loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016 sont fixées au taux d'évolution de l'objectif de dépense relatif aux établissements de santé.<br/>
+<br/>
+ Les limites maximales mentionnées à l'alinéa précédent s'appliquent à chacun des tarifs relatifs aux activités mentionnées à l'article 4 du décret n° 2009-213 du 23 février 2009 susvisé et aux activités de soins de suite et de réadaptation mentionnées à l'article R. 6145-21 du code de la santé publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000249276" datesignatexte="2003-12-18" id="LEGIARTI000006758869" naturetexte="LOI" nortexte="SANX0300139L" num="33" numtexte="2003-1199" sens="source" typelien="CITATION">LOI n° 2003-1199 du 18 décembre 2003 - art. 33</LIEN>
+<LIEN cidtexte="JORFTEXT000020301774" datesignatexte="2009-02-23" id="JORFARTI000020301801" naturetexte="DECRET" nortexte="SJSH0830762D" num="4" numtexte="2009-213" sens="source" typelien="CITATION">Décret n°2009-213 du 23 février 2009 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000031663208" datesignatexte="2015-12-21" id="JORFARTI000031664403" naturetexte="LOI" nortexte="FCPX1523191L" num="78" numtexte="2015-1702" sens="source" typelien="CITATION">LOI n° 2015-1702 du 21 décembre 2015 - art. 78</LIEN>
+<LIEN cidtexte="JORFTEXT000034390458" datesignatexte="2017-04-06" id="LEGIARTI000034393007" naturetexte="DECRET" nortexte="AFSH1702718D" num="5" numtexte="2017-500" sens="cible" typelien="MODIFIE">Décret n°2017-500 du 6 avril 2017 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006917725" naturetexte="CODE" nortexte="" num="R6145-21" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R6145-21</LIEN>
+</LIENS>
+</ARTICLE>

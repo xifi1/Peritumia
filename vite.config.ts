@@ -17,7 +17,7 @@ const privateFiles: Plugin = {
         return;
       }
       if (
-        /(?:^|\/)(?:\.data|\.codex|\.git|backups|server|test-results|playwright-report)(?:\/|$)/i.test(
+        /(?:^|\/)(?:\.data|\.codex|\.git|backups|server|legi|test-results|playwright-report)(?:\/|$)/i.test(
           path,
         ) ||
         /(?:^|\/)(?:\.env(?:\.[^/]*)?|\.npmrc|\.yarnrc\.yml)$/.test(path) ||
@@ -38,9 +38,12 @@ const privateFiles: Plugin = {
 };
 export default defineConfig({
   plugins: [privateFiles, react()],
+  // The LEGI corpus is reference data, outside the application's module graph.
+  optimizeDeps: { entries: ["index.html"] },
   server: {
     port: 5173,
     strictPort: true,
+    watch: { ignored: ["**/legi", "**/legi/**"] },
     fs: {
       strict: true,
       deny: [
@@ -54,6 +57,7 @@ export default defineConfig({
         "**/.npmrc",
         "**/.yarnrc.yml",
         "**/server/**",
+        "**/legi/**",
         "**/test-results/**",
         "**/playwright-report/**",
         "**/*.log",

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005622684</ID>
+<ANCIEN_ID>AMEAG</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/62/26/LEGITEXT000005622684.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000380343</CID>
+<NUM>97-50</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ECOX9400105L</NOR>
+<DATE_PUBLI>1997-01-23</DATE_PUBLI>
+<DATE_TEXTE>1997-01-22</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1997-01-23</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000380343" num="97-50"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1997-01-23" fin="2999-01-01" id="LEGITEXT000005622684" num="97-50"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006083139" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006083139" niv="1" url="/LEGI/SCTA/00/00/06/08/31/LEGISCTA000006083139.xml">TITRE Ier : Dispositions complétant, en ce qui concerne certains contrats de services et de fournitures, la loi n° 91-3 du 3 janvier 1991 relative à la transparence et à la régularité des procédures de marchés et soumettant la passation de certains contrats à des règles de publicité et de mise en concurrence.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006083140" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006083140" niv="1" url="/LEGI/SCTA/00/00/06/08/31/LEGISCTA000006083140.xml">TITRE II : Dispositions complétant, en ce qui concerne certains contrats de services, la loi n° 92-1282 du 11 décembre 1992 relative aux procédures de passation de certains contrats dans les secteurs de l'eau, de l'énergie, des transports et des télécommunications.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

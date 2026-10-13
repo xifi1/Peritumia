@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006581191</ID>
+<ANCIEN_ID>RAA0XXXXXXX1154AAXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/11/LEGIARTI000006581191.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1154</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-12-30</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121394">Titre III : Accidents du travail et risques agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006138281">Chapitre Ier : Assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-10-26" fin="2000-06-22" id="LEGISCTA000006152119">Section 4 : Organisation administrative et financière.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1972-10-26" etat="MODIFIE" fin="1991-01-01" id="LEGIARTI000006581189" num="1154" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-01-01" etat="MODIFIE" fin="1999-12-30" id="LEGIARTI000006581190" num="1154" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-12-30" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006581191" num="1154" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La cotisation due à la caisse de mutualité sociale agricole par chaque employeur est assise, sur les rémunérations soumises à cotisations d'assurances sociales agricoles, qui sont perçues par ses ouvriers, employés ou assimilés bénéficiant du régime.<br/>
+<br/>   Sont prises en compte dans l'assiette des cotisations visées au premier alinéa les indemnités versées à l'occasion de la rupture du contrat de travail à l'initiative de l'employeur ou à l'occasion de la cessation forcée des fonctions des mandataires sociaux, dirigeants et personnes visées à l'article 80 ter du code général des impôts, à hauteur de la fraction de ces indemnités qui est assujettie à l'impôt sur le revenu en application de l'article 80 duodecies du même code.<br/>
+<br/>   Cette cotisation est versée auprès de la caisse de mutualité sociale agricole.<br/>
+<br/>   Un décret en Conseil d'Etat précisera, en tant que de besoin, les conditions d'application du présent article.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 80 ter, 80 duodecies</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L751-13</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000214048" datesignatexte="1999-12-29" id="LEGIARTI000006758190" naturetexte="LOI" nortexte="MESX9900120L" num="2" numtexte="99-1140" sens="source" typelien="MODIFICATION">Loi n°99-1140 du 29 décembre 1999 - art. 2 () JORF 30 décembre 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000583733" datesignatexte="2000-06-15" id="LEGIARTI000006601338" naturetexte="ORDONNANCE" nortexte="AGRX0000054R" num="6" numtexte="2000-550" sens="source" typelien="ABROGATION">Rapport - art. 6 (V) JORF 22 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585756" naturetexte="CODE" nortexte="" num="L751-13" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L751-13 (M)</LIEN>
+</LIENS>
+</ARTICLE>

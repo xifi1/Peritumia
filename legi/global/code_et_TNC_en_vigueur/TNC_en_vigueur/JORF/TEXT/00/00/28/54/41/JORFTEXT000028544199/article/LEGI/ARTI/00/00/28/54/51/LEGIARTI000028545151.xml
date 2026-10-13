@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028545151</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/54/51/LEGIARTI000028545151.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe III</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-02-03</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028544199" date_publi="2014-02-02" date_signature="2014-01-27" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="EFID1401327A" num="" num_parution_jo="0028">
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028544199">Arrêté du 27 janvier 2014  fixant les règles d'organisation générale, la nature et le programme des épreuves des concours réservés pour l'accès au grade d'inspecteur des douanes et droits indirects</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2014" debut="2014-02-03" fin="2999-01-01" id_txt="LEGITEXT000028545030">Arrêté du 27 janvier 2014  fixant les règles d'organisation générale, la nature et le programme des épreuves des concours réservés pour l'accès au grade d'inspecteur des douanes et droits indirects</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-02-03" fin="2999-01-01" id="LEGISCTA000028545043">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-02-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028545151" num="Annexe III" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>PROGRAMME DE L'ÉPREUVE ÉCRITE DU CONCOURS RÉSERVÉ POUR LE RECRUTEMENT D'INSPECTEURS DES DOUANES ET DROITS INDIRECTS, OPTION 3 : TRAITEMENT DE L'INFORMATION, PROGRAMMEUR SYSTÈME D'EXPLOITATION</p>
+<p>I. - Connaissances de base</p>
+<p>1. Représentation de l'information :<br/>
+<br/>Notion de bit, caractère, mot.<br/>Les systèmes de numération.<br/>Les opérations élémentaires.<br/>Représentation alphanumérique.<br/>Codage de l'information (tables de codes).<br/>
+<br/>2. Quantité d'information.<br/>
+<br/>3. Saisie et contrôle de l'information.<br/>
+<br/>4. Transmission de l'information.<br/>
+<br/>5. Traitement de l'information :<br/>
+<br/>Connaissance d'un langage évolué (Java, SQL...).<br/>Langage d'assemblage, macro-assembleur.<br/>Langage machine.<br/>
+<br/>6. Organisation des travaux de programmation :<br/>
+<br/>Méthodes de programmation (structurée, objet...).<br/>Algorithmes, modes de représentation.<br/>Compilation.<br/>Essais et mise au point.<br/>Maintenance des programmes.<br/>Bibliothèque de programmes.<br/>Reprises.<br/>
+<br/>7. L'environnement de la programmation :<br/>
+<br/>Langage de commande.<br/>Enchaînement des phases et des travaux.<br/>Identification, compatibilité.<br/>Réservation des ressources.<br/>Appels des processeurs logiciels.<br/>Manipulation de programme.<br/>Aides à l'exploitation et à la mise au point.<br/>
+<br/>8. Systèmes interactifs, éditeurs<br/>
+<br/>9. Les systèmes :<br/>
+<br/>Monoprogrammation.<br/>Multiprogrammation.<br/>Système temps réel.<br/>Temps partagé.<br/>Transmission de données.<br/>
+<br/>10. Chargement initial d'un système.<br/>
+<br/>11. Les structures de données et leur utilisation :<br/>
+<br/>Base de données, fichiers :<br/>Persistance des données, droits, partage.<br/>Fiabilité, sauvegarde.<br/>Tables.<br/>Piles, files.<br/>Représentation des arbres, graphes.</p>
+<p>II. - Logiciel</p>
+<p>1. Processus et ressources :<br/>
+<br/>Activation et blocage d'un processus.<br/>Partage des ressources.<br/>
+<br/>2. Gestion des entrées-sorties.<br/>
+<br/>3. Etablissement de liaisons mémoire-canal-unité de liaison périphérique.<br/>
+<br/>4. Informations de contrôle, programme canal.<br/>
+<br/>5. Instructions spéciales d'entrée-sortie.<br/>
+<br/>6. Réalisation d'une instruction d'entrée-sortie :<br/>
+<br/>Simultanéités, contexte d'exécutions, interruption, méthodes assistées.<br/>
+<br/>7. Transferts périphériques à périphériques.<br/>
+<br/>8. Mise en place de la multiprogrammation, fonctions assurées :<br/>
+<br/>Commutation des processus et simultanéité inter-usagers.<br/>Synchronisation et simultanéité inter-usagers :<br/>Allocation du processus central.<br/>Gérant de tâches, gérant de travaux, gérant d'interruptions.<br/>Description des différents modules et différentes tables.<br/>
+<br/>9. Gestion de la ressource mémoire :<br/>
+<br/>Comportement dynamique de programmes.<br/>Technique de recouvrement.<br/>Allocation de la mémoire :<br/>- allocation statique fixe, partitions ;<br/>- allocation statique variable ;<br/>- allocation dynamique (déplacement, tassement) ;<br/>- mémoire paginée ou topographique.<br/>
+<br/>10. Mémoire virtuelle :<br/>Stratégies d'allocation et algorithmes.<br/>Phénomène d'écroulement ( perte de performance ).<br/>Mémoires associatives, défauts de page.<br/>
+<br/>11. Utilisation d'antémémoire.<br/>
+<br/>12. Système de transmission de données :<br/>
+<br/>Mode de communication : synchrone, asynchrone, vitesse de transmission, type de ligne.<br/>Système de communication : typologie (internet, intranet, interopérabilité...), protocoles....<br/>Message, bloc, procédure de transmission.<br/>Commutation par paquets.<br/>Matériels liés aux transmissions.<br/>Interfaces avec le système de communication.<br/>
+<br/>13. Installation et personnalisation de système :<br/>
+<br/>Configuration.<br/>Critères de choix.<br/>
+<br/>14. Métrologie :<br/>
+<br/>Mesure des performances : temps de réponse, débits de traitements.</p>
+<p>III. - Technologie</p>
+<p>1. Supports de l'information : caractéristiques et performances :<br/>
+<br/>Circuits logiques.<br/>Mémoires, registres (différents types, principes de fonctionnement).<br/>Les supports magnétiques.<br/>
+<br/>2. Les organes de traitement :<br/>
+<br/>Organisation générale de machine, carte machine.<br/>Organes de calcul.<br/>Organes de liaison : les bus.<br/>Organes de commande (câblée, microprogrammée).<br/>Les mécanismes d'adressage.<br/>
+<br/>3. Les unités périphériques d'entrée ou de sortie (caractéristiques détaillées).<br/>
+<br/>4. Les unités d'échange et de commande (canaux, unités de contrôle ou de liaison).<br/>
+<br/>5. Mécanisme de traitement des interruptions.<br/>
+<br/>6. Eléments constitutifs d'un réseau de transmission de données.<br/>
+<br/>7. Types de machines :<br/>
+<br/>Ordinateurs de grande puissance.<br/>
+<br/>Mini-ordinateurs.<br/>
+<br/>Micro-ordinateurs.<br/>
+<br/>Smartphones, tablettes.</p>
+<p>IV. - Centre de traitement de l'information</p>
+<p>1. Organisation du travail.<br/>
+<br/>2. Les fonctions de programmeur système d'exploitation.<br/>
+<br/>3. La sécurité physique des matériels, du réseau, des données (plan de secours, plan de continuité...).</p>
+<p>V. - Le droit de l'informatique</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

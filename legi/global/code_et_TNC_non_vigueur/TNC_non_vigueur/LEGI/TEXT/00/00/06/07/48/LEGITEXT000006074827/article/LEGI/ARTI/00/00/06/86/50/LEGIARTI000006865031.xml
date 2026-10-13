@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006865031</ID>
+<ANCIEN_ID>UPIYCXXXXXX010AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/50/LEGIARTI000006865031.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1986-07-10</DATE_DEBUT>
+<DATE_FIN>1991-03-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074827" date_publi="2999-01-01" date_signature="1986-06-09" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 1986" debut="1986-07-10" fin="1991-03-08" id_txt="LEGITEXT000006074827">Arrêté du 9 juin 1986 relatif aux installations d'incinération de résidus urbains</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-07-10" fin="1991-03-08" id="LEGISCTA000006110380">Titre II : Prescriptions générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-07-10" etat="ABROGE" fin="1991-03-08" id="LEGIARTI000006865031" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   9.1. Les caractéristiques de la cheminée de l'installation d'incinération doivent être déterminées en fonction des débits maximaux de poussières et d'acide chlorhydrique qui peuvent être atteints après épuration lors du fonctionnement de l'installation.<br/>
+    Pour ce qui concerne les poussières, on calculera une valeur H1 selon les dispositions de la circulaire du 13 août 1971.<br/>
+    Pour la dispersion de l'élément chlore, on calculera :<br/>
+<br/>
+    H2 = racine carrée de 7000 g/3 racine carrée de R. delta T<br/>
+<br/>
+ où :<br/>
+    Delta T est la différence, exprimée en degrés C, entre la température des gaz de combustion au débouché de la cheminée et la température de l'air ambiant (si delta T est inférieur à 50° on prendra delta T = 50) ;<br/>
+    R est le débit des gaz, exprimé en mètres cubes par heure, calculé à la température effective d'éjection des gaz de combustion ;<br/>
+    q est le débit maximal d'acide chlorhydrique susceptible d'être rejeté à la cheminée, exprimé en kilogrammes par heure.<br/>
+    La hauteur de cheminée à retenir est la plus grande des valeurs H1, H2 résultant du calcul précédent.<br/>
+   9.2. Implantation et caractéristiques de la section de mesure :<br/>
+    Afin de permettre la détermination de la composition (concentration en poussières, HC1, métaux lourds, CO2, etc.) et du débit des gaz rejetés à l'atmosphère, une plate-forme de mesure fixe sera implantée sur la cheminée ou sur un conduit en aval de l'installation de traitement des gaz.<br/>
+    Les caractéristiques de cette plate-forme doivent être telles qu'elles permettent de respecter en tout point les prescriptions de la norme NF X44052, et notamment pour ce qui concerne les caractéristiques des sections de mesure : emplacement (respect des longueurs droites sans obstacle en amont et en aval), équipement (brides), zone de dégagement (plate-forme).<br/>
+    La norme NF X44052 décrit notamment les dispositions à prendre pour la mesure mensuelle périodique du débit de gaz et de la concentration en poussières.<br/>
+    Les autres appareils de mesure devant être mise en place pour satisfaire aux autres contrôles prévus dans l'arrêté, et notamment aux contrôles en continu, devront être implantés de manière à :<br/>
+    - ne pas empêcher la mesure périodique de la concentration en poussières, et ne pas perturber l'écoulement au voisinage des points de mesure de celle-ci ;<br/>
+    - à pouvoir fournir des résultats de mesure non perturbés, notamment pendant toute la durée des mesures manuelles périodiques de la concentration en poussière (en particulier pour le calibrage des appareils à principe optique).<br/>
+    La vitesse moyenne dans la section de mesure sera au moins égale à la vitesse d'émission prescrite (en sortie de cheminée) et si possible supérieure ou égale à 12 mètres par seconde.<br/>
+<br/>   Nota - Si une même cheminée reçoit les gaz provenant de plusieurs installations, une section de mesure conforme aux prescriptions de la norme NF X44052 sera aménagée par installation, de manière à permettre la mesure séparée des effluents de chaque installation.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Arrêté 1986-06-09 JORF 10 juillet 1986) A(Arrêté 1991-01-25 art. 2 JORF 8 mars 1991</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Circulaire 1971-08-13</LIEN>
+</LIENS>
+</ARTICLE>

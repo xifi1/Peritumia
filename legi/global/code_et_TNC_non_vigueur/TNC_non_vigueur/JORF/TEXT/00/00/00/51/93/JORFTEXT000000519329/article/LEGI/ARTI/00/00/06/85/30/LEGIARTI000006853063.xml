@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006853063</ID>
+<ANCIEN_ID>UPHDAXXXXXX042AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/30/LEGIARTI000006853063.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>42</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>1980-10-02</DATE_DEBUT>
+<DATE_FIN>1980-08-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000519329" date_publi="1979-10-02" date_signature="1979-09-28" ministere="" nature="DECRET" nor="" num="79-846" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°79-846 du 28 septembre 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000519329">Décret n° 79-846 du 28 septembre 1979 portant règlement d'administration publique sur la protection des travailleurs contre les risques particuliers auxquels ils sont soumis dans les établissements pyrotechniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°79-846 du 28 septembre 1979" debut="1980-10-02" fin="2014-07-01" id_txt="LEGITEXT000006063124">Décret n°79-846 du 28 septembre 1979 portant règlement d'administration publique sur la protection des travailleurs contre les risques particuliers auxquels ils sont soumis dans les établissements pyrotechniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1980-10-02" fin="2014-07-01" id="LEGISCTA000006109247">Section V : Risques d'origine électrique ou électrostatique.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1980-10-02" etat="MODIFIE_MORT_NE" fin="1980-08-07" id="LEGIARTI000006853063" num="42" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1980-08-07" etat="ABROGE" fin="2014-07-01" id="LEGIARTI000019384376" num="42" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les modes de protection des installations électriques situées dans les locaux susceptibles de contenir des gaz ou des vapeurs inflammables ou des poussières combustibles ou explosibles sont déterminés par le chef d'établissement en fonction des conclusions de l'étude de sécurité prévue à l'article 3. En outre, des règlements d'administration publique peuvent fixer les modes de protection à utiliser ou interdire l'emploi de matériels électriques dans certaines catégories de locaux.</p>
+<br/>
+<p>Dans les locaux visés au premier alinéa ci-dessus les installations électriques doivent être des classes TBT ou BT définies par le décret susvisé du 14 novembre 1962. Toutefois, des installations de classe MT ou HT peuvent être admises pour des usages autres que la force motrice, tels que la production de rayons X, sous réserve d'un examen particulier au titre de l'étude de sécurité prévue à l'article 3 ci-dessus.</p>
+<br/>
+<p>Dans les locaux pyrotechniques qui présentent des risques d'explosion, les canalisations électriques doivent être réalisées et protégées conformément aux dispositions du paragraphe 522 de la norme française NF C 15-100 concernant les locaux de ce type.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000852836" datesignatexte="1962-11-14" id="JORFTEXT000000852836" naturetexte="DECRET" nortexte="" num="" numtexte="62-1454" sens="source" typelien="CITATION">Décret 62-1454 1962-11-14</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code du travail L231-2 2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Décret 79-846 1979-04-28 ART. 93 date d'entrée en application</LIEN>
+<LIEN cidtexte="JORFTEXT000000519329" datesignatexte="1979-09-28" id="LEGIARTI000006853018" naturetexte="DECRET" nortexte="" num="3" numtexte="79-846" sens="source" typelien="CITATION">Décret n°79-846 du 28 septembre 1979 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000519329" datesignatexte="1979-09-28" id="LEGIARTI000006853120" naturetexte="DECRET" nortexte="" num="93" numtexte="79-846" sens="cible" typelien="CITATION">Décret n°79-846 du 28 septembre 1979 - art. 93 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

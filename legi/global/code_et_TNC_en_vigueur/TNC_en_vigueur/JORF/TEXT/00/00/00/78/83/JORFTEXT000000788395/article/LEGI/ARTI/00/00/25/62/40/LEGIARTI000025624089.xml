@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025624089</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/62/40/LEGIARTI000025624089.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-03-16</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000788395" date_publi="2006-09-28" date_signature="2006-09-15" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0611881A" num="" num_parution_jo="0225">
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000788395">Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2021-07-01" fin="2999-01-01" id_txt="LEGITEXT000043357616">Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d'habitation existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2006-09-29" fin="2021-07-01" id_txt="LEGITEXT000020491551">Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2006-09-29" fin="2999-01-01" id="LEGISCTA000020491589">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-09-29" etat="MODIFIE" fin="2012-03-16" id="LEGIARTI000020491591" num="Annexe 3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-16" etat="MODIFIE" fin="2021-07-01" id="LEGIARTI000025624089" num="Annexe 3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043357653" num="Annexe 3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">FACTEURS DE CONVERSION DES ÉNERGIES</p>
+<p align="center"> </p>
+<p>1. Conversion en kilowattheures des énergies relevées </p>
+<p align="center"> </p>
+<p>Le pouvoir calorifique supérieur (PCS) donne le dégagement maximal théorique de la chaleur lors de la combustion, y compris la chaleur de condensation de la vapeur d'eau produite lors de la combustion. </p>
+<p>Le pouvoir calorifique inférieur (PCI) des combustibles est exprimé en kilowattheures. Il exclut de la chaleur dégagée la chaleur de condensation de l'eau supposée restée à l'état de vapeur à l'issue de la combustion. </p>
+<p>Les compteurs d'énergie affichent une quantité d'énergie finale PCS. Le diagnostiqueur convertit ces quantités en énergie finale PCI suivant les facteurs mentionnés dans la présente annexe. Il convertira ensuite les valeurs d'énergie finale PCI en énergie primaire (voir le 2 de l'annexe 3). </p>
+<br/>
+<br/>
+<p align="center">
+<br clear="none"/>Bois de chauffage </p>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="left">
+<br clear="none"/>Plaquettes d'industrie <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>2 200 kWh PCI par tonne <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br clear="none"/>Plaquettes forestières <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>2 760 kWh PCI par tonne <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br clear="none"/>Granulés, briquettes <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>4 600 kWh PCI par tonne <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br clear="none"/>Bûches <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>1 680 kWh PCI par stère <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">
+<br clear="none"/>Gaz naturel </p>
+<p>a) Dans la majeure partie des cas, les relevés de consommation de gaz naturel figurant sur les factures des fournisseurs de gaz mentionnent des valeurs de consommations en kWh PCS. </p>
+<p>Les consommations figurant sur le diagnostic de performance énergétique sont exprimées en kWh PCI. Le diagnostiqueur les obtient à partir des valeurs de kWh PCS mentionnées sur les factures en les divisant par un facteur de 1,11. </p>
+<p>b) Si tel n'est pas le cas, et que les relevés sont quantifiés en volume, le diagnostiqueur obtient les consommations PCI à faire figurer sur le diagnostic de performance énergétique en multipliant les valeurs de m³ (n) mentionnées sur la facture par 11,628. </p>
+<p>Le mètre-cube normal, noté m³ (n), est un volume d'un mètre cube de gaz mesuré dans des conditions normales de température et de pression (à une température de 0° C et à une pression atmosphérique moyenne de 1 013 hectopascals). </p>
+<p align="center">
+<br clear="none"/>Gaz propane ou butane </p>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="center"> UNITÉ PHYSIQUE </td>
+<td align="center"> EN kWh (PCI) par tonne </td>
+<td align="center"> EN kWh (PCI) par litre </td>
+</tr>
+<tr>
+<td align="left">
+<p>Gaz propane ou butane : </p>
+<p>- propane </p>
+<p>- butane </p>
+</td>
+<td align="center">
+<br/>
+<p>13 800 </p>
+<p>12 780 <br clear="none"/>
+</p>
+</td>
+<td align="center">
+<br/>
+<p>
+<br clear="none"/>6,9 <br clear="none"/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Si les relevés sont quantifiés en volume, le diagnostiqueur obtient les consommations PCI à faire figurer sur le diagnostic de performance énergétique en multipliant les valeurs de m ³ (n) mentionnées sur la facture par 11,628. </p>
+<p>Le mètre-cube normal est un volume d'un mètre cube de gaz mesuré dans des conditions normales de température et de pression (à une température de 0° C et à une pression atmosphérique moyenne de 1 013 hectopascals) </p>
+<p align="center">
+<br clear="none"/>Fioul domestique </p>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="center"> UNITÉ PHYSIQUE </td>
+<td align="center"> EN kWh (PCI) par litre </td>
+</tr>
+<tr>
+<td align="left">
+<p>Pétrole brut, gazole, fioul domestique </p>
+</td>
+<td align="center">
+<br clear="none"/>9,97 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br clear="none"/>Charbon </p>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="center"> UNITÉ PHYSIQUE </td>
+<td align="center"> EN kWh (PCI) par tonne </td>
+</tr>
+<tr>
+<td align="left">
+<p>Houille </p>
+</td>
+<td align="center">
+<p align="center">
+<br clear="none"/>7 222 </p>
+</td>
+</tr>
+<tr>
+<td align="left">
+<p>Coke de houille </p>
+</td>
+<td align="center">
+<p align="center">
+<br clear="none"/>7 778 </p>
+</td>
+</tr>
+<tr>
+<td align="left">
+<p>Agglomérés et briquettes de lignite </p>
+</td>
+<td align="center">
+<p align="center">
+<br clear="none"/>8 889 </p>
+</td>
+</tr>
+<tr>
+<td align="left">
+<p>Lignite et produits de récupération </p>
+</td>
+<td align="center">
+<p align="center">
+<br clear="none"/>4 722 </p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br clear="none"/>2. Conversion des énergies finales en énergie primaire </p>
+<p>Les facteurs de conversion de l'énergie finale (exprimée en PCI) en énergie primaire sont les suivants : </p>
+<p>- + 2,58 pour l'électricité ; </p>
+<p>- + 1 pour les autres énergies. </p>
+<p align="center">
+<br clear="none"/>3. Echelle des consommations d'énergie </p>
+<p>3.1. Généralités </p>
+<p>Le classement de la quantité totale de consommation d'énergie primaire se fait selon une échelle de sept classes, appelée "étiquette énergie". La quantité de consommation est croissante, partant de la classe A (la plus performante, figurant en vert foncé), à la classe G (la moins performante, figurant en rouge). </p>
+<p>Les couleurs qui doivent être utilisées pour l'impression de l'étiquette énergie sont les suivantes : </p>
+<p>- pour la flèche représentant la classe A : 100 % cyan, 0 % magenta, 100 % jaune, 0 % noir ; </p>
+<p>- pour la flèche représentant la classe B : 70 % cyan, 0 % magenta, 100 % jaune, 0 % noir ; </p>
+<p>- pour la flèche représentant la classe C : 30 % cyan, 0 % magenta, 100 % jaune, 0 % noir ; </p>
+<p>- pour la flèche représentant la classe D : 0 % cyan, 0 % magenta, 100 % jaune, 0 % noir ; </p>
+<p>- pour la flèche représentant la classe E : 0 % cyan, 30 % magenta, 100 % jaune, 0 % noir ; </p>
+<p>- pour la flèche représentant la classe F : 0 % cyan, 70 % magenta, 100 % jaune, 0 % noir ; </p>
+<p>- pour la flèche représentant la classe G : 0 % cyan, 100 % magenta, 100 % jaune, 0 % noir ; </p>
+<p>- pour le contenu : 100 % cyan, 0 % magenta, 70 % jaune, 0 % noir. </p>
+<p>Tout le texte doit être rédigé en caractères noirs, à l'exception du curseur situant le niveau de consommation dans l'échelle et du texte situé dans la barre rouge représentant la classe G. Ce curseur comporte du texte blanc sur fond noir, composé d'un nombre entier relatif issu de l'extraction de la partie entière du nombre calculé. Le texte figurant dans la classe G doit être en blanc. Le fond de l'étiquette doit être blanc. </p>
+<p>Une reproduction lisible en noir et blanc de l'étiquette peut être produite, ainsi que de l'ensemble du diagnostic. </p>
+<p align="center">
+<br clear="none"/>3.1.a. Cas des bâtiments à usage principal d'habitation </p>
+<p>Pour les bâtiments à usage principal d'habitation, l'étiquette "énergie" doit être conforme au modèle suivant : </p>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20120315&amp;numTexte=6&amp;pageDebut=04710&amp;pageFin=04762
+<br clear="none"/>
+</p>
+<p>L'étiquette énergie mentionne les limites de classes comme définies au paragraphe 3.2. a. </p>
+<p align="center">
+<br clear="none"/>3.1.b. Cas des bâtiments à usage principal autre<br clear="none"/>que d'habitation, à l'exception des centres commerciaux </p>
+<p>Pour les bâtiments à usage principal autre que d'habitation, à l'exception des centres commerciaux, l'étiquette "énergie" doit être conforme au modèle suivant : </p>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20120315&amp;numTexte=6&amp;pageDebut=04710&amp;pageFin=04762
+</p>
+<p>L'étiquette énergie mentionne les limites de classes comme définies au paragraphe 3.2.b. </p>
+<p align="center">
+<br clear="none"/>3.2. Limites des classes de l'étiquette énergie </p>
+<p>3.2.a. Bâtiments à usage principal d'habitation </p>
+<p>Pour ces bâtiments, la structuration des classes de l'étiquette énergie est la suivante : </p>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="center"> DÉSIGNATION DE LA CLASSE </td>
+<td align="center"> PLAGE DE CONSOMMATIONS (kWhep/ m ². an) </td>
+</tr>
+<tr>
+<td align="center">
+<p>A </p>
+</td>
+<td align="center">
+<br clear="none"/>inférieur ou égal à 50 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>B </p>
+</td>
+<td align="center">
+<br clear="none"/>de 51 à 90 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>C </p>
+</td>
+<td align="center">
+<br clear="none"/>de 91 à 150 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>D </p>
+</td>
+<td align="center">
+<br clear="none"/>de 151 à 230 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>E </p>
+</td>
+<td align="center">
+<br clear="none"/>de 231 à 330 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>F </p>
+</td>
+<td align="center">
+<br clear="none"/>de 331 à 450 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>G </p>
+</td>
+<td align="center">
+<br clear="none"/>strictement supérieur à 450 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br clear="none"/>3.2.b. Bâtiments à usage principal autre que d'habitation,<br clear="none"/>à l'exception des centres commerciaux </p>
+<p>i) Bâtiments à usage principal de bureau, d'administration ou d'enseignement. </p>
+<p>Pour ces bâtiments, la structuration des classes de l'étiquette énergie est la suivante : </p>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="center"> DÉSIGNATION DE LA CLASSE</td>
+<td align="center"> PLAGE DE CONSOMMATIONS (kWhep/ m ². an) </td>
+</tr>
+<tr>
+<td align="center">
+<p>A </p>
+</td>
+<td align="center">
+<br clear="none"/>Inférieur ou égal à 50 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>B </p>
+</td>
+<td align="center">
+<br clear="none"/>De 51 à 110 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>C </p>
+</td>
+<td align="center">
+<br clear="none"/>De 111 à 210 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>D </p>
+</td>
+<td align="center">
+<br clear="none"/>De 211 à 350 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>E </p>
+</td>
+<td align="center">
+<br clear="none"/>De 351 à 540 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>F </p>
+</td>
+<td align="center">
+<br clear="none"/>De 541 à 750 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>G </p>
+</td>
+<td align="center">
+<br clear="none"/>Strictement supérieur à 750 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>ii) Bâtiments à occupation continue (par exemple : hôpitaux, hôtels, internats, maisons de retraite, etc.). </p>
+<p>Pour ces bâtiments, la structuration des classes de l'étiquette énergie est la suivante : </p>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="center"> DÉSIGNATION DE LA CLASSE </td>
+<td align="center"> PLAGE DE CONSOMMATIONS (kWhep/ m ². an) </td>
+</tr>
+<tr>
+<td align="center">
+<p>A </p>
+</td>
+<td align="center">
+<br clear="none"/>Inférieur ou égal à 100 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>B </p>
+</td>
+<td align="center">
+<br clear="none"/>De 101 à 210 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>C </p>
+</td>
+<td align="center">
+<br clear="none"/>De 211 à 370 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>D </p>
+</td>
+<td align="center">
+<br clear="none"/>De 371 à 580 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>E </p>
+</td>
+<td align="center">
+<br clear="none"/>De 581 à 830 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>F </p>
+</td>
+<td align="center">
+<br clear="none"/>De 831 à 1 130 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>G </p>
+</td>
+<td align="center">
+<br clear="none"/>Strictement supérieur à 1 130 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>iii) Autres bâtiments non mentionnés dans les deux précédents cas (par exemple : théâtres, salles de sport, restauration, commerces individuels, etc.). </p>
+<p>Pour ces bâtiments, la structuration des classes de l'étiquette énergie est la suivante : </p>
+<div align="left">
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<td align="center"> DÉSIGNATION DE LA CLASSE </td>
+<td align="center"> PLAGE DE CONSOMMATIONS (kWhep/ m ². an) </td>
+</tr>
+<tr>
+<td align="center">
+<p>A </p>
+</td>
+<td align="center">
+<br clear="none"/>Inférieur ou égal à 30 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>B </p>
+</td>
+<td align="center">
+<br clear="none"/>De 31 à 90 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>C </p>
+</td>
+<td align="center">
+<br clear="none"/>De 91 à 170 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>D </p>
+</td>
+<td align="center">
+<br clear="none"/>De 171 à 270 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>E </p>
+</td>
+<td align="center">
+<br clear="none"/>De 271 à 380 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>F </p>
+</td>
+<td align="center">
+<br clear="none"/>De 381 à 510 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p>G </p>
+</td>
+<td align="center">
+<br clear="none"/>Strictement supérieur à 510 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000822038" datesignatexte="2007-05-03" id="LEGIARTI000006832700" naturetexte="ARRETE" nortexte="SOCU0751057A" num="ANNEXE 3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 3 mai 2007 - art. ANNEXE 3 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000017754607" datesignatexte="2007-09-21" id="LEGIARTI000017771757" naturetexte="ARRETE" nortexte="DEVU0763823A" num="Annexe 3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 septembre 2007 - art. Annexe 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025509925" datesignatexte="2012-02-08" id="LEGIARTI000025513377" naturetexte="ARRETE" nortexte="DEVL1202653A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 février 2012 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000044501492" datesignatexte="2021-12-09" id="LEGIARTI000044503079" naturetexte="ARRETE" nortexte="LOGL2114163A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 9 décembre 2021 - art. 3 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

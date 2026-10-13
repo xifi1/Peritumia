@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023586170</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/58/61/LEGIARTI000023586170.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000863349" date_publi="1989-09-29" date_signature="1989-09-22" ministere="" nature="ARRETE" nor="BUDL8900150A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 22 septembre 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000863349">Arrêté du 22 septembre 1989 AUTORISANT LA CREATION D'UN TRAITEMENT AUTOMATISE DE CALCUL DE TAXE PROFESSIONNELLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 septembre 1989" debut="1989-09-29" fin="2999-01-01" id_txt="LEGITEXT000006059200">Arrêté du 22 septembre 1989 autorisant la création d'un traitement informatisé de calcul de taxe professionnelle</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-09-29" etat="MODIFIE" fin="1996-03-21" id="LEGIARTI000006463252" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-03-21" etat="MODIFIE" fin="1996-11-22" id="LEGIARTI000006463253" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-11-22" etat="MODIFIE" fin="2001-11-13" id="LEGIARTI000006463254" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-11-22" etat="MODIFIE" fin="2004-11-04" id="LEGIARTI000006463255" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-04" etat="MODIFIE" fin="2005-06-21" id="LEGIARTI000006463256" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-06-21" etat="MODIFIE" fin="2010-11-14" id="LEGIARTI000006463257" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-11-14" etat="MODIFIE" fin="2011-01-01" id="LEGIARTI000023099282" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023586170" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>1. Le traitement reçoit de l'application Base de données des redevables professionnels (BDRP) les informations nominatives relatives aux éléments d'assiette. <br/>
+<br/>2. Le traitement transmet : <br/>
+<br/>a) A l'application base de données des redevables professionnels (BDRP) les bases calculées ; <br/>
+<br/>b) A la base nationale de taxe professionnelle (BNTP) les informations afférentes à l'identification et à l'imposition des redevables. <br/>
+<br/>3. Les agents des centres des impôts et des centres départementaux d'assiette sont destinataires des informations traitées dans le cadre de leurs attributions. <br/>
+<br/>4. Les informations nominatives relatives à la taxe professionnelle peuvent être communiquées systématiquement ou sur demande préalable, sur support papier, microfiche ou informatique : <br/>
+<br/>a) Aux services de la direction de la comptabilité publique chargés du recouvrement ; <br/>
+<br/>b) Aux collectivités locales et à leurs groupements dotés d'une fiscalité propre ; <br/>
+<br/>c) A l'INSEE et aux services statistiques ministériels mentionnés à l'article 7 bis de la loi du 7 juin 1951 modifiée susvisée ; <br/>
+<br/>d) Aux      chambres de commerce et d'industrie territoriales pour l'établissement du rapport préalable aux élections consulaires. <br/>
+<br/>4 bis. La liste des assujettis à la taxe pour frais de chambres de métiers et de l'artisanat de région est communiquée, au titre de l'année en cours, aux chambres de métiers et de l'artisanat de région qui le demandent, afin de leur permettre de procéder à des rapprochements avec le répertoire des métiers, d'identifier les différences entre ces fichiers et ainsi d'aider à la suppression des différences injustifiées de la liste des assujettis. <br/>
+<br/>5. Les communes et la direction générale des impôts peuvent se communiquer mutuellement les informations nécessaires au recensement des bases d'imposition de la taxe professionnelle. <br/>
+<br/>6. La liste nominative au titre de l'année en cours est communiquée, sur support papier ou informatique.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000888573" datesignatexte="1951-06-07" id="JORFTEXT000000888573" naturetexte="LOI" nortexte="" num="" numtexte="51-711" sens="source" typelien="CITATION">Loi n° 51-711 du 7 juin 1951</LIEN>
+<LIEN cidtexte="JORFTEXT000023036503" datesignatexte="2010-11-11" id="LEGIARTI000023050092" naturetexte="DECRET" nortexte="ECEI1025460D" num="25" numtexte="2010-1356" sens="cible" typelien="MODIFIE">Décret n°2010-1356
+ du 11 novembre 2010 - art. 25 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000023152806" datesignatexte="2010-12-01" id="LEGIARTI000023153471" naturetexte="DECRET" nortexte="EFII1027014D" num="87" numtexte="2010-1463" sens="cible" typelien="MODIFIE">Décret n°2010-1463
+ du 1er décembre 2010 - art. 87 (V)</LIEN>
+</LIENS>
+</ARTICLE>

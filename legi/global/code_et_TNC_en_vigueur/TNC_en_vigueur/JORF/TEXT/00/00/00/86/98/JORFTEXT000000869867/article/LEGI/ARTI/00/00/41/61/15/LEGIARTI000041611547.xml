@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041611547</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/61/15/LEGIARTI000041611547.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>88</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000869867" date_publi="1924-06-03" date_signature="1924-06-01" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 1 juin 1924" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000869867">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 1er juin 1924" debut="1924-06-03" fin="2999-01-01" id_txt="LEGITEXT000006069443">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1924-06-03" fin="2999-01-01" id="LEGISCTA000006083859">Titre III : Dispositions provisoires relatives à la procédure et aux modes de preuve.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1924-06-03" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006284145" num="88" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041611547" num="88" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Provisoirement, les voies d'exécution, les ventes judiciaires, la purge des hypothèques, la distribution par contribution ou par ordre demeurent, sous les réserves contenues aux titres V et VI, soumises aux règles de procédure de la législation locale. Les règles de procédure des lois civiles françaises présentement mises en vigueur (en particulier celles des articles 2204 à 2217 du code civil et de la loi du 14 novembre 1808) ne sont applicables qu'en tant qu'elles ne sont pas contraires à celles des lois locales. L'arrondissement y est remplacé par le canton pour toutes les procédures qui sont de la compétence du tribunal judiciaire.</p>
+<p>La loi d'Empire du 24 mars 1897 sur la vente forcée aux enchères et sur l'administration forcée est abrogée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGITEXT000006070721" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code civil 2204 à 2217</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 1808-11-14</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi d'Empire 1897-03-24</LIEN>
+<LIEN cidtexte="JORFTEXT000039110186" datesignatexte="2019-09-18" id="LEGIARTI000039110945" naturetexte="ORDONNANCE" nortexte="JUSB1917648R" num="35" numtexte="2019-964" sens="cible" typelien="MODIFIE">Ordonnance n° 2019-964 du 18 septembre 2019 - art. 35 (V)</LIEN>
+</LIENS>
+</ARTICLE>

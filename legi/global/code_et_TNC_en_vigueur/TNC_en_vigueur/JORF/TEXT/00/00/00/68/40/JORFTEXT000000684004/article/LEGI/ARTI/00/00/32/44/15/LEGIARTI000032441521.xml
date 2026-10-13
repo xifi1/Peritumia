@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032441521</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/44/15/LEGIARTI000032441521.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-04-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684004" date_publi="1947-09-11" date_signature="1947-09-10" ministere="" nature="LOI" nor="" num="47-1775" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 47-1775 du 10 septembre 1947" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000684004">Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 47-1775 du 10 septembre 1947" debut="1947-09-11" fin="2999-01-01" id_txt="LEGITEXT000006068032">Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1947-09-11" fin="2999-01-01" id="LEGISCTA000006084029">Titre II : De l'organisation et de l'administration des coopératives.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1947-09-11" etat="MODIFIE" fin="2014-08-02" id="LEGIARTI000006288668" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-08-02" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000029320778" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032441521" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les coopératives sont administrées par des mandataires nommés pour six ans au plus par l'assemblée générale des membres et révocables par elle. </p>
+<p>Les fonctions de membre du conseil d'administration ou de membre du conseil de surveillance sont gratuites et n'ouvrent droit, sur justification, qu'à remboursement de frais, ainsi qu'au paiement d'indemnités compensatrices du temps consacré à l'administration de la coopérative. L'assemblée générale détermine chaque année une somme globale au titre des indemnités compensatrices. </p>
+<p>Les fonctions de membre du conseil d'administration ou de membre du conseil de surveillance d'une coopérative, d'une union ou d'une fédération ouvrant droit aux indemnités mentionnées au deuxième alinéa du présent article ne constituent ni des activités professionnelles procurant des revenus au sens de l' article L. 161-22 du code de la sécurité sociale , ni une activité privée lucrative au sens de l' article 25 septies de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504704" datesignatexte="1983-07-13" id="LEGIARTI000032436049" naturetexte="LOI" nortexte="" num="25 septies" numtexte="83-634" sens="source" typelien="CITATION">Loi n° 83-634 du 13 juillet 1983 - art. 25 septies (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000317307" datesignatexte="1986-01-06" id="LEGIARTI000006305924" naturetexte="LOI" nortexte="" num="29" numtexte="86-18" sens="cible" typelien="CITATION">Loi n°86-18 du 6 janvier 1986 - art. 29 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000032433852" datesignatexte="2016-04-20" id="LEGIARTI000032435308" naturetexte="LOI" nortexte="RDFX1314513L" num="8" numtexte="2016-483" sens="cible" typelien="MODIFIE">LOI n°2016-483 du 20 avril 2016 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000029320826" naturetexte="CODE" nortexte="" num="L512-39" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L512-39 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741547" naturetexte="CODE" nortexte="" num="L161-22" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L161-22 (V)</LIEN>
+</LIENS>
+</ARTICLE>

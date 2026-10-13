@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006810827</ID>
+<ANCIEN_ID>TXXXXXXXXXX0812R0050XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/08/LEGIARTI000006810827.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R812-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2004-03-21</DATE_DEBUT>
+<DATE_FIN>2005-03-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2008-05-01" id="LEGISCTA000018509695">Livre VIII : Dispositions spéciales aux départements d'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="1995-10-08" fin="2008-05-01" id="LEGISCTA000018509693">Titre Ier : Conventions relatives au travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-12-29" fin="2008-05-01" id="LEGISCTA000018509684">Chapitre II : Titre de travail simplifié</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-12-29" etat="MODIFIE" fin="2004-03-21" id="LEGIARTI000006810826" num="R812-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-03-21" etat="MODIFIE" fin="2005-03-18" id="LEGIARTI000006810827" num="R812-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-03-18" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018509660" num="R812-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   Nota : Décret 2004-253 2004-03-19 art. 3 VI : les présentes dispositions sont applicables à Saint-Pierre-et-Miquelon.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le décompte de l'effectif de l'entreprise, défini au deuxième alinéa de l'article L. 812-2, s'effectue dans les conditions prévues à l'article L. 421-2. L'effectif pris en compte est celui de l'ensemble des établissements de l'entreprise situés dans le département d'outre-mer, ou dans la collectivité de Saint-Pierre-et-Miquelon et employé durant l'année civile précédente.<br/>
+<br/>   Pour la détermination de la limite de cent jours par an dans la même entreprise prévue au quatrième alinéa de l'article L. 812-1, il est tenu compte de chaque jour calendaire travaillé dans l'un quelconque des établissements de l'entreprise ou de l'organisme situé dans le département concerné, ou à Saint-Pierre-et-Miquelon et quel que soit le nombre d'heures de travail quotidien.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000437860" datesignatexte="2004-03-19" id="LEGIARTI000006672245" naturetexte="DECRET" nortexte="DOMB0400005D" num="3" numtexte="2004-253" sens="source" typelien="MODIFICATION">Décret n°2004-253 du 19 mars 2004 - art. 3 () JORF 21 mars 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006649087" naturetexte="CODE" nortexte="" num="L421-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L421-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650983" naturetexte="CODE" nortexte="" num="L812-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L812-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018509665" naturetexte="CODE" nortexte="" num="R812-4" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R812-4 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail L812-2, L421-2, L812-1</LIEN>
+</LIENS>
+</ARTICLE>

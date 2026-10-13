@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006761042</ID>
+<ANCIEN_ID>SSHAAYXXXXX001AXXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/76/10/LEGIARTI000006761042.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-01-05</DATE_DEBUT>
+<DATE_FIN>1985-05-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000307312" date_publi="1976-02-05" date_signature="1976-02-03" ministere="" nature="DECRET" nor="" num="76-117" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°76-117 du 3 février 1976" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000307312">Décret n°76-117 du 3 février 1976 PORTANT APPLICATION DE L'ARTICLE 3 DE LA LOI 75-6 DU 3 JANVIER 1975</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°76-117 du 3 février 1976" debut="1975-04-01" fin="1985-05-16" id_txt="LEGITEXT000006062430">Décret n°76-117 du 3 février 1976  PORTANT APPLICATION DE L'ARTICLE 3 DE LA LOI 75-6 DU 3 JANVIER 1975 COMPLETANT L'ARTICLE L. 543 DU CODE DE LA SECURITE SOCIALE INSTITUANT DES PRETS AUX JEUNES MENAGES.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-12-29" etat="MODIFIE" fin="1981-04-24" id="LEGIARTI000006761041" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-01-05" etat="ABROGE" fin="1985-05-16" id="LEGIARTI000006761042" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les prêts prévus au deuxième alinéa de l'article L. 534 du code de la sécurité sociale sont destinés à favoriser l'installation des jeunes ménages de condition modeste.<br/>
+<br/>   Ils sont accordés par l'organisme ou le service chargé du paiement des prestations familiales ou qui le serait en fonction de l'activité professionnelle exercée par les requérants.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Circulaire 37 1978-05-22 CNAF</LIEN>
+<LIEN cidtexte="JORFTEXT000000307312" datesignatexte="1976-02-03" id="LEGIARTI000006761060" naturetexte="DECRET" nortexte="" num="12" numtexte="76-117" sens="cible" typelien="CITATION">Décret n°76-117 du 3 février 1976 - art. 12 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000307312" datesignatexte="1976-02-03" id="LEGIARTI000006761044" naturetexte="DECRET" nortexte="" num="2" numtexte="76-117" sens="cible" typelien="CITATION">Décret n°76-117 du 3 février 1976 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000503491" datesignatexte="1981-04-22" id="JORFTEXT000000503491" naturetexte="DECRET" nortexte="" num="" numtexte="81-387" sens="source" typelien="SPEC_APPLI">Décret 81-387 1981-04-22 ART. 4 : DISPOSITIONS APPLICABLES AUX CONTRATS DE PRETS SIGNES A COMPTER DU 1ER AVRIL 1981 PAR LES ORGANISMES DEBITEURS DES PRESTATIONS FAMILIALES</LIEN>
+<LIEN cidtexte="JORFTEXT000000503491" datesignatexte="1981-04-22" id="JORFTEXT000000503491" naturetexte="DECRET" nortexte="" num="" numtexte="81-387" sens="source" typelien="MODIFICATION">Décret 81-387 1981-04-22 art. 1 JORF 24 avril 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000000521299" datesignatexte="1985-01-04" id="LEGIARTI000006274558" naturetexte="LOI" nortexte="" num="26" numtexte="85-17" sens="source" typelien="MODIFICATION">Loi n°85-17 du 4 janvier 1985 - art. 26 () JORF 5 janvier 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000700484" datesignatexte="1985-05-13" id="LEGIARTI000006768563" naturetexte="DECRET" nortexte="" num="6" numtexte="85-526" sens="source" typelien="ABROGATION">Décret n°85-526 du 13 mai 1985 - art. 6 (Ab) JORF 16 mai 1985</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale L543 AL. 2 (devenu L534)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la sécurité sociale L543 AL. 2(devenu L534)</LIEN>
+</LIENS>
+</ARTICLE>

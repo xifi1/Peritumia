@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000041911209</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/41/91/12/LEGITEXT000041911209.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000041903863</CID>
+<NUM/>
+<NUM_PARUTION>0125</NUM_PARUTION>
+<NUM_SEQUENCE>30</NUM_SEQUENCE>
+<NOR>INTJ2012093A</NOR>
+<DATE_PUBLI>2020-05-23</DATE_PUBLI>
+<DATE_TEXTE>2020-05-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2020-05-24</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0125 du 23 mai 2020</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000041903863" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2020-05-24" fin="2999-01-01" id="LEGITEXT000041911209" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000041903867" debut="2020-05-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041911213" niv="1" url="/LEGI/SCTA/00/00/41/91/12/LEGISCTA000041911213.xml">Chapitre 1er : Dispositions portant adaptation de l'arrêté du 26 mars 2013 fixant les conditions d'attribution du brevet élémentaire de spécialiste aux sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000046371595" debut="2020-05-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046371595" niv="1" url="/LEGI/SCTA/00/00/46/37/15/LEGISCTA000046371595.xml">Chapitre 2 : Dispositions portant adaptation de l'arrêté du 22 octobre 2019 fixant les conditions d'attribution du brevet supérieur de spécialiste aux sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041903868" debut="2020-05-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041911214" niv="1" url="/LEGI/SCTA/00/00/41/91/12/LEGISCTA000041911214.xml">Chapitre 3 : Dispositions portant adaptation de l'arrêté du 22 décembre 2015 fixant les conditions de délivrance du diplôme technique des systèmes d'information et de communication</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041903869" debut="2020-05-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041911215" niv="1" url="/LEGI/SCTA/00/00/41/91/12/LEGISCTA000041911215.xml">Chapitre 4 : Dispositions diverses</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000041903870" debut="2020-05-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041911216" niv="1" url="/LEGI/SCTA/00/00/41/91/12/LEGISCTA000041911216.xml">Chapitre 5 : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

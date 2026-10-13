@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024020683</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/02/06/LEGIARTI000024020683.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>200 nonies</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-05-16</DATE_DEBUT>
+<DATE_FIN>2012-04-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-08-05" fin="2999-01-01" id="LEGISCTA000006133844">Titre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-08-05" fin="2999-01-01" id="LEGISCTA000006147017">Chapitre premier : Impôt sur le revenu</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162525">Section V : Calcul de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006179577">II : Impôt sur le revenu</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-28" fin="2020-07-28" id="LEGISCTA000021507973">28° : Crédit d'impôt au titre des contrats d'assurance pour loyers impayés des logements locatifs conventionnés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-07-27" etat="MODIFIE" fin="2009-03-28" id="LEGIARTI000006303362" num="200 nonies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-03-28" etat="MODIFIE" fin="2011-05-16" id="LEGIARTI000020465575" num="200 nonies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-16" etat="MODIFIE" fin="2012-04-26" id="LEGIARTI000024020683" num="200 nonies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-04-26" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000025746257" num="200 nonies" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les personnes qui louent un ou plusieurs logements dans le cadre d'une convention mentionnée à l'article L. 353-2 du code de la construction et de l'habitation bénéficient d'un crédit d'impôt sur le revenu lorsqu'elles concluent un contrat d'assurance contre les impayés de loyer respectant le cahier des charges mentionné au g de l'article L. 313-3 du même code. </p>
+<p>Ce crédit d'impôt est égal à 45 % du montant de la prime d'assurance payée au cours de l'année d'imposition. </p>
+<p>Les personnes mentionnées au premier alinéa ne peuvent bénéficier, pour un même contrat d'assurance, des dispositions prévues au présent article et de celles prévues au a bis du 1° du I de l'article 31 du code général des impôts.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023995355" datesignatexte="2011-05-13" id="LEGIARTI000023997578" naturetexte="DECRET" nortexte="EFIE1100731D" num="1" numtexte="2011-520" sens="cible" typelien="MODIFIE">Décret n°2011-520 du 13 mai 2011 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006307480" naturetexte="CODE" nortexte="" num="31" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006824836" naturetexte="CODE" nortexte="" num="L313-3" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L313-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006824993" naturetexte="CODE" nortexte="" num="L353-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L353-2</LIEN>
+</LIENS>
+</ARTICLE>

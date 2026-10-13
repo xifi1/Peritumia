@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006650127</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X512L12AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/01/LEGIARTI000006650127.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L512-12</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1979-01-19</DATE_DEBUT>
+<DATE_FIN>1982-05-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1987-07-16" id="LEGISCTA000006123889">CONFLITS DU TRAVAIL</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1986-12-31" id="LEGISCTA000006139847">CONFLITS INDIVIDUELS - CONSEILS DE PRUD'HOMMES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-01-19" fin="1986-12-31" id="LEGISCTA000006154205">ORGANISATION ET FONCTIONNEMENT DES CONSEILS DE PRUD'HOMMES.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-01-19" etat="MODIFIE" fin="1982-05-07" id="LEGIARTI000006650127" num="L512-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-05-07" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006650128" num="L512-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque le conseil de prud'hommes est de nouveau en mesure de fonctionner, le premier président de la cour d'appel saisi dans les mêmes conditions constate cet état de fait et fixe la date à compter de laquelle les affaires devront être à nouveau portées devant ce conseil.<br/>
+<br/>   Le conseil de prud'hommes ou le tribunal d'instance, désigné par le premier président de la cour d'appel, demeure cependant saisi des affaires qui lui ont été soumises en application de l'article L. 512-11.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000514726" datesignatexte="1973-11-15" id="JORFTEXT000000514726" naturetexte="DECRET" nortexte="" num="" numtexte="73-1047" sens="source" typelien="CODIFICATION">Décret 73-1047 1973-11-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901475" naturetexte="CODE" nortexte="" num="L1423-9" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L1423-9 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901475" naturetexte="CODE" nortexte="" num="L1423-9" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. L1423-9 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650124" naturetexte="CODE" nortexte="" num="L512-11" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L512-11 (M)</LIEN>
+</LIENS>
+</ARTICLE>

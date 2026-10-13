@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039412831</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/41/28/LEGIARTI000039412831.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-11-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026537731" date_publi="2012-10-28" date_signature="2012-10-17" ministere="Ministère de l'agriculture, de l'agroalimentaire et de la forêt" nature="ARRETE" nor="AGRT1234277A" num="" num_parution_jo="0252">
+<TITRE_TXT c_titre_court="Arrêté du 17 octobre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026537731">Arrêté du 17 octobre 2012 fixant les modalités d'établissement des cotations pour le marché des ovins « entrée abattoir »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 octobre 2012" debut="2013-01-15" fin="2999-01-01" id_txt="LEGITEXT000026539020">Arrêté du 17 octobre 2012 fixant les modalités d'établissement des cotations pour le marché des ovins « entrée abattoir »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-01-15" fin="2999-01-01" id="LEGISCTA000026539025">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-09-22" etat="MODIFIE" fin="2019-11-23" id="LEGIARTI000029325688" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-11-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039412831" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>MÉTHODE D'INDIVIDUALISATION DES PRIX POUR LES ANIMAUX ACHETÉS EN LOT</p>
+<br/>
+<p>1. Définitions</p>
+<div>
+<p>Achat en lot : achat de plus d'un animal issu du même fournisseur avec un prix d'achat identique pour plusieurs typologies du lot sur le document d'achat pour la semaine S.</p>
+</div>
+<p>Prix global d'achat : prix global réellement payé au fournisseur. Le cas échéant, ce prix global est ajusté, conformément au 2 de l'article 2 de l'arrêté du 17 octobre 2012, pour inclure les frais de transport des animaux et pour exclure les taxes, cotisations et montants supplémentaires.</p>
+<p>Grille d'individualisation des prix : c'est l'outil qui permet à l'opérateur d'individualiser les prix des animaux par typologie. Il s'agit :</p>
+<p>-de la grille commerciale interne à l'entreprise pour la semaine S, lorsqu'une telle grille existe à des fins d'achat d'animaux à la tête par l'opérateur. Cette grille doit être complète, c'est-à-dire comprendre un prix différencié pour chacune des 36 typologies d'ovins de moins de douze mois prévues par la grille figurant à l'annexe I du présent arrêté.</p>
+<p>-à défaut d'une grille commerciale interne, de la grille de cotation nationale publiée par FranceAgriMer pour la semaine S-1.</p>
+<p>Prix global théorique : prix global du lot calculé à partir des typologies composant le lot et de la grille d'individualisation des prix.</p>
+<p>Facteur de correction : prix global d'achat/ prix global théorique.</p>
+<p>Saisie partielle et saisie totale : les animaux ayant fait l'objet d'une saisie partielle ou totale, sur la base de l'établissement du certificat de saisie de denrées animales ou d'origine animale établi par les services vétérinaires de l'abattoir, ne sont pas intégrés dans la remontée des données dès lors que le poids saisi est précisé sur le document.</p>
+<p>2. Méthode</p>
+<p>
+<br/>
+L'opérateur établit la composition du lot par typologie (effectif et poids moyen par typologie) à partir des résultats d'abattage.</p>
+<br/>
+<p>Dans le cas où le lot comprend des animaux qui sont exclus de la transmission (saisies totales et partielles ou typologies hors champ), le prix global d'achat, l'effectif et le poids sont diminués des valeurs de prix, d'effectif et de poids correspondant aux animaux exclus. Le prix des animaux exclus peut être calculé en utilisant le prix moyen d'un animal du lot (prix global d'achat/ nombre d'animaux composant le lot).</p>
+<p>L'opérateur affecte à chaque typologie du lot le prix déterminé pour cette même typologie figurant sur la grille d'individualisation des prix. A partir des différents prix unitaires ainsi déterminés et des effectifs et poids moyens mentionnés plus haut, il obtient un prix global théorique du lot.</p>
+<p>Si le prix global théorique est différent du prix global d'achat, un facteur de correction unique doit être appliqué à chacun des prix déterminés pour chaque typologie du lot. Le facteur de correction, exprimé avec quatre décimales après la virgule, est le rapport du prix global d'achat sur le prix global théorique.</p>
+<p>A des fins de contrôles, l'opérateur est tenu de conserver les grilles commerciales internes et le facteur de correction utilisé pour chacun des lots pendant une durée de deux ans. En outre, l'opérateur doit être en mesure de communiquer la composition des lots achetés pour justifier de la cohérence des prix transmis chaque semaine.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000039407832" datesignatexte="2019-11-14" id="LEGIARTI000039411441" naturetexte="ARRETE" nortexte="AGRT1929332A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 14 novembre 2019 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

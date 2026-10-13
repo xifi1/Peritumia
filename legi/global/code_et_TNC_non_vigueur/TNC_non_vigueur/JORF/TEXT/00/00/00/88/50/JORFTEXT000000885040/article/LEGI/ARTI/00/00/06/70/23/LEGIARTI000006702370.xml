@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006702370</ID>
+<ANCIEN_ID>SPHCBXXXXXX014AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/23/LEGIARTI000006702370.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>14</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2003-07-25</DATE_DEBUT>
+<DATE_FIN>2005-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000885040" date_publi="1987-12-01" date_signature="1987-11-30" ministere="" nature="DECRET" nor="ASEP8701205D" num="87-965" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°87-965 du 30 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000885040">Décret n°87-965 du 30 novembre 1987 RELATIF A L'AGREMENT DES TRANSPORTS SANITAIRES TERRESTRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-965 du 30 novembre 1987" debut="1987-12-01" fin="2005-07-26" id_txt="LEGITEXT000006066258">Décret n°87-965 du 30 novembre 1987 relatif à l'agrément des transports sanitaires terrestres</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-12-01" fin="2005-07-26" id="LEGISCTA000006103895">CHAPITRE III : Obligations des personnes titulaires de l'agrément</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-12-01" etat="MODIFIE" fin="2003-07-25" id="LEGIARTI000006702369" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-07-25" etat="ABROGE" fin="2005-07-26" id="LEGIARTI000006702370" num="14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pendant la garde, toutes les demandes de transports sanitaires urgents sont adressées au SAMU.<br/>
+<br/>   Les entreprises de transports sanitaires mentionnées au tableau de garde doivent, pendant la durée de celle-ci :<br/>
+<br/>   1° Répondre aux appels du SAMU ;<br/>
+<br/>   2° Mobiliser un équipage et un véhicule dont l'activité est réservée aux seuls transports demandés par le SAMU ;<br/>
+<br/>   3° Assurer les transports demandés par le SAMU dans les délais fixés par celui-ci ;<br/>
+<br/>   4° Informer le centre de réception et de régulation des appels médicaux du SAMU de leur départ en mission et de l'achèvement de celle-ci.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000885040" datesignatexte="1987-11-30" id="LEGIARTI000006702375" naturetexte="DECRET" nortexte="ASEP8701205D" num="16" numtexte="87-965" sens="cible" typelien="CITATION">Décret n°87-965 du 30 novembre 1987 - art. 16 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000885040" datesignatexte="1987-11-30" id="LEGIARTI000006702376" naturetexte="DECRET" nortexte="ASEP8701205D" num="16-1" numtexte="87-965" sens="cible" typelien="CITATION">Décret n°87-965 du 30 novembre 1987 - art. 16-1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000779352" datesignatexte="2003-07-23" id="LEGIARTI000006221307" naturetexte="DECRET" nortexte="SANH0322111D" num="3" numtexte="2003-674" sens="source" typelien="MODIFICATION">Décret n°2003-674 du 23 juillet 2003 - art. 3 () JORF 25 juillet 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000000814956" datesignatexte="2005-07-20" id="LEGIARTI000006243154" naturetexte="DECRET" nortexte="SANP0522707D" num="5" numtexte="2005-840" sens="source" typelien="ABROGATION">Décret n°2005-840 du 20 juillet 2005 - art. 5 (V) JORF 26 juillet 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006919260" naturetexte="CODE" nortexte="" num="R6312-23" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R6312-23 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006919260" naturetexte="CODE" nortexte="" num="R6312-23" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R6312-23 (V)</LIEN>
+</LIENS>
+</ARTICLE>

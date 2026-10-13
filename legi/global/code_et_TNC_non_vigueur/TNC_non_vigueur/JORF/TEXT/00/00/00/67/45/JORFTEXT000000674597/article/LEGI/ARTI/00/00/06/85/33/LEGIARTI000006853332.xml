@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006853332</ID>
+<ANCIEN_ID>UPHDSXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/33/LEGIARTI000006853332.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-05-23</DATE_DEBUT>
+<DATE_FIN>1989-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000674597" date_publi="1972-09-28" date_signature="1972-09-25" ministere="" nature="DECRET" nor="" num="72-876" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°72-876 du 25 septembre 1972" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000674597">Décret n°72-876 du 25 septembre 1972 CREATION DE RESERVES DE CHASSE MARITIME</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°72-876 du 25 septembre 1972" debut="1972-09-28" fin="1989-11-04" id_txt="LEGITEXT000006061996">Décret n°72-876 du 25 septembre 1972 portant règlement d'administration publique pour l'application de la loi n° 68-918 du 24 octobre 1968 sur la chasse maritime</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1972-09-28" etat="MODIFIE" fin="1982-05-23" id="LEGIARTI000006853331" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-05-23" etat="ABROGE" fin="1989-11-04" id="LEGIARTI000006853332" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour l'application de l'article 3 de la loi du 24 octobre 1968 susvisée, le permis de chasser est validé respectivement sur la totalité des zones définies à l'article 1er de la loi du 24 octobre 1968 en cas de versement de la redevance cynégétique nationale ;<br/>
+<br/>   Sur la partie desdites zones situées sur le territoire du département côtier correspondant et des communes côtières limitrophes ainsi qu'au large de ces circonscriptions en cas de versement de la redevance cynégétique départementale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural R223-23, R223-24</LIEN>
+<LIEN cidtexte="JORFTEXT000000878042" datesignatexte="1968-10-24" id="JORFTEXT000000878042" naturetexte="LOI" nortexte="" num="" numtexte="68-918" sens="source" typelien="TXT_SOURCE">LOI 68-918 1968-10-24</LIEN>
+<LIEN cidtexte="JORFTEXT000000878042" datesignatexte="1968-10-24" id="LEGIARTI000006846820" naturetexte="LOI" nortexte="" num="1" numtexte="68-918" sens="source" typelien="CITATION">Loi n°68-918 du 24 octobre 1968 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000878042" datesignatexte="1968-10-24" id="LEGIARTI000006846822" naturetexte="LOI" nortexte="" num="3" numtexte="68-918" sens="source" typelien="CITATION">Loi n°68-918 du 24 octobre 1968 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000674597" datesignatexte="1972-09-25" id="LEGIARTI000006853333" naturetexte="DECRET" nortexte="" num="3" numtexte="72-876" sens="cible" typelien="CITATION">Décret n°72-876 du 25 septembre 1972 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000698711" datesignatexte="1982-05-18" id="JORFTEXT000000698711" naturetexte="DECRET" nortexte="" num="" numtexte="82-424" sens="source" typelien="MODIFICATION">Décret 82-424 1982-05-18 ART. 4 JORF 23 MAI 1982</LIEN>
+<LIEN cidtexte="JORFTEXT000000336191" datesignatexte="1989-10-27" id="LEGIARTI000006605371" naturetexte="DECRET" nortexte="PRME8961350D" num="2" numtexte="89-805" sens="source" typelien="ABROGATION">Décret n°89-805 du 27 octobre 1989 - art. 2 (V) JORF 4 novembre 1989</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006589461" naturetexte="CODE" nortexte="" num="R*223-24" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. R*223-24 (M)</LIEN>
+</LIENS>
+</ARTICLE>

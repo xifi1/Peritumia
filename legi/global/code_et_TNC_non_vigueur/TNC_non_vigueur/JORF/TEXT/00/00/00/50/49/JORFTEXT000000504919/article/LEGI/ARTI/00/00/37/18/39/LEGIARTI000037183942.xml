@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037183942</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/18/39/LEGIARTI000037183942.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-07-13</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000504919" date_publi="1970-12-31" date_signature="1970-12-23" ministere="" nature="DECRET" nor="" num="70-1285" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 70-1285 du 23 décembre 1970" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000504919">Décret n° 70-1285 du 23 décembre 1970 relatif au transfert de l'assiette et du recouvrement de la taxe spéciale sur certains véhicules routiers à l'administration des douanes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°70-1285 du 23 décembre 1970" debut="2018-07-13" fin="2025-01-01" id_txt="LEGITEXT000037183956">Décret n°70-1285 du 23 décembre 1970 relatif à la taxe spéciale sur certains véhicules routiers</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°70-1285 du 23 décembre 1970" debut="1999-01-08" fin="2018-07-13" id_txt="LEGITEXT000006061721">Décret n°70-1285 du 23 décembre 1970 relatif au transfert de l'assiette et du recouvrement de la taxe spéciale sur certains véhicules routiers à l'administration des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1970-12-31" fin="2025-01-01" id="LEGISCTA000006084701">Titre II : Exigibilité et paiement de la taxe.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1970-12-31" etat="MODIFIE" fin="1999-01-08" id="LEGIARTI000006323382" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-01-08" etat="MODIFIE" fin="2016-11-26" id="LEGIARTI000006323383" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-11-26" etat="MODIFIE" fin="2018-07-13" id="LEGIARTI000033476466" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-07-13" etat="ABROGE" fin="2025-01-01" id="LEGIARTI000037183942" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-La taxe est exigible par semestre civil, dès la mise en circulation du véhicule sur la voie publique.</p>
+<p>II.-La taxe est payable au premier jour de chaque période semestrielle, sauf déclaration préalable de cesser l'exploitation.</p>
+<p>Le paiement de la taxe doit être effectué auprès du service national douanier de la fiscalité routière.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504919" datesignatexte="1970-12-23" id="LEGIARTI000006323377" naturetexte="DECRET" nortexte="" num="2" numtexte="70-1285" sens="source" typelien="CITATION">Décret n° 70-1285 du 23 décembre 1970 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000037181959" datesignatexte="2018-07-10" id="LEGIARTI000037183001" naturetexte="DECRET" nortexte="CPAD1729291D" num="1" numtexte="2018-600" sens="cible" typelien="MODIFIE">Décret n°2018-600 du 10 juillet 2018 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000049796799" datesignatexte="2024-06-26" id="LEGIARTI000049801395" naturetexte="DECRET" nortexte="ECOE2319440D" num="14" numtexte="2024-610" sens="cible" typelien="ABROGE">Décret n°2024-610 du 26 juin 2024 - art. 14</LIEN>
+</LIENS>
+</ARTICLE>

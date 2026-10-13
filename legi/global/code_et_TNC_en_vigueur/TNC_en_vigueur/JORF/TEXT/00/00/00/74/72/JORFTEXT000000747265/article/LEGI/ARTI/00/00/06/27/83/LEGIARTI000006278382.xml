@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006278382</ID>
+<ANCIEN_ID>ANIHDXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/83/LEGIARTI000006278382.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1997-01-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000747265" date_publi="1997-01-04" date_signature="1996-11-22" ministere="MINISTERE DE L'INDUSTRIE, DE LA POSTE ET DES TELECOMMUNICATIONS" nature="ARRETE" nor="INDB9600792A" num="" num_parution_jo="0003">
+<TITRE_TXT c_titre_court="Arrêté du 22 novembre 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000747265">Arrêté du 22 novembre 1996 relatif à la construction,  au contrôle et à    l'utilisation des opacimètres</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 novembre 1996" debut="1997-01-04" fin="2999-01-01" id_txt="LEGITEXT000005622551">Arrêté du 22 novembre 1996 relatif à la construction, au contrôle et à l'utilisation des opacimètres</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1997-01-04" fin="2999-01-01" id="LEGISCTA000006083590">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-01-04" fin="2999-01-01" id="LEGISCTA000006114025">Essais d'exactitude de la mesure d'opacité en vérification primitive et en vérification périodique.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1997-01-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006278382" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   A.1. Vérification primitive.<br/>
+<br/>   A.1.1. Essais.<br/>
+<br/>   Lorsque la vérification primitive comporte des essais d'exactitude de la mesure d'opacité de gaz d'échappement par comparaison à un opacimètre de référence, ces essais impliquent quatre véhicules. Chacun de ces véhicules est conforme à un type donné au tableau A.1 de l'annexe A à la partie 4 de la norme NF R 10-025. Chaque type est représenté.<br/>
+<br/>   Chacun des véhicules correspond à une configuration donnée dans ce tableau.<br/>
+<br/>   La décision d'approbation de modèle mentionne les configurations à mettre en oeuvre. Elles sont choisies, en accord avec le fabricant, de façon à obtenir pour les quatre configurations d'essais des résultats représentatifs de l'ensemble des configurations d'approbation de modèle.<br/>
+<br/>   Une alternance de configurations peut être prévue.<br/>
+<br/>   Pour chaque configuration, deux cycles consécutifs de cinq accélérations mesurées, tels que définis par ladite norme, sont effectués.<br/>
+<br/>   A.1.2. Critères d'acceptation.<br/>
+<br/>   Par convention, l'erreur de mesurage est prise égale à la moyenne algébrique de quatre erreurs extraites d'une série de cinq erreurs correspondant à cinq accélérations libres consécutives, dont on a écarté l'erreur s'écartant le plus de la moyenne qui correspondait aux cinq erreurs.<br/>
+<br/>   La valeur absolue des erreurs de mesurage ci-dessus définies doit être inférieure ou égale à la plus grande des deux valeurs suivantes :<br/>
+<br/>   0,15 m-l ;<br/>
+<br/>   10 p. 100 de l'opacité conventionnellement vraie mesurée, exprimée en m-l.<br/>
+<br/>   A.2. Vérification périodique.<br/>
+<br/>   A.2.1. Dans le cas d'un instrument conforme à un modèle approuvé, les essais sont effectués dans les conditions décrites en A.1.1.<br/>
+<br/>   Cependant, la décision d'approbation de modèle peut prévoir que le nombre de véhicules est limité à trois.<br/>
+<br/>   Dans le cas d'un instrument non conforme à un modèle approuvé, les essais sont effectués dans les conditions décrites en A.1.1, les véhicules étant choisis arbitrairement par l'organisme chargé de la vérification.<br/>
+<br/>   A.2.2. Critères d'acceptation.<br/>
+<br/>   Les valeurs maximales tolérées pour la vérification primitive sont multipliées par un coefficient égal à 1,2.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000501461" datesignatexte="1988-05-06" id="JORFTEXT000000501461" naturetexte="DECRET" nortexte="INDD8800287D" num="" numtexte="88-682" sens="source" typelien="TXT_SOURCE">Décret 88-682 1988-05-06</LIEN>
+</LIENS>
+</ARTICLE>

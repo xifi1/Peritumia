@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035171070</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/17/10/LEGIARTI000035171070.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-07-13</DATE_DEBUT>
+<DATE_FIN>2018-02-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000695350" date_publi="1955-04-07" date_signature="1955-04-03" ministere="" nature="LOI" nor="" num="55-385" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 55-385 du 3 avril 1955" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000695350">Loi n° 55-385 du 3 avril 1955 instituant un état d'urgence et en déclarant l'application en Algérie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°55-385 du 3 avril 1955" debut="2015-11-21" fin="2999-01-01" id_txt="LEGITEXT000031504662">Loi n° 55-385 du 3 avril 1955 relative à l'état d'urgence.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 55-385 du 3 avril 1955" debut="2011-05-19" fin="2015-11-21" id_txt="LEGITEXT000024042375">Loi n° 55-385 du 3 avril 1955 relatif à l'état d'urgence.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°55-385 du 3 avril 1955" debut="1955-04-07" fin="2011-05-19" id_txt="LEGITEXT000006068145">Loi n°55-385 du 3 avril 1955 instituant un état d'urgence et en déclarant l'application en Algérie.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-07" fin="2999-01-01" id="LEGISCTA000006088707">TITRE II</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1955-04-07" etat="ABROGE" fin="2011-05-19" id="LEGIARTI000006404798" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-11-21" etat="MODIFIE" fin="2016-07-22" id="LEGIARTI000031504712" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-22" etat="MODIFIE" fin="2016-12-21" id="LEGIARTI000032925317" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-12-21" etat="MODIFIE" fin="2017-03-02" id="LEGIARTI000033655537" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-03-02" etat="MODIFIE" fin="2017-07-13" id="LEGIARTI000034115464" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-07-13" etat="MODIFIE" fin="2018-02-28" id="LEGIARTI000035171070" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-02-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036648569" num="15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La présente loi, dans sa rédaction résultant de la loi n° 2017-1154 du 11 juillet 2017 prorogeant l'application de la loi n° 55-385 du 3 avril 1955 relative à l'état d'urgence, est applicable sur l'ensemble du territoire de la République.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000695350" datesignatexte="1955-04-03" id="JORFTEXT000000695350" naturetexte="LOI" nortexte="" num="" numtexte="55-385" sens="source" typelien="CITATION">Loi n° 55-385 du 3 avril 1955</LIEN>
+<LIEN cidtexte="JORFTEXT000032921910" datesignatexte="2016-07-21" id="JORFTEXT000032921910" naturetexte="LOI" nortexte="INTX1620056L" num="" numtexte="2016-987" sens="source" typelien="CITATION">LOI n° 2016-987 du 21 juillet 2016</LIEN>
+<LIEN cidtexte="JORFTEXT000035168168" datesignatexte="2017-07-11" id="LEGIARTI000035169646" naturetexte="LOI" nortexte="INTX1716366L" num="3" numtexte="2017-1154" sens="cible" typelien="MODIFIE">LOI n°2017-1154 du 11 juillet 2017 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

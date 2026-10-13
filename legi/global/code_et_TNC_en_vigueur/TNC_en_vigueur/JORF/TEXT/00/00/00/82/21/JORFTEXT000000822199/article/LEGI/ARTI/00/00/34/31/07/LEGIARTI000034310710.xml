@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034310710</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/31/07/LEGIARTI000034310710.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>25</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108609">Chapitre III : Chauffage.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832729" num="25" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034310710" num="25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les nouveaux dispositifs de régulation des émetteurs de chauffage à effet Joule ont une variation temporelle, telle que définie dans la méthode de calcul Th-BCE 2012, inférieure à :<br/>
+<br/>
+1,8 K pour les émetteurs à accumulation ou intégrés à une paroi, notamment pour un plancher chauffant,<br/>
+<br/>
+0,6 K pour les autres émetteurs de chauffage.<br/>
+<br/>
+Leur dispositif de régulation doit permettre la réception d'ordre de commande pour assurer le fonctionnement selon au moins l'une des quatre allures suivantes : en confort, réduit, hors gel et arrêt chauffage.<br/>
+<br/>
+Si l'émetteur possède une fonction secondaire, notamment soufflante ou sèche-serviette, celle-ci doit être temporisée.<br/>
+<br/>
+Tout nouvel émetteur de chauffage, hormis les émetteurs à accumulation ou intégrés et les émetteurs ayant une fonction sèche-serviette, est équipé ou est associé à une détection automatique de présence/ absence ou une détection automatique de l'ouverture des fenêtres.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034271631" datesignatexte="2017-03-22" id="LEGIARTI000034280649" naturetexte="ARRETE" nortexte="LHAL1614615A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 mars 2017 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

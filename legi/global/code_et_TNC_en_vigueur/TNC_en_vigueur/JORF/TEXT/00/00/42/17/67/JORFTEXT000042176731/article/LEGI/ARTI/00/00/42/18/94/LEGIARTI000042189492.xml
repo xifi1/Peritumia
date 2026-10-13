@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042189492</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/18/94/LEGIARTI000042189492.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-10-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042176731" date_publi="2020-07-31" date_signature="2020-07-24" ministere="Ministère de la transition écologique" nature="ARRETE" nor="TRER2014734A" num="" num_parution_jo="0187">
+<TITRE_TXT c_titre_court="Arrêté du 24 juillet 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042176731">Arrêté du 24 juillet 2020 relatif à l'inspection périodique des systèmes thermodynamiques et des systèmes de ventilation combiné à un chauffage dont la puissance nominale utile est supérieure à 70 kilowatts</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 juillet 2020" debut="2020-10-01" fin="2999-01-01" id_txt="LEGITEXT000042189478">Arrêté du 24 juillet 2020 relatif à l'inspection périodique des systèmes thermodynamiques et des systèmes de ventilation combiné à un chauffage dont la puissance nominale utile est supérieure à 70 kilowatts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-10-01" fin="2999-01-01" id="LEGISCTA000042189483">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042189492" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042176755" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE 4<br/>ÉVALUATION DU DIMENSIONNEMENT DES SYSTÈMES SIMPLES</p>
+<p>
+<br/>Cette évaluation s'applique uniquement aux systèmes thermodynamiques produisant du froid.<br/>La lecture des tableaux de la méthode RatioClim, dont une implémentation sous forme de tableur est mise à disposition par le ministère en charge de l'énergie, permet de déterminer une estimation de la charge thermique surfacique, en W/m2 de plancher.</p>
+<p>
+<br/>1. Détermination des paramètres de RatioClim</p>
+<p>
+<br/>Pour appliquer la méthode, l'inspecteur détermine les paramètres relatifs au bâtiment et les renseigne dans le tableur RatioClim.</p>
+<p>
+<br/>1.1. Détermination de la zone géographique</p>
+<p>
+<br/>Choix de l'une des treize zones climatiques :</p>
+<p>
+<br/>- zones H1a, H1b, H2b, H2a, H1c, H2c, H2d ou H3 au sens de l'annexe 1 de l'arrêté du 26 octobre 2010 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments ;<br/>- Guyane, Réunion, Mayotte, Saint-Pierre-et-Miquelon ou Saint-Martin.</p>
+<p>
+<br/>1.2. Détermination de la structure du bâtiment</p>
+<p>
+<br/>La structure du bâtiment est déterminée en appliquant le chapitre 2 « Détermination forfaitaire de la classe d'inertie » des règles Th-I « Caractérisation de l'inertie thermique des bâtiments » faisant partie des règles Th-Bat.<br/>La structure est jugée :</p>
+<p>
+<br/>- lourde, si l'inertie du bâtiment est très lourde ou lourde au sens des règles Th-I ;<br/>- moyen, si l'inertie du bâtiment est moyenne au sens des règles Th-I ;<br/>- légère, si l'inertie du bâtiment est légère ou très légère au sens des règles Th-I.</p>
+<p>
+<br/>1.3. Détermination de la géométrie du bâtiment</p>
+<p>
+<br/>Le ratio largeur sur longueur est renseigné par l'inspecteur pour établir s'il s'agit d'un bâtiment carré ou rectangulaire : ratio de 25 %, 50 % ou 75 % pour un bâtiment rectangulaire, et 100 % pour un bâtiment carré.</p>
+<p>
+<br/>1.4. Détermination de l'orientation et du type de façades</p>
+<p>
+<br/>L'inspecteur détermine pour les quatre parois du bâtiment leur orientation respective (Nord/Sud, Nord Est/Sud Ouest, Est/Ouest ou Sud Est/Nord Ouest) ainsi que le type de façade (grande ou petite façade).</p>
+<p>
+<br/>1.5. Estimation de la part de la surface de vitrage par rapport à la surface de chaque façade</p>
+<p>
+<br/>L'inspecteur détermine la part de surface vitrée par rapport à la façade considérée : 0 %, 20 %, 40 %, 60 %, 80 % ou 100 % de surface vitrée.</p>
+<p>
+<br/>1.6. Présence de protections solaires</p>
+<p>
+<br/>L'inspecteur détermine, pour chaque façade, s'il y a présence ou non de protection solaire, ainsi que son emplacement : sans protection solaire, avec protection solaire à l'extérieur ou avec protection solaire à l'intérieur.</p>
+<p>
+<br/>1.7. Détermination de la couleur des façades</p>
+<p>
+<br/>L'inspecteur détermine la couleur des façades : clair, moyen, sombre ou noir. Les couleurs sont définies vis-à-vis des catégories des règles Th-S de l'arrêté du 26 octobre 2010 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments. Ce paramètre permet de prendre en compte l'absorptivité des façades.</p>
+<p>
+<br/>1.8. Détermination du type de vitrage</p>
+<p>
+<br/>L'inspecteur indique pour chaque façade le type de vitrage : simple, double, double basse émissivité à contrôle solaire ou triple.</p>
+<p>
+<br/>1.9. Détermination de la teinte des vitres</p>
+<p>
+<br/>L'inspecteur détermine la teinte des vitres, identique pour toute les façades : claire, teintée ou réfléchissante.</p>
+<p>
+<br/>1.10. Détermination du niveau d'isolation du bâtiment</p>
+<p>
+<br/>Le niveau d'isolation est à déterminer grâce au coefficient Ubat, caractérisant les déperditions thermiques de l'enveloppe : soit Ubat est supérieur ou égal à 1W/m2.K, soit Ubat est inférieur à 1 W/m2.K.</p>
+<p>
+<br/>1.11. Détermination de la charge interne du bâtiment</p>
+<p>
+<br/>Les apports internes sont calculés à partir des éléments à renseigner selon les quatre types suivants :</p>
+<p>
+<br/>- les occupants :<br/>- surface climatisée ;<br/>- nombre d'occupants ;<br/>- l'éclairage : 8 W/m2, 12 W/m2 ou 15 W/m2 ;<br/>- les équipements informatiques (ordinateurs, imprimantes, etc.) : 8 W/m2, 12 W/m2 ou 15 W/m2 ;<br/>- les autres charges : une valeur en W/m2 peut être renseignée directement pour compléter les autres types de charges internes (par exemple machine outil).</p>
+<p>
+<br/>Les charges internes nominales (W/m2) résultantes de la combinaison des éléments ci-dessus sont indiquées dans l'interface.<br/>Les différentes charges sont à examiner vis-à-vis de la surface climatisée.</p>
+<p class="note">
+<br/>Nota. - Le volume d'air neuf est une valeur par défaut prise à 25 m3/h.occupant.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

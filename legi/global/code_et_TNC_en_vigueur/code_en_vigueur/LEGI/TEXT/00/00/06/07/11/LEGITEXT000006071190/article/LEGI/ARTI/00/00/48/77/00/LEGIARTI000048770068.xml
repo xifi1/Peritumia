@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048770068</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/77/00/LEGIARTI000048770068.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R225-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071190" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la recherche" debut="2004-06-16" fin="2999-01-01" id_txt="LEGITEXT000006071190">Code de la recherche</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-01-01" fin="2999-01-01" id="LEGISCTA000048769790">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2024-01-01" fin="2999-01-01" id="LEGISCTA000048770014">Livre II : L'EXERCICE DES ACTIVITÉS DE RECHERCHE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2024-01-01" fin="2999-01-01" id="LEGISCTA000048770028">Titre II : LA RECHERCHE EN MÉDECINE ET BIOLOGIE HUMAINE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2024-01-01" fin="2999-01-01" id="LEGISCTA000048770058">Chapitre V : LES TRAITEMENTS DE DONNÉES À CARACTÈRE PERSONNEL</TITRE_TM>
+<TM>
+<TITRE_TM debut="2024-01-01" fin="2999-01-01" id="LEGISCTA000048770064">Section 2 : Accès aux données relatives au décès des personnes inscrites au répertoire national d'identification des personnes physiques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048770068" num="R225-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le responsable de la recherche adresse au groupement d'intérêt public, dénommé Plateforme des données de santé, mentionné au chapitre II du titre VI du livre IV de la première partie du code de la santé publique, l'autorisation délivrée par la Commission nationale de l'informatique et des libertés, dans les conditions prévues par l'article 76 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés, et un fichier informatique contenant, pour chaque personne inscrite, les informations suivantes : <br/>1° Numéro d'identification individuel propre à l'étude ; <br/>2° Nom de famille ; <br/>3° Prénoms ; <br/>4° Sexe ; <br/>5° Date et lieu de naissance. <br/>Le groupement d'intérêt public mentionné au premier alinéa transmet ce fichier, sans mention de l'identité du demandeur et sans en garder copie, à l'Institut national de la statistique et des études économiques qui y inscrit la date et le lieu du décès ainsi que le numéro d'acte de décès, ces informations étant extraites du répertoire national d'identification des personnes physiques, avant de restituer le fichier au même service de la Plateforme des données de santé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000037809802" naturetexte="LOI" nortexte="" num="76" numtexte="78-17" sens="source" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 - art. 76 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000048709359" datesignatexte="2023-12-27" id="LEGIARTI000048716115" naturetexte="DECRET" nortexte="ESRJ2227040D" num="" numtexte="2023-1321" sens="source" typelien="CODIFICATION">Décret n°2023-1321 du 27 décembre 2023 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000048709359" datesignatexte="2023-12-27" id="LEGIARTI000048716115" naturetexte="DECRET" nortexte="ESRJ2227040D" num="" numtexte="2023-1321" sens="cible" typelien="CREE">Décret n°2023-1321 du 27 décembre 2023 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000006071190" datesignatexte="2999-01-01" id="LEGIARTI000048770070" naturetexte="CODE" nortexte="" num="R225-4" numtexte="" sens="cible" typelien="CITATION">Code de la recherche - art. R225-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGISCTA000041993934" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la santé publique -  Chapitre II : Plateforme des données de santé  (V)</LIEN>
+</LIENS>
+</ARTICLE>

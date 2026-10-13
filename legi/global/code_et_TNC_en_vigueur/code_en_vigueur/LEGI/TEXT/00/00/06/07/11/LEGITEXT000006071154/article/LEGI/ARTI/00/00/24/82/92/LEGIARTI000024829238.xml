@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024829238</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/82/92/LEGIARTI000024829238.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D602</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-11-21</DATE_DEBUT>
+<DATE_FIN>2018-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-06-01" fin="2022-06-09" id="LEGISCTA000006120191">Livre VII : Dispositions applicables à Mayotte</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-11-21" etat="ABROGE" fin="2018-12-31" id="LEGIARTI000024829238" num="D602" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-09-01" etat="MODIFIE" fin="2022-06-09" id="LEGIARTI000043999548" num="D602" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-06-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045885320" num="D602" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application de l'article D. 432-1, les mots : "salaire minimum interprofessionnel de croissance" sont remplacés par les mots : "salaire minimum interprofessionnel garanti".</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024814226" datesignatexte="2011-11-17" id="LEGIARTI000024829228" naturetexte="DECRET" nortexte="JUSK1126207D" num="2" numtexte="2011-1576" sens="cible" typelien="CREE">Décret n°2011-1576 du 17 novembre 2011 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000037884031" datesignatexte="2018-12-28" id="LEGIARTI000038012847" naturetexte="DECRET" nortexte="MTRD1830927D" num="4" numtexte="2018-1337" sens="cible" typelien="ABROGE">Décret n°2018-1337 du 28 décembre 2018 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000023396484" naturetexte="CODE" nortexte="" num="D432-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D432-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047668211</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/66/82/LEGIARTI000047668211.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2022-09-24</DATE_DEBUT>
+<DATE_FIN>2023-06-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000044516724" date_publi="2021-12-19" date_signature="2021-12-13" ministere="Ministère de la transition écologique" nature="ARRETE" nor="TRER2130566A" num="" num_parution_jo="0295">
+<TITRE_TXT c_titre_court="Arrêté du 13 décembre 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000044516724">Arrêté du 13 décembre 2021 fixant les conditions d'achat du biométhane injecté dans les réseaux de gaz naturel</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 décembre 2021" debut="2021-12-20" fin="2023-06-14" id_txt="LEGITEXT000047667712">Arrêté du 13 décembre 2021 fixant les conditions d'achat du biométhane injecté dans les réseaux de gaz naturel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-12-20" fin="2023-06-14" id="LEGISCTA000047667714">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-12-20" etat="MODIFIE" fin="2022-09-24" id="LEGIARTI000047667739" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-09-24" etat="ABROGE" fin="2023-06-14" id="LEGIARTI000047668211" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000044516753" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Tarif d'achat du biométhane produit par la méthanisation en digesteur de produits ou déchets non dangereux, hors matières résultant du traitement des eaux usées urbaines ou industrielles, et injecté dans un réseau de gaz naturel</p>
+<p>Ce tarif d'achat est applicable au biométhane mentionné au 1° de l'article 1er. Il est exprimé en c€/kWh PCS hors TVA.<br/>
+<br/>
+Le tarif applicable est égal à :</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :</p>
+<p>
+ https://www.legifrance.gouv.fr/download/pdf?id=M8Ld4djfu8SiQ7Wj2bdJxGW0XwgUQ3ShjAExzLwSnNs=
+</p>
+<p>où K, Tbase, Pef, Pre et Rai sont calculés de la manière suivante :<br/>
+<br/>
+1° K est défini au IV de la présente annexe ;<br/>
+<br/>
+2° Tbase est fonction de la production annuelle prévisionnelle de l'installation de production de biométhane et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Production annuelle prévisionnelle</th>
+<th>
+<br/>
+			Tbase (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Inférieure ou égale à 5 GWh PCS par an</td>
+<td align="center">
+<br/>
+			12,2</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 5 et 10 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 12,2 et 10,6</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 10 et 15 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 10,6 et 9,8</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 15 et 20 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 9,8 et 9,2</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 20 et 25 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 9,2 et 8,8</td>
+</tr>
+</tbody>
+</table>
+
+<p>3° Pef est fonction de la proportion d'effluents d'élevage et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Proportion d'effluents d'élevage</th>
+<th>
+<br/>
+			Pef (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			0%</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 0% et 60%</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 0 et 1</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Supérieure à 60%</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+</tbody>
+</table>
+
+<p>La proportion d'effluents d'élevage est calculée sur une base annuelle. Elle correspond au ratio entre la masse, en matière brute, des effluents d'élevage utilisés comme intrants de l'installation de production et la masse totale, en matière brute, des intrants de l'installation ;<br/>
+<br/>
+4° Pre est défini de la façon suivante :<br/>
+<br/>
+a) Pour les installations de production de biométhane raccordées à un réseau public de distribution de gaz naturel concédé en application de l'article L. 432-6 du code de l'énergie ou à un réseau public de distribution qui dessert, sur le territoire métropolitain continental, moins de 100 000 clients, le coefficient Pre est fonction de la production annuelle prévisionnelle de l'installation de production de biométhane et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Production annuelle prévisionnelle</th>
+<th>
+<br/>
+			Pre (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Inférieure ou égale à 5 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,3</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 5 et 15 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire 0,3 et 0,1</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 15 et 25 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,1</td>
+</tr>
+</tbody>
+</table>
+
+<p>b) Pour les autres installations de production de biométhane, le coefficient Pre est égal à 0 c€/kWh PCS ;<br/>
+<br/>
+5° Rai est défini de la façon suivante :<br/>
+<br/>
+a) Pour les installations de production de biométhane bénéficiant d'une aide à l'investissement de l'Agence de l'environnement et de la maîtrise de l'énergie (ADEME), le coefficient Rai est égal à 0,5 c€/kWh PCS ;<br/>
+<br/>
+b) Pour les autres installations de production de biométhane, le coefficient Rai est égal à 0 c€/kWh PCS.</p>
+<p>II. - Tarif d'achat du biométhane produit par la méthanisation en digesteur de produits ou déchets non dangereux, y compris des matières résultant du traitement des eaux usées urbaines ou industrielles</p>
+<p>Ce tarif d'achat est applicable au biométhane mentionné au 2° de l'article 1er. Il est exprimé en c€/kWh PCS hors TVA.<br/>
+<br/>
+Le tarif applicable est égal à :</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :</p>
+<p>
+ https://www.legifrance.gouv.fr/download/pdf?id=M8Ld4djfu8SiQ7Wj2bdJxGW0XwgUQ3ShjAExzLwSnNs=
+</p>
+<p>où K, Tbase, p, Peu, Pre et Rai sont calculés de la manière suivante :<br/>
+<br/>
+1° K est défini au IV de la présente annexe ;<br/>
+<br/>
+2° Tbase est fonction de la production annuelle prévisionnelle de l'installation de production de biométhane et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Production annuelle prévisionnelle</th>
+<th>
+<br/>
+			Tbase (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Inférieure ou égale à 5 GWh PCS par an</td>
+<td align="center">
+<br/>
+			12,2</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 5 et 10 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 12,2 et 10,6</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 10 et 15 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 10,6 et 9,8</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 15 et 20 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 9,8 et 9,2</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 20 et 25 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 9,2 et 8,8</td>
+</tr>
+</tbody>
+</table>
+
+<p>3° p correspond au ratio entre la masse, en matière brute, des matières résultant du traitement des eaux usées (hors déchets ou résidus de l'industrie agroalimentaire ou des autres agroindustries) utilisées comme intrants de l'installation de production et la masse totale, en matière brute, des intrants de l'installation. Ce ratio est calculé sur une base annuelle ;<br/>
+<br/>
+4° Peu est fonction de la production annuelle prévisionnelle de l'installation de production de biométhane et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Production annuelle prévisionnelle</th>
+<th>
+<br/>
+			Tbase (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Inférieure ou égale à 10 GWh PCS par an</td>
+<td align="center">
+<br/>
+			2</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 10 et 25 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 2 et 0</td>
+</tr>
+</tbody>
+</table>
+
+<p>5° Pre est défini de la façon suivante :<br/>
+<br/>
+a) Pour les installations de production de biométhane raccordées à un réseau public de distribution de gaz naturel concédé en application de l'article L. 432-6 du code de l'énergie ou à un réseau public de distribution qui dessert, sur le territoire métropolitain continental, moins de 100 000 clients, le coefficient Pre est fonction de la production annuelle prévisionnelle de l'installation de production de biométhane et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Production annuelle prévisionnelle</th>
+<th>
+<br/>
+			Pre (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Inférieure ou égale à 5 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,3</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 5 et 15 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire 0,3 et 0,1</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 15 et 25 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,1</td>
+</tr>
+</tbody>
+</table>
+
+<p>b) Pour les autres installations de production de biométhane, le coefficient Pre est égal à 0 c€/kWh PCS ;<br/>
+<br/>
+6° Rai est défini de la façon suivante :<br/>
+<br/>
+a) Pour les installations de production de biométhane bénéficiant d'une aide à l'investissement de l'Agence de l'environnement et de la maîtrise de l'énergie (ADEME), le coefficient Rai est égal à 0,5 c€/kWh PCS ;<br/>
+<br/>
+b) Pour les autres installations de production de biométhane, le coefficient Rai est égal à 0 c€/kWh PCS.</p>
+<p>III. - Tarif d'achat du biométhane produit en installations de stockage de déchets non dangereux à partir de déchets ménagers et assimilés</p>
+<p>Ce tarif d'achat est applicable au biométhane mentionné au 3° de l'article 1er. Il est également applicable à un mélange de biométhane produit en installations de stockage de déchets non dangereux à partir de déchets ménagers et assimilés et de biométhane produit par la méthanisation en digesteur de produits ou déchets non dangereux sous réserve que la production annuelle prévisionnelle totale soit inférieure ou égale à 25 GWh PCS par an. Il est exprimé en c€/kWh PCS hors TVA.<br/>
+<br/>
+Le tarif applicable est égal à :</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :</p>
+<p>
+ https://www.legifrance.gouv.fr/download/pdf?id=M8Ld4djfu8SiQ7Wj2bdJxGW0XwgUQ3ShjAExzLwSnNs=
+</p>
+<p>où K, Tbase, Pre et Rai sont calculés de la manière suivante :<br/>
+<br/>
+1° K est défini au IV de la présente annexe ;<br/>
+<br/>
+2° Tbase est fonction de la production annuelle prévisionnelle de l'installation de production de biométhane et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Production annuelle prévisionnelle</th>
+<th>
+<br/>
+			Tbase (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Inférieure ou égale à 5 GWh PCS par an</td>
+<td align="center">
+<br/>
+			9,9</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 5 et 10 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 9,9 et 8,8</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 10 et 15 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 8,8 et 7,9</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 15 et 20 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 7,9 et 6,9</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 20 et 25 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire entre 6,9 et 5,9</td>
+</tr>
+</tbody>
+</table>
+
+<p>3° Pre est défini de la façon suivante :<br/>
+<br/>
+a) Pour les installations de production de biométhane raccordées à un réseau public de distribution de gaz naturel concédé en application de l'article L. 432-6 du code de l'énergie ou à un réseau public de distribution qui dessert, sur le territoire métropolitain continental, moins de 100 000 clients, le coefficient Pre est fonction de la production annuelle prévisionnelle de l'installation de production de biométhane et défini par le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Production annuelle prévisionnelle</th>
+<th>
+<br/>
+			Pre (en c€/kWh PCS)</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Inférieure ou égale à 5 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,3</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 5 et 15 GWh PCS par an</td>
+<td align="center">
+<br/>
+			Interpolation linéaire 0,3 et 0,1</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Comprise entre 15 et 25 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,1</td>
+</tr>
+</tbody>
+</table>
+
+<p>b) Pour les autres installations de production de biométhane, le coefficient Pre est égal à 0 c€/kWh PCS ;<br/>
+<br/>
+4° Rai est défini de la façon suivante :<br/>
+<br/>
+a) Pour les installations de production de biométhane bénéficiant d'une aide à l'investissement de l'Agence de l'environnement et de la maîtrise de l'énergie (ADEME), le coefficient Rai est égal à 0,5 c€/kWh PCS ;<br/>
+<br/>
+b) Pour les autres installations de production de biométhane, le coefficient Rai est égal à 0 c€/kWh PCS.</p>
+<p>IV. - Evolution du tarif d'achat</p>
+<p>
+<br/>
+A compter du 24 novembre 2020, il est fixé pour chaque trimestre, représenté par l'indice i, une cible Ci pour la somme des productions annuelles prévisionnelles des contrats d'achat signés entre le 24 novembre 2020 et la fin du trimestre i définie ci-après :</p>
+<p>
+<br/>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :</p>
+<p>
+ https://www.legifrance.gouv.fr/download/pdf?id=xLDRKVjQqhWNU3mF3FYj4dw-0m97ritIE4ihC6z26fY=
+</p>
+<p>
+<br/>
+A l'issue de chaque trimestre i, il est défini un coefficient Di en fonction de la somme des productions annuelles prévisionnelles des contrats d'achat signés au cours des trimestres i - 1 et i et de la différence entre la somme Si des productions annuelles prévisionnelles, et le cas échéant des capacités maximales de production multipliées par un coefficient de conversion égal à 0,09 GWh PCS par an / Nm3/h, des contrats d'achat signés entre le 24 novembre 2020 et la fin du trimestre i et la cible Ci :<br/>
+<br/>
+1° Si la somme des productions annuelles prévisionnelles des contrats d'achat signés au cours des trimestres i - 1 et i est supérieure à 2000 GWh PCS par an, le coefficient Di est égal à 0,500 ;<br/>
+<br/>
+2° Si la somme des productions annuelles prévisionnelles des contrats d'achat signés au cours des trimestres i - 1 et i est inférieure ou égale à 2000 GWh PCS par an, le coefficient Di est fonction de la différence Si - Ci et défini par le tableau ci-après :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Différence entre la somme des productions annuelles prévisionnelles des contrats d'achat signés entre le 24 novembre 2020 et la fin du trimestre i et la cible :<br/>
+<br/>
+			Si - Ci</th>
+<th>
+<br/>
+			Valeur du coefficient Di</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Inférieure ou égale à 0 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,000</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 0 GWh PCS par an et inférieure ou égale à 200 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,030</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 200 GWh PCS par an et inférieure ou égale à 400 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,059</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 400 GWh PCS par an et inférieure ou égale à 600 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,087</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 600 GWh PCS par an et inférieure ou égale à 800 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,115</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 800 GWh PCS par an et inférieure ou égale à 1000 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,141</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 1000 GWh PCS par an et inférieure ou égale à 1200 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,167</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 1200 GWh PCS par an et inférieure ou égale à 1400 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,192</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 1400 GWh PCS par an et inférieure ou égale à 1600 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,216</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 1600 GWh PCS par an et inférieure ou égale à 1800 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,240</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 1800 GWh PCS par an et inférieure ou égale à 2000 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,263</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 2000 GWh PCS par an et inférieure ou égale à 3000 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,300</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 3000 GWh PCS par an et inférieure ou égale à 4000 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,400</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Supérieure à 4000 GWh PCS par an</td>
+<td align="center">
+<br/>
+			0,500</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+Le coefficient K est calculé en utilisant la formule suivante :</p>
+<br/>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :</p>
+<p>
+ https://www.legifrance.gouv.fr/download/pdf?id=xLDRKVjQqhWNU3mF3FYj4dw-0m97ritIE4ihC6z26fY=
+</p>
+<p>
+<br/>
+formule dans laquelle :<br/>
+<br/>
+a) L'indice N correspond au trimestre durant lequel le contrat d'achat est signé ;<br/>
+<br/>
+b) Le symbole (1 - 0,5%)N-1 vaut 1 lorsque N est égal à 1 ;<br/>
+<br/>
+c) ICHTrev-TS est la dernière valeur définitive connue au premier jour du trimestre civil d'indice N de l'indice du coût horaire du travail (tous salariés) dans les industries mécaniques et électriques ;<br/>
+<br/>
+d) FM0ABE0000 est la dernière valeur définitive connue au premier jour du trimestre civil d'indice N de l'indice des prix à la production de l'industrie et des services aux entreprises pour l'ensemble de l'industrie (marché français) ;<br/>
+<br/>
+e) ICHTrev-TS0 et FM0ABE00000 sont les dernières valeurs définitives connues à la date du 24 novembre 2020 ;<br/>
+<br/>
+f) Le symbole DN-2 est égal à 0 lorsque N vaut 1 ou 2, et est égal au coefficient Di décrit à la présente annexe pour i égal à N - 2 lorsque N est strictement supérieur à 2.</p>
+<div>
+<div>
+<p>V. - Indexation du tarif d'achat</p>
+</div>
+</div>
+<p>Le tarif d'achat dont bénéficie un producteur de biométhane est indexé chaque année à partir de la prise d'effet du contrat d'achat. Cette indexation s'effectue annuellement au 1er novembre par l'application du coefficient L défini ci-après :<br/>
+<br/>
+L = 0,3 + 0,3 * ICHTrev-TS/ICHTrev-TS0 + 0,4 * FM0ABE0000/FM0ABE00000<br/>
+<br/>
+formule dans laquelle :<br/>
+<br/>
+1° ICHTrev-TS est la dernière valeur définitive connue au 1er novembre de chaque année de l'indice du coût horaire du travail (tous salariés) dans les industries mécaniques et électriques ;<br/>
+<br/>
+2° FM0ABE0000 est la dernière valeur définitive connue au 1er novembre de chaque année de l'indice des prix à la production de l'industrie et des services aux entreprises pour l'ensemble de l'industrie (marché français) ;<br/>
+<br/>
+3° ICHTrev-TS0 et FM0ABE00000 sont les dernières valeurs définitives connues à la date de prise d'effet du contrat d'achat.</p>
+<p>VI. - Exigences en termes d'efficacité énergétique et environnementale des installations</p>
+<p>Les besoins en énergie liés au chauffage du digesteur pour une installation de méthanisation ainsi qu'à l'épuration du biogaz et à l'oxydation des évents pour toute installation ne sont pas satisfaits par une énergie fossile.<br/>
+<br/>
+Les besoins en énergie liés au chauffage du digesteur d'une installation de méthanisation sont satisfaits par :<br/>
+<br/>
+1° L'énergie issue de l'utilisation du biogaz ou du biométhane produits par cette installation ;<br/>
+<br/>
+2° Par récupération de la chaleur fatale issue du système d'épuration ou de compression de l'installation de production ;<br/>
+<br/>
+3° Par récupération de la chaleur fatale issue d'un équipement installé sur site dans le cas d'une installation produisant du biogaz à partir de matières telles que boues, graisses, liquides organiques résultant du traitement des eaux usées urbaines.<br/>
+<br/>
+La consommation électrique du système d'épuration et, le cas échéant, de traitement des évents est inférieure à 0,6 kWhe/Nm³ de biogaz à traiter. Le système d'épuration comprend les unités fonctionnelles de désulfuration, décarbonation et séchage du biogaz, qu'elles soient séparées au cours du process d'épuration ou non.<br/>
+<br/>
+Les dispositions précédentes ne s'appliquent pas pendant les périodes de démarrage ou de redémarrage de l'installation.</p>
+<p>VII. - Caractéristiques du dispositif de comptage mentionné au troisième alinéa de l'article D. 446-13 du code de l'énergie
+</p>
+<p>Toute installation de production de biométhane non raccordée par canalisation à réseau de gaz naturel est équipée d'un dispositif de comptage du biométhane produit, qui respecte les dispositions du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure.<br/>
+<br/>
+L'exploitant tient à la disposition du préfet et de la Commission de régulation de l'énergie les données en énergie du gaz produit, exprimées en kilowatt-heure (kWh) ou mégajoules (MJ). Cette quantité d'énergie est déterminée sur la base de la quantité (volume ou masse) de gaz produit déterminée par un instrument de mesure légal respectant les dispositions du décret n° 2001-387 du 3 mai 2001 et convertie en énergie en utilisant le pouvoir calorifique supérieur de ce gaz (PCS). Ce PCS sera déterminé au moins une fois par jour avec un instrument respectant les dispositions du décret n° 2001-387 du 3 mai 2001.</p>
+<p>VIII. - Pièces justificatives</p>
+<p>Le producteur tient à la disposition du préfet l'ensemble des justificatifs nécessaires au calcul du tarif d'achat applicable à l'installation de production de biométhane.<br/>
+<br/>
+L'exploitant transmet annuellement au préfet (directeur régional de l'environnement, de l'aménagement et du logement ou directeur régional de l'industrie, de la recherche et de l'environnement) un rapport de synthèse sur le fonctionnement de l'installation de production. Ce rapport transmis avant le 31 mars contient en particulier les pièces permettant d'attester la nature et les proportions respectives des intrants utilisés par l'installation et la consommation d'électricité du système d'épuration telle que visée au VI de la présente annexe. Le cas échéant, il fournit également les informations relatives à l'addition de propane ou de butane lors de l'injection du biométhane dans les réseaux de gaz naturel, laquelle serait rendue nécessaire par le respect des prescriptions techniques des gestionnaires de réseau mentionnées à l'article D. 446-13 du code de l'énergie.<br/>
+<br/>
+Si l'une des pièces susmentionnées est manquante ou incomplète, l'administration avise le producteur, qui dispose d'un mois supplémentaire, à compter de la réception de la notification, pour la fournir ou la compléter. A l'issue de ce délai, l'installation perd le bénéfice des primes dont la justification n'est pas faite jusqu'à correction de l'irrégularité.</p>
+<p>IX. - Informations à fournir dans le bilan trimestriel des contrats d'achat de biométhane effectué par les fournisseurs de gaz naturel en direction de la commission de régulation de l'énergie</p>
+<p>Dans le bilan trimestriel qu'il adresse à la Commission de régulation, chaque fournisseur de gaz naturel ayant reçu une demande de contrat d'achat ou ayant signé un contrat d'achat de biométhane inclut a minima les tableaux ci-dessous complétés en fonction des contrats en cours, des demandes de contrat d'achat, des contrats signés, des prises d'effet de contrat, des contrats ayant fait l'objet d'un avenant modifiant la production annuelle prévisionnelle de l'installation, des contrats résiliés et des contrats arrivés à échéance au cours du trimestre considéré.<br/>
+<br/>
+1° Bilan des contrats d'achat en cours</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">
+<br/>
+			Identification de l'installation de production de biométhane</th>
+<th rowspan="2">
+<br/>
+			Date de signature du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Contrat ayant pris effet</th>
+<th rowspan="2">
+<br/>
+			Date de prise d'effet du contrat</th>
+<th rowspan="2">
+<br/>
+			Filière</th>
+<th rowspan="2">
+<br/>
+			Production annuelle prévisionnelle de l'installation (GWh PCS/an)</th>
+<th rowspan="2">
+<br/>
+			Tarif de référence<br/>
+<br/>
+			(c€/kWh PCS hors taxe)</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Nom</th>
+<th>
+<br/>
+			Adresse</th>
+<th>
+<br/>
+			Numéro Siret</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>2° Demandes de contrat d'achat</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">
+<br/>
+			Identification de l'installation de production de biométhane</th>
+<th rowspan="2">
+<br/>
+			Date de réception de la demande</th>
+<th rowspan="2">
+<br/>
+			Filière</th>
+<th rowspan="2">
+<br/>
+			Production annuelle prévisionnelle de l'installation (GWh PCS/an)</th>
+<th rowspan="2">
+<br/>
+			Tarif de référence (c€/kWh PCS hors taxe)</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Nom</th>
+<th>
+<br/>
+			Adresse</th>
+<th>
+<br/>
+			Numéro Siret</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>3° Signatures de contrat d'achat</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">
+<br/>
+			Identification de l'installation de production de biométhane</th>
+<th rowspan="2">
+<br/>
+			Date de signature du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Filière</th>
+<th rowspan="2">
+<br/>
+			Production annuelle prévisionnelle de l'installation (GWh PCS/an)</th>
+<th rowspan="2">
+<br/>
+			Tarif de référence (c€/kWh PCS hors taxe)</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Nom</th>
+<th>
+<br/>
+			Adresse</th>
+<th>
+<br/>
+			Numéro Siret</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>4° Prises d'effet de contrat d'achat</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">
+<br/>
+			Identification de l'installation de production de biométhane</th>
+<th rowspan="2">
+<br/>
+			Date de signature du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Date de prise d'effet du contrat</th>
+<th rowspan="2">
+<br/>
+			Filière</th>
+<th rowspan="2">
+<br/>
+			Production annuelle prévisionnelle de l'installation (GWh PCS/an)</th>
+<th rowspan="2">
+<br/>
+			Tarif de référence (c€/kWh PCS hors taxe)</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Nom</th>
+<th>
+<br/>
+			Adresse</th>
+<th>
+<br/>
+			Numéro Siret</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>5° Contrats d'achat ayant fait l'objet d'un avenant modifiant la production annuelle prévisionnelle de l'installation</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">
+<br/>
+			Identification de l'installation de production de biométhane</th>
+<th rowspan="2">
+<br/>
+			Date de signature du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Date de prise d'effet du contrat</th>
+<th rowspan="2">
+<br/>
+			Filière</th>
+<th rowspan="2">
+<br/>
+			Date de signature de l'avenant</th>
+<th colspan="2">
+<br/>
+			Production annuelle prévisionnelle de l'installation (GWh PCS/an)</th>
+<th colspan="2">
+<br/>
+			Tarif de référence (c€/kWh PCS hors taxe)</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Nom</th>
+<th>
+<br/>
+			Adresse</th>
+<th>
+<br/>
+			Numéro Siret</th>
+<th>
+<br/>
+			Avant l'avenant</th>
+<th>
+<br/>
+			Après l'avenant</th>
+<th>
+<br/>
+			Avant l'avenant</th>
+<th>
+<br/>
+			Après l'avenant</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>6° Résiliations de contrat d'achat</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">
+<br/>
+			Identification de l'installation de production de biométhane</th>
+<th rowspan="2">
+<br/>
+			Date de signature du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Date de prise d'effet du contrat</th>
+<th rowspan="2">
+<br/>
+			Date de résiliation du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Filière</th>
+<th rowspan="2">
+<br/>
+			Production annuelle prévisionnelle de l'installation (GWh PCS/an)</th>
+<th rowspan="2">
+<br/>
+			Tarif de référence (c€/kWh PCS hors taxe)</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Nom</th>
+<th>
+<br/>
+			Adresse</th>
+<th>
+<br/>
+			Numéro Siret</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>7° Echéances de contrat d'achat</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="3">
+<br/>
+			Identification de l'installation de production de biométhane</th>
+<th rowspan="2">
+<br/>
+			Date de<br/>
+<br/>
+			signature du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Date de prise<br/>
+<br/>
+			d'effet du contrat</th>
+<th rowspan="2">
+<br/>
+			Date d'échéance du contrat d'achat</th>
+<th rowspan="2">
+<br/>
+			Filière</th>
+<th rowspan="2">
+<br/>
+			Production annuelle prévisionnelle de l'installation (GWh PCS/an)</th>
+<th rowspan="2">
+<br/>
+			Tarif de référence (c€/kWh PCS hors taxe)</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Nom</th>
+<th>
+<br/>
+			Adresse</th>
+<th>
+<br/>
+			Numéro Siret</th>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000579193" datesignatexte="2001-05-03" id="JORFTEXT000000579193" naturetexte="DECRET" nortexte="ECOI0100116D" num="" numtexte="2001-387" sens="source" typelien="CITATION">Décret n°2001-387 du 3 mai 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000046321841" datesignatexte="2022-09-20" id="LEGIARTI000047668171" naturetexte="ARRETE" nortexte="ENER2221906A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 20 septembre 2022 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000047670236" datesignatexte="2023-06-10" id="LEGIARTI000047671488" naturetexte="ARRETE" nortexte="ENER2312725A" num="14" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 10 juin 2023 - art. 14 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749521" naturetexte="CODE" nortexte="" num="D446-13" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D446-13</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986903" naturetexte="CODE" nortexte="" num="L432-6" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L432-6</LIEN>
+</LIENS>
+</ARTICLE>

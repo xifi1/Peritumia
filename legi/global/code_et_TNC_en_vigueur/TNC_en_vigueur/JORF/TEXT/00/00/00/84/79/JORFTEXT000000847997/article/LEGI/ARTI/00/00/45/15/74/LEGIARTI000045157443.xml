@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045157443</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/15/74/LEGIARTI000045157443.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>1987-08-01</DATE_DEBUT>
+<DATE_FIN>2025-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000847997" date_publi="1953-10-01" date_signature="1953-09-30" ministere="" nature="DECRET" nor="" num="53-978" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°53-978 du 30 septembre 1953" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000847997">Décret n°53-978 du 30 septembre 1953 ORIENTATION DE LA PRODUCTION CIDRICOLE ET COMMERCIALISATION DES CIDRES ET POIRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°53-978 du 30 septembre 1953" debut="1953-10-01" fin="1987-08-01" id_txt="LEGITEXT000006060679">Décret n°53-978 du 30 septembre 1953 relatif à l'orientation de la production cidricole et à la commercialisation des cidres et des poirés </TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°53-978 du 30 septembre 1953" debut="1987-08-01" fin="2025-07-01" id_txt="LEGITEXT000045079169">Décret n°53-978 du 30 septembre 1953 relatif à l'orientation de la production cidricole et à la commercialisation des cidres, des poirés et de certaines boissons similaires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-08-01" fin="2025-07-01" id="LEGISCTA000006096646">Titre II : Cidres, poirés et boissons alcooliques similaires</TITRE_TM>
+<TITRE_TM debut="1953-10-01" fin="1987-08-01" id="LEGISCTA000046495025">Titre II : Cidres, poirés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1987-08-01" fin="2025-07-01" id="LEGISCTA000006120742">Section 4 : Présentation et étiquetage</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1953-10-01" etat="ABROGE" fin="1984-12-21" id="LEGIARTI000006546259" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="1987-08-01" etat="ABROGE_DIFF" fin="2025-07-01" id="LEGIARTI000045157443" num="15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  Décret 2001-725 du 31 juillet 2001 art. 8 7° : Le décret du 19 décembre 1910 est abrogé à compter de la date de publication de l'arrêté prévu à l'article 2 du décret 2001-725. Il est uniquement abrogé en tant qu'il concerne les auxiliaires technologiques inscrits sur la liste établie par cet arrêté.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les bouteilles utilisées pour le conditionnement des cidres bouchés et des poirés bouchés sous des volumes nominaux égaux ou supérieurs à 37,5 centilitres doivent être de type champenoise et fermées au moyen de bouchons de type champignon.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret 1910-12-19</LIEN>
+<LIEN cidtexte="JORFTEXT000000705541" datesignatexte="1987-07-29" id="LEGIARTI000006557463" naturetexte="DECRET" nortexte="ECOC8700004D" num="1" numtexte="87-600" sens="source" typelien="MODIFICATION">Décret n°87-600 du 29 juillet 1987 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000589327" datesignatexte="2001-07-31" id="LEGIARTI000006599920" naturetexte="DECRET" nortexte="ECOC0100069D" num="2" numtexte="2001-725" sens="source" typelien="CITATION">Décret n°2001-725 du 31 juillet 2001 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000000589327" datesignatexte="2001-07-31" id="LEGIARTI000006599929" naturetexte="DECRET" nortexte="ECOC0100069D" num="8" numtexte="2001-725" sens="source" typelien="CITATION">Décret n°2001-725 du 31 juillet 2001 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000051223792" datesignatexte="2025-02-20" id="LEGIARTI000051224998" naturetexte="DECRET" nortexte="ECOC2423878D" num="8" numtexte="2025-162" sens="cible" typelien="ABROGE">Décret n°2025-162 du 20 février 2025 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

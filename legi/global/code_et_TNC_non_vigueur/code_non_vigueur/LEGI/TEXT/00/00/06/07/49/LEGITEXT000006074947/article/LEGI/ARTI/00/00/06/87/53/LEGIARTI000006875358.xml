@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006875358</ID>
+<ANCIEN_ID>URAXXXXXXXX1X032L00AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/53/LEGIARTI000006875358.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L32</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1990-12-22</DATE_DEBUT>
+<DATE_FIN>1999-06-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074947" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la route" debut="1954-07-10" fin="2001-06-01" id_txt="LEGITEXT000006074947">Code de la route (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-16" fin="2001-06-01" id="LEGISCTA000006111305">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-12-22" fin="2001-06-01" id="LEGISCTA000006131029">TITRE VIII : ENREGISTREMENT ET COMMUNICATION DES INFORMATIONS RELATIVES À LA DOCUMENTATION EXIGÉE POUR LA CONDUITE ET LA CIRCULATION DES VÉHICULES.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-12-22" etat="MODIFIE" fin="1999-06-24" id="LEGIARTI000006875358" num="L32" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-06-24" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875359" num="L32" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sans préjudice de l'application des lois d'amnistie, les informations relatives aux condamnations judiciaires, aux amendes forfaitaires et aux mesures administratives affectant le permis de conduire doivent être effacées lorsque s'est écoulé un délai de six ans sans que soit à nouveau intervenue une décision judiciaire, une mesure administrative mentionnée au 3° de l'article L. 30 ou une mesure établissant la réalité d'une infraction dans les conditions prévues à l'article L. 11-1.<br/>
+<br/>   Le délai prévu à l'alinéa précédent court :<br/>
+<br/>   1° Pour les condamnations judiciaires, à compter du jour où la dernière condamnation est devenue définitive ;<br/>
+<br/>   2° Pour les amendes forfaitaires, à compter du jour du paiement de la dernière amende, ou de l'émission du titre exécutoire de cette amende ;<br/>
+<br/>   3° Pour les mesures administratives, à compter du jour de la dernière décision.<br/>
+<br/>   Au cas où une mesure administrative est annulée, l'effacement des informations relatives à cette mesure est effectué au jour de la décision judiciaire ou administrative prononçant cette annulation.<br/>
+<br/>   Le délai est porté à dix ans, à compter du jour où la condamnation est devenue définitive, lorsqu'il est fait application du paragraphe IV de l'article L. 15 du présent code.<br/>
+<br/>   Le délai est réduit à trois ans à compter du jour où la dernière condamnation est devenue définitive, du jour du paiement de la dernière amende ou de l'émission du titre exécutoire de cette amende pour les informations mentionnées au 8° de l'article L. 30 du présent code.<br/>
+<br/>   Le délai est réduit à deux ans à compter du jour de l'enregistrement pour les informations relatives aux permis de conduire dont la délivrance est sollicitée.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339150" datesignatexte="1958-12-15" id="JORFTEXT000000339150" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1216" sens="source" typelien="CODIFICATION">Ordonnance 58-1216 1958-12-15 JORF 16 décembre 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000000343053" datesignatexte="1990-12-19" id="LEGIARTI000006878821" naturetexte="LOI" nortexte="INTX9000145L" num="1" numtexte="90-1131" sens="source" typelien="CREATION">Loi n°90-1131 du 19 décembre 1990 - art. 1 () JORF 22 décembre 1990</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la route L30, L11-1, L15</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006841011" naturetexte="CODE" nortexte="" num="L225-2" numtexte="" sens="source" typelien="CONCORDE">Code de la route. - art. L225-2 (M)</LIEN>
+</LIENS>
+</ARTICLE>

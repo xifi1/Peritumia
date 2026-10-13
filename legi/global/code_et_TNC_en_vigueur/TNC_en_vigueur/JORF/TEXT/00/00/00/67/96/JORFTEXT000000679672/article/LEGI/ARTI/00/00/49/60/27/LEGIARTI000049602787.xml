@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049602787</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/60/27/LEGIARTI000049602787.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-06-09</DATE_DEBUT>
+<DATE_FIN>1998-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000679672" date_publi="1983-12-07" date_signature="1983-12-01" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 1 décembre 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000679672">Arrêté du 1er décembre 1983 déterminant les conditions techniques et d’exploitation des stations radio-électriques d’amateur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 décembre 1983" debut="1983-12-07" fin="2999-01-01" id_txt="LEGITEXT000049601463">Arrêté du 1er décembre 1983 déterminant les conditions techniques et d’exploitation des stations radio-électriques d’amateur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-12-07" fin="2999-01-01" id="LEGISCTA000049601474">Chapitre Ier : Dispositions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-12-07" etat="MODIFIE" fin="1993-06-09" id="LEGIARTI000049601494" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-06-09" etat="ABROGE" fin="1998-10-01" id="LEGIARTI000049602787" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les autorisations administratives délivrées aux radioamateurs sont classées en quatre groupes : A, B, C et E. </p>
+<p>Les titulaires d’une licence du groupe D sont reclassés dans le groupe E à la date de notification de leur nouvel indicatif. </p>
+<p>Les bandes de fréquences et les classes d’émission autorisées pour chaque groupe figurent aux tableaux des annexes I. 1 et I. 2.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000679672" datesignatexte="1983-12-01" id="LEGIARTI000049604914" naturetexte="ARRETE" nortexte="" num="Annexe I-1" numtexte="" sens="source" typelien="CITATION">Arrêté du 1 décembre 1983 - art. Annexe I-1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000679672" datesignatexte="1983-12-01" id="LEGIARTI000049604924" naturetexte="ARRETE" nortexte="" num="Annexe I-2" numtexte="" sens="source" typelien="CITATION">Arrêté du 1 décembre 1983 - art. Annexe I-2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000345963" datesignatexte="1993-05-04" id="LEGIARTI000049603387" naturetexte="ARRETE" nortexte="INDP9320206A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 4 mai 1993 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000190511" datesignatexte="1998-05-14" id="LEGIARTI000050129269" naturetexte="ARRETE" nortexte="ECOI9800415A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 14 mai 1998 - art. 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030129763</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/12/97/LEGIARTI000030129763.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-01-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000667484" date_publi="1990-02-03" date_signature="1990-01-05" ministere="" nature="ARRETE" nor="BUDL9000013A" num="" num_parution_jo="0029">
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000667484">Arrêté du 5 janvier 1990 MODIFIANT L'ARRETE RELATIF AU TRAITEMENT INFORMATISE D'IMPOT SUR LE REVENU (IR) A LA DIRECTION GENERALE DES IMPOTS (DGI)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 1990" debut="2015-01-16" fin="2999-01-01" id_txt="LEGITEXT000030129771">Arrêté du 5 janvier 1990 relatif au traitement informatisé d'impôt sur le revenu à la direction générale des finances publiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 1990" debut="1990-02-03" fin="2015-01-16" id_txt="LEGITEXT000006059407">Arrêté du 5 janvier 1990 modifiant l'arrêté relatif au traitement informatisé d'impôt sur le revenu à la direction générale des impôts</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-02-03" etat="MODIFIE" fin="2005-09-14" id="LEGIARTI000006331704" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-09-14" etat="MODIFIE" fin="2015-01-16" id="LEGIARTI000006331705" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-01-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030129763" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'application Impôt sur le revenu communique des éléments aux applications suivantes :</p>
+<p>1. (Supprimé) ;</p>
+<p>2. Simplification des informations de recoupement : les éléments constitutifs de bases d'imposition déclarées par les contribuables ;</p>
+<p>3. Procédé d'examen et de recherche des changements d'évaluations (Perceval) : les éléments afférents aux charges de logements et aux revenus fonciers ;</p>
+<p>4. Taxe d'habitation : situation au regard de l'IR et année correspondant à l'imposition ou à la non-imposition et situation familiale ;</p>
+<p>5. Informatisation de l'inspection d'assiette et de documentation (ILIAD) : toutes les données des personnes destinées à initialiser annuellement les bases locales ;</p>
+<p>6. Impôt de solidarité sur la fortune (ISF) : les éléments permettant à l'application ISF de déterminer les redevables pouvant entrer dans le champ d'application de cet impôt ;</p>
+<p>7. Transfert de données fiscales (TDF) : les éléments d'imposition nécessaires à la détermination des taux de cotisations et du taux de contribution sociale généralisée et au contrôle des ressources des assurés ou allocataires relevant des organismes visés à l'article L. 152 du livre des procédures fiscales susvisé ;</p>
+<p>8. Base nationale des particuliers (ADONIS) : les avis d'imposition et rôles supplémentaires afférents à l'impôt sur le revenu et aux contributions sociales (CSG et CRDS) ;</p>
+<p>9. Entrepôt national SIRIUS-Part : les informations relatives à la situation familiale et les éléments d'imposition des redevables à l'impôt sur le revenu.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030098138" datesignatexte="2015-01-07" id="LEGIARTI000030098781" naturetexte="ARRETE" nortexte="FCPE1500449A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 7 janvier 2015 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

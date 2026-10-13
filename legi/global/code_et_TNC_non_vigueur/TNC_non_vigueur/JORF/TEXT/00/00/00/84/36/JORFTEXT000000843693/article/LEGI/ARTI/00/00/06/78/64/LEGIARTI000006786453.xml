@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006786453</ID>
+<ANCIEN_ID>SSIAZXXXXXX001AXXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/64/LEGIARTI000006786453.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1989-03-09</DATE_DEBUT>
+<DATE_FIN>2000-12-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000843693" date_publi="1989-03-09" date_signature="1989-03-03" ministere="" nature="ARRETE" nor="AGRS8900311A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 mars 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000843693">Arrêté du 3 mars 1989 FIXANT LA SUPERFICIE PLAFOND PREVUE A L'ART. 4 DU DECRET DU 20-01-1989 PORTANT APPLICATION AUX DEPARTEMENTS D'OUTRE-MER DE LA LOI 881088 DU 01-12-1988 RELATIVE AU REVENU MINIMUM D'INSERTION (RMI)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mars 1989" debut="1989-03-09" fin="2011-03-13" id_txt="LEGITEXT000006058839">Arrêté du 3 mars 1989 fixant la superficie plafond prévue à l'article 4 du décret du 20 janvier 1989 portant application aux départements d'outre-mer de la loi n° 88-1088 du 1er décembre 1988 relative au revenu minimum d'insertion</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-03-09" etat="MODIFIE" fin="2000-12-23" id="LEGIARTI000006786453" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-12-23" etat="ABROGE" fin="2011-03-13" id="LEGIARTI000006786454" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La superficie plafond prévue à l'article 4 du décret du 20 janvier 1989 susvisé est fixée à trois hectares pondérés par personne non salariée participant à la mise en valeur d'une exploitation agricole et répondant aux conditions de l'article 2 de la loi du 1er décembre 1988 susvisée.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Décret 1989-01-20 art. 4</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret 1989-01-20 art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000875188" datesignatexte="1988-12-01" id="JORFTEXT000000875188" naturetexte="LOI" nortexte="ASEX8800072L" num="" numtexte="88-1088" sens="source" typelien="TXT_SOURCE">Loi 88-1088 1988-12-01</LIEN>
+<LIEN cidtexte="JORFTEXT000000875188" datesignatexte="1988-12-01" id="LEGIARTI000006756315" naturetexte="LOI" nortexte="ASEX8800072L" num="2" numtexte="88-1088" sens="source" typelien="CITATION">Loi n°88-1088 du 1 décembre 1988 - art. 2 (P)</LIEN>
+</LIENS>
+</ARTICLE>

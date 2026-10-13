@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006516552</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X508D00A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/65/LEGIARTI000006516552.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D508</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1998-12-09</DATE_DEBUT>
+<DATE_FIN>2022-06-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2010-12-29" id="LEGISCTA000006150976">Chapitre XI : De différentes catégories de détenus</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023411117">Chapitre XI : De différentes catégories de personnes détenues</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-12-09" fin="2999-01-01" id="LEGISCTA000006166236">Section 3 : Des détenus appartenant aux forces armées</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-05" etat="MODIFIE" fin="1998-12-09" id="LEGIARTI000006516551" num="D508" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-12-09" etat="MODIFIE" fin="2022-06-09" id="LEGIARTI000006516552" num="D508" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-06-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045882764" num="D508" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Les détenus militaires en état de prévention devant un tribunal des forces armées ne doivent pas être placés en commun avec des détenus non militaires. <br/>
+<br/>Après condamnation, ils sont soumis au même régime que les autres condamnés de leur catégorie, compte tenu des dispositions de l'article 718. Toutefois, les mesures visées aux articles 723 et 723-3 ne peuvent être accordées aux condamnés militaires qu'avec l'accord préalable de l'autorité militaire dont relèvent les intéressés.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret 59-322 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="SPEC_APPLI">Décret 59-322 1959-02-23 art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000000574067" datesignatexte="1998-12-08" id="LEGIARTI000006499412" naturetexte="DECRET" nortexte="JUSE9840060D" num="172" numtexte="98-1099" sens="source" typelien="MODIFICATION">Décret n°98-1099 du 8 décembre 1998 - art. 172 () JORF 9 décembre 1998</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045493414" naturetexte="CODE" nortexte="" num="D216-13" numtexte="" sens="cible" typelien="CONCORDANCE">Code pénitentiaire - art. D216-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577932" naturetexte="CODE" nortexte="" num="718" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 718 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577985" naturetexte="CODE" nortexte="" num="723" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577998" naturetexte="CODE" nortexte="" num="723-3" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

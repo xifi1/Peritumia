@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030977555</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/97/75/LEGIARTI000030977555.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2020-01-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020468093" date_publi="2009-04-01" date_signature="2009-03-31" ministere="Ministère du budget, des comptes publics et de la fonction publique" nature="DECRET" nor="PRMG0903198D" num="2009-360" num_parution_jo="0077">
+<TITRE_TXT c_titre_court="Décret n° 2009-360 du 31 mars 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020468093">Décret n° 2009-360 du 31 mars 2009 relatif aux emplois de direction de l'administration territoriale de l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2009-360&#10; du 31 mars 2009" debut="2009-04-02" fin="2020-01-02" id_txt="LEGITEXT000020469322">Décret n° 2009-360 du 31 mars 2009 relatif aux emplois de direction de l'administration territoriale de l'Etat</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-04-02" fin="2020-01-02" id="LEGISCTA000020469331">CHAPITRE IV : DISPOSITIONS TRANSITOIRES ET FINALES</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-04-02" etat="MODIFIE" fin="2010-03-03" id="LEGIARTI000020469369" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-03-03" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000021898697" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-01-01" etat="ABROGE" fin="2020-01-02" id="LEGIARTI000030977555" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020468125" num="20" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les fonctionnaires qui occupaient, à la date de publication du présent décret, un emploi de chef de services déconcentrés mentionné par un des décrets énumérés en annexe au décret du 18 juin 2001 susvisé conservent, à titre personnel et s'ils y ont intérêt, le bénéfice de l'indice qu'ils détenaient dans cet emploi, lorsqu'ils sont nommés dans un emploi régi par le présent décret.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000224572" datesignatexte="2001-06-18" id="JORFTEXT000000224572" naturetexte="DECRET" nortexte="PRMG0170142D" num="" numtexte="2001-529" sens="source" typelien="CITATION">Décret n° 2001-529 du 18 juin 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000030967997" datesignatexte="2015-07-31" id="LEGIARTI000030973514" naturetexte="DECRET" nortexte="RDFF1510331D" num="14" numtexte="2015-984" sens="cible" typelien="MODIFIE">DÉCRET n°2015-984 du 31 juillet 2015 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000039727701" datesignatexte="2019-12-31" id="LEGIARTI000041434330" naturetexte="DECRET" nortexte="CPAF1932827D" num="82" numtexte="2019-1594" sens="cible" typelien="ABROGE">Décret n°2019-1594 du 31 décembre 2019 - art. 82 (V)</LIEN>
+</LIENS>
+</ARTICLE>

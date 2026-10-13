@@ -1,0 +1,5027 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030127261</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/12/72/LEGIARTI000030127261.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>(suite Ib)</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2013-12-18</DATE_DEBUT>
+<DATE_FIN>2018-09-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028333683" date_publi="2013-12-17" date_signature="2013-11-15" ministere="Ministère de l'enseignement supérieur et de la recherche" nature="ARRETE" nor="ESRS1326216A" num="" num_parution_jo="0292">
+<TITRE_TXT c_titre_court="Arrêté du 15 novembre 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028333683">Arrêté du 15 novembre 2013 portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « systèmes numériques », option A « informatique et réseaux » et option B « électronique et communications »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 novembre 2013" debut="2013-12-18" fin="2025-01-01" id_txt="LEGITEXT000028334068">Arrêté du 15 novembre 2013 portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « systèmes numériques », option A « informatique et réseaux » et option B « électronique et communications »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-12-18" fin="2025-01-01" id="LEGISCTA000028472099">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-12-18" etat="MODIFIE" fin="2018-09-03" id="LEGIARTI000030127261" num="(suite Ib)" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-09-03" etat="ABROGE" fin="2025-01-01" id="LEGIARTI000036675867" num="(suite Ib)" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Programme de sciences physiques de 2e année : option IR</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" width="680">
+<p align="left">3. TRAITEMENT NUMERIQUE DU SIGNAL</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Notions et contenus</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Capacités exigibles</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="left">3.1. La chaîne de traitement numérique du signal</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Schéma fonctionnel</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Identifier les éléments constitutifs d'une chaîne de traitement numérique du signal.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="left">3.2. Fonctions de transfert échantillonnées</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Unité de traitement, opérations élémentaires</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Énoncer que l'unité de traitement réalise, sur les nombres d'une séquence, les opérations suivantes : addition, soustraction, multiplication par une constante et retard.</p>
+<p align="left">Énoncer que l'opération retard d'une période d'échantillonnage correspond à une multiplication par z-1.</p>
+<p align="left">Établir l'équation de récurrence à partir de l'équation différentielle modélisant le système.</p>
+<p align="left">Déterminer, dans des cas simples, la suite des échantillons d'un signal dont on connaît la représentation temporelle sous forme graphique.</p>
+<p align="left">Calculer les échantillons successifs d'un signal dont on connaît l'expression discrétisée.</p>
+<p align="left">Tracer la réponse d'un système numérique en déterminant les échantillons successifs obtenus à sa sortie, les échantillons d'entrée et son équation de récurrence étant donnés.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="left">3.3. Filtrage numérique</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Schéma fonctionnel, équation de récurrence</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Représenter le schéma bloc d'un filtre numérique.</p>
+<p align="left">Définir les filtres récursifs et non-récursifs.</p>
+<p align="left">Établir l'équation de récurrence d'un filtre numérique à partir de son schéma.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Filtres à réponse impulsionnelle finie : RIF</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Déterminer les réponses indicielle et impulsionnelle pour un filtre RIF.</p>
+<p align="left">Établir la transmittance en z d'un filtre RIF à partir de son équation de récurrence.</p>
+<p align="left">Calculer la réponse en fréquence d'un filtre RIF à partir de sa transmittance en z.</p>
+<p align="left">Mettre en œuvre un filtre numérique à RIF.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Filtres à réponse impulsionnelle infinie : RII</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Définir la stabilité d'un filtre RII.</p>
+<p align="left">Déterminer les réponses indicielle et impulsionnelle pour un filtre RII.</p>
+<p align="left">Établir la transmittance en z d'un filtre RII à partir de son équation de récurrence.</p>
+<p align="left">Étudier la stabilité d'un filtre RII à l'aide des pôles de sa transmittance en z.</p>
+<p align="left">Calculer la réponse en fréquence d'un filtre RII à partir de sa transmittance en z.</p>
+<p align="left">Mettre en œuvre un filtre numérique à RII.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="left">4. TRANSMISSIONS NUMERIQUES ANTENNES</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Notions et contenus</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Capacités exigibles</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="left">4.1. Transmissions numériques</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Transmission en bande de base Codage de source, codage de canal</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Définir le codage binaire, le codage M-aire,</p>
+<p align="left">le débit binaire et la rapidité de modulation.</p>
+<p align="left">Présenter différents codes et leurs DSP associées (NRZ, RZ, Manchester, ...)</p>
+<p align="left">Analyser la structure d'un récepteur et ses performances : erreurs dues au bruit, taux d'erreur binaire TEB.</p>
+<p align="left">Visualiser et interpréter le diagramme de l'œil Définir les interférences entre symboles (IES).</p>
+<p align="left">Présenter un exemple de codes correcteurs d'erreurs.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Transmission sur fréquence porteuse</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Définir les modulations ASK, PSK, FSK et QAM, les signaux en phase i(t) et en quadrature q(t) à partir des données binaires.</p>
+<p align="left">Visualiser et interpréter les diagrammes de constellation.</p>
+<p align="left">Déterminer l'encombrement spectral pour chaque modulation.</p>
+<p align="left">Analyser le fonctionnement d'un démodulateur PSK. Définir les modulations multiporteuses : OFDM.</p>
+<p align="left">Définir les différents types de multiplexage : TDMA, CDMA.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="left">4.2. Antennes</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Principes</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Décrire le principe de fonctionnement d'une antenne.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Caractéristiques</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Définir l'impédance d'entrée, le diagramme de rayonnement, le gain, le coefficient PIRE, la polarisation d'une antenne.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Les différents types d'antennes</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Présenter quelques types d'antenne et leurs applications.</p>
+<p align="left">Effectuer un bilan de liaison.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="left">5. COLORIMETRIE ET IMAGES NUMERIQUES</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Notions et contenus</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Capacités exigibles</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="left">5.1. Colorimétrie</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left">Synthèse additive et soustractive</p>
+</td>
+<td valign="top" width="368">
+<p align="left">Illustrer expérimentalement les synthèses additive et soustractive des couleurs.</p>
+<p align="left">Citer les différentes représentations de l'espace colorimétrique.</p>
+<p align="left">Exploiter les données relatives à une couleur à partir de ses coordonnées colorimétriques (pureté, longueur d'onde dominante, couleur complémentaire).</p>
+<p align="left">Calculer les coordonnées du mélange de deux ou trois couleurs.</p>
+<p align="left">Décrire l'analyse et la synthèse d'une couleur à travers une chaîne vidéo.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="left">5.2. L'œil</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left"> </p>
+</td>
+<td valign="top" width="368">
+<p align="left">Citer les défauts de l'œil et les méthodes de correction.</p>
+<p align="left">Définir le pouvoir séparateur de l'œil et la différence noir /blanc-couleur pour justifier la réduction de la bande passante de la chrominance.</p>
+<p align="left">Justifier le rafraîchissement des images d'une séquence vidéo par la persistance rétinienne.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="left">5.3. Image numérique</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="313">
+<p align="left"> </p>
+</td>
+<td valign="top" width="368">
+<p align="left">Définir le pixel et estimer ses dimensions dans le cas d'un appareil photo numérique, d'un écran vidéo.</p>
+<p align="left">Expliquer le principe du codage en niveaux de gris et en couleur RVB.</p>
+<p align="left">Énoncer qu'une image numérique est associée à un tableau de nombres.</p>
+<p align="left">Expliquer le principe de la compression d'une image fixe.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="center">S1 à S9 Définition des savoirs et savoir-faire associés aux compétences</p>
+<p>Les compétences sont groupées par domaines.</p>
+<p>Domaine C1 : Communiquer</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" width="680">
+<p align="center">compétence C1.1 : rechercher et structurer des informations techniques <br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td width="340">
+<p>Savoirs</p>
+</td>
+<td width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S2.1. Organisation.</p>
+<p>S2.2. Documentation. </p>
+</td>
+<td valign="top" width="340">
+<p>SF01. Déterminer les critères de recherche et identifier les informations disponibles.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C1.2 : présenter des informations à des interlocuteurs identifiés<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td width="340">
+<p>Savoirs</p>
+</td>
+<td width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S1.2. Techniques de présentation.</p>
+<p>S2.1. Organisation.</p>
+<p>S2.2. Documentation. </p>
+</td>
+<td valign="top" width="340">
+<p>SF02. Satisfaire les interlocuteurs avec une présentation.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C1.3 : assister des utilisateurs<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td width="340">
+<p>Savoirs</p>
+</td>
+<td width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S2.2. Documentation. </p>
+</td>
+<td valign="top" width="340">
+<p>SF03. Répondre aux interrogations des clients.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="center">compétence C1.4 : s'entretenir d'une problématique professionnelle<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td width="340">
+<p>Savoirs</p>
+</td>
+<td width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S2.1. Organisation. </p>
+</td>
+<td valign="top" width="340">
+<p>SF04. Adapter le niveau de langage à l'interlocuteur et proposer des échanges constructifs</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="center">compétence C1.5 : analyser l'expression d'un besoin client<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td width="340">
+<p>Savoirs</p>
+</td>
+<td width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S2.1. Organisation.</p>
+<p>S3.2. Représentation SysML-UML. </p>
+</td>
+<td valign="top" width="340">
+<p>SF05. Produire un cahier des charges préliminaire.</p>
+<p>SF06. Estimer la faisabilité du projet selon 3 axes (technique, économique, développement durable).</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="680">
+<p align="center">compétence C1.6 : collecter des données commerciales<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td width="340">
+<p>Savoirs</p>
+</td>
+<td width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.3. Documents contractuels. S2.1. Organisation.</p>
+</td>
+<td valign="top" width="340">
+<p>SF07. Estimer le coût des solutions possibles.</p>
+<p>SF08. Fournir une proposition commerciale.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Domaine C2 : Organiser</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C2.1 : maintenir les informations<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S2.1. Organisation.</p>
+<p>S3.2. Représentation SysML-UML.</p>
+<p>S3.4. Spécificités UML.</p>
+<p>S4.9. Qualité logicielle. </p>
+</td>
+<td valign="top" width="340">
+<p>SF09. Assurer la gestion des versions et leur traçabilité.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C2.2 : formaliser l'expression d'un besoin<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.3. Documents contractuels.</p>
+<p>S2.1. Organisation.</p>
+<p>S3.1. Modélisation orientée objet. </p>
+</td>
+<td valign="top" width="340">
+<p>SF10. Rédiger un cahier des charges.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C2.3 : organiser et/ou respecter la planification d'un projet<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.3. Documents contractuels.</p>
+<p>S2.1. Organisation.</p>
+</td>
+<td valign="top" width="340">
+<p>SF11. Lire et suivre un planning.</p>
+<p>SF12. Respecter la planification, et suivre en temps réel l'avancement des Tâches professionnelles.</p>
+<p>SF13. Tenir à jour le cahier de suivi de projet.</p>
+<p>SF14. Participer aux revues de projet.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C2.4 : assumer le rôle total ou partiel de chef de projet<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S1.2. Techniques de présentation.</p>
+<p>S3.2. Représentation SysML-UML.</p>
+</td>
+<td valign="top" width="340">
+<p>SF15. Gérer les ressources humaines, matérielles et budgétaires.</p>
+<p>SF16. Compléter le dossier de suivi de projet.</p>
+<p>SF17. Définir les Tâches professionnelles à partir de fonctions.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C2.5 : travailler en équipe<br/>(commune aux options EC et IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S3.1. Modélisation orientée objet.</p>
+<p>S3.2. Représentation SysML-UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+<p>S3.4. Spécificités UML.</p>
+<p>S4.7. Outils de génération de code.</p>
+</td>
+<td valign="top" width="340">
+<p>SF18. Définir et répartir les Tâches professionnelles.</p>
+<p>SF19. Participer aux revues de projet.</p>
+<p>SF20. Connaître sa fonction au sein d'une équipe.</p>
+<p>SF21. Assurer la réalisation des Tâches professionnelles confiées.</p>
+<p>SF22. Informer ses coéquipiers en cas d'imprévus ou de changements.</p>
+<p>SF23. Participer à la gestion des problèmes et des conflits.</p>
+<p>SF24. Respecter les normes de sécurité relatives au site et au métier.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Domaine C3 : Concevoir</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.1 : analyser un cahier des charges<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S3.2. Représentation SysML-UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+</td>
+<td valign="top" width="340">
+<p>SF25. Participer aux revues de projet.</p>
+<p>SF26. Participer à la construction d'un modèle SysML conforme aux spécifications du cahier des charges.</p>
+<p>SF27. Identifier les fonctions à réaliser, les performances attendues.</p>
+<p>SF28. Prendre connaissance des normes métiers à respecter dans la réalisation.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.1 : analyser un cahier des charges<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S3.1. Modélisation orientée objet.</p>
+<p>S3.2. Représentation SysML/UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+<p>S3.4. Spécificités UML.</p>
+<p>S4.7. Outils de génération de code.</p>
+</td>
+<td valign="top" width="340">
+<p>SF25.Participer aux revues de projet.</p>
+<p>SF26. Produire un modèle SysML/UML conforme aux spécifications du cahier des charges.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.2 : analyser et compléter un dossier de spécifications techniques<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S3.1. Modélisation orientée objet.</p>
+<p>S3.2. Représentation SysML/UML.</p>
+<p>S3.3. Spécificités SysML. </p>
+</td>
+<td valign="top" width="340">
+<p>SF29. Produire un document contractuel des spécifications techniques.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.2 : analyser et compléter un dossier de spécifications techniques<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.3. Documents contractuels.</p>
+<p>S3.3. Spécificités SysML.</p>
+<p>S4.2. Algorithmique.</p>
+</td>
+<td valign="top" width="340">
+<p>SF27. Produire un document contractuel des spécifications techniques (à minima le diagramme d'exigences).</p>
+<p>SF28. Produire un cahier de recette.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.3 : définir l'architecture globale d'un prototype ou d'un système<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S1.2. Techniques de présentation.</p>
+<p>S3.2. Représentation SysML/UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+</td>
+<td valign="top" width="340">
+<p>SF30. Participer à la construction d'un modèle SysML conforme aux spécifications du cahier des charges.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.3 : définir l'architecture globale d'un prototype ou d'un système<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S3.1. Modélisation orientée objet.</p>
+<p>S3.2. Représentation SysML-UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+<p>S3.4. Spécificités UML.</p>
+<p>S4.7. Outils de génération de code.</p>
+<p>S5.6. Adaptation de l'énergie. </p>
+</td>
+<td valign="top" width="340">
+<p>SF29. Produire un modèle UML/SysML conforme aux spécifications du cahier des charges</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.4 : valider le choix d'une architecture matérielle/logicielle<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S3. Modélisation.</p>
+<p>S5. Solutions constructives des systèmes d'information.</p>
+<p>S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>S8. Tests et validation.</p>
+<p>S9.2. Prototypage rapide avec des outils adaptés. </p>
+</td>
+<td valign="top" width="340">
+<p>SF31. Produire un compte rendu d'essais et affiner la modélisation du système par des diagrammes.</p>
+<p>SF32. Proposer des solutions et des coûts en fonction du contexte technico-économique.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.4 : valider le choix d'une architecture matérielle/logicielle<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S4.7. Outils de génération de code.</p>
+<p>S4.9. Qualité logicielle.</p>
+<p>S5.6. Adaptation de l'énergie.</p>
+</td>
+<td valign="top" width="340">
+<p>SF30. Produire un compte rendu d'essais et affiner la modélisation du système par des diagrammes.</p>
+<p>SF31. Proposer des solutions et des coûts en fonction du contexte technico-économique.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.5 : contribuer à la définition des éléments de recette au regard des contraintes<br/>du cahier des charges<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S2.2. Documentation.</p>
+<p>S8. Tests et validation. </p>
+</td>
+<td valign="top" width="340">
+<p>SF33. Produire un cahier de recette.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.5 : contribuer à la définition des éléments de recette au regard des contraintes<br/>du cahier des charges<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S3.2. Représentation SysML-UML.</p>
+<p>S4.7. Outils de génération de code.</p>
+<p>S4.9. Qualité logicielle.</p>
+<p>S6.3. Spécificités temps réel.</p>
+</td>
+<td valign="top" width="340">
+<p>SF32. Valider l'architecture et produire un cahier de recette.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.6 : recenser les solutions existantes répondant au cahier des charges<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S5. Solutions constructives des systèmes d'information.</p>
+<p>S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>S6.1. Notions fondamentales d'un système d'exploitation. </p>
+</td>
+<td valign="top" width="340">
+<p>SF34. Estimer le coût et l'adéquation des solutions envisagées.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.6 : recenser les solutions existantes répondant au cahier des charges<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S5.1. Architecture matérielle du traitement de l'information.</p>
+<p>S5.2. Traitement logiciel des entrées/sorties (E/S).</p>
+<p>S5.3. Structures matérielles des E/S.</p>
+<p>S5.4. Supervision d'un process. </p>
+</td>
+<td valign="top" width="340">
+<p>SF33. Estimer le coût et l'adéquation des solutions envisagées.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.7 : contribuer à la modélisation de tout ou partie d'un produit<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S3. Modélisation.</p>
+<p>S4.6. Langage de programmation.</p>
+<p>S4.7. Outils de génération de code.</p>
+<p>S4.10. Programmation par flux de données (support : simulateurs et laboratoire de mesures virtuelles).</p>
+<p>S5. Solutions constructives des systèmes d'information.</p>
+<p>S7. Réseaux, télécommunications et modes de transmission. </p>
+</td>
+<td valign="top" width="340">
+<p>SF35. Utiliser un logiciel de simulation.</p>
+<p>SF36. Associer un modèle de comportement à une structure et le renseigner.</p>
+<p>SF37. Obtenir une maquette virtuelle de tout ou partie du produit.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.7 : contribuer à la modélisation de tout ou partie d'un produit<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.3. Documents contractuels.</p>
+<p>S3.1. Modélisation orientée objet.</p>
+<p>S3.2. Représentation SysML-UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+<p>S3.4. Spécificités UML. </p>
+</td>
+<td valign="top" width="340">
+<p>SF34. Produire ou compléter un dossier de modélisation.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.8 : élaborer le dossier de définition de la solution technique retenue<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S3. Modélisation.</p>
+<p>S4. Développement logiciel.</p>
+<p>S5. Solutions constructives des systèmes d'information.</p>
+<p>S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>S9.1 CAO.</p>
+</td>
+<td valign="top" width="340">
+<p>SF37. Produire la documentation nécessaire à la conception du produit (fabrication, contrôle, utilisation, maintenance).</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.9 : valider une fonction du système à partir d'une maquette réelle<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td width="340">
+<p>Savoirs</p>
+</td>
+<td width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S4.9. Qualité logiciel.</p>
+<p>S5.6. Sécurité des personnes. S8.1. Instrument de mesure.</p>
+<p>S8.2. Modes opératoires.</p>
+<p>S8.3. Caractéristiques des signaux.</p>
+</td>
+<td valign="top" width="340">
+<p>SF39. Tester la conformité d'une fonction sur une maquette.</p>
+<p>SF40. Tester la conformité d'une fonction sur un dispositif de prototypage rapide.</p>
+<p>SF41. Produire un rapport de validation.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C3.10 : réaliser la conception détaillée d'un module matériel et/ou logiciel<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S4. Développement logiciel.</p>
+<p>S5. Solutions constructives des systèmes d'information.</p>
+<p>S6.1. Notions fondamentales d'un système d'exploitation.</p>
+<p>S7. Réseaux, télécommunications et modes de<br/>transmission.</p>
+<p>S9. Fabrication.</p>
+</td>
+<td valign="top" width="340">
+<p>SF42. Élaborer les schémas structurels de la fonction à réaliser.</p>
+<p>SF43. Élaborer les programmes de la fonction à réaliser.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Domaine C4 : Réaliser</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.1 : câbler et/ou intégrer un matériel<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.3. Documents contractuels.</p>
+<p>S5.6. Sécurité des biens et des personnes.</p>
+<p>S6.1. Notions fondamentales sur les systèmes d'exploitation.</p>
+<p>S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>S8. Tests et mesure.</p>
+</td>
+<td valign="top" width="340">
+<p>SF44. Valider les fonctions du nouveau matériel dans son environnement.</p>
+<p>SF45. Réaliser la mise en situation du matériel.</p>
+<p>SF46. Interconnecter des matériels.</p>
+<p>SF47. Respecter un protocole d'installation</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.1 : câbler et/ou intégrer un matériel<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S5.1. Architecture matérielle du traitement de l'information.</p>
+<p>S5.2. Traitement logiciel des E/S.</p>
+<p>S5.3. Structures matérielles des E/S.</p>
+<p>S5.5. Sécurité des informations.</p>
+<p>S7.1. Concepts fondamentaux de la transmission.</p>
+<p>S7.2. Concepts fondamentaux des réseaux.</p>
+<p>S7.3. Protocoles de bas niveau.</p>
+<p>S7.4. Transmission sans fil.</p>
+<p>S7.5. Télécommunications.</p>
+<p>S7.6. Réseaux locaux industriels (RLI).</p>
+</td>
+<td valign="top" width="340">
+<p>SF35. Réaliser la mise en situation et interconnecter du matériel.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.2 : adapter et/ou configurer un matériel<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S2.2. Documentation.</p>
+<p>S5. Solutions constructives des systèmes d'information.</p>
+<p>S6.1. Notions fondamentales sur les systèmes d'exploitation.</p>
+<p>S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>S8. Tests et mesure.</p>
+</td>
+<td valign="top" width="340">
+<p>SF48. Valider les fonctions du nouveau matériel dans son environnement.</p>
+<p>SF49. Extraire de la notice technique les informations pertinentes.</p>
+<p>SF50. Elaborer le nouveau schéma structurel.</p>
+<p>SF51. Justifier les choix technologiques.</p>
+<p>SF52. Configurer le logiciel pilotant le matériel.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.2 : adapter et/ou configurer un matériel<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S5.1. Architecture matérielle du traitement de l'information.</p>
+<p>S5.2. Traitement logiciel des E/S.</p>
+<p>S5.3. Structures matérielles des E/S.</p>
+<p>S5.4. Supervision d'un process.</p>
+<p>S7.2. Concepts fondamentaux des réseaux.</p>
+<p>S7.3. Protocoles de bas niveau.</p>
+<p>S7.4. Transmission sans fil.</p>
+<p>S7.5. Télécommunications.</p>
+<p>S7.6. Réseaux locaux industriels (RLI).</p>
+</td>
+<td valign="top" width="340">
+<p>SF36. Rendre opérationnel un matériel.</p>
+<p>SF37. Compléter le cahier de bord.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.3 : adapter et/ou configurer une structure logicielle<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1. Communication.</p>
+<p>S2.2. Documentation.</p>
+<p>S3.1. Modélisation orientée objet.</p>
+<p>S3.2. Représentation SysML/UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+<p>S4. Développement logiciel.</p>
+<p>S6.1. Notions fondamentales sur les systèmes d'exploitation.</p>
+</td>
+<td valign="top" width="340">
+<p>SF53. Délimiter la structure logicielle à modifier.</p>
+<p>SF54. Analyser la structure logicielle.</p>
+<p>SF55. Procéder aux modifications logicielles.</p>
+<p>SF56. Tester ces modifications à l'aide des outils de développement.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.3 : installer et configurer une chaîne de développement<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S4.6. Langages de programmation.</p>
+<p>S4.7. Outils de génération de code.</p>
+<p>S6.1. Notions fondamentales.</p>
+<p>S6.2. Système d'exploitation multiTâches professionnelles.</p>
+<p>S6.3. Spécificités temps-réel.</p>
+<p>S6.4. Systèmes embarqués.</p>
+<p>S6.5. Machines virtuelles. </p>
+</td>
+<td valign="top" width="340">
+<p>SF38. Fournir un environnement de développement opérationnel.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.4 : fabriquer un sous-ensemble<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S9.1. Fabrication d'une carte de circuit imprimé.</p>
+</td>
+<td valign="top" width="340">
+<p>SF57. Respecter les contraintes de routage en terme de d'intégration dans un équipement, de propriétés électriques ou compatibilité électromagnétique.</p>
+<p>SF58. Assembler les composants sur une carte.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.4 : développer un module logiciel<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S2.2. Documentation.</p>
+<p>S4. Développement logiciel.</p>
+<p>S7.7. Programmation réseau.</p>
+<p>S7.9. Applications utilisateur.</p>
+<p>S7.10. Services web. </p>
+</td>
+<td valign="top" width="340">
+<p>SF39. Identifier et éliminer les points critiques.</p>
+<p>SF40. S'assurer de la robustesse d'un programme.</p>
+<p>SF41. Documenter les interfaces.</p>
+<p>SF42. S'assurer de la conformité du logiciel avec le cahier des charges.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.5 : tester et valider un module logiciel et matériel<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S5.6. Sécurité des personnes.</p>
+<p>S4.9. Qualité logicielle.</p>
+<p>S8. Tests et mesure.</p>
+</td>
+<td valign="top" width="340">
+<p>SF59. Déterminer les tests pertinents dont les résultats détermineront la validité de la maquette.</p>
+<p>SF60. Appliquer les procédures de tests sur un équipement ou sur un produit et en déduire leur bon fonctionnement.</p>
+<p>SF61. Produire un rapport de test.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.5 : tester et valider un module logiciel<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S4. Développement logiciel.</p>
+<p>S7.9. Applications utilisateur.</p>
+<p>S7.10. Services Web. </p>
+</td>
+<td valign="top" width="340">
+<p>SF43. Éliminer les bugs.</p>
+<p>SF44. Faire la recette d'un module.</p>
+<p>SF45. Établir un compte rendu de performance.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.6 : produire les documents de fabrication d'un sous ensemble<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S9.1. Fabrication d'une carte de circuit imprimé.</p>
+</td>
+<td valign="top" width="340">
+<p>SF62. Produire les documents de fabrication permettant la réalisation d'une carte de câblage imprimé ou son montage dans l'établissement ou chez un sous-traitant.</p>
+<p>SF63. Organiser les étapes de la fabrication d'une maquette.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.6 : intégrer un module logiciel (option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S4.1. Principes de base.</p>
+<p>S4.2. Algorithmique.</p>
+<p>S4.3. Structure et gestion des données.</p>
+<p>S4.4. Programmation procédurale.</p>
+<p>S4.5. Programmation orientée objet (support : C++).</p>
+<p>S4.6. Langages de programmation.</p>
+<p>S4.7. Outils de génération de code.</p>
+<p>S4.8. Programmation événementielle.</p>
+<p>S6.1. Notions fondamentales.</p>
+<p>S6.2. Systèmes d'exploitation multiTâches professionnelles.</p>
+<p>S6.3. Spécificités temps-réel.</p>
+<p>S6.4. Systèmes embarqués.</p>
+<p>S7.9. Applications utilisateur.</p>
+<p>S7.10. Services Web. </p>
+</td>
+<td valign="top" width="340">
+<p>SF46. Rendre opérationnel le système ou le sous-système.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.7 : documenter une réalisation matérielle et/ou logicielle<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2 Techniques de présentation. S2.2 Documentation.</p>
+<p>S3.2 Représentation SysML-UML.</p>
+<p>S3.3 Spécificités SysML.</p>
+</td>
+<td valign="top" width="340">
+<p>SF64. Documenter une architecture ou une configuration matérielle.</p>
+<p>SF65. Documenter la chaîne de développement et sa configuration (documentation au format en vigueur de l'entreprise).</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C4.7 : documenter une réalisation matérielle et/ou logicielle<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S2.2. Documentation.</p>
+<p>S5.5. Sécurité des informations.</p>
+<p>S7.9. Applications utilisateur.</p>
+<p>S7.10. Services web.</p>
+</td>
+<td valign="top" width="340">
+<p>SF47. Documenter une architecture ou une configuration matérielle.</p>
+<p>SF48. Commenter et documenter les modules logiciels :</p>
+<p>- documentation de la chaîne de développement et de sa configuration ;</p>
+<p>- documentation du logiciel ;</p>
+<p>- documentation au format en vigueur de l'entreprise.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Domaine C5 : Installer</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.1 : préparer la solution et le plan d'action<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S2.1. Organisation.</p>
+<p>S2.2. Documentation.</p>
+</td>
+<td valign="top" width="340">
+<p>SF66. Analyser la documentation d'installation de l'équipement.</p>
+<p>SF67. Établir puis préparer un plan d'action.</p>
+<p>SF68. Préparer le matériel nécessaire.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.1 : préparer la solution et le plan d'action<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+<p>S5.5. Sécurité des informations.</p>
+<p>S6.5. Machines virtuelles. </p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+<p>SF49. Le système est opérationnel et documenté.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.2 : mettre en œuvre une solution matérielle/logicielle en situation<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S2.2 Documentation.</p>
+<p>S5.6. Sécurité des personnes.</p>
+<p>S4.9. Qualité logicielle.</p>
+<p>S8. Tests et mesure. </p>
+</td>
+<td valign="top" width="340">
+<p>SF69. Exécuter la procédure d'installation de l'équipement.</p>
+<p>SF70. Exécuter les mesures et tests appropriés.</p>
+<p>SF71. Vérifier la conformité du fonctionnement.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.2 : mettre en œuvre une solution matérielle/logicielle en situation<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S5. Solutions constructives des systèmes d'information.</p>
+<p>S6.1. Notions fondamentales.</p>
+<p>S6.2. Systèmes d'exploitation multiTâches professionnelles.</p>
+<p>S6.3. Spécificités temps réel.</p>
+<p>S6.4. Systèmes embarqués.</p>
+<p>S6.5. Machines virtuelles.</p>
+<p>S7.1. Concepts fondamentaux de la transmission.</p>
+<p>S7.2. Concepts fondamentaux des réseaux.</p>
+<p>S7.8. Systèmes d'exploitation réseau.</p>
+<p>S7.9. Applications utilisateur.</p>
+<p>S7.10. Services web. </p>
+</td>
+<td valign="top" width="340">
+<p>SF50. Rendre la solution opérationnelle et la documenter.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.3 : effectuer la recette d'un produit avec le client<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S2.2. Documentation.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S4.9: Qualité logicielle.</p>
+<p>S8. Tests et mesures.</p>
+</td>
+<td valign="top" width="340">
+<p>SF72. Exécuter les mesures de tests appropriés (devant le client).</p>
+<p>SF73. Vérifier la conformité du fonctionnement (devant le client).</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.3 : effectuer la recette d'un produit avec le client<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.3. Documents contractuels.</p>
+<p>S5.5. Sécurité des informations. </p>
+</td>
+<td valign="top" width="340">
+<p>SF51. Exécuter la procédure de recette devant le client.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.4 : installer un système d'exploitation et/ou une bibliothèque logicielle<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S4.7. Outils de génération de code.</p>
+<p>S5.1. Architecture matérielle du traitement de l'info.</p>
+<p>S5.2. Traitement logiciel des E/S.</p>
+<p>S5.3. Structures matérielles des E/S.</p>
+<p>S5.4. Supervision d'un process.</p>
+<p>S6.1. Notions fondamentales.</p>
+<p>S6.2. Systèmes d'exploitation multiTâches professionnelles.</p>
+<p>S6.3. Spécificités temps réel.</p>
+<p>S6.4. Systèmes embarqués.</p>
+<p>S6.5. Machines virtuelles.</p>
+<p>S7.8. Systèmes d'exploitation réseau. </p>
+</td>
+<td valign="top" width="340">
+<p>SF52.Rendre opérationnel le système d'exploitation.</p>
+<p>SF53. Documenter la bibliothèque.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C5.5 : installer un dispositif de correction et/ou de mise à jour de logiciel<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S4.7. Outils de génération de code.</p>
+<p>S4.8. Programmation événementielle.</p>
+<p>S4.9. Qualité logicielle.</p>
+</td>
+<td valign="top" width="340">
+<p>SF54. Assurer la traçabilité des interventions et des tests.</p>
+<p>SF55. Garantir la continuité des services au cours de l'intervention.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p>Domaine C6 : Exploiter</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C6.1 : superviser le fonctionnement d'un produit matériel/logiciel<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S5.4. Supervision d'un process.</p>
+</td>
+<td valign="top" width="340">
+<p>•SF74. Configurer un outil de supervision.</p>
+<p>•SF75. Choisir les informations à superviser.</p>
+<p>•SF76. Relever les informations ciblées.</p>
+<p>•SF77. Remonter les informations dans un système spécialisé.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C6.1 : superviser le fonctionnement d'un produit matériel/logiciel<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S5.4. Supervision d'un process. S5.5. Sécurité des informations.</p>
+<p>S7.6. Réseaux locaux industriels (RLI). </p>
+</td>
+<td valign="top" width="340">
+<p>SF56. Relever les informations ciblées.</p>
+<p>SF57. Remonter les informations dans un système spécialisé.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C6.2 : analyser les compte rendus d'exploitation<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S3.2. Représentation SysML-UML.</p>
+<p>S3.3. Spécificités SysML.</p>
+<p>S4.1. Principes de bases du développement logiciel.</p>
+<p>S4.2. Algorithmique.</p>
+<p>S4.3. Structure et gestion des données.</p>
+<p>S4.4. Programmation procédurale.</p>
+<p>S4.8. Programmation événementielle.</p>
+<p>S4.9. Qualité logicielle.</p>
+<p>S4.10. Programmation par flux de données (support : simulateurs et laboratoire de mesure virtuelle).</p>
+<p>S5.1. Architecture matérielle du traitement de l'information.</p>
+<p>S5.2. Traitement logiciel des E/S.</p>
+<p>S5.3. Structures matérielles des E/S.</p>
+<p>S5.6. Adaptation de l'énergie.</p>
+<p>S5.7. Traitement du signal analogique et numérique.</p>
+<p>S7. Réseaux, télécommunications et modes de transmission. </p>
+</td>
+<td valign="top" width="340">
+<p>•SF78. Accéder aux informations de supervision d'un système.</p>
+<p>•SF79. Interpréter les compte rendus issus des outils de la supervision.</p>
+<p>•SF80. Extraire les défaillances de fonctionnement.</p>
+<p>•SF81. Proposer des solutions de remédiations.</p>
+<p>•SF82. Produire un document de synthèse de l'état du système.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C6.2 : analyser les compte rendus d'exploitation<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S4.1. Principes de base.</p>
+<p>S4.2. Algorithmique.</p>
+<p>S4.3. Structure et gestion des données. S4.4. Programmation procédurale.</p>
+<p>S5.4. Supervision d'un process.</p>
+<p>S5.5. Sécurité des informations.</p>
+</td>
+<td valign="top" width="340">
+<p>SF58. Produire un document de synthèse de l'état du système.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Domaine C7 : Maintenir</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.1 : diagnostiquer les causes d'un dysfonctionnement<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>•S4. Développement logiciel.</p>
+<p>•S5. Solutions constructives des systèmes d'information.</p>
+<p>•S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>•S8. Tests et mesure.</p>
+</td>
+<td valign="top" width="340">
+<p>•SF83. Consulter les paramètres d'un équipement pour identifier son état de fonctionnement.</p>
+<p>•SF84. Mettre en œuvre les outils de test et diagnostics, appareils de mesure classiques ou spécialisés, pour identifier un défaut.</p>
+<p>•SF85. Interpréter les résultats de test et de mesure pour localiser le ou les constituants défectueux.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.1 : diagnostiquer les causes d'un dysfonctionnement<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S2.3. Sécurité des personnes. S4.9. Qualité logicielle.</p>
+</td>
+<td valign="top" width="340">
+<p>SF59. Mettre en œuvre les moyens de diagnostic.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.2 : proposer des corrections ou des améliorations<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S1.3. Documents contractuels.</p>
+<p>S2.1. Organisation. S2.2. Documentation.</p>
+<p>•S4. Développement logiciel.</p>
+<p>•S5. Solutions constructives des systèmes d'information.</p>
+<p>S6.1. Notions fondamentales d'un système d'exploitation.</p>
+<p>•S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>•S8. Tests et mesure.</p>
+</td>
+<td valign="top" width="340">
+<p>•SF86. Utiliser des forums (FAQ) pour établir une procédure de correction à partir du diagnostic posé.</p>
+<p>•SF87. Consulter des bases de données défauts de la famille d'équipement concerné.</p>
+<p>•SF88. Organiser les opérations de maintenance en s'assurant de la disponibilité des pièces à remplacer, de la disponibilité des techniciens.</p>
+<p>•SF89. Établir des fiches d'intervention des opérations de maintenance sur une installation ou un équipement.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.2 : proposer des corrections ou des améliorations<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S2.3. Sécurité des personnes.</p>
+<p>S4. Développement logiciel.<br/>S5.5. Sécurité des informations.</p>
+</td>
+<td valign="top" width="340">
+<p>•SF60. Assurer la traçabilité des interventions et des tests.</p>
+<p>•SF61. Garantir la continuité des services au cours de l'intervention.</p>
+<p>•SF62. Recenser les pannes possibles avec les interventions et les tests associés.</p>
+<p>•SF63. Consigner les améliorations possibles en respectant les standards de l'entreprise.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.3 :dépanner une installation matérielle et/ou logicielle<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.1. Techniques de communication.</p>
+<p>S2.1. Organisation.</p>
+<p>•S4. Développement logiciel.</p>
+<p>•S5. Solutions constructives des systèmes d'information.</p>
+<p>S6.1. Notions fondamentales d'un système d'exploitation.</p>
+<p>•S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>•S8. Tests et mesure.</p>
+</td>
+<td valign="top" width="340">
+<p>•SF90. Mettre en sécurité le site d'intervention.</p>
+<p>•SF91. Réaliser les opérations de remplacement de ou des éléments défectueux.</p>
+<p>•SF92. Assurer la remise en service de l'installation.</p>
+<p>•SF93. Prévenir les services concernés de la fin de l'opération de maintenance.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.3 : dépanner une installation matérielle et/ou logicielle<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S2.3. Sécurité des personnes.</p>
+<p>S4. Développement logiciel.</p>
+<p>S7.1. Concepts fondamentaux de la transmission.</p>
+<p>S7.2. Concepts fondamentaux des réseaux.</p>
+<p>S7.7. Programmation réseau.</p>
+</td>
+<td valign="top" width="340">
+<p>SF64. Recenser les pannes possibles avec les interventions et les tests associés.</p>
+<p>SF65. Assurer la reprise d'exploitation de l'installation.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.4 : assurer la traçabilité<br/>(option EC)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S1.2. Techniques de présentation.</p>
+<p>S2.2. Documentation.</p>
+<p>•S4. Développement logiciel.</p>
+<p>•S5. Solutions constructives des systèmes d'information.</p>
+<p>S6.1. Notions fondamentales d'un système d'exploitation.</p>
+<p>•S7. Réseaux, télécommunications et modes de transmission.</p>
+<p>•S8. Tests et mesure.</p>
+</td>
+<td valign="top" width="340">
+<p>•SF94. Établir un rapport d'intervention.</p>
+<p>•SF95. Mettre à jour une base de données des défauts de l'installation ou de la famille d'équipements concernés.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p align="center">compétence C7.4 : assurer la traçabilité<br/>(option IR)</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>Savoirs</p>
+</td>
+<td valign="top" width="340">
+<p>Savoir-faire</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="340">
+<p>S2.3. Sécurité des personnes.</p>
+<p>S4.7. Outils de génération de code.</p>
+<p>S4.9. Qualité logicielle.</p>
+<p>S5.4. Supervision d'un process.</p>
+<p>S5.5. Sécurité des informations.</p>
+</td>
+<td valign="top" width="340">
+<p>SF66. Mettre en place des outils de traçabilité des opérations.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Niveaux d'acquisition et de maîtrise des savoirs et des savoir-faire</p>
+<p>Le degré d'approfondissement de chaque savoir ou savoir-faire identifié lors de la description des compétences terminales est un élément clé pour l'élaboration des séquences d'enseignement en BTS SN. La prise en compte de ces niveaux d'acquisition et de maîtrise est déterminante pour la construction de la formation.</p>
+<p>Quatre niveaux taxonomiques ont été retenus : (tableau non reproduit)</p>
+<p>Savoirs et niveaux taxonomiques par option</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="567">
+<p>S1. Communication</p>
+</td>
+<td valign="top" width="57">
+<p align="center">IR</p>
+</td>
+<td valign="top" width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S1.1.</p>
+<p>Techniques de communication</p>
+</td>
+<td valign="top" width="416">
+<p>Sources d'information technique : bases de données, documentation constructeur, revues spécialisées, normes, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Techniques de recherche d'informations : par index, sommaire, mot clé (moteur de recherche Web), ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Techniques d'interview et d‘assistance : courrier, mail, téléphone, visioconférence, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S1.2.</p>
+<p>Techniques de présentation</p>
+</td>
+<td valign="top" width="416">
+<p>Nomenclature et principes généraux de rédaction et de présentation (NFX 60-200) (3)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Fonctionnalités de base des outils matériels et logiciels de présentation : document imprimé, diaporama, vidéo, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Logiciels de bureautique : notions fondamentales d'utilisation d'un traitement de texte (styles, règles typographiques, ...)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Logiciels de bureautique : notions fondamentales d'utilisation d'un tableur (cellule/plage, formule, diagramme, ...)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S1.3.</p>
+<p>Documents contractuels</p>
+</td>
+<td valign="top" width="416">
+<p>CdCf (1): fonctions de service, fonctions de contraintes</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>CdCf (1) : critères/niveaux d'appréciation, flexibilité</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>STB(2) : contraintes environnementales</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>STB (2) : contraintes de conception et de production</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td colspan="4" width="680">
+<p>(1) : CdCf - Cahier des charges fonctionnel : "document par lequel le demandeur exprime son besoin (ou celui qu'il est chargé de traduire) en termes de fonctions de service et de contraintes. Pour chacune d'elles sont définis les critères d'appréciation et leurs niveaux. Chacun de ces niveaux est assorti d'une flexibilité" (NF X 50-150 et 50-151)</p>
+<p>(2) : STB - Spécification technique du besoin : "document à caractère contractuel établi par le demandeur du produit à l'intention du concepteur par lequel il exprime son besoin (ou celui qu'il est chargé de traduire) en termes d'exigences techniques ; la STB doit exprimer : ce que l'on attend du produit, les contraintes d'utilisation, d'environnement et de soutien, les contraintes pour la conception et la production du produit" (NF X 50-410)</p>
+<p>(3) : NFX 60-200 → "Documentation d'exploitation et de maintenance"</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="567">
+<p>S2. Gestion de projet</p>
+</td>
+<td valign="top" width="57">
+<p align="center">IR</p>
+</td>
+<td valign="top" width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="7" valign="top" width="151">
+<p>S2.1.</p>
+<p>Organisation</p>
+</td>
+<td valign="top" width="416">
+<p>Démarche de conduite de projet (1) ; notions de maîtrise d'ouvrage (MOA) et de maîtrise d'œuvre (MOE)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Outil de planification (Gantt) : Tâches professionnelles, jalons, livrables, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Budgétisation : gestion des ressources humaines, matérielles et logicielles</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Gestion des commandes ; fournisseurs, prestataires externes, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Répartition des Tâches professionnelles : découpage fonctionnel et définition des interfaces</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Revues de projet</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Gestion collaborative informatisée de projets</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S2.2.</p>
+<p>Documentation</p>
+</td>
+<td valign="top" width="416">
+<p>Documents de suivi de projet</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Outils de génération de documentation logicielle </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Outils de suivi des versions (versioning)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Documents techniques (NFX 60-200) (2) : manuel d'installation et d'utilisation, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td colspan="4" width="680">
+<p>(1) : Projet: "processus unique, qui consiste en un ensemble d'activités coordonnées et maîtrisées comportant des dates de début et de fin, entrepris dans le but d'atteindre un objectif conforme à des exigences spécifiques telles que les contraintes de délais, de coûts et de ressources" (ISO 10006)</p>
+<p>(2) : NFX 60-200 → "Documentation d'exploitation et de maintenance" : Documents techniques à remettre aux utilisateurs de biens durables à usage industriel et professionnel.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="567">
+<p>S3. Modélisation</p>
+</td>
+<td valign="top" width="57">
+<p align="center">IR</p>
+</td>
+<td valign="top" width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="7" valign="top" width="151">
+<p>S3.1.</p>
+<p>Modélisation orientée objet</p>
+</td>
+<td valign="top" width="416">
+<p>Paradigme objet, concepts : abstraction de données, objets, classes, généralisation, spécialisation, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Interfaces et implémentations, niveaux de protection </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Caractérisation des objets : identité, état, comportement</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Communication entre objets, catégories de messages : constructeurs, destructeurs, sélecteurs, modificateurs, itérateurs</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Synchronisation des messages : synchrone, asynchrone, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Relations entre classes : association, agrégation, composition</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Logiciels de modélisation SysML-UML</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S3.2.</p>
+<p>Représentation SysML/UML</p>
+</td>
+<td valign="top" width="416">
+<p>Démarche d'élaboration d'un modèle, formalisme </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Liste des acteurs, cas d'utilisation</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Diagrammes de séquences</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Diagrammes d'états-transitions</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S3.3.</p>
+<p>Spécificités SysML</p>
+</td>
+<td valign="top" width="416">
+<p>Diagrammes d'exigences</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Diagrammes de blocs</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Diagrammes de bloc interne et/ou paramétrique</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="151">
+<p>S3.4.</p>
+<p>Spécificités UML</p>
+</td>
+<td valign="top" width="416">
+<p>Diagrammes de déploiement</p>
+<p>Diagrammes de classes et/ou d'objets</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+<p align="center">3</p>
+</td>
+<td width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S3.5</p>
+<p>Modélisation et simulation</p>
+</td>
+<td valign="top" width="416">
+<p>Modèles de comportement :</p>
+<p>- fonctions de transfert continues</p>
+</td>
+<td valign="bottom" width="57">
+<p align="center">1</p>
+</td>
+<td valign="bottom" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>- fonctions de transfert échantillonnées</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>- utilisation de bibliothèques de modèles</p>
+</td>
+<td valign="top" width="57">
+<p align="center">0</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="567">
+<p>S4. Développement logiciel</p>
+</td>
+<td valign="top" width="57">
+<p align="center">IR</p>
+</td>
+<td valign="top" width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="8" valign="top" width="151">
+<p>S4.1.</p>
+<p>Principes de base</p>
+</td>
+<td valign="top" width="416">
+<p>Organisation des fichiers dans un projet logiciel ; chaîne de développement (préprocesseur, compilateur, éditeur de lien, chargeur, etc.)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Stockage sur mémoire de masse et exécution (runtime) d'un programme : zone de code, zones mémoire, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Représentation et codage des informations : bases de calcul (2, 10, 16), types scalaires, réels, caractères, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Gestion mémoire : adresse/valeur, pointeurs, variables statiques, allocations automatique et dynamique (pile/tas), etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Variables ; durée de vie, visibilité</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Organisation des programmes : point d'entrée et arguments de la ligne de commande, prototypes, fonctions, paramètres, valeur de retour</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Variables d'environnement</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Flux d'entrée et de sortie de base : terminaux, fichiers, réseau, etc. (spécifications POSIX)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="5" valign="top" width="151">
+<p>S4.2.</p>
+<p>Algorithmique</p>
+</td>
+<td valign="top" width="416">
+<p>Structures fondamentales : enchaînements, alternatives, itérations, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Représentation graphique (organigrammes)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Manipulations de texte (chaînes de caractères) Algorithmes de tri/de recherche</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Modèle canonique de gestion d'E/S : ouvrir, lire, écrire, fermer</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Bibliothèque standard (ANSI C)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="7" valign="top" width="151">
+<p>S4.3.</p>
+<p>Structure et gestion des données</p>
+</td>
+<td valign="top" width="416">
+<p>Types dérivés : tableaux, énumérations, enregistrements</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Structures de données et méthodes d'accès directe et/ou indirecte : liste, file, pile, tableau, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Structures dynamiques : listes chaînées</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Formats de fichier : texte (human readable), binaire</p>
+<p>Formats multimédia (image, vidéo, son, ...)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Techniques de cryptage et de compression des données</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Bases de données : différents types (relationnelles, objets, ...), organisation et techniques de mise à jour (tables, liens, MCD, requêtes, ...)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Bases de données : liaison et communication avec une application logicielle (MySQL, SQLite, ...)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S4.4.</p>
+<p>Programmation procédurale</p>
+</td>
+<td valign="top" width="416">
+<p>Manipulations de données ("quoi") en pseudo-langage et/ou en langage C</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Transcription d'algorithmes ("comment") en pseudo-langage et/ou en langage C</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Développement de programmes "console" avec gestion des arguments de la ligne de commande</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S4.5.</p>
+<p>Programmation par flux de données (support : simulateur, et laboratoire de mesure virtuelle)</p>
+</td>
+<td valign="top" width="416">
+<p>Définition des flux d'entrée et de sortie (signaux, données) </p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Définition des blocs</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Définition des interfaces d'entrée, de sortie et de restitution de l'information</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Développement de programmes par assemblages linéaires et/ou conditionnels de blocs et d'interfaces</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="10" valign="top" width="151">
+<p>S4.6.</p>
+<p>Programmation orientée objet (Support : C++)</p>
+</td>
+<td valign="top" width="416">
+<p>Du C au C++ : références, entrées/sorties (iostream, fstream), polymorphisme, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Définition de classes (encapsulation) et modèle canonique (dit de Coplien)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Instanciation d'objets (new, delete, etc.) </p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Surcharges d'opérateurs (injection, etc.)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Mécanisme d'héritage</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Mécanismes d'agrégation et de composition</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Classes abstraites, virtualité</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Programmation générique : structure de la STL, conteneurs et itérateurs</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Programmation générique : classes paramétrées (template)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Programmation générique : patrons de développement (design patterns)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td rowspan="7" valign="top" width="151">
+<p>S4.7.</p>
+<p>Langages de programmation</p>
+</td>
+<td valign="top" width="416">
+<p>C++</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Utilisation d'un langage objet (Java, C#, C++, etc.)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>SQL</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Web statique : HTML / XML</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Web dynamique : PHP, JavaScript</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Circuits programmables (graphique, descriptif, etc.)</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Langages graphiques par flux de données (simulation et instrumentation virtuelle)</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="5" valign="top" width="151">
+<p>S4.8.</p>
+<p>Outils de génération de code</p>
+</td>
+<td valign="top" width="416">
+<p>Atelier de Génie Logiciel (AGL)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Gestionnaire de projets logiciels (make)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Outils RAD, générateurs d'IHM, boîtes de dialogue standards</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Génération de bibliothèques statiques et/ou dynamiques</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Chaînes de développement croisé</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S4.9.</p>
+<p>Programmation événementielle</p>
+</td>
+<td valign="top" width="416">
+<p>Gestion des événements, signaux et interruptions</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Environnement multitâche : traitements parallèles (thread, sémaphores, tubes, ...)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Environnement temps réel : espace utilisateur, espace noyau, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Applications multi-fenêtres</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td rowspan="5" valign="top" width="151">
+<p>S4.10</p>
+<p>Qualité logicielle</p>
+</td>
+<td valign="top" width="416">
+<p>Gestion des erreurs/exceptions</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Documentation des programmes (cf. S2.2) </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Intégration logicielle (cf. S2.1)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Outils de déverminage</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Procédures de test et de stress</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="567">
+<p>S5. Solutions constructives des systèmes d'information</p>
+</td>
+<td valign="top" width="57">
+<p align="center">IR</p>
+</td>
+<td valign="top" width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S5.1.</p>
+<p>Architecture matérielle du<br/>traitement de l'information</p>
+</td>
+<td valign="top" width="416">
+<p>Constituants d'un système de traitement de l'information</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Composants programmables : µP / µC, Circuits Programmables</p>
+<p>Complexes (logiques et/ou analogiques)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Circuits mémoire (RAM, flash,...), mémoires de masse</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td rowspan="6" valign="top" width="151">
+<p>S5.2.</p>
+<p>Traitement logiciel des E/S</p>
+</td>
+<td valign="top" width="416">
+<p>Modes d'accès : scrutation, interruption, DMA</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Pilotes (driver)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Bibliothèques de composants réutilisables</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Caractéristiques TOR, CAN / CNA, comptage</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Acquisition de grandeurs réelles : mesurage, notions de plage de mesure, d'erreurs, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Commandes d'actionneurs</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="5" valign="top" width="151">
+<p>S5.3.</p>
+<p>Structures matérielles des E/S</p>
+</td>
+<td valign="top" width="416">
+<p>Détecteurs / capteurs industriels : position, vitesse, accélération, ...</p>
+<p>Capteurs et périphériques multimédia : écrans, caméras, micros, hauts parleurs...</p>
+</td>
+<td width="57">
+<p align="center">3</p>
+</td>
+<td width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Conditionnement et traitement du signal :</p>
+<p>Amplification, Filtrage analogique et numérique, compression</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Conversion de données :</p>
+<p>Échantillonnage, CAN/CNA</p>
+<p>CODEC</p>
+</td>
+<td width="57">
+<p align="center">2</p>
+</td>
+<td width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Adaptation de niveau et de puissance (BF et HF) </p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Préactionneurs industriels</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S5.4.</p>
+<p>Supervision d'un process</p>
+</td>
+<td valign="top" width="416">
+<p>Supervision passive (surveillance) ou active (contrôle-commande) </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Mesures (gestion d'E/S)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Journalisation (log), alarmes</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td rowspan="5" valign="top" width="151">
+<p>S5.5</p>
+<p>Sécurité des informations</p>
+</td>
+<td valign="top" width="416">
+<p>Locaux, sécurité physique, sécurité logique </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Informatique distribuée, infonuagique (cloud computing)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Architectures durcies : alimentations redondantes, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Disques logiques et volumes</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Solutions de stockage : RAID, SAN, NAS, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="151">
+<p>S5.6.</p>
+<p>Sécurité des personnes et des biens</p>
+</td>
+<td valign="top" width="416">
+<p>Normes électriques en vigueur</p>
+<p>Dispositifs de sécurisation</p>
+<p>Formation à l'habilitation électrique</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="151">
+<p>S5.7.</p>
+<p>Adaptation de l'énergie</p>
+</td>
+<td valign="top" width="416">
+<p>Alimentations autonomes, onduleurs </p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Gestion de l'énergie</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td colspan="4" width="680">
+<p>note 1 : RAID = Redundant Array of Inexpensive Disks</p>
+<p>note 2 : SAN = Storage Area Network</p>
+<p>note 3 : NAS = Network Attached Storage</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="567">
+<p>S6. Systèmes d'exploitation</p>
+</td>
+<td valign="top" width="57">
+<p align="center">IR</p>
+</td>
+<td valign="top" width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S6.1.</p>
+<p>Notions fondamentales</p>
+</td>
+<td valign="top" width="416">
+<p>Caractéristiques et critères de choix d'un système d'exploitation </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2 </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Système de droits des utilisateurs</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Administration système : shell scripts</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Ergonomie des interfaces graphiques</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="7" valign="top" width="151">
+<p>S6.2.</p>
+<p>S.E. multiTâches professionnelles</p>
+</td>
+<td valign="top" width="416">
+<p>Processus lourds / légers, diagramme des états d'une tâche</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Accès concurrents aux ressources partagées, section critique, exclusion mutuelle</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Règles d'échange de données :</p>
+<p>modèles producteur / consommateur,</p>
+<p>modèle lecteur / rédacteur</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Ordonnancement des processus</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Méthodes de synchronisation des Tâches professionnelles </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Communications interprocessus (IPC)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Gestion des entrées / sorties</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S6.3.</p>
+<p>Spécificités temps-réel</p>
+</td>
+<td valign="top" width="416">
+<p>Contraintes de temps d'un système de contrôle/commande </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Interruptions</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Noyau temps réel</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Commutation de contexte en modes coopératif et préemptif</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="151">
+<p>S6.4.</p>
+<p>Systèmes embarqués</p>
+</td>
+<td valign="top" width="416">
+<p>Enjeux économiques (véhicules, appareils nomades, multimédia grand public, ...)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Architecture matérielle/logicielle : notions de firmware, contraintes d'IHM, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S6.5.</p>
+<p>Machines virtuelles</p>
+</td>
+<td valign="top" width="416">
+<p>Installation / configuration</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>MV parallèles / MV applicatives</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Simulateurs</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" valign="top" width="567">
+<p>S7. Réseaux, télécommunications et modes de transmission</p>
+</td>
+<td valign="top" width="57">
+<p align="center">IR</p>
+</td>
+<td valign="top" width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="6" valign="top" width="151">
+<p>S7.1.</p>
+<p>Concepts fondamentaux de la transmission</p>
+</td>
+<td valign="top" width="416">
+<p>Supports de transmission filaires :</p>
+<p>Technologie des câbles et de la connectique / normalisation Caractéristiques (impédance caractéristique, Atténuation, Bande passante, Diaphonie, etc.)</p>
+<p>Supports de transmission hertzien :</p>
+<p>Caractéristiques des antennes : diagramme de rayonnement, TOS Bilan d'une liaison : puissance rayonnée, propagation, sensibilité Supports de transmission optiques :</p>
+<p>Technologie des fibres et des connecteurs</p>
+<p>Transducteurs optiques modes de propagation</p>
+</td>
+<td width="57">
+<p align="center">2</p>
+</td>
+<td width="57">
+<p align="center">4</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Notion de canal de transmission</p>
+<p>Bande passante, rapport signal/bruit, capacité, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Transmission du signal en bande de base</p>
+<p>Codage, Occupation spectrale, Rapidité de modulation, débit binaire</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Transmission du signal en bande transposée</p>
+<p>Transposition de fréquence</p>
+<p>Synthèse de fréquence</p>
+<p>Modulations et Démodulations Analogiques :</p>
+<p>Amplitude, fréquence et phase</p>
+<p>Bande occupée, bande passante, distorsion, sélectivité, sensibilité</p>
+<p>Modulations et démodulations numériques : ASK, FSK/PSK/MSK,</p>
+<p>QAM/PQAM</p>
+</td>
+<td width="57">
+<p align="center">2</p>
+</td>
+<td width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Modulations numériques complexes (à étalement de spectre)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">0</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Multiplexage temporel et fréquentiel</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="7" valign="top" width="151">
+<p>S7.2.</p>
+<p>Concepts fondamentaux<br/>des réseaux</p>
+</td>
+<td valign="top" width="416">
+<p>Télécommunications, architecture (architecture des réseaux de télécommunications)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Types de réseaux : du PAN au WAN </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Topologies (bus, étoile, etc.)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Équipements réseau : connecteur, carte réseau, commutateur, pont, routeur, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Modèles de référence (OSI, etc.)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Classification et critères déterminants de choix</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Modèle en couches et protocoles de l'Internet : IP, ICMP, ARP, UDP, TCP, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S7.3.</p>
+<p>Protocoles de bas niveau</p>
+</td>
+<td valign="top" width="416">
+<p>Synchrone/asynchrone, half/full duplex, bipoint/multipoints, ... </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Liaisons RS232C, RS485, SPI, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Configuration matérielle/logicielle</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="151">
+<p>S7.4.</p>
+<p>Transmission sans fil</p>
+</td>
+<td valign="top" width="416">
+<p>Type IEEE 802.15.x Bluetooth</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Type IEEE 802.11 WIFI, Zigbee, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S7.5.</p>
+<p>Télécommunication</p>
+</td>
+<td valign="top" width="416">
+<p>RTC</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>De l'ADSL au FTTH</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Téléphonie / vidéo sur IP</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>TNT, radio numérique, réception satellite</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="151">
+<p>S7.6.</p>
+<p>Réseaux locaux industriels (RLI)</p>
+</td>
+<td valign="top" width="416">
+<p>Ethernet, Ethernet industriel temps réel, CAN, I2C, ASI, etc. </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Configuration matérielle / logicielle</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="151">
+<p>S7.7.</p>
+<p>Programmation réseau</p>
+</td>
+<td valign="top" width="416">
+<p>Concept client / serveur</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Sockets POSIX</p>
+</td>
+<td valign="top" width="57">
+<p align="center">4</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S7.8.</p>
+<p>Systèmes d'exploitation réseau</p>
+</td>
+<td valign="top" width="416">
+<p>Sécurisation des réseaux</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Administration réseau</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Interopérabilité en environnement hétérogène</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Qualité de service (QoS) : buts, moyens techniques, ...</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" valign="top" width="151">
+<p>S7.9.</p>
+<p>Applications utilisateur</p>
+</td>
+<td valign="top" width="416">
+<p>Protocoles applicatifs : Telnet, FTP, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Messagerie : SMTP, POP, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Applications du Web : HTTP, etc.</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Réseaux virtuels (VPN)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="151">
+<p>S7.10.</p>
+<p>Services Web</p>
+</td>
+<td valign="top" width="416">
+<p>Principes des environnements distribués</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Standards et protocoles</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>.</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td colspan="2" width="567">
+<p>S8. Tests et validation</p>
+</td>
+<td width="57">
+<p align="center">IR</p>
+</td>
+<td width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="8" valign="top" width="151">
+<p>S8.1</p>
+<p>Instruments de mesure</p>
+</td>
+<td valign="top" width="416">
+<p>Générateurs de signaux modulés ou non</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Oscilloscopes</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Analyseurs logiques</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Analyseurs de spectre</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Analyseurs de réseaux vectoriels</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Analyseurs de signaux</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Réflectomètres</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Instrumentation virtuelle</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S8.2</p>
+<p>Modes opératoires</p>
+</td>
+<td valign="top" width="416">
+<p>Méthodologies de mesure </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Qualification des signaux</p>
+</td>
+<td valign="top" width="57">
+<p align="center">1</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>CEM conduite et rayonnée</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="151">
+<p>S8.3</p>
+<p>Caractéristiques des signaux</p>
+</td>
+<td valign="top" width="416">
+<p>Amplitude, temps, fréquence, phase</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="567">
+<p>S9. Fabrication</p>
+</td>
+<td width="57">
+<p align="center">IR</p>
+</td>
+<td width="57">
+<p align="center">EC</p>
+</td>
+</tr>
+<tr>
+<td rowspan="5" valign="top" width="151">
+<p>S9.1</p>
+<p>Fabrication d'une carte de câblage imprimé</p>
+</td>
+<td valign="top" width="416">
+<p>Processus de fabrication</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Technologie des boîtiers et des PCB </p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Routage des circuits électroniques (CAO)</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Règle de l'art</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Format des fichiers d'échange</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="top" width="151">
+<p>S9.2</p>
+<p>Prototypage rapide avec des outils adaptés</p>
+</td>
+<td valign="top" width="416">
+<p>Composants programmables numériques (FPGA)</p>
+</td>
+<td valign="top" width="57">
+<p align="center">2</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Composants programmables mixtes : analogique/numérique</p>
+</td>
+<td valign="top" width="57">
+<p align="center"> </p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="416">
+<p>Microcontrôleurs, DSP</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+<td valign="top" width="57">
+<p align="center">3</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>B. Savoir-faire communs à EC et IR</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td width="113">
+<p align="center">Compétence</p>
+</td>
+<td width="188">
+<p align="center">Savoir-faire</p>
+</td>
+<td width="189">
+<p align="center">Moyens mis à disposition</p>
+</td>
+<td width="191">
+<p align="center">Résultats attendus</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="113">
+<p>C1.1</p>
+<p>Rechercher et structurer des informations techniques.</p>
+</td>
+<td valign="top" width="188">
+<p>SF01. Déterminer les critères de recherche et identifier les informations disponibles</p>
+</td>
+<td valign="top" width="189">
+<p>• Navigateur Web, flux RSS, groupe de discussion, etc.</p>
+<p>• Logiciels Bureautique</p>
+</td>
+<td valign="top" width="191">
+<p>Les critères de recherche sont déterminés, les informations sont identifiées, disponibles et vérifiées.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="113">
+<p>C1.2</p>
+<p>Présenter des informations à des interlocuteurs identifiés</p>
+</td>
+<td valign="top" width="188">
+<p>SF02. Satisfaire les interlocuteurs avec une présentation</p>
+</td>
+<td valign="top" width="189">
+<p>Tout moyen de communication (bureautique, vidéo, vidéoconférence, etc.)</p>
+</td>
+<td valign="top" width="191">
+<p>La présentation est structurée, adaptée aux interlocuteurs. Les contraintes de durée sont respectées.</p>
+<p>Les informations sont pertinentes.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="113">
+<p>C1.3</p>
+<p>Assister des utilisateurs</p>
+</td>
+<td valign="top" width="188">
+<p>SF03. Répondre aux interrogations des clients</p>
+</td>
+<td valign="top" width="189">
+<p>• Moyens de communication (Messagerie, téléphone, entretien, etc.)</p>
+<p>• Base d'information du produit</p>
+</td>
+<td valign="top" width="191">
+<p>Les questions sont comprises. Les réponses sont pertinentes.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="113">
+<p>C1.4</p>
+<p>S'entretenir d'une problématique professionnelle</p>
+</td>
+<td valign="top" width="188">
+<p>SF04. Adapter le niveau de langage à l'interlocuteur et proposer des échanges constructifs</p>
+</td>
+<td valign="top" width="189"/>
+<td valign="top" width="191">
+<p>Les informations sont comprises par l'interlocuteur.</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="113">
+<p>C1.5</p>
+<p>Analyser l'expression d'un besoin client</p>
+</td>
+<td valign="top" width="188">
+<p>SF05. Produire un cahier des charges préliminaire</p>
+</td>
+<td valign="top" width="189">
+<p>• L'expression du besoin</p>
+<p>• Outils de formalisation d'un cahier des charges (bureautique, AGL ...)</p>
+</td>
+<td valign="top" width="191">
+<p>Le cahier des charges préliminaire est rédigé.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF06. Estimer la faisabilité du projet selon 3 axes (technique, économique, développement durable)</p>
+</td>
+<td valign="top" width="189">
+<p>• Le cahier des charges préliminaire Informations sur les ressources disponibles</p>
+<p>• Normes relatives au projet</p>
+</td>
+<td valign="top" width="191">
+<p>Un inventaire de solutions techniques possibles est produit.</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="113">
+<p>C1.6</p>
+<p>Collecter des données commerciales</p>
+</td>
+<td valign="top" width="188">
+<p>SF07. Estimer le coût des solutions possibles</p>
+</td>
+<td valign="top" width="189">
+<p>Inventaire de solutions techniques possibles</p>
+</td>
+<td valign="top" width="191">
+<p>Une estimation chiffrée (volume horaire, matériel) est fournie.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF08. Fournir une proposition commerciale</p>
+</td>
+<td valign="top" width="189">
+<p>• Une estimation chiffrée (volume horaire, matériel)</p>
+<p>• Coûts horaires</p>
+</td>
+<td valign="top" width="191">
+<p>Une offre de prix est proposée</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="113">
+<p>C2.1</p>
+<p>Maintenir les<br/>informations</p>
+</td>
+<td valign="top" width="188">
+<p>SF09. Assurer la gestion des versions et la traçabilité.</p>
+</td>
+<td valign="top" width="189">
+<p>• Outil de gestion des versions</p>
+<p>• Moyens d'archivage</p>
+</td>
+<td valign="top" width="191">
+<p>Les modifications apportées sont clairement documentées. Les documents archivés sont copiés sur les serveurs et dans la base de données dédiés au projet.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="113">
+<p>C2.2 Formaliser l'expression d'un besoin</p>
+</td>
+<td valign="top" width="188">
+<p>SF10. Rédiger un cahier des charges définitif.</p>
+</td>
+<td valign="top" width="189">
+<p>• Rencontre avec le maître d'ouvrage ou un délégué</p>
+<p>• L'expression du besoin</p>
+<p>• Outils de formalisation d'un cahier des charges (bureautique, AGL, etc.)</p>
+</td>
+<td valign="top" width="191">
+<p>Cahier des charges est rédigé.</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" width="113">
+<p>C2.3</p>
+<p>Organiser et/ou respecter la planification d'un projet</p>
+</td>
+<td valign="top" width="188">
+<p>SF11. Lire et suivre un planning.</p>
+</td>
+<td valign="top" width="189">
+<p>Outils de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Les Tâches professionnelles à effectuer sont identifiées. La charge de travail, les moyens humains et techniques à monopoliser sont identifiés.</p>
+<p>Les délais et jalons sont identifiés.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF12. Respecter la planification, et suivre en temps réel l'avancement des Tâches professionnelles.</p>
+</td>
+<td valign="top" width="189">
+<p>Outils collaboratifs de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Les documents de planification du projet sont consultés.</p>
+<p>Les documents de planification du projet sont modifiés en respect de son niveau de responsabilité.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF13. Tenir à jour le cahier de suivi de projet.</p>
+</td>
+<td valign="top" width="189">
+<p>Outils de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Les Tâches professionnelles réalisées sont reportées.</p>
+<p>Les alarmes liées aux Tâches professionnelles ne respectant la planification sont reportées. L'estimation des retards est quantifiée.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF14. Participer aux revues de projet.</p>
+</td>
+<td valign="top" width="189">
+<p>• Documents numériques liés au projet et moyens informatiques associés :</p>
+<p>- modèle UML/SysML ;</p>
+<p>- compte rendu de simulation ;</p>
+<p>- compte rendu d'essai.</p>
+<p>• Outils de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Les documents contractuels d'avancement du projet sont remis au maitre d'ouvrage. Les directives sur l'avancement du projet sont mises à jour.</p>
+</td>
+</tr>
+<tr>
+<td rowspan="3" width="113">
+<p>C2.4</p>
+<p>Assumer le rôle total ou partiel de chef de projet</p>
+</td>
+<td valign="top" width="188">
+<p>SF15. Gérer les ressources humaines, matérielles et budgétaires.</p>
+</td>
+<td valign="top" width="189">
+<p>Outils de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Les moyens sont réservés et libérés.</p>
+<p>Les charges de travail et la durée des Tâches professionnelles sont définies.</p>
+<p>Les commandes et approvisionnements sont gérés.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF16. Compléter le dossier de suivi de projet.</p>
+</td>
+<td valign="top" width="189">
+<p>• Outils de planification et de gestion de projet</p>
+<p>• Documents numériques liés au projet et moyens informatiques associés</p>
+</td>
+<td valign="top" width="191">
+<p>Le cahier de suivi de projet, le compte rendu de revues, les réunions, les contacts clients/fournisseurs, etc. sont complétés.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF17. Définir les Tâches professionnelles à partir de fonctions</p>
+</td>
+<td valign="top" width="189">
+<p>• Liste des fonctions de service et de contrainte du cahier des charges</p>
+<p>• Diagramme d'exigences</p>
+</td>
+<td valign="top" width="191">
+<p>Les Tâches professionnelles à réaliser sont identifiées.</p>
+<p>Les ressources nécessaires sont évaluées.</p>
+</td>
+</tr>
+<tr>
+<td rowspan="7" width="113">
+<p>C2.5</p>
+<p>Travailler en équipe</p>
+</td>
+<td valign="top" width="188">
+<p>SF18. Définir et répartir les Tâches professionnelles</p>
+</td>
+<td valign="top" width="189">
+<p>Outils de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Les intervenants au projet sont identifiés et choisis.</p>
+<p>Les fiches contrat sont rédigées et assignées.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF19. Participer aux revues de projet</p>
+</td>
+<td valign="top" width="189">
+<p>• Documents numériques liés</p>au projet et moyens informatiques associés : <p>- modélisation SysML</p>
+<p>- compte rendu de simulation</p>
+<p>- compte rendu d'essai</p>
+<p>• Outils de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Une présentation de l'état du projet est faite au maître d'œuvre ou à son représentant.</p>
+<p>Les nouvelles directives sont comprises.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF20. Connaître sa fonction au sein d'une équipe</p>
+</td>
+<td valign="top" width="189">
+<p>Outils de planification et de gestion de projet</p>
+</td>
+<td valign="top" width="191">
+<p>Les Tâches professionnelles à réaliser et les interactions avec les membres de l'équipe sont identifiées.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF21. Assurer la réalisation des Tâches professionnelles confiées</p>
+</td>
+<td valign="top" width="189">
+<p>• Fiche contrat</p>
+<p>• Moyens de réalisation</p>
+</td>
+<td valign="top" width="191">
+<p>Les Tâches professionnelles confiées sont réalisées.</p>
+<p>Les problèmes dans la réalisation des Tâches professionnelles confiées sont remontés.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF22. Informer ses coéquipiers en cas d'imprévus ou de changements</p>
+</td>
+<td valign="top" width="189">
+<p>Outils de communications</p>
+</td>
+<td valign="top" width="191">
+<p>Les alertes sont envoyées au chef de projet.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF23. Participer à la gestion des problèmes et des conflits</p>
+</td>
+<td valign="top" width="189">
+<p>• Organigramme des ressources humaines de l'entreprise connu</p>
+<p>• Représentants du personnel identifiés</p>
+<p>• Code du travail et règlement interne de l'entreprise connu</p>
+</td>
+<td valign="top" width="191">
+<p>Une cellule de médiation est mise en place pour les conflits collectifs.</p>
+<p>Un arbitrage lié à ces responsabilités est donné.</p>
+<p>Les Tâches professionnelles confiées sont adaptées au contrat de travail de l'employé.</p>
+<p>Les Tâches professionnelles confiées répondent au code du travail, les règles sur le temps de travail et la sécurité sont respectées.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="188">
+<p>SF24. Respecter les normes de sécurité relatives au site</p>
+</td>
+<td valign="top" width="189">
+<p>• CHSCT</p>
+<p>• Règles de sécurité de l'entreprise connues</p>
+</td>
+<td valign="top" width="191">
+<p>Les risques liés aux activités confiées sont identifiés.</p>
+<p>Les règles liées à la sécurisation de l'intervention sont données.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>C. Savoir-faire option EC</p>
+<table border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td width="101">
+<p align="center">Compétence</p>
+</td>
+<td width="180">
+<p align="center">Savoir-faire</p>
+</td>
+<td width="183">
+<p align="center">Moyens mis à disposition</p>
+</td>
+<td width="183">
+<p align="center">Résultats attendus</p>
+</td>
+</tr>
+<tr>
+<td rowspan="4" width="101">
+<p>C3.1</p>
+<p>Analyser un cahier des charges</p>
+</td>
+<td valign="top" width="180">
+<p>SF25. Participer aux revues de projet</p>
+</td>
+<td valign="top" width="183">
+<p>• Planification du projet</p>
+<p>• Cahier des charges</p>
+<p>• Outil de gestion de projet</p>
+</td>
+<td valign="top" width="183">
+<p>Un compte rendu est rédigé avec :</p>
+<p>- la validation des jalons ;</p>
+<p>- les documents contractuels ;</p>
+<p>- les actions à réaliser pour les jalons non respectés.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="180">
+<p>SF26. Participer à la construction d'un modèle SysML conforme aux spécifications du cahier des charges</p>
+</td>
+<td valign="top" width="183">
+<p>• Cahier des charges</p>
+<p>• Comptes rendus</p>
+</td>
+<td valign="top" width="183">
+<p>Les diagrammes SysML (contexte, cas d'utilisation et séquence système) sont construits.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="180">
+<p>SF27. Identifier les fonctions à réaliser, les performances attendues</p>
+</td>
+<td valign="top" width="183">
+<p>• Cahier des charges</p>
+<p>• Dossier de spécifications techniques</p>
+<p>• Diagrammes SysML précédents</p>
+<p>• Comptes rendus</p>
+</td>
+<td valign="top" width="183">
+<p>Un diagramme d'exigence est fourni.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="180">
+<p>SF28. Prendre connaissance des normes métier à respecter dans la réalisation</p>
+</td>
+<td valign="top" width="183">
+<p>Ressources de l'entreprise</p>
+</td>
+<td valign="top" width="183">
+<p>Les normes à respecter sont inventoriées.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="101">
+<p>C3.2</p>
+<p>Analyser et compléter un dossier de spécifications techniques</p>
+</td>
+<td valign="top" width="180">
+<p>SF29. Produire un document contractuel des spécifications techniques</p>
+</td>
+<td valign="top" width="183">
+<p>Outils de modélisation d'un cahier des charges</p>
+</td>
+<td valign="top" width="183">
+<p>Le document de description des caractéristiques et limites d'utilisation du produit est rédigé.</p>
+<p>Les essais contractuels de réception du produit sont clairement définis.</p>
+<p>Les normes auxquelles doit répondre le produit sont clairement référencées</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="101">
+<p>C3.3</p>
+<p>Définir l'architecture globale d'un prototype ou d'un système</p>
+</td>
+<td valign="top" width="180">
+<p>SF26. Participer à la construction d'un modèle SysML conforme aux spécifications du cahier des charges</p>
+</td>
+<td valign="top" width="183">
+<p>• Cahier des charges</p>
+<p>• Dossier de spécifications techniques</p>
+<p>• Diagrammes SysML précédents</p>
+</td>
+<td valign="top" width="183">
+<p>Les diagrammes de définition des blocs et le diagramme de blocs internes sont définis.</p>
+</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top" width="101">
+<p>C3.4</p>
+<p>Valider le choix d'une architecture matérielle/<br/>logicielle</p>
+</td>
+<td valign="top" width="180">
+<p>SF30. Produire un compte rendu d'essais et affiner la modélisation du système par des diagrammes</p>
+</td>
+<td valign="top" width="183">
+<p>• Simulateur, sous système, maquette de prototypage rapide</p>
+<p>• Equipements de test</p>
+</td>
+<td valign="top" width="183">
+<p>Un compte rendu de simulation ou de test est rédigé.</p>
+<p>Les problèmes sur les diagrammes SysML sont notifiés.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="180">
+<p>SF31. Proposer des solutions et coûts en fonction du contexte technico-économique</p>
+</td>
+<td valign="top" width="183">
+<p>• Cahier des charges</p>
+<p>• Contexte économique</p>
+<p>• Contraintes techniques</p>
+<p>• Solutions envisageables</p>
+</td>
+<td valign="top" width="183">
+<p>Un inventaire comparatif de solutions possibles est mis en place.</p>
+<p>Les choix de la solution retenue sont argumentés.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="101">
+<p>C3.5</p>
+<p>Contribuer à la définition des éléments de recette au regard des contraintes du cahier des charges</p>
+</td>
+<td valign="top" width="180">
+<p>SF32. Produire un cahier de recette</p>
+</td>
+<td valign="top" width="183">
+<p>• Cahier des charges</p>
+<p>• Diagramme d'exigences</p>
+<p>• Caractéristiques techniques des solutions retenues</p>
+</td>
+<td valign="top" width="183">
+<p>Le cahier de recette est rédigé.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006804232</ID>
+<ANCIEN_ID>AHAXXXXXXXX1X520L02AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/42/LEGIARTI000006804232.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L520-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-12-16</DATE_DEBUT>
+<DATE_FIN>2018-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-12-16" fin="2018-10-01" id="LEGISCTA000006128478">Livre V : Intermédiaires d'assurance</TITRE_TM>
+<TITRE_TM debut="2018-10-01" fin="2999-01-01" id="LEGISCTA000036920450">Livre V : Distributeurs d'assurances</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-12-16" fin="2018-10-01" id="LEGISCTA000006143006">Titre II : Informations à fournir par les intermédiaires</TITRE_TM>
+<TITRE_TM debut="2018-10-01" fin="2999-01-01" id="LEGISCTA000036920589">Titre II : Informations à fournir par les distributeurs et règles de conduite</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-12-16" fin="2018-10-01" id="LEGISCTA000006158013">Chapitre unique.</TITRE_TM>
+<TITRE_TM debut="2018-10-01" fin="2999-01-01" id="LEGISCTA000036920587">Chapitre Ier : Dispositions applicables à l'ensemble des contrats d'assurance</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1991-01-05" id="LEGIARTI000006804230" num="L520-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-01-05" etat="MODIFIE" fin="2005-12-16" id="LEGIARTI000006804231" num="L520-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-12-16" etat="ABROGE" fin="2018-10-01" id="LEGIARTI000006804232" num="L520-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Les obligations prévues à l'article L. 520-1 ne s'appliquent pas à la présentation d'un contrat couvrant les risques mentionnés à l'article L. 111-6 ou d'un traité de réassurance.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000693626" datesignatexte="1946-04-25" id="JORFTEXT000000693626" naturetexte="LOI" nortexte="" num="" numtexte="46-835" sens="source" typelien="CONCORDANCE">Loi 46-835 1946-04-25 art. 23</LIEN>
+<LIEN cidtexte="JORFTEXT000000303341" datesignatexte="1949-03-05" id="JORFTEXT000000303341" naturetexte="DECRET" nortexte="" num="" numtexte="49-317" sens="source" typelien="TXT_ASSOCIE">Décret 49-317 1949-03-05</LIEN>
+<LIEN cidtexte="JORFTEXT000000300700" datesignatexte="1950-12-28" id="JORFTEXT000000300700" naturetexte="DECRET" nortexte="" num="" numtexte="50-1608" sens="source" typelien="TXT_ASSOCIE">Décret 50-1608 1950-12-28</LIEN>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret n° 76-666 du 16 juillet 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000000634104" datesignatexte="2005-12-15" id="LEGIARTI000006842356" naturetexte="LOI" nortexte="ECOX0500009L" num="1" numtexte="2005-1564" sens="source" typelien="MODIFICATION">Loi n°2005-1564 du 15 décembre 2005 - art. 1 () JORF 16 décembre 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000036915336" datesignatexte="2018-05-16" id="LEGIARTI000036915939" naturetexte="ORDONNANCE" nortexte="ECOT1734966R" num="10" numtexte="2018-361" sens="cible" typelien="ABROGE">Ordonnance n°2018-361 du 16 mai 2018 - art. 10</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006791865" naturetexte="CODE" nortexte="" num="L111-6" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L111-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000020195159" naturetexte="CODE" nortexte="" num="L520-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L520-1 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

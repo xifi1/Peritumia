@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000025677990</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/25/67/79/LEGITEXT000025677990.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000025673412</CID>
+<NUM/>
+<NUM_PARUTION>0087</NUM_PARUTION>
+<NUM_SEQUENCE>22</NUM_SEQUENCE>
+<NOR>EFIT1202966A</NOR>
+<DATE_PUBLI>2012-04-12</DATE_PUBLI>
+<DATE_TEXTE>2012-04-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2012-04-13</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0087 du 12 avril 2012</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>6731</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>6736</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000025673412" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2012-04-13" fin="2999-01-01" id="LEGITEXT000025677990" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000025673417" debut="2012-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025677995" niv="1" url="/LEGI/SCTA/00/00/25/67/79/LEGISCTA000025677995.xml">Chapitre Ier : Définitions, typologie des frais</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025673418" debut="2012-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025677996" niv="1" url="/LEGI/SCTA/00/00/25/67/79/LEGISCTA000025677996.xml">Chapitre II : Format de présentation et modalités de calcul des éléments  présentés dans le bulletin de souscription</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025673419" debut="2012-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025677997" niv="1" url="/LEGI/SCTA/00/00/25/67/79/LEGISCTA000025677997.xml">Chapitre III : Format de présentation et modalités de calcul des éléments présentés dans le document d'information clé pour l'investisseur ou le document équivalent</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025673420" debut="2012-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025677998" niv="1" url="/LEGI/SCTA/00/00/25/67/79/LEGISCTA000025677998.xml">Chapitre IV : Format de présentation et modalités de calcul des éléments  présentés dans le règlement ou le document équivalent</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025673421" debut="2012-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025677999" niv="1" url="/LEGI/SCTA/00/00/25/67/79/LEGISCTA000025677999.xml">Chapitre V : Format de présentation et modalités de calcul des éléments présentés  dans la lettre annuelle d'information du souscripteur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025673422" debut="2012-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025678000" niv="1" url="/LEGI/SCTA/00/00/25/67/80/LEGISCTA000025678000.xml">Chapitre VI : Format de présentation et modalités de calcul des éléments  mentionnés à l'article D. 214-80-6</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

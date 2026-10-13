@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022012263</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/01/22/LEGIARTI000022012263.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*123-3-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-03-25</DATE_DEBUT>
+<DATE_FIN>2012-03-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2016-01-01" id="LEGISCTA000006128573">Livre Ier : Règles générales d'aménagement et d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2016-01-01" id="LEGISCTA000006143351">Titre II : Prévisions et règles d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-03-28" fin="2016-01-01" id="LEGISCTA000006158691">Chapitre III : Plans locaux d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-03-28" fin="2016-01-01" id="LEGISCTA000006175729"> Section 1 : Contenu des plans locaux d'urbanisme</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-06-13" etat="MODIFIE" fin="2010-03-25" id="LEGIARTI000006816578" num="R*123-3-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-03-25" etat="MODIFIE" fin="2012-03-03" id="LEGIARTI000022012263" num="R*123-3-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-03-03" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000025430295" num="R*123-3-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les orientations d'aménagement peuvent, par quartier ou par secteur, prévoir les actions et opérations d'aménagement mentionnées au troisième alinéa de l'article L. 123-1. 
+</p>
+<br/>
+<p>Dans le cas prévu au cinquième alinéa de l'article L. 123-1, s'il y a lieu, les orientations d'aménagement comprennent en outre les objectifs mentionnés aux d, e et g de l'article R. 302-1-2 du code de la construction et de l'habitation. Dans cette partie figure également le programme d'actions défini à l'article R. 302-1-3 du même code.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022009322" datesignatexte="2010-03-22" id="LEGIARTI000022010595" naturetexte="DECRET" nortexte="DEVU0922968D" num="2" numtexte="2010-304" sens="cible" typelien="MODIFIE">Décret n°2010-304
+ du 22 mars 2010 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006814444" naturetexte="CODE" nortexte="" num="L123-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L123-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896648" naturetexte="CODE" nortexte="" num="R302-1-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R302-1-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896651" naturetexte="CODE" nortexte="" num="R302-1-3" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R302-1-3</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005625549</ID>
+<ANCIEN_ID>ADHNQ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/62/55/LEGITEXT000005625549.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000388449</CID>
+<NUM>98-246</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ECOA9820005D</NOR>
+<DATE_PUBLI>1998-04-03</DATE_PUBLI>
+<DATE_TEXTE>1998-04-02</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-07-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000388449" num="98-246"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1998-04-03" fin="2023-07-01" id="LEGITEXT000005625549" num="98-246"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000020159967" debut="2009-01-29" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000020165608" niv="1" url="/LEGI/SCTA/00/00/20/16/56/LEGISCTA000020165608.xml">Chapitre Ier : Qualifications.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020160021" debut="2009-01-29" etat="MODIFIE" fin="2013-07-07" id="LEGISCTA000020165615" niv="1" url="/LEGI/SCTA/00/00/20/16/56/LEGISCTA000020165615.xml">Chapitre II : Libre prestation de services du ressortissant d'un Etat membre de la Communauté européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020160021" debut="2013-07-07" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000027676269" niv="1" url="/LEGI/SCTA/00/00/27/67/62/LEGISCTA000027676269.xml">Chapitre II : Libre prestation de services du ressortissant d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen.</LIEN_SECTION_TA>
+<LIEN_ART debut="1998-04-03" etat="MODIFIE" fin="2009-01-29" id="LEGIARTI000006573151" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000020160036" debut="2009-01-29" etat="MODIFIE" fin="2013-07-07" id="LEGISCTA000020165621" niv="1" url="/LEGI/SCTA/00/00/20/16/56/LEGISCTA000020165621.xml">Chapitre III : Liberté d'établissement du ressortissant d'un Etat membre de la Communauté européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020160036" debut="2013-07-07" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000027676264" niv="1" url="/LEGI/SCTA/00/00/27/67/62/LEGISCTA000027676264.xml">Chapitre III : Liberté d'établissement du ressortissant d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen.</LIEN_SECTION_TA>
+<LIEN_ART debut="1998-04-03" etat="MODIFIE" fin="2009-01-29" id="LEGIARTI000006573160" num="2" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000020160070" debut="2009-01-29" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000020165632" niv="1" url="/LEGI/SCTA/00/00/20/16/56/LEGISCTA000020165632.xml">Chapitre IV : Dispositions relatives aux ressortissants d'Etats tiers.</LIEN_SECTION_TA>
+<LIEN_ART debut="1998-04-03" etat="MODIFIE" fin="2009-01-29" id="LEGIARTI000006573169" num="3" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000020160087" debut="2009-01-29" etat="ABROGE" fin="2023-07-01" id="LEGISCTA000020165637" niv="1" url="/LEGI/SCTA/00/00/20/16/56/LEGISCTA000020165637.xml">Chapitre V : Dispositions générales et finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="1998-04-03" etat="MODIFIE" fin="2009-01-29" id="LEGIARTI000006573170" num="4" origine="LEGI"/>
+<LIEN_ART debut="1998-04-03" etat="MODIFIE" fin="2009-01-29" id="LEGIARTI000006573142" num="5" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000034869610" debut="1998-04-03" etat="MODIFIE" fin="2007-04-29" id="LEGISCTA000034869610" niv="1" url="/LEGI/SCTA/00/00/34/86/96/LEGISCTA000034869610.xml">Annexe</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000034869610" debut="2007-04-29" etat="ABROGE" fin="2017-06-01" id="LEGISCTA000034869791" niv="1" url="/LEGI/SCTA/00/00/34/86/97/LEGISCTA000034869791.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026200010</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/20/00/LEGIARTI000026200010.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>541-30</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-11-01</DATE_DEBUT>
+<DATE_FIN>2013-10-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000606599" date_publi="2004-11-24" date_signature="2004-11-12" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOT0420062A" num="" num_parution_jo="0273">
+<TITRE_TXT c_titre_court="Arrêté du 12 novembre 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000606599">Arrêté du 12 novembre 2004 portant homologation des livres II à VI du règlement général de l'Autorité des marchés financiers</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 novembre 2004" debut="2004-11-25" fin="2999-01-01" id_txt="LEGITEXT000022441606">Arrêté du 12 novembre 2004 portant homologation des livres II à VI du règlement général de l'Autorité des marchés financiers (RGAMF)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-11-25" fin="2999-01-01" id="LEGISCTA000025347548">REGLEMENT GENERAL DE L'AUTORITE DES MARCHES FINANCIERS (RGAMF)</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-25" fin="2999-01-01" id="LEGISCTA000025440264">LIVRE V : Infrastructures de marché</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-25" fin="2007-11-01" id="LEGISCTA000025461953">TITRE III : Chambres de compensation</TITRE_TM>
+<TITRE_TM debut="2007-11-01" fin="2999-01-01" id="LEGISCTA000026150907">TITRE IV : Chambres de compensation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-25" fin="2999-01-01" id="LEGISCTA000025462128">Chapitre Ier : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-25" fin="2014-06-16" id="LEGISCTA000025470344">Section 7 : Autres dispositions</TITRE_TM>
+<TITRE_TM debut="2014-06-16" fin="2999-01-01" id="LEGISCTA000028050539">Section 7 :  Les exigences en matière de garantie</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-11-01" etat="ABROGE" fin="2013-10-10" id="LEGIARTI000026200010" num="541-30" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Une chambre de compensation ne peut confier à un tiers les décisions concernant l'admission des adhérents ou celle des instruments financiers à la compensation. </p>
+<p>Elle ne peut confier à un tiers les fonctions mentionnées aux articles 541-22 à 541-25, ainsi que celles dévolues aux personnes mentionnées à l'article 541-7, qu'avec l'accord de l'AMF. Ce tiers peut être soit une autre chambre de compensation, soit une société contrôlée directement, au sens de l'article L. 233-3 du code de commerce, par la chambre de compensation concernée. S'agissant de l'enregistrement des transactions, le prestataire technique ou le délégataire peut également être l'entreprise de marché concernée. </p>
+<p>Les limitations prévues au deuxième alinéa ne s'appliquent pas aux cas dans lesquels la chambre de compensation charge un tiers de mettre des moyens techniques à sa disposition. </p>
+<p>En toute hypothèse, le contrat de fourniture de services techniques ou de délégation ne peut exonérer la chambre de compensation de sa responsabilité au titre des fonctions concernées.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000606599" datesignatexte="2004-11-12" id="LEGIARTI000025470354" naturetexte="ARRETE" nortexte="ECOT0420062A" num="531-30" numtexte="" sens="source" typelien="CONCORDANCE">Arrêté du 12 novembre 2004 - art. 531-30 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000821527" datesignatexte="2007-05-15" id="JORFTEXT000000821527" naturetexte="ARRETE" nortexte="ECOT0754410A" num="" numtexte="" sens="source" typelien="CREATION">Arrêté du 15 mai 2007, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000028048541" datesignatexte="2013-10-01" id="LEGIARTI000028048861" naturetexte="ARRETE" nortexte="EFIT1323849A" num="" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 1er octobre 2013 - art. (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006229187" naturetexte="CODE" nortexte="" num="L233-3" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L233-3</LIEN>
+</LIENS>
+</ARTICLE>

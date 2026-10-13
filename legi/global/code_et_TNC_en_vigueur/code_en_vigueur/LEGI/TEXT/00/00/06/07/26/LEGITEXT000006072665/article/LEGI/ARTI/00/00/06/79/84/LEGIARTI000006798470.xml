@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006798470</ID>
+<ANCIEN_ID>SXXXXXXXXXX032R00700XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/84/LEGIARTI000006798470.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R32-7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-06-22</DATE_DEBUT>
+<DATE_FIN>2003-05-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-01-11" fin="2004-08-08" id="LEGISCTA000006128466">Livre 1 : Protection générale de la santé publique</TITRE_TM>
+<TM>
+<TITRE_TM debut="1995-04-19" fin="2004-08-08" id="LEGISCTA000006142876">Titre 1 : Mesures sanitaires générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-06-11" fin="2003-05-27" id="LEGISCTA000006157712">Chapitre 4 : Salubrité des immeubles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-06-22" fin="2003-05-27" id="LEGISCTA000006174760">Section 1 : Mesures d'urgence contre le saturnisme</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-06-11" etat="MODIFIE" fin="2001-06-22" id="LEGIARTI000006798469" num="R32-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-06-22" etat="ABROGE" fin="2003-05-27" id="LEGIARTI000006798470" num="R32-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dispositions prévues par la présente section ne font pas obstacle à la mise en place des procédures réglementaires prévues en application des articles L. 17, L. 26 à L. 32, L. 36 à L. 43-1.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (DECRET DE CODIFICATION)</LIEN>
+<LIEN cidtexte="JORFTEXT000000405980" datesignatexte="2001-06-20" id="LEGIARTI000006724561" naturetexte="DECRET" nortexte="MESG0121235D" num="3" numtexte="2001-532" sens="source" typelien="MODIFICATION">Décret n°2001-532 du 20 juin 2001 - art. 3 () JORF 22 juin 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000000412528" datesignatexte="2003-05-21" id="JORFTEXT000000412528" naturetexte="DECRET" nortexte="SANP0321523D" num="" numtexte="2003-462" sens="source" typelien="ABROGATION">Décret 2003-462 2003-05-21 art. 4 2° JORF 27 mai 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006692180" naturetexte="CODE" nortexte="" num="L17" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L17 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006910296" naturetexte="CODE" nortexte="" num="R1334-8" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R1334-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006910299" naturetexte="CODE" nortexte="" num="R1334-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R1334-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGITEXT000006072665" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la santé publique L17, L26 à L32, L36 à L43-1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">LOI 58-356 1958-04-03 (LOI DE VALIDATION)</LIEN>
+</LIENS>
+</ARTICLE>

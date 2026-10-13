@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006517920</ID>
+<ANCIEN_ID>PKXXXXXXXXX2X081R00A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/79/LEGIARTI000006517920.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R81</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2000-06-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006095548">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006120203">Livre V : Des procédures d'exécution.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006137427">Titre VIII : Du casier judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-11-11" fin="2999-01-01" id="LEGISCTA000006151037">Chapitre V : De la délivrance des bulletins n° 2 du casier judiciaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-11-11" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006517919" num="R81" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-06-03" id="LEGIARTI000006517920" num="R81" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-06-03" etat="MODIFIE" fin="2014-12-01" id="LEGIARTI000006517921" num="R81" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029826417" num="R81" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   S'il existe une ou plusieurs fiches du casier judiciaire autres que celles figurant aux articles 775 et 775-1 A, la teneur ainsi que celles des mentions prévues à l'article 769 en est reproduite sur le bulletin n° 2.<br/>
+<br/>   Sinon, le bulletin n° 2 est revêtu de la mention "néant".<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305974" datesignatexte="1959-02-23" id="JORFTEXT000000305974" naturetexte="DECRET" nortexte="" num="" numtexte="59-318" sens="source" typelien="CODIFICATION">Décret 59-318 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000308340" datesignatexte="1981-11-06" id="JORFTEXT000000308340" naturetexte="DECRET" nortexte="" num="" numtexte="81-1003" sens="source" typelien="SPEC_APPLI">Décret 81-1003 1981-11-06 art. 25</LIEN>
+<LIEN cidtexte="JORFTEXT000000730161" datesignatexte="1994-02-25" id="LEGIARTI000006497252" naturetexte="DECRET" nortexte="JUSD9430006D" num="12" numtexte="94-167" sens="source" typelien="MODIFICATION">Décret n°94-167 du 25 février 1994 - art. 12 () JORF 26 février 1994 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578291" naturetexte="CODE" nortexte="" num="769" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 769 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578308" naturetexte="CODE" nortexte="" num="775" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 775 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578317" naturetexte="CODE" nortexte="" num="775-1" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 775-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578338" naturetexte="CODE" nortexte="" num="779" numtexte="" sens="source" typelien="TXT_SOURCE">CODE DE PROCEDURE PENALE - art. 779 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGITEXT000006071154" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de procédure pénale 776 (3°), 779</LIEN>
+</LIENS>
+</ARTICLE>

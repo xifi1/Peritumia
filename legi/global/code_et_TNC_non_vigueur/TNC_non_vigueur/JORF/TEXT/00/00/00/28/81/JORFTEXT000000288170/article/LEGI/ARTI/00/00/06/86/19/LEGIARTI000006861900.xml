@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861900</ID>
+<ANCIEN_ID>UPIIKXXXXXX014AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/19/LEGIARTI000006861900.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE 1 ART. 4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1975-05-07</DATE_DEBUT>
+<DATE_FIN>2014-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000288170" date_publi="1975-05-07" date_signature="1975-04-16" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 16 avril 1975" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000288170">Arrêté du 16 avril 1975 PRESCRIPTIONS TECHNIQUES DES AVERTISSEURS SONORES DES BATIMENTS DE NAVIGATION INTERIEURE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 avril 1975" debut="1975-05-07" fin="2014-09-01" id_txt="LEGITEXT000006074529">Arrêté du 16 avril 1975 relatif aux prescriptions techniques des avertisseurs sonores des bâtiments de navigation intérieure.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-05-07" fin="2014-09-01" id="LEGISCTA000006110154">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-05-07" fin="2014-09-01" id="LEGISCTA000006130133">Prescriptions techniques des avertisseurs sonores des bâtiments de navigation intérieure</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-05-07" fin="2014-09-01" id="LEGISCTA000006144533">Commande des avertisseurs sonores</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1975-05-07" etat="ABROGE" fin="2014-09-01" id="LEGIARTI000006861900" num="ANNEXE 1 ART. 4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   1. La commande des avertisseurs sonores mécaniques est dite simple si l'action sur le distributeur correspond au temps d'émission sonore ; elle est dite automatique si une seule action brève sur le distributeur déclenche les séquences d'émissions sonores constituant le signal.<br/>
+<br/>   2. L'avertisseur sonore doit avoir un temps de réaction assez court pour permettre l'émission du signal prévu à l'article 1.01 t du règlement général de police. Cette condition peut être considérée comme acquise si le temps s'écoulant entre l'action sur le distributeur et le moment où le son atteint le niveau de pression acoustique minimal prescrit ne dépasse pas 0,2 seconde.<br/>
+<br/>   3. L'action sur la pédale ou la manette du distributeur ne doit pas nécessiter d'effort fatigant ou pénible de la part de l'opérateur.<br/>
+<br/>   4. Le distributeur commandant la batterie de trois trompes pour l'émission du signal prescrit à l'article 6.35-2 a du règlement général de police doit, s'il est automatique, réaliser les séquences de trois sons de durées égales en deux secondes avec une tolérance de plus ou moins 20 p. 100 sur la durée élémentaire de chaque son et sur la durée de la séquence de trois sons. Les intervalles entre les séquences de trois sons, s'il en existe, ne doivent pas dépasser une seconde.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Arrêté 1975-04-16 JORF 7 mai 1975 rectificatif JORF 11 juin 1975</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1975-04-16 art. 6 *modalités d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000304113" datesignatexte="1973-09-21" id="JORFTEXT000000304113" naturetexte="DECRET" nortexte="" num="" numtexte="73-912" sens="source" typelien="TXT_SOURCE">Décret 73-912 1973-09-21</LIEN>
+<LIEN cidtexte="JORFTEXT000000304113" datesignatexte="1973-09-21" id="JORFTEXT000000304113" naturetexte="DECRET" nortexte="" num="" numtexte="73-912" sens="source" typelien="CITATION">Décret n°73-912 du 21 septembre 1973</LIEN>
+<LIEN cidtexte="JORFTEXT000000304113" datesignatexte="1973-09-21" id="LEGIARTI000006852907" naturetexte="DECRET" nortexte="" num="1" numtexte="73-912" sens="source" typelien="CITATION">Décret n°73-912 du 21 septembre 1973 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000027905347" datesignatexte="2013-06-28" id="LEGIARTI000027905791" naturetexte="ARRETE" nortexte="TRAT1301867A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 28 juin 2013 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

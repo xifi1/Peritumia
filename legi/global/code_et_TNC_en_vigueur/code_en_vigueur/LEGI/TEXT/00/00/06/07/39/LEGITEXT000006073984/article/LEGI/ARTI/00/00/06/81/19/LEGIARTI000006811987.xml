@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006811987</ID>
+<ANCIEN_ID>AHAXXXXXXXX2X132R004XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/19/LEGIARTI000006811987.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R132-4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1995-04-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128512">Livre Ier : Le contrat.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-01" fin="2999-01-01" id="LEGISCTA000006143118">Titre III : Règles relatives aux assurances de personnes et aux opérations de capitalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-01" fin="2999-01-01" id="LEGISCTA000006158246">Chapitre II : Les assurances sur la vie et les opérations de capitalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-01" fin="2999-01-01" id="LEGISCTA000006175333">Section I : Dispositions générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-07-01" etat="MODIFIE" fin="1995-04-14" id="LEGIARTI000006811986" num="R132-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1995-04-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006811987" num="R132-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le contrat d'assurance sur la vie doit indiquer, outre les énonciations mentionnées dans l'article L. 112-4 :</p>
+<p>1° Les nom, prénoms et date de naissance du ou des assuré (s) ;</p>
+<p>2° L'événement ou le terme duquel dépend l'exigibilité du capital ou de la rente garantis ;</p>
+<p>3° Les délais et les modalités de règlement du capital ou de la rente garantis.</p>
+<p>Le contrat de capitalisation doit indiquer :</p>
+<p>1° Le montant du capital remboursable à l'échéance ;</p>
+<p>2° La date de prise d'effet ainsi que la date d'échéance ;</p>
+<p>3° Le montant et la date d'exigibilité des primes versées ;</p>
+<p>4° Les délais et les modalités de règlement du capital.</p>
+<p>Outre les énonciations prévues aux alinéas précédents, les seules données numériques permettant une valorisation en euros du contrat, qui peuvent être indiquées dans ce contrat, sont celles qui sont nécessaires au calcul des valeurs de rachat mentionnées à l'article L. 132-5-1.</p>
+<p>Lorsque les garanties d'un contrat d'assurance sur la vie ou de capitalisation sont référencées sur une ou plusieurs unités de compte, celles-ci doivent être également énoncées au contrat. Ledit contrat doit aussi préciser la date à laquelle les primes versées sont converties en ces unités de compte ainsi que, le cas échéant, les dates périodiques d'évaluation retenues pour déterminer en cours d'année les valeurs de ces dernières.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507291" datesignatexte="1976-07-16" id="JORFTEXT000000507291" naturetexte="DECRET" nortexte="" num="" numtexte="76-667" sens="source" typelien="CODIFICATION">Décret 76-667 1976-07-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000735086" datesignatexte="1995-04-12" id="LEGIARTI000006850665" naturetexte="DECRET" nortexte="ECOT9590063D" num="1" numtexte="95-390" sens="source" typelien="MODIFICATION">Décret n°95-390 du 12 avril 1995 - art. 1 () JORF 14 avril 1995</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006755173" naturetexte="CODE" nortexte="" num="R932-3-3" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R932-3-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006791929" naturetexte="CODE" nortexte="" num="L112-4" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L112-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006792943" naturetexte="CODE" nortexte="" num="L132-5-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L132-5-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

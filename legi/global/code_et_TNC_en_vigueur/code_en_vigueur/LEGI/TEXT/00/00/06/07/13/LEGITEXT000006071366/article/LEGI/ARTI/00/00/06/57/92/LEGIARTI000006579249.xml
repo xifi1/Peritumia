@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006579249</ID>
+<ANCIEN_ID>RAA0XXXXXXX0014AAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/92/LEGIARTI000006579249.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>14</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1985-12-05</DATE_DEBUT>
+<DATE_FIN>1987-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-09-21" id="LEGISCTA000006098247">Livre Ier : Régime du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1992-12-12" id="LEGISCTA000006121347">Titre Ier : De l'aménagement foncier</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-09-28" fin="1992-12-12" id="LEGISCTA000006138176">Chapitre II : De la réorganisation de la propriété foncière</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1955-09-28" etat="MODIFIE" fin="1985-12-05" id="LEGIARTI000006579248" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-12-05" etat="MODIFIE" fin="1987-01-01" id="LEGIARTI000006579249" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-01-01" etat="ABROGE" fin="1992-11-12" id="LEGIARTI000006579250" num="14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les propriétaires de parcelles abandonnées ou incultes ou manifestement sous-exploitées, mentionnées à l'article 12 et destinées au reboisement en application du I de l'article 40, doivent réaliser leur mise en valeur dans un délai fixé par la commission communale, compte tenu de l'importance de l'opération, et selon un plan soumis à l'agrément du représentant de l'Etat dans le département après avis du centre régional de la propriété forestière.<br/>
+<br/>   La présentation par le propriétaire de l'une des garanties de bonne gestion mentionnées à l'article L. 101 du code forestier satisfait à l'obligation de mise en valeur.<br/>
+<br/>   Dans le cas où la mise en valeur n'est pas réalisée dans le délai fixé, la commission communale avertit les propriétaires, ou leurs ayants droit, soit par lettre recommandée, soit, à défaut d'identification, par voie d'affichage en mairie de la situation des biens et par publication dans un journal d'annonces du département, qu'ils ont l'obligation de réaliser les travaux de mise en valeur ou de présenter l'une des garanties de bonne gestion mentionnées à l'article L. 101 du code forestier dans un délai maximal de douze mois après l'expiration du délai initial. A défaut, les terrains pourront être expropriés au profit de la commune pour être soumis au régime forestier ou pour être apportés, par la commune, à un groupement forestier ou à une association syndicale de gestion forestière dans les conditions respectivement fixées à l'article L. 241-6 et au dernier alinéa de l'article L. 247-1 du code forestier. Les formes de l'expropriation, les règles d'évaluation de l'indemnité ainsi que les conditions et délais de paiement sont fixés conformément aux dispositions du code de l'expropriation pour cause d'utilité publique.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610259" naturetexte="CODE" nortexte="" num="L101" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L101 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610702" naturetexte="CODE" nortexte="" num="L247-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L247-1 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 12, 40, L241-6</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1941-03-09 art. 12</LIEN>
+<LIEN cidtexte="JORFTEXT000000320896" datesignatexte="1985-12-04" id="LEGIARTI000006613682" naturetexte="LOI" nortexte="" num="40" numtexte="85-1273" sens="source" typelien="MODIFICATION">Loi n°85-1273 du 4 décembre 1985 - art. 40 () JORF 5 décembre 1985</LIEN>
+</LIENS>
+</ARTICLE>

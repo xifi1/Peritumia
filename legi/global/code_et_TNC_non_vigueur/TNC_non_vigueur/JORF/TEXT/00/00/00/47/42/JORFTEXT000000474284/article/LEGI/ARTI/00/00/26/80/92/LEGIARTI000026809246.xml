@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026809246</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/80/92/LEGIARTI000026809246.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2014-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000474284" date_publi="1987-05-10" date_signature="1987-05-04" ministere="" nature="ARRETE" nor="ASES8700684A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 4 mai 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000474284">Arrêté du 4 mai 1987 RELATIF AUX COTISATIONS D'ACCIDENT DU TRAVAIL DUES PAR LES ASSOCIATIONS INTERMEDIAIRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 mai 1987" debut="1987-05-10" fin="2014-01-01" id_txt="LEGITEXT000006057466">Arrêté du 4 mai 1987 relatif aux cotisations d'accident du travail dues par les associations intermédiaires</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-05-10" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000006784854" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000026809246" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La cotisation forfaitaire d'accident du travail prévue à l'article L. 241-11 du code de la sécurité sociale est due par les associations intermédiaires pour les personnes dépourvues d'emploi mises à titre onéreux à la disposition de personnes physiques ou morales et dont l'activité n'excède pas la durée prévue à l'article D. 241-6 du même code. Elle est calculée en appliquant aux rémunérations servies aux intéressés un taux de 3,1 % quels que soient les travaux effectués.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026805273" datesignatexte="2012-12-17" id="LEGIARTI000026807329" naturetexte="ARRETE" nortexte="AFSS1242487A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 17 décembre 2012 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000028279670" datesignatexte="2013-11-28" id="LEGIARTI000028282695" naturetexte="ARRETE" nortexte="AFSS1329326A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 28 novembre 2013 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006736080" naturetexte="CODE" nortexte="" num="D241-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. D241-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741946" naturetexte="CODE" nortexte="" num="L241-11" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L241-11</LIEN>
+</LIENS>
+</ARTICLE>

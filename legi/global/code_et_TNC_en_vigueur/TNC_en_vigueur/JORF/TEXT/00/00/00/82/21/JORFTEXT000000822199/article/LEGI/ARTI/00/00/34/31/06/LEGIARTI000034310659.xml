@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034310659</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/31/06/LEGIARTI000034310659.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108608">Chapitre II : Enveloppe du bâtiment - Parois vitrées.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832713" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034310659" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les performances thermiques des parois vitrées installées ou remplacées, exprimées en watts par mètre carré.Kelvin (W/m<sup>2</sup>.K), doivent être inférieures ou égales aux valeurs données dans le tableau suivant :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			TYPE DE PAROI VITRÉE</th>
+<th>
+<br/>
+			PERFORMANCE THERMIQUE</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Fenêtres de surface supérieure à 0,5m<sup>2</sup>, portes-fenêtres,<br/>
+<br/>
+			double fenêtres, façade rideaux</td>
+<td align="center">
+<br/>
+			Uw ≤ 1.9 W/(m<sup>2</sup>.K)</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Porte d'entrée de maison individuelle donnant sur l'extérieur</td>
+<td align="center">
+<br/>
+			Ud ≤ 2 W/(m<sup>2</sup>.K)</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Verrière</td>
+<td align="center">
+<br/>
+			Ucw ≤ 2.5 W/(m<sup>2</sup>.K)</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Véranda</td>
+<td align="center">
+<br/>
+			Uvéranda ≤ 2.5 W/(m<sup>2</sup>.K)</td>
+</tr>
+</tbody>
+</table>
+
+<p>A défaut de normes européennes, les coefficients de transmission thermique sont calculés conformément aux règles Th-Bât.<br/>
+<br/>
+Les fenêtres de surface inférieure à 0,5 mètres carrés doivent être munie d'un vitrage dont le coefficient Ug est inférieur à 1.5 W/m<sup>2</sup>.K).<br/>
+<br/>
+Lorsque la fenêtre, la porte-fenêtre ou la façade-rideau est munie, d'une fermeture, cette exigence peut être satisfaite en prenant en compte la résistance thermique additionnelle de la fermeture. Le mode de calcul du coefficient Ujn qui en résulte est donné en annexe III.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034271631" datesignatexte="2017-03-22" id="LEGIARTI000034280647" naturetexte="ARRETE" nortexte="LHAL1614615A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 mars 2017 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006811802</ID>
+<ANCIEN_ID>TXXXXXXXXXX0960R0180XX0A</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/18/LEGIARTI000006811802.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R960-18</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>1979-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="1985-05-18" id="LEGISCTA000006128513">FORMATION PROFESSIONNELLE CONTINUE DANS LE CADRE DE L'EDUCATION  PERMANENTE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1979-04-01" id="LEGISCTA000006143108">MODALITES D'APPLICATION DES ARTICLES L960-1 A L960-18</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1979-04-01" id="LEGISCTA000006158220">PROTECTION SOCIALE DES STAGIAIRES .</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="1979-04-01" id="LEGIARTI000006811802" num="R960-18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1983-03-26" etat="TRANSFERE" fin="1984-07-01" id="LEGIARTI000006811803" num="R960-18" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour l'application des dispositions de l'article L. 960-15, l'Etat participe à la cotisation due au titre des accidents du travail et des maladies professionnelles dans la même proportion qu'aux rémunérations lorsque le stagiaire est titulaire d'un contrat de travail. Dans le cas où le stagiaire n'a pas de contrat de travail, l'Etat prend en charge la totalité de cette cotisation.<br/>
+<br/>   Dans les deux cas, le taux de cette cotisation est celui qui résulte des mesures d'application de l'article L. 132 du code de la sécurité sociale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000687666" datesignatexte="1971-07-16" id="JORFTEXT000000687666" naturetexte="LOI" nortexte="" num="" numtexte="71-575" sens="source" typelien="CONCORDANCE">LOI 71-575 1971-07-16 TITRE VI</LIEN>
+<LIEN cidtexte="JORFTEXT000000328772" datesignatexte="1971-12-10" id="JORFTEXT000000328772" naturetexte="DECRET" nortexte="" num="" numtexte="71-980" sens="source" typelien="CONCORDANCE">Décret 71-980 1971-12-10 ART. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651220" naturetexte="CODE" nortexte="" num="L960-15" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L960-15 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811339" naturetexte="CODE" nortexte="" num="R962-3" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. R962-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018508465" naturetexte="CODE" nortexte="" num="R962-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R962-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail R960-23 AL. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale L132</LIEN>
+</LIENS>
+</ARTICLE>

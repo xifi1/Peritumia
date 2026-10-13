@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037115</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/71/LEGIARTI000042037115.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>134</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359465">Titre III : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES INSTALLATIONS DE CONSOMMATION ET DES RACCORDEMENTS ENTRE RÉSEAUX PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359484">Chapitre Ier : Dispositions générales applicables à tous les utilisateurs de réseaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359802">Section 4 : Prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359821">Sous-section 1 : Raccordement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037115" num="134" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032376" num="134" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le domaine de tension de raccordement de référence d'un poste source est déterminé en fonction de la puissance de raccordement demandée par le gestionnaire du réseau public de distribution conformément au tableau ci-après :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Domaine de tension 
+      <br/>
+    de raccordement de référence</th>
+<th colspan="2">
+<br/>Puissance de raccordement Prac 
+      <br/>
+    inférieure à la plus petite des deux valeurs (en MW)</th>
+</tr>
+<tr>
+<td align="center">
+<br/>HTB1</td>
+<td align="center">
+<br/>100</td>
+<td align="center">
+<br/>1 000/d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>HTB2</td>
+<td align="center">
+<br/>400</td>
+<td align="center">
+<br/>10 000/d</td>
+</tr>
+<tr>
+<td align="center">
+<br/>HTB3</td>
+<td align="center" colspan="2">
+<br/>Lorsque Prac est supérieure à la valeur maximale permettant un raccordement 
+      <br/>
+    dans le domaine de tension de référence HTB2</td>
+</tr>
+<tr>
+<td align="center" colspan="3">
+<br/>Où d est la distance en kilomètres comptée sur un parcours du réseau public de transport, réalisable techniquement et administrativement, entre le point de raccordement et le point de transformation vers la tension supérieure, le plus proche, du réseau public de transport.</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Pour les réseaux publics de distribution comportant des installations de production importantes, visés à l'article 146 du présent arrêté, les conditions de raccordement complémentaires sont précisées à la sous-section 3 de la présente section.<br/>Le poste source est normalement raccordé à un poste du réseau public de transport où sa tension de raccordement de référence est disponible et où, compte tenu des caractéristiques du réseau public de distribution et de celles du réseau public de transport existant, son insertion est possible dans le respect des objectifs visés au titre IV du livre III de la partie réglementaire du code de l'énergie. A défaut, le poste source est relié au poste de transformation vers la tension supérieure, le plus proche, du réseau public de transport.<br/>Le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution peuvent convenir de raccorder le réseau public de distribution par l'intermédiaire de transformateurs HTB/HTA intégrés à un poste où sont disponibles des domaines de tension différents de la tension de raccordement de référence. La tension de raccordement est dans ce cas choisie parmi les tensions présentes dans ce poste.<br/>Lorsque le gestionnaire d'un réseau public de distribution exploite, sur son réseau, des lignes HTB et qu'il demande un nouveau raccordement au réseau public de transport, le raccordement est déterminé conformément au présent article en substituant, le cas échéant, le poste source par un poste HTB/HTB du réseau public de distribution.<br/>De même, le raccordement d'un tel réseau public de distribution peut, compte tenu du tableau précédent, se faire par une liaison directe entre un poste du réseau public de distribution et une ligne du réseau public de transport à la tension de raccordement de référence si les caractéristiques du système de protection associé aux extrémités de cette liaison permettent de ne pas dégrader la sécurité et la sûreté de fonctionnement du réseau public de transport.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">titre IV du livre III de la partie réglementaire du code de l'énergie</LIEN>
+</LIENS>
+</ARTICLE>

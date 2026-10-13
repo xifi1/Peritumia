@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051866200</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/86/62/LEGIARTI000051866200.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10 bis</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-07-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038565293" date_publi="2019-06-08" date_signature="2019-06-06" ministere="Ministère du travail" nature="ARRETE" nor="MTRD1903979A" num="" num_parution_jo="0132">
+<TITRE_TXT c_titre_court="Arrêté du 6 juin 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038565293">Arrêté du 6 juin 2019 relatif aux modalités d'audit associées au référentiel national mentionné à l'article D. 6316-1-1 du code du travail</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 juin 2019" debut="2019-06-09" fin="2999-01-01" id_txt="LEGITEXT000038570135">Arrêté du 6 juin 2019 relatif aux modalités d'audit associées au référentiel national mentionné à l'article D. 6316-1-1 du code du travail</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2025-02-22" etat="MODIFIE" fin="2025-07-10" id="LEGIARTI000051225467" num="10 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051866200" num="10 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="left">I. - Les organismes de formation enregistrés à Mayotte conformément à l'article L. 6351-1 du code du travail et disposant, au 1er décembre 2024, d'une certification ou d'une labellisation délivrée conformément à l'article R. 6316-2 du même code peuvent, jusqu'au 30 septembre 2025, bénéficier d'un audit initial, d'un audit de surveillance ou d'un audit de renouvellement selon les conditions de durées aménagées suivantes :</p>
+<p align="left"> </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">Catégories d'action</th>
+<th>Durée<br/>
+			de base</th>
+<th>L. 6313-1 - 1°</th>
+<th>L. 6313-1 - 2°</th>
+<th>L. 6313-1 - 3°</th>
+<th>L. 6313-1 - 4°</th>
+<th>Echantillonnage<br/>
+			de sites</th>
+</tr>
+<tr>
+<td align="center" rowspan="2">Initial,<br/>
+			surveillance,<br/>
+			renouvellement</td>
+<td align="left">CA &lt; 750 000 €</td>
+<td align="center" rowspan="2">0,5 jr</td>
+<td align="center">+0 jr</td>
+<td align="center">+0 jr</td>
+<td align="center">+0 jr</td>
+<td align="center">+0,5 jr</td>
+<td align="center" rowspan="2">+0,5 jr par site<br/>
+			échantillonné</td>
+</tr>
+<tr>
+<td align="left">CA &gt;= 750 000 €</td>
+<td align="center">+0,5 jr</td>
+<td align="center">+0,5 jr</td>
+<td align="center">+0,5 jr</td>
+<td align="center">+0,5 jr</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p align="left">II. - Les audits aménagés mentionnés au I ne concernent que les indicateurs suivants :</p>
+<p align="left">- indicateurs communs : 1 - 2 - 11 - 12 - 22 - 24 - 25 - 26 - 32 ;</p>
+<p align="left">- indicateurs spécifiques : tous les indicateurs spécifiques sont audités s'ils s'appliquent au prestataire.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000051862190" datesignatexte="2025-07-01" id="LEGIARTI000051863978" naturetexte="ARRETE" nortexte="TSSD2516735A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 1er juillet 2025 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904390" naturetexte="CODE" nortexte="" num="L6351-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L6351-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000030821399" naturetexte="CODE" nortexte="" num="R6316-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R6316-2</LIEN>
+</LIENS>
+</ARTICLE>

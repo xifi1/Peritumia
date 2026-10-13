@@ -1,0 +1,689 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043058788</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/05/87/LEGIARTI000043058788.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-04-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043038659" date_publi="2021-01-23" date_signature="2021-01-20" ministere="Ministère de l'économie, des finances et de la relance" nature="ARRETE" nor="ECOC2030070A" num="" num_parution_jo="0020">
+<TITRE_TXT c_titre_court="Arrêté du 20 janvier 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043038659">Arrêté du 20 janvier 2021 relatif à la déclaration dématérialisée sur un site internet public par les professionnels de rappels de produits, de denrées alimentaires ou d'aliments pour animaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 janvier 2021" debut="2021-04-01" fin="2999-01-01" id_txt="LEGITEXT000043058772">Arrêté du 20 janvier 2021 relatif à la déclaration dématérialisée sur un site internet public par les professionnels de rappels de produits, de denrées alimentaires ou d'aliments pour animaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-04-01" fin="2999-01-01" id="LEGISCTA000043058787">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043058788" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043038709" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE<br/>LISTE DES INFORMATIONS À DÉCLARER OU PRÉSENTES DANS LE TRAITEMENT « RAPPELCONSO »</p>
+<p>
+<br/>La déclaration d'un rappel comporte :<br/>1° Des informations relatives au professionnel qui met en œuvre le rappel ;<br/>2° Des informations relatives à la personne physique et à la personne morale qui effectuent la déclaration ;<br/>3° Des informations relatives à la situation administrative du rappel ;<br/>4° Des informations d'identification des produits rappelés ;<br/>5° Des informations sur les modalités du rappel ;<br/>6° Des informations complémentaires.<br/>Le présent traitement comporte également des informations sur les fiches de rappel et des informations sur les autorités administratives traitant les déclarations ou les informations sur les rappels.<br/>Les informations à déclarer ou enregistrées dans le présent traitement sont récapitulées dans le tableau ci-dessous.</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Nature de l'information traitée</th>
+<th>
+<br/>Caractère obligatoire 
+      <br/>
+    ou facultatif de la saisie<br/>(« Calculé » si l'information
+      <br/>
+     est renseignée 
+      <br/>
+    automatiquement par le site)</th>
+<th>
+<br/>Observations</th>
+<th>
+<br/>Caractère visible 
+      <br/>
+    ou non sur le site public</th>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations sur la fiche de rappel</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Référence de la fiche</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="left" valign="middle">
+<br/>Numéro unique</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Numéro de version de la fiche</td>
+<td align="left">
+<br/>Calculé</td>
+<td align="left" valign="middle">
+<br/>-</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Statut de la fiche</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="left" valign="middle">
+<br/>Indique l'état de la fiche au sein de la base de données</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Historique de la fiche</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="left">
+<br/>Les différentes étapes du processus de la fiche sont enregistrées dans une table d'historique comportant : date/heure, statut de la fiche, nom et prénom utilisateur, action</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Origine de la fiche</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="justify">
+<br/>Si la fiche est transmise par un professionnel : informations permettant au consommateur d'identifier le professionnel qui met en œuvre le rappel.<br/>Si la fiche est transmise par l'administration : « Administration »<br/>Si la fiche est recopiée depuis une autre source : nom de la source</td>
+<td align="left">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations sur le professionnel qui met en œuvre le rappel</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>N° d'identification SIRET</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left">
+<br/>Saisie manuelle</td>
+<td align="left">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Raison sociale</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="left">
+<br/>Données de la base SIRENE</td>
+<td align="left">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Statut</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left">
+<br/>Choix dans une liste<br/>Plusieurs choix possibles</td>
+<td align="left">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Coordonnées postales</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="left">
+<br/>Données de la base SIRENE</td>
+<td align="left">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Enseigne</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left">
+<br/>Choix dans une liste + saisie manuelle à défaut</td>
+<td align="left">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations sur la personne physique et la personne morale effectuant la déclaration lorsque cette dernière est un professionnel</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>N° d'identification SIRET de la personne morale</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Raison sociale de la personne morale</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="left" valign="middle">
+<br/>Données de la base SIRENE</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Nom de la personne physique</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Prénom de la personne physique</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Fonction de la personne physique</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>N° de téléphone professionnel de la personne physique</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Adresse électronique professionnelle de la personne physique</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Situation administrative du rappel</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Attestation selon laquelle l'autorité administrative compétente au sens du premier alinéa de l'article L. 423-3 du code de la consommation est informée de la situation</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Case à cocher</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Département dans lequel est située l'autorité administrative compétente informée de la situation au sens du premier alinéa de l'article L. 423-3 du code de la consommation</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Nom de l'unité de l'autorité compétente informée de la situation, en application des dispositions du premier alinéa de l'article L. 423-3 du code de la consommation</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Nature juridique du rappel</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Case à cocher<br/>Le déclarant indique si le rappel est imposé ou non</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations permettant d'identifier les produits rappelés</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Ces renseignements peuvent prendre différentes formes en fonction de la nature des produits concernés.<br/>Le renseignement d'un champ indiqué comme « Obligatoire lorsqu'applicable » 
+      <br/>
+    doit être effectué lorsque la nature de l'information est applicable au produit concerné.</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Catégorie de niveau 1 du produit</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste de catégories classées par niveau</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Sous-catégorie de niveau 2 du produit</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste de catégories classées par niveau</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Sous-catégorie de niveau 3 du produit</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste de catégories classées par niveau</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Libellé du produit</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Marque du produit</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Noms des modèles ou des références concernés au sein de la marque</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Informations d'identification des produits</td>
+<td align="left" valign="middle">
+<br/>Obligatoire lorsqu'applicable.<br/>Au moins une catégorie d'information doit être remplie.</td>
+<td align="left" valign="middle">
+<br/>Saisie sous forme de tableau comportant différentes catégories d'informations : Code GTIN / Lots / Type de date / Date<br/>Code GTIN : saisie de chiffres<br/>Lots : choix dans une liste de modalités possibles<br/>Type de date : choix dans une liste de types de dates<br/>Date : saisie d'une date ou d'une plage de dates</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Liste des produits</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Le cas échéant, sert à préciser la liste des produits par l'intermédiaire d'une pièce jointe à télécharger au format « .pdf »</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Pièce(s) jointe(s) - Photographie(s) du produit</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Pièce(s) jointe(s) à télécharger au format « .jpeg ».<br/>Au moins une photographie doit être jointe<br/>La qualité des photographies doit être suffisante pour permettre l'identification du produit.</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Conditionnements</td>
+<td align="left" valign="middle">
+<br/>Obligatoire lorsqu'applicable</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Dates de début et de fin de commercialisation</td>
+<td align="left" valign="middle">
+<br/>Obligatoire lorsqu'applicable</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Température</td>
+<td align="left" valign="middle">
+<br/>Obligatoire uniquement pour les denrées alimentaires et aliments pour animaux</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste<br/>Température de conservation du produit.</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Marque de salubrité ou d'identification</td>
+<td align="left" valign="middle">
+<br/>Concerne uniquement les denrées alimentaires.<br/>Saisie obligatoire de la marque de salubrité ou d'identification, lorsqu'une telle marque existe en application de l'article 5 du Règlement (CE) n° 853/2004</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Numéro d'identification de l'établissement</td>
+<td align="left" valign="middle">
+<br/>Concerne uniquement les denrées alimentaires.<br/>Saisie obligatoire lorsqu'un numéro d'identification de l'établissement existe</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Informations complémentaires permettant d'identifier le produit</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Origine du produit</td>
+<td align="left" valign="middle">
+<br/>Obligatoire lorsqu'applicable</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Zone géographique de vente</td>
+<td align="left" valign="middle">
+<br/>Obligatoire lorsqu'applicable</td>
+<td align="left" valign="middle">
+<br/>Choix dans une liste</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Distributeurs concernés</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle<br/>Cette liste peut être précisée par l'intermédiaire d'une pièce jointe (cf. ligne suivante)</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Pièce jointe - Liste des points de vente</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Pièce jointe à télécharger au format « .pdf »</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations pratiques à destination des consommateurs</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Motif du rappel</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Risques encourus par le consommateur</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Cases à cocher dans une liste</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Description complémentaire du risque encouru</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Conduites à tenir par le consommateur</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Cases à cocher dans une liste</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Préconisations sanitaires</td>
+<td align="left" valign="middle">
+<br/>Calculé</td>
+<td align="left" valign="middle">
+<br/>Préconisations ajoutées automatiquement, le cas échéant, par le site, en fonction de la nature des risques encourus</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>N° de téléphone de contact pour les consommateurs</td>
+<td align="left" valign="middle">
+<br/>Obligatoire lorsqu'applicable</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Modalités de compensation</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Cases à cocher dans une liste Plusieurs choix possibles</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Date de fin de la procédure de rappel</td>
+<td align="left" valign="middle">
+<br/>Obligatoire lorsqu'applicable</td>
+<td align="left" valign="middle">
+<br/>Champ de date</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations complémentaires facultatives, publiques ou non-publiques, utiles aux consommateurs ou à l'administration</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Informations complémentaires publiques</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Oui</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Informations complémentaires non-publiques</td>
+<td align="left" valign="middle">
+<br/>Facultatif</td>
+<td align="left" valign="middle">
+<br/>Saisie manuelle</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations sur les autorités administratives traitant les déclarations ou les informations sur les rappels</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Nom de l'agent</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Permet d'identifier l'agent</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Prénom de l'agent</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Permet d'identifier l'agent</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Unité d'affectation et service auxquels appartient l'agent</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Permet d'identifier l'agent</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Programme budgétaire LOLF auquel appartient l'agent de la Mission des Urgences Sanitaires de la DGAL ou de l'Unité d'Alerte de la DGCCRF</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Permet d'identifier l'agent</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Adresse électronique fonctionnelle de l'unité à laquelle appartient l'agent</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Permet à l'unité de réceptionner la fiche de rappel et à l'agent de l'instruire</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+<tr>
+<td align="center" colspan="4" valign="middle">
+<br/>Informations relatives aux connexions et accès au télé service</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Données de connexion</td>
+<td align="left" valign="middle">
+<br/>Obligatoire</td>
+<td align="left" valign="middle">
+<br/>Données nécessaires dans le cadre d'un éventuel incident de sécurité</td>
+<td align="left" valign="middle">
+<br/>Non</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">article 5 du Règlement (CE) n° 853/2004</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">dispositions du premier alinéa de l'article L. 423-3 du code de la consommation</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">premier alinéa de l'article L. 423-3 du code de la consommation</LIEN>
+</LIENS>
+</ARTICLE>

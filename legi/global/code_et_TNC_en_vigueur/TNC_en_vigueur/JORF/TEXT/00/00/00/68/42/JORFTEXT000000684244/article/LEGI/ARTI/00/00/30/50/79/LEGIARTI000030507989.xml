@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030507989</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/50/79/LEGIARTI000030507989.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>2015-04-19</DATE_DEBUT>
+<DATE_FIN>2019-10-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684244" date_publi="1947-04-03" date_signature="1947-04-02" ministere="" nature="LOI" nor="" num="47-585" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 47-585 du 2 avril 1947" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000684244">LOI n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 47-585 du 2 avril 1947" debut="1947-04-03" fin="2999-01-01" id_txt="LEGITEXT000006068035">Loi n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1947-04-03" fin="2019-10-20" id="LEGISCTA000006089711">Titre Ier : Statut des sociétés coopératives de messageries de presse.</TITRE_TM>
+<TITRE_TM debut="2019-10-20" fin="2999-01-01" id="LEGISCTA000039247288">Titre Ier : La distribution de la presse imprimée</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1947-04-03" etat="MODIFIE" fin="2015-04-19" id="LEGIARTI000006419891" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2015-04-19" etat="TRANSFERE" fin="2019-10-20" id="LEGIARTI000030507989" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-10-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039247276" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sous réserve des dispositions de la présente loi, les sociétés coopératives de messageries de presse sont régies par les dispositions des articles L. 231-1, L. 231-4, L. 231-5, L. 231-6, L. 231-7 et L. 231-8 du code de commerce.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684244" datesignatexte="1947-04-02" id="LEGIARTI000039247263" naturetexte="LOI" nortexte="" num="6" numtexte="47-585" sens="source" typelien="CONCORDE">Loi n° 47-585 du 2 avril 1947 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000030490302" datesignatexte="2015-04-17" id="LEGIARTI000030491784" naturetexte="LOI" nortexte="MCCX1429722L" num="11" numtexte="2015-433" sens="cible" typelien="MODIFIE">LOI n°2015-433 du 17 avril 2015 - art. 11</LIEN>
+<LIEN cidtexte="JORFTEXT000039241255" datesignatexte="2019-10-18" id="LEGIARTI000039242943" naturetexte="LOI" nortexte="MICE1906427L" num="1" numtexte="2019-1063" sens="cible" typelien="TRANSFERE">LOI n°2019-1063 du 18 octobre 2019 - art. 1</LIEN>
+
+<LIEN cidtexte="JORFTEXT000042521192" datesignatexte="2020-11-13" id="LEGIARTI000045552892" naturetexte="DECRET" nortexte="MICE2027242D" num="2" numtexte="2020-1384" sens="cible" typelien="CITATION">Décret n°2020-1384 du 13 novembre 2020 - art. 2 (V)</LIEN>
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000044564917" naturetexte="CODE" nortexte="" num="L135" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électroni... - art. L135 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006228802" naturetexte="CODE" nortexte="" num="L231-1" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L231-1</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006228808" naturetexte="CODE" nortexte="" num="L231-4" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L231-4</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029000826</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/00/08/LEGIARTI000029000826.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>65</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-06-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2013-07-27" id="LEGISCTA000006121321">Livre Ier : De l'exercice de l'action publique et de l'instruction</TITRE_TM>
+<TITRE_TM debut="2013-07-27" fin="2999-01-01" id="LEGISCTA000027753875">Livre Ier : De la conduite de la politique pénale, de l'exercice de l'action publique et de l'instruction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006138089">Titre II : Des enquêtes et des contrôles d'identité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006151876">Chapitre Ier : Des crimes et des délits flagrants</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1958-04-08" etat="MODIFIE" fin="1993-03-01" id="LEGIARTI000006575095" num="65" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-01" etat="MODIFIE" fin="1993-09-02" id="LEGIARTI000006575096" num="65" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-09-02" etat="MODIFIE" fin="2011-06-01" id="LEGIARTI000006575097" num="65" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-06-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029000826" num="65" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Si, au cours de sa garde à vue, la personne est entendue dans le cadre d'une procédure suivie du chef d'une autre infraction et qu'il existe des raisons plausibles de soupçonner qu'elle a commis ou tenté de commettre cette infraction, elle doit faire l'objet des informations prévues aux 1°, 3° et 4° de l'article 61-1 et être avertie qu'elle a le droit d'être assistée par un avocat conformément aux articles 63-3-1 à 63-4-3.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000692469" datesignatexte="1957-12-31" id="JORFTEXT000000692469" naturetexte="LOI" nortexte="" num="" numtexte="57-1426" sens="source" typelien="CODIFICATION">LOI n° 57-1426 du 31 décembre 1957</LIEN>
+
+
+<LIEN cidtexte="JORFTEXT000028989964" datesignatexte="2014-05-27" id="LEGIARTI000028990933" naturetexte="LOI" nortexte="JUSX1330493L" num="4" numtexte="2014-535" sens="cible" typelien="MODIFIE">LOI n°2014-535
+ du 27 mai 2014 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575742" naturetexte="CODE" nortexte="" num="154" numtexte="" sens="cible" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 154 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575135" naturetexte="CODE" nortexte="" num="77" numtexte="" sens="cible" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 77 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070884" datesignatexte="2999-01-01" id="LEGIARTI000006434193" naturetexte="CODE" nortexte="" num="177" numtexte="" sens="cible" typelien="CITATION">Code de justice militaire - art. 177 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000028990967" naturetexte="CODE" nortexte="" num="61-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 61-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000023862156" naturetexte="CODE" nortexte="" num="63-3-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 63-3-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

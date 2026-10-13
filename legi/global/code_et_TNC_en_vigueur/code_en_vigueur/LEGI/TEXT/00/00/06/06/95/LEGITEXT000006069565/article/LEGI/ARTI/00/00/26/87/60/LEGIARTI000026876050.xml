@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026876050</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/87/60/LEGIARTI000026876050.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe à l'article R313-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2016-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006084139">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006114380">Livre III : Endettement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006133645">Titre Ier : Crédit</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2016-10-01" id="LEGISCTA000006146624">Chapitre III : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1995-02-02" fin="2016-07-01" id="LEGISCTA000006084132">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-07-01" fin="2016-07-01" id="LEGISCTA000006114377">ANNEXE À L'ARTICLE R. 313-1 DU CODE DE LA CONSOMMATION</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-07-01" etat="MODIFIE" fin="2011-05-01" id="LEGIARTI000006292753" num="Annexe à l'article R313-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-01" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000023520040" num="Annexe à l'article R313-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000026876050" num="Annexe à l'article R313-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Equation de base traduisant l'équivalence des prêts, d'une part, et des remboursements et charges, d'autre part.</p>
+<p>(Formule non reproduite, voir Journal officiel du 11 juin 2002 p. 10357 à l'adresse suivante : http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20020611&amp;numTexte=6&amp;pageDebut=10357&amp;pageFin=10358).</p>
+<p>Signification des lettres et symboles :</p>
+<p>K est le numéro d'ordre d'un prêt ;</p>
+<p>K' est le numéro d'ordre d'un remboursement ou d'un paiement de charges ;</p>
+<p>AK est le montant du prêt n° K ;</p>
+<p>A'K' est le montant du remboursement ou du paiement de charges n° K' ;</p>
+<p>(somme) est le signe indiquant une somme ;</p>
+<p>m est le numéro d'ordre du dernier prêt ;</p>
+<p>m' est le numéro d'ordre du dernier remboursement ou du dernier paiement de charges ;</p>
+<p>tK est l'intervalle, exprimé en années et fractions d'années, entre la date du prêt n° 1 et celle des prêts ultérieurs n° 2 à m ;</p>
+<p>tK' est l'intervalle, exprimé en années et fractions d'années, entre la date du prêt n° 1 et celles des remboursements ou paiements de charges n° 1 à m' ;</p>
+<p>i est le taux effectif global qui peut être calculé (soit par l'algèbre, soit par approximations successives, soit par un programme d'ordinateur) lorsque les autres termes de l'équation sont connus, par le contrat ou autrement.</p>
+<p>Remarques</p>
+<p>a) Les sommes versées de part et d'autre à différents moments ne sont pas nécessairement égales et ne sont pas nécessairement versées à des intervalles égaux.</p>
+<p>b) La date initiale est celle du premier prêt.</p>
+<p>c) L'écart entre les dates utilisées pour le calcul est exprimé en années ou en fractions d'années. Une année compte 365 jours, ou, pour les années bissextiles, 366 jours, 52 semaines ou 12 mois normalisés. Un mois normalisé compte 30,416 66 jours (c'est-à-dire 365/12), que l'année soit bissextile ou non.</p>
+<p>d) Le résultat du calcul est exprimé avec une exactitude d'au moins une décimale. Lorsque le chiffre est arrondi à une décimale particulière, la règle suivante est d'application : si le chiffre de la décimale suivant cette décimale particulière est supérieur ou égal à 5, le chiffre de cette décimale particulière sera augmenté de 1.</p>
+<p>Hypothèses</p>
+<p>Le calcul du taux annuel effectif global se fait, le cas échéant, conformément aux hypothèses suivantes :</p>
+<p>1° Si un contrat de crédit laisse au consommateur le libre choix quant au mode d'utilisation du crédit, le montant total du crédit est réputé entièrement et immédiatement utilisé ;</p>
+<p>2° Si un contrat de crédit laisse en général au consommateur le libre choix quant au mode d'utilisation du crédit, mais prévoit parmi les divers modes d'utilisation une limite quant au montant et à la durée, le montant du crédit est réputé utilisé à la date la plus proche prévue dans le contrat et conformément à ces limites de mode d'utilisation ;</p>
+<p>3° Si un contrat de crédit offre au consommateur différentes possibilités quant au mode d'utilisation du crédit, assorties de frais ou de taux débiteurs différents, le montant total du crédit est réputé utilisé au taux débiteur le plus élevé et avec les frais les plus élevés dans la catégorie d'opérations la plus fréquemment utilisée dans ce type de contrat de crédit ;</p>
+<p>4° En cas de facilité de découvert, le montant total du crédit est réputé utilisé en totalité et pour la durée totale du contrat de crédit. Si la durée de la facilité de découvert n'est pas connue, le taux annuel effectif global est calculé en partant de l'hypothèse que la durée du crédit est de trois mois ;</p>
+<p>5° En cas de contrat de crédit sans durée fixe, y compris les crédits qui doivent être remboursés en totalité dans ou après un délai donné mais qui, une fois remboursés, sont disponibles pour une nouvelle utilisation, et autre qu'une facilité de découvert :</p>
+<p>a) Le crédit est réputé être octroyé pour une durée d'un an à partir de la date d'utilisation initiale, et le paiement final effectué par le consommateur liquide le solde du capital, les intérêts et les autres frais éventuels ;</p>
+<p>b) Le capital est supposé être remboursé par le consommateur en mensualités égales, le remboursement débutant un mois après la date de l'utilisation initiale. Toutefois, dans les cas où le capital doit être remboursé en totalité uniquement, en un seul versement, à l'intérieur de chaque période de paiement, les utilisations et les remboursements successifs de la totalité du capital par le consommateur sont supposés être effectués sur la durée d'un an. Les intérêts et autres frais sont appliqués conformément à ces utilisations et remboursements du capital, d'une part, et aux dispositions du contrat de crédit, d'autre part ;</p>
+<p>6° En cas de contrats de crédit autres que les découverts et les contrats de crédits sans durée fixe visés dans les hypothèses des points 4° et 5° :</p>
+<p>a) Si la date ou le montant d'un remboursement de capital devant être effectué par le consommateur ne peuvent être établis, le remboursement est réputé être effectué à la date la plus proche prévue dans le contrat de crédit et pour le montant le plus bas prévu dans le contrat ;</p>
+<p>b) Si la date de conclusion du contrat de crédit n'est pas connue, la date d'utilisation initiale est réputée être la date qui correspond à l'intervalle le plus court entre cette date et la date du premier paiement que le consommateur doit effectuer.</p>
+<p>7° Si la date ou le montant d'un paiement devant être effectué par le consommateur ne peuvent être établis sur la base du contrat de crédit ou des hypothèses exposées aux points 4°, 5° ou 6°, le paiement est réputé être effectué aux dates et conditions requises par le prêteur et, lorsque celles-ci ne sont pas connues :</p>
+<p>a) Les frais d'intérêts sont payés en même temps que les remboursements du capital ;</p>
+<p>b) Les frais autres que d'intérêts, exprimés sous la forme d'une somme unique, sont payés à la date de conclusion du contrat de crédit ;</p>
+<p>c) Les frais autres que d'intérêts, exprimés sous la forme de paiements multiples, sont payés à intervalles réguliers, à partir de la date du premier remboursement du capital, et si le montant de ces paiements n'est pas connu, les montants sont réputés égaux ;</p>
+<p>d) Le paiement final liquide le solde du capital, les intérêts et les autres frais éventuels ;</p>
+<p>8° Si le plafond du crédit n'a pas encore été arrêté, le plafond est supposé être de 1 500 € ;</p>
+<p>9° Si des taux débiteurs et des frais différents sont proposés pendant une période limitée ou pour un montant limité, le taux débiteur et les frais sont réputés être le taux le plus élevé pendant la durée totale du contrat de crédit ;</p>
+<p>10° Pour les contrats de crédit aux consommateurs pour lesquels un taux débiteur fixe a été convenu dans le cadre de la période initiale, à la fin de laquelle un nouveau taux débiteur est établi et est ensuite périodiquement ajusté en fonction d'un indicateur convenu, le calcul du taux annuel effectif global part de l'hypothèse que, à compter de la fin de la période à taux débiteur fixe, le taux débiteur est le même qu'au moment du calcul du taux annuel effectif global, en fonction de la valeur de l'indicateur convenu à ce moment-là.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000383100" datesignatexte="1997-03-27" id="JORFTEXT000000383100" naturetexte="DECRET" nortexte="FCEC9600048D" num="" numtexte="97-298" sens="source" typelien="CODIFICATION">Décret n° 97-298 du 27 mars 1997</LIEN>
+<LIEN cidtexte="JORFTEXT000026855222" datesignatexte="2012-12-27" id="LEGIARTI000026865332" naturetexte="DECRET" nortexte="EFIT1224072D" num="1" numtexte="2012-1478" sens="cible" typelien="MODIFIE">Décret n°2012-1478
+ du 27 décembre 2012 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000032797752" datesignatexte="2016-06-29" id="LEGIARTI000032803154" naturetexte="DECRET" nortexte="EINC1608218D" num="8" numtexte="2016-884" sens="source" typelien="ABROGATION">Décret n°2016-884 du 29 juin 2016 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

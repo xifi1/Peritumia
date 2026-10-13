@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031120675</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/12/06/LEGIARTI000031120675.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>245-5.17</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-09-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-09-02" fin="2999-01-01" id="LEGISCTA000031120208">Division 245 : Référentiel technique des navires et embarcations de plaisance exclus du marquage CE de longueur de coque inférieure ou égale à 24 mètres</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-09-02" fin="2999-01-01" id="LEGISCTA000031120635">Chapitre V : Exigences relatives aux équipements et à leur installation&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-09-02" fin="2999-01-01" id="LEGISCTA000031120665">Section 3 : Circuits électriques&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-09-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031120675" num="245-5.17" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<div align="left">
+<div align="center">Protection contre les surintensités <br/>
+</div>
+<br/>
+<br/>
+<p>
+<br/>I.-Les  circuits sont protégés par des fusibles ou des disjoncteurs, à  l'exception des démarreurs et des circuits alimentés par piles.  L'appareillage de protection devra être adapté au type du courant. <br/>
+<br/>II.-Protections  contre les surcharges : le tableau ci-dessous donne les courants  assignés des dispositifs de protection pour les conducteurs et câbles en  fonction de leur isolation. </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>SECTION DES CONDUCTEURS (EN MM2) <br/>
+</th>
+<th>
+<br/>0.75 <br/>
+</th>
+<th>
+<br/>1 <br/>
+</th>
+<th>
+<br/>1.5 <br/>
+</th>
+<th>
+<br/>2.5 <br/>
+</th>
+<th>
+<br/>4 <br/>
+</th>
+<th>
+<br/>6 <br/>
+</th>
+<th>
+<br/>10 <br/>
+</th>
+<th>
+<br/>16 <br/>
+</th>
+<th>
+<br/>25 <br/>
+</th>
+<th>
+<br/>35 <br/>
+</th>
+<th>
+<br/>50 <br/>
+</th>
+<th>
+<br/>70 <br/>
+</th>
+<th>
+<br/>95 <br/>
+</th>
+<th>
+<br/>120 <br/>
+</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>I max (en ampères) du dispositif de protection <br/>
+<br/>Isolation des conducteurs en PCV 60° <br/>
+</td>
+<td align="left">
+<br/>4 <br/>
+</td>
+<td align="left">
+<br/>5 <br/>
+</td>
+<td align="left">
+<br/>6 <br/>
+</td>
+<td align="left">
+<br/>10 <br/>
+</td>
+<td align="left">
+<br/>10 <br/>
+</td>
+<td align="left">
+<br/>16 <br/>
+</td>
+<td align="left">
+<br/>25 <br/>
+</td>
+<td align="left">
+<br/>32 <br/>
+</td>
+<td align="left">
+<br/>40 <br/>
+</td>
+<td align="left">
+<br/>40 <br/>
+</td>
+<td align="left">
+<br/>63 <br/>
+</td>
+<td align="left">
+<br/>80 <br/>
+</td>
+<td align="left">
+<br/>100 <br/>
+</td>
+<td align="left">
+<br/>100 <br/>
+</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>I max (en ampères) du dispositif de protection <br/>
+<br/>Isolation des conducteurs en PR/ EPR 90° <br/>
+</td>
+<td align="left">
+<br/>6 <br/>
+</td>
+<td align="left">
+<br/>10 <br/>
+</td>
+<td align="left">
+<br/>12 <br/>
+</td>
+<td align="left">
+<br/>16 <br/>
+</td>
+<td align="left">
+<br/>20 <br/>
+</td>
+<td align="left">
+<br/>25 <br/>
+</td>
+<td align="left">
+<br/>40 <br/>
+</td>
+<td align="left">
+<br/>50 <br/>
+</td>
+<td align="left">
+<br/>63 <br/>
+</td>
+<td align="left">
+<br/>80 <br/>
+</td>
+<td align="left">
+<br/>100 <br/>
+</td>
+<td align="left">
+<br/>125 <br/>
+</td>
+<td align="left">
+<br/>160 <br/>
+</td>
+<td align="left">
+<br/>200 <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<br/>III.-Protection  contre les courts circuits : des dispositifs de protection doivent être  prévus pour interrompre tout courant de court-circuit avant que  celui-ci ne puisse devenir dangereux du fait des effets thermiques et  mécaniques produits dans les conducteurs et dans les connexions. Les  dispositifs de protection doivent assurer la coupure du circuit dans un  temps au plus égal à 5 secondes. </div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031119196" datesignatexte="2015-06-05" id="LEGIARTI000031119760" naturetexte="ARRETE" nortexte="DEVT1512677A" num="5" numtexte="" sens="cible" typelien="CREE">ARRÊTÉ du 5 juin 2015 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

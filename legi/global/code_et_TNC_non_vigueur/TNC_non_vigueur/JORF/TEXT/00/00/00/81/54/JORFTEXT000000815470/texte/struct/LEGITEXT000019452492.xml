@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000019452492</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/19/45/24/LEGITEXT000019452492.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000815470</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>MJSK0570269A</NOR>
+<DATE_PUBLI>2006-01-01</DATE_PUBLI>
+<DATE_TEXTE>2005-12-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000815470" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2008-09-10" fin="2021-01-01" id="LEGITEXT000019452492" num=""/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2006-01-01" fin="2008-09-10" id="LEGITEXT000006053113" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2006-11-22" id="LEGIARTI000006248558" num="1" origine="LEGI"/>
+<LIEN_ART debut="2006-11-22" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248559" num="1" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2011-11-19" id="LEGIARTI000019452500" num="1" origine="LEGI"/>
+<LIEN_ART debut="2011-11-19" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000024813259" num="1" origine="LEGI"/>
+<LIEN_ART debut="2012-05-09" etat="MODIFIE" fin="2013-03-01" id="LEGIARTI000025886576" num="1" origine="LEGI"/>
+<LIEN_ART debut="2013-03-01" etat="MODIFIE" fin="2017-03-29" id="LEGIARTI000027119164" num="1" origine="LEGI"/>
+<LIEN_ART debut="2017-03-29" etat="MODIFIE" fin="2019-04-22" id="LEGIARTI000034293883" num="1" origine="LEGI"/>
+<LIEN_ART debut="2019-04-22" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000038403654" num="1" origine="LEGI"/>
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000039653423" num="1" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248560" num="2" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000019452502" num="2" origine="LEGI"/>
+<LIEN_ART debut="2012-05-09" etat="MODIFIE" fin="2013-03-01" id="LEGIARTI000025886574" num="2" origine="LEGI"/>
+<LIEN_ART debut="2013-03-01" etat="MODIFIE" fin="2017-03-29" id="LEGIARTI000027119162" num="2" origine="LEGI"/>
+<LIEN_ART debut="2017-03-29" etat="MODIFIE" fin="2019-04-22" id="LEGIARTI000034293889" num="2" origine="LEGI"/>
+<LIEN_ART debut="2019-04-22" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000038403657" num="2" origine="LEGI"/>
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000039653425" num="2" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2011-11-19" id="LEGIARTI000006248561" num="3" origine="LEGI"/>
+<LIEN_ART debut="2011-11-19" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000024813265" num="3" origine="LEGI"/>
+<LIEN_ART debut="2012-05-09" etat="MODIFIE" fin="2013-03-01" id="LEGIARTI000025886572" num="3" origine="LEGI"/>
+<LIEN_ART debut="2013-03-01" etat="MODIFIE" fin="2017-03-29" id="LEGIARTI000027119160" num="3" origine="LEGI"/>
+<LIEN_ART debut="2017-03-29" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000034293892" num="3" origine="LEGI"/>
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000039653427" num="3" origine="LEGI"/>
+<LIEN_ART debut="2006-11-22" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248563" num="4" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000019452497" num="4" origine="LEGI"/>
+<LIEN_ART debut="2012-05-09" etat="MODIFIE" fin="2013-03-01" id="LEGIARTI000025886570" num="4" origine="LEGI"/>
+<LIEN_ART debut="2013-03-01" etat="MODIFIE" fin="2017-03-29" id="LEGIARTI000027119158" num="4" origine="LEGI"/>
+<LIEN_ART debut="2017-03-29" etat="MODIFIE" fin="2019-04-22" id="LEGIARTI000034293895" num="4" origine="LEGI"/>
+<LIEN_ART debut="2019-04-22" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000038403660" num="4" origine="LEGI"/>
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000039653429" num="4" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2006-11-22" id="LEGIARTI000006248562" num="4" origine="LEGI"/>
+<LIEN_ART debut="2006-11-22" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000006248565" num="5" origine="LEGI"/>
+<LIEN_ART debut="2012-05-09" etat="MODIFIE" fin="2013-03-01" id="LEGIARTI000025886568" num="5" origine="LEGI"/>
+<LIEN_ART debut="2013-03-01" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000027119156" num="5" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2006-11-22" id="LEGIARTI000006248564" num="5" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2010-10-30" id="LEGIARTI000019452506" num="5-1" origine="LEGI"/>
+<LIEN_ART debut="2010-10-30" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000022971686" num="5-1" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2011-11-19" id="LEGIARTI000019452504" num="5-2" origine="LEGI"/>
+<LIEN_ART debut="2011-11-19" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000024813263" num="5-2" origine="LEGI"/>
+<LIEN_ART debut="2017-03-29" etat="ABROGE" fin="2019-04-22" id="LEGIARTI000034291689" num="5-3" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248566" num="6" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2017-03-29" id="LEGIARTI000019452508" num="6" origine="LEGI"/>
+<LIEN_ART debut="2017-03-29" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000034293899" num="6" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2006-11-22" id="LEGIARTI000006248567" num="7" origine="LEGI"/>
+<LIEN_ART debut="2006-11-22" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248568" num="7" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000019452510" num="7" origine="LEGI"/>
+<LIEN_ART debut="2012-05-09" etat="ABROGE" fin="2013-03-01" id="LEGIARTI000025879008" num="7-1" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2011-11-19" id="LEGIARTI000006248569" num="8" origine="LEGI"/>
+<LIEN_ART debut="2011-11-19" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000024813261" num="8" origine="LEGI"/>
+<LIEN_ART debut="2012-05-09" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000025886565" num="8" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248570" num="9" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2015-12-28" id="LEGIARTI000019452512" num="9" origine="LEGI"/>
+<LIEN_ART debut="2015-12-28" etat="MODIFIE" fin="2019-09-16" id="LEGIARTI000031843129" num="9" origine="LEGI"/>
+<LIEN_ART debut="2019-09-16" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000039103989" num="9" origine="LEGI"/>
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000039653433" num="9" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248571" num="10" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2010-10-30" id="LEGIARTI000019452514" num="10" origine="LEGI"/>
+<LIEN_ART debut="2010-10-30" etat="MODIFIE" fin="2015-12-28" id="LEGIARTI000022971688" num="10" origine="LEGI"/>
+<LIEN_ART debut="2015-12-28" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000031843132" num="10" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248572" num="11" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2010-10-30" id="LEGIARTI000019452516" num="11" origine="LEGI"/>
+<LIEN_ART debut="2010-10-30" etat="MODIFIE" fin="2015-12-28" id="LEGIARTI000022971691" num="11" origine="LEGI"/>
+<LIEN_ART debut="2015-12-28" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000031843138" num="11" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248573" num="12" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2015-12-28" id="LEGIARTI000019452518" num="12" origine="LEGI"/>
+<LIEN_ART debut="2015-12-28" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000031843141" num="12" origine="LEGI"/>
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000039653431" num="12" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248574" num="13" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="MODIFIE" fin="2015-12-28" id="LEGIARTI000019452520" num="13" origine="LEGI"/>
+<LIEN_ART debut="2015-12-28" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000031843144" num="13" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-09-10" id="LEGIARTI000006248575" num="14" origine="LEGI"/>
+<LIEN_ART debut="2015-12-28" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000031843147" num="14" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-09-10" id="LEGIARTI000006248576" num="15" origine="LEGI"/>
+<LIEN_ART debut="2015-12-28" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000031843149" num="15" origine="LEGI"/>
+<LIEN_ART debut="2019-09-16" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000039098703" num="16" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-09-10" id="LEGIARTI000006248577" num="16" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-09-10" id="LEGIARTI000006248578" num="17" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-09-10" id="LEGIARTI000006248579" num="18" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-09-10" id="LEGIARTI000006248580" num="19" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248581" num="20" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="ABROGE" fin="2015-12-28" id="LEGIARTI000019452528" num="20" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-09-10" id="LEGIARTI000006248582" num="21" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2006-11-22" id="LEGIARTI000006248583" num="22" origine="LEGI"/>
+<LIEN_ART debut="2006-11-22" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000006248584" num="22" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248585" num="23" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000019452494" num="23" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000006248586" num="24" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248587" num="25" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000019452531" num="25" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248588" num="26" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000019452533" num="26" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2008-09-10" id="LEGIARTI000006248589" num="27" origine="LEGI"/>
+<LIEN_ART debut="2008-09-10" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000019452535" num="27" origine="LEGI"/>
+<LIEN_ART debut="2006-11-22" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000006248591" num="28" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2006-11-22" id="LEGIARTI000006248590" num="28" origine="LEGI"/>
+<LIEN_ART debut="2006-11-22" etat="ABROGE" fin="2009-06-10" id="LEGIARTI000006557260" num="28 bis" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000006248592" num="29" origine="LEGI"/>
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000006248593" num="30" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

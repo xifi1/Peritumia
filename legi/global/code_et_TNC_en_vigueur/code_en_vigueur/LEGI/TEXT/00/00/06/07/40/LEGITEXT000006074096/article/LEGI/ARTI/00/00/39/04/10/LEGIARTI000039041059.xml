@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039041059</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/04/10/LEGIARTI000039041059.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R123-9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-09-01</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074096" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la construction et de l'habitation." debut="1977-03-10" fin="2999-01-01" id_txt="LEGITEXT000006074096">Code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-03-10" fin="2999-01-01" id="LEGISCTA000006112857">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006132252">Livre Ier : Dispositions générales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006145270">Titre II : Sécurité et protection contre l'incendie.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006160487">Chapitre III : Protection contre les risques d'incendie et de panique dans les immeubles recevant du public.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006177443">Section 1 : Définition et application des règles de sécurité.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1978-06-08" etat="MODIFIE" fin="2010-04-15" id="LEGIARTI000006896096" num="R*123-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-04-15" etat="MODIFIE" fin="2019-09-01" id="LEGIARTI000022096417" num="R*123-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-09-01" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000039041059" num="R123-9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Le stockage, la distribution et l'emploi de produits explosifs ou toxiques, de tous liquides particulièrement inflammables et de liquides inflammables soumis à autorisation ou à enregistrement en application des articles L. 512-1 ou L. 512-7 du code de l'environnement sont interdits dans les locaux et dégagements accessibles au public, sauf dispositions contraires précisées dans le règlement de sécurité.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000290033" datesignatexte="1980-06-25" id="LEGIARTI000022348881" naturetexte="ARRETE" nortexte="" num="AM 20" numtexte="" sens="cible" typelien="CITATION">Arrêté du 25 juin 1980 - art. AM 20 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000290033" datesignatexte="1980-06-25" id="LEGIARTI000025001105" naturetexte="ARRETE" nortexte="" num="R 5" numtexte="" sens="cible" typelien="CITATION">Arrêté du 25 juin 1980 - art. R 5 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 73-1007 1973-10-31 art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000038947944" datesignatexte="2019-08-21" id="LEGIARTI000038955628" naturetexte="DECRET" nortexte="TERX1913732D" num="4" numtexte="2019-873" sens="cible" typelien="MODIFIE">Décret n°2019-873 du 21 août 2019 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000043808633" datesignatexte="2021-06-30" id="LEGIARTI000043816014" naturetexte="DECRET" nortexte="LOGL2102494D" num="1" numtexte="2021-872" sens="cible" typelien="ABROGE">Décret n°2021-872 du 30 juin 2021 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000043818955" naturetexte="CODE" nortexte="" num="R143-9" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la construction et de l'habitation. - art. R143-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834230" naturetexte="CODE" nortexte="" num="L512-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L512-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834240" naturetexte="CODE" nortexte="" num="L512-7" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L512-7</LIEN>
+</LIENS>
+</ARTICLE>

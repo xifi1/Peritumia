@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006859951</ID>
+<ANCIEN_ID>UPIBRXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/99/LEGIARTI000006859951.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-08-31</DATE_DEBUT>
+<DATE_FIN>1999-02-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074372" date_publi="2999-01-01" date_signature="1979-11-21" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 21 novembre 1979" debut="1980-11-23" fin="1999-02-24" id_txt="LEGITEXT000006074372">Arrêté du 21 novembre 1979 relatif aux conditions d'élimination des huiles usagées en application du décret n° 79-981 du 21 novembre 1979 portant réglementation de la récupération des huiles usagées</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-11-23" etat="MODIFIE" fin="1985-08-31" id="LEGIARTI000006859950" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-08-31" etat="ABROGE" fin="1999-02-24" id="LEGIARTI000006859951" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les huiles usagées collectées sont préférentiellement destinées à être éliminées par régénération ou recyclage, dans des installations agréées, conformément aux dispositions visées à l'article 7 du décret du 21 novembre 1979 portant réglementation de la récupération des huiles usagées.<br/>
+<br/>   A défaut, les huiles usagées collectées ne peuvent être éliminées par brûlage que dans des installations agréées au titre de la protection de l'environnement et comportant un dispositif de récupération de chaleur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1985-03-29 art. 1 JORF 31 mars 1985 en vigueur le 31 aout 1985</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1999-01-28 art. 8 JORF 24 février 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000878324" datesignatexte="1979-11-21" id="JORFTEXT000000878324" naturetexte="DECRET" nortexte="" num="" numtexte="79-981" sens="source" typelien="TXT_SOURCE">Décret 79-981 1979-11-21</LIEN>
+<LIEN cidtexte="JORFTEXT000000878324" datesignatexte="1979-11-21" id="LEGIARTI000006852779" naturetexte="DECRET" nortexte="" num="7" numtexte="79-981" sens="source" typelien="CITATION">Décret n°79-981 du 21 novembre 1979 - art. 7 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030099400</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/09/94/LEGIARTI000030099400.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-01-11</DATE_DEBUT>
+<DATE_FIN>2019-01-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000480015" date_publi="1962-10-05" date_signature="1962-09-28" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 28 septembre 1962" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000480015">Arrêté du 28 septembre 1962 CENTRE TECHNIQUE DE L'INDUSTRIE DU DECOLLETAGE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 septembre 1962" debut="1962-10-06" fin="2019-01-20" id_txt="LEGITEXT000030085510">Arrêté du 28 septembre 1962 portant création du centre technique de l'industrie du décolletage</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1962-10-06" etat="MODIFIE" fin="2015-01-11" id="LEGIARTI000030085520" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-01-11" etat="ABROGE" fin="2019-01-20" id="LEGIARTI000030099400" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il est créé, pour les professions rattachées à l'industrie du décolletage, un centre technique industriel dénommé Centre technique de l'industrie du décolletage.</p>
+<p>Le centre technique de l'industrie du décolletage prend la dénomination de centre technique de l'industrie du décolletage et de la mécanique à compter du 1er janvier 2015.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030073700" datesignatexte="2014-12-31" id="LEGIARTI000030085412" naturetexte="ARRETE" nortexte="EINI1431316A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 31 décembre 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000038028456" datesignatexte="2019-01-15" id="LEGIARTI000047246703" naturetexte="ARRETE" nortexte="ECOI1832050A" num="" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 15 janvier 2019 - art. (V)</LIEN>
+</LIENS>
+</ARTICLE>

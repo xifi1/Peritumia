@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021429850</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/42/98/LEGIARTI000021429850.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-12-11</DATE_DEBUT>
+<DATE_FIN>2017-11-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021429198" date_publi="2009-12-10" date_signature="2009-12-08" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVU0914379A" num="" num_parution_jo="0286">
+<TITRE_TXT c_titre_court="Arrêté du 8 décembre 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021429198">Arrêté du 8 décembre 2009 relatif aux zones géographiques mentionnées à l'article L. 442-3-3 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 décembre 2009" debut="2009-12-11" fin="2017-11-02" id_txt="LEGITEXT000021429847">Arrêté du 8 décembre 2009 relatif aux zones géographiques mentionnées à l'article L. 442-3-3 du code de la construction et de l'habitation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-12-11" etat="ABROGE" fin="2017-11-02" id="LEGIARTI000021429850" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000021429200" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application des articles R. * 442-3-3 et R. * 481-10 du code de la construction et de l'habitation, les zones géographiques se caractérisant par un déséquilibre important entre l'offre et la demande sont les zones A et B1 de l'annexe à l'arrêté du 29 avril 2009 relatif au classement des communes par zone applicable à certaines aides au logement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020568590" datesignatexte="2009-04-29" id="JORFTEXT000020568590" naturetexte="ARRETE" nortexte="LOGU0907606A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 29 avril 2009</LIEN>
+<LIEN cidtexte="JORFTEXT000035938965" datesignatexte="2017-10-03" id="LEGIARTI000035940539" naturetexte="ARRETE" nortexte="TERL1719425A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 3 octobre 2017 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000021430441" naturetexte="CODE" nortexte="" num="R*442-3-3" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R*442-3-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000021066315" naturetexte="CODE" nortexte="" num="R481-10" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R481-10</LIEN>
+</LIENS>
+</ARTICLE>

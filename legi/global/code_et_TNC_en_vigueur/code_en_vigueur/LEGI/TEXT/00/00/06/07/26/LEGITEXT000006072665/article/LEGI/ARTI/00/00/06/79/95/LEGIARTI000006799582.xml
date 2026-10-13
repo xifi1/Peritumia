@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006799582</ID>
+<ANCIEN_ID>SXXXXXXXXXX5089R0000XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/95/LEGIARTI000006799582.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R5089</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-08-07</DATE_DEBUT>
+<DATE_FIN>1999-03-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006128471">Livre 5 : Pharmacie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-11-28" fin="2004-08-08" id="LEGISCTA000006142895">Titre 1 : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-08-07" fin="2004-08-08" id="LEGISCTA000006157749">Chapitre 5 : De l'inspection</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-08-07" fin="1999-03-05" id="LEGISCTA000006174766">Section 2 : Recherche et constatation des fraudes sur les substances médicamenteuses et produits hygiéniques et toxiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-08-07" fin="1999-03-05" id="LEGISCTA000006187354">Paragraphe 6 : Dispositions diverses</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-11-28" etat="MODIFIE" fin="1993-08-07" id="LEGIARTI000006799581" num="R5089" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-08-07" etat="ABROGE" fin="1999-03-05" id="LEGIARTI000006799582" num="R5089" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En cas de non-lieu ou d'acquittement, le remboursement de la valeur des échantillons s'effectue dans les conditions prévues à l'article R. 5073 ci-dessus, sauf quand l'existence d'une infraction est constatée par l'ordonnance de non-lieu ou par le jugement d'acquittement.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (Décret de codification)</LIEN>
+<LIEN cidtexte="JORFTEXT000000727412" datesignatexte="1993-08-05" id="LEGIARTI000006713442" naturetexte="DECRET" nortexte="SPSP9302069D" num="4" numtexte="93-982" sens="source" typelien="MODIFICATION">Décret n°93-982 du 5 août 1993 - art. 4 () JORF 7 août 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000758693" datesignatexte="1999-03-04" id="LEGIARTI000006723511" naturetexte="DECRET" nortexte="MESP9824093D" num="4" numtexte="99-144" sens="source" typelien="ABROGATION">Décret n°99-144 du 4 mars 1999 - art. 4 () JORF 5 mars 1999</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799537" naturetexte="CODE" nortexte="" num="R5073" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5073 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 58-356 1958-04-03 (Loi de validation)</LIEN>
+</LIENS>
+</ARTICLE>

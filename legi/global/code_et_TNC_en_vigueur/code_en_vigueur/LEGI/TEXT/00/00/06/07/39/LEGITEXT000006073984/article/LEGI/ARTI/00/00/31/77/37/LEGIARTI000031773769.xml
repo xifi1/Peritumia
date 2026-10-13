@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031773769</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/77/37/LEGIARTI000031773769.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A134-3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128160">Livre Ier : Le contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-12-26" fin="2999-01-01" id="LEGISCTA000006142539">Titre III : Règles relatives aux assurances de personnes et aux opérations de capitalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-09-14" fin="2999-01-01" id="LEGISCTA000029450467">Chapitre IV : Engagements donnant lieu à constitution d'une provision de diversification &#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-09-14" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000029450473" num="A134-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000031773769" num="A134-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039801769" num="A134-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Pour l'application des articles R. 332-3 et R. 332-3-1 aux entreprises ne relevant pas du régime dit "Solvabilité II" conformément à l'article L. 310-3-2, les engagements à prendre en compte sont ceux prévus à l'article R. 134-1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031702029" datesignatexte="2015-12-28" id="LEGIARTI000031731972" naturetexte="ARRETE" nortexte="FCPT1529210A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 décembre 2015 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816337" naturetexte="CODE" nortexte="" num="R*332-3" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R*332-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000029426880" naturetexte="CODE" nortexte="" num="R134-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R134-1</LIEN>
+</LIENS>
+</ARTICLE>

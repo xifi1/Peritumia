@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024751549</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/75/15/LEGIARTI000024751549.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2012-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000276720" date_publi="2007-04-12" date_signature="2007-04-05" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="ARRETE" nor="DEVN0750093A" num="" num_parution_jo="0086">
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000276720">Arrêté du 5 avril 2007 relatif au mode de calcul de la superficie du coeur des parcs nationaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2007" debut="2007-04-12" fin="2999-01-01" id_txt="LEGITEXT000006055902">Arrêté du 5 avril 2007 relatif au mode de calcul de la superficie du coeur des parcs nationaux</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-04-12" etat="MODIFIE" fin="2007-12-24" id="LEGIARTI000006262565" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-12-24" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000017777635" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024751549" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002287999" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les superficies classées en coeur du parc national de la Réunion sont calculées par l'  Institut national de l'information géographique et forestière à partir de sa base de données BD TOPO. <br/>
+<br/>Les superficies classées en coeur du parc amazonien de Guyane sont calculées par l'  Institut national de l'information géographique et forestière à partir de sa base de données BD CARTO en prenant en compte les effets de la sphéricité de la Terre.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024720351" datesignatexte="2011-10-27" id="LEGIARTI000024721262" naturetexte="DECRET" nortexte="DEVD1112972D" num="30" numtexte="2011-1371" sens="cible" typelien="MODIFIE">Décret n°2011-1371 du 27 octobre 2011 - art. 30 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

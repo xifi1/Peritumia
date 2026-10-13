@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018508189</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/50/81/LEGIARTI000018508189.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R970-37</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1981-04-13</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018509081">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-07-26" fin="2008-05-01" id="LEGISCTA000018508250">Titre VII : Modalités d'application des articles L. 970-1, L. 970-2, L. 970-3</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-07-26" fin="2008-05-01" id="LEGISCTA000018508248">Section 3 : Modalités d'application de l'article L. 970-3.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-04-13" fin="2008-05-01" id="LEGISCTA000018508200">Sous-section 4 : Participation des agents ayant quitté l'administration à des stages de formation professionnelle continue.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1975-07-26" etat="MODIFIE" fin="1981-04-13" id="LEGIARTI000006811873" num="R970-37" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1981-04-13" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018508189" num="R970-37" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>voir pour les mises à jour le décret 75-205 du 26 mars 1975*<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La perception d'une rémunération dans les conditions fixées à l'article R. 970-36 ne fait pas obstacle au versement de l'indemnité de licenciement prévue par le décret n° 72-512 du 22 juin 1972.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000687666" datesignatexte="1971-07-16" id="LEGIARTI000006451246" naturetexte="LOI" nortexte="" num="43" numtexte="71-575" sens="source" typelien="CONCORDANCE">Loi n°71-575 du 16 juillet 1971 - art. 43 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000678077" datesignatexte="1972-06-22" id="JORFTEXT000000678077" naturetexte="DECRET" nortexte="" num="" numtexte="72-512" sens="source" typelien="CITATION">Décret n°72-512 du 22 juin 1972</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000883433" datesignatexte="1975-03-26" id="JORFTEXT000000883433" naturetexte="DECRET" nortexte="" num="" numtexte="75-205" sens="source" typelien="CONCORDANCE">Décret 75-205 1975-03-26</LIEN>
+<LIEN cidtexte="JORFTEXT000000685347" datesignatexte="1981-04-07" id="JORFTEXT000000685347" naturetexte="DECRET" nortexte="" num="" numtexte="81-340" sens="source" typelien="MODIFICATION">Décret 81-340 1981-04-07 art. 1 JORF 13 avril 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651626" naturetexte="CODE" nortexte="" num="L970-3" numtexte="" sens="source" typelien="TXT_SOURCE">Code du travail - art. L970-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811871" naturetexte="CODE" nortexte="" num="R970-36" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R970-36</LIEN>
+</LIENS>
+</ARTICLE>

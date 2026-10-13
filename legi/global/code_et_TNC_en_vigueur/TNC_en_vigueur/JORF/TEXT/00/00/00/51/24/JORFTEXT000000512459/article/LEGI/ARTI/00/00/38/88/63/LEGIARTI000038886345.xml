@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038886345</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/88/63/LEGIARTI000038886345.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>107</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-07-27</DATE_DEBUT>
+<DATE_FIN>2022-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000512459" date_publi="1986-01-11" date_signature="1986-01-09" ministere="" nature="LOI" nor="" num="86-33" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 86-33 du 9 janvier 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000512459">LOI n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 86-33 du 9 janvier 1986" debut="1986-01-11" fin="2999-01-01" id_txt="LEGITEXT000006068965">Loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-11" fin="2999-01-01" id="LEGISCTA000006103463">Chapitre 10 : Dispositions diverses</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-11" etat="MODIFIE" fin="2019-07-27" id="LEGIARTI000006696027" num="107" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-07-27" etat="ABROGE" fin="2022-03-01" id="LEGIARTI000038886345" num="107" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le présent titre est applicable aux fonctionnaires relevant des corps mentionnés dans un décret en Conseil d'Etat nommés dans des emplois permanents à temps non complet. Le même décret prévoit les dérogations au présent titre rendues nécessaires par la nature de ces emplois.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038821260" datesignatexte="2019-07-24" id="LEGIARTI000038824826" naturetexte="LOI" nortexte="SSAX1900401L" num="16" numtexte="2019-774" sens="cible" typelien="MODIFIE">LOI n°2019-774 du 24 juillet 2019 - art. 16</LIEN>
+<LIEN cidtexte="JORFTEXT000042045575" datesignatexte="2020-06-26" id="LEGITEXT000042048055" naturetexte="DECRET" nortexte="SSAH1937447D" num="" numtexte="2020-791" sens="cible" typelien="CITATION">Décret n°2020-791 du 26 juin 2020 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000044411525" datesignatexte="2021-11-24" id="LEGIARTI000044415246" naturetexte="ORDONNANCE" nortexte="TFPF2121004R" num="3" numtexte="2021-1574" sens="cible" typelien="ABROGE">Ordonnance n°2021-1574 du 24 novembre 2021 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000044425022" naturetexte="CODE" nortexte="" num="L613-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. L613-8 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

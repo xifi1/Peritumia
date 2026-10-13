@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006652361</ID>
+<ANCIEN_ID>SBAXXXXXXXX5X00200AAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/23/LEGIARTI000006652361.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1926-12-15</DATE_DEBUT>
+<DATE_FIN>2010-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072051" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail maritime" debut="1926-02-15" fin="2999-01-01" id_txt="LEGITEXT000006072051">Code du travail maritime</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1926-12-15" fin="2010-12-01" id="LEGISCTA000006101376">Titre 1 : Dispositions générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1926-12-15" etat="ABROGE" fin="2010-12-01" id="LEGIARTI000006652361" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Est considéré comme armateur, pour l'application de la présente loi, tout particulier, toute société, tout service public, pour le compte desquels un navire est armé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684474" datesignatexte="1926-12-13" id="JORFTEXT000000684474" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi du 13 décembre 1926, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="source" typelien="ABROGATION">Ordonnance n° 2010-1307 du 28 octobre 2010 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023079941" naturetexte="CODE" nortexte="" num="L5511-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. L5511-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

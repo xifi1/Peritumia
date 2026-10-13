@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046906078</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/90/60/LEGIARTI000046906078.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-01-02</DATE_DEBUT>
+<DATE_FIN>2024-04-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043370640" date_publi="2021-04-15" date_signature="2021-04-06" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAH2111000A" num="" num_parution_jo="0089">
+<TITRE_TXT c_titre_court="Arrêté du 6 avril 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043370640">Arrêté du 6 avril 2021 relatif aux modalités de financement mentionnées à l'article L. 162-22-8-2 du code de la sécurité sociale des structures des urgences et des structures mobiles d'urgence et de réanimation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 avril 2021" debut="2021-04-16" fin="2999-01-01" id_txt="LEGITEXT000045040535">Arrêté du 6 avril 2021 relatif aux modalités de financement mentionnées à l'article L. 162-22-8-2 du code de la sécurité sociale des structures des urgences et des structures mobiles d'urgence et de réanimation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-01-21" fin="2999-01-01" id="LEGISCTA000045047842">Annexe 3</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-21" etat="MODIFIE" fin="2023-01-02" id="LEGIARTI000045048824" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-01-02" etat="MODIFIE" fin="2024-04-13" id="LEGIARTI000046906078" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-04-13" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000049409206" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050932077" num="" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>INDICATEUR D'EXHAUSTIVITÉ CALENDAIRE DE L'ACTIVITÉ RPU</p>
+<p>
+<br/>
+Pour l'établissement concerné, si le nombre de résumés de passage aux urgences (RPU) transmis un jour donné est inférieur à 5, alors l'activité remontée ce jour est considéré comme anormalement basse.<br/>
+<br/>
+Pour l'établissement concerné, si le nombre de résumés de passage aux urgences transmis un jour donné est supérieur ou égale à 5, alors l'activité remontée ce jour sera considérée ou non comme anormale selon un seuil déterminé selon les modalités définies ci-dessous.<br/>
+<br/>
+La méthode de détermination du seuil minimum attendu de RPU dépend du nombre de RPU remonté pour un mois donné et pour un établissement donné.<br/>
+<br/>
+Pour les mois où l'activité remontée est supérieure ou égale à 2 000, le seuil, propre à chaque établissement, et fixé pour un mois donné, est déterminé à l'aide d'une régression linéaire estimée par moindres carrés ordinaires. Cette méthode permet de mettre en évidence les points atypiques de la relation univariée permettant d'expliquer le nombre de RPU remontés le jour avec la plus faible affluence pour un mois donné via le nombre total de RPU pour ce même mois.<br/>
+<br/>
+La droite de régression associée à cette méthode est du type :</p>
+<p>
+<br/>
+-Y = ax + b (1)</p>
+<p>
+<br/>
+où y est le niveau d'activité minimum attendu pour le mois et l'établissement concerné, x est le nombre total de résumés de passage aux urgences pour le mois donné, a correspond au coefficient directeur (la pente) et b à la constante.<br/>
+<br/>
+Le seuil à déterminer est du type :</p>
+<p>
+<br/>
+-Y = ax + d (2)</p>
+<p>
+<br/>
+où a et d sont déterminés :</p>
+<p>
+<br/>
+-a, le coefficient directeur, a la même valeur que la régression linéaire précédemment citée (1) ;<br/>
+<br/>
+-d, la constante, est calculée à partir des coordonnées du point le moins atypique (i. e., le plus proche de la droite de régression [1]) parmi l'ensemble des points atypiques pré-identifiés (c'est-à-dire, à l'étape ([1]). Le point le moins atypique est identifié selon l'écart entre le nombre réellement observé de RPU remontés le jour avec la plus faible affluence pour un mois donné et le nombre estimé de RPU au cours de la première étape, correspondant, en d'autres termes, aux facteurs estimés (ou résidus estimés) qui ne sont pas expliqués par la relation univariée. Pour la période de 2019, le seuil minimal d'activité attendu un mois donné et pour un établissement donné se calcule ainsi : formule Seuil = 0, 0274* × (nombre total de RPU pour le mois donné)-51, 4872* Le seuil est arrondi à l'unité.<br/>
+<br/>
+*Valeur arrondie</p>
+<p>
+<br/>
+Le tableau ci-dessous présente, à titre informatif, le seuil minimum de RPU attendu par jour suivant différents paliers d'activité mensuelle :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Nombre de RPU remontés dans le mois</th>
+<th>
+<br/>
+			Seuil minimal de RPU<br/>
+<br/>
+			attendu par jour</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			2000</td>
+<td align="left">
+<br/>
+			5</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			3000</td>
+<td align="left">
+<br/>
+			31</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			4000</td>
+<td align="left">
+<br/>
+			58</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			5000</td>
+<td align="left">
+<br/>
+			86</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			6000</td>
+<td align="left">
+<br/>
+			113</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			7000</td>
+<td align="left">
+<br/>
+			140</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			8000</td>
+<td align="left">
+<br/>
+			168</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			9000</td>
+<td align="left">
+<br/>
+			195</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			10 000</td>
+<td align="left">
+<br/>
+			223</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			11 000</td>
+<td align="left">
+<br/>
+			250</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			12 000</td>
+<td align="left">
+<br/>
+			277</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			13 000</td>
+<td align="left">
+<br/>
+			305</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			14 000</td>
+<td align="left">
+<br/>
+			332</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+Pour les mois où l'activité remontée est inférieure à 2 000, le seuil est unique et donc identique à l'ensemble des établissements et des mois. Il est calculé selon les 2 étapes suivantes :<br/>
+<br/>
+1. A l'aide d'une régression linéaire estimée par moindres carrés ordinaires : identification du point le moins atypique parmi l'ensemble des points atypiques identifiés (cf. paragraphe précédent) ;<br/>
+<br/>
+2. Calcul de la probabilité de survenue du point le moins atypique, identifié à l'étape 1, suivant une loi de Poisson.<br/>
+<br/>
+La méthode de régression linéaire estimée par moindres carrés ordinaires permet d'identifier les points atypiques de la relation univariée permettant d'expliquer le nombre de RPU remontés le jour avec la plus faible affluence pour un mois donné via le nombre total de RPU pour ce même mois. La droite de régression associée à cette méthode est du type :</p>
+<p>
+<br/>
+-y = ax + b (1)</p>
+<p>
+<br/>
+où y est le niveau d'activité minimum attendu pour le mois et l'établissement concerné, x est le nombre total de résumés de passage aux urgences pour le mois donné, a correspond au coefficient directeur (la pente) et b à la constante.<br/>
+<br/>
+Parmi l'ensemble des points atypiques pré-identifiés ci-dessus (étape [1]), le point le moins atypique est identifié selon l'écart entre le nombre réellement observé de RPU remontés le jour avec la plus faible affluence pour un mois donné et le nombre estimé de RPU au cours de la première étape, correspondant, en d'autres termes, aux facteurs estimés (ou résidus estimés) qui ne sont pas expliqués par la relation univariée. Le seuil correspond à la probabilité de survenue du point identifié ci-dessus, suivant une loi de Poisson. En d'autres termes, cela permet de déterminer la probabilité de survenue du nombre de RPU remonté le jour de plus faible affluence pour un mois donné. Cette probabilité se calcule à partir de 2 paramètres : le nombre de RPU remonté le jour de plus faible affluence pour un mois donné (variable aléatoire) et le paramètre lambda qui correspond au nombre de RPU total remonté dans le mois rapporté au nombre de jours avec remontée RPU dans le mois. La probabilité, qui définit le seuil, est ainsi calculée à partir des coordonnées du point le moins atypique identifié à l'étape 1, c'est-à-dire le nombre de RPU remonté le jour de plus faible affluence pour le mois considéré de cet établissement et le paramètre lambda associé au mois considéré pour ce même établissement, considéré comme le moins atypique La probabilité associée à cet établissement sert de seuil.<br/>
+<br/>
+Pour chaque jour de l'année et pour tous les établissements, la loi de Poisson permet de déterminer la probabilité associée au nombre de RPU remonté. La comparaison de cette probabilité avec la probabilité " seuil " calculée précédemment permet d'identifier les jours avec une activité anormalement basse : si cette probabilité est inférieure à la probabilité " seuil " alors l'activité du jour est considérée comme anormalement basse.<br/>
+<br/>
+Pour 2019, la probabilité seuil est fixée à 8E-9.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046851137" datesignatexte="2022-12-31" id="LEGIARTI000046889731" naturetexte="ARRETE" nortexte="SPRH2237367A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 31 décembre 2022 - art.</LIEN>
+</LIENS>
+</ARTICLE>

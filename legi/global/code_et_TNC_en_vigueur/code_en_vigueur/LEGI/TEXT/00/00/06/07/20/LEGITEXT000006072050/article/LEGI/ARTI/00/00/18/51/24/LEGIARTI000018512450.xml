@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018512450</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/51/24/LEGIARTI000018512450.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R231-112</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-11-07</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128493">Livre II : Réglementation du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006143010">Titre III : Hygiène et sécurité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006158024">Chapitre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-04-02" fin="2008-05-01" id="LEGISCTA000018512708">Section 8 : Prévention du risque d'exposition aux rayonnements ionisants</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-04-02" fin="2008-05-01" id="LEGISCTA000018512696">Sous-section 6 : Organisation fonctionnelle de la radioprotection</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-02" etat="MODIFIE" fin="2007-11-07" id="LEGIARTI000006806800" num="R231-112" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-11-07" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018512450" num="R231-112" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le chef d'établissement communique, à leur demande et pour les installations dont ils ont la charge, aux inspecteurs des installations classées pour la protection de l'environnement le relevé des sources et des appareils émettant des rayonnements ionisants prévu à l'article R. 231-87-1.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000467466" datesignatexte="2007-11-05" id="LEGIARTI000006269401" naturetexte="DECRET" nortexte="MTST0750576D" num="28" numtexte="2007-1570" sens="source" typelien="MODIFICATION">Décret n°2007-1570 du 5 novembre 2007 - art. 28 () JORF 7 novembre 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018529881" naturetexte="CODE" nortexte="" num="R4456-28" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R4456-28 (V)</LIEN>
+</LIENS>
+</ARTICLE>

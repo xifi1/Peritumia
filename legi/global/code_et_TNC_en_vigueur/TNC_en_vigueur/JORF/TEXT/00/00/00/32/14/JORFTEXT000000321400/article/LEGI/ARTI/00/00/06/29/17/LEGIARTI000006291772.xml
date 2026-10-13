@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006291772</ID>
+<ANCIEN_ID>AAEAXXXXXXX038AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/29/17/LEGIARTI000006291772.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>38</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1998-09-04</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000321400" date_publi="1971-01-01" date_signature="1970-12-31" ministere="" nature="LOI" nor="" num="70-1300" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°70-1300 du 31 décembre 1970" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000321400">Loi n°70-1300 du 31 décembre 1970 FIXANT LE REGIME APPLICABLE AUX SOCIETES CIVILES AUTORISEES A FAIRE PUBLIQUEMENT APPEL A L'EPARGNE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 70-1300 du 31 décembre 1970" debut="1971-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068353">Loi n° 70-1300 du 31 décembre 1970 fixant le régime applicable aux sociétés civiles autorisées à faire publiquement appel à l'épargne</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1971-01-01" etat="MODIFIE" fin="1998-09-04" id="LEGIARTI000006291771" num="38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-09-04" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006291772" num="38" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - La présente loi est applicable dans les territoires d'outre-mer et la collectivité territoriale de Mayotte dans sa rédaction antérieure à la promulgation de la loi n° 98-546 du 2 juillet 1998, à l'exception de l'article 35 et sous réserve des adaptations suivantes :<br/>
+<br/>   - les délais prévus aux articles 2 et 9-4 s'entendent à compter de la date de publication de l'ordonnance n° 98-775 du 2 septembre 1998 dans le territoire d'outre-mer ou la collectivité territoriale concernés ;<br/>
+<br/>   - à l'article 20, les références aux articles 419 et 420 du code pénal et à la loi n° 72-6 du 3 janvier 1972 relative au démarchage financier et à des opérations de placement et d'assurance sont supprimées.<br/>
+<br/>   II. - L'article 35 n'est pas applicable dans la collectivité territoriale de Saint-Pierre-et-Miquelon.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000321400" datesignatexte="1970-12-31" id="JORFTEXT000000321400" naturetexte="LOI" nortexte="" num="" numtexte="70-1300" sens="source" typelien="SPEC_APPLI">Loi 70-1300 1970-12-31 art. 36 *date d'effet - mesures d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000321400" datesignatexte="1970-12-31" id="LEGIARTI000006291566" naturetexte="LOI" nortexte="" num="2" numtexte="70-1300" sens="source" typelien="CITATION">Loi n°70-1300 du 31 décembre 1970 - art. 2 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321400" datesignatexte="1970-12-31" id="LEGIARTI000006291622" naturetexte="LOI" nortexte="" num="20" numtexte="70-1300" sens="source" typelien="CITATION">Loi n°70-1300 du 31 décembre 1970 - art. 20 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321400" datesignatexte="1970-12-31" id="LEGIARTI000006291739" naturetexte="LOI" nortexte="" num="35" numtexte="70-1300" sens="source" typelien="CITATION">Loi n°70-1300 du 31 décembre 1970 - art. 35 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321400" datesignatexte="1970-12-31" id="LEGIARTI000006291593" naturetexte="LOI" nortexte="" num="9-4" numtexte="70-1300" sens="source" typelien="CITATION">Loi n°70-1300 du 31 décembre 1970 - art. 9-4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000684516" datesignatexte="1972-01-03" id="JORFTEXT000000684516" naturetexte="LOI" nortexte="" num="" numtexte="72-6" sens="source" typelien="CITATION">Loi 72-6 1972-01-03</LIEN>
+<LIEN cidtexte="JORFTEXT000000572192" datesignatexte="1998-07-02" id="JORFTEXT000000572192" naturetexte="LOI" nortexte="ECOX9800011L" num="" numtexte="98-546" sens="source" typelien="CITATION">Loi 98-546 1998-07-02</LIEN>
+<LIEN cidtexte="JORFTEXT000000390186" datesignatexte="1998-09-02" id="JORFTEXT000000390186" naturetexte="ORDONNANCE" nortexte="INTX9800033R" num="" numtexte="98-775" sens="source" typelien="CITATION">Ordonnance 98-775 1998-09-02</LIEN>
+<LIEN cidtexte="JORFTEXT000000390186" datesignatexte="1998-09-02" id="LEGIARTI000006716256" naturetexte="ORDONNANCE" nortexte="INTX9800033R" num="3" numtexte="98-775" sens="source" typelien="MODIFICATION">Ordonnance n°98-775 du 2 septembre 1998 - art. 3 () JORF 4 septembre 1998</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="ABROGATION">Ordonnance 2000-1223 2000-12-14 art. 4 JORF 16 décembre 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006662760" naturetexte="CODE" nortexte="" num="L732-7" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L732-7 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031310180</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/31/01/LEGIARTI000031310180.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-10-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000029917882" date_publi="2014-12-18" date_signature="2014-12-16" ministere="Ministère des affaires sociales, de la santé et des droits des femmes" nature="DECRET" nor="AFSS1416423D" num="2014-1523" num_parution_jo="0292">
+<TITRE_TXT c_titre_court="DÉCRET n°2014-1523 du 16 décembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000029917882">Décret n° 2014-1523 du 16 décembre 2014 autorisant la création d'un traitement de données à caractère personnel pour le dépistage de la rétinopathie diabétique</TITRE_TXT>
+<TITRE_TXT c_titre_court="DÉCRET n°2014-1523 du 16 décembre 2014" debut="2014-12-19" fin="2999-01-01" id_txt="LEGITEXT000029919131">Décret n° 2014-1523 du 16 décembre 2014 autorisant la création d'un traitement de données à caractère personnel pour le dépistage de la rétinopathie diabétique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-12-19" etat="MODIFIE" fin="2015-10-15" id="LEGIARTI000029919139" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031310180" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000029917890" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le dépistage de la rétinopathie diabétique avec réalisation des clichés par l'orthoptiste et lecture différée par un médecin hors la présence du patient est un acte de télémédecine au sens de l'article L. 6316-1 du code de la santé publique. <br/>Cette modalité de dépistage de la rétinopathie diabétique est un acte inscrit sur la liste des actes et prestations mentionnés à l'article L. 162-1-7 du code de la sécurité sociale. <br/>Par dérogation à l'article R. 6316-6 du code de la santé publique, cette activité de télémédecine ne fait pas l'objet d'un programme national ou d'un contrat. Par dérogation à l'article R. 6316-8 du même code, les professionnels de santé ou leur employeur, lorsqu'ils n'exercent pas leur activité à titre libéral qui choisissent de la pratiquer se déclarent auprès de l'organisme d'assurance maladie dont ils relèvent.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031307548" datesignatexte="2015-10-09" id="LEGIARTI000031308459" naturetexte="DECRET" nortexte="AFSH1507867D" num="9" numtexte="2015-1263" sens="cible" typelien="MODIFIE">DÉCRET n°2015-1263 du 9 octobre 2015 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000020891327" naturetexte="CODE" nortexte="" num="L6316-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L6316-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000022933214" naturetexte="CODE" nortexte="" num="R6316-6" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R6316-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000022933218" naturetexte="CODE" nortexte="" num="R6316-8" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R6316-8</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740731" naturetexte="CODE" nortexte="" num="L162-1-7" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-1-7</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025547001</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/54/70/LEGIARTI000025547001.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2012-03-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025545297" date_publi="2012-03-21" date_signature="2012-03-08" ministere="Ministère de la défense et des anciens combattants" nature="ARRETE" nor="DEFD1207126A" num="" num_parution_jo="0069">
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025545297">Arrêté du 8 mars 2012 portant création par l'état-major de la marine d'un traitement automatisé de données à caractère personnel relatif à la surveillance des espaces maritimes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 2012" debut="2012-03-22" fin="2999-01-01" id_txt="LEGITEXT000025546986">Arrêté du 8 mars 2012 portant création par l'état-major de la marine d'un traitement automatisé de données à caractère personnel relatif à la surveillance des espaces maritimes</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-03-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025547001" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025545304" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour l'exercice des missions définies à l'article 1er du présent arrêté, les catégories de données et d'informations enregistrées dans le traitement « SPATIONAV » sont celles relatives :<br/> I. - A l'identification des personnes :<br/> a) Nom, numéros de téléphone et de télécopie, courriel du contact à terre du navire, de l'armateur, du propriétaire du navire, de l'assureur, de l'agent maritime et du capitaine du navire ;<br/> b) Nature du lien entre la personne et le navire ;<br/> c) Données de connexions des utilisateurs du système d'information (login et mots de passe).<br/> II. ― A l'identification et à la localisation des navires :<br/> a) Nom des navires ;<br/> b) Numéro d'enregistrement à l'Organisation maritime internationale des navires ;<br/> c) Numéro « maritime mobile service identity », correspondant à l'identité du service mobile maritime normalisé par l'International Télécommunication Union ;<br/> d) Indicatif radiophonique du navire ;<br/> e) Données de géolocalisation (par radar, par ondes radio ou par satellite).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

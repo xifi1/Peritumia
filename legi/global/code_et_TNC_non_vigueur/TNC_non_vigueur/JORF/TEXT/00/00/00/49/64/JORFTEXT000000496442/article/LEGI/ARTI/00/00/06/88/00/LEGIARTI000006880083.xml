@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006880083</ID>
+<ANCIEN_ID>UTHALXXXXXX026AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/00/LEGIARTI000006880083.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>26</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1979-04-01</DATE_DEBUT>
+<DATE_FIN>1986-03-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000496442" date_publi="1949-11-15" date_signature="1949-11-14" ministere="" nature="DECRET" nor="" num="49-1473" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°49-1473 du 14 novembre 1949" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000496442">Décret n°49-1473 du 14 novembre 1949 relatif à la coordination et à l'harmonisation des transports ferroviaires et routiers</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°49-1473 du 14 novembre 1949" debut="1949-11-15" fin="2012-09-30" id_txt="LEGITEXT000006060535">Décret n°49-1473 du 14 novembre 1949 relatif à la coordination et à l'harmonisation des transports ferroviaires et routiers</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1949-11-15" fin="2012-09-30" id="LEGISCTA000006111715">Titre II : TRANSPORTS DE MARCHANDISES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1949-11-15" fin="1986-03-18" id="LEGISCTA000006131390">INSCRIPTION AU REGISTRE DES TRANSPORTEURS ROUTIERS.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1949-11-15" etat="MODIFIE" fin="1979-04-01" id="LEGIARTI000006880082" num="26" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1979-04-01" etat="ABROGE" fin="1986-03-18" id="LEGIARTI000006880083" num="26" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>       I. - Le ministre des transports pourra, par arrêté, relever la limite indiquée au III de l'article 25 ci-dessus au-dessous de laquelle les véhicules peuvent n'être munis que d'un certificat d'inscription ; il ne pourra pas, toutefois, dépasser le poids maximal autorisé pour les licences de classe C. Si la limite était relevée jusqu'à ce maximum, les licences de classe C seraient supprimées et l'arrêté fixerait les mesures à prendre pour mettre fin, préalablement, à l'échange de ces licences en application des règles d'équivalence indiquées au deuxième alinéa du II de l'article 25.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000878003" datesignatexte="1949-07-05" id="JORFARTI000001680885" naturetexte="LOI" nortexte="" num="7" numtexte="49-874" sens="source" typelien="TXT_SOURCE">Loi n°49-874 du 5 juillet 1949 - art. 7, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000496442" datesignatexte="1949-11-14" id="JORFTEXT000000496442" naturetexte="DECRET" nortexte="" num="" numtexte="49-1473" sens="source" typelien="SPEC_APPLI">Décret 49-1473 1949-11-14 ART. 23 (champ d'application - transports exclus)</LIEN>
+<LIEN cidtexte="JORFTEXT000000496442" datesignatexte="1949-11-14" id="JORFTEXT000000496442" naturetexte="DECRET" nortexte="" num="" numtexte="49-1473" sens="source" typelien="CITATION">Décret 49-1473 1949-11-14 ART. 25 II AL. 2 et III 2 b</LIEN>
+<LIEN cidtexte="JORFTEXT000000496442" datesignatexte="1949-11-14" id="LEGIARTI000006880073" naturetexte="DECRET" nortexte="" num="24" numtexte="49-1473" sens="cible" typelien="CITATION">Décret n°49-1473 du 14 novembre 1949 - art. 24 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000522439" datesignatexte="1986-03-14" id="LEGIARTI000006880752" naturetexte="DECRET" nortexte="" num="53" numtexte="86-567" sens="source" typelien="ABROGATION">Décret n°86-567 du 14 mars 1986 - art. 53 (Ab) JORF 18 mars 1986</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006635599</ID>
+<ANCIEN_ID>RIIJZXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/55/LEGIARTI000006635599.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-02-16</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000646231" date_publi="2006-11-16" date_signature="2006-10-06" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0608538A" num="" num_parution_jo="0265">
+<TITRE_TXT c_titre_court="Arrêté du 6 octobre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000646231">Arrêté du 6 octobre 2006 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 octobre 2006" debut="2007-02-16" fin="2020-06-26" id_txt="LEGITEXT000006054713">Arrêté du 6 octobre 2006 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-02-16" fin="2020-06-26" id="LEGISCTA000006100470">Chapitre II : Raccordement.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-02-16" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000006635599" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le système de protection du réseau public de distribution doit être conçu pour éliminer tout défaut d'isolement en son sein susceptible de créer une surintensité ou une dégradation de la qualité de l'électricité sur le réseau public de transport.<br/>
+<br/>   Ce système doit aussi être conçu pour éliminer l'apport de courant de court-circuit émanant du réseau public de distribution lors de l'occurrence d'un défaut d'isolement affectant le jeu de barres HTB du poste source ou les liaisons HTB qui lui sont reliées.<br/>
+<br/>   En complément, le système de protection doit être conçu pour éliminer l'apport de courant de court-circuit émanant du réseau public de distribution lors de certains défauts d'isolement situés sur les liaisons HTB connectées aux autres postes du réseau public de transport qui encadrent le poste source concerné. Cette fonction est généralement assurée en imposant aux protections HTB du poste source des critères de fonctionnement liés aux dépassements de seuils (amplitude, durée) relatifs à des grandeurs électriques mesurables définies par le gestionnaire du réseau public de transport.<br/>
+<br/>   Le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution se concertent pour définir les moyens à mettre en oeuvre pour respecter les exigences fonctionnelles précédentes, compte tenu de la structure du poste source et de leurs limites de responsabilité respectives.<br/>
+<br/>   Dans le cas où l'interface entre le réseau public de distribution et le réseau public de transport ne se situe pas dans un poste source, les conditions d'application des alinéas du présent article sont adaptées de façon cohérente avec les règles de protection et d'exploitation applicables sur le réseau public de transport et sur le réseau public de distribution.<br/>
+<br/>   Le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution peuvent prévoir, si nécessaire, la mise en place d'un dispositif d'échange d'informations en temps réel permettant de coordonner le fonctionnement des protections aux deux extrémités de la liaison de raccordement.<br/>
+<br/>   Le cahier des charges fonctionnel du système de protection établi à la suite de cette concertation fournit au gestionnaire du réseau public de distribution toute information nécessaire pour la conception de ce système de protection, son réglage et sa coordination avec le système de protection du réseau public de transport. Il prescrit les exigences fonctionnelles que ce système de protection doit respecter en termes de rapidité et de sélectivité d'élimination des défauts d'isolement et précise notamment les temps maximaux dans lesquels il doit éliminer les défauts. Il est annexé à la convention de raccordement.<br/>
+<br/>   Le gestionnaire du réseau public de transport précise aussi au gestionnaire du réseau public de distribution les exigences de qualité qui permettent de garantir le fonctionnement correct dans le temps de son système de protection. Les exigences du gestionnaire du réseau public de transport sont établies selon les règles publiées dans son référentiel technique. Le gestionnaire du réseau public de distribution explicite dans la convention d'exploitation les modalités détaillées qu'il met en oeuvre.<br/>
+<br/>   Si, en cours de vie de l'installation, il s'avère nécessaire de modifier le système de protection à l'interface entre le réseau public de transport et le réseau public de distribution pour adapter ce système à des évolutions des installations qui sont raccordées au réseau public de distribution ou à de nécessaires évolutions du plan de protection du réseau public de transport, de telles modifications et leurs échéances de mise en oeuvre doivent être définies dans le cadre d'une concertation entre le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+</LIENS>
+</ARTICLE>

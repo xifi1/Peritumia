@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006067823</ID>
+<ANCIEN_ID>UPHTB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/78/LEGITEXT000006067823.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000335509</CID>
+<NUM>93-1182</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ENVE9310013D</NOR>
+<DATE_PUBLI>1993-10-23</DATE_PUBLI>
+<DATE_TEXTE>1993-10-21</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2007-03-23</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000335509" num="93-1182"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2005-02-12" fin="2007-03-23" id="LEGITEXT000006067824" num="93-1182"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1993-10-23" fin="2005-02-12" id="LEGITEXT000006067823" num="93-1182"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006109736" debut="1993-10-23" etat="ABROGE" fin="2007-03-23" id="LEGISCTA000006109736" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109736.xml">Chapitre  Ier : Dispositions communes.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109737" debut="1993-10-23" etat="ABROGE" fin="2005-02-12" id="LEGISCTA000006109737" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109737.xml">Chapitre II : Dispositions particulières aux opérations soumises à autorisation au titre de l'article 10 de la loi n° 92-3 du 3 janvier 1992.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109740" debut="2005-02-12" etat="ABROGE" fin="2007-03-23" id="LEGISCTA000006109740" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109740.xml">Chapitre II : Dispositions particulières aux opérations soumises à autorisation au titre de l'article L. 211-7 du code de l'environnement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109741" debut="2005-02-12" etat="ABROGE" fin="2007-03-23" id="LEGISCTA000006109741" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109741.xml">Chapitre II : Dispositions particulières aux opérations soumises à autorisation au titre des articles L. 214-1 à L. 214-6 du code de l'environnement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109742" debut="2005-02-12" etat="ABROGE" fin="2007-03-23" id="LEGISCTA000006109742" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109742.xml">Chapitre III : Dispositions particulières aux opérations non soumises à autorisation au titre de l'article L. 211-7 du code de l'environnement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109738" debut="1993-10-23" etat="ABROGE" fin="2005-02-12" id="LEGISCTA000006109738" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109738.xml">Chapitre III : Dispositions particulières aux opérations non soumises à autorisation au titre de l'article 10 de la loi n° 92-3 du 3 janvier 1992.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109743" debut="2005-02-12" etat="ABROGE" fin="2007-03-23" id="LEGISCTA000006109743" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109743.xml">Chapitre III : Dispositions particulières aux opérations non soumises à autorisation au titre des articles L.214-1 à L. 214-6 du code de l'environnement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109739" debut="1993-10-23" etat="ABROGE" fin="2007-03-23" id="LEGISCTA000006109739" niv="1" url="/LEGI/SCTA/00/00/06/10/97/LEGISCTA000006109739.xml">Chapitre IV : Dispositions diverses.</LIEN_SECTION_TA>
+<LIEN_ART debut="2005-02-12" etat="ABROGE" fin="2007-03-23" id="LEGIARTI000006857779" num="18" origine="LEGI"/>
+<LIEN_ART debut="1993-10-23" etat="MODIFIE" fin="2005-02-12" id="LEGIARTI000006857778" num="18" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

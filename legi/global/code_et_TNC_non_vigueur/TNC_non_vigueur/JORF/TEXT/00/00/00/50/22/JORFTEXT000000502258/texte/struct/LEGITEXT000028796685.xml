@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000028796685</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/28/79/66/LEGITEXT000028796685.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000502258</CID>
+<NUM>76-225</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1976-03-10</DATE_PUBLI>
+<DATE_TEXTE>1976-03-04</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2014-12-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000502258" num="76-225"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2014-03-31" fin="2014-12-01" id="LEGITEXT000028796685" num="76-225"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1976-03-10" fin="2014-03-31" id="LEGITEXT000006062463" num="76-225"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1976-03-10" etat="ABROGE" fin="2014-12-01" id="LEGIARTI000006271820" num="1" origine="LEGI"/>
+<LIEN_ART debut="1976-03-10" etat="MODIFIE" fin="2010-10-25" id="LEGIARTI000006550587" num="4" origine="LEGI"/>
+<LIEN_ART debut="2010-10-25" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000022963855" num="4" origine="LEGI"/>
+<LIEN_ART debut="2003-05-22" etat="MODIFIE" fin="2010-10-25" id="LEGIARTI000006550585" num="2" origine="LEGI"/>
+<LIEN_ART debut="2010-10-25" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000022963850" num="2" origine="LEGI"/>
+<LIEN_ART debut="2003-05-22" etat="ABROGE" fin="2010-10-25" id="LEGIARTI000006550588" num="5" origine="LEGI"/>
+<LIEN_ART debut="1976-03-10" etat="MODIFIE" fin="2010-10-25" id="LEGIARTI000006550586" num="3" origine="LEGI"/>
+<LIEN_ART debut="2010-10-25" etat="MODIFIE" fin="2013-06-01" id="LEGIARTI000022963852" num="3" origine="LEGI"/>
+<LIEN_ART debut="2013-06-01" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000027394895" num="3" origine="LEGI"/>
+<LIEN_ART debut="1976-03-10" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000006550589" num="6" origine="LEGI"/>
+<LIEN_ART debut="1996-12-13" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000006550590" num="8" origine="LEGI"/>
+<LIEN_ART debut="1987-09-08" etat="MODIFIE" fin="2010-10-25" id="LEGIARTI000006271821" num="7" origine="LEGI"/>
+<LIEN_ART debut="2010-10-25" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000022963860" num="7" origine="LEGI"/>
+<LIEN_ART debut="1976-03-10" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000006550591" num="9" origine="LEGI"/>
+<LIEN_ART debut="1976-03-10" etat="MODIFIE" fin="2014-03-31" id="LEGIARTI000006550583" num="10" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000028795867" debut="2014-03-31" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000028795874" niv="1" url="/LEGI/SCTA/00/00/28/79/58/LEGISCTA000028795874.xml">Chapitre Ier : Compétences respectives des services placés sous l'autorité du ministre de l'intérieur et du ministre de la défense en matière de recherche, de neutralisation, d'enlèvement et de destruction des munitions et des explosifs</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000028795917" debut="2014-03-31" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000028795929" niv="1" url="/LEGI/SCTA/00/00/28/79/59/LEGISCTA000028795929.xml">Chapitre II : Modalités de traitement de la pollution pyrotechnique des biens immobiliers de l'Etat dont le ministère de la défense est l'utilisateur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000028796159" debut="2014-03-31" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000028796165" niv="1" url="/LEGI/SCTA/00/00/28/79/61/LEGISCTA000028796165.xml">Chapitre III : Coopération interministérielle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000028796174" debut="2014-03-31" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000028796178" niv="1" url="/LEGI/SCTA/00/00/28/79/61/LEGISCTA000028796178.xml">Chapitre IV : Dispositions diverses et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

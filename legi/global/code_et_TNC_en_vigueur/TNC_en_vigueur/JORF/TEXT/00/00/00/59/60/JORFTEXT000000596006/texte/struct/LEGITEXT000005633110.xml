@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005633110</ID>
+<ANCIEN_ID>PRHLQ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/63/31/LEGITEXT000005633110.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000596006</CID>
+<NUM>2002-916</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>INTX0200045D</NOR>
+<DATE_PUBLI>2002-06-01</DATE_PUBLI>
+<DATE_TEXTE>2002-05-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-03-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000596006" num="2002-916"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2003-01-01" fin="2999-01-01" id="LEGITEXT000005633110" num="2002-916"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006096786" debut="2003-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006096786" niv="1" url="/LEGI/SCTA/00/00/06/09/67/LEGISCTA000006096786.xml">Chapitre Ier : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006096787" debut="2003-01-01" etat="MODIFIE" fin="2014-01-01" id="LEGISCTA000006096787" niv="1" url="/LEGI/SCTA/00/00/06/09/67/LEGISCTA000006096787.xml">Chapitre II : Dispositions particulières relatives aux secrétariats généraux pour l'administration de la police situés dans le ressort de la zone de défense de Paris.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006096787" debut="2014-01-01" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000028114112" niv="1" url="/LEGI/SCTA/00/00/28/11/41/LEGISCTA000028114112.xml">Chapitre II : Dispositions particulières relatives au secrétariat général pour l'administration de la police de la zone de défense et de sécurité de Paris.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006096788" debut="2003-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006096788" niv="1" url="/LEGI/SCTA/00/00/06/09/67/LEGISCTA000006096788.xml">Chapitre III : Dispositions diverses et transitoires.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026499674" debut="2012-10-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026499674" niv="1" url="/LEGI/SCTA/00/00/26/49/96/LEGISCTA000026499674.xml">Chapitre II bis : Dispositions particulières relatives au secrétariat général pour l'administration de la police de la zone de défense et de sécurité Sud</LIEN_SECTION_TA>
+<LIEN_ART debut="2003-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006550398" num="18" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

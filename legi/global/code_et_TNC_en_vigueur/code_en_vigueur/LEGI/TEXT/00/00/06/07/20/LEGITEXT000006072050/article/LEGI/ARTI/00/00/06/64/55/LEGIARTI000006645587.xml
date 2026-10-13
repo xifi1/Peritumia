@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006645587</ID>
+<ANCIEN_ID>SAAXXXXXXXX3X981D21AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/55/LEGIARTI000006645587.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D981-21</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2003-02-20</DATE_DEBUT>
+<DATE_FIN>2004-09-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006123869">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-04-28" fin="2004-09-15" id="LEGISCTA000006139761">Titre VIII : Des formations professionnelles en alternance.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-01-16" fin="2004-09-15" id="LEGISCTA000006153959">Chapitre Ier : Contrats d'insertion en alternance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-02-20" fin="2004-09-15" id="LEGISCTA000006169940">Section 5 : Aide de l'Etat pour l'accompagnement personnalisé vers l'emploi de jeunes recrutés par les groupements d'employeurs en contrat d'orientation ou en contrat de qualification</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1998-01-16" etat="TRANSFERE" fin="1999-12-28" id="LEGIARTI000006645586" num="D981-21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-02-20" etat="MODIFIE" fin="2004-09-15" id="LEGIARTI000006645587" num="D981-21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-09-15" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018518265" num="D981-21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'aide de l'Etat prévue à l'article D. 981-19 est attribuée chaque année, en fonction du nombre d'accompagnements prévus par le groupement d'employeurs au profit de jeunes en contrat d'orientation ou en contrat de qualification. Elle est calculée sur une base forfaitaire par accompagnement et par an, dont le montant est fixé par arrêté conjoint des ministres chargés de l'emploi et du budget.<br/>
+<br/>   Elle est cumulable avec les exonérations de charges sociales patronales dont bénéficient les groupements d'employeurs au titre de la conclusion desdits contrats.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000600986" datesignatexte="2003-02-18" id="LEGIARTI000006217241" naturetexte="DECRET" nortexte="SOCF0310024D" num="1" numtexte="2003-133" sens="source" typelien="MODIFICATION">Décret n°2003-133 du 18 février 2003 - art. 1 () JORF 20 février 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006645576" naturetexte="CODE" nortexte="" num="D981-18" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. D981-18 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006645577" naturetexte="CODE" nortexte="" num="D981-18" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. D981-18 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006645580" naturetexte="CODE" nortexte="" num="D981-19" numtexte="" sens="source" typelien="CITATION">Code du travail - art. D981-19 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

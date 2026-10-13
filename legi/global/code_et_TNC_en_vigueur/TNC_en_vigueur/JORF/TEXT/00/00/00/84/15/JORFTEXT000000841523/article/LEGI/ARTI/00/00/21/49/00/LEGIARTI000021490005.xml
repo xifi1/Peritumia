@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021490005</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/49/00/LEGIARTI000021490005.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>244-2.22</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2009-04-24</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-04-24" fin="2999-01-01" id="LEGISCTA000021489602">Division 244 : Navires de plaisance traditionnels.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-04-24" fin="2999-01-01" id="LEGISCTA000021489608">Chapitre 244-2 : Exigences relatives à la construction et l'équipement.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-04-24" fin="2999-01-01" id="LEGISCTA000021489626">Quatrième section : Electricité.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2009-04-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021490005" num="244-2.22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Protection contre les surintensités</p>
+<p align="left">I. - Les circuits sont protégés par des fusibles ou des disjoncteurs, à l'exception des démarreurs et des circuits alimentés par piles.</p>
+<p align="left">II. - Le tableau ci-dessous donne les courants assignés des dispositifs de protection pour les conducteurs et câbles en fonction du nombre de conducteurs actifs et de l'isolation.</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="720">
+<tbody>
+<tr>
+<td width="302">
+<p align="left">Section des conducteurs (en mm²)</p>
+</td>
+<td width="27">
+<p align="center">1,5</p>
+</td>
+<td width="27">
+<p align="center">2,5</p>
+</td>
+<td width="23">
+<p align="center">4</p>
+</td>
+<td width="23">
+<p align="center">6</p>
+</td>
+<td width="23">
+<p align="center">10</p>
+</td>
+<td width="23">
+<p align="center">16</p>
+</td>
+<td width="30">
+<p align="center">25</p>
+</td>
+<td width="30">
+<p align="center">35</p>
+</td>
+<td width="36">
+<p align="center">50</p>
+</td>
+</tr>
+<tr>
+<td width="302">
+<p align="left">I max avec isolation PVC (en ampères)</p>
+</td>
+<td width="27">
+<p align="center">10</p>
+</td>
+<td width="27">
+<p align="center">10</p>
+</td>
+<td width="23">
+<p align="center">16</p>
+</td>
+<td width="23">
+<p align="center">25</p>
+</td>
+<td width="23">
+<p align="center">32</p>
+</td>
+<td width="23">
+<p align="center">40</p>
+</td>
+<td width="30">
+<p align="center">63</p>
+</td>
+<td width="30">
+<p align="center">80</p>
+</td>
+<td width="36">
+<p align="center">80</p>
+</td>
+</tr>
+<tr>
+<td width="302">
+<p align="left">I max avec isolation PR/EPR (en ampères)</p>
+</td>
+<td width="27">
+<p align="center">16</p>
+</td>
+<td width="27">
+<p align="center">20</p>
+</td>
+<td width="23">
+<p align="center">32</p>
+</td>
+<td width="23">
+<p align="center">40</p>
+</td>
+<td width="23">
+<p align="center">40</p>
+</td>
+<td width="23">
+<p align="center">63</p>
+</td>
+<td width="30">
+<p align="center">100</p>
+</td>
+<td width="30">
+<p align="center">125</p>
+</td>
+<td width="36">
+<p align="center">125</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020542909" datesignatexte="2009-03-09" id="JORFARTI000020542911" naturetexte="ARRETE" nortexte="DEVT0821950A" num="1" numtexte="" sens="source" typelien="CREATION">Arrêté du 9 mars 2009 - art. 1, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

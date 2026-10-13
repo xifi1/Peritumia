@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000037183007</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/37/18/30/LEGITEXT000037183007.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000037181977</CID>
+<NUM>2018-601</NUM>
+<NUM_PARUTION>0159</NUM_PARUTION>
+<NUM_SEQUENCE>28</NUM_SEQUENCE>
+<NOR>CPAP1811192D</NOR>
+<DATE_PUBLI>2018-07-12</DATE_PUBLI>
+<DATE_TEXTE>2018-07-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2018-07-13</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0159 du 12 juillet 2018</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000037181977" num="2018-601"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2018-07-13" fin="2999-01-01" id="LEGITEXT000037183007" num="2018-601"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000037181985" debut="2018-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000037183015" niv="1" url="/LEGI/SCTA/00/00/37/18/30/LEGISCTA000037183015.xml">Chapitre Ier : Dispositions modifiant le décret n° 2010-982 du 26 août 2010 portant statut particulier du corps des contrôleurs des finances publiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037181986" debut="2018-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000037183016" niv="1" url="/LEGI/SCTA/00/00/37/18/30/LEGISCTA000037183016.xml">Chapitre II : Dispositions modifiant le décret n° 2010-983 du 26 août 2010 portant statut particulier du corps des géomètres-cadastreurs des finances publiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037181987" debut="2018-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000037183017" niv="1" url="/LEGI/SCTA/00/00/37/18/30/LEGISCTA000037183017.xml">Chapitre III : Dispositions modifiant le décret n° 2010-984 du 26 août 2010 portant statut particulier du corps des agents administratifs des finances publiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037181988" debut="2018-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000037183018" niv="1" url="/LEGI/SCTA/00/00/37/18/30/LEGISCTA000037183018.xml">Chapitre IV : Dispositions modifiant le décret n° 2010-985 du 26 août 2010 portant statut particulier du corps des agents techniques des finances publiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037181989" debut="2018-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000037183019" niv="1" url="/LEGI/SCTA/00/00/37/18/30/LEGISCTA000037183019.xml">Chapitre V : Dispositions transitoires et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

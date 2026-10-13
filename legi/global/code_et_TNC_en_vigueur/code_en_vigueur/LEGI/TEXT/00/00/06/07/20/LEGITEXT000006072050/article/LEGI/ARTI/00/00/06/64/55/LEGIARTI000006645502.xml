@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006645502</ID>
+<ANCIEN_ID>SAAXXXXXXXX3X950D05AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/55/LEGIARTI000006645502.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D950-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1979-10-11</DATE_DEBUT>
+<DATE_FIN>2006-01-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006123869">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-11" fin="2008-05-01" id="LEGISCTA000018518362">Titre V : De la participation des employeurs au financement de la formation professionnelle continue.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-10-11" etat="MODIFIE" fin="2006-01-18" id="LEGIARTI000006645502" num="D950-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-01-18" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018518356" num="D950-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  <br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le plafond prévu à l'article L. 951-3 est fixé à 10 p. 100 du montant de la participation établie par l'article L. 951-1.<br/>
+<br/>   Les dépenses mentionnées à l'article L. 951-3 ne peuvent donner lieu à déduction que dans le cas où elles correspondent à une formation permettant aux bénéficiaires de celle-ci de remplir les conditions fixées par les lois n° 63-807 du 6 août 1963 et n° 75-988 du 29 octobre 1975.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000864608" datesignatexte="1963-08-06" id="JORFTEXT000000864608" naturetexte="LOI" nortexte="" num="" numtexte="63-807" sens="source" typelien="CITATION">Loi 63-807 1963-08-06</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000699405" datesignatexte="1975-10-29" id="JORFTEXT000000699405" naturetexte="LOI" nortexte="" num="" numtexte="75-988" sens="source" typelien="CITATION">Loi 75-988 1975-10-29</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651174" naturetexte="CODE" nortexte="" num="L950-2-2" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. L950-2-2 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651476" naturetexte="CODE" nortexte="" num="L950-2-5" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. L950-2-5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651482" naturetexte="CODE" nortexte="" num="L951-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L951-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651495" naturetexte="CODE" nortexte="" num="L951-3" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L951-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651503" naturetexte="CODE" nortexte="" num="L951-6" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. L951-6 (AbD)</LIEN>
+</LIENS>
+</ARTICLE>

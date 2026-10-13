@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000027809598</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/27/80/95/LEGITEXT000027809598.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000027806025</CID>
+<NUM/>
+<NUM_PARUTION>0181</NUM_PARUTION>
+<NUM_SEQUENCE>31</NUM_SEQUENCE>
+<NOR>DEVK1300925A</NOR>
+<DATE_PUBLI>2013-08-06</DATE_PUBLI>
+<DATE_TEXTE>2013-07-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-09-16</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0181 du 6 août 2013</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000027806025" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2013-08-07" fin="2023-09-16" id="LEGITEXT000027809598" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000027806032" debut="2013-08-07" etat="ABROGE" fin="2023-09-16" id="LEGISCTA000027809605" niv="1" url="/LEGI/SCTA/00/00/27/80/96/LEGISCTA000027809605.xml">Chapitre Ier : Organisation et finalités de la formation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027806033" debut="2013-08-07" etat="ABROGE" fin="2023-09-16" id="LEGISCTA000027809606" niv="1" url="/LEGI/SCTA/00/00/27/80/96/LEGISCTA000027809606.xml">Chapitre II : Formation professionnelle des techniciens supérieurs principaux du développement durable stagiaires, spécialités " techniques générales " et " exploitation et entretien des infrastructures "</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027806034" debut="2013-08-07" etat="ABROGE" fin="2023-09-16" id="LEGISCTA000027809607" niv="1" url="/LEGI/SCTA/00/00/27/80/96/LEGISCTA000027809607.xml">Chapitre III : Formation professionnelle des techniciens supérieurs principaux du développement durable stagiaires, spécialité " navigation, sécurité maritime et gestion de la ressource halieutique et des espaces marins et littoral "</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027806035" debut="2013-08-07" etat="ABROGE" fin="2023-09-16" id="LEGISCTA000027809608" niv="1" url="/LEGI/SCTA/00/00/27/80/96/LEGISCTA000027809608.xml">Chapitre IV : Autres formations statutaires des techniciens supérieurs du développement durable</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027806036" debut="2013-08-07" etat="ABROGE" fin="2023-09-16" id="LEGISCTA000027809609" niv="1" url="/LEGI/SCTA/00/00/27/80/96/LEGISCTA000027809609.xml">Chapitre V : Evaluation et validation de la formation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027806037" debut="2013-08-07" etat="ABROGE" fin="2023-09-16" id="LEGISCTA000027809610" niv="1" url="/LEGI/SCTA/00/00/27/80/96/LEGISCTA000027809610.xml">Chapitre VI : Dispositions finales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027806038" debut="2013-08-07" etat="ABROGE" fin="2023-09-16" id="LEGISCTA000027809611" niv="1" url="/LEGI/SCTA/00/00/27/80/96/LEGISCTA000027809611.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

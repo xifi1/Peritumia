@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030642776</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/64/27/LEGIARTI000030642776.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2025-07-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030642092" date_publi="2015-05-28" date_signature="2015-05-13" ministere="Ministère des finances et des comptes publics" nature="ARRETE" nor="FCPO1509263A" num="" num_parution_jo="0121">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 13 mai 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030642092">Arrêté du 13 mai 2015 fixant l'organisation générale, la nature et le programme des épreuves des concours de recrutement des administrateurs stagiaires de l'Institut national de la statistique et des études économiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 13 mai 2015" debut="2016-01-01" fin="2999-01-01" id_txt="LEGITEXT000030642751">Arrêté du 13 mai 2015 fixant l'organisation générale, la nature et le programme des épreuves des concours de recrutement des administrateurs stagiaires de l'Institut national de la statistique et des études économiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000030642757">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2025-07-05" id="LEGIARTI000030642776" num="Annexe II" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-07-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051844952" num="Annexe II" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030642113" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<br/>PROGRAMME DE MATHÉMATIQUES-STATISTIQUES DU CONCOURS D'ADMINISTRATEUR</p>
+<p align="left"> </p>
+<p>Ce programme met en relief une distinction entre les prérequis, qui constituent des connaissances préalables nécessaires, mais sur lesquelles ne pourront porter en exclusivité les problèmes ou exercices, et les domaines sur lesquels la connaissance et les compétences seront testées principalement.<br/>Le programme d'algèbre et analyse correspond à des notions considérées comme essentielles, d'une part, pour la bonne compréhension des matières enseignées dans les cursus de l'ENSAE et dont il convient de vérifier la maîtrise par les candidats ; d'autre part, pour la mise en œuvre des outils de base de probabilité et statistique figurant en partie III.<br/>Les niveaux requis par ces programmes permettent de juger des compétences en mathématiques et statistiques des candidats sans toutefois empiéter sur les notions qui seront reprises et approfondies dans les enseignements de l'ENSAE, notamment en théorie des probabilités et dans les différentes branches de la statistique.<br/>Les connaissances exigées dans les épreuves écrites et orales du concours ne pourront porter que sur les sujets décrits dans ce programme. Néanmoins, les correcteurs auront la possibilité de concevoir des problèmes ou exercices faisant intervenir d'autres notions, à condition de définir celles-ci ou de faire démontrer des résultats les concernant ou d'indiquer lesquels sont admis. Inversement, un candidat faisant référence à un résultat ou un théorème ne faisant pas partie du programme doit être en mesure de l'expliquer ou d'en justifier les conditions d'application.</p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>PRÉREQUIS<br/>
+</th>
+<th>DOMAINES DE COMPÉTENCES À ÉVALUER<br/>
+</th>
+</tr>
+<tr>
+<td align="center" colspan="2">I. - Algèbre<br/>
+</td>
+</tr>
+<tr>
+<td>Le corps de base est celui des réels R ou celui des nombres complexes C.<br/>Sont à connaître sur les nombres complexes les règles élémentaires de calcul, les notations Ré(z), Im(z), le complexe conjugué <br/>, le module et l'argument d'un produit, l'inégalité triangulaire, la résolution de l'équation du second degré à coefficients réels et de l'équation zn = a, où a est un nombre complexe l'affixe d'un point et d'un vecteur.<br/>Formules de Moivre et d'Euler.<br/>
+</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="center" colspan="2">A. - Espaces vectoriels, applications linéaires<br/>
+</td>
+</tr>
+<tr>
+<td>Le corps de base est R ou C :<br/>Espaces vectoriels, sous-espaces vectoriels ; familles libres, génératrices, bases, dimension ; théorème de la base incomplète.<br/>Applications linéaires, noyau, image, rang ; isomorphismes.<br/>Somme directe de sous-espaces, sous-espaces supplémentaires.<br/>
+</td>
+<td>Caractérisations de l'injectivité ou de la surjectivité (en dimension finie ou non). Conservation ou non du caractère libre ou génératrice d'une famille de vecteurs par transformation linéaire.<br/>Endomorphismes usuels : homothéties, projecteurs, symétries, endomorphismes nilpotents.<br/>Théorème du rang lorsque l'espace de départ est de dimension finie.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">B. - Calcul matriciel<br/>
+</td>
+</tr>
+<tr>
+<td>Matrices à n lignes et p colonnes ; opérations sur les matrices ; matrice transposée.<br/>Méthode du pivot de Gauss pour calculer le rang d'une matrice.<br/>
+</td>
+<td>Matrices carrées d'ordre n ; groupe des matrices inversibles, caractérisations de l'inversibilité.<br/>Rang d'une matrice ; relation avec la transposée.<br/>Matrice associée à une application linéaire ; effet d'un changement de base(s), matrices équivalentes, matrices semblables.<br/>Trace d'une matrice.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">C. - Valeurs propres et vecteurs propres<br/>
+</td>
+</tr>
+<tr>
+<td align="left"/>
+<td>Valeurs propres, vecteurs propres, sous-espaces propres d'un endomorphisme (ou d'une matrice carrée). L'existence d'une valeur propre est admise dans le cas où le corps de base est C (et espace de dimension finie).<br/>Notion de diagonalisation et de diagonalisabilité. La réduction à une forme triangulaire n'est pas au programme.<br/>Toute somme de sous-espaces propres est directe.<br/>Un endomorphisme est diagonalisable si et seulement si l'espace est somme directe des sous-espaces propres, y compris quand la dimension de l'espace n'est pas finie.<br/>La notion de polynôme caractéristique n'est pas au programme.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">D. - Algèbre bilinéaire (corps de base R)<br/>
+</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">Forme bilinéaire, bilinéaire symétrique.<br/>Produit scalaire : orthogonalité de deux vecteurs, de deux sous-espaces vectoriels, norme euclidienne, inégalité de Cauchy-Schwarz.<br/>Espaces euclidiens : familles orthogonales, orthonormales, base orthonormée, procédé d'orthonormalisation de Schmidt, expression du produit scalaire sur une base orthonormée, supplémentaire orthogonal d'un sous-espace vectoriel.<br/>Changement de bases orthonormées, matrices orthogonales (aucun résultat général sur la théorie des isométries ne figure au programme), notion de groupe orthogonal.<br/>Endomorphismes particuliers d'un espace euclidien : projecteurs et symétries orthogonales et traduction matricielle sur une base orthonormée.<br/>Admis : toute matrice carrée réelle symétrique est diagonalisable dans le groupe orthogonal.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">II. - Analyse<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">A. - Suites de nombres réels<br/>
+</td>
+</tr>
+<tr>
+<td>Enoncé des propriétés du corps des réels R (admises).<br/>Suites de nombres réels. Limite d'une suite réelle. Unicité de la limite. Opérations sur les limites. Théorèmes d'encadrement. Inégalités sur les limites.<br/>Equivalence des suites, négligeabilité ; notation vn = o(un).<br/>Croissance comparée : limite de la suite eannb(lnn)c en fonction de la valeur des réels a, b, c.<br/>
+</td>
+<td>Suites monotones. Théorème de la limite monotone.<br/>Suites définies par une relation de récurrence un + 1 = ƒ(un).<br/>Suites adjacentes.<br/>Suites extraites, théorème de Bolzano-Weierstrass.<br/>Théorème de Cesaro.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">B. - Séries numériques<br/>
+</td>
+</tr>
+<tr>
+<td align="center"/>
+<td>Convergence d'une série. Somme partielle d'ordre n. Reste d'ordre n et somme d'une série convergente.<br/>Séries à termes positifs : comparaison de deux séries à termes positifs (majorations-minorations, équivalents). Règle de d'Alembert.<br/>Séries à termes réels de signes quelconques :<br/>- convergence absolue ;<br/>- séries alternées : condition suffisante usuelle de convergence et majoration de la valeur absolue du reste.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">C. - Continuité et dérivation<br/>
+</td>
+</tr>
+<tr>
+<td>Fonctions numériques d'une variable réelle : notion de limite, unicité. Opérations sur les limites, théorèmes d'encadrement. Inégalités sur les limites. Caractérisation séquentielle.<br/>Continuité d'une fonction. Caractérisation séquentielle de la continuité.<br/>Fonctions équivalentes ou négligeables au voisinage d'un point ou de ∞ ; notation g = o(ƒ).<br/>Fonction dérivable ; opérations sur les dérivées : somme, produit, composition. Fonctions de classe C1, C2, … C∞. Formule de Leibniz.<br/>Sens de variation d'une fonction dérivable. Point d'inflexion.<br/>Application à la construction de la courbe représentative d'une fonction, études locales de telles courbes.<br/>
+</td>
+<td>Propriétés des fonctions continues sur un intervalle fermé borné (segment) : théorème des valeurs intermédiaires, uniforme continuité.<br/>Fonctions monotones. Fonction réciproque d'une fonction continue et strictement monotone sur un intervalle.<br/>Théorème de Rolle.<br/>Théorème et inégalité des accroissements finis.<br/>Formule et inégalité de Taylor-Lagrange avec reste d'ordre n ; formule de Taylor avec reste intégral.<br/>Développements limités, théorème de Taylor-Young.<br/>Prolongement d'une fonction et de sa dérivée en un point de non-définition, lorsque la dérivée possède une limite.<br/>Convexité et inégalités de convexité.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">D. - Fonctions usuelles<br/>
+</td>
+</tr>
+<tr>
+<td>Fonctions polynômes, fonctions rationnelles (leur construction formelle n'est pas au programme). Degré d'un polynôme.<br/>La division euclidienne entre polynômes n'est pas au programme.<br/>Factorisation d'un polynôme réel (existence et unicité admises). Le théorème de d'Alembert est admis.<br/>Fonctions circulaires et circulaires réciproques.<br/>Les formules usuelles de trigonométrie à connaître sont limitées aux relations entre cos et sin, ainsi qu'aux valeurs de cos, sin, tan pour une somme ou un angle double.<br/>Fonctions logarithmiques et exponentielles. Fonctions puissances. Fonctions exp(it). Fonctions ch et sh (la trigonométrie hyperbolique n'est pas au programme).<br/>Croissance comparée : comparaison, pour x tendant vers zéro ou l'infini, des fonctions xa, bx, (ln x)c, en fonction de la valeur des réels a, b, c.<br/>
+</td>
+<td>Zéros (ou racines) d'un polynôme.<br/>Ordre de multiplicité d'un zéro et caractérisations de l'ordre.<br/>Les liens entre coefficients et racines d'un polynôme ne sont pas au programme.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">E. - Intégration sur un segment<br/>
+</td>
+</tr>
+<tr>
+<td>Intégration des fonctions en escaliers, puis continues par morceaux.<br/>Propriétés de l'intégrale : linéarité, positivité, relation de Chasles.<br/>Notions sur les fonctions en escalier, les fonctions continues par morceaux.<br/>Les primitives des fonctions usuelles doivent être connues. Aucune technique de calcul sur les primitivations des fractions rationnelles, des fractions rationnelles de cos x et de sin x ou de exp, des fractions rationnelles de x et de <br/>, et des fractions rationnelles de x et de <br/>n'est exigible.<br/>
+</td>
+<td align="center">Primitives d'une fonction continue sur un intervalle quelconque et lien avec l'intégrale fonction de sa borne supérieure.<br/>Majoration de l'intégrale :<br/>Changement de variables, intégration par parties.<br/>1re formule de la moyenne :<br/>pour ƒ et g continues, g0,<br/>Inégalité de Cauchy-Schwarz.<br/>Sommes de Riemann.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">F. - Intégration sur un intervalle quelconque<br/>
+</td>
+</tr>
+<tr>
+<td/>
+<td>Intégrabilité d'une fonction continue ou continue par morceaux sur un intervalle quelconque, notion d'intégrale.<br/>Propriétés de l'intégrale (linéarité, relation de Chasles, inégalité sur la valeur absolue…).<br/>Comparaison d'une série et d'une intégrale. Application à la convergence des séries de Riemann et de Bertrand.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">G. - Suites et séries de fonctions<br/>
+</td>
+</tr>
+<tr>
+<td/>
+<td>Convergence simple et uniforme d'une suite de fonctions ; exemples et contre-exemples.<br/>Théorème de conservation par continuité d'une limite uniforme d'une suite de fonctions continues.<br/>Intégration sur un intervalle [a, b] d'une limite uniforme d'une suite de fonctions continues.<br/>Convergence simple d'une série de fonctions.<br/>Aucun résultat faisant intervenir dans ce paragraphe des intégrales sur des intervalles ouverts ou non bornés n'est au programme. Les théorèmes sur la dérivation, la convergence normale d'une série de fonctions et le théorème de convergence dominée ne sont pas au programme.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">H. - Fonctions de plusieurs variables (introduction)<br/>
+</td>
+</tr>
+<tr>
+<td>Aucune difficulté théorique n'est soulevée dans ce paragraphe ; les notions introduites ont principalement pour but d'être appliquées et mises en œuvre dans le programme de statistique.<br/>En particulier, les notions sur les intégrales multiples de fonctions continues et les techniques de calcul d'intégrales doubles ou triples sur des domaines élémentaires (changement de variables, passage en coordonnées classiques : polaire, sphérique et cylindrique, théorème de Fubini…) ne peuvent faire l'objet de questions dans ce programme mais devront savoir être utilisées.<br/>
+</td>
+<td>Fonctions numériques de plusieurs variables réelles, dérivées partielles premières. Gradient.<br/>Dérivées partielles d'ordre 2. Interversion de l'ordre des dérivations dès lors qu'elles sont continues (théorème de Schwarz).<br/>Conditions nécessaires du 1er ordre pour un extremum libre sur un produit d'intervalles ouverts.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">III. - Probabilités et statistiques<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">A. - Probabilités<br/>
+</td>
+</tr>
+<tr>
+<td>Permutations, arrangements, combinaisons (sans répétition). Formule du binôme de Newton, triangle de Pascal.<br/>Notion de probabilité associée à un ensemble d'événements. La notion de tribu et la construction explicite d'une mesure de probabilité sur un ensemble ne sont pas au programme.<br/>Propriétés élémentaires. On introduira le vocabulaire indispensable relatif aux ensembles : réunion, intersection, complémentaire, partition. Aucun exercice ou problème ne portera exclusivement sur ces notions.<br/>
+</td>
+<td>Variables aléatoires unidimensionnelles : loi d'une variable aléatoire discrète, densité d'une variable aléatoire continue, fonction de répartition, moments, quantiles. Inégalités de Bienaymé-Tchébychev, de Markov.<br/>Détermination de la loi de f (X), où X est une variable aléatoire, dans les cas usuels (en particulier : cas où ƒ est une bijection continue, ou présente un unique extremum).<br/>Couples et n-uplets de variables aléatoires, lois jointes, marginales et conditionnelles (lorsque ces lois sont définies par leurs densités) ; densité d'un n-uplet de variables aléatoires indépendantes, densité de la somme de 2 variables aléatoires indépendantes (produit de convolution).<br/>Notion de vecteur aléatoire : matrice de variance-covariance. Application au vecteur gaussien, en particulier en dimension 2.<br/>Notions élémentaires d'espérance et de variance conditionnelles, lorsque les lois conjointes ont des densités. Espace L1 (resp. L2) des variables aléatoires intégrables (resp. de carré intégrable).<br/>Etude des principales lois de probabilités usuelles (et lecture des tables) :<br/>a) Lois de variables discrètes : loi de Bernoulli, loi binomiale, loi géométrique, loi uniforme, loi de Poisson, loi hypergéométrique.<br/>b) Lois de variables continues : loi uniforme, loi normale, loi exponentielle, loi gamma (p, ) ; les définitions des lois log-normale, loi du Chi-Deux, loi de Student, loi de Fisher devront être connues sans que soit exigible aucun calcul à leur sujet (moments, densités…).<br/>Pour l'étude des lois de ces variables aléatoires, les propriétés élémentaires sur les intégrales multiples (changement de variables, passage en coordonnées polaires, théorème de Fubini…) pourront être utilisées par les candidats sans qu'ils soient interrogés sur les fondements théoriques de ces outils.<br/>Probabilité conditionnelle : définition, propriétés, événements indépendants (deux à deux et mutuellement). Formule de Bayes. Formule des probabilités totales.<br/>Convergence en probabilité (ou stochastique), convergence dans les espaces L1 et L2. Etude de la conservation de la convergence par une transformation continue, selon le mode de convergence.<br/>Lois des grands nombres : faible et dans L2.<br/>Convergence en loi : critères usuels dans le cas des variables aléatoires entières ou réelles. Transformation par continuité.<br/>Théorème central limite.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">B. - Statistique descriptive<br/>
+</td>
+</tr>
+<tr>
+<td>Généralités : unités statistiques et variables ; variables qualitatives, ordonnées, quantitatives.<br/>Tableaux statistiques et représentations graphiques usuels.<br/>
+</td>
+<td>Distributions univariées : définitions et représentations usuelles. Indicateurs de position (moyenne, médiane), dispersion (écart-type, variance), concentration (courbe de Lorenz, indice de Gini, quantiles).<br/>Distributions bivariées : définitions et représentations usuelles. Liaisons et indépendance entre variables, coefficient et rapport de corrélation. Distributions marginales et conditionnelles. Ajustement linéaire, méthode des moindres carrés (approche descriptive).<br/>Séries temporelles : représentations graphiques, tendance et saisonnalité, moyennes mobiles ; méthodes simples de désaisonnalisation.<br/>
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">C. - Statistique inférentielle<br/>
+</td>
+</tr>
+<tr>
+<td align="center"/>
+<td>Notions de modélisation et d'estimateurs. Comparaison d'estimateurs : biais, précision, erreur quadratique moyenne, convergence.<br/>Estimation d'un paramètre descriptif (proportion, moyenne, variance) d'une population dans le cadre des modèles d'échantillonnage, estimation d'un paramètre unidimensionnel d'une loi de probabilité.<br/>Construction d'estimateurs dans des cas simples (observations suivant une loi discrète ou admettant une densité continue) :<br/>méthode d'estimation par moments empiriques<br/>Estimation des coefficients de la régression à une variable explicative : Yi = a + bXi + ui. Loi des estimateurs sous l'hypothèse de normalité des résidus.<br/>Construction d'un intervalle de confiance dans le cadre des modèles d'échantillonnage, dans le cas où le théorème central limite s'applique.<br/>Notion intuitive de test et élaboration d'un test dans des cas simples. On se contentera d'une compréhension intuitive de la problématique des tests, les notions de risque et de puissance ne sont pas au programme.<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

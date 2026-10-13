@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030958352</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/95/83/LEGIARTI000030958352.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>48</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-07-31</DATE_DEBUT>
+<DATE_FIN>2021-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000771533" date_publi="2002-03-23" date_signature="2002-03-20" ministere="MINISTERE DE L'INTERIEUR" nature="ORDONNANCE" nor="INTX0200012R" num="2002-388" num_parution_jo="0070">
+<TITRE_TXT c_titre_court="Ordonnance n° 2002-388 du 20 mars 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000771533">Ordonnance n°  2002-388 du 20 mars 2002 relative aux conditions d'entrée et de séjour des étrangers en Nouvelle-Calédonie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 2002-388 du 20 mars 2002" debut="2003-01-01" fin="2021-05-01" id_txt="LEGITEXT000005632484">Ordonnance n° 2002-388 du 20 mars 2002 relative aux conditions d'entrée et de séjour des étrangers en Nouvelle-Calédonie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-01-01" fin="2021-05-01" id="LEGISCTA000006085211">TITRE VIII : DES DEMANDEURS D'ASILE.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-01-01" etat="MODIFIE" fin="2004-11-25" id="LEGIARTI000006337163" num="48" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-25" etat="MODIFIE" fin="2015-07-31" id="LEGIARTI000006337164" num="48" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-07-31" etat="ABROGE" fin="2021-05-01" id="LEGIARTI000030958352" num="48" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'étranger auquel la reconnaissance de la qualité de réfugié ou le bénéfice de la protection subsidiaire a été définitivement refusé ou qui ne bénéficie plus du droit de se maintenir en France en application de l'article L. 743-2 du code de l'entrée et du séjour des étrangers et du droit d'asile, et qui ne peut être autorisé à demeurer en Nouvelle-Calédonie à un autre titre, doit quitter la Nouvelle-Calédonie, sous peine de faire l'objet d'une mesure d'éloignement prévue à l'article 32 et, le cas échéant, des pénalités prévues à l'article 28.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000605656" datesignatexte="2003-07-21" id="JORFTEXT000000605656" naturetexte="LOI" nortexte="DOMX0200191L" num="" numtexte="2003-660" sens="source" typelien="CODIFICATION">LOI n° 2003-660 du 21 juillet 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000030949483" datesignatexte="2015-07-29" id="LEGIARTI000030950458" naturetexte="LOI" nortexte="INTX1412525L" num="33" numtexte="2015-925" sens="cible" typelien="MODIFIE">LOI n°2015-925 du 29 juillet 2015 - art. 33</LIEN>
+<LIEN cidtexte="JORFTEXT000042754770" datesignatexte="2020-12-16" id="LEGIARTI000042763032" naturetexte="ORDONNANCE" nortexte="INTV2029043R" num="17" numtexte="2020-1733" sens="cible" typelien="ABROGE">Ordonnance n°2020-1733 du 16 décembre 2020 - art. 17</LIEN>
+<LIEN cidtexte="LEGITEXT000006070158" datesignatexte="2999-01-01" id="LEGIARTI000030952150" naturetexte="CODE" nortexte="" num="L743-2" numtexte="" sens="source" typelien="CITATION">Code de l'entrée et du séjour des étrangers et du droit d'asile. - art. L743-2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006332865</ID>
+<ANCIEN_ID>FBIQQXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/28/LEGIARTI000006332865.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1996-03-28</DATE_DEBUT>
+<DATE_FIN>2004-01-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000192543" date_publi="1996-03-28" date_signature="1996-03-04" ministere="MINISTERE DU BUDGET" nature="ARRETE" nor="BUDF9500016A" num="" num_parution_jo="0075">
+<TITRE_TXT c_titre_court="Arrêté du 4 mars 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000192543">Arrêté du 4 mars 1996 relatif aux conditions d'utilisation de caisses    automatisées ou systèmes informatisés de billetteries par les exploitants de    salles de spectacles cinématographiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 mars 1996" debut="1996-03-28" fin="2014-07-12" id_txt="LEGITEXT000005620645">Arrêté du 4 mars 1996 relatif aux conditions d'utilisation de caisses automatisées ou systèmes informatisés de billetteries par les exploitants de salles de spectacles cinématographiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1996-03-28" fin="2014-07-12" id="LEGISCTA000006085036">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-03-28" fin="2004-01-15" id="LEGISCTA000006115031">CAHIER DES CHARGES MINIMA DES CAISSES ENREGISTREUSES IMPRIMANTES A USAGE DES SALLES DE CINEMA</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-03-28" etat="MODIFIE" fin="2004-01-15" id="LEGIARTI000006332865" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-01-15" etat="ABROGE" fin="2014-07-12" id="LEGIARTI000006332866" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le présent cahier des charges définit les conditions minima auxquelles doivent obligatoirement répondre les caisses enregistreuses à usage des salles de cinéma pour permettre un contrôle satisfaisant des déclarations de recettes.<br/>
+<br/>   Les fabricants devront s'engager auprès du Centre national de la cinématographie à ne fournir aux salles de cinéma que des matériels conformes au présent cahier des charges et conformes au descriptif des matériels et des logiciels homologués par le Centre national de la cinématographie.<br/>
+<br/>   S'il apparaît au cours de contrôles ultérieurs que les matériels ne sont pas, du fait du constructeur, conformes au cahier des charges, celui-ci s'engage à retirer immédiatement, à ses frais, les matériels du même type en service.<br/>
+<br/>   Les caisses informatisées à usage des salles de cinéma doivent remplir les grandes fonctions suivantes :<br/>
+<br/>   - édition des billets d'entrée sur le lieu même de vente, destinés à se substituer aux billets préimprimés édités par le C.N.C. ;<br/>
+<br/>   - comptabilisation et mémorisation des billets édités et des recettes correspondantes ;<br/>
+<br/>   - fourniture des informations nécessaires à l'établissement des déclarations de recettes et en particulier l'affectation des recettes par film et par salle ;<br/>
+<br/>   - contrôle sur place des recettes par les agents du C.N.C. et des services fiscaux ;<br/>
+<br/>   - affichage pour le client, sur un écran, du prix à payer.<br/>
+<br/>   1. Les logiciels<br/>
+<br/>   1.1. Le logiciel implanté par le fabricant et conforme au présent cahier des charges (besoins minima) sera rendu inaccessible au niveau de l'ensemble des dispositifs constituant la caisse.<br/>
+<br/>   1.2. Les extensions éventuelles demandées par rapport aux besoins définis dans le présent cahier des charges donneront lieu à des logiciels indépendants du logiciel minimum et non susceptibles de modifier les données ou les résultats de base.<br/>
+<br/>   1.3. Un système de protection devra permettre au fabricant de constater une éventuelle manipulation du support du logiciel et des mémoires.<br/>
+<br/>   2. Mémoires et compteurs<br/>
+<br/>   2.1. La caisse doit mémoriser les données suivantes par programmation de l'exploitant :<br/>
+<br/>   - le titre des films (longs métrages et éventuellement compléments de programmation) ainsi que leurs numéros de visa ;<br/>
+<br/>   - l'identification des salles (au minimum définies par leur numéro d'autorisation d'exercice C.N.C.) ;<br/>
+<br/>   - les prix pratiqués ;<br/>
+<br/>   - les séances.<br/>
+<br/>   2.2. La caisse doit comptabiliser automatiquement par salle, film et catégorie de prix, les billets dès leur édition, ainsi que la recette correspondante.<br/>
+<br/>   2.3. La caisse doit assurer une numérotation continue des billets (à l'exception des "billets tests" dans chacune des séries définies par une catégorie de prix dans une salle.<br/>
+<br/>   2.4. La caisse doit comporter un dispositif assurant la conservation des données et des compteurs en cas de rupture d'alimentation électrique.<br/>
+<br/>   3. En ce qui concerne les billets<br/>
+<br/>   3.1.  Principe général.<br/>
+<br/>   Chaque billet ne devra correspondre qu'à l'entrée d'un seul spectateur.<br/>
+<br/>   3.2. Configuration des billets.<br/>
+<br/>   Chaque billet devra comporter deux parties prédécoupées :<br/>
+<br/>   - une partie destinée à être conservée par le spectateur ;<br/>
+<br/>   - une partie destinée au contrôle qui doit se distinguer clairement de la partie principale par le format ou la couleur.<br/>
+<br/>   3.3. Cas particuliers.<br/>
+<br/>   Les billets gratuits et, le cas échéant, les billets tests devront se présenter différemment des billets payants et être aisément reconnaissables par la couleur ou le format et par une indication de la gratuité ou, pour les billets tests, l'inscription très lisible "Test".<br/>
+<br/>   3.4. Mentions obligatoires sur le billet.<br/>
+<br/>   Informations devant apparaître sur chacune des deux parties du billet :<br/>
+<br/>   - le titre du film de long métrage, éventuellement en abrégé ;<br/>
+<br/>   - l'identification de la série de billets ;<br/>
+<br/>   - le numéro du billet dans sa série ;<br/>
+<br/>   - le prix payé par le spectateur ;<br/>
+<br/>   - l'identification de la séance pour laquelle le billet est vendu (jour, heure ou numéro de séance) ;<br/>
+<br/>   - l'identification de la salle et son numéro dans le complexe.<br/>
+<br/>   Au cas où plusieurs caisses assureraient la vente de billets d'une même série pour une même salle, l'identification de la caisse qui a édité et comptabilisé le billet.<br/>
+<br/>   4. Billets tests<br/>
+<br/>   4.1. Si la caisse peut éditer des "billets tests" permettant de vérifier sa programmation et son fonctionnement, ces billets non destinés à être délivrés au public devront porter une telle mention très lisiblement.<br/>
+<br/>   4.2. Ces billets ne seront mémorisés ni en nombre d'entrées, ni en chiffre d'affaires. Il ne provoqueront pas l'avancement des compteurs de numéro.<br/>
+<br/>   5. Billets prévendus<br/>
+<br/>   5.1. La caisse devra permettre l'édition de billets directement valables pour des séances ultérieures.<br/>
+<br/>   5.2. Ils devront comporter toutes les mentions prévues au paragraphe 3.4.<br/>
+<br/>   De plus, ils devront comporter la date et l'heure (ou le numéro de la séance) pour lesquels ils ont été délivrés.<br/>
+<br/>   5.3. La prévente de billets ne devra permettre de délivrer des billets que dans le cadre de la semaine cinématographique en cours.<br/>
+<br/>   5.4. La prévente de billets devra s'effectuer avec les contraintes de contrôle des recettes offrant des garanties identiques à celles présentées par la vente de billets pour l'entrée immédiate.<br/>
+ 6. Numérotation des billets<br/>
+<br/>   6.1. Chaque billet émis doit être numéroté (à l'exclusion des "billets tests" et la caisse imprimera elle-même les numéros.<br/>
+<br/>   Cette numérotation est une numérotation de billetterie émise et non une numérotation d'opérations.<br/>
+<br/>   6.2. La numérotation doit être consécutive pour les billets d'une même série.<br/>
+<br/>   Une série doit correspondre à une catégorie de prix dans une salle.<br/>
+<br/>   6.3. La capacité minimale des compteurs doit être de six chiffres.<br/>
+<br/>   6.4.  Le programme de numérotation des billets doit être inaccessible au niveau de l'ensemble des dispositifs constituant la caisse : la numérotation consécutive de la billetterie ne pourra être ni modifiée, ni interrompue, ni remise à zéro tant que la numérotation n'aura pas atteint la capacité maximale, moment où elle se remettra automatiquement à zéro pour la série considérée.<br/>
+<br/>   6.5. Au cas où plusieurs séries de billets pourraient être utilisées pour une même salle et pour une même catégorie de prix, chaque série devra pouvoir être identifiée.<br/>
+<br/>   7. Etats de contrôle<br/>
+<br/>   7.1. La caisse doit éditer des états quotidiens d'entrées et de recettes par salle et par film.<br/>
+<br/>   7.2.  Aucune remise à zéro des compteurs journaliers ou hebdomadaires ne doit être possible sans l'édition préalable d'un état complet des ventes sur la période considérée.<br/>
+<br/>   7.3. Les états de contrôle, les états quotidiens et hebdomadaires doivent comporter :<br/>
+<br/>   - un horodatage automatique ;<br/>
+<br/>   - l'indication de la période sur laquelle porte l'état ;<br/>
+<br/>   - le nombre d'entrées par catégories de prix, par salle et par film, et la recette T.T.C. correspondante ;<br/>
+<br/>   - par film et par salle pour chaque série de billets :<br/>
+<br/>   - le nombre d'entrées dans la période ;<br/>
+<br/>   - le prix unitaire ;<br/>
+<br/>   - la recette T.T.C. correspondante ;<br/>
+<br/>   - le numéro du premier billet vendu sur la période et le numéro du prochain billet à émettre ;<br/>
+<br/>   - le titre de chaque film ainsi que son numéro de visa ;<br/>
+<br/>   - l'indication de la salle dans laquelle le film a été diffusé.<br/>
+<br/>   7.4.  A tout moment, il doit être possible d'éditer des états de contrôle indiquant le nombre de billets délivrés pour les séances de la journée, l'état de la billetterie et de la programmation.<br/>
+<br/>   7.5.  De même, il doit être possible d'éditer à tout moment un état de programmation comportant l'ensemble des données programmées par l'exploitant.<br/>
+<br/>   Fait à Paris, le 20 octobre 1986.<br/>
+<br/>   Le directeur général des impôts,<br/>
+<br/>   R. Baconnier<br/>
+<br/>   Le directeur général<br/>
+<br/>   du Centre national de la cinématographie,<br/>
+<br/>   J. Clément<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

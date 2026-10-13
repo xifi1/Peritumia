@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021948636</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/94/86/LEGIARTI000021948636.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2010-03-11</DATE_DEBUT>
+<DATE_FIN>2222-02-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071785" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code minier" debut="1956-08-21" fin="2999-01-01" id_txt="LEGITEXT000006071785">Code minier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1956-08-21" fin="2999-01-01" id="LEGISCTA000006099941">Livre Ier : Régime général</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-08-21" fin="2999-01-01" id="LEGISCTA000006122809">Titre Ier : De la classification des gîtes de substances minérales.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-08-21" etat="MODIFIE" fin="2010-03-11" id="LEGIARTI000006627118" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2010-03-11" etat="ABROGE_DIFF" fin="2222-02-22" id="LEGIARTI000021948636" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Ordonnance n° 2011-91 du 20 janvier 2011 article 19 : L'abrogation des dispositions mentionnées au I de l'article 17 ne prendra effet qu'à compter de la publication des dispositions réglementaires du code minier pour ce qui concerne à l'article 6 les mots " après avis du conseil général des mines et du Comité de l'énergie atomique " (Fin de vigueur : date indéterminée). </p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Des décrets en Conseil d'Etat définissent, après avis du conseil général des mines et du comité de l'énergie atomique, celles des substances visées aux articles précédents qui sont utiles à l'énergie atomique. <br/>
+<br/>Le     Commissariat à l'énergie atomique et aux énergies alternatives, institué en vertu de l'ordonnance du 18 octobre 1945, organise et contrôle, d'accord avec les départements ministériels intéressés, la prospection et l'exploitation des gisements des matières premières nécessaires.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000521964" datesignatexte="1945-10-18" id="JORFTEXT000000521964" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="45-2563" sens="source" typelien="CITATION">Ordonnance n° 45-2563 du 18 octobre 1945</LIEN>
+<LIEN cidtexte="JORFTEXT000021943745" datesignatexte="2010-03-09" id="LEGIARTI000021946834" naturetexte="LOI" nortexte="BCFX1000694L" num="9" numtexte="2010-237" sens="cible" typelien="MODIFIE">LOI n°2010-237
+ du 9 mars 2010 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000023478661" datesignatexte="2011-01-20" id="LEGIARTI000023481397" naturetexte="ORDONNANCE" nortexte="INDI1009820R" num="17" numtexte="2011-91" sens="cible" typelien="ABROGE">Ordonnance n°2011-91
+ du 20 janvier 2011 - art. 17 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023504062" naturetexte="CODE" nortexte="" num="L111-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code minier (nouveau) - art. L111-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023505611" naturetexte="CODE" nortexte="" num="L311-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code minier (nouveau) - art. L311-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

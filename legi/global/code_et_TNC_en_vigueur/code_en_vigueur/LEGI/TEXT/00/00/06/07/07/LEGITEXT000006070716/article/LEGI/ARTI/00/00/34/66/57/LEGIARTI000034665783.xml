@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034665783</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/66/57/LEGIARTI000034665783.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>826-21</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-05-11</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2020-01-01" id="LEGISCTA000006117248">Titre Ier : Dispositions particulières au tribunal de grande instance.</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039623532">Titre Ier : Dispositions particulières au tribunal judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-09-28" fin="2017-05-11" id="LEGISCTA000033157425">Sous-titre V : L'action de groupe en matière de santé</TITRE_TM>
+<TITRE_TM debut="2017-05-11" fin="2020-01-01" id="LEGISCTA000034688387">Sous-titre V : L'action de groupe</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039623919">Sous-titre V : Dispositions diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-05-11" fin="2020-01-01" id="LEGISCTA000034665754">Chapitre III : Réparation des préjudices</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-05-11" fin="2020-01-01" id="LEGISCTA000034665768">Section 2 : Mise en œuvre du jugement et réparation des préjudices </TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-05-11" fin="2020-01-01" id="LEGISCTA000034665781">Sous-section 2 : Réparation des préjudices par le juge et exécution forcée du jugement </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-05-11" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000034665783" num="826-21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le demandeur à l'action ayant reçu mandat aux fins d'indemnisation est réputé créancier, au sens des articles L. 111-1 et L. 111-2 du code des procédures civiles d'exécution, pour l'exécution forcée du jugement rendu sur le fondement de l'article 71 ou de l'article 73 de la loi du 18 novembre 2016 susmentionnée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033418805" datesignatexte="2016-11-18" id="JORFARTI000033418973" naturetexte="LOI" nortexte="JUSX1515639L" num="71" numtexte="2016-1547" sens="source" typelien="CITATION">LOI n° 2016-1547 du 18 novembre 2016 - art. 71</LIEN>
+<LIEN cidtexte="JORFTEXT000033418805" datesignatexte="2016-11-18" id="JORFARTI000033418975" naturetexte="LOI" nortexte="JUSX1515639L" num="73" numtexte="2016-1547" sens="source" typelien="CITATION">LOI n° 2016-1547 du 18 novembre 2016 - art. 73</LIEN>
+<LIEN cidtexte="JORFTEXT000034635100" datesignatexte="2017-05-06" id="LEGIARTI000034664108" naturetexte="DECRET" nortexte="JUSC1703432D" num="1" numtexte="2017-888" sens="cible" typelien="CREE">Décret n°2017-888 du 6 mai 2017 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000039480084" datesignatexte="2019-12-11" id="LEGIARTI000039482395" naturetexte="DECRET" nortexte="JUSC1927307D" num="4" numtexte="2019-1333" sens="cible" typelien="ABROGE">Décret n°2019-1333 du 11 décembre 2019 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000025024948" datesignatexte="2999-01-01" id="LEGIARTI000025025642" naturetexte="CODE" nortexte="" num="L111-1" numtexte="" sens="source" typelien="CITATION">Code des procédures civiles d'exécution - art. L111-1</LIEN>
+</LIENS>
+</ARTICLE>

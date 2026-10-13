@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035643774</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/64/37/LEGIARTI000035643774.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L1237-16</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-09-24</DATE_DEBUT>
+<DATE_FIN>2017-12-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006112874">Partie législative  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006132321">Première partie : Les relations individuelles de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006145393">Livre II : Le contrat de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006160710">Titre III : Rupture du contrat de travail à durée indéterminée</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006177863">Chapitre VII : Autres cas de rupture</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-06-27" fin="2999-01-01" id="LEGISCTA000019071189">Section 3 : Rupture conventionnelle.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-06-27" etat="MODIFIE" fin="2017-09-24" id="LEGIARTI000019071170" num="L1237-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-09-24" etat="MODIFIE" fin="2017-12-22" id="LEGIARTI000035643774" num="L1237-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-12-22" etat="MODIFIE" fin="2018-04-01" id="LEGIARTI000036261915" num="L1237-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036762174" num="L1237-16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La présente section n'est pas applicable aux ruptures de contrats de travail résultant : </p>
+<p>1° Des accords issus de la négociation mentionnée au 3° de l'article L. 2241-1 ; </p>
+<p>2° Des plans de sauvegarde de l'emploi dans les conditions définies par l'article L. 1233-61 ; </p>
+<p>3° Des accords collectifs portant rupture conventionnelle collective dans les conditions définies par les articles L. 1233-19 et suivants.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000035607388" datesignatexte="2017-09-22" id="LEGIARTI000035609106" naturetexte="ORDONNANCE" nortexte="MTRT1724787R" num="12" numtexte="2017-1387" sens="cible" typelien="MODIFIE">Ordonnance n°2017-1387 du 22 septembre 2017 - art. 12</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901031" naturetexte="CODE" nortexte="" num="L1233-19" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1233-19 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000035643850" naturetexte="CODE" nortexte="" num="L1233-61" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1233-61 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901738" naturetexte="CODE" nortexte="" num="L2241-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2241-1 (V)</LIEN>
+
+</LIENS>
+</ARTICLE>

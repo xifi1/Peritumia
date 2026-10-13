@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006618862</ID>
+<ANCIEN_ID>RDIESXXXXXXC00AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/88/LEGIARTI000006618862.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe C</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-05-28</DATE_DEBUT>
+<DATE_FIN>2001-12-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000555373" date_publi="1995-09-05" date_signature="1995-08-03" ministere="" nature="ARRETE" nor="ECOD9570004A" num="" num_parution_jo="0206">
+<TITRE_TXT c_titre_court="Arrêté du 3 août 1995" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000555373">Arrêté du 3 août 1995 relatif au contrôle à l'exportation des biens à double    usage industriels relevant du contrôle stratégique communautaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 août 1995" debut="1995-09-05" fin="2001-12-15" id_txt="LEGITEXT000005619370">Arrêté du 3 août 1995 relatif au contrôle à l'exportation des biens à double usage industriels relevant du contrôle stratégique communautaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1995-09-05" fin="2001-12-15" id="LEGISCTA000006099504">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-05-13" fin="2001-12-15" id="LEGISCTA000006122391">Liste des biens admis à la licence générale G. 002.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-05-13" etat="MODIFIE" fin="2000-05-28" id="LEGIARTI000006618861" num="Annexe C" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-05-28" etat="ABROGE" fin="2001-12-15" id="LEGIARTI000006618862" num="Annexe C" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Avertissement.<br/>
+<br/>   Contrairement à l'annexe A qui définit les biens exclus du bénéfice de la licence générale G. 001, la présente annexe donne la liste des biens admis au bénéfice de la licence générale G. 002.<br/>
+<br/>   Catégorie 1 : matériaux, produits chimiques, micro-organismes et toxines, néant.<br/>
+<br/>   Catégorie 2 : traitement des matériaux, 2A001.a, 2A001.b.<br/>
+<br/>   Catégorie 3 : électronique, 3A001.a.3.a.<br/>
+<br/>   Limité aux unités arithmétiques et logiques (UAL) dont la "performance théorique pondérée" ("PTP") ne dépasse pas 3 500 millions d'opérations théoriques par seconde (Motps), 3A001.a.4, 3A002.b.<br/>
+<br/>   Limité aux "ensembles synthétiseurs de fréquence" autres que ceux ayant :<br/>
+<br/>   - une fréquence synthétisée de sortie supérieure à 2,6 GHz ; ou<br/>
+<br/>   - un "temps de commutation de fréquence" inférieur à 0,3 ms, 3A002.d.2.<br/>
+<br/>   Limité aux générateurs de signaux de fréquence synthétisés autres que ceux ayant :<br/>
+<br/>   - une fréquence synthétisée de sortie supérieure à 2,6 GHz ; ou<br/>
+<br/>   - un "temps de commutation de fréquence" inférieur à 0,3 ms, 3B001.a, 3D002.<br/>
+<br/>   Limité au "logiciel d'utilisation" qui se rapporte aux produits visés par l'alinéa 3B001.a.1.<br/>
+<br/>   Catégorie 4 : calculateurs, 4A003.b.<br/>
+<br/>   Limité aux "calculateurs numériques" ayant une "PTP" inférieure à 7 000 Motps, 4A003.c.<br/>
+<br/>   Limité aux ensembles permettant de porter la "PTP" de l'agrégation à une valeur ne dépassant pas 7 000 Motps, 4D001.<br/>
+<br/>   Limité au "logiciel d'utilisation" qui se rapporte aux produits visés par les alinéas 4A003.b, c et f tels que définis ci-dessus, 4E001.<br/>
+<br/>   Limité à la "technologie d'utilisation" qui se rapporte aux produits visés par les alinéas 4A003.b, c et f tels que définis ci-dessus.<br/>
+<br/>   Catégorie 5.<br/>
+<br/>   Partie 1 : télécommunications, 5A001.b.2, 5A001.b.5, 5A001.c, 5B001.<br/>
+<br/>   Limité à ce qui se rapporte à "l'utilisation" des équipements visés par les alinéas 5A001.b.2, 5A001.b.5 et 5A001.c.<br/>
+<br/>   Pour ce qui concerne le matériel d'essais de taux d'erreurs sur les bits, les analyseurs, testeurs, simulateurs de protocoles de communication des données, seuls sont admis au bénéfice de la licence générale G.002 ceux limités aux seuls tests de bon fonctionnement des équipements de télécommunications pour lesquels ils sont conçus, et à la condition qu'ils ne puissent être ni modifiés, ni adaptés, 5D001.a.<br/>
+<br/>   Limité au "logiciel d'utilisation" qui se rapporte aux produits visés par les alinéas 5A001.b.2, 5A001.b.5 et 5A001.c, 5E001.a.<br/>
+<br/>   Limité à la "technologie d'utilisation" qui se rapporte aux produits visés par les alinéas 5A001.b.2, 5A001.b.5 et 5A001.c.<br/>
+<br/>   Partie 2 : sécurité de l'information, néant.<br/>
+<br/>   Catégorie 6 : capteurs et lasers, néant.<br/>
+<br/>   Catégorie 7 : navigation et aéro-électronique, néant.<br/>
+<br/>   Catégorie 8 : génie maritime, néant.<br/>
+<br/>   Catégorie 9 : propulsion, néant.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2000-04-17 art. 2, annexe JORF 28 mai 2000</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2001-12-13 art. 24 JORF 15 décembre 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000000188295" datesignatexte="1995-05-05" id="JORFTEXT000000188295" naturetexte="DECRET" nortexte="PRMX9500664D" num="" numtexte="95-613" sens="source" typelien="TXT_SOURCE">Décret 95-613 1995-05-05</LIEN>
+</LIENS>
+</ARTICLE>

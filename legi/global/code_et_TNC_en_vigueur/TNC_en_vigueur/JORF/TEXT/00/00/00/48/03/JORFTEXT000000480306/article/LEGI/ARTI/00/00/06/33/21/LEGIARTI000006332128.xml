@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006332128</ID>
+<ANCIEN_ID>FBIFZXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/21/LEGIARTI000006332128.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1991-09-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000480306" date_publi="1991-09-20" date_signature="1991-09-13" ministere="" nature="ARRETE" nor="BUDF9100026A" num="" num_parution_jo="0220">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000480306">Arrêté du 13 septembre 1991 PRIS POUR L'APPLICATION DE L'ARTICLE L47-A DU LIVRE DES PROCEDURES FISCALES FIXANT LES NORMES DES COPIES DE FICHIERS PRODUITES SUR SUPPORT INFORMATIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1991" debut="1991-09-20" fin="2999-01-01" id_txt="LEGITEXT000006059758">Arrêté du 13 septembre 1991 pris pour l'application de l'article L. 47 A du livre des procédures fiscales fixant les normes des copies de fichiers produites sur support informatique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1991-09-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006332128" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le format des données doit être conforme aux spécifications suivantes :<br/>
+<br/>   Les nombres entiers codés en numérique binaire (complémentés à deux avec bit de signe) et les nombres réels codés en virgule flottante sont convertis en code caractère. Le point sépare la fraction entière de la partie décimale. Les zones numériques sont cadrées à droite et complétées à gauche par des zéros. Elles sont signées (1er caractère à partir de la gauche) et non compactées ;<br/>
+<br/>   Les zones alphanumériques sont cadrées à gauche et complétées à droite par des espaces. Seuls les caractères alphabétiques en majuscule peuvent être utilisés. Les caractères minuscules ou accentués sont donc prohibés ;<br/>
+<br/>   Les dates sont exprimées au format A.A.M.M.J.J. sans séparateur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Livre des procédures fiscales L47 A</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026910125</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/91/01/LEGIARTI000026910125.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-01-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026871753" date_publi="2013-01-01" date_signature="2012-12-28" ministere="Ministère de l'égalité des territoires et du logement" nature="ARRETE" nor="ETLL1233337A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 28 décembre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026871753">Arrêté du 28 décembre 2012 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments autres que ceux concernés par l'article 2 du décret du 26 octobre 2010 relatif aux caractéristiques thermiques et à la performance énergétique des constructions</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 décembre 2012" debut="2013-01-02" fin="2999-01-01" id_txt="LEGITEXT000026910098">Arrêté du 28 décembre 2012 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments autres que ceux concernés par l'article 2 du décret du 26 octobre 2010 relatif aux caractéristiques thermiques et à la performance énergétique des constructions</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-01-02" fin="2999-01-01" id="LEGISCTA000026910117">TITRE II : EXPRESSION DES EXIGENCES  DE PERFORMANCE ÉNERGÉTIQUE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-01-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026910125" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026871777" num="12" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le coefficient Bbio<sub>max</sub> du bâtiment ou de la partie de bâtiment est déterminé comme suit :</p>
+<p align="center">Bbio<sub>max</sub> = Bbio<sub>maxmoyen</sub> × (M<sub>bgéo</sub> + M<sub>balt</sub> + M<sub>bsurf</sub>)</p>
+<p>avec :</p>
+<p>Bbio<sub>maxmoyen</sub> : valeur moyenne du Bbio<sub>max</sub> définie par type de bâtiment ou de partie de bâtiment et par catégorie CE1/CE2 ;</p>
+<p>M<sub>bgéo</sub> : coefficient de modulation selon la localisation géographique ;</p>
+<p>M<sub>balt</sub> : coefficient de modulation selon l'altitude ;</p>
+<p>M<sub>bsurf</sub> : pour les bâtiments de commerce et les établissements sportifs, coefficient de modulation selon la surface du bâtiment ou de la partie de bâtiment ;</p>
+<p>Les valeurs de Bbio<sub>maxmoyen</sub> et des coefficients de modulation sont définies à l'annexe VIII.</p>
+<p>Pour les bâtiments comportant plusieurs zones, définies par leur usage, le Bbio<sub>max</sub> du bâtiment est calculé au prorata des S<sub>RT</sub> de chaque zone, à partir des Bbio<sub>max</sub> des différentes zones.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027332264" datesignatexte="2012-12-28" id="JORFARTI000027332265" naturetexte="ARRETE" nortexte="ETLL1233337Z" num="" numtexte="" sens="source" typelien="RECTIFICATION">Arrêté du 28 décembre 2012 - art., v. init.</LIEN>
+</LIENS>
+</ARTICLE>

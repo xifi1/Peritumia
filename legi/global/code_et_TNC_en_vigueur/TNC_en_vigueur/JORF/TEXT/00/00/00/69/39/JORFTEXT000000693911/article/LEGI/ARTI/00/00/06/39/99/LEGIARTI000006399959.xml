@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006399959</ID>
+<ANCIEN_ID>ABEACXXXXXX020AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/39/99/LEGIARTI000006399959.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1986-01-01</DATE_DEBUT>
+<DATE_FIN>1988-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000693911" date_publi="1985-01-26" date_signature="1985-01-25" ministere="" nature="LOI" nor="" num="85-98" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-98 du 25 janvier 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000693911">Loi n°85-98 du 25 janvier 1985 RELATIVE AU REDRESSEMENT ET A LA LIQUIDATION JUDICIAIRE DES ENTREPRISES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-98 du 25 janvier 1985" debut="1985-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068923">Loi n° 85-98 du 25 janvier 1985 relative au redressement et à la liquidation judiciaires des entreprises</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2999-01-01" id="LEGISCTA000006088096">Titre I : Régime général du redressement judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2999-01-01" id="LEGISCTA000006116757">Chapitre I : La procédure d'observation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="1988-12-31" id="LEGISCTA000006135673">Section II : Elaboration du bilan économique et social et du projet de redressement de l'entreprise.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-01" etat="MODIFIE" fin="1988-12-31" id="LEGIARTI000006399959" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-12-31" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006399960" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'administrateur reçoit du juge-commissaire tous renseignements et documents utiles à l'accomplissement de sa mission et de celle des experts.<br/>
+<br/>   Lorsque la procédure est ouverte en application de l'article 5, le rapport d'expertise mentionné à l'article 36 de la loi n° 84-148 du 1er mars 1984 précitée est communiqué à l'administrateur.<br/>
+<br/>   L'administrateur consulte le débiteur et le représentant des créanciers et entend toute personne susceptible de l'informer sur la situation et les perspectives de redressement de l'entreprise, les modalités de règlement du passif et conditions sociales de la poursuite de l'activité.<br/>
+<br/>   Il informe de l'avancement de ses travaux le débiteur, le représentant des créanciers ainsi que le comité d'entreprise ou, à défaut, les délégués du personnel. Il les consulte sur les mesures qu'il envisage de proposer au vu des informations et offres reçues.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000501098" datesignatexte="1984-03-01" id="LEGIARTI000006301874" naturetexte="LOI" nortexte="" num="36" numtexte="84-148" sens="source" typelien="CITATION">Loi n°84-148 du 1 mars 1984 - art. 36 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000693911" datesignatexte="1985-01-25" id="JORFTEXT000000693911" naturetexte="LOI" nortexte="" num="" numtexte="85-98" sens="source" typelien="SPEC_APPLI">Loi 85-98 1985-01-25 art. 243 *date d'entrée en vigueur - décret d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000693911" datesignatexte="1985-01-25" id="LEGIARTI000006401124" naturetexte="LOI" nortexte="" num="143" numtexte="85-98" sens="cible" typelien="CITATION">Loi n°85-98 du 25 janvier 1985 - art. 143 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000693911" datesignatexte="1985-01-25" id="LEGIARTI000006400997" naturetexte="LOI" nortexte="" num="5" numtexte="85-98" sens="source" typelien="CITATION">Loi n°85-98 du 25 janvier 1985 - art. 5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006649708" naturetexte="CODE" nortexte="" num="L432-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L432-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006235756" naturetexte="CODE" nortexte="" num="L621-56" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L621-56 (M)</LIEN>
+</LIENS>
+</ARTICLE>

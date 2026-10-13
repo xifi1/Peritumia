@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034310717</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/31/07/LEGIARTI000034310717.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2027-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108609">Chapitre III : Chauffage.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832726" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2018-01-01" etat="ABROGE_DIFF" fin="2027-01-01" id="LEGIARTI000034310717" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2027-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000047684800" num="22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les réseaux de distribution de chaleur et de froid et les raccordements aux réseaux de chaleur et de froid, installés ou remplacés, et situés hors du volume chauffé, sont équipés d'une isolation de manière que :<br/>
+<br/>
+Ul ≤ 2, 0*d + 0,18 lorsque d ≤ 400 mm<br/>
+<br/>
+Ul ≤ 0,66 lorsque d &gt; 400 mm<br/>
+<br/>
+ Avec :</p>
+<p>
+<br/>
+-Ul le coefficient de transmission thermique linéique applicable aux tuyauteries, en watt par mètre Kelvin (W/ m. K) lorsque d ≤ 400 mm et en watts par mètre carré kelvin lorsque d &gt; 400 mm ;<br/>
+<br/>
+-d le diamètre extérieur du conduit, en millimètres (mm).</p>
+<p>
+<br/>
+ Une isolation de classe supérieure ou égale 3 selon la norme NF EN 12 828 + A1 : 2014 est réputée répondre à cette exigence.<br/>
+<br/>
+ En cas d'installation ou de remplacement d'une installation de chauffage ou d'un chauffe-eau, les canalisations d'eau chaude raccordées sont équipées d'une isolation respectant l'exigence précédente lorsqu'elles sont situées hors du volume chauffé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2007-05-03 art. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000034271631" datesignatexte="2017-03-22" id="LEGIARTI000034280649" naturetexte="ARRETE" nortexte="LHAL1614615A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 mars 2017 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

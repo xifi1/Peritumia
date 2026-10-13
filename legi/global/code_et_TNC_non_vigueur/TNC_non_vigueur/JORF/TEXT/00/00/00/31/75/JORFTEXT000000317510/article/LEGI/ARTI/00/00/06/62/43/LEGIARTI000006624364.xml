@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006624364</ID>
+<ANCIEN_ID>RHEAHXXXXXX021AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/62/43/LEGIARTI000006624364.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>21</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1977-05-12</DATE_DEBUT>
+<DATE_FIN>1993-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000317510" date_publi="1968-12-31" date_signature="1968-12-30" ministere="" nature="LOI" nor="" num="68-1181" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 68-1181 du 30 décembre 1968" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000317510">LOI n° 68-1181 du 30 décembre 1968 relative à l'exploitation du plateau continental et à l'exploitation de ses ressources naturelles</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 68-1181 du 30 décembre 1968" debut="1968-12-31" fin="2016-12-10" id_txt="LEGITEXT000006068316">Loi n° 68-1181 du 30 décembre 1968 relative à l'exploration du plateau continental et à l'exploitation de ses ressources naturelles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1968-12-31" fin="2016-12-10" id="LEGISCTA000006099736">Titre IV : Dispositions relatives aux redevances.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1968-12-31" etat="MODIFIE" fin="1977-05-12" id="LEGIARTI000006624363" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1977-05-12" etat="ABROGE" fin="1993-12-31" id="LEGIARTI000006624364" num="21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les titulaires de concessions et de permis d'exploitation de toutes substances minérales soumises, en vertu de l'article 6 ci-dessus, au régime des substances des mines, sont assujettis au paiement d'une redevance sur chaque tonne nette de produits extraits, dont le montant est égal à la somme des redevances instituées par les articles 1519 et 1587 du code général des impôts.<br/>
+<br/>   Le produit de cette redevance est versé aux départements qui doivent en répartir la moitié au moins entre les communes suivant les modalités qui seront fixées par décret en Conseil d'Etat. Ce décret précisera à cet effet les critères à retenir pour la désignation des départements et communes bénéficiaires, compte tenu de la situation géographique du gisement et des installations terrestres liées à son exploitation.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 1519, 1587</LIEN>
+<LIEN cidtexte="JORFTEXT000000317510" datesignatexte="1968-12-30" id="JORFTEXT000000317510" naturetexte="LOI" nortexte="" num="" numtexte="68-1181" sens="source" typelien="CITATION">Loi 68-1181 1968-12-30 art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000000317510" datesignatexte="1968-12-30" id="LEGIARTI000006624367" naturetexte="LOI" nortexte="" num="23" numtexte="68-1181" sens="cible" typelien="CITATION">Loi n° 68-1181 du 30 décembre 1968 - art. 23 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000317510" datesignatexte="1968-12-30" id="LEGIARTI000006624368" naturetexte="LOI" nortexte="" num="23 bis" numtexte="68-1181" sens="cible" typelien="CITATION">Loi n° 68-1181 du 30 décembre 1968 - art. 23 bis (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000333076" datesignatexte="1977-05-11" id="JORFTEXT000000333076" naturetexte="LOI" nortexte="" num="" numtexte="77-485" sens="source" typelien="MODIFICATION">Loi 77-485 1977-05-11 art. 4 JORF 12 mai 1977</LIEN>
+<LIEN cidtexte="JORFTEXT000000509319" datesignatexte="1993-12-30" id="LEGIARTI000006318865" naturetexte="LOI" nortexte="BUDX9300137L" num="27" numtexte="93-1352" sens="source" typelien="ABROGATION">Loi n° 93-1352 du 30 décembre 1993 - art. 27</LIEN>
+</LIENS>
+</ARTICLE>

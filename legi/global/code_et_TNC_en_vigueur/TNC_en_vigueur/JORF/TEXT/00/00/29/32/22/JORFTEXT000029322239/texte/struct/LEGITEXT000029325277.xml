@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000029325277</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/29/32/52/LEGITEXT000029325277.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000029322239</CID>
+<NUM>2014-863</NUM>
+<NUM_PARUTION>0177</NUM_PARUTION>
+<NUM_SEQUENCE>11</NUM_SEQUENCE>
+<NOR>JUSC1403886R</NOR>
+<DATE_PUBLI>2014-08-02</DATE_PUBLI>
+<DATE_TEXTE>2014-07-31</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2014-08-03</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0177 du 2 août 2014</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>12820</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>12825</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000029322239" num="2014-863"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2014-08-03" fin="2999-01-01" id="LEGITEXT000029325277" num="2014-863"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029325295" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000029322245" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325285" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325285.xml">Chapitre Ier : Dispositions communes aux sociétés en nom collectif et aux sociétés à responsabilité limitée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322246" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325286" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325286.xml">Chapitre II : Dispositions propres aux sociétés à responsabilité limitée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322247" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325287" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325287.xml">Chapitre III : Dispositions relatives aux conventions réglementées dans les sociétés anonymes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322248" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325288" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325288.xml">Chapitre IV : Dispositions relatives aux opérations sur titres et aux droits de souscription</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322249" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325289" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325289.xml">Chapitre V : Dispositions relatives aux titres obligataires au porteur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322250" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325290" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325290.xml">Chapitre VI : Dispositions relatives au rachat des actions de préférence</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322251" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325291" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325291.xml">Chapitre VII : Dispositions relatives à certaines valeurs mobilières</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322252" debut="2014-08-03" etat="MODIFIE" fin="2024-01-01" id="LEGISCTA000029325292" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325292.xml">Chapitre VIII : Dispositions relatives aux contrôles conjoints du Haut Conseil du commissariat aux comptes et de ses homologues étrangers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322252" debut="2024-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048540194" niv="1" url="/LEGI/SCTA/00/00/48/54/01/LEGISCTA000048540194.xml">Chapitre VIII : Dispositions relatives aux contrôles conjoints      de la Haute autorité de l'audit et de ses homologues étrangers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322253" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325293" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325293.xml">Chapitre IX : Dispositions relatives à la valorisation des droits sociaux en cas de cession</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029322254" debut="2014-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029325294" niv="1" url="/LEGI/SCTA/00/00/29/32/52/LEGISCTA000029325294.xml">Chapitre X : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

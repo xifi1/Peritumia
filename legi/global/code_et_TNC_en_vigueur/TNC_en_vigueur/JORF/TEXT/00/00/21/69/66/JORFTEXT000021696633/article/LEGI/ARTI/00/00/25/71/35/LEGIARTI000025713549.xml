@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025713549</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/71/35/LEGIARTI000025713549.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2012-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021696633" date_publi="2010-01-17" date_signature="2010-01-15" ministere="Ministère de l'économie, de l'industrie et de l'emploi Industrie" nature="ARRETE" nor="INDI0931583A" num="" num_parution_jo="0014">
+<TITRE_TXT c_titre_court="Arrêté du 15 janvier 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021696633">Arrêté du 15 janvier 2010 d'application de l'article D. 98-6-3 du code des postes et des communications électroniques relatif aux modalités de communication d'informations à l'Etat et aux collectivités territoriales sur les infrastructures et réseaux établis sur leur territoire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 janvier 2010" debut="2010-01-18" fin="2999-01-01" id_txt="LEGITEXT000021714645">Arrêté du 15 janvier 2010 d'application de l'article D. 98-6-3 du code des postes et des communications électroniques relatif aux modalités de communication d'informations à l'Etat et aux collectivités territoriales sur les infrastructures et réseaux établis sur leur territoire</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-18" etat="MODIFIE" fin="2012-07-01" id="LEGIARTI000021714658" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025713549" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000021696640" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. ― En réponse aux demandes de l'Etat, des collectivités territoriales ou de leurs groupements portant sur les équipements passifs de la partie terminale d'un réseau filaire en application de l'article D. 98-6-3 du code des postes et des communications électroniques, l'opérateur n'est pas tenu de fournir la localisation exacte des équipements passifs strictement situés : <br/>
+<br/>― en aval du sous-répartiteur le plus proche de l'abonné pour le réseau de boucle locale cuivre ; <br/>
+<br/>― en aval du centre de distribution ou du nœud optique-électrique le plus proche de l'abonné pour les branches du réseau de boucle locale coaxiale ; <br/>
+<br/>― en aval du point de mutualisation le plus proche de l'abonné pour le réseau de boucle locale fibre optique résidentielle ; <br/>
+<br/>― en aval des points de présence opérateurs pour le réseau de fibre optique professionnelle. <br/>
+<br/>Par exception aux alinéas premier à cinq qui précèdent, l'opérateur est tenu de fournir : <br/>
+<br/>― la localisation des points de concentration qui comprennent des lignes inéligibles au haut débit DSL pour le réseau de boucle locale cuivre ; <br/>
+<br/>― la liste des immeubles raccordés pour lesquels il a le statut d'opérateur d'immeuble et faisant l'objet d'une convention telle que prévue par l'article L. 33-6 du code des postes et des communications électroniques pour le réseau de boucle locale optique résidentielle. <br/>
+<br/>II. - Les données transmises conformément au V de l'article D. 98-6-3 du code des postes et des communications électroniques sont fournies selon la structure précisée en annexe. </p>
+<p>Les informations localisées sont fournies dans les systèmes nationaux de référence de coordonnées géographiques, planimétriques et altimétriques tels que définis dans le décret n° 2000-1276 du 26 décembre 2000 modifié. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000813996" datesignatexte="2006-03-03" id="JORFTEXT000000813996" naturetexte="DECRET" nortexte="EQUG0501528D" num="" numtexte="2006-272" sens="source" typelien="CITATION">Décret n°2006-272 du 3 mars 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000025711753" datesignatexte="2012-04-18" id="LEGIARTI000025712701" naturetexte="ARRETE" nortexte="INDI1114635A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 avril 2012 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000020253430" naturetexte="CODE" nortexte="" num="D98-6-3" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. D98-6-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000019296936" naturetexte="CODE" nortexte="" num="L33-6" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L33-6</LIEN>
+</LIENS>
+</ARTICLE>

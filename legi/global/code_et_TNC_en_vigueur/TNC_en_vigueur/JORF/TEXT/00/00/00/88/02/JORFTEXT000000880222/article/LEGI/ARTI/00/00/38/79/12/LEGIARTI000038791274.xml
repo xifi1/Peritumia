@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038791274</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/79/12/LEGIARTI000038791274.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>97</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000880222" date_publi="1982-07-30" date_signature="1982-07-29" ministere="" nature="LOI" nor="" num="82-652" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°82-652 du 29 juillet 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000880222">Loi n°82-652 du 29 juillet 1982 SUR LA COMMUNICATION AUDIOVISUELLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 82-652 du 29 juillet 1982" debut="1982-07-30" fin="2999-01-01" id_txt="LEGITEXT000006068759">Loi n° 82-652 du 29 juillet 1982 sur la communication audiovisuelle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-07-30" fin="2999-01-01" id="LEGISCTA000006089721">Titre VII : Dispositions pénales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-07-30" etat="MODIFIE" fin="1984-08-02" id="LEGIARTI000006420103" num="97" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-08-02" etat="MODIFIE" fin="1985-12-24" id="LEGIARTI000006420104" num="97" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-08-02" etat="MODIFIE" fin="1985-12-24" id="LEGIARTI000006420105" num="97" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-12-24" etat="ABROGE" fin="1986-10-01" id="LEGIARTI000006420106" num="97" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-05-01" etat="MODIFIE" fin="1997-01-01" id="LEGIARTI000006420107" num="97" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-01-01" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000006420108" num="97" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-13" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006420109" num="97" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038791274" num="97" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>
+<font color="#333333">Conformément à l'article 30 de l'ordonnance n° 2019-738 du 17 juillet 2019, ces dispositions s'appliquent aux demandes introduites à compter du 1er janvier 2020.</font>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les articles 6, 93-2 et 93-3 sont applicables dans les territoires d'outre-mer et à Mayotte.</p>
+<p>L'article 6 est applicable en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna dans sa rédaction résultant de l'ordonnance n° 2019-738 du 17 juillet 2019.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880222" datesignatexte="1982-07-29" id="JORFTEXT000000880222" naturetexte="LOI" nortexte="" num="" numtexte="82-652" sens="source" typelien="CITATION">Loi n°82-652 du 29 juillet 1982</LIEN>
+<LIEN cidtexte="JORFTEXT000000880222" datesignatexte="1982-07-29" id="LEGIARTI000006420090" naturetexte="LOI" nortexte="" num="93-2" numtexte="82-652" sens="source" typelien="CITATION">Loi n°82-652 du 29 juillet 1982 - art. 93-2</LIEN>
+<LIEN cidtexte="JORFTEXT000000880222" datesignatexte="1982-07-29" id="LEGIARTI000006420092" naturetexte="LOI" nortexte="" num="93-3" numtexte="82-652" sens="source" typelien="CITATION">Loi n°82-652 du 29 juillet 1982 - art. 93-3</LIEN>
+<LIEN cidtexte="JORFTEXT000038777188" datesignatexte="2019-07-17" id="LEGIARTI000038778283" naturetexte="ORDONNANCE" nortexte="JUSC1917289R" num="29" numtexte="2019-738" sens="cible" typelien="MODIFIE">Ordonnance n°2019-738 du 17 juillet 2019 - art. 29</LIEN>
+</LIENS>
+</ARTICLE>

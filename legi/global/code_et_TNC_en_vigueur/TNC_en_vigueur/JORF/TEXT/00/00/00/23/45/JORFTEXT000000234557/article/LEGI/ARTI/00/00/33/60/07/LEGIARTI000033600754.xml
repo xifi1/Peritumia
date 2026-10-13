@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033600754</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/60/07/LEGIARTI000033600754.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-12-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000234557" date_publi="2002-12-01" date_signature="2002-09-20" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="ARRETE" nor="DEVP0210351A" num="" num_parution_jo="0280">
+<TITRE_TXT c_titre_court="Arrêté du 20 septembre 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000234557">Arrêté du 20 septembre 2002 relatif aux installations d'incinération et de co-incinération de déchets non dangereux et aux installations incinérant des déchets d'activités de soins à risques infectieux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 septembre 2002" debut="2002-12-02" fin="2999-01-01" id_txt="LEGITEXT000022739665">Arrêté du 20 septembre 2002 relatif aux installations d'incinération et de co-incinération de déchets non dangereux et aux installations incinérant des déchets d'activités de soins à risques infectieux </TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-11-01" etat="MODIFIE" fin="2016-12-11" id="LEGIARTI000022791870" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033600754" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">PERFORMANCE ÉNERGÉTIQUE D'UNE INSTALLATION D'INCINÉRATION</p>
+<br/>
+<br/>
+<p>   </p>
+<br/>
+<p>La performance énergétique d'une installation d'incinération est calculée avec la formule suivante qui tient compte du facteur de correction climatique (FCC) :</p>
+<p>Pe = ((Ep - (Ef + Ei))/0,97 (Ew + Ef))*FCC</p>
+<p>Où :</p>
+<p>Pe représente la performance énergétique de l'installation ;</p>
+<p>Ep représente la production annuelle d'énergie sous forme de chaleur ou d'électricité. Elle est calculée en multipliant par 2,6 l'énergie produite sous forme d'électricité et par 1,1 l'énergie produite sous forme de chaleur pour une exploitation commerciale (GJ/an) ;</p>
+<p>Ef représente l'apport énergétique annuel du système en combustibles servant à la production de vapeur (GJ/an) ;</p>
+<p>Ew représente la quantité annuelle d'énergie contenue dans les déchets traités, calculée sur la base du pouvoir calorifique inférieur des déchets (GJ/an) ;</p>
+<p>Ei représente la quantité annuelle d'énergie importée, hors Ew et Ef (GJ/an) ;</p>
+<p>0,97 est un coefficient prenant en compte les déperditions d'énergie dues aux mâchefers d'incinération et au rayonnement.</p>
+<p>Cette formule est appliquée conformément au document de référence sur les meilleures techniques disponibles en matière d'incinération de déchets (BREF Incinération).</p>
+<p>FCC représente le facteur de correction climatique tel que défini ci-dessous.</p>
+<p>Pour l'application de la formule de calcul de la performance énergétique qui figure ci-dessus,</p>
+<p>1. Le FCC pour les installations en exploitation et autorisées, conformément à la législation de l'Union en vigueur, avant le 1er septembre 2015 est</p>
+<p>FCC = 1 si DJC ≥ 3 350</p>
+<p>FCC = 1,25 si DJC ≤ 2 150 FCC = - (0,25/1 200) × DJC + 1,698 si 2 150 &lt; DJC &lt; 3 350</p>
+<p>2. Le FCC pour les installations autorisées après le 31 août 2015 et pour les installations visées au point 1 après le 31 décembre 2029 est :</p>
+<p>FCC = 1 si DJC ≥ 3 350</p>
+<p>FCC = 1,12 si DJC ≤ 2 150</p>
+<p>FCC = - (0,12/1 200) × DJC + 1,335 si 2 150 &lt; DJC &lt; 3 350</p>
+<p>3. La valeur résultante du FCC est arrondie à la troisième décimale.</p>
+<p>La valeur de DJC (degrés-jours de chauffage) à prendre en considération est la moyenne des valeurs annuelles de DJC pour le lieu où est implantée l'installation d'incinération, calculée sur une période de vingt années consécutives avant l'année pour laquelle le FCC est calculé.</p>
+<p>Pour le calcul de la valeur de DJC, il y a lieu d'appliquer la méthode suivante, établie par Eurostat :</p>
+<p>DJC est égal à (18 °C - Tm) × j si Tm est inférieure ou égale à 15 °C (seuil de chauffage) et est égal à zéro si Tm est supérieure à 15 °C,</p>
+<p>Tm étant la température extérieure moyenne (Tmin + Tmax)/2 sur une période de j jours.</p>
+<p>Les calculs sont effectués sur une base journalière (j = 1) et additionnés pour obtenir une année.</p>
+<p>Les données Tmin et Tmax utilisées doivent être représentatives du lieu où est implantée l'installation. Les données de la station météorologique la plus proche doivent être utilisées en accord avec l'inspection des installations classées afin de s'assurer de leur représentativité.</p>
+<p>Cette formule de la performance énergétique qui considère le FCC est à prendre en compte pour le calcul de la performance énergétique de l'installation à partir de l'année 2016.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033559420" datesignatexte="2016-12-07" id="LEGIARTI000033579244" naturetexte="ARRETE" nortexte="DEVP1627475A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 décembre 2016 - art.</LIEN>
+</LIENS>
+</ARTICLE>

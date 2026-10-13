@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027902719</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/90/27/LEGIARTI000027902719.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>326</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-07-28</DATE_DEBUT>
+<DATE_FIN>2021-08-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000791277" date_publi="2007-03-01" date_signature="2007-02-20" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOT0614580A" num="" num_parution_jo="0051">
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000791277">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 février 2007" debut="2007-03-02" fin="2021-08-02" id_txt="LEGITEXT000021766459">Arrêté du 20 février 2007 relatif aux exigences de fonds propres applicables aux établissements de crédit et aux entreprises d'investissement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021773198">TITRE VII : SURVEILLANCE PRUDENTIELLE DES RISQUES DE MARCHE&#13;
+</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021773375">Chapitre III : Exigences de fonds propres au titre des risques de marché du portefeuille de négociation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021766617">Section 2 :   Exigences de fonds propres au titre du risque de taux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-02" fin="2021-08-02" id="LEGISCTA000021773526">Sous-Section 2 : Exigences de fonds propres au titre du risque général.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-02" etat="MODIFIE" fin="2010-01-23" id="LEGIARTI000021767811" num="326" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-23" etat="MODIFIE" fin="2013-07-28" id="LEGIARTI000021778917" num="326" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-07-28" etat="ABROGE" fin="2021-08-02" id="LEGIARTI000027902719" num="326" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001288195" num="326" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Un établissement assujetti qui souhaite utiliser la méthode de la duration doit faire part préalablement de son intention au secrétariat général de l'Autorité de contrôle prudentiel et de résolution. L'Autorité de contrôle prudentiel et de résolution peut s'opposer à l'utilisation de cette méthode. Seuls peuvent y recourir les établissements qui ont les moyens de l'utiliser de manière continue.</p>
+<p>La méthode de la duration comporte les quatre étapes suivantes définies aux alinéas a à d ci-après :<br/>
+<br/>- le calcul de la duration modifiée de chaque titre de créance ;<br/>- la répartition des positions par zone de duration ;<br/>- la compensation des positions à l'intérieur des zones et entre zones différentes ;<br/>- la détermination de l'exigence de fonds propres.<br/>
+<br/>a) Pour le calcul de la duration modifiée, l'établissement assujetti prend la valeur de marché de chaque titre de créance à taux fixe et calcule son rendement à l'échéance, qui est le taux d'actualisation implicite de ce titre. Dans le cas d'instruments à taux variable, l'établissement assujetti prend la valeur de marché de chaque instrument et calcule ensuite son rendement en supposant que le principal est dû lors de la prochaine refixation du taux d'intérêt.</p>
+<p>L'établissement assujetti calcule alors la duration modifiée de chaque titre de créance au moyen de la formule suivante :</p>
+
+<p align="center">Vous pouvez consulter la formule dans le JO n° 51 du 01/03/2007 texte numéro 12</p>
+<p>où :<br/>- r est le taux de rendement ;<br/>- P, le prix du titre de créance ;<br/>b) Pour le calcul des positions pondérées, chaque titre de créance est classé, en fonction de sa duration modifiée, dans le tableau suivant :</p>
+
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td width="119">
+<p align="center">ZONE<br/>(1)</p>
+</td>
+<td width="272">
+<p align="center">DURATION MODIFIÉE<br/>(en années)<br/>(2)</p>
+</td>
+<td width="274">
+<p align="center">INTÉRÊT PRÉSUMÉ<br/>(changement en %)<br/>(3)</p>
+</td>
+</tr>
+<tr>
+<td width="119">
+<p align="center">1</p>
+</td>
+<td width="272">
+<p align="center">0 ≤ 1,0</p>
+</td>
+<td width="274">
+<p align="center">1,0</p>
+</td>
+</tr>
+<tr>
+<td width="119">
+<p align="center">2</p>
+</td>
+<td width="272">
+<p align="center">&gt; 1,0 ≤ 3,6</p>
+</td>
+<td width="274">
+<p align="center">0,85</p>
+</td>
+</tr>
+<tr>
+<td width="119">
+<p align="center">3</p>
+</td>
+<td width="272">
+<p align="center">&gt; 3,6</p>
+</td>
+<td width="274">
+<p align="center">0,7</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>La position pondérée est déterminée en multipliant la valeur de marché de chaque instrument par sa duration modifiée et par la variation présumée du taux d'intérêt ;<br/>c) Pour prendre en compte la compensation des positions, la logique décrite pour la méthode de l'échéancier est appliquée au tableau visé à l'alinéa b afin d'obtenir les différentes positions compensées et non compensées ;<br/>d) L'exigence de fonds propres est égale à la somme des éléments suivants :<br/>- 2 % de la position compensée pondérée sur la base de la duration de chaque zone ;<br/>- 40 % des positions compensées pondérées sur la base de la duration entre les zones 1 et 2 et entre les zones 2 et 3 ;<br/>- 150 % de la position compensée pondérée sur la base de la duration entre les zones 1 et 3 ;<br/>- 100 % des positions pondérées résiduelles non compensées sur la base de la duration.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027754539" datesignatexte="2013-07-26" id="LEGIARTI000027757633" naturetexte="LOI" nortexte="EFIX1239994L" num="24" numtexte="2013-672" sens="source" typelien="MODIFICATION">LOI n°2013-672&#13;
+ du 26 juillet 2013 - art. 24 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000043878704" datesignatexte="2021-07-28" id="LEGIARTI000043901206" naturetexte="ARRETE" nortexte="ECOT2122054A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 28 juillet 2021 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

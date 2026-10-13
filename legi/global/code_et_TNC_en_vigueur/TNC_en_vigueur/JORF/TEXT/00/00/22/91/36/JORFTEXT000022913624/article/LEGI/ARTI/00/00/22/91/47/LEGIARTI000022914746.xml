@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022914746</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/91/47/LEGIARTI000022914746.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2010-10-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000022913624" date_publi="2010-10-13" date_signature="2010-09-13" ministere="Ministère du travail, de la solidarité et de la fonction publique" nature="ARRETE" nor="MTSA1022020A" num="" num_parution_jo="0238">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000022913624">Arrêté du 13 septembre 2010 relatif au calendrier de transmission et au format des données transmises par les maisons départementales des personnes handicapées au système national d'information prévu à l'article D. 247-2 du code de l'action sociale et des familles</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 2010" debut="2010-10-14" fin="2999-01-01" id_txt="LEGITEXT000022914716">Arrêté du 13 septembre 2010 relatif au calendrier de transmission et au format des données transmises par les maisons départementales des personnes handicapées au système national d'information prévu à l'article D. 247-2 du code de l'action sociale et des familles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2010-10-14" fin="2999-01-01" id="LEGISCTA000022914722">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-10-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022914746" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>CONTRAINTES DE SÉCURITÉ APPLICABLES AUX FICHIERS DE DONNÉES TRANSMIS PAR LA MAISON DÉPARTEMENTALE DES PERSONNES HANDICAPÉES À LA CAISSE NATIONALE DE SOLIDARITÉ POUR L'AUTONOMIE</p>
+<p>
+<br/> Clause de sécurité et de confidentialité</p>
+<p>
+<br/> En application de l'article 34 de la loi n° 78-17 du 6 janvier 1978 modifiée en 2004, le responsable de traitement est tenu de prendre toutes précautions utiles au regard de la nature des données et des risques présentés par le traitement, pour préserver la sécurité des données, et notamment, empêcher qu'elles soient déformées, endommagées ou que des tiers non autorisés y aient accès.<br/>
+<br/>Toute personne habilitée à accéder à ces données s'engage à prendre toutes précautions utiles afin de préserver la confidentialité de ces informations.<br/>
+<br/>L'usage du dispositif de gestion des échanges entre SI MDPH et du SI CNSA garantit :<br/>1° La reconnaissance de l'émetteur des données transmises ;<br/>2° La confidentialité du contenu des informations échangées ainsi que la traçabilité des transmissions, notamment en ce qui concerne l'enregistrement des opérations, l'intégrité de ces enregistrements et leur conservation pendant six mois. </p>
+<p>
+<br/>I. - La confidentialité du contenu des informations échangées</p>
+<p>
+<br/>Cette confidentialité s'effectue via un dispositif d'anonymisation.<br/>
+<br/>L'anonymisation d'un identifiant est une opération de deux transformations successives de l'identifiant réalisées à l'aide de deux secrets différents. Ces secrets sont détenus, pour le premier niveau d'anonymisation, par la maison départementale des personnes handicapées (MDPH) ou son représentant et, pour le second niveau d'anonymisation, par la Caisse nationale de solidarité pour l'autonomie (CNSA) ou son représentant.</p>
+<p>
+<br/>II. - L'identification de l'émetteur des données transmises</p>
+<p>
+<br/>La transmission des données est assujettie à un mot de passe. Les mots de passe à utiliser sont ceux générés à l'aide d'un outil de la CNSA, assurant un minimum de huit caractères alphanumériques et comportant des caractères spéciaux. Ces mots de passe seront renouvelés tous les ans.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042946826</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/94/68/LEGIARTI000042946826.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R776-29</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-05-01</DATE_DEBUT>
+<DATE_FIN>2024-07-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006091522">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118224">Livre VII : Le jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006136498">Titre VII : Dispositions spéciales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2011-07-18" id="LEGISCTA000006150495">Chapitre VI : Le contentieux des arrêtés de reconduite à la frontière</TITRE_TM>
+<TITRE_TM debut="2011-07-18" fin="2016-11-01" id="LEGISCTA000024335349">Chapitre VI : Le contentieux des obligations de quitter le territoire et des arrêtés de reconduite à la frontière</TITRE_TM>
+<TITRE_TM debut="2016-11-01" fin="2024-07-15" id="LEGISCTA000033327763">Chapitre VI : Le contentieux des obligations de quitter le territoire français</TITRE_TM>
+<TITRE_TM debut="2024-07-15" fin="2999-01-01" id="LEGISCTA000049988363">Chapitre VI : Le contentieux des decisions relatives à l'entrée, au séjour et à l'éloignement des étrangers</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-11-01" fin="2024-07-15" id="LEGISCTA000033326301">Section 4 : Dispositions applicables en cas de détention</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-11-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000033326303" num="R776-29" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-01-01" etat="MODIFIE" fin="2021-05-01" id="LEGIARTI000037813127" num="R776-29" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-05-01" etat="ABROGE" fin="2024-07-15" id="LEGIARTI000042946826" num="R776-29" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Conformément aux dispositions de l'article L. 614-15 du code de l'entrée et du séjour des étrangers et du droit d'asile, lorsqu'il apparaît, en cours d'instance, que l'étranger détenu est susceptible d'être libéré avant l'expiration du délai de jugement prévu, selon le cas, au dernier alinéa de l'article R. 776-13 ou à l'article R. 776-13-3, l'administration en informe le président du tribunal administratif ou le magistrat désigné. <br/>
+<br/>Sous réserve des adaptations prévues à la présente section, il est alors statué selon la procédure prévue à la section 3 du présent chapitre, dans un délai qui ne peut excéder huit jours à compter de l'information prévue au premier alinéa.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042756398" datesignatexte="2020-12-16" id="LEGIARTI000042765457" naturetexte="DECRET" nortexte="INTV2029045D" num="7" numtexte="2020-1734" sens="cible" typelien="MODIFIE">Décret n°2020-1734 du 16 décembre 2020 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000049963955" datesignatexte="2024-07-02" id="LEGIARTI000049969824" naturetexte="DECRET" nortexte="IOMV2414219D" num="3" numtexte="2024-799" sens="cible" typelien="ABROGE">Décret n°2024-799 du 2 juillet 2024 - art. 3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070158" datesignatexte="2999-01-01" id="LEGIARTI000042772858" naturetexte="CODE" nortexte="" num="L614-15" numtexte="" sens="source" typelien="CITATION">Code de l'entrée et du séjour des étrangers et ... - art. L614-15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006450323" naturetexte="CODE" nortexte="" num="R776-13" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. R776-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000033326154" naturetexte="CODE" nortexte="" num="R776-13-3" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. R776-13-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

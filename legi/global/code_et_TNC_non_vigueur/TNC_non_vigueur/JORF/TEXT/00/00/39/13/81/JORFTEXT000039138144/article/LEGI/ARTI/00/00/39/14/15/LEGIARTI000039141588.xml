@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039141588</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/14/15/LEGIARTI000039141588.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE I</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-09-28</DATE_DEBUT>
+<DATE_FIN>2022-04-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000039138144" date_publi="2019-09-27" date_signature="2019-09-03" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER1921331A" num="" num_parution_jo="0225">
+<TITRE_TXT c_titre_court="Arrêté du 3 septembre 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000039138144">Arrêté du 3 septembre 2019 fixant les conditions d'achat et du complément de rémunération pour l'électricité produite par les installations utilisant à titre principal du biogaz issu d'installations de stockage de déchets non dangereux implantées sur le territoire métropolitain continental</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 septembre 2019" debut="2019-09-28" fin="2022-04-22" id_txt="LEGITEXT000039141534">Arrêté du 3 septembre 2019 fixant les conditions d'achat et du complément de rémunération pour l'électricité produite par les installations utilisant à titre principal du biogaz issu d'installations de stockage de déchets non dangereux implantées sur le territoire métropolitain continental</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-09-28" fin="2022-04-22" id="LEGISCTA000039141538">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-09-28" etat="ABROGE" fin="2022-04-22" id="LEGIARTI000039141588" num="ANNEXE I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000039138198" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+CONDITIONS DU COMPLÉMENT DE RÉMUNÉRATION</p>
+<p>On note Pmax la puissance électrique installée de l'installation exprimée en MW.<br/>
+I. - Conditions du complément de rémunération<br/>
+Le complément de rémunération et ses composantes sont définis conformément au paragraphe 3 de la sous-section 3 de la section 1 du chapitre IV du titre Ier du livre III de la partie réglementaire du code de l'énergie.<br/>
+Les coefficients n et i, mentionnés à l'article R. 314-33, sont pris égaux à 1.<br/>
+Le complément de rémunération est égal à CR, défini ci-dessous pour une année civile :<br/>
+CR = Eelec (Te - M0 + Pgestion) - Nbcapa. Prefcapa<br/>
+Formule dans laquelle :<br/>
+A. Eelec, la somme annuelle sur les heures à cours comptant ( prix spot ) positif ou nul pour livraison le lendemain sur la plateforme de marché organisé français de l'électricité, des volumes d'électricité affectée par le gestionnaire de réseau, le cas échéant par une formule de calcul de pertes ou une convention de décompte, au périmètre d'équilibre désigné par le producteur pour la production de son installation, le cas échéant, hors corrections, pour le calcul de l'écart mentionné à l'article L. 321-14 du code de l'énergie, liées à la participation de l'installation aux services nécessaires au fonctionnement du réseau ou au mécanisme d'ajustement. Ces volumes sont nets des consommations des auxiliaires nécessaires au fonctionnement de l'Installation en période de production.<br/>
+B. Le tarif de référence (Te), exprimé en €/MWh, mentionné à l'article R. 314-37, est défini conformément aux dispositions de l'annexe III du présent arrêté. Cette annexe fixe également la valeur du coefficient α défini à l'article R. 314-36.<br/>
+C. En application de l'article R. 314-38, le coefficient M0 est le prix de marché de référence, il est égal à la moyenne arithmétique sur l'année civile des prix à cours comptant positifs et nuls pour livraison le lendemain constatés sur la plateforme de marché organisé français de l'électricité, exprimé en €/MWh.<br/>
+Pendant la première et la dernière année civile du contrat de complément de rémunération, le prix de marché de référence M0 est calculé tous les mois comme la moyenne arithmétique des prix à cours comptant positifs et nuls pour livraison le lendemain constatés sur la plateforme de marché organisé français de l'électricité.<br/>
+D. Pgestion est la prime unitaire de gestion, mentionnée à l'article R. 314-41 du code de l'énergie. Elle est égale à 1 €/MWh sur l'ensemble de la durée de vie du contrat.<br/>
+E. Les coefficients Nbcapa et Prefcapa définis à l'article R. 314-40 sont déterminés comme suit :</p>
+<p>- Nbcapa est le nombre normatif de garanties de capacités, exprimé en MW, défini pour une année civile comme suit :</p>
+<p>Nbcapa = 0,8 . Pmax</p>
+<p>- Prefcapa est le prix de marché de la capacité, exprimé en €/MW, défini comme la moyenne arithmétique des prix observés lors des sessions d'enchères organisées pendant l'année civile précédant l'année de livraison et concernant cette même année de livraison.</p>
+<p>Si la date de prise d'effet du contrat de complément de rémunération n'est pas un 1er janvier, Pref capa est nul pendant cette année civile incomplète.<br/>
+Pour la première année civile complète du contrat de complément de rémunération, Pref capa est égal au prix observé lors de la dernière session d'enchères organisée pendant l'année civile précédant l'année de livraison et concernant cette même année de livraison.<br/>
+F. En application de l'article R. 314-39, sur une année civile, au-delà des 70 premières heures, consécutives ou non, de prix spots strictement négatifs pour livraison le lendemain constatés sur la bourse de l'électricité EPEX Spot SE pour la zone France, une installation qui ne produit pas pendant les heures de prix négatifs reçoit une prime égale à Primeprix négatifs, définie ci-dessous :<br/>
+Primeprix négatifs = Pmax. T. nprix négatifs<br/>
+Formule dans laquelle :</p>
+<p>- T est le tarif de référence (Te) défini en III de cette annexe, exprimé en €/MWh ;<br/>
+- nprix négatifs est le nombre d'heures pendant lesquelles les prix à cours comptant pour livraison le lendemain constatés sur la plateforme de marché organisé français de l'électricité ont été strictement négatifs au-delà des 70 premières heures de prix négatifs de l'année civile et pendant lesquelles l'installation n'a pas injecté d'énergie. nprix négatifs est plafonné pour une année civile donnée selon la condition suivante :</p>
+<p>nprix négatifs ≤ 6000 - (Eelec / Pmax)<br/>
+Cette prime s'ajoute à la régularisation prévue à l'article R. 314-47 du code de l'énergie.<br/>
+Pour l'application du plafonnement mentionné à l'article 9, le nombre d'heures de fonctionnement en équivalent pleine puissance est augmenté sur la durée du contrat de la quantité nprix négatifs.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045614591" datesignatexte="2022-04-19" id="LEGIARTI000045620172" naturetexte="ARRETE" nortexte="TRER2200876A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 19 avril 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986475" naturetexte="CODE" nortexte="" num="L321-14" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L321-14</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748459" naturetexte="CODE" nortexte="" num="R314-41" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R314-41</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000032595474" naturetexte="CODE" nortexte="" num="R314-46" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R314-46</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000032595494" naturetexte="CODE" nortexte="" num="R314-47" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R314-47</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000032595504" naturetexte="CODE" nortexte="" num="R314-48" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R314-48</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000032595573" naturetexte="CODE" nortexte="" num="R314-52" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R314-52</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">paragraphe 3 de la sous-section 3 de la section 1 du chapitre IV du titre Ier du livre III de la partie réglementaire du code de l'énergie</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006647116</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X143L07AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/71/LEGIARTI000006647116.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L143-7</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>1973-07-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="1985-07-26" id="LEGISCTA000006123873">CONVENTIONS RELATIVES AU TRAVAIL</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1985-01-26" id="LEGISCTA000006139786">SALAIRE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1985-01-26" id="LEGISCTA000006154056">PAIEMENT DU SALAIRE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1985-01-26" id="LEGISCTA000006170058">PRIVILEGES ET GARANTIES DE LA CREANCE DE SALAIRE .</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE_MORT_NE" fin="1973-07-11" id="LEGIARTI000006647116" num="L143-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1973-07-11" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006647117" num="L143-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La créance de salaire des gens de service, des ouvriers, ou commis, des façonniers, tels que les tisseurs, guimpiers et passementiers, est privilégiée sur les meubles et immeubles du débiteur dans les conditions prévues :<br/>
+<br/>  1. Pour les gens de service aux articles 2101-4° et 2104-2° du code civil ;<br/>
+<br/>  2. Pour les ouvriers, commis et façonniers, tisseurs et passementiers par l'article 530 du code de commerce.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGITEXT000005634379" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de commerce 530</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGITEXT000006070721" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code civil 2101-4., 2104-2.</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902895" naturetexte="CODE" nortexte="" num="L3253-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. L3253-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902895" naturetexte="CODE" nortexte="" num="L3253-1" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L3253-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650533" naturetexte="CODE" nortexte="" num="L712-30" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L712-30 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail 47 al. 1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1046 1973-11-15</LIEN>
+</LIENS>
+</ARTICLE>

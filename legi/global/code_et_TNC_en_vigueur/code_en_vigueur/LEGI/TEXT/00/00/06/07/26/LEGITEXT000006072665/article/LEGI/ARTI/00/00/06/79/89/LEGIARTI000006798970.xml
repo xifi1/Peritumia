@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006798970</ID>
+<ANCIEN_ID>SXXXXXXXXXX2041R0000XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/89/LEGIARTI000006798970.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R2041</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-09-29</DATE_DEBUT>
+<DATE_FIN>2003-05-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-09-29" fin="2003-05-27" id="LEGISCTA000006128468">Livre 2 bis : Protection des personnes qui se prêtent à des recherches biomédicales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-09-29" fin="2003-05-27" id="LEGISCTA000006142888">Titre 6 : Fichier national des personnes qui se prêtent à des recherches biomédicales sans bénéfice individuel direct.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-09-29" etat="ABROGE" fin="2003-05-27" id="LEGIARTI000006798970" num="R2041" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le fichier comporte, sur chaque personne, ci-après dénommée " volontaire ", qui se prête ou s'est prêtée, dans les douze mois écoulés, à une recherche sans bénéfice individuel direct, les données suivantes :<br/>
+<br/>   a) L'identification du ou des lieux de recherches ;<br/>
+<br/>   b) Les trois premières lettres du nom patronymique du volontaire ;<br/>
+<br/>   c) Les deux premières lettres de son premier prénom ;<br/>
+<br/>   d) Sa date de naissance ;<br/>
+<br/>   e) Les dates de début et de fin de sa participation à la recherche ;<br/>
+<br/>   f) La date d'expiration de la période d'exclusion en cours, ou de la dernière période écoulée, fixée en application du deuxième alinéa de l'article L. 209-17 ;<br/>
+<br/>   g) S'il y a lieu, le montant total des indemnités que le volontaire a pu percevoir au cours des douze derniers mois, ou qu'il doit percevoir, en application de l'article L. 209-15.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (DECRET DE CODIFICATION)</LIEN>
+<LIEN cidtexte="JORFTEXT000000342246" datesignatexte="1990-09-27" id="LEGIARTI000006710226" naturetexte="DECRET" nortexte="SPSM9001613D" num="2" numtexte="90-872" sens="source" typelien="CREATION">Décret n°90-872 du 27 septembre 1990 - art. 2 () JORF 29 septembre 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000412528" datesignatexte="2003-05-21" id="JORFTEXT000000412528" naturetexte="DECRET" nortexte="SANP0321523D" num="" numtexte="2003-462" sens="source" typelien="ABROGATION">Décret 2003-462 2003-05-21 art. 4 2° JORF 27 mai 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006692638" naturetexte="CODE" nortexte="" num="L209-15" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L209-15 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006692643" naturetexte="CODE" nortexte="" num="L209-17" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L209-17 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006908450" naturetexte="CODE" nortexte="" num="R1124-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R1124-3 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006908449" naturetexte="CODE" nortexte="" num="R1124-3" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R1124-3 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">LOI 58-356 1958-04-03 (LOI DE VALIDATION)</LIEN>
+</LIENS>
+</ARTICLE>

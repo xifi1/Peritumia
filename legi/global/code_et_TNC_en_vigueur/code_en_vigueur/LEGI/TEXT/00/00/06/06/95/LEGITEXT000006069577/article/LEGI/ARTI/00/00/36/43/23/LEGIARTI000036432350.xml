@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036432350</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/43/23/LEGIARTI000036432350.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1770 duodecies</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2018-06-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006114518">Chapitre II : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006133937">Section II : Dispositions particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006147258">A : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162919">2 : Amendes fiscales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-01-01" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000031781508" num="1770 duodecies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-01-01" etat="MODIFIE" fin="2018-06-23" id="LEGIARTI000036432350" num="1770 duodecies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-06-23" etat="MODIFIE" fin="2025-02-16" id="LEGIARTI000037100434" num="1770 duodecies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-02-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051203251" num="1770 duodecies" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le fait, pour une personne assujettie à la taxe sur la valeur ajoutée, de ne pas justifier, par la production de l'attestation ou du certificat prévus au 3° bis du I de l'article 286, que le ou les logiciels ou systèmes de caisse qu'elle détient satisfont aux conditions d'inaltérabilité, de sécurisation, de conservation et d'archivage des données prévues par ces mêmes dispositions est sanctionné par une amende de 7 500 € par logiciel ou système de caisse concerné. </p>
+<p>Lorsqu'il lui est fait application de l'amende mentionnée au premier alinéa du présent article, l'assujetti dispose d'un délai de soixante jours pour se mettre en conformité avec l'obligation prévue au 3° bis du I de l'article 286. Ce délai court à compter de la remise ou de la réception du procès-verbal mentionné à l'article L. 80 O du livre des procédures fiscales, de la proposition prévue au premier alinéa de l'article L. 57 du même livre ou de la notification mentionnée au premier alinéa de l'article L. 76 dudit livre. </p>
+<p>Passé ce délai, l'assujetti qui ne s'est pas mis en conformité est passible à nouveau de l'amende mentionnée au premier alinéa du présent article.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036339197" datesignatexte="2017-12-30" id="LEGIARTI000036377572" naturetexte="LOI" nortexte="CPAX1723900L" num="105" numtexte="2017-1837" sens="cible" typelien="MODIFIE">LOI n°2017-1837 du 30 décembre 2017 - art. 105 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006309520" naturetexte="CODE" nortexte="" num="286" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 286 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000036432343" naturetexte="CODE" nortexte="" num="L80 O" numtexte="" sens="cible" typelien="CITATION">Livre des procédures fiscales - art. L80 O (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315035" naturetexte="CODE" nortexte="" num="L57" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L57</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315742" naturetexte="CODE" nortexte="" num="L76" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L76</LIEN>
+</LIENS>
+</ARTICLE>

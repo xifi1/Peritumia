@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006894204</ID>
+<ANCIEN_ID>UVIK5XXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/89/42/LEGIARTI000006894204.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-07-01</DATE_DEBUT>
+<DATE_FIN>2007-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000219624" date_publi="2001-01-11" date_signature="2001-01-09" ministere="MINISTERE DE L'EQUIPEMENT, DES TRANSPORTS ET DU LOGEMENT" nature="ARRETE" nor="EQUA0001725A" num="" num_parution_jo="0009">
+<TITRE_TXT c_titre_court="Arrêté du 9 janvier 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000219624">Arrêté du 9 janvier 2001 relatif aux normes techniques applicables au service de sauvetage et de lutte contre l'incendie des aéronefs sur les aérodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 janvier 2001" debut="2001-07-01" fin="2007-09-01" id_txt="LEGITEXT000005630484">Arrêté du 9 janvier 2001 relatif aux normes techniques applicables au service de sauvetage et de lutte contre l'incendie des aéronefs sur les aérodromes.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-07-01" fin="2007-09-01" id="LEGISCTA000006112619">TITRE Ier : DÉFINITION DES MOYENS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-07-01" fin="2007-09-01" id="LEGISCTA000006132052">Section 1 : Définition du niveau de protection.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-07-01" etat="ABROGE" fin="2007-09-01" id="LEGIARTI000006894204" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - Les classes d'avions visées à l'article D. 213-1-2 du code de l'aviation civile s'établissent de la façon suivante, le terme " avion " étant entendu au sens de la définition donnée à l'article D. 213-1-1 :<br/>
+<br/>
+ CLASSE<br/>
+ LONGUEUR HORS TOUT de l'avion<br/>
+ LARGEUR MAXIMALE du fuselage<br/>
+ 1 ; De 0 à 9 m non inclus ; 2 m <br/>
+ 2 ; De 9 à 12 m non inclus ; 2 m <br/>
+ 3 ; De 12 à 18 m non inclus ; 3 m <br/>
+ 4 ; De 18 à 24 m non inclus ; 4 m <br/>
+ 5 ; De 24 à 28 m non inclus ; 4 m <br/>
+ 6 ; De 28 à 39 m non inclus ; 5 m <br/>
+ 7 ; De 39 à 49 m non inclus ; 5 m <br/>
+ 8 ; De 49 à 61 m non inclus ; 7 m <br/>
+ 9 ; De 61 à 76 m non inclus ; 7 m <br/>
+ 10 ; De 76 à 90 m non inclus ; 8 m <br/>
+<br/>
+<br/>   Pour déterminer la longueur hors tout et la largeur du fuselage de chaque avion, seules les valeurs figurant dans la documentation associée au certificat de navigabilité sont prises en considération.<br/>
+<br/>   II. - Si, après avoir établi la classe correspondant à la longueur hors tout d'un avion, il apparaît que la largeur de son fuselage est supérieure à la largeur maximale indiquée sur cette classe, l'avion est classé dans la classe immédiatement supérieure.<br/>
+<br/>   III. - Est rangé dans la classe d'avion qui correspond à sa longueur hors tout divisée par trois tout avion effectuant un mouvement dans le cadre de l'une des opérations aériennes suivantes :<br/>
+<br/>   - transport exclusif de fret ou de courrier ;<br/>
+<br/>   - " vols d'essais " ou " vols de réceptions " au sens de l'article R. 421-1 du code de l'aviation civile ;<br/>
+<br/>   - autres vols, rémunérés ou non, à d'autres fins que le transport de passagers et notamment d'instruction aérienne, de démonstration, de photographie, de convoyage, de publicité et d'interventions agricoles.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000464146" datesignatexte="2007-01-18" id="JORFARTI000001715778" naturetexte="ARRETE" nortexte="EQUA0700113A" num="33" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 18 janvier 2007 - art. 33, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGIARTI000006843734" naturetexte="CODE" nortexte="" num="D213-1-2" numtexte="" sens="source" typelien="CITATION">Code de l'aviation civile - art. D213-1-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGIARTI000006845110" naturetexte="CODE" nortexte="" num="R421-1" numtexte="" sens="source" typelien="CITATION">Code de l'aviation civile - art. R421-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006271830</ID>
+<ANCIEN_ID>ANHBAXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/18/LEGIARTI000006271830.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1967-09-17</DATE_DEBUT>
+<DATE_FIN>2016-07-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000300042" date_publi="1926-04-22" date_signature="1926-04-02" ministere="" nature="DECRET" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000300042">Décret du 2 avril 1926 portant règlement sur les appareils à pression de vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="1926-04-22" fin="2016-07-19" id_txt="LEGITEXT000006062479">Décret du 2 avril 1926 portant règlement sur les appareils à vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-04-22" etat="MODIFIE" fin="1929-09-06" id="LEGIARTI000047499684" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1929-09-06" etat="MODIFIE" fin="1961-02-25" id="LEGIARTI000047500154" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1961-02-25" etat="MODIFIE" fin="1967-09-17" id="LEGIARTI000047501000" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1967-09-17" etat="ABROGE" fin="2016-07-19" id="LEGIARTI000006271830" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Se reporter aux modalités d'application prévues à l'article 4 du décret n° 67-782 du 8 septembre 1967.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Pour l'application du présent règlement, sont respectivement considérés comme générateurs, canalisations et récipients les appareils à pression ci-après définis, lorsqu'ils sont destinés à être utilisés à terre et y sont effectivement utilisés. <br/>
+<br/>Est considéré comme générateur tout appareil dans lequel de l'énergie thermique est apportée à un liquide ou à une vapeur, en vue de l'utilisation extérieure de l'énergie et éventuellement du fluide lui-même. Par exception, l'appareil n'est pas considéré comme générateur si l'énergie qu'il reçoit est apportée par un fluide provenant lui-même d'un autre générateur soumis aux dispositions du présent décret en application des articles 1-1 ou 1-2 ci-après. <br/>
+<br/>Est considérée comme canalisation toute enceinte dont le rôle principal est de permettre le passage d'un fluide d'un appareil à un autre ; des transformations physiques ou chimiques ne peuvent y avoir lieu qu'à titre accessoire. <br/>
+<br/>Est considérée comme récipient toute enceinte qui n'appartient ni à un générateur ni à une canalisation, sous réserve des dispositions de l'article 20 ci-après.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000006271832" naturetexte="DECRET" nortexte="" num="1-1" numtexte="" sens="source" typelien="CITATION">Décret du 2 avril 1926 - art. 1-1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000006271882" naturetexte="DECRET" nortexte="" num="20" numtexte="" sens="source" typelien="CITATION">Décret du 2 avril 1926 - art. 20 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000513502" datesignatexte="1967-09-08" id="JORFTEXT000000513502" naturetexte="DECRET" nortexte="" num="" numtexte="67-782" sens="source" typelien="SPEC_APPLI">Décret 67-782 1967-09-08 art. 4 *modalités, date d'effet*</LIEN>
+<LIEN cidtexte="JORFTEXT000000513502" datesignatexte="1967-09-08" id="LEGIARTI000006271986" naturetexte="DECRET" nortexte="" num="1" numtexte="67-782" sens="source" typelien="MODIFICATION">Décret n°67-782 du 8 septembre 1967 - art. 1 () JORF 17 septembre 1967</LIEN>
+<LIEN cidtexte="JORFTEXT000030829769" datesignatexte="2015-07-01" id="LEGIARTI000030831128" naturetexte="DECRET" nortexte="DEVP1422804D" num="5" numtexte="2015-799" sens="source" typelien="ABROGATION">DÉCRET n°2015-799 du 1er juillet 2015 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

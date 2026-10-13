@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006875539</ID>
+<ANCIEN_ID>URAXXXXXXXX2X058R00AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/55/LEGIARTI000006875539.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R58</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-02-10</DATE_DEBUT>
+<DATE_FIN>2001-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074947" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la route" debut="1954-07-10" fin="2001-06-01" id_txt="LEGITEXT000006074947">Code de la route (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1954-07-10" fin="2001-06-01" id="LEGISCTA000006111306">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-07-10" fin="2001-06-01" id="LEGISCTA000006131033">LIVRE Ier : CONDITIONS DE LA CIRCULATION.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-16" fin="2001-06-01" id="LEGISCTA000006144803">TITRE II : DISPOSITIONS SPÉCIALES APPLICABLES AUX VÉHICULES AUTOMOBILES, Y COMPRIS LES TROLLEYBUS, ET AUX ENSEMBLES DE VÉHICULES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-16" fin="2001-06-01" id="LEGISCTA000006160197">CHAPITRE Ier : Règles techniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-16" fin="2001-06-01" id="LEGISCTA000006177341">PARAGRAPHE Ier : POIDS ET BANDAGES.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1958-12-16" etat="MODIFIE" fin="1988-07-30" id="LEGIARTI000006875537" num="R58" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-07-30" etat="MODIFIE" fin="2000-02-10" id="LEGIARTI000006875538" num="R58" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-02-10" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875539" num="R58" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sur les véhicules, véhicules articulés ou ensembles de véhicules comportant plus de deux essieux, la charge de l'essieu le plus chargé appartenant à un groupe d'essieux ne doit pas dépasser un maximum variable en fonction de la distance séparant deux essieux consécutifs de ce groupe et déterminé conformément au tableau suivant :<br/>
+<br/>
+ DISTANCE (d) entre les deux essieux : d &lt; 0,90 m<br/>
+ CHARGE MAXIMUM du groupe de deux essieux : 13,15 tonnes. <br/>
+<br/>
+ DISTANCE (d) entre les deux essieux : 0,90 m  d &lt; 1 m<br/>
+ CHARGE MAXIMUM du groupe de deux essieux : 13,15 tonnes majorées de 0,65 tonne par tranche de 5 cm de la distance entre les deux essieux diminuée de 0,90 m. <br/>
+<br/>
+ DISTANCE (d) entre les deux essieux : 1 m  d &lt; 1,35 m<br/>
+ CHARGE MAXIMUM du groupe de deux essieux : La plus grande des deux valeurs suivantes : <br/>
+ 13,15 tonnes majorées de 0,65 tonne par tranche de 5 cm de la distance entre les deux essieux diminuée de 0,90 m ; <br/>
+ 16 tonnes. <br/>
+<br/>
+ DISTANCE (d) entre les deux essieux : 1,35  d &lt; 1,80 m<br/>
+ CHARGE MAXIMUM du groupe de deux essieux : 19 tonnes. <br/>
+<br/>   Toutefois, la charge maximale de l'essieu moteur appartenant à un groupe de deux essieux d'un véhicule à moteur peut être portée à 11,5 tonnes, à condition que la charge totale du groupe ne dépasse pas un maximum variable en fonction de la distance séparant les deux essieux et déterminé conformément au tableau suivant :<br/>
+<br/>   (Tableau non reproduit).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000670475" datesignatexte="1958-12-15" id="LEGIARTI000006880476" naturetexte="DECRET" nortexte="" num="3" numtexte="58-1217" sens="source" typelien="CODIFICATION">Décret n°58-1217 du 15 décembre 1958 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000385323" datesignatexte="2000-02-08" id="LEGIARTI000006883493" naturetexte="DECRET" nortexte="EQUS0000222D" num="1" numtexte="2000-107" sens="source" typelien="MODIFICATION">Décret n°2000-107 du 8 février 2000 - art. 1 () JORF 10 février 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000578193" datesignatexte="2001-03-22" id="JORFTEXT000000578193" naturetexte="DECRET" nortexte="EQUS0100055D" num="" numtexte="2001-251" sens="source" typelien="ABROGATION">Décret 2001-251 2001-03-22 art. 5 JORF 25 mars 2001 en vigueur le 1er juin 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006841589" naturetexte="CODE" nortexte="" num="R312-6" numtexte="" sens="source" typelien="CONCORDE">Code de la route. - art. R312-6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

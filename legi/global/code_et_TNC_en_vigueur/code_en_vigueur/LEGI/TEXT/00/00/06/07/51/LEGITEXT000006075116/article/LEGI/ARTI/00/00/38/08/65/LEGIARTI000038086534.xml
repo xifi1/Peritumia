@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038086534</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/08/65/LEGIARTI000038086534.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>24-1</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>2019-02-01</DATE_DEBUT>
+<DATE_FIN>2021-02-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006075116" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'artisanat" debut="1952-07-20" fin="2999-01-01" id_txt="LEGITEXT000006075116">Code de l'artisanat</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-07-20" fin="2004-11-04" id="LEGISCTA000006112862">Titre II : Des chambres de métiers.</TITRE_TM>
+<TITRE_TM debut="2004-11-04" fin="2010-11-14" id="LEGISCTA000006112863">Titre II : Des chambres de métiers et de l'artisanat</TITRE_TM>
+<TITRE_TM debut="2010-11-14" fin="2017-03-19" id="LEGISCTA000023098855">Titre II : Des       chambres de métiers et de l'artisanat de région</TITRE_TM>
+<TITRE_TM debut="2017-03-19" fin="2023-07-01" id="LEGISCTA000034236025">Titre II : Des chambres de métiers et de l'artisanat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-05-22" fin="2023-07-01" id="LEGISCTA000006132292">Chapitre III : Attributions.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-04-08" etat="MODIFIE" fin="2019-02-01" id="LEGIARTI000034382454" num="24-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2019-02-01" etat="TRANSFERE" fin="2021-02-25" id="LEGIARTI000038086534" num="24-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-02-25" etat="ABROGE" fin="2023-07-01" id="LEGIARTI000043177676" num="24-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'inscription aux sessions de l'examen est subordonnée au paiement par le candidat de droits d'inscription. Par dérogation au second alinéa du II de l'article 26, le montant de ces droits est fixé pour l'ensemble du territoire par arrêté conjoint des ministres chargés respectivement des finances, des transports et de l'artisanat, pris après avis de CMA France.<br/>
+Ces droits couvrent les coûts supportés au titre de l'inscription, de l'organisation de la session et de la délivrance de l'attestation.<br/>
+Ils sont acquittés préalablement à l'inscription à l'examen.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000035484664" datesignatexte="2017-08-11" id="LEGITEXT000035486135" naturetexte="ARRETE" nortexte="TRAT1722151A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 11 août 2017 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000038074192" datesignatexte="2019-01-30" id="LEGIARTI000038079345" naturetexte="DECRET" nortexte="ECOI1813566D" num="1" numtexte="2019-56" sens="cible" typelien="MODIFIE">Décret n°2019-56 du 30 janvier 2019 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043173482" datesignatexte="2021-02-23" id="LEGIARTI000043175978" naturetexte="DECRET" nortexte="TRAT2013095D" num="2" numtexte="2021-202" sens="cible" typelien="TRANSFERE">Décret n°2021-202 du 23 février 2021 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000043173482" datesignatexte="2021-02-23" id="LEGIARTI000043175982" naturetexte="DECRET" nortexte="TRAT2013095D" num="4" numtexte="2021-202" sens="cible" typelien="CITATION">Décret n°2021-202 du 23 février 2021 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006075116" datesignatexte="2999-01-01" id="LEGIARTI000043177774" naturetexte="CODE" nortexte="" num="24-12" numtexte="" sens="cible" typelien="CITATION">Code de l'artisanat - art. 24-12 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006075116" datesignatexte="2999-01-01" id="LEGIARTI000043177672" naturetexte="CODE" nortexte="" num="24-2" numtexte="" sens="source" typelien="CONCORDE">Code de l'artisanat - art. 24-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006075116" datesignatexte="2999-01-01" id="LEGIARTI000043177665" naturetexte="CODE" nortexte="" num="24-4" numtexte="" sens="cible" typelien="CITATION">Code de l'artisanat - art. 24-4 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006272883</ID>
+<ANCIEN_ID>PPEAPXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/28/LEGIARTI000006272883.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-01-14</DATE_DEBUT>
+<DATE_FIN>2011-03-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000509998" date_publi="1973-01-04" date_signature="1973-01-03" ministere="" nature="LOI" nor="" num="73-6" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°73-6 du 3 janvier 1973" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000509998">Loi n°73-6 du 3 janvier 1973 INSTITUANT UN MEDIATEUR</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°73-6 du 3 janvier 1973" debut="1973-01-04" fin="1989-01-15" id_txt="LEGITEXT000006068469">Loi n°73-6 du 3 janvier 1973 instituant un médiateur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°73-6 du 3 janvier 1973" debut="1989-01-15" fin="2011-03-31" id_txt="LEGITEXT000022034354">Loi n°73-6 du 3 janvier 1973 instituant un Médiateur de la République</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-01-04" etat="MODIFIE" fin="1989-01-14" id="LEGIARTI000006272882" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-01-14" etat="ABROGE" fin="2011-03-31" id="LEGIARTI000006272883" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001102484" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>    Un Médiateur de la République, autorité indépendante, reçoit, dans les conditions fixées par la présente loi, les réclamations concernant, dans leurs relations avec les administrés, le fonctionnement des administrations de l'Etat, des collectivités publiques territoriales, des établissements publics et de tout autre organisme investi d'une mission de service public.<br/>
+<br/>    Dans la limite de ses attributions, il ne reçoit d'instruction d'aucune autre autorité.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000509998" datesignatexte="1973-01-03" id="JORFTEXT000000509998" naturetexte="LOI" nortexte="" num="" numtexte="73-6" sens="source" typelien="CREATION">Loi 73-6 1973-01-03 JORF 4 janvier 1973 rectificatif JORF 6 janvier 1973</LIEN>
+<LIEN cidtexte="JORFTEXT000000321867" datesignatexte="1989-01-13" id="LEGIARTI000006756559" naturetexte="LOI" nortexte="SPSX8800135L" num="69" numtexte="89-18" sens="source" typelien="MODIFICATION">Loi n°89-18 du 13 janvier 1989 - art. 69 () JORF 14 janvier 1989</LIEN>
+<LIEN cidtexte="JORFTEXT000023781252" datesignatexte="2011-03-29" id="LEGIARTI000023782598" naturetexte="LOI" nortexte="JUSX0918102L" num="22" numtexte="2011-334" sens="cible" typelien="ABROGE">LOI n°2011-334
+ du 29 mars 2011 - art. 22</LIEN>
+</LIENS>
+</ARTICLE>

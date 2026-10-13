@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039779421</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/77/94/LEGIARTI000039779421.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R168</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2020-11-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006115480">Livre II  : Election des sénateurs des départements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006134815">Titre IV : Election des sénateurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006148596">Chapitre VII : Opérations de vote</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-03-30" etat="MODIFIE" fin="2006-10-13" id="LEGIARTI000006354884" num="R*168" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-10-13" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006354885" num="R168" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2020-11-20" id="LEGIARTI000039779421" num="R168" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-11-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042535572" num="R168" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les départements où fonctionne le scrutin majoritaire à deux tours, le premier scrutin est ouvert à huit heures trente et clos à onze heures ; le second scrutin est ouvert à quinze heures trente et clos à dix-sept heures trente.</p>
+<p>Dans les départements soumis au régime de la représentation proportionnelle, le scrutin est ouvert à huit heures trente et clos à dix-sept heures trente.</p>
+<p>Dans les deux cas, si le président du collège électoral constate que dans toutes les sections de vote tous les électeurs ont pris part au vote, il peut déclarer le scrutin clos avant les heures fixées ci-dessus.</p>
+<p>Le dépouillement suit immédiatement la clôture du scrutin. Les résultats des scrutins de chaque section sont centralisés et recensés par le bureau prévu à l'article R. 163.</p>
+<p>Le président du collège électoral procède immédiatement à la proclamation du ou des candidats élus et indique les noms des remplaçants éventuels de ces candidats.</p>
+<p>Dans le cas de scrutin majoritaire, le président précise s'il y a lieu à un nouveau tour de scrutin.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret n°64-1087 du 27 octobre 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000039685468" datesignatexte="2019-12-27" id="LEGIARTI000039775351" naturetexte="DECRET" nortexte="INTA1928515D" num="4" numtexte="2019-1494" sens="cible" typelien="MODIFIE">Décret n°2019-1494 du 27 décembre 2019 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000042056597" datesignatexte="2020-06-29" id="LEGIARTI000042065021" naturetexte="DECRET" nortexte="INTA2015884D" num="2" numtexte="2020-812" sens="cible" typelien="CITATION">Décret n°2020-812 du 29 juin 2020 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000047422425" datesignatexte="2023-04-06" id="LEGIARTI000047426415" naturetexte="DECRET" nortexte="IOMA2307021D" num="3" numtexte="2023-257" sens="cible" typelien="CITATION">Décret n°2023-257 du 6 avril 2023 - art. 3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000039779432" naturetexte="CODE" nortexte="" num="R163" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R163 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,900 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049265634</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/26/56/LEGIARTI000049265634.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe B</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2024-04-01</DATE_DEBUT>
+<DATE_FIN>2024-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046229285" date_publi="2022-08-31" date_signature="2022-08-29" ministere="Ministère de la santé et de la prévention" nature="ARRETE" nor="SPRP2224796A" num="" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Arrêté du 29 août 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046229285">Arrêté du 29 août 2022 fixant le contenu du formulaire de consentement du tiers donneur à la communication de son identité et de ses données non identifiantes aux personnes majeures nées de son don et le contenu du formulaire de collecte de son identité et de ses données non identifiantes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 août 2022" debut="2022-09-01" fin="2999-01-01" id_txt="LEGITEXT000046230116">Arrêté du 29 août 2022 fixant le contenu du formulaire de consentement du tiers donneur à la communication de son identité et de ses données non identifiantes aux personnes majeures nées de son don et le contenu du formulaire de collecte de son identité et de ses données non identifiantes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-09-01" fin="2999-01-01" id="LEGISCTA000046230119">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-09-01" etat="MODIFIE" fin="2024-04-01" id="LEGIARTI000046230126" num="Annexe B" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-04-01" etat="MODIFIE" fin="2024-09-01" id="LEGIARTI000049265634" num="Annexe B" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049265651" num="Annexe B" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046229300" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 2 de l'arrêté du 8 mars 2024 (NOR : TSSP2407121A), ces dispositions entrent en vigueur le 1er avril 2024.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">FORMULAIRE DE COLLECTE DE L'IDENTITÉ ET DES DONNÉES NON IDENTIFIANTES DU TIERS DONNEUR POUR LE REGISTRE DES DONS DE GAMÈTES ET D'EMBRYONS TENU PAR L'AGENCE DE LA BIOMÉDECINE<br/>
+(I de l'article R. 2143-5 du code de la santé publique)</p>
+<p>Sommaire<br/>
+<br/>
+Identité du donneur<br/>
+<br/>
+Données non identifiantes du donneur</p>
+<p>- âge au moment du don et pays de naissance ;<br/>
+<br/>
+- situation familiale et professionnelle ;<br/>
+<br/>
+- caractéristiques physiques ;<br/>
+<br/>
+- état général au moment du don ;<br/>
+<br/>
+- motivation du don.</p>
+<p>Identité du donneur</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Label</th>
+<th>
+<br/>
+			Valeurs</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Nom de naissance</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Prénoms</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Date de naissance</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sexe</td>
+<td align="left">
+<br/>
+			Féminin/Masculin</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Lieu de naissance</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>Données non identifiantes du donneur</p>
+<p>- âge et pays de naissance :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Label</th>
+<th>
+<br/>
+			Valeurs</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Age au moment du don</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Pays de naissance</td>
+<td align="left">
+<br/>
+			Liste de pays INSEE</td>
+</tr>
+</tbody>
+</table>
+
+<p>- situation familiale et professionnelle :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Label</th>
+<th>
+<br/>
+			Valeurs</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Catégorie socio-professionnelle</td>
+<td align="left">
+<br/>
+			Cf. liste en annexe</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Statut marital</td>
+<td align="left">
+<br/>
+			- Célibataire,<br/>
+<br/>
+			- Marié(e),<br/>
+<br/>
+			- Pacsé(e),<br/>
+<br/>
+			- Vie en couple de fait (concubinage, union libre), Veuf(ve),<br/>
+<br/>
+			- Divorcé(e)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Nombre d'enfant</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Niveau étude</td>
+<td align="left">
+<br/>
+			- Aucun diplôme, certificat d'étude primaires ou brevet des collèges<br/>
+<br/>
+			- CAP, BEP ou équivalent Baccalauréat, brevet professionnel ou équivalent<br/>
+<br/>
+			- Diplôme du supérieur court<br/>
+<br/>
+			- (niveau bac+2)<br/>
+<br/>
+			- Diplôme de niveau bac+3 ou bac+4<br/>
+<br/>
+			- Diplôme de niveau bac+5 ou plus</td>
+</tr>
+</tbody>
+</table>
+
+<p>- caractéristiques physiques :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Label</th>
+<th>
+<br/>
+			Valeurs</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Taille (cm)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Poids (kg)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Yeux (aspect naturel)</td>
+<td align="left">
+<br/>
+			- Albinos,<br/>
+<br/>
+			- Bleu,<br/>
+<br/>
+			- Bleu-gris,<br/>
+<br/>
+			- Bleu-vert,<br/>
+<br/>
+			- Gris,<br/>
+<br/>
+			- Gris-vert,<br/>
+<br/>
+			- Marron,<br/>
+<br/>
+			- Marron-vert,<br/>
+<br/>
+			- Noir,<br/>
+<br/>
+			- Noisette,<br/>
+<br/>
+			- Vairon (pour les yeux de couleurs différentes),<br/>
+<br/>
+			- Vert</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cheveux couleur (aspect naturel)</td>
+<td align="left">
+<br/>
+			- Blond,<br/>
+<br/>
+			- Châtains,<br/>
+<br/>
+			- Brun,<br/>
+<br/>
+			- Roux,<br/>
+<br/>
+			- Noir,<br/>
+<br/>
+			- Blanc</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Cheveux nature (aspect naturel)</td>
+<td align="left">
+<br/>
+			- Chauve<br/>
+<br/>
+			- Raides<br/>
+<br/>
+			- Bouclés / frisés<br/>
+<br/>
+			- Crépus<br/>
+<br/>
+			- Ondulés</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coloration cutanée</td>
+<td align="left">
+<br/>
+			- Phototype 1 : Peau très pâle (cheveux roux ou blonds, taches de rousseur)<br/>
+<br/>
+			- Phototype 2 : Peau très claire<br/>
+<br/>
+			- Phototype 3 : Peau claire (toute couleur de cheveux et d'yeux)<br/>
+<br/>
+			- Phototype 4 : Peau mate<br/>
+<br/>
+			- Phototype 5 : Peau foncée<br/>
+<br/>
+			- Phototype 6 : Peau très foncée ou noire</td>
+</tr>
+</tbody>
+</table>
+
+<p>- état général au moment du don :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Label</th>
+<th>Valeurs</th>
+</tr>
+<tr>
+<td align="left">Quel est votre état de santé général ?</td>
+<td align="left">- Très bon<br/>
+<br/>
+			- Bon<br/>
+<br/>
+			- Moyen<br/>
+<br/>
+			- Mauvais<br/>
+<br/>
+			- Très mauvais</td>
+</tr>
+<tr>
+<td align="left">Pratiquez-vous une activité physique et/ou sportive ?</td>
+<td align="left">- Dans certaines occasions ou rarement<br/>
+<br/>
+			- De temps en temps, tout au long de l'année<br/>
+<br/>
+			- Régulièrement mais moins d'une fois par semaine Régulièrement, au moins une fois par semaine</td>
+</tr>
+<tr>
+<td align="left">Quel est votre état de santé psychologique ?</td>
+<td align="left">
+<p>-Très bon</p>
+<p>-Bon</p>
+<p>-Moyen</p>
+<p>-Mauvais</p>
+<p>-Très mauvais</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>- motivation du don :</p>
+<p>La motivation du don peut être exprimée en remplissant une ou plusieurs des mentions proposées et/ou dans un texte rédigé par vos soins</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Label</th>
+<th>Valeurs</th>
+</tr>
+<tr>
+<td align="left">J'ai entendu parler du don de gamètes</td>
+<td align="justify">-Par une personne de mon entourage (famille, ami (e), travail, …)<br/>
+<br/>
+			-Par les médias ou les réseaux sociaux<br/>
+<br/>
+			-Par un professionnel de santé<br/>
+<br/>
+			-Par une association<br/>
+<br/>
+			-Autre<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Si autre, veuillez préciser</td>
+<td align="justify">Texte libre rédigé par les soins du donneur</td>
+</tr>
+<tr>
+<td align="left">Je connais une ou plusieurs personnes qui éprouvent des problèmes d'infertilité</td>
+<td align="justify">-Oui<br/>
+<br/>
+			-Non<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Si oui, cette ou ces personnes ont besoin d'un don de gamètes</td>
+<td align="justify">-Oui<br/>
+<br/>
+			-Non<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Si oui, il s'agit</td>
+<td align="justify">-D'une personne de ma famille<br/>
+<br/>
+			-D'un ami ou d'une amie<br/>
+<br/>
+			-D'une personne que je ne connais pas personnellement, mais son histoire m'a touché (e)<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">J'ai moi-même connu un problème d'infertilité dans le passé ou encore actuellement</td>
+<td align="justify">-Oui<br/>
+<br/>
+			-Non<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Je souhaite offrir à d'autres la possibilité d'être parent (s)</td>
+<td align="justify">-Oui<br/>
+<br/>
+			-Non<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Je suis bénévole dans une ou plusieurs associations</td>
+<td align="justify">-Oui<br/>
+<br/>
+			-Non<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Je suis donneur de sang et/ ou de moelle osseuse</td>
+<td align="justify">-Oui<br/>
+<br/>
+			-Non<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Je suis né (e) grâce à un don de spermatozoïdes/ d'ovocytes/ d'embryons</td>
+<td align="justify">-Oui<br/>
+<br/>
+			-Non<br/>
+<br/>
+			-Ne se prononce pas</td>
+</tr>
+<tr>
+<td align="left">Précisez votre motivation</td>
+<td align="justify">Texte libre rédigé par les soins du donneur</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center"> </p>
+<p align="center">Annexe</p>
+<p align="center">
+<br/>
+Liste des catégories socio-professionnelles</p>
+<p align="center"> </p>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="left">
+<br/>
+			10</td>
+<td align="left">
+<br/>
+			Exploitants de l'agriculture, sylviculture, pêche et aquaculture</td>
+<td align="left">
+<br/>
+			Agriculteurs</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			21</td>
+<td align="left">
+<br/>
+			Artisans</td>
+<td align="left">
+<br/>
+			Artisans</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			22</td>
+<td align="left">
+<br/>
+			Commerçants et assimilés</td>
+<td align="left">
+<br/>
+			Commerçants et assimilés</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			23</td>
+<td align="left">
+<br/>
+			Chefs d'entreprise de plus de 10 personnes</td>
+<td align="left">
+<br/>
+			Chefs d'entreprise de plus de 10 personnes</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			31</td>
+<td align="left">
+<br/>
+			Professions libérales</td>
+<td align="left">
+<br/>
+			Professions libérales</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			33</td>
+<td align="left">
+<br/>
+			Cadres administratifs et techniques de la fonction publique</td>
+<td align="left">
+<br/>
+			Cadres de la fonction publique</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			34</td>
+<td align="left">
+<br/>
+			Professeurs et professions scientifiques supérieures</td>
+<td align="left">
+<br/>
+			Professeurs et professions scientifiques</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			35</td>
+<td align="left">
+<br/>
+			Professions de l'information, de l'art et des spectacles</td>
+<td align="left">
+<br/>
+			Professions de l'information, de l'art et des spectacles</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			37</td>
+<td align="left">
+<br/>
+			Cadres des services administratifs et commerciaux d'entreprise</td>
+<td align="left">
+<br/>
+			Cadres administratifs et commerciaux</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			38</td>
+<td align="left">
+<br/>
+			Ingénieurs et cadres techniques d'entreprise</td>
+<td align="left">
+<br/>
+			Cadres techniques d'entreprise</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			42</td>
+<td align="left">
+<br/>
+			Professions de l'enseignement primaire et professionnel, de la formation continue et du sport</td>
+<td align="left">
+<br/>
+			Professions de l'enseignement primaire et professionnel</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			43</td>
+<td align="left">
+<br/>
+			Professions intermédiaires de la santé et du travail social</td>
+<td align="left">
+<br/>
+			Intermédiaires de la santé et du travail social</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			44</td>
+<td align="left">
+<br/>
+			Ministres du culte et religieux consacrés</td>
+<td align="left">
+<br/>
+			Religieux</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			45</td>
+<td align="left">
+<br/>
+			Professions intermédiaires de la fonction publique (administration, sécurité)</td>
+<td align="left">
+<br/>
+			Intermédiaires de la fonction publique</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			46</td>
+<td align="left">
+<br/>
+			Professions intermédiaires administratives et commerciales des entreprises</td>
+<td align="left">
+<br/>
+			Intermédiaires des entreprises</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			47</td>
+<td align="left">
+<br/>
+			Techniciens</td>
+<td align="left">
+<br/>
+			Techniciens</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			48</td>
+<td align="left">
+<br/>
+			Agents de maîtrise (hors maîtrise administrative)</td>
+<td align="left">
+<br/>
+			Agents de maîtrise de production</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			52</td>
+<td align="left">
+<br/>
+			Employés administratifs de la fonction publique, agents de service et auxiliaires de santé</td>
+<td align="left">
+<br/>
+			Employés de la fonction publique</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			53</td>
+<td align="left">
+<br/>
+			Policiers, militaires, pompiers, agents de sécurité privée</td>
+<td align="left">
+<br/>
+			Policiers, militaires et agents de sécurité privée</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			54</td>
+<td align="left">
+<br/>
+			Employés administratifs d'entreprise</td>
+<td align="left">
+<br/>
+			Employés administratifs d'entreprise</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			55</td>
+<td align="left">
+<br/>
+			Employés de commerce</td>
+<td align="left">
+<br/>
+			Employés de commerce</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			56</td>
+<td align="left">
+<br/>
+			Personnels des services directs aux particuliers</td>
+<td align="left">
+<br/>
+			Personnels des services aux particuliers</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			62</td>
+<td align="left">
+<br/>
+			Ouvriers qualifiés de type industriel</td>
+<td align="left">
+<br/>
+			Ouvriers qualifiés de type industriel</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			63</td>
+<td align="left">
+<br/>
+			Ouvriers qualifiés de type artisanal</td>
+<td align="left">
+<br/>
+			Ouvriers qualifiés de type artisanal</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			64</td>
+<td align="left">
+<br/>
+			Conducteurs de véhicules de transport, chauffeurs-livreurs, coursiers</td>
+<td align="left">
+<br/>
+			Conducteurs du transport</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			65</td>
+<td align="left">
+<br/>
+			Conducteurs d'engins, caristes, magasiniers et ouvriers du transport (non routier)</td>
+<td align="left">
+<br/>
+			Conducteurs d'engins et magasiniers</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			67</td>
+<td align="left">
+<br/>
+			Ouvriers peu qualifiés de type industriel</td>
+<td align="left">
+<br/>
+			Ouvriers peu qualifiés de type industriel</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			68</td>
+<td align="left">
+<br/>
+			Ouvriers peu qualifiés de type artisanal</td>
+<td align="left">
+<br/>
+			Ouvriers peu qualifiés de type artisanal</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			69</td>
+<td align="left">
+<br/>
+			Ouvriers agricoles, des travaux forestiers, de la pêche et de l'aquaculture</td>
+<td align="left">
+<br/>
+			Ouvriers agricoles</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			71</td>
+<td align="left">
+<br/>
+			Anciens agriculteurs exploitants</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			72</td>
+<td align="left">
+<br/>
+			Anciens artisans, commerçants et chefs d'entreprise</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			74</td>
+<td align="left">
+<br/>
+			Anciens cadres</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			75</td>
+<td align="left">
+<br/>
+			Anciennes professions intermédiaires</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			77</td>
+<td align="left">
+<br/>
+			Anciens employés</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			78</td>
+<td align="left">
+<br/>
+			Anciens ouvriers</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			81</td>
+<td align="left">
+<br/>
+			Chômeurs n'ayant jamais travaillé</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			83</td>
+<td align="left">
+<br/>
+			Militaires du contingent</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			84</td>
+<td align="left">
+<br/>
+			Élèves, étudiants</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			85</td>
+<td align="left">
+<br/>
+			Personnes diverses sans activité professionnelle de moins de 60 ans (sauf retraités)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			86</td>
+<td align="left">
+<br/>
+			Personnes diverses sans activité professionnelle de 60 ans et plus (sauf retraités)</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049263767" datesignatexte="2024-03-08" id="LEGIARTI000049264053" naturetexte="ARRETE" nortexte="TSSP2407121A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 mars 2024 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000046223167" naturetexte="CODE" nortexte="" num="R2143-5" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R2143-5</LIEN>
+</LIENS>
+</ARTICLE>

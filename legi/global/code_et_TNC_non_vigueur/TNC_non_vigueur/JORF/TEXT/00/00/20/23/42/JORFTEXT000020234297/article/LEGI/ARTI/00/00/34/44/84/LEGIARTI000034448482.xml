@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034448482</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/44/84/LEGIARTI000034448482.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-04-21</DATE_DEBUT>
+<DATE_FIN>2022-10-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020234297" date_publi="2009-02-10" date_signature="2009-02-06" ministere="Ministère de la santé et des sports" nature="ARRETE" nor="SJSG0824493A" num="" num_parution_jo="0034">
+<TITRE_TXT c_titre_court="Arrêté du 6 février 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020234297">Arrêté du 6 février 2009 portant création d'un traitement de données à caractère personnel dénommé « Répertoire partagé des professionnels de santé » (RPPS)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 février 2009" debut="2017-04-21" fin="2022-10-02" id_txt="LEGITEXT000034448423">Arrêté du 6 février 2009 portant création d'un traitement de données à caractère personnel dénommé "Répertoire partagé des professionnels intervenant dans le système de santé" (RPPS)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 février 2009" debut="2009-02-11" fin="2017-04-21" id_txt="LEGITEXT000020234599">Arrêté du 6 février 2009 portant création d'un traitement de données à caractère personnel dénommé « Répertoire partagé des professionnels de santé » (RPPS)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-02-11" etat="MODIFIE" fin="2012-03-11" id="LEGIARTI000020234624" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-11" etat="MODIFIE" fin="2013-10-16" id="LEGIARTI000025544865" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-10-16" etat="MODIFIE" fin="2017-04-21" id="LEGIARTI000028073853" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-04-21" etat="ABROGE" fin="2022-10-02" id="LEGIARTI000034448482" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020234311" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ont accès aux données contenues dans le RPPS les 16 catégories suivantes en fonction de leur profil défini ci-dessous :</p>
+<p>- profil 1 : données actives et données historisées en consultation et en extraction ;</p>
+<p>- profil 2 : données actives et données historisées en consultation et en extraction à l'exception des données relatives aux sanctions et à la nationalité ;</p>
+<p>- profil 3 : données actives en consultation et en extraction ;</p>
+<p>- profil 4 : données actives en consultation et en extraction à l'exception des données relatives aux sanctions et à la nationalité ;</p>
+<p>1° Les services du ministère chargé de la santé et des affaires sociales : profil 1 ;</p>
+<p>2° Les agences régionales de santé : profil 1 ;</p>
+<p>3° Le service de santé des armées et les autres autorités employeurs des professionnels mentionnés aux articles  L. 4112-6  et  L. 4222-7  du code de la santé publique : profil 1 (pour les professionnels qu'ils emploient) + profil 4 (pour les autres professionnels) ;</p>
+<p>4° Les conseils des ordres professionnels des médecins, chirurgiens-dentistes, sages-femmes, pharmaciens, masseurs-kinésithérapeutes, pédicures-podologues et infirmiers : profil 1 (pour les professionnels relevant de leur compétence) + profil 4 (pour les autres professionnels) ;</p>
+<p>5° Les autorités chargées de la santé ainsi que les représentants de l'Etat dans les collectivités d'outre-mer : profil 1 (pour les professionnels relevant de leur ressort territorial) + profil 4 (pour les autres professionnels) ;</p>
+<p>6° La Caisse nationale d'assurance maladie des travailleurs salariés et, pour les professionnels relevant de leur ressort territorial, les régimes d'assurance maladie des collectivités d'outre-mer : profil 1 ;</p>
+<p>7° L'Agence des systèmes d'information partagés de santé (ASIP Santé) : profil 1 ;</p>
+<p>8° Chaque professionnel : profil 1 (pour les données le concernant) ;</p>
+<p>9° Les caisses primaires d'assurance maladie et les caisses générales de sécurité sociale dans les départements d'outre-mer : profil 1 ;</p>
+<p>10° Les services de l'Etat, autres que ceux mentionnés aux 1° et 2° et les établissements publics à caractère administratif de ressort national, amenés à devoir connaître, dans l'exercice de leurs missions, des conditions d'exercice des professionnels : profil 2 ;</p>
+<p>11° Les établissements et services de santé relevant de la sixième partie du code de la santé publique ainsi que les collectivités territoriales et associations gestionnaires d'un service sanitaire ou social : profil 3 (pour les professionnels qu'ils emploient) ;</p>
+<p>12° Les établissements et services médico-sociaux ou sociaux : profil 3 (pour les professionnels qu'ils emploient) ;</p>
+<p>13° Les établissements publics, groupements et autres organismes créés par la loi ou le règlement dans le domaine sanitaire et social : profil 4 ;</p>
+<p>14° Les organismes et établissements scientifiques ayant pour mission d'agir pour le développement et la diffusion des connaissances dans le domaine sanitaire et social : profil 4 ;</p>
+<p>15° Les autres régimes d'assurance maladie obligatoire et les organismes complémentaires d'assurance maladie : profil 1 (pour les professionnels relevant de leur ressort) ;</p>
+<p>16° Pour l'application de l'article L. 1453-1 du code de la santé publique, les entreprises produisant ou commercialisant des produits mentionnés à l'article L. 5311-1 du même code ou assurant des prestations associées à ces produits ainsi que les syndicats professionnels d'entreprises, dans les conditions prévues au 1° du I de l'article 3 du décret n° 2013-414 du 21 mai 2013 relatif à la transparence des avantages accordés par les entreprises produisant ou commercialisant des produits à finalités sanitaire et cosmétique destinés à l'homme : les informations prévues à l'article R. 1453-3 du code de la santé publique en extraction et en consultation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027434029" datesignatexte="2013-05-21" id="JORFARTI000027434065" naturetexte="DECRET" nortexte="AFSP1304115D" num="3" numtexte="2013-414" sens="source" typelien="CITATION">Décret n°2013-414 du 21 mai 2013 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000034443419" datesignatexte="2017-04-18" id="LEGIARTI000034445016" naturetexte="ARRETE" nortexte="AFSZ1711814A" num="7" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 avril 2017 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000046349842" datesignatexte="2022-09-23" id="LEGIARTI000046352517" naturetexte="ARRETE" nortexte="SPRD2224503A" num="12" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 septembre 2022 - art. 12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000025073073" naturetexte="CODE" nortexte="" num="L1453-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1453-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006688668" naturetexte="CODE" nortexte="" num="L4112-6" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L4112-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006689078" naturetexte="CODE" nortexte="" num="L4222-7" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L4222-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006690344" naturetexte="CODE" nortexte="" num="L5311-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5311-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000027434621" naturetexte="CODE" nortexte="" num="R1453-3" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1453-3</LIEN>
+</LIENS>
+</ARTICLE>

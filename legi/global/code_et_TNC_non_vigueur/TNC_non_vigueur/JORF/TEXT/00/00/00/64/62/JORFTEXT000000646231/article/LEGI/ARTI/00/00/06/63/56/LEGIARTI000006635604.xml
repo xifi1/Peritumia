@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006635604</ID>
+<ANCIEN_ID>RIIJZXXXXXX012AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/56/LEGIARTI000006635604.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-02-16</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000646231" date_publi="2006-11-16" date_signature="2006-10-06" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0608538A" num="" num_parution_jo="0265">
+<TITRE_TXT c_titre_court="Arrêté du 6 octobre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000646231">Arrêté du 6 octobre 2006 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 octobre 2006" debut="2007-02-16" fin="2020-06-26" id_txt="LEGITEXT000006054713">Arrêté du 6 octobre 2006 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-02-16" fin="2020-06-26" id="LEGISCTA000006100471">Chapitre III : Prescriptions générales aux réseaux publics de distribution.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-02-16" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000006635604" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En tenant compte des obligations résultant du service prioritaire, défini en application de l'arrêté du 5 juillet 1990 modifié, le gestionnaire du réseau public de distribution organise les départs HTA situés à l'aval du poste source pour constituer des échelons de délestage sélectif, autant que possible équilibrés. Il équipe ces départs d'organes de manoeuvre et d'automates conçus pour pouvoir actionner les échelons de délestage aussi bien lorsqu'un ordre d'ouverture est transmis par le gestionnaire du réseau public de transport que lorsque des critères de fréquences basses sont atteints. Les caractéristiques fonctionnelles des relais fréquencemétriques de délestage doivent respecter les spécifications du gestionnaire du réseau public de transport.<br/>
+<br/>   Les installations de production raccordées sur des départs dédiés ne doivent toutefois pas être incluses dans les échelons de délestage afin qu'elles puissent contribuer au soutien du système électrique le plus longtemps possible en régimes exceptionnels.<br/>
+<br/>   Le gestionnaire du réseau public de distribution équipe aussi la régulation de tension du poste source de dispositifs qui permettent de commander à distance le blocage du régleur sur la position courante et la baisse de la consigne de tension HTA d'une valeur programmée.<br/>
+<br/>   De même, si le gestionnaire du réseau public de transport lui en fait la demande, il installe des automates qui actionnent, en cas de manque de tension, des organes de manoeuvres dans le but de délester ou de basculer des charges.<br/>
+<br/>   Lorsqu'il a connaissance d'un risque de délestage, le gestionnaire du réseau public de transport en informe le gestionnaire du réseau public de distribution. Certains événements exceptionnels peuvent cependant l'obliger à recourir à des actions de délestage rapide. Les dispositifs de délestage et les dispositifs de commande du régleur en charge du poste source, mentionnés précédemment, doivent donc être conçus pour pouvoir être commandés par des ordres transmis par le centre de conduite du gestionnaire du réseau public de transport au moyen du système de communication mentionné à l'article 13 du présent arrêté.<br/>
+<br/>   Les conditions de mise en oeuvre des procédures de délestage sont établies en concertation entre le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution. Elles tiennent compte des dispositions prévues pour l'application de l'article 13.<br/>
+<br/>   Dans le cas où le réseau d'un gestionnaire de réseau public de distribution raccordé au réseau public de transport alimenterait le réseau d'un autre gestionnaire de réseau public de distribution, le premier gestionnaire doit examiner avec le second les dispositions appropriées pour satisfaire aux prescriptions du présent article.<br/>
+<br/>   Les modalités générales d'application du présent article sont précisées dans le référentiel technique du gestionnaire du réseau public de transport. Elles sont détaillées de façon spécifique dans le cas de chaque raccordement dans les conventions de raccordement et d'exploitation.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2006-10-06 art. 13</LIEN>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000031975517</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/31/97/55/LEGITEXT000031975517.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000031974649</CID>
+<NUM>2016-101</NUM>
+<NUM_PARUTION>0029</NUM_PARUTION>
+<NUM_SEQUENCE>28</NUM_SEQUENCE>
+<NOR>AGRS1509078D</NOR>
+<DATE_PUBLI>2016-02-04</DATE_PUBLI>
+<DATE_TEXTE>2016-02-02</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-02-05</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0029 du 4 février 2016</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000031974649" num="2016-101"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-02-05" fin="2999-01-01" id="LEGITEXT000031975517" num="2016-101"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000031974656" debut="2016-02-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031975524" niv="1" url="/LEGI/SCTA/00/00/31/97/55/LEGISCTA000031975524.xml">Chapitre Ier : Dispositions modifiant le décret n° 90-89 du 24 janvier 1990 relatif au statut particulier des conseillers principaux d'éducation des établissements d'enseignement agricole</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031974657" debut="2016-02-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031975525" niv="1" url="/LEGI/SCTA/00/00/31/97/55/LEGISCTA000031975525.xml">Chapitre II : Dispositions modifiant le décret n° 90-90 du 24 janvier 1990 relatif au statut particulier des professeurs de lycée professionnel agricole</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031974658" debut="2016-02-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031975526" niv="1" url="/LEGI/SCTA/00/00/31/97/55/LEGISCTA000031975526.xml">Chapitre III : Dispositions modifiant le décret n° 92-778 du 3 août 1992 relatif au statut particulier des professeurs certifiés de l'enseignement agricole</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

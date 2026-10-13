@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006581308</ID>
+<ANCIEN_ID>RAA0XXXXXXX1234KAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/13/LEGIARTI000006581308.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1234-10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1966-12-23</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121394">Titre III : Accidents du travail et risques agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1966-12-23" fin="2000-06-22" id="LEGISCTA000006138283">Chapitre III : Assurance contre les accidents de la vie privée, les accidents du travail et les maladies professionnelles des personnes non salariées.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1966-12-23" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006581308" num="1234-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Toute personne assujettie à l'obligation d'assurance, qui, ayant sollicité la souscription d'un contrat auprès d'un organisme d'assurance, se voit opposer un refus, peut saisir un bureau central de tarification dont les conditions de constitution et les règles de fonctionnement sont fixées par décret pris sur la proposition du ministre de l'agriculture et du ministre de l'économie et des finances.<br/>
+<br/>   Le bureau central de tarification a pour rôle exclusif de fixer le montant de la prime ou cotisation moyennant laquelle l'organisme intéressé est tenu de garantir le risque qui lui a été proposé.<br/>
+<br/>   Le bureau central de tarification est assisté d'un commissaire du Gouvernement.<br/>
+<br/>   Tout organisme d'assurance ayant maintenu son refus de garantir un risque dont la prime ou cotisation aura été fixée par le bureau central de tarification est considéré comme ne fonctionnant plus conformément à la réglementation en vigueur.<br/>
+<br/>   Les organismes mutualistes dont les statuts prévoient la prise en charge du risque sont tenus d'accepter l'adhésion d'une personne assujettie à l'obligation d'assurance, dès lors que cette personne satisfait aux conditions d'affiliation prévues aux statuts.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L752-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000583733" datesignatexte="2000-06-15" id="LEGIARTI000006601338" naturetexte="ORDONNANCE" nortexte="AGRX0000054R" num="6" numtexte="2000-550" sens="source" typelien="ABROGATION">Rapport - art. 6 (V) JORF 22 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585883" naturetexte="CODE" nortexte="" num="L752-15" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L752-15 (M)</LIEN>
+</LIENS>
+</ARTICLE>

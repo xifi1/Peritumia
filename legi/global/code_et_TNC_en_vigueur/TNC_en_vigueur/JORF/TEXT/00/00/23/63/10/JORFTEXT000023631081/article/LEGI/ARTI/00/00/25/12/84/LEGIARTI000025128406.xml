@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025128406</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/12/84/LEGIARTI000025128406.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-01-01</DATE_DEBUT>
+<DATE_FIN>2014-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023631081" date_publi="2011-02-26" date_signature="2010-12-22" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVP1031532A" num="" num_parution_jo="0048">
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023631081">Arrêté du 22 décembre 2010 fixant les modalités de fonctionnement du guichet unique prévu à l'article L. 554-2 du code de l'environnement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 2010" debut="2019-01-01" fin="2999-01-01" id_txt="LEGITEXT000037192336">Arrêté du 22 décembre 2010 fixant les modalités de fonctionnement du guichet unique prévu à l'article L. 554-2 du code de l'environnement et à l'article L. 50 du code des postes et des communications électroniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 2010" debut="2011-02-27" fin="2019-01-01" id_txt="LEGITEXT000023634030">Arrêté du 22 décembre 2010 fixant les modalités de fonctionnement du guichet unique prévu à l'article L. 554-2 du code de l'environnement</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-02-27" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000023634052" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-01" etat="MODIFIE" fin="2014-07-01" id="LEGIARTI000025128406" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-07-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000029173552" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-01-01" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000037192377" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050867151" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023631103" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Utilisation des services par un déclarant.<br/>I. ― Le déclarant définit la zone d'emprise des travaux qu'il prévoit en la traçant sur un fond de carte fourni par le téléservice. Il peut également se prépositionner sur ce fond de carte en saisissant une adresse. Les coordonnées géoréférencées de chacun des sommets des polygones tracés par le déclarant permettent de déterminer l'emprise des travaux ayant valeur juridique. </p>
+<p>II. ― Un responsable d'un projet ne peut obtenir du téléservice les éléments mentionnés au III qu'après l'avoir expressément autorisé à utiliser les éléments mentionnés aux III (a) et III (d) pour répondre aux consultations de tout exécutant de travaux prévoyant des travaux dans le cadre de son projet et en possession de son numéro de consultation du téléservice ainsi que de sa clé électronique secrète prévue par les protocoles mentionnés à l'article 7 de l'arrêté du 23 décembre 2010 relatif aux obligations des exploitants d'ouvrages et des prestataires d'aide envers le téléservice " reseaux-et-canalisations. gouv. fr".<br/>III. ― L'adresse électronique saisie par le déclarant est utilisée pour lui fournir, dès la validation par ses soins de la zone d'emprise des travaux qu'il prévoit, un lien internet permettant de télécharger :<br/>a) Le numéro de consultation du téléservice ;<br/>b) Un plan mentionnant l'emprise des travaux ;<br/>c) La liste et les coordonnées des exploitants d'ouvrages situés dans ou à proximité de cette emprise ;<br/>d) Les formulaires de déclaration préremplis ;<br/>e) Le cas échéant, les tracés en position géoréferencée des ouvrages souterrains non démantelés arrêtés définitivement lorsque ces ouvrages sont situés dans ou à proximité de cette emprise.<br/>Ce lien internet a une durée de validité limitée à soixante-douze heures après la transmission du courriel de notification. Si le déclarant n'accède pas à ce lien dans ce délai, une nouvelle consultation du téléservice par le déclarant est nécessaire pour la transmission d'un nouveau courriel de notification.<br/>Le numéro de consultation du téléservice comporte 14 caractères, dont les 8 premiers mentionnent le jour, le mois et l'année de la consultation, les 5 suivants correspondant à un numéro de chrono et le dernier caractère identifiant le téléservice ou le prestataire d'aide consulté par le déclarant. </p>
+<p>IV. ― L'adresse de courrier électronique du déclarant est également utilisée pour l'informer, dans les trois mois suivant la date de consultation du téléservice mentionné au III, de la construction ou de la modification dans ce délai d'un ouvrage situé dans ou à proximité de l'emprise des travaux prévue lors de la consultation du téléservice.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025059904" datesignatexte="2011-10-12" id="LEGIARTI000025090362" naturetexte="ARRETE" nortexte="DEVP1126943A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 12 octobre 2011 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

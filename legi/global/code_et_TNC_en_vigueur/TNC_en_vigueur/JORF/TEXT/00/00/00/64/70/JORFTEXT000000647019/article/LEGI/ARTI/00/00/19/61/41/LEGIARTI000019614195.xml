@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019614195</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/61/41/LEGIARTI000019614195.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2008-10-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000647019" date_publi="2007-05-16" date_signature="2007-04-20" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="ARRETE" nor="DEVP0753277A" num="" num_parution_jo="0113">
+<TITRE_TXT c_titre_court="Arrêté du 20 avril 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000647019">Arrêté du 20 avril 2007 fixant les règles relatives à l'évaluation des risques et à la prévention des accidents dans les établissements pyrotechniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 avril 2007" debut="2007-05-16" fin="2999-01-01" id_txt="LEGITEXT000006056459">Arrêté du 20 avril 2007 fixant les règles relatives à l'évaluation des risques et à la prévention des accidents dans les établissements pyrotechniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-16" fin="2999-01-01" id="LEGISCTA000006111541">Section IV : Evaluation des risques pyrotechniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-16" fin="2999-01-01" id="LEGISCTA000006131271">A. - Risques à l'intérieur de l'établissement.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-16" etat="MODIFIE" fin="2008-10-12" id="LEGIARTI000006878207" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2008-10-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000019614195" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le tableau suivant donne l'implantation possible des différentes catégories d'installations définies ci-dessus dans chaque zone d'effets caractérisée par : </p>
+<p>1° L'indice i de Z indiquant l'intensité des effets générée ; </p>
+<p>2° Le degré j de probabilité P d'accident pyrotechnique de l'installation qui lui donne naissance : </p>
+<table border="1">
+<tbody>
+<tr>
+<th>ZONES D'EFFET <br/>
+</th>
+<th colspan="5">
+<br/>PROBABILITÉ D'ACCIDENT PYROTECHNIQUE <br/>
+</th>
+</tr>
+<tr>
+<th/>
+<th>
+<br/>P0 / P1 <br/>
+</th>
+<th>
+<br/>P2 <br/>
+</th>
+<th>
+<br/>P3 <br/>
+</th>
+<th>
+<br/>P4 <br/>
+</th>
+<th>
+<br/>P5 <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>Z1 <br/>
+</td>
+<td align="center">
+<br/>a0 <br/>
+</td>
+<td align="center">
+<br/>a0 <br/>
+</td>
+<td align="center">
+<br/>a0 (*) <br/>
+</td>
+<td align="center">
+<br/>a0 (**) <br/>
+</td>
+<td align="center">
+<br/>a0 (**) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Z2 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 (*) <br/>
+</td>
+<td align="center">
+<br/>a1 <br/>
+</td>
+<td align="center">
+<br/>a1 (*) <br/>
+</td>
+<td align="center">
+<br/>a1 (**) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Z3 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 <br/>
+</td>
+<td align="center">
+<br/>a1 <br/>
+</td>
+<td align="center">
+<br/>a1 (*) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Z4 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 a4 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 <br/>
+</td>
+<td align="center">
+<br/>a1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Z5 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 a4 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 a4 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 a4 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 <br/>
+</td>
+<td align="center">
+<br/>a1 a2 a3 <br/>
+</td>
+</tr>
+<tr>
+<td colspan="6">
+<br/>(*) Signifie que le personnel nécessaire au fonctionnement de l'installation considérée ne doit pas être soumis pendant plus de 10 % du temps de travail normal à des risques équivalents à ceux auxquels il est exposé dans cette installation. <p>(**) Signifie qu'aucune personne ne doit se trouver dans la zone et l'installation considérées en application des prescriptions de l'article 27 du décret n° 79-846 du 28 septembre 1979.
+<br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<p>Le nombre des personnes admises à se trouver simultanément dans les zones Z1 et Z2 doit être aussi réduit que possible. </p>
+<p>Le nombre des personnes présentes simultanément dans toute installation a <sub>0 </sub>ayant une probabilité d'accident pyrotechnique supérieure à P1 ne doit pas normalement dépasser 5. </p>
+<p>Les installations a <sub>0 </sub>(*) situées en Z1P3 et a <sub>0 </sub>(**) situées en Z1P4 peuvent être respectivement changées en a <sub>0 </sub>et a <sub>0 </sub>(*) s'il peut être montré dans l'étude de sécurité que, dans ces installations, des signes perceptibles se produisent, annonciateurs d'un accident ou d'une explosion, tels qu'odeurs ou bruits anormaux, échauffement excessif, fumée caractéristique, permettant de prévoir avec certitude la survenue prochaine d'un accident pyrotechnique mais laissant au personnel en danger le temps de quitter en toute sécurité la zone exposée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000519329" datesignatexte="1979-09-28" id="LEGIARTI000006853046" naturetexte="DECRET" nortexte="" num="27" numtexte="79-846" sens="source" typelien="CITATION">Décret n°79-846 du 28 septembre 1979 - art. 27</LIEN>
+<LIEN cidtexte="JORFTEXT000019600020" datesignatexte="2008-09-11" id="LEGIARTI000019602604" naturetexte="ARRETE" nortexte="MTST0814477A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 11 septembre 2008 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

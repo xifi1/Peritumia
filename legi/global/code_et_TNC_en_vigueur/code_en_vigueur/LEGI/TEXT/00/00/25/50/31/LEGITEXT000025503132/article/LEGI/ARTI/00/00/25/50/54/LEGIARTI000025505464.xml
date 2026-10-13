@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025505464</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/50/54/LEGIARTI000025505464.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L255-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-05-01</DATE_DEBUT>
+<DATE_FIN>2021-05-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000025503132" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité intérieure" debut="2012-05-01" fin="2999-01-01" id_txt="LEGITEXT000025503132">Code de la sécurité intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-05-01" fin="2999-01-01" id="LEGISCTA000028275902">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-05-01" fin="2999-01-01" id="LEGISCTA000025508388">LIVRE II : ORDRE ET SÉCURITÉ PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-05-01" fin="2999-01-01" id="LEGISCTA000025508192">TITRE V : VIDÉOPROTECTION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-05-01" fin="2999-01-01" id="LEGISCTA000025508153">Chapitre V : Dispositions communes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-01" etat="MODIFIE" fin="2021-05-27" id="LEGIARTI000025505464" num="L255-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-05-27" etat="MODIFIE" fin="2023-05-21" id="LEGIARTI000043540814" num="L255-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2022-07-01" etat="MODIFIE_MORT_NE" fin="2021-05-27" id="LEGIARTI000037290725" num="L255-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-05-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047569388" num="L255-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Un décret en Conseil d'Etat, après avis de la Commission nationale de la vidéoprotection, fixe les modalités d'application du présent titre, et notamment les conditions dans lesquelles le public est informé de l'existence d'un dispositif de vidéoprotection ainsi que de l'identité de l'autorité ou de la personne responsable. Ce décret fixe également les conditions dans lesquelles les agents mentionnés à l'article L. 252-3 sont habilités à accéder aux enregistrements et les conditions dans lesquelles la commission départementale de vidéoprotection exerce son contrôle.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000369046" datesignatexte="1995-01-21" id="LEGIARTI000023721790" naturetexte="LOI" nortexte="INTX9400063L" num="10" numtexte="95-73" sens="source" typelien="CONCORDANCE">Loi n° 95-73 du 21 janvier 1995 - art. 10 VII (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000025498645" datesignatexte="2012-03-12" id="JORFSCTA000025498822" naturetexte="ORDONNANCE" nortexte="IOCD1129997R" num="" numtexte="2012-351" sens="source" typelien="CREATION">Ordonnance n°2012-351 du 12 mars 2012 -  Annexe, v. init.</LIEN>
+
+<LIEN cidtexte="JORFTEXT000046179995" datesignatexte="2022-08-12" id="LEGITEXT000046181391" naturetexte="DECRET" nortexte="IOMD2132194D" num="" numtexte="2022-1152" sens="cible" typelien="CITATION">Décret n°2022-1152 du 12 août 2022 (V)</LIEN>
+
+
+
+
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000047569475" naturetexte="CODE" nortexte="" num="L223-3" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité intérieure - art. L223-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000025505431" naturetexte="CODE" nortexte="" num="L252-3" numtexte="" sens="source" typelien="CITATION">Code de la sécurité intérieure - art. L252-3 (VD)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe</LIEN>
+</LIENS>
+</ARTICLE>

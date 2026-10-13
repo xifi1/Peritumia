@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043734839</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/73/48/LEGIARTI000043734839.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R311-1-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-07-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074228" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la route." debut="2001-05-27" fin="2999-01-01" id_txt="LEGITEXT000006074228">Code de la route</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-05-27" fin="2999-01-01" id="LEGISCTA000006108688">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-05-27" fin="2999-01-01" id="LEGISCTA000006129091">Livre III : Le véhicule.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-06-01" fin="2999-01-01" id="LEGISCTA000006143855">Titre Ier : Dispositions techniques.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-06-01" fin="2999-01-01" id="LEGISCTA000006159577">Chapitre Ier : Dispositions générales et définitions.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-07-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043734839" num="R311-1-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application du présent code, les termes ci-après ont le sens qui leur est donné dans le présent article :<br/>
+<br/>
+1. Système de conduite automatisé : système associant des éléments matériels et logiciels, permettant d'exercer le contrôle dynamique d'un véhicule de façon prolongée ;<br/>
+<br/>
+2. Contrôle dynamique : exécution de toutes les fonctions opérationnelles et tactiques en temps réel nécessaires au déplacement du véhicule. Il s'agit notamment du contrôle du déplacement latéral et longitudinal du véhicule, de la surveillance de l'environnement routier, des réactions aux événements survenant dans la circulation routière et de la préparation et du signalement des manœuvres ;<br/>
+<br/>
+3. Reprise en main : action du conducteur aux fins d'exercer le contrôle dynamique du véhicule. Les modalités de la reprise en main sont définies dans les conditions d'utilisation du système de conduite automatisé ;<br/>
+<br/>
+3.1. Demande de reprise en main : requête du système de conduite automatisé aux fins de reprise en main du conducteur avant expiration de la période de transition ;<br/>
+<br/>
+3.2. Période de transition : délai maximal dont le conducteur est informé entre une demande de reprise en main et une manœuvre à risque minimal ;<br/>
+<br/>
+4. Domaine de conception fonctionnelle : conditions notamment géographiques, météorologiques, horaires, de circulation, de trafic et d'infrastructure dans lesquelles un système de conduite automatisé est spécifiquement conçu pour exercer le contrôle dynamique du véhicule et en informer le conducteur ;<br/>
+<br/>
+5. Manœuvre à risque minimal : manœuvre ayant pour finalité la mise à l'arrêt du véhicule en situation de risque minimal pour ses occupants et les autres usagers de la route, automatiquement effectuée par le système de conduite automatisé, suite à un aléa non prévu dans ses conditions d'utilisation, à une défaillance grave ou un défaut de reprise en main à expiration de la période de transition ;<br/>
+<br/>
+6. Manœuvre d'urgence : manœuvre automatiquement effectuée par le système de conduite automatisé en cas de risque imminent de collision, dans le but de l'éviter ou de l'atténuer ;<br/>
+<br/>
+7. Dispositif d'enregistrement des données d'état de délégation de conduite : dispositif de stockage de données permettant de déterminer les interactions entre le conducteur et le système de conduite automatisé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043729532" datesignatexte="2021-06-29" id="LEGIARTI000043734789" naturetexte="DECRET" nortexte="TRAT2034544D" num="2" numtexte="2021-873" sens="cible" typelien="CREE">Décret n°2021-873 du 29 juin 2021 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000046828949" datesignatexte="2022-12-08" id="LEGIARTI000046830628" naturetexte="ARRETE" nortexte="ECOC2213191A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 8 décembre 2022 - art. 2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

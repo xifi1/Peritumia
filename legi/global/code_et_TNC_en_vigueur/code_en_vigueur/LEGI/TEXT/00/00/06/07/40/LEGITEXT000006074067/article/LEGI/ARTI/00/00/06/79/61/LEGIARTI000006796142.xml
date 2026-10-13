@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006796142</ID>
+<ANCIEN_ID>SWAXXXXXXXX2X212R64AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/61/LEGIARTI000006796142.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R212-64</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2002-03-16</DATE_DEBUT>
+<DATE_FIN>2010-03-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074067" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la mutualité" debut="1985-07-26" fin="2999-01-01" id_txt="LEGITEXT000006074067">Code de la mutualité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006107979">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006128453">Livre II : Mutuelles et unions pratiquant des opérations d'assurance et de capitalisation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006142819">Titre Ier : Règles de fonctionnement applicables aux mutuelles et unions pratiquant des opérations d'assurance et de capitalisation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-03-16" fin="2999-01-01" id="LEGISCTA000006157526">Chapitre II : Fonctionnement.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-03-16" fin="2016-01-01" id="LEGISCTA000006174309">Section 6 : Transfert de portefeuille.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-16" etat="MODIFIE" fin="2010-03-09" id="LEGIARTI000006796142" num="R212-64" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-03-09" etat="MODIFIE" fin="2013-07-28" id="LEGIARTI000021946537" num="R212-64" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-07-28" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000027893247" num="R212-64" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le ministre chargé de la mutualité peut s'opposer, dans les conditions prévues à l'article L. 212-13, à la fusion ou à la scission d'une mutuelle ou union ne comportant pas de transfert de portefeuille d'opérations.<br/>
+<br/>   Toutefois, lorsque la mutuelle ou l'union pratique exclusivement des opérations de la branche 2 prévue par l'article R. 211-2, la décision d'opposition relève de la compétence du préfet de la région dans laquelle est situé le siège de la mutuelle ou de l'union.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000580325" datesignatexte="2001-04-19" id="JORFTEXT000000580325" naturetexte="ORDONNANCE" nortexte="MESX0100030R" num="" numtexte="2001-350" sens="source" typelien="CODIFICATION">Ordonnance 2001-350 2001-04-19</LIEN>
+<LIEN cidtexte="JORFTEXT000000585368" datesignatexte="2002-03-14" id="LEGIARTI000006209087" naturetexte="DECRET" nortexte="MESX0200019D" num="1" numtexte="2002-354" sens="source" typelien="CREATION">Décret n°2002-354 du 14 mars 2002 - art. 1 () JORF 16 mars 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000585368" datesignatexte="2002-03-14" id="LEGIARTI000006209090" naturetexte="DECRET" nortexte="MESX0200019D" num="4" numtexte="2002-354" sens="cible" typelien="CITATION">Décret n°2002-354 du 14 mars 2002 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000006792285" naturetexte="CODE" nortexte="" num="L212-13" numtexte="" sens="source" typelien="CITATION">Code de la mutualité - art. L212-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000006795959" naturetexte="CODE" nortexte="" num="R211-2" numtexte="" sens="source" typelien="CITATION">Code de la mutualité - art. R211-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

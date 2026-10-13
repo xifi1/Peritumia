@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006219981</ID>
+<ANCIEN_ID>PSIZBXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/21/99/LEGIARTI000006219981.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-04-20</DATE_DEBUT>
+<DATE_FIN>2006-11-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000777267" date_publi="2003-06-20" date_signature="2003-04-25" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE BUDGET ET REFORME BUDGETAIRE" nature="ARRETE" nor="BUDR0307059A" num="" num_parution_jo="0141">
+<TITRE_TXT c_titre_court="Arrêté du 25 avril 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000777267">Arrêté du 25 avril 2003 portant création d'un traitement automatisé d'informations nominatives dénommé ACCORD (application coordonnée de comptabilisation, d'ordonnancement et de règlement de la dépense de l'Etat)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 avril 2003" debut="2003-06-20" fin="2999-01-01" id_txt="LEGITEXT000005634561">Arrêté du 25 avril 2003 portant création d'un traitement automatisé d'informations nominatives dénommé ACCORD (application coordonnée de comptabilisation, d'ordonnancement et de règlement de la dépense de l'Etat)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-06-20" etat="MODIFIE" fin="2006-04-20" id="LEGIARTI000006219980" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-04-20" etat="MODIFIE" fin="2006-11-29" id="LEGIARTI000006219981" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2006-11-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006219982" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001634143" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le traitement ACCORD permet de suivre, au sein d'un flux continu d'informations, toutes les phases du processus d'exécution de la dépense de l'Etat, depuis la mise en place des crédits budgétaires jusqu'au règlement des dépenses ainsi qu'au suivi comptable des recettes.<br/>
+<br/>   Les informations traitées sont :<br/>
+<br/>   Pour les dépenses :<br/>
+<br/>   - l'identité du créancier (nom, prénoms ou raison sociale) et son adresse ;<br/>
+<br/>   - la nature et la valeur de l'identifiant du créancier ;<br/>
+<br/>   - la catégorie du créancier ;<br/>
+<br/>   - le type de créancier ;<br/>
+<br/>   - un code pays, pour les créanciers non résidents ;<br/>
+<br/>   - la domiciliation bancaire ;<br/>
+<br/>   - les sommes dues, les règlements effectués et le mode de règlement ;<br/>
+<br/>   - les oppositions rattachées aux créances et notifiées aux comptables.<br/>
+<br/>   Au titre de l'engagement juridique, sont enregistrées les informations relatives à la commande, dont la date de la commande, la date de livraison, les articles commandés, le montant de la commande, les quantités commandées, la TVA, les prix unitaires et le numéro d'engagement comptable.<br/>
+<br/>   Au titre de la liquidation sont enregistrées les informations relatives au paiement, dont la date d'origine de la créance, la date de demande de paiement, les conditions de paiement, l'attestation de service fait, la devise de paiement, le mode de paiement ainsi que la prise en compte du seuil des marchés publics.<br/>
+<br/>   Ces informations sont conservées suivant les règles de la prescription quadriennale.<br/>
+<br/>   Pour les recettes :<br/>
+<br/>   - titre (code ordonnateur, code comptable assignataire, compte budgétaire, année de gestion, numéro de titre, date d'émission, libellé, montant).<br/>
+<br/>   - redevable (civilité, nom, prénom ou raison sociale, identifiant, adresse, code sexe, date et lieu de naissance, code).<br/>
+<br/>   - recouvrements intervenus.<br/>
+<br/>   Ces informations sont conservées suivant les règles de la prescription applicable.<br/>
+<br/>   Pour les agents utilisateurs :<br/>
+<br/>   - le code opérateur, les clefs publiques et privées de l'utilisateur, ainsi que le mot de passe de protection ; le cas échéant, ces données sont intégrées sur une carte à puce.<br/>
+<br/>   - le nombre de tentatives de connexion.<br/>
+<br/>   Les informations relatives aux utilisateurs sont conservées tant qu'ils ont compétence pour utiliser ACCORD. Les informations relatives aux données de connexion sont conservées deux ans.<br/>
+<br/>   Les informations relatives aux tiers sont conservées jusqu'au 31 décembre de la quatrième année suivant celle du dernier référencement dans un dossier.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2006-03-14 art. 2 JORF 20 avril 2006</LIEN>
+</LIENS>
+</ARTICLE>

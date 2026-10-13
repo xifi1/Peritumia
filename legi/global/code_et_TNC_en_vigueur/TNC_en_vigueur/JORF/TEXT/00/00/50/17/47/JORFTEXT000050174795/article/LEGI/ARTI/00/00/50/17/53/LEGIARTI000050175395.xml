@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050175395</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/17/53/LEGIARTI000050175395.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-09-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000050174795" date_publi="2024-09-04" date_signature="2024-09-03" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREL2421064A" num="" num_parution_jo="0210">
+<TITRE_TXT c_titre_court="Arrêté du 3 septembre 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000050174795">Arrêté du 3 septembre 2024 relatif aux conditions de distribution du prêt avance mutation ne portant pas intérêt destiné au financement de travaux permettant d'améliorer la performance énergétique des logements anciens</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 septembre 2024" debut="2024-09-05" fin="2999-01-01" id_txt="LEGITEXT000050175323">Arrêté du 3 septembre 2024 relatif aux conditions de distribution du prêt avance mutation ne portant pas intérêt destiné au financement de travaux permettant d'améliorer la performance énergétique des logements anciens</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-09-05" fin="2999-01-01" id="LEGISCTA000050175351">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-09-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050175395" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000050174967" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE<br/>Modalités de détermination par la SGFGAS du taux de crédit d'impôt des prêts avance mutation ne portant pas intérêt</p>
+<p>
+<br/>Le processus de détermination des taux de crédit d'impôt est défini à l'article 49 septies ZZ bis de l'annexe III au code général des impôts, sachant qu'un barème se rapporte toujours à un trimestre et s'applique donc aux offres de prêts émises au cours dudit trimestre. Il comprend au moins les durées de prêt admissibles pendant ledit trimestre avec un pas de six mois. Les calculs sont menés en trois étapes décrites ci-après.<br/>Calcul 1 : détermination du taux d'intérêt de référence d'un PAM à taux zéro :<br/>De même que le PAM, les obligations zéro coupon ne distribuent aucun intérêt durant toute leur durée de vie, ceux-ci étant capitalisés et versés dans leur intégralité à l'échéance.<br/>Le taux d'intérêt annuel de référence i d'un PAM à taux zéro de maturité t est donc égal à Zt le taux d'intérêt zéro-coupon du marché interbancaire de même maturité :<br/>i = Zt<br/>Calcul 2 : calcul de la somme actualisée des différences de mensualités perçues :<br/>Entre un PAM et un PAM à taux zéro, puisque le capital est remboursable in fine et que les intérêts sont capitalisés et versés en intégralité à l'échéance, seule la dernière échéance varie, toutes les autres étant nulles dans les deux cas.<br/>Dans le cas du PAM, si p est le taux de marge (fixé par décret), la dernière échéance D d'un prêt de montant C se calcule ainsi :</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Dans le cas du PAM à taux zéro, la dernière échéance D'est égale à C.<br/>La différence de dernière échéance est donc :</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Cette différence de mensualité est à actualiser par le facteur ßt :<br/>ßt = (1 + Zt)-t/12<br/>En actualisant cette différence de dernière échéance, le crédit d'impôt CI est donc :<br/>CI = C[(1 + Zt + p)t/12 - 1][(1 + Zt)-t/12]<br/>avec : C le montant prêté<br/>Zt le taux d'intérêt zéro-coupon du marché interbancaire de maturité t<br/>p le taux de marge (fixé par décret)<br/>t la durée du prêt (en mois)<br/>Calcul 3 : correction pour versement en cinq annuités :<br/>La correction est effectuée en multipliant le montant de crédit d'impôt calculé précédemment par l'inverse de la moyenne des facteurs d'actualisation à 6, 18, 30, 42 et 54 mois.<br/>La somme k des facteurs d'actualisation mentionnés est :</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>avec ßt défini comme précédemment.<br/>Au final, le taux S à appliquer au montant du prêt pour compenser l'absence d'intérêt perçus sur un PAM à taux zéro est, pour un euro de prêt :</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>k et CI étant définis comme indiqué précédemment.<br/>Modalités pratiques<br/>Chaque trimestre, la SGFGAS publie, au plus tard le 15 du mois précédent le trimestre auquel se rapporte un barème donné, un barème de taux de subvention comportant les taux de crédit d'impôt S (arrondis à la 4e décimale).<br/>Les calculs seront exécutés pour chaque combinaison distincte des termes suivants :</p>
+<p>
+<br/>- la durée du PAM à taux zéro arrondie au multiple de 6 mois inférieur ;<br/>- le taux de marge p correspondant à la valeur définie par décret.</p>
+<p>
+<br/>Le taux de référence i, arrondi à la 4e décimale si exprimé en % (soit la 6e décimale si non exprimé en %) figure dans la publication de la SGFGAS, ainsi que le terme k arrondi à la 6e décimale.<br/>Pour réaliser ce calcul, la SGFGAS aura fait la moyenne des courbes zéro-coupon interbancaires chaque jour ouvré entre le 10 du mois M - 2 et le 10 du mois M - 1 par rapport au trimestre de validité du barème. Les interpolations effectuées sur la courbe de taux ainsi obtenue sont du type linéaire.<br/>Ces courbes zéro-coupon interbancaires seront les courbes quotidiennes publiées par London Stock Exchange Group LSEG (code RIC : EURZ=R, dans la feuille « Zcoupons ») et « historisées » dans l'application PPRO (fonction « RtHistory »).<br/>La SGFGAS a toute latitude pour obtenir ces données auprès d'un autre fournisseur de données financières, sous réserve d'en informer l'Etat et les Etablissements affiliés au plus tard le premier jour ouvré du trimestre précédent le trimestre concerné.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGITEXT000006069574" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code général des impôts, annexe III, CGIANIII.</LIEN>
+</LIENS>
+</ARTICLE>

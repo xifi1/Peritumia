@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006076142</ID>
+<ANCIEN_ID>SEECB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/61/LEGITEXT000006076142.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000167819</CID>
+<NUM>90-579</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>TEFX9000040L</NOR>
+<DATE_PUBLI>1990-07-10</DATE_PUBLI>
+<DATE_TEXTE>1990-07-04</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2022-03-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000167819" num="90-579"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1990-07-10" fin="2999-01-01" id="LEGITEXT000006076142" num="90-579"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006101473" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101473" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101473.xml">Chapitre Ier : Dispositions relatives au crédit-formation.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101474" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101474" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101474.xml">Chapitre II : Dispositions modifiant le titre II du livre IX du code du travail et relatives aux obligations des organismes de formation ainsi qu'aux droits des stagiaires.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101475" debut="1990-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101475" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101475.xml">Chapitre III : Dispositions modifiant le titre IV du livre IX du code du travail et relatives à l'habilitation des programmes.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101476" debut="1990-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101476" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101476.xml">Chapitre IV : Dispositions modifiant le titre V du livre IX du code du travail et relatives à la participation des employeurs au développement de la formation professionnelle continue.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101477" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101477" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101477.xml">Chapitre V : Dispositions modifiant le titre IX du livre IX du code du travail et relatives au contrôle de la formation professionnelle continue.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101478" debut="1990-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101478" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101478.xml">Chapitre VI : Formation professionnelle continue des personnels hospitaliers.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861821</ID>
+<ANCIEN_ID>UPIIFXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/18/LEGIARTI000006861821.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1977-12-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074523" date_publi="2999-01-01" date_signature="1977-11-07" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 7 novembre 1977" debut="1977-11-07" fin="2999-01-01" id_txt="LEGITEXT000006074523">Arrêté du 7 novembre 1977 fixant les conditions d'environnement pour l'exécution des mesures du niveau sonore des bruits aériens émis par les engins de chantier.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1977-12-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006861821" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Si les mesures acoustiques, préalables à l'homologation, sont effectuées à l'air libre, la qualité acoustique du site de mesure devra répondre aux conditions ci-après :<br/>
+<br/>   La constante C donnant la qualité acoustique du site de mesure est donnée par la relation :<br/>
+<br/>   C = LWA - LWrA<br/>
+<br/>   ou<br/>
+<br/>   LWA = niveau de puissance acoustique nominal de la source de référence exprimé en dB pondéré A ;<br/>
+<br/>   LWrA = niveau de puissance sonore de la source de référence en tenant compte des conditions spécifiques d'environnement.<br/>
+<br/>   Aucune constante d'environnement C n'a besoin d'être déterminée si le sol du site d'essai est rigide, construit en béton lisse ou en asphalte non poreux et si le site est exempt d'objet réfléchissant.<br/>
+<br/>   En cas d'un sol partiellement réfléchissant, la valeur de C doit être comprise entre des valeurs limites fixées dans les arrêtés spécifiques. La valeur effective de C décrivant la qualité acoustique du site utilisé, est déterminée en fonction de l'équation ci-dessus.<br/>
+<br/>   Cette valeur, sauf indications contraires des arrêtés spécifiques, est utilisée comme constante de correction du site de mesure pour la fixation du niveau de puissance acoustique de la source.<br/>
+<br/>   Avant l'exécution de toute mesure acoustique, préalable à l'homologation, un site de mesure situé à l'air libre devra avoir fait l'objet d'une réception par l'un des laboratoires agréés à cet effet par le ministre chargé de l'environnement.<br/>
+<br/>   Cette réception est effectuée comme prévu à l'annexe I ci-jointe.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1977-11-07 annexe I</LIEN>
+<LIEN cidtexte="JORFTEXT000000500110" datesignatexte="1969-04-18" id="JORFTEXT000000500110" naturetexte="DECRET" nortexte="" num="" numtexte="69-380" sens="source" typelien="TXT_SOURCE">Décret 69-380 1969-04-18</LIEN>
+</LIENS>
+</ARTICLE>

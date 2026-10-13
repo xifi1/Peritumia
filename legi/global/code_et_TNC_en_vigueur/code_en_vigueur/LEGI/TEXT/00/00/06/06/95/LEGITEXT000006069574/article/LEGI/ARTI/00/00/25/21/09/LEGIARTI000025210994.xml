@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025210994</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/21/09/LEGIARTI000025210994.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>406 nonies</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-06-15</DATE_DEBUT>
+<DATE_FIN>2012-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe III, CGIANIII." debut="1950-04-30" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe III</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1950-04-30" fin="2999-01-01" id="LEGISCTA000006084199">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1950-04-30" fin="2999-01-01" id="LEGISCTA000006114438">Chapitre premier : Paiement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006133767">Section III : Enregistrement, publicité foncière, timbre</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-01-07" fin="2999-01-01" id="LEGISCTA000006146898">VII : Taxe locale d'équipement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE_MORT_NE" fin="1977-12-30" id="LEGIARTI000006299907" num="406 nonies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-07" etat="MODIFIE" fin="1990-06-15" id="LEGIARTI000006299908" num="406 nonies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-01-01" etat="MODIFIE" fin="1990-06-15" id="LEGIARTI000006299909" num="406 nonies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-06-15" etat="ABROGE" fin="2012-03-01" id="LEGIARTI000025210994" num="406 nonies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2012-12-31" etat="MODIFIE_MORT_NE" fin="2012-01-28" id="LEGIARTI000024678971" num="406 nonies" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Les réclamations des redevables de la taxe locale d'équipement sont recevables jusqu'au 31 décembre de la deuxième année suivant celle du versement ou de la mise en recouvrement de la taxe. <br/>
+<br/>Dans les situations définies à l'article 1723 quinquies du code général des impôts les réclamations sont recevables jusqu'au 31 décembre de la deuxième année suivant celle soit de la péremption du permis de construire soit de la démolition des constructions en vertu d'une décision de justice soit de la modification apportée au permis de construire ou à l'autorisation tacite de construire. <br/>
+<br/>Les réclamations relatives au recouvrement de la taxe sont adressées au trésorier payeur général. Toutes les autres réclamations sont adressées au responsable du service de l'Etat dans le département, chargé de l'urbanisme, ou, en cas d'application de l'article R424-1 du code de l'urbanisme, au maire.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000717059" datesignatexte="1990-09-10" id="JORFTEXT000000717059" naturetexte="DECRET" nortexte="BUDF9000017D" num="" numtexte="90-798" sens="source" typelien="CODIFICATION">Décret n°90-798 du 10 septembre 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000025202124" datesignatexte="2012-01-25" id="LEGIARTI000025203414" naturetexte="DECRET" nortexte="DEVL1122563D" num="3" numtexte="2012-88" sens="cible" typelien="ABROGE">Décret n°2012-88
+ du 25 janvier 2012 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006313669" naturetexte="CODE" nortexte="" num="1723 quinquies" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1723 quinquies (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006819677" naturetexte="CODE" nortexte="" num="R*424-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R*424-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

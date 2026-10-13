@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024712211</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/71/22/LEGIARTI000024712211.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2007-01-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000424076" date_publi="2007-01-24" date_signature="2006-11-28" ministere="MINISTERE DE L'EDUCATION NATIONALE, DE L'ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE" nature="ARRETE" nor="MENS0602853A" num="" num_parution_jo="0020">
+<TITRE_TXT c_titre_court="Arrêté du 28 novembre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000424076">Arrêté du 28 novembre 2006 fixant le programme des concours d'admission en première année et en troisième année à l'Ecole normale supérieure de Cachan</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 novembre 2006" debut="2019-02-08" fin="2999-01-01" id_txt="LEGITEXT000038106705">Arrêté du 28 novembre 2006 fixant le programme des concours d'admission en première année et en troisième année à l'    Ecole normale supérieure Paris-Saclay</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 novembre 2006" debut="2007-01-25" fin="2019-02-08" id_txt="LEGITEXT000024712199">Arrêté du 28 novembre 2006 fixant le programme des concours d'admission en première année et en troisième année à l'Ecole normale supérieure de Cachan</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-01-25" fin="2999-01-01" id="LEGISCTA000024712201">TITRE II :   PROGRAMME DES CONCOURS D'ADMISSION   EN TROISIÈME ANNÉE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-01-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024712211" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002449263" num="19" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Informatique.<br/>Les épreuves d'informatique à l'admissibilité se différencient comme suit :<br/>- l'épreuve informatique I traite de problèmes d'algorithmique et de programmation. Elle porte principalement sur les parties A, B et C exposées ci-dessous ;<br/>- l'épreuve informatique II traite essentiellement des fondements théoriques de l'informatique et se fonde sur les parties C, D et E.<br/>On suppose de la part des candidats la connaissance d'un langage impératif (par exemple Pascal) et d'un langage fonctionnel (par exemple Lisp).<br/>Le programme de mathématiques requis est celui des classes préparatoires scientifiques, filière MP.</p>
+<p align="left"> </p>
+<p align="left">A. - Architecture des machines et systèmes d'exploitation</p>
+<p>1. Circuits logiques</p>
+<br/>
+<p>Portes logiques, algèbre de Boole.</p>
+<p>Circuits combinatoires : décodeurs, multiplexeurs, comparateurs. Circuits de calcul : décaleur, demi-additionneur, additionneur. Structure d'une unité arithmétique et logique.</p>
+<p>Circuits à mémoire : bascules RS, bascule D. Structure d'une mémoire. Structure d'un ordinateur.</p>
+<br/>
+<p>2. Microprogrammation</p>
+<br/>
+<p>Architecture d'une micromachine, chemin des données, structure et exécution des micro-instructions, interprétation du langage machine.</p>
+<br/>
+<p>3. Interruptions et entrées-sorties</p>
+<br/>
+<p>Commutations de contexte, interruptions : niveaux et traitements.</p>
+<p>Structure des bus, principe des entrées-sorties.</p>
+<br/>
+<p>4. Processus</p>
+<br/>
+<p>Etat d'un processus, représentation interne d'un processus par un bloc de contrôle.</p>
+<p>Modèles de représentation des processus : graphes et automates finis.</p>
+<p>Interactions de processus, problème du blocage : conditions nécessaires de blocage, méthodes de prévention, algorithme de détection, méthode d'évitement : algorithme du banquier.</p>
+<p>Synchronisation de processus : problème de l'exclusion mutuelle, solutions logicielles.</p>
+<p>Sémaphores, utilisation des sémaphores pour résoudre des problèmes classiques de synchronisation : le problème de l'exclusion mutuelle, le problème du producteur et du consommateur, le problème du lecteur et du rédacteur.</p>
+<br/>
+<p>5. Gestion de la mémoire centrale</p>
+<p>et ordonnancement de l'unité centrale</p>
+<br/>
+<p>Principe de l'allocation contiguë, systèmes à partitions fixes ou variables.</p>
+<p>Principe de l'allocation non contiguë, organisation matérielle des systèmes paginés et des systèmes segmentés, principaux algorithmes de pagination.</p>
+<p>Ordonnanceurs, principaux algorithmes d'ordonnancement de l'unité centrale.</p>
+<br/>
+<p>6. Gestion de la mémoire secondaire</p>
+<br/>
+<p>Description des disques, algorithmes d'ordonnancement du disque.</p>
+<p>Structure logique des fichiers, modes d'accès, allocation contiguë ou non contiguë, principales méthodes d'organisation des répertoires.</p>
+<br/>
+<p>B. - Algorithmique et structures de données</p>
+<p>1. Algorithmes</p>
+<br/>
+<p>Notion d'algorithme, complexité d'un algorithme au sens du nombre d'opérations, exemples de calculs de complexité.</p>
+<br/>
+<p>2. Structures de données classiques et algorithmes élémentaires</p>
+<br/>
+<p>Listes, ensembles, arbres, graphes et leurs implantations.</p>
+<p>Méthodes de parcours des arbres et des graphes : parcours en profondeur et en largeur.</p>
+<p>Fermeture transitive, recherche des composantes connexes d'un graphe.</p>
+<p>Arbres de recouvrement minimum d'un graphe, complexité.</p>
+<br/>
+<p>3. Algorithmes de recherche</p>
+<br/>
+<p>Recherche séquentielle, recherche dichotomique, arbres binaires de recherche : analyse du nombre de comparaisons.</p>
+<p>Arbres AVL : adjonction et suppression, rééquilibrage.</p>
+<p>Principe des méthodes de hachage, résolution des collisions par chaînage : chaînage séparé, hachage coalescent ; résolution des collisions par calcul : hachage linéaire et double hachage.</p>
+<br/>
+<p>4. Algorithmes de tri</p>
+<br/>
+<p>Tri par sélection, tri par insertion, tri rapide, tri par tas.</p>
+<p>Complexité des algorithmes de tri : optimalité de la borne en O(n log2 n) pour les tris par comparaison.</p>
+<br/>
+<p>C. - Théorie des langages et compilation</p>
+<p>1. Langages</p>
+<br/>
+<p>Structure de monoïde, monoïde libre, mots sur un alphabet, équations sur les mots.</p>
+<p>Langages, systèmes de réécriture, grammaires et classification de Chomsky.</p>
+<br/>
+<p>2. Langages rationnels</p>
+<br/>
+<p>Expressions rationnelles et langages rationnels.</p>
+<p>Automates finis et langages reconnaissables, lemme de l'étoile et théorème de Kleene.</p>
+<p>Automates finis non déterministes, algorithme de déterminisation.</p>
+<p>Algorithme de minimisation d'un automate fini.</p>
+<p>Propriétés de fermeture de la famille des langages rationnels.</p>
+<br/>
+<p>3. Langages algébriques</p>
+<br/>
+<p>Grammaires algébriques (ou non contextuelles), arbres de dérivation, simplification des grammaires algébriques, forme normale de Greibach.</p>
+<p>Automates à piles et langages algébriques, lemme d'itération.</p>
+<p>Propriétés de fermeture de la famille des langages algébriques.</p>
+<br/>
+<p>4. Analyse lexicale et analyse syntaxique</p>
+<br/>
+<p>Rôle de l'analyse lexicale, spécification et reconnaissance des unités lexicales, utilisation d'automates finis déterministes pour l'analyse lexicale.</p>
+<p>Rôle de l'analyse syntaxique, utilisation d'une grammaire pour l'analyse syntaxique.</p>
+<p>Analyse descendante, analyse par descente récursive, grammaires LL(k).</p>
+<p>Analyse ascendante, décalage et réduction, grammaires LR(k).</p>
+<br/>
+<p>5. Compilation</p>
+<br/>
+<p>Méthodes de traduction, contrôle de type, environnement d'exécution et production de code à partir de graphes acycliques.</p>
+<br/>
+<p>D. - Calculabilité</p>
+<p>1. Fonctions récursives, machines de Turing et lambda-calcul</p>
+<br/>
+<p>Ensembles partiellement ordonnés, treillis, fonctions monotones, fonctions continues, opérateur de point fixe.</p>
+<p>Machines de Turing déterministes et non déterministes, machines à registres, langages récursifs et récursivement énumérables.</p>
+<p>Fonctions calculables par une machine de Turing, fonctions récursives et primitives récursives.</p>
+<p>Lambda-calcul, bêta-conversion, théorème de Church-Rosser, représentation des fonctions récursives, équivalence avec le modèle des machines de Turing, théorèmes de point fixe.</p>
+<br/>
+<p>2. Décidabilité</p>
+<br/>
+<p>Langages et problèmes indécidables : exemple du problème de l'arrêt d'une machine de Turing. Techniques de réduction.</p>
+<p>Propriétés de décidabilité des langages rationnels et algébriques.</p>
+<br/>
+<p>3. NP-complétude</p>
+<br/>
+<p>Problèmes polynomiaux, définition de la classe P.</p>
+<p>Transformations polynomiales, problèmes polynomialement équivalents.</p>
+<p>Complexité des machines de Turing non déterministes, définition de la classe NP.</p>
+<p>Problèmes NP-complets, théorème de Cook, autres exemples de problèmes NP-complets.</p>
+<br/>
+<p>E. - Sémantique et logique</p>
+<p>1. Logique</p>
+<br/>
+<p>Formules logiques, interprétation d'une formule, validité d'une formule, notion de modèle. Classification des formules logiques, calcul propositionnel et calcul des prédicats du premier ordre. Théorèmes de complétude, de compacité et de finitude.</p>
+<p>Formes normales prénexe, conjonctive et disjonctive, théorème de Herbrand.</p>
+<p>Déduction naturelle, méthode de résolution et algorithme d'unification.</p>
+<p>Eléments de programmation logique.</p>
+<br/>
+<p>2. Sémantique</p>
+<br/>
+<p>Description sémantique des programmes : sémantique dénotationnelle.</p>
+<p>Interprétation des programmes par plus petit point fixe, théorème du point fixe de Knaster-Tarski.</p>
+<br/>
+<p>3. Vérification de programmes</p>
+<br/>
+<p>Logique de Hoare et preuves de programmes par assertions. Transformations de programme et preuves de correction.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

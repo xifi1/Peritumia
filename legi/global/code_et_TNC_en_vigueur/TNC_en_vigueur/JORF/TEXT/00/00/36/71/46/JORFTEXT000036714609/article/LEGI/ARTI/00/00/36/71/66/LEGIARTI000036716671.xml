@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036716671</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/71/66/LEGIARTI000036716671.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-03-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036714609" date_publi="2018-03-17" date_signature="2018-03-06" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAE1733140A" num="" num_parution_jo="0064">
+<TITRE_TXT c_titre_court="Arrêté du 6 mars 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036714609">Arrêté du 6 mars 2018 fixant les spécifications techniques et les modalités de transmission d'informations relatives à l'allocation personnalisée d'autonomie et à l'aide sociale à l'hébergement par les conseils départementaux au ministère des solidarités et de la santé</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 mars 2018" debut="2018-03-18" fin="2999-01-01" id_txt="LEGITEXT000036716669">Arrêté du 6 mars 2018 fixant les spécifications techniques et les modalités de transmission d'informations relatives à l'allocation personnalisée d'autonomie et à l'aide sociale à l'hébergement par les conseils départementaux au ministère des solidarités et de la santé</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-03-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036716671" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036714611" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Il est créé au ministère chargé des personnes âgées un traitement relatif à l'exploitation des données transmises en application de l'article L. 232-21-2, aux fins d'études relatives à la situation et au parcours des personnes qui y sont enregistrées.<br/>Les conseils départementaux transmettent au service statistique du ministère chargé des personnes âgées les données mentionnées à l'article D. 232-39-I du Code de l'action sociale et des familles sous forme de trois fichiers de données.<br/>1. Un fichier intitulé « PERSONNE » contenant les informations personnelles et les caractéristiques de chaque bénéficiaire ou demandeur.<br/>2. Un fichier intitulé « APA » contenant les informations sur le plan d'aide et les ressources de chaque bénéficiaire, ainsi que les montants versés au titre de l'APA.<br/>3. Un fichier intitulé « ASH » contenant les informations sur les ressources de chaque bénéficiaire de l'ASH ainsi que les montants versés au titre de l'ASH.<br/>Les trois fichiers comportent les groupes de variables suivants :<br/>1. Le fichier PERSONNE est composé d'une ligne par bénéficiaire ou demandeur, chaque personne ne devant apparaitre qu'une seule fois dans le fichier :</p>
+<p>
+<br/>- Département ;<br/>- Identifiant de l'individu (propre au département, non signifiant) ;<br/>- Sexe ;<br/>- Noms et prénoms ;<br/>- Adresse de naissance ;<br/>- Adresse de résidence ;<br/>- Situation matrimoniale ;<br/>- Nombre de proches aidants ;<br/>- Protection juridique ;<br/>- Date et décision d'attribution de la première et de la dernière demande ;<br/>- Dates d'ouverture des droits aux prestations ;<br/>- Type (s) de prestation (ASH, APA à domicile ou en établissement).</p>
+<p>
+<br/>2. Le fichier APA est composé d'une ligne par bénéficiaire ou demandeur de l'APA, chaque personne ne devant apparaître qu'une fois dans le fichier :</p>
+<p>
+<br/>- Département ;<br/>- Identifiant de l'individu (propre au département, non signifiant) ;<br/>- Dates d'ouverture et de fermeture des droits à l'APA à domicile ;<br/>- Dates d'ouverture et de fermeture des droits à l'APA en établissement ;<br/>- Revenu déclaré ;<br/>- Revenus au sens de l'APA ;<br/>- Dernier GIR de la personne ;<br/>- Date de la dernière évaluation GIR ;<br/>- Type d'APA de la dernière évaluation ;<br/>- Cotations des axes du GIR lors de la dernière évaluation ;<br/>- Adresse de l'établissement d'hébergement (si la personne est en établissement) ;<br/>- Date des six premières évaluations GIR ;<br/>- GIR des six premières évaluations ;<br/>- Type d'APA des six premières évaluations ;<br/>- Année d'évaluation des ressources ;<br/>- Montant mensuel du plan d'aide APA notifié ;<br/>- Type d'aide humaine notifié dans le plan d'aide ;<br/>- Montant de chacune des aides incluses dans le plan notifié ;<br/>- Montant du plan d'aide à la charge du bénéficiaire ;<br/>- Montant total de l'APA versé par le conseil départemental ;<br/>- Montant de l'APA versé par le CD pour l'aide humaine ;<br/>- Autres aides.</p>
+<p>
+<br/>3. Le fichier ASH est composé d'une ligne par bénéficiaire ou demandeur de l'ASH, chaque personne ne devant apparaître qu'une fois dans le fichier :</p>
+<p>
+<br/>- Date d'entrée en établissement ;<br/>- Dates d'ouverture et de fermeture des droits à l'ASH ;<br/>- Ressources annuelles prises en compte pour le calcul de l'ASH ;<br/>- Montant ASH versé par le conseil départemental ;<br/>- ASH : Montant de la participation du bénéficiaire ;<br/>- Nombre d'obligés alimentaires et liens avec le bénéficiaire ;<br/>- Montant de la participation des obligés alimentaires ;<br/>- Existence d'un recours en récupération des prestations.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">article D. 232-39-I du Code de l'action sociale et des familles</LIEN>
+</LIENS>
+</ARTICLE>

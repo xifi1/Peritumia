@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025579958</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/57/99/LEGIARTI000025579958.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-03-16</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822038" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751057A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822038">Arrêté du 3 mai 2007 relatif au diagnostic de performance énergétique pour les bâtiments existants à usage principal d'habitation proposés à la location en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2021-07-01" id_txt="LEGITEXT000006056466">Arrêté du 3 mai 2007 relatif au diagnostic de performance énergétique pour les bâtiments existants à usage principal d'habitation proposés à la location en France métropolitaine.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2012-03-16" id="LEGIARTI000006265509" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-03-16" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000025579958" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001497188" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dispositions du présent arrêté sont prises pour l'application des dispositions des articles R. 134-1 à R. 134-5 du code de la construction et de l'habitation, à l'exception des départements d'outre-mer, en ce qui concerne les locations de bâtiments existants à usage principal d'habitation. Tout diagnostic de performance énergétique fait l'objet d'une visite du bâtiment par la personne certifiée qui l'élabore. </p>
+<p>Au sens du présent arrêté :</p>
+<p>-les lots considérés sont les locaux pour lesquels de l'énergie est utilisée pour réguler la température intérieure pour une occupation humaine ;</p>
+<p>-par " énergie renouvelable produite par les équipements installés à demeure ", on entend la fourniture d'énergie renouvelable par un équipement situé dans le bâtiment, sur la parcelle ou à proximité immédiate ;</p>
+<p>-pour le cas du refroidissement, les émissions de gaz à effet de serre considérées ne prennent pas en compte les émissions de fluides frigorigènes ;</p>
+<p>-on entend par méthode conventionnelle toute méthode satisfaisant les dispositions de l'arrêté du 15 septembre 2006 relatif aux méthodes et procédures applicables au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000607412" datesignatexte="2006-09-15" id="JORFTEXT000000607412" naturetexte="ARRETE" nortexte="SOCU0611882A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 15 septembre 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000025509969" datesignatexte="2012-02-08" id="LEGIARTI000025517839" naturetexte="ARRETE" nortexte="DEVL1202651A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 février 2012 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043353421" datesignatexte="2021-03-31" id="LEGIARTI000043354941" naturetexte="ARRETE" nortexte="LOGL2107220A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 mars 2021 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896282" naturetexte="CODE" nortexte="" num="R134-5" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R134-5</LIEN>
+</LIENS>
+</ARTICLE>

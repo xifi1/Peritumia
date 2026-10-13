@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019674705</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/67/47/LEGIARTI000019674705.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-01-30</DATE_DEBUT>
+<DATE_FIN>2017-03-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000202384" date_publi="2000-01-29" date_signature="2000-01-17" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nor="DEFP0001096A" num="" num_parution_jo="0024">
+<TITRE_TXT c_titre_court="Arrêté du 17 janvier 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000202384">Arrêté du 17 janvier 2000 fixant la liste des écoles dont les élèves peuvent recevoir une rémunération particulière</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 janvier 2000" debut="2000-01-30" fin="2017-03-22" id_txt="LEGITEXT000019674702">Arrêté du 17 janvier 2000 fixant la liste des écoles dont les élèves peuvent recevoir une rémunération particulière</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-01-30" etat="ABROGE" fin="2017-03-22" id="LEGIARTI000019674705" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001385594" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">La liste des écoles prévue au deuxième alinéa de l'article 19 I de la loi du 13 juillet 1972 susvisé, dont les élèves peuvent recevoir une rémunération particulière, est fixée ainsi qu'il suit : </p>
+<p align="left">Ecole polytechnique ; </p>
+<p align="left">Ecole du commissariat de l'armée de terre ; </p>
+<p align="left">Ecole du commissariat de l'air ; </p>
+<p align="left">Ecole du commissariat de la marine ; </p>
+<p align="left">Ecole du service de santé des armées de Lyon ; </p>
+<p align="left">Ecole du service de santé des armées de Bordeaux ; </p>
+<p align="left">Ecole d'enseignement technique de l'armée de l'air.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000509303" datesignatexte="1972-07-13" id="LEGIARTI000006450985" naturetexte="LOI" nortexte="" num="19" numtexte="72-662" sens="source" typelien="CITATION">Loi n° 72-662 du 13 juillet 1972 - art. 19</LIEN>
+<LIEN cidtexte="JORFTEXT000034228255" datesignatexte="2017-03-13" id="LEGIARTI000034255079" naturetexte="ARRETE" nortexte="DEFH1706365A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 13 mars 2017 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038016111</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/01/61/LEGIARTI000038016111.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>59</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-01-01</DATE_DEBUT>
+<DATE_FIN>2021-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000721124" date_publi="1991-12-20" date_signature="1991-12-19" ministere="MINISTERE DE LA JUSTICE" nature="DECRET" nor="JUSC9120745D" num="91-1266" num_parution_jo="0296">
+<TITRE_TXT c_titre_court="Décret n° 91-1266 du 19 décembre 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000721124">Décret  n° 91-1266 du 19 décembre 1991 portant application de la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°91-1266 du 19 décembre 1991" debut="1992-01-01" fin="2021-01-01" id_txt="LEGITEXT000006078419">Décret n°91-1266 du 19 décembre 1991 portant application de la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1992-01-01" fin="2021-01-01" id="LEGISCTA000006094290">TITRE Ier : L'aide juridictionnelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-01-01" fin="2021-01-01" id="LEGISCTA000006119610">CHAPITRE III : Des formes de procéder</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-01-01" fin="2021-01-01" id="LEGISCTA000006137005">Section IV : Des recours contre les décisions des bureaux, de leurs sections ou de leurs présidents.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-01-01" etat="MODIFIE" fin="2007-07-28" id="LEGIARTI000006496309" num="59" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-07-28" etat="MODIFIE" fin="2018-07-01" id="LEGIARTI000006496310" num="59" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-07-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000037016535" num="59" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-01-01" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000038016111" num="59" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les recours sont formés par simple déclaration remise ou adressée par lettre recommandée avec demande d'avis de réception au bureau d'aide juridictionnelle qui a rendu la décision contestée.</p>
+<p>Les recours qui relèvent de la compétence du président de la cour administrative d'appel ou du président de la section du contentieux du Conseil d'Etat doivent être transmis directement à l'autorité de recours par voie électronique au moyen de l'application informatique mentionnée à l' article R. 414-1 du code de justice administrative , lorsqu'ils sont présentés par un avocat ou un avocat au Conseil d'Etat et à la Cour de cassation, et peuvent être transmis directement à l'autorité de recours par voie électronique, au moyen de l'application informatique mentionnée à l' article R. 414-6 du code de justice administrative , lorsqu'ils sont présentés par une personne physique ou une personne morale de droit privé, autre que celles chargées de la gestion permanente d'un service public, non représentée par un avocat.<br clear="none"/>
+<br clear="none"/>
+A peine de rejet, les recours mentionnés aux alinéas 1 et 2 du présent article doivent contenir l'exposé des faits et des motifs sur lesquels ils sont fondés et être accompagnés d'une copie de la décision attaquée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037879295" datesignatexte="2018-12-27" id="LEGIARTI000037974813" naturetexte="DECRET" nortexte="JUST1820532D" num="1" numtexte="2018-1280" sens="cible" typelien="MODIFIE">Décret n°2018-1280 du 27 décembre 2018 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042748211" datesignatexte="2020-12-28" id="LEGIARTI000042873180" naturetexte="DECRET" nortexte="JUST2022778D" num="189" numtexte="2020-1717" sens="cible" typelien="ABROGE">Décret n°2020-1717 du 28 décembre 2020 - art. 189</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000026821751" naturetexte="CODE" nortexte="" num="R414-1" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. R414-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000036781231" naturetexte="CODE" nortexte="" num="R414-6" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. R414-6</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006707897</ID>
+<ANCIEN_ID>SPHK7XXXXXX006AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/78/LEGIARTI000006707897.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1972-07-02</DATE_DEBUT>
+<DATE_FIN>1988-04-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000331031" date_publi="1956-12-20" date_signature="1956-12-14" ministere="" nature="DECRET" nor="" num="56-1294" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°56-1294 du 14 décembre 1956" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000331031">Décret n°56-1294 du 14 décembre 1956 APPLICATION DE L'ART. 72 DU D. DU 20 MAI 1955 (RELATIF AU STATUT GENERAL DU PERSONNEL DES ETABLISSEMENTS D'HOSPITALISATIONS)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°56-1294 du 14 décembre 1956" debut="1956-12-20" fin="1988-04-21" id_txt="LEGITEXT000006060762">Décret n°56-1294 du 14 décembre 1956 relatif à l'application de l'article 72 du décret n° 55-683 du 20 mai 1955 portant statut général du personnel des établissements d'hospitalisation, de soins ou de cure publics.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-12-20" etat="MODIFIE" fin="1972-07-02" id="LEGIARTI000006707896" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1972-07-02" etat="ABROGE" fin="1988-04-21" id="LEGIARTI000006707897" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Les dispositions des articles 13 et 14 du décret n° 59-310 du 14 février 1959 et celles des articles 1er à 4 de l'arrêté du 3 décembre 1959, concernant l'admission aux emplois publics de l'Etat, sont applicables à tout candidat à un emploi permanent des établissements visés à l'article L. 792 modifié du code de la santé publique.<br/>
+    Toutefois, sur décision de l'assemblée gestionnaire de l'établissement, et après avis, le cas échéant, de la commission de surveillance, les certificats médicaux prévus aux 1) et 2) de l'article 13 susvisé du décret du 14 février 1959 pourront être délivrés respectivement par un praticien de médecine générale et par un médecin phtisiologue attachés à l'établissement.<br/>
+    Par ailleurs, un examen médico-psycho-technique d'aptitude pourra être exigé pour l'admission à certains emplois qui seront désignés par les textes prévus à l'article L. 893 du code de la santé publique.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1959-12-03 art. 1 à 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000869668" datesignatexte="1955-05-20" id="JORFTEXT000000869668" naturetexte="DECRET" nortexte="" num="" numtexte="55-683" sens="source" typelien="TXT_SOURCE">Décret 55-683 1955-05-20 art. 72</LIEN>
+<LIEN cidtexte="JORFTEXT000000331031" datesignatexte="1956-12-14" id="LEGIARTI000006707938" naturetexte="DECRET" nortexte="" num="25" numtexte="56-1294" sens="cible" typelien="CITATION">Décret n°56-1294 du 14 décembre 1956 - art. 25 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000331031" datesignatexte="1956-12-14" id="LEGIARTI000006707899" naturetexte="DECRET" nortexte="" num="7" numtexte="56-1294" sens="cible" typelien="CITATION">Décret n°56-1294 du 14 décembre 1956 - art. 7 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000675600" datesignatexte="1959-02-14" id="JORFTEXT000000675600" naturetexte="DECRET" nortexte="" num="" numtexte="59-310" sens="source" typelien="CITATION">Décret 59-310 1959-02-14 art. 13, art. 14</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006695268" naturetexte="CODE" nortexte="" num="L792" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L792 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006695391" naturetexte="CODE" nortexte="" num="L893" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L893 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

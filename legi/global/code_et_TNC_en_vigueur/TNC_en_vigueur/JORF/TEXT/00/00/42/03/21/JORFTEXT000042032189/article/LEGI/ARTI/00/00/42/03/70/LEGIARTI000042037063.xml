@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037063</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/70/LEGIARTI000042037063.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>93</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359359">Titre II : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES SYSTÈMES EN COURANT CONTINU À HAUTE TENSION ET DES PARCS NON SYNCHRONES DE GÉNÉRATEURS RACCORDÉS EN COURANT CONTINU</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359366">Chapitre unique : Dispositions applicables aux utilisateurs soumis aux codes de réseaux européens</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037063" num="93" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032330" num="93" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour la mise en œuvre des exigences de l'article 13 et de l'article 48 du règlement UE n° 2016/1447 de la Commission, toute modification de la puissance active entre deux valeurs d'échange figurant au programme s'effectue selon une valeur de pente paramétrable, exprimée en MW par minute et modifiable par unité de conversion sur consigne du gestionnaire de réseau de transport.<br/>Plusieurs valeurs de pentes doivent pouvoir être définies entre 20 MW/minute et 5 000 MW/minute pour un même sens de transit, avec un pas de 1 MW/minute. Les pentes peuvent avoir une valeur différente selon le sens de transit dans la liaison.<br/>Le délai entre la prise en compte de la demande d'ajustement transmise par le gestionnaire de réseau de transport et le début de la variation de puissance active est de 5 minutes en situation normale d'exploitation du système électrique.<br/>La puissance active à la hausse ou à la baisse en cas de perturbation sur le réseau est modifiée suivant une consigne du gestionnaire de réseau de transport dans les conditions suivantes :</p>
+<p>
+<br/>- la liaison est capable de modifier sa puissance active en appliquant une variation de puissance, une consigne de puissance ou une limite de puissance, ainsi qu'une rampe ajustable lorsqu'une instruction du gestionnaire de réseau de transport est reçue ;<br/>- quelle que soit la puissance active injectée ou soutirée initialement, le système en courant continu à haute tension doit permettre d'annuler ou d'inverser automatiquement l'injection ou le soutirage de puissance active en moins de 2 secondes comptées à la réception de la consigne envoyée par le gestionnaire du réseau de transport ;<br/>- le délai entre la réception de la consigne du gestionnaire de réseau de transport et l'activation de la variation de puissance est strictement inférieur à 10 millisecondes ;<br/>- la pente est réglable entre 100 MW/minutes et Pmax/100 millisecondes et la variation de puissance doit pouvoir prendre toute valeur dans la plage [-2 x Pmax ; 2 × Pmax] ;<br/>- l'erreur statique de la puissance active doit être inférieure à 0,2 % de Pmax.</p>
+<p>
+<br/>L'activation de la variation de puissance active est inhibée dans les conditions suivantes :</p>
+<p>
+<br/>- à la réception d'une consigne du gestionnaire du réseau de transport, le système à courant continu en haute tension doit être en mesure de bloquer dans un délai de 10 secondes toute nouvelle modification de puissance active ;<br/>- Sur ordre du gestionnaire du réseau de transport, dans le cas où un mode de réglage de la fréquence activé induit une variation de fréquence de la zone synchrone de l'autre extrémité en dehors d'une plage prédéfinie paramétrable. Dans ce cas, le mode de réglage en cours ainsi que tout autre ordre lié au réglage de la fréquence sont bloqués par le système en courant continu à haute tension.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

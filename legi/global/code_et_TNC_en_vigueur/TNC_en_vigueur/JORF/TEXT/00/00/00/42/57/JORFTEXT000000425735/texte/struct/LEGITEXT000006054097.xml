@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006054097</ID>
+<ANCIEN_ID>RAIPX</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/40/LEGITEXT000006054097.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000425735</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRG0601441A</NOR>
+<DATE_PUBLI>2006-07-27</DATE_PUBLI>
+<DATE_TEXTE>2006-07-18</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2008-02-03</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000425735" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2006-07-27" fin="2999-01-01" id="LEGITEXT000006054097" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006099099" debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099099" niv="1" url="/LEGI/SCTA/00/00/06/09/90/LEGISCTA000006099099.xml">Chapitre Ier : Champ d'application, définitions.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006099100" debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099100" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099100.xml">Chapitre II : Restriction d'usages de certains produits d'origine animale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006099101" debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099101" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099101.xml">Chapitre III : Circuits des matières et conditions d'utilisation.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006099107" debut="2006-11-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099107" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099107.xml">Chapitre IV : Prévention des contaminations croisées en exploitations agricoles.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006099102" debut="2006-07-27" etat="ABROGE" fin="2006-10-01" id="LEGISCTA000006099102" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099102.xml">Chapitre IV : Prévention en exploitation agricole des contaminations croisées entre l'alimentation des animaux d'élevage et les protéines animales transformées destinées à être utilisées en tant que fertilisants ou supports de culture.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006099103" debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099103" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099103.xml">Chapitre V : Dispositions applicables lors d'échanges entre Etats membres, exportations et importations de produits contenant ou préparés à partir de matières d'origine animale, destinés à l'alimentation ou à la fabrication d'aliments des animaux d'élevage.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006099104" debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099104" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099104.xml">Chapitre VI : Attestations sanitaires figurant sur le certificat sanitaire ou le document commercial.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006099105" debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099105" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099105.xml">Chapitre VII : Dispositions finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006609941" num="11" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006099106" debut="2006-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006099106" niv="1" url="/LEGI/SCTA/00/00/06/09/91/LEGISCTA000006099106.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

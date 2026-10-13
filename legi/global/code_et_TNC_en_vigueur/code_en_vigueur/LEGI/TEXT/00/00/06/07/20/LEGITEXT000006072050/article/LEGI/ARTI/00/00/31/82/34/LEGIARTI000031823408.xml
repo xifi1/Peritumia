@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031823408</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/82/34/LEGIARTI000031823408.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D4161-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2017-12-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018464861">Partie réglementaire  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018532924">Quatrième partie : Santé et sécurité au travail </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018532922">Livre Ier : Dispositions générales </TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-10-11" fin="2017-12-29" id="LEGISCTA000029560008">Titre VI : Dispositions particulières à certains facteurs de risques professionnels et à la pénibilité </TITRE_TM>
+<TITRE_TM debut="2017-12-29" fin="2999-01-01" id="LEGISCTA000036409875">Titre VI : Dispositions relatives à la prévention des effets de l'exposition à certains facteurs de risques professionnels et au compte professionnel de prévention</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-10-11" fin="2016-01-01" id="LEGISCTA000029560010">Chapitre Ier : Fiche de prévention des expositions </TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2017-12-29" id="LEGISCTA000031823426">Chapitre Ier : Déclaration des expositions</TITRE_TM>
+<TITRE_TM debut="2017-12-29" fin="2999-01-01" id="LEGISCTA000036410070">Chapitre Ier : Facteurs de risques professionnels</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-01-01" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000029560426" num="D4161-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-01-01" etat="ABROGE" fin="2017-12-29" id="LEGIARTI000031823408" num="D4161-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'exposition des travailleurs au regard des seuils mentionnés à l'article D. 4161-2 est appréciée après application des mesures de protection collective et individuelle. </p>
+<br/>
+<p>   </p>
+<p>Lorsque la durée minimale d'exposition est décomptée en nombre d'heures an, le dépassement du seuil est apprécié en cumulant les durées pendant lesquelles se déroulent chacune des actions ou pendant lesquelles chacune des situations sont constatées.</p>
+<br/>
+<p>Lorsque, pour l'application de l'article D. 4161-2, l'employeur apprécie l'exposition d'un travailleur au travail de nuit, il ne prend pas en compte les nuits effectuées dans les conditions du travail en équipes successives alternantes. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031740873" datesignatexte="2015-12-30" id="LEGIARTI000031813634" naturetexte="DECRET" nortexte="ETST1526256D" num="1" numtexte="2015-1888" sens="cible" typelien="MODIFIE">Décret n°2015-1888 du 30 décembre 2015 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000036267944" datesignatexte="2017-12-27" id="LEGIARTI000036331569" naturetexte="DECRET" nortexte="MTRT1733597D" num="1" numtexte="2017-1769" sens="cible" typelien="ABROGE">Décret n°2017-1769 du 27 décembre 2017 - art. 1</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000029560224" naturetexte="CODE" nortexte="" num="D4161-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. D4161-2</LIEN>
+</LIENS>
+</ARTICLE>

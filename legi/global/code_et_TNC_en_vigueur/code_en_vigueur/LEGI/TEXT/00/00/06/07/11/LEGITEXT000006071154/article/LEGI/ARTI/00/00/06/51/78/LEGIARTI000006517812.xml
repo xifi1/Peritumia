@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006517812</ID>
+<ANCIEN_ID>PKXXXXXXXXX2X061R13A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/78/LEGIARTI000006517812.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R61-13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-08-03</DATE_DEBUT>
+<DATE_FIN>2022-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006095548">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006120203">Livre V : Des procédures d'exécution.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-08-03" fin="2999-01-01" id="LEGISCTA000006137425">Titre VII ter : Des modalités du placement sous surveillance électronique mobile à titre de mesure de sûreté</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-08-03" fin="2999-01-01" id="LEGISCTA000006151067">Chapitre II : Du traitement automatisé relatif au contrôle des personnes placées sous surveillance électronique mobile</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1984-01-01" etat="ABROGE" fin="1994-03-01" id="LEGIARTI000006517811" num="R61-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-08-03" etat="ABROGE" fin="2022-05-01" id="LEGIARTI000006517812" num="R61-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Le magistrat mentionné au deuxième alinéa de l'article R. 61-12 s'assure que les conditions dans lesquelles fonctionne le traitement lui permettent de respecter les dispositions du présent chapitre. <br/>
+<br/>Il peut procéder à toute vérification sur place et obtenir de l'autorité qui en est responsable tout renseignement relatif au fonctionnement du traitement, sans préjudice de ses possibilités d'accès aux informations enregistrées, conformément aux dispositions des articles R. 61-17 et R. 61-19. <br/>
+<br/>Il adresse un rapport annuel au garde des sceaux sur le fonctionnement du traitement.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305974" datesignatexte="1959-02-23" id="JORFTEXT000000305974" naturetexte="DECRET" nortexte="" num="" numtexte="59-318" sens="source" typelien="CODIFICATION">Décret 59-318 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000826519" datesignatexte="2007-08-01" id="LEGIARTI000006266757" naturetexte="DECRET" nortexte="JUSD0760009D" num="1" numtexte="2007-1169" sens="source" typelien="CREATION">Décret n°2007-1169 du 1 août 2007 - art. 1 () JORF 3 août 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000045471364" datesignatexte="2022-03-30" id="LEGIARTI000045481767" naturetexte="DECRET" nortexte="JUSK2200877D" num="8" numtexte="2022-479" sens="cible" typelien="ABROGE">Décret n°2022-479 du 30 mars 2022 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045491862" naturetexte="CODE" nortexte="" num="R544-20" numtexte="" sens="cible" typelien="CONCORDANCE">Code pénitentiaire - art. R544-20 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517809" naturetexte="CODE" nortexte="" num="R61-12" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R61-12</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517819" naturetexte="CODE" nortexte="" num="R61-17" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R61-17</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517824" naturetexte="CODE" nortexte="" num="R61-19" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R61-19</LIEN>
+</LIENS>
+</ARTICLE>

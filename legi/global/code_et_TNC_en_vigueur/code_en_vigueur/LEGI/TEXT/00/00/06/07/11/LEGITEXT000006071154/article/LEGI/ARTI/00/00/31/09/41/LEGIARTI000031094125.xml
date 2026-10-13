@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031094125</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/09/41/LEGIARTI000031094125.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A38</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-08-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095533">Partie Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-05-19" fin="2999-01-01" id="LEGISCTA000006120172">Livre IV</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-03-06" fin="2999-01-01" id="LEGISCTA000006137352">Titre XX : Du fichier national automatisé des empreintes génétiques.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1964-03-19" etat="ABROGE" fin="1968-06-09" id="LEGIARTI000006514628" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-05-19" etat="ABROGE" fin="2002-03-06" id="LEGIARTI000006514629" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-06" etat="MODIFIE" fin="2006-11-30" id="LEGIARTI000006514630" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-11-30" etat="MODIFIE" fin="2015-08-22" id="LEGIARTI000006514631" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-08-22" etat="MODIFIE" fin="2018-08-01" id="LEGIARTI000031094100" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031094125" num="A38" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les segments d'ADN sur lesquels portent les analyses destinées à l'identification génétique figurent dans le tableau ci-après :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>SEGMENT D'ADN OU "LOCUS" <p>selon la nomenclature internationale<br/>
+</p>
+</th>
+<th>
+<br/>LOCALISATION<br/>
+</th>
+</tr>
+<tr>
+<td>
+<br/>D3S1358 <p>VWA</p>
+<p>D8S1179</p>
+<p>D21S11</p>
+<p>D18S51</p>
+<p>TH01</p>
+<p>FGA</p>
+<p>D16S539</p>
+<p>D5S818</p>
+<p>D13S317</p>
+<p>D7S820</p>
+<p>CSF1PO</p>
+<p>TPOX</p>
+<p>D1S1656</p>
+<p>D2S441</p>
+<p>D10S1248</p>
+<p>D12S391</p>
+<p>D22S1045</p>
+<p>D2S1338</p>
+<p>D19S433</p>
+<p>Amélogénine<br/>
+</p>
+</td>
+<td>
+<br/>Chromosome 3 <p>Chromosome 12</p>
+<p>Chromosome 8</p>
+<p>Chromosome 21</p>
+<p>Chromosome 18</p>
+<p>Chromosome 11</p>
+<p>Chromosome 4</p>
+<p>Chromosome 16</p>
+<p>Chromosome 5</p>
+<p>Chromosome 13</p>
+<p>Chromosome 7</p>
+<p>Chromosome 5</p>
+<p>Chromosome 2</p>
+<p>Chromosome 1</p>
+<p>Chromosome 2</p>
+<p>Chromosome 10</p>
+<p>Chromosome 12</p>
+<p>Chromosome 22</p>
+<p>Chromosome 2</p>
+<p>Chromosome 19</p>
+<p>Chromosomes X et Y<br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Les analyses peuvent également porter sur les segments d'ADN suivants :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>SEGMENT D'ADN OU "LOCUS" <p>selon la nomenclature internationale<br/>
+</p>
+</th>
+<th>
+<br/>LOCALISATION<br/>
+</th>
+</tr>
+<tr>
+<td>
+<br/>Penta E <p>Penta D</p>
+<p>SE33 (ACTBP2)</p>
+<p>DYS391</p>
+<p>YINDEL<br/>
+</p>
+</td>
+<td align="left">
+<br/>Chromosome 15 <p>Chromosome 21</p>
+<p>Chromosome 6</p>
+<p>Chromosome Y</p>
+<p>Chromosome Y<br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031070093" datesignatexte="2015-08-10" id="LEGIARTI000031093177" naturetexte="ARRETE" nortexte="JUSD1517054A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 10 août 2015 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

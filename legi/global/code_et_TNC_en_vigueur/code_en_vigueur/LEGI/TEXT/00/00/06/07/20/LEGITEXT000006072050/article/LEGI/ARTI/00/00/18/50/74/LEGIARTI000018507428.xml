@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018507428</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/50/74/LEGIARTI000018507428.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R516-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1974-10-01</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2008-05-01" id="LEGISCTA000018507991">Livre V : Conflits du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-15" fin="2008-05-01" id="LEGISCTA000018507989">Titre Ier : Conflits individuels - Conseils de prud'hommes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-15" fin="2008-05-01" id="LEGISCTA000018507444">Chapitre VI : Procédure devant les conseils de prud'hommes.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-10-01" fin="2008-05-01" id="LEGISCTA000018507430">Section 2 : Assistance et représentation des parties.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1974-10-01" id="LEGIARTI000006810353" num="R516-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1974-10-01" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018507428" num="R516-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les parties sont tenues de comparaître en personne sauf à se faire représenter en cas de motif légitime.<br/>
+<br/>   Elles peuvent se faire assister.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018536074" naturetexte="CODE" nortexte="" num="R1453-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R1453-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018507405" naturetexte="CODE" nortexte="" num="R516-11" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R516-11 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006804708" naturetexte="CODE" nortexte="" num="R516-8" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. R516-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018507412" naturetexte="CODE" nortexte="" num="R516-9" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R516-9 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006804817" naturetexte="CODE" nortexte="" num="R519-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R519-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code du travail R516-17 (1974)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail R516-8 (1973)</LIEN>
+</LIENS>
+</ARTICLE>

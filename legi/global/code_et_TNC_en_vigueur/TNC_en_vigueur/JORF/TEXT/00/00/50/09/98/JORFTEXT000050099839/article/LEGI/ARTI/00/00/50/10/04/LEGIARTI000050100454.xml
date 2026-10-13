@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050100454</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/10/04/LEGIARTI000050100454.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-08-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000050099839" date_publi="2024-08-15" date_signature="2024-07-17" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREA2327144A" num="" num_parution_jo="0194">
+<TITRE_TXT c_titre_court="Arrêté du 17 juillet 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000050099839">Arrêté du 17 juillet 2024 portant classification des avions légers selon leur indice de performance sonore</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 juillet 2024" debut="2024-08-16" fin="2999-01-01" id_txt="LEGITEXT000050100407">Arrêté du 17 juillet 2024 portant classification des avions légers selon leur indice de performance sonore</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-08-16" fin="2999-01-01" id="LEGISCTA000050100411">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-08-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050100454" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000050099878" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>9. Calcul de la vitesse du son en fonction de la hauteur</p>
+<p>
+<br/>La vitesse du son à la hauteur de l'avion, exprimée en mètre par seconde, est fonction de la température à la hauteur du test en partant de l'hypothèse d'un gradient vertical de la température selon la hauteur.<br/>La vitesse du son en fonction de la hauteur est donnée par l'équation suivante :</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>où :</p>
+<p>
+<br/>- C20 est la vitesse du son dans l'air à la température T20, exprimée en mètre par seconde, C20 = 343,2 m/s ;<br/>- T20 est la température absolue à 20 degrés Celsius, T20 = 293,15 K ;<br/>- Tmesure est la température absolue mesurée, exprimée en Kelvin ;<br/>- β est le gradient vertical de température, β = - 0,0065 K/m ;<br/>- HT est la hauteur de test de l'aéronef exprimée en mètre.</p>
+<p>
+<br/>10. Calcul de la température absolue en fonction de la hauteur</p>
+<p>
+<br/>La température absolue à la hauteur de l'avion, exprimée en Kelvin, est calculée en partant de l'hypothèse d'un gradient vertical de la température fonction de la hauteur, selon la formule suivante :<br/>TT = (Tmesure + β × (HT))<br/>où :</p>
+<p>
+<br/>- Tmesure est la température absolue mesurée par la station météo, exprimée en Kelvin ;<br/>- β est le gradient vertical de température, β = - 0,0065 K/m ;<br/>- HT est la hauteur de test de l'aéronef exprimée en mètre.</p>
+<p>
+<br/>11. Calcul de la densité de l'air dans les conditions de test</p>
+<p>
+<br/>La densité de l'air est fonction de la pression atmosphérique du jour de l'essai et de la hauteur de l'avion, elle s'exprime selon la formule suivante :</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>où :</p>
+<p>
+<br/>- Pmesure est la pression mesurée par la station météo, exprimée en hectopascal ;<br/>- Pst est la pression dans les conditions standards, Pst = 1013,25 hPa ;<br/>- Tst est la température absolue dans les conditions standards, Tst = 288,15 K ;<br/>- β est le gradient vertical de température, β = - 0,0065 K/m ;<br/>- HT est la hauteur de Test de l'aéronef par rapport au sol exprimée en mètre ;<br/>- α est un coefficient, α = 
+      </p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>
+     = 5,256.</p>
+<p>
+<br/>INDEX</p>
+<p>
+<br/>%puissance : Pourcentage de puissance délivré par le moteur (en %).<br/>α : Coefficient (5,256).<br/>β : Gradient vertical de température (-0,0065 K/m)<br/>(M) : Correction d'absorption atmosphérique (en dB(A))<br/>1 : Correction de hauteur (en dB(A)).<br/>2 : Correction du nombre de Mach périphérique de l'hélice (en dB(A)).<br/>3 : Correction de la puissance moteur (en dB(A)).<br/>Perf : Correction de performance de l'aéronef (en dB(A)).<br/>σ : Ratio de densité de l'air.<br/>σR : Densité de l'air dans les conditions de référence (0,977).<br/>σT : Densité de l'air dans les conditions de d'essai.<br/>C<br/>C20 : Vitesse du son dans l'air à la température T20 (343,20 m/s).<br/>CALIPSO : Classification des Avions Légers selon leur Indice de Performance SOnore.<br/>CAS : Vitesse conventionnelle de l'aéronef (Calibrated Air Speed) (en m/s ou en kt ou en km/h).<br/>CEI : Commission électrotechnique internationale.<br/>CR : Vitesse du son à la hauteur de référence de l'avion (339,32 m/s).<br/>CT : Vitesse du son à la hauteur de test de l'avion (en m/s).<br/>D<br/>D : Diamètre de l'hélice (en m).<br/>D15 : Distance de décollage aux 15 mètres, à la masse maximale au décollage certifiée et à la puissance maximale de décollage sur piste en dur (en m).<br/>DGAC : Direction générale de l'aviation civile.<br/>DGPS : GPS différentiel (Differential Global Positioning System).<br/>H<br/>HR : Hauteur de l'aéronef dans les conditions de référence (243,84 m).<br/>HT : Hauteur de l'aéronef lors des essais (en m).<br/>I<br/>I% : Intervalle de pourcentage de puissance moteur entre deux séries de mesure.<br/>IAS : Vitesse indiquée de l'aéronef (Indicated Air Speed) (en m/s ou en kt ou en km/h).<br/>IP : Indice de performance de l'aéronef (en dB(A)).<br/>IPNC : Indice de performance non corrigé de la correction de performance de l'aéronef (en dBA).<br/>Ipa : Intervalle de pression d'admission entre deux séries de mesure.<br/>IRPM : Intervalle de vitesse de rotation de l'hélice entre deux séries de mesure.<br/>L<br/>LASmax : Niveau maximal de pression acoustique pondéré fréquentiellement A et temporellement Slow (en dB(A)).<br/>LpA : Niveau de pression acoustique avec la pondération fréquentielle A, et la pondération temporelle Slow (en dB(A)).<br/>(LpA)REF : Niveau de pression acoustique dans les conditions de référence corrigé, (en dB(A)).<br/>(LpA)REG : Niveau de pression acoustique calculé à partir de l'équation de régression polynomiale (en dB(A)).<br/>(LpA)TEST : Niveau de pression acoustique mesuré lors du survol de l'aéronef (en dB(A)).<br/>M<br/>MR : Nombre de Mach périphérique de l'hélice dans les conditions de référence.<br/>MT : Nombre de Mach périphérique de l'hélice dans les conditions de test.<br/>N<br/>N : Vitesse de rotation de l'hélice (en tour par minute).<br/>P<br/>Pa : Pression d'admission du moteur (in.Hg ou mm.Hg).<br/>Pam : Pression d'admission maximale du moteur visée lors des essais (in.Hg ou mm.Hg).<br/>Pmesure : Pression mesurée (hPa).<br/>Pst : Pression dans les conditions standards (1013,25 hPa).<br/>R<br/>R/C : Vitesse ascensionnelle optimale à la masse maximale au décollage certifiée et à la puissance maximale de décollage (en m/s).<br/>RPM : Nombre de tour par minute de l'hélice (Rotation Per Minute).<br/>S<br/>STAC : Service technique de l'aviation civile.<br/>T<br/>T20 : Température absolue à 20 degrés Celsius (293,15 K).<br/>TAS : Vitesse vraie de l'aéronef (True Air Speed) (en m/s).<br/>TASR : Vitesse vraie de l'aéronef (True Air Speed) dans les conditions de référence (en m/s).<br/>TAST : Vitesse vraie de l'aéronef (True Air Speed) dans les conditions d'essai (en m/s).<br/>Tmesure : Température absolue mesurée (en K).<br/>TR : Température absolue standard à la hauteur de référence (286,57 K).<br/>Tst : Température absolue dans les conditions standards (288,15 K).<br/>TT : Température absolue à la hauteur d'essai (en K).<br/>V<br/>Vy : Vitesse de montée correspondant à R/C à la puissance maximale de décollage (en m/s).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

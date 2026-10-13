@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051732744</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/73/27/LEGIARTI000051732744.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe III</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-06-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046850933" date_publi="2023-01-01" date_signature="2022-12-31" ministere="Ministère de la santé et de la prévention" nature="ARRETE" nor="SPRH2235892A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046850933">Arrêté du 31 décembre 2022 relatif aux modalités de versement des ressources des établissements de santé par les caisses d'assurance maladie ou par la caisse nationale militaire de sécurité sociale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2022" debut="2023-01-02" fin="2999-01-01" id_txt="LEGITEXT000046889392">Arrêté du 31 décembre 2022 relatif aux modalités de versement des ressources des établissements de santé par les caisses d'assurance maladie ou par la caisse nationale militaire de sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2023-01-02" fin="2999-01-01" id="LEGISCTA000046889410">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-01-01" etat="MODIFIE" fin="2025-06-14" id="LEGIARTI000048912029" num="Annexe III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-06-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051732744" num="Annexe III" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 5 de l’arrêté du 19 décembre 2023 (NOR : SPRH2334455A), ces dispositions entrent en vigueur le 1er janvier 2024.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">MODALITÉS DE VALORISATION DE LA PART ACTIVITÉ DU FINANCEMENT DES ACTIVITÉS DE SOINS MÉDICAUX ET DE RÉADAPTATION</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>DONNÉES</th>
+<th>VARIABLES</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Tarifs des séjours GMT</td>
+<td align="center">
+<br/>
+			GMT</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Nombre de jours de présence</td>
+<td align="center">
+<br/>
+			NBJP</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Nombre de jours de présence pour le dénombrement des TNJP</td>
+<td align="center">
+<br/>
+			NBJP TNJP</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfaits journaliers hospitaliers FJH (incluant le forfait journalier ainsi que le forfait journalier de sortie)</td>
+<td align="center">
+<br/>
+			FJH</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfaits journaliers FJ</td>
+<td align="center">
+<br/>
+			FJ</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Tarification nationale journalière de prestation</td>
+<td align="center">
+<br/>
+			TNJP</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Taux de remboursement TR</td>
+<td align="center">
+<br/>
+			TR</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coefficient géographique CG</td>
+<td align="center">
+<br/>
+			CG</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coefficient prudentiel CP</td>
+<td align="center">
+<br/>
+			CP</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coefficient de spécialisation CSP</td>
+<td align="center">
+<br/>
+			CSP</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Coefficient relatif aux dispositifs de revalorisation salariale des personnels médicaux et non médicaux (coefficient Ségur)</td>
+<td align="center">
+<br/>
+			CS</td>
+</tr>
+</tbody>
+</table>
+
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT AVEC UN TICKET MODÉRATEUR À 20 %</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur M _ TM</td>
+<td align="center">
+<br/>
+			M _ TM = (TNJP × NBJP TNJP) * (1-TR)<br/>
+<br/>
+			Avec NBJP TNJP ≤ 30</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			M _ FJH = (FJ × NBJP + FJ (1)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier M _ FJ</td>
+<td align="center">
+<br/>
+			M _ FJ = (FJ × NBJP)</td>
+</tr>
+<tr>
+<td align="left" colspan="2">
+<br/>
+			Montant payé par l'assurance maladie AMO :</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-si M _ TM &lt; M _ FJH</td>
+<td align="center">
+<br/>
+			M _ AMO = (GMT × CG x CP x CSP x CS) × TR-(M _ FJ-M _ TM)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-si M _ TM &gt; M _ FJH</td>
+<td align="center">
+<br/>
+			M _ AMO = (GMT × CG × x CP x CSP x CS) × TR</td>
+</tr>
+<tr>
+<td align="left" colspan="2">
+<br/>
+			(1) Le patient acquitte le forfait journalier le jour de sortie.</td>
+</tr>
+</tbody>
+</table>
+
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT EXONÉRÉ DU TM<br/>
+<br/>
+			ET NON EXONÉRÉ DU FORFAIT JOURNALIER</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur M _ TM</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			M _ FJH = (FJ × NBJP) + FJ</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = (GMT × CG x CP x CSP x CS)-((FJ × NBJP) + FJ)</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			CAS DE PATIENT EXONÉRÉ DU TM ET DU FORFAIT JOURNALIER</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur M _ TM</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = GMT × CG x CP x CSP x CS</td>
+</tr>
+</tbody>
+</table>
+
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			CAS DE PATIENT PRIS EN CHARGE À 100 %<br/>
+<br/>
+			soumis au TM de 24 € et non exonéré du forfait journalier</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur forfaitaire M _ TMF</td>
+<td align="center">
+<br/>
+			24 euros</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			M _ FJ = (FJ × NBJP) + FJ</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = (GMT × CG x CP x CSP x CS)-((FJ × NBJP) + FJ)-24</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			CAS DE PATIENT PRIS EN CHARGE À 100 %<br/>
+<br/>
+			soumis au TM de 24 € et exonéré du forfait journalier</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Ticket modérateur forfaitaire M _ TMF</td>
+<td align="center">
+<br/>
+			24 euros</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Forfait journalier hospitalier M _ FJH</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Montant payé par l'assurance maladie AMO</td>
+<td align="center">
+<br/>
+			M _ AMO = (GMT × CG x CP x CSP x CS)-24</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051724940" datesignatexte="2025-06-04" id="LEGIARTI000051728474" naturetexte="ARRETE" nortexte="TSSH2514759A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 4 juin 2025 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

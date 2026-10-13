@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043182272</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/18/22/LEGIARTI000043182272.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2021-02-26</DATE_DEBUT>
+<DATE_FIN>2023-11-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027262791" date_publi="2013-04-03" date_signature="2013-03-08" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVR1306719A" num="" num_parution_jo="0078">
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027262791">Arrêté du 8 mars 2013 fixant les conditions d'achat de l'électricité produite par les installations utilisant l'énergie mécanique du vent situées dans des zones particulièrement exposées au risque cyclonique et disposant d'un dispositif de prévision et de lissage de la production</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 2013" debut="2013-04-04" fin="2999-01-01" id_txt="LEGITEXT000027264158">Arrêté du 8 mars 2013 fixant les conditions d'achat de l'électricité produite par les installations utilisant l'énergie mécanique du vent situées dans des zones particulièrement exposées au risque cyclonique et disposant d'un dispositif de prévision et de lissage de la production</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-04-04" fin="2999-01-01" id="LEGISCTA000027264161">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-04-04" etat="MODIFIE" fin="2021-02-26" id="LEGIARTI000027264189" num="Annexe II" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-02-26" etat="MODIFIE" fin="2023-11-18" id="LEGIARTI000043182272" num="Annexe II" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-11-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048420925" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">PRÉVISION DE LA PRODUCTION ET AUTRES DISPOSITIONS TECHNIQUES</p>
+<p>
+<br/>
+a) Prévisions de production :<br/>
+<br/>
+Chaque jour J-1 avant l'heure définie dans la convention d'exploitation (heure locale), le producteur doit fournir au gestionnaire du système électrique, la disponibilité et la production de son installation qu'il prévoit d'injecter sur le réseau le lendemain (jour J). La disponibilité et la prévision devront être données au pas demi-horaire, où pour chaque demi-heure h sont renseignées la disponibilité et la production prévisionnelle de l'installation pendant la période de trente minutes débutant à la demi-heure h.<br/>
+<br/>
+Chaque année n, après la date anniversaire du contrat, le gestionnaire de réseau analyse l'écart entre la prévision de la production envoyée par le producteur en J-1 et la production effective demi-horaire établie à partir de la courbe de charge constatée de l'installation. Les demi-heures pendant lesquelles l'installation a reçu une consigne de déconnexion ou de limitation de puissance ne sont pas prises en compte.<br/>
+<br/>
+Il établit la distribution des écarts relatifs, c'est-à-dire rapportés à la production effective, observés sur chaque demi-heure, et calcule la valeur E égale à la moyenne des écarts compris entre le 5e et le 95e centile. Il détermine ensuite le coefficient de la qualité de la prévision pour l'année n, Cqualité, n de la façon suivante : si E &lt; = 5 %, Cqualité = 1, sinon Cqualité = 1-1, 05xE.<br/>
+<br/>
+b) Compensation des déconnexions et limitations de puissance :<br/>
+<br/>
+En application de l'article 22 de l'arrêté du 23 avril 2008, le gestionnaire de réseau public peut demander au producteur de limiter ou d'interrompre immédiatement sa production.<br/>
+<br/>
+Les modalités, notamment de retour à une injection maximale, sont précisées dans la convention d'exploitation liant le producteur et le gestionnaire de réseau public.<br/>
+<br/>
+Si le producteur a correctement mis en œuvre l'ordre de déconnexion envoyé par le gestionnaire de système, la rémunération de l'énergie non injectée est déterminée conformément aux dispositions ci-dessous. Si l'ordre de déconnexion ou de limitation n'a été respecté, l'énergie injectée excédentaire, au-delà du seuil fixé par la consigne, n'est pas rémunérée.<br/>
+<br/>
+Il est défini une compensation de l'énergie non injectée, notée Co et exprimée en centimes d'euros, de la façon suivante :<br/>
+<br/>
+Co = Cqualité, n. T.</p>
+<p>
+<br/>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>
+<br/>
+formule dans laquelle :</p>
+<p>
+<br/>
+-Cqualité, n est le coefficient de la qualité de la prévision pour l'année n ;<br/>
+<br/>
+-T est le tarif applicable indexé défini dans l'annexe 1, exprimé en €/ MWh ;<br/>
+<br/>
+-Pi est la prévision de la production envoyée par le producteur en J-1 pour la demi-heure i, nulle si aucune prévision n'a été envoyée, exprimée en MWh ;<br/>
+<br/>
+-Ni est le nombre de minutes de la demi-heure i durant lesquelles l'installation a reçu une consigne de déconnexion ou de limitation de puissance ;<br/>
+<br/>
+-Di est la consigne de déconnexion ou de limitation de puissance envoyée par le gestionnaire de réseau public de distribution, exprimée en MWh ;<br/>
+<br/>
+-Ceff, i vaut 1 si l'ordre de déconnexion ou de limitation a été respecté durant la demi-heure i, 0 sinon.</p>
+<p>
+<br/>
+Dans le cas où, pour une demi-heure i, Cqualité, n Pi est inférieur à la consigne Di, aucune compensation n'est calculée pour cette demi-heure.<br/>
+<br/>
+La compensation financière sera calculée sur une année contractuelle, c'est-à-dire entre deux dates d'anniversaire du contrat, et indiquée par le producteur sur la facture suivant la date d'anniversaire du contrat après l'envoi par le gestionnaire de réseau du coefficient Cqualité, n au cocontractant et au producteur.<br/>
+<br/>
+c) Tenue en fréquence et en tension :<br/>
+<br/>
+Les conditions de tenue en tension et en fréquence que doit respecter l'installation sont définies au sein de l'arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043178836" datesignatexte="2021-02-12" id="LEGIARTI000043180331" naturetexte="ARRETE" nortexte="TRER2105250A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 12 février 2021 - art.</LIEN>
+</LIENS>
+</ARTICLE>

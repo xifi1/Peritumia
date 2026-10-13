@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006811925</ID>
+<ANCIEN_ID>TXXXXXXXXXX0950R0220XX0A</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/19/LEGIARTI000006811925.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R950-22</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1983-03-26</DATE_DEBUT>
+<DATE_FIN>1985-05-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-03-26" fin="1987-02-28" id="LEGISCTA000006128515">Livre IX : FORMATION PROFESSIONNELLE DANS LE CADRE DE LA FORMATION PERMANENTE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-03-26" fin="1987-02-28" id="LEGISCTA000006143114">Titre V : MODALITES D'APPLICATION DES ARTICLES L950-1 A L950-10</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-03-26" fin="1985-05-18" id="LEGISCTA000006158232">SECTION 5 : CONTROLE DE LA PARTICIPATION DES EMPLOYEURS</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-03-26" etat="MODIFIE" fin="1985-05-18" id="LEGIARTI000006811925" num="R950-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-05-18" etat="MODIFIE" fin="1993-03-13" id="LEGIARTI000006811926" num="R950-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-13" etat="MODIFIE" fin="2002-12-18" id="LEGIARTI000006811927" num="R950-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-12-18" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018508660" num="R950-22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   La comptabilité des organismes formateurs est tenue conformément au plan comptable général ou, le cas échéant, à un plan comptable professionnel établi par application des dispositions des articles 9 et 10 du décret du 13 avril 1962 susvisé. <br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000850079" datesignatexte="1962-04-13" id="JORFTEXT000000850079" naturetexte="DECRET" nortexte="" num="" numtexte="62-470" sens="source" typelien="CITATION">Décret 62-470 1962-04-13 ART. 9, ART. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000683313" datesignatexte="1983-03-21" id="JORFTEXT000000683313" naturetexte="DECRET" nortexte="" num="" numtexte="83-235" sens="source" typelien="CREATION">Décret 83-235 1983-03-21 ART. 7 JORF 26 MARS 1983</LIEN>
+<LIEN cidtexte="JORFTEXT000000333377" datesignatexte="1985-04-03" id="JORFTEXT000000333377" naturetexte="DECRET" nortexte="" num="" numtexte="85-531" sens="source" typelien="ABROGATION">Décret 85-531 1985-04-03 ART. 7 JORF 18 MAI 1985</LIEN>
+<LIEN cidtexte="LEGITEXT000006069569" datesignatexte="2999-01-01" id="LEGIARTI000006296279" naturetexte="CODE" nortexte="" num="383 bis A" numtexte="" sens="cible" typelien="CITATION">CODE GENERAL DES IMPOTS ANNEXE 2, CGIAN2. - art. 383 bis A (P)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811724" naturetexte="CODE" nortexte="" num="R950-18" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. R950-18 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811724" naturetexte="CODE" nortexte="" num="R950-18" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. R950-18 (T)</LIEN>
+</LIENS>
+</ARTICLE>

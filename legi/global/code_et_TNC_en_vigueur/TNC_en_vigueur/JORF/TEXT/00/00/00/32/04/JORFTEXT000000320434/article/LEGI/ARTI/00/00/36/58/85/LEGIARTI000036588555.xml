@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036588555</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/58/85/LEGIARTI000036588555.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-01-01</DATE_DEBUT>
+<DATE_FIN>2022-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320434" date_publi="1984-01-27" date_signature="1984-01-26" ministere="" nature="LOI" nor="" num="84-53" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 84-53 du 26 janvier 1984" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000320434">LOI n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 84-53 du 26 janvier 1984" debut="1984-01-27" fin="2222-02-22" id_txt="LEGITEXT000006068842">Loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale (1).</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1984-01-27" fin="2999-01-01" id="LEGISCTA000006086313">Chapitre II : Dispositions relatives aux organes de la fonction publique territoriale</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-02-21" fin="2999-01-01" id="LEGISCTA000006115813">Section III : Les centres de gestion.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-27" etat="MODIFIE" fin="1985-11-23" id="LEGIARTI000006366642" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-11-23" etat="MODIFIE" fin="1987-07-16" id="LEGIARTI000006366643" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-07-16" etat="MODIFIE" fin="2007-02-21" id="LEGIARTI000006366644" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-02-21" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000006366645" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-01-01" etat="ABROGE" fin="2022-03-01" id="LEGIARTI000036588555" num="19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La Ville de Paris ainsi que ses établissements publics assurent l'ensemble des tâches de gestion et de formation de leur personnel sans intervention du Centre national de la fonction publique territoriale ni d'un centre de gestion.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="JORFTEXT000000320434" naturetexte="LOI" nortexte="" num="" numtexte="84-53" sens="source" typelien="CITATION">LOI n° 84-53 du 26 janvier 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366611" naturetexte="LOI" nortexte="" num="14" numtexte="84-53" sens="source" typelien="CITATION">LOI n° 84-53 du 26 janvier 1984 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000022009923" datesignatexte="2010-03-22" id="LEGITEXT000022011184" naturetexte="DECRET" nortexte="BCFF0930960D" num="" numtexte="2010-311" sens="cible" typelien="CITATION">Décret n°2010-311
+ du 22 mars 2010 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000036585048" datesignatexte="2018-02-08" id="LEGIARTI000036585782" naturetexte="ORDONNANCE" nortexte="INTX1720057R" num="3" numtexte="2018-74" sens="cible" typelien="MODIFIE">Ordonnance n°2018-74 du 8 février 2018 - art. 3</LIEN>
+
+<LIEN cidtexte="JORFTEXT000039434743" datesignatexte="2019-11-29" id="LEGITEXT000039436789" naturetexte="DECRET" nortexte="CPAF1929375D" num="" numtexte="2019-1266" sens="cible" typelien="CITATION">Décret n°2019-1266 du 29 novembre 2019 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000044411525" datesignatexte="2021-11-24" id="LEGIARTI000044415246" naturetexte="ORDONNANCE" nortexte="TFPF2121004R" num="3" numtexte="2021-1574" sens="cible" typelien="ABROGE">Ordonnance n°2021-1574 du 24 novembre 2021 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000044426206" naturetexte="CODE" nortexte="" num="L422-27" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. L422-27 (V)</LIEN>
+</LIENS>
+</ARTICLE>

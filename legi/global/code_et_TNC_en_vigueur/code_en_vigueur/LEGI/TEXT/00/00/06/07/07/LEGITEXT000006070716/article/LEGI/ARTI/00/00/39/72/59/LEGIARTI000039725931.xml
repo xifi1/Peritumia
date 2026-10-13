@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039725931</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/72/59/LEGIARTI000039725931.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1460</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2999-01-01" id="LEGISCTA000006089134">Livre IV : L'arbitrage.</TITRE_TM>
+<TITRE_TM debut="1976-01-01" fin="1981-05-14" id="LEGISCTA000048519028">Livre IV : L'arbitrage.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2011-05-01" id="LEGISCTA000006117269">Titre Ier : Les conventions d'arbitrage.</TITRE_TM>
+<TITRE_TM debut="2011-05-01" fin="2999-01-01" id="LEGISCTA000023450934">Titre Ier : L'arbitrage interne.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2011-05-01" id="LEGISCTA000006135976">Chapitre II : Le compromis.</TITRE_TM>
+<TITRE_TM debut="2011-05-01" fin="2999-01-01" id="LEGISCTA000023450938">Chapitre II : Le tribunal arbitral</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-05-14" etat="MODIFIE" fin="2011-05-01" id="LEGIARTI000006412647" num="1460" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000023450835" num="1460" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039725931" num="1460" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 24 du décret n° 2019-1419 du 20 décembre 2019, les dispositions qui résultent du décret précité s'appliquent aux demandes introduites à compter du 1er janvier 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le juge d'appui est saisi soit par une partie, soit par le tribunal arbitral ou l'un de ses membres. </p>
+<p>Le juge statue selon la procédure accélérée au fond. </p>
+<p>Le juge d'appui statue par jugement non susceptible de recours. Toutefois, ce jugement peut être frappé d'appel lorsque le juge déclare n'y avoir lieu à désignation pour une des causes prévues à l'article 1455.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000000518652" datesignatexte="1980-05-14" id="LEGIARTI000006482310" naturetexte="DECRET" nortexte="" num="20" numtexte="80-354" sens="source" typelien="CONCORDANCE">Décret n°80-354 du 14 mai 1980 - art. 20 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000039655869" datesignatexte="2019-12-20" id="LEGIARTI000039661106" naturetexte="DECRET" nortexte="JUSC1931916D" num="5" numtexte="2019-1419" sens="cible" typelien="MODIFIE">Décret n°2019-1419 du 20 décembre 2019 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006412642" naturetexte="CODE" nortexte="" num="1455" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 1455 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000023450642" naturetexte="CODE" nortexte="" num="1506" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1506 (V)</LIEN>
+</LIENS>
+</ARTICLE>

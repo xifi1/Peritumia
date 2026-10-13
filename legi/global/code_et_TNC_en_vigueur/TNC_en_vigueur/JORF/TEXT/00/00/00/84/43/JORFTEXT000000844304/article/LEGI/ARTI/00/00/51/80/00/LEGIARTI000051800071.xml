@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051800071</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/80/00/LEGIARTI000051800071.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1793-09-01</DATE_DEBUT>
+<DATE_FIN>1957-03-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000844304" date_publi="2999-01-01" date_signature="1793-09-01" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 1er septembre 1793" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000844304">Loi du 1er septembre 1793 qui rapporte la loi du 30  août 1792, relative aux ouvrages dramatiques, et ordonne l'exécution de celles des 13 janvier 1791 et 19 juillet dernier</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 1er septembre 1793" debut="1793-09-01" fin="2999-01-01" id_txt="LEGITEXT000051799919">Loi du 1er septembre 1793 qui rapporte la loi du 30  août 1792, relative aux ouvrages dramatiques, et ordonne l'exécution de celles des 13 janvier 1791 et 19 juillet dernier</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1793-09-01" etat="ABROGE" fin="1957-03-14" id="LEGIARTI000051800071" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La convention nationale rapporte la loi du 30 août 1792, relative aux ouvrages dramatiques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000315384" datesignatexte="1957-03-11" id="LEGIARTI000006466042" naturetexte="LOI" nortexte="" num="77" numtexte="57-298" sens="source" typelien="ABROGATION">Loi n°57-298 du 11 mars 1957 - art. 77 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

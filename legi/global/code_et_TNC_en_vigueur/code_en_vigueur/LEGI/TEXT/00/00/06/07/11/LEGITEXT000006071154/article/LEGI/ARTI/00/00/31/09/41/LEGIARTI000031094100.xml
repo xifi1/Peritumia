@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031094100</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/09/41/LEGIARTI000031094100.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A38</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2015-08-22</DATE_DEBUT>
+<DATE_FIN>2018-08-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095533">Partie Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-05-19" fin="2999-01-01" id="LEGISCTA000006120172">Livre IV</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-03-06" fin="2999-01-01" id="LEGISCTA000006137352">Titre XX : Du fichier national automatisé des empreintes génétiques.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1964-03-19" etat="ABROGE" fin="1968-06-09" id="LEGIARTI000006514628" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-05-19" etat="ABROGE" fin="2002-03-06" id="LEGIARTI000006514629" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-06" etat="MODIFIE" fin="2006-11-30" id="LEGIARTI000006514630" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-11-30" etat="MODIFIE" fin="2015-08-22" id="LEGIARTI000006514631" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-08-22" etat="MODIFIE" fin="2018-08-01" id="LEGIARTI000031094100" num="A38" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031094125" num="A38" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les analyses destinées à l'identification génétique peuvent ne porter que sur les seuls segments d'ADN figurant dans le tableau ci-après : </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>SEGMENT D'ADN OU "LOCUS" <br/>selon la nomenclature internationale <br/>
+</th>
+<th>
+<br/>LOCALISATION <br/>
+</th>
+</tr>
+<tr>
+<td>
+<br/>D3S1358 <p>VWA </p>
+<p>D8S1179 </p>
+<p>D21S11 </p>
+<p>D18S51 </p>
+<p>TH01 </p>
+<p>FGA </p>
+<p>D16S539 </p>
+<p>D5S818 </p>
+<p>D13S317 </p>
+<p>D7S820 </p>
+<p>CSF1PO </p>
+<p>TPOX </p>
+<p>Amélogénine <br/>
+</p>
+</td>
+<td>
+<br/>Chromosome 3 <p>Chromosome 12 </p>
+<p>Chromosome 8 </p>
+<p>Chromosome 21 </p>
+<p>Chromosome 18 </p>
+<p>Chromosome 11 </p>
+<p>Chromosome 4 </p>
+<p>Chromosome 16 </p>
+<p>Chromosome 5 </p>
+<p>Chromosome 13 </p>
+<p>Chromosome 7 </p>
+<p>Chromosome 5 </p>
+<p>Chromosome 2 </p>
+<p>Chromosomes X et Y <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Elles portent alors également sur deux au moins des quatre segments d'ADN suivants : </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>SEGMENT D'ADN OU "LOCUS" <br/>selon la nomenclature internationale <br/>
+</th>
+<th>
+<br/>LOCALISATION <br/>
+</th>
+</tr>
+<tr>
+<td>
+<br/>D2S1338 <p>D19S433 </p>
+<p>Penta E </p>
+<p>Penta D <br/>
+</p>
+</td>
+<td align="left">
+<br/>Chromosome 2 <p>Chromosome 19 </p>
+<p>Chromosome 15 </p>
+<p>Chromosome 21 <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>Elles peuvent également porter sur le segment suivant : </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>SEGMENT D'ADN OU "LOCUS" <p>selon la nomenclature internationale <br/>
+</p>
+</th>
+<th>
+<br/>LOCALISATION <br/>
+</th>
+</tr>
+<tr>
+<td>
+<br/>SE33 (ACTBP2) <br/>
+</td>
+<td align="left">
+<br/>Chromosome 6<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031070093" datesignatexte="2015-08-10" id="LEGIARTI000031093179" naturetexte="ARRETE" nortexte="JUSD1517054A" num="2" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 10 août 2015 - art. 2 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1958-12-23</LIEN>
+</LIENS>
+</ARTICLE>

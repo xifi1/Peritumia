@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050548081</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/54/80/LEGIARTI000050548081.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R211-545</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-02-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000044416551" date_publi="2021-12-06" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général de la fonction publique" debut="2022-03-01" fin="2999-01-01" id_txt="LEGITEXT000044416551">Code général de la fonction publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2025-02-01" fin="2999-01-01" id="LEGISCTA000050525706">PARTIE RÉGLEMENTAIRE </TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-02-01" fin="2999-01-01" id="LEGISCTA000050546801">Livre II : EXERCICE DU DROIT SYNDICAL ET DIALOGUE SOCIAL</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-02-01" fin="2999-01-01" id="LEGISCTA000050546803">Titre Ier : REPRÉSENTATION DES AGENTS ET GARANTIES DE L'EXERCICE DU DROIT SYNDICAL</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-02-01" fin="2999-01-01" id="LEGISCTA000050546805">Chapitre Ier : REPRÉSENTATION DES AGENTS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-02-01" fin="2999-01-01" id="LEGISCTA000050547969">Section 6 : Vote électronique par internet pour les élections professionnelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-02-01" fin="2999-01-01" id="LEGISCTA000050548057">Sous-section 5 : Préparation et déroulement du scrutin</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-02-01" fin="2999-01-01" id="LEGISCTA000050548079">Paragraphe 2 : Chiffrement de l'urne et scellement du système de vote électronique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050548081" num="R211-545" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au premier alinéa de l’article 32 du décret n° 2024-1038 du 6 novembre 2024, par dérogation aux dispositions de l'article 30, les dispositions de la section 6 du chapitre Ier du titre Ier du livre II du code général de la fonction publique relatives au vote électronique par internet pour les élections professionnelles entrent en vigueur en vue du prochain renouvellement général des instances de dialogue social dans la fonction publique.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Au moins un fragment de la clé privée de déchiffrement, associée à la clé publique de chiffrement, est attribué au président du bureau de vote électronique, ainsi qu'au secrétaire de ce bureau.<br/>Au moins deux tiers des fragments de la clé privée de déchiffrement sont attribués aux délégués et à leurs suppléants.<br/>Un même membre de bureau de vote électronique ne peut pas être attributaire de plus de deux fragments de la clé privée de déchiffrement.<br/>Lorsqu'un délégué est attributaire d'au moins un fragment de la clé privée de déchiffrement, son suppléant est attributaire du même nombre de fragments de la clé de déchiffrement. Le fragment attribué à un suppléant n'est utilisable que lorsque ce dernier remplace le délégué.<br/>A chaque fragment de la clé privée de déchiffrement est associé un code d'activation. La procédure d'attribution des fragments de la clé privée de déchiffrement garantit à chaque attributaire qu'il a, seul, connaissance du code d'activation associé au fragment qui lui est personnellement attribué.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050548005" naturetexte="CODE" nortexte="" num="R211-515" numtexte="" sens="cible" typelien="CITATION">Code général de la fonction publique - art. R211-515 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050548071" naturetexte="CODE" nortexte="" num="R211-541" numtexte="" sens="cible" typelien="CITATION">Code général de la fonction publique - art. R211-541 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050548083" naturetexte="CODE" nortexte="" num="R211-546" numtexte="" sens="cible" typelien="CITATION">Code général de la fonction publique - art. R211-546 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000050510977" datesignatexte="2024-11-06" id="LEGIARTI000050521300" naturetexte="DECRET" nortexte="TFPF2409103D" num="" numtexte="2024-1038" sens="source" typelien="CODIFICATION">Décret n°2024-1038 du 6 novembre 2024 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000050510977" datesignatexte="2024-11-06" id="LEGIARTI000050521300" naturetexte="DECRET" nortexte="TFPF2409103D" num="" numtexte="2024-1038" sens="cible" typelien="CREE">Décret n°2024-1038 du 6 novembre 2024 - art.</LIEN>
+</LIENS>
+</ARTICLE>

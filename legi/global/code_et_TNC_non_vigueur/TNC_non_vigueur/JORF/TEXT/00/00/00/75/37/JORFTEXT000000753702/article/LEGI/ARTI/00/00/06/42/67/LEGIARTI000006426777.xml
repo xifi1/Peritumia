@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006426777</ID>
+<ANCIEN_ID>PCHQOXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/67/LEGIARTI000006426777.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1998-03-25</DATE_DEBUT>
+<DATE_FIN>1999-03-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000753702" date_publi="1998-03-25" date_signature="1998-03-23" ministere="Premier ministre" nature="DECRET" nor="PRMX9802749D" num="98-206" num_parution_jo="0071">
+<TITRE_TXT c_titre_court="Décret n°98-206 du 23 mars 1998" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000753702">Décret no 98-206 du 23 mars 1998 définissant les catégories de moyens et de prestations de cryptologie dispensées de toute formalité préalable</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°98-206 du 23 mars 1998" debut="1998-03-25" fin="1999-03-19" id_txt="LEGITEXT000005625454">Décret n°98-206 du 23 mars 1998 définissant les catégories de moyens et de prestations de cryptologie dispensées de toute formalité préalable</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1998-03-25" fin="1999-03-19" id="LEGISCTA000006090030">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-03-25" fin="1999-03-19" id="LEGISCTA000006117856">Moyens ou prestations, opérations (*) dispensées de toute formalité préalable.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-03-25" etat="ABROGE" fin="1999-03-19" id="LEGIARTI000006426777" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   1. Equipements dont le déchiffrement d'un message ou d'un fichier au moyen du parcours systématique de toutes les clés possibles ne requiert pas plus de 240 essais sur un test d'arrêt simple : UI.<br/>
+<br/>   2. Equipements conçus ou modifiés pour utiliser la cryptologie faisant appel à des techniques analogiques telles que : UEI.<br/>
+<br/>   a) Equipements utilisant des techniques de mélange de bandes "fixes" ne dépassant pas 8 bandes et où les changements de transposition ne s'effectuent pas plus d'une fois toutes les secondes ;<br/>
+<br/>   b) Equipements utilisant des techniques de mélange de bandes "fixes" dépassant 8 bandes et où les changements de transposition ne s'effectuent pas plus d'une fois toutes les dix secondes ;<br/>
+<br/>   c) Equipements utilisant l'inversion à fréquence "fixe" et où les changements de transposition ne s'effectuent pas plus d'une fois toutes les secondes ;<br/>
+<br/>   d) Equipements de fac-similé ;<br/>
+<br/>   e) Equipements de radiodiffusion pour audience restreinte ;<br/>
+<br/>   f) Equipements de télévision civile. <br/>
+<br/>   3. Cartes à microprocesseur personnalisées ou leurs composants spécialement conçus, incapables de chiffrer le trafic de messages ou les données fournies par l'utilisateur ou leur prestation de gestion de clef associée : FUEI.<br/>
+<br/>   4. Equipements de réception de télévision de type grand public, sans capacité de chiffrement numérique et où le déchiffrement numérique est limité aux fonctions vidéo, audio ou de gestion :<br/>
+ FUEI.<br/>
+<br/>   5. Radiotéléphones portatifs ou mobiles destinés à l'usage civil qui ne sont pas en mesure de procéder au chiffrement de bout en bout : FUEI.<br/>
+<br/>   6. Equipements autonomes de lecture de disques vidéo numériques, de type grand public, sans capacité de chiffrement, où le déchiffrement est limité aux informations vidéo, audio, informatiques et de gestion : FUEI.<br/>
+<br/>   7. Moyens matériels ou logiciels spécialement conçus pour assurer la protection des logiciels contre la copie ou l'utilisation illicite dont les fonctions de déchiffrement ne sont pas accessibles à l'utilisateur : FUEI.<br/>
+<br/>   8. Equipements de contrôle d'accès, tels que machines automatiques de distribution de billets, imprimantes libre-service de relevés de compte ou terminaux de points de vente protégeant les mots de passe, numéros d'identification personnels ou autres données similaires empêchant l'accès non autorisé à des installations, mais ne permettant pas le chiffrement des fichiers ou des textes, sauf lorsqu'il est directement lié à la protection des mots de passe ou des numéros d'identification personnels : FUEI.<br/>
+<br/>   9. Moyens ou prestations conçus pour protéger des mots de passe, des codes d'identification personnels ou des données d'authentification similaires, utilisés pour contrôler l'accès à des données, à des ressources, à des services ou à des locaux, sous réserve qu'ils ne permettent de chiffrer que les fichiers de mots de passe ou de codes d'identification et les informations nécessaires au contrôle d'accès : UEI.<br/>
+<br/>   10. Moyens ou prestations conçus pour élaborer ou protéger une procédure de signature, une valeur de contrôle cryptographique, un code d'authentification de message ou une information similaire, pour vérifier la source des données, prouver la remise des données au destinataire, ou bien détecter les altérations ou modifications subreptices portant atteinte à l'intégrité des données, sous réserve qu'ils ne permettent de chiffrer que les informations nécessaires à l'authentification ou au contrôle d'intégrité des données concernées : UEI.<br/>
+<br/>   11. Systèmes de gestion de facturation inclus dans les dispositifs de relevés de compteurs dont les fonctions de chiffrement sont directement liées au comptage : FUEI.<br/>
+<br/>   12. Equipements dotés de moyens de cryptologie lorsqu'ils accompagnent les personnalités étrangères sur invitation officielle de l'Etat : UEI.<br/>
+<br/>   13. Stations de base de radiocommunications cellulaires commerciales civiles présentant toutes les caractéristiques suivantes : FUI.<br/>
+<br/>   a) Limitées au raccordement de radiotéléphones qui ne permettent pas d'appliquer des techniques cryptographiques au trafic de messages entre terminaux mobiles, sauf sur les liens directs entre radiotéléphones et stations de bases (connues sous le nom d'interface radio) ;<br/>
+<br/>   b) Et ne permettant pas d'appliquer des techniques cryptographiques au trafic de messages sauf sur l'interface radio.<br/>
+<br/>   (*) F = fourniture ; U = utilisation ; E = exportation ; I = importation.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000576197" datesignatexte="1999-03-17" id="LEGIARTI000006426807" naturetexte="DECRET" nortexte="PRMX9903477D" num="2" numtexte="99-200" sens="source" typelien="ABROGATION">Décret n°99-200 du 17 mars 1999 - art. 2 (Ab) JORF 19 mars 1999</LIEN>
+</LIENS>
+</ARTICLE>

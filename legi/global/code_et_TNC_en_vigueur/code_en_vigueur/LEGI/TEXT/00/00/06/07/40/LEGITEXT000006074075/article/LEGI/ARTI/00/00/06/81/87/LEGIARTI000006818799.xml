@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006818799</ID>
+<ANCIEN_ID>UBAXXXXXXXX2X332R01AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/87/LEGIARTI000006818799.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*332-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1976-04-01</DATE_DEBUT>
+<DATE_FIN>1995-05-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="2999-01-01" id="LEGISCTA000006128587">Livre III : Aménagement foncier</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="2999-01-01" id="LEGISCTA000006143390">Titre III : Dispositions financières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="2999-01-01" id="LEGISCTA000006158760">Chapitre II : Participation des constructeurs et des lotisseurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="2002-01-01" id="LEGISCTA000006175849"> Section 1 : Participation en cas de dépassement du coefficient d'occupation des sols</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-13" etat="MODIFIE" fin="1976-04-01" id="LEGIARTI000006818798" num="R*332-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-04-01" etat="MODIFIE" fin="1995-05-10" id="LEGIARTI000006818799" num="R*332-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-05-10" etat="MODIFIE" fin="2001-03-28" id="LEGIARTI000006818800" num="R*332-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-03-28" etat="ABROGE" fin="2007-10-01" id="LEGIARTI000006818801" num="R*332-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I - Le montant de la participation prévue aux articles L. 332-1 à L. 332-5 est calculé selon la formule suivante :<br/>
+ P = v X ((Sa + Sb - C Sd)/C)<br/>
+<br/>   Dans laquelle P représente le montant de la participation ; v la valeur au mètre carré du terrain considéré comme nu et libre ;<br/>
+ Sa la surface de plancher de la construction projetée, calculée comme il est dit à l'article R. 123-22 (3°) ;<br/>
+ Sb la surface de plancher développée hors oeuvre des constructions implantées sur le même terrain qui ne sont pas destinées à être démolies, calculée comme il est dit à l'article R. 123-22 (3°) ;<br/>
+ Sd la surface du terrain ;<br/>
+ C le coefficient d'occupation du sol.<br/>
+<br/>   Toutefois, il n'est pas perçu de participation pour la partie de la surface de plancher développée hors oeuvre des constructions déjà implantées sur le terrain qui dépasse le coefficient d'occupation du sol lorsque ces constructions sont conservées.<br/>
+<br/>   II - Lorsque la densité de la construction projetée dépasse celle qui résulte du coefficient d'occupation du sol fixé par le plan d'occupation des sols et excède également le plafond légal de densité prévu à l'article L. 112-1, aucune participation n'est due pour la partie de la surface supplémentaire de terrain qui fait l'objet du versement prévu à l'article L. 112-2, y compris dans les cas visés à l'article L. 113-2 (alinéa 3).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000329376" datesignatexte="1969-04-18" id="JORFTEXT000000329376" naturetexte="DECRET" nortexte="" num="" numtexte="69-367" sens="source" typelien="CONCORDANCE">Décret 69-367 1969-04-18 ART. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006814342" naturetexte="CODE" nortexte="" num="L112-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L112-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006814348" naturetexte="CODE" nortexte="" num="L112-2" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L112-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006814704" naturetexte="CODE" nortexte="" num="L113-2" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L113-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGITEXT000006074075" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme L332-1 à L332-5, R123-22, L112-1, L112-2, L113-2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1023 1973-11-08</LIEN>
+</LIENS>
+</ARTICLE>

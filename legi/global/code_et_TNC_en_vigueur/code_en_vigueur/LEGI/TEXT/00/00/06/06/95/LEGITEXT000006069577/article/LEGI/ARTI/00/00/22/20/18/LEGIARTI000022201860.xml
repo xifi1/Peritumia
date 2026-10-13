@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022201860</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/20/18/LEGIARTI000022201860.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1735 ter</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-05-01</DATE_DEBUT>
+<DATE_FIN>2015-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006114518">Chapitre II : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-31" fin="2999-01-01" id="LEGISCTA000006133936">Section I : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-12-08" fin="2999-01-01" id="LEGISCTA000006147255">B : Sanctions fiscales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-12-08" fin="2999-01-01" id="LEGISCTA000006163003">4 : Opposition à fonction et obstacle au contrôle de l'impôt</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-01" etat="MODIFIE" fin="2010-05-01" id="LEGIARTI000021657954" num="1735 ter" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-05-01" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000022201860" num="1735 ter" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-01-01" etat="MODIFIE" fin="2023-12-31" id="LEGIARTI000030023945" num="1735 ter" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048838857" num="1735 ter" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le défaut de réponse ou la réponse partielle à la mise en demeure mentionnée au III de l'article L. 13 AA et au second alinéa de l'article L. 13 AB du livre des procédures fiscales entraîne l'application, pour chaque exercice vérifié, d'une amende d'un montant de 10 000 € ou, si le montant correspondant est supérieur à cette dernière somme, et compte tenu de la gravité des manquements, d'un montant pouvant atteindre 5 % des bénéfices transférés au sens de l'article 57.
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022166146" datesignatexte="2010-04-27" id="LEGIARTI000022169561" naturetexte="DECRET" nortexte="ECEL1006799D" num="1" numtexte="2010-421" sens="cible" typelien="MODIFIE">Décret n°2010-421  du 27 avril 2010 - art. 1</LIEN>
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006307749" naturetexte="CODE" nortexte="" num="57" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 57 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000037526375" naturetexte="CODE" nortexte="" num="L80 E" numtexte="" sens="cible" typelien="CITATION">Livre des procédures fiscales - art. L80 E (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000021648183" naturetexte="CODE" nortexte="" num="L13 AA" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L13 AA (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000021648185" naturetexte="CODE" nortexte="" num="L13 AB" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L13 AB (V)</LIEN>
+</LIENS>
+</ARTICLE>

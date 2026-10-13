@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046120642</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/12/06/LEGIARTI000046120642.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R563-32</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-07-31</DATE_DEBUT>
+<DATE_FIN>2022-11-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006129034">Livre V : Prévention des pollutions, des risques et des nuisances</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006143789">Titre VI : Prévention des risques naturels</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006159437">Chapitre III : Autres mesures de prévention</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-07-31" fin="2999-01-01" id="LEGISCTA000046120632">Section 6 : Prévention des atteintes aux réseaux liées à des risques naturels</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-07-31" etat="MODIFIE" fin="2022-11-02" id="LEGIARTI000046120642" num="R563-32" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-11-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046513335" num="R563-32" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le diagnostic de vulnérabilité mentionné au 1° de l'article L. 732-2-1 du code de la sécurité intérieure contient une identification des points de vulnérabilité des réseaux et des installations nécessaires à leur fonctionnement.<br/>
+<br/>
+ Pour le scénario de référence défini au 1° de l'article R. 563-31, le diagnostic de vulnérabilité comprend également une cartographie de ces points de vulnérabilité ainsi que des zones d'habitation ou d'activité impactées par les défaillances du réseau. L'autorité compétente de l'Etat peut demander que la cartographie réalisée par un opérateur prenne en compte les défaillances occasionnées par l'interdépendance des réseaux ; elle transmet alors la cartographie du ou des opérateurs à prendre en compte.<br/>
+<br/>
+ Le programme des investissements prioritaires mentionné au 4° de l'article L. 732-2-1 du code de la sécurité intérieure détaille les travaux qui améliorent la résilience du réseau pour faire face aux scénarios de référence et réduisent les zones d'habitation ou d'activités impactées par les défaillances du réseau selon ces scénarios, les délais de réalisation prévisionnels et le montant des investissements associés.<br/>
+<br/>
+ Le cas échéant, l'exploitant de service ou de réseau peut étayer les justificatifs qu'il apporte conformément au présent article par les dispositions qu'il a prises en vertu d'autres obligations légales, notamment celles découlant de l'article L. 1332-1 du code de la défense.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046113619" datesignatexte="2022-07-28" id="LEGIARTI000046119957" naturetexte="DECRET" nortexte="TREP2135994D" num="2" numtexte="2022-1077" sens="cible" typelien="CREE">Décret n°2022-1077 du 28 juillet 2022 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006539687" naturetexte="CODE" nortexte="" num="L1332-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L1332-1</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000043963429" naturetexte="CODE" nortexte="" num="L732-2-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité intérieure - art. L732-2-1</LIEN>
+</LIENS>
+</ARTICLE>

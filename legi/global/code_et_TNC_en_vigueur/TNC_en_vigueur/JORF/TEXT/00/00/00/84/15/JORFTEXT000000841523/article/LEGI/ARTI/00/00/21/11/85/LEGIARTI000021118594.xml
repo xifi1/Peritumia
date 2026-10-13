@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021118594</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/11/85/LEGIARTI000021118594.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>219-25</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1988-02-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021118553">Division 219 : Radiocommunications pour le système mondial de détresse et de sécurité en mer.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021118572">Titre II : Prescriptions applicables aux navires.&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1988-02-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021118594" num="219-25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Source d'énergie</p>
+<p align="left">1. GENERALITES</p>
+<p align="left">Les équipements obligatoires, y compris ceux de duplication, le NAVTEX, le système de radio-positionnement et l'éclairage de secours du poste radio sont alimentés par :</p>
+<p align="left">- La source principale d'énergie électrique ou par la source d'énergie de secours, si elle existe ;</p>
+<p align="left">- La source d'énergie électrique de réserve provenant de la batterie radio.</p>
+<p align="left">A bord de tout navire, équipé uniquement en ondes métriques, à l'exclusion des navires armés en 2e catégorie et navigant exclusivement en zone A1, la source d'énergie de réserve n'est pas imposée lorsque la source principale est située au dessus du pont principal ou au dessus de la marque d'enfoncement maximum et que les circuits alimentant les autres appareils du bord peuvent être isolés rapidement.</p>
+<p align="left">Il doit exister une commutation automatique ou manuelle entre les différentes sources d'énergie.</p>
+<p align="left">La source d'énergie principale est fournie par l'intermédiaire du tableau électrique principal.</p>
+<p align="left">La source d'énergie de secours est fournie par l'intermédiaire du tableau de secours.</p>
+<p align="left">La source d'énergie de réserve est constituée de batteries d'accumulateurs spécifiques. Ces batteries ne doivent pas être placées au-dessous du niveau du local où sont installés les appareils constituant l'installation radioélectrique, sauf dérogation accordée par l'Administration. En aucun cas, elles ne devront être placées en-dessous du pont principal. Cette source d'énergie de réserve ne doit alimenter l'équipement radio obligatoire qu'en cas d'absence des sources d'énergie principales et de secours.</p>
+<p align="left">Sur les navires de pêche équipés d'une balise VMS (Vessel monitoring system), celle-ci peut être alimentée par la source d'énergie de réserve. Dans ce cas la capacité des batteries radio doit être dimensionnée en conséquence.</p>
+<p align="left">2. CIRCUITS D'ALIMENTATION</p>
+<p align="left">Pour les navires neufs ou pour les modifications importantes de l'installation radio, les circuits d'alimentation doivent être conçus conformément aux normes en vigueur et leur structure adaptée aux courants transportés. Leurs chemins devront être le plus éloigné possible des circuits à courants faibles. S'ils génèrent des perturbations électromagnétiques, ils devront avoir un blindage efficace. Les circuits de liaison entre la batterie et les équipements devront être le plus court possible et ne pas cohabiter avec des circuits non dédiés à l'installation radioélectrique.</p>
+<p align="left">Les câbles et fils de blindage doivent avoir des caractéristiques de non propagation de flamme.</p>
+<p align="left">3. ONDULEURS - CONVERTISSEURS</p>
+<p align="left">Si des équipements nécessitent une modification de leur tension d'alimentation, les convertisseurs, onduleurs et autres seront dédiés à ces équipements et leurs connexes. Ceux-ci devront être conçus de manière à faire fonctionner les équipements de manière satisfaisante et ne pas engendrer de perturbations radioélectriques. Ils seront disposés afin d'être convenablement ventilés et accessibles.<br/>
+</p>
+<p align="left">4. CHARGEURS</p>
+<p align="left">La batterie d'accumulateurs de réserve doit être maintenue en charge en permanence par l'intermédiaire d'un chargeur.</p>
+<p align="left">Le chargeur doit être protégé contre les surcharges électriques. Toute défaillance intervenant au niveau des circuits de charge ne doit pas endommager la batterie de réserve. L'alimentation du chargeur doit pouvoir être mise hors circuit manuellement.</p>
+<p align="left">La ventilation des circuits électroniques devra être réalisée de telle sorte qu'ils ne puissent être endommagés et leur degrés de protection procuré par les enveloppes devront être au moins égal à l'indice de protection IP12 conformément à la norme CEI 60529.</p>
+<p align="left">Pour les navires non pontés armés en 4è m e et 5è m e catégorie, la VHF portative autorisée en remplacement d'une VHF fixe, doit pouvoir soit être rechargée à bord, soit disposer d'une batterie supplémentaire chargée.</p>
+<p align="left">5. TABLEAU DE DISTRIBUTION</p>
+<p align="left">Les appareils sont alimentés par l'intermédiaire d'un tableau de distribution dédié à l'installation radioélectrique comprenant :</p>
+<p align="left">- Les contrôles de tension et d'intensité de départ vers les appareils ;</p>
+<p align="left">- Les sécurités protégeant les appareils.</p>
+<p align="left">Chaque équipement, et ceux associés, doit avoir son propre circuit d'alimentation facilement repérable. Le tableau doit être placé le plus près possible de l'installation radioélectrique, être facilement accessible et visible de la position de travail.</p>
+<p align="left">Les borniers équipés de disjoncteurs ou fusibles intégrés dans les consoles peuvent être admis comme tableau de distribution à condition qu'ils soient facilement accessibles.</p>
+<p align="left">6. BATTERIES D ACCUMULATEURS DE RESERVE</p>
+<p align="left">La source d'énergie électrique de réserve doit être constituée par une batterie d'accumulateurs au plomb pouvant se charger sur le réseau électrique du navire et située dans un local ou caisson suffisamment ventilé par une aération haute et basse. Elles seront placées dans un bac de rétention inaltérable par l'électrolyte. Ces batteries doivent être entretenues et contrôlées régulièrement.</p>
+<p align="left">La batterie ne doit pas être placée au-dessous du niveau du local où sont installés les appareils constituant l'installation radiotéléphonique. S'il est matériellement impossible de l'installer au même niveau que ce local, elle ne doit cependant pas être placée plus bas que le niveau du pont principal du navire.</p>
+<p align="left">La capacité de la source d'énergie de réserve doit être suffisante pour alimenter simultanément les appareils installés à titre obligatoire dans les conditions ci-après :</p>
+<p align="left">- à bord des navires équipés d'une source d'énergie de secours, la source de réserve doit pouvoir alimenter les appareils prévus aux articles 219-10 à 219-22 pendant 2 heures ;</p>
+<p align="left">- à bord des navires qui ne sont pas dotés d'une source d'énergie de secours, la capacité de la source d'énergie de réserve doit être suffisante pour alimenter les installations prévues aux articles 219-10 à 219-22 pendant 6 heures dont 1/3 du temps en émission.</p>
+<p align="left">Les dispositifs de charge des batteries d'accumulateurs doivent permettre un débit compatible avec les besoins de l'installation radioélectrique et de la batterie. La tension fournie ne doit pas excéder de plus de 10% la tension nominale.</p>
+<p align="left">Le chargeur doit être conçu de manière à maintenir en charge la batterie de réserve de telle sorte que la capacité disponible à tout moment soit au moins égale à la valeur définie au paragraphe 3 du présent article.</p>
+<p align="left">Le circuit de charge de la batterie doit comporter un dispositif de protection contre les courts-circuits.</p>
+<p align="left">La courbe constructeur devra être disponible lors de chaque visite périodique.</p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

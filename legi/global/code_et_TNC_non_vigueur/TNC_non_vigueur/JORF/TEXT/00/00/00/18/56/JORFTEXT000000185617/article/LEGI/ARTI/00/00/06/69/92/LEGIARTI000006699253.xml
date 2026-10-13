@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006699253</ID>
+<ANCIEN_ID>SPH3PXXXXXX009AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/69/92/LEGIARTI000006699253.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-03-05</DATE_DEBUT>
+<DATE_FIN>2005-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000185617" date_publi="1994-12-08" date_signature="1994-12-02" ministere="MINISTERE DES AFFAIRES SOCIALES, DE LA SANTE ET DE LA VILLE" nature="DECRET" nor="SPSP9402546D" num="94-1049" num_parution_jo="0284">
+<TITRE_TXT c_titre_court="Décret n°94-1049 du 2 décembre 1994" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000185617">Décret no 94-1049 du 2 décembre 1994 relatif au contrôle de qualité des    analyses de biologie médicale prévu par l'article L. 761-14 du code de la    santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°94-1049 du 2 décembre 1994" debut="1994-12-08" fin="2005-07-26" id_txt="LEGITEXT000005617136">Décret n°94-1049 du 2 décembre 1994 relatif au contrôle de qualité des analyses de biologie médicale prévu par l'article L. 761-14 du code de la santé publique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-12-08" etat="MODIFIE" fin="1999-03-05" id="LEGIARTI000006699252" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-03-05" etat="ABROGE" fin="2005-07-26" id="LEGIARTI000006699253" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque les résultats du contrôle de qualité d'un laboratoire présentent des anomalies répétées ou importantes au regard de leur utilisation médicale, le cas de ce laboratoire est soumis anonymement à la commission du contrôle de qualité qui se prononce sur le caractère de gravité de ces anomalies. Lorsque celles-ci sont jugées graves, le laboratoire est obligatoirement signalé par le directeur général de l'Agence française de sécurité sanitaire des produits de santé au ministre chargé de la santé à qui il communique les résultats, en vue de réaliser un contrôle prévu à l'article L. 761-13 du code de la santé publique qui devra notamment vérifier les mesures prises par le laboratoire pour améliorer la qualité des analyses.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000185617" datesignatexte="1994-12-02" id="LEGIARTI000006699243" naturetexte="DECRET" nortexte="SPSP9402546D" num="5" numtexte="94-1049" sens="cible" typelien="CITATION">Décret n°94-1049 du 2 décembre 1994 - art. 5 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000394535" datesignatexte="1999-03-04" id="LEGIARTI000006723274" naturetexte="DECRET" nortexte="MESP9824097D" num="1" numtexte="99-148" sens="source" typelien="MODIFICATION">Décret n°99-148 du 4 mars 1999 - art. 1 () JORF 5 mars 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000814956" datesignatexte="2005-07-20" id="LEGIARTI000006243154" naturetexte="DECRET" nortexte="SANP0522707D" num="5" numtexte="2005-840" sens="source" typelien="ABROGATION">Décret n°2005-840 du 20 juillet 2005 - art. 5 (V) JORF 26 juillet 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006919189" naturetexte="CODE" nortexte="" num="D6213-16" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. D6213-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006919189" naturetexte="CODE" nortexte="" num="D6213-16" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. D6213-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694515" naturetexte="CODE" nortexte="" num="L761-13" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L761-13 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694520" naturetexte="CODE" nortexte="" num="L761-14" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la santé publique - art. L761-14 (M)</LIEN>
+</LIENS>
+</ARTICLE>

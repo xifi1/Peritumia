@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022414003</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/41/40/LEGIARTI000022414003.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-05-08</DATE_DEBUT>
+<DATE_FIN>2011-03-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000019857274" date_publi="2008-12-02" date_signature="2008-11-27" ministere="Ministère de l'agriculture et de la pêche" nature="ARRETE" nor="AGRG0828191A" num="" num_parution_jo="0280">
+<TITRE_TXT c_titre_court="Arrêté du 27 novembre 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000019857274">Arrêté du 27 novembre 2008 relatif à la lutte contre le Plum Pox Virus, agent causal de la maladie de la Sharka, sur les végétaux sensibles du genre Prunus</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 novembre 2008" debut="2008-12-03" fin="2011-03-21" id_txt="LEGITEXT000019858053">Arrêté du 27 novembre 2008 relatif à la lutte contre le Plum Pox Virus, agent causal de la maladie de la Sharka, sur les végétaux sensibles du genre Prunus</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-12-03" fin="2011-03-21" id="LEGISCTA000019858058">CHAPITRE II : DISPOSITIONS RELATIVES AUX MESURES DE SURVEILLANCE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-12-03" fin="2011-03-21" id="LEGISCTA000019858189">Dispositions relatives aux mesures de lutte</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-12-03" etat="MODIFIE" fin="2010-05-08" id="LEGIARTI000019858076" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-05-08" etat="ABROGE" fin="2011-03-21" id="LEGIARTI000022414003" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000019857289" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Tout végétal contaminé par le Plum Pox Virus doit être détruit par coupe et dévitalisation empêchant toute repousse ou arraché au plus tard dans un délai de dix jours ouvrés suivant la constatation contradictoire mentionnée à l'article L. 251-9 du code rural et de la pêche maritime.L'arrachage doit s'effectuer au plus tard le 31 octobre de l'année en cours. <br/>
+<br/>En ce qui concerne le matériel de propagation ou de multiplication, ce délai est ramené à trois jours ouvrés. Tout matériel de multiplication issu du matériel contaminé pendant la campagne végétative où la détection du Plum Pox Virus a eu lieu est détruit dans les mêmes conditions.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022176680" datesignatexte="2010-05-06" id="LEGIARTI000022195080" naturetexte="ORDONNANCE" nortexte="AGRS1007353R" num="1" numtexte="2010-462" sens="source" typelien="MODIFICATION">Ordonnance n°2010-462 du 6 mai 2010 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000023728913" datesignatexte="2011-03-17" id="LEGIARTI000023730859" naturetexte="ARRETE" nortexte="AGRG1105295A" num="18" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 17 mars 2011 - art. 18</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006583176" naturetexte="CODE" nortexte="" num="L251-9" numtexte="" sens="source" typelien="CITATION">Code rural - art. L251-9</LIEN>
+</LIENS>
+</ARTICLE>

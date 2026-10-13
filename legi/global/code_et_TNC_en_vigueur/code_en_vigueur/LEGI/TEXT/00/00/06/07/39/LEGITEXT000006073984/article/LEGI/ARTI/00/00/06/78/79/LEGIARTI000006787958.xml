@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006787958</ID>
+<ANCIEN_ID>AHAXXXXXXXX4X331A09BXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/79/LEGIARTI000006787958.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A331-9-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-01-01</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128179">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006142569">Titre III : Régime financier.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031773014">Titre III : Régime prudentiel applicable aux entreprises ne relevant pas du régime dit "Solvabilité 2"</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006156999">Chapitre Ier : Les engagements réglementés.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-01" fin="2016-01-01" id="LEGISCTA000006173963">Section II : Provisions techniques des opérations d'assurance sur la vie, d'assurance nuptialité-natalité et de capitalisation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1994-08-08" etat="TRANSFERE" fin="2007-01-01" id="LEGIARTI000006787957" num="A331-9-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-01-01" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006787958" num="A331-9-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Lorsqu'une catégorie de contrats est assortie d'une clause de participation aux résultats, la participation affectée individuellement à chaque contrat réduit ou suspendu ne peut être inférieure à celle qui serait affectée à un contrat en cours de paiement de primes de la même catégorie ayant la même provision mathématique. <br/>
+<br/>Pour les contrats mentionnés au 1° de l'article L. 143-1, qu'ils aient ou non été souscrits dans le cadre de l'agrément mentionné au même article, la participation affectée individuellement à chaque adhérent ayant quitté l'entreprise d'affiliation ne peut être inférieure à celle qui serait affectée à un adhérent dont l'adhésion demeure obligatoire et ayant la même provision mathématique.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1976-07-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2006-08-01 art. 1 JORF 26 août 2006 en vigueur le 1er janvier 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000031702029" datesignatexte="2015-12-28" id="LEGIARTI000031731970" naturetexte="ARRETE" nortexte="FCPT1529210A" num="2" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 28 décembre 2015 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006786350" naturetexte="CODE" nortexte="" num="A132-11" numtexte="" sens="source" typelien="CONCORDANCE">Code des assurances - art. A132-11 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006786351" naturetexte="CODE" nortexte="" num="A132-11" numtexte="" sens="cible" typelien="CONCORDE">Code des assurances - art. A132-11 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006793656" naturetexte="CODE" nortexte="" num="L143-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L143-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

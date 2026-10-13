@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033611680</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/61/16/LEGIARTI000033611680.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L122-33</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-12-11</DATE_DEBUT>
+<DATE_FIN>2019-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070667" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la voirie routière" debut="1989-06-24" fin="2999-01-01" id_txt="LEGITEXT000006070667">Code de la voirie routière</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1989-06-24" fin="2999-01-01" id="LEGISCTA000006088041">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1989-06-24" fin="2999-01-01" id="LEGISCTA000006116686">TITRE II : Voirie nationale.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1989-06-24" fin="2999-01-01" id="LEGISCTA000006135610">Chapitre II : Autoroutes.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-02-01" fin="2019-10-01" id="LEGISCTA000030984454">Section 6 : Dispositions relatives à l'Autorité de régulation des activités ferroviaires et routières.</TITRE_TM>
+<TITRE_TM debut="2019-10-01" fin="2999-01-01" id="LEGISCTA000039077313">Section 6 : Dispositions relatives à l'Autorité de régulation des transports.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-02-01" etat="ABROGE" fin="2016-02-01" id="LEGIARTI000030984465" num="L122-33" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-12-11" etat="MODIFIE" fin="2019-10-01" id="LEGIARTI000033611680" num="L122-33" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038884916" num="L122-33" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'Autorité de régulation des activités ferroviaires et routières définit : </p>
+<p>1° Les informations qui lui sont transmises préalablement à la signature des marchés soumis à une obligation de publicité et de mise en concurrence afin de lui permettre d'engager les recours mentionnés à l'article L. 122-20 ; </p>
+<p>2° Les conditions dans lesquelles les commissions des marchés mentionnés à l'article L. 122-17 l'informent de leur activité et des manquements qu'elles constatent.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033558528" datesignatexte="2016-12-09" id="LEGIARTI000033561921" naturetexte="LOI" nortexte="ECFM1605542L" num="41" numtexte="2016-1691" sens="cible" typelien="MODIFIE">LOI n°2016-1691 du 9 décembre 2016 - art. 41</LIEN>
+<LIEN cidtexte="LEGITEXT000006070667" datesignatexte="2999-01-01" id="LEGIARTI000030983957" naturetexte="CODE" nortexte="" num="L122-17" numtexte="" sens="source" typelien="CITATION">Code de la voirie routière - art. L122-17 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070667" datesignatexte="2999-01-01" id="LEGIARTI000030983982" naturetexte="CODE" nortexte="" num="L122-20" numtexte="" sens="source" typelien="CITATION">Code de la voirie routière - art. L122-20 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070667" datesignatexte="2999-01-01" id="LEGIARTI000038884900" naturetexte="CODE" nortexte="" num="R122-38" numtexte="" sens="cible" typelien="CITATION">Code de la voirie routière - art. R122-38 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000051561011" naturetexte="CODE" nortexte="" num="L1264-7" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. L1264-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

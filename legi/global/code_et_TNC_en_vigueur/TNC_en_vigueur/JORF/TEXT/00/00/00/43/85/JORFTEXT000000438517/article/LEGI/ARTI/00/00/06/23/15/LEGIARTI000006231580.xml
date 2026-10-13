@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006231580</ID>
+<ANCIEN_ID>SRICVXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/23/15/LEGIARTI000006231580.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2005-01-01</DATE_DEBUT>
+<DATE_FIN>2015-12-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000438517" date_publi="2004-06-18" date_signature="2004-05-12" ministere="MINISTERE DE LA SANTE ET DE LA PROTECTION SOCIALE" nature="ARRETE" nor="SANY0421802A" num="" num_parution_jo="0140">
+<TITRE_TXT c_titre_court="Arrêté du 12 mai 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000438517">Arrêté du 12 mai 2004 fixant les modalités de contrôle de la qualité radiologique des eaux destinées à la consommation humaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 mai 2004" debut="2005-01-01" fin="2999-01-01" id_txt="LEGITEXT000005787501">Arrêté du 12 mai 2004 fixant les modalités de contrôle de la qualité radiologique des eaux destinées à la consommation humaine</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2015-12-19" id="LEGIARTI000006231580" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-12-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031651586" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001476502" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   4.1. Au vu des résultats de l'analyse radiologique de référence, lorsque la dose totale indicative (DTI) est inférieure à 0,1 millisievert, les analyses radiologiques périodiques comportent la mesure des activités alpha et bêta globales, la mesure de l'activité du tritium et la mesure du potassium.<br/>
+<br/>   Au vu des résultats de l'analyse radiologique de référence, lorsque la dose totale indicative est supérieure à 0,1 millisievert, outre la mesure des activités alpha et bêta globales et la mesure de l'activité du tritium, les analyses radiologiques périodiques comportent la mesure des radionucléides spécifiques définis par le préfet en application de l'article R. 1321-17 du code de la santé publique.<br/>
+<br/>   4.2. Lorsqu'une analyse périodique révèle une activité alpha globale ou bêta globale résiduelle supérieure respectivement aux valeurs guides de 0,1 BqL-1 et 1 BqL-1, il est procédé à l'identification et à la quantification des radionucléides naturels puis artificiels mentionnés à l'article 5. Si la concentration en tritium dépasse le niveau de référence de 100 BqL-1, il est procédé immédiatement à la recherche de la présence éventuelle des radionucléides artificiels mentionnés à l'article 5.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2004-05-12 art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006909504" naturetexte="CODE" nortexte="" num="R1321-17" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1321-17 (M)</LIEN>
+</LIENS>
+</ARTICLE>

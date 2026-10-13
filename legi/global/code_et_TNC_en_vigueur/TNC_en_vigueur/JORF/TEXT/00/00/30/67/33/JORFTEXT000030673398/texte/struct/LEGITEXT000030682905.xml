@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000030682905</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/30/68/29/LEGITEXT000030682905.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000030673398</CID>
+<NUM/>
+<NUM_PARUTION>0128</NUM_PARUTION>
+<NUM_SEQUENCE>21</NUM_SEQUENCE>
+<NOR>MENH1505154A</NOR>
+<DATE_PUBLI>2015-06-05</DATE_PUBLI>
+<DATE_TEXTE>2015-05-13</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2015-09-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0128 du 5 juin 2015</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000030673398" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2015-09-01" fin="2999-01-01" id="LEGITEXT000030682905" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000030673404" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030682911" niv="1" url="/LEGI/SCTA/00/00/30/68/29/LEGISCTA000030682911.xml">Chapitre Ier : Modification de l'arrêté du 28 décembre 2009 fixant les sections et les modalités d'organisation des concours de l'agrégation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030673405" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030682912" niv="1" url="/LEGI/SCTA/00/00/30/68/29/LEGISCTA000030682912.xml">Chapitre II : Modification de l'arrêté du 19 avril 2013 fixant les modalités d'organisation des concours du certificat d'aptitude au professorat du second degré</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030673406" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030682913" niv="1" url="/LEGI/SCTA/00/00/30/68/29/LEGISCTA000030682913.xml">Chapitre III : Modification de l'arrêté du 19 avril 2013 fixant les modalités d'organisation des concours du certificat d'aptitude au professorat de l'enseignement technique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030673407" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030682914" niv="1" url="/LEGI/SCTA/00/00/30/68/29/LEGISCTA000030682914.xml">Chapitre IV : Modification de l'arrêté du 19 avril 2013 fixant les modalités d'organisation du concours externe, du concours externe spécial, du second concours interne, du second concours interne spécial et du troisième concours de recrutement de professeurs des écoles</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

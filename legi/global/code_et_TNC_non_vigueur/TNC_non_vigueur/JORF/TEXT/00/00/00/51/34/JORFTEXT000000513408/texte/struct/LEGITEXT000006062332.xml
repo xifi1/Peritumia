@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006062332</ID>
+<ANCIEN_ID>SPHK1</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/23/LEGITEXT000006062332.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000513408</CID>
+<NUM>75-489</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1975-06-19</DATE_PUBLI>
+<DATE_TEXTE>1975-06-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1990-04-10</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000513408" num="75-489"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1975-06-19" fin="1990-04-10" id="LEGITEXT000006062332" num="75-489"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1975-06-19" etat="ABROGE" fin="1990-04-10" id="LEGIARTI000006707666" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006104223" debut="1975-06-19" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104223" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104223.xml">Titre 1er : Actions de formation organisées ou agréées par les établissements, collectivités ou syndicats interhospitaliers en vue de la formation professionnelle continue de leurs agents</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104224" debut="1975-06-19" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104224" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104224.xml">Titre II : Cycles de formation, stages ou autres actions offerts ou agréés par les établissements, collectivités ou syndicats interhospitaliers pour la préparation aux titres, concours ou examens en vue de l'accès aux emplois</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104225" debut="1975-06-19" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104225" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104225.xml">Titre III : Actions de formation choisies par les agents en vue de leur formation personnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104226" debut="1975-06-19" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104226" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104226.xml">Titre IV : Coordination des actions de formation en faveur des personnels relevant du livre IX du code de la santé publique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104227" debut="1975-06-19" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104227" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104227.xml">Titre V : Dispositions diverses</LIEN_SECTION_TA>
+<LIEN_ART debut="1975-06-19" etat="ABROGE" fin="1990-04-10" id="LEGIARTI000006707665" num="15" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026462277</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/46/22/LEGIARTI000026462277.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R221-122</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2026-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2999-01-01" id="LEGISCTA000006100807">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2999-01-01" id="LEGISCTA000006123430">Livre II : Les produits</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2999-01-01" id="LEGISCTA000006139627">Titre II : Les produits d'épargne</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-25" fin="2999-01-01" id="LEGISCTA000006153789">Chapitre Ier : Produits d'épargne générale à régime fiscal spécifique.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-01-01" fin="2026-01-01" id="LEGISCTA000026462267">Section 8 : Dispositions relatives aux vérifications préalables à l'ouverture d'un livret A</TITRE_TM>
+<TITRE_TM debut="2026-01-01" fin="2999-01-01" id="LEGISCTA000043250193">Section 8 : Dispositions relatives aux vérifications préalables à l'ouverture d'un produit d'épargne réglementée</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2013-01-01" etat="ABROGE_DIFF" fin="2026-01-01" id="LEGIARTI000026462277" num="R221-122" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000043250176" num="R221-122" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. – La vérification prévue à l'article L. 221-38 n'est faite qu'après que le client a conclu un contrat d'ouverture d'un livret A avec un établissement de crédit.</p>
+<p>II. – Le client précise s'il accepte ou refuse que les informations relatives à d'autres livrets A qu'il détiendrait éventuellement soient communiquées par l'administration fiscale à l'établissement de crédit mentionné à l'article R. 221-121. Cet accord ou ce refus figure dans le contrat. Le client ne peut s'opposer à ce que l'administration fiscale informe l'établissement de crédit de la seule existence d'autres livrets A par lui détenus.</p>
+<p>III. – L'établissement saisi de la demande d'ouverture d'un livret A interroge l'administration fiscale aux fins de vérifier si la personne détient déjà un livret A. Cette saisine comporte une série de données dont la liste est fixée par arrêté des ministres chargés de l'économie et du budget. Il y est précisé si le client a accepté ou refusé, dans le contrat prévu à l'article R. 221-1, que les informations relatives aux livrets A qu'il détiendrait déjà soient communiquées à l'établissement de crédit. Sur demande de l'administration, l'établissement produit le contrat conclu.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026460558" datesignatexte="2012-10-04" id="LEGIARTI000026462027" naturetexte="DECRET" nortexte="EFIT1220518D" num="1" numtexte="2012-1128" sens="cible" typelien="CREE">Décret n°2012-1128
+ du 4 octobre 2012 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000026600994" datesignatexte="2012-10-31" id="LEGIARTI000026628647" naturetexte="ARRETE" nortexte="EFIT1236410A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 31 octobre 2012 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000026600994" datesignatexte="2012-10-31" id="LEGIARTI000026628649" naturetexte="ARRETE" nortexte="EFIT1236410A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 31 octobre 2012 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000026600994" datesignatexte="2012-10-31" id="LEGIARTI000026628653" naturetexte="ARRETE" nortexte="EFIT1236410A" num="6" numtexte="" sens="cible" typelien="CITATION">Arrêté du 31 octobre 2012 - art. 6 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000019300137" naturetexte="CODE" nortexte="" num="L221-38" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L221-38</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006682831" naturetexte="CODE" nortexte="" num="R221-1" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. R221-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000026462274" naturetexte="CODE" nortexte="" num="R221-121" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. R221-121</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000043250166" naturetexte="CODE" nortexte="" num="R221-123" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. R221-123 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

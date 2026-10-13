@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000044846911</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/44/84/69/LEGITEXT000044846911.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000044614057</CID>
+<NUM>2021-1873</NUM>
+<NUM_PARUTION>0303</NUM_PARUTION>
+<NUM_SEQUENCE>27</NUM_SEQUENCE>
+<NOR>ARMH2136086D</NOR>
+<DATE_PUBLI>2021-12-30</DATE_PUBLI>
+<DATE_TEXTE>2021-12-29</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-12-31</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0303 du 30 décembre 2021</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000044614057" num="2021-1873"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2021-12-31" fin="2999-01-01" id="LEGITEXT000044846911" num="2021-1873"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000044614065" debut="2021-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000044846922" niv="1" url="/LEGI/SCTA/00/00/44/84/69/LEGISCTA000044846922.xml">Chapitre Ier : Dispositions relatives au corps des infirmiers civils de soins gÉnÉraux du ministÈre de la dÉfense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000044614066" debut="2021-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000044846923" niv="1" url="/LEGI/SCTA/00/00/44/84/69/LEGISCTA000044846923.xml">Chapitre II : Dispositions relatives au corps des techniciens paramÉdicaux civils du ministÈre de la dÉfense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000044614067" debut="2021-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000044846924" niv="1" url="/LEGI/SCTA/00/00/44/84/69/LEGISCTA000044846924.xml">Chapitre III : Dispositions modifiant le dÉcret n° 2016-582 du 11 mai 2016 portant dispositions statutaires communes aux corps de fonctionnaires de la catÉgorie B À caractÈre paramÉdical de la fonction publique de l'État et modifiant les dÉcrets relatifs à l'organisation de leurs carrières</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000044614068" debut="2021-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000044846925" niv="1" url="/LEGI/SCTA/00/00/44/84/69/LEGISCTA000044846925.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

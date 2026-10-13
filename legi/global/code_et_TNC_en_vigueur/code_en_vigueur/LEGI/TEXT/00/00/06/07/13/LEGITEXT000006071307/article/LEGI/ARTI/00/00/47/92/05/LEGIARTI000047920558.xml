@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047920558</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/92/05/LEGIARTI000047920558.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L2321-3-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-08-03</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071307" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la défense." debut="2004-12-21" fin="2999-01-01" id_txt="LEGITEXT000006071307">Code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006096399">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006120656">PARTIE 2 : RÉGIMES JURIDIQUES DE DÉFENSE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006137708">LIVRE III : RÉGIMES JURIDIQUES DE DÉFENSE D'APPLICATION PERMANENTE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006151496">TITRE II : SÉCURITÉ DES SYSTÈMES D'INFORMATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2013-12-20" id="LEGISCTA000018095363">Chapitre Ier : Responsabilités</TITRE_TM>
+<TITRE_TM debut="2013-12-20" fin="2999-01-01" id="LEGISCTA000028345135">Chapitre Ier : Responsabilités</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047920558" num="L2321-3-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Aux seules fins de détecter et de caractériser des menaces et des attaques informatiques susceptibles de porter atteinte à la défense, à la sécurité nationale et à la sécurité des systèmes d'information, les fournisseurs de système de résolution de noms de domaine transmettent aux agents de l'autorité nationale de sécurité des systèmes d'information individuellement désignés et spécialement habilités les données techniques ni directement ni indirectement identifiantes enregistrées de manière temporaire par leurs serveurs gérant le système d'adressage par domaines.<br/>
+<br/>
+ A cette fin, les fournisseurs de système de résolution de noms de domaine transmettent à l'autorité nationale de sécurité des systèmes d'information les données mentionnées au premier alinéa, qu'ils rendent préalablement anonymes. Ils ne transmettent aucune donnée technique permettant d'identifier la source de la connexion ou relative aux équipements terminaux utilisés. Les données transmises ne peuvent être exploitées qu'aux seules fins mentionnées au même premier alinéa et ne peuvent être conservées plus de cinq ans.<br/>
+<br/>
+ Pour l'application dudit premier alinéa, on entend par fournisseur de système de résolution de noms de domaine la personne mettant à disposition un service permettant la traduction d'un nom de domaine en un numéro unique identifiant un appareil connecté à internet.<br/>
+<br/>
+ Un décret en Conseil d'Etat, pris après avis de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse et de la Commission nationale de l'informatique et des libertés, détermine les modalités d'application du présent article. Il détermine notamment les données techniques collectées par les agents de l'autorité nationale de sécurité des systèmes d'information ainsi que la fréquence et les conditions de leur transmission par les fournisseurs de système de résolution de noms de domaine.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047914986" datesignatexte="2023-08-01" id="LEGIARTI000047916510" naturetexte="LOI" nortexte="ARMD2305491L" num="65" numtexte="2023-703" sens="cible" typelien="CREE">LOI n°2023-703 du 1er août 2023 - art. 65</LIEN>
+
+<LIEN cidtexte="JORFTEXT000049523217" datesignatexte="2024-05-10" id="LEGITEXT000049526712" naturetexte="DECRET" nortexte="PRMD2407081D" num="" numtexte="2024-421" sens="cible" typelien="CITATION">Décret n°2024-421 du 10 mai 2024 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000050048885" datesignatexte="2024-07-17" id="LEGITEXT000050049607" naturetexte="ARRETE" nortexte="PRMD2420208A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 17 juillet 2024 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000047920539" naturetexte="CODE" nortexte="" num="L2321-2-3" numtexte="" sens="cible" typelien="CITATION">Code de la défense. - art. L2321-2-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000047922699" naturetexte="CODE" nortexte="" num="L2321-5" numtexte="" sens="cible" typelien="CITATION">Code de la défense. - art. L2321-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000047922638" naturetexte="CODE" nortexte="" num="L36-14" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électroni... - art. L36-14 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000047922657" naturetexte="CODE" nortexte="" num="L36-7" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électroni... - art. L36-7 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

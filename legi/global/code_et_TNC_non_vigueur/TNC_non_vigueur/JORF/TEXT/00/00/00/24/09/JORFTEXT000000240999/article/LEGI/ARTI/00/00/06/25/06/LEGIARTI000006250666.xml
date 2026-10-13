@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006250666</ID>
+<ANCIEN_ID>SEFBMXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/25/06/LEGIARTI000006250666.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-03-06</DATE_DEBUT>
+<DATE_FIN>2012-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000240999" date_publi="2006-04-14" date_signature="2006-04-13" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ORDONNANCE" nor="SOCX0600050R" num="2006-433" num_parution_jo="0089">
+<TITRE_TXT c_titre_court="Ordonnance n° 2006-433 du 13 avril 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000240999">Ordonnance n° 2006-433 du 13 avril 2006 relative à l'expérimentation du contrat de transition professionnelle</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 2006-433 du 13 avril 2006" debut="2006-04-14" fin="2012-12-31" id_txt="LEGITEXT000006053560">Ordonnance n° 2006-433 du 13 avril 2006 relative à l'expérimentation du contrat de transition professionnelle.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-04-14" etat="MODIFIE" fin="2007-03-06" id="LEGIARTI000006250665" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-03-06" etat="ABROGE" fin="2012-12-31" id="LEGIARTI000006250666" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001723199" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Le contrat de transition professionnelle est conclu pour une durée de douze mois. Ce contrat a pour objet l'organisation et le déroulement d'un parcours, qui peut comprendre des mesures d'accompagnement, des périodes de formation et des périodes de travail pour le compte de tout employeur à l'exception des particuliers. <br/>
+<br/>Les périodes de travail prévues à l'alinéa précédent sont accomplies avec l'accord ou sur la proposition de la filiale de l'organisme mentionné à l'article 2, dans le cadre de contrats de travail à durée déterminée conclus en application du 1° de l'article L. 122-2 du code du travail. Ces contrats sont d'une durée inférieure à six mois, renouvelable une fois avec le même employeur dans la limite d'une durée totale elle-même inférieure à six mois. Ces périodes peuvent également être accomplies dans le cadre de contrats de travail temporaire conclus en application de l'article L. 124-2 du même code. Elles ne peuvent excéder une durée totale de neuf mois.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000271094" datesignatexte="2007-03-05" id="LEGIARTI000006826160" naturetexte="LOI" nortexte="SOCX0600231L" num="55" numtexte="2007-290" sens="source" typelien="MODIFICATION">Loi n°2007-290 du 5 mars 2007 - art. 55 () JORF 6 mars 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000024408887" datesignatexte="2011-07-28" id="LEGIARTI000026549931" naturetexte="LOI" nortexte="ETSX1114561L" num="44" numtexte="2011-893" sens="cible" typelien="ABROGE">LOI n° 2011-893 du 28 juillet 2011 - art. 44 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646693" naturetexte="CODE" nortexte="" num="L122-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L122-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646893" naturetexte="CODE" nortexte="" num="L124-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L124-2</LIEN>
+</LIENS>
+</ARTICLE>

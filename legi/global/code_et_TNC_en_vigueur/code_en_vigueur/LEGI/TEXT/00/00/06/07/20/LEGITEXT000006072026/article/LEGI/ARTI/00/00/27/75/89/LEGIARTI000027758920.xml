@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027758920</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/75/89/LEGIARTI000027758920.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L451-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-07-28</DATE_DEBUT>
+<DATE_FIN>2018-01-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006101336">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006123910">Livre IV : Les marchés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006140041">Titre V : La protection des investisseurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006154594">Chapitre Ier : La transparence des marchés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-07-28" fin="2021-10-10" id="LEGISCTA000027758918">Section 4 :  Obligations d'information       sur les dispositifs de traitement automatisé</TITRE_TM>
+<TITRE_TM debut="2021-10-10" fin="2999-01-01" id="LEGISCTA000044193632">Section 4 : Obligations relatives aux listes d'initiés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-07-28" etat="ABROGE" fin="2018-01-03" id="LEGIARTI000027758920" num="L451-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-10-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044193629" num="L451-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Toute personne utilisant des dispositifs de traitement automatisé doit :</p>
+<p>1° Notifier à l'Autorité des marchés financiers l'utilisation de dispositifs de traitement automatisé générant des ordres de vente ou d'achat de titres de sociétés dont le siège social est localisé en France ;</p>
+<p>2° Assurer une traçabilité de chaque ordre envoyé vers un marché réglementé ou un système multilatéral de négociation, conserver pendant une durée fixée par le règlement général de l'Autorité des marchés financiers tout élément permettant d'établir le lien entre un ordre donné et les algorithmes ayant permis de déterminer cet ordre, conserver tous les algorithmes utilisés pour élaborer les ordres transmis aux marchés et les transmettre à l'Autorité des marchés financiers lorsqu'elle en fait la demande.</p>
+<p>Les personnes utilisant des dispositifs de traitement automatisé doivent mettre en place des procédures et des mécanismes internes garantissant la conformité de leur organisation avec les règles du 2°.</p>
+<p>Le règlement général de l'Autorité des marchés financiers prévoit les conditions d'application du présent article.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000606599" datesignatexte="2004-11-12" id="LEGIARTI000029436055" naturetexte="ARRETE" nortexte="ECOT0420062A" num="315-67" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 novembre 2004 - art. 315-67 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000027754539" datesignatexte="2013-07-26" id="LEGIARTI000027757555" naturetexte="LOI" nortexte="EFIX1239994L" num="17" numtexte="2013-672" sens="cible" typelien="CREE">LOI n°2013-672
+ du 26 juillet 2013 - art. 17</LIEN>
+
+<LIEN cidtexte="JORFTEXT000032752983" datesignatexte="2016-06-23" id="LEGIARTI000032754237" naturetexte="ORDONNANCE" nortexte="FCPT1604110R" num="26" numtexte="2016-827" sens="cible" typelien="ABROGE">Ordonnance n°2016-827 du 23 juin 2016 - art. 26</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000044193600" naturetexte="CODE" nortexte="" num="L744-12" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L744-12 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000044193579" naturetexte="CODE" nortexte="" num="L754-12" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L754-12 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000048538434" naturetexte="CODE" nortexte="" num="L762-10" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L762-10 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000048538411" naturetexte="CODE" nortexte="" num="L763-10" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L763-10 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000048538393" naturetexte="CODE" nortexte="" num="L764-10" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L764-10 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

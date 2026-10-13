@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006450046</ID>
+<ANCIEN_ID>PFAXXXXXXXX2X556R01AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/45/00/LEGIARTI000006450046.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R556-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-11-10</DATE_DEBUT>
+<DATE_FIN>2007-06-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006091522">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118222">Livre V : Le référé</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006136487">Titre V : Dispositions particulières à certains contentieux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-11-10" fin="2021-01-01" id="LEGISCTA000006150467">Chapitre VI : Le référé en matière de bâtiments menaçant ruine et de sécurité des immeubles collectifs à usage principal d'habitation</TITRE_TM>
+<TITRE_TM debut="2021-01-01" fin="2999-01-01" id="LEGISCTA000042878413">Chapitre VI : Le référé en matière de sécurité des immeubles, locaux et installations</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-11-10" etat="MODIFIE" fin="2007-06-16" id="LEGIARTI000006450046" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-06-16" etat="MODIFIE" fin="2021-01-01" id="LEGIARTI000006450047" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042878399" num="R556-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque le juge administratif est saisi par le maire, sur le fondement de l'article L. 129-3 du code de la construction et de l'habitation ou de l'article L. 511-3 du même code, d'une demande tendant à la désignation d'un expert, il est statué suivant la procédure de référé prévue à l'article R. 532-1.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000398940" datesignatexte="2000-05-04" id="JORFTEXT000000398940" naturetexte="DECRET" nortexte="JUSX0000039D" num="" numtexte="2000-389" sens="source" typelien="CODIFICATION">Décret 2000-389 2000-05-04</LIEN>
+<LIEN cidtexte="JORFTEXT000000425797" datesignatexte="2006-11-08" id="LEGIARTI000006256475" naturetexte="DECRET" nortexte="SOCU0612037D" num="4" numtexte="2006-1359" sens="source" typelien="CREATION">Décret n°2006-1359 du 8 novembre 2006 - art. 4 () JORF 10 novembre 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000043808633" datesignatexte="2021-06-30" id="LEGIARTI000043816026" naturetexte="DECRET" nortexte="LOGL2102494D" num="7" numtexte="2021-872" sens="cible" typelien="CITATION">Décret n°2021-872 du 30 juin 2021 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006450026" naturetexte="CODE" nortexte="" num="R532-1" numtexte="" sens="source" typelien="CITATION">Code de justice administrative. - art. R532-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006824287" naturetexte="CODE" nortexte="" num="L129-3" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L129-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825765" naturetexte="CODE" nortexte="" num="L511-3" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L511-3 (M)</LIEN>
+</LIENS>
+</ARTICLE>

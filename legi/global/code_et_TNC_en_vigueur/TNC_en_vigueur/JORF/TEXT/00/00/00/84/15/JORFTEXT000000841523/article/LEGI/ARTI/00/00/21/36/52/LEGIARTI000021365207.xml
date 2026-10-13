@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021365207</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/36/52/LEGIARTI000021365207.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>231-3.02</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1988-02-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021365157">Division 231 : Engins de dragage et engins porteurs de   déblais. </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021365203">Chapitre 231-3 : Engins autoporteurs sans dispositifs de déchargement par le fond.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1988-02-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021365207" num="231-3.02" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Stabilité à l'état intact<br/>1. La stabilité à l'état intact sera étudiée au tirant d'eau correspondant au franc-bord de travail souhaité par l'armateur, en assiette constante supposée nulle, avec 10 % des approvisionnements et le ballastage nécessaire éventuel, pour les états de chargement suivants :</p>
+<p align="left">1.1. Le puits rempli par un déblai homogène jusqu'au niveau de déversement le plus élevé tel que défini au paragraphe 1.1.1 de l'article 231-2.03.<br/>1.2. Le puits partiellement rempli par du déblai homogène de densité 2,2.<br/>Dans ce cas, on vérifiera également que le navire reste à flot dans l'hypothèse où l'eau de mer remplirait le reste du puits jusqu'au niveau de déversement le plus élevé, et que la hauteur métacentrique n'est pas alors inférieure à 0,05 mètres.<br/>1.3. Le puits partiellement rempli successivement par des déblais homogènes de densités comprises entre la valeur déduite du paragraphe 1.1 ci-dessus et 2,2, la différence entre deux valeurs consécutives ainsi considérées n'étant pas supérieure à 0,2.<br/>2. Il est supposé qu'à tout angle de gîte θg le déblai homogène ripe d'un angle θr dépendant de θg et de la densité λ du déblai :</p>
+<p align="left">θr = (3-λ)/2 x θg pour 1 ≤ λ ≤ 2,2</p>
+<p align="left">Les calculs tiendront compte du déversement du déblai hors de la cale et de l'entrée d'eau de mer dans le puits, pour différentes gîtes.</p>
+<p align="left">Les courbes de bras de levier de redressement GZ seront établies, pour toute gîte, en divisant le moment de redressement de navire par le déplacement du navire en position droite initiale d'origine.</p>
+<p align="left">3. La hauteur métacentrique initiale sera déterminée compte tenu de l'effet de carène liquide dû au déblai considéré pour ce calcul comme un fluide de densité fictive :</p>
+<p align="left">λ f = λ x (3-λ)/2 pour 1 ≤ λ ≤ 2,2</p>
+<p align="left">4. Pour un état de chargement donné, la stabilité à l'état intact sera considérée comme satisfaisante si le navire répond aux critères suivants :</p>
+<p align="left">4.1. l'aire sous-tendue par la courbe GZ ne sera pas inférieure à 0,055 m. rad. dans l'intervalle (0,30°), ni à 0,090 m. rad. dans l'intervalle (0,40°) ou (0,θf) si cet angle de début d'envahissement θf est inférieur à 40°. De plus, l'aire sous-tendue par la courbe GZ ne sera pas inférieure à 0,030m. rad. dans l'intervalle (30°, 40° ou θf).</p>
+<p align="left">L'angle de début d'envahissement θf sera déterminé en tenant compte des prises d'air diverses et des tuyaux de dégagement d'air non munis de moyens de fermeture automatique, mais en ignorant les ouvertures munie de portes étanches ou de panneaux étanches fermés à la mer. A cet effet un plan doit être soumis, montrant toutes les ouvertures donnant dans les espaces fermés (espaces sous pont de franc-bord, superstructures et roufles fermés) telles que prises d'air diverses, tuyaux de dégagement d'air, portes panneaux, etc... avec mention des moyens de fermeture et coordonnées du point le plus bas de chaque ouverture.</p>
+<p align="left">4.2. La hauteur métacentrique initiale ne sera pas inférieure à 0,15 mètres.</p>
+<p align="left">4.3. Le bras de levier de redressement maximal ne sera pas inférieure à 0,20 mètres.</p>
+<p align="left">5. Si le navire ne peut satisfaire les critères du paragraphe 4 que pour une suite de densités dont la limite supérieure est inférieure à 2,2, l'autorité compétente pourra limiter l'exploitation du navire à cette limite supérieure.</p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

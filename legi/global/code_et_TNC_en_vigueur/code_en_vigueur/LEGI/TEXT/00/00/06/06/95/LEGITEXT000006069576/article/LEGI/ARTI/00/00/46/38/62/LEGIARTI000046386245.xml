@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046386245</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/38/62/LEGIARTI000046386245.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>41 septies C</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-10-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069576" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe IV, CGIANIV." debut="1975-12-31" fin="2999-01-01" id_txt="LEGITEXT000006069576">Code général des impôts, annexe IV</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-12-31" fin="2999-01-01" id="LEGISCTA000006084212">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-03-11" fin="2999-01-01" id="LEGISCTA000006114464">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133784">Titre II : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006146904">Chapitre premier : Taxe sur la valeur ajoutée</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162390">Section V : Obligations des redevables</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006179489">I : Obligations générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-10-10" fin="2999-01-01" id="LEGISCTA000046386156">D bis : Factures électroniques et obligations particulières de transmission d'informations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-10-10" fin="2999-01-01" id="LEGISCTA000046386164">2. Transmission des factures électroniques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-10-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046386245" num="41 septies C" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Se reporter aux modalités d’application prévues aux I et II de l’article 3 de l’arrêté du 7 octobre 2022 (NOR : ECOE2218934A).</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Afin d'assurer l'interopérabilité des flux prévue à l'article 242 nonies I de l'annexe II au code général des impôts, et sans préjudice de la faculté qui leur est offerte de proposer à leurs clients d'autres formats, les opérateurs de plateformes de dématérialisation partenaires et le portail public de facturation sont tenus : <br/>
+<br/>1° D'être en capacité de transmettre les factures électroniques mentionnées à l'article 289 bis du code général des impôts selon au moins l'un des trois formats suivants : <br/>
+<br/>a) La norme d'échange “ Cross Industry Invoice ” CII, élaborée par l'organisme UN/ CEFACT (United Nations Centre for Trade Facilitation and Electronic Business) ; <br/>
+<br/>b) Le standard “ Universal Business Language ” (UBL) ; <br/>
+<br/>c) Un standard de format mixte composé d'un fichier de données structuré au format XML (CII16b) et d'un fichier PDF (norme PDF/ A3). <br/>
+<br/>Lorsqu'il y a lieu, l'opérateur de plateforme de dématérialisation partenaire d'émission convertit la facture dans l'un des trois formats susmentionnés ; <br/>
+<br/>2° D'être en capacité de recevoir les formats mentionnés au 1°. <br/>
+<br/>L'opérateur de plateforme de dématérialisation partenaire du destinataire se charge de la mise au format pour les besoins de son client. <br/>
+<br/>II.-A compter du 1er janvier 2028, les factures électroniques sont émises, transmises et reçues selon des formats structurés ou mixtes. <br/>
+<br/>Jusqu'à cette date, dans le cas où la facture serait déposée auprès d'un opérateur de plateforme de dématérialisation partenaire ou du portail public de facturation selon un format autre que structuré ou mixte, ces derniers assurent la conversion de la facture dans un des formats mentionnés au 1° du I.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046383471" datesignatexte="2022-10-07" id="LEGIARTI000046385526" naturetexte="ARRETE" nortexte="ECOE2218934A" num="1" numtexte="" sens="cible" typelien="CREE">Arrêté du 7 octobre 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069569" datesignatexte="2999-01-01" id="LEGIARTI000046385454" naturetexte="CODE" nortexte="" num="242 nonies I" numtexte="" sens="source" typelien="CITATION">Code général des impôts, annexe 2, CGIAN2. - art. 242 nonies I (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000046386223" naturetexte="CODE" nortexte="" num="41 septies A" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 41 septies A (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000046386247" naturetexte="CODE" nortexte="" num="41 septies D" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 41 septies D (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000046386251" naturetexte="CODE" nortexte="" num="41 septies F" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 41 septies F (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000046386253" naturetexte="CODE" nortexte="" num="41 septies G" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 41 septies G (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000046386255" naturetexte="CODE" nortexte="" num="41 septies H" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 41 septies H (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000046386190" naturetexte="CODE" nortexte="" num="41 septies I" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 41 septies I (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000046386261" naturetexte="CODE" nortexte="" num="41 septies L" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 41 septies L (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006304441" naturetexte="CODE" nortexte="" num="289 bis" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 289 bis (VD)</LIEN>
+</LIENS>
+</ARTICLE>

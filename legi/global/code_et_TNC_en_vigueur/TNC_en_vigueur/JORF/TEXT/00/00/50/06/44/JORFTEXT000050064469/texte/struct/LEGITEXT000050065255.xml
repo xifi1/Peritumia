@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000050065255</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/50/06/52/LEGITEXT000050065255.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000050064469</CID>
+<NUM/>
+<NUM_PARUTION>0182</NUM_PARUTION>
+<NUM_SEQUENCE>2</NUM_SEQUENCE>
+<NOR>IOMJ2419946A</NOR>
+<DATE_PUBLI>2024-08-01</DATE_PUBLI>
+<DATE_TEXTE>2024-07-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2024-08-02</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0182 du 1 août 2024</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000050064469" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2024-08-02" fin="2999-01-01" id="LEGITEXT000050065255" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000050064476" debut="2024-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050065262" niv="1" url="/LEGI/SCTA/00/00/50/06/52/LEGISCTA000050065262.xml">Chapitre Ier : Dispositions modifiant l'arrêté du 5 août 2022 relatif aux concours de recrutement d'officiers de gendarmerie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050064477" debut="2024-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050065263" niv="1" url="/LEGI/SCTA/00/00/50/06/52/LEGISCTA000050065263.xml">Chapitre II : Dispositions modifiant l'arrêté du 5 août 2022 relatif aux concours de recrutement d'officiers du corps technique et administratif de la gendarmerie nationale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050064478" debut="2024-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050065264" niv="1" url="/LEGI/SCTA/00/00/50/06/52/LEGISCTA000050065264.xml">Chapitre III : Dispositions modifiant l'arrêté du 27 avril 2011 fixant les programmes, les conditions d'organisation et de déroulement ainsi que les coefficients attribués aux différentes épreuves des concours prévus à l'article 13-1 du décret n° 2008-952 du 12 septembre 2008 portant statut particulier du corps des sous-officiers de gendarmerie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000050064479" debut="2024-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050065265" niv="1" url="/LEGI/SCTA/00/00/50/06/52/LEGISCTA000050065265.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

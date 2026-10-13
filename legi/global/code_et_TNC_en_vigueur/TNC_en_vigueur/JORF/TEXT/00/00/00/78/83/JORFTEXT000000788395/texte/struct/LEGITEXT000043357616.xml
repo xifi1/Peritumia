@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000043357616</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/43/35/76/LEGITEXT000043357616.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000788395</CID>
+<NUM/>
+<NUM_PARUTION>0225</NUM_PARUTION>
+<NUM_SEQUENCE>10</NUM_SEQUENCE>
+<NOR>SOCU0611881A</NOR>
+<DATE_PUBLI>2006-09-28</DATE_PUBLI>
+<DATE_TEXTE>2006-09-15</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-05-26</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°225 du 28 septembre 2006</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>14179</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>14200</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000788395" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2021-07-01" fin="2999-01-01" id="LEGITEXT000043357616" num=""/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2006-09-29" fin="2021-07-01" id="LEGITEXT000020491551" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2006-09-29" etat="MODIFIE" fin="2012-03-16" id="LEGIARTI000020491585" num="1" origine="LEGI"/>
+<LIEN_ART debut="2012-03-16" etat="MODIFIE" fin="2021-07-01" id="LEGIARTI000025624077" num="1" origine="LEGI"/>
+<LIEN_ART debut="2021-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043357611" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000000900339" debut="2006-09-29" etat="ABROGE" fin="2021-07-01" id="LEGISCTA000020491556" niv="1" url="/LEGI/SCTA/00/00/20/49/15/LEGISCTA000020491556.xml">Chapitre Ier :   Diagnostic de performance énergétique   pour les maisons individuelles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000900340" debut="2006-09-29" etat="ABROGE" fin="2021-07-01" id="LEGISCTA000020491557" niv="1" url="/LEGI/SCTA/00/00/20/49/15/LEGISCTA000020491557.xml">Chapitre II :   Diagnostic de performance énergétique dans des bâtiments collectifs à usage principal d'habitation pour lesquels le propriétaire du bien mis en vente n'est pas propriétaire de l'ensemble du bâtiment ou effectue une mise en copropriétéSection 1   Bâtiments pourvus d'un mode commun de chauffage   ou de production d'eau chaude</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000900341" debut="2006-09-29" etat="ABROGE" fin="2021-07-01" id="LEGISCTA000020491558" niv="1" url="/LEGI/SCTA/00/00/20/49/15/LEGISCTA000020491558.xml">Chapitre III :     Diagnostic de performance énergétique pour les bâtiments collectifs à usage principal d'habitation proposés globalement à la vente</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000900342" debut="2006-09-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000020491559" niv="1" url="/LEGI/SCTA/00/00/20/49/15/LEGISCTA000020491559.xml">Chapitre IV :     Diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment à usage principal autres que d'habitation pour lesquels le propriétaire du bien mis en vente n'est pas propriétaire de l'ensemble du bâtiment ou effectue une mise en copropriété</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000900343" debut="2006-09-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000020491560" niv="1" url="/LEGI/SCTA/00/00/20/49/15/LEGISCTA000020491560.xml">Chapitre V :     Diagnostic de performance énergétique pour les bâtiments à usage principal non résidentiel proposés globalement à la vente</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000900344" debut="2006-09-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000020491561" niv="1" url="/LEGI/SCTA/00/00/20/49/15/LEGISCTA000020491561.xml">Chapitre VI :   Dispositions finales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000020491589" debut="2006-09-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000020491589" niv="1" url="/LEGI/SCTA/00/00/20/49/15/LEGISCTA000020491589.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006556719</ID>
+<ANCIEN_ID>PSAXXXXXXXX2X199R00AXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/55/67/LEGIARTI000006556719.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*199</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-07-13</DATE_DEBUT>
+<DATE_FIN>2002-04-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071335" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du service national" debut="1972-07-14" fin="2999-01-01" id_txt="LEGITEXT000006071335">Code du service national</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-09-02" fin="2999-01-01" id="LEGISCTA000006097048">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-03-18" fin="2999-01-01" id="LEGISCTA000006120888">LIVRE II</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-03-18" fin="2999-01-01" id="LEGISCTA000006137908">Titre III : Dispositions particulières aux différentes formes du service national</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-03-18" fin="2002-04-19" id="LEGISCTA000006151712">Chapitre II : Service de défense</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-03-18" fin="2002-04-19" id="LEGISCTA000006167196">Section V : Modalités d'adaptation aux territoires d'outre-mer.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1972-09-02" etat="MODIFIE" fin="1992-12-03" id="LEGIARTI000006556716" num="R*199" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-12-03" etat="MODIFIE" fin="1998-03-18" id="LEGIARTI000006556717" num="R*199" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-03-18" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000006556718" num="R*199" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-07-13" etat="ABROGE" fin="2002-04-19" id="LEGIARTI000006556719" num="R*199" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   A Mayotte, lorsque les décisions d'affectation concernent des services ou organismes territoriaux relevant de la compétence du président du conseil général, elles sont prises sur sa proposition.<br/>
+<br/>   Pour les services ou organismes d'Etat, elles sont préparées dans les conditions prévues à l'article R. 198.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000694023" datesignatexte="1968-01-19" id="JORFTEXT000000694023" naturetexte="DECRET" nortexte="" num="" numtexte="68-63" sens="source" typelien="CONCORDANCE">Décret 68-63 1968-01-19 art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000000204952" datesignatexte="1998-03-17" id="LEGIARTI000006406387" naturetexte="DECRET" nortexte="DEFP9801263D" num="5" numtexte="98-180" sens="source" typelien="SPEC_APPLI">Décret n°98-180 du 17 mars 1998 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000407771" datesignatexte="2001-07-11" id="LEGIARTI000006386587" naturetexte="LOI" nortexte="INTX0000187L" num="75" numtexte="2001-616" sens="source" typelien="MODIFICATION">Loi n°2001-616 du 11 juillet 2001 - art. 75 (V) JORF 13 juillet 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000000229188" datesignatexte="2002-04-18" id="LEGIARTI000006406879" naturetexte="DECRET" nortexte="DEFX0200011D" num="17" numtexte="2002-536" sens="source" typelien="ABROGATION">Décret n°2002-536 du 18 avril 2002 - art. 17 (V) JORF 19 avril 2002</LIEN>
+<LIEN cidtexte="LEGITEXT000006070703" datesignatexte="1972-08-31" id="LEGITEXT000006070703" naturetexte="DECRET" nortexte="" num="" numtexte="72-806" sens="source" typelien="CODIFICATION">Décret 72-806 1972-08-31</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000022208660" naturetexte="CODE" nortexte="" num="ANNEXE I" numtexte="" sens="cible" typelien="CITATION">Code du service national - art. ANNEXE I (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGITEXT000006071335" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du service national R198</LIEN>
+</LIENS>
+</ARTICLE>

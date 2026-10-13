@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006301117</ID>
+<ANCIEN_ID>FAAEXXXXXXX0164CNXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/11/LEGIARTI000006301117.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>164 AP</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-03-31</DATE_DEBUT>
+<DATE_FIN>2025-06-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069576" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe IV, CGIANIV." debut="1975-12-31" fin="2999-01-01" id_txt="LEGITEXT000006069576">Code général des impôts, annexe IV</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-12-31" fin="2999-01-01" id="LEGISCTA000006084212">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006114467">Troisième partie : Dispositions communes aux première et deuxième parties</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133794">Titre premier : Assiette et contrôle de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-03-31" fin="2999-01-01" id="LEGISCTA000006146945">Chapitre IV : Systèmes informatiques sécurisés et matériels de validation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-03-31" etat="MODIFIE" fin="2025-06-30" id="LEGIARTI000006301117" num="164 AP" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-06-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051821524" num="164 AP" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. – Les matériels mécaniques et les logiciels de validation et d'attestation des paiements désignés à l'article 164 AM sont subordonnés à l'agrément préalable par l'administration d'un prototype ou, le cas échéant, des matériels eux-mêmes.</p>
+<p>II. – Cet agrément ne peut être sollicité que par un fournisseur installé en France ou dans la Communauté européenne, sauf dérogation résultant de conventions internationales.</p>
+<p>III. – La mise en place ou l'installation des matériels ou logiciels chez les utilisateurs est soumise à autorisation du directeur régional des douanes compétent pour le lieu d'utilisation.</p>
+<p>Tout changement de l'identité de l'utilisateur entraîne l'attribution d'un nouveau numéro d'immatriculation.</p>
+<p>En cas de remplacement d'un matériel ou d'un logiciel par un autre destiné au même usage, le second matériel ou logiciel reçoit le numéro d'identification attribué au premier.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Arrêté 2000-09-22 art. 5 JORF 5 octobre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000006301112" naturetexte="CODE" nortexte="" num="164 AM" numtexte="" sens="source" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 164 AM (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000006301119" naturetexte="CODE" nortexte="" num="164 AR" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 164 AR (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000006300712" naturetexte="CODE" nortexte="" num="54-0 I" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 54-0 I (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069569" datesignatexte="2999-01-01" id="LEGIARTI000051820250" naturetexte="CODE" nortexte="" num="289" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe II, CGIANII. - art. 289 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000051821515" naturetexte="CODE" nortexte="" num="164 AQ" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe IV, CGIANIV. - art. 164 AQ (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 31 mars 2001</LIEN>
+</LIENS>
+</ARTICLE>

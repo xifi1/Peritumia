@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019598788</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/59/87/LEGIARTI000019598788.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D48-5-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-10-11</DATE_DEBUT>
+<DATE_FIN>2021-09-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006137366">Titre Ier : De l'exécution des sentences pénales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2999-01-01" id="LEGISCTA000006150992">Chapitre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-10-11" etat="ABROGE" fin="2021-09-30" id="LEGIARTI000019598788" num="D48-5-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le procureur de la République ne peut ramener à exécution une peine d'emprisonnement ferme prononcée par le tribunal pour enfants, que celui-ci ait ou non ordonné l'exécution provisoire de sa décision conformément à l'article 22 de l'ordonnance n° 45-174 du 2 février 1945 relative à l'enfance délinquante, qu'après s'être fait présenter le mineur, après application, s'il y a lieu, des dispositions de l'article 716-5. </p>
+<p>Après avoir vérifié son identité et lui avoir notifié la condamnation dont il fait l'objet, ce magistrat remplit la notice prévue par l'article D. 55-1 puis fait procéder à l'incarcération du mineur. </p>
+<p>Les dispositions du présent article ne sont pas applicables lorsque la mise à exécution de la peine intervient immédiatement à l'issue de l'audience. </p>
+<p>Elles ne sont également pas applicables lorsque, conformément aux dispositions des articles 723-15 et D. 49-35, l'extrait de la décision doit être adressé au juge des enfants pour que ce dernier détermine les modalités d'exécution de la peine et propose le cas échéant une mesure d'aménagement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000517521" datesignatexte="1945-02-02" id="LEGIARTI000006495351" naturetexte="ORDONNANCE" nortexte="" num="22" numtexte="45-174" sens="source" typelien="CITATION">Ordonnance n° 45-174 du 2 février 1945 - art. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000019595375" datesignatexte="2008-10-09" id="LEGIARTI000019596704" naturetexte="DECRET" nortexte="JUSD0824087D" num="1" numtexte="2008-1040" sens="cible" typelien="CREE">Décret n°2008-1040
+ du 9 octobre 2008 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000019656013" datesignatexte="2008-10-09" id="JORFTEXT000019656013" naturetexte="DECRET" nortexte="JUSD0824087Z" num="" numtexte="2008-1040" sens="source" typelien="RECTIFICATION">Décret n° 2008-1040 du 9 octobre 2008 (rectificatif)</LIEN>
+<LIEN cidtexte="JORFTEXT000043555232" datesignatexte="2021-05-27" id="LEGIARTI000043608453" naturetexte="DECRET" nortexte="JUSF2033479D" num="2" numtexte="2021-683" sens="cible" typelien="ABROGE">Décret n°2021-683 du 27 mai 2021 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578010" naturetexte="CODE" nortexte="" num="716-5" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 716-5</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578053" naturetexte="CODE" nortexte="" num="723-15" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006515111" naturetexte="CODE" nortexte="" num="D49-35" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D49-35</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006515242" naturetexte="CODE" nortexte="" num="D55-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D55-1</LIEN>
+</LIENS>
+</ARTICLE>

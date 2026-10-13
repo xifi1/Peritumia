@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029529311</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/52/93/LEGIARTI000029529311.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-10-03</DATE_DEBUT>
+<DATE_FIN>2020-08-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000029527656" date_publi="2014-10-02" date_signature="2014-09-23" ministere="Ministère des affaires sociales, de la santé et des droits des femmes" nature="ARRETE" nor="AFSS1422606A" num="" num_parution_jo="0228">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 septembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000029527656">Arrêté du 23 septembre 2014 relatif aux conditions et modalités de mise en œuvre du vote électronique par internet pour l'élection des membres au conseil d'administration de la Caisse nationale de retraites des agents des collectivités locales</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 septembre 2014" debut="2014-10-03" fin="2020-08-30" id_txt="LEGITEXT000029529268">Arrêté du 23 septembre 2014 relatif aux conditions et modalités de mise en œuvre du vote électronique par internet pour l'élection des membres au conseil d'administration de la Caisse nationale de retraites des agents des collectivités locales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-10-03" fin="2020-08-30" id="LEGISCTA000029529282">Chapitre Ier : Conditions de mise en œuvre du vote électronique par internet et garanties qui lui sont applicables</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-10-03" etat="ABROGE" fin="2020-08-30" id="LEGIARTI000029529311" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000029527673" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I.-Les systèmes de vote électronique par internet comportent les mesures physiques et logiques permettant d'assurer la confidentialité des données transmises, notamment la confidentialité des fichiers constitués pour établir les listes électorales, ainsi que la sécurité de l'adressage des moyens d'authentification, de l'émargement, de l'enregistrement et du dépouillement des votes. <br/>Les algorithmes de chiffrement et de signature électronique doivent être des algorithmes publics réputés " forts " et être en cohérence avec les principes édictés par le référentiel général de sécurité (RGS). <br/>II.-Il est créé deux traitements automatisés distincts, dédiés et isolés respectivement dénommés le " fichier des électeurs " et l'" urne électronique ". <br/>Pour chaque scrutin, le fichier des électeurs a pour finalité de délivrer à chaque électeur, à partir de la liste électorale, l'identifiant et le mot de passe nécessaires aux opérations de vote, d'identifier les électeurs ayant pris part à chaque scrutin et d'éditer chaque liste d'émargement. <br/>Pour chaque scrutin, l'urne électronique est destinée à recueillir les votes exprimés. Les données contenues dans chaque fichier font l'objet d'un chiffrement. Elles ne doivent pas comporter de lien permettant l'identification des électeurs. <br/>En cas de recours à un même système de vote pour plusieurs scrutins, chacun de ces scrutins doit être isolé sur un système informatique indépendant. <br/>III.-Chaque système de vote électronique par internet comporte un dispositif de secours offrant les mêmes garanties et les mêmes caractéristiques que le système principal et capable d'en prendre automatiquement le relais en cas de panne n'entraînant pas d'altération des données. En cas d'altération des données résultant, notamment, d'une panne, d'une infection virale ou d'une attaque du système par un tiers, les bureaux de vote ont compétence, après avis de la cellule d'assistance technique, pour prendre toute mesure relative à la suspension, l'arrêt ou la reprise des opérations de vote électronique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042283806" datesignatexte="2020-08-25" id="LEGIARTI000042285935" naturetexte="ARRETE" nortexte="MTRS2022639A" num="43" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 25 août 2020 - art. 43</LIEN>
+</LIENS>
+</ARTICLE>

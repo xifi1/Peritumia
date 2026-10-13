@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036502440</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/50/24/LEGIARTI000036502440.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R320-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2020-03-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074236" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du patrimoine" debut="2004-02-24" fin="2999-01-01" id_txt="LEGITEXT000006074236">Code du patrimoine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024239714">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024240657">LIVRE III : BIBLIOTHÈQUES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2018-01-01" id="LEGISCTA000024240690">TITRE II : BIBLIOTHÈQUES DÉPARTEMENTALES ET RÉGIONALES  ET DE LA COLLECTIVITÉ TERRITORIALE DE CORSE</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2020-03-06" id="LEGISCTA000036503045">TITRE II : BIBLIOTHÈQUES DÉPARTEMENTALES ET RÉGIONALES  ET DE LA COLLECTIVITÉ DE CORSE</TITRE_TM>
+<TITRE_TM debut="2020-03-06" fin="2999-01-01" id="LEGISCTA000041690344">TITRE II : BIBLIOTHÈQUES MUNICIPALES ET INTERCOMMUNALES</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-27" etat="MODIFIE" fin="2015-03-22" id="LEGIARTI000024240692" num="R320-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-03-22" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000028250667" num="R320-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-01-01" etat="ABROGE" fin="2020-03-06" id="LEGIARTI000036502440" num="R320-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dispositions des articles R. 310-4 à R. 310-13 sont applicables aux départements, aux régions et à la   collectivité de Corse. </p>
+<p>Les attributions dévolues au préfet par les articles R. 310-4 à R. 310-11 sont exercées, en ce qui concerne les régions, par le préfet de région. </p>
+<p>Les attributions dévolues au maire sont exercées selon le cas par le président du conseil départemental ou du conseil régional ou, en Corse, par le président du conseil exécutif.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024232917" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n° 2011-574 du 24 mai 2011 Annexe - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000036298765" datesignatexte="2017-12-27" id="LEGIARTI000036472328" naturetexte="DECRET" nortexte="INTB1723839D" num="1" numtexte="2017-1777" sens="cible" typelien="MODIFIE">Décret n°2017-1777 du 27 décembre 2017 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000041686954" datesignatexte="2020-03-04" id="LEGIARTI000041687499" naturetexte="DECRET" nortexte="MICB1928758D" num="1" numtexte="2020-195" sens="cible" typelien="ABROGE">Décret n°2020-195 du 4 mars 2020 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006394866" naturetexte="CODE" nortexte="" num="R1422-14" numtexte="" sens="source" typelien="CONCORDANCE">Code général des collectivités territoriales - art. R1422-14 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000024240668" naturetexte="CODE" nortexte="" num="R310-4" numtexte="" sens="source" typelien="CITATION">Code du patrimoine - art. R310-4</LIEN>
+</LIENS>
+</ARTICLE>

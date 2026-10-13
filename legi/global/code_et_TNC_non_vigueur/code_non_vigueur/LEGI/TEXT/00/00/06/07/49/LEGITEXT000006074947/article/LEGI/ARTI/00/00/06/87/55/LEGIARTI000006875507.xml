@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006875507</ID>
+<ANCIEN_ID>URAXXXXXXXX2X050R00AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/55/LEGIARTI000006875507.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R50</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-12-23</DATE_DEBUT>
+<DATE_FIN>2001-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074947" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la route" debut="1954-07-10" fin="2001-06-01" id_txt="LEGITEXT000006074947">Code de la route (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1954-07-10" fin="2001-06-01" id="LEGISCTA000006111306">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-07-10" fin="2001-06-01" id="LEGISCTA000006131033">LIVRE Ier : CONDITIONS DE LA CIRCULATION.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-16" fin="2001-06-01" id="LEGISCTA000006144802">TITRE Ier : DISPOSITIONS GÉNÉRALES RELATIVES À LA CIRCULATION ROUTIÈRE ET APPLICABLES À TOUS LES USAGERS DE LA ROUTE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2001-06-01" id="LEGISCTA000006160276">PARAGRAPHE XIV : TRANSPORTS EXCEPTIONNELS DE MARCHANDISES, D'ENGINS OU DE VÉHICULES.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-03-16" etat="MODIFIE" fin="2000-12-23" id="LEGIARTI000006875506" num="R50" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-12-23" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875507" num="R50" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque des besoins locaux permanents le justifient, le transport de marchandises ou la circulation de véhicules appartenant exclusivement aux catégories énumérées ci-après, présentant un caractère exceptionnel en raison de leurs dimensions ou de leur masse ne respectant pas les limites réglementaires, peut être réglementé par arrêté du préfet du département dans lequel est effectué le déplacement :<br/>
+<br/>   1° Pièce indivisible de grande longueur ;<br/>
+<br/>   2° Bois en grume ;<br/>
+<br/>   3° Machine, instrument et ensemble agricoles ;<br/>
+<br/>   4° Matériel et engin de travaux publics ;<br/>
+<br/>   5° Ensemble forain ;<br/>
+<br/>   6° Conteneur.<br/>
+<br/>   Le cas échéant, pour les besoins de l'exploitation, ce déplacement peut s'effectuer au-delà du département, mais seulement dans les départements limitrophes et sous réserve que des mesures similaires aient été arrêtées dans ces départements.<br/>
+<br/>   L'arrêté du préfet est établi conformément à l'un des arrêtés types prévu au 7° de l'article R. 51.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000670475" datesignatexte="1958-12-15" id="JORFTEXT000000670475" naturetexte="DECRET" nortexte="" num="" numtexte="58-1217" sens="source" typelien="CODIFICATION">Décret 58-1217 1958-12-15 JORF 16 décembre 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000000402545" datesignatexte="2000-12-21" id="LEGIARTI000006883367" naturetexte="DECRET" nortexte="EQUS0001819D" num="1" numtexte="2000-1256" sens="source" typelien="MODIFICATION">Décret n°2000-1256 du 21 décembre 2000 - art. 1 () JORF 23 décembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000578193" datesignatexte="2001-03-22" id="JORFTEXT000000578193" naturetexte="DECRET" nortexte="EQUS0100055D" num="" numtexte="2001-251" sens="source" typelien="ABROGATION">Décret 2001-251 2001-03-22 art. 5 JORF 25 mars 2001 en vigueur le 1er juin 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la route R51</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006842358" naturetexte="CODE" nortexte="" num="R433-3" numtexte="" sens="source" typelien="CONCORDE">Code de la route. - art. R433-3 (M)</LIEN>
+</LIENS>
+</ARTICLE>

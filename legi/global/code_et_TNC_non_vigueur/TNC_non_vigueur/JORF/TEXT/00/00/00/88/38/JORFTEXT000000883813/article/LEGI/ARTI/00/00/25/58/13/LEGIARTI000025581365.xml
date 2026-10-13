@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025581365</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/58/13/LEGIARTI000025581365.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-04-01</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000883813" date_publi="1981-05-15" date_signature="1981-05-13" ministere="" nature="DECRET" nor="" num="81-542" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 81-542 du 13 mai 1981" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000883813">Décret n° 81-542 du 13 mai 1981 pris pour l'application des titres I, II et III de la loi n° 80-531 du 15 juillet 1980 relative aux économies d'énergie et à l'utilisation de la chaleur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°81-542 du 13 mai 1981" debut="1981-05-15" fin="2016-01-01" id_txt="LEGITEXT000006063536">Décret n°81-542 du 13 mai 1981 pris pour l'application des titres I, II et III de la loi n° 80-531 du 15 juillet 1980 relative aux économies d'énergie et à l'utilisation de la chaleur.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1999-05-12" fin="2012-04-01" id="LEGISCTA000006109354">Titre II : Des réseaux classés de distribution de chaleur et de froid</TITRE_TM>
+<TITRE_TM debut="2012-04-01" fin="2016-01-01" id="LEGISCTA000025581395">Titre II : Classement des réseaux de chaleur et de froid</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-05-15" etat="MODIFIE" fin="1999-05-12" id="LEGIARTI000006854207" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-05-12" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000006854208" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-04-01" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000025581365" num="19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La collectivité territoriale ou le groupement de collectivités territoriales qui a décidé le classement rend public chaque année un rapport relatif à l'exploitation de l'année précédente du réseau classé, le cas échéant après avoir recueilli l'avis de la commission consultative des services publics locaux prévue à l'article L. 1413-1 du code général des collectivités territoriales. Ce rapport comprend :</p>
+<p>
+<br/>
+</p>
+<p> - le bilan annuel des énergies utilisées selon leur origine ;</p>
+<p>  </p>
+<p> - les performances énergétiques du ou des générateurs et du réseau primaire de distribution ;</p>
+<p>  </p>
+<p> - l'état des conditions tarifaires consenties aux différentes catégories d'abonnés indiquant la décomposition des coûts ;</p>
+<p>  </p>
+<p> - les émissions de gaz à effet de serre de la chaleur livrée par le réseau.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025560437" datesignatexte="2012-03-23" id="LEGIARTI000025562155" naturetexte="DECRET" nortexte="DEVR1129202D" num="1" numtexte="2012-394" sens="cible" typelien="MODIFIE">Décret n°2012-394
+ du 23 mars 2012 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743213" naturetexte="DECRET" nortexte="DEVR1510508D" num="6" numtexte="2015-1823" sens="cible" typelien="ABROGE">Décret n°2015-1823 du 30 décembre 2015 - art. 6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006389475" naturetexte="CODE" nortexte="" num="L1413-1" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L1413-1</LIEN>
+</LIENS>
+</ARTICLE>

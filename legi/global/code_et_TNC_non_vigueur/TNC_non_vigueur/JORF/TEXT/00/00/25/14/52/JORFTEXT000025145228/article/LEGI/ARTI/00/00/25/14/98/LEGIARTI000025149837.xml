@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025149837</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/14/98/LEGIARTI000025149837.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-01-15</DATE_DEBUT>
+<DATE_FIN>2023-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025145228" date_publi="2012-01-14" date_signature="2011-12-19" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVL1134503A" num="" num_parution_jo="0012">
+<TITRE_TXT c_titre_court="Arrêté du 19 décembre 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025145228">Arrêté du 19 décembre 2011 relatif au diagnostic portant sur la gestion des déchets issus de la démolition de catégories de bâtiments</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 décembre 2011" debut="2012-01-15" fin="2023-07-01" id_txt="LEGITEXT000025149834">Arrêté du 19 décembre 2011 relatif au diagnostic portant sur la gestion des déchets issus de la démolition de catégories de bâtiments</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-01-15" etat="ABROGE" fin="2023-07-01" id="LEGIARTI000025149837" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025145230" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le diagnostic relatif aux déchets issus de la démolition de bâtiment, défini par l'article R. 111-46 du code de la construction et de l'habitation, est réalisé en suivant la méthodologie suivante : <br/>1. Inventaire détaillé, quantifié et localisé des matériaux, produits de construction et équipements, comprenant : <br/>a) L'étude de tous les documents techniques et administratifs disponibles utiles à l'établissement de l'inventaire ; <br/>b) Le repérage sur site qui consiste en une inspection systématique rigoureuse (métrés et mode d'assemblage). <br/>2. Indications sur les possibilités de réemploi sur site et, à défaut, sur les filières de gestion des déchets issus de la démolition, fondées notamment sur : <br/>a) L'étude des documents de planification en matière de déchets, notamment les plans de gestion des déchets issus de chantiers du bâtiment et des travaux publics mentionnés à l'article L. 541-14-1 du code de l'environnement ; <br/>b) La consultation des bases de données publiques recensant les installations de gestion de déchets. <br/>3. Qualification et quantification des matériaux qui peuvent être réemployés sur site et, à défaut, celles des déchets issus de la démolition.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047506328" datesignatexte="2023-03-26" id="LEGIARTI000047510271" naturetexte="ARRETE" nortexte="TREL2302264A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 26 mars 2023 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000024100479" naturetexte="CODE" nortexte="" num="R111-46" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R111-46</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000022482453" naturetexte="CODE" nortexte="" num="L541-14-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L541-14-1</LIEN>
+</LIENS>
+</ARTICLE>

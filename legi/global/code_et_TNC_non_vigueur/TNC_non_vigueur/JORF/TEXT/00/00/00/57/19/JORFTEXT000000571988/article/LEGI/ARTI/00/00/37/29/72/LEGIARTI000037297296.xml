@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037297296</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/29/72/LEGIARTI000037297296.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>28</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-08-05</DATE_DEBUT>
+<DATE_FIN>2025-02-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000571988" date_publi="1991-08-21" date_signature="1991-08-14" ministere="" nature="DECRET" nor="SANH9101466D" num="91-790" num_parution_jo="0194">
+<TITRE_TXT c_titre_court="Décret n°91-790 du 14 août 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000571988">Décret n°91-790 du 14 août 1991 RELATIF AUX COMMISSIONS ADMINISTRATIVES PARITAIRES NATIONALES DE LA FONCTION PUBLIQUE HOSPITALIERE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°91-790 du 14 août 1991" debut="1991-08-21" fin="2025-02-01" id_txt="LEGITEXT000006067716">Décret n°91-790 du 14 août 1991 relatif aux commissions administratives paritaires nationales de la fonction publique hospitalière.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1991-08-21" fin="2020-01-01" id="LEGISCTA000006104461">Titre II : Fonctionnement.</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2025-02-01" id="LEGISCTA000039449902">Titre II : Fonctionnement et attributions</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-08-21" etat="MODIFIE" fin="2018-08-05" id="LEGIARTI000006711200" num="28" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-08-05" etat="ABROGE" fin="2025-02-01" id="LEGIARTI000037297296" num="28" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Communication doit être donnée aux commissions administratives paritaires nationales de toutes pièces et documents nécessaires à l'accomplissement de leur mission.</p>
+<p>Les membres des commissions sont soumis à l'obligation de discrétion professionnelle à raison de tous les faits et documents dont ils ont eu connaissance en cette qualité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037282744" datesignatexte="2018-08-02" id="LEGIARTI000037288461" naturetexte="DECRET" nortexte="SSAH1811127D" num="31" numtexte="2018-695" sens="cible" typelien="MODIFIE">Décret n°2018-695 du 2 août 2018 - art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050551069" naturetexte="CODE" nortexte="" num="R282-35" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. R282-35 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050551083" naturetexte="CODE" nortexte="" num="R282-39" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. R282-39 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000050510977" datesignatexte="2024-11-06" id="LEGIARTI000050525114" naturetexte="DECRET" nortexte="TFPF2409103D" num="29" numtexte="2024-1038" sens="cible" typelien="ABROGE">Décret n°2024-1038 du 6 novembre 2024 - art. 29</LIEN>
+</LIENS>
+</ARTICLE>

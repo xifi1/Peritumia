@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030741894</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/74/18/LEGIARTI000030741894.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>PARTIELLEMENT_MODIF</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030741520" date_publi="2015-06-17" date_signature="2015-05-28" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTE1507488A" num="" num_parution_jo="0138">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 28 mai 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030741520">Arrêté du 28 mai 2015 portant modification du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 28 mai 2015" debut="2015-07-01" fin="2999-01-01" id_txt="LEGITEXT000030741890">Arrêté du 28 mai 2015 portant modification du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2015-07-01" fin="2999-01-01" id="LEGISCTA000030741892">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030741894" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030741528" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Modifications apportées au chapitre XI, titre Ier, du livre II du règlement</p>
+<p>A modifié les dispositions suivantes :</p>
+<blockquote>-Arrêté du 25 juin 1980
+<blockquote>Art. MS 71</blockquote>
+</blockquote>
+<p>II.-Modifications apportées à l'instruction technique relative au contrôle de la continuité des communications radioélectriques dans les établissements recevant du public</p>
+<p>L'instruction technique n° 250 relative au contrôle de la continuité des communications radioélectriques dans les établissements recevant du public est modifiée comme suit :</p>
+<p>Instruction technique n° 250 relative au contrôle de la continuité des communications radioélectriques dans les établissements recevant du public (ERP)</p>
+<p>Article 1er</p>
+<p>Domaine d'application</p>
+<p>La présente instruction est prise en application des dispositions de l'article R. 123-11 du code de la construction et de l'habitation, modifié par le décret n° 2006-165 du 10 février 2006 et de l'article MS 71 du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public. La continuité des communications radioélectriques doit être garantie aux services publics avec leurs moyens propres dans toutes les parties situées en infrastructure, des établissements recevant du public du 1er groupe et des parcs de stationnement couverts, disposant de plus d'un niveau de sous-sol.</p>
+<p>Article 2</p>
+<p>Définitions et glossaire</p>
+<p>Infrastructure : niveaux répondant aux dispositions de l'article CO39.</p>
+<p>DSIC : direction des systèmes d'information et de communication du ministère de l'intérieur.</p>
+<p>DGSCGC : direction générale de la sécurité civile et de la gestion des crises.</p>
+<p>SIS : service d'incendie et de secours.</p>
+<p>INPT : infrastructure nationale partageable des transmissions réalisée par l'interconnexion des réseaux de base départementaux.</p>
+<p>AUT : architecture unique des transmissions, regroupe l'ensemble des règles et normes techniques.</p>
+<p>TETRAPOL : norme, définissant le système cellulaire numérique de radiocommunications à ressources partagées, utilisée pour l'INPT.</p>
+<p>RIF : relais indépendant fixe. Elément actif offrant un service de communications TETRAPOL monocanal relayé, indépendant de l'INPT.</p>
+<p>BIV : boîtier interface pour véhicule. Ensemble des éléments mécaniques et électroniques permettant d'utiliser un terminal TETRAPOL portatif dans un véhicule ou dans un environnement fixe (support, alimentation, accessoires audio, etc.).</p>
+<p>Installation passive : installation constituée uniquement d'éléments passifs (antennes, câbles rayonnants, câbles coaxiaux, diviseurs, etc.), ne nécessitant aucune alimentation en énergie électrique.</p>
+<p>Installation active : installation comprenant des éléments actifs tels que des amplificateurs ou des RIF.</p>
+<p>dB : décibel, unité de mesure du ratio entre deux signaux.</p>
+<p>dBi : unité de mesure exprimant le gain (ou l'affaiblissement) d'une antenne par rapport à une source isotrope.</p>
+<p>dBm : unité de mesure exprimant une puissance par rapport à une référence de 1mW.</p>
+<p>KHz : kilohertz.</p>
+<p>MHz : mégahertz.</p>
+<p>Article 3</p>
+<p>Caractéristiques techniques de l'INPT</p>
+<p>Les caractéristiques essentielles de l'infrastructure nationale partageable des transmissions (INPT) sont les suivantes :</p>
+<p>Bandes de fréquences utilisées : comprises entre 380 à 430 MHz.</p>
+<p>Technologie : TETRAPOL à partir de la version V35.</p>
+<p>Modulation utilisée : GMSK (Gaussian Minimum Shift Keying).</p>
+<p>Espacement des canaux : 10 kHz.</p>
+<p>Largeur du canal mesuré : 10 kHz.</p>
+<p>Article 4</p>
+<p>Vérification de la continuité des communications</p>
+<p>4.1. Critères de vérification.</p>
+<p>Les vérifications sont effectuées, dans les conditions normales d'exploitation de l'établissement, dans les parties situées en infrastructure uniquement, conformément aux conditions ci-après définies.</p>
+<p>La continuité de la communication radioélectrique est reconnue lorsque la conformité des liaisons est vérifiée sur 80 % des points de vérification à chaque niveau en infrastructure de l'établissement.</p>
+<p>Les vérifications peuvent comprendre, si nécessaire, deux séries de mesures :</p>
+<p>Une première série réalisée en mode direct (dit " mode tactique ") sur la totalité du niveau à partir du point d'accès principal des secours à l'établissement.</p>
+<p>Dans le cas de la non-conformité de la couverture du niveau, une série de mesures complémentaires est réalisées à partir du point d'accès le plus proche de la zone concernée.</p>
+<p>Dans le cas de la non-conformité de la couverture en mode direct, une seconde série, consistant à vérifier le niveau de champ de l'INPT présent dans l'établissement et réalisée selon la même méthodologie que pour le mode direct, à la fréquence mesurée près.</p>
+<p>4.2. Conditions de mesure.</p>
+<p>4.2.1. Généralités :</p>
+<p>Caractéristiques des antennes utilisées pour les mesures : omnidirectionnelle, gain 0 dBi (1) ; polarisation verticale.</p>
+<p>Puissance isotrope rayonnée équivalente : 2 W.</p>
+<p>Modulation du signal : signal non modulé.</p>
+<p>Fréquences utilisée pour les mesures :</p>
+<p>En mode direct : 409,975 MHz (2) ;</p>
+<p>En mode relayé : Valeur communiquée par le service des systèmes d'information et de communication territorialement compétent.</p>
+<p>Niveau de référence du signal exploitable :-95 dBm.</p>
+<p>Niveau de référence du rapport signal sur bruit : 12 dB.</p>
+<p>Hauteur de référence des antennes de mesure : 1,50 m (± 10 %) par rapport au sol.</p>
+<p>4.2.2. Mesures :</p>
+<p>Préambule : Cette mesure n'est effectuée que dans le sens descendant.</p>
+<p>Position de l'antenne d'émission (pour le mode direct) :</p>
+<p>A 1,50 mètre (± 10 %) du sol, à 2 mètres (± 10 %) de chacune des entrées, constituant un accès pour les secours.</p>
+<p>Positions de l'antenne de réception (pour les deux modes) :</p>
+<p>Plan vertical :</p>
+<p>Hauteur de référence des antennes de mesure.</p>
+<p>Plan horizontal :</p>
+<p>Les points de vérification sont répartis comme suit :</p>
+<p>-dans les circulations : il est procédé au moins à un point de vérification pour 10 m (± 20 %) de circulation et à un point de vérification pour chaque palier d'escalier.</p>
+<p>-en dehors des circulations : il est procédé au moins à un point de vérification par 100 m2 de surface.</p>
+<p>Toutefois les locaux dont la sous-face du plancher haut par rapport au plancher bas est inférieure à 1,80 m ne font pas l'objet de mesures.</p>
+<p>4.2.3. Objectifs de performances :</p>
+<p>Chaque liaison est reconnue comme conforme lorsque les niveaux relevés à l'antenne de réception sont :</p>
+<p>-supérieurs ou égaux au niveau de référence du signal exploitable ; et</p>
+<p>-supérieurs ou égaux au niveau de référence du rapport signal sur bruit.</p>
+<p>(1) La valeur de 2 dBi est admise sous réserve qu'il en soit tenu compte dans le calcul des résultats. (2) L'utilisation de cette fréquence à des fins de mesures doit faire l'objet d'un accord préalable délivré par le SIS territorialement compétent.</p>
+<p>Article 5</p>
+<p>Attestation de vérifications réglementaires</p>
+<p>Les attestations de vérifications réglementaires sont établies conformément à l'article MS 71, paragraphe 5.</p>
+<p>Article 6</p>
+<p>Mise en place d'une installation technique fixe</p>
+<p>Lorsque l'exploitant est tenu de mettre en place une installation technique fixe, par la mise en œuvre d'équipements techniques appropriés, permettant d'assurer la continuité du service de communication, il doit :</p>
+<p>-recueillir, auprès du service des systèmes d'information et de communication du ministère de l'intérieur territorialement compétent, les informations techniques nécessaires à sa réalisation et sa coordination avec l'INPT ;</p>
+<p>-informer au moyen d'un dossier technique le préfet du département ou, pour Paris, le préfet de police, sur la situation de la continuité radioélectrique à corriger et la nature des équipements qu'il envisage de mettre en œuvre ;</p>
+<p>-obtenir un accord du préfet du département ou, pour Paris, du préfet de police.</p>
+<p>Les profils des installations techniques fixes admises et les conditions de la vérification de leur fonctionnement sont définis ci-après.</p>
+<p>6.1. Profils des installations techniques fixes admises.</p>
+<p>Lorsque la surface cumulée des niveaux situés en sous-sol est inférieure ou égale à 25 000 m2, il est admis que l'exploitant déploie une installation passive à la condition que les objectifs de performance, définis dans le § 4.2.3, soient atteints.</p>
+<p>Lorsque ces objectifs ne sont pas atteints, l'exploitant doit obligatoirement déployer une installation active qui peut être de type " répéteur de signal ", lorsque les abords de l'établissement sont couverts par l'INPT, ou de type " relais indépendant fixe " dans le cas contraire.</p>
+<p>Lorsque la surface cumulée des niveaux situés en sous-sol est supérieure à 25 000 m2, l'exploitant doit obligatoirement déployer une installation active qui peut être de type " répéteur de signal ", lorsque les abords de l'établissement sont couverts par l'INPT, ou de type " relais indépendant fixe " dans le cas contraire.</p>
+<p>Les cas particuliers des établissements de très grande taille ou de configuration topographique très complexe peuvent conduire au déploiement d'un ou de plusieurs relais de l'INPT dédié (s) à leur couverture.</p>
+<p>6.2. Appréciation de la couverture des abords de l'établissement par l'INPT.</p>
+<p>Les abords de l'établissement sont considérés comme couverts lorsque :</p>
+<p>-au moins une entrée constituant un accès pour les services de secours est couverte par l'INPT ;</p>
+<p>-les niveaux, du champ radioélectrique émis par l'INPT, mesurés à l'une des entrées susvisées sont :</p>
+<p>-supérieurs ou égaux au niveau de référence du signal exploitable ; et</p>
+<p>-supérieurs ou égaux au niveau de référence du rapport signal sur bruit.</p>
+<p>Ces mesures sont réalisées dans les conditions suivantes :</p>
+<p>Caractéristiques des antennes utilisées pour les mesures : omnidirectionnelle, gain 0 dBi (1) ;</p>
+<p>polarisation verticale.</p>
+<p>Fréquence utilisée pour les mesures : Valeur communiquée par le service des systèmes d'information et de communication territorialement compétent.</p>
+<p>Position de l'antenne de mesure :</p>
+<p>A 1,50 mètre (± 10 %) du sol, à 2 mètres (± 10 %) de chacune des entrées, constituant un accès pour les secours.</p>
+<p>(1) La valeur de 2 dBi est admise sous réserve qu'il en soit tenu compte dans le calcul des résultats.</p>
+<p>6.3. Spécifications relatives aux installations passives.</p>
+<p>6.3.1. Spécifications fonctionnelles et techniques.</p>
+<p>Une installation passive doit offrir aux SIS la continuité des communications, avec leurs moyens propres, par le raccordement d'un terminal portatif le temps de leur intervention sur le site.</p>
+<p>Outre les éléments permettant le transport et la diffusion de l'énergie radioélectrique, une installation passive doit comporter tous les matériels nécessaires au fonctionnement du terminal en question.</p>
+<p>Ces matériels sont composés de :</p>
+<p>-un support de terminal ;</p>
+<p>-un amplificateur audio (10 W) avec haut parleur, raccordé au terminal ;</p>
+<p>-une alimentation électrique (puissance consommée ≤ 30 VA) raccordée au terminal et à l'amplificateur audio ;</p>
+<p>-un microphone raccordé au terminal ;</p>
+<p>-le raccordement du terminal au réseau de diffusion du signal radioélectrique ;</p>
+<p>-le raccordement de l'alimentation au réseau de distribution de l'énergie électrique ;</p>
+<p>-un boîtier étanche au ruissellement, fermant à clef, pouvant contenir le terminal ainsi que les matériels susvisés.</p>
+<p>Le raccordement au réseau de diffusion du signal radioélectrique doit comporter un point de coupure, composé d'une connectique de type " N 50 ohms ", afin de permettre aux organismes agréés de réaliser les mesures de conformité.</p>
+<p>L'ensemble des matériels susvisés doit être adapté aux terminaux portatifs utilisés par le SIS territorialement compétent et installé au niveau de l'accès principal des secours à l'établissement.</p>
+<p>Un modèle générique d'installation passive est illustré en figure 01.</p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO</p>
+<p>n º 0138 du 17/06/2015, texte n º 15</p>
+<p>Fig. 01.-Installation passive</p>
+<p>6.3.2. Vérification de la continuité des communications.</p>
+<p>Dans le contexte d'une installation passive, les critères de vérification et conditions de mesure sont, à la configuration du dispositif d'émission près, identiques à ceux du mode direct (cf § 4.1 et 4.2).</p>
+<p>L'antenne d'émission est constituée de l'installation passive proprement dite.</p>
+<p>Le signal de mesure, d'une puissance de 2 W, est injecté au niveau du point de raccordement du terminal portatif.</p>
+<p>6.4. Spécifications relatives aux installations actives de type " relais indépendant fixe ".</p>
+<p>6.4.1. Spécifications fonctionnelles et techniques.</p>
+<p>La solution de type " relais indépendant fixe " (RIF) consiste en l'installation à demeure, par l'exploitant, d'un RIF offrant aux services de secours un service de communications TETRAPOL monocanal relayé, indépendant de l'INPT.</p>
+<p>La puissance d'émission du RIF est ajustée de manière à obtenir, dans la zone la plus éloignée du point d'implantation du RIF, un signal d'un niveau égal ou supérieur au niveau de référence du signal exploitable.</p>
+<p>Le canal d'exploitation du RIF est communiqué à l'exploitant par le service des systèmes d'information et de communication du ministère de l'intérieur territorialement compétent.</p>
+<p>La mise en marche de l'installation est réalisée à la demande des services de secours intervenant dans l'établissement.</p>
+<p>Un modèle générique d'installation active est illustré en figure 02.</p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO n º 0138 du 17/06/2015, texte n º 15 à l'adresse suivante :</p>
+<p>
+https://www.legifrance.gouv.fr/download/pdf?id=1SIf_BPwwo72kl7P7FJD-jj6UFbgHwXsc1xpBHveUmo=
+ 
+</p>
+<p>Fig. 02.-Installation active de type relais indépendant fixe</p>
+<p>6.4.2. Vérification de la continuité des communications.</p>
+<p>Dans le contexte d'une installation active de type RIF, les critères de vérification et conditions de mesure sont, à la configuration du dispositif d'émission près, identiques à ceux du mode relayé (c. f. § 4.1 et 4.2).</p>
+<p>L'antenne d'émission est constituée du réseau de transport et de diffusion de l'énergie radioélectrique de l'installation.</p>
+<p>Le générateur du signal de mesure est constitué du RIF proprement dit, configuré comme indiqué au § 6.4.1.</p>
+<p>6.5. Spécifications relatives aux installations actives de type " répéteur de signal. "</p>
+<p>6.5.1. Spécifications fonctionnelles et techniques.</p>
+<p>La solution de type " répéteur de signal " consiste en la prolongation de la couverture de l'INPT dans les parties de l'établissement situées en infrastructure.</p>
+<p>L'objectif à atteindre est :</p>
+<p>-la desserte optimale de la zone susvisée ;</p>
+<p>-la retransmission optimale du signal émis par un terminal situé dans la zone concernée vers le relais de l'INPT le plus proche.</p>
+<p>En règle générale, la solution mise en œuvre comprend principalement :</p>
+<p>-un dispositif de liaison vers l'INPT via un support radioélectrique ou câblé ;</p>
+<p>-un dispositif bidirectionnel de sélection et d'amplification des bandes de fréquences utilisées ;</p>
+<p>-un réseau de transport et de diffusion intra-muros de l'énergie radioélectrique ;</p>
+<p>-l'alimentation en énergie électrique des éléments actifs de la solution.</p>
+<p>Dans le sens descendant (mesure dans la zone couverte par l'extrémité de la plus longue branche du réseau de transport et de diffusion de l'énergie radioélectrique) la puissance émise est ajustée de manière à obtenir un signal d'un niveau égal ou supérieur au niveau de référence du signal exploitable.</p>
+<p>Dans le sens montant (mesure au niveau de l'entrée des récepteurs du relais de l'INPT le plus proche) la puissance émise est ajustée de manière à :</p>
+<p>-ne générer aucune élévation du niveau de bruit en l'absence de signal à retransmettre ;</p>
+<p>-obtenir un signal retransmis d'un niveau égal ou supérieur de 6 dB au niveau de bruit mesuré.</p>
+<p>Un modèle générique d'installation active de type " répéteur de signal " est illustré en figure 03.</p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO n º 0138 du 17/06/2015, texte n º 15 à l'adresse suivante :</p>
+<p>
+https://www.legifrance.gouv.fr/download/pdf?id=1SIf_BPwwo72kl7P7FJD-jj6UFbgHwXsc1xpBHveUmo=
+</p>
+<p>Fig. 03.-Installation active de type répéteur de signal</p>
+<p>6.5.2. Vérification de la continuité des communications.</p>
+<p>6.5.2.1. Sens descendant.</p>
+<p>Les critères de vérification et conditions de mesure sont, à la configuration du dispositif d'émission près, identiques à ceux du mode relayé (cf. § 4.1 et 4.2).</p>
+<p>L'antenne d'émission est constituée du réseau de transport et de diffusion de l'énergie radioélectrique de l'installation.</p>
+<p>Le générateur du signal de mesure est constitué du répéteur de signal proprement dit, configuré comme indiqué au § 6.5.1.</p>
+<p>6.5.2.2. Sens montant.</p>
+<p>a) Critères de vérification :</p>
+<p>Les vérifications sont effectuées, dans les conditions normales d'exploitation de l'établissement, dans les parties situées en infrastructure uniquement, conformément aux conditions ci-après définies.</p>
+<p>Les vérifications comprennent deux mesures du niveau de bruit et une série de mesures du signal utile.</p>
+<p>La conformité de l'installation est reconnue lorsque :</p>
+<p>-la conformité des mesures du signal utile est vérifiée sur 80 % des points de vérification à chaque niveau en infrastructure de l'établissement ;</p>
+<p>-la mise en fonctionnement de l'installation ne génère aucune élévation du niveau du bruit.</p>
+<p>b) Généralités.</p>
+<p>Caractéristiques des antennes utilisées pour les mesures : idem § 4.2.1.</p>
+<p>Puissance isotrope rayonnée équivalente : idem § 4.2.1.</p>
+<p>Modulation du signal : idem § 4.2.1.</p>
+<p>Fréquences utilisée pour les mesures : Valeur communiquée par le service des systèmes d'information et de communication territorialement compétent. Point de mesure du signal reçu : Entrée des récepteurs du relais de l'INPT le plus proche</p>
+<p>Niveau du signal exploitable : égal ou supérieur de 6 dB au niveau de bruit mesuré</p>
+<p>Niveau de bruit : la mise en fonctionnement de l'installation ne doit générer aucune élévation du niveau du bruit.</p>
+<p>c) Mesures :</p>
+<p>Positions de l'antenne d'émission :</p>
+<p>Plan vertical :</p>
+<p>Hauteur de référence des antennes de mesure.</p>
+<p>Plan horizontal :</p>
+<p>Les points de vérification sont répartis comme suit :</p>
+<p>Dans les circulations : il est procédé au moins à un point de vérification pour 10 m (± 20 %) de circulation et à un point de vérification pour chaque palier d'escalier ;</p>
+<p>En dehors des circulations : il est procédé au moins à un point de vérification par 100 m2 de surface.</p>
+<p>Toutefois les locaux dont la sous-face du plancher haut par rapport au sol est inférieure à 1,80 m ne font pas l'objet de mesures.</p>
+<p>6.6. Référentiel de mesure.</p>
+<p>Lors de la première vérification de l'installation, il est constitué un référentiel de mesure.</p>
+<p>Pour chaque antenne et/ ou pour chaque extrémité de câble rayonnant, un point de référence est clairement repéré sur le plan annexé au rapport de vérification.</p>
+<p>Pour les installations équipées d'antennes, chaque point de référence est situé à moins de 7 mètres de l'antenne dans l'axe de rayonnement de cette dernière.</p>
+<p>Pour les installations équipées de câbles rayonnants, chaque point de référence est situé sous chaque extrémité de câble.</p>
+<p>a) Sens descendant (pour toutes les installations actives) :</p>
+<p>Les valeurs du signal exploitable relevées à chaque point de mesure de référence constituent un référentiel de mesure consigné dans le premier rapport de vérification.</p>
+<p>b) Sens montant (pour les installations actives de type " répéteur de signal ") :</p>
+<p>Les valeurs du signal retransmis à partir de chaque point de référence ainsi que les niveaux de bruit constituent un référentiel de mesure consigné dans le premier rapport de vérification.</p>
+<p>6.7. Vérifications triennales.</p>
+<p>L'installation est reconnue comme conforme lorsque :</p>
+<p>-dans le sens descendant et le cas échéant, montant, la dérive des valeurs du signal exploitable, correspondant à chaque point de mesure de référence, ne dépasse pas de plus de 3 dB les valeurs du référentiel de mesure décrit dans le paragraphe 6.6 de la présente annexe.</p>
+<p>-le fonctionnement de l'installation ne génère aucune élévation du niveau du bruit.</p>
+<p>6.8. Exigences environnementales.</p>
+<p>6.8.1. Continuité des communications en situation dégradée.</p>
+<p>Pour les installations actives, l'aptitude de la solution mise en œuvre à garantir la continuité des communications relève de la responsabilité de l'exploitant et doit être assurée en toutes circonstances.</p>
+<p>De ce fait, les équipements actifs sont installés dans un " volume technique protégé " tel que défini à l'article MS 53 de l'arrêté du 25/06/1980 modifié.</p>
+<p>Aussi, en cas de défaillance de leur source normale d'alimentation, les équipements actifs susvisés doivent pourvoir fonctionner pendant une durée identique à la durée de stabilité au feu du bâtiment avec un minimum d'une heure.</p>
+<p>6.8.2. Report de supervision technique.</p>
+<p>Les installations actives mises en œuvre dans l'établissement comportent un report visuel des paramètres essentiels (alimentation, rapport d'ondes stationnaires, amplificateurs) de son fonctionnement sous la responsabilité de l'exploitant.</p>
+<p>6.8.3. Entretien des installations techniques fixes.</p>
+<p>Toute installation technique fixe doit faire l'objet d'un contrat d'entretien avec un installateur spécialisé. Ce contrat doit inclure les vérifications du bon fonctionnement de l'installation susvisée et être annexé au registre de sécurité de l'établissement.</p>
+<p>Annexe à l'instruction technique n° 250</p>
+<p>Diagramme fonctionnel de l'article MS 71</p>
+<p>Vous pouvez consulter l'image dans le fac-similé du JO n º 0138 du 17/06/2015, texte n º 15 à l'adresse suivante :</p>
+<p>
+https://www.legifrance.gouv.fr/download/pdf?id=1SIf_BPwwo72kl7P7FJD-jj6UFbgHwXsc1xpBHveUmo=
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000290033" datesignatexte="1980-06-25" id="LEGIARTI000030746212" naturetexte="ARRETE" nortexte="LGFX0290033A" num="MS 71" numtexte="" sens="source" typelien="MODIFIE">Arrêté du 25 juin 1980 - art. MS 71 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034716313</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/71/63/LEGIARTI000034716313.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D311-23</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2018-07-01</DATE_DEBUT>
+<DATE_FIN>2017-12-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-03-17" fin="2999-01-01" id="LEGISCTA000006121450">Livre III : Exploitation agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-03-17" fin="2999-01-01" id="LEGISCTA000006138408">Titre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-10-15" fin="2999-01-01" id="LEGISCTA000006152539">Chapitre Ier : Activités agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-07-01" fin="2023-01-01" id="LEGISCTA000034716311">Section 6 : Registre des actifs agricoles </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2018-07-01" etat="MODIFIE_MORT_NE" fin="2017-12-28" id="LEGIARTI000034716313" num="D311-23" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-07-01" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000036599215" num="D311-23" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le registre des actifs agricoles est constitué d'un fichier alphabétique des chefs d'exploitation agricoles satisfaisant aux critères mentionnés aux trois premiers alinéas de l'article L. 311-2. </p>
+<p>Les catégories d'informations qui y figurent sont : </p>
+<p>1° Concernant les chefs d'exploitation personnes physiques exerçant à titre individuel : </p>
+<p>– le numéro SIREN ou SIRET ; </p>
+<p>– les noms d'usage et de naissance, prénoms, date et lieu de naissance, sexe ; </p>
+<p>2° Concernant les personnes physiques exerçant sous la forme d'une personne morale : </p>
+<p>– le numéro SIREN ou SIRET ; </p>
+<p>– la dénomination et la forme juridique ; </p>
+<p>– la qualité et l'état civil des dirigeants et associés ; </p>
+<p>– la durée de la personne morale ; </p>
+<p>– l'adresse du siège social et des établissements secondaires ; </p>
+<p>– le numéro, la date et le lieu d'immatriculation au registre du commerce et des sociétés ; </p>
+<p>– la date de l'agrément s'il s'agit d'un groupement agricole d'exploitation en commun ; </p>
+<p>3° Concernant l'exploitation agricole : </p>
+<p>– l'origine de l'exploitation : création, modification, reprise totale ou partielle d'une ou plusieurs exploitations, ou autre situation à préciser par l'intéressé ; </p>
+<p>– l'adresse de l'exploitation ; </p>
+<p>– la description des activités agricoles de l'exploitation ; </p>
+<p>– l'activité principale de l'entreprise ; </p>
+<p>– la date de début d'activité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034639252" datesignatexte="2017-05-09" id="LEGIARTI000034715995" naturetexte="DECRET" nortexte="AGRT1712994D" num="1" numtexte="2017-916" sens="cible" typelien="CREE">Décret n°2017-916 du 9 mai 2017 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006583306" naturetexte="CODE" nortexte="" num="L311-2" numtexte="" sens="source" typelien="CITATION">Code rural - art. L311-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

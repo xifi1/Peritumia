@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038757690</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/75/76/LEGIARTI000038757690.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-07-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000223655" date_publi="2001-06-12" date_signature="2001-05-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOI0100130A" num="" num_parution_jo="0134">
+<TITRE_TXT c_titre_court="Arrêté du 17 mai 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000223655">Arrêté du 17 mai 2001 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mai 2001" debut="2002-12-12" fin="2999-01-01" id_txt="LEGITEXT000005631045">Arrêté du 17 mai 2001 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2002-12-12" fin="2999-01-01" id="LEGISCTA000006112638">TITRE Ier : dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-12-12" fin="2999-01-01" id="LEGISCTA000006132084">Chapitre III : Protection contre les risques de contact avec les conducteurs actifs ou des pièces conductrices habituellement sous tension (contact direct).</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-12-12" etat="MODIFIE" fin="2019-07-13" id="LEGIARTI000006894568" num="13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-07-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038757690" num="13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Résistance mécanique des ouvrages.</p>
+<p>§ 1er. Généralités :</p>
+<p>La résistance mécanique d'un ouvrage, donc sa sécurité en service, est définie par le rapport entre les efforts entraînant la ruine, ou un endommagement irréversible de cet ouvrage, et les efforts correspondant à l'ensemble des charges permanentes associées à celles dues au vent, au givre, à la neige collante et à la pluie verglaçante dans des conditions de température définies aux paragraphes 2 et 3 ci-après.</p>
+<p>Le dimensionnement de la résistance mécanique des différents composants d'un ouvrage doit conduire à une coordination assurant une fiabilité croissante des éléments suivants :</p>
+<p>- armements, le cas échéant ;</p>
+<p>- supports ;</p>
+<p>- fondations ;</p>
+<p>- conducteurs et câbles de garde.</p>
+<p>Les valeurs indiqués des rapports du paragraphe 2-2 du présent article permettent cette coordination.</p>
+<p>§ 2. Les charges dues au vent et à la température :</p>
+<p>1° Les charges dues au vent et à la température à considérer pour les lignes aériennes haute tension sont celles qui résultent de la plus défavorable des deux hypothèses climatiques définies ci-après.</p>
+<p>A. - Température moyenne des conducteurs, prise conventionnellement égale à 15 °C, avec un vent horizontal créant, dans la zone à vent normal, les pressions suivantes :</p>
+<p>Conducteurs, câbles de garde : 570 Pa ;</p>
+<p>Surfaces planes des poteaux et cornières : 1 200 Pa ;</p>
+<p>Eléments cylindriques des supports de diamètre d (cm) :</p>
+<p>- inférieur ou égal à 15 cm (855-19d) Pa ;</p>
+<p>- supérieur à 15 cm : 570 Pa ;</p>
+<p>- poteaux cylindriques : 475 Pa.</p>
+<p>Dans la zone à vent fort, les pressions à considérer sont celles de la zone à vent normal, multipliées par 1,12.</p>
+<p>Dans la zone à haute pression de vent, pour les ouvrages HTA, les pressions à considérer sont les mêmes que dans la zone de vent fort. Pour les ouvrages HTB, les pressions à considérer sont celles de la zone de vnet normal, multipliées par 1,26.</p>
+<p>B. - Température minimale des conducteurs, prise conventionnellement égale à - 10 °C, avec un vent horizontal créant, les pressions suivantes :</p>
+<p>- surfaces planes : 300 Pa ;</p>
+<p>- surfaces cylindriques : 180 Pa.</p>
+<p>Dans les hypothèses A et B :</p>
+<p>Les surfaces sur lesquelles sont appliquées les pressions sont évaluées en projection sur un plan normal au vent.</p>
+<p>2° Pour les lignes aériennes BT, les pressions à adopter sont celles des lignes HT prévues au § 2 1° multipliées par :</p>
+<p>-0,625 en Zone de Vent Normal pour l'hypothèse A ;<br/>
+<br/>
+-0,75 en Zone de Vent Fort pour l'hypothèse A ;<br/>
+<br/>
+-0,75 pour l'hypothèse B.</p>
+<p>Dans la zone à haute pression de vent, les pressions à considérer sont les mêmes que dans la zone de vent fort.</p>
+<p>2° Les rapports entre les efforts entraînant la ruine de l'ouvrage et ceux correspondant aux charges dues au vent et à la température sont les suivants :</p>
+<p>a) Pour les conducteurs, les câbles de garde, les isolateurs suspendus, les chaînes d'isolateurs, les ferrures d'isolateurs suspendus et, plus généralement, pour toutes les pièces travaillant principalement à la traction, les essais ou les calculs justificatifs font ressortir un rapport au moins égal à 3 entre les efforts entraînant la ruine par traction et les efforts correspondant aux charges, sauf indication contraire (art. 84, § 8, et 85, § 2) ;</p>
+<p>b) Pour les supports métalliques réalisés en matériaux à la limite d'élasticité minimale garantie, les essais ou les calculs justificatifs font ressortir, pour chaque élément du support, un rapport au moins égal à 1,8 entre les efforts correspondant à une contrainte égale à la limite d'élasticité du support, calculée à partir de la limite d'élasticité minimale garantie des matériaux constitutifs, et les efforts correspondant aux charges ;</p>
+<p>c) Pour les poteaux en béton armé, en béton précontraint, pour les supports constitués d'assemblages de poteaux en béton, pour les isolateurs rigides, pour les ferrures d'isolateurs rigides, pour les ferrures d'armement fixées sur les supports et, plus généralement, pour toutes les pièces travaillant principalement en flexion, les essais et calculs justificatifs font ressortir un rapport au moins égal à 2,1 entre les efforts entraînant la ruine du support et les efforts correspondant aux charges ;</p>
+<p>d) Pour les poteaux en bois et les supports constitués d'assemblages de tels poteaux, on vérifie par le calcul que sous l'effet des charges, la contrainte maximale dans la fibre la plus chargée ne dépasse pas le tiers de la contrainte de rupture moyenne, estimée par des essais ;</p>
+<p>e) Les fondations des supports doivent être dimensionnées avec des méthodes de calcul géotechniques prenant en compte le comportement du sol, pour assurer la stabilité des ouvrages. On s'assurera, par ailleurs, que les matériaux constitutifs ne sont pas soumis à des contraintes dépassant les valeurs maximales admissibles.</p>
+<p>Le rapport entre les efforts entraînant la ruine de la fondation ou l'instabilité de l'ouvrage qu'elle supporte et ceux correspondant aux marges dues au vent et à la température est au moins égal à 2.</p>
+<p>§ 3. Les charges dues au givre, à la neige collante et à la pluie verglaçante :</p>
+<p>1° Sur tout le territoire métropolitain, il faut au moins prendre en compte les charges indiquées ci-après.</p>
+<p>a) Lignes HTA en conducteurs nus :</p>
+<p>- une charge uniforme de 1 kilogramme par mètre de conducteur, associée à un vent dont la pression équivalente, appliquée au conducteur supposé non givré, est de 480 Pa ;</p>
+<p>- une charge dissymétrique, sur le canton, le 1 kg/m - 0 kg/m sur les conducteurs, sans vent.</p>
+<p>b) Lignes HTB en conducteurs nus :</p>
+<p>- une charge uniforme correspondant à une épaisseur de 2 cm (à la densité 0,6) sur le conducteur, associée à un vent dont la pression est de 180 Pa à appliquer sur le diamètre du conducteur augmenté de 2 fois l'épaisseur du dépôt ;</p>
+<p>- une charge dissymétrique, sur le canton, de 2 cm - 0 cm sur les conducteurs associée à un vent correspondant à 180 Pa à appliquer sur le diamètre du conducteur augmenté de 2 fois l'épaisseur du dépôt.</p>
+<p>2° Le rapport entre la limite d'endommagement irréversible de l'ouvrage et les efforts correspondant aux charges dues au givre, à la neige collante et à la pluie verglaçante doit être au moins égal à 1.</p>
+<p>§ 4. Coordination mécanique des ouvrages :</p>
+<p>On définit différents types de supports associés à diffférents coefficients de sécurité. Ces coefficients sont à considérer à l'état ultime résultant des pressions du paragraphe 2-1 et des rapports du paragraphe 2-2 du présent article pour chacun des éléments du support considéré.</p>
+<p>- pylônes de suspension : coefficient de sécurité = 1 ;</p>
+<p>- pylônes anticascade : coefficient de sécurité = 1,1 ;</p>
+<p>- pylônes d'arrêt : coefficient de sécurité = 1.2 ;</p>
+<p>Le maître d'ouvrage veillera, en liaison avec le service du contrôle, à une fréquence suffisante de pylônes anticascade et d'arrêt, dans le but de limiter le risque de ruine d'une ligne par effet d'entraînement.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038754301" datesignatexte="2019-07-09" id="LEGIARTI000038755241" naturetexte="ARRETE" nortexte="TRER1916231A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 9 juillet 2019 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000038754301" datesignatexte="2019-07-09" id="LEGIARTI000038755243" naturetexte="ARRETE" nortexte="TRER1916231A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 9 juillet 2019 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

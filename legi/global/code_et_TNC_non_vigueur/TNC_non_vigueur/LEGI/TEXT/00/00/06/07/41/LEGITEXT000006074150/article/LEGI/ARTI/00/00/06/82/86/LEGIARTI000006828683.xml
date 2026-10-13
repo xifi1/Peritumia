@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828683</ID>
+<ANCIEN_ID>UCICBXXXXXX018AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/86/LEGIARTI000006828683.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VII</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-04-09</DATE_DEBUT>
+<DATE_FIN>1990-08-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074150" date_publi="2999-01-01" date_signature="1985-03-26" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 26 mars 1985" debut="1985-04-26" fin="1996-07-01" id_txt="LEGITEXT000006074150">Arrêté du 26 mars 1985 modifiant l'arrêté du 29 juillet 1977 modifié relatif aux caractéristiques techniques et au prix des logements neufs à usage locatif bénéficiant de prêts aidés par l'Etat.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-04-26" fin="1996-07-01" id="LEGISCTA000006108290">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-04-26" fin="1996-07-01" id="LEGISCTA000006128838">Prix de référence bâtiment et honoraires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1987-03-07" fin="1990-08-03" id="LEGISCTA000006143666">Coefficient d de qualité.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-03-07" etat="ABROGE" fin="1989-04-09" id="LEGIARTI000006828682" num="Annexe VII" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-04-09" etat="ABROGE" fin="1990-08-03" id="LEGIARTI000006828683" num="Annexe VII" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-03-19" etat="ABROGE" fin="1996-02-28" id="LEGIARTI000006828684" num="Annexe VII" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1996-02-28" etat="ABROGE" fin="1996-07-01" id="LEGIARTI000006828685" num="Annexe VII" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le coefficient d de qualité est donné par la relation :<br/>
+ d = d1 + d2 + d3.<br/>
+ dans laquelle :<br/>
+<br/>   VII-1 d1 dépend de la qualité ou de la présence de certaines prestations intérieures au logement regroupées dans les rubriques suivantes :<br/>
+<br/>   - électricité ;<br/>
+<br/>   - plomberie-sanitaire ;<br/>
+<br/>   - traitement des accès, conduits de fumée.<br/>
+<br/>   Le coefficient d1 est déterminé à partir de la cotation rubrique par rubrique de l'opération :<br/>
+ d1 = N1 + N2 + N3<br/>
+ expression dans laquelle N1, N2 et N3 représentent les cotations de la qualité de l'opération pour les rubriques citées plus haut et sur lesquelles le maître d'ouvrage s'est engagé dans la fiche citée à l'article 2.3. du présent arrêté.<br/>
+<br/>    VII-1.1. Pour chacune de ces rubriques, la cotation globale d'une opération est obtenue à partir de la cotation d'un seul logement, étant entendu que tous les logements ont une qualité au moins égale à celle du logement utilisé pour la cotation de la rubrique envisagée.<br/>
+<br/>
+<br/>    VII-1.2. Cotation de chaque rubrique pour un logement.<br/>
+<br/>     VII-1.2.1. Electricité : les critères pris en compte figurent dans les rubrique k22 et g3 du guide Qualitel.<br/>
+<br/>   - s'il n'est pas prévu de distribution électrique intérieure N1 =<br/>
+ - 0,01 ;<br/>
+<br/>   - si le logement ne répond pas aux critères d'attribution de la note 4 de la rubrique k22 du guide Qualitel ou si l'équipement électrique ne répond pas aux critères d'attribution de la note 4 de la rubrique g3, N1 = 0 ;<br/>
+<br/>   - si le logement répond aux critères d'attribution ci-dessus, N1 =<br/>
+ 0,01.<br/>
+<br/>     1.2.2. Plomberie-sanitaire.<br/>
+<br/>   La rubrique j221 de la méthode Qualitel indique le nombre de points apportés par la présence d'un équipement. Soit t la somme de ces points. Cette valeur est comparée à celle donnée par le tableau suivant :<br/>
+<br/>   TYPE :<br/>
+ tmini.<br/>
+<br/>   I et II : 11.<br/>
+<br/>   III à V : 13.<br/>
+<br/>   VI et plus : 15.<br/>
+<br/>   - si t est inférieur à tmini ou si la robinetterie n'est pas conforme à la marque NF ou si la note partielle J211 du Guide Qualitel (production d'eau chaude) est 1 alors n2 = - 0,015.<br/>
+<br/>   - sinon N2 = 3 (t - tmini) / 1000.<br/>
+<br/>     1.2.3. Autres prestations : ces prestations ne sont pas prises en compte dans la méthode Qualitel. La cotation est :<br/>
+ N3 = N'3 + N"3.<br/>
+<br/>   - Traitement des accès : N'3 est donnée par la formule.<br/>
+<br/>   N'3 = E/Bo<br/>
+ dans laquelle E est le surcoût dû aux équipements et produits permettant d'améliorer la sécurité des accès (hall d'entrée et logements).<br/>
+ N'3 est plafonnée à 0,005.<br/>
+<br/>   - conduits de fumée : si chaque logement bénéficie de la présence d'un conduit de fumée N"3 = 0,005.<br/>
+<br/>   sinon N"3 = 0.<br/>
+<br/>   VII-2 d2 dépend du niveau de qualité de l'isolation acoustique des logements vis-à-vis des bruits extérieurs et intérieurs au bâtiment. Il est la somme des majorations suivantes :<br/>
+<br/>    VII-2.1. d'2 : bruits intérieurs.<br/>
+<br/>   d'2 est déterminé en fonction de la cotation U de l'opération calculée à partir des cotations T de tous les logements définies à l'aide de la rubrique L du guide Qualitel.<br/>
+<br/>   Si on appelle X la moyenne des cotations T des logements et Xo la plus petite de ces cotations, U est égal à la plus petite des valeurs X et Xo + 2 et la majoration vaut :<br/>
+<br/>   d'2 = 0,0025 (U + (U - 10)), expression dans laquelle on ne tient compte que des valeurs positives du terme (U - 10).<br/>
+<br/>    VII-2.2. d"2 : bruits extérieurs.<br/>
+<br/>   d"2 est donné par la formule :<br/>
+<br/>   d" = (2S30 + 4S35 + 5 (S40 + S45)) / 100S.<br/>
+ formule dans laquelle S30, S35, S40 et S45 représentent les surfaces de façades pour lesquelles il existe un niveau d'isolation réglementaire en application de l'arrêté du 6 octobre 1978 respectivement égal à 30, 35, 40 ou 45 dB (A), S étant la surface totale de façades.<br/>
+<br/>   VII-3 d3 dépend à la fois du coût d'investissement et du coût d'entretien de l'enveloppe du bâtiment.<br/>
+<br/>   Si d3 entretien est supérieur à d3 investissement :<br/>
+ d3 = (d3 entretien + d3 investissement) 2.<br/>
+<br/>   Si d3 entretien est inférieur ou égal à d3 investissement :<br/>
+ d3 = d3 entretien.<br/>
+<br/>   VII-3.1. Le coût d'entretien est exprimé par la valeur p déterminée conformément aux dispositions du paragraphe Q3 de la méthode Qualitel en retenant conventionnellement la note N, figurant dans le calcul de P, égale à 4 pour les occultations dans le cas des ouvertures non munies d'occultations.<br/>
+<br/>   d3 entretien est donné par la formule suivante :<br/>
+<br/>   d3 entretien = 0,04 + o,025 (2 - P / S).<br/>
+ expression dans laquelle S représente la surface de l'enveloppe.<br/>
+<br/>   Dans le cas où le calcul conduit à une valeur négative, d3 entretien est pris égal à zéro.<br/>
+<br/>   VII-3.2. Le coût d'investissement est pris en compte à partir des notes d'investissement pi de chaque type d'ouvrages, notes qui figurent dans la table des classes d'investissement publiées par l'association Qualitel. Les surfaces Si de chaque type d'ouvrages sont soit les surfaces forfaitaires définies dans la rubrique Q du guide Qualitel, soit les surfaces réelles fournies par le maître d'ouvrage.<br/>
+<br/>   d3 investissement est donné par la formule suivante :<br/>
+<br/>   d3 investissement = 0,06 (PiSi / SH).<br/>
+ expression dans laquelle SH est la surface habitable de l'opération.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1989-03-21 art. 2 3° JORF 9 avril 1989</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-06-10 art. 17 JORF 20 juin 1996 en vigueur le 1er juillet 1996</LIEN>
+</LIENS>
+</ARTICLE>

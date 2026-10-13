@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006298743</ID>
+<ANCIEN_ID>FAADXXXXXXX0096AGXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/29/87/LEGIARTI000006298743.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>96 F</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2003-08-31</DATE_DEBUT>
+<DATE_FIN>2013-04-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe III, CGIANIII." debut="1950-04-30" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe III</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133752">Titre II : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006146820">Chapitre premier : Taxe sur la valeur ajoutée</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162250">Section VI : Obligations des redevables</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-06-24" fin="2013-04-27" id="LEGISCTA000006179370">2° : Factures transmises par voie télématique</TITRE_TM>
+<TITRE_TM debut="2013-04-27" fin="2999-01-01" id="LEGISCTA000028683318">2° : Factures transmises par voie électronique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-06-24" etat="MODIFIE" fin="1999-05-04" id="LEGIARTI000006298741" num="96 F" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-03-31" etat="MODIFIE" fin="2003-07-20" id="LEGIARTI000006298742" num="96 F" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-08-31" etat="MODIFIE" fin="2013-04-27" id="LEGIARTI000006298743" num="96 F" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-04-27" etat="MODIFIE" fin="2023-05-19" id="LEGIARTI000027361020" num="96 F" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-05-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047560572" num="96 F" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - 1. a. Les factures émises dans les conditions visées au premier alinéa du V de l'article 289 du code général des impôts tiennent lieu de factures d'origine lorsque l'authenticité de leur origine et l'intégrité de leur contenu sont garanties au moyen d'une signature électronique.<br/>
+<br/>   La signature électronique est une donnée sous forme électronique qui est jointe ou liée logiquement à d'autres données électroniques et qui sert de méthode d'authentification du signataire et de l'origine des informations.<br/>
+<br/>   Le signataire est celui qui détient et met en oeuvre le moyen de création de la signature électronique. Il peut s'agir d'une personne morale, auquel cas la signature électronique est produite automatiquement lors de l'envoi des factures, ou d'une personne physique émettant les factures après les avoir signées en son nom pour le compte de l'entreprise.<br/>
+<br/>   b. La signature électronique doit satisfaire aux exigences suivantes :<br/>
+<br/>   1° Etre propre au signataire ;<br/>
+<br/>   2° Permettre d'identifier le signataire ;<br/>
+<br/>   3° Etre créée par des moyens que le signataire puisse garder sous son contrôle exclusif ;<br/>
+<br/>   4° Garantir le lien avec les factures auxquelles elle s'attache, de telle sorte que toute modification ultérieure de ces factures soit détectable.<br/>
+<br/>   c. La signature électronique repose sur un certificat électronique qui est délivré par un prestataire de service de certification. Ce certificat comporte :<br/>
+<br/>   1° Les informations identifiant de manière univoque le possesseur de la clé publique liée à la signature électronique ;<br/>
+<br/>   2° La clé publique du signataire ;<br/>
+<br/>   3° La période de validité du certificat ;<br/>
+<br/>   4° Un numéro de série unique ;<br/>
+<br/>   5° La signature électronique du prestataire de service de certification qui assure l'authentification de la clé et l'intégrité des informations contenues dans le certificat.<br/>
+<br/>   Le certificat électronique attaché à la signature électronique est communiqué au destinataire des factures.<br/>
+<br/>   2. L'entreprise destinataire des factures vérifie la signature électronique apposée sur les factures au moyen des données de vérification contenues dans le certificat électronique. Elle s'assure également de l'authenticité et de la validité du certificat attaché à la signature électronique.<br/>
+<br/>   3. Les factures, la signature électronique à laquelle elles sont liées ainsi que le certificat électronique y attaché sont conservés dans leur contenu originel par l'entreprise chargée de s'assurer qu'une facture est émise au sens du I de l'article 289 du code général des impôts et par l'entreprise destinataire de ces factures, dans les conditions et dans les délais fixés par l'article L. 102 B du livre des procédures fiscales.<br/>
+<br/>   4. Les informations émises et reçues doivent être identiques. Sur demande de l'administration, elles sont restituées en langage clair par l'entreprise chargée de s'assurer qu'une facture est émise au sens du I de l'article 289 du code général des impôts. Elles sont, en outre, restituées dans les mêmes conditions par l'entreprise destinataire de ces factures.<br/>
+<br/>   Les informations mentionnées au premier alinéa sont restituables sur écran, sur support informatique ou sur papier à la demande de l'administration. La restitution porte sur l'intégralité des informations émises et reçues, qu'elles soient obligatoires ou facultatives.<br/>
+<br/>   Les données sont restituées lisiblement en mode caractères, en langage clair et intelligible.<br/>
+<br/>   5. Les assujettis qui émettent ou s'assurent que sont émises en leur nom et pour leur compte des factures sécurisées au moyen d'une signature électronique en informent l'administration en joignant à leur déclaration de résultats ou de bénéfices un état mentionnant les éléments suivants :<br/>
+<br/>   a. Les coordonnées du service responsable de la transmission des factures ;<br/>
+<br/>   b. Le nom du logiciel de signature et sa version.<br/>
+<br/>   II. Les informations mentionnées au deuxième alinéa du I de l'article 289 bis du code général des impôts sont restituables sur écran, sur support informatique ou sur papier à la demande de l'administration. La restitution porte sur l'intégralité des informations émises et reçues, qu'elles soient obligatoires ou facultatives.<br/>
+<br/>   La restitution doit pouvoir être opérée de manière sélective, notamment en fonction des informations que la liste récapitulative mentionnée au III de l'article 289 bis du code général des impôts doit comporter.<br/>
+<br/>   Les données sont restituées lisiblement en mode caractères, en langage clair et intelligible.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 289, 289 bis</LIEN>
+<LIEN cidtexte="JORFTEXT000000605649" datesignatexte="2003-07-18" id="LEGIARTI000006221189" naturetexte="DECRET" nortexte="BUDF0300020D" num="1" numtexte="2003-659" sens="source" typelien="MODIFICATION">Décret n°2003-659 du 18 juillet 2003 - art. 1 () JORF 20 juillet 2003</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 31 août 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315183" naturetexte="CODE" nortexte="" num="L102 B" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L102 B (M)</LIEN>
+</LIENS>
+</ARTICLE>

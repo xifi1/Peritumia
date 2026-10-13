@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051821703</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/82/17/LEGIARTI000051821703.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT/>
+
+<DATE_DEBUT>2999-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>ENTIEREMENT_MODIF</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000315776" date_publi="1917-11-14" date_signature="1917-11-10" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 10 novembre 1917" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000315776">Loi du 10 novembre 1917 portant abrogation de la loi du 16 mai 1866 sur la fabrication et la vente des instruments de musique mécaniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 10 novembre 1917" debut="1917-11-14" fin="1957-03-14" id_txt="LEGITEXT000051821656">Loi du 10 novembre 1917 portant abrogation de la loi du 16 mai 1866 sur la fabrication et la vente des instruments de musique mécaniques</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1917-11-14" etat="ABROGE" fin="1957-03-14" id="LEGIARTI000051821662" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000051821703" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A abrogé les dispositions suivantes : </p>
+<p>
+Loi du 16 mai 1866 
+</p>
+<p>
+Art. unique
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000315384" datesignatexte="1957-03-11" id="LEGIARTI000006466042" naturetexte="LOI" nortexte="" num="77" numtexte="57-298" sens="source" typelien="ABROGATION">Loi n°57-298 du 11 mars 1957 - art. 77 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000882645" datesignatexte="1866-05-16" id="LEGITEXT000051819980" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="ABROGE">Loi du 16 mai 1866 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000882645" datesignatexte="1866-05-16" id="LEGIARTI000051819988" naturetexte="LOI" nortexte="" num="unique" numtexte="" sens="source" typelien="ABROGE">Loi du 16 mai 1866 - art. unique (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

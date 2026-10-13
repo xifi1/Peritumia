@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018617945</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/61/79/LEGIARTI000018617945.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>102</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>2008-04-03</DATE_DEBUT>
+<DATE_FIN>2009-04-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe III, CGIANIII." debut="1950-04-30" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe III</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006084185">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2999-01-01" id="LEGISCTA000006114428">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133752">Titre II : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-25" fin="2009-04-10" id="LEGISCTA000006146821">Chapitre III </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-25" etat="MODIFIE" fin="2008-04-03" id="LEGIARTI000006298778" num="102" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2008-04-03" etat="TRANSFERE" fin="2009-04-10" id="LEGIARTI000018617945" num="102" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La taxe prévue à l'article 302 bis KE du code général des impôts est due au taux de 10 % lorsque les opérations portent sur : </p>
+<p>a) Des oeuvres et documents cinématographiques qui figurent sur la liste prévue au quatrième alinéa de l'article 12 de la loi de finances pour 1976 (n° 75-1278 du 30 décembre 1975) ; </p>
+<p>b) Des oeuvres et documents audiovisuels dont la diffusion à un public mineur constitue une infraction au sens de l'article 227-24 du code pénal.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000333963" datesignatexte="1975-12-30" id="LEGIARTI000006316905" naturetexte="LOI" nortexte="" num="12" numtexte="75-1278" sens="source" typelien="CITATION">Loi n° 75-1278 du 30 décembre 1975 - art. 12</LIEN>
+<LIEN cidtexte="JORFTEXT000018557013" datesignatexte="2008-04-01" id="LEGIARTI000018559056" naturetexte="DECRET" nortexte="ECEL0804930D" num="3" numtexte="2008-294" sens="cible" typelien="MODIFIE">Décret n°2008-294
+ du 1er avril 2008 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000020496091" datesignatexte="2009-04-07" id="LEGIARTI000020499740" naturetexte="DECRET" nortexte="ECEL0904789D" num="3" numtexte="2009-389" sens="cible" typelien="TRANSFERE">Décret n°2009-389 du 7 avril 2009 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000020520170" naturetexte="CODE" nortexte="" num="331 M bis" numtexte="" sens="source" typelien="CONCORDE">Code général des impôts, annexe 3, CGIAN3. - art. 331 M bis (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006304568" naturetexte="CODE" nortexte="" num="302 bis KE" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 302 bis KE</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006418096" naturetexte="CODE" nortexte="" num="227-24" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 227-24</LIEN>
+</LIENS>
+</ARTICLE>

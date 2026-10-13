@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006285972</ID>
+<ANCIEN_ID>ARHBHXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/59/LEGIARTI000006285972.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1976-10-20</DATE_DEBUT>
+<DATE_FIN>2017-03-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000486554" date_publi="1960-12-01" date_signature="1960-11-25" ministere="" nature="DECRET" nor="" num="60-1265" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 60-1265 du 25 novembre 1960" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000486554">Décret n° 60-1265 du 25 novembre 1960 relatif au mode de calcul du délai prévu à l'article 55 du code civil</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°60-1265 du 25 novembre 1960" debut="1960-12-01" fin="2017-03-05" id_txt="LEGITEXT000006060944">Décret n°60-1265 du 25 novembre 1960 relatif au mode de calcul du délai prévu à l'article 55 du Code civil.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-10-20" etat="ABROGE" fin="2017-03-05" id="LEGIARTI000006285972" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le jour de l'accouchement n'est pas compté dans le délai de trois jours fixé par l'article 55 du Code civil.<br/>
+<br/>   Lorsque le dernier jour dudit délai est un samedi, un dimanche, un jour férié ou chômé, ce délai est prorogé jusqu'au premier jour ouvrable suivant.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000689688" datesignatexte="1976-10-15" id="JORFTEXT000000689688" naturetexte="DECRET" nortexte="" num="" numtexte="76-944" sens="source" typelien="MODIFICATION">Décret 76-944 1976-10-15 JORF 20 octobre 1976 rectificatif JORF 28 octobre 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000034133589" datesignatexte="2017-03-02" id="LEGIARTI000034135734" naturetexte="DECRET" nortexte="JUSC1636903D" num="3" numtexte="2017-278" sens="cible" typelien="ABROGE">Décret n°2017-278 du 2 mars 2017 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006420882" naturetexte="CODE" nortexte="" num="55" numtexte="" sens="cible" typelien="SPEC_APPLI">Code civil - art. 55 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006420882" naturetexte="CODE" nortexte="" num="55" numtexte="" sens="source" typelien="TXT_SOURCE">Code civil - art. 55 (M)</LIEN>
+</LIENS>
+</ARTICLE>

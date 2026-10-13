@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000035424298</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/35/42/42/LEGITEXT000035424298.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000035394667</CID>
+<NUM>2017-1253</NUM>
+<NUM_PARUTION>0186</NUM_PARUTION>
+<NUM_SEQUENCE>28</NUM_SEQUENCE>
+<NOR>ECOT1716275D</NOR>
+<DATE_PUBLI>2017-08-10</DATE_PUBLI>
+<DATE_TEXTE>2017-08-09</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2018-01-03</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0186 du 10 août 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000035394667" num="2017-1253"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2018-01-03" fin="2999-01-01" id="LEGITEXT000035424298" num="2017-1253"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000035394677" debut="2018-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035424308" niv="1" url="/LEGI/SCTA/00/00/35/42/43/LEGISCTA000035424308.xml">Chapitre Ier : Transposition de la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d'instruments financiers et modifiant la directive 2002/92/CE et la directive 2011/61/UE, adaptation du code monétaire et financier au règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d'instruments financiers et modifiant le règlement (UE) n° 648/2012 et adaptation de ce code à la séparation entre entreprises d'investissement et sociétés de gestion de portefeuille</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035394678" debut="2018-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035424309" niv="1" url="/LEGI/SCTA/00/00/35/42/43/LEGISCTA000035424309.xml">Chapitre II : Dispositions de coordination dans divers textes réglementaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035394679" debut="2018-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035424310" niv="1" url="/LEGI/SCTA/00/00/35/42/43/LEGISCTA000035424310.xml">Chapitre III : Dispositions relatives à l'outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035394680" debut="2018-01-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035424311" niv="1" url="/LEGI/SCTA/00/00/35/42/43/LEGISCTA000035424311.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

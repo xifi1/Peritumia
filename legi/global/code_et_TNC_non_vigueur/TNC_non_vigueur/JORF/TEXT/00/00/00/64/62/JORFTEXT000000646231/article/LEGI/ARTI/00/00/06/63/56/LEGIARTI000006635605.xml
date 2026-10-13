@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006635605</ID>
+<ANCIEN_ID>RIIJZXXXXXX013AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/56/LEGIARTI000006635605.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-02-16</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000646231" date_publi="2006-11-16" date_signature="2006-10-06" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0608538A" num="" num_parution_jo="0265">
+<TITRE_TXT c_titre_court="Arrêté du 6 octobre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000646231">Arrêté du 6 octobre 2006 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 octobre 2006" debut="2007-02-16" fin="2020-06-26" id_txt="LEGITEXT000006054713">Arrêté du 6 octobre 2006 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport de l'électricité d'un réseau public de distribution.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-02-16" fin="2020-06-26" id="LEGISCTA000006100471">Chapitre III : Prescriptions générales aux réseaux publics de distribution.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-02-16" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000006635605" num="13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Des échanges d'informations entre le gestionnaire du réseau public de distribution et le gestionnaire du réseau public de transport sont nécessaires pour assurer l'exploitation du système électrique, gérer les délestages en régime d'exploitation perturbé du réseau et assurer le comptage et la mesure de la qualité de l'électricité.<br/>
+<br/>   Les informations à échanger dépendent de la structure du raccordement, de son importance par rapport à la conduite du réseau public de transport et des limites d'exploitation entre les réseaux.<br/>
+<br/>   Afin d'assurer convenablement ces échanges selon les dispositions du cahier des charges fonctionnel du système de communication fourni par le gestionnaire du réseau public de transport, le gestionnaire du réseau public de distribution installe les équipements de communication (téléphonique, informatique, messagerie...) qui sont nécessaires pour assurer la liaison entre ses installations et le centre de conduite du réseau public de transport. Ces équipements doivent être compatibles avec le système de communication du gestionnaire du réseau public de transport et conformes aux prescriptions du cahier des charges fonctionnel du système de communication précisées dans le référentiel technique du gestionnaire du réseau public de transport.<br/>
+<br/>   Si, en cours de vie de l'installation, il s'avère nécessaire de modifier le système de communication, de telles modifications et leurs échéances de mise en oeuvre doivent être définies par accord entre le gestionnaire du réseau public de transport et le gestionnaire du réseau public de distribution.<br/>
+<br/>   Des équipements spécifiques peuvent aussi être installés dans les postes sources et les centres de conduite du gestionnaire du réseau public de distribution ou être connectés à ses équipements pour transmettre de façon automatisée au système de conduite du gestionnaire du réseau public de transport des informations nécessaires à la conduite du système électrique.<br/>
+<br/>   Le centre de conduite du gestionnaire du réseau public de distribution, ou l'organisation mise en place pour assurer cette fonction, doit être équipé d'un système de réception d'ordres permettant au centre de conduite du gestionnaire du réseau public de transport de lui communiquer d'une manière instantanée des messages d'alerte informant les équipes de conduite de l'occurrence d'un régime exceptionnel ou d'un régime d'exploitation perturbé, puis de son évolution, ainsi que des ordres de délestage ou de réglage de tension à exécution immédiate. En l'absence d'automate permettant au gestionnaire du réseau public de transport de mettre en oeuvre ces ordres à distance, un opérateur doit être joignable pour prendre en compte les ordres transmis dans un délai inférieur à dix minutes.<br/>
+<br/>   Le gestionnaire du réseau public de transport est responsable de l'acheminement des informations depuis les interfaces de communication installées par le gestionnaire du réseau public de distribution jusqu'à ses centres de conduite. Il est responsable de l'exploitation et de la maintenance du système de transmission d'ordres.<br/>
+<br/>   Des mesures de protection contre les risques électriques qui peuvent être générés par le matériel de communication, notamment celles destinées à limiter une montée de potentiel dangereuse des masses sur le réseau de télécommunication en cas de défaut, doivent être prises dans les postes sources.<br/>
+<br/>   La convention d'exploitation précise la nature des informations à échanger entre le gestionnaire du réseau public de distribution et le gestionnaire du réseau public de transport et les équipements à utiliser pour ces échanges ainsi que les conditions de mise en place et de maintien en condition opérationnelle des équipements connectés au système de communication du gestionnaire du réseau public de transport.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+</LIENS>
+</ARTICLE>

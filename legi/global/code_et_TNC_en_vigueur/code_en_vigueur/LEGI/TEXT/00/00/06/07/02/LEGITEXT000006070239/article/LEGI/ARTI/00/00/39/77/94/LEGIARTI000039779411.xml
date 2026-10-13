@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039779411</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/77/94/LEGIARTI000039779411.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R170</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2020-11-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006115480">Livre II  : Election des sénateurs des départements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006134815">Titre IV : Election des sénateurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006148596">Chapitre VII : Opérations de vote</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-03-30" etat="MODIFIE" fin="2006-10-13" id="LEGIARTI000006354890" num="R*170" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-10-13" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006354891" num="R170" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2020-11-20" id="LEGIARTI000039779411" num="R170" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-11-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042535563" num="R170" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont nuls et n'entrent pas en compte dans le résultat du dépouillement :</p>
+<p>- les bulletins visés à l'article L. 66 ;</p>
+<p>- les bulletins ne répondant pas aux conditions de l'article R. 155, à l'exception de la condition relative au grammage, ce dernier pouvant être de 60 à 80 grammes par mètre carré ;</p>
+<p>- les bulletins établis au nom d'un candidat ou d'une liste de candidats ne figurant pas sur la liste arrêtée par le préfet avant chaque tour de scrutin ;</p>
+<p>- les bulletins imprimés différents de ceux produits par le candidat ou la liste de candidats ;</p>
+<p>- les bulletins imprimés au nom d'un candidat sur lesquels le nom du candidat ou de son remplaçant aurait été rayé ainsi que les bulletins manuscrits ne comportant pas le cas échéant le nom du remplaçant désigné par le candidat ;</p>
+<p>- les circulaires utilisées comme bulletin ;</p>
+<p>- dans les départements où l'élection a lieu à la représentation proportionnelle les bulletins comportant adjonction ou suppression de nom ou modification de l'ordre de présentation des candidats.</p>
+<p>Dans les départements où l'élection a lieu au scrutin majoritaire, si sur un bulletin établi au nom de plusieurs candidats le nom d'un ou de plusieurs remplaçants a été rayé, le vote n'est pas valable à l'égard du ou des candidats qu'ils sont appelés à remplacer.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret n°64-1087 du 27 octobre 1964</LIEN>
+
+<LIEN cidtexte="JORFTEXT000039685468" datesignatexte="2019-12-27" id="LEGIARTI000039775351" naturetexte="DECRET" nortexte="INTA1928515D" num="4" numtexte="2019-1494" sens="cible" typelien="MODIFIE">Décret n°2019-1494 du 27 décembre 2019 - art. 4</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353176" naturetexte="CODE" nortexte="" num="L66" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L66</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000039779457" naturetexte="CODE" nortexte="" num="R155" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R155 (M)</LIEN>
+</LIENS>
+</ARTICLE>

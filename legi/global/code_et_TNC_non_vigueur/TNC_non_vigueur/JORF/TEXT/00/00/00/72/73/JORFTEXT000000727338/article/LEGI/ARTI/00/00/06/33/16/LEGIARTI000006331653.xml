@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006331653</ID>
+<ANCIEN_ID>FBIALXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/16/LEGIARTI000006331653.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-02-18</DATE_DEBUT>
+<DATE_FIN>1994-12-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000727338" date_publi="1993-02-18" date_signature="1993-01-26" ministere="" nature="ARRETE" nor="BUDD9340002A" num="" num_parution_jo="41">
+<TITRE_TXT c_titre_court="Arrêté du 26 janvier 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000727338">Arrêté du 26 janvier 1993 portant approbation du cahier des charges pour la transmission par voie informatique de la déclaration d'échanges de biens</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 janvier 1993" debut="1993-02-18" fin="1994-12-27" id_txt="LEGITEXT000006081179">Arrêté du 26 janvier 1993 portant approbation du cahier des charges pour la transmission par voie informatique de la déclaration d'échanges de biens</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-02-18" fin="1994-12-27" id="LEGISCTA000006085003">TITRE V IDENTIFICATION DES DÉCLARANTS.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-02-18" etat="ABROGE" fin="1994-12-27" id="LEGIARTI000006331653" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les émetteurs des déclarations d'échanges de biens transmises par voie informatique doivent être identifiés à chaque transmission. L'identification est la fonction permettant de vérifier que l'information transmise provient effectivement du titulaire de l'autorisation prévue par l'article 1er du présent arrêté.<br/>
+<br/>   L'identification est différente suivant les méthodes utilisées :<br/>
+<br/>   a) Le numéro d'identification de l'opérateur est contenu dans le premier enregistrement des fichiers SAISUNIC ou INTRACOM pour les fichiers structurés en enregistrements de longueur fixe, et dans le segment UNB de l'interchange pour les messages aux normes UN/EDIFACT ;<br/>
+<br/>   b) De plus, pour les supports magnétiques, le nom, l'adresse et le numéro d'habilitation prévu par l'article 9 du présent arrêté doivent figurer de façon externe sur le support ;<br/>
+<br/>   c) Pour la messagerie, le titulaire de l'autorisation prévue par l'article 1er du présent arrêté est identifié par son adresse électronique X400 ;<br/>
+<br/>   d) Pour le transfert de fichiers CFT, le site émetteur est identifié par la vérification des paramètres transmis, nécessaires à l'établissement de la connexion ;<br/>
+<br/>   e) Pour le Minitel, le titulaire de l'autorisation prévue par l'article 1er du présent arrêté est identifié par son numéro SIRENE ;<br/>
+<br/>   f) Pour le SOFI, le titulaire de l'autorisation prévue par l'article 1er du présent arrêté est identifié par son code d'accès.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1993-01-26 art. 1, art. 9</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1994-12-19 art. 14 JORF 27 décembre 1994</LIEN>
+</LIENS>
+</ARTICLE>

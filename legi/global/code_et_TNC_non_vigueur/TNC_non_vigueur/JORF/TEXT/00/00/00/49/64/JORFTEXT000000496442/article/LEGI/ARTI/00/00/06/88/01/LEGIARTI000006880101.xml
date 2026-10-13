@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006880101</ID>
+<ANCIEN_ID>UTHALXXXXXX037AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/01/LEGIARTI000006880101.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>37</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1979-04-01</DATE_DEBUT>
+<DATE_FIN>1986-03-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000496442" date_publi="1949-11-15" date_signature="1949-11-14" ministere="" nature="DECRET" nor="" num="49-1473" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°49-1473 du 14 novembre 1949" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000496442">Décret n°49-1473 du 14 novembre 1949 relatif à la coordination et à l'harmonisation des transports ferroviaires et routiers</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°49-1473 du 14 novembre 1949" debut="1949-11-15" fin="2012-09-30" id_txt="LEGITEXT000006060535">Décret n°49-1473 du 14 novembre 1949 relatif à la coordination et à l'harmonisation des transports ferroviaires et routiers</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1949-11-15" fin="2012-09-30" id="LEGISCTA000006111715">Titre II : TRANSPORTS DE MARCHANDISES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1949-11-15" fin="1986-03-18" id="LEGISCTA000006111716">LOCATION DE VEHICULES POUR LE TRANSPORT ROUTIER DE MARCHANDISES</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1949-11-15" etat="MODIFIE" fin="1979-04-01" id="LEGIARTI000006880100" num="37" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1979-04-01" etat="ABROGE" fin="1986-03-18" id="LEGIARTI000006880101" num="37" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>       I. - Les licences de location successives permettent la location d'un véhicule à des locataires successifs sans condition de durée pour chaque location. Elles ne sont pas affectées à un véhicule déterminé, et les locataires ne sont pas désignés.<br/>
+<br/>       Elles sont distinguées selon leur classe.<br/>
+<br/>       Les dispositions des II et III de l'article 25 et celles de l'article 25 bis et de l'article 26 leur sont applicables, l'expression : "registre des transporteurs routiers", étant remplacée par celle de : "registre des loueurs", et l'expression :<br/>
+ "certificat d'inscription au registre des transporteurs routiers" étant remplacée par celle de : "certificat d'inscription au registre des loueurs".<br/>
+<br/>       La classe de la licence de location doit correspondre au poids maximal autorisé du véhicule loué ou de l'ensemble constitué à partir du véhicule loué.<br/>
+<br/>       A l'exception des dispositions de son paragraphe I d, l'article 27 ci-dessus est applicable à l'attribution de licences supplémentaires de locations successives de zone longue, les références au transport et aux licences de transport portant ou non des mentions de spécialité y étant remplacées par des références à la location et aux licences de locations successives.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000878003" datesignatexte="1949-07-05" id="JORFARTI000001680885" naturetexte="LOI" nortexte="" num="7" numtexte="49-874" sens="source" typelien="TXT_SOURCE">Loi n°49-874 du 5 juillet 1949 - art. 7, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000496442" datesignatexte="1949-11-14" id="JORFTEXT000000496442" naturetexte="DECRET" nortexte="" num="" numtexte="49-1473" sens="source" typelien="CITATION">Décret 49-1473 1949-11-14 ART. 25 II et III, ART. 25 bis, ART. 26 et ART. 27</LIEN>
+<LIEN cidtexte="JORFTEXT000000484100" datesignatexte="1968-10-17" id="LEGIARTI000006887158" naturetexte="ARRETE" nortexte="" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 17 octobre 1968 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000522439" datesignatexte="1986-03-14" id="LEGIARTI000006880752" naturetexte="DECRET" nortexte="" num="53" numtexte="86-567" sens="source" typelien="ABROGATION">Décret n°86-567 du 14 mars 1986 - art. 53 (Ab) JORF 18 mars 1986</LIEN>
+</LIENS>
+</ARTICLE>

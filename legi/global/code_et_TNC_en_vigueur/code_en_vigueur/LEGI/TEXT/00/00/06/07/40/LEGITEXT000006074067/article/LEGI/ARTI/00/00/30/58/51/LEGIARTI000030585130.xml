@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030585130</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/58/51/LEGIARTI000030585130.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R414-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2022-03-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074067" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la mutualité" debut="1985-07-26" fin="2999-01-01" id_txt="LEGITEXT000006074067">Code de la mutualité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006107979">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006128454">Livre IV : Relations avec l'Etat et les autres collectivités publiques.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2022-03-20" id="LEGISCTA000006142824">Titre Ier : Organes administratifs de la mutualité.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2011-09-29" id="LEGISCTA000006157539">Chapitre IV : Registre national des mutuelles.</TITRE_TM>
+<TITRE_TM debut="2011-09-29" fin="2022-03-20" id="LEGISCTA000024601616">Chapitre IV : Immatriculation et obligations déclaratives des mutuelles, des unions et des fédérations</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-11-25" etat="MODIFIE" fin="2005-12-16" id="LEGIARTI000006796280" num="R414-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-12-16" etat="MODIFIE" fin="2010-03-09" id="LEGIARTI000006796281" num="R414-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-03-09" etat="MODIFIE" fin="2012-04-30" id="LEGIARTI000021946556" num="R414-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-30" etat="MODIFIE" fin="2013-07-28" id="LEGIARTI000025766648" num="R414-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-07-28" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000027893482" num="R414-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-01-01" etat="ABROGE" fin="2022-03-20" id="LEGIARTI000030585130" num="R414-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les mesures d'incapacité et d'interdiction de diriger un organisme mutualiste prises à l'encontre de ses dirigeants à la suite d'une décision juridictionnelle passée en force de chose jugée doivent être communiquées, s'agissant des mutuelles et unions entrant dans le champ d'application de l'article L. 612-2 du code monétaire et financier, à l'Autorité de contrôle prudentiel et de résolution, et, s'agissant des mutuelles et unions relevant du livre III, au ministre chargé de la mutualité.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030559751" datesignatexte="2015-05-07" id="LEGIARTI000030561283" naturetexte="DECRET" nortexte="FCPT1502022D" num="13" numtexte="2015-513" sens="cible" typelien="MODIFIE">DÉCRET n°2015-513 du 7 mai 2015 - art. 13</LIEN>
+<LIEN cidtexte="JORFTEXT000045378685" datesignatexte="2022-03-17" id="LEGIARTI000045383871" naturetexte="DECRET" nortexte="SSAS2126343D" num="1" numtexte="2022-388" sens="cible" typelien="ABROGE">Décret n°2022-388 du 17 mars 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006659437" naturetexte="CODE" nortexte="" num="L612-2" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L612-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000006796283" naturetexte="CODE" nortexte="" num="R414-5" numtexte="" sens="cible" typelien="CITATION">Code de la mutualité - art. R414-5 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

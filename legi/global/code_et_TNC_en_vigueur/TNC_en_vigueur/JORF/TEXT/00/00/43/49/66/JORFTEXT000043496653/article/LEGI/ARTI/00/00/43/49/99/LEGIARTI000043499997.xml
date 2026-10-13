@@ -1,0 +1,747 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043499997</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/49/99/LEGIARTI000043499997.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2021-05-14</DATE_DEBUT>
+<DATE_FIN>2025-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043496653" date_publi="2021-05-13" date_signature="2021-05-07" ministere="Ministère de la transformation et de la fonction publiques" nature="ARRETE" nor="TFPF2113512A" num="" num_parution_jo="0111">
+<TITRE_TXT c_titre_court="Arrêté du 7 mai 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043496653">Arrêté du 7 mai 2021 fixant pour la fonction publique de l'Etat la liste des indicateurs contenus dans la base de données sociales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 mai 2021" debut="2021-05-14" fin="2025-12-31" id_txt="LEGITEXT000043499992">Arrêté du 7 mai 2021 fixant pour la fonction publique de l'Etat la liste des indicateurs contenus dans la base de données sociales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-05-14" fin="2025-12-31" id="LEGISCTA000043499996">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2021-05-14" etat="ABROGE_DIFF" fin="2025-12-31" id="LEGIARTI000043499997" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043496668" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE<br/>
+DONNÉES DEVANT FIGURER DANS LES BASES DE DONNÉES SOCIALES DES ADMINISTRATIONS ET ÉTABLISSEMENTS DE LA FONCTION PUBLIQUE DE L'ÉTAT</p>
+<p>Les données précédées d'une mention entre crochets [CSA MIN] sont à renseigner pour les comités sociaux d'administration ministériels.</p>
+<p>1° Emploi</p>
+<p>BDS FPE 001 [CSA MIN] Plafond d'emplois autorisés en ETPT.<br/>
+BDS FPE 002 [CSA MIN] Effectifs physiques et BDS FPE 002 bis en équivalent temps plein au 31 décembre et BDS FPE 002 ter effectifs en équivalent temps plein annuel gérés, ventilés selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Corps (pour les fonctionnaires) ;<br/>
+- Position statutaire ;<br/>
+- Ancienneté ou classes d'ancienneté ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Statut d'emploi ET Sexe ;<br/>
+- Catégorie ou niveau hiérarchique ET Sexe ;<br/>
+- Corps ET Sexe.</p>
+<p>BDS FPE 003 [CSA MIN] Effectifs physiques et BDS FPE 003 bis en équivalent temps plein au 31 décembre et BDS FPE 003 ter effectifs en équivalent temps plein annuel rémunérés, ventilés selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranches d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Statut d'emploi ET Catégorie ou niveau hiérarchique ET Age ou tranches d'âge ET Sexe.</p>
+<p>BDS FPE 004 Effectifs physiques et BDS FPE 004 bis en équivalent temps plein au 31 décembre et BDS FPE 004 ter effectifs en équivalent temps plein annuel en fonction, ventilés selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Corps ou Type d'emploi ;<br/>
+- Position statutaire ;<br/>
+- Fondement juridique de recrutement pour les contractuels ;<br/>
+- Type de contrat (CDD ou CDI) pour les contractuels ;<br/>
+- Durée des contrats (pour les contractuels sur emploi permanent) ;<br/>
+- Métier ;<br/>
+- Age ou tranches d'âge ;<br/>
+- Indicateur de situation au regard du handicap ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Statut d'emploi (hors stagiaires) ET Fondement juridique de recrutement (pour les contractuels) ET Catégorie ou niveau hiérarchique ET Sexe ;<br/>
+- Statut d'emploi (hors stagiaires) ET " Corps ou Type d'emploi " ET Catégorie ou niveau hiérarchique ET Sexe ;<br/>
+- Statut d'emploi (hors stagiaires) ET Métier ET Age ou tranches d'âge ET Sexe ;<br/>
+- Statut d'emploi ET Situation au regard du handicap ET Age ou tranches d'âge ET Sexe.</p>
+<p>BDS FPE 005 Nombre de contrats à durée déterminée transformés en contrats à durée indéterminée en application de l'article 6 bis de la loi n° 84-16 du 11 janvier 1984, ventilé selon les critères de répartition suivants :</p>
+<p>- Moment de la transformation ;<br/>
+- Fondement juridique de recrutement ;<br/>
+- Ancienneté.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Moment de la transformation ET Fondement juridique ;<br/>
+- Moment de la transformation ET ancienneté.</p>
+<p>BDS FPE 006 Nombre de stagiaires de droit privé accueillis au cours de l'année.<br/>
+BDS FPE 007 Age moyen et BDS FPE 007 bis âge médian des effectifs d'agents en fonction sur emploi permanent au 31 décembre, ventilés selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Fondement juridique de recrutement ;<br/>
+- Type de contrat ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Statut d'emploi ET Catégorie ou niveau hiérarchique ET Sexe ;<br/>
+- Pour les contractuels : Fondement juridique de recrutement ET Type de contrat ;<br/>
+- Métier ET Sexe.</p>
+<p>BDS FPE 008 Nombre de demandes d'autorisation d'exercice d'une activité accessoire présentées, ventilé selon les critères de répartition suivants :</p>
+<p>- Décision ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Type d'activité accessoire exercée ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Type d'activité accessoire exercée ET Décision ET Catégorie ou niveau hiérarchique.</p>
+<p>2° Recrutements</p>
+<p>BDS FPE 009 [CSA MIN] Nombre d'agents fonctionnaires recrutés au cours de l'année, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie hiérarchique ;<br/>
+- Corps ;<br/>
+- Grade ;<br/>
+- Voie d'accès ;<br/>
+- Indicateur de situation au regard du handicap ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Catégorie hiérarchique ET Corps ET Voie d'accès ET Sexe ;<br/>
+- Catégorie hiérarchique ET Situation au regard du handicap ET Sexe.</p>
+<p>BDS FPE 010 [CSA MIN] Nombre d'agents nommés au cours de l'année sur un poste de cadre supérieur ou dirigeant dont en primo-nomination, ventilé selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi avant la prise de poste, précisant public ou privé si contractuel ;<br/>
+- Type d'emploi ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Type d'emploi ET Statut d'emploi avant la prise de poste ET Sexe.</p>
+<p>BDS FPE 011 [CSA MIN] Nombre de membres des jurys des concours et examens, ventilé selon les critères de répartition suivants :</p>
+<p>- Position dans le jury (présidence ou non) ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Position dans le jury ET Sexe.</p>
+<p>BDS FPE 012 [CSA MIN] Nombre d'agents ayant bénéficié du dispositif promotion par détachement de l'article 93 de la loi n° 2019-828 du 6 août 2019 au cours de l'année, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie hiérarchique du corps dans lequel ils sont titularisés ;<br/>
+- Sexe.</p>
+<p>BDS FPE 013 Nombre d'agents contractuels recrutés sur un emploi permanent au cours de l'année, ventilé selon les critères de répartition suivants :</p>
+<p>- Niveau hiérarchique ;<br/>
+- Fondement juridique de recrutement ;<br/>
+- Type de contrat ;<br/>
+- Durée des contrats ;<br/>
+- Situation au regard du handicap ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Niveau hiérarchique ET Fondement juridique de recrutement ET Type de contrat ET Sexe ;<br/>
+- Type de contrat ET Durée des contrats ET Sexe.</p>
+<p>BDS FPE 014 Nombre d'agents contractuels et autres personnels recrutés sur un emploi non permanent au cours de l'année, ventilé selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Métier ;<br/>
+- Situation au regard du handicap ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Statut d'emploi ET Type d'emploi ET Métier ET Sexe.</p>
+<p>3° Parcours professionnels</p>
+<p>a) Mobilité<br/>
+BDS FPE 015 Nombre de postes publiés comme vacants ou susceptibles d'être vacants au cours de l'année.<br/>
+BDS FPE 016 Nombre de candidatures reçues au cours de l'année.<br/>
+BDS FPE 017 Nombre de postes pourvus au cours de l'année suite à publication comme poste vacant ou susceptible d'être vacant, en excluant les postes proposés aux fonctionnaires stagiaires à l'issue de leur formation initiale, ventilé selon les critères suivants :</p>
+<p>- Pourvu par des candidats extérieurs au périmètre du ministère ou en interne ;<br/>
+- Selon le statut d'emploi du candidat retenu.</p>
+<p>BDS FPE 018 Nombre de postes n'ayant fait l'objet d'aucune candidature.<br/>
+Ces trois indicateurs sont ventilés selon les critères suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Métier ;<br/>
+- Département ;<br/>
+- Sexe (pour le nombre de candidatures reçues et le nombre de postes pourvus).</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Catégorie ou niveau hiérarchique ET Métier ET Sexe (pour les postes pourvus) ;<br/>
+- Catégorie ou niveau hiérarchique ET Métier ET Département.</p>
+<p>BDS FPE 019 [CSA MIN] Nombre de professionnels exerçant des fonctions spécialisées de conseil en mobilité-carrière (en ETP), ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>BDS FPE 020 [CSA MIN] Nombre d'agents accompagnés, ventilé selon les critères de répartition suivants :</p>
+<p>- Contexte de l'accompagnement ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Métier ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :<br/>
+Contexte de l'accompagnement ET Catégorie ou niveau hiérarchique ET Métier ET Age ou tranche d'âge ET Sexe.<br/>
+b) Avancement de grade et promotion interne<br/>
+BDS FPE 021 Nombre de promouvables et BDS FPE 021 bis nombre de promus pour chaque grade, ventilés selon les critères de répartition suivants :</p>
+<p>- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>BDS FPE 022 [CSA MIN] Durée moyenne dans le grade d'origine des promus au choix de l'année, ventilée par grade et par Sexe.<br/>
+BDS FPE 023 Nombre de promouvables et BDS FPE 023 bis nombre de promus pour chaque corps, ventilés selon les critères de répartition suivants :</p>
+<p>- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>BDS FPE 024 [CSA MIN] Durée moyenne dans le corps d'origine des promus sur liste d'aptitude de l'année, ventilée par corps et par Sexe.<br/>
+BDS FPE 025 Nombre de fonctionnaires ayant connu dans l'année une réussite à un concours ou examen professionnel ventilé selon les critères suivants :</p>
+<p>- Type d'épreuve ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Type d'épreuve ET Age ou tranche d'âge ET Sexe.</p>
+<p>c) Départs<br/>
+BDS FPE 026 [CSA MIN] Nombre d'agents ayant quitté leurs fonctions au cours de l'année selon le motif de départ ventilé selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Catégorie active ou sédentaire ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Motif de départ ET Statut d'emploi ET Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 027 [CSA MIN] Nombre de demandes de départ vers le secteur privé ainsi que BDS FPE 027 bis [CSA MIN] Nombre de demandes de ruptures conventionnelles, ventilé selon les critères de répartition suivants :</p>
+<p>- Statut de l'agent ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Type de saisine ;<br/>
+- Sens de la décision ;<br/>
+- Age ;<br/>
+- Sexe.</p>
+<p>4° Formation</p>
+<p>BDS FPE 028 Nombre d'agents formés dont :</p>
+<p>- ayant suivi au moins une formation statutaire ;<br/>
+- ayant suivi au moins une formation professionnelle continue ;<br/>
+- dont ayant suivi au moins une formation professionnelle via une formation à distance ;<br/>
+- dont ayant suivi au moins une formation professionnelle continue via l'utilisation du CPF.</p>
+<p>BDS FPE 029 Dépenses de formation en titre 2 et titre 3 et rémunération des agents durant leur formation.<br/>
+BDS FPE 030 Nombre de jours de formation et BDS FPE 030 bis nombre de stagiaires en formation dont :</p>
+<p>- formation statutaire ;<br/>
+- formation continue ;<br/>
+- préparation aux concours et examens ;<br/>
+- réalisation de bilans de compétences ;<br/>
+- validation des acquis de l'expérience (VAE) ;<br/>
+- congé de formation professionnelle ;<br/>
+- période de professionnalisation.</p>
+<p>Chacun des trois indicateurs précédents est ventilé selon les critères suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré pour les indicateurs hors dépenses :</p>
+<p>- Statut d'emploi ET Catégorie ou niveau hiérarchique ET Sexe.</p>
+<p>BDS FPE 031 Nombre de demandes de congés formation, ventilé selon les critères de répartition suivants :</p>
+<p>- Décision prise ;<br/>
+- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :<br/>
+Décision prise ET Catégorie ou niveau hiérarchique Et Sexe.</p>
+<p>5° Rémunérations</p>
+<p>BDS FPE 032 [CSA MIN] Masse salariale en euros : ensemble des dépenses de rémunération et charges sociales (y compris CAS pensions).<br/>
+BDS FPE 033 [CSA MIN] Masse salariale brute annuelle cumulée des dix rémunérations les plus élevées des agents relevant de leur périmètre, en précisant également le nombre de femmes et d'hommes figurant parmi ces dix rémunérations les plus élevées, pour les employeurs concernés par l'article 37 de la loi n° 2019-828 du 6 aout 2019 sur la transformation de la fonction publique.<br/>
+BDS FPE 034 [CSA MIN] Nombre d'agents bénéficiant de la GIPA, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Sexe.</p>
+<p>BDS FPE 035 [CSA MIN] Distribution des rémunérations nettes, ventilé par Sexe (déciles).<br/>
+Pour les agents sur emploi permanent rémunérés au cours de l'année<br/>
+BDS FPE 036 Total des rémunérations annuelles brutes versées dont :</p>
+<p>- Pour les fonctionnaires ou magistrats, militaires, traitement indiciaire ;<br/>
+- primes et indemnités ;<br/>
+- dont pour les fonctionnaires ou magistrats, militaires, NBI, primes de feu des pompiers, primes de sujétion des aides-soignants (comptant pour la retraite de fonctionnaires) ;<br/>
+- dont heures supplémentaires ;<br/>
+- dont indemnité de résidence ;<br/>
+- dont supplément familial de traitement ;</p>
+<p>ventilé selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Catégorie hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Statut d'emploi ET Catégorie hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 037 Nombre d'équivalents temps plein annuels rémunérés, ventilé par Statut d'emploi et Sexe.<br/>
+BDS FPE 038 Nombre de mois de personnes physiques payées, ventilé par Statut d'emploi et Sexe.<br/>
+BDS FPE 039 [CSA MIN] Indicateurs de l'outil DGAFP destiné à l'analyse des écarts de rémunération entre femmes et hommes (indicateurs globaux au niveau de l'employeur.  https://www.fonction-publique.gouv.fr/files/files/carrieres_et_parcours_professionnel/egalite-pro/grille-de-lecture-des-resultats.pdf :<br/>
+- l'écart global de rémunération entre les femmes et les hommes en euro par mois ainsi qu'en pourcentage de cet écart global en équivalent temps plein ;<br/>
+- l'écart de rémunération mensuelle entre les femmes et les hommes liés au seul effet de la différence de recours au temps partiel, c'est-à-dire l'écart entre la rémunération brute et la rémunération en équivalent temps plein ; etc.<br/>
+- effet ségrégation des corps qui quantifie la partie de l'écart liée à une différence de ratio des femmes et des hommes dans chaque corps en fonction du niveau de rémunération de ces corps.</p>
+<p>Pour les agents des autres catégories et statuts rémunérés au cours de l'année<br/>
+BDS FPE 040 Total des rémunérations annuelles brutes versées, dont heures supplémentaires, ventilé par Statut d'emploi et Sexe.<br/>
+BDS FPE 041 Nombre d'équivalent temps plein rémunérés, ventilé par Statut d'emploi et Sexe.<br/>
+BDS FPE 042 Nombre de mois de personnes physiques payées, ventilé par Statut d'emploi et Sexe.</p>
+<p>6° Santé et sécurité au travail</p>
+<p>a) Risques professionnels<br/>
+Accidents du travail, maladies professionnelles et violences sur agents<br/>
+BDS FPE 043 Nombre d'accidents de service, accidents de trajet, maladies professionnelles (ventilées par tableau), maladies hors tableau, affections psychiques, reconnus imputable au service, ventilé selon les critères de répartition suivants :</p>
+<p>- Gravité (avec ou sans arrêt de travail pour les accidents) ;<br/>
+- Cause (pour les accidents) selon la nomenclature de l'assurance maladie ;<br/>
+- Plage horaire de deux heures (pour les accidents) ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Métier ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Type d'affection ET gravité (pour les accidents) ET Catégorie ou niveau hiérarchique ET Métier ET Sexe.</p>
+<p>BDS FPE 044 Nombre d'accidents mortels reconnus imputables au service (distinguer accidents de la route et autres).<br/>
+BDS FPE 045 Nombre d'accidents et de maladies ayant donné lieu à la reconnaissance d'une invalidité en distinguant temporaire ou permanente au cours de l'année.<br/>
+BDS FPE 046 Nombre de nouvelles incapacités permanentes par suite d'un accident de service, de trajet ou d'une maladie professionnelle.<br/>
+b) Dispositifs de signalement<br/>
+BDS FPE 047 Nombre de saisines du dispositif de signalement au cours de l'année, ventilé en fonction du motif de signalement.<br/>
+BDS FPE 048 Nombre de saisines du dispositif de signalement au cours de l'année précédente, ventilé selon le type de suites données 12 mois après le signalement.<br/>
+BDS FPE 049 Nombre d'actes de violence, de discrimination, de harcèlement moral ou sexuel et d'agissements sexistes recensés au cours de l'année par les dispositifs de signalement ventilé par type de d'acte et de discrimination.<br/>
+BDS FPE 050 Nombre de victimes d'actes de violence, de discrimination, de harcèlement moral ou sexuel et d'agissements sexistes recensées au cours de l'année par les dispositifs de signalement, ventilé par Sexe.<br/>
+BDS FPE 051 Nombre de signalements par type d'actes ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique de la victime ;<br/>
+- Sexe de la victime.</p>
+<p>BDS FPE 052 Nombre de reconnaissance d'une faute inexcusable de l'employeur au cours de l'année.<br/>
+c) Protection fonctionnelle<br/>
+BDS FPE 053 Nombre de mesures de protection fonctionnelle demandées d'une part, mise en œuvre d'autre part, liées à :</p>
+<p>- la mise en cause d'agents devant la juridiction pénale ;<br/>
+- la poursuite d'agents pour faute de service,</p>
+<p>ventilé par Sexe.<br/>
+BDS FPE 054 Montant total des sommes brutes versées au titre des mesures de protection fonctionnelle, ventilé selon :</p>
+<p>- Protection des agents victimes ;<br/>
+- Protection des agents mis en cause devant une juridiction pénale ;<br/>
+- Condamnations civiles des agents poursuivis pour faute de service ;<br/>
+- Protection des ayants droits victimes, du fait des fonctions exercées par les agents ;<br/>
+- Protection des ayants droits pour les atteintes à la vie des agents du fait des fonctions qu'ils exercent.</p>
+<p>d) Suicides<br/>
+BDS FPE 055 Nombre de suicides, déclarés et reconnus imputables au service au cours de l'année.<br/>
+BDS FPE 056 Nombre de tentatives de suicides, déclarées et reconnus imputables au service au cours de l'année.<br/>
+BDS FPE 057 Nombre de suicides intervenus sur le lieu de travail.<br/>
+BDS FPE 058 Nombre de tentatives de suicides intervenues sur le lieu de travail.<br/>
+e) Acteurs de la prévention<br/>
+BDS FPE 059 [CSA MIN] Nombre d'acteurs de la prévention en fonction au 31 décembre, dont ayant pris leurs fonctions au cours de l'année, ventilé selon le Type d'acteur de la prévention.<br/>
+BDS FPE 060 [CSA MIN] Répartition des Assistants et Conseillers de prévention selon leur quotité de travail.<br/>
+BDS FPE 061 [CSA MIN] Une formation initiale type uniformisée et généralisée est-elle mise en place au sein du ministère à l'attention des CP [Oui/Non] et AP [Oui/Non] ?<br/>
+Si oui :</p>
+<p>- quelle en est la durée prévue par agent (en jours) ?<br/>
+- est-elle assurée par :<br/>
+- un ISST ?<br/>
+- un autre formateur interne au ministère ?<br/>
+- un formateur externe au ministère ?</p>
+<p>BDS FPE 062 [CSA MIN] Nombre d'acteurs de la prévention ayant pris leurs fonctions au cours de l'année ayant :</p>
+<p>- reçu une reçu une lettre de cadrage ou de mission ;<br/>
+- suivi une formation initiale.</p>
+<p>BDS FPE 063 [CSA MIN] Nombre d'acteurs de la prévention en fonction ayant suivi une formation continue au cours de l'année, par catégorie d'acteur.<br/>
+f) Instances de prévention<br/>
+[CSA MIN]<br/>
+1. Les Formations Spécialisées en matière de santé, de sécurité et de conditions de travail<br/>
+BDS FPE 064 Nombre de Formations Spécialisées, par type.<br/>
+BDS FPE 065 Nombre de CSA exerçant les compétences d'une Formation Spécialisée.<br/>
+2. Les membres des FS et leur formation<br/>
+BDS FPE 066 Nombre de membres des FS par catégorie de FS, en distinguant titulaires et suppléants.<br/>
+BDS FPE 067 Nombre de membres ayant reçu une formation et durée de celle-ci.<br/>
+BDS FPE 068 Harmonisation de la formation au sein du ministère (oui ou non).<br/>
+BDS FPE 069 Organisateur de la formation (administration ou externe).<br/>
+BDS FPE 070 Nombre de membres ayant bénéficié d'un congé pour formation en matière d'hygiène, de sécurité et de conditions de travail.<br/>
+3. Les agents et services couverts<br/>
+BDS FPE 071 Nombre d'agents couverts par type de Formation spécialisée.<br/>
+BDS FPE 072 Nombre de services couverts par type de Formation spécialisée.<br/>
+BDS FPE 073 Nombre de sites couverts par type de Formation spécialisée.<br/>
+4. Les réunions des FS<br/>
+BDS FPE 074 Nombre de réunions de FS (hors groupes de travail) par type.<br/>
+BDS FPE 075 Nombre de groupes de travail de FS par type.<br/>
+BDS FPE 076 Nombre de réunions tenues ventilé selon qu'elles ont été tenues :</p>
+<p>- à l'initiative du président ;<br/>
+- sur demande de la moitié au moins des représentants du personnel ;<br/>
+- suite à un accident grave ;<br/>
+- suite au signalement d'un danger grave et imminent.</p>
+<p>BDS FPE 077 Nombre de réunions avec la participation d'acteurs de prévention :</p>
+<p>- ISST ;<br/>
+- AP/CP ;<br/>
+- Médecin du travail.</p>
+<p>5. Les visites et les enquêtes des FS<br/>
+BDS FPE 078 Nombre de visites de sites effectuées :</p>
+<p>- dont le rapport a été étudié en séance ;<br/>
+- selon le type de FS.</p>
+<p>BDS FPE 079 Nombre d'enquêtes réalisées ventilé selon les critères suivants :</p>
+<p>- selon qu'elles ont eu ou non pour motif un accident de service/de travail ;<br/>
+- selon qu'elles ont eu ou non pour motif une maladie professionnelle/à caractère professionnel ;<br/>
+- selon le type de FS.</p>
+<p>6. Recours à un expert certifié<br/>
+BDS FPE 080 Nombre de demandes de recours à un expert certifié, ventilé par type de FS d'une part, par motif d'autre part dont :</p>
+<p>- nombre de demandes de recours à l'initiative de l'administration ;<br/>
+- nombre de recours suite à une délibération de la FS ;<br/>
+- nombre de demandes de recours en cours de procédure ;<br/>
+- nombre de demandes de recours refusées par l'administration ;<br/>
+- nombre de demandes de recours à l'ISST pour désaccord sérieux et persistant sur le recours à l'expert certifié ;<br/>
+- nombre de demandes de recours à l'inspection du travail pour désaccord sérieux et persistant sur le recours à l'expert certifié.</p>
+<p>BDS FPE 081 Montant du budget total des expertises.<br/>
+BDS FPE 082 Délai moyen des expertises.<br/>
+7. Saisine du CSA<br/>
+BDS FPE 083 Nombre de saisines de la FS par le CSA :</p>
+<p>- à l'initiative de l'administration ;<br/>
+- à l'initiative des membres du CSA.</p>
+<p>BDS FPE 084 Nombre de cas où la consultation du CSA s'est substituée la consultation obligatoire de la FS.<br/>
+8. Signalement d'un danger grave et imminent et droit de retrait<br/>
+BDS FPE 085 Nombre de signalements d'un danger grave et imminent dont :</p>
+<p>- ayant fait l'objet d'une saisine de l'inspection du travail ;<br/>
+- ayant fait l'objet d'une inscription au registre.</p>
+<p>BDS FPE 086 Nombre d'invocations du droit de retrait effectuées au cours de l'année, ventilé :</p>
+<p>- par motif ;<br/>
+- selon qu'elles ont été reconnues par l'administration.</p>
+<p>9. Registres Santé et sécurité au travail<br/>
+BDS FPE 087 Nombre de services couverts par une FS ayant un registre SST.<br/>
+BDS FPE 088 Nombre de registres étudiés par les FS.<br/>
+10. Documents reçus, consultations, études et avis<br/>
+BDS FPE 089 Nombre de rapports d'ISST reçus.<br/>
+BDS FPE 090 Nombre de lettres de cadrage d'AP ou de CP reçues.<br/>
+BDS FPE 091 Nombre de rapports annuels des médecins du travail reçus.<br/>
+BDS FPE 092 Nombre des signalements de refus par l'administration d'aménagement de poste reçus.<br/>
+BDS FPE 093 Information des FS concernant des accidents du travail et maladies professionnelles survenus dans leurs services.<br/>
+BDS FPE 094 Nombre de consultations des FS sur des projets d'aménagements importants modifiant les conditions de santé et de sécurité ou les conditions de travail.<br/>
+BDS FPE 095 Nombre de consultations des FS sur des projets importants d'introduction de nouvelles technologies.<br/>
+BDS FPE 096 Nombre de consultations des FS sur des projets de règlement et de consignes.<br/>
+BDS FPE 097 Nombre de consultations des FS sur mesures générales prises en vue de faciliter la mise, la remise ou le maintien au travail des accidentés du travail, des invalides de guerre, des invalides civils et des travailleurs handicapés, notamment sur l'aménagement des postes de travail.<br/>
+BDS FPE 098 Nombre de programmes annuels de prévention des risques professionnels et des conditions de travail dont :</p>
+<p>- reçus par la FS ;<br/>
+- étudiés par la FS ;<br/>
+- ayant fait l'objet d'un avis de la FS.</p>
+<p>BDS FPE 099 Nombre de programmes annuels de prévention des risques professionnels et des conditions de travail étudiés par la FS intégrant :</p>
+<p>- TMS ;<br/>
+- RPS.</p>
+<p>BDS FPE 100 Nombre de DUERP :</p>
+<p>- reçus par la FS ;<br/>
+- étudiés par la FS.</p>
+<p>BDS FPE 101 Nombre de DUERP étudiés par la FS intégrant :</p>
+<p>- TMS ;<br/>
+- RPS.</p>
+<p>BDS FPE 102 Nombre de DUERP étudiés par type de FS.<br/>
+BDS FPE 103 Nombre d'avis rendus par la FS.<br/>
+BDS FPE 104 Nombre de mesures proposés par la FS dont :</p>
+<p>- acceptées et mises en œuvre ;<br/>
+- acceptées mais non encore mise en œuvre ;<br/>
+- refusées ;<br/>
+- en cours ou sans suite.</p>
+<p>BDS FPE 105 Nombre de mesures proposés par la FS intégrant :</p>
+<p>- TMS ;<br/>
+- RPS.</p>
+<p>BDS FPE 106 Nombres d'aménagements de poste proposés par le médecin du travail dont :</p>
+<p>- acceptés et mis en œuvre par l'administration ;<br/>
+- acceptés et non encore mis en œuvre par l'administration ;<br/>
+- non encore acceptés ;<br/>
+- refusés et signalés aux formations spécialisées santé, sécurité et conditions de travail ;<br/>
+- pour lesquels l'information non disponible.</p>
+<p>BDS FPE 107 Nombre de chefs d'établissements voisins dont l'activité expose les travailleurs à des nuisances entendus.<br/>
+g) Commissions médicales<br/>
+BDS FPE 108 Nombre d'agents, par Age ou tranche d'âge et par Sexe :</p>
+<p>- s'étant vu proposer une période de préparation au reclassement au cours de l'année ;<br/>
+- ayant accepté une période de préparation au reclassement au cours de l'année ;<br/>
+- ayant refusé une période de préparation au reclassement au cours de l'année ;<br/>
+- effectivement reclassé au cours de l'année suite à une période de préparation au reclassement.</p>
+<p>BDS FPE 109 Nombre d'agents, par Age ou tranche d'âge et par Sexe :</p>
+<p>- ayant demandé à être reclassés au cours de l'année suite à une inaptitude liée à un accident du travail ou une maladie professionnelle ;<br/>
+- ayant demandé à être reclassés au cours de l'année suite à une inaptitude liée à un autre facteur ;<br/>
+- effectivement reclassés au cours de l'année suite à une inaptitude liée à un accident du travail ou une maladie professionnelle ;<br/>
+- effectivement reclassés au cours de l'année suite à une inaptitude liée à un autre facteur.</p>
+<p>BDS FPE 110 Nombre d'agents, par Age ou tranche d'âge et par Sexe :</p>
+<p>- considérés définitivement inaptes à leur emploi au cours de l'année par le comité médical ou la commission de réforme ;<br/>
+- bénéficiant d'aménagement d'horaire ou d'aménagement de poste de travail ;<br/>
+- dont le cas a été soumis pour avis aux instances médicales au cours de l'année (comité médical ou commission de réforme).</p>
+<p>BDS FPE 111 Nombre de bénéficiaires d'un temps partiel thérapeutique recensés sur l'année, par Age ou tranche d'âge et par Sexe.<br/>
+BDS FPE 112 Nombre de mises en disponibilité d'office pour raisons de santé au cours de l'année, par Age ou tranche d'âge et par Sexe.<br/>
+BDS FPE 113 Nombre d'agents placés en retraite pour invalidité au cours de l'année, par Sexe.<br/>
+BDS FPE 114 Nombre de licenciements pour inaptitude physique au cours de l'année, par Age ou tranche d'âge et par Sexe.<br/>
+h) Actions de prévention<br/>
+1. Inspection<br/>
+BDS FPE 115 Nombre de recours à l'ISST suite à un désaccord sérieux et persistant entre le chef de service et la FS au cours de l'année.<br/>
+BDS FPE 116 Nombre et motifs des recours à l'inspection du travail au titre de l'article 5-5 (risque grave ou désaccord sérieux et persistant) initiés au cours de l'année par :</p>
+<p>- ISST ;<br/>
+- FS ;<br/>
+- chef de service.</p>
+<p>BDS FPE 117 Nombre de rapports transmis par l'inspection du travail au ministre au cours de l'année suite à un désaccord avec le chef de service.<br/>
+BDS FPE 118 Nombre de visites de contrôle réalisées par les ISST au cours de l'année.<br/>
+BDS FPE 119 Nombre de déclarations de dérogation concernant les mineurs effectuant des travaux dits " réglementés " reçues par l'ensemble des ISST dans l'année.<br/>
+BDS FPE 120 Nombre de rapports d'inspection transmis par les ISST au cours de l'année.<br/>
+BDS FPE 121 Nombre de réponses de l'administration aux rapports des ISST au cours de l'année.<br/>
+2. Formation SST<br/>
+BDS FPE 122 Nombre d'agents formés à la SST (santé, sécurité, RPS, TMS, ergonomie, risque incendie, secourisme, etc.) au cours de l'année parmi les agents en poste au 31 décembre.<br/>
+BDS FPE 123 Des formations SST ont-elles été organisées au cours de l'année suite à des événements graves [] ? (Oui/Non)<br/>
+3. DUERP<br/>
+BDS FPE 124 Nombre de services et nombre d'agents concernés :</p>
+<p>- ayant un DUERP :<br/>
+- dont ayant un DUERP mis à jour annuellement ;<br/>
+- dont intégrant un volet RPS ;<br/>
+- n'ayant pas de DUERP.</p>
+<p>BDS FPE 125 Taux de réalisation du programme annuel de prévention de l'année précédente, y compris concernant les risques psychosociaux.<br/>
+BDS FPE 126 Nombre de documents de traçabilité des expositions professionnelles établis au cours de l'année, dont amiante.<br/>
+4. Actions de prévention<br/>
+BDS FPE 127 Nombre de services et nombre d'agents concernés :</p>
+<p>- ayant réalisé au cours de l'année (ou étant couverts au 31 décembre par) une démarche de prévention des TMS ;<br/>
+- dont la démarche de prévention des TMS a été débattue en formation spécialisée santé, sécurité et conditions de travail au cours de l'année ;<br/>
+- n'ayant pas réalisé au cours de l'année (ou n'étant pas couvert au 31 décembre par) une démarche de prévention des TMS ;<br/>
+- pour lesquels l'information n'est pas disponible.</p>
+<p>BDS FPE 128 Nombre de services et nombre d'agents concernés :</p>
+<p>- ayant mis en place une démarche de prévention des RPS au cours de l'année, dont :<br/>
+- acceptées et mises en œuvre par l'administration ;<br/>
+- acceptées et non encore mis en œuvre par l'administration ;<br/>
+- non encore acceptées ;<br/>
+- refusées par l'administration ;<br/>
+- pour lesquelles l'information n'est pas disponible.</p>
+<p>5. Usure<br/>
+BDS FPE 129 Nombre d'agents au 31 décembre exposés à un risque d'usure professionnelle identifiés.<br/>
+BDS FPE 130 Nombre d'entretiens de carrière proposés à des agents en raison de leur exposition à un risque d'usure professionnelle s'étant tenus au cours de l'année.<br/>
+6. Risques psycho-sociaux<br/>
+BDS FPE 131 Nombre de signalements au cours de l'année.<br/>
+BDS FPE 132 Nombre d'activations de la cellule de veille au cours de l'année.<br/>
+i) Médecine de prévention<br/>
+BDS FPE 133 Organisation des services de médecine de prévention au 31 décembre.</p>
+<p>- Croisement des données :<br/>
+- service de médecine de prévention interne ;<br/>
+- services communs à plusieurs administrations ;<br/>
+- service de santé au travail interprofessionnel ;<br/>
+- service de santé au travail en agriculture ;<br/>
+- non couverts ;<br/>
+- pour lesquels l'information n'est pas disponible ;<br/>
+- total ;<br/>
+- Avec :<br/>
+- nombre de médecins en ETP ;<br/>
+- nombre de médecins en ETPT ;<br/>
+- nombre de médecins exerçant un tiers temps ;<br/>
+- nombre d'agents couverts.</p>
+<p>BDS FPE 134 Suivi médical.</p>
+<p>- Croisement des données :<br/>
+- surveillance médicale particulière ;<br/>
+- visite d'information et de prévention ;<br/>
+- visite à la demande de l'agent ;<br/>
+- visite à la demande de l'administration ;<br/>
+- Avec :<br/>
+- nombre d'agents théoriquement concernés ;<br/>
+- nombre d'agents ayant bénéficié d'une visite.</p>
+<p>BDS FPE 135 Nombre de visites de site réalisées par le médecin du travail ou par un membre de l'équipe pluridisciplinaire de santé au travail au cours de l'année.<br/>
+BDS FPE 136 Nombre de rapports de médecins du travail transmis aux comités médicaux et aux commissions de réforme au cours de l'année.<br/>
+BDS FPE 137 Nombre d'agents au 31 décembre bénéficiant d'un suivi médical post professionnel (stock global).<br/>
+BDS FPE 138 Nombre d'agents qui sont entrés dans un dispositif de suivi médical post professionnel au cours de l'année.<br/>
+BDS FPE 139 Nombre d'actes de suivi médical post professionnel pris en charge au cours de l'année, dont amiante.</p>
+<p>7° Organisation du travail et temps de travail</p>
+<p>a) Organisation et cycles de travail<br/>
+BDS FPE 140 Répartition des effectifs en fonction au 31 décembre selon :</p>
+<p>- les cycles de travail ;<br/>
+- l'organisation du travail.</p>
+<p>BDS FPE 141 Nombre de recours de droit à l'annualisation du temps de travail au cours de l'année, au terme des congés maternité, paternité et accueil de l'enfant, adoption.<br/>
+BDS FPE 142 Nombre total de nuits-agents travaillées au cours de l'année.<br/>
+Ces indicateurs sont croisés avec les critères complémentaires suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>BDS FPE 143 Existence d'une charte du temps et nombre d'agents couverts au 31 décembre.<br/>
+b) Astreintes et interventions<br/>
+BDS FPE 144 Nombre d'agents en fonction au 31 décembre soumis à des astreintes (ou à défaut ayant bénéficié de paiements d'indemnités d'astreintes).<br/>
+BDS FPE 145 Nombre d'agents en fonction au 31 décembre ayant bénéficié d'un repos compensateur au cours de l'année.<br/>
+Ces indicateurs sont ventilés selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>BDS FPE 146 Nombre d'interventions (ou à défaut nombre de paiements d'indemnités d'intervention, que ces paiements recouvrent ou une plusieurs interventions) et d'heures d'intervention au cours de l'année.<br/>
+c) Télétravail et travail à distance<br/>
+BDS FPE 147 Nombre d'agents en fonction au 31 décembre exerçant leurs fonctions dans le cadre du télétravail, réparti selon le nombre de jours de télétravail par semaine, dont :</p>
+<p>- télétravaillant depuis leur domicile ou un autre lieu privé ;<br/>
+- télétravaillant depuis un lieu professionnel mis à disposition par l'employeur ;<br/>
+- télétravaillant depuis un lieu professionnel autre que ceux mis à disposition par l'employeur ;<br/>
+- autorisés à télétravailler avec leur équipement personnel ;<br/>
+- l'autorisation de télétravailler comporte une durée ;<br/>
+- le télétravail constitue un aménagement du poste de travail justifié par l'âge, la résistance physique ou l'état de santé des agents et proposé par le médecin du service de médecine préventive ou par le médecin du travail ;</p>
+<p>ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Catégorie ou niveau hiérarchique ET Métier ET Sexe ;<br/>
+- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 148 Nombre de demandes de télétravail et de refus prononcés au cours de l'année selon que la demande est exprimée " au fil de l'eau " ou dans le cadre d'une campagne de recensement des demandes.<br/>
+BDS FPE 149 Nombre d'agents en fonction au 31 décembre exerçant leurs fonctions dans le cadre du travail à distance en période de circonstances exceptionnelles, réparti selon le nombre de jours de travail à distance par semaine, dont :</p>
+<p>- travaillant à distance depuis leur domicile ou un autre lieu privé ;<br/>
+- travaillant à distance depuis un lieu professionnel mis à disposition par l'employeur ;<br/>
+- travaillant à distance depuis un lieu professionnel autre que ceux mis à disposition par l'employeur ;<br/>
+- autorisés à travailler à distance avec leur équipement personnel ;<br/>
+- l'autorisation de travailler à distance comporte une durée ;<br/>
+- le travail à distance constitue un aménagement du poste de travail justifié par l'âge, la résistance physique ou l'état de santé des agents et proposé par le médecin du service de médecine préventive ou par le médecin du travail ;</p>
+<p>ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Catégorie ou niveau hiérarchique ET Métier ET Sexe ;<br/>
+- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>d) Heures supplémentaires<br/>
+BDS FPE 150 Dans le cadre de l'horaire variable, nombre total d'heures écrêtées au cours de l'année.<br/>
+BDS FPE 151 Nombre d'agents en fonction au 31 décembre ayant effectué des heures supplémentaires au cours de l'année, dont :</p>
+<p>- rémunérées ;<br/>
+- récupérées ;<br/>
+- écrêtées ;<br/>
+- annualisées.</p>
+<p>BDS FPE 152 Nombre d'heures supplémentaires effectuées au cours de l'année, dont :</p>
+<p>- rémunérées ;<br/>
+- récupérées ;<br/>
+- annualisées.</p>
+<p>Chacun de ces indicateurs est ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Catégorie ou niveau hiérarchique ET Métier ET Sexe ;<br/>
+- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>e) Temps complet/incomplet ou non complet - Temps plein et temps partiel<br/>
+BDS FPE 153 Répartition des effectifs en fonction au 31 décembre :</p>
+<p>- sur emploi à temps complet :<br/>
+- à temps plein ;<br/>
+- à temps partiel de droit, par quotité de travail ;<br/>
+- à temps partiel sur autorisation, par quotité de travail ;<br/>
+- sur emploi à temps incomplet par tranche de durée hebdomadaire du travail</p>
+<p>ventilé selon les critères de répartition suivants :</p>
+<p>- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe ;<br/>
+- Catégorie ou niveau hiérarchique ET Métier ET Sexe.</p>
+<p>BDS FPE 154 Nombre de demandes liées au temps partiel au cours de l'année :</p>
+<p>- présentées ;<br/>
+- acceptées dont premières demandes, modifications de quotité, retour au temps plein ;</p>
+<p>ventilé selon les critères de répartition suivants :</p>
+<p>- Motif de la demande ;<br/>
+- Type de saisine ;<br/>
+- Sens de la décision ;<br/>
+- Statut d'emploi ;<br/>
+- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>f) Congés (annuels, RTT…)<br/>
+BDS FPE 155Nombre de jours de congés :</p>
+<p>- pris au cours de l'année (par type de congés) ;<br/>
+- non pris et non versés au CET.</p>
+<p>BDS FPE 156 Nombre d'autres jours de congés accordés au cours de l'année à l'ensemble du personnel au sein d'un même établissement (par exemple : jours fériés locaux).<br/>
+BDS FPE 157 Nombre de jours donnés au cours de l'année par type et par motif de don.<br/>
+BDS FPE 158 Nombre de jours reçus au cours de l'année par type et par motif de don.<br/>
+g) CET<br/>
+BDS FPE 159 Nombre total de comptes épargne-temps ouverts au 31 décembre, dont nombre de comptes ouverts au cours de l'année.<br/>
+BDS FPE 160 Nombre d'agents ayant déposé des jours sur leur compte épargne-temps au cours de l'année.<br/>
+BDS FPE 161 Nombre total de jours stockés sur les comptes épargne-temps au 31 décembre, dont nombre de jours versés au cours de l'année.<br/>
+BDS FPE 162 Nombre de jours des comptes épargne-temps consommés au cours l'année par type de consommation (décret n° 2010-531 du 20 mai 2010).<br/>
+Ces indicateurs sont ventilés selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>h) Absences au travail hors raisons de santé<br/>
+BDS FPE 163 Nombre d'agents ayant eu au moins une absence hors raison de santé au cours de l'année par motif, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 164 Nombre total de journées d'absence hors raison de santé au cours de l'année par motif, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 165 Nombre de congés d'une durée égale ou supérieure à six mois ayant débuté au cours de l'année par motif, dont ayant donné lieu à un entretien réalisé avant le départ en congé.<br/>
+BDS FPE 166 Nombre de congés d'une durée égale ou supérieure à six mois terminés au cours de l'année par motif, dont ayant donné lieu à un entretien réalisé au retour du congé.<br/>
+BDS FPE 167 Nombre et types d'actions menées pour accompagner l'agent parti en congé parental au cours de l'année.<br/>
+i) Absences au travail pour raisons de santé<br/>
+BDS FPE 168 Nombre d'agents ayant été absents au moins un jour dans l'année pour raison de santé, par motif, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 169 Nombre total de journées d'absence pour raison de santé au cours de l'année par motif, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Métier ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>j) Jours de carence<br/>
+BDS FPE 170 Nombre de jours de carence imputés aux agents suite à une absence survenue au cours de l'année, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 171 Montant total des sommes brutes retenues au titre des jours de carence, suite à une absence survenue au cours de l'année.</p>
+<p>8° Action sociale et protection sociale</p>
+<p>BDS FPE 172 Exécution n-1 en AE et CP et ventilation par nature de prestation et de dépenses.<br/>
+BDS FPE 173 Nombre d'agents bénéficiaires de prestations sociales, par type de prestation, ventilé selon les critères de répartition suivants :</p>
+<p>- Catégorie ou niveau hiérarchique ;<br/>
+- Age ou tranche d'âge ;<br/>
+- Sexe.</p>
+<p>Le croisement suivant est opéré :</p>
+<p>- Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+<p>BDS FPE 174 [CSA MIN] Montant du financement de l'employeur Etat à la protection sociale complémentaire des agents.<br/>
+BDS FPE 175 [CSA MIN] Nombre d'agents adhérents à la ou aux garanties de protection sociale complémentaire référencées.</p>
+<p>9° Dialogue social</p>
+<p>a) Organismes consultatifs<br/>
+[CSA MIN]<br/>
+BDS FPE 176 Nombre de représentants du personnel par type d'instance et niveau pour le CSA, ventilé selon les critères de répartition suivants :</p>
+<p>- Organisation syndicale ;<br/>
+- Fonction (titulaires ou suppléants) ;<br/>
+- Sexe.</p>
+<p>BDS FPE 177 Nombre de réunions des instances au cours de l'année, ventilé par type d'instance et ventilé par niveau pour le CSA.<br/>
+BDS FPE 178 Nombre de journées d'autorisation d'absence accordées pour siéger dans une instance de concertation au cours de l'année visée au I de l'article 15 du décret n° 82-447 du 28 mai 1982.<br/>
+BDS FPE 179 Nombre de journées d'autorisation d'absence accordées pour participer à une réunion de travail convoquée par l'administration ou à une négociation au cours de l'année en application du II de l'article 15 du décret n° 82-447 du 28 mai 1982.<br/>
+b) Congrès et organismes directeurs des syndicats<br/>
+BDS FPE 180 Nombre de jours d'autorisations d'absence accordées pour participer aux réunions d'un organisme directeur ou au congrès d'un syndicat au cours de l'année en application de l'article 13 du décret n° 82-447 du 28 mai 1982.<br/>
+c) Moyens humains accordés aux syndicats pour les besoins de l'activité syndicale (article 16 du décret n° 82-447 du 28 mai 1982)<br/>
+BDS FPE 181 Volume annuel du contingent global de crédit de temps syndical prévu à l'article 16 du décret n° 82-447 du 28 mai 1982.<br/>
+BDS FPE 182 Volume de crédits de temps syndical effectivement utilisé en distinguant :</p>
+<p>- Nombre d'ETP de crédits de temps syndical effectivement utilisés (décharges + crédits d'heures) ;<br/>
+- Nombre d'ETP de crédits de temps syndical utilisés sous forme de décharges d'activité de service (DAS).</p>
+<p>d) Autres moyens accordés aux organisations syndicales<br/>
+BDS FPE 183 Locaux syndicaux mis à disposition des organisations syndicales (surface et valeur locative estimée pour l'année).<br/>
+e) Les négociations engagées et les accords signés<br/>
+BDS FPE 184 Nombre de négociations au sens des articles 8 bis à 8 nonies de la loi n° 83-634 du 13 juillet 1983 engagées au cours de l'année, dont nombre de négociations engagées à la suite d'une initiative des organisations syndicales au sens de l'article 8 quinquies de la même loi, par niveau de CSA, ventilé par domaines sur lesquels portent les accords au sens de l'article 8 bis.<br/>
+BDS FPE 185 : Nombre de demandes formulées par les organisations syndicales visant à ouvrir une négociation collective selon les modalités prévues à l'article 8 quinquies de la loi n° 83-634 du 13 juillet 1983, par niveau de CSA, ventilé par domaines sur lesquels portent les accords au sens de l'article 8 ter.<br/>
+BDS FPE 186 : Nombre d'accords conclus et signés majoritairement au cours de l'année, par niveau de CSA, ventilé par domaines sur lesquels portent les accords au sens de l'article 8 bis de la loi n° 83-634 du 13 juillet 1983.<br/>
+f) Les recours formés auprès des commissions paritaires<br/>
+BDS FPE 187 : Nombre de recours examinés en réunion de CAP et de CCP au cours de l'année, ventilé selon les critères de répartition suivants :</p>
+<p>- formés suite à saisine de droit ;<br/>
+- formés suite à la demande des agents.</p>
+<p>g) Grève<br/>
+BDS FPE 188 Nombre de jours non travaillés au cours de l'année pour faits de grève correspondant à un mot d'ordre national ou correspondant à un mot d'ordre local.</p>
+<p>10° Discipline</p>
+<p>BDS FPE 189 [CSA MIN] Nombre sanctions prononcées ventilé selon les critères de répartition suivants :</p>
+<p>- Type de sanction ;<br/>
+- Nature de la faute ;<br/>
+- Statut d'emploi de l'agent sanctionné ;<br/>
+- Catégorie ou niveau hiérarchique de l'agent sanctionné ;<br/>
+- Age ou tranche d'âge de l'agent sanctionné ;<br/>
+- Sexe de l'agent sanctionné.</p>
+<p>Les croisements suivants sont opérés :</p>
+<p>- Type de sanction ET Nature de la faute ET Sexe ;<br/>
+- Statut d'emploi ET Catégorie ou niveau hiérarchique ET Age ou tranche d'âge ET Sexe.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880484" datesignatexte="1982-05-28" id="LEGIARTI000006481085" naturetexte="DECRET" nortexte="" num="13" numtexte="82-447" sens="source" typelien="CITATION">Décret n° 82-447 du 28 mai 1982 - art. 13</LIEN>
+<LIEN cidtexte="JORFTEXT000000880484" datesignatexte="1982-05-28" id="LEGIARTI000006481087" naturetexte="DECRET" nortexte="" num="15" numtexte="82-447" sens="source" typelien="CITATION">Décret n° 82-447 du 28 mai 1982 - art. 15</LIEN>
+<LIEN cidtexte="JORFTEXT000000880484" datesignatexte="1982-05-28" id="LEGIARTI000006481088" naturetexte="DECRET" nortexte="" num="16" numtexte="82-447" sens="source" typelien="CITATION">Décret n° 82-447 du 28 mai 1982 - art. 16</LIEN>
+<LIEN cidtexte="JORFTEXT000000504704" datesignatexte="1983-07-13" id="LEGIARTI000022441193" naturetexte="LOI" nortexte="" num="8 bis" numtexte="83-634" sens="source" typelien="CITATION">LOI n° 83-634 du 13 juillet 1983 - art. 8 bis</LIEN>
+<LIEN cidtexte="JORFTEXT000000504704" datesignatexte="1983-07-13" id="LEGIARTI000043151512" naturetexte="LOI" nortexte="" num="8 quinquies" numtexte="83-634" sens="source" typelien="CITATION">LOI n° 83-634 du 13 juillet 1983 - art. 8 quinquies</LIEN>
+<LIEN cidtexte="JORFTEXT000000501099" datesignatexte="1984-01-11" id="LEGIARTI000025492352" naturetexte="LOI" nortexte="" num="6 bis" numtexte="84-16" sens="source" typelien="CITATION">LOI n° 84-16 du 11 janvier 1984 - art. 6 bis</LIEN>
+<LIEN cidtexte="JORFTEXT000022244379" datesignatexte="2010-05-20" id="JORFTEXT000022244379" naturetexte="DECRET" nortexte="IOCB0928735D" num="" numtexte="2010-531" sens="source" typelien="CITATION">Décret n°2010-531 du 20 mai 2010</LIEN>
+<LIEN cidtexte="JORFTEXT000038889182" datesignatexte="2019-08-06" id="JORFARTI000038889209" naturetexte="LOI" nortexte="CPAF1832065L" num="37" numtexte="2019-828" sens="source" typelien="CITATION">LOI n° 2019-828 du 6 août 2019 - art. 37</LIEN>
+<LIEN cidtexte="JORFTEXT000038889182" datesignatexte="2019-08-06" id="JORFARTI000038889281" naturetexte="LOI" nortexte="CPAF1832065L" num="93" numtexte="2019-828" sens="source" typelien="CITATION">LOI n° 2019-828 du 6 août 2019 - art. 93</LIEN>
+<LIEN cidtexte="JORFTEXT000051661995" datesignatexte="2025-05-13" id="LEGIARTI000051663979" naturetexte="ARRETE" nortexte="APFF2505039A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 13 mai 2025 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

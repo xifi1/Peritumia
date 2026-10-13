@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041495956</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/49/59/LEGIARTI000041495956.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>37</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2020-01-25</DATE_DEBUT>
+<DATE_FIN>2027-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000195651" date_publi="1996-08-23" date_signature="1996-08-21" ministere="MINISTERE DU TRAVAIL ET DES AFFAIRES SOCIALES" nature="ARRETE" nor="TASP9622828A" num="" num_parution_jo="0196">
+<TITRE_TXT c_titre_court="Arrêté du 21 août 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000195651">Arrêté du 21 août 1996 relatif aux études préparatoires au diplôme d'Etat de    technicien en analyses biomédicales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 août 1996" debut="2010-04-01" fin="2027-01-01" id_txt="LEGITEXT000022080417">Arrêté du 21 août 1996 relatif aux études préparatoires au diplôme d'Etat de technicien de laboratoire médical</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 août 1996" debut="1996-08-23" fin="2010-04-01" id_txt="LEGITEXT000005621627">Arrêté du 21 août 1996 relatif aux études préparatoires au diplôme d'Etat de technicien en analyses biomédicales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1996-08-23" fin="2027-01-01" id="LEGISCTA000006105767">TITRE IV : DES DISPOSITIONS TRANSITOIRES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-08-23" etat="MODIFIE" fin="2020-01-25" id="LEGIARTI000006732124" num="37" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2020-01-25" etat="ABROGE_DIFF" fin="2027-01-01" id="LEGIARTI000041495956" num="37" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le nombre total de candidats admis dans un institut de formation de technicien de laboratoire médical au titre de l'article 36 au cours d'une année donnée s'ajoute au nombre de places de première année attribuées à cet institut pour l'année considérée, sans pouvoir excéder 5 % de ce nombre. Lorsque l'application de ce pourcentage conduit à un nombre décimal, il est arrondi au nombre entier supérieur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1967-06-26</LIEN>
+<LIEN cidtexte="JORFTEXT000041459898" datesignatexte="2020-01-17" id="LEGIARTI000041494007" naturetexte="ARRETE" nortexte="SSAH1934299A" num="20" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 17 janvier 2020 - art. 20</LIEN>
+<LIEN cidtexte="JORFTEXT000050066848" datesignatexte="2024-07-31" id="LEGIARTI000050068087" naturetexte="ARRETE" nortexte="TSSH2412708A" num="32" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 juillet 2024 - art. 32</LIEN>
+</LIENS>
+</ARTICLE>

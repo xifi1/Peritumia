@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047400009</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/40/00/LEGIARTI000047400009.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2023-04-05</DATE_DEBUT>
+<DATE_FIN>2024-03-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047396204" date_publi="2023-04-04" date_signature="2023-03-24" ministere="Ministère de l'enseignement supérieur et de la recherche" nature="ARRETE" nor="ESRS2305772A" num="" num_parution_jo="0080">
+<TITRE_TXT c_titre_court="Arrêté du 24 mars 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047396204">Arrêté du 24 mars 2023 pris en application de l'article L. 612-3-2 du code de l'éducation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 mars 2023" debut="2023-04-05" fin="2024-03-31" id_txt="LEGITEXT000047400005">Arrêté du 24 mars 2023 pris en application de l'article L. 612-3-2 du code de l'éducation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-04-05" etat="ABROGE" fin="2024-03-31" id="LEGIARTI000047400009" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047396206" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La liste des formations prévue à l'article L. 612-3-2 du code de l'éducation est établie selon le tableau figurant en annexe au présent arrêté.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049343923" datesignatexte="2024-03-27" id="LEGIARTI000049352999" naturetexte="ARRETE" nortexte="ESRS2406652A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 mars 2024 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000036685010" naturetexte="CODE" nortexte="" num="L612-3-2" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L612-3-2</LIEN>
+</LIENS>
+</ARTICLE>

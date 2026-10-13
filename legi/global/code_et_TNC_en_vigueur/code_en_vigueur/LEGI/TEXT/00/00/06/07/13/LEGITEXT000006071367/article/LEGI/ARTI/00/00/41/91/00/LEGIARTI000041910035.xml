@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041910035</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/91/00/LEGIARTI000041910035.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R732-11</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-05-22</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-22" fin="2999-01-01" id="LEGISCTA000006121479">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-22" fin="2999-01-01" id="LEGISCTA000006138447">Titre III : Protection sociale des personnes non salariées des professions agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-22" fin="2999-01-01" id="LEGISCTA000006152680">Chapitre II : Prestations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-22" fin="2022-01-01" id="LEGISCTA000006168606">Section 2 : Assurance maladie, invalidité et maternité</TITRE_TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000045739445">Section 2 : Assurance maladie, invalidité, décès et maternité</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-04-22" fin="2999-01-01" id="LEGISCTA000006183669">Sous-section 2 : Assurance invalidité.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-04-22" etat="MODIFIE" fin="2020-05-22" id="LEGIARTI000006597384" num="R732-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047236587" num="R732-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-05-22" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000041910035" num="R732-11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 3 du décret n° 2020-602 du 19 mai 2020, ces dispositions s'appliquent aux pensions d'invalidité liquidées à compter du 1er janvier 2020</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas de rejet de la demande ou de suppression de la pension, l'assuré peut, dans le délai de douze mois de la réception de la notification à lui faite, en exécution de l'article R. 732-10, former à nouveau une demande de pension.</p>
+<p>Dans ce cas, l'état d'invalidité est apprécié à la date de la nouvelle demande. Toutefois, si l'incapacité devient égale aux deux tiers au cours du délai susmentionné de douze mois et si l'état de santé est stabilisé dans le cas prévu au 3° du II de l'article R. 732-3, l'état d'invalidité est apprécié à la date de l'aggravation.</p>
+<p>Les arrérages de la pension sont dus à compter du premier jour du mois civil suivant celui au cours duquel est apprécié l'état d'invalidité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000319056" datesignatexte="1946-12-10" id="LEGIARTI000006762531" naturetexte="DECRET" nortexte="" num="25" numtexte="46-2880" sens="source" typelien="CONCORDANCE">Décret n°46-2880 du 10 décembre 1946 - art. 25 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000257037" datesignatexte="2005-04-19" id="JORFTEXT000000257037" naturetexte="DECRET" nortexte="AGRD0500695D" num="" numtexte="2005-368" sens="source" typelien="CODIFICATION">Décret n° 2005-368 du 19 avril 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000041897786" datesignatexte="2020-05-19" id="LEGIARTI000041901556" naturetexte="DECRET" nortexte="SSAS2005406D" num="1" numtexte="2020-602" sens="cible" typelien="MODIFIE">Décret n°2020-602 du 19 mai 2020 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006597383" naturetexte="CODE" nortexte="" num="R732-10" numtexte="" sens="source" typelien="CITATION">Code rural - art. R732-10</LIEN>
+</LIENS>
+</ARTICLE>

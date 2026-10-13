@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020883914</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/88/39/LEGIARTI000020883914.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2009-02-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000468155" date_publi="1984-08-25" date_signature="1984-08-16" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 16 août 1984" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000468155">Arrêté du 16 août 1984 RELATIF A LA MISE A LA DISPOSITION DES CENTRES DES IMPOTS FONCIERS DES MOYENS INFORMATIQUES ASSURANT LA GESTION DECENTRALISEE DE LA DOCUMENTATION CADASTRALE SUR SUPPORT MAGNETIQUE (MAJIC 2)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 août 1984" debut="2009-02-14" fin="2999-01-01" id_txt="LEGITEXT000020883921">Arrêté du 16 août 1984 relatif à la mise à la disposition des centres des impôts fonciers des moyens informatiques assurant la gestion décentralisée de la documentation cadastrale sur support magnétique (MAJIC 3)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 août 1984" debut="1984-08-26" fin="2009-02-14" id_txt="LEGITEXT000020274120">Arrêté du 16 août 1984 relatif à la mise à la disposition des centres des impôts fonciers des moyens informatiques assurant la gestion décentralisée de la documentation cadastrale sur support magnétique (MAJIC 2)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-08-26" etat="MODIFIE" fin="2009-02-14" id="LEGIARTI000020274168" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2009-02-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020883914" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Les chaînes de traitement CARDIF, ARTHUR et CROISIC concourent à la production des fichiers fondamentaux de la documentation cadastrale et des rôles de taxes foncières. <br/>Les traitements de modification de la taxation initiale assurent la gestion automatisée du contentieux ainsi que la prise en charge et l'édition des rôles et avis d'imposition supplémentaires de taxes foncières. <br/>Une copie du fichier des propriétés bâties, complété par l'identité des propriétaires, est utilisée chaque année à l'occasion des traitements de gestion de la taxe d'habitation (édition des rôles et des avis d'imposition). <br/>II.-Les traitements SPI (traitement de simplification des procédures d'imposition), ISF (traitement de l'impôt de solidarité sur la fortune), PCI (traitement de gestion du plan cadastral), MADERE (module d'accélération de la délivrance des renseignements hypothécaires), ADONIS (base nationale des particuliers), SPDC (serveur professionnel des données cadastrales) et fichier ACORE (fichier d'aide au contrôle de vraisemblance des déclarations de revenus fonciers et de l'impôt de solidarité sur la fortune des personnes résidant à l'étranger) reçoivent des données issues des traitements BNDP-Base nationale de données patrimoniales, fonciers. <br/>III.-L'application MAJIC 3 reçoit des informations dans les conditions suivantes : <br/>1. Le traitement SPI délivre au traitement MAJIC 3 le numéro fiscal qu'il a attribué aux personnes figurant dans ce fichier ainsi que les données qui lui ont été transmises. <br/>2. Le traitement MAJIC 3 peut consulter le système SPI. <br/>3. Le traitement TRANSALP (traitement de répercussion des adresses nouvelles à partir de SPI pour l'amélioration de la localisation des propriétaires) permet de répercuter les changements d'adresse des personnes détectées par les applications fiscales ILIAD (informatisation des inspections d'assiette et de documentation) et FIP (fichier des contribuables à l'impôt sur le revenu, à la taxe d'habitation et à l'impôt de solidarité sur la fortune) et de les intégrer, d'une part, dans les rôles fonciers et la documentation foncière et, d'autre part, dans les bases MAJIC 3. <br/>4.L'application TH (traitement de la taxe d'habitation) fournit à l'application MAJIC 3 les informations relatives aux occupants des locaux. <br/>5. Les résultats des opérations de remaniement cadastral gérés par le traitement PCI sont communiqués au traitement MAJIC 3. <br/>6.L'application TECF (traitement d'exonération des taxes foncières sur les propriétés bâties des personnes économiquement faibles) fournit à l'application MAJIC 3 les informations permettant la mise à jour des exonérations et dégrèvements de taxes foncières sur les propriétés bâties des personnes handicapées ou âgées et de condition modeste, prévues aux articles 1390 et suivants du code général des impôts. </p>
+<p>7.L'application BNDP transmet à l'application MAJIC 3 des informations issues de la documentation civile des conservations des hypothèques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020247613" datesignatexte="2009-01-23" id="LEGIARTI000020883775" naturetexte="ARRETE" nortexte="BCFL0902522A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 23 janvier 2009 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

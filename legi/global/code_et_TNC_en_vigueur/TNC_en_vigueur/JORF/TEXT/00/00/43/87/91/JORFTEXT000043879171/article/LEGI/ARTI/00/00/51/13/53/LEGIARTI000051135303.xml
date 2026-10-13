@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051135303</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/13/53/LEGIARTI000051135303.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE IV</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-02-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043879171" date_publi="2021-08-01" date_signature="2021-07-09" ministere="Ministère du travail, de l'emploi et de l'insertion" nature="ARRETE" nor="MTRD2121637A" num="" num_parution_jo="0177">
+<TITRE_TXT c_titre_court="Arrêté du 9 juillet 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043879171">Arrêté du 9 juillet 2021 relatif au traitement de données à caractère personnel relatif à la transmission de la déclaration d'activité et du bilan pédagogique et financier des prestataires d'actions concourant au développement des compétences, dénommé « Mon Activité Formation »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juillet 2021" debut="2021-08-02" fin="2999-01-01" id_txt="LEGITEXT000043881510">Arrêté du 9 juillet 2021 relatif au traitement de données à caractère personnel relatif à la transmission de la déclaration d'activité et du bilan pédagogique et financier des prestataires d'actions concourant au développement des compétences, dénommé « Mon Activité Formation »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-08-02" fin="2999-01-01" id="LEGISCTA000043881514">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-08-02" etat="MODIFIE" fin="2025-02-06" id="LEGIARTI000043881521" num="ANNEXE IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-02-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051135303" num="ANNEXE IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043879197" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>TRAITEMENTS AUTOMATISÉS POUVANT ÊTRE MIS EN RELATION AVEC LE TRAITEMENT AUTOMATISÉ MAF</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Nom du traitement</th>
+<th>
+<br/>
+			Finalités du traitement</th>
+<th>
+<br/>
+			Données à caractère personnel</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Datadock</td>
+<td align="left">
+<br/>
+			Le traitement mis en place par les financeurs de la formation professionnelle membres du GIE D2OF, permettant le référencement des organismes de formation conformes aux critères qualité définis par la loi, est mis en relation avec le traitement automatisé Mon Activité formation.</td>
+<td align="left">
+<br/>
+			Raison sociale de l'organisme de formation<br/>
+<br/>
+			Adresse de l'organisme de formation (sous réserve de consentement)</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			RCO<br/>
+<br/>
+			InterCarifOref</td>
+<td align="left">
+<br/>
+			Le traitement mis en place par le réseau national des Centres d'animation, de ressources et d'information sur la formation (Carif) et des Observatoires régionaux de l'emploi et de la formation (Oref), permettant le référencement de l'offre de formation, est mis en relation avec le traitement automatisé Mon Activité formation.</td>
+<td align="left">
+<br/>
+			Raison sociale de l'organisme de formation<br/>
+<br/>
+			Adresse de l'organisme de formation (sous réserve de consentement)</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Référentiel des organismes de formation</td>
+<td align="left">
+<br/>
+			Le référentiel des organismes de formation est mis en relation avec le traitement automatisé Mon Activité formation afin de rendre publique la liste des organismes de formation déclarés et à jour de leurs obligations administratives.</td>
+<td align="left">
+<br/>
+			Raison sociale de l'organisme de formation<br/>
+<br/>
+			Adresse de l'organisme de formation (sous réserve de consentement)</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Data.gouv.fr</td>
+<td align="left">
+<br/>
+			La plateforme ouverte des données publiques de l'Etat est mise en relation avec le traitement automatisé Mon Activité formation, afin de rendre publique la liste des organismes de formation déclarés et à jour de leurs obligations administratives.</td>
+<td align="left">
+<br/>
+			Raison sociale de l'organisme de formation<br/>
+<br/>
+			Adresse de l'organisme de formation (sous réserve de consentement)</td>
+</tr>
+<tr>
+<td align="center">
+<p>Système d'information du compte personnel de formation</p>
+</td>
+<td align="left">Le système d'information du compte personnel de formation est mis en relation avec le traitement automatisé Mon Activité formation, pour l'accomplissement des finalités mentionnées au 1° bis et 4° bis de l'article R. 6323-33 du code du travail.</td>
+<td align="left">Raison sociale de l'organisme de formation<br/>
+<br/>
+			Adresse de l'organisme de formation (sous réserve de consentement)</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051132376" datesignatexte="2025-01-15" id="LEGIARTI000051134881" naturetexte="ARRETE" nortexte="TSSD2500608A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 15 janvier 2025 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000038007353" naturetexte="CODE" nortexte="" num="R6323-33" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R6323-33</LIEN>
+</LIENS>
+</ARTICLE>

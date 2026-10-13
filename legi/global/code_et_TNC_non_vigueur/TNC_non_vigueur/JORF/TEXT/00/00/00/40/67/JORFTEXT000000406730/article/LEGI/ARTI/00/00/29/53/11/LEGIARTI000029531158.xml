@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029531158</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/53/11/LEGIARTI000029531158.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>30</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-10-03</DATE_DEBUT>
+<DATE_FIN>2024-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000406730" date_publi="2001-10-07" date_signature="2001-10-03" ministere="MINISTERE DE L'EDUCATION NATIONALE" nature="DECRET" nor="MENX0100098D" num="2001-916" num_parution_jo="0233">
+<TITRE_TXT c_titre_court="Décret n° 2001-916 du 3 octobre 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000406730">Décret n° 2001-916 du 3 octobre 2001 relatif au Muséum national d'histoire naturelle</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-916 du 3 octobre 2001" debut="2001-10-07" fin="2024-01-01" id_txt="LEGITEXT000005631536">Décret n°2001-916 du 3 octobre 2001 relatif au Muséum national d'histoire naturelle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-10-07" fin="2024-01-01" id="LEGISCTA000006096731">Titre IV : Discipline.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-10-07" etat="MODIFIE" fin="2014-10-03" id="LEGIARTI000006549859" num="30" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-10-03" etat="ABROGE" fin="2024-01-01" id="LEGIARTI000029531158" num="30" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les formations de la section disciplinaire appelées à connaître des poursuites engagées contre des enseignants autres que ceux mentionnés à l'article 29 comprennent : </p>
+<p>1° Deux membres appartenant aux personnels mentionnés au 1° du même article ; </p>
+<p>2° Deux membres mentionnés au 2° de cet article ; </p>
+<p>3° Deux représentants du corps ou de la catégorie auxquels appartient la personne déférée, élus dans les conditions définies à l'article R. 712-20 du code de l'éducation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029527346" datesignatexte="2014-10-01" id="LEGIARTI000029528384" naturetexte="DECRET" nortexte="MENS1404287D" num="26" numtexte="2014-1107" sens="cible" typelien="MODIFIE">DÉCRET n°2014-1107 du 1er octobre 2014 - art. 26</LIEN>
+<LIEN cidtexte="JORFTEXT000048709359" datesignatexte="2023-12-27" id="LEGIARTI000048716107" naturetexte="DECRET" nortexte="ESRJ2227040D" num="9" numtexte="2023-1321" sens="cible" typelien="ABROGE">Décret n°2023-1321 du 27 décembre 2023 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000027866000" naturetexte="CODE" nortexte="" num="R712-20" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. R712-20</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006273336</ID>
+<ANCIEN_ID>PPEBOXXXXXX006AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/33/LEGIARTI000006273336.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1986-01-18</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000518372" date_publi="1979-07-12" date_signature="1979-07-11" ministere="" nature="LOI" nor="" num="79-587" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 79-587 du 11 juillet 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000518372">LOI n° 79-587 du 11 juillet 1979 relative à la motivation des actes administratifs et à l'amélioration des relations entre l'administration et le public</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 79-587 du 11 juillet 1979" debut="1979-07-12" fin="2016-01-01" id_txt="LEGITEXT000006068675">Loi n° 79-587 du 11 juillet 1979 relative à la motivation des actes administratifs et à l'amélioration des relations entre l'administration et le public.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-07-11" etat="MODIFIE" fin="1986-01-18" id="LEGIARTI000006273335" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-18" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006273336" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001309996" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les organismes de sécurité sociale et les institutions visées à l'article L. 351-2 du code du travail doivent faire connaître les motifs des décisions individuelles par lesquelles ils refusent un avantage dont l'attribution constitue un droit pour les personnes qui remplissent les conditions légales pour l'obtenir.<br/>
+<br/>   L'obligation de motivation s'étend aux décisions par lesquelles les organismes et institutions visés à l'alinéa précédent refusent l'attribution d'aides ou de subventions dans le cadre de leur action sanitaire et sociale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000518372" datesignatexte="1979-07-11" id="LEGIARTI000006528602" naturetexte="LOI" nortexte="" num="11" numtexte="79-587" sens="cible" typelien="CITATION">Loi n° 79-587 du 11 juillet 1979 - art. 11 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000317532" datesignatexte="1986-01-17" id="LEGIARTI000006757085" naturetexte="LOI" nortexte="" num="28" numtexte="86-76" sens="source" typelien="MODIFICATION">Loi n°86-76 du 17 janvier 1986 - art. 28 () JORF 18 janvier 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000031360943" datesignatexte="2015-10-23" id="LEGIARTI000031365130" naturetexte="ORDONNANCE" nortexte="PRMX1516009R" num="6" numtexte="2015-1341" sens="cible" typelien="ABROGE">ORDONNANCE n°2015-1341 du 23 octobre 2015 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741037" naturetexte="CODE" nortexte="" num="L115-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la sécurité sociale. - art. L115-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000031366350" datesignatexte="2999-01-01" id="LEGIARTI000031367519" naturetexte="CODE" nortexte="" num="L211-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code des relations entre le public et l'adminis... - art. L211-7 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648847" naturetexte="CODE" nortexte="" num="L351-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-2</LIEN>
+</LIENS>
+</ARTICLE>

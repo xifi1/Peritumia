@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861241</ID>
+<ANCIEN_ID>UPIFHXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/12/LEGIARTI000006861241.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1973-02-24</DATE_DEBUT>
+<DATE_FIN>1996-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074458" date_publi="2999-01-01" date_signature="1973-02-12" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 12 février 1973" debut="1973-02-24" fin="1996-12-01" id_txt="LEGITEXT000006074458">Arrêté du 12 février 1973 relatif aux appareils destinés à mesurer la teneur en oxydes de carbone du gaz d'échappement des moteurs</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-02-24" fin="1996-12-01" id="LEGISCTA000006110098">Construction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-02-24" fin="1996-12-01" id="LEGISCTA000006130050">Dispositifs d'indications</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1973-02-24" etat="ABROGE" fin="1996-12-01" id="LEGIARTI000006861241" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Dispositifs d'indications. 3.1. Les instruments comportent :<br/>
+<br/>   Un dispositif indicateur ;<br/>
+<br/>   Un dispositif de mise à zéro ;<br/>
+<br/>   Un dispositif permettant le réglage d'un point de contrôle compris entre 4 et 5 % pour l'appareil destiné à mesurer le monoxyde de carbone et entre 9 et 12 % pour l'appareil destiné à mesurer le dioxyde de carbone. Ces valeurs doivent être inscrites sur les appareils.<br/>
+3.2. Dispositifs indicateurs :<br/>
+<br/>   3.2.1. Les dispositifs indicateurs portent une seule échelle et sont constitués :<br/>
+<br/>   Soit par des dispositifs à chiffres alignés ;<br/>
+<br/>   Soit par des cadrans munis d'aiguilles ou d'index à déplacements continus.<br/>
+<br/>   Sur chaque dispositif indicateur est portée la mention "titre volumique en CO" ou "titre volumique en CO2".<br/>
+<br/>   La hauteur minimale des lettres de cette inscription est de 5 mm.<br/>
+<br/>   3.2.2. Temps de réponse :<br/>
+<br/>      La valeur lue sur le dispositif indicateur doit être atteinte à raison de 95 % en 10 secondes et l'indication définitive doit être atteinte après un temps qui n'excède pas 20 secondes. Ce temps s'entend pour l'appareil complet avec une tuyauterie d'au moins 3 mètres (sonde de prélèvement non comprise).<br/>
+<br/>      Cette exigence ne s'applique pas au temps nécessaire pour obtenir la valeur du point de contrôle mentionné en 3.1..<br/>
+<br/>   3.2.3. Echelons - Chiffres :<br/>
+<br/>      La valeur de l'échelon est 0,1 ou 0,2 %. Dans le cas d'un cadran, la longueur de l'échelon est au moins égale à 1,25 mm et la partie de l'aiguille recouvrant la graduation est nettement visible et a une épaisseur au plus égale au quart d'échelon. L'aiguille doit recouvrir le tiers au moins du trait le plus court.<br/>
+<br/>      Dans le cas d'un dispositif indicateur à chiffres alignés, les chiffres ont une hauteur minimale de 10 mm. La graduation, dans le cas d'un cadran, est chiffrée à chaque valeur entière (en %) et la hauteur des chiffres est au moins de 5 mm.<br/>
+3.3. Dispositif de mise à zéro :<br/>
+<br/>   Le dispositif de mise à zéro doit être d'un effet pratiquement continu, quel que soit le type de dispositif indicateur utilisé. La mise à zéro doit pouvoir être obtenue avec une incertitude de précision au plus égale au quart de l'échelon du dispositif indicateur.<br/>
+<br/>   Pour les appareils à indication discontinue, le dispositif de mise à zéro doit permettre la lecture d'un résultat de mesurage avec la même incertitude de précision.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-11-22 art. 22 JORF 1er décembre 1996</LIEN>
+<LIEN cidtexte="JORFTEXT000000879368" datesignatexte="1972-03-06" id="LEGIARTI000006853134" naturetexte="DECRET" nortexte="" num="4" numtexte="72-212" sens="source" typelien="TXT_SOURCE">Décret n°72-212 du 6 mars 1972 - art. 4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

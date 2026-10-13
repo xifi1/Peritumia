@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032291739</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/29/17/LEGIARTI000032291739.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-03-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032291054" date_publi="2016-03-25" date_signature="2016-03-11" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVR1526420A" num="" num_parution_jo="0072">
+<TITRE_TXT c_titre_court="Arrêté du 11 mars 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032291054">Arrêté du 11 mars 2016 précisant la liste des informations devant être enregistrées dans le système d'information géographique d'un gestionnaire de réseau public d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 mars 2016" debut="2016-03-26" fin="2999-01-01" id_txt="LEGITEXT000032291715">Arrêté du 11 mars 2016 précisant la liste des informations devant être enregistrées dans le système d'information géographique d'un gestionnaire de réseau public d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-03-26" fin="2999-01-01" id="LEGISCTA000032291724">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-03-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032291739" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032291078" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE II<br/>INFORMATIONS DEVANT ÊTRE ENREGISTRÉES DANS LE SYSTÈME D'INFORMATION GÉOGRAPHIQUE D'UN GESTIONNAIRE DE RÉSEAU PUBLIC DE DISTRIBUTION D'ÉLECTRICITÉ</p>
+<p>
+<br/>1. Objets concernés par la description des ouvrages de distribution</p>
+<p>
+<br/>Les ouvrages concernés par l'obligation réglementaire sont les suivants :</p>
+<p>
+<br/>- postes de transformation entre le réseau public de transport et le réseau public de distribution (postes sources) ;<br/>- lignes aériennes et souterraines haute tension A (HTA) ;<br/>- postes du réseau public de distribution (distribution publique, client, répartition…) ;<br/>- appareils de coupure aériens HTA ;<br/>- armoires de coupure HTA ;<br/>- lignes aériennes et souterraines basse tension (BT).</p>
+<p>
+<br/>1.1. Postes sources</p>
+<p>
+<br/>Pour les postes sources, le gestionnaire de réseau (GRD) doit enregistrer dans son système d'information les données suivantes :</p>
+<p>
+<br/>- le nom du poste ;<br/>- la date de mise en service du poste ;<br/>- le nombre, la puissance et les tensions primaire et secondaire des transformateurs HTB/HTA installés ;<br/>- les coordonnées géographiques de l'accès routier.</p>
+<p>
+<br/>1.2. Lignes et canalisations électriques HTA</p>
+<p>
+<br/>Pour chaque tronçon homogène (une même technologie employée et une même date de construction), le GRD doit enregistrer dans son système d'information les données suivantes :</p>
+<p>
+<br/>- la nature et la section du câble utilisé (exemple : 240 mm2 alu) ;<br/>- la date de construction ;<br/>- son tracé sous forme de coordonnées géographiques.</p>
+<p>
+<br/>1.3. Postes du réseau public de distribution</p>
+<p>
+<br/>Pour chaque poste électrique, le GRD doit enregistrer dans son système d'information les données suivantes :</p>
+<p>
+<br/>- le nom du poste ;<br/>- la fonction (distribution publique, client, transformation HTA/HTA, répartition) ;<br/>- la date de construction ;<br/>- le nombre, la puissance et les tensions primaire et secondaire des transformateurs ;<br/>- les coordonnées géographiques de l'accès routier.</p>
+<p>
+<br/>1.4. Appareils de coupure et armoires HTA</p>
+<p>
+<br/>Pour chaque appareil de coupure aérien ou armoire HTA, le gestionnaire de réseau doit enregistrer dans son système d'information les données suivantes :</p>
+<p>
+<br/>- le type de composant (par exemple : interrupteur aérien, télécommandé ou non…) ;<br/>- la date de construction ;<br/>- les coordonnées géographiques.</p>
+<p>
+<br/>1.5. Lignes et canalisations électriques BT</p>
+<p>
+<br/>Pour chaque tronçon homogène (une même technologie employée et une même date de construction), le gestionnaire de réseau doit enregistrer dans son système d'information les données suivantes :</p>
+<p>
+<br/>- la nature et la section du câble utilisé (exemple : 240 mm2 alu) ;<br/>- la date de construction ;<br/>- son tracé sous forme de coordonnées géographiques.</p>
+<p>
+<br/>1.6. Branchements BT</p>
+<p>
+<br/>Le gestionnaire de réseau doit enregistrer dans son système d'information les coordonnées géographiques des points de raccordement des branchements au réseau.</p>
+<p>
+<br/>2. Enregistrement des opérations significatives de maintenance et de la date du contrôle technique<br/>2.1. Opérations significatives de maintenance</p>
+<p>
+<br/>La politique de maintenance des GRD repose sur des contrôles et des opérations de maintenance périodiques qualifiées de courantes. La technologie des matériels utilisés ne nécessite pas d'opération de maintenance pouvant être qualifiée de significative (au sens où elle ne correspondrait pas à une maintenance courante).<br/>Les opérations significatives de maintenance au sens du présent arrêté sont celles de nature à prolonger la durée de vie des ouvrages : remise à niveau complète de tronçons de lignes aériennes HTA ayant une durée de vie résiduelle inférieure à quinze ans par le remplacement d'un ou plusieurs composants (supports, armements, conducteurs, isolateurs…).</p>
+<p>
+<br/>2.2. Date du contrôle technique</p>
+<p>
+<br/>Les contrôles techniques sont précisés par l'arrêté du 14 janvier 2013 susvisé et sont soumis à l'établissement d'un bilan annuel, comme prescrit par l'article R. 323-30 du code de l'énergie susvisé. Seuls les contrôles suivants font l'objet d'une information enregistrée dans le système d'information du GRD :</p>
+<p>
+<br/>- le contrôle du respect des prescriptions de l'article 12 ter de l'arrêté du 17 mai 2001 susvisé « Limitation de l'exposition des tiers au bruit des équipements » pour les postes HTB/HTA pour les ouvrages concernés. La date du contrôle sera associée aux entités « postes sources » ;<br/>- le contrôle de l'état mécanique des ouvrages. L'arrêté prévoit un contrôle périodique par ouvrage. Par conséquent, la date du contrôle sera associée aux entités « canalisations HTA » ;<br/>- le contrôle du respect des distances minimales ;<br/>- le contrôle de la conformité des dispositifs de fermeture des postes HTB/HTA, des clôtures de ces postes, des panneaux indicateurs de danger qui sont à l'adresse du public. La date du contrôle sera associée aux entités « postes sources ».</p>
+<p>
+<br/>Compte tenu des modalités de contrôle retenues par l'arrêté du 14 janvier 2013, à savoir par échantillonnage sans obligation de périodicité, les autres contrôles seront dispensés d'un enregistrement par ouvrage dans le système d'information du GRD.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748623" naturetexte="CODE" nortexte="" num="R323-30" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R323-30</LIEN>
+</LIENS>
+</ARTICLE>

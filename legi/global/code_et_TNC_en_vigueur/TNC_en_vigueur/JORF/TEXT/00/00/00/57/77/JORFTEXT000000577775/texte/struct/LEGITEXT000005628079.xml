@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005628079</ID>
+<ANCIEN_ID>UTEBH</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/62/80/LEGITEXT000005628079.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000577775</CID>
+<NUM>99-505</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>EQUX9800010L</NOR>
+<DATE_PUBLI>1999-06-19</DATE_PUBLI>
+<DATE_TEXTE>1999-06-18</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-05-14</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000577775" num="99-505"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1999-06-19" fin="2999-01-01" id="LEGITEXT000005628079" num="99-505"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006111620" debut="1999-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006111620" niv="1" url="/LEGI/SCTA/00/00/06/11/16/LEGISCTA000006111620.xml">Section 1 : Disposition relative à la formation des conducteurs novices auteurs d'infractions.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111621" debut="1999-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006111621" niv="1" url="/LEGI/SCTA/00/00/06/11/16/LEGISCTA000006111621.xml">Section 2 : Dispositions relatives à l'enseignement de la conduite et de la sécurité routière</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111622" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006111622" niv="1" url="/LEGI/SCTA/00/00/06/11/16/LEGISCTA000006111622.xml">Section 3 : Dispositions relatives à la responsabilité des propriétaires de véhicules.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111623" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006111623" niv="1" url="/LEGI/SCTA/00/00/06/11/16/LEGISCTA000006111623.xml">Section 4 : Dispositions relatives à la création d'un délit en cas de récidive de dépassement de la vitesse maximale autorisée égal ou supérieur à 50 km/h.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111624" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006111624" niv="1" url="/LEGI/SCTA/00/00/06/11/16/LEGISCTA000006111624.xml">Section 5 : Dispositions relatives à l'instauration d'un dépistage systématique des stupéfiants pour les conducteurs impliqués dans un accident mortel</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111625" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006111625" niv="1" url="/LEGI/SCTA/00/00/06/11/16/LEGISCTA000006111625.xml">Section 6 : Dispositions diverses</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

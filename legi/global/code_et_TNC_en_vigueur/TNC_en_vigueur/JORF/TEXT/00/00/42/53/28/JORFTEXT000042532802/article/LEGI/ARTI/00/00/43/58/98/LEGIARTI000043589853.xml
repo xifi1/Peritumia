@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043589853</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/58/98/LEGIARTI000043589853.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-06-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042532802" date_publi="2020-11-19" date_signature="2020-11-18" ministere="Ministère de la justice" nature="ORDONNANCE" nor="JUSC2031086R" num="2020-1402" num_parution_jo="0280">
+<TITRE_TXT c_titre_court="Ordonnance n°2020-1402 du 18 novembre 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042532802">Ordonnance n° 2020-1402 du 18 novembre 2020 portant adaptation des règles applicables aux juridictions de l'ordre administratif</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n°2020-1402 du 18 novembre 2020" debut="2020-11-20" fin="2999-01-01" id_txt="LEGITEXT000042534552">Ordonnance n° 2020-1402 du 18 novembre 2020 portant adaptation des règles applicables aux juridictions de l'ordre administratif</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-11-20" etat="MODIFIE" fin="2021-06-02" id="LEGIARTI000042534556" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-06-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043589853" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042532803" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sauf lorsqu'elles en disposent autrement, les dispositions de la présente ordonnance sont applicables à l'ensemble des juridictions de l'ordre administratif jusqu'à la cessation de l'état d'urgence sanitaire déclaré par le décret du 14 octobre 2020 susvisé, prorogé dans les conditions prévues par l'article L. 3131-13 du code de la santé publique.
+</p>
+<p>Par dérogation au premier alinéa du présent article, les articles 2 et 4 sont applicables jusqu'au 30 septembre 2021.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042424377" datesignatexte="2020-10-14" id="JORFTEXT000042424377" naturetexte="DECRET" nortexte="SSAX2027534D" num="" numtexte="2020-1257" sens="source" typelien="CITATION">Décret n°2020-1257 du 14 octobre 2020</LIEN>
+<LIEN cidtexte="JORFTEXT000043567200" datesignatexte="2021-05-31" id="LEGIARTI000044317633" naturetexte="LOI" nortexte="PRMX2111684L" num="8" numtexte="2021-689" sens="cible" typelien="MODIFIE">LOI n°2021-689 du 31 mai 2021 - art. 8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000041747462" naturetexte="CODE" nortexte="" num="L3131-13" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L3131-13</LIEN>
+</LIENS>
+</ARTICLE>

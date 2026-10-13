@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006429149</ID>
+<ANCIEN_ID>PCIGUXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/91/LEGIARTI000006429149.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1987-10-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000682400" date_publi="1987-10-30" date_signature="1987-10-16" ministere="" nature="ARRETE" nor="PTTT8700732A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 16 octobre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000682400">Arrêté du 16 octobre 1987 PORTANT CREATION D'UN TRAITEMENT AUTOMATISE RELATIF A L'UTILISATION,A TITRE EXPERIMENTAL DE CARTES BANCAIRES A MEMOIRE DANS LES PUBLIPHONES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 octobre 1987" debut="1987-10-30" fin="2999-01-01" id_txt="LEGITEXT000006057810">Arrêté du 16 octobre 1987 portant création d'un traitement automatisé relatif à l'utilisation, à titre expérimental, de cartes bancaires à mémoire dans les publiphones</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1987-10-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006429149" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les catégories d'informations nominatives traitées concernent le numéro de carte bancaire.<br/>
+<br/>   A chaque utilisation de la carte bancaire dans les publiphones, et après contrôle du code confidentiel du porteur, le système procède au rapprochement du numéro de la carte avec une liste de numéros de cartes bancaires volées, perdues ou de payeurs défaillants, fournie par le centre interbancaire.<br/>
+<br/>   A chaque opération de téléchargement d'une carte bancaire, le publiphone inscrit à titre de certificat d'ouverture des zones dans la mémoire de la carte le nombre d'unités Télécom achetées, l'année, le mois et le jour de l'opération. Le publiphone saisit le numéro de la carte, le nombre d'unités Télécom achetées, l'année, le mois, le jour et l'heure de l'opération, et transmet au réseau bancaire le numéro de la carte, le nombre d'unités Télécom achetées, l'année, le mois et le jour de l'opération.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

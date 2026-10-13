@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029507397</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/50/73/LEGIARTI000029507397.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R232-13</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-09-29</DATE_DEBUT>
+<DATE_FIN>2018-08-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000025503132" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité intérieure" debut="2012-05-01" fin="2999-01-01" id_txt="LEGITEXT000025503132">Code de la sécurité intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287679">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287394">LIVRE II : ORDRE ET SÉCURITÉ PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287319">TITRE III : TRAITEMENTS AUTOMATISÉS DE DONNÉES  PERSONNELLES ET ENQUÊTES ADMINISTRATIVES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287293">Chapitre II : Traitements automatisés de données recueillies  à l'occasion de déplacements internationaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-09-29" fin="2999-01-01" id="LEGISCTA000029507135">Section 4 : Le traitement de données à caractère personnel "système API-PNR France"</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-09-29" etat="MODIFIE" fin="2018-08-09" id="LEGIARTI000029507397" num="R232-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-08-09" etat="MODIFIE" fin="2022-07-01" id="LEGIARTI000037305894" num="R232-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045730829" num="R232-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'Unité Information Passagers est responsable de la collecte des données des passagers visées aux a et b de l'article R. 232-14 transmises par les transporteurs aériens, de leur conservation, de leur traitement ainsi que de la transmission de ces données ou des résultats de leur traitement aux unités et services mentionnés à l'article R. 232-15. </p>
+<p> Seuls les personnels affectés au sein de l'Unité Information Passagers, individuellement désignés et spécialement habilités par le directeur de cette unité, ont accès aux données à caractère personnel et aux informations enregistrées dans le traitement mentionné à l'article R. 232-12 du présent code. </p>
+<p> Ces personnels répondent aux requêtes formulées par les unités et services mentionnés à l'article R. 232-15 après avoir vérifié la conformité de ces demandes au regard des attributions légales des unités et services concernés dans le cadre des finalités visées à l'article susmentionné. </p>
+<p> Chaque requête précise la période de temps demandée et peut porter sur les éléments suivants : une ou plusieurs zones géographiques, un ou plusieurs vols, une ou plusieurs personnes, une ou des catégories de données.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029504412" datesignatexte="2014-09-26" id="LEGIARTI000029507005" naturetexte="DECRET" nortexte="INTD1412885D" num="1" numtexte="2014-1095" sens="cible" typelien="CREE">DÉCRET n°2014-1095 du 26 septembre 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000029953824" datesignatexte="2014-12-22" id="LEGIARTI000029992143" naturetexte="DECRET" nortexte="FCPD1428045D" num="2" numtexte="2014-1566" sens="cible" typelien="CITATION">DÉCRET n°2014-1566 du 22 décembre 2014 - art. 2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000049822390" naturetexte="CODE" nortexte="" num="R232-14" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité intérieure - art. R232-14 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000045730827" naturetexte="CODE" nortexte="" num="R232-17" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité intérieure - art. R232-17 (V)</LIEN>
+</LIENS>
+</ARTICLE>

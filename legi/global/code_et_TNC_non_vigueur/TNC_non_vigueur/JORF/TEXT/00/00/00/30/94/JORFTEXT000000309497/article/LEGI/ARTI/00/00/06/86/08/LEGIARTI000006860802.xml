@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006860802</ID>
+<ANCIEN_ID>UPIDVXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/08/LEGIARTI000006860802.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-12-10</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000309497" date_publi="1977-08-24" date_signature="1977-08-02" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 2 août 1977" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000309497">Arrêté du 2 août 1977 Règles techniques et de sécurité applicables aux installations de gaz combustible et d'hydrocarbures liquéfiés situées à l'intérieur des bâtiments d'habitation ou de leurs dépendances.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 août 1977" debut="1978-08-24" fin="2020-01-01" id_txt="LEGITEXT000006074424">Arrêté du 2 août 1977 relatif aux règles techniques et de sécurité applicables aux installations de gaz combustible et d'hydrocarbures liquéfiés situés à l'intérieur des bâtiments d'habitation ou de leurs dépendances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-12-10" fin="2020-01-01" id="LEGISCTA000006110045">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-12-10" fin="2020-01-01" id="LEGISCTA000006129962">PRESCRIPTIONS APPLICABLES AUX CONDUITS ALSACE</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-12-10" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000006860802" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   1. Prescriptions concernant l'installation<br/>
+<br/>   Le raccordement d'appareils aux conduits Alsace est autorisé dans la limite des puissances indiquées au tableau ci-après.<br/>
+<br/>   La distance verticale séparant deux raccordements successifs doit être égale à au moins dix fois le diamètre du conduit s'il est de section circulaire, ou treize fois la largeur du conduit s'il est de section rectangulaire ou carrée.<br/>
+<br/>   Quelle que soit l'occupation du conduit aux autres niveaux, il ne doit exister dans un même local qu'un seul appareil raccordé à un conduit Alsace, même si plusieurs conduits de ce type sont disponibles dans ce local.<br/>
+<br/>   A chaque niveau le raccordement d'un seul appareil est autorisé sur un même conduit Alsace.<br/>
+<br/>   L'usage d'un extracteur mécanique de fenêtre est interdit dans les locaux où est installé un appareil raccordé sur conduit Alsace.<br/>
+<br/>   Lorsque plusieurs appareils sont raccordés, à différents niveaux, à un même conduit Alsace, les foyers ainsi collectés doivent être situés dans des pièces dont les baies ouvrantes et les orifices de ventilation (haute ou basse) donnent sur une même façade de l'immeuble.<br/>
+<br/>   Lors du raccordement d'un appareil d'utilisation et lors des opérations de ramonage, toutes dispositions doivent être prises afin d'éviter que des dépôts de suie ne risquent de venir obstruer l'orifice ou le tuyau de raccordement de l'appareil au conduit.<br/>
+<br/>   Chaque nouveau raccordement ne peut s'envisager que dans la limite de la puissance totale autorisée pour le conduit (voir remarque relative au tableau ci-après).<br/>
+<br/>   2. Prescriptions concernant le conduit<br/>
+<br/>   Le conduit doit présenter une hauteur d'au moins 4,00 mètres au-dessus du raccordement du plus haut niveau.<br/>
+<br/>   La puissance utile maximale autorisée, à chaque niveau, sur un même conduit, est déterminée par le tableau ci-après selon :<br/>
+<br/>   la section du conduit existant ;<br/>
+<br/>   le nombre de niveaux desservis, quelle que soit la nature du combustible employé dans les appareils raccordés à ces niveaux ;<br/>
+<br/>   la hauteur disponible au-dessus du dernier raccordement d'un appareil quelconque à ce conduit.<br/>
+<br/>   Puissance utile maximale par appareil (en kW) (tableau non reproduit).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Arrêté 1993-10-28 art. 1 44 JORF 10 décembre 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000670587" datesignatexte="1962-05-23" id="JORFTEXT000000670587" naturetexte="DECRET" nortexte="" num="" numtexte="62-608" sens="source" typelien="TXT_SOURCE">Décret 62-608 1962-05-23</LIEN>
+<LIEN cidtexte="JORFTEXT000036667631" datesignatexte="2018-02-23" id="LEGIARTI000036669990" naturetexte="ARRETE" nortexte="TREP1717398A" num="32" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 février 2018 - art. 32 (V)</LIEN>
+</LIENS>
+</ARTICLE>

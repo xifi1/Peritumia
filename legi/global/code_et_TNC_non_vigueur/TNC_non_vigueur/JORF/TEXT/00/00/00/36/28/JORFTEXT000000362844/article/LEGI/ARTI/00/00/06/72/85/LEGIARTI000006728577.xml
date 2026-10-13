@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006728577</ID>
+<ANCIEN_ID>SQID1XXXXXXA01AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/72/85/LEGIARTI000006728577.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-03-28</DATE_DEBUT>
+<DATE_FIN>1995-04-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000362844" date_publi="1993-03-28" date_signature="1993-03-03" ministere="" nature="ARRETE" nor="SANH9300745A" num="" num_parution_jo="74">
+<TITRE_TXT c_titre_court="Arrêté du 3 mars 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000362844">Arrêté du 3 mars 1993 fixant la composition du jury et les modalités du concours sur épreuves et de l'examen professionnel permettant l'accès au corps des adjoints techniques hospitaliers</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mars 1993" debut="1993-03-28" fin="1995-04-14" id_txt="LEGITEXT000006081937">Arrêté du 3 mars 1993 fixant la composition du jury et les modalités du concours sur épreuves et de l'examen professionnel permettant l'accès au corps des adjoints techniques hospitaliers.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-03-28" fin="1995-04-14" id="LEGISCTA000006105626">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-03-28" fin="1995-04-14" id="LEGISCTA000006126577">CONCOURS SUR ÉPREUVES : ÉPREUVES DE MATHÉMATIQUES.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-03-28" etat="ABROGE" fin="1995-04-14" id="LEGIARTI000006728577" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-03-28" etat="ABROGE" fin="1995-04-14" id="LEGIARTI000006728576" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Mathématiques modernes<br/>
+ I. - Nombres entiers naturels. - Arithmétique<br/>
+<br/>   1° Enoncé des propriétés attribuées à l'ensemble N des entiers naturels.<br/>
+<br/>   Raisonnement par récurrence. Applications de N dans un ensemble X ; notation indicielle ; exemples.<br/>
+<br/>   2° Anneau Z des entiers relatifs ; multiples d'un entier relatif ; notation nZ, congruences modulo n ; l'anneau Z/nc ; division euclidienne dans Z, dans N. Principe des systèmes de numération ; base ; numérations décimale et binaire.<br/>
+<br/>   3° a) Nombres premiers dans Z ; si p est premier, Z/pZ est un corps.<br/>
+<br/>   3° b) Décomposition d'un entier naturel en facteurs premiers ; existence ; unicité.<br/>
+<br/>   3° c) Plus grand commun diviseur et plus petit commun multiple ; nombres premiers d'entre eux ; identité de Bezout.<br/>
+<br/>
+<br/>
+ II. - Nombres réels. - Calcul numérique<br/>
+<br/>   1° Inventaire (sans démonstration) des propriétés de R : c'est un corps commutatif totalement ordonné (révision) ; toute partie non vide majorée admet un plus petit majorant ; tout intervalle de R contenant plus d'un point contient un nombre rationnel.<br/>
+<br/>   2° Valeurs décimales approchées à 10n près, par défaut et par excès, d'un nombre réel.<br/>
+<br/>   Représentation d'un nombre réel par une suite décimale illimitée (l'étude de la périodicité n'est pas au programme).<br/>
+<br/>   Valeurs approchées d'un nombre réel, encadrement, incertitudes, absolue et relative.<br/>
+<br/>   Valeurs approchées d'une somme, d'une différence, d'un produit, d'un quotient de nombre réels dont on connaît des valeurs approchées.<br/>
+III. - Calcul différentiel<br/>
+<br/>   1° Fonctions numériques d'une variable réelle : continuité. Continuité " en un point " ; continuité sur un intervalle ; somme, produit, quotient de fonctions continues, continuité de la fonction composée de deux fonctions continues (sans démonstrations).<br/>
+<br/>   On admettra sans démonstration le théorème suivant : " si une fonction est continue sur un intervalle, l'image, par la fonction, de cet intervalle est un intervalle ". Application à une fonction continue et strictement monotone sur un intervalle : existence de la fonction réciproque ; monotonie et continuité de cette fonction (on admettra la continuité).<br/>
+<br/>   2° Fonctions numériques d'une variable réelle : limites :<br/>
+<br/>   Limite d'une fonction lorsque la variable tend vers un nombre réel donné, vers l'infini. Unicité.<br/>
+<br/>   Cas particulier des suites.<br/>
+<br/>   Limite d'une somme, d'un produit, d'un quotient (sans démonstration).<br/>
+<br/>   3° Fonction numérique d'une variable réelle (dérivation) :<br/>
+<br/>   Révision du programme de première C ; fonction linéaire tangente en un point à une fonction donnée ; notation différentielle (1)    (1) Dérivée de ce point, fonction dérivée.<br/>
+ dérivée d'une somme, d'un produit, d'un quotient de fonctions dérivables. Interprétation géométrique de la dérivée (repère cartésien) ; équation de la tangente. Définition des dérivées successives.<br/>
+<br/>   Dérivée en un point de la composée de deux fonctions dérivables.<br/>
+<br/>   Dérivée en un point de la réciproque d'une fonction dérivable et strictement monotone.<br/>
+<br/>   On admettra sans démonstration que si une fonction numérique est dérivable sur un intervalle et si sa dérivée est positive ou nulle, elle est croissante au sens large sur cet intervalle.<br/>
+<br/>   Comparaison de deux fonctions ayant même fonction dérivée sur un intervalle.<br/>
+<br/>   Etude du sens de la variation d'une fonction dérivable à l'aide du signe de sa dérivée. Représentation graphique ; exercices simples de recherche d'asymptotes.<br/>
+<br/>   4° Fonctions vectorielles d'une variable réelle :<br/>
+<br/>   Application d'une partie de R dans un espace vectoriel euclidien de dimension finie.<br/>
+<br/>   Continuité en un point ; limite d'une fonction lorsque la variable tend vers un nombre réel donné, vers l'infini.<br/>
+<br/>   Dérivée en un point ; si l'espace vectoriel est rapporté à une base, coordonnées, dans cette base, de la dérivée ; fonction dérivée.<br/>
+<br/>   Dérivée d'une somme de fonctions vectorielles dérivables, du produit d'une fonction vectorielle dérivable par une fonction numérique dérivable.<br/>
+<br/>   Dérivée du produit scalaire de deux fonctions vectorielles dérivables.<br/>
+IV. - Calcul intégral<br/>
+<br/>   1° Définition des sommes de Riemann d'une fonction numérique d'une variable réelle sur un intervalle fermé, borné. Existence de l'intégrale pour une fonction monotone ; notation :<br/>
+<br/>
+<br/>   b<br/>
+<br/>       f (t) dt ;<br/>
+<br/>   a<br/>
+<br/>
+ premières propriétés.<br/>
+<br/>   On admettra que ces propriétés s'étendent à des fonctions continues ou monotones par morceaux.<br/>
+<br/>   Moyenne d'une telle fonction sur un intervalle fermé, borné. Lien avec la dérivation en des points où la fonction est continue.<br/>
+<br/>   Primitives, ensembles des primitives ; égalité :<br/>
+<br/>
+<br/>   a<br/>
+<br/>       f (t) dt = F (b) - F (a),<br/>
+<br/>   b<br/>
+ (<br/>
+<br/>
+ f étant continue sur [a, b] et admettant pour primitive. Calcul de primitives ; intégration par parties.<br/>
+<br/>   2° On énoncera, sans démonstration, les propriétés des aires dont l'existence est admise ici (additivité, unité d'aire...)<br/>
+<br/>   Application du calcul intégral à l'évaluation de l'aire de la partie x R X R définie par a 1 x 1 b, 0 1 y 1 f (x), f étant une fonction positive monotone par morceaux, puis une fonction positive continue.<br/>
+<br/>   Extension à b &lt; a et à une fonction négative.<br/>
+ V. - Exemples de fonctions d'une variable réelle<br/>
+<br/>   Fonctions x D xn (n 4 Z) ; dérivés : primitives.<br/>
+VI. - Eléments de géométrie affine et euclidienne (1)<br/>
+<br/>   1° Somme directe de deux sous-espaces vectoriels ; sous-espaces vectoriels supplémentaires. Application linéaire d'un espace vectoriel E dans un espace vectoriel F : image et noyau. Addition et composition des applications linéaires.<br/>
+<br/>   Groupe linéaire. Homothéties vectorielles.<br/>
+<br/>   2° Barycentre dans un espace affine. Variété affine. Repère affine. Réduction, dans le cas euclidien, de f (M) = aMA2 + bMB2 + cMC2.<br/>
+<br/>   3° Application affine d'un espace affine E dans lui-même, application linéaire associée.<br/>
+<br/>   Exemples : projection parallèle sur un sous-espace affine ; involution affine, leurs points fixes ; translations et homothéties.<br/>
+<br/>   4° Applications linéaires d'un espace vectoriel euclidien dans lui-même conservant la norme ; transformations orthogonales (isométries vectorielles), groupe orthogonal.<br/>
+<br/>   5° Définition d'une isométrie de l'espace affine euclidien. Toute isométrie est une bijection affine. Groupe des isométries, sous-groupe des déplacements.<br/>
+<br/>   Dans le plan affine euclidien, symétries, translations, rotations : tout déplacement est de l'un de ces deux derniers types.<br/>
+<br/>   (1) Dans ce paragraphe le corps de base est R et la dimension n est toujours égale à 2. Une " transformation d'un ensemble E " est une bijection de E sur lui-même ; une application de F de E dans lui-même est une invomution ; si F°F est l'identité : c'est une transformation de E.<br/>
+ VII. - Compléments de géométrie euclidienne plane<br/>
+<br/>   1° Angle d'un couple de demi-droites vectorielles (rappel de première). Groupe alpha des angles de demi-droites.<br/>
+<br/>   Angle d'un couple de droites vectorielles (ensemble de deux rotations vectorielles transformant la première en la seconde) ; groupe alphaI des angles de droite. Homomorphisme canonique alphaI D alphaI ; son noyau. Isomorphisme alphaI D alphaI déduit de l'homomorphisme alphaI D alphaI + alphaI de alphaI sur a.<br/>
+<br/>   Conditions, en termes d'angles de droites, pour que quatre points soient cocyliques.<br/>
+Epreuve de physique appliquée et d'électricité<br/>
+ A. - Physique<br/>
+<br/>   1° Statique des solides :<br/>
+<br/>   Poids d'un corps (mesure, variation), masse d'un corps, relation Dp = mg, masse et poids volumiques, densité.<br/>
+<br/>   Forces : équilibre d'un solide soumis à des forces concourantes.<br/>
+<br/>   Notion de barycentre et centre de gravité.<br/>
+<br/>   Moment d'une force par rapport à un axe, équilibre d'un solide mobile autour d'un axe. Théorème des moments - application aux balances.<br/>
+<br/>   Couples de forces.<br/>
+<br/>   Travail et puissance, application à l'étude des machines simples.<br/>
+<br/>   2° Statique des fluides :<br/>
+<br/>   Pression. Existence des forces pressantes dans les fluides et sur les parois.<br/>
+<br/>   Principe fondamental de l'hydrostatique :<br/>
+<br/>   Application : théorème de Pascal, forces pressantes sur les parois.<br/>
+<br/>   Poussée d'Archimède et conséquences.<br/>
+<br/>   Notions de statique des gaz : pression (mesures) ; baromètres, manomètres.<br/>
+<br/>   3° Chaleur :<br/>
+<br/>   Thermométrie.<br/>
+<br/>   Dilatation des solides et des liquides (caractères généraux, formules).<br/>
+<br/>   Compressibilité des gaz, dilatation des gaz.<br/>
+<br/>   Quantité de chaleur, calorimétrie.<br/>
+<br/>   Changements d'état (notion de chaleur lente).<br/>
+<br/>   4° Optique :<br/>
+<br/>   Réflexion-réfraction (dioptre plan ; lame à faces parallèles).<br/>
+<br/>   Prisme (déviation-dispersion), application.<br/>
+<br/>   Lentilles minces : formules générales, vergence, association de lentilles.<br/>
+<br/>   Oeil et vision.<br/>
+<br/>   Loupe - microscope, lunette astronomique.<br/>
+B. - Electricité<br/>
+<br/>   1° Electrostatique :<br/>
+<br/>   Electrisation, charge électrique, loi de Coulomb, champ électrique-différence de potentiel.<br/>
+<br/>   Condensateur.<br/>
+<br/>   2° Electrocinétique :<br/>
+<br/>   Courant électrique, ses effets, intensité, électrolyse.<br/>
+<br/>   Définition énergétique de la différence de potentiel.<br/>
+<br/>   Loi de Joule : applications (résistance, résistivité).<br/>
+<br/>   Loi d'Ohm, loi d'Ohm-Pouillet, courant dérivé, générateurs-récepteurs.<br/>
+<br/>   Lois de Kirchhoff, notions de dipôle, théorèmes de Kennely, de Thévenin.<br/>
+<br/>   Accumulateurs et piles.<br/>
+<br/>   3° Magnétisme et électromagnétismes :<br/>
+<br/>   Champ magnétique, aimants.<br/>
+<br/>   Champ magnétique créé par un courant.<br/>
+<br/>   Aimantation du fer et de l'acier.<br/>
+<br/>   Loi de Laplace, galvanomètres, applications.<br/>
+<br/>   Induction électromagnétique, auto-induction.<br/>
+<br/>   Principe de la dynamo et du moteur à courant continu.<br/>
+<br/>   4° Courant alternatif :<br/>
+<br/>   Principe de sa production, ses effets.<br/>
+<br/>   Notions de valeurs efficaces.<br/>
+Epreuve de droit et de pratique du service<br/>
+<br/>   Notions sommaires sur l'organisation administrative de la France.<br/>
+<br/>   L'organisation et le fonctionnement de l'hôpital public.<br/>
+<br/>   Généralités sur les biens.<br/>
+<br/>   Domaine public et domaine privé.<br/>
+<br/>   Occupation du domaine public, permis de construire.<br/>
+<br/>   Mode d'exécution des travaux publics, prérogatives particulières, les marchés de travaux publics, régies, concessions.<br/>
+<br/>   Notions sommaires de comptabilité publique : budget, autorisaion de dépenses, crédits, ordonnancement, exécution et contrôle des dépenses.<br/>
+<br/>   Tenue du carnet d'attachement et du sommier.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1995-03-17 art. 24 JORF du 14 avril 1995</LIEN>
+</LIENS>
+</ARTICLE>

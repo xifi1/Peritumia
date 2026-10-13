@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034185026</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/18/50/LEGIARTI000034185026.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>40-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-03-11</DATE_DEBUT>
+<DATE_FIN>2019-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026998473" date_publi="2013-01-29" date_signature="2013-01-28" ministere="" nature="LOI" nor="EFIX1221489L" num="2013-100" num_parution_jo="0024">
+<TITRE_TXT c_titre_court="LOI n° 2013-100 du 28 janvier 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026998473">LOI n° 2013-100 du 28 janvier 2013 portant diverses dispositions d'adaptation de la législation au droit de l'Union européenne en matière économique et financière </TITRE_TXT>
+<TITRE_TXT c_titre_court="LOI n°2013-100 du 28 janvier 2013" debut="2013-01-30" fin="2999-01-01" id_txt="LEGITEXT000027005478">LOI n° 2013-100 du 28 janvier 2013 portant diverses dispositions d'adaptation de la législation au droit de l'Union européenne en matière économique et financière (1)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-01-30" fin="2019-04-01" id="LEGISCTA000027005493">TITRE IV : LUTTE CONTRE LES RETARDS DE PAIEMENT  DANS LES CONTRATS DE LA COMMANDE PUBLIQUE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-08-08" etat="MODIFIE" fin="2016-12-11" id="LEGIARTI000030993720" num="40-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-12-11" etat="MODIFIE" fin="2017-03-11" id="LEGIARTI000033613387" num="40-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-03-11" etat="ABROGE" fin="2019-04-01" id="LEGIARTI000034185026" num="40-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<div align="left">Pour les entreprises publiques, au sens du II de l'article 1er de l'ordonnance n° 2004-503 du 7 juin 2004 portant transposition de la directive 80/723/ CEE relative à la transparence des relations financières entre les Etats membres et les entreprises publiques, soumises à l'obligation prévue à l'article 37 de la présente loi, le dépassement du délai maximal de paiement fixé par décret, recherché et constaté dans les conditions fixées aux articles L. 450-1 à L. 450-4, L. 450-7 et L. 450-8 du code de commerce, est passible d'une amende administrative dont le montant ne peut dépasser deux millions d'euros. L'amende est prononcée dans les conditions prévues à l'article L. 470-2 du même code. Le montant de l'amende encourue est doublé en cas de réitération du manquement dans un délai de deux ans à compter de la date à laquelle la première décision de sanction est devenue définitive.</div>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L470-2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000783187" datesignatexte="2004-06-07" id="JORFARTI000002433408" naturetexte="ORDONNANCE" nortexte="ECOX0400076R" num="1" numtexte="2004-503" sens="source" typelien="CITATION">Ordonnance n° 2004-503 du 7 juin 2004 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000034160223" datesignatexte="2017-03-09" id="LEGIARTI000034160957" naturetexte="ORDONNANCE" nortexte="JUSC1636691R" num="2" numtexte="2017-303" sens="source" typelien="MODIFICATION">Ordonnance n° 2017-303 du 9 mars 2017 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000037695219" datesignatexte="2018-11-26" id="LEGIARTI000037700366" naturetexte="ORDONNANCE" nortexte="ECOM1818593R" num="18" numtexte="2018-1074" sens="cible" typelien="ABROGE">Ordonnance n° 2018-1074 du 26 novembre 2018 - art. 18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000037701019" datesignatexte="2999-01-01" id="LEGIARTI000037703793" naturetexte="CODE" nortexte="" num="L2192-15" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la commande publique - art. L2192-15 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006232388" naturetexte="CODE" nortexte="" num="L450-1" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L450-1</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006232499" naturetexte="CODE" nortexte="" num="L450-7" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L450-7</LIEN>
+</LIENS>
+</ARTICLE>

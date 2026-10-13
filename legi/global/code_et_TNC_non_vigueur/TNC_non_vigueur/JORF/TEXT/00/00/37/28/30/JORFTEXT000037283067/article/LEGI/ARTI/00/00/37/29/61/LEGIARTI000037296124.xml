@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037296124</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/29/61/LEGIARTI000037296124.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-08-05</DATE_DEBUT>
+<DATE_FIN>2022-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000037283067" date_publi="2018-08-04" date_signature="2018-07-25" ministere="Ministère de l'agriculture et de l'alimentation" nature="ARRETE" nor="AGRM1817138A" num="" num_parution_jo="0178">
+<TITRE_TXT c_titre_court="Arrêté du 25 juillet 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000037283067">Arrêté du 25 juillet 2018 fixant les modalités d'approbation des dispositifs de télédéclaration des fiches de pêche maritime à pied professionnelle et les prescriptions associées</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 juillet 2018" debut="2018-08-05" fin="2022-06-26" id_txt="LEGITEXT000037296095">Arrêté du 25 juillet 2018 fixant les modalités d'approbation des dispositifs de télédéclaration des fiches de pêche maritime à pied professionnelle et les prescriptions associées</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2018-08-05" fin="2022-06-26" id="LEGISCTA000037296107">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-08-05" etat="ABROGE" fin="2022-06-26" id="LEGIARTI000037296124" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000037283096" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE<br/>PRESCRIPTIONS APPLICABLES AUX DISPOSITIFS DE TÉLÉDÉCLARATION DE FICHES DE PÊCHE MARITIME À PIED PROFESSIONNELLE<br/>Champ d'application</p>
+<p>
+<br/>La présente réglementation s'applique au dispositif de télédéclaration des fiches de pêche maritime à pied professionnelle.</p>
+<p>
+<br/>PRESCRIPTIONS APPLICABLES AU DISPOSITIF DE TÉLÉDÉCLARATION</p>
+<p>
+<br/>Les prescriptions sont prises en application de la réglementation nationale qui est susceptible d'évoluer sensiblement. Les dispositifs permettent donc l'ajout et la modification de champs.<br/>Fonctionnalités du dispositif</p>
+<p>
+<br/>Saisie et transmission des données</p>
+<p>
+<br/>L'application de télédéclaration permet la saisie des informations réglementaires prévues dans l'arrêté du 22 octobre 2012 modifié relatif à l'obligation de déclarations statistiques en matière de produits de la pêche maritime à pied professionnelle. <br/>Le format de chacune des données saisies est précisé ci-dessous :<br/>Identifiant du pêcheur :<br/>Il n'existe qu'un identifiant par pêcheur<br/>Identification du navire<br/>L'immatriculation comporte 6 chiffres. Le quartier comporte 2 lettres.<br/>Le navire peut avoir un quartier et une immatriculation et ne pas être au fichier des navires de pêche (navires de plaisance utilisés).<br/>Données descriptives<br/>La date est obligatoire.<br/>Le format de la date doit être identique à celui de la fiche de pêche.<br/>Une date doit figurer par colonne mais plusieurs colonnes peuvent avoir la même date.<br/>La zone de pêche est obligatoire. Elle doit être sous un format numérique correspondant aux référentiels gisements validés par les autorités administratives.<br/>Une seule zone de pêche doit figurer par colonne mais plusieurs colonnes peuvent avoir la même zone.<br/>Le temps de pêche effectif est facultatif.<br/>L'engin est obligatoire et doit correspondre à un code FAO du référentiel engin.<br/>Un engin peut être différent pour le même couple date/zone<br/>Le maillage est facultatif. Il doit être en mm.<br/>La dimension est facultative. Elle doit être en mètre.<br/>Données de capture<br/>Les espèces pêchées sont obligatoires et doivent correspondre à un code FAO du référentiel espèces.<br/>Il doit être possible de saisir le nom d'une espèce non référencée.<br/>Le poids est obligatoire et doit être en kilogramme (saisie numérique, chiffres entiers ou non).<br/>Espèces rejetées<br/>Le remplissage facultatif.<br/>Etape de saisie ou d'édition<br/>Le logiciel peut permettre la saisie de corrections de données déjà envoyées. Dans ce cas, le logiciel permet l'affichage d'éléments de fiche de pêche envoyées et bien reçues, et la modification des valeurs correspondantes. Les corrections ne sont possibles que pour la dernière déclaration et avant le cinquième jour du mois suivant.<br/>Contrôle de cohérence des données<br/>Le logiciel vérifie que les champs obligatoires sont correctement renseignés et que les champs renseignés utilisent les référentiels métiers officiels du système d'information de la pêche et de l'aquaculture et prennent en compte les évolutions de ces référentiels.<br/>Dans le cas contraire, le logiciel revient à l'étape précédente de saisie ou d'édition en distinguant clairement les données manifestement erronées ou incomplètes.<br/>Présentation des données<br/>A l'exception de la déclaration par SMS, le logiciel présente un récapitulatif des données réglementaires afin de permettre au pêcheur de visualiser clairement ce qu'il se prépare à confirmer en vue de la transmission des données vers la base de donnée du dispositif.<br/>Confirmation des données<br/>A la vue du récapitulatif mentionné au point précédent, le pêcheur décide ou non de confirmer. Dans le cas où le pêcheur décide de ne pas confirmer les données, le logiciel revient à l'étape n° 1, les champs étant pré-remplis des valeurs précédemment choisies.<br/>Enregistrement des données.<br/>Après confirmation des données, il reste possible de les modifier ou de les supprimer tant qu'elles ne sont pas envoyées. Le logiciel donne aussi la possibilité de mémoriser les données et de reprendre le processus ultérieurement à cette étape.<br/>Réception de l'accusé de réception.<br/>Le logiciel analyse l'accusé de réception. En l'absence d'accusé de réception au moins 15 minutes après l'envoi, le logiciel génère une alarme.</p>
+<p>
+<br/>Conservation des données</p>
+<p>
+<br/>Les déclarations de fiches de pêches à pieds dont les données ont été confirmées sont journalisées et stockées pour une durée maximale de vingt ans. Au terme de cette durée, les données sont archivées et un extract est transmis à la direction des pêches maritimes et de l'aquaculture. Les modalités de cet envoi seront définies dans les spécifications générales et détaillés du projet.<br/>Chacun de ces éléments comporte un identifiant unique. Chacun de ces identifiants permet d'en déterminer les heures de tentative d'envoi et l'accusé de réception.</p>
+<p>
+<br/>Affichage et extraction des données pour le pêcheur</p>
+<p>
+<br/>Les données transmises sont consultables sur écran en mode lecture seule.<br/>Les données confirmées font l'objet d'une fonction impression papier en format odt, xls, csv et pdf. L'impression permet d'identifier clairement pour la dénomination de chaque champ la valeur correspondante.</p>
+<p>
+<br/>Affichage et extraction des données pour l'administration</p>
+<p>
+<br/>Chaque direction départementale des territoires et de la mer - délégation à la mer et au littoral ainsi que la direction des pêches maritimes et de l'aquaculture bénéficient d'un accès sécurisé à l'ensemble de la base de donnée du dispositif.<br/>Le dispositif permet de réaliser les extractions en format odt, xls, csv et pdf.en tenant des critères alternatifs ou cumulatifs suivants : quantités pêchées par espèce, par gisement, par département, en France métropolitaine, par pêcheur, par période, par engin, par navire quand l'information est disponible, par alarme en cours.</p>
+<p>
+<br/>Gestion des alarmes</p>
+<p>
+<br/>Le logiciel indique clairement si une alarme est en cours et permet de visualiser les alarmes en cours ainsi que l'historique des alarmes correspondant à la période des données conservées.</p>
+<p>
+<br/>PRESCRIPTIONS RELATIVES À L'ENTRETIEN DU DISPOSITIF</p>
+<p>
+<br/>1. Le dispositif peut être mis à jour pour suivre les évolutions de la réglementation nationale et des référentiels métiers européens et nationaux. En particulier, des données pourront être ajoutées ou des formats de données peuvent être modifiés<br/>2. Les changements issus de modification réglementaire ou de référentiel imposent un nouveau numéro de version du terminal.<br/>3. Le fournisseur du terminal maintient une liste des différentes versions du matériel et du logiciel et la correspondance avec le référentiel réglementaire.</p>
+<p>
+<br/>PRESCRIPTIONS RELATIVES À LA DISPONIBILITÉ, À LA CONFIDENTIALITÉ ET AU SUPPORT TECHNIQUE DE L'OUTIL DE TÉLÉDÉCLARATION<br/>Disponibilité</p>
+<p>
+<br/>La disponibilité de l'outil à la fois pour les pêcheurs qui effectuent une télédéclaration et l'administration amené à consulter et extraire des données de la base de donnée est assurée avec un taux minimal de disponibilité de 90 % par période de trois mois glissants.</p>
+<p>
+<br/>Confidentialité</p>
+<p>
+<br/>1. Le gestionnaire du dispositif de télédéclaration garantit la confidentialité des données, y compris lors de leur traitement. Les règles de confidentialité de la donnée ne s'appliquent pas aux accès des agents de l'Etat.<br/>2. Les données collectées et reçues dans le cadre de la présente réglementation sont traitées conformément aux règles applicables en matière de secret des données à caractère personnel, professionnel ou commercial.</p>
+<p>
+<br/>Support technique/assistance</p>
+<p>
+<br/>Le gestionnaire du dispositif de télédéclaration met en place une prestation « assistance technique » à l'administration et aux pêcheurs, ayant les caractéristiques minimales suivantes :</p>
+<p>
+<br/>- mise à disposition de personnel dédié à une permanence téléphonique et à une messagerie électronique ;<br/>- compétence technique appropriée pour répondre à des demandes opérationnelles et techniques pendant les jours ouvrés ;<br/>- utilisation du français comme langue de travail ;<br/>- en cas d'interruption momentanée du service (transmission, accès aux données), informer l'administration en 24 heures en jour ouvrable et en 48 heures en jour non ouvrable.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045963009" datesignatexte="2022-06-15" id="LEGIARTI000045966150" naturetexte="ARRETE" nortexte="PRMM2217503A" num="15" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 15 juin 2022 - art. 15</LIEN>
+</LIENS>
+</ARTICLE>

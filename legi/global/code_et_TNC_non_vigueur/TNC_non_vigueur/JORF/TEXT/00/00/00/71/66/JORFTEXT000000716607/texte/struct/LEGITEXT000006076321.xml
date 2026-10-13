@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006076321</ID>
+<ANCIEN_ID>RLICE</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/63/LEGITEXT000006076321.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000716607</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRG9000881A</NOR>
+<DATE_PUBLI>1990-08-10</DATE_PUBLI>
+<DATE_TEXTE>1990-07-06</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-06-28</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000716607" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1990-07-01" fin="2009-06-28" id="LEGITEXT000006076321" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006100843" debut="1990-07-01" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100843" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100843.xml">Chapitre Ier : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100852" debut="1992-05-31" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100852" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100852.xml">Chapitre II : Tarifs de rémunération par l'Etat des vétérinaires sanitaires chargés des opérations de police sanitaire de la brucellose bovine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100844" debut="1990-07-01" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100844" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100844.xml">Chapitre II : Participation de l'Etat aux honoraires perçus par les vétérinaires sanitaires au titre de la police sanitaire et de la prophylaxie de la brucellose bovine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100845" debut="1990-07-01" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100845" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100845.xml">Chapitre III : Participation de l'Etat à l'exécution des épreuves de recherche de la brucellose bovine par les laboratoires agréés.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100846" debut="1992-05-31" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100846" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100846.xml">Chapitre III : Tarifs de rémunération par l'Etat des laboratoires agréés chargés de l'exécution des épreuves de recherche de la brucellose bovine, ovine et caprine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100847" debut="1990-07-01" etat="ABROGE" fin="2004-10-23" id="LEGISCTA000006100847" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100847.xml">Chapitre IV : Participation de l'Etat aux honoraires perçus par les vétérinaires sanitaires au titre de la prophylaxie collective de la tuberculose bovine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100853" debut="2004-10-23" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100853" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100853.xml">Chapitre IV : Participation de l'Etat aux honoraires perçus par les vétérinaires sanitaires au titre de la police sanitaire de la tuberculose bovine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100848" debut="1990-07-01" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100848" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100848.xml">Chapitre V : Participation de l'Etat aux opérations de désinfection des locaux au terme de l'assainissement des exploitations infectées de brucellose ou de tuberculose bovines.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100850" debut="2001-04-13" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100850" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100850.xml">Chapitre VI : Indemnisation par l'Etat de l'abattage des bovins marqués pour brucellose ou tuberculose bovine, ainsi que des caprins marqués pour tuberculose.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100849" debut="1990-07-01" etat="ABROGE" fin="2001-04-13" id="LEGISCTA000006100849" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100849.xml">Chapitre VI : Indemnisation par l'Etat de l'abattage des bovins infectés ou contaminés par la brucellose ou la tuberculose bovines ainsi que des caprins infectés de tuberculose dans des cheptels mixtes.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100851" debut="1990-07-01" etat="ABROGE" fin="2009-06-28" id="LEGISCTA000006100851" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100851.xml">Chapitre VII : Dispositions finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="1990-07-01" etat="ABROGE" fin="2009-06-28" id="LEGIARTI000006639645" num="21" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

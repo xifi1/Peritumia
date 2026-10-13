@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006678617</ID>
+<ANCIEN_ID>SHIIQXXXXXXA02AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/86/LEGIARTI000006678617.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-10-22</DATE_DEBUT>
+<DATE_FIN>2022-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000338994" date_publi="1987-10-22" date_signature="1987-10-09" ministere="" nature="ARRETE" nor="ASET8703701A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 9 octobre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000338994">Arrêté du 9 octobre 1987 RELATIF AU CONTROLE DE L'AERATION ET DE L'ASSAINISSEMENT DES LOCAUX DE TRAVAIL POUVANT ETRE PRESCRIT PAR L'INSPECTEUR DU TRAVAIL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 octobre 1987" debut="1987-10-22" fin="2020-02-20" id_txt="LEGITEXT000006057802">Arrêté du 9 octobre 1987 relatif au contrôle de l'aération et de l'assainissement des locaux de travail pouvant être prescrit par l'inspecteur du travail</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 octobre 1987" debut="2020-02-20" fin="2022-03-01" id_txt="LEGITEXT000041653488">Arrêté du 9 octobre 1987 relatif au contrôle de l'aération et de l'assainissement des locaux de travail pouvant être prescrit par l'agent de contrôle de l'inspection du travail mentionné à l'article L. 8112-1 du code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-10-22" fin="2022-03-01" id="LEGISCTA000006102916">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1987-10-22" fin="2022-03-01" id="LEGISCTA000006124970">II - Mesure d'efficacité de captage</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-10-22" etat="ABROGE" fin="2022-03-01" id="LEGIARTI000006678617" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'efficacité de captage d'un système d'aspiration est le rapport du débit massique du polluant directement capté au débit massique du polluant émis.<br/>
+<br/>   La mesure d'efficacité de captage est faite à l'aide d'un traceur simulant l'émission du polluant. Elle est réalisée en prenant pour base les indications de la norme NF X 43260.<br/>
+<br/>   La nature du traceur, la position, les caractéristiques géométriques et aérauliques de l'émetteur sont choisies de façon à simuler la génération du polluant. La technique de mesure est choisie de façon à déterminer le débit du traceur directement capté par le système d'aspiration.<br/>
+<br/>   Le principe de la mesure consiste à émettre le traceur successivement :<br/>
+<br/>   - dans le conduit d'aspiration ;<br/>
+<br/>   - aux différents points caractéristiques d'émission du polluant réel, notamment aux endroits les plus éloignés du dispositif de captage,<br/>
+ et à mesurer les différentes concentrations du traceur dans une section du conduit.<br/>
+<br/>   Les prélèvements destinés aux mesures des concentrations dans le conduit sont réalisés après homogénéisation du traceur dans l'air. Lorsque les conduits sont rectilignes, on prend comme base les indications de la norme NF X 10141.<br/>
+<br/>   Lorsque le traceur est émis à débit constant et que le débit d'aspiration est conservé durant la mesure, l'efficacité de captage est donnée par la relation simplifiée :<br/>
+<br/>
+ e = C3 - C1C2 - C1<br/>
+<br/>
+ C1 étant la concentration ambiante en absence d'émission ;<br/>
+ C2 étant la concentration quand le traceur est émis dans le conduit ;<br/>
+ C3 étant la concentration quand le traceur est émis aux points caractéristiques d'émission du polluant.<br/>
+<br/>   Dans certains cas, la quantité de matière à capter peut être évaluée par pesée des pièces avant et après usinage par bilan matière et par mesure de la concentration dans le conduit, en aval du système de captage.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044546689" datesignatexte="2021-12-20" id="LEGIARTI000044950884" naturetexte="ARRETE" nortexte="MTRT2127700A" num="14" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 20 décembre 2021 - art. 14</LIEN>
+</LIENS>
+</ARTICLE>

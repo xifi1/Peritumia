@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039406806</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/40/68/LEGIARTI000039406806.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>14</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000474032" date_publi="1986-03-05" date_signature="1986-01-31" ministere="" nature="ARRETE" nor="LGFX0474032A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 31 janvier 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000474032">Arrêté du 31 janvier 1986 relatif à la protection contre l'incendie des bâtiments d'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 janvier 1986" debut="1986-03-05" fin="2999-01-01" id_txt="LEGITEXT000006074143">Arrêté du 31 janvier 1986 relatif à la protection contre l'incendie des bâtiments d'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-03-05" fin="2999-01-01" id="LEGISCTA000006108277">TITRE II : STRUCTURES ET ENVELOPPE DES BATIMENTS D'HABITATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-03-05" fin="2999-01-01" id="LEGISCTA000006128798">CHAPITRE II : Enveloppe</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-03-05" fin="2999-01-01" id="LEGISCTA000006143630">Section 4 : Façades.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-03-05" etat="MODIFIE" fin="1986-09-21" id="LEGIARTI000006828445" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-09-21" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006828446" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE_MORT_NE" fin="2019-11-22" id="LEGIARTI000038933543" num="14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039406806" num="14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 7 de l'arrêté du 7 août 2019, ces dispositions s'appliquent pour les bâtiments dont la demande de permis de construire est déposée à partir du 1er janvier 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A.-Façades comportant des ouvertures.<br/>
+<br/>
+Règle dite du “ C + D ” : règle empirique qui permet de limiter le risque de propagation d'un niveau à un autre.<br/>
+<br/>
+Les valeurs C et D doivent être liées par une des relations ci-après en fonction de la masse combustible mobilisable (M) :</p>
+<div>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="left">
+<br/>
+			Masse combustible mobilisable en MJ/ m2</td>
+<td align="center">
+<br/>
+			M ≤ 80</td>
+<td align="center">
+<br/>
+			80 &lt; M ≤ 130</td>
+<td align="center">
+<br/>
+			M &gt; 130</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Valeur minimale de C + D en 3e famille A, en cm</td>
+<td align="center">
+<br/>
+			60</td>
+<td align="center">
+<br/>
+			80</td>
+<td align="center">
+<br/>
+			110</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Valeur minimale de C + D en 3e famille B et 4e famille en cm</td>
+<td align="center">
+<br/>
+			80</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center">
+<br/>
+			130</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<div>
+<p>
+<br/>
+C et D, exprimés en centimètres, sont définis soit dans l'arrêté du 10 septembre 1970 relatif à la classification des façades vitrées par rapport au danger d'incendie, soit dans l'instruction technique n° 249 du 24 mai 2010 relative aux façades au chapitre 1 (1.1 et 1.2).<br/>
+<br/>
+M, exprimé en MJ/ m2, est la masse combustible mobilisable de la façade rapportée au mètre carré de façade. Elle est définie dans l'instruction technique susvisée, au chapitre 4.<br/>
+<br/>
+Pour l'application de la règle du C + D, il n'est pas tenu compte des orifices de ventilation dont la section ne dépasse pas 200 cm2.<br/>
+<br/>
+B.-Façades sans ouverture.<br/>
+<br/>
+Lorsqu'une façade sans ouverture est contiguë à une façade comportant des ouvertures, les dispositions suivantes sont à respecter :</p>
+</div>
+<p>
+<br/>
+-lorsque l'angle du dièdre formé par les deux façades est inférieur ou égal à 135°, la façade sans ouverture est traitée comme une façade avec ouverture ;<br/>
+<br/>
+-lorsque l'angle du dièdre formé par les deux façades est supérieur à 135°, les dispositions du A ne sont pas applicables. Cependant, la façade sans ouverture assure un degré coupe-feu réel face interne et face externe de trente minutes de l'intérieur vers l'extérieur, et de trente minutes de l'extérieur vers l'intérieur, soit EI i-&gt; o 30 et EI o-&gt; i 30 (REI si porteur).</p>
+<p>
+<br/>
+En cas de façade courbe, on considère les plans tangents pour la mesure de l'angle du dièdre.<br/>
+<br/>
+La performance de résistance au feu à prendre en considération pour chacune des faces exposées est la durée réelle constatée au cours des essais définis par l'arrêté du 22 mars 2004 relatif à la résistance au feu des produits, éléments de construction et d'ouvrages.<br/>
+<br/>
+Une façade avec ouvertures respectant les règles générales visées au paragraphe A et aménagée sans ouvertures satisfait aux règles du paragraphe B.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1970-09-10</LIEN>
+<LIEN cidtexte="JORFTEXT000039403063" datesignatexte="2019-11-13" id="LEGIARTI000039403697" naturetexte="ARRETE" nortexte="LOGL1925727A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 13 novembre 2019 - art. 1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Instruction 249 1982-06-21</LIEN>
+</LIENS>
+</ARTICLE>

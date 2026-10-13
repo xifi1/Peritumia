@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045966104</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/96/61/LEGIARTI000045966104.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000045963009" date_publi="2022-06-25" date_signature="2022-06-15" ministere="Première ministre" nature="ARRETE" nor="PRMM2217503A" num="" num_parution_jo="0146">
+<TITRE_TXT c_titre_court="Arrêté du 15 juin 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000045963009">Arrêté du 15 juin 2022 fixant les modalités d'approbation des dispositifs de télédéclaration des fiches de pêche maritime à pied professionnelle et les prescriptions associées</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 juin 2022" debut="2022-06-26" fin="2999-01-01" id_txt="LEGITEXT000045966092">Arrêté du 15 juin 2022 fixant les modalités d'approbation des dispositifs de télédéclaration des fiches de pêche maritime à pied professionnelle et les prescriptions associées</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-06-26" fin="2999-01-01" id="LEGISCTA000045966103">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045966104" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000045963040" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>PRESCRIPTIONS APPLICABLES AUX DISPOSITIFS DE TÉLÉDÉCLARATION DE PÊCHE MARITIME À PIED PROFESSIONNELLE</p>
+<p>
+<br/>
+Champ d'application<br/>
+<br/>
+La présente réglementation s'applique au dispositif de télédéclaration des fiches de pêche maritime à pied professionnelle.</p>
+<p>PREMIÈRE PARTIE : PRESCRIPTIONS APPLICABLES AU DISPOSITIF DE TÉLÉDÉCLARATION</p>
+<p> </p>
+<p> </p>
+<p>
+<br/>
+Les prescriptions sont prises en application de la réglementation nationale qui est susceptible d'évoluer sensiblement. Les dispositifs permettent donc l'ajout et la modification de champs.<br/>
+<br/>
+Fonctionnalités du dispositif<br/>
+<br/>
+I.-Saisie des données<br/>
+<br/>
+L'application de télédéclaration permet la saisie des informations réglementaires prévues dans l'arrêté du 22 octobre 2012 modifié relatif à l'obligation de déclarations statistiques en matière de produits de la pêche maritime à pied professionnelle.<br/>
+<br/>
+Le format de chacune des données saisies est précisé ci-dessous :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Champs</th>
+<th>
+<br/>
+			Type de données</th>
+<th>
+<br/>
+			Valeurs</th>
+<th>
+<br/>
+			Observation</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identifiant du pêcheur</td>
+<td align="left">
+<br/>
+			numeric (19)</td>
+<td align="left">
+<br/>
+			1</td>
+<td align="left">
+<br/>
+			Il n'existe qu'un identifiant par pêcheur.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Identification du navire<br/>
+<br/>
+			(s'il y a lieu)</td>
+<td align="left">
+<br/>
+			numeric (6)</td>
+<td align="left">
+<br/>
+			0-1</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Quartier<br/>
+<br/>
+			(s'il y a lieu)</td>
+<td align="left">
+<br/>
+			varchar (2)</td>
+<td align="left">
+<br/>
+			0-1</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Type de navire<br/>
+<br/>
+			(s'il y a lieu)</td>
+<td align="left">
+<br/>
+			varchar (50)</td>
+<td align="left">
+<br/>
+			0-1</td>
+<td align="left">
+<br/>
+			Prévoir un référentiel de type : " pêche maritime " ou " plaisance " ou " pêche eau douce " ou " annexe ". Dans le cadre de l'annexe l'immatriculation renseignée est celle du navire principal.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			La date de déclaration</td>
+<td align="left">
+<br/>
+			date (JJ/ MM/ AAAA)</td>
+<td align="left">
+<br/>
+			1</td>
+<td align="left">
+<br/>
+			Date système à la validation de la déclaration.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			La date de capture</td>
+<td align="left">
+<br/>
+			date (JJ/ MM/ AAAA)</td>
+<td align="left">
+<br/>
+			1-n</td>
+<td align="left">
+<br/>
+			Le format de la date doit être identique à celui de la fiche de pêche. Une date doit figurer par colonne mais plusieurs colonnes peuvent avoir la même date.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Zone de pêche</td>
+<td align="left">
+<br/>
+			varchar (200)</td>
+<td align="left">
+<br/>
+			1-n</td>
+<td align="left">
+<br/>
+			La zone est mentionnée dans les arrêtés. Mais chaque département à sa méthode. Pour aider à l'exploitation des données il faut indiquer le département car le nommage des zones n'est pas standardisé entre les arrêtés. Une seule zone de pêche doit figurer par colonne mais plusieurs colonnes peuvent avoir la même zone.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Engin de pêche</td>
+<td align="left">
+<br/>
+			varchar (50)</td>
+<td align="left">
+<br/>
+			1-n</td>
+<td align="left">
+<br/>
+			Le référentiel FAO est à 3 caractères mais par mesure de sécurité nous fixons la limite à 50. Un engin peut être différent pour le même couple date/ zone</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Maillage</td>
+<td align="left">
+<br/>
+			integer (3)</td>
+<td align="left">
+<br/>
+			0-n</td>
+<td align="left">
+<br/>
+			Il y a moins ou autant de maillage que d'engin renseigné. Il doit être en mm.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dimension</td>
+<td align="left">
+<br/>
+			integer (3)</td>
+<td align="left">
+<br/>
+			0-n</td>
+<td align="left">
+<br/>
+			Il y a moins ou autant de dimension que d'engin renseigné. Il doit être en mètre.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Le temps de pêche<br/>
+<br/>
+			(facultatif)</td>
+<td align="left">
+<br/>
+			heure minute-<br/>
+<br/>
+			varchar (5)</td>
+<td align="left">
+<br/>
+			0</td>
+<td align="left">
+<br/>
+			10 : 45</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Espèces</td>
+<td align="left">
+<br/>
+			varchar (3)</td>
+<td align="left">
+<br/>
+			1-n</td>
+<td align="left">
+<br/>
+			Les espèces pêchées sont obligatoires et doivent correspondre à un code FAO du référentiel espèces.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Poids</td>
+<td align="left">
+<br/>
+			float (7)</td>
+<td align="left">
+<br/>
+			1-n</td>
+<td align="left">
+<br/>
+			Le poids doit être en kilogramme (saisie numérique, chiffres entiers ou à 1 ou 2 décimales). Il y a autant de poids renseignés que d'espèces déclarées.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+II.-Contrôle de cohérence des données<br/>
+<br/>
+Le logiciel vérifie que les champs obligatoires sont correctement renseignés et que les champs renseignés utilisent les référentiels métiers officiels du système d'information de la pêche et de l'aquaculture et prennent en compte les évolutions de ces référentiels.<br/>
+<br/>
+Les modalités de mises à jour des référentiels métiers doivent être établis pour la demande d'approbation.<br/>
+<br/>
+Dans le cas contraire, le logiciel revient à l'étape précédente de saisie ou d'édition en distinguant clairement les données manifestement erronées ou incomplètes.<br/>
+<br/>
+III.-Validation de la déclaration</p>
+<p>
+<br/>
+a) Présentation des données</p>
+<p>
+<br/>
+A l'exception de la déclaration par SMS, le logiciel présente un récapitulatif des données réglementaires afin de permettre au pêcheur de visualiser clairement ce qu'il se prépare à confirmer en vue de l'enregistrement de la saisie du pêcheur vers la base de données du dispositif.</p>
+<p>
+<br/>
+b) Confirmation des données</p>
+<p>
+<br/>
+A la vue du récapitulatif mentionné au point précédent, le pêcheur décide ou non de confirmer. Dans le cas où le pêcheur décide de ne pas confirmer les données saisies, le logiciel revient à l'étape n° 1, les champs étant pré-remplis des valeurs précédemment choisies.</p>
+<p>
+<br/>
+c) Enregistrement et validation des données.</p>
+<p>
+<br/>
+Après confirmation des données, il reste possible de les modifier ou de les supprimer.<br/>
+<br/>
+Les données confirmées peuvent ensuite être validées. La validation enclenche l'envoi d'un accusé-réception au télé-déclarant.<br/>
+<br/>
+Le logiciel donne aussi la possibilité de mémoriser les données et de reprendre le processus ultérieurement à cette étape.<br/>
+<br/>
+IV.-Correction des données (" Etape de saisie ou d'édition ")<br/>
+<br/>
+Le logiciel peut permettre la saisie de corrections de données déjà validées, dans les délais prévus. Dans ce cas, le logiciel permet l'affichage d'éléments de la télédéclaration envoyées et bien reçues, et la modification des valeurs correspondantes.<br/>
+<br/>
+Les corrections par les pêcheurs ne sont possibles que pour la dernière période déclarative et avant le cinquième jour du mois suivant.<br/>
+<br/>
+V.-Conservation des données<br/>
+<br/>
+Les télédéclarations dont les données ont été validées sont journalisées et stockées pour une durée maximale de vingt ans. Au terme de cette durée, les données sont archivées dans un extract transmis à la direction générale des affaires maritimes, de la pêche et de l'aquaculture. Les modalités de cet envoi seront définies dans les spécifications générales et détaillés du projet.<br/>
+<br/>
+Chacun de ces éléments comporte un identifiant unique. Chacun de ces identifiants permet d'en déterminer les heures de tentative d'envoi et l'accusé de réception.<br/>
+<br/>
+VI.-Affichage et extraction des données pour le pêcheur<br/>
+<br/>
+Les données transmises sont consultables sur écran en mode lecture seule.<br/>
+<br/>
+Les données validées font l'objet d'une fonction impression papier en format csv et pdf. L'impression permet d'identifier clairement pour la dénomination de chaque champ la valeur correspondante.<br/>
+<br/>
+VII.-Affichage et extraction des données pour l'administration et les comités<br/>
+<br/>
+Chaque direction départementale des territoires et de la mer-délégation à la mer et au littoral ainsi que la direction générale des affaires maritimes, de la pêche et de l'aquaculture, et les comités départementaux, régionaux et national, selon leur délégation, bénéficient d'un accès sécurisé à l'ensemble de la base de données du dispositif.<br/>
+<br/>
+Le dispositif permet de réaliser les extractions en format csv et pdf, en tenant des critères alternatifs ou cumulatifs suivants : quantités pêchées par espèce, par gisement, par département, en France métropolitaine, par pêcheur, par période, par engin.</p>
+<p>PARTIE 2 : PRESCRIPTIONS RELATIVES À L'ENTRETIEN DU DISPOSITIF</p>
+<p> </p>
+<p> </p>
+<p>
+<br/>
+1. Le dispositif peut être mis à jour pour suivre les évolutions de la réglementation nationale et des référentiels métiers européens et nationaux. En particulier, des données pourront être ajoutées ou des formats de données peuvent être modifiés<br/>
+<br/>
+2. Les changements issus de modification réglementaire ou de référentiel nécessitant de nouveaux développements imposent un nouveau numéro de version du terminal.<br/>
+<br/>
+3. Le fournisseur du terminal maintient une liste des différentes versions du matériel et du logiciel et la correspondance avec le référentiel réglementaire.</p>
+<p>PARTIE 3 : PRESCRIPTIONS RELATIVES À LA DISPONIBILITÉ, À LA CONFIDENTIALITÉ ET AU SUPPORT TECHNIQUE DE L'OUTIL DE TÉLÉDÉCLARATION</p>
+<p> </p>
+<p> </p>
+<p>
+<br/>
+I.-Disponibilité<br/>
+<br/>
+L'indisponibilité de l'outil à la fois pour les pêcheurs qui effectuent une télédéclaration et pour l'administration amenée à consulter et extraire des données ne doit pas dépasser 5 jours ouvrés.<br/>
+<br/>
+L'interruption de l'accessibilité de l'outil doit faire l'objet d'une communication à l'attention des utilisateurs. Ces conditions de communication sont prévues dans le plan de continuité d'activité.<br/>
+<br/>
+II.-Confidentialité<br/>
+<br/>
+1. Le gestionnaire du dispositif de télédéclaration garantit la confidentialité des données, y compris lors de leur traitement. Les règles de confidentialité de la donnée ne s'appliquent pas aux accès des agents de l'Etat.<br/>
+<br/>
+2. Les données collectées et reçues dans le cadre de la présente réglementation sont traitées conformément aux règles applicables en matière de secret des données à caractère personnel, professionnel ou commercial.<br/>
+<br/>
+3. Les données collectées dans ce dispositif étant pour partie éligibles au règlement général sur la protection des données personnelles, le dispositif doit restreindre la diffusion d'informations sensibles telles que des données nominatives d'usagers aux seuls personnels ayant le droit d'en connaître. Ces personnels doivent être listés nominativement.<br/>
+<br/>
+III.-Intégrité<br/>
+<br/>
+Le gestionnaire du dispositif de télédéclaration garantit l'exactitude des informations mais sans garantie particulière d'exhaustivité. Une sauvegarde mensuelle suffit à la récupération des données perdues. La modification illicite des informations traitées ne doit pas provoquer de gêne significative pour un service ou direction du ministère. Le contrôle visuel est suffisant pour détecter toute modification illicite.<br/>
+<br/>
+IV.-Preuve<br/>
+<br/>
+Le gestionnaire du dispositif de télédéclaration garantit la mise en place d'une journalisation des principaux évènements, à savoir tous les événements de création, mise à jour et suppression.<br/>
+<br/>
+V.-Support technique/ assistance<br/>
+<br/>
+La mise en œuvre du dispositif de télédéclaration s'accompagne d'une " assistance technique " aux utilisateurs, ayant les caractéristiques minimales suivantes :</p>
+<p>
+<br/>
+-mise à disposition de personnel dédié à une permanence téléphonique et à une messagerie électronique ;<br/>
+<br/>
+-compétence technique appropriée pour répondre à des demandes opérationnelles et techniques pendant les jours ouvrés ;<br/>
+<br/>
+-utilisation du français comme langue de travail ;<br/>
+<br/>
+-en cas d'interruption momentanée du service (transmission, accès aux données), informer l'administration en 24 heures en jour ouvrable.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

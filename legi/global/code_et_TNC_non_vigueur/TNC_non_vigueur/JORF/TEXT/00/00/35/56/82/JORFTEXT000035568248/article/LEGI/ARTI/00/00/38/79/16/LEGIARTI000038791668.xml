@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038791668</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/79/16/LEGIARTI000038791668.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-07-20</DATE_DEBUT>
+<DATE_FIN>2024-07-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000035568248" date_publi="2017-09-16" date_signature="2017-06-30" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTE1719384A" num="" num_parution_jo="0217">
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000035568248">Arrêté du 30 juin 2017 instituant une sensibilisation aux « gestes qui sauvent »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2017" debut="2017-09-17" fin="2024-07-10" id_txt="LEGITEXT000035569608">Arrêté du 30 juin 2017 instituant une sensibilisation aux « gestes qui sauvent »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-09-17" etat="MODIFIE" fin="2019-07-20" id="LEGIARTI000035569623" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-07-20" etat="ABROGE" fin="2024-07-10" id="LEGIARTI000038791668" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000035568259" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les professionnels exerçant une des professions de santé mentionnée dans la quatrième partie du code de la santé publique sont autorisés à dispenser la sensibilisation aux " gestes qui sauvent " en respectant les recommandations techniques et les propositions pédagogiques mentionnées à l'article 8.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038783077" datesignatexte="2019-07-12" id="LEGIARTI000038784057" naturetexte="ARRETE" nortexte="INTE1917952A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 12 juillet 2019 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000049908096" datesignatexte="2024-06-15" id="LEGIARTI000049953589" naturetexte="ARRETE" nortexte="IOME2411563A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 15 juin 2024 - art. 5 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">quatrième partie du code de la santé publique</LIEN>
+</LIENS>
+</ARTICLE>

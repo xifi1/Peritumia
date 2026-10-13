@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046270610</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/27/06/LEGIARTI000046270610.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-09-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046269808" date_publi="2022-09-09" date_signature="2022-07-25" ministere="Ministère de l'éducation nationale et de la jeunesse" nature="ARRETE" nor="MENH2221061A" num="" num_parution_jo="0209">
+<TITRE_TXT c_titre_court="Arrêté du 25 juillet 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046269808">Arrêté du 25 juillet 2022 relatif aux modalités d'organisation du vote électronique par internet des personnels relevant des ministres chargés de l'éducation nationale, de la jeunesse, de l'enseignement supérieur, de la recherche et des sports, pour l'élection des représentants des personnels aux comités sociaux d'administration, aux commissions administratives paritaires, aux commissions consultatives paritaires, au comité consultatif ministériel des maîtres de l'enseignement privé sous contrat et aux commissions consultatives mixtes pour les élections professionnelles fixées du 1er au 8 décembre 2022</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 juillet 2022" debut="2022-09-10" fin="2999-01-01" id_txt="LEGITEXT000046270556">Arrêté du 25 juillet 2022 relatif aux modalités d'organisation du vote électronique par internet des personnels relevant des ministres chargés de l'éducation nationale, de la jeunesse, de l'enseignement supérieur, de la recherche et des sports, pour l'élection des représentants des personnels aux comités sociaux d'administration, aux commissions administratives paritaires, aux commissions consultatives paritaires, au comité consultatif ministériel des maîtres de l'enseignement privé sous contrat et aux commissions consultatives mixtes pour les élections professionnelles fixées du 1er au 8 décembre 2022</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-09-10" fin="2999-01-01" id="LEGISCTA000046270572">Chapitre IV : Clés de chiffrement</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-09-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046270610" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046269856" num="16" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Ces clés de chiffrement sont réparties dans les conditions suivantes :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>BVEA ou BVEC ayant :</th>
+<th>
+<br/>7 clés</th>
+<th>
+<br/>13 clés</th>
+<th>
+<br/>15 clés</th>
+<th>
+<br/>17 clés</th>
+</tr>
+<tr>
+<td align="left">
+<br/>Clés pour les membres de l'administration</td>
+<td align="center" valign="middle">
+<br/>2</td>
+<td align="center" valign="middle">
+<br/>3</td>
+<td align="center" valign="middle">
+<br/>4</td>
+<td align="center" valign="middle">
+<br/>4</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Clés pour les membres des fédérations ou organisations syndicales ou listes d'union d'organisations syndicales n'ayant pas la même affiliation</td>
+<td align="center" valign="middle">
+<br/>5</td>
+<td align="center" valign="middle">
+<br/>10</td>
+<td align="center" valign="middle">
+<br/>11</td>
+<td align="center" valign="middle">
+<br/>13</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Seuil pour ouverture</td>
+<td align="center" valign="middle">
+<br/>4</td>
+<td align="center" valign="middle">
+<br/>7</td>
+<td align="center" valign="middle">
+<br/>8</td>
+<td align="center" valign="middle">
+<br/>9</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>L'usage des clés requises pour l'ouverture des urnes requiert le respect de la combinaison suivante : une clé de l'administration (celle du président ou à défaut de son représentant) pour deux clés des membres des fédérations ou organisations syndicales.<br/>Ces clés de chiffrement sont attribuées dans les conditions suivantes :</p>
+<p>
+<br/>- pour l'administration : une clé pour le président, une clé pour le secrétaire, le cas échéant une clé pour le secrétaire suppléant et pour l'assesseur ;<br/>- pour les fédérations ou organisations syndicales ou listes d'union d'organisations syndicales n'ayant pas la même affiliation :<br/>- si le nombre de clés restant à répartir est inférieur au nombre de délégués représentant les fédérations ou organisations syndicales ou listes d'union d'organisations syndicales n'ayant pas la même affiliation au sein du BVEC : les clés sont attribuées aux fédérations ou organisations syndicales ou aux listes d'union d'organisations syndicales n'ayant pas la même affiliation ayant déposé le plus grand nombre de listes selon un ordre décroissant. En cas d'égalité du nombre de listes, la clé est attribuée à la fédération ou l'organisation syndicale ou aux listes d'union d'organisations syndicales n'ayant pas la même affiliation ayant présenté le plus grand nombre de candidats. En cas d'égalité, cette clé est attribuée par tirage au sort. La dernière des clés doit être attribuée par tirage au sort parmi les fédérations, organisations syndicales ou listes d'union d'organisations syndicales n'ayant pas la même affiliation ne détenant pas déjà au moins une clé ;<br/>- si le nombre de clés restant à répartir est supérieur au nombre de délégués représentant les fédérations ou organisations syndicales ou listes d'union d'organisations syndicales n'ayant pas la même affiliation au sein du BVEC : chaque fédération ou organisation syndicale ou liste d'union d'organisations syndicales n'ayant pas la même affiliation détient une clé. Une clé supplémentaire est attribuée à la fédération ou l'organisation syndicale ou à la liste d'union d'organisations syndicales n'ayant pas la même affiliation ayant déposé le plus grand nombre de listes selon un ordre décroissant. En cas d'égalité du nombre de listes, cette clé est attribuée à la fédération ou l'organisation syndicale ou à la liste d'union d'organisations syndicales n'ayant pas la même affiliation ayant présenté le plus grand nombre de candidats. En cas d'égalité, cette clé est attribuée par tirage au sort. Le processus d'attribution est renouvelé tant qu'il reste des clés à distribuer.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

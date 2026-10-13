@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006309969</ID>
+<ANCIEN_ID>FAAACGIXXXX0515AAXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/99/LEGIARTI000006309969.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>515</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-03-31</DATE_DEBUT>
+<DATE_FIN>2002-03-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1970-07-05" fin="2999-01-01" id="LEGISCTA000006133849">Titre III : Contributions indirectes et taxes diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1970-07-05" fin="2025-07-01" id="LEGISCTA000006147058">Chapitre premier : Boissons</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2025-07-01" id="LEGISCTA000006162617">Section V : Régimes particuliers</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2002-03-31" id="LEGISCTA000006179913">III : Vinaigres</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1950-04-30" etat="MODIFIE" fin="1979-03-11" id="LEGIARTI000048371055" num="515" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE_MORT_NE" fin="1979-03-11" id="LEGIARTI000006309967" num="515" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="2000-03-31" id="LEGIARTI000006309968" num="515" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-03-31" etat="ABROGE" fin="2002-03-31" id="LEGIARTI000006309969" num="515" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les matières premières passibles de droits indirects et destinées à la fabrication de vinaigres sont, lors de leur introduction en vinaigrerie, déclarées et prises en charge :<br/>
+<br/>   1° S'il s'agit de vins, cidres, poirés et hydromels : pour leur volume ;<br/>
+<br/>   2° S'il s'agit d'autres liquides : pour leur teneur en alcool pur déterminée à partir du titre alcoométrique volumique lu, exprimé au dixième.<br/>
+<br/>   Après leur transformation en dilutions acéto-alcooliques, qui doit avoir lieu dans les conditions déterminées par l'administration, ces boissons et liquides sont affranchis des droits dont ils étaient passibles.<br/>
+<br/>   Les inventaires ont lieu selon les règles régissant les entrepositaires agréés de boissons (1).<br/>
+<br/>   Les manquants constatés lors des inventaires et excédant les déductions légales sont frappés de la taxe sur la valeur ajoutée, et selon la nature des produits, du droit de circulation ou du droit de consommation.<br/>
+<br/>   (1) En ce qui concerne le contrôle, voir livre des procédures fiscales, art. L34.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 31 mars 2000</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 31 mars 2002</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Livre des procédures fiscales L34 (3è al. du CGI 515)</LIEN>
+<LIEN cidtexte="JORFTEXT000000580717" datesignatexte="1999-12-30" id="LEGIARTI000006320696" naturetexte="LOI" nortexte="ECOX9900133L" num="18" numtexte="99-1173" sens="source" typelien="MODIFICATION">Loi - art. 18 (V) JORF 31 décembre 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000772947" datesignatexte="2001-08-29" id="LEGIARTI000006843041" naturetexte="ORDONNANCE" nortexte="ECOX0100087R" num="15" numtexte="2001-766" sens="source" typelien="ABROGATION">Ordonnance n°2001-766 du 29 août 2001 - art. 15 () JORF 31 août 2001</LIEN>
+</LIENS>
+</ARTICLE>

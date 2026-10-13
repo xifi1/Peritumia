@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043774147</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/77/41/LEGIARTI000043774147.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-07-10</DATE_DEBUT>
+<DATE_FIN>2025-02-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043771614" date_publi="2021-07-09" date_signature="2021-06-25" ministere="Ministère de la justice" nature="ARRETE" nor="JUST2118072A" num="" num_parution_jo="0158">
+<TITRE_TXT c_titre_court="Arrêté du 25 juin 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043771614">Arrêté du 25 juin 2021 autorisant la mise en œuvre d'un traitement automatisé de données à caractère personnel dénommé « Portalis contentieux prud'homal »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 juin 2021" debut="2021-07-10" fin="2025-02-06" id_txt="LEGITEXT000043774142">Arrêté du 25 juin 2021 autorisant la mise en œuvre d'un traitement automatisé de données à caractère personnel dénommé « Portalis contentieux prud'homal »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-07-10" etat="ABROGE" fin="2025-02-06" id="LEGIARTI000043774147" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043771619" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il est créé au ministère de la justice un traitement automatisé de données à caractère personnel, dénommé " Portalis contentieux prud'homal ".<br/>
+<br/>
+Ce traitement a pour finalités :<br/>
+<br/>
+1° L'enregistrement d'informations et de données à caractère personnel relatives aux procédures judiciaires au sein des conseils de prud'hommes, afin de faciliter la gestion et le suivi des dossiers de procédure devant les conseils de prud'hommes.<br/>
+<br/>
+A cet effet il permet :</p>
+<p>
+<br/>
+- le suivi des procédures devant les conseils de prud'hommes ;<br/>
+<br/>
+- l'édition des pièces de procédure et des décisions judiciaires ;<br/>
+<br/>
+- le contrôle des délais et l'audiencement de ces affaires ;<br/>
+<br/>
+- la tenue du répertoire général des affaires prévu à l'article 726 du code de procédure civile ;<br/>
+<br/>
+- la tenue du registre d'audience prévu à l'article 728 du code de procédure civile ;</p>
+<p>
+<br/>
+2° L'enregistrement des dépôts des actes pour lesquels la loi ou le règlement prévoient le dépôt au conseil de prud'hommes comme formalité ;<br/>
+<br/>
+3° La réalisation de statistiques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051132268" datesignatexte="2025-01-31" id="LEGIARTI000051135287" naturetexte="ARRETE" nortexte="JUST2500407A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 janvier 2025 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411157" naturetexte="CODE" nortexte="" num="726" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 726</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411159" naturetexte="CODE" nortexte="" num="728" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 728</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018617667</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/61/76/LEGIARTI000018617667.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2003-05-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000783973" date_publi="2003-04-19" date_signature="2003-03-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301276A" num="" num_parution_jo="0093">
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000783973">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2003-05-19" fin="2999-01-01" id_txt="LEGITEXT000005634282">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'une installation de production d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-05-19" fin="2999-01-01" id="LEGISCTA000006100440">Chapitre Ier : Prescriptions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2003-05-19" etat="MODIFIE_MORT_NE" fin="2003-05-08" id="LEGIARTI000006635231" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2003-05-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000018617667" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Arrêté du 23 avril 2008 JORF du 25 avril 2008 art. 25 : L'arrêté du 17 mars 2003 est abrogé sauf en tant qu'il concerne des demandes de raccordement et des modifications substantielles pour lesquelles le gestionnaire du réseau public de distribution d'électricité concerné a transmis au pétitionnaire une offre de raccordement antérieurement au 25 avril 2008.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les installations de production raccordées en basse tension ne doivent pas absorber d'énergie réactive.</p>
+<p>Pour les installations de production raccordées au réseau public de distribution HTA dont la puissance installée est inférieure ou égale à 1 MW, chaque génératrice doit pouvoir à ses bornes fournir une puissance réactive égale à 0,4 de sa puissance nominale apparente (en MVA).</p>
+<p>Pour les installations de production dont la puissance installée est supérieure à 1 MW et inférieure ou égale à 10 MW, chaque génératrice électrique doit pouvoir à ses bornes fournir une puissance réactive minimale égale à 0,5 de sa puissance nominale apparente et absorber une puissance réactive égale à 0,1 de sa puissance nominale apparente.</p>
+<p>Pour les installations de puissance installée supérieure à 10 MW, chaque génératrice électrique doit pouvoir à ses bornes fournir une puissance réactive minimale égale à 0,6 de sa puissance nominale apparente et absorber une puissance réactive égale à 0,2 de sa puissance nominale apparente.</p>
+<p>Si l'installation de production comporte des génératrices asynchrones, l'auto-alimentation et la fourniture de puissance réactive se font à l'aide de batteries de condensateurs. La puissance réactive fournie à la demande du gestionnaire de réseau par les batteries de condensateur associées aux génératrices ne pourra pas excéder 0,4 de leur puissance nominale apparente. Ces batteries peuvent être installées, après concertation, chez le producteur ou dans le poste HTB/HTA sur lequel est raccordée l'installation.</p>
+<p>La puissance réactive réellement fournie ou absorbée par le producteur dans les limites ci-dessus et le mode de régulation sont déterminés par le gestionnaire du réseau de distribution en fonction des impératifs d'exploitation du réseau auquel est raccordée l'installation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

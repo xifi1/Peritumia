@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006577127</ID>
+<ANCIEN_ID>PXXXXXXXXXX0632L000AXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/71/LEGIARTI000006577127.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>632</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-02-27</DATE_DEBUT>
+<DATE_FIN>2004-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121328">Livre IV : De quelques procédures particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-02-27" fin="2004-10-01" id="LEGISCTA000006138103">Titre Ier bis : Des contumaces</TITRE_TM>
+<TITRE_TM debut="2010-03-01" fin="2999-01-01" id="LEGISCTA000021450808">Titre Ier bis : De la question prioritaire de constitutionnalité</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1960-06-08" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006577124" num="632" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2000-12-31" id="LEGIARTI000006577125" num="632" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-12-31" etat="MODIFIE" fin="2002-02-27" id="LEGIARTI000006577126" num="632" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-02-27" etat="ABROGE" fin="2004-10-01" id="LEGIARTI000006577127" num="632" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Hors ce cas, il est procédé à la lecture de la décision de renvoi à la cour d'assises, de l'exploit de signification de l'ordonnance ayant pour objet la représentation du contumax et des procès-verbaux dressés pour en constater la publication et l'affichage.</p>
+<br/>
+<p>Après cette lecture, la cour, sur les réquisitions du procureur général, prononce sur la contumace.</p>
+<br/>
+<p>Si l'une des formalités prescrites par les articles 627-21 et 628 a été omise, la cour déclare nulle la procédure de contumace et ordonne qu'elle sera recommencée à partir du plus ancien acte illégal.</p>
+<br/>
+<p>Dans le cas contraire, la cour prononce sans l'assistance de jurés sur l'accusation. La cour statue ensuite sur les intérêts civils.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339261" datesignatexte="1958-12-23" id="JORFTEXT000000339261" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1296" sens="source" typelien="CODIFICATION">Ordonnance 58-1296 1958-12-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000776756" datesignatexte="2002-02-26" id="LEGIARTI000006208630" naturetexte="LOI" nortexte="JUSX0205311L" num="1" numtexte="2002-268" sens="source" typelien="MODIFICATION">Loi n°2002-268 du 26 février 2002 - art. 1 () JORF 27 février 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000249995" datesignatexte="2004-03-09" id="LEGIARTI000006494434" naturetexte="LOI" nortexte="JUSX0300028L" num="156" numtexte="2004-204" sens="source" typelien="ABROGATION">Loi n°2004-204 du 9 mars 2004 - art. 156 () JORF 10 mars 2004 en vigueur le 1er octobre 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577171" naturetexte="CODE" nortexte="" num="627-21" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 627-21 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577111" naturetexte="CODE" nortexte="" num="628" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 628 (M)</LIEN>
+</LIENS>
+</ARTICLE>

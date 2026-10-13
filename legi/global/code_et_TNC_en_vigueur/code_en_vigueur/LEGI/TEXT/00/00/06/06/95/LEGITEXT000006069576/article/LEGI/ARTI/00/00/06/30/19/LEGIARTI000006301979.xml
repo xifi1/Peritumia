@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006301979</ID>
+<ANCIEN_ID>FAAEXXXXXXX0189AAXXXXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/19/LEGIARTI000006301979.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>189</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-08-31</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069576" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe IV, CGIANIV." debut="1975-12-31" fin="2999-01-01" id_txt="LEGITEXT000006069576">Code général des impôts, annexe IV</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006084224">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006114478">Chapitre premier : Paiement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133823">Section II : Taxes sur le chiffre d'affaires et taxes assimilées</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1991-06-24" id="LEGIARTI000006301976" num="189" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-06-24" etat="MODIFIE" fin="1998-04-22" id="LEGIARTI000006301977" num="189" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-04-22" etat="MODIFIE" fin="2004-08-31" id="LEGIARTI000006301978" num="189" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-08-31" etat="ABROGE" fin="2025-01-01" id="LEGIARTI000006301979" num="189" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application des articles 1692 à 1696 du code général des impôts, le redevable peut, sauf disposition contraire, se libérer soit en numéraire, soit au moyen de chèque bancaire ou postal suivant les modalités fixées aux articles 199 à 204, soit par virement opéré au compte de chèques postaux du receveur des impôts compétent. </p>
+<p>Il peut également se libérer au moyen d'un mandat compte émis au profit de ce même receveur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 2004-10-08</LIEN>
+<LIEN cidtexte="JORFTEXT000000797800" datesignatexte="2004-03-25" id="LEGIARTI000006323280" naturetexte="ORDONNANCE" nortexte="ECOX0400020R" num="15" numtexte="2004-281" sens="source" typelien="MODIFICATION">Ordonnance n°2004-281 du 25 mars 2004 - art. 15 () JORF 27 mars 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000049796799" datesignatexte="2024-06-26" id="LEGIARTI000049801385" naturetexte="DECRET" nortexte="ECOE2319440D" num="9" numtexte="2024-610" sens="cible" typelien="ABROGE">Décret n°2024-610 du 26 juin 2024 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000049826613" naturetexte="CODE" nortexte="" num="193" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe IV, CGIANIV. - art. 193 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000006301998" naturetexte="CODE" nortexte="" num="199" numtexte="" sens="source" typelien="CITATION">Code général des impôts, annexe IV, CGIANIV. - art. 199</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006313598" naturetexte="CODE" nortexte="" num="1692" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1692</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025622771</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/62/27/LEGIARTI000025622771.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R10-21</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-04-01</DATE_DEBUT>
+<DATE_FIN>2015-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-05-21" fin="2999-01-01" id="LEGISCTA000006118613">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006136656">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006150699">Chapitre II : Régime juridique.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-03-26" fin="2999-01-01" id="LEGISCTA000006165962">Section 3 : Protection de la vie privée des utilisateurs de réseaux et services de communications électroniques.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-12-23" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000006466377" num="R10-21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-04-01" etat="ABROGE" fin="2015-01-01" id="LEGIARTI000025622771" num="R10-21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les surcoûts identifiables et spécifiques supportés par les opérateurs et personnes mentionnés au II de l'article L. 34-1 pour la fourniture des données prévue par l'article L. 34-1-1 font l'objet d'un remboursement par l'Etat par référence aux tarifs et selon des modalités fixés par un arrêté conjoint du ministre de l'intérieur et des ministres chargés du budget et des communications électroniques.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025597103" datesignatexte="2012-03-30" id="LEGIARTI000025599282" naturetexte="DECRET" nortexte="INDI1134028D" num="7" numtexte="2012-436" sens="cible" typelien="MODIFIE">Décret n°2012-436
+ du 30 mars 2012 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000025623161" datesignatexte="2012-03-26" id="LEGIARTI000028053181" naturetexte="ARRETE" nortexte="INDZ1209002A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 26 mars 2012 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000029958091" datesignatexte="2014-12-24" id="LEGIARTI000029966742" naturetexte="DECRET" nortexte="PRMD1422750D" num="2" numtexte="2014-1576" sens="cible" typelien="ABROGE">DÉCRET n°2014-1576 du 24 décembre 2014 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000036486246" datesignatexte="2018-01-12" id="LEGIARTI000036496543" naturetexte="ARRETE" nortexte="PRMX1733251A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 janvier 2018 - art. 3</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006070763" datesignatexte="1962-03-12" id="LEGITEXT000006070763" naturetexte="DECRET" nortexte="" num="" numtexte="62-274" sens="source" typelien="CODIFICATION">Décret n°62-274 du 12 mars 1962</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465770" naturetexte="CODE" nortexte="" num="L34-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L34-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465793" naturetexte="CODE" nortexte="" num="L34-1-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L34-1-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000046951548</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/46/95/15/LEGITEXT000046951548.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000046949710</CID>
+<NUM/>
+<NUM_PARUTION>0007</NUM_PARUTION>
+<NUM_SEQUENCE>7</NUM_SEQUENCE>
+<NOR>IOMD2233218A</NOR>
+<DATE_PUBLI>2023-01-08</DATE_PUBLI>
+<DATE_TEXTE>2023-01-05</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-01-09</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0007 du 8 janvier 2023</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000046949710" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2023-01-09" fin="2999-01-01" id="LEGITEXT000046951548" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000046949715" debut="2023-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046951553" niv="1" url="/LEGI/SCTA/00/00/46/95/15/LEGISCTA000046951553.xml">Chapitre Ier : Dispositions relatives à la formation professionnelle des agents exerçant une activité privée de sécurité</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046949716" debut="2023-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046951554" niv="1" url="/LEGI/SCTA/00/00/46/95/15/LEGISCTA000046951554.xml">Chapitre II : Dispositions relatives à la formation professionnelle des dirigeants et des agents exerçant une activité de recherches privées</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046949717" debut="2023-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046951555" niv="1" url="/LEGI/SCTA/00/00/46/95/15/LEGISCTA000046951555.xml">Chapitre III : Dispositions relatives à la formation professionnelle des agents exerçant une activité de surveillance humaine ou de gardiennage dans le cadre de manifestations sportives, récréatives, culturelles ou économiques rassemblant plus de 300 personnes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046949718" debut="2023-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046951556" niv="1" url="/LEGI/SCTA/00/00/46/95/15/LEGISCTA000046951556.xml">Chapitre IV : Dispositions relatives à l'outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046949719" debut="2023-01-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046951557" niv="1" url="/LEGI/SCTA/00/00/46/95/15/LEGISCTA000046951557.xml">Chapitre V : Dispositions transitoires et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

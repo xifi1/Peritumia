@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037386239</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/38/62/LEGIARTI000037386239.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L6351-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006112874">Partie législative  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006132349">Sixième partie : La formation professionnelle tout au long de la vie </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2019-01-01" id="LEGISCTA000006145422">Livre III : La formation professionnelle continue </TITRE_TM>
+<TITRE_TM debut="2019-01-01" fin="2999-01-01" id="LEGISCTA000037385671">Livre III : La formation professionnelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006160828">Titre V : Organismes de formation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006178213">Chapitre Ier : Déclaration d'activité.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-11-26" fin="2999-01-01" id="LEGISCTA000021343598">Section 2 : Régime juridique de la déclaration d'activité </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-05-01" etat="MODIFIE" fin="2009-11-26" id="LEGIARTI000006904392" num="L6351-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-11-26" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000021343614" num="L6351-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037386239" num="L6351-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'enregistrement de la déclaration d'activité peut être refusé de manière motivée, avec indication des modalités de recours, par décision de l'autorité administrative dans les cas suivants : </p>
+<p>1° Les prestations prévues à la première convention de formation professionnelle ou au premier contrat de formation professionnelle ne correspondent pas aux actions mentionnées à l'article L. 6313-1 ; </p>
+<p>2° Les dispositions du chapitre III du présent titre relatives à la réalisation des actions de formation ne sont pas respectées ; </p>
+<p>3° Les statuts de l'organisme ne mentionnent pas expressément dans leur objet l'activité de formation en apprentissage, conformément à l'article L. 6231-5 ; </p>
+<p>4° L'une des pièces justificatives n'est pas produite.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037367660" datesignatexte="2018-09-05" id="LEGIARTI000044981980" naturetexte="LOI" nortexte="MTRX1808061L" num="24" numtexte="2018-771" sens="cible" typelien="MODIFIE">LOI n°2018-771 du 5 septembre 2018 - art. 24 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904065" naturetexte="CODE" nortexte="" num="L6231-5" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L6231-5 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904130" naturetexte="CODE" nortexte="" num="L6313-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L6313-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000037386232" naturetexte="CODE" nortexte="" num="L6351-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L6351-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904425" naturetexte="CODE" nortexte="" num="L6355-3" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L6355-3 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651129" naturetexte="CODE" nortexte="" num="L920-4" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. L920-4 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail L920-4 3 phrase 6</LIEN>
+</LIENS>
+</ARTICLE>

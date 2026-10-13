@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006579193</ID>
+<ANCIEN_ID>RAA0XXXXXXX0001AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/91/LEGIARTI000006579193.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1960-08-07</DATE_DEBUT>
+<DATE_FIN>1986-01-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-09-21" id="LEGISCTA000006098247">Livre Ier : Régime du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1992-12-12" id="LEGISCTA000006121347">Titre Ier : De l'aménagement foncier</TITRE_TM>
+<TM>
+<TITRE_TM debut="1960-08-07" fin="1986-10-03" id="LEGISCTA000006138174">Chapitre Ier : Des commissions communales et départementales d'aménagement foncier</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1960-08-07" etat="MODIFIE" fin="1986-01-03" id="LEGIARTI000006579193" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-03" etat="ABROGE" fin="1992-11-12" id="LEGIARTI000006579194" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'aménagement foncier agricole et rural a pour objet, dans le cadre des dispositions du titre Ier de la loi n° 60-808 du 5 août 1960 et notamment de son article 7, d'assurer une structure des propriétés et des exploitations agricoles et forestières conforme à une utilisation rationnelle des terres et des bâtiments, compte tenu en particulier de la nature des sols et de leur conservation, de leur vocation culturale, des techniques agricoles et de leur évolution, du milieu humain et du peuplement rural, de l'économie générale du pays et de l'économie propre du terroir considéré.<br/>
+<br/>   L'aménagement foncier est réalisé notamment par :<br/>
+<br/>   - une nouvelle répartition parcellaire des terres et des bâtiments au moyen du remembrement, des cessions et échanges des droits de propriété et d'exploitation ;<br/>
+<br/>   - l'exécution de travaux d'infrastructure nécessaires à l'aménagement des terres, tels les travaux connexes au remembrement et tous autres de nature à améliorer rationnellement la productivité ;<br/>
+<br/>   - la mise en valeur des terres incultes récupérables et le boisement ;<br/>
+<br/>   - l'encouragement aux diverses formes de groupements volontaires de propriétés et d'exploitations, ainsi qu'à l'agrandissement des exploitations non rentables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1941-03-09 art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000508777" datesignatexte="1960-08-05" id="JORFTEXT000000508777" naturetexte="LOI" nortexte="" num="" numtexte="60-808" sens="source" typelien="CITATION">Loi 60-808 1960-08-05 art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000000508777" datesignatexte="1960-08-05" id="LEGIARTI000006600681" naturetexte="LOI" nortexte="" num="13" numtexte="60-808" sens="source" typelien="MODIFICATION">Loi n°60-808 du 5 août 1960 - art. 13 () JORF 7 août 1960</LIEN>
+</LIENS>
+</ARTICLE>

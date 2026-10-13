@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006354973</ID>
+<ANCIEN_ID>MEAXXXXXXXX2X187R00AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/35/49/LEGIARTI000006354973.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R187</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-04-04</DATE_DEBUT>
+<DATE_FIN>2006-10-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-16" fin="2999-01-01" id="LEGISCTA000006115485">Livre IV : Election des conseillers régionaux et des conseillers à l'Assemblée de Corse</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-16" fin="2999-01-01" id="LEGISCTA000006134827">Titre Ier : Election des conseillers régionaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-16" fin="2999-01-01" id="LEGISCTA000006148606">Chapitre VIII : Opérations de vote</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-11-26" etat="MODIFIE" fin="1991-07-16" id="LEGIARTI000006354971" num="R187" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-07-16" etat="MODIFIE" fin="2001-04-04" id="LEGIARTI000006354972" num="R187" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-04-04" etat="ABROGE" fin="2006-10-13" id="LEGIARTI000006354973" num="R187" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   N'entrent pas en compte dans le résultat du dépouillement :<br/>
+ - les bulletins établis au nom d'une liste qui n'a pas fait l'objet de la publication prévue à l'article R. 184 ;<br/>
+ - les bulletins non conformes aux dispositions de l'article R. 186 ;<br/>
+ - les bulletins comportant adjonction ou suppression de nom ou modification de l'ordre de présentation des candidats ;<br/>
+ - les bulletins manuscrits ;<br/>
+ - les circulaires utilisées comme bulletin.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret 64-1087 1964-10-27 JORF 28 OCTOBRE 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000000354134" datesignatexte="1991-07-15" id="JORFTEXT000000354134" naturetexte="DECRET" nortexte="INTA9100263D" num="" numtexte="91-653" sens="source" typelien="SPEC_APPLI">Décret 91-653 1991-07-15 art. 16</LIEN>
+<LIEN cidtexte="JORFTEXT000000221178" datesignatexte="2001-04-02" id="LEGIARTI000006356945" naturetexte="DECRET" nortexte="INTA0100065D" num="16" numtexte="2001-284" sens="source" typelien="MODIFICATION">Décret n°2001-284 du 2 avril 2001 - art. 16 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000615148" datesignatexte="2006-10-11" id="LEGIARTI000006402520" naturetexte="DECRET" nortexte="INTA0600221D" num="13" numtexte="2006-1244" sens="source" typelien="ABROGATION">Décret n°2006-1244 du 11 octobre 2006 - art. 13 () JORF 13 octobre 2006</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354961" naturetexte="CODE" nortexte="" num="R184" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R184 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354968" naturetexte="CODE" nortexte="" num="R186" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R186 (M)</LIEN>
+</LIENS>
+</ARTICLE>

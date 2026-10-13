@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006065059</ID>
+<ANCIEN_ID>MSHCT</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/50/LEGITEXT000006065059.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000508392</CID>
+<NUM>85-643</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1985-06-28</DATE_PUBLI>
+<DATE_TEXTE>1985-06-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2020-05-14</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000508392" num="85-643"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1985-06-28" fin="2999-01-01" id="LEGITEXT000006065059" num="85-643"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006086422" debut="1985-06-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086422" niv="1" url="/LEGI/SCTA/00/00/06/08/64/LEGISCTA000006086422.xml">TITRE I : Des centres départementaux de gestion de la fonction publique territoriale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086424" debut="1985-06-28" etat="ABROGE" fin="1985-11-24" id="LEGISCTA000006086424" niv="1" url="/LEGI/SCTA/00/00/06/08/64/LEGISCTA000006086424.xml">TITRE II : Des centres régionaux de gestion.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086424" debut="2020-05-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041874606" niv="1" url="/LEGI/SCTA/00/00/41/87/46/LEGISCTA000041874606.xml">TITRE II : Dispositions particulières aux centres interdépartementaux de gestion constitués en application de l'article 18-3 de la loi du 26 janvier 1984</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086426" debut="1985-11-24" etat="ABROGE" fin="1988-02-19" id="LEGISCTA000006086426" niv="1" url="/LEGI/SCTA/00/00/06/08/64/LEGISCTA000006086426.xml">TITRE III : Des centres interdépartementaux de gestion de la région    d'Ile-de-France et du centre unique de gestion de Paris</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086427" debut="1988-02-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086427" niv="1" url="/LEGI/SCTA/00/00/06/08/64/LEGISCTA000006086427.xml">TITRE III : Des centres interdépartementaux de gestion de la région d'Ile-de-France</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000030052649" debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030052652" niv="1" url="/LEGI/SCTA/00/00/30/05/26/LEGISCTA000030052652.xml">TITRE IV : Du centre de gestion unique compétent sur les territoires du département du Rhône et de la métropole de Lyon</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086425" debut="1985-06-28" etat="ABROGE" fin="1985-11-24" id="LEGISCTA000006086425" niv="1" url="/LEGI/SCTA/00/00/06/08/64/LEGISCTA000006086425.xml">TITRE III : Des centres interdépartementaux de gestion de la région d'Ile-de-France, du centre unique de gestion de Paris et des centres de gestion institués dans les départements d'outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086428" debut="1985-06-28" etat="ABROGE" fin="1988-02-19" id="LEGISCTA000006086428" niv="1" url="/LEGI/SCTA/00/00/06/08/64/LEGISCTA000006086428.xml">TITRE IV : Du centre national de gestion de la fonction publique territoriale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086429" debut="1985-06-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086429" niv="1" url="/LEGI/SCTA/00/00/06/08/64/LEGISCTA000006086429.xml">TITRE V : Dispositions transitoires.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

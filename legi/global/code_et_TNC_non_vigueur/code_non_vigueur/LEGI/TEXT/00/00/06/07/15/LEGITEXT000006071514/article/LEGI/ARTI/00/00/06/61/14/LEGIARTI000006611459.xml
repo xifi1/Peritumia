@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006611459</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X134R04AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/14/LEGIARTI000006611459.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*134-4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2005-11-25</DATE_DEBUT>
+<DATE_FIN>2006-07-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121948">Livre Ier : Régime forestier.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138715">Titre III : Forêts et terrains à boiser du domaine de l'Etat.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006152887">Chapitre IV : Ventes de coupes ou produits de coupes.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-11-25" fin="2012-07-01" id="LEGISCTA000006168969">Section 2 : Procédures de vente</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-02-07" etat="MODIFIE" fin="2005-11-25" id="LEGIARTI000006611458" num="R*134-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-11-25" etat="MODIFIE" fin="2006-07-14" id="LEGIARTI000006611459" num="R*134-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-07-14" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006611460" num="R134-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Un règlement des ventes est adopté par le conseil d'administration de l'Office national des forêts sur proposition du directeur général. Il précise le déroulement des ventes selon la procédure choisie par le représentant habilité de l'office en application de l'article R.* 134-1.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000857976" datesignatexte="1973-03-12" id="JORFTEXT000000857976" naturetexte="DECRET" nortexte="" num="" numtexte="73-349" sens="source" typelien="CONCORDANCE">Décret 73-349 1973-03-12 art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret 79-114 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000634269" datesignatexte="2005-11-23" id="JORFTEXT000000634269" naturetexte="DECRET" nortexte="AGRF0501280D" num="" numtexte="2005-1445" sens="source" typelien="MODIFICATION">Décret 2005-1445 2005-11-23 art. 2 I, II JORF 25 novembre 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000000634269" datesignatexte="2005-11-23" id="LEGIARTI000006246766" naturetexte="DECRET" nortexte="AGRF0501280D" num="2" numtexte="2005-1445" sens="source" typelien="MODIFICATION">Décret n°2005-1445 du 23 novembre 2005 - art. 2 () JORF 25 novembre 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006611449" naturetexte="CODE" nortexte="" num="R*134-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. R*134-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006611817" naturetexte="CODE" nortexte="" num="R144-6" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R144-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000019765738" naturetexte="CODE" nortexte="" num="R172-1" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R172-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000019765724" naturetexte="CODE" nortexte="" num="R172-2" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R172-2 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006517851</ID>
+<ANCIEN_ID>PKXXXXXXXXX2X061R31A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/78/LEGIARTI000006517851.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R61-31</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-09-26</DATE_DEBUT>
+<DATE_FIN>1994-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006095548">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006120203">Livre V : Des procédures d'exécution.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-01-01" fin="1994-03-01" id="LEGISCTA000006137423">Titre V : Le travail d'intérêt général</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-01-01" fin="1994-03-01" id="LEGISCTA000006151030">Chapitre III : Dispositions applicables aux condamnations prononcées par les juridictions pour mineurs.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-01" etat="MODIFIE" fin="1987-09-26" id="LEGIARTI000006517850" num="R61-31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-09-26" etat="ABROGE" fin="1994-03-01" id="LEGIARTI000006517851" num="R61-31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006517852" num="R61-31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Le jeune condamné au travail d'intérêt général doit se soumettre aux mesures de contrôles suivantes.<br/>
+    1° Répondre aux convocations du juge des enfants et de l'éducateur ou du service désigné conformément à l'article R. 61-32.    2° Se soumettre à l'examen médical prévu par l'article R. 61-18 ;<br/>
+    3° Informer le juge des enfants de tout changement d'emploi ou de résidence ou de tout déplacement qui ferait obstacle à l'exécution de travaux d'intérêt général selon les modalités fixées.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305974" datesignatexte="1959-02-23" id="JORFTEXT000000305974" naturetexte="DECRET" nortexte="" num="" numtexte="59-318" sens="source" typelien="CODIFICATION">Décret 59-318 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000313125" datesignatexte="1987-09-22" id="JORFTEXT000000313125" naturetexte="DECRET" nortexte="JUSX8798451D" num="" numtexte="87-777" sens="source" typelien="MODIFICATION">Décret 87-777 1987-09-22 art. 2 JORF 26 septembre 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000729725" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="ABROGATION">Décret 93-726 1993-03-29 art. 9 JORF 30 mars 1993 en vigueur le 1er mars 1994</LIEN>
+
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045491886" naturetexte="CODE" nortexte="" num="R544-10" numtexte="" sens="cible" typelien="CITATION">Code pénitentiaire - art. R544-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517821" naturetexte="CODE" nortexte="" num="R61-18" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. R61-18 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517853" naturetexte="CODE" nortexte="" num="R61-32" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. R61-32 (M)</LIEN>
+</LIENS>
+</ARTICLE>

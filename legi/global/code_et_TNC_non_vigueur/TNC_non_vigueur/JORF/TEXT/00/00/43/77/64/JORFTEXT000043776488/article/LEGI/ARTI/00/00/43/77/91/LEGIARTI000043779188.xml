@@ -1,0 +1,686 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043779188</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/77/91/LEGIARTI000043779188.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-07-12</DATE_DEBUT>
+<DATE_FIN>2024-04-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043776488" date_publi="2021-07-11" date_signature="2021-07-07" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTE2031493A" num="" num_parution_jo="0160">
+<TITRE_TXT c_titre_court="Arrêté du 7 juillet 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043776488">Arrêté du 7 juillet 2021 définissant les références techniques relatives à la continuité des radiocommunications dans les tunnels pour les services publics qui concourent aux missions de sécurité civile</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 juillet 2021" debut="2021-07-12" fin="2024-04-20" id_txt="LEGITEXT000043779176">Arrêté du 7 juillet 2021 définissant les références techniques relatives à la continuité des radiocommunications dans les tunnels pour les services publics qui concourent aux missions de sécurité civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-07-12" fin="2024-04-20" id="LEGISCTA000043779187">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-07-12" etat="ABROGE" fin="2024-04-20" id="LEGIARTI000043779188" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043776522" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE TECHNIQUE<br/>
+<br/>
+SOMMAIRE</p>
+<div>
+<p>
+<br/>
+I. INTRODUCTION<br/>
+<br/>
+I.1 Définitions - glossaire<br/>
+<br/>
+I.2 Caractéristiques techniques de l'INPT<br/>
+<br/>
+I.3 Valeurs de références<br/>
+<br/>
+II. VERIFICATION DE LA CONTINUITE DES RADIOCOMMUNICATIONS DANS LES TUNNELS<br/>
+<br/>
+II.1 Critères de vérification<br/>
+<br/>
+II.2 Appréciation de la couverture des abords de l'ouvrage par l'INPT<br/>
+<br/>
+II.3 Conditions de mesures<br/>
+<br/>
+2.3.1 Conditions de mesure en mode relayé (sans dispositif de prolongement de l'INPT)<br/>
+<br/>
+a) Généralités :<br/>
+<br/>
+b) Tunnels routiers, pour TPGU et ferroviaires :<br/>
+<br/>
+c) Tunnels fluviaux :<br/>
+<br/>
+2.3.2 Conditions de mesure en mode direct<br/>
+<br/>
+a) Généralités :<br/>
+<br/>
+b) Tunnels routiers, pour TPGU et ferroviaires :<br/>
+<br/>
+c) Tunnels fluviaux :<br/>
+<br/>
+II.4 Objectif de performance<br/>
+<br/>
+III. REALISATION DE LA CONTINUITE DES COMMUNICATIONS AU MOYEN D'UNE INSTALLATION TECHNIQUE FIXE DANS LES TUNNELS<br/>
+<br/>
+III.1 Généralités<br/>
+<br/>
+III.2 Cas d'un ouvrage dont les abords sont couverts par l'INPT<br/>
+<br/>
+3.2.1. Spécifications fonctionnelles et techniques de l'installation<br/>
+<br/>
+3.2.2. Vérification de la continuité des communications<br/>
+<br/>
+Sens descendant<br/>
+<br/>
+Sens montant<br/>
+<br/>
+a) Critères de vérification<br/>
+<br/>
+b) Généralités<br/>
+<br/>
+c) Mesures<br/>
+<br/>
+III.3 Cas d'un ouvrage dont les abords ne sont pas couverts par l'INPT<br/>
+<br/>
+3.3.1. Spécifications fonctionnelles et techniques de l'installation<br/>
+<br/>
+3.3.2. Vérification de la continuité des communications<br/>
+<br/>
+III.4 Référentiel de mesures<br/>
+<br/>
+a) Tunnel sans Système de retransmission du signal INPT<br/>
+<br/>
+b) Tunnel avec Système de retransmission du signal INPT<br/>
+<br/>
+III.5 Vérification de mise en service et contrôles périodiques<br/>
+<br/>
+III.6 Continuité des communications en situation dégradée<br/>
+<br/>
+III.7 Exigences environnementales<br/>
+<br/>
+IV. APPENDICE A L'ANNEXE TECHNIQUE</p>
+</div>
+<p>
+<br/>
+I. INTRODUCTION</p>
+<p>
+<br/>
+I.1. Définitions et glossaire<br/>
+<br/>
+AUT : architecture unique des transmissions, regroupe l'ensemble des règles et normes techniques.<br/>
+<br/>
+dB : décibel, unité de mesure du ratio entre deux signaux.<br/>
+<br/>
+dBi : unité de mesure exprimant le gain (ou l'affaiblissement) d'une antenne par rapport à une source isotrope.<br/>
+<br/>
+dBm : unité de mesure exprimant une puissance par rapport à une référence de 1mW.<br/>
+<br/>
+DGSCGC : direction générale de la sécurité civile et de la gestion des crises.<br/>
+<br/>
+INPT : Infrastructure nationale partageable des transmissions qui se décline suivant l'un des trois modes définis ci-dessous (mode direct, mode relayé et relais indépendant fixe).<br/>
+<br/>
+Mode direct : mode de communication radio établi directement de terminal radio à terminal radio sans l'appui d'une quelconque infrastructure.<br/>
+<br/>
+Mode relayé : mode de communication radio s'appuyant sur une infrastructure ou un équipement dédié au relayage des communications.<br/>
+<br/>
+Point de rupture : endroit où un sinistre impacte le dispositif de transport et de diffusion des signaux radioélectriques.<br/>
+<br/>
+Radiocommunication : appelée aussi communication radioélectrique.<br/>
+<br/>
+RIF : relais indépendant fixe. Élément actif offrant un service de communications TETRAPOL.<br/>
+<br/>
+Sens descendant : Sens de la transmission de l'infrastructure vers l'équipement terminal.<br/>
+<br/>
+Sens montant : Sens de la transmission de l'équipement terminal vers l'infrastructure.<br/>
+<br/>
+Services de secours : Pompier, Gendarmerie, Police, …<br/>
+<br/>
+SIS : service d'incendie et de secours. Dénomination regroupant les services départementaux d'incendie et de secours, la brigade de sapeurs-pompiers de Paris et le bataillon des marins-pompiers de Marseille.<br/>
+<br/>
+TETRAPOL : Norme, définissant le système cellulaire numérique de radiocommunications à ressources partagées, utilisée pour l'INPT.<br/>
+<br/>
+TPGU : Transports publics guidés urbains<br/>
+<br/>
+I.2. Caractéristiques techniques de l'INPT<br/>
+<br/>
+Les caractéristiques essentielles de l'infrastructure nationale partageable des transmissions (INPT) sont les suivantes :</p>
+<p>
+<br/>
+- bandes de fréquences utilisées : comprises entre 380 et 430MHz ;<br/>
+<br/>
+- technologie : TETRAPOL à partir de la version V35 ;<br/>
+<br/>
+- modulation utilisée : GMSK (Gaussian Minimum Shift Keying) ;<br/>
+<br/>
+- espacement des canaux : 10 kHz ;<br/>
+<br/>
+- largeur du canal mesuré : 10 kHz.</p>
+<p>
+<br/>
+I.3. Valeurs de référence</p>
+<p>
+<br/>
+- caractéristiques des antennes utilisées pour les mesures : omnidirectionnelle, gain 0 dBi(1), polarisation verticale ;<br/>
+<br/>
+- puissance isotrope rayonnée équivalente : +33 dBm (2 W) ;<br/>
+<br/>
+- modulation du signal : signal non modulé pour les mesures ;<br/>
+<br/>
+- fréquences utilisées pour les mesures :<br/>
+<br/>
+- en mode direct : 409,975 MHz(2);<br/>
+<br/>
+- en mode relayé : valeur communiquée par le service des systèmes d'information et de communication territorialement compétent ;</p>
+<p>
+<br/>
+- niveau de référence du signal exploitable dans le sens descendant : - 95 dBm ;<br/>
+<br/>
+- niveau de référence du rapport signal sur bruit : 12 dB ;<br/>
+<br/>
+- niveau de référence du signal exploitable dans le sens montant : +6 dB au-dessus du bruit<br/>
+<br/>
+- hauteur de référence des antennes de mesure : 1,50 m (± 10 %) par rapport au sol ;<br/>
+<br/>
+- mesure de bruit : La mesure de bruit radio est réalisée dans un canal de 10 kHz (RBW = 10 kHz).</p>
+<p>
+<br/>
+(1) La valeur de 2 dBi est admise sous réserve qu'il en soit tenu compte dans le calcul des résultats.<br/>
+<br/>
+(2) L'utilisation de cette fréquence à des fins de mesures doit faire l'objet d'un accord préalable délivré par le SIS territorialement compétent.</p>
+<p>
+<br/>
+II. VÉRIFICATION DE LA CONTINUITÉ DES RADIOCOMMUNICATIONS DANS LES TUNNELS</p>
+<p>
+<br/>
+II.1. Critères de vérification<br/>
+<br/>
+Les vérifications sont effectuées ouvrages fermés ou ouverts à la circulation, en fonction des contraintes de l'exploitant. Les vérifications sont conformes aux conditions ci-après définies.<br/>
+<br/>
+Les points de vérification sont répartis comme suit :</p>
+<p>
+<br/>
+- dans les parties linéaires des ouvrages, incluant notamment les tunnels, les galeries de sécurité, les liaisons inter-tunnels et les aménagements pour l'évacuation des usagers : il est procédé à un point de vérification tous les 10 m (± 20 %) aussi près que possible de l'axe longitudinal médian des parties linéaires considérées(3) ;<br/>
+<br/>
+- dans les parties non linéaires des ouvrages :<br/>
+<br/>
+- pour les zones de déploiement et de commandement, les accès pour les services de secours et les abris il est procédé à un point de vérification pour 100 m2 (± 20 %) de surface ou à un point de vérification par local ou zone lorsque sa surface est inférieure à 100 m2 ;<br/>
+<br/>
+- pour les autres parties non linéaires des ouvrages, il est procédé à un point de vérification par tranche de 100 m2 (± 20 %) de surface.</p>
+<p>
+<br/>
+Les parties dont la hauteur sous plafond est inférieure à 1,50 m et les parties non linéaires, non mentionnées ci-dessus et dont la surface est inférieure à 100 m2, ne sont pas soumises à vérification.<br/>
+<br/>
+3 Ces vérifications peuvent être effectuées dans des véhicules. Si les valeurs de référence ne sont pas respectées, la vérification devra être faite en mode piéton.<br/>
+<br/>
+II.2. Appréciation de la couverture des abords de l'ouvrage par l'INPT<br/>
+<br/>
+Les abords de l'ouvrage sont considérés comme couverts lorsque :</p>
+<p>
+<br/>
+- au moins une zone (tête du tunnel et accès pour les services de secours), est couverte par l'INPT ;<br/>
+<br/>
+- les niveaux de puissance radioélectrique émis par l'INPT, mesurés à chacune des issues susvisées, sont supérieurs ou égaux au niveau de référence du signal exploitable augmenté de 10 dB (soit -85 dBm) et supérieurs ou égaux au niveau de référence du rapport signal sur bruit.</p>
+<p>
+<br/>
+Ces mesures sont réalisées dans les conditions suivantes :</p>
+<p>
+<br/>
+- caractéristiques des antennes utilisées pour les mesures : omnidirectionnelle, gain 0 dBi(1), polarisation verticale.<br/>
+<br/>
+- fréquence utilisée pour les mesures : Valeur communiquée par le service des systèmes d'information et de communication territorialement compétent.<br/>
+<br/>
+- position de l'antenne de mesure :<br/>
+<br/>
+- tunnels routiers, pour TPGU et ferroviaires : A 1,50 mètre (± 10 %) du sol, à 10 mètres (± 10 %) dans l'axe médian de chacune des issues susvisées.<br/>
+<br/>
+- tunnels fluviaux : A 1,00 mètre (± 10 %) de la surface du cours d'eau, à 10 mètres (± 10 %) dans l'axe médian de chacune des issues susvisées ou, sur un quai du cours d'eau.</p>
+<p>
+<br/>
+(1) La valeur de 2 dBi est admise sous réserve qu'il en soit tenu compte dans le calcul des résultats.</p>
+<p>
+<br/>
+II.3. Conditions de mesure<br/>
+<br/>
+Préambule : Lorsque la configuration de l'ouvrage permet d'envisager la continuité des communications sans dispositif de prolongement de l'INPT, les mesures sont à réaliser selon les modalités ci-après définies.<br/>
+<br/>
+2.3.1 Conditions de mesure en mode relayé (sans dispositif de prolongement de l'INPT<br/>
+<br/>
+Les conditions de mesure de la continuité en mode relayé dans les ouvrages sont fixées comme suit :<br/>
+<br/>
+a) Généralités :<br/>
+<br/>
+Préambule : Cette mesure est effectuée dans le 2 sens (ascendant et descendant).<br/>
+<br/>
+Fréquence utilisée pour les mesures : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+b) Tunnels routiers, pour TPGU et ferroviaires :<br/>
+<br/>
+Positions de l'antenne de réception :</p>
+<p>
+<br/>
+- plan vertical : Voir § 1.3 Hauteur de référence des antennes de mesure.<br/>
+<br/>
+- plan horizontal : Voir § 2.1 Critères de vérification.</p>
+<p>
+<br/>
+Niveaux exigés :</p>
+<p>
+<br/>
+- niveau du signal exploitable : niveau de référence augmenté de 10 dB soit - 85 dBm(1) ;<br/>
+<br/>
+- niveau du rapport signal sur bruit : niveau de référence.</p>
+<p>
+<br/>
+c) Tunnels fluviaux :<br/>
+<br/>
+Positions de l'antenne de réception :</p>
+<p>
+<br/>
+- Plan vertical : Voir § 1.3 Hauteur de référence des antennes de mesure.<br/>
+<br/>
+- Plan horizontal : Voir § 2.1 Critères de vérification ou sur un quai du cours d'eau.</p>
+<p>
+<br/>
+Niveaux exigés :</p>
+<p>
+<br/>
+- niveau du signal exploitable : niveau de référence ;<br/>
+<br/>
+- niveau du rapport signal sur bruit : niveau de référence.</p>
+<p>
+<br/>
+(1)Cette exigence vise à prendre en compte la potentialité de la présence d'obstacles multiples (véhicules, trains, …).</p>
+<p>
+<br/>
+2.3.2 Conditions de mesure en mode direct<br/>
+<br/>
+Les conditions de mesure de la continuité en mode direct dans les ouvrages sont fixées comme suit :<br/>
+<br/>
+a) Généralités :<br/>
+<br/>
+Préambule : Cette mesure n'est effectuée que dans le sens "extérieur vers ouvrage".<br/>
+<br/>
+Position de l'antenne d'émission :</p>
+<p>
+<br/>
+- tunnels routiers, pour TPGU et ferroviaires : A 1,50 mètre (± 10 %) du sol, dans l'axe médian du tube, à 50 mètres (± 10 %) de chacune des issues.<br/>
+<br/>
+- tunnels fluviaux : A 1,00 mètre (± 10 %) de la surface, dans l'axe médian du cours d'eau, à 50 mètres (± 10 %) de chacune des issues ou, sur un quai du cours d'eau.</p>
+<p>
+<br/>
+Puissance isotrope rayonnée équivalente : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+Modulation du signal : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+Fréquence utilisée pour les mesures : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+b) Tunnels routiers, pour TPGU et ferroviaires :<br/>
+<br/>
+Positions de l'antenne de réception :</p>
+<p>
+<br/>
+- plan vertical : Voir § 1.3 Hauteur de référence des antennes de mesure.<br/>
+<br/>
+- plan horizontal : Voir § 2.1 Critères de vérification.</p>
+<p>
+<br/>
+Niveaux exigés :</p>
+<p>
+<br/>
+- niveau du signal exploitable : niveau de référence augmenté de 10 dB soit - 85 dBm(1) ;<br/>
+<br/>
+- niveau du rapport signal sur bruit : niveau de référence.</p>
+<p>
+<br/>
+c) Tunnels fluviaux :<br/>
+<br/>
+Positions de l'antenne de réception :<br/>
+<br/>
+Plan vertical : Voir § 1.3 Hauteur de référence des antennes de mesure.<br/>
+<br/>
+Plan horizontal : Voir § 2.1 Critères de vérification ou sur un quai du cours d'eau.<br/>
+<br/>
+Niveaux exigés :</p>
+<p>
+<br/>
+- niveau du signal exploitable : niveau de référence ;<br/>
+<br/>
+- niveau du rapport signal sur bruit : niveau de référence.</p>
+<p>
+<br/>
+(1) Cette exigence vise à prendre en compte la potentialité de la présence d'obstacles multiples (véhicules, trains, …)</p>
+<p>
+<br/>
+II. 4. Objectifs de performance<br/>
+<br/>
+Un point de vérification est reconnu comme étant conforme lorsque les niveaux relevés à l'antenne de réception sont : supérieurs ou égaux au niveau de référence du signal exploitable et supérieurs ou égaux au niveau de référence du rapport signal sur bruit.<br/>
+<br/>
+La continuité d'un service de communication à l'intérieur d'un ouvrage est considérée comme étant réalisée lorsque :</p>
+<p>
+<br/>
+-la conformité des liaisons est vérifiée sur au moins 95 % des points de vérification ;<br/>
+<br/>
+-et les longueurs des zones constituées par les points considérés comme étant non conformes ne dépassent pas 40 mètres continus.</p>
+<p>
+<br/>
+III. RÉALISATION DE LA CONTINUITÉ DES COMMUNICATIONS AU MOYEN D'UNE INSTALLATION TECHNIQUE FIXE DANS LES TUNNELS</p>
+<p>
+<br/>
+III. 1. Généralités<br/>
+<br/>
+Quand le maître d'ouvrage est tenu d'assurer la continuité des communications radioélectriques par la mise en œuvre d'une installation technique fixe, celle-ci doit être de type :</p>
+<p>
+<br/>
+-système de retransmission de l'INPT " lorsque les abords de l'ouvrage sont couverts par l'INPT<br/>
+<br/>
+-relais indépendant fixe " dans le cas contraire.</p>
+<p>
+<br/>
+III. 2. Cas d'un ouvrage dont les abords sont couverts par l'INPT<br/>
+<br/>
+3.2.1. Spécifications fonctionnelles et techniques de l'installation<br/>
+<br/>
+La solution consiste en la mise en œuvre d'un système de retransmission de l'INPT.<br/>
+<br/>
+L'objectif à atteindre est la retransmission du signal dans le sens montant et descendant entre le relais de l'INPT et le tunnel.<br/>
+<br/>
+En règle générale, la solution mise en œuvre peut comprendre :</p>
+<p>
+<br/>
+-un dispositif de liaison vers l'INPT via un support radioélectrique ou câblé ;<br/>
+<br/>
+-un dispositif bidirectionnel de sélection et d'amplification des bandes de fréquences utilisées ;<br/>
+<br/>
+-un réseau de transport et de diffusion de l'énergie radioélectrique dans le tunnel et ses annexes ;<br/>
+<br/>
+-l'alimentation en énergie électrique des éléments actifs de la solution.</p>
+<p>
+<br/>
+Remarque : La bande de fréquence à transmettre est de :</p>
+<p>
+<br/>
+-5 MHz en sens descendant entre 390 et 395 MHz<br/>
+<br/>
+-5 MHz en sens montant entre 380 et 385 MHz</p>
+<p>
+<br/>
+Dans le sens descendant (mesure dans la zone couverte par l'extrémité de la plus longue branche du réseau de transport et de diffusion de l'énergie radioélectrique) la puissance émise est ajustée de manière à obtenir un signal d'un niveau égal ou supérieur :</p>
+<p>
+<br/>
+-pour les tunnels routiers, pour TPGU et ferroviaires : au niveau de référence du signal exploitable augmenté de 10 dB soit-85 dBm (1) ;<br/>
+<br/>
+-pour les tunnels fluviaux : au niveau de référence du signal exploitable ;</p>
+<p>
+<br/>
+Dans le sens montant (mesure au niveau de l'entrée des récepteurs du relais de l'INPT le plus proche) la puissance émise est ajustée de manière à :</p>
+<p>
+<br/>
+-ne pas générer d'élévation du niveau de bruit en l'absence de signal à retransmettre ;<br/>
+<br/>
+-obtenir un signal retransmis d'un niveau égal ou supérieur de 6 dB au niveau de bruit mesuré.</p>
+<p>
+<br/>
+Un modèle générique d'installation de type " système de retransmission de l'INPT " est illustré en figure 01.</p>
+<p>
+<br/>
+(1) Cette exigence résulte de la modélisation de la propagation du signal radioélectrique dans un ouvrage obstrué par des véhicules, trains, …</p>
+<p>
+<br/>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0160 du 11/07/2021 (legifrance.gouv.fr)
+</p>
+<p>
+<br/>
+Fig. 01-Installation de type Système de Retransmission de l'INPT dans un tunnel routier<br/>
+<br/>
+3.2.2. Vérification de la continuité des communications<br/>
+<br/>
+Sens descendant<br/>
+<br/>
+Les critères de vérification et les conditions de mesure sont, à la configuration du dispositif d'émission près, identiques à ceux du mode relayé (cf. § 2.1 et § 2.3).<br/>
+<br/>
+L'antenne d'émission est constituée du réseau de transport et de diffusion de l'énergie radioélectrique de l'installation.<br/>
+<br/>
+Le générateur du signal de mesure est constitué du répéteur de signal proprement dit, configuré comme indiqué au § 3.2.1.<br/>
+<br/>
+Sens montant<br/>
+<br/>
+a) Critères de vérification<br/>
+<br/>
+Les vérifications comprennent deux mesures du niveau de bruit et une série de mesures du signal utile.<br/>
+<br/>
+La conformité de l'installation est reconnue lorsque :</p>
+<p>
+<br/>
+-la conformité des mesures du signal utile est vérifiée sur 95 % des points de vérification ;<br/>
+<br/>
+-la mise en fonctionnement de l'installation ne génère pas d'élévation du niveau du bruit.</p>
+<p>
+<br/>
+b) Généralités<br/>
+<br/>
+Caractéristiques des antennes utilisées pour les mesures : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+Puissance isotrope rayonnée équivalente : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+Modulation du signal : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+Fréquence utilisée pour les mesures : Valeur communiquée par le service des systèmes d'information et de communication territorialement compétent.<br/>
+<br/>
+Point de mesure du signal reçu : Entrée des récepteurs du relais de l'INPT le plus proche<br/>
+<br/>
+Niveau du signal exploitable : égal ou supérieur de 6 dB au niveau de bruit mesuré.<br/>
+<br/>
+Niveau de bruit : la mise en fonctionnement de l'installation ne doit pas générer d'élévation du niveau du bruit.<br/>
+<br/>
+c) Mesures<br/>
+<br/>
+Les mesures sont faites en présence du secrétariat général pour l'administration du ministère de l'intérieur (SGAMI) territorialement compétent, au niveau du site INPT.<br/>
+<br/>
+Mesure du niveau de bruit :</p>
+<p>
+<br/>
+-le bruit est mesuré, sans le système de retransmission,<br/>
+<br/>
+-le bruit est mesuré, avec le système de retransmission.</p>
+<p>
+<br/>
+Mesure du sens montant :<br/>
+<br/>
+Positions de l'antenne d'émission : mêmes positions que les points de vérifications définis dans le § 2.1 Critères de Vérification :</p>
+<p>
+<br/>
+-plan vertical : Voir § 1.3 Hauteur de référence des antennes de mesure.<br/>
+<br/>
+-plan horizontal : Voir § 2.1 Critères de vérification.</p>
+<p>
+<br/>
+Puissance d'émission : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+Modulation du signal : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+Fréquence d'émission : Voir § 1.3 Valeurs de référence.<br/>
+<br/>
+III. 3. Cas d'un ouvrage dont les abords ne sont pas couverts par l'INPT<br/>
+<br/>
+3.3.1. Spécifications fonctionnelles et techniques de l'installation<br/>
+<br/>
+La solution de type " relais indépendant fixe " (RIF) consiste en l'installation à demeure, par l'exploitant, d'un RIF offrant aux services de secours un service de communications TETRAPOL monocanal relayé, indépendant de l'INPT.<br/>
+<br/>
+La puissance d'émission du RIF est ajustée de manière à obtenir, dans la zone la plus éloignée du point d'implantation du RIF, un signal d'un niveau égal ou supérieur :</p>
+<p>
+<br/>
+-pour les tunnels routiers, pour TPGU et ferroviaires : au niveau de référence augmenté de 10 dB soit-85 dBm (1) ;<br/>
+<br/>
+-pour les tunnels fluviaux : au niveau de référence du signal exploitable ;</p>
+<p>
+<br/>
+Le canal d'exploitation du RIF est communiqué à l'exploitant par le service des systèmes d'information et de communication du ministère de l'intérieur territorialement compétent.<br/>
+<br/>
+La mise en marche de l'installation est réalisée par l'exploitant lors de l'intervention des services de secours dans l'ouvrage ou, à défaut, par les services de secours au moyen d'une commande disposée dans un boîtier, dûment repéré, placé à chaque accès à l'ouvrage.<br/>
+<br/>
+Un modèle générique d'installation active de type RIF est illustré en figure 02.</p>
+<p>
+<br/>
+(1) cette exigence vise à prendre en compte la potentialité de la présence d'obstacles multiples (véhicules accidentés typiquement).</p>
+<p>
+<br/>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0160 du 11/07/2021 (legifrance.gouv.fr)
+</p>
+<p>
+<br/>
+Fig.02 - Installation de type relais indépendant fixe dans un tunnel routier<br/>
+<br/>
+3.3.2. Vérification de la continuité des communications<br/>
+<br/>
+Dans le contexte d'une installation de type RIF, les critères de vérification et conditions de mesure sont, à la configuration du dispositif d'émission près, identiques à ceux du mode relayé (cf. § 2.1 et 2.3).<br/>
+<br/>
+L'antenne d'émission est constituée du réseau de transport et de diffusion de l'énergie radioélectrique de l'installation.<br/>
+<br/>
+Le générateur du signal de mesure est constitué du RIF proprement dit, configuré comme indiqué au § 3.3.1<br/>
+<br/>
+III.4. Référentiel de mesure<br/>
+<br/>
+Lors de la première vérification de l'installation, il est constitué un référentiel de mesure.<br/>
+<br/>
+a) Tunnel sans Système de retransmission du signal INPT</p>
+<p>
+<br/>
+- sens descendant :<br/>
+<br/>
+- les valeurs du signal exploitable relevées à chaque point de mesure dans le tunnel constituent un référentiel de mesure consigné dans le premier rapport de vérification.</p>
+<p>
+<br/>
+b) Tunnel avec Système de retransmission du signal INPT</p>
+<p>
+<br/>
+- sens descendant :<br/>
+<br/>
+- les valeurs du signal exploitable relevées à chaque point de mesure dans le tunnel constituent un référentiel de mesure consigné dans le premier rapport de vérification.<br/>
+<br/>
+- sens montant :<br/>
+<br/>
+- les valeurs du signal retransmis, provenant des émissions réalisées depuis le tunnel, ainsi que les niveaux de bruit constituent un référentiel de mesure consigné dans le premier rapport de vérification</p>
+<p>
+<br/>
+III.5. Vérification de mise en service et contrôles périodiques<br/>
+<br/>
+L'installation est reconnue comme conforme lorsque :</p>
+<p>
+<br/>
+- dans le sens descendant :<br/>
+<br/>
+- tunnels routiers, TPGU et ferroviaires :<br/>
+<br/>
+- 95 % des points de mesures sont supérieurs ou égaux au niveau de référence du signal exploitable (§ 1.3) augmenté de 10 dB (soit -85 dBm).<br/>
+<br/>
+- tunnels fluviaux :<br/>
+<br/>
+- 95 % des points de mesures sont supérieurs ou égaux au niveau de référence du signal exploitable (§ 1.3).<br/>
+<br/>
+- dans le sens montant (cas d'une installation de type "Système de Retransmission de l'INPT") :<br/>
+<br/>
+- le fonctionnement de l'installation ne génère pas d'élévation du niveau du bruit.<br/>
+<br/>
+- 95 % des points de mesures, émis depuis le tunnel, ont un niveau égal ou supérieur de 6 dB au niveau de bruit mesuré (§ 1.3), mesure faite au niveau de l'entrée des récepteurs du relais de l'INPT le plus proche.</p>
+<p>
+<br/>
+III.6. Continuité des communications en situation dégradée<br/>
+<br/>
+3.6.1. Dispositions générales<br/>
+<br/>
+Pour les installations techniques fixes, l'aptitude de la solution mise en œuvre à garantir la continuité des communications relève de la responsabilité de l'exploitant ou du gestionnaire d'infrastructures et doit être assurée en toutes circonstances.<br/>
+<br/>
+De ce fait, les équipements actifs sont installés dans un volume technique protégé.<br/>
+<br/>
+Les réseaux de transport de l'énergie et des signaux radioélectriques sont installés selon l'une des dispositions suivantes :</p>
+<p>
+<br/>
+- soit deux circuits cheminant de manière qu'ils ne puissent être affectés simultanément par les effets d'un même sinistre ;<br/>
+<br/>
+- soit par un circuit réalisé :<br/>
+<br/>
+- en câbles résistant au feu. Il doit également être protégé contre les risques d'arrachement physiquement ou par éloignement du gabarit du matériel circulant ;<br/>
+<br/>
+- ou par un cheminement protégé.</p>
+<p>
+<br/>
+La notion d'espaces techniques et de cheminement technique protégés est illustrée en figure 03. Leur résistance au feu respecte les critères définis réglementairement pour chaque type de tunnel.</p>
+<p>
+<br/>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0160 du 11/07/2021 (legifrance.gouv.fr)
+</p>
+<p>
+<br/>
+Fig.03 - Espaces techniques protégés dans un tunnel routier<br/>
+<br/>
+De même, en cas de défaillance de leur source normale d'alimentation, les équipements actifs susvisés doivent pouvoir fonctionner en regard des critères définis réglementairement pour chaque type de tunnel.<br/>
+<br/>
+Enfin, l'installation technique fixe sera réalisée suivant le principe du sectionnement afin qu'un incident, un incendie ou une panne n'entraîne pas de perte de continuité des communications sur une longueur n'excédant pas 800 m.<br/>
+<br/>
+Le contrôle de la conformité à cette disposition est inclus dans la vérification pour la mise en service.<br/>
+<br/>
+3.6.2. Dispositions particulières<br/>
+<br/>
+Cas d'un ouvrage couvert par deux réseaux de communications distincts (ex. tunnel reliant deux départements limitrophes) :<br/>
+<br/>
+En cas de sinistre impactant le dispositif de transport et de diffusion des signaux radioélectriques des deux réseaux, les services de secours intervenant à partir de chaque extrémité de l'ouvrage doivent pouvoir disposer des communications supportées par leur réseau propre en amont du point de rupture (endroit où un sinistre impacte le dispositif de transport et de diffusion des signaux électriques).<br/>
+<br/>
+III.7. Exigences environnementales<br/>
+<br/>
+3.7.1 Report de supervision technique<br/>
+<br/>
+Les installations actives mises en œuvre dans l'ouvrage comportent un report visuel des paramètres essentiels (alimentation, rapport d'ondes stationnaires, amplificateurs) de son fonctionnement sous la responsabilité de l'exploitant.<br/>
+<br/>
+3.7.2 Entretien des installations techniques fixes<br/>
+<br/>
+Toute installation technique fixe doit faire l'objet d'un entretien annuel par un technicien compétent. Cette opération doit inclure les vérifications annuelles du bon fonctionnement de l'installation susvisée. Les résultats de ces vérifications doivent être tenus à disposition lors des inspections et des contrôles.</p>
+<p>
+<br/>
+IV. APPENDICE A L'ANNEXE TECHNIQUE</p>
+<p>
+<br/>
+Diagramme fonctionnel pour la mise en service</p>
+<div>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0160 du 11/07/2021 (legifrance.gouv.fr)
+</p>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049439956" datesignatexte="2024-03-26" id="LEGIARTI000049441008" naturetexte="ARRETE" nortexte="IOME2335296A" num="15" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 26 mars 2024 - art. 15</LIEN>
+</LIENS>
+</ARTICLE>

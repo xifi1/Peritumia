@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000032632591</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/32/63/25/LEGITEXT000032632591.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000032630331</CID>
+<NUM/>
+<NUM_PARUTION>0130</NUM_PARUTION>
+<NUM_SEQUENCE>9</NUM_SEQUENCE>
+<NOR>DEVP1415091A</NOR>
+<DATE_PUBLI>2016-06-05</DATE_PUBLI>
+<DATE_TEXTE>2016-06-01</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0130 du 5 juin 2016</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000032630331" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-06-06" fin="2999-01-01" id="LEGITEXT000032632591" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000032632638" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000032630348" debut="2016-06-06" etat="MODIFIE" fin="2023-01-01" id="LEGISCTA000032632605" niv="1" url="/LEGI/SCTA/00/00/32/63/26/LEGISCTA000032632605.xml">Chapitre Ier : Modalités d'élaboration du plan d'actions en matière de qualité de l'air intérieur, mentionné au I de l'article R. 221-30 du code de l'environnement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032630348" debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046834913" niv="1" url="/LEGI/SCTA/00/00/46/83/49/LEGISCTA000046834913.xml">Chapitre Ier : Modalités d'élaboration de l'autodiagnostic et du plan d'actions visant à améliorer la qualité de l'air intérieur, mentionnés au I de l'article R. 221-30 du code de l'environnement (Article 2)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032630349" debut="2016-06-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032632606" niv="1" url="/LEGI/SCTA/00/00/32/63/26/LEGISCTA000032632606.xml">Chapitre II : Conditions d'accréditation des organismes chargés de réaliser la campagne de mesures de polluants</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032630350" debut="2016-06-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032632607" niv="1" url="/LEGI/SCTA/00/00/32/63/26/LEGISCTA000032632607.xml">Chapitre III : Modalités de diffusion des résultats relatifs à la surveillance de la qualité de l'air intérieur de certains établissements recevant du public</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032630351" debut="2016-06-06" etat="MODIFIE" fin="2023-01-01" id="LEGISCTA000032632608" niv="1" url="/LEGI/SCTA/00/00/32/63/26/LEGISCTA000032632608.xml">Chapitre IV : Modalités de transmission à l'organisme national mentionné à l'article R. 221-35 du code de l'environnement des résultats relatifs à la surveillance de la qualité de l'air intérieur de certains établissements recevant du public</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032630351" debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046834930" niv="1" url="/LEGI/SCTA/00/00/46/83/49/LEGISCTA000046834930.xml">Chapitre IV : Modalités de transmission à l'organisme national mentionné à l'article R. 221-35 du code de l'environnement des résultats relatifs à la surveillance de la qualité de l'air intérieur de certains établissements recevant du public (Articles 9 à 10)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000046834329" debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046834412" niv="1" url="/LEGI/SCTA/00/00/46/83/44/LEGISCTA000046834412.xml">Chapitre V : Modalités d'analyses des prélèvements des polluants (Article 11)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032630352" debut="2016-06-06" etat="ABROGE" fin="2023-01-01" id="LEGISCTA000032632609" niv="1" url="/LEGI/SCTA/00/00/32/63/26/LEGISCTA000032632609.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

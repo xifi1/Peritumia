@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034023423</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/02/34/LEGIARTI000034023423.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R523-63</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-02-11</DATE_DEBUT>
+<DATE_FIN>2017-05-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074236" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du patrimoine" debut="2004-02-24" fin="2999-01-01" id_txt="LEGITEXT000006074236">Code du patrimoine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024239714">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024241034">LIVRE V : ARCHÉOLOGIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024241042">TITRE II : ARCHÉOLOGIE PRÉVENTIVE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024241108">Chapitre III : Mise en œuvre des opérations d'archéologie préventive</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2017-05-11" id="LEGISCTA000024241357">Section 9 : Dispositions relatives aux rapports d'opérations,  à la documentation scientifique et aux objets mobiliers</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-27" etat="MODIFIE" fin="2017-02-11" id="LEGIARTI000024241363" num="R523-63" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-02-11" etat="ABROGE" fin="2017-05-11" id="LEGIARTI000034023423" num="R523-63" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'opérateur des fouilles remet au préfet de région le rapport de fouilles complet, élaboré à l'issue de l'analyse et de l'exploitation des données, sous l'autorité du responsable scientifique de l'opération, dans le délai fixé par le cahier des charges scientifique. Il informe l'aménageur de cette remise. <br/>Le préfet de région vérifie la conformité du rapport aux normes visées à l'article R. 523-64 et fait procéder à son évaluation scientifique par la     commission territoriale de la recherche archéologique. Il informe l'aménageur, l'opérateur et le responsable scientifique des fouilles et leur communique, le cas échéant, des recommandations en vue de l'exploitation scientifique du rapport. <br/>Un exemplaire du rapport est adressé à l'aménageur et à l'Institut national de recherches archéologiques préventives.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000784249" datesignatexte="2004-06-03" id="LEGIARTI000006868040" naturetexte="DECRET" nortexte="MCCX0400056D" num="57" numtexte="2004-490" sens="source" typelien="CONCORDANCE">Décret n°2004-490 du 3 juin 2004 - art. 57 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000024232917" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n° 2011-574 du 24 mai 2011 Annexe - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000034020479" datesignatexte="2017-02-08" id="LEGIARTI000034021401" naturetexte="DECRET" nortexte="MCCB1628532D" num="14" numtexte="2017-156" sens="cible" typelien="MODIFIE">Décret n°2017-156 du 8 février 2017 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000034639947" datesignatexte="2017-05-09" id="LEGIARTI000034647603" naturetexte="DECRET" nortexte="MCCB1633688D" num="11" numtexte="2017-925" sens="cible" typelien="ABROGE">Décret n°2017-925 du 9 mai 2017 - art. 11</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000024241365" naturetexte="CODE" nortexte="" num="R523-64" numtexte="" sens="source" typelien="CITATION">Code du patrimoine - art. R523-64</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000034655749" naturetexte="CODE" nortexte="" num="R545-17" numtexte="" sens="cible" typelien="CITATION">Code du patrimoine - art. R545-17 (V)</LIEN>
+</LIENS>
+</ARTICLE>

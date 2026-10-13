@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006628045</ID>
+<ANCIEN_ID>RIEAXXXXXXX008AAXXXXXXBB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/62/80/LEGIARTI000006628045.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8 bis</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-02-11</DATE_DEBUT>
+<DATE_FIN>2011-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000868448" date_publi="1946-04-09" date_signature="1946-04-08" ministere="" nature="LOI" nor="" num="46-628" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 46-628 du 8 avril 1946" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000868448">LOI n° 46-628 du 8 avril 1946 sur la nationalisation de l'électricité et du gaz</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 46-628 du 8 avril 1946" debut="1946-04-09" fin="2999-01-01" id_txt="LEGITEXT000006068019">Loi n° 46-628 du 8 avril 1946 sur la nationalisation de l'électricité et du gaz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1946-04-09" fin="2999-01-01" id="LEGISCTA000006099973">Titre II : De la mise en application de la nationalisation.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-06-30" etat="MODIFIE" fin="2000-02-11" id="LEGIARTI000006628044" num="8 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-02-11" etat="ABROGE" fin="2011-06-01" id="LEGIARTI000006628045" num="8 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Electricité de France et les distributeurs non nationalisés mentionnés à l'article 23 de la présente loi ne peuvent acheter l'énergie produite par les producteurs installés sur le territoire national que si leurs installations ont été régulièrement autorisées et, le cas échéant, concédées. <br/>
+<br/>Si l'autorité administrative constate qu'une installation n'est pas régulièrement autorisée ou concédée ou que l'exploitant ne respecte pas les prescriptions définies par l'autorisation ou la concession et, le cas échéant, par les articles 410 et 411 du code rural, le contrat d'achat de l'énergie produite est suspendu ou résilié dans les conditions fixées par décret en Conseil d'Etat.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000700732" datesignatexte="1986-02-07" id="JORFTEXT000000700732" naturetexte="DECRET" nortexte="" num="" numtexte="86-203" sens="source" typelien="SPEC_APPLI">Décret 86-203 1986-02-07</LIEN>
+<LIEN cidtexte="JORFTEXT000000750321" datesignatexte="2000-02-10" id="LEGIARTI000006628295" naturetexte="LOI" nortexte="ECOX9800166L" num="53" numtexte="2000-108" sens="source" typelien="MODIFICATION">Loi n°2000-108 du 10 février 2000 - art. 53 (VT) JORF 11 février 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000023974937" datesignatexte="2011-05-09" id="LEGIARTI000023977696" naturetexte="ORDONNANCE" nortexte="INDR1111324R" num="4" numtexte="2011-504" sens="cible" typelien="ABROGE">Ordonnance n°2011-504
+ du 9 mai 2011 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000029269876" naturetexte="CODE" nortexte="" num="Annexe de l'article R214-85" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. Annexe de l'article R214-85 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837061" naturetexte="CODE" nortexte="" num="R214-87" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R214-87 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986363" naturetexte="CODE" nortexte="" num="L311-14" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'énergie - art. L311-14 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986344" naturetexte="CODE" nortexte="" num="L311-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'énergie - art. L311-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071366" datesignatexte="2999-01-01" id="LEGIARTI000006580188" naturetexte="CODE" nortexte="" num="410" numtexte="" sens="source" typelien="CITATION">Code rural ancien - art. 410</LIEN>
+</LIENS>
+</ARTICLE>

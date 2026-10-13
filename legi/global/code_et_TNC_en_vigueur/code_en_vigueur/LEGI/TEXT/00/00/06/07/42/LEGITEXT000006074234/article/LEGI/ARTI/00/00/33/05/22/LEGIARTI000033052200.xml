@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033052200</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/05/22/LEGIARTI000033052200.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R211-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-08-15</DATE_DEBUT>
+<DATE_FIN>2023-11-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074234" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'aviation civile" debut="1967-04-09" fin="2999-01-01" id_txt="LEGITEXT000006074234">Code de l'aviation civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1967-04-09" fin="2999-01-01" id="LEGISCTA000006108722">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-04-09" fin="2023-11-01" id="LEGISCTA000006129148">LIVRE II : AERODROMES.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-04-09" fin="2023-11-01" id="LEGISCTA000006144064">TITRE Ier : DISPOSITIONS GENERALES.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-04-09" fin="2023-11-01" id="LEGISCTA000006159863">CHAPITRE Ier : DEFINITIONS, REGLES GENERALES DE CREATION, D'UTILISATION ET DE CONTROLE.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1978-01-01" etat="MODIFIE" fin="2005-08-05" id="LEGIARTI000006844613" num="R211-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-08-05" etat="MODIFIE" fin="2016-08-15" id="LEGIARTI000006844614" num="R211-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-08-15" etat="ABROGE" fin="2023-11-01" id="LEGIARTI000033052200" num="R211-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Le décret n° 2016-1110 a été pris pour l’application de l’ordonnance n° 2016-1058 dont l’article 6 prévoit que « Les dispositions de la présente ordonnance s'appliquent : <br clear="none"/>- aux projets relevant d'un examen au cas par cas pour lesquels la demande d'examen au cas par cas est déposée à compter du 1er janvier 2017 ; <br clear="none"/>- aux projets faisant l'objet d'une évaluation environnementale systématique pour lesquels la première demande d'autorisation est déposée à compter du 16 mai 2017. Pour les projets pour lesquels l'autorité compétente est le maître d'ouvrage, ces dispositions s'appliquent aux projets dont l'enquête publique est ouverte à compter du premier jour du sixième mois suivant la publication de la présente ordonnance ; <br clear="none"/>- aux plans et programmes pour lesquels l'arrêté d'ouverture et d'organisation de l'enquête publique ou l'avis sur la mise à disposition du public est publié après le premier jour du mois suivant la publication de la présente ordonnance. » <br clear="none"/>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les projets qui relèvent du tableau annexé à l'article R. 122-2 du code de l'environnement sont soumis à la réalisation préalable d'une évaluation environnementale ou d'un examen au cas par cas en fonction des critères et des seuils précisés dans ce tableau et ils sont, le cas échéant, précédés d'une enquête publique dans les conditions définies au titre II du livre Ier du même code.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000852674" datesignatexte="1967-03-30" id="JORFTEXT000000852674" naturetexte="DECRET" nortexte="" num="" numtexte="67-334" sens="source" typelien="CODIFICATION">Décret n° 67-334 du 30 mars 1967</LIEN>
+<LIEN cidtexte="JORFTEXT000033027297" datesignatexte="2016-08-11" id="LEGIARTI000033037201" naturetexte="DECRET" nortexte="DEVD1614839D" num="5" numtexte="2016-1110" sens="cible" typelien="MODIFIE">Décret n°2016-1110 du 11 août 2016 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000048313483" datesignatexte="2023-10-31" id="LEGIARTI000048316697" naturetexte="DECRET" nortexte="TREA2231695D" num="5" numtexte="2023-1008" sens="cible" typelien="ABROGE">Décret n°2023-1008 du 31 octobre 2023 - art. 5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834948" naturetexte="CODE" nortexte="" num="R122-2" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R122-2</LIEN>
+</LIENS>
+</ARTICLE>

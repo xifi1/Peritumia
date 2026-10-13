@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035377797</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/37/77/LEGIARTI000035377797.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-08-06</DATE_DEBUT>
+<DATE_FIN>2018-05-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000649189" date_publi="2007-05-16" date_signature="2007-05-15" ministere="MINISTERE DE L'INTERIEUR ET DE L'AMENAGEMENT DU TERRITOIRE" nature="DECRET" nor="INTD0752704D" num="2007-914" num_parution_jo="0113">
+<TITRE_TXT c_titre_court="Décret n°2007-914 du 15 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000649189">Décret n° 2007-914 du 15 mai 2007 pris pour l'application du I de l'article 30 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-914 du 15 mai 2007" debut="2021-06-03" fin="2999-01-01" id_txt="LEGITEXT000043585095">Décret n°2007-914 du 15 mai 2007 pris pour l'application du I de l'article 33 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-914 du 15 mai 2007" debut="2007-05-16" fin="2021-06-03" id_txt="LEGITEXT000006056382">Décret n°2007-914 du 15 mai 2007 pris pour l'application du I de l'article 30 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-16" etat="MODIFIE" fin="2017-08-04" id="LEGIARTI000006265152" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-08-04" etat="MODIFIE" fin="2017-08-06" id="LEGIARTI000035361306" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-08-06" etat="MODIFIE" fin="2018-05-24" id="LEGIARTI000035377797" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-05-24" etat="MODIFIE" fin="2021-06-03" id="LEGIARTI000036934939" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-06-03" etat="MODIFIE" fin="2022-12-25" id="LEGIARTI000043585111" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-12-25" etat="MODIFIE" fin="2023-08-21" id="LEGIARTI000046813502" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-08-21" etat="MODIFIE" fin="2024-05-09" id="LEGIARTI000047982924" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-05-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049518794" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002475904" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les traitements prévus du 1 au 8, au 15 et au 16 de l'article 1er ne sont pas soumis aux pouvoirs de contrôle de la Commission nationale de l'informatique et des libertés mentionnés à l'article 44 de la loi du 6 janvier 1978 susvisée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528174" naturetexte="LOI" nortexte="" num="44" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978 - art. 44</LIEN>
+<LIEN cidtexte="JORFTEXT000000649189" datesignatexte="2007-05-15" id="LEGIARTI000035377809" naturetexte="DECRET" nortexte="INTD0752704D" num="1" numtexte="2007-914" sens="source" typelien="CITATION">Décret n°2007-914 du 15 mai 2007 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000035374074" datesignatexte="2017-08-04" id="LEGIARTI000035375508" naturetexte="DECRET" nortexte="ARMD1717910D" num="1" numtexte="2017-1231" sens="cible" typelien="MODIFIE">Décret n°2017-1231 du 4 août 2017 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

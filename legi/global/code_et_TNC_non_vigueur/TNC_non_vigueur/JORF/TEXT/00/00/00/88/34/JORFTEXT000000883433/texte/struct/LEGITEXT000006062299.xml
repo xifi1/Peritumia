@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006062299</ID>
+<ANCIEN_ID>SEHL2</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/22/LEGITEXT000006062299.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000883433</CID>
+<NUM>75-205</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1975-03-30</DATE_PUBLI>
+<DATE_TEXTE>1975-03-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2007-12-31</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000883433" num="75-205"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1975-03-30" fin="2007-12-31" id="LEGITEXT000006062299" num="75-205"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1975-03-30" etat="ABROGE" fin="2007-12-31" id="LEGIARTI000006664974" num="1" origine="LEGI"/>
+<LIEN_ART debut="1998-11-17" etat="ABROGE" fin="2007-12-31" id="LEGIARTI000006664975" num="1-1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006101828" debut="1975-03-30" etat="ABROGE" fin="2007-12-31" id="LEGISCTA000006101828" niv="1" url="/LEGI/SCTA/00/00/06/10/18/LEGISCTA000006101828.xml">Titre Ier : Actions de formation organisées à l'initiative de l'administration.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101829" debut="1975-03-30" etat="ABROGE" fin="2007-12-31" id="LEGISCTA000006101829" niv="1" url="/LEGI/SCTA/00/00/06/10/18/LEGISCTA000006101829.xml">Titre II : Participation des agents non titulaires aux cycles ou stages offerts ou agréés par l'administration en vue de la préparation aux concours administratifs et aux examens professionnels.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101830" debut="1975-03-30" etat="ABROGE" fin="2007-12-31" id="LEGISCTA000006101830" niv="1" url="/LEGI/SCTA/00/00/06/10/18/LEGISCTA000006101830.xml">Titre III : Actions choisies par les agents non titulaires en vue de leur formation personnelle.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101831" debut="1975-03-30" etat="ABROGE" fin="1981-04-13" id="LEGISCTA000006101831" niv="1" url="/LEGI/SCTA/00/00/06/10/18/LEGISCTA000006101831.xml">Titre IV : Participation des agents non titulaires exerçant à temps plein des fonctions permanentes aux stages de conversion ou de promotion professionnelle.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101832" debut="1981-04-13" etat="ABROGE" fin="2007-12-31" id="LEGISCTA000006101832" niv="1" url="/LEGI/SCTA/00/00/06/10/18/LEGISCTA000006101832.xml">Titre IV : Participation des agents ayant quitté l'administration à des stages de formation professionnelle continue.</LIEN_SECTION_TA>
+<LIEN_ART debut="1975-03-30" etat="ABROGE" fin="2007-12-31" id="LEGIARTI000006664973" num="17" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

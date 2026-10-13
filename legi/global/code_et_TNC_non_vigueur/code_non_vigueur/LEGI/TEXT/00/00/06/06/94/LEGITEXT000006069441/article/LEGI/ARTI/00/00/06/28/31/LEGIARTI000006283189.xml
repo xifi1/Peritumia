@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006283189</ID>
+<ANCIEN_ID>ARAXXXXXXXX5X00005AAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/31/LEGIARTI000006283189.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1966-02-01</DATE_DEBUT>
+<DATE_FIN>1986-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069441" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="1807-09-20" fin="2000-09-21" id_txt="LEGITEXT000006069441">Code de commerce (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1807-09-20" fin="2000-09-21" id="LEGISCTA000006083845">Livre I : Du commerce en général</TITRE_TM>
+<TM>
+<TITRE_TM debut="1807-09-20" fin="2000-09-21" id="LEGISCTA000006114093">Titre I : Des commerçants.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1966-02-01" etat="ABROGE" fin="1986-07-01" id="LEGIARTI000006283189" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sous tous les régimes matrimoniaux, la femme commerçante peut, pour les besoins de son commerce, aliéner et obliger tous ses biens personnels en pleine propriété.<br/>
+<br/>   Sous le régime de communauté, elle peut aussi aliéner et obliger ses biens réservés ; et elle oblige même l'ensemble des biens communs et les propres du mari dans les cas prévus à l'article 1420 du code civil.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Loi 1807-09-10 promulguée le 20 septembre 1807</LIEN>
+<LIEN cidtexte="JORFTEXT000000521293" datesignatexte="1985-12-23" id="LEGIARTI000006283968" naturetexte="LOI" nortexte="" num="55" numtexte="85-1372" sens="source" typelien="SPEC_APPLI">Loi n°85-1372 du 23 décembre 1985 - art. 55 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000521293" datesignatexte="1985-12-23" id="LEGIARTI000006283962" naturetexte="LOI" nortexte="" num="7" numtexte="85-1372" sens="source" typelien="ABROGATION">Loi n°85-1372 du 23 décembre 1985 - art. 7 (V) JORF 26 décembre 1985 en vigueur le 1er juillet 1986</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006439392" naturetexte="CODE" nortexte="" num="1420" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1420 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

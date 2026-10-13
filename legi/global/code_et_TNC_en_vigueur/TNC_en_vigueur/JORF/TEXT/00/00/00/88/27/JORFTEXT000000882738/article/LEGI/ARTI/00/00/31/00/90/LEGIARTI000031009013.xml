@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031009013</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/00/90/LEGIARTI000031009013.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-02-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000882738" date_publi="2999-01-01" date_signature="1803-03-16" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 16 mars 1803" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000882738">Loi du 25 ventôse an XI (16-03-1803) contenant organisation du notariat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 16 mars 1803" debut="1803-03-16" fin="2999-01-01" id_txt="LEGITEXT000006070994">Loi contenant organisation du notariat (loi 25 ventôse an XI)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1803-03-16" fin="2999-01-01" id="LEGISCTA000006092864">Titre I : Des notaires et des actes notariés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1803-03-16" fin="2999-01-01" id="LEGISCTA000006118859">Section I : Des fonctions, ressort et devoirs des notaires.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1803-03-16" etat="MODIFIE" fin="2016-02-01" id="LEGIARTI000006473409" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031009013" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Toute personne remplissant les conditions de nationalité, d'aptitude, d'honorabilité, d'expérience et d'assurance est nommée par le ministre de la justice en qualité de notaire dans les zones où l'implantation d'offices de notaire apparaît utile pour renforcer la proximité ou l'offre de services.</p>
+<br/>
+<p> La nomination peut toutefois être refusée dans les cas prévus au III de l'article 52 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques.</p>
+<br/>
+<p> Un appel à manifestation d'intérêt est organisé dans les zones identifiées en application du II du même article 52.</p>
+<br/>
+<p> Un décret en Conseil d'Etat fixe les modalités d'application du présent article.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030978561" datesignatexte="2015-08-06" id="LEGIARTI000032930490" naturetexte="LOI" nortexte="EINX1426821L" num="53" numtexte="2015-990" sens="cible" typelien="MODIFIE">LOI n°2015-990 du 6 août 2015 - art. 53 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000030978561" datesignatexte="2015-08-06" id="JORFARTI000030978967" naturetexte="LOI" nortexte="EINX1426821L" num="52" numtexte="2015-990" sens="source" typelien="CITATION">LOI n° 2015-990 du 6 août 2015 - art. 52</LIEN>
+</LIENS>
+</ARTICLE>

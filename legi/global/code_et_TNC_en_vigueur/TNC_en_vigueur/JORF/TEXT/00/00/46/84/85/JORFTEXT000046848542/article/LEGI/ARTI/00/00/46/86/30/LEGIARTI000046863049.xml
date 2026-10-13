@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046863049</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/86/30/LEGIARTI000046863049.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046848542" date_publi="2022-12-31" date_signature="2022-12-30" ministere="Ministère de la transition énergétique" nature="DECRET" nor="ENER2237258D" num="2022-1764" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Décret n°2022-1764 du 30 décembre 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046848542">Décret n° 2022-1764 du 30 décembre 2022 relatif à l'aide en faveur de l'habitat collectif résidentiel face à l'augmentation du prix de l'électricité au second semestre 2022</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2022-1764 du 30 décembre 2022" debut="2023-01-01" fin="2999-01-01" id_txt="LEGITEXT000046863008">Décret n° 2022-1764 du 30 décembre 2022 relatif à l'aide en faveur de l'habitat collectif résidentiel face à l'augmentation du prix de l'électricité au second semestre 2022</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046863049" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046848575" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour la période du 1er juillet 2022 au 31 décembre 2022, l'aide est calculée pour chaque client comme :</p>
+<p>
+<br/>
+C x (T x P + 0,75 x X) x (1+TVA)</p>
+<p>
+<br/>
+Où :</p>
+<p>
+<br/>
+- " C " est la consommation d'électricité (en MWh) mesurée au point de livraison (PDL) et facturée pour la période considérée par les fournisseurs d'électricité aux clients mentionnés à l'article 2, au titre de la consommation d'électricité à usage collectif des personnes physiques mentionnées à l'article 1er telle qu'attestée conformément à l'article 7.<br/>
+<br/>
+- " T " est le taux de prise en charge, il est égal à 70 %.<br/>
+<br/>
+- " P " est égal à la différence, si elle est positive, entre la part variable hors taxe et hors tarif d'utilisation du réseau public d'électricité (TURPE) moyenne de l'électricité (en €/MWh) figurant dans le contrat de fourniture d'électricité, tenant compte des volumes d'électricité nucléaire historique additionnels attribués en application du décret n° 2022-342 susvisé et la part variable hors taxe et hors TURPE (en €/MWh) du tarif réglementé de vente d'électricité dit " tarif bleu option base résidentiel " tel que défini dans l'annexe de l'arrêté du 28 janvier 2022 susvisé qui est égale à 103,4 €/MWh. P est nul sinon. P est plafonné de telle sorte que le produit de T par P ne peut être supérieur à 130 €/MWh.<br/>
+<br/>
+- “ X ” est égal, pour les contrats signés à partir du 1er juillet 2022, à la différence, si elle est positive, entre la part variable hors taxe et hors TURPE moyenne de l'électricité (en €/MWh) figurant dans le contrat de fourniture d'électricité, tenant compte des volumes d'électricité nucléaire historique additionnels attribués en application du décret n° 2022-342 susvisé et le prix moyen de la part variable, majorée de 30 %, hors taxe et hors TURPE (en €/MWh) résultant de l'application des tarifs réglementés de vente d'électricité qui auraient été appliqués sur l'année 2023 en l'absence du A du VIII de l'article 181 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. X est nul sinon.<br/>
+<br/>
+- " TVA " est le taux de taxe sur la valeur ajoutée applicable aux consommations d'électricité facturées.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045339201" datesignatexte="2022-03-11" id="JORFTEXT000045339201" naturetexte="DECRET" nortexte="TRER2203991D" num="" numtexte="2022-342" sens="source" typelien="CITATION">Décret n°2022-342 du 11 mars 2022 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000046845631" datesignatexte="2022-12-30" id="JORFARTI000046845823" naturetexte="LOI" nortexte="ECOX2225087L" num="181" numtexte="2022-1726" sens="source" typelien="CITATION">LOI n°2022-1726 du 30 décembre 2022 - art. 181 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000046949134" datesignatexte="2022-12-30" id="JORFARTI000046949135" naturetexte="DECRET" nortexte="ENER2237258Z" num="" numtexte="2022-1764" sens="source" typelien="RECTIFICATION">Décret n°2022-1764 du 30 décembre 2022 - art., v. init.</LIEN>
+</LIENS>
+</ARTICLE>

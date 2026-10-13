@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028053181</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/05/31/LEGIARTI000028053181.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-10-11</DATE_DEBUT>
+<DATE_FIN>2018-01-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025623161" date_publi="2012-04-03" date_signature="2012-03-26" ministere="Ministère de l'économie, des finances et de l'industrie Industrie, énergie et économie numérique" nature="ARRETE" nor="INDZ1209002A" num="" num_parution_jo="0080">
+<TITRE_TXT c_titre_court="Arrêté du 26 mars 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025623161">Arrêté du 26 mars 2012 pris pour l'application de l'article R. 10-21 du code des postes et des communications électroniques fixant la tarification applicable en matière de téléphonie à la fourniture des données prévue par l'article L. 34-1-1 du même code</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 mars 2012" debut="2012-04-04" fin="2018-01-15" id_txt="LEGITEXT000025623794">Arrêté du 26 mars 2012 pris pour l'application de l'article R. 10-21 du code des postes et des communications électroniques fixant la tarification applicable en matière de téléphonie à la fourniture des données prévue par l'article L. 34-1-1 du même code</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-04" etat="MODIFIE" fin="2013-10-11" id="LEGIARTI000025623801" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-10-11" etat="ABROGE" fin="2018-01-15" id="LEGIARTI000028053181" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025623164" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Conformément aux dispositions de l'article R. 10-21 du code des postes et des communications électroniques, les surcoûts identifiables et spécifiques supportés par les opérateurs de communications électroniques et les personnes mentionnés au II de l'article L. 34-1 du même code, pour la fourniture des données prévue par l'article L. 34-1-1 du même code, font l'objet d'un remboursement par l'Etat, sur facture et justificatifs, en appliquant à ces demandes, pour chacune des prestations demandées, le montant hors taxes des tarifs fixés dans les tableaux annexés au présent arrêté. <br/>
+<br/>Pour les prestations ne figurant pas dans les tableaux annexés, le montant du remboursement est déterminé en accord avec l'opérateur ou sur devis.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028051258" datesignatexte="2013-09-24" id="LEGIARTI000028052051" naturetexte="ARRETE" nortexte="PROP1321900A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 24 septembre 2013 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000036486246" datesignatexte="2018-01-12" id="LEGIARTI000036496543" naturetexte="ARRETE" nortexte="PRMX1733251A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 12 janvier 2018 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465770" naturetexte="CODE" nortexte="" num="L34-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L34-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465793" naturetexte="CODE" nortexte="" num="L34-1-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L34-1-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006466377" naturetexte="CODE" nortexte="" num="R10-21" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. R10-21</LIEN>
+</LIENS>
+</ARTICLE>

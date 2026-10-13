@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023185412</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/18/54/LEGIARTI000023185412.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I c</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2009-08-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020993331" date_publi="2009-08-26" date_signature="2009-07-27" ministere="Ministère de l'éducation nationale" nature="ARRETE" nor="MENE0917729A" num="" num_parution_jo="0196">
+<TITRE_TXT c_titre_court="Arrêté du 27 juillet 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020993331">Arrêté du 27 juillet 2009 portant création de la spécialité « maintenance des produits et équipements industriels » de brevet d'études professionnelles et fixant ses modalités de délivrance</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 juillet 2009" debut="2009-08-27" fin="2999-01-01" id_txt="LEGITEXT000020994496">Arrêté du 27 juillet 2009 portant création de la spécialité « maintenance des produits et équipements industriels » de brevet d'études professionnelles et fixant ses modalités de délivrance</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-08-27" fin="2999-01-01" id="LEGISCTA000023163203">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2009-08-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023185412" num="Annexe I c" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Lexique</p>
+<p>Amélioration : ensemble des mesures techniques, administratives et de gestion, destinées à améliorer la sûreté de fonctionnement d'un bien sans changer sa fonction requise (FD X 60-000 : mai 2002)</p>
+<p>Apparaux : matériels de préhension entre charge et crochet, tels qu'élingues, pinces, palonniers.</p>
+<p>Arbre d'assemblage : dans le cadre de l'utilisation d'un modeleur volumique, l'arbre d'assemblage décrit la liste des pièces qui composent un assemblage. Il permet de visualiser, d'une part le type de contrainte d'assemblage qui lie les pièces et d'autre part les relations entre les dimensions qui paramètrent l'assemblage.</p>
+<p>Arbre de construction : dans le cadre de l'utilisation d'un modeleur volumique l'arbre de construction décrit, pour une pièce, la liste des fonctions volumiques (associées aux fonctions techniques). Ces fonctions, rassemblées séquentiellement et reliées par des conditions géométriques et topologiques (explicites ou implicites), créent un modèle volumique. L'arbre de construction permet de comprendre comment est bâti le modèle et facilite les modifications.</p>
+<p>Arrêt programmé : interruption du fonctionnement programmée pour exécuter des opérations de maintenance ou pour d'autres buts (EN 13306 : avril 2001) (FD X 60-000 : mai 2002)</p>
+<p>Bien : tout élément, composant, mécanisme, sous-système, unité fonctionnelle, équipement ou système qui peut être considéré individuellement</p>
+<p>Note : un nombre donné de biens, par exemple un ensemble de biens, ou un échantillon, peut lui-même être considéré comme un bien (EN 13306 : avril 2001) - (FD X 60-000 : mai 2002)</p>
+<p>Bon de travail (B.T.) : document contenant toutes les informations relatives à une opération de maintenance et les références à d'autres documents nécessaires à l'exécution du travail de maintenance (EN 13460 : 2002) </p>
+<p>Causes de défaillances : raison de la défaillance </p>
+<p>Note : les raisons peuvent résulter d'au moins un des facteurs suivants : défaillance due à la conception, à la fabrication, à l'installation, à un mauvais emploi, par fausse manœuvre, à la maintenance (EN 13306 : avril 2001) </p>
+<p>Chaîne fonctionnelle : ensemble des composants nécessaires à la réalisation d'une même fonction technique. </p>
+<p>Chaîne fonctionnelle en panne : chaîne fonctionnelle inapte à accomplir une fonction requise </p>
+<p>Chaîne d'action : ensemble des composants interconnectés qui permet d'assurer les fonctions convertir, transmettre et agir (actionneur, adaptateur, effecteur). </p>
+<p>Chaîne d'acquisition : ensemble des composants interconnectés qui prélève des grandeurs physiques sur la partie opérative ou sur l'environnement et qui les convertit en signaux interprétables par l'unité de traitement. </p>
+<p>Chaîne d'énergie : ensemble des composants interconnectés qui permet d'assurer les fonctions alimenter, distribuer, convertir, et transmettre l'énergie afin de réaliser une action. </p>
+<p>Chaîne d'information : ensemble des composants qui permettent d'assurer les fonctions acquérir, traiter, communiquer les informations et commander les pré actionneurs. </p>
+<p>Composant : élément ou ensemble destiné à remplir une fonction particulière dans un sous-système ou un système (X60-012 : décembre 1982) </p>
+<p>Consommables de maintenance : produits ou articles banalisés nécessaires à la maintenance (FD X 60-000 : mai 2002) </p>
+<p>Défaillance : cessation de l'aptitude d'un bien à accomplir une fonction requise </p>
+<p>Note 1 : après une défaillance, le bien est en panne totale ou partielle </p>
+<p>Note 2 : une défaillance est un événement à distinguer d'une panne qui est un état (EN 13306 : avril 2001) </p>
+<p>Dégradation : évolution irréversible d'une ou plusieurs caractéristiques d'un bien liée au temps, à la durée d'utilisation, à une cause externe. </p>
+<p>Note 1 : une dégradation peut conduire à la défaillance </p>
+<p>Note 2 : on fait souvent référence à une dégradation en parlant d'usure (EN 13306 : avril 2001)</p>
+<p>Disponibilité : aptitude d'un bien à être en état d'accomplir une fonction requise dans des conditions données, à un instant donné ou durant un intervalle de temps donné, en supposant que la fourniture des moyens extérieurs nécessaires est assurée </p>
+<p>Note 1 : cette aptitude dépend de la combinaison de la fiabilité, de la maintenabilité et de la supportabilité de maintenance </p>
+<p>Note 2 : les moyens extérieurs nécessaires autres que la logistique de maintenance n'affectent pas la disponibilité du bien </p>
+<p>Documentation de maintenance : information conservée sous forme écrite ou électronique nécessaire à l'exécution de la maintenance </p>
+<p>Note : cette information peut consister en documents techniques, administratifs, de gestion ou autres (EN 13306 : avril 2001) </p>
+<p>Dossier de maintenance : partie de la documentation de maintenance qui enregistre les défaillances, pannes et informations relatives à la maintenance d'un bien. Cet enregistrement peut aussi comprendre les coûts de maintenance, la disponibilité du bien et toutes autres données pertinentes (EN 13306 : avril 2001) </p>
+<p>Dossier de préparation : constitué de ressources papier et/ou informatiques, il comporte l'ensemble des données nécessaires à la réalisation de l'activité. Ces données sont issues du dossier technique du bien, du plan de prévention, de catalogues industriels, de procédures spécifiques, de la G.M.A.O., ... le bon de travail et les diverses autorisations. </p>
+<p>Élément : partie constitutive d'un ensemble ou d'un sous-ensemble, quelle qu'en soit la nature ou la dimension (NF X 11-500) - (X60-012 : décembre 1982) </p>
+<p>Ensemble : groupement de sous ensembles assurant une ou plusieurs fonctions techniques qui le rendent apte à remplir une fonction opérationnelle (X60-012 : décembre 1982) </p>
+<p>Externalisation : opération qui consiste à confier à un opérateur extérieur, une activité ou un service exécuté habituellement en interne (FD X 60-000 : mai 2002) </p>
+<p>FAST ==&gt;Fonction Analyse Système Technique </p>
+<p>La méthode FAST permet de décrire, sous la forme d'un diagramme, les fonctions de service (principale, secondaire, élémentaire) et les fonctions techniques dans un enchaînement logique. A partir d'une fonction, la méthode FAST permet de répondre, suivant la norme NFX 50-153, aux trois interrogations suivantes : </p>
+<p>- Pourquoi, Comment, Quand cette fonction doit-elle être assurée ? On peut adjoindre à la méthode FAST le descriptif des solutions constructives en vis à vis des fonctions techniques qu'elles réalisent. </p>
+<p>Fonction technique : au sens du FAST, une fonction de service est satisfaite par l'association d'une ou plusieurs fonctions techniques. Une fonction technique est une relation caractérisée entre différentes parties d'un produit (pièce ou ensemble de pièces), elle est exprimée exclusivement en termes de finalité. La fonction technique est formulée par un verbe d'action à l'infinitif suivi d'un ou plusieurs compléments. Cette formulation doit être indépendante des solutions susceptibles de la réaliser. Une fonction technique doit être caractérisée par des critères et des valeurs </p>
+<p>Fiabilité : aptitude d'un bien à accomplir une fonction requise dans des conditions données, durant un intervalle de temps donné </p>
+<p>Note : le terme fiabilité est également utilisé pour désigner la valeur de la fiabilité et peut être défini comme une probabilité (EN 13306 : avril 2001) </p>
+<p>Fonction opérative : fonction qui agit directement sur la matière d'œuvre transformée par le système automatisé. </p>
+<p>Nota : une fonction opérative peut être composée d'une ou plusieurs fonctions opératives élémentaires </p>
+<p>Fonction opérative élémentaire : fonction opérative qui se limite à une seule chaîne d'action Fonction requise : fonction, ou ensemble de fonctions d'un bien, considérées comme nécessaires pour fournir un service donné (EN 13306 : avril 2001)</p>
+<p>Historique du bien : tous les événements, qu'ils soient de maintenance préventive ou corrective, d'exploitation, de mise en conformité de modification, liés à des mises en service, des arrêts, des travaux, etc., sont consignés pour constituer l'historique du bien et en permettre la traçabilité. </p>
+<p>L'historique de maintenance est un sous-ensemble de l'historique du bien </p>
+<p>La désignation et la codification du bien permettront alors une analyse hiérarchique de ce dernier, par système, fonction, équipement, voire par élément chaque fois que nécessaire, pour ajuster en permanence la stratégie de maintenance </p>
+<p>L'utilisation d'un outil informatique adapté tel que l'outil logiciel de Gestion de Maintenance Assistée par Ordinateur (GMAO) facilitera cette analyse (FD X 60-000 : mai 2002)</p>
+<p>Inspection : contrôle de conformité réalisé en mesurant, observant, testant ou calibrant les caractéristiques significatives d'un bien </p>
+<p>Note : en général, l'inspection peut être réalisée avant, pendant ou après d'autres activités de maintenance (EN 13306 : avril 2001) </p>
+<p>Localiser : situer sur le bien ou l'équipement le sous ensemble ou le composant. </p>
+<p>Maintenabilité : dans des conditions données d'utilisation, aptitude d'un bien à être maintenu ou rétabli dans un état où il peut accomplir une fonction requise, lorsque la maintenance est accomplie dans des conditions données, en utilisant des procédures et des moyens prescrits </p>
+<p>Note : le terme maintenabilité est également utilisé pour désigner la valeur de la maintenabilité (EN 13306 : avril 2001) </p>
+<p>Maintenance : ensemble de toutes les actions techniques, administratives et de management durant le cycle de vie d'un bien, destinées à le maintenir ou à le rétablir dans un état dans lequel il peut accomplir la fonction requise (EN 13306 : avril 2001) </p>
+<p>Maintenance conditionnelle : maintenance préventive basée sur une surveillance du fonctionnement du bien et/ou des paramètres significatifs de ce fonctionnement intégrant les actions qui en découlent </p>
+<p>Note : la surveillance du fonctionnement et des paramètres peut être exécutée selon un calendrier, ou à la demande, ou de façon continue (EN 13306 : avril 2001)</p>
+<p>Maintenance corrective : maintenance exécutée après détection d'une panne et destinée à remettre un bien dans un état dans lequel il peut accomplir une fonction requise (EN 13306 : avril 2001) </p>
+<p>Maintenance de routine : activités élémentaires de maintenance régulières ou répétitives qui ne requièrent généralement pas de qualification, autorisation(s) ou d'outils spéciaux </p>
+<p>Note : la maintenance de routine peut inclure par exemple le nettoyage, le resserrage des connections, le contrôle des niveaux de liquide, lubrification, etc. (EN 13306 : avril 2001) </p>
+<p>Maintenance différée : maintenance corrective qui n'est pas exécutée immédiatement après la détection d'une panne, mais est retardée en accord avec des règles de maintenance données (EN 13306 : avril 2001) </p>
+<p>Maintenance préventive : maintenance exécutée à des intervalles prédétermines ou selon des critères prescrits et destinée à réduire la probabilité de défaillance ou la dégradation du fonctionnement d'un bien (EN 13306 : avril 2001) </p>
+<p>Maintenance prévisionnelle : maintenance conditionnelle exécutée en suivant les prévisions extrapolées de l'analyse et de l'évaluation de paramètres significatifs de la dégradation du bien (EN 13306 : avril 2001) </p>
+<p>Maintenance programmée : maintenance préventive exécutée selon un calendrier préétabli ou selon un nombre défini d'unités d'usage (EN 13306 : avril 2001) </p>
+<p>Maintenance systématique : maintenance préventive exécutée à des intervalles de temps préétablis ou selon un nombre défini d'unités d'usage mais sans contrôle préalable de l'état du bien (EN 13306 : avril 2001) </p>
+<p>Panne : état d'un bien inapte à accomplir une fonction requise, excluant l'inaptitude due à la maintenance préventive ou à d'autres actions programmées ou à d'autres actions programmées ou à un manque de ressources extérieures (EN 13306 : avril 2001) </p>
+<p>Pièce : élément ou sous-ensemble du bien considéré qui n'est ni désassemblé ni divisé lors d'une opération de maintenance </p>
+<p>Note : cette possibilité est fonction du niveau de maintenance considéré, d'où acception très générale de ce terme dans son usage courant. (X60-012 : décembre 1982) </p>
+<p>Pièce de rechange : bien destiné à remplacer un bien correspondant en vue de rétablir la fonction requise d'origine (EN 13306 : avril 2001) </p>
+<p>Plan de maintenance : ensemble structuré de tâches qui comprennent les activités, les procédures, les ressources et la durée nécessaire pour exécuter la maintenance (EN 13306 : avril 2001) </p>
+<p>Plan de maintenance préventive : ensemble structuré des tâches qui comprennent les activités, les procédures, les ressources et la durée nécessaire pour exécuter la maintenance préventive. L'élaboration du plan de maintenance préventive a pour but de définir : </p>
+<p>Sur quel bien effectuer la maintenance ; </p>
+<p>Quelles sont les interventions à prévoir ; </p>
+<p>Quand et comment elles doivent être réalisées. (FD X 60-000 : mai 2002) </p>
+<p>Préparer l'intervention : définir toutes les conditions nécessaires à la bonne réalisation d'une intervention de maintenance </p>
+<p>Quel que soit le type d'intervention à réaliser, la préparation sera toujours présente. Elle sera : </p>
+<p>▫ Implicite (non formalisée) : dans le cas de tâches simples, l'intervenant assurera lui-même, par expérience et de façon souvent automatique la préparation de ses actions ; </p>
+<p>▫ Explicite (formalisée) : réalisée par un préparateur, elle donne lieu à l'établissement d'un dossier de préparation structuré qui, faisant partie intégrante de la documentation technique, sera utilisé chaque fois que l'intervention sera réalisée. (EN 13306 : avril 2001) </p>
+<p>Produits microtechniques : Caractérisés par leur petite taille et par l'utilisation conjointe de différentes technologies intégrées, comme l'optique, la mécanique, l'électricité, l'automatique, l'électronique et l'informatique... Ces produits complexes exigent, pour leur conception et leur maintenance, des compétences pluri technologiques étendues. Réparation : actions physiques exécutées pour rétablir la fonction requise d'un bien en panne (EN 13306 : avril 2001) </p>
+<p>Repérer : Identifier un composant dans le dossier technique à l'aide du décodage de la représentation normalisée et de la nomenclature. </p>
+<p>Sous-ensemble : groupement d'éléments associés en fonctionnement entrant dans la composition d'un ensemble (X60-012 : décembre 1982) </p>
+<p>Sous-exécutant : personne physique ou morale qui, dans le cadre d'un contrat bilatéral, fabrique un élément ou un sous-ensemble à la demande et pour le compte d'un constructeur ou d'un fabricant (X60-012 : décembre 1982) </p>
+<p>Sous-système : association de composants destinée à remplir une ou plusieurs fonction(s) opérationnelle(s) au sein d'un système (X60-012 : décembre 1982) </p>
+<p>Sous-traitant : organisme désigné par l'une des partie et responsable vis-à-vis du prestataire de services de maintenance, d'effectuer les travaux ou services permettant d'exécuter le contrat principal (XP ENV 13269 : août 2001) </p>
+<p>Sous-traitance : opération par laquelle un entrepreneur confie par un sous-traité, et sous sa responsabilité, à une autre personne appelée sous-traitant tout ou partie de l'exécution du contrat d'entreprise conclu avec le maître de l'ouvrage </p>
+<p>Surveillance de fonctionnement : activité réalisée manuellement ou automatiquement ayant pour objet d'observer l'état réel d'un bien </p>
+<p>Note 1 : la surveillance du fonctionnement se distingue de l'inspection en ce qu'elle est utilisée pour évaluer l'évolution des paramètres du bien avec le temps ; </p>
+<p>Note 2 : la surveillance du fonctionnement peut être continue sur un intervalle de temps ou après un nombre d'opérations ; </p>
+<p>Note 3 : la surveillance de fonctionnement est généralement conduite sur un bien en état de disponibilité (EN 13306 : avril 2001) </p>
+<p>Système : association de sous-systèmes constituant un tout organique complexe destiné à remplir une fonction générale (régulation, sécurité, transport) (d'après NF E 90-001). </p>
+<p>Ou : Ensemble cohérent de dispositions (économiques, administratives et techniques) coordonnées visant à l'obtention d'un objectif défini. </p>
+<p>Note : ces deux derniers termes sont généralement complétés par la nature des fonctions concernées. Exemple : système de navigation aérienne et sous-système de transmission de données (X60-012 : décembre 1982)</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

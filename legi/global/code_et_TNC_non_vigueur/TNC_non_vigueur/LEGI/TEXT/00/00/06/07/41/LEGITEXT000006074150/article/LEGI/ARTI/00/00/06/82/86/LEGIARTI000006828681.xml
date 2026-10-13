@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828681</ID>
+<ANCIEN_ID>UCICBXXXXXX017AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/86/LEGIARTI000006828681.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1991-03-19</DATE_DEBUT>
+<DATE_FIN>1996-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074150" date_publi="2999-01-01" date_signature="1985-03-26" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 26 mars 1985" debut="1985-04-26" fin="1996-07-01" id_txt="LEGITEXT000006074150">Arrêté du 26 mars 1985 modifiant l'arrêté du 29 juillet 1977 modifié relatif aux caractéristiques techniques et au prix des logements neufs à usage locatif bénéficiant de prêts aidés par l'Etat.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-04-26" fin="1996-07-01" id="LEGISCTA000006108290">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-04-26" fin="1996-07-01" id="LEGISCTA000006128838">Prix de référence bâtiment et honoraires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-03-19" fin="1996-07-01" id="LEGISCTA000006143665">Coefficient de surfaces.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-03-19" etat="ABROGE" fin="1996-07-01" id="LEGIARTI000006828681" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Le coefficient c est donné par la relation :<br/>
+ c = c1 + c2.<br/>
+ dans laquelle :<br/>
+    VI-1 c1 dépend de la surface habitable totale Sh des logements constituant l'opération, de la surface minimale totale Sm des logements constituant l'opération et de la surface Sa des annexes privatives des logements.<br/>
+    La surface habitable d'un logement est la surface de plancher construite, après déduction des surfaces occupées par les murs, cloisons, marches et cages d'escaliers, gaines, ébrasements de portes et de fenêtres.<br/>
+    Peuvent être prises en compte comme annexes dans Sa :<br/>
+    En habitat collectif les loggias, balcons, terrasses accessibles privatives, serres, séchoirs extérieurs au logement, caves d'une surface d'au moins deux mètres carrés. Les terrasses privatives aménagées sur ouvrage enterré ou semi-enterré sont prises en compte pour le tiers de leur surface. Cette prise en compte est limitée à trois mètres carrés par logement bénéficiant de ces terrasses ;<br/>
+    En individuel, à cette liste d'annexes sont rajoutés les garages individuels et les combles accessibles.<br/>
+   En habitat collectif et individuel les terrasses réalisées sur le sol ou sur terre-plein sont exclues de cette liste.<br/>
+    c1 = 0,65 ((Sh - Sm) : Sm) + 0,55 (Sa : Sm).<br/>
+   c1 a pour limite supérieure 0,50.<br/>
+    Dans cette relation, les surfaces pour lesquelles la hauteur libre sous plafond X est supérieure à 3 mètres sont affectées du coefficient :<br/>
+   ((X : 3) + 1) : 2.<br/>
+   VI-2 c2 dépend de la surface S1 des locaux collectifs résidentiels.<br/>
+<br/>   " Pour les opérations comportant des logements destinés à des étudiants, Sl a pour limite supérieure 1,5 N' + 2,5 N" (mètres carrés) ;<br/>
+<br/>   " N' étant le nombre de logements de type I destinés à des étudiants et N" le nombre de logements d'autres types et de même destination. "<br/>
+<br/>   Cette réalisation est obligatoire dans les groupes d'habitations devant comporter à leur achèvement complet au moins cinquante logements et quelle que soit l'importance du programme, dans les zones d'aménagement concerté :<br/>
+<br/>   c2 = 1,1 (S1 : Sm).<br/>
+ si le local est intégré à l'immeuble d'habitation.<br/>
+<br/>   C2 = 1,6 (S1 : Sm).<br/>
+ si le local est séparé de l'immeuble d'habitation.<br/>
+<br/>   Sm est la surface minimale totale des logements constituant l'opération ;<br/>
+<br/>   S1 a pour limite supérieure 0,75 N (mètres carrés), N étant le nombre de logements.<br/>
+<br/>   Les locaux collectifs résidentiels doivent comporter au minimum les branchements nécessaires à la mise en place d'équipements ultérieurs afin de donner à ces locaux souplesse d'utilisation et adaptabilité dans le temps.<br/>
+<br/>   Les locaux collectifs résidentiels peuvent être réalisés communs à plusieurs opérations. Dans ce cas N peut être égal au nombre total de logements aidés par l'Etat. Si plusieurs maîtres d'ouvrage sont concernés, la convention à passer en vue de la réalisation de ces travaux devra préciser le (ou les) maître(s) d'ouvrage chargé(s) de la construction et de la gestion de ces locaux et devra définir les modalités de répartition des frais de remboursement des prêts et des frais de fonctionnement.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1987-02-13 art. 4 JORF 7 mars 1987</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1991-02-25 art. 2 VII JORF 19 mars 1991</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-06-10 art. 17 JORF 20 juin 1996 en vigueur le 1er juillet 1996</LIEN>
+</LIENS>
+</ARTICLE>

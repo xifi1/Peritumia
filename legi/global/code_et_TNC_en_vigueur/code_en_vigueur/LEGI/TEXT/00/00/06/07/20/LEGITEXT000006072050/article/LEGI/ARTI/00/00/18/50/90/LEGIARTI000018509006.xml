@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018509006</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/50/90/LEGIARTI000018509006.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R922-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-03-31</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018509081">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-03-31" fin="2008-05-01" id="LEGISCTA000018509050">Titre II : Des droits et des obligations des organismes de formation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-03-31" fin="2008-05-01" id="LEGISCTA000018509020">Chapitre II : Règlement intérieur des organismes de formation applicable aux stagiaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-03-31" fin="2008-05-01" id="LEGISCTA000018509012">Section 2 : Règlement intérieur et droit disciplinaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-10-25" etat="MODIFIE" fin="2006-03-31" id="LEGIARTI000006811094" num="R922-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-03-31" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018509006" num="R922-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque le directeur de l'organisme de formation ou son représentant envisage de prendre une sanction qui a une incidence, immédiate ou non, sur la présence d'un stagiaire dans une formation, il est procédé ainsi qu'il suit :<br/>
+<br/>   Le directeur ou son représentant convoque le stagiaire en lui indiquant l'objet de cette convocation. Celle-ci précise la date, l'heure et le lieu de l'entretien. Elle est écrite et est adressée par lettre recommandée ou remise à l'intéressé contre décharge.<br/>
+<br/>   Au cours de l'entretien, le stagiaire peut se faire assister par la personne de son choix, notamment le délégué de stage. La convocation mentionnée à l'alinéa précédent fait état de cette faculté.<br/>
+<br/>   Le directeur ou son représentant indique le motif de la sanction envisagée et recueille les explications du stagiaire.<br/>
+<br/>   La sanction ne peut intervenir moins d'un jour franc ni plus de quinze jours après l'entretien. Elle fait l'objet d'une décision écrite et motivée, notifiée au stagiaire sous la forme d'une lettre qui lui est remise contre décharge ou d'une lettre recommandée.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000264442" datesignatexte="2006-03-30" id="LEGIARTI000006250358" naturetexte="DECRET" nortexte="SOCF0610474D" num="1" numtexte="2006-383" sens="source" typelien="MODIFICATION">Décret n°2006-383 du 30 mars 2006 - art. 1 () JORF 31 mars 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018522352" naturetexte="CODE" nortexte="" num="R6352-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R6352-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018522350" naturetexte="CODE" nortexte="" num="R6352-6" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R6352-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018509002" naturetexte="CODE" nortexte="" num="R922-6" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R922-6 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

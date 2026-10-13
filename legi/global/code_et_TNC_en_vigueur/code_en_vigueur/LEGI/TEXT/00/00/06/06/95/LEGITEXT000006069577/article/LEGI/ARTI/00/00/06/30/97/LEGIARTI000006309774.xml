@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006309774</ID>
+<ANCIEN_ID>FAAACGIXXXX0328AAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/97/LEGIARTI000006309774.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>328</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-01-01</DATE_DEBUT>
+<DATE_FIN>2025-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1970-07-05" fin="2999-01-01" id="LEGISCTA000006133849">Titre III : Contributions indirectes et taxes diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1970-07-05" fin="2025-07-01" id="LEGISCTA000006147058">Chapitre premier : Boissons</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2025-07-01" id="LEGISCTA000006162613">Section I : Alcools</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2025-07-01" id="LEGISCTA000006179692">A : Production</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2025-07-01" id="LEGISCTA000006191698">V : Bouilleurs ambulants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2025-07-01" id="LEGISCTA000006197385">1° : Permis de circulation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1950-04-30" etat="MODIFIE" fin="1979-07-01" id="LEGIARTI000048229535" num="328" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006309773" num="328" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-01" etat="ABROGE" fin="2025-07-01" id="LEGIARTI000006309774" num="328" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le permis de circulation est valable pour un mois au plus et pour les communes comprises dans la circonscription du poste d'exercice d'où il émane. En cas de passage dans une autre circonscription, il peut être échangé sans condition de délai (1). </p>
+<p>(1) Voir également livre des procédures fiscales, art. L. 24.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000569064" datesignatexte="1997-12-24" id="JORFTEXT000000569064" naturetexte="DECRET" nortexte="ECOP9700756D" num="" numtexte="97-1195" sens="source" typelien="TXT_ASSOCIE">Décret 97-1195 1997-12-24 art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315656" naturetexte="CODE" nortexte="" num="L24" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L24</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Livre des procédures fiscales L24 (al. 2 du CGI 328)</LIEN>
+<LIEN cidtexte="JORFTEXT000048603839" datesignatexte="2023-12-20" id="LEGIARTI000048624942" naturetexte="ORDONNANCE" nortexte="ECOE2303085R" num="25" numtexte="2023-1210" sens="cible" typelien="ABROGE">Ordonnance n°2023-1210 du 20 décembre 2023 - art. 25</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006579485</ID>
+<ANCIEN_ID>RAA0XXXXXXX0123AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/94/LEGIARTI000006579485.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>123</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1964-12-18</DATE_DEBUT>
+<DATE_FIN>1985-01-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-09-21" id="LEGISCTA000006098247">Livre Ier : Régime du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1992-11-12" id="LEGISCTA000006121350">Titre IV : Des eaux utiles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1992-11-12" id="LEGISCTA000006138191">Chapitre Ier : De la servitude de passage des eaux utiles.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1964-12-18" etat="MODIFIE" fin="1985-01-10" id="LEGIARTI000006579485" num="123" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-01-10" etat="ABROGE" fin="1992-11-12" id="LEGIARTI000006579486" num="123" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Toute personne physique ou morale qui veut user pour l'alimentation en eau potable, pour l'irrigation ou, plus généralement, pour les besoins de son exploitation, des eaux dont elle a le droit de disposer, peut obtenir le passage par conduite souterraine de ces eaux sur les fonds intermédiaires, dans les conditions les plus rationnelles et les moins dommageables à l'exploitation présente et future de ces fonds, à charge d'une juste et préalable indemnité.<br/>
+<br/>   Les maisons sont en tout cas exceptées de cette servitude.<br/>
+<br/>   En sont également exceptés les cours et jardins attenant aux habitations.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000509753" datesignatexte="1964-12-16" id="JORFTEXT000000509753" naturetexte="LOI" nortexte="" num="" numtexte="64-1245" sens="source" typelien="CREATION">Loi 64-1245 1964-12-16 art. 45 JORF 18 décembre 1964</LIEN>
+</LIENS>
+</ARTICLE>

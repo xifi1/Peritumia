@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006775190</ID>
+<ANCIEN_ID>SSHBI3XXXXX040AXXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/77/51/LEGIARTI000006775190.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>40</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1992-10-06</DATE_DEBUT>
+<DATE_FIN>2016-11-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000717193" date_publi="1990-12-30" date_signature="1990-12-20" ministere="MINISTERE DES RELATIONS AVEC LE PARLEMENT" nature="DECRET" nor="SPSS9001980D" num="90-1215" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Décret n° 90-1215 du 20 décembre 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000717193">Décret  n° 90-1215 du 20 décembre 1990 portant application de la loi du 12 juillet 1937 instituant une caisse de retraite et de prévoyance des clercs et employés de notaires et modifiant certaines dispositions relatives à cette caisse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°90-1215 du 20 décembre 1990" debut="1990-12-30" fin="2999-01-01" id_txt="LEGITEXT000006076959">Décret n°90-1215 du 20 décembre 1990 portant application de la loi du 12 juillet 1937 instituant une caisse de retraite et de prévoyance des clercs et employés de notaires et modifiant certaines dispositions relatives à cette caisse</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-12-30" fin="2999-01-01" id="LEGISCTA000006107321">CHAPITRE III : Cotisations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-12-30" etat="MODIFIE" fin="1992-10-06" id="LEGIARTI000006775189" num="40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1992-10-06" etat="ABROGE" fin="2016-11-24" id="LEGIARTI000006775190" num="40" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En application de l'article L. 131-1 du code de la sécurité sociale, la C.R.P.C.E.N. reçoit la cotisation instituée par l'article L. 711-2 (2°) dudit code dans les conditions prévues par cet article.<br/>
+<br/>   Sont exonérées de cette cotisation les personnes remplissant les conditions fixées aux articles D. 242-9 à D. 242-11 du code de la sécurité sociale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000724630" datesignatexte="1992-10-02" id="LEGIARTI000006776668" naturetexte="DECRET" nortexte="SPSS9201135D" num="7" numtexte="92-1078" sens="source" typelien="MODIFICATION">Décret n°92-1078 du 2 octobre 1992 - art. 7 () JORF 6 octobre 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000033451485" datesignatexte="2016-11-21" id="LEGIARTI000033464527" naturetexte="DECRET" nortexte="ECFS1621474D" num="7" numtexte="2016-1567" sens="cible" typelien="CITATION">Décret n°2016-1567 du 21 novembre 2016 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000033451485" datesignatexte="2016-11-21" id="LEGIARTI000033464527" naturetexte="DECRET" nortexte="ECFS1621474D" num="7" numtexte="2016-1567" sens="cible" typelien="ABROGE">Décret n°2016-1567 du 21 novembre 2016 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale.</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741064" naturetexte="CODE" nortexte="" num="L131-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L131-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006744285" naturetexte="CODE" nortexte="" num="L711-2" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L711-2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 1937-07-12</LIEN>
+</LIENS>
+</ARTICLE>

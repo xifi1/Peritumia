@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028824478</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/82/44/LEGIARTI000028824478.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4.03</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-21</DATE_DEBUT>
+<DATE_FIN>2013-11-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020413946" date_publi="2009-03-20" date_signature="2008-12-30" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVT0828761A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020413946">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-11-11" fin="2018-12-07" id_txt="LEGITEXT000021248962">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-03-21" fin="2009-11-11" id_txt="LEGITEXT000020414683">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685169">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2013-11-09" id="LEGISCTA000028775682">Annexe 3 : Prescriptions applicables aux feux de signalisation, aux installations radar et aux indicateurs de vitesse de giration</TITRE_TM>
+<TITRE_TM debut="2013-11-09" fin="2018-12-07" id="LEGISCTA000028884605">Annexe 3 : Prescriptions applicables aux équipements radar et aux indicateurs de vitesse de giration</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2013-11-09" id="LEGISCTA000028824376">Partie IV : Prescriptions minimales et conditions d'essais relatives aux indicateurs de vitesse de giration pour la navigation intérieure</TITRE_TM>
+<TITRE_TM debut="2013-11-09" fin="2018-12-07" id="LEGISCTA000028904455">Partie IV : Attestation relative au montage et au fonctionnement des équipements radar et des indicateurs de vitesse de giration utilisés à bord des bateaux de la navigation intérieure</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2013-11-09" id="LEGISCTA000028824472">Chapitre 4 : Prescriptions techniques minimales relatives aux indicateurs de vitesse de giration</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-21" etat="ABROGE" fin="2013-11-09" id="LEGIARTI000028824478" num="4.03" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Raccordement d'appareils supplémentaires</p>
+<p align="left">1. Si l'indicateur de vitesse de giration a une possibilité de raccordement d'indicateurs répétiteurs ou d'appareils analogues, l'indication de la vitesse de giration doit rester utilisable comme signal électrique.</p>
+<p align="left">La vitesse de giration doit continuer à être indiquée pour une isolation galvanique de la masse correspondant à une tension analogue de 20 mV/degré ± 5 % et une résistance interne de 100 ohm maximum.</p>
+<p align="left">La polarité doit être positive pour une giration du bateau vers tribord et négative pour une giration vers bâbord.</p>
+<p align="left">Le seuil de fonctionnement ne doit pas dépasser la valeur de 0,3 degré/minute.</p>
+<p align="left">L'erreur de zéro ne doit pas dépasser la valeur de 1 degré/minute pour des températures de 0 °C à 40 °C.</p>
+<p align="left">L'indicateur étant enclenché et le capteur n'étant pas exposé à l'action d'un mouvement, la tension parasite au signal de sortie, mesurée avec un filtre passe-bas de 10 Hz de bande passante, ne doit pas dépasser 10 mV.</p>
+<p align="left">Le signal de vitesse de giration doit être reçu sans amortissement additionnel du système capteur dans les limites visées à l'article 4.02, paragraphe 1.</p>
+<p align="left">2. Il doit y avoir un contact avertisseur d'alarme externe. Ce contact avertisseur doit être réalisé comme rupteur à isolation galvanique par rapport à l'indicateur.</p>
+<p align="left">L'alarme externe doit être déclenchée par fermeture du contact</p>
+<p align="left">a) si l'indicateur de vitesse de giration est déconnecté, ou</p>
+<p align="left">b) si l'indicateur de vitesse de giration n'est pas en état de fonctionner, ou</p>
+<p align="left">c) si le contrôle du fonctionnement a réagi par suite d'une erreur trop importante (art. 3.06).</p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028169885" datesignatexte="2013-10-22" id="LEGIARTI000028170265" naturetexte="ARRETE" nortexte="TRAT1325191A" num="Annexe 4" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 22 octobre 2013 - art.  annexe 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

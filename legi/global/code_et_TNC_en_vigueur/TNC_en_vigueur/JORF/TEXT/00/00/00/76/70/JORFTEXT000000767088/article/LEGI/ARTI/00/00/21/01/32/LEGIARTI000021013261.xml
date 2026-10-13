@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021013261</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/01/32/LEGIARTI000021013261.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-02-13</DATE_DEBUT>
+<DATE_FIN>2013-08-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000767088" date_publi="2000-09-01" date_signature="2000-07-19" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOS0050027A" num="" num_parution_jo="0202">
+<TITRE_TXT c_titre_court="Arrêté du 19 juillet 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000767088">Arrêté du 19 juillet 2000 portant création d'un traitement automatisé d'informations individuelles relatif à la constitution et à la mise à jour par l'INSEE du Répertoire d'immeubles localisés (RIL)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 juillet 2000" debut="2000-09-02" fin="2999-01-01" id_txt="LEGITEXT000021013212">Arrêté du 19 juillet 2000 portant création d'un traitement automatisé d'informations individuelles relatif à la constitution et à la mise à jour par l'INSEE du Répertoire d'immeubles localisés (RIL)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-09-02" etat="MODIFIE" fin="2002-11-09" id="LEGIARTI000021013219" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-11-09" etat="MODIFIE" fin="2008-02-13" id="LEGIARTI000021013250" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-02-13" etat="MODIFIE" fin="2013-08-03" id="LEGIARTI000021013261" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-08-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027805426" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001440698" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les informations traitées sont les suivantes :<br/>
+<br/>- s'agissant de l'adresse : l'identification de la commune, les coordonnées géographiques, le type, le nom et le code RIVOLI de la voie, le numéro dans la voie, le suffixe et le complément d'adresse du numéro, l'adresse de l'accès principal lié à un accès secondaire, l'habitabilité de l'adresse, l'existence d'habitations à cette adresse, le nombre d'établissements d'activités à cette adresse, le nombre de communautés à cette adresse, le nombre d'équipements urbains à cette adresse, l'identifiant de gestion INSEE, la source de création de l'adresse, le code IRIS 2000 auquel appartient l'adresse, la date d'entrée ou de dernière modification, le statut de l'adresse par rapport à l'année précédente ;<br/>
+<br/>- s'agissant des adresses contenant des habitations : le type d'habitat, sa date de construction, la date d'entrée dans le RIL, le nombre de logements, le nombre de niveaux ;<br/>
+<br/>- s'agissant des adresses contenant un équipement urbain : son type d'équipement urbain. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018093540" datesignatexte="2008-01-29" id="JORFARTI000018093549" naturetexte="ARRETE" nortexte="ECES0800659A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 29 janvier 2008 - art. 1, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

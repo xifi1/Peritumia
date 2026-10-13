@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046724699</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/72/46/LEGIARTI000046724699.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>45</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2023-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000717193" date_publi="1990-12-30" date_signature="1990-12-20" ministere="MINISTERE DES RELATIONS AVEC LE PARLEMENT" nature="DECRET" nor="SPSS9001980D" num="90-1215" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Décret n° 90-1215 du 20 décembre 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000717193">Décret  n° 90-1215 du 20 décembre 1990 portant application de la loi du 12 juillet 1937 instituant une caisse de retraite et de prévoyance des clercs et employés de notaires et modifiant certaines dispositions relatives à cette caisse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°90-1215 du 20 décembre 1990" debut="1990-12-30" fin="2999-01-01" id_txt="LEGITEXT000006076959">Décret n°90-1215 du 20 décembre 1990 portant application de la loi du 12 juillet 1937 instituant une caisse de retraite et de prévoyance des clercs et employés de notaires et modifiant certaines dispositions relatives à cette caisse</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-12-30" fin="2999-01-01" id="LEGISCTA000006107321">CHAPITRE III : Cotisations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-12-30" etat="MODIFIE" fin="2014-04-01" id="LEGIARTI000006775198" num="45" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-04-01" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000028625180" num="45" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-01-01" etat="MODIFIE" fin="2023-09-01" id="LEGIARTI000046724699" num="45" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047909864" num="45" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 2 du décret n° 2022-1553 du 9 décembre 2022, ces dispositions sont applicables aux cotisations dues au titre des périodes d'activité courant à compter du 1er janvier 2023.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les cotisations instituées par l'article 3 (§ 1,1° et 3°) de la loi du 12 juillet 1937 susvisée sont versées au plus tard aux échéances prévues au II de l'article R. 243-6 du code de la sécurité sociale.</p>
+<p>Les cotisations instituées par l'article 3 (§ 1,2°) de la loi du 12 juillet 1937 susvisée sont versées à la C. R. P. C. E. N. dans les dix premiers jours du trimestre suivant celui auxquelles elles se rapportent.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000692648" datesignatexte="1937-07-12" id="JORFTEXT000000692648" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">LOI du 12 juillet 1937</LIEN>
+<LIEN cidtexte="JORFTEXT000046720593" datesignatexte="2022-12-09" id="LEGIARTI000046722566" naturetexte="DECRET" nortexte="SPRS2228636D" num="1" numtexte="2022-1553" sens="cible" typelien="MODIFIE">Décret n°2022-1553 du 9 décembre 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006748439" naturetexte="CODE" nortexte="" num="R243-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. R243-6</LIEN>
+</LIENS>
+</ARTICLE>

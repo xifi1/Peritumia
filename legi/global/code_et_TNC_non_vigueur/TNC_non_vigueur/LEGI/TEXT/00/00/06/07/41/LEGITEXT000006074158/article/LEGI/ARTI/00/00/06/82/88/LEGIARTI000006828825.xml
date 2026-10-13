@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828825</ID>
+<ANCIEN_ID>UCICRXXXXXX015AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/88/LEGIARTI000006828825.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-01-23</DATE_DEBUT>
+<DATE_FIN>1988-03-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074158" date_publi="2999-01-01" date_signature="1978-03-21" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 1978" debut="1978-04-06" fin="1996-07-01" id_txt="LEGITEXT000006074158">Arrêté du 21 mars 1978 relatif aux caractéristiques techniques et aux prix des logements-foyers à usage locatif bénéficiant de prêts aidés par l'Etat.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-04-06" fin="1996-07-01" id="LEGISCTA000006108299">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-01-21" fin="1996-07-01" id="LEGISCTA000006128851">Prix de référence Bâtiment et honoraires.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-23" etat="ABROGE" fin="1988-03-20" id="LEGIARTI000006828825" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-03-20" etat="ABROGE" fin="1991-03-19" id="LEGIARTI000006828826" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-03-19" etat="ABROGE" fin="1996-07-01" id="LEGIARTI000006828827" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Coefficient d'importance de l'opération et de hauteur<br/>
+    Le coefficient d'importance et de hauteur de l'opération est donné par la relation <br/>
+    b = b1 + b2<br/>
+    Dans laquelle<br/>
+    b1 dépend du nombre total pondéré, N, de logements, constituant l'opération :<br/>
+    N : b1<br/>
+    N supérieur ou égal à 3 et inférieur ou égal à 100<br/>
+    b1 = + 0,06 (100 - N / 100).<br/>
+    N supérieur à 100 et inférieur ou égal à 200<br/>
+    b1 = 0,035 (N - 100 / 100)<br/>
+    N supérieur à 200 :<br/>
+    b1 = - 0,035 - 0,02 (N - 200 / 100).<br/>
+    Pour déterminer la valeur de N, on affectera le nombre réel de logements de chaque type des coefficients de pondération suivants :<br/>
+    Logements de type I = 0,30 ;<br/>
+    Logements de type I bis = 0,50 ;<br/>
+    Logements de type II = 0,75 ;<br/>
+    Logements de type III au type VII = 1.00.<br/>
+    b2 dépend de la hauteur moyenne, hm, du bâtiment ou des bâtiments constituant l'opération mesurée en nombre de niveaux habitables théoriques comme suit :<br/>
+    Pour une opération ne comprenant qu'un bâtiment, la hauteur moyenne est définie par le rapport de la surface hors oeuvre totale à la suite hors oeuvre du niveau habitable ayant la surface hors oeuvre maximale :<br/>
+    hm = S.H.O. totale / S.H.O. maximale<br/>
+    Pour une opération comprenant plusieurs bâtiments, la hauteur moyenne est définie par le rapport de la surface hors oeuvre totale de l'opération au total des surfaces hors oeuvre des niveaux habitables de surface hors oeuvre maximale de chaque bâtiment :<br/>
+    hm = S.H.O. totale / S.H.O maximale<br/>
+    Pour le calcul des surfaces hors oeuvre visées ci-dessus, il n'est pas tenu compte de la superficie des terrasses, loggias, balcons et des garages éventuellement incorporés aux bâtiments.<br/>
+   b2 est donné en fonction de hm par le tableau ci-dessous :<br/>
+    hm étant pris égal à la plus proche des deux valeurs, inférieure ou supérieure, trouvées dans le tableau ou en cas d'équidistance à la valeur supérieure :<br/>
+    Immeuble sans ascenseur.<br/>
+    hm Inférieur ou égal à 3 : 0,040<br/>
+    hm 3,5 : 0,030<br/>
+    hm 4 : 0,020<br/>
+    hm 4,5 : 0,015<br/>
+    hm 5 : 0,010<br/>
+    hm 6 : 0<br/>
+    hm 7 : - 0,010<br/>
+    hm Supérieur ou égal à  8 : - 0,020<br/>
+<br/>
+    Immeuble avec ascenseur.<br/>
+    hm Inférieur ou égal à 3 : 0,080<br/>
+    hm 3,5 : 0,060<br/>
+    hm 4 : 0,040<br/>
+    hm 4,5 : 0,025<br/>
+    hm 5 : 0,010<br/>
+    hm 6 : 0<br/>
+    hm 7 : - 0,010<br/>
+    hm Supérieur ou égal à 8 : - 0,020<br/>
+<br/>
+    Maisons individuelles isolées ou groupées b2 = 0.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1982-01-08 art. 3 JORF 23 janvier 1982</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-06-10 art. 18 JORF 20 juin 1996 en vigueur le 1er juillet 1996</LIEN>
+</LIENS>
+</ARTICLE>

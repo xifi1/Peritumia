@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006648782</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X323L26AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/87/LEGIARTI000006648782.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L323-26</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-11-14</DATE_DEBUT>
+<DATE_FIN>1988-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006123879">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006139810">Titre II : Emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006154112">Chapitre III : Dispositions régissant l'emploi de certaines catégories de travailleurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006170120">Section 2 : Dispositions propres aux travailleurs handicapés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006184583">Sous-section 3 : Dispositions applicables aux travailleurs handicapés employés en milieu ordinaire de travail.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1982-11-14" id="LEGIARTI000006648781" num="L323-26" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-11-14" etat="ABROGE" fin="1988-01-01" id="LEGIARTI000006648782" num="L323-26" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En cas de licenciement, la durée de préavis déterminée en application des articles L. 122-5 et suivants est doublée pour les mutilés atteints d'une invalidité au moins égale à 60 p. 100 ainsi que pour les travailleurs handicapés comptant pour deux unités au titre de l'article L. 323-22, sans toutefois, que cette mesure puisse avoir pour effet de porter au-delà de deux mois la durée du délai-congé à moins que les règlements de travail, les conventions ou accords collectifs de travail ou, à défaut, les usages, ne prévoient un délai-congé d'une durée supérieure.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000319756" datesignatexte="1982-11-13" id="JORFTEXT000000319756" naturetexte="LOI" nortexte="" num="" numtexte="82-957" sens="source" typelien="MODIFICATION">LOI 82-957 1982-11-13 ART. 28 JORF 14 NOVEMBRE 1982</LIEN>
+<LIEN cidtexte="JORFTEXT000000512481" datesignatexte="1987-07-10" id="JORFTEXT000000512481" naturetexte="LOI" nortexte="ASEX8700081L" num="" numtexte="87-517" sens="source" typelien="ABROGATION">Loi 87-517 1987-07-10 art. 2 6° JORF 12 juillet 1987 en vigueur le 1er janvier 1988 rectificatif JORF 19 novembre 1987</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006644623" naturetexte="CODE" nortexte="" num="D323-27" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D323-27 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646843" naturetexte="CODE" nortexte="" num="L122-5" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L122-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648312" naturetexte="CODE" nortexte="" num="L323-22" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L323-22 (Ab)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1046 1973-11-15</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">LOI   1960-12-27 ART. 5</LIEN>
+</LIENS>
+</ARTICLE>

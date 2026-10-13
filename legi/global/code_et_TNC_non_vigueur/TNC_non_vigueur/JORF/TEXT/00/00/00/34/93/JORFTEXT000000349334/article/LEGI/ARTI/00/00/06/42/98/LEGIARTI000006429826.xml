@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006429826</ID>
+<ANCIEN_ID>PCILDXXXXXXA03AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/98/LEGIARTI000006429826.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-03-20</DATE_DEBUT>
+<DATE_FIN>1995-02-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000349334" date_publi="1990-03-20" date_signature="1990-02-28" ministere="MINISTERE DE L'INDUSTRIE ET DE L'AMENAGEMENT DU TERRITOIRE" nature="ARRETE" nor="INDD9000113A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 28 février 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000349334">Arrêté du 28 février 1990 portant modification de l'arrêté du 6 mai 1988    fixant la norme de diffusion du système français de radiodiffusion par    satellite</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 février 1990" debut="1990-03-20" fin="1995-02-15" id_txt="LEGITEXT000006075559">Arrêté du 28 février 1990 portant modification de l'arrêté du 6 mai 1988 fixant la norme de diffusion du système français de radiodiffusion par satellite</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-03-20" fin="1995-02-15" id="LEGISCTA000006090228">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-03-20" fin="1995-02-15" id="LEGISCTA000006117908">ANNEXE I : RÈGLES D'EXPLOITATION POUR LA DEUXIÈME PHASE DE DIFFUSION DES SERVICES SELON LA NORME D2-MAC/PAQUET PAR LE SYSTÈME FRANçAIS DE RADIODIFFUSION DIRECTE PAR SATELLITE.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429823" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429824" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429825" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429829" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429827" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429828" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-20" etat="ABROGE" fin="1995-02-15" id="LEGIARTI000006429826" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>4. Règles applicables aux services de radiodiffusion sonore<br/>
+ 4.1. Caractéristiques générales des services radio<br/>
+<br/>      La notion de " services radio " ainsi que les règles techniques attachées à l'émission de tels services sont définies et spécifiées dans le corps du texte de la référence 1 (et notamment dans ses parties 3 et 5 pour le codage des sons et celui de la voie d'identification des services). Les dispositions qui suivent s'inscrivent sur ces bases.<br/>
+<br/>   Chaque service radio peut comporter une ou plusieurs voies sonores. Les services radio se présentent comme des services indépendants du service TV et indépendants entre eux.<br/>
+<br/>   Cette indépendance concerne, en particulier, l'accès aux services, qu'ils soient à accès libre ou à accès contrôlé.<br/>
+<br/>   Un canal de diffusion D2-Mac/Paquet donné peut supporter zéro, un ou plusieurs services radio (maximum théorique 7) multiplexés à un service TV.<br/>
+<br/>   Les services radio peuvent utiliser tous les mécanismes offerts pour la gestion des voies sonores par le D2-Mac/Paquet : multivoies et mixabilité de ces voies, notamment ; à la réception, les algorithmes de sélection et de traitement des voies à retenir sont ici les mêmes que ceux prévus pour les sons des services TV.<br/>
+ 4.2. Dispositions spéciales pour la diffusion des sons radio<br/>
+<br/>      La valeur du préfixe de l'adresse sera la même que pour des sons TV : valeur 001 des 3 bits de poids fort (b 10, b 9, b 8).<br/>
+<br/>   Les 7 autres bits d'adresse de paquet sont utilisés comme suit :<br/>
+<br/>   4 bits (b 7 à b 4) correspondent aux caractéristiques de codage du signal sonore ;<br/>
+<br/>   3 bits (b 3 à b 1) précisent l'adresse de voie sonore.<br/>
+<br/>   L'adresse 000 est interdite aux services radio lorsqu'un service TV est présent dans le même multiplex.<br/>
+<br/>   Le jeu des adresses paquets d'un service radio n'est pas forcément constant au cours d'une période d'exploitation, cette inconstance pouvant s'appliquer au son principal comme aux éventuels sons commentaires du service ; la valeur des adresses effectivement utilisées est précisée dans la voie d'identification des services.<br/>
+<br/>   Il appartient à l'exploitant du canal de partager, en fonction des exigences des programmes à émettre, le champ des adresses disponibles (8 adresses, y compris celle du son principal TV) entre les différents services, aucun " sous-champ " d'adressage autre que l'adresse 000 n'étant défini a priori.<br/>
+<br/>   Les autres dispositions prévues au paragraphe 3 du chapitre 8 de la norme D2-Mac/Paquet s'appliquent aussi aux services radio, qu'il s'agisse de la gestion des adresses ou de la duplication de certaines informations des blocs d'interprétation (B.I.) dans la voie d'identification des services : ainsi, les paramètres A8 et A9 de D.C.I.N.F. seront codés suivant les mêmes règles que celles qui s'appliquent aux paramètres A4 et A5.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Arrêté 1988-05-06</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1995-01-06 art. 5 JORF 15 fevrier 1995</LIEN>
+</LIENS>
+</ARTICLE>

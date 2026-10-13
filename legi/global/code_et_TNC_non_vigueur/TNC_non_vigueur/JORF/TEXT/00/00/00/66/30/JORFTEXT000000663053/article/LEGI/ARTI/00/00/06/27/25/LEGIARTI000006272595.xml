@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006272595</ID>
+<ANCIEN_ID>ANIAAXXXXXX011AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/25/LEGIARTI000006272595.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-09-08</DATE_DEBUT>
+<DATE_FIN>2006-05-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000663053" date_publi="1987-09-08" date_signature="1987-08-05" ministere="" nature="ARRETE" nor="INDD8700474A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 5 août 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000663053">Arrêté du 5 août 1987 RELATIF AUX ENSEMBLES DE CORRECTION DE VOLUME DE GAZ</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 août 1987" debut="1987-09-08" fin="2006-05-24" id_txt="LEGITEXT000006057710">Arrêté du 5 août 1987 relatif aux ensembles de correction de volume de gaz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-09-08" fin="2006-05-24" id="LEGISCTA000006083362">TITRE II : CONSTRUCTION ET UTILISATION.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-09-08" etat="ABROGE" fin="2006-05-24" id="LEGIARTI000006272595" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   NOTA : L'abrogation a lieu sans préjudice de l'article 22 et, le cas échéant, du dernier alinéa de l'article 20 du décret n° 2006-447 du 12 avril 2006.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   11.1. Le calculateur doit être équipé d'un dispositif indicateur électromécanique ou électronique de la grandeur principale résultante. Si ce dispositif permet la visualisation d'autres grandeurs, l'affichage de la grandeur principale résultante doit être mis en évidence.<br/>
+<br/>   11.2. L'échelon d'indication relatif à la grandeur principale résultante doit être de la forme 10n, n étant un nombre entier positif, négatif, ou zéro.<br/>
+<br/>   Cet échelon d'indication doit apparaître clairement à proximité de l'affichage de la grandeur principale.<br/>
+<br/>   11.3. S'il existe un dispositif indicateur du volume dans les conditions du mesurage, l'échelon de ce dispositif indicateur doit être au plus égal à 0,01 fois le débit maximal, exprimé en mètres cubes par heure, du compteur de volume de gaz associé à l'ensemble de correction.<br/>
+<br/>   11.4. L'échelon du dispositif indicateur de la grandeur principale résultante doit être au plus égal à 0,01 fois le débit maximal, exprimé en mètres cubes par heure, du compteur de volume de gaz associé à l'ensemble de correction, multiplié par la valeur maximale du facteur de correction.<br/>
+<br/>   11.5. Dans le cas où le dispositif indicateur permet l'affichage de plusieurs grandeurs, la nature et l'unité de mesure de chaque grandeur affichée doivent être précisées clairement sur le calculateur.<br/>
+<br/>   11.6. Lorsque la valeur de la grandeur principale résultante est éditée sur une imprimante ou transmise à distance, la valeur affichée sur le dispositif indicateur et la valeur éditée ou transmise doivent concorder ; dans le cas contraire, la valeur affichée sur le dispositif indicateur sert de référence.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2006-04-28 art. 17 JORF 24 mai 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000497219" datesignatexte="1972-09-06" id="JORFTEXT000000497219" naturetexte="DECRET" nortexte="" num="" numtexte="72-866" sens="source" typelien="TXT_SOURCE">Décret 72-866 1972-09-06</LIEN>
+</LIENS>
+</ARTICLE>

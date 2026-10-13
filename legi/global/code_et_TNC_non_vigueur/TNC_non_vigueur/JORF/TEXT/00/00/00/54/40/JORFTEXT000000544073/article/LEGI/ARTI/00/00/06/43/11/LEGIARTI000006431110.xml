@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006431110</ID>
+<ANCIEN_ID>PCITRXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/11/LEGIARTI000006431110.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-03-28</DATE_DEBUT>
+<DATE_FIN>2006-04-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000544073" date_publi="1993-03-28" date_signature="1993-03-27" ministere="" nature="ARRETE" nor="MENT9300203A" num="" num_parution_jo="74">
+<TITRE_TXT c_titre_court="Arrêté du 27 mars 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000544073">Arrêté du 27 mars 1993 pris en application du quatrième alinéa de l'article 34 de la loi du 30 septembre 1986 modifiée et fixant les spécifications techniques d'ensemble applicables aux réseaux distribuant par câble des services de radiodiffusion sonore et de télévision</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 mars 1993" debut="1993-03-28" fin="2006-04-25" id_txt="LEGITEXT000006081742">Arrêté du 27 mars 1993 pris en application du quatrième alinéa de l'article 34 de la loi du 30 septembre 1986 modifiée et fixant les spécifications techniques d'ensemble applicables aux réseaux distribuant par câble des services de radiodiffusion sonore et de télévision</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-03-28" fin="2006-04-25" id="LEGISCTA000006090304">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-03-28" fin="2006-04-25" id="LEGISCTA000006117930">PLANS DE FRÉQUENCES À LA SORTIE : INDIVIDUELLE DU RÉSEAU.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-03-28" etat="ABROGE" fin="2006-04-25" id="LEGIARTI000006431110" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>1. Plans de fréquences pour les signaux fournis en MABLR<br/>
+<br/>      a) Distribution en bande.<br/>
+<br/>   Les canaux de la bande I définis conformément aux textes réglementaires peuvent être utilisés si ces canaux sont reçus sur le site en provenance d'émetteurs hertziens terrestres.<br/>
+<br/>       b) Distribution dans la bande de 118,75 MHz à 300 MHz (interbande).<br/>
+<br/>   La distribution des signaux Secam-L ou D2 Mac peut être effectuée dans des canaux de largeur 8 MHz, identifiés par la fréquence de la porteuse vision Fp :<br/>
+<br/>   Fp = 120 MHz + n " 4 MHz, n entier compris entre 0 et 43.<br/>
+<br/>   Ce plan de fréquences inclut les canaux de radiodiffusion terrestre de la bande III.<br/>
+<br/>       c) Distribution dans la bande de 300 MHz à 470 MHz (hyperbande).<br/>
+<br/>   La bande de 300 MHz à 470 MHz est réservée prioritairement aux signaux Mac. On entend par prioritairement le fait que, conformément aux termes de l'article 5 de la directive européenne (C.E.E.) n° 92-38, les réseaux disposant des capacités techniques nécessaires dans la bande des 300 MHz à 470 MHz utiliseront au fur et à mesure des besoins du plan de service cette ressource à la distribution des signaux Mac.<br/>
+<br/>   Les canaux espacés de 12 MHz sont identifiés par la fréquence de la porteuse Fp :<br/>
+<br/>   Fp = 303,25 MHz + n " 12 MHz, n entier compris entre 0 et 13.<br/>
+<br/>       d) Distribution dans la bande de 470 MHz à 862 MHz.<br/>
+<br/>   Signaux Secam-L :<br/>
+<br/>   La distribution des signaux Secam-L est effectuée dans les canaux de radiodiffusion terrestre de largeur 8 MHz.<br/>
+<br/>   Signaux D2 Mac :<br/>
+<br/>   La distribution des signaux D2 Mac ou HD Mac est effectuée dans des canaux espacés de 12 MHz, identifiés par la fréquence de la porteuse Fp :<br/>
+<br/>   Fp = 471,25 MHz + n " 4 MHz, n entier compris entre 0 et 95.<br/>
+<br/>       e) Dispositions complémentaires.<br/>
+<br/>   La dérive de la fréquence de la porteuse vision par rapport à sa valeur nominale Fp doit être inférieure à :<br/>
+<br/>   Pour les signaux Secam-L : 7 50 kHz ;<br/>
+<br/>   Pour les signaux D2 Mac : 7 10 kHz.<br/>
+<br/>   Les fréquences pourront faire l'objet d'une stabilisation en fréquence et d'un décalage conformément à la recommandation 655 du CCIR.<br/>
+<br/>   De plus, les conditions suivantes doivent être respectées :<br/>
+ lorsqu'un canal transportant un signal Secam-L est adjacent inférieur à un canal transportant un signal D2 Mac, l'une des deux précautions suivantes doit être prise :<br/>
+<br/>   - soit embrouiller le signal D2 Mac ;<br/>
+<br/>   - soit mettre la porteuse D2 Mac et la sous-porteuse son du signal Secam-L en décalage de ligne.<br/>
+<br/>       f) Disposition dérogatoire pour les réseaux existants.<br/>
+<br/>   Pour les réseaux existant à la date de parution du présent arrêté et utilisant, entre 119,5 MHz et 303,5 MHz, le plan de fréquences défini ci-après, la distribution des signaux peut être conservée, pendant dix ans à compter de la date de parution du présent arrêté, dans les canaux suivants, identifiés par la fréquence de la porteuse vision Fp :<br/>
+<br/>   Fp = n " 12 MHz-3,25 MHz, n entier compris entre 11 et 25.<br/>
+<br/>   Pour ces réseaux, l'opérateur doit, si l'usager en fait la demande, fournir un adaptateur permettant de recevoir les signaux, soit dans les plans de fréquences définis dans les paragraphes a à d ci-dessus, soit en bande de base.<br/>
+ 2. Plan de fréquences pour les signaux fournis en MF<br/>
+<br/>      La bande de 950 MHz à 1 750 MHz doit être utilisée. La planification des canaux dans cette bande résulte généralement de celle des satellites reçus, par application du principe de transposition de fréquence spécifié dans le document UTE C 90-125.<br/>
+<br/>   En cas de réaménagement total ou partiel du plan de fréquences en BIS, la fréquence centrale du canal doit être choisie pour tenir compte de l'espace disponible, de la largeur du canal considéré, et pour éviter tout chevauchement avec un autre canal.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2006-04-07 art. 1 JORF 25 avril 2006</LIEN>
+</LIENS>
+</ARTICLE>

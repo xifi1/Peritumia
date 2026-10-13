@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025629785</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/62/97/LEGIARTI000025629785.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D642-5-6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-04-05</DATE_DEBUT>
+<DATE_FIN>2019-07-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106031">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2018-01-01" id="LEGISCTA000006126860">Livre 6 : Régimes des travailleurs non-salariés</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036475172">Livre VI : Dispositions applicables aux travailleurs indépendants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2020-05-25" id="LEGISCTA000006141570">Titre 4 : Assurance vieillesse et invalidité-décès des professions libérales</TITRE_TM>
+<TITRE_TM debut="2020-05-25" fin="2999-01-01" id="LEGISCTA000041967353">Titre IV : Dispositions applicables aux professions libérales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006155904">Chapitre 2 : Organisation financière</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-01-01" fin="2999-01-01" id="LEGISCTA000006172268">Section 1 : Cotisations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-04-21" fin="2020-05-25" id="LEGISCTA000006185621">Sous-section 2 : Cotisations des conjoints collaborateurs des professionnels libéraux.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-04-21" etat="MODIFIE" fin="2012-04-05" id="LEGIARTI000006738130" num="D642-5-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-04-05" etat="ABROGE" fin="2019-07-08" id="LEGIARTI000025629785" num="D642-5-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque la cotisation du professionnel libéral est calculée à titre provisionnel sur le revenu forfaitaire mentionné au deuxième alinéa de l'article L. 131-6-2, celle due par le conjoint collaborateur qui a choisi le calcul mentionné au 2° ou au 3° de l'article D. 642-5-2 est calculée selon les modalités définies aux 2° et 3° de l'article D. 642-5-2 sur la base du même revenu.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507924" datesignatexte="1985-12-17" id="JORFTEXT000000507924" naturetexte="DECRET" nortexte="" num="" numtexte="85-1354" sens="source" typelien="CODIFICATION">Décret n°85-1354 du 17 décembre 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000025626696" datesignatexte="2012-04-03" id="LEGIARTI000025628386" naturetexte="DECRET" nortexte="BCRS1208268D" num="1" numtexte="2012-443" sens="cible" typelien="MODIFIE">Décret n°2012-443
+ du 3 avril 2012 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000038731196" datesignatexte="2019-07-05" id="LEGIARTI000038733651" naturetexte="DECRET" nortexte="SSAS1909535D" num="6" numtexte="2019-718" sens="cible" typelien="ABROGE">Décret n°2019-718 du 5 juillet 2019 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006738126" naturetexte="CODE" nortexte="" num="D642-5-2" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. D642-5-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741071" naturetexte="CODE" nortexte="" num="L131-6-2" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L131-6-2</LIEN>
+</LIENS>
+</ARTICLE>

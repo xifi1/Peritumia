@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006429186</ID>
+<ANCIEN_ID>PCIGZXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/91/LEGIARTI000006429186.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1987-11-01</DATE_DEBUT>
+<DATE_FIN>1990-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000863518" date_publi="1987-10-31" date_signature="1987-10-30" ministere="" nature="ARRETE" nor="PTTT8700784A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000863518">Arrêté du 30 octobre 1987 RELATIF A LA FIXATION DES TARIFS DU SERVICE PUBLIC DE TRANSMISSION DE DONNEES INTERNATIONAL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 1987" debut="1987-11-01" fin="2999-01-01" id_txt="LEGITEXT000006057818">Arrêté du 30 octobre 1987 relatif à la fixation des tarifs du service public de transmission de données international</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-11-01" etat="MODIFIE" fin="1990-01-01" id="LEGIARTI000006429186" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1990-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006429187" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les tarifs hors taxes exprimés en francs sont fixés comme suit :<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+ TYPES   D'ACCES<br/>
+ TARIFS HORS TAXES (en francs par minute)<br/>
+ TARIFS HORS TAXES (en francs par kilosegment)<br/>
+ (64 000 octets)<br/>
+<br/>
+ Liaisons Liaisons Liaisons Liaisons<br/>
+ avec les pays européens intercontinentales avec les pays européens intercontinentales<br/>
+<br/>
+<br/>
+ Liaison spécialisée sur Transpac :<br/>
+ - à destination d'un réseau de paquets 0,420,841638<br/>
+ - à destination d'un réseau autre que paquets 1,502,191638<br/>
+ Accès via le réseau téléphonique :<br/>
+ - à 300 bit/s.0,420,841638<br/>
+ - à 1 200 bit/s.0,671,351638<br/>
+ - à 2 400 bit/s (synchrone) ([*) :<br/>
+<br/>   - à destination d'un réseau de paquets 1,011,691638<br/>
+<br/>   - à destination d'un réseau autre que paquets 1,502,191638<br/>
+<br/>
+<br/>
+<br/>
+ (*]) Il convient d'ajouter 0,40 franc par minute pour l'utilisation de la passerelle Transpac entre le réseau téléphonique et le réseau Transpac.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

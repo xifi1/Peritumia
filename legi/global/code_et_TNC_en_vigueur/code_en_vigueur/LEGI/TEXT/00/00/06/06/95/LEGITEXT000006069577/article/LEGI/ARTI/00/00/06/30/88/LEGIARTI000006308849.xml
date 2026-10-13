@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006308849</ID>
+<ANCIEN_ID>FAAACGIXXXX0229ACXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/88/LEGIARTI000006308849.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>229 B</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-01-01</DATE_DEBUT>
+<DATE_FIN>2007-12-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-08-05" fin="2999-01-01" id="LEGISCTA000006133844">Titre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006147020">Chapitre III : Taxes diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2014-01-01" id="LEGISCTA000006162538">Section I : Taxe d'apprentissage</TITRE_TM>
+<TITRE_TM debut="2014-01-01" fin="2020-07-28" id="LEGISCTA000028448814">Section I : Contribution supplémentaire à l'apprentissage</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006308848" num="229 B" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-01" etat="ABROGE" fin="2007-12-22" id="LEGIARTI000006308849" num="229 B" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le service des impôts vérifie les déclarations.<br/>
+<br/>   Il peut rectifier les déclarations en se conformant à la procédure prévue à l'article L 55 du livre des procédures fiscales (1).<br/>
+<br/>   (1) Voir également livre des procédures fiscales, art. L 10 et L 15.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000701296" datesignatexte="1981-09-15" id="JORFTEXT000000701296" naturetexte="DECRET" nortexte="" num="" numtexte="81-866" sens="source" typelien="CODIFICATION">Décret 81-866 1981-09-15</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 1er juillet 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000017727195" datesignatexte="2007-12-20" id="LEGIARTI000017747626" naturetexte="LOI" nortexte="BCFX0710942L" num="12" numtexte="2007-1787" sens="cible" typelien="ABROGE">LOI n°2007-1787
+ du 20 décembre 2007 - art. 12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315625" naturetexte="CODE" nortexte="" num="L10" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L10 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006314952" naturetexte="CODE" nortexte="" num="L15" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L15</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315679" naturetexte="CODE" nortexte="" num="L55" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L55</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Livre des procédures fiscales L10 (1er al. du CGI 229 B)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Livre des procédures fiscales L15 (2è al. du CGI 229 B)</LIEN>
+</LIENS>
+</ARTICLE>

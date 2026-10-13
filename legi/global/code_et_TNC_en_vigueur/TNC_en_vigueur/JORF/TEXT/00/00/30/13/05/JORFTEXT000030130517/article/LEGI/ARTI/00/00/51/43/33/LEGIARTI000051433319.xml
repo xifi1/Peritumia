@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051433319</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/43/33/LEGIARTI000051433319.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-04-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030130517" date_publi="2015-01-21" date_signature="2014-12-11" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVA1428233A" num="" num_parution_jo="0017">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 11 décembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030130517">Arrêté du 11 décembre 2014 relatif à la mise en œuvre du règlement d'exécution (UE) n° 923/2012</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 11 décembre 2014" debut="2015-01-22" fin="2999-01-01" id_txt="LEGITEXT000030130902">Arrêté du 11 décembre 2014 relatif à la mise en œuvre du règlement d'exécution (UE) n° 923/2012</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2015-01-22" fin="2999-01-01" id="LEGISCTA000030130921">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-04-06" fin="2999-01-01" id="LEGISCTA000051433317">PARTIE 15 : Procédures de communication contrôleur-pilote par liaison de données</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-04-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051433319" num="" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">FRA.15000 Exigences générales<br/>
+Disposition supplémentaire</p>
+<p>Le pilote et le contrôleur sont dotés des moyens leur permettant d'échanger des messages qui comprennent des éléments de message normalisés, des éléments de message en texte libre ou une combinaison des deux.<br/>
+<br/>
+Les systèmes sol et bord permettent d'afficher les messages de façon appropriée et de les stocker d'une manière qui permet de les retrouver facilement et en temps utile en cas de besoin.<br/>
+<br/>
+Chaque fois qu'une présentation sous forme de texte est nécessaire, ce texte est affiché au moins en langue anglaise.</p>
+<p align="center">
+<br/>
+FRA.15005<br/>
+Disposition supplémentaire</p>
+<p>CPDLC initialisées par l'aéronef<br/>
+<br/>
+a) Lorsqu'un organisme du contrôle de la circulation aérienne reçoit une demande de CPDLC d'un aéronef, il obtient de ce dernier les motifs de la demande pour déterminer la suite à donner ;<br/>
+<br/>
+b) Lorsqu'un organisme du contrôle de la circulation aérienne rejette une demande de CPDLC, il motive ce rejet au pilote en utilisant le message CPDLC approprié ;<br/>
+<br/>
+CPDLC initialisées par l'organisme du contrôle de la circulation aérienne<br/>
+<br/>
+c) Un organisme du contrôle de la circulation aérienne n'établit des CPDLC avec un aéronef que si celui-ci n'est pas déjà en liaison CPDLC ou s'il en a reçu l'autorisation de l'organisme du contrôle qui est en liaison CPDLC avec l'aéronef ;<br/>
+<br/>
+d) Lorsqu'un aéronef rejette une demande de CPDLC, le rejet est motivé au moyen de l'élément de message CPDLC descendant “NOT CURRENT DATA AUTHORITY (pas le point de contact autorisé actif)” ou “NOT AUTHORIZED NEXT DATA AUTHORITY (pas le prochain point de contact autorisé)”, selon le cas. Des procédures locales détermineront si le motif doit être indiqué au contrôleur. Il n'est pas permis d'utiliser d'autre motif pour expliquer un rejet par un aéronef d'une liaison CPDLC initialisée par un organisme du contrôle de la circulation aérienne.</p>
+<p align="center">
+<br/>
+FRA.15010 c)<br/>
+Disposition supplémentaire</p>
+<p>Si le contrôleur transfère l'aéronef sans répondre à aucun message descendant en attente de réponse, le système est capable d'envoyer automatiquement les réponses de clôture appropriées. En pareil cas, la teneur des réponses de clôture envoyées automatiquement est indiquée dans les instructions locales.</p>
+<p align="center">
+<br/>
+FRA.15017 Attributs de message<br/>
+Disposition supplémentaire</p>
+<p>Les attributs de message indiquent certaines exigences de traitement des messages aux utilisateurs CPDLC qui en reçoivent. Il y a deux attributs pour chaque message CPDLC : alerte et réponse.<br/>
+<br/>
+a) Alerte<br/>
+<br/>
+L'attribut d'alerte détermine le type d'alerte nécessaire au moment de la réception du message. Le tableau qui figure ci-dessous indique les types d'alerte :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Type</th>
+<th>
+<br/>
+			Désignation</th>
+<th>
+<br/>
+			Priorité</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			H</td>
+<td align="center">
+<br/>
+			Haute</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			M</td>
+<td align="center">
+<br/>
+			Moyenne</td>
+<td align="center">
+<br/>
+			2</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			L</td>
+<td align="center">
+<br/>
+			Basse</td>
+<td align="center">
+<br/>
+			3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			N</td>
+<td align="center">
+<br/>
+			Pas d'alerte nécessaire</td>
+<td align="center">
+<br/>
+			4</td>
+</tr>
+</tbody>
+</table>
+
+<p>Attribut d'alerte (liaisons montantes et descendantes)</p>
+<p>b) Réponse<br/>
+<br/>
+L'attribut de réponse détermine les réponses valides à envoyer pour un élément de message donné. Le premier tableau qui figure ci-dessous indique les types de réponse pour les messages transmis en liaison montante et le second tableau indique les types de réponse pour les messages transmis en liaison descendante.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Type</th>
+<th>
+<br/>
+			Réponse requise</th>
+<th>
+<br/>
+			Réponses valides</th>
+<th>
+<br/>
+			Priorité</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			W/U</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="left">
+<br/>
+			WILCO, UNABLE, STANDBY, NOT CURRENT DATA AUTHORITY, NOT AUTHORIZED NEXT DATA AUTHORITY, LOGICAL ACKNOWLEDGEMENT (seulement s'il est requis), ERROR</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			A/N</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="left">
+<br/>
+			AFFIRM, NEGATIVE, STANDBY, NOT CURRENT DATA AUTHORITY, NOT AUTHORIZED NEXT DATA AUTHORITY, LOGICAL ACKNOWLEDGEMENT (seulement s'il est requis), ERROR</td>
+<td align="center">
+<br/>
+			2</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			R</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="left">
+<br/>
+			AFFIRM, NEGATIVE, STANDBY, NOT CURRENT DATA AUTHORITY, NOT AUTHORIZED NEXT DATA AUTHORITY, LOGICAL ACKNOWLEDGEMENT (seulement s'il est requis), ERROR</td>
+<td align="center">
+<br/>
+			3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Y</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="left">
+<br/>
+			Tout message CPDLC descendant, LOGICAL ACKNOWLEDGEMENT (seulement s'il est requis)</td>
+<td align="center">
+<br/>
+			4</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			N</td>
+<td align="left">
+<br/>
+			Non, à moins qu'un accusé de réception logique ne soit requis</td>
+<td align="left">
+<br/>
+			LOGICAL ACKNOWLEDGEMENT (seulement s'il est requis), NOT CURRENT DATA AUTHORITY, NOT AUTHORIZED NEXT DATA AUTHORITY, ERROR</td>
+<td align="center">
+<br/>
+			5</td>
+</tr>
+</tbody>
+</table>
+
+<p>Attribut de réponse (liaisons montantes)</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Type</th>
+<th>
+<br/>
+			Réponse requise</th>
+<th>
+<br/>
+			Réponses valides</th>
+<th>
+<br/>
+			Priorité</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Y</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="left">
+<br/>
+			Tout message CPDLC descendant, LOGICAL ACKNOWLEDGEMENT (seulement s'il est requis)</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			N</td>
+<td align="left">
+<br/>
+			Non, à moins qu'un accusé de réception logique ne soit requis</td>
+<td align="left">
+<br/>
+			LOGICAL ACKNOWLEDGEMENT (seulement s'il est requis),<br/>
+<br/>
+			MESSAGE NOT SUPPORTED BY THIS ATC UNIT, ERROR</td>
+<td align="center">
+<br/>
+			2</td>
+</tr>
+</tbody>
+</table>
+
+<p>Attribut de réponse (liaisons descendantes)</p>
+<p align="center">
+<br/>
+FRA.15030<br/>
+Disposition supplémentaire</p>
+<p>a) Procédures en cas d'urgence, de danger et de panne de l'équipement :<br/>
+<br/>
+Quand il reçoit un message CPDLC d'urgence, le contrôleur en accuse réception par le moyen le plus efficace disponible.<br/>
+<br/>
+Pour répondre par CPDLC à tout autre message d'urgence absolue ou de situation urgente, on utilise le message montant “ROGER”.<br/>
+<br/>
+Dans le cas d'un message CPDLC nécessitant un accusé de réception logique ou une réponse opérationnelle, s'il ne reçoit ni l'un ni l'autre, le pilote ou le contrôleur, selon le cas, est alerté ;<br/>
+<br/>
+b) Panne des CPDLC :<br/>
+<br/>
+Le contrôleur et le pilote sont alertés d'une panne des CPDLC dès que possible après sa détection.</p>
+<p align="center">
+<br/>
+FRA.15035<br/>
+Disposition supplémentaire</p>
+<p>Le contrôleur et le pilote disposent d'un moyen d'abandonner les CPDLC.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051429177" datesignatexte="2025-04-01" id="LEGIARTI000051432753" naturetexte="ARRETE" nortexte="ATDA2500461A" num="" numtexte="" sens="cible" typelien="CREE">Arrêté du 1er avril 2025 - art.</LIEN>
+</LIENS>
+</ARTICLE>

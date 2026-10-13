@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042704726</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/70/47/LEGIARTI000042704726.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2 sexies</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-12-21</DATE_DEBUT>
+<DATE_FIN>2021-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041513432" date_publi="2020-02-01" date_signature="2020-01-31" ministere="Ministère des solidarités et de la santé" nature="DECRET" nor="SSAS2002571D" num="2020-73" num_parution_jo="0027">
+<TITRE_TXT c_titre_court="Décret n°2020-73 du 31 janvier 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041513432">Décret n° 2020-73 du 31 janvier 2020 portant adoption de conditions adaptées pour le bénéfice des prestations en espèces pour les personnes exposées au coronavirus</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-73 du 31 janvier 2020" debut="2020-02-02" fin="2021-01-01" id_txt="LEGITEXT000041521853">Décret n° 2020-73 du 31 janvier 2020 portant adoption de conditions adaptées pour le bénéfice des prestations en espèces pour les personnes exposées au coronavirus</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-05-29" etat="MODIFIE" fin="2020-12-21" id="LEGIARTI000041924555" num="2 sexies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-12-21" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000042704726" num="2 sexies" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Une consultation dite de prévention de la contamination au Sars-Co-V-2 réalisée par le médecin traitant, ou tout autre médecin impliqué dans la prise en charge du patient en l'absence de médecin traitant désigné, valorisée comme une consultation de référence, en présentiel ou à distance, pour les médecins généralistes et affectée par l'application d'un coefficient multiplicateur de 1,74, peut faire l'objet d'un remboursement par l'assurance maladie, par dérogation aux dispositions conventionnelles prises en application de l'article L. 162-1-7 du code de la sécurité sociale, pour les assurés à risque de développer une forme grave d'infection de covid-19 au sens du deuxième alinéa du I de l'article 20 de la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020, les assurés reconnus atteints d'une affectation de longue durée, les bénéficiaires de la protection complémentaire en matière de santé mentionnée à l'article L. 861-1 du même code et les bénéficiaires de l'aide médicale de l'Etat. <br clear="none"/>
+<br clear="none"/>Cette consultation peut être réalisée en présence du patient ou en téléconsultation avec vidéotransmission. <br clear="none"/>
+<br clear="none"/>Cette consultation ne peut être cotée qu'une fois par patient. <br clear="none"/>
+<br clear="none"/>La participation de l'assuré mentionnée au I de l'article L. 160-13 du même code est supprimée pour cette consultation dont le tarif ne peut donner lieu à dépassement et pour laquelle le patient bénéficie d'une dispense d'avance de frais.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041820860" datesignatexte="2020-04-25" id="JORFARTI000041820889" naturetexte="LOI" nortexte="CPAX2009624L" num="20" numtexte="2020-473" sens="source" typelien="CITATION">LOI n°2020-473 du 25 avril 2020 - art. 20</LIEN>
+<LIEN cidtexte="JORFTEXT000042702359" datesignatexte="2020-12-18" id="LEGIARTI000042704121" naturetexte="DECRET" nortexte="SSAS2028916D" num="1" numtexte="2020-1623" sens="cible" typelien="MODIFIE">Décret n°2020-1623 du 18 décembre 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042895619" datesignatexte="2021-01-08" id="LEGIARTI000042984242" naturetexte="DECRET" nortexte="SSAS2036847D" num="11" numtexte="2021-13" sens="cible" typelien="ABROGE">Décret n°2021-13 du 8 janvier 2021 - art. 11</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000031670012" naturetexte="CODE" nortexte="" num="L160-13" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L160-13</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740731" naturetexte="CODE" nortexte="" num="L162-1-7" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-1-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006745374" naturetexte="CODE" nortexte="" num="L861-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L861-1</LIEN>
+</LIENS>
+</ARTICLE>

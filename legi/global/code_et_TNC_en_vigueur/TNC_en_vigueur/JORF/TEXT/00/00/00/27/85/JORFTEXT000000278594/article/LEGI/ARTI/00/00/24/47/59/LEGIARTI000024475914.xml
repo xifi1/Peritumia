@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024475914</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/47/59/LEGIARTI000024475914.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-08-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000278594" date_publi="2007-07-11" date_signature="2007-06-27" ministere="MINISTERE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE" nature="ARRETE" nor="BCFR0750735A" num="" num_parution_jo="0159">
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000278594">Arrêté du 27 juin 2007 portant application de l'article D. 1617-23 du code général des collectivités territoriales relatif à la dématérialisation des opérations en comptabilité publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2007" debut="2007-07-11" fin="2999-01-01" id_txt="LEGITEXT000006056568">Arrêté du 27 juin 2007 portant application de l'article D. 1617-23 du code général des collectivités territoriales relatif à la dématérialisation des opérations en comptabilité publique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-07-11" fin="2999-01-01" id="LEGISCTA000006088630">Chapitre 1er : Le protocole d'échange standard de données électroniques entre ordonnateurs et comptables au moyen de l'application Hélios.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-07-11" etat="MODIFIE" fin="2011-08-13" id="LEGIARTI000006403711" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-08-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024475914" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La signature électronique de l'ordonnateur est portée, selon les modalités prévues à l'article 4 du présent arrêté, soit sur chaque bordereau de mandats de dépenses et chaque bordereau de titres de recettes, soit sur le fichier contenant de tels bordereaux transmis au comptable public conformément au protocole d'échange standard dans sa version 2 ou dans une version ultérieure.                                               La signature électronique emporte signature de tous les bordereaux de mandats, de tous les bordereaux de titres et les effets mentionnés par les alinéas 2 et 3 de l'article D. 1617-23 du code général des collectivités territoriales.</p>
+<p>  </p>
+<p>En cas de signature électronique d'un fichier comportant à la fois de tels bordereaux et des pièces justificatives de mandats ou de titres, le signataire du fichier doit avoir compétence pour attester du caractère exécutoire de chacune de ces pièces. Dans le cas contraire, la signature de la certification du caractère exécutoire devra être transmise avec la pièce justificative électronique.</p>
+<p>  </p>
+<p>La transmission au comptable public par l'ordonnateur ou son représentant de fichiers aller recette et dépense, signés électroniquement dans les conditions fixées à l'article 4, conformément au protocole d'échange standard dans ses versions 2 et suivantes, dispense l'ordonnateur ou son représentant de produire les mandats de dépenses, les titres de recettes, les bordereaux de mandats et les bordereaux de titres sur support papier au comptable public. Dans le respect des dispositions du présent arrêté, ces données électroniques ont un caractère probant tant à l'égard du comptable public, que de la chambre régionale des comptes, d'autres juridictions ou des tiers.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024463690" datesignatexte="2011-08-03" id="LEGIARTI000024472665" naturetexte="ARRETE" nortexte="BCRE1116834A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 août 2011 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006395135" naturetexte="CODE" nortexte="" num="D1617-23" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. D1617-23</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018504392</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/50/43/LEGIARTI000018504392.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1997-04-12</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000565866" date_publi="1997-04-12" date_signature="1997-04-10" ministere="MINISTERE DU TRAVAIL ET DES AFFAIRES SOCIALES" nature="DECRET" nor="TAST9710199D" num="97-331" num_parution_jo="0086">
+<TITRE_TXT c_titre_court="Décret n°97-331 du 10 avril 1997" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000565866">Décret no 97-331 du 10 avril 1997 relatif à la protection de certains    travailleurs exposés à l'inhalation de poussières siliceuses sur leurs lieux    de travail</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°97-331 du 10 avril 1997" debut="1997-04-12" fin="2008-05-01" id_txt="LEGITEXT000018504402">Décret n°97-331 du 10 avril 1997 relatif à la protection de certains travailleurs exposés à l'inhalation de poussières siliceuses sur leurs lieux de travail</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-04-12" etat="MODIFIE" fin="1997-04-12" id="LEGIARTI000006676426" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1997-04-12" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018504392" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Lorsque l'évaluation des risques, prévue à l'article R. 231-54-1 du code du travail, met en évidence la présence simultanée de poussières alvéolaires contenant de la silice cristalline et d'autres poussières alvéolaires non silicogènes, la valeur limite d'exposition correspondant au mélange est fixée par la formule suivante : <br/>
+<br/>(Formule non reproduite, consulter le fac-similé) <br/>
+<br/>Dans cette formule : <br/>
+<br/>Cns représente la concentration en poussières alvéolaires non silicogènes en mg / m3, ce qui correspond à la différence entre la concentration totale des poussières alvéolaires et la somme des concentrations correspondant aux silices cristallines ; <br/>
+<br/>Vns est la valeur limite moyenne de concentration en poussières alvéolaires non silicogènes, en mg / m3, admise sur huit heures et telle que définie par l'article R. 232-5-5 du code du travail ; <br/>
+<br/>Cq = concentration en quartz en mg / m3 ; <br/>
+<br/>Cc = concentration en cristobalite en mg / m3 ; <br/>
+<br/>Ct = concentration en tridymite en mg / m3. <br/>
+<br/>Les chiffres de 0,1 et 0,05 représentent les valeurs limites correspondantes, telles que fixées à l'article 2.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000382779" datesignatexte="1997-04-10" id="LEGIARTI000006679995" naturetexte="ARRETE" nortexte="TAST9710200A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 10 avril 1997 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000565866" datesignatexte="1997-04-10" id="LEGIARTI000018504384" naturetexte="DECRET" nortexte="TAST9710199D" num="5" numtexte="97-331" sens="cible" typelien="CITATION">Décret n°97-331 du 10 avril 1997 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018530528" naturetexte="CODE" nortexte="" num="R4412-161" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R4412-161 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018530524" naturetexte="CODE" nortexte="" num="R4412-162" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R4412-162 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006806519" naturetexte="CODE" nortexte="" num="R231-54-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R231-54-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006806927" naturetexte="CODE" nortexte="" num="R232-5-5" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R232-5-5</LIEN>
+</LIENS>
+</ARTICLE>

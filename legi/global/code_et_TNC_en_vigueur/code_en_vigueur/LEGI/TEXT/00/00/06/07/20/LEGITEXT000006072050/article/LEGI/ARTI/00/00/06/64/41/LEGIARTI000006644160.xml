@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006644160</ID>
+<ANCIEN_ID>SAAXXXXXXXX3X129D01AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/41/LEGIARTI000006644160.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D129-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1996-03-31</DATE_DEBUT>
+<DATE_FIN>2005-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006123849">Livre Ier : Conventions relatives au travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-29" fin="2008-05-01" id="LEGISCTA000018517002">Titre II : CONTRAT DE TRAVAIL</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-03-31" fin="2008-05-01" id="LEGISCTA000018516870">Chapitre IX : Services aux personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-03-31" fin="2005-11-04" id="LEGISCTA000006169859">Section 1 : Chèque-service</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-03-31" etat="MODIFIE" fin="2005-11-04" id="LEGIARTI000006644160" num="D129-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-11-04" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018516865" num="D129-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le chèque-service se compose, d'une part, d'un chèque tiré sur l'un des établissements, organismes ou services mentionnés au septième alinéa de l'article L. 129-2 et soumis aux règles fixées par le décret-loi du 30 novembre 1935 modifié unifiant le droit en matière de chèque et relatif aux cartes de paiement et, d'autre part, d'un volet social.<br/>
+<br/>   Il est délivré, sans préjudice de l'application des dispositions relatives à la délivrance des chèques, aux personnes physiques qui acceptent d'acquitter les contributions et les cotisations sociales par prélèvement sur leur compte.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000193311" datesignatexte="1996-03-29" id="LEGIARTI000006667393" naturetexte="DECRET" nortexte="TASE9610408D" num="1" numtexte="96-269" sens="source" typelien="CREATION">Décret n°96-269 du 29 mars 1996 - art. 1 () JORF 31 mars 1996</LIEN>
+<LIEN cidtexte="JORFTEXT000017751305" datesignatexte="2007-12-19" id="LEGIARTI000017761251" naturetexte="ARRETE" nortexte="ECED0761899A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 19 décembre 2007 - art. 1 (V)</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018516862" naturetexte="CODE" nortexte="" num="D129-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D129-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018516824" naturetexte="CODE" nortexte="" num="D129-7" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D129-7 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646351" naturetexte="CODE" nortexte="" num="L129-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L129-2 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret-loi 1935-11-30</LIEN>
+</LIENS>
+</ARTICLE>

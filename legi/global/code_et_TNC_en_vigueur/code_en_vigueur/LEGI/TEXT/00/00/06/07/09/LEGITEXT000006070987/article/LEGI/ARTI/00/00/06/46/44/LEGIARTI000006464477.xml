@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006464477</ID>
+<ANCIEN_ID>PGAXXXXXXXX3X300D00AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/44/LEGIARTI000006464477.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D300</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1990-01-11</DATE_DEBUT>
+<DATE_FIN>1991-07-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092417">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1995-02-03" id="LEGISCTA000006118592">LIVRE II : Le service des télécommunications</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1995-02-03" id="LEGISCTA000006136595">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-07-12" id="LEGISCTA000006150594">CHAPITRE IV : Téléphone</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-07-12" id="LEGISCTA000006165820">SECTION 2 : Des communications téléphoniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-07-12" id="LEGISCTA000006181901">Paragraphe 3 : Communications spéciales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-07-12" id="LEGISCTA000006192979">1. : Indication de durée.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1962-03-14" etat="MODIFIE" fin="1985-08-01" id="LEGIARTI000006464476" num="D300" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-01-11" etat="MODIFIE" fin="1991-07-12" id="LEGIARTI000006464477" num="D300" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-07-12" etat="ABROGE" fin="2004-11-30" id="LEGIARTI000006464478" num="D300" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le service dénommé "Service d'accès Télétel" permet à tout terminal clavier-écran équipé d'un modem-décodeur (75/1 200 bit par seconde en émission, 1 200 bit par seconde en réception) conforme à l'avis V23 du C.C.I.T.T., respectant les "spécifications techniques d'usage des Minitel (S.T.U.M.)" et associé à un poste téléphonique, de communiquer par l'intermédiaire du réseau Transpac, avec des services télématiques interactifs. A cette fin sont utilisés des points d'accès au réseau Transpac spécifiques au service.<br/>
+<br/>   Le prix du service pour l'utilisateur du réseau téléphonique général dépend de la prise en charge ou non par celui-ci du coût de la communication afférente à l'utilisation du réseau Transpac ; c'est-à-dire en fait de la catégorie de service télématique interactif à laquelle il souhaite accéder.<br/>
+<br/>   Lorsque la prise en charge est assurée par l'utilisateur, la tarification du service est perçue, par montant indivisible égal à l'unité Télécom en vigueur.<br/>
+<br/>   Prise en charge assurée par le centre serveur :<br/>
+<br/>   Lorsque la totalité de la prise en charge de la communication est assurée par le centre serveur, la communication est gratuite ;<br/>
+<br/>   Lorsque le serveur prend en charge seulement le prix de la communication correspondant à l'utilisation du point d'accès et du réseau Transpac, la tarification de la communication est perçue par montant indivisible égal à l'unité Télécom en vigueur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000669032" datesignatexte="1962-03-12" id="JORFTEXT000000669032" naturetexte="DECRET" nortexte="" num="" numtexte="62-275" sens="source" typelien="CODIFICATION">Décret 62-275 1962-03-12</LIEN>
+<LIEN cidtexte="JORFTEXT000000190559" datesignatexte="1990-01-04" id="JORFTEXT000000190559" naturetexte="DECRET" nortexte="MIPX9501145S" num="" numtexte="90-18" sens="source" typelien="MODIFICATION">Décret 90-18 1990-01-04 art. 1 JORF 5 janvier 1990 en vigueur le 11 janvier 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000190559" datesignatexte="1990-01-04" id="JORFTEXT000000190559" naturetexte="DECRET" nortexte="MIPX9501145S" num="" numtexte="90-18" sens="source" typelien="SPEC_APPLI">Décret 90-18 1990-01-04 art. 3</LIEN>
+</LIENS>
+</ARTICLE>

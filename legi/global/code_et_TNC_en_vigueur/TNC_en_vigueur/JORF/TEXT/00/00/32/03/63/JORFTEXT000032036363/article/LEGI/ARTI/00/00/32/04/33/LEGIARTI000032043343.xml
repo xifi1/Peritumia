@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032043343</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/04/33/LEGIARTI000032043343.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2016-02-13</DATE_DEBUT>
+<DATE_FIN>2222-02-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032036363" date_publi="2016-02-12" date_signature="2016-01-29" ministere="Ministère des affaires étrangères et du développement international" nature="ARRETE" nor="MAEA1602038A" num="" num_parution_jo="0036">
+<TITRE_TXT c_titre_court="Arrêté du 29 janvier 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032036363">Arrêté du 29 janvier 2016 fixant les règles générales d'organisation, la nature et le programme des épreuves des concours externe et interne de secrétaire des systèmes d'information et de communication de 2e classe</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 janvier 2016" debut="2016-02-13" fin="2999-01-01" id_txt="LEGITEXT000032043311">Arrêté du 29 janvier 2016 fixant les règles générales d'organisation, la nature et le programme des épreuves des concours externe et interne de secrétaire des systèmes d'information et de communication de 2e classe</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-02-13" fin="2999-01-01" id="LEGISCTA000032043323">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2016-02-13" etat="ABROGE_DIFF" fin="2222-02-22" id="LEGIARTI000032043343" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2222-02-22" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000047953586" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032036387" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">ANNEXES<br/>ANNEXE I<br/>PROGRAMME DES ÉPREUVES<br/>I. - Deuxième épreuve d'admissibilité<br/>A. - Programme commun aux deux options<br/>1. Gestion de projet</p>
+<p>Organisation :<br/>Démarche de conduite de projet (1) ; notions de maîtrise d'ouvrage (MOA) et de maîtrise d'œuvre (MOE).<br/>Outil de planification (Gantt) : tâches professionnelles, jalons, livrables…<br/>Budgétisation : gestion des ressources humaines, matérielles et logicielles.<br/>Gestion des commandes ; fournisseurs, prestataires externes…<br/>Répartition des tâches professionnelles : découpage fonctionnel et définition des interfaces.<br/>Revues de projet.<br/>Gestion collaborative informatisée de projets.<br/>Documentation :<br/>Documents de suivi de projet.<br/>Outils de génération de documentation logicielle.<br/>Outils de suivi des versions (versioning).<br/>Documents techniques (NFX 60-200) (2) :  Documentation d'exploitation et de maintenance  : documents techniques à remettre aux utilisateurs de biens durables à usage industriel et professionnel…</p>
+<p align="center">2. Développement logiciel</p>
+<p>Principes de base :<br/>Organisation des fichiers dans un projet logiciel ; chaîne de développement (préprocesseur, compilateur, éditeur de lien, chargeur, etc.).<br/>Stockage sur mémoire de masse et exécution (runtime) d'un programme : zone de code, zones mémoire, etc.<br/>Représentation et codage des informations : bases de calcul (2,10,16), types scalaires, réels, caractères, etc.<br/>Gestion mémoire : adresse/valeur, pointeurs, variables statiques, allocations automatique et dynamique (pile/tas), etc.<br/>Variables ; durée de vie, visibilité.<br/>Organisation des programmes : point d'entrée et arguments de la ligne de commande, prototypes, fonctions, paramètres, valeur de retour.<br/>Variables d'environnement.<br/>Flux d'entrée et de sortie de base : terminaux, fichiers, réseau, etc. (spécifications POSIX).<br/>Algorithmique :<br/>Structures fondamentales : enchaînements, alternatives, itérations, etc.<br/>Représentation graphique (organigrammes).<br/>Manipulations de texte (chaînes de caractères).<br/>Algorithmes de tri/de recherche.<br/>Modèle canonique de gestion d'E/S :</p>
+<p>- ouvrir, lire, écrire, fermer.</p>
+<p>Bibliothèque standard (ANSI C).<br/>Structure et gestion des données :<br/>Types dérivés : tableaux, énumérations, enregistrements.<br/>Structures de données et méthodes d'accès directe et/ou indirecte :</p>
+<p>- liste, file, pile, tableau, etc.</p>
+<p>Structures dynamiques : listes chaînées.<br/>Formats de fichier : texte (human readable), binaire.<br/>Formats multimédia (image, vidéo, son…).<br/>Techniques de cryptage et de compression des données.<br/>Bases de données : différents types (relationnelles, objets…), organisation et techniques de mise à jour (tables, liens, MCD, requêtes…).<br/>Bases de données : liaison et communication avec une application logicielle (MySQL, SQLite…).<br/>Programmation procédurale :<br/>Manipulations de données ( quoi ) en pseudo-langage.<br/>Transcription d'algorithmes ( comment ) en pseudo-langage.<br/>Développement de programmes  console  avec gestion des arguments de la ligne de commande.<br/>Réalisation :<br/>Connaissance des langages de programmation (java, PHP et javascript).<br/>Outils d'aide à la conception, la réalisation et la validation des applications informatiques (atelier de génie logiciel, outils de test, etc.).<br/>Concepts des langages orientés objet et applets.<br/>Langages de programmation :<br/>Utilisation d'un langage objet (Java, javascript, php).<br/>SQL.<br/>Web statique : HTML/XML.<br/>Langages graphiques par flux de données (simulation et instrumentation virtuelle).<br/>Outils de génération de code :<br/>Atelier de génie logiciel (AGL).<br/>Gestionnaire de projets logiciels (make).<br/>Outils RAD, générateurs d'IHM, boîtes de dialogue standards.<br/>Génération de bibliothèques statiques et/ou dynamiques.<br/>Chaînes de développement croisé.<br/>Programmation événementielle :<br/>Gestion des événements, signaux et interruptions.<br/>Environnement multitâche : traitements parallèles (thread, sémaphores, tubes…).<br/>Environnement temps réel : espace utilisateur, espace noyau, etc.<br/>Applications multi-fenêtres.<br/>Qualité logicielle :<br/>Gestion des erreurs/exceptions.<br/>Documentation des programmes.<br/>Intégration logicielle.<br/>Outils de déverminage<br/>Procédures de test et de stress.</p>
+<p align="center">3. Solutions constructives des systèmes d'information</p>
+<p>Architecture matérielle du traitement de l'information :<br/>Constituants d'un système de traitement de l'information.<br/>Complexes (logiques et/ou analogiques).<br/>Circuits mémoire (RAM, flash...), mémoires de masse.<br/>Traitement logiciel des E/S :<br/>Modes d'accès : scrutation, interruption, DMA.<br/>Pilotes (driver).<br/>Bibliothèques de composants réutilisables.<br/>Structures matérielles des E/S :<br/>Détecteurs/capteurs industriels : position, vitesse, accélération…<br/>Capteurs et périphériques multimédia : écrans, caméras, micros, hauts parleurs…<br/>Conditionnement et traitement du signal : amplification, filtrage analogique et numérique, compression.<br/>Conversion de données : échantillonnage, CAN/CNA, CODEC.<br/>Adaptation de niveau et de puissance (BF et HF).<br/>Préactionneurs industriels.<br/>Supervision d'un process :<br/>Supervision passive (surveillance) ou active (contrôle-commande).<br/>Mesures (gestion d'E/S).<br/>Journalisation (log), alarmes.<br/>Sécurité des informations :<br/>Locaux, sécurité physique, sécurité logique.<br/>Informatique distribuée, infonuagique (cloud computing).<br/>Architectures durcies : alimentations redondantes...<br/>Disques logiques et volumes.<br/>Solutions de stockage : RAID, SAN, NAS...<br/>Adaptation de l'énergie :<br/>Alimentations autonomes, onduleurs.<br/>Gestion de l'énergie.</p>
+<p align="center">4. Systèmes d'exploitation</p>
+<p>Notions fondamentales :<br/>Caractéristiques et critères de choix d'un système d'exploitation.<br/>Système de droits des utilisateurs.<br/>Administration système : shell scripts.<br/>Ergonomie des interfaces graphiques.<br/>S.E. multi-tâches professionnelles :<br/>Processus lourds/légers, diagramme des états d'une tâche.<br/>Accès concurrents aux ressources partagées, section critique, exclusion mutuelle.<br/>Règles d'échange de données : modèles producteur/consommateur, modèle lecteur/rédacteur.<br/>Ordonnancement des processus.<br/>Méthodes de synchronisation des tâches professionnelles.<br/>Communications interprocessus (IPC).<br/>Gestion des entrées/sorties.<br/>Machines virtuelles :<br/>Installation/configuration.<br/>MV parallèles/MV applicatives.<br/>Simulateurs.<br/>Programmation réseau concept client/serveur :<br/>Sockets POSIX.<br/>Systèmes d'exploitation réseau :<br/>Sécurisation des réseaux.<br/>Administration réseau.<br/>Interopérabilité en environnement hétérogène.<br/>Qualité de service (QoS) : buts, moyens techniques…<br/>Applications utilisateur :<br/>Protocoles applicatifs : telnet, FTP, etc.<br/>Messagerie : SMTP, POP, etc.<br/>Applications du web : HTTP, etc.<br/>Réseaux virtuels (VPN).<br/>Services web :<br/>Principes des environnements distribués.<br/>Standards et protocoles.</p>
+<p align="center">B. - Programme propre à l'option conception logicielle<br/>1. Modélisation</p>
+<p>Modélisation orientée objet :<br/>Paradigme objet, concepts : abstraction de données, objets, classes, généralisation, spécialisation, interfaces et implémentations, niveaux de protection.<br/>Caractérisation des objets : identité, état, comportement.<br/>Communication entre objets, catégories de messages : constructeurs, destructeurs, sélecteurs, modificateurs, itérateurs.<br/>Synchronisation des messages : synchrone, asynchrone…<br/>Relations entre classes : association, agrégation, composition.<br/>Représentation UML :<br/>Démarche d'élaboration d'un modèle, formalisme.<br/>Liste des acteurs, cas d'utilisation.<br/>Diagrammes de séquences.<br/>Diagrammes d'états-transitions.<br/>Spécificités UML :<br/>Diagrammes de déploiement.<br/>Diagrammes de classes et/ou d'objets.</p>
+<p align="center">C. - Programme propre à l'option infrastructures des systèmes d'information et de communication<br/>1. Réseaux, télécommunications et modes de transmission</p>
+<p>Concepts fondamentaux de la transmission :<br/>Supports de transmission filaires :<br/>Technologie des câbles et de la connectique/normalisation.<br/>Caractéristiques (impédance caractéristique, atténuation, bande passante, diaphonie, etc.).<br/>Supports de transmission optiques :<br/>Technologie des fibres et des connecteurs.<br/>Transducteurs optiques modes de propagation.<br/>Concepts fondamentaux des réseaux :<br/>Télécommunications, architecture (architecture des réseaux de télécommunications).<br/>Types de réseaux : du PAN au WAN.<br/>Topologies (bus, étoile, etc.).<br/>Equipements réseau : connecteur, carte réseau, commutateur, pont, routeur, etc.<br/>Modèles de référence (OSI, etc.).<br/>Classification et critères déterminants de choix.<br/>Modèle en couches et protocoles de l'Internet : IP, ICMP, ARP, UDP, TCP, etc.<br/>Internet - intranet - extranet :<br/>Principes de fonctionnement et d'utilisation, protocoles.<br/>Approche des techniques : HTTP, HTML, XML, URL, DNS.<br/>Serveurs web, pare-feu, proxy, FTP, etc.<br/>Réseaux et sous-réseaux, plan d'adressage.<br/>Types d'accès.<br/>Identifiant de session.<br/>Sécurité internet et intranet : filtres, firewalls, proxies, DMZ.<br/>Translation d'adresse, IPSec, SSH, SSL, SHTTP, etc.<br/>Gestion de la mobilité et du nomadisme, accès distants.<br/>Protocoles de bas niveau :<br/>Synchrone/asynchrone, half/full duplex, bipoint/multipoints…<br/>Liaisons RS232C, RS485,, rj45, rj11, SPI, etc.<br/>Configuration matérielle/logicielle.<br/>Transmission sans fil :<br/>Type IEEE 802.15.x bluetooth.<br/>Type IEEE 802.11 wifi, zigbee, etc.<br/>Télécommunication :<br/>RTC.<br/>De l'ADSL au FTTH.<br/>Téléphonie/vidéo sur IP.<br/>TNT, radio numérique, réception satellite.<br/>Réseaux locaux industriels (RLI) :<br/>Ethernet, Ethernet industriel temps réel, CAN, I2C, ASI, etc.<br/>Configuration matérielle/logicielle.</p>
+<p align="center">II. - Programme de mathématiques<br/>A. - Suites numériques</p>
+<p>Mode de génération d'une suite et comportement global :<br/>Exemples de génération d'une suite.<br/>Suites croissantes, suites décroissantes.<br/>Suites arithmétiques et géométriques :<br/>Limite d'une suite définie par son terme général.<br/>Expression du terme général.<br/>Ecrire le terme général d'une suite arithmétique ou géométrique définie par son premier terme et sa raison.<br/>Limite d'une suite géométrique.<br/>Somme de termes consécutifs.<br/>Sens de variation d'une suite numérique.</p>
+<p align="center">B. - Fonctions d'une variable réelle</p>
+<p>Fonctions de référence :<br/>Fonctions affines.<br/>Fonctions polynômes de degré 2.<br/>Fonctions logarithme népérien et exponentielle de base e.<br/>Fonction racine carrée.<br/>Fonctions sinus et cosinus.<br/>Fonctions x -&gt; un (x), x -&gt; ln (u (x) ) et x -&gt; e u (x).<br/>Lien entre le signe de la dérivée et le sens de variation.<br/>Extremum d'une fonction.<br/>Dérivation :<br/>Dérivée des fonctions de référence.<br/>Dérivée d'une somme, d'un produit et d'un quotient.<br/>Balayage, dichotomie, méthode de Newton.<br/>Limites de fonctions :<br/>Asymptotes parallèles aux axes :</p>
+<p>- limite finie d'une fonction à l'infini ;<br/>- limite infinie d'une fonction en un point.</p>
+<p>Limite infinie d'une fonction à l'infini, asymptote oblique.<br/>Limites et opérations.</p>
+<p align="center">C. - Calcul intégral</p>
+<p>Primitives :<br/>Primitives de fonctions de référence, opérations algébriques.<br/>Calcul de dérivées.<br/>Primitives d'une fonction sur un intervalle.<br/>Complément : primitives de cos (ω.t+α) et sin (ω.t+α), ω et α étant des réels.<br/>Intégration :<br/>Calcul intégral<br/>Propriétés de l'intégrale : relation de Chasles, linéarité et positivité.<br/>Calcul d'aires.<br/>Valeur moyenne d'une fonction sur un intervalle : définition, interprétation, géométrique.<br/>Formules d'intégration par parties.</p>
+<p align="center">D. - Equations différentielles</p>
+<p>Equations linéaires du premier ordre :<br/>Equation différentielle :<br/>y′+ay = b où a, b sont des constantes réelles.<br/>Résolution approchée d'une équation différentielle par la méthode d'Euler.<br/>Existence et unicité de la solution satisfaisant une condition initiale donnée.<br/>Equations linéaires du second ordre à coefficients réels constants :<br/>Equation différentielle :<br/>y′′+ay′+by = c où a, b et c sont des constantes réelles.</p>
+<p align="center">E. - Statistique descriptive</p>
+<p>Série statistique à une variable :<br/>Série statistique à deux variables :<br/>Nuage de points ; point moyen.<br/>Ajustement affine par la méthode des moindres carrés.<br/>Coefficient de corrélation linéaire.</p>
+<p align="center">F. - Probabilités</p>
+<p>Conditionnement et indépendance :<br/>Conditionnement par un événement de probabilité non nulle.<br/>Notation PA(B).<br/>Indépendance de deux événements.<br/>Exemple de loi discrète :<br/>Variable aléatoire associée au nombre de succès dans un schéma de Bernoulli.<br/>Loi binomiale.<br/>Espérance, variance et écart-type de la loi binomiale.<br/>Exemples de lois à densité :<br/>Loi uniforme sur [a, b].<br/>Espérance, variance et écart type de la loi uniforme.<br/>Loi normale d'espérance μ et d'écart type σ.<br/>Approximation d'une loi binomiale par une loi normale.<br/>Espérance et variance des lois de aX + b, X + Y, X - Y dans le cas où X et Y sont des variables aléatoires indépendantes.<br/>Théorème de la limite centrée.<br/>Loi exponentielle :<br/>Espérance, variance et écart type de la loi exponentielle.<br/>Exemples de processus aléatoires :<br/>Graphe probabiliste à N sommets.<br/>Exemples de chaînes de Markov.</p>
+<p align="center">G. - Nombres complexes</p>
+<p>Forme algébrique et représentation géométrique :<br/>Nombres a + ib avec i2 = −1.<br/>Egalité, conjugué, somme, produit, quotient.<br/>Equations du second degré à coefficients réels.<br/>Représentation géométrique.<br/>Ensemble de points dont l'affixe a une partie réelle ou imaginaire donnée.<br/>Forme trigonométrique, forme exponentielle :<br/>Module d'un nombre complexe, arguments d'un nombre complexe non nul.<br/>Forme exponentielle et forme trigonométrique d'un nombre complexe.<br/>Ensemble de points dont l'affixe z vérifie z − a = k ou arg (z − a) = k , où a désigne un nombre complexe et k un nombre réel.<br/>Transformations :<br/>Exemples de transformations géométriques d'écritures complexes.</p>
+<p align="center">H. - Arithmétique</p>
+<p>Systèmes de numération :<br/>Numération en bases 10, 2 et 16 des entiers et des réels.<br/>Conversions entre ces bases.<br/>Notions d'arrondi et de précision.<br/>Addition, soustraction, multiplication et division des entiers naturels.<br/>Arithmétique modulaire :<br/>Division euclidienne : quotient, reste, existence, unicité.<br/>Nombres premiers, décomposition en produit de facteurs premiers, entiers premiers entre eux, PGCD de deux entiers.<br/>Congruences. Compatibilité avec l'addition et la multiplication.<br/>Propriété : modulo n, les multiples de a sont les multiples de PGCD (a, n).</p>
+<p align="center">I. - Calcul des propositions et des prédicats</p>
+<p>Calcul propositionnel :<br/>Proposition, valeur de vérité.<br/>Connecteurs logiques :</p>
+<p>- négation<br/>- conjonction<br/>- disjonction<br/>- implication ;<br/>- équivalence.</p>
+<p>Calcul des prédicats :</p>
+<p>
+<br/>Vous pouvez consulter l'image dans le fac-similé du <br/>
+JOnº 0036 du 12/02/2016, texte nº 7
+</p>
+<p align="center">J. - Langage ensembliste</p>
+<p>Langage ensembliste :<br/>Ensemble, appartenance, inclusion, ensemble vide.<br/>Ensemble P(E) des parties d'un ensemble E.<br/>Complémentaire d'une partie, intersection et réunion de deux parties.<br/>Ensemble des éléments x d'un ensemble E satisfaisant à une proposition p(x).</p>
+<p align="center">K. - Ordonnancement</p>
+<p>Ordonnancement :<br/>Ordonnancement :</p>
+<p>- méthode MPM ou méthode PERT, principe de représentation ;<br/>- dates au plus tôt, au plus tard ;<br/>- tâches et chemins critiques ;<br/>- marge totale, libre, certaine.</p>
+<p align="center">L. - Algorithmique appliquée</p>
+<p>Types de données :<br/>Types simples : entier naturel, entier relatif, réel, booléen.<br/>Chaîne de caractères.<br/>Tableaux de données :</p>
+<p>- de type homogène à une ou deux dimensions ;<br/>- à deux dimensions dans lequel, soit les lignes soit les colonnes, peuvent être de types différents.</p>
+<p>Procédure et fonction :</p>
+<p>- paramètres d'entrée ;<br/>- valeur(s) retournée(s) par une fonction ;<br/>- variables globales ou locales.</p>
+<p>Instructions élémentaires :<br/>Lecture, écriture.<br/>Affectation, affectation récursive.<br/>Opérateurs :<br/>Opérateurs numériques : addition, soustraction, multiplication, division, exponentiation, quotient et reste de la division entière, signe.<br/>Fonctions mathématiques usuelles.<br/>Opérateurs de comparaison :<br/>=, &lt;&gt; ou ! =, &lt;, &lt;=, &gt;, &gt;=.<br/>Opérateurs booléens : non, et, ou, oux.<br/>Opérateurs booléens bit à bit.<br/>Opérateur de chaînes : concaténation.<br/>Fonctions permettant l'extraction en début, milieu ou fin, la recherche d'un motif.<br/>Transtypage.<br/>Structures de contrôle et d'exécution :<br/>Exécution séquentielle.<br/>Exécution à structure conditionnelle (si-alors-sinon).<br/>Exécution à structure itérative (pour) et (tant que / répéter jusqu'à ce que).<br/>Construction des structures itératives : raisonnement par récurrence, initialisation, mise à jour itérative, calcul itératif, mise en forme finale.<br/>Somme et produit d'un nombre variable d'opérandes dépendant d'un paramètre.<br/>Récursivité. Nécessité d'un test. Nécessité de cas particuliers résolus sans appel à la récursivité.<br/>Finitude.<br/>Analyse d'algorithmes :<br/>Notions de complexité temporelle et spatiale.<br/>Validation et débogage.<br/>Interprétation d'algorithmes.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032036363" datesignatexte="2016-01-29" id="JORFTEXT000032036363" naturetexte="ARRETE" nortexte="MAEA1602038A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 29 janvier 2016</LIEN>
+</LIENS>
+</ARTICLE>

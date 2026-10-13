@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006852643</ID>
+<ANCIEN_ID>UPHBCXXXXXX010AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/26/LEGIARTI000006852643.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1973-03-02</DATE_DEBUT>
+<DATE_FIN>1993-03-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000306076" date_publi="1973-03-02" date_signature="1973-02-23" ministere="" nature="DECRET" nor="" num="73-218" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 73-218 du 23 février 1973" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000306076">Décret n° 73-218 du 23 février 1973 portant application des articles 2 et 6 (1°) de la loi n° 64-1245 du 16 décembre 1964 relative au régime et à la répartition des eaux et à la lutte contre leur pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°73-218 du 23 février 1973" debut="1973-03-02" fin="1993-03-30" id_txt="LEGITEXT000006062059">Décret n°73-218 du 23 février 1973 portant application des articles 2 et 6 (1) de la loi N. 64-1245 du 16 décembre 1964 relative au régime et à la répartition des eaux et à la lutte contre leur pollution</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-03-02" fin="1993-03-30" id="LEGISCTA000006109217">Délivrance des autorisations</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-03-02" fin="1993-03-30" id="LEGISCTA000006129384">Eaux superficielles, à l'exception des eaux de mer dans les limites territoriales</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1973-03-02" etat="ABROGE" fin="1993-03-30" id="LEGIARTI000006852643" num="10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dossiers de demande prévus par l'article 2 du décret du 1e août 1905 précisent en outre :<br/>
+<br/>   La description de l'emplacement reporté sur une carte à l'échelle minimale de 1/50000 sur lequel sont effectués les déversements, écoulements, jets, dépôts ou faits susceptibles d'altérer la qualité de l'eau ;<br/>
+<br/>   La nature et l'importance des déversements, écoulements, dépôts et faits susceptibles d'altérer la qualité de l'eau, les conditions d'évacuation et notamment sa répartition dans le temps, les mesures proposées pour remédier à la pollution des eaux ;<br/>
+<br/>   Les dispositions techniques des installations de déversement et de traitement proposées.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Circulaire  1977-01-14 environnement (voir première partie commentaire du décret 73-218 du 23 février 1973 (procédure) 6°)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret  1905-08-01 ART. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000000306076" datesignatexte="1973-02-23" id="JORFTEXT000000306076" naturetexte="DECRET" nortexte="" num="" numtexte="73-218" sens="source" typelien="CREATION">Décret 73-218 1973-02-23 JORF 2 MARS 1973 Rectificatif JORF 7 AVRIL 1973</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Décret 93-742 1993-03-30 art. 47 JORF 30 mars 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000509753" datesignatexte="1964-12-16" id="JORFTEXT000000509753" naturetexte="LOI" nortexte="" num="" numtexte="64-1245" sens="source" typelien="TXT_SOURCE">LOI 64-1245 1964-12-16 ART. 2, ART. 6 AL. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000509753" datesignatexte="1964-12-16" id="LEGIARTI000006846605" naturetexte="LOI" nortexte="" num="2" numtexte="64-1245" sens="source" typelien="TXT_SOURCE">Loi n°64-1245 du 16 décembre 1964 - art. 2 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000306076" datesignatexte="1973-02-23" id="LEGIARTI000006852647" naturetexte="DECRET" nortexte="" num="12" numtexte="73-218" sens="cible" typelien="CITATION">Décret n°73-218 du 23 février 1973 - art. 12 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000306076" datesignatexte="1973-02-23" id="LEGIARTI000006852652" naturetexte="DECRET" nortexte="" num="17" numtexte="73-218" sens="cible" typelien="CITATION">Décret n°73-218 du 23 février 1973 - art. 17 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

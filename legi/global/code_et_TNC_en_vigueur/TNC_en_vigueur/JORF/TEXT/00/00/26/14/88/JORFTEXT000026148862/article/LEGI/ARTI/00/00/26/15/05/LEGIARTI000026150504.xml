@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026150504</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/15/05/LEGIARTI000026150504.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2012-07-07</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026148862" date_publi="2012-07-06" date_signature="2012-06-08" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="EFIZ1225530A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 8 juin 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026148862">Arrêté du 8 juin 2012 portant création d'une application informatique pour la transmission dématérialisée des factures des fournisseurs de l'Etat dénommée « Chorus-Factures »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 juin 2012" debut="2012-07-07" fin="2999-01-01" id_txt="LEGITEXT000026150495">Arrêté du 8 juin 2012 portant création d'une application informatique pour la transmission dématérialisée des factures des fournisseurs de l'Etat dénommée « Chorus-Factures »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-07-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026150504" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026148870" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories de données à caractère personnel enregistrées sont les suivantes :<br/> 1. Pour le titulaire du compte :<br/> ― identifiant technique et mot de passe ;<br/> ― nom et prénom ;<br/> ― adresse électronique et numéro de téléphone professionnel.<br/> 2. Pour l'entreprise :<br/> ― numéro de SIRET ;<br/> ― raison sociale ;<br/> ― adresse ;<br/> ― code TVA intracommunautaire ;<br/> ― capital social ;<br/> ― représentant légal ou personne disposant du pouvoir d'engager la société : nom et prénom ;<br/> ― contact : nom, prénom, adresse électronique et numéro de téléphone ;<br/> ― données relatives à la facture, conformément aux articles 289 et 289 bis du code général des impôts.<br/> 3. Pour les agents utilisateurs :<br/> ― identifiant ;<br/> ― nom et prénom ;<br/> ― adresse courriel ;<br/> ― rôle (gestionnaire de fournisseurs, actif-inactif...).<br/> La durée de conservation des informations du point 1 est celle de la durée d'ouverture du compte augmentée d'un an.<br/> La durée de conservation des factures dématérialisées est de dix ans à compter de la création de la facture ; les autres informations du point 2 sont conservées aussi longtemps que les factures auxquelles elles sont liées.<br/> Les informations du point 3 sont conservées pendant la période d'habilitation de l'agent au traitement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006309544" naturetexte="CODE" nortexte="" num="289" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 289 (M)</LIEN>
+</LIENS>
+</ARTICLE>

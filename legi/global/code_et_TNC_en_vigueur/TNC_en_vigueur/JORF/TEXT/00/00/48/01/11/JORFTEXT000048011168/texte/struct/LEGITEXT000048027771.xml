@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000048027771</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/48/02/77/LEGITEXT000048027771.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000048011168</CID>
+<NUM>2023-841</NUM>
+<NUM_PARUTION>0201</NUM_PARUTION>
+<NUM_SEQUENCE>29</NUM_SEQUENCE>
+<NOR>AGRS2320296D</NOR>
+<DATE_PUBLI>2023-08-31</DATE_PUBLI>
+<DATE_TEXTE>2023-08-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-09-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0201 du 31 août 2023</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000048011168" num="2023-841"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2023-09-01" fin="2999-01-01" id="LEGITEXT000048027771" num="2023-841"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000048011183" debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048027790" niv="1" url="/LEGI/SCTA/00/00/48/02/77/LEGISCTA000048027790.xml">Chapitre Ier : Dispositions relatives aux personnels contractuels enseignants et de documentation des établissements mentionnÉs à l'article L. 813-8 du code rural</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048011184" debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048027791" niv="1" url="/LEGI/SCTA/00/00/48/02/77/LEGISCTA000048027791.xml">Chapitre II : Dispositions modifiant le statut particulier des conseillers principaux d'éducation des établissements d'enseignement agricole</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048011185" debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048027792" niv="1" url="/LEGI/SCTA/00/00/48/02/77/LEGISCTA000048027792.xml">Chapitre III : Dispositions modifiant le statut particulier des professeurs de lycée professionnel agricole</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048011186" debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048027793" niv="1" url="/LEGI/SCTA/00/00/48/02/77/LEGISCTA000048027793.xml">Chapitre IV : Dispositions modifiant le statut particulier des professeurs certifiés de l'enseignement agricole</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048011187" debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048027794" niv="1" url="/LEGI/SCTA/00/00/48/02/77/LEGISCTA000048027794.xml">Chapitre V : Dispositions diverses, transitoires et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

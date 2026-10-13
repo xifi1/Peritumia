@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006300100</ID>
+<ANCIEN_ID>FAADXXXXXXX0381AYXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/01/LEGIARTI000006300100.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>381 R</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>2005-01-01</DATE_DEBUT>
+<DATE_FIN>2018-06-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe III, CGIANIII." debut="1950-04-30" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe III</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1950-04-30" fin="2999-01-01" id="LEGISCTA000006084199">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1950-04-30" fin="2999-01-01" id="LEGISCTA000006114438">Chapitre premier : Paiement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1950-04-30" fin="2999-01-01" id="LEGISCTA000006133765">Section I : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-31" fin="2999-01-01" id="LEGISCTA000006146877">II : Exigibilité de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-06-15" fin="2999-01-01" id="LEGISCTA000006162366">9 : Retenue à la source sur les salaires, droits d'auteur et rémunérations versés aux auteurs, artistes et sportifs domiciliés fiscalement en France</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-06-15" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006300099" num="381 R" origine="LEGI"/>
+</VERSION>
+<VERSION etat="PERIME">
+<LIEN_ART debut="2005-01-01" etat="PERIME" fin="2018-06-23" id="LEGIARTI000006300100" num="381 R" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>En conséquence de l'article 60-I B 8° et G 3 de la loi n° 2016-1917 du 29 décembre 2016, cet article devient sans objet.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les sommes retenues en application de l'article 182 C du code général des impôts sont versées à la recette générale des finances de Paris accompagnées d'une déclaration conforme au modèle fixé par l'administration et comportant les indications suivantes :</p>
+<p>1° Les nom, prénoms ou raison sociale, adresse et numéro de Siret du déclarant ;</p>
+<p>2° La date de versement des revenus et leur montant ainsi que le montant de la retenue prélevée ;</p>
+<p>3° Le nom de famille, le cas échéant le nom de l'époux et le pseudonyme, et prénoms du titulaire des revenus ainsi que ses date et lieu de naissance et son principal établissement ;</p>
+<p>Pour leur imputation sur l'impôt sur le revenu, les sommes versées au Trésor sont considérées comme des versements effectués au titre de l'article 1664 du code général des impôts.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000237596" datesignatexte="2004-10-29" id="LEGIARTI000006286409" naturetexte="DECRET" nortexte="JUSC0420812D" num="19" numtexte="2004-1159" sens="source" typelien="MODIFICATION">Décret n°2004-1159 du 29 octobre 2004 - art. 19 (V) JORF 31 octobre 2004 en vigueur le 1er janvier 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000000889388" datesignatexte="2005-04-06" id="JORFTEXT000000889388" naturetexte="DECRET" nortexte="BUDF0500007D" num="" numtexte="2005-330" sens="source" typelien="CODIFICATION">Décret n°2005-330 du 6 avril 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000037090889" datesignatexte="2018-06-20" id="LEGIARTI000037091662" naturetexte="DECRET" nortexte="ECOE1807256D" num="4" numtexte="2018-500" sens="cible" typelien="PERIME">Décret n°2018-500 du 20 juin 2018 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000020549291" naturetexte="CODE" nortexte="" num="182 C" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 182 C (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006312735" naturetexte="CODE" nortexte="" num="1664" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 1664</LIEN>
+</LIENS>
+</ARTICLE>

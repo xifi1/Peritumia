@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036050812</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/05/08/LEGIARTI000036050812.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036040528" date_publi="2017-11-19" date_signature="2017-11-17" ministere="Premier ministre" nature="ARRETE" nor="PRMJ1713918A" num="" num_parution_jo="0270">
+<TITRE_TXT c_titre_court="Arrêté du 17 novembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036040528">Arrêté du 17 novembre 2017 relatif aux conditions de mises à disposition des données essentielles des conventions de subvention</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 novembre 2017" debut="2017-11-20" fin="2999-01-01" id_txt="LEGITEXT000036050802">Arrêté du 17 novembre 2017 relatif aux conditions de mises à disposition des données essentielles des conventions de subvention</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-11-20" fin="2999-01-01" id="LEGISCTA000036050808">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-11-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036050812" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036040539" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE<br/>
+RÉFÉRENTIEL DU FORMAT DES DONNÉES ESSENTIELLES DES CONVENTIONS DE SUBVENTIONS</p>
+<p>Le jeu de caractère (encoding) à utiliser est UTF-8.<br/>
+Données tabulaires, une ligne par bénéficiaire d'une subvention. Une subvention est donc décrite sur autant de lignes qu'elle a de bénéficiaires.<br/>
+Le séparateur de colonne recommandé est la virgule (,).</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">Nom du champ</th>
+<th colspan="2">Format</th>
+<th>Norme et nomenclature de référence</th>
+</tr>
+<tr>
+<td align="left" colspan="5">Les informations relatives à l'autorité administrative ou l'organisme chargé de la gestion d'un service public industriel attribuant la subvention</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Nom de l'attribuant<br/>
+			Identifiant du champ :<br/>
+			nomAttribuant</td>
+<td align="left" colspan="2">Texte<br/>
+			Nom officiel de l'organisme attribuant la subvention</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" colspan="2">Identification de l'attributaire<br/>
+			Identifiant du champ :<br/>
+			idAttribuant</td>
+<td align="left" colspan="2">Texte<br/>
+			Identifiant du Système d'Identification du Répertoire des Etablissements (SIRET)<br/>
+			Taille : 14</td>
+<td align="left">
+ http://xml.insee.fr/schema/siret.html#SIRET_stype
+</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Date de la convention de subvention<br/>
+			Identifiant du champ :<br/>
+			dateConvention</td>
+<td align="left" colspan="2">Texte<br/>
+			Date de la convention au format AAAA-MM-JJ<br/>
+			Exemple : 2016-02-24</td>
+<td align="left">ISO 8601,<br/>
+			format étendu<br/>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Référence de la décision<br/>
+			Identifiant du champ :<br/>
+			referenceDecision</td>
+<td align="left" colspan="2">Texte<br/>
+			Identifiant de la décision<br/>
+			Donnée optionnelle</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" colspan="5">Les informations relatives au bénéficiaire de la subvention</td>
+</tr>
+<tr>
+<td align="left">Identification du bénéficiaire<br/>
+			Identifiant du champ :<br/>
+			nomBeneficiaire</td>
+<td align="left" colspan="2">Texte<br/>
+			Identifiant du Système d'Identification du Répertoire des Etablissements (SIRET)<br/>
+			Taille : 14</td>
+<td align="left" colspan="2">
+ http://xml.insee.fr/schema/siret.html#SIRET_stype
+</td>
+</tr>
+<tr>
+<td align="left">Nom du bénéficiaire<br/>
+			Identifiant du champ :<br/>
+			idBeneficiaire</td>
+<td align="left" colspan="2">Texte<br/>
+			Raison sociale du bénéficiaire.</td>
+<td align="left" colspan="2"/>
+</tr>
+<tr>
+<td align="left" colspan="5">Les informations relatives à la subvention</td>
+</tr>
+<tr>
+<td align="left">Objet de la subvention<br/>
+			Identifiant du champ :<br/>
+			objet</td>
+<td align="left" colspan="2">Texte<br/>
+			Taille maximum : 256 caractères</td>
+<td align="left" colspan="2"/>
+</tr>
+<tr>
+<td align="left">Montant total de la subvention<br/>
+			Identifiant du champ :<br/>
+			montant</td>
+<td align="left" colspan="2">Décimal<br/>
+			Le montant total de la subvention, avant répartition entre les bénéficiaires.<br/>
+			Le séparateur des décimales est la virgule.</td>
+<td align="left" colspan="2"/>
+</tr>
+<tr>
+<td align="left">Nature de la subvention<br/>
+			Identifiant du champ :<br/>
+			nature</td>
+<td align="left" colspan="2">Liste (plusieurs choix possibles, séparés par des virgules)<br/>
+			- aide en numéraire<br/>
+			- aide en nature</td>
+<td align="left" colspan="2"/>
+</tr>
+<tr>
+<td align="left">Conditions de versement<br/>
+			Identifiant du champ :<br/>
+			conditionsVersement</td>
+<td align="left" colspan="2">Texte<br/>
+			Valeurs possibles :<br/>
+			- unique<br/>
+			- échelonné<br/>
+			- autre (décrire les conditions de versement)<br/>
+			Taille maximum : 256 caractères</td>
+<td align="left" colspan="2"/>
+</tr>
+<tr>
+<td align="left">Date (s) ou période (s) de versement Identifiant du champ :<br/>
+			datesPeriodeVersement</td>
+<td align="left" colspan="2">Texte<br/>
+			Si la date exacte d'un versement n'est pas encore connue, indiquer une période vraisemblable de versement.<br/>
+			Si date :<br/>
+			AAAA-MM-JJ<br/>
+			Exemple :<br/>
+			Si période (de date 1 à date 2) :<br/>
+			AAAA-MM-JJ_AAAA-MM-JJ</td>
+<td align="left" colspan="2">ISO 8601,<br/>
+			format étendu<br/>
+ http://xml.insee.fr/schema/commun.html#Date_stype
+</td>
+</tr>
+<tr>
+<td align="left">Numéro unique de référencement au répertoire des aides aux entreprises (RAE)<br/>
+			Identifiant du champ :<br/>
+			idRAE</td>
+<td align="left" colspan="2">Texte<br/>
+			Donnée optionnelle</td>
+<td align="left" colspan="2"/>
+</tr>
+<tr>
+<td align="left">Aide d'Etat notifiée à la Commission européenne, conformément aux dispositions du règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013<br/>
+			Identifiant du champ :<br/>
+			notificationUE</td>
+<td align="left" colspan="2">Booléen<br/>
+			oui ou non</td>
+<td align="left" colspan="2"/>
+</tr>
+<tr>
+<td align="left">Pourcentage du montant de la subvention attribuée au bénéficiaire<br/>
+			Identifiant du champ :<br/>
+			pourcentageSubvention</td>
+<td align="left" colspan="2">Décimal<br/>
+			Le séparateur des décimales est la virgule.<br/>
+			Exemples :<br/>
+			- 1 si la subvention n'a qu'un seul bénéficiaire<br/>
+			- 0,35 si le bénéficiaire reçoit 35 % du montant de la subvention</td>
+<td align="left" colspan="2"/>
+</tr>
+</tbody>
+</table>
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006577003</ID>
+<ANCIEN_ID>PXXXXXXXXXX0575L000AXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/70/LEGIARTI000006577003.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>575</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-01-01</DATE_DEBUT>
+<DATE_FIN>2010-07-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121327">Livre III : Des voies de recours extraordinaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006138098">Titre Ier : Du pourvoi en cassation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006151911">Chapitre Ier : Des décisions susceptibles d'être attaquées et des conditions du pourvoi</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1970-07-19" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006577000" num="575" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-09-02" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006577001" num="575" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2001-01-01" id="LEGIARTI000006577002" num="575" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-01-01" etat="ABROGE" fin="2010-07-24" id="LEGIARTI000006577003" num="575" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Le Conseil constitutionnel, dans sa décision n° 2010-15/23 QPC du 23 juillet 2010 (NOR : CSCX1019878S), a déclaré l'article 575 du code de procédure pénale contraire à la Constitution.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La partie civile ne peut se pourvoir en cassation contre les arrêts de la chambre de l'instruction que s'il y a pourvoi du ministère public.<br/>
+<br/>   Toutefois, son seul pourvoi est recevable dans les cas suivants :<br/>
+<br/>   1° Lorsque l'arrêt de la chambre de l'instruction a dit n'y avoir lieu à informer ;<br/>
+<br/>   2° Lorsque l'arrêt a déclaré l'irrecevabilité de l'action de la partie civile ;<br/>
+<br/>   3° Lorsque l'arrêt a admis une exception mettant fin à l'action publique ;<br/>
+<br/>   4° Lorsque l'arrêt a, d'office ou sur déclinatoire des parties, prononcé l'incompétence de la juridiction saisie ;<br/>
+<br/>   5° Lorsque l'arrêt a omis de statuer sur un chef de mise en examen ;<br/>
+<br/>   6° Lorsque l'arrêt ne satisfait pas, en la forme, aux conditions essentielles de son existence légale ;<br/>
+<br/>   7° En matière d'atteintes aux droits individuels telles que définies aux articles 224-1 à 224-5 et 432-4 à 432-6 du code pénal.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339261" datesignatexte="1958-12-23" id="JORFTEXT000000339261" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1296" sens="source" typelien="CODIFICATION">Ordonnance 58-1296 1958-12-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000765204" datesignatexte="2000-06-15" id="LEGIARTI000006493396" naturetexte="LOI" nortexte="JUSX9800048L" num="83" numtexte="2000-516" sens="source" typelien="MODIFICATION">Loi n°2000-516 du 15 juin 2000 - art. 83 () JORF 16 juin 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000022512108" datesignatexte="2010-07-23" id="JORFTEXT000022512108" naturetexte="DECISION" nortexte="CSCX1019878S" num="" numtexte="2010-15/23 QPC" sens="source" typelien="ABROGATION">Décision n°2010-15/23 QPC&#13;
+ du 23 juillet 2010, v. init.</LIEN>
+
+
+
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGITEXT000006070719" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code pénal 224-1 à 224-5, 432-4 à 432-6</LIEN>
+</LIENS>
+</ARTICLE>

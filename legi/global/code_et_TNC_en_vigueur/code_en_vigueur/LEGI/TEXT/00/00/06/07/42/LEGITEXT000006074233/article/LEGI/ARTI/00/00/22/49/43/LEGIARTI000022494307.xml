@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022494307</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/49/43/LEGIARTI000022494307.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L411-7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-07-14</DATE_DEBUT>
+<DATE_FIN>2010-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074233" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des ports maritimes" debut="1978-04-02" fin="2999-01-01" id_txt="LEGITEXT000006074233">Code des ports maritimes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-04-02" fin="2999-01-01" id="LEGISCTA000006108699">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-03" fin="2010-12-01" id="LEGISCTA000006129101">Livre IV : Voies ferrées portuaires.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-08-03" etat="MODIFIE" fin="2010-07-14" id="LEGIARTI000006842655" num="L411-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-07-14" etat="ABROGE" fin="2010-12-01" id="LEGIARTI000022494307" num="L411-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>   La police des voies ferrées portuaires est exercée par l'autorité portuaire.</p>
+<br/>
+<p>   Le règlement général de police des voies ferrées portuaires est fixé par l'autorité administrative. Des règlements locaux d'application sont, en tant que de besoin, arrêtés pour chaque port par le préfet sur proposition de l'autorité portuaire.</p>Les atteintes aux voies ferrées portuaires et les infractions aux règlements de police qui leur sont applicables sont régies par le chapitre Ier du titre III et le chapitre V du titre IV du livre III.</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022470434" datesignatexte="2010-07-12" id="LEGIARTI000022472918" naturetexte="LOI" nortexte="DEVX0822225L" num="61" numtexte="2010-788" sens="cible" typelien="MODIFIE">LOI n° 2010-788
+ du 12 juillet 2010 - art. 61</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="cible" typelien="ABROGE">Ordonnance n° 2010-1307
+ du 28 octobre 2010 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006074233" datesignatexte="2999-01-01" id="LEGIARTI000006842632" naturetexte="CODE" nortexte="" num="L345-1" numtexte="" sens="source" typelien="CITATION">Code des ports maritimes - art. L345-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074233" datesignatexte="2999-01-01" id="LEGIARTI000017850207" naturetexte="CODE" nortexte="" num="R411-9" numtexte="" sens="cible" typelien="CITATION">Code des ports maritimes - art. R411-9 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

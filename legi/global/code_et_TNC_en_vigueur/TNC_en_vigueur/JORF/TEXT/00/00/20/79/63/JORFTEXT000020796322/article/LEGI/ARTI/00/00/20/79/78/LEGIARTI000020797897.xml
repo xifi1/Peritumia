@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020797897</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/79/78/LEGIARTI000020797897.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2009-06-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020796322" date_publi="2009-06-27" date_signature="2009-06-09" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVU0906160A" num="" num_parution_jo="0147">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020796322">Arrêté du 9 juin 2009 relatif à l'agrément de la demande de titre V relative à la prise en compte des appareils indépendants de chauffage à bois dans le cadre de la réglementation thermique 2005</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2009" debut="2009-06-28" fin="2999-01-01" id_txt="LEGITEXT000020797893">Arrêté du 9 juin 2009 relatif à l'agrément de la demande de titre V relative à la prise en compte des appareils indépendants de chauffage à bois dans le cadre de la réglementation thermique 2005</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-06-28" fin="2999-01-01" id="LEGISCTA000020797896">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2009-06-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020797897" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020796329" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+</p>
+<p>MODALITÉS DE PRISE EN COMPTE DES APPAREILS INDÉPENDANTS DE CHAUFFAGE À BOIS DANS LE CADRE DE LA RÉGLEMENTATION THERMIQUE 2005</p>
+<p>
+<br/>1. Définition des appareils indépendants de chauffage à bois.<br/>Les types d'appareils visés recouvrent les poêles à bois ainsi que les inserts et les foyers fermés dont les caractéristiques techniques ne diffèrent pas des poêles. Deux modes de régulation sont distingués :<br/>― les appareils indépendants de chauffage à bûches avec une régulation manuelle ; <br/>― les poêles à granulés avec une régulation automatisée de la puissance.</p>
+<p>2. Rendement et puissance énergétique de l'appareil indépendant de chauffage à bois.<br/>Le rendement et la puissance nominale à considérer sont ceux déterminés suivant les normes NF EN 13240, NF EN 13229, NF EN 12815 pour les appareils indépendants de chauffage à bûches et la NF EN 14785 pour les appareils à granulés.</p>
+<p>3. Domaine d'application.<br/>La présente méthode s'applique aux maisons individuelles respectant les conditions suivantes :<br/>― Ubat Ubatbase ― 25 % ;<br/>― les appareils indépendants de chauffage à bois sont associés à un système de chauffage complémentaire dans la salle de bain. Les cas d'utilisation de systèmes d'appoint en dehors de la salle de bain ne sont pas pris en compte dans la présente méthode ;<br/>― un appareil indépendant de chauffage à bois dessert au maximum une surface habitable de 110 m² ;<br/>― au moins un appareil indépendant de chauffage à bois se situe dans le séjour ou dans une circulation ;<br/>― si la maison est sur plusieurs niveaux habitables, au moins un appareil indépendant de chauffage à bois doit être placé au niveau le plus bas comportant une pièce principale.<br/>
+<br/>4. Méthode de prise en compte dans les calculs pour la partie non directement modélisable.<br/>Le mode de prise en compte de ces appareils dans la méthode Th-CE sera effectué par une adaptation des données existantes de façon à reproduire un comportement équivalent.</p>
+<p>4.1. Emission.<br/>Les variations spatiales et temporelles à prendre en compte dans la méthode Th-CE sont les suivantes :<br/>
+</p>
+<p align="center">VARIATIONS SPATIALES ET TEMPORELLES<br/>
+</p>
+<p>
+<br/>
+<br/>
+</p>
+<div align="center">
+<table border="1">
+<tbody>
+<tr>
+<th>TYPE D'APPAREIL<br/>indépendant<br/>de chauffage à bois<br/>
+</th>
+<th>TYPE<br/>de régulation<br/>
+</th>
+<th>VARIATION SPATIALE<br/>Appareil desservant<br/>un seul niveau<br/>
+</th>
+<th>VARIATION SPATIALE<br/>Appareil desservant<br/>plusieurs niveaux<br/>
+</th>
+<th>VARIATION<br/>temporelle<br/>
+</th>
+</tr>
+<tr>
+<td align="center">Poêle à granulés<br/>
+</td>
+<td align="center">Thermostat d'ambiance<br/>
+</td>
+<td align="center">0,9<br/>
+</td>
+<td align="center">1,4<br/>
+</td>
+<td align="center">2<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Appareil à bûches<br/>
+</td>
+<td align="center">Régulation manuelle<br/>
+</td>
+<td align="center">0,9<br/>
+</td>
+<td align="center">1,4<br/>
+</td>
+<td align="center">2,5<br/>
+</td>
+</tr>
+</tbody>
+</table>
+</div>Les valeurs de la part de chauffage assurée par les appareils indépendants de chauffage à bois sont regroupées dans le tableau suivant :<p align="center">PART DE CHAUFFAGE ASSURÉE PAR L'APPAREIL<br/>INDÉPENDANT DE CHAUFFAGE À BOIS<br/>
+</p>
+<p>
+<br/>
+</p>
+<div align="center">
+<table border="1">
+<tbody>
+<tr>
+<th>PART ASSURÉE<br/>par l'appareil<br/>
+</th>
+<th colspan="4">PART ASSURÉE PAR LE SYSTÈME<br/>complémentaire en salle de bain<br/>
+</th>
+</tr>
+<tr>
+<td align="center">90 %<br/>
+</td>
+<td align="center">10 %<br/>
+</td>
+</tr>
+</tbody>
+</table>
+</div>4.2. Réseau de distribution. <p>Le réseau de distribution à considérer en présence d'un appareil indépendant de chauffage à bois est le réseau sans pertes.<br/>4.3. Génération.<br/>Mode de description équivalent.<br/>La performance des générateurs est déterminée par le calcul des pertes en valeur absolue et non pas en valeur relative conformément aux règles Th-CE.<br/>La méthode dite générale est à utiliser pour les appareils indépendants de chauffage à bois. Elle consiste à exprimer les pertes pour trois niveaux de charge différents :<br/>― les pertes à 100 % de charge, QP100 ; <br/>― les pertes pour une charge intermédiaire, QPint ; <br/>― les pertes à 0 % de charge, QP0.<br/>Les pertes à 100 % de charge s'expriment par la formule suivante :<br/>
+</p>
+<p align="center">Qp100 = (100 ― Rpn) .Pn (kW)<br/>(100 ― Rpn)<br/>
+</p>
+<p>Qp100 = <br/>
+</p>
+<p>.Pn (kW)<br/>
+</p>
+<p>Rpn<br/>
+</p>
+<p>Avec :<br/>Pn : puissance de l'appareil indépendant de chauffage à bois déterminé suivant la norme NF EN 13240 ou NF EN 14785.<br/>Rpn : rendement de l'appareil indépendant de chauffage à bois déterminé suivant la norme NF EN 13240 ou NF EN 14785.<br/>Le coefficient Rpn prend une des valeurs suivantes :<br/>Valeur déclarée par le fabricant Rpn dec : Rpn = 0.95 * Rpn dec<br/>Valeur certifiée : Rpn certifié peut être utilisé.<br/>La mesure du rendement par un organisme notifié est considérée à titre transitoire comme équivalente à une certification.<br/>Les pertes à charge intermédiaire s'expriment par la formule suivante :<br/>
+</p>
+<p align="center">Qpint = (100 ― Rpint) .Pint pour une valeur Pmin (kW)<br/>(100 ― Rpint)<br/>
+</p>
+<p>Qpint = <br/>
+</p>
+<p>.Pint pour une valeur Pmin (kW)<br/>
+</p>
+<p>Rpint<br/>
+</p>
+<p>Par convention, on suppose que :<br/>Pmin = 0 ; Qpint = 0 (kW)<br/>Les pertes à 0 % de charge sont nulles : Qpo = 0 (kW)<br/>Si l'appareil se trouve en présence d'un ventilateur, sa consommation sera comptabilisée comme un auxiliaire de chauffage.<br/>Valeurs de référence pour le calcul du Cref :<br/>Est appliqué comme système de référence, un générateur à combustible solide utilisant le bois décrit à l'article 26 de l'arrêté du 24 mai 2006.</p>
+<p>4.4. Entrées d'air.</p>
+<p>Le dimensionnement des entrées d'air présentées ci-dessous s'applique aux appareils de chauffage à bois ne possédant pas d'entrée d'air extérieur directement dans le foyer.</p>
+<p align="center">AIRE D'ENTRÉE D'AIR EN CM²<br/>
+</p>
+<p>
+<br/>
+<br/>
+</p>
+<div align="center">
+<table border="1">
+<tbody>
+<tr>
+<th>PUISSANCE NOMINALE<br/>
+</th>
+<th>APPAREIL INDÉPENDANT<br/>fonctionnement exclusivement<br/>porte fermée<br/>
+</th>
+<th>APPAREIL INDÉPENDANT<br/>fonctionnement<br/>porte ouverte et fermée (*)<br/>
+</th>
+<th>POÊLES À GRANULÉS<br/>
+</th>
+</tr>
+<tr>
+<td align="center">&gt;8 kW<br/>
+</td>
+<td align="center">50 cm²<br/>
+</td>
+<td align="center">70 cm²<br/>
+</td>
+<td align="center">50 cm²<br/>
+</td>
+</tr>
+<tr>
+<td align="center">8 à 16 kW<br/>
+</td>
+<td align="center">50 cm²<br/>
+</td>
+<td align="center">100 cm²<br/>
+</td>
+<td align="center">50 cm²<br/>
+</td>
+</tr>
+<tr>
+<td align="center">16 à 25 kW<br/>
+</td>
+<td align="center">70 cm²<br/>
+</td>
+<td align="center">200 cm²<br/>
+</td>
+<td align="center">70 cm² <br/>
+</td>
+</tr>
+<tr>
+<td colspan="4">(*) L'utilisation porte ouverte ou fermée est précisée dans les notices d'installation et d'utilisation, conformément aux paragraphes 7.2 et 7.3 des normes EN 13229 et 13240.<br/>
+</td>
+</tr>
+</tbody>
+</table>
+</div>Le composant entrée d'air à considérer dans les calculs est le composant entrée d'air fixe défini par son module SMEA sous 20 Pa avec la règle suivante :<p>SMEA = 1,4 * Aire d'entrée d'air en cm²<br/>
+</p>
+<p>Du fait que l'impact sur les débits d'air est pris en compte en termes d'entrée d'air additionnelle, la prise en compte de l'étanchéité à l'air du bâti dans le calcul réglementaire, ainsi que sa mesure éventuelle, sont menées hors impact de cette entrée d'air.<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

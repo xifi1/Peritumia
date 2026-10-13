@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023664100</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/66/41/LEGIARTI000023664100.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-03-07</DATE_DEBUT>
+<DATE_FIN>2019-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023662312" date_publi="2011-03-06" date_signature="2011-03-02" ministere="Ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat" nature="ARRETE" nor="BCRE1030478A" num="" num_parution_jo="0055">
+<TITRE_TXT c_titre_court="Arrêté du 2 mars 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023662312">Arrêté du 2 mars 2011 fixant les règles d'organisation générale, la nature et le programme des épreuves des concours spéciaux pour le recrutement d'inspecteurs des finances publiques affectés au traitement de l'information en qualité d'analyste</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 mars 2011" debut="2011-03-07" fin="2999-01-01" id_txt="LEGITEXT000023664074">Arrêté du 2 mars 2011 fixant les règles d'organisation générale, la nature et le programme des épreuves des concours spéciaux pour le recrutement d'inspecteurs des finances publiques affectés au traitement de l'information en qualité d'analyste</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-03-07" fin="2999-01-01" id="LEGISCTA000023664080">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-07" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000023664100" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036549091" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023662327" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">PROGRAMME DES ÉPREUVES D'ADMISSIBILITÉ ET D'ADMISSION N° 2<br/>DES CONCOURS EXTERNE ET INTERNE</p>
+<p align="center">I. - Techniques de l'analyse</p>
+<p align="center">1. Organisation du système d'information</p>
+<p align="center">A. - Le système d'information</p>
+<p>Les processus métiers.<br/>La structuration des données métiers.<br/>La définition, le rôle, les composantes.<br/>La décomposition des processus en tâches et activités.<br/>Le diagramme d'activité.<br/>Les méthodes de modélisation données et procédures.</p>
+<p align="center">B. ― Définition des objectifs</p>
+<p>Le schéma directeur informatique.<br/>Le budget informatique et l'analyse des coûts informatiques.</p>
+<p align="center">C. ― Organisation du projet informatique</p>
+<p>La planification d'un projet (cycle de vie).<br/>Les méthodes d'évaluation d'un projet.</p>
+<p align="center">D. ― Etude et critique du système d'information existant</p>
+<p>Support de l'information.<br/>Schéma de circulation.<br/>Mesure des performances.<br/>L'analyse critique de l'existant.</p>
+<p align="center">E. ― Conception du système d'information</p>
+<p>La démarche de conception : architecture technique.<br/>La démarche de conception : architecture applicative.</p>
+<p align="center">F. ― Spécifications du système d'information (cahier des charges)</p>
+<p>Evaluation des objectifs et des contraintes.<br/>Organisation des données.<br/>Les spécifications fonctionnelles des traitements.<br/>Le schéma conceptuel des données.<br/>Les spécifications techniques des traitements.<br/>L'architecture technique.<br/>Mode de rédaction des spécifications.</p>
+<p align="center">G. ― La documentation de synthèse (rôle, contenu, mode d'établissement, tenue à jour)</p>
+<p>Le dossier d'analyse.<br/>Le dossier de programmation.<br/>Le dossier d'architecture.<br/>Le dossier d'exploitation.<br/>Les fiches de procédure et de séquencement.</p>
+<p align="center">H. ― Méthodes d'investigation</p>
+<p>Document d'information (fiche de données, dictionnaire des données).<br/>Outils de modélisation.</p>
+<p align="center">I. ― Tests et recettes</p>
+<p>Organisation des tests.<br/>Plan de tests.<br/>Jeux d'essais.<br/>Outils de tests.</p>
+<p align="center">2. Organisation du système technique</p>
+<p align="center">A. ― Définition des objectifs</p>
+<p>Identification des exigences techniques du logiciel.</p>
+<p align="center">B. ― Les structures de données et leurs utilisations</p>
+<p>Base de données relationnelles.<br/>Fichiers (structuration (plat, XML...).</p>
+<p align="center">C. ― Organisation des traitements</p>
+<p>La conception des interfaces homme-machine.<br/>La conception des traitements par lots.</p>
+<p align="center">D. ― Sécurité des données et des traitements</p>
+<p>Politique de sauvegarde.<br/>Intégrité des données.<br/>Architectures techniques de confiance.<br/>Surveillance des processus.<br/>Plan de reprise d'activité.</p>
+<p align="center">E. ― Maintenance</p>
+<p>Maintenance corrective, évolutive.<br/>Contrat de maintenance.<br/>Tierce maintenance applicative.</p>
+<p align="center">II. - Logiciel</p>
+<p align="center">1. Le traitement de l'information</p>
+<p>Algorithmes ou modèles en couche.<br/>Méthode d'organisation des traitements.<br/>Programmation des traitements, utilisation de patterns de réalisation.<br/>Les frameworks.<br/>Interrogation des bases de données.<br/>Les différents types de langage applicables à la gestion.</p>
+<p align="center">2. Les différents types de logiciel</p>
+<p>Système d'exploitation.<br/>Programmes utilitaires.<br/>Middlewares.<br/>Systèmes de gestion de base de données.<br/>Programme d'application.<br/>Progiciels.</p>
+<p align="center">3. Notions générales sur les systèmes</p>
+<p>Système temps réel.<br/>Temps partagé.<br/>Transfert de données.<br/>Parallélisation des traitements.<br/>Standard des couches réseau.</p>
+<p align="center">III. - Matériel</p>
+<p align="center">1. Les mémoires</p>
+<p>Les principes de fonctionnement.</p>
+<p align="center">2. Les organes de traitement</p>
+<p align="center">3. Les unités périphériques</p>
+<p>Les canaux.<br/>Les unités d'entrée et de sortie.<br/>Les unités de stockage d'information.</p>
+<p align="center">4. Les différents types de machines</p>
+<p>Réseaux de transmission de données et architectures de réseaux.</p>
+<p align="center">IV. - Centre de traitement de l'information</p>
+<p align="center">1. Objectifs et structure d'un centre<br/>de traitement de l'information</p>
+<p align="center">2. Sécurité des locaux, des matériels et des données</p>
+<p align="center">3. Organisation du travail, tâches et qualification</p>
+<p align="center">4. Le contrôle</p>
+<p align="center">V. - Le droit de l'informatique</p>
+<p align="center">PROGRAMME DES OPTIONS DE L'ÉPREUVE ÉCRITE D'ADMISSIBILITÉ N° 3<br/>DU CONCOURS EXTERNE</p>
+<p align="center">Option 1 : droit constitutionnel et administratif</p>
+<p align="center">I. - Théorie générale du droit public français</p>
+<p align="center">A. - Les sources du droit public français</p>
+<p>La Constitution et le bloc de constitutionnalité.<br/>Les traités et les autres sources de droit international, communautaire et européen.<br/>Les incidences du droit international, du droit communautaire et du droit européen sur le droit public français.<br/>La loi et le principe de légalité.<br/>Le pouvoir réglementaire.<br/>La jurisprudence constitutionnelle et administrative.</p>
+<p align="center">B. ― Organisation juridictionnelle</p>
+<p>Le Conseil constitutionnel et le contrôle de la constitutionnalité des lois.<br/>Le principe de séparation des autorités administratives et judiciaires.<br/>Les conflits d'attribution et la résolution des difficultés de compétence.<br/>L'organisation et la compétence de la juridiction administrative.<br/>Les recours devant les juridictions administratives.<br/>L'application du droit international et du droit communautaire par le juge français.</p>
+<p align="center">II. - Droit constitutionnel et institutions politiques</p>
+<p align="center">A. ― Théorie constitutionnelle</p>
+<p>L'Etat.<br/>La notion de Constitution.<br/>La séparation des pouvoirs.<br/>La souveraineté et ses modes d'expression.<br/>Les modes de scrutin.</p>
+<p align="center">B. ― Le régime politique français</p>
+<p>Le régime politique issu de la Constitution du 4 octobre 1958.</p>
+<p align="center">III. - Droit administratif et institutions administratives</p>
+<p align="center">A. ― Structures et fonctionnement de l'administration</p>
+<p>Les administrations centrales.<br/>Les autorités administratives indépendantes.<br/>L'administration déconcentrée.<br/>La décentralisation et les collectivités territoriales.<br/>Les personnes de droit public et les organismes de droit privé.<br/>Les établissements publics et les groupements d'intérêt public.<br/>Les relations de l'administration avec les usagers et les citoyens.</p>
+<p align="center">B. ― L'action de l'administration</p>
+<p>Le service public.<br/>La police administrative.<br/>Les actes administratifs unilatéraux et les contrats de l'administration.<br/>Le régime des biens : domaine public et domaine privé, travaux publics, l'expropriation pour cause d'utilité publique.<br/>La responsabilité de la puissance publique et ses agents.</p>
+<p align="center">C. ― La fonction publique</p>
+<p>Problèmes généraux de la fonction publique : statut, recrutement, obligations et droits des fonctionnaires.</p>
+<p align="center">Option 2 : institutions, droit et politiques de l'Union européenne</p>
+<p align="center">I. ― L'Union européenne et ses institutions</p>
+<p>La construction et l'identité de l'Union européenne.<br/>L'adhésion à l'Union, la personnalité juridique de l'Union.<br/>Les compétences de l'Union européenne et l'articulation avec les compétences nationales.<br/>Les processus décisionnels au sein de l'Union européenne.<br/>Les institutions, les organismes financiers et les organes consultatifs de l'Union européenne : rôle, organisation et fonctions.<br/>Les finances de l'Union européenne : les ressources, la procédure budgétaire et les grandes masses du budget.</p>
+<p align="center">II. - Le droit de l'Union européenne</p>
+<p>Les sources et les principes directeurs du droit de l'Union européenne.<br/>La mise en œuvre du droit de l'Union européenne.</p>
+<p align="center">III. - Le système judiciaire de l'Union européenne</p>
+<p>Les caractéristiques générales du système judiciaire de l'Union européenne, la cour de justice de l'Union européenne (cour de justice, tribunal de première instance et tribunal de la fonction publique).<br/>Les recours juridictionnels.<br/>La coopération juridictionnelle dans l'Union européenne.</p>
+<p align="center">IV. - Les actions et politiques de l'Union européenne</p>
+<p>L'Union économique et monétaire.<br/>Le marché intérieur : libre circulation des marchandises, des personnes, des services et des capitaux, politique de la concurrence. La fiscalité (principes, impôts harmonisés, contentieux de la conformité des impositions nationales au droit de l'Union européenne).<br/>La stratégie européenne pour l'emploi et la croissance. La politique industrielle.<br/>Les relations extérieures de l'Union européenne : politique étrangère et de sécurité commune, politique commerciale, politique du développement.<br/>Les politiques communes : politique agricole commune (PAC) et de développement rural, politique régionale et de cohésion, politique des transports, réseaux transeuropéens, politique de recherche et développement technologique et espace, politique sociale, politique de l'environnement, politique de l'énergie.</p>
+<p align="center">Option 3 : droit civil et procédure civile<br/>Droit civil</p>
+<p>Introduction au droit civil (sources, juridictions).</p>
+<p align="center">I. - Les personnes</p>
+<p>Le nom.<br/>Le sexe.<br/>L'état civil.<br/>Le domicile.<br/>La nationalité.<br/>La capacité juridique.<br/>Les droits de la personnalité (droit au respect de l'intégrité physique et morale, droit au respect de la vie privée et de la dignité).</p>
+<p align="center">II. ― La famille</p>
+<p>Les unions autres que le mariage (PACS, concubinage).<br/>Le mariage et les régimes matrimoniaux.<br/>Le relâchement et la dissolution du lien matrimonial.<br/>La filiation.</p>
+<p align="center">III. - Les droits réels principaux</p>
+<p>Le droit de propriété.<br/>Les démembrements du droit de propriété.<br/>La propriété collective (indivision et copropriété).<br/>La propriété des meubles incorporels.<br/>La possession.</p>
+<p align="center">IV. - Les obligations</p>
+<p>Les sources des obligations : les actes et les faits juridiques, les contrats et les quasi-contrats, les délits et quasi-délits, la responsabilité civile, la loi.<br/>Le régime des obligations : modalités, effets, transmission, extinction.</p>
+<p>Procédure civile</p>
+<p align="center">I. ― L'action en justice</p>
+<p>Les conditions de l'action en justice (intérêt, qualité, capacité à agir).<br/>Les différentes catégorie d'action en justice.<br/>Les formes de l'action en justice (la demande, la défense, les autres formes).</p>
+<p align="center">II. ― La procédure</p>
+<p>Les actes de procédure.<br/>Les délais de procédure.<br/>Les incidents de procédure.<br/>La compétence.</p>
+<p align="center">III. ― L'instance</p>
+<p>Principes généraux.<br/>Les différentes formes d'instance.<br/>L'introduction de l'instance.<br/>Le déroulement de l'instance.</p>
+<p align="center">IV. ― Le jugement</p>
+<p>Les différentes catégories de jugement.<br/>L'élaboration du jugement.<br/>La forme du jugement.<br/>Les effets du jugement.</p>
+<p align="center">V. ― Les voies de recours</p>
+<p>Les différentes voies de recours (principes, délais, modalités et effets).</p>
+<p align="center">Option 4 : droit des affaires</p>
+<p>Introduction à l'étude du droit commercial : définition, objet, sources.</p>
+<p align="center">I. - L'activité commerciale</p>
+<p align="center">A. ― Les acteurs de l'activité commerciale</p>
+<p>Les commerçants : la notion d'acte de commerce, le régime juridique des actes de commerce, l'accès à la profession de commerçant, le statut juridique, comptable, fiscal et social des commerçants, la situation des époux commerçants.<br/>Les non-commerçants : les artisans, les professions libérales.</p>
+<p align="center">B. ― L'organisation de l'activité commerciale</p>
+<p>Les institutions professionnelles et administratives : les organismes consulaires, les professions réglementées.<br/>La justice commerciale : la justice consulaire, la justice arbitrale.<br/>Le droit pénal des affaires, y compris la complicité, le recel et la récidive.<br/>La mise en cause du dirigeant de la société : responsabilités civile personnelle, pénale et financière.</p>
+<p align="center">C. ― Le principe de liberté du commerce et de l'industrie et ses limites</p>
+<p>Les règles garantissant l'effectivité du principe : l'obligation de concurrence loyale, les pratiques de concurrence prohibées, y compris le contrôle des concentrations en droit communautaire et en droit interne, les pratiques restrictives (abus de position dominante, ententes) en droit communautaire et en droit interne.<br/>Les contrôles et sanctions en matière de concurrence.</p>
+<p align="center">II. ― L'entreprise commerciale</p>
+<p align="center">A. ― Principales formes de sociétés</p>
+<p>Sociétés de personnes : sociétés en participation, sociétés en nom collectif, sociétés civiles.<br/>Sociétés de capitaux : sociétés à responsabilité limitée, sociétés anonymes, sociétés par actions simplifiées, sociétés européennes.<br/>Groupes de sociétés : structures de groupes, techniques de restructuration (fusions, scissions, transmissions universelles de patrimoine et apports partiels d'actifs).<br/>Principes généraux en droit pénal, en droit social et en droit fiscal applicable aux groupes.<br/>La réglementation des participations et prises de participations dans le capital d'autres sociétés.</p>
+<p align="center">B. ― Règles générales du droit des sociétés</p>
+<p>Le contrat de société : apports, vocation aux bénéfices et aux pertes, affectio societatis, nomination des organes sociaux, clause de non-concurrence.<br/>La personnalité morale des sociétés : attributs, constitution, fonctionnement, transmission et dissolution.<br/>La prise de décision et les organes de contrôle (y compris le commissariat aux comptes).<br/>Les différentes formes des organes dirigeants.<br/>Le statut de l'associé : engagements de l'associé, exclusion, cession de droits sociaux et pactes d'actionnaires, cession de contrôle, participation à la vie sociale, droit de vote.<br/>Les actions ouvertes aux actionnaires et associés.</p>
+<p align="center">C. ― Les biens de l'entreprise</p>
+<p>Le fonds de commerce : la notion de fonds de commerce, les opérations sur le fonds de commerce, le droit au bail, les sûretés (cautionnement, garantie à première demande, gage, hypothèques).<br/>Le bail commercial.<br/>Les droits de propriété intellectuelle : la propriété industrielle, la propriété littéraire et artistique.</p>
+<p align="center">D. ― Les contrats de l'entreprise</p>
+<p>Droit spécial des contrats : achat, vente, mandat (y compris la fiducie), prêt, assurance, contrats internationaux, concession et franchise.<br/>Les réseaux de distribution : les contrats d'exclusivité, le contrat de distribution sélective.<br/>La sous-traitance.</p>
+<p align="center">E. ― La fiscalité des entreprises</p>
+<p>La territorialité de l'impôt (bénéfices industriels et commerciaux, impôt sur les sociétés, TVA).<br/>La taxation des affaires internationales (principes généraux).<br/>la fiscalité des groupes (principes généraux).</p>
+<p align="center">F. ― Les finances de l'entreprise</p>
+<p>Les instruments de financement : les opérations de banque, les opérations de bourse et les valeurs mobilières.<br/>Les instruments de paiement : le chèque et la carte de paiement, les effets de commerce.</p>
+<p align="center">G. ― Les difficultés de l'entreprise</p>
+<p>Les mesures préventives aux difficultés de l'entreprise : les groupements de prévention agréés, la procédure d'alerte (interne et externe à l'entreprise), le mandat ad hoc et la conciliation.<br/>La cessation de paiements.<br/>Les procédures collectives (procédures de sauvegarde, de redressement et de liquidation judiciaires).<br/>La faillite personnelle et la banqueroute.<br/>L'insolvabilité en droit communautaire.<br/>La responsabilité du dirigeant et les sanctions applicables.</p>
+<p align="center">Option 5 : analyse économique<br/>Introduction</p>
+<p>Les grands courants de la pensée économique.<br/>La théorie des contrats (théorie de l'agence, théorie des contrats implicites de travail...).<br/>La théorie des jeux.</p>
+<p align="center">I. ― La formation du produit national</p>
+<p>Les différents facteurs de production ; le travail, le capital, le rôle de l'innovation, les effets du progrès technique.<br/>La mesure de la croissance économique.<br/>L'emploi du revenu : consommation, épargne, investissement ; l'actualisation et la rentabilité des investissements.<br/>La comptabilité nationale : l'établissement des comptes économiques et le calcul des agrégats ; les catégories d'opérations et d'agents.</p>
+<p align="center">II. - La monnaie</p>
+<p>Les fonctions de la monnaie. Les marchés monétaire et financier. Les déterminants de la valeur de la monnaie.<br/>La création monétaire. Le crédit.<br/>Le financement de l'économie.<br/>Les politiques monétaires.<br/>L'inflation.</p>
+<p align="center">III. - La répartition des revenus</p>
+<p>Les différents types de revenus. Les salaires, les profits, l'intérêt, la rente.<br/>Etude de la concentration des revenus. Courbe de Lorentz et indice de Gini (ou indice de concentration de Gini).<br/>La répartition des fruits de la croissance.<br/>La redistribution des revenus. La protection sociale.</p>
+<p align="center">IV. - Fluctuations et crises</p>
+<p>L'analyse des cycles économiques. Les crises et leurs manifestations.<br/>Les théories des cycles.<br/>Le rôle de l'Etat dans la correction des déséquilibres économiques. Les politiques économiques conjoncturelles et structurelles. Le modèle IS-LM en économie fermée et en économie ouverte.<br/>Les théories du chômage. Les politiques de l'emploi.<br/>L'emprunt. La politique fiscale. Les prélèvements obligatoires.</p>
+<p align="center">V. - L'internationalisation de l'économie</p>
+<p>Le commerce extérieur. Les échanges internationaux.<br/>Les politiques commerciales. Libre échange et protectionnisme.<br/>La balance des paiements. Le financement international. Le système monétaire international.<br/>Le marché des changes. Le rôle de la spéculation. Les régimes de changes.<br/>Les espaces économiques régionaux.<br/>L'insertion des pays en développement. Les théories du sous-développement.</p>
+<p align="center">Option 6 : économétrie et statistiques</p>
+<p>Les définitions ou notions requises par les théorèmes, propriétés ou notions ci-dessous sont supposées connues.</p>
+<p align="center">I. ― Econométrie</p>
+<p>Notions élémentaires d'économétrie</p>
+<p align="center">A. ― Rôle de l'économétrie</p>
+<p align="center">B. ― Notion de modèles économétriques (définition, construction)</p>
+<p>Modèle de régression linéaire simple</p>
+<p align="center">A. ― Hypothèses du modèle</p>
+<p align="center">B. ― Estimateur des moindres carrés ordinaires</p>
+<p align="center">C. ― Tests statistiques</p>
+<p align="center">D. ― Prédictions</p>
+<p>Modèle de régression linéaire multiple</p>
+<p align="center">A. ― Hypothèses du modèle</p>
+<p align="center">B. ― Estimateur des moindres carrés ordinaires</p>
+<p align="center">C. ― Autres méthodes d'estimation : maximum de vraisemblance, moindres carrés généralisés</p>
+<p align="center">D. ― Analyse de la variance</p>
+<p align="center">E. ― Tests statistiques</p>
+<p align="center">F. ― Prédictions</p>
+<p>Modèles non linéaires</p>
+<p align="center">A. ― Linéarisation de modèles non linéaires</p>
+<p align="center">B. ― Méthodes d'estimation</p>
+<p align="center">II. ― StatistiquesNotions préliminaires</p>
+<p align="center">A. ― Dénombrement : permutation, arrangements, combinaison, application injective, surjective et bijective</p>
+<p align="center">B. ― Probabilités</p>
+<p>Espace de probabilités.<br/>Lois discrètes usuelles (Bernoulli, binomiale, géométrique, hypergéométrique, Poisson...).<br/>Lois continues usuelles (uniforme, exponentielle, de Cauchy, de Gauss, normale centrée réduite, de Pareto, loi du khi-deux , Student...).<br/>Indépendance en probabilité, probabilités conditionnelles, formule de Bayes, formule des probabilités totales.<br/>Variables aléatoires, fonction de répartition, densité, espérance, variance, écart-type, covariance, convergence en probabilité, convergence en loi, loi des grands nombres, théorème central limite. Propriétés de la variance et de l'espérance. Inégalités de Markov et Bienaymé-Tchebychev.<br/>Couples et vecteurs aléatoires.</p>
+<p>Statistiques descriptives</p>
+<p align="center">A. ― Notion de population, d'individus, d'échantillon observé</p>
+<p align="center">B. ― Caractère, caractère qualitatif ou quantitatif</p>
+<p align="center">C. ― Série statistique associée à un échantillon. Description : effectif, fréquence, fréquences cumulées<br/>représentations graphiques classiques (diagramme, histogrammes, graphiques logarithmiques ou semi-logarithmiques...)</p>
+<p align="center">D. ― Caractéristiques de position : mode, moyenne, médiale,quartiles, déciles, quantiles, classe modale, classe moyenne, classe médiane</p>
+<p align="center">E. ― Caractéristiques de dispersion :<br/>étendue, variance, écart type, distances interquantiles</p>
+<p align="center">F. ― Corrélation : définition, mesure et limite du coefficient de corrélation</p>
+<p align="center">G. ― Régression linéaire. Ajustements par des fonctions affines,<br/>exponentielles ou puissances. Méthode des moindres carrés<br/>Statistiques inductives</p>
+<p align="center">A. ― Estimateurs d'une suite (Xn)neN de variables aléatoires<br/>indépendantes et de même loi dépendant d'un paramètre u e Rm<br/>Estimateurs simples, estimateur du maximum de vraisemblance, vraisemblance.<br/>Estimation de l'espérance.<br/>Biais d'un estimateur, estimateur sans biais, risque quadratique.<br/>Convergence d'un estimateur.<br/>Estimateur optimal, inégalité et borne de Fréchet-Darmois-Cramer-Rao, estimateur efficace.</p>
+<p align="center">B. ― Estimation par intervalle de confiance, niveau de confiance et de risque</p>
+<p align="center">C. ― Tests d'hypothèses : Bayes, Neyman-Pearson, khi-deux , Fisher-Snedecor...</p>
+<p align="center">Option 7 : mathématiques</p>
+<p>Les définitions ou notions requises par les théorèmes, propriétés ou notions ci-dessous sont supposées connues.</p>
+<p align="center">I. ― Notions préliminaires</p>
+<p>Les raisonnements en mathématiques : déductif, par récurrence, par l'absurde.<br/>Notion d'ensemble, opérations sur les ensembles, lois de Morgan. Quantificateurs, logique, logique propositionnelle, implication, implication réciproque, contraposée.<br/>Lois de composition. Applications, fonctions. Relations binaires, relations d'ordre et d'équivalence.<br/>Classes d'équivalence. Ensemble quotient. Majorant, minorant, sup et inf.<br/>Combinaisons, permutations, arrangements. Bijection, injection, surjection.<br/>Les ensembles usuels de nombres : N, Z, Q, R, C, nombres premiers, irrationnels...<br/>Ensembles dénombrables, non dénombrables.<br/>Dénombrement. Cardinal d'un ensemble fini, de l'union, d'un produit cartésien.</p>
+<p align="center">II. ― Arithmétique</p>
+<p>Divisibilité, PGCD, PPCM, congruences.<br/>Décomposition en produit de nombres premiers. Division euclidienne.<br/>Petit théorème de Fermat, théorème de Wilson, théorème de Bezout, de Gauss.<br/>Systèmes de numération.</p>
+<p align="center">III. ― Structures algébriques</p>
+<p>Groupes, anneaux, corps : définitions, exemples simples (N, Q, R, C, Z/nZ, Z/pZ, de cardinal fini, matrices).<br/>Anneaux unitaires, intègres, euclidiens, principaux : définitions, exemples simples, contre-exemples.<br/>Sous-groupes, sous-anneaux, idéaux.<br/>Algèbres.<br/>Espaces vectoriels (sur R ou C), bases, dimensions, familles libres, génératrices.</p>
+<p align="center">IV. ― Géométrie</p>
+<p>Géométrie du plan et de l'espace. Produit scalaire et vectoriel. Coordonnées polaires, cylindriques, sphériques.<br/>Equations de droites et de plans.<br/>Propriétés géométriques et vocabulaire élémentaire des figures usuelles (carré, rectangle, cercle, triangle, ellipse, sphère, cône...) et des transformations du plan et de l'espace (symétries, rotations, homothéties, similitudes, vissages...).</p>
+<p align="center">V. ― L'ensemble des réels R</p>
+<p>Construction de R. Axiomes des nombres réels, structure algébrique, structure d'ordre, axiome de Cantor.<br/>Topologie des réels : voisinage d'un point, ouverts et fermés de R, intérieur, adhérence, point isolé, point d'accumulation. Théorème de Bolzano-Weierstrass.<br/>Suites de réels. Suites croissantes, bornées, adjacentes, géométriques, arithmétiques, de Cauchy. Développement décimal illimité : nombres rationnels, nombres irrationnels.<br/>Suites définies par une relation de récurrence, notamment étude des suites récurrentes linéaires d'ordre 1 et 2. Etude des suites définies par une fonction f : un + 1 = f(un).<br/>Convergence, limites, limites de la somme, du produit, du quotient de deux suites réelles.<br/>Séries numériques, séries entières, séries alternées, séries à termes positifs.</p>
+<p align="center">VI. ― L'ensemble des complexes C</p>
+<p>Définition, représentation graphique, module, argument, notations algébrique, trigonométrique, exponentielle.<br/>Structure algébrique, opérations sur les complexes. Formules de Moivre, d'Euler.<br/>Racines nème. Racines de l'unité. Résolution des équations du second degré à coefficients complexes.</p>
+<p align="center">VII. ― Etude des fonctions</p>
+<p>Connaissances générales sur les fonctions et applications : image, graphe. Image directe et réciproque d'un ensemble. Fonction réciproque d'une fonction injective, ensemble de définition. Graphe de la fonction réciproque.<br/>Fonctions réelles d'une variable réelle : limites, continuité, dérivabilité. Somme, produit, quotient, composition. Théorème des valeurs intermédiaires. Convexité.<br/>Dérivation : interprétation graphique, variations d'une fonction, minima et maxima (locaux). Théorèmes de Rolle et des accroissements finis.<br/>Représentations graphiques : détermination des asymptotes, asymptotes obliques, tangentes, axes et centres de symétrie.<br/>Intégrale de Riemann. Propriétés de l'intégrale (Chasles, linéarité, inégalité triangulaire, valeur moyenne, inégalité de la moyenne...). Lien avec les aires, les surfaces de révolution. Fonctions continues par morceaux, fonctions continues : définition de l'intégrale via les sommes de Riemann. Calcul d'intégrale et déterminations de primitives : intégration par parties, par changement de variables (notamment règles de Bioche), à partir de la dérivation des fonctions usuelles.<br/>Fonctions usuelles : fonctions puissances, trigonométriques et leurs réciproques, exponentielles, logarithmes, fonctions hyperboliques et leurs réciproques.<br/>Théorèmes de Taylor (Taylor-Young, Taylor-Lagrange...). Développements limités, développements limités généralisés.<br/>Suites et séries de fonctions, séries de Fourier. Les types de convergences.<br/>Développements en séries entières.</p>
+<p align="center">VIII. ― Etude des polynômes et fractions rationnelles</p>
+<p>Arithmétique dans K[X] où K = R ou C. PGCD, PPCM, division euclidienne, division selon les puissances croissantes, polynômes irréductibles.<br/>Théorème de d'Alembert, résolution des équations de degré 1 ou 2, des équations bicarrées. Factorisation d'un polynôme. Relations entre coefficients et racines.<br/>Fractions rationnelles : décomposition en éléments simples, racines et pôles.</p>
+<p align="center">IX. ― Algèbre linéaire et affine</p>
+<p>Résolution des systèmes linéaires et linéaires affines. Espace de solutions, méthode du pivot. Rang d'un système. Conditions de compatibilité, résolution.<br/>Applications linéaires. Définitions et exemples (projections, rotations, symétrie, homothéties en dimension 2 ou 3).<br/>Noyau et image. Théorème de la dimension. Changements de base.<br/>Matrices : Algèbre des matrices, déterminant, inversion des matrices. Valeurs, vecteurs et sous-espaces propres. Matrice d'une application linéaire. Trigonalisation et diagonalisation.</p>
+<p align="center">X. ― Eléments de calcul différentiel</p>
+<p>Fonctions de plusieurs variables réelles. Représentations graphiques dans les cas simples (ligne ou surface de niveau, champ de vecteurs).<br/>Limite en un point, continuité. Dérivées partielles de premier ordre et dérivées directionnelles.<br/>Dérivées partielles d'ordre p, théorème de Schwarz.<br/>Différentielle, matrice jacobienne.<br/>Maxima et minima, multiplicateurs de Lagrange.<br/>Intégrale double.</p>
+<p align="center">Option 8 : gestion comptable et analyse financière</p>
+<p align="center">I. ― Comptabilité générale</p>
+<p align="center">A. ― Généralités</p>
+<p align="left">L'objet de la comptabilité.<br/>Les principes comptables.<br/>Les sources du droit comptable et les normes comptables IFRS.</p>
+<p align="center">B. ― La tenue, la structure et le fonctionnement des comptes</p>
+<p>Organisation de la comptabilité (les comptes et la notion de plan comptable, la comptabilité en partie double, les livres de comptabilité et leur tenue, le système centralisateur).<br/>Plan de comptes (cadre comptable, classification des comptes, fonctionnement des comptes).</p>
+<p align="center">C. ― L'activité de l'entreprise</p>
+<p>Les produits et les créances d'exploitation.<br/>Les charges et les dettes d'exploitation.<br/>La TVA.<br/>Les opérations financières.<br/>Les opérations hors exploitation et exceptionnelles.<br/>Les opérations de trésorerie et les états de rapprochement.<br/>Les stocks.</p>
+<p align="center">D. ― Les investissements</p>
+<p>Règles générales de comptabilisation des actifs et des passifs.<br/>Les acquisitions et cessions d'immobilisation.<br/>Le financement des investissements.</p>
+<p align="center">E. ― Les travaux d'inventaire</p>
+<p>Objet de l'inventaire et modalités de mise en œuvre.<br/>Règles générales d'évaluation des actifs, passifs et stocks.<br/>Ajustement annuel des charges, produits et stocks.<br/>Amortissements.<br/>Provisions et dépréciations.</p>
+<p align="center">F. ― Les opérations spécifiques</p>
+<p>La détermination et l'affectation du résultat.<br/>La comptabilisation de l'impôt sur les sociétés.<br/>Les augmentations de capital.</p>
+<p align="center">G. ― Les documents de synthèse</p>
+<p>Règles d'établissement et de présentation des documents de synthèse.<br/>Le compte de résultat, le bilan, l'annexe.</p>
+<p align="center">H. ― La comptabilité de gestion</p>
+<p>Les différents types de coûts (achat, production, distribution, revient).<br/>Les différentes catégories de charges (fixes, variables).<br/>Le seuil de rentabilité.<br/>L'imputation rationnelle des charges fixes.<br/>Le coût marginal.</p>
+<p align="center">II. ― Analyse financière</p>
+<p align="center">A. ― Les soldes intermédiaires de gestion, la capacité d'autofinancement et les ratios de gestion</p>
+<p align="center">B. ― L'analyse rétrospective des comptes</p>
+<p align="left">Les tableaux des flux de fonds.<br/>Les tableaux des flux de trésorerie.</p>
+<p align="center">C. ― La gestion prévisionnelle</p>
+<p>Le plan de financement.<br/>Le plan de trésorerie.</p>
+<p>Option 9 : finances et gestion publiques</p>
+<p align="center">I. ― L'approche globale des finances publiques</p>
+<p align="center">A. ― Les théories politiques et économiques</p>
+<p>Prélèvements obligatoires.<br/>Consentement à l'impôt.<br/>Dépense publique.</p>
+<p align="center">B. ― Les grands principes</p>
+<p>Principes budgétaires : annualité, unité, spécialité, universalité, sincérité.<br/>Principes fiscaux : légalité de l'impôt, égalité et impôt, nécessité de l'impôt.<br/>Principes fondamentaux de la comptabilité publique : ordonnateurs et comptables, responsabilité, unité de caisse.</p>
+<p align="center">C. ― Les concepts relatifs aux recettes</p>
+<p>Catégories de recettes publiques.<br/>Prélèvements obligatoires.<br/>Classifications fiscales, types d'imposition.<br/>Dépenses fiscales.</p>
+<p align="center">D. ― L'endettement public</p>
+<p>Définition, structure, évolution.<br/>Gestion et financement.</p>
+<p align="center">E. ― Processus et acteurs des finances publiques</p>
+<p>Les administrations financières.<br/>Gestionnaires, ordonnateurs et comptables.<br/>Organismes et systèmes de contrôle des finances publiques.<br/>L'administration de l'impôt : service au contribuable, gestion des systèmes déclaratifs, modes de paiement, recouvrement, contrôle fiscal, contentieux.</p>
+<p align="center">F. ― Pilotage des finances publiques</p>
+<p>Incidence économique des prélèvements obligatoires et des dépenses et de la dette publiques.<br/>Les apports de l'Union européenne au pilotage global des finances publiques.<br/>L'approche consolidée des finances de l'Etat, des finances locales et des finances sociales.<br/>Maîtrise de la dépense publique.<br/>Evaluation des politiques publiques.</p>
+<p align="center">II. ― Les finances de l'Etat</p>
+<p align="center">A. ― Les lois de finances</p>
+<p>Principes et architecture de la loi organique du 1er août 2001.<br/>Les catégories de lois de finances.<br/>Contenu et structure des lois de finances.<br/>Préparation, examen et vote des projets de lois de finances.<br/>Mise en œuvre et modification des lois de finances.</p>
+<p align="center">B. ― Les ressources de l'Etat</p>
+<p>Les ressources fiscales.<br/>Les ressources patrimoniales et diverses.<br/>La gestion et le financement de la dette de l'Etat.</p>
+<p align="center">C. ― Les dépenses de l'Etat</p>
+<p>La nomenclature budgétaire par destination (missions, programmes, actions) et par nature (titres).<br/>Les budgets annexes et comptes spéciaux.<br/>La portée de l'autorisation budgétaire : globalisation et fongibilité asymétrique, autorisations d'engagement, crédits de paiement, plafonds d'emploi.<br/>Justification des crédits et des dépenses au premier euro.<br/>Les différentes catégories de dépenses et leur évolution.</p>
+<p align="center">D. ― La gestion opérationnelle du budget</p>
+<p>Responsables de programme, dialogue de gestion et budgets opérationnels de programme.<br/>Pilotage par la performance : stratégie, objectifs, indicateurs.<br/>Projets et rapports annuels de performance.<br/>Processus d'exécution des dépenses.</p>
+<p align="center">E. ― Les comptabilités de l'Etat</p>
+<p>Comptabilité budgétaire.<br/>Comptabilité générale.<br/>Analyse des coûts.<br/>Patrimoine de l'Etat (composition, valorisation).</p>
+<p align="center">F. ― Les contrôles internes et externes des finances de l'Etat</p>
+<p>Les contrôles administratifs : comptables publics, corps et services d'audit et de contrôle, inspection générale des finances.<br/>La Cour des comptes (missions, organisation, fonctionnement) et la Cour de discipline budgétaire et financière.</p>
+<p align="center">G. ― Les opérateurs de l'Etat</p>
+<p>Budget.<br/>Comptabilité.<br/>Tutelle et pilotage.</p>
+<p align="center">III. ― Les finances locales</p>
+<p align="center">A. ― Organisation administrative, financière et comptable<br/>des collectivités territoriales et des établissements publics locaux</p>
+<p align="center">B. ― Ressources et charges des collectivités territoriales</p>
+<p>Les dépenses des différentes catégories de collectivités territoriales : structure et évolution.<br/>Les ressources fiscales et autres ressources propres des différentes catégories de collectivités territoriales.<br/>Les transferts de l'Etat : origine, structure, évolution et enjeux.<br/>L'emprunt et la gestion de la trésorerie.</p>
+<p align="center">C. ― Procédures de vote et d'exécution du budget</p>
+<p>Le budget des collectivités territoriales et établissements publics locaux : principes, préparation, exécution.<br/>Les dépenses obligatoires et la règle de l'équilibre.</p>
+<p align="center">D. ― La situation comptable, financière et fiscale<br/>des collectivités territoriales</p>
+<p>Les comptabilités.<br/>L'analyse financière, la consolidation des comptes.</p>
+<p align="center">E. ― Contrôle des finances locales</p>
+<p>Le contrôle budgétaire.<br/>Le rôle des comptables publics.<br/>Les chambres régionales des comptes : missions, organisation, fonctionnement.</p>
+<p align="center">F. ― Grands enjeux des finances locales</p>
+<p>La répartition des ressources et des charges entre différents niveaux d'administration publique.<br/>Le principe d'autonomie financière et les relations financières entre l'Etat et les collectivités territoriales.<br/>La péréquation, verticale et horizontale.<br/>Les enjeux financiers du développement de l'intercommunalité.<br/>Les choix des modes de financement des services et investissements locaux.<br/>Les interventions économiques des collectivités territoriales.</p>
+<p align="center">IV. ― Les finances sociales</p>
+<p align="center">A. ― La place des dépenses sociales dans l'ensemble des dépenses publiques</p>
+<p>Les différentes catégories de dépenses sociales et leur évolution : maladie, retraite, aide sociale et prestations familiales, emploi.<br/>Le développement des transferts sociaux : dynamique et enjeux financiers.<br/>Acteurs, organismes et administrations en charge des finances sociales.</p>
+<p align="center">B. ― Les différentes modalités de maîtrise des dépenses</p>
+<p align="center">V. ― Les finances de l'Union européenne</p>
+<p>Le budget, sa structure et les instruments financiers de l'Union européenne.<br/>Les relations financières entre les Etats membres et le budget de l'Union européenne.</p>
+<p>Les relations financières entre les États membres et le budget de l'Union européenne.</p>
+<p align="center">Concours interne épreuve orale d'admission n°1</p>
+<p align="center">Modèle de dossier sous forme de fiche de présentation</p>
+<p align="center">CONCOURS POUR L'EMPLOI</p>
+<p align="center">.................................</p>
+<p align="center">ANNEE : - - - -</p>
+<p align="center">FICHE DE PRESENTATION</p>
+<p align="center">Cadre à remplir par le candidat</p>
+<p>Nom :</p>
+<p>Nom marital :</p>
+<p>Prénoms :</p>
+<p>Direction d'affectation : </p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td colspan="4" valign="top" width="680">
+<p align="center">EMPLOIS OCCUPES</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p align="center">Grade</p>
+</td>
+<td width="188">
+<p align="center">Résidence et service</p>
+</td>
+<td width="263">
+<p align="center">Fonctions exercées (Énumération sommaire)</p>
+</td>
+<td width="76">
+<p align="center">Périodes</p>
+</td>
+</tr>
+<tr>
+<td colspan="4" width="680">
+<p align="center">I. EMPLOI ACTUEL</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+</td>
+<td width="188">
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+</td>
+<td width="263">
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+</td>
+<td width="76">
+<p align="center">...........................</p>
+<p align="center">........................... </p>
+<p align="center">...........................</p>
+<p align="center">...........................</p>
+<p align="center">...........................</p>
+<p align="center">...........................</p>
+</td>
+</tr>
+<tr>
+<td colspan="4" width="680">
+<p align="center">II. EMPLOIS ANTERIEUREMENT OCCUPES</p>
+</td>
+</tr>
+<tr>
+<td width="153">
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+<p>..........................................</p>
+</td>
+<td width="188">
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+<p>....................................................</p>
+</td>
+<td width="263">
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+<p>..........................................................................</p>
+</td>
+<td width="76">
+<p align="center">...........................</p>
+<p align="center">........................... </p>
+<p align="center">...........................</p>
+<p align="center">...........................</p>
+<p align="center">...........................</p>
+<p align="center">...........................</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>A....................................................................., le.............................................</p>
+<p>Signature : </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028793431</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/79/34/LEGIARTI000028793431.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>230-40</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-03-30</DATE_DEBUT>
+<DATE_FIN>2015-08-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2013-07-27" id="LEGISCTA000006121321">Livre Ier : De l'exercice de l'action publique et de l'instruction</TITRE_TM>
+<TITRE_TM debut="2013-07-27" fin="2999-01-01" id="LEGISCTA000027753875">Livre Ier : De la conduite de la politique pénale, de l'exercice de l'action publique et de l'instruction</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-16" fin="2999-01-01" id="LEGISCTA000006138091">Titre IV : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-03-30" fin="2999-01-01" id="LEGISCTA000028793411">Chapitre V : De la géolocalisation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-30" etat="MODIFIE" fin="2015-08-19" id="LEGIARTI000028793431" num="230-40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-08-19" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000031052168" num="230-40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039279009" num="230-40" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Lorsque, dans une instruction concernant l'un des crimes ou délits entrant dans le champ d'application de l'article 706-73, la connaissance de ces informations est susceptible de mettre gravement en danger la vie ou l'intégrité physique d'une personne, des membres de sa famille ou de ses proches et qu'elle n'est ni utile à la manifestation de la vérité, ni indispensable à l'exercice des droits de la défense, le juge des libertés et de la détention, saisi à tout moment par requête motivée du juge d'instruction, peut, par décision motivée, autoriser que n'apparaissent pas dans le dossier de la procédure : <br/>
+<br/>1° La date, l'heure et le lieu où le moyen technique mentionné à l'article 230-32 a été installé ou retiré ; <br/>
+<br/>2° L'enregistrement des données de localisation et les éléments permettant d'identifier une personne ayant concouru à l'installation ou au retrait du moyen technique mentionné à ce même article. <br/>
+<br/>La décision du juge des libertés et de la détention mentionnée au premier alinéa du présent article est jointe au dossier de la procédure. Les informations mentionnées aux 1° et 2° sont inscrites dans un autre procès-verbal, qui est versé dans un dossier distinct du dossier de la procédure, dans lequel figure également la requête du juge d'instruction prévue au premier alinéa. Ces informations sont inscrites sur un registre coté et paraphé, qui est ouvert à cet effet au tribunal de grande instance.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028790796" datesignatexte="2014-03-28" id="LEGIARTI000028793098" naturetexte="LOI" nortexte="JUSX1329164L" num="1" numtexte="2014-372" sens="cible" typelien="CREE">LOI n°2014-372
+ du 28 mars 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000032796051" datesignatexte="2016-06-29" id="LEGITEXT000032810384" naturetexte="DECRET" nortexte="JUSD1602323D" num="" numtexte="2016-867" sens="cible" typelien="CITATION">Décret n°2016-867 du 29 juin 2016 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000028793413" naturetexte="CODE" nortexte="" num="230-32" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 230-32 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000028793433" naturetexte="CODE" nortexte="" num="230-41" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 230-41 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000028793518" naturetexte="CODE" nortexte="" num="230-42" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 230-42 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577776" naturetexte="CODE" nortexte="" num="706-73" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 706-73</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000032810434" naturetexte="CODE" nortexte="" num="R53-40" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R53-40 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000039344835" naturetexte="CODE" nortexte="" num="R53-40-1" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R53-40-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000032810442" naturetexte="CODE" nortexte="" num="R53-40-4" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R53-40-4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

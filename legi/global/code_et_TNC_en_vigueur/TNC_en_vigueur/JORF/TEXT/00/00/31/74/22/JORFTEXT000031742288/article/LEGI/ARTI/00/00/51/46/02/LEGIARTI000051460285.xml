@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051460285</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/46/02/LEGIARTI000051460285.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2025-09-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031742288" date_publi="2016-01-03" date_signature="2015-12-31" ministere="Ministère de l'éducation nationale, de l'enseignement supérieur et de la recherche" nature="ARRETE" nor="MENE1531424A" num="" num_parution_jo="0002">
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031742288">Arrêté du 31 décembre 2015 relatif aux modalités d'attribution du diplôme national du brevet</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2015" debut="2016-01-04" fin="2999-01-01" id_txt="LEGITEXT000031839812">Arrêté du 31 décembre 2015 relatif aux modalités d'attribution du diplôme national du brevet</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-09-01" etat="MODIFIE" fin="2017-11-30" id="LEGIARTI000031839842" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-11-30" etat="MODIFIE" fin="2025-06-26" id="LEGIARTI000036113071" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2025-09-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000051460285" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051257994" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031742298" num="10" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 10 de l'arrêté du 10 avril 2025 (NOR : MENE2415613A), ces dispositions entrent en vigueur à compter de la rentrée scolaire 2025.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Conformément à l'article D. 332-20 du code de l'éducation, le diplôme délivré au candidat admis porte :</p>
+<p> a) La mention “ assez bien ”, quand le candidat a obtenu une moyenne au moins égale à 12 sur 20 ;</p>
+<p> b) La mention “ bien ”, quand le candidat a obtenu une moyenne au moins égale à 14 sur 20 ;</p>
+<p> c) La mention “ très bien ”, quand le candidat a obtenu une moyenne au moins égale à 16 sur 20 ;</p>
+<p> d) La mention “ très bien avec les félicitations du jury ”, quand le candidat a obtenu une moyenne au moins égale à 18 sur 20. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051451951" datesignatexte="2025-04-10" id="LEGIARTI000051457099" naturetexte="ARRETE" nortexte="MENE2415613A" num="6" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 10 avril 2025 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006527082" naturetexte="CODE" nortexte="" num="D332-20" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. D332-20</LIEN>
+</LIENS>
+</ARTICLE>

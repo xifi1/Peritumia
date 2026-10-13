@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023239490</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/23/94/LEGIARTI000023239490.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R421-6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-12-17</DATE_DEBUT>
+<DATE_FIN>2015-10-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006091522">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118220">Livre IV : L'introduction de l'instance de premier ressort</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006136478">Titre II : Les délais</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2004-02-01" id="LEGIARTI000006449948" num="R421-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-02-01" etat="MODIFIE" fin="2005-12-22" id="LEGIARTI000006449949" num="R421-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-12-22" etat="MODIFIE" fin="2008-05-16" id="LEGIARTI000006449950" num="R421-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-05-16" etat="MODIFIE" fin="2010-12-17" id="LEGIARTI000018797664" num="R421-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-12-17" etat="ABROGE" fin="2015-10-18" id="LEGIARTI000023239490" num="R421-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Devant les tribunaux administratifs de Mayotte, de la Polynésie française, de Mata-Utu et de Nouvelle-Calédonie le délai de recours de deux mois prévu à l'article R. 421-1 et au deuxième alinéa de l'article R. 421-2 est porté à trois mois.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023236852" datesignatexte="2010-12-14" id="LEGIARTI000023237452" naturetexte="DECRET" nortexte="OMEO0928930D" num="6" numtexte="2010-1562" sens="cible" typelien="MODIFIE">Décret n°2010-1562
+ du 14 décembre 2010 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000025844127" datesignatexte="2012-05-10" id="LEGIARTI000033160133" naturetexte="DECRET" nortexte="MFPF1210008D" num="2" numtexte="2012-765" sens="cible" typelien="CITATION">Décret n°2012-765 du 10 mai 2012 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000031177391" datesignatexte="2015-09-15" id="LEGIARTI000031178203" naturetexte="DECRET" nortexte="JUSC1507809D" num="24" numtexte="2015-1145" sens="cible" typelien="ABROGE">DÉCRET n°2015-1145 du 15 septembre 2015 - art. 24</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006449941" naturetexte="CODE" nortexte="" num="R421-1" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. R421-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006449943" naturetexte="CODE" nortexte="" num="R421-2" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. R421-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071344" datesignatexte="2999-01-01" id="LEGIARTI000006561148" naturetexte="CODE" nortexte="" num="R103" numtexte="" sens="source" typelien="CONCORDANCE">Code des tribunaux administratifs et des cours adm - art. R103 (M)</LIEN>
+</LIENS>
+</ARTICLE>

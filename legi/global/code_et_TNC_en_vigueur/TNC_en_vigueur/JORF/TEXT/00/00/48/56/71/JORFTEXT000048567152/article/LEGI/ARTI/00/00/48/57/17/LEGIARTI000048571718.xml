@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048571718</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/57/17/LEGIARTI000048571718.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-12-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000048567152" date_publi="2023-12-15" date_signature="2023-12-08" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREK2333740A" num="" num_parution_jo="0290">
+<TITRE_TXT c_titre_court="Arrêté du 8 décembre 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000048567152">Arrêté du 8 décembre 2023 portant instruction pour les contrôles annuels de maintenance préventive des systèmes d'information</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 décembre 2023" debut="2023-12-16" fin="2999-01-01" id_txt="LEGITEXT000048571711">Arrêté du 8 décembre 2023 portant instruction pour les contrôles annuels de maintenance préventive des systèmes d'information</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2023-12-16" fin="2999-01-01" id="LEGISCTA000048571712">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048571718" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000048567159" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE</p>
+<p>
+<br/>
+POINTS DE CONTRÔLE DE LA MAINTENANCE D'UN SYSTÈME D'INFORMATION</p>
+<p>
+<br/>
+Article 1er<br/>
+<br/>
+Traçabilité</p>
+<p>
+<br/>
+Les contrôles ne sont pas nécessairement réalisés le même jour, mais ils sont synthétisés dans une fiche datée par rubrique qui reprend les articles de cette annexe dans l'ordre.</p>
+<p>
+<br/>
+Article 2<br/>
+<br/>
+Sauvegardes et capacité de redémarrage</p>
+<p>
+<br/>
+Des données de sauvegardes, locales et distantes, sont restaurées. En particulier, il est contrôlé l'âge des dernières sauvegardes exploitables, après déchiffrement éventuel pour les sauvegardes distantes. Tout âge de dernière sauvegarde supérieur à une semaine est justifié.<br/>
+<br/>
+Une relance machine vérifie les capacités de redémarrage sans assistance manuelle, et évalue la durée d'un tel redémarrage. Tout temps de service machine continu " uptime " supérieur à un an est justifié.</p>
+<p>
+<br/>
+Article 3<br/>
+<br/>
+Contrôle des composants par rapport à des failles connues et au support</p>
+<p>
+<br/>
+Les versions des composants sont comparées aux bases d'inventaires des failles connues.<br/>
+<br/>
+La filière sécurité des systèmes d'information est chargée de tenir à jour la panoplie d'outils permettant l'automatisation de ces contrôles. Exemple à date des outils recommandés pour les piles technologiques les plus courantes du ministère, des couches les plus basses aux plus hautes.</p>
+<p>
+<br/>
+- Linux : audit Lynis ;<br/>
+<br/>
+- Conteneur : scan docker ou trivy ;<br/>
+<br/>
+- Java : rapport dependency-check ;<br/>
+<br/>
+- Php : rapport symfony security-checker ou repman security scanner ;<br/>
+<br/>
+- Node.js : rapport npm audit.</p>
+<p>
+<br/>
+Ce contrôle s'assure aussi du support de l'éditeur ou d'une communauté active, par exemple via le référentiel  https://endoflife.date.<br/>
+<br/>
+Toute utilisation d'un composant présentant une faille connue avec un score CVSS supérieur ou égal à 7 ou sans support depuis 6 mois est justifié.</p>
+<p>
+<br/>
+Article 4<br/>
+<br/>
+Mises à jour des enregistrements</p>
+<p>
+<br/>
+La maîtrise d'ouvrage actualise les inventaires suivants :</p>
+<p>
+<br/>
+- cartographie des acteurs dans les registres d'aide à l'exploitation et à la gestion d'incident (portail support produits et services SPS) ;<br/>
+<br/>
+- description des tests de supervision réalisés par le pôle de supervision informatique national (PSIN) ;<br/>
+<br/>
+- abonnements aux fils d'alerte de sécurité des composants ;<br/>
+<br/>
+- échéances d'homologation SSI, déclaration CNIL.</p>
+<p>
+<br/>
+Article 5<br/>
+<br/>
+Revue des incidents</p>
+<p>
+<br/>
+La maîtrise d'œuvre synthétise les événements d'exploitation notables de la période extraits de :</p>
+<p>
+<br/>
+- historique des indisponibilités non programmées ;<br/>
+<br/>
+- tickets d'incidents et problèmes récurrents.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

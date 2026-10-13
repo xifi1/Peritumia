@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000027587928</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/27/58/79/LEGITEXT000027587928.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000027587000</CID>
+<NUM>2013-516</NUM>
+<NUM_PARUTION>0142</NUM_PARUTION>
+<NUM_SEQUENCE>12</NUM_SEQUENCE>
+<NOR>JUSC1310499R</NOR>
+<DATE_PUBLI>2013-06-21</DATE_PUBLI>
+<DATE_TEXTE>2013-06-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-10-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0142 du 21 juin 2013</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>10316</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>10319</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000027587000" num="2013-516"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2013-06-22" fin="2999-01-01" id="LEGITEXT000027587928" num="2013-516"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000027587012" debut="2013-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027587940" niv="1" url="/LEGI/SCTA/00/00/27/58/79/LEGISCTA000027587940.xml">Chapitre Ier : Dispositions relatives au code civil</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027587013" debut="2013-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027587941" niv="1" url="/LEGI/SCTA/00/00/27/58/79/LEGISCTA000027587941.xml">Chapitre II : Dispositions relatives au code de la construction  et de l'habitation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027587014" debut="2013-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027587942" niv="1" url="/LEGI/SCTA/00/00/27/58/79/LEGISCTA000027587942.xml">Chapitre III : Dispositions modifiant l'ordonnance n° 92-1146 du 12 octobre 1992 portant extension et adaptation dans les territoires de la Nouvelle-Calédonie, de la Polynésie française et des îles Wallis et Futuna de certaines dispositions de la loi n° 85-677 du 5 juillet 1985 tendant à l'amélioration de la situation des victimes d'accidents de la circulation et à l'accélération des procédures d'indemnisation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027587015" debut="2013-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027587943" niv="1" url="/LEGI/SCTA/00/00/27/58/79/LEGISCTA000027587943.xml">Chapitre IV : Dispositions modifiant la loi n° 65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027587016" debut="2013-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027587944" niv="1" url="/LEGI/SCTA/00/00/27/58/79/LEGISCTA000027587944.xml">Chapitre V : Dispositions modifiant la loi n° 90-1258 du 31 décembre 1990 relative à l'exercice sous forme de sociétés des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé et aux sociétés de participations financières de professions libérales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027587017" debut="2013-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027587945" niv="1" url="/LEGI/SCTA/00/00/27/58/79/LEGISCTA000027587945.xml">Chapitre VI : Dispositions diverses</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006327741</ID>
+<ANCIEN_ID>FAINFXXXXXX007AAXXXXXXAG</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/32/77/LEGIARTI000006327741.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-07-12</DATE_DEBUT>
+<DATE_FIN>2011-03-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069913" date_publi="2999-01-01" date_signature="1985-08-07" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 7 août 1985" debut="1985-08-13" fin="2011-03-12" id_txt="LEGITEXT000006069913">Arrêté du 7 août 1985 relatif à la création d'un traitement informatisé pour la simplification des procédures d'imposition</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-08-13" etat="MODIFIE" fin="1987-05-10" id="LEGIARTI000006327735" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-05-10" etat="MODIFIE" fin="1990-02-03" id="LEGIARTI000006327736" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-02-03" etat="MODIFIE" fin="2004-02-27" id="LEGIARTI000006327737" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-02-27" etat="MODIFIE" fin="2005-04-16" id="LEGIARTI000006327738" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-04-16" etat="MODIFIE" fin="2005-05-05" id="LEGIARTI000006327739" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-05-05" etat="MODIFIE" fin="2005-07-12" id="LEGIARTI000006327740" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-07-12" etat="ABROGE" fin="2011-03-12" id="LEGIARTI000006327741" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les traitements informatisés :<br/>
+<br/>   "FIP (fichier des contribuables à l'impôt sur le revenu, à la taxe d'habitation et à l'impôt de solidarité sur la fortune) ;<br/>
+<br/>   "Medoc (mécanisation des opérations comptables, gestion des taxes sur le chiffre d'affaires) ;<br/>
+<br/>   "Singapour (fichier des propriétaires) ;<br/>
+<br/>   "Majic 2 (mise à jour des informations cadastrales, gestion des rôles fonciers) ;<br/>
+<br/>   "TSE (transparence des structures existantes) ;<br/>
+<br/>   "I.S.F. (impôt de solidarité sur la fortune),<br/>
+ "fournissent au système SPI les informations nominatives nécessaires à sa constitution et à sa mise à jour.<br/>
+<br/>   "SPI délivre à chacun d'eux les numéros fiscaux qu'il a attribués aux personnes figurant sur leurs fichiers.<br/>
+<br/>   "Les traitements ci-avant énumérés ainsi que le traitement TDS (transfert de données sociales) peuvent consulter le système SPI.<br/>
+<br/>   "SPI peut être également interrogé par les services de la direction générale des impôts et de la direction de la comptabilité publique, habilités à avoir accès aux informations correspondantes.<br/>
+<br/>   Le traitement SPI fournit à l'application SIRIUS-FP les informations relatives au changement de numéros SPI.<br/>
+<br/>   Le traitement SPI fournit à la Base nationale des données patrimoniales-BNDP les éléments afférents à l'identité des personnes qui y figurent.<br/>
+<br/>   Le traitement SPI fournit au traitement automatisé relatif à la redevance de l'audiovisuel le numéro SPI correspondant aux éléments d'identité des redevances de cette taxe.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2005-06-03 art. 1 JORF 12 juillet 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000000871545" datesignatexte="1985-08-07" id="JORFTEXT000000871545" naturetexte="DECRET" nortexte="" num="" numtexte="85-855" sens="source" typelien="TXT_SOURCE">Décret 85-855 1985-08-07</LIEN>
+<LIEN cidtexte="JORFTEXT000023686054" datesignatexte="2011-02-17" id="LEGIARTI000023687277" naturetexte="ARRETE" nortexte="BCRE1105981A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 17 février 2011 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

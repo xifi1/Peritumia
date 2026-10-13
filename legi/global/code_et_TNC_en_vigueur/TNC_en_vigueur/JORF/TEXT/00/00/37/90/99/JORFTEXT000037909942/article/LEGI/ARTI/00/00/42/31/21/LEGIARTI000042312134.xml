@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042312134</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/31/21/LEGIARTI000042312134.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-09-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000037909942" date_publi="2019-01-01" date_signature="2018-12-21" ministere="Ministère de la transition écologique et solidaire Transports" nature="ARRETE" nor="TRAA1831343A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000037909942">Arrêté du 21 décembre 2018 relatif au codage et à l'enregistrement, aux fins de recherche et sauvetage des aéronefs, des balises de détresse fonctionnant sur 406 MHz</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2019-01-02" fin="2999-01-01" id_txt="LEGITEXT000038018374">Arrêté du 21 décembre 2018 relatif au codage et à l'enregistrement, aux fins de recherche et sauvetage des aéronefs, des balises de détresse fonctionnant sur 406 MHz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-01-02" fin="2999-01-01" id="LEGISCTA000038018385">Annexe</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-02" fin="2999-01-01" id="LEGISCTA000038018384">Chapitre 3 : BALISES DE DÉTRESSE AVEC DONNÉES DE NAVIGATION</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042312134" num="" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Nota.-La valeur par défaut pour les bits de 115 à 123 est : 100001111.<br clear="none"/>
+<br clear="none"/>
+La valeur par défaut pour les bits de 124 à 132 est : 100001111.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>3.3.2. Codage du second champ de données protégé (PDF2)</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Bits</th>
+<th>
+<br/>
+			Valeurs</th>
+<th>
+<br/>
+			Observation</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			107</td>
+<td align="center">
+<br/>
+			Source</td>
+<td align="left">
+<br/>
+			0 indique que la position est issue d'un dispositif de navigation externe ;<br/>
+<br/>
+			1 indique que la position est issue d'un dispositif de navigation interne.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			108</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="left">
+<br/>
+			indique la présence d'un appareil de radiolocalisation auxiliaire fonctionnant sur la fréquence 121,5 MHz.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			109</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="left">
+<br/>
+			RLS type 1 : capacité à traiter un message de lien de retour (RLM) type 1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			110</td>
+<td align="center">
+<br/>
+			0</td>
+<td align="left">
+<br/>
+			RLS type 2 : capacité à traiter un message de lien de retour (RLM) généré manuellement.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			111</td>
+<td align="center">
+<br/>
+			RLM<br/>
+<br/>
+			Type 1</td>
+<td align="justify">
+<br/>
+			information sur le message de lien de retour (RLM) type 1.<br/>
+<br/>
+			0 indique que l'accusé de réception RLM type 1 n'a pas été (encore) reçu par la balise<br/>
+<br/>
+			1 indique l'accusé de réception automatique RLM type 1 a été reçu par la balise</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			112</td>
+<td align="center">
+<br/>
+			0</td>
+<td align="justify">
+<br/>
+			RLM type 2 : information sur le message de lien de retour (RLM) type 2</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			113 à 114</td>
+<td align="center">
+<br/>
+			01</td>
+<td align="justify">
+<br/>
+			Fournisseur RLS :<br/>
+<br/>
+			01 correspond au service assuré par GALILEO.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			115</td>
+<td align="center">
+<br/>
+			Signes</td>
+<td align="justify">
+<br/>
+			0 correspond au signe-(moins) ;<br/>
+<br/>
+			1 correspond au signe + (plus).</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			116 à 119</td>
+<td align="center">
+<br/>
+			Minutes</td>
+<td align="justify">
+<br/>
+			position en minutes (0'à 15') par incrémentation de 1'.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			120 à 123</td>
+<td align="center">
+<br/>
+			Secondes</td>
+<td align="justify">
+<br/>
+			position en secondes (0''à 56'') par incrémentation de 4''.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			124</td>
+<td align="center">
+<br/>
+			Signes</td>
+<td align="justify">
+<br/>
+			0 correspond au signe-(moins) ;<br/>
+<br/>
+			1 correspond au signe + (plus).</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			125 à 128</td>
+<td align="center">
+<br/>
+			Minutes</td>
+<td align="justify">
+<br/>
+			position en minutes (de 0'à 15') par incrémentation de 1 minute.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			129 à 132</td>
+<td align="center">
+<br/>
+			Secondes</td>
+<td align="justify">
+<br/>
+			position en secondes (0''à 56'') par incrémentation de 4 secondes.</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042310442" datesignatexte="2020-08-14" id="LEGIARTI000042311675" naturetexte="ARRETE" nortexte="TRAA2009528A" num="" numtexte="" sens="cible" typelien="CREE">Arrêté du 14 août 2020 - art.</LIEN>
+</LIENS>
+</ARTICLE>

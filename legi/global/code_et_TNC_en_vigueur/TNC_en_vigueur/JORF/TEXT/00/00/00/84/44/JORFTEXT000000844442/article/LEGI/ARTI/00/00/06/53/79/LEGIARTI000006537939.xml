@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006537939</ID>
+<ANCIEN_ID>PPIOSXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/53/79/LEGIARTI000006537939.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1989-09-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000844442" date_publi="1989-09-16" date_signature="1989-06-27" ministere="" nature="ARRETE" nor="INDD8900398A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000844442">Arrêté du 27 juin 1989 RELATIF A L'ENRICHISSEMENT DU VOCABULAIRE DE L'INFORMATIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 1989" debut="1989-09-16" fin="2999-01-01" id_txt="LEGITEXT000006059176">Arrêté du 27 juin 1989 relatif à l'enrichissement du vocabulaire de l'informatique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1989-09-16" fin="2999-01-01" id="LEGISCTA000006096369">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1989-09-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006537939" num="ANNEXE II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Termes d'intelligence artificielle<br/>
+<br/>
+ appariement de formes,n.m.<br/>
+<br/>   Domaine : Informatique-Intelligence artificielle.<br/>
+<br/>   Synonyme : filtrage, n.m.<br/>
+<br/>   Définition : Mise en correspondance de formes selon un ensemble prédéfini de règles ou de critères.<br/>
+<br/>   Anglais : pattern matching.<br/>
+ base de connaissances,n.f.<br/>
+<br/>   Domaine : Informatique-Intelligence artificielle.<br/>
+<br/>   Définition : Partie d'un système expert contenant l'ensemble des informations, en particulier des règles et des faits, qui constituent le domaine de compétence du système.<br/>
+<br/>   Anglais : knowledge base.<br/>
+ cadre,n.m.<br/>
+<br/>   Domaine : Informatique-Intelligence artificielle.<br/>
+<br/>   Synonyme : schéma, n.m.<br/>
+<br/>   Définition : Structure de données permettant de décrire les connaissances relatives à une entité, sous forme d'un ensemble d'attributs et de procédures liées à ces attributs.<br/>
+<br/>   Anglais : frame.<br/>
+ filtrage, n.m.<br/>
+<br/>   Voir : appariement de formes.<br/>
+ forme,n.f.<br/>
+<br/>   Domaine : Informatique-Intelligence artificielle.<br/>
+<br/>   Définition : Ensemble de caractéristiques retenues pour représenter une entité en fonction du problème à résoudre.<br/>
+<br/>   Note : Cette entité peut être une figure géométrique, une image, un son, un signal, un texte, etc.<br/>
+<br/>   Anglais : pattern.<br/>
+ intelligence artificielle,n.f.<br/>
+<br/>   Domaine : Informatique-Intelligence artificielle.<br/>
+<br/>   Définition : Discipline relative au traitement par l'informatique des connaissances et du raisonnement.<br/>
+<br/>   Anglais : artificial intelligence.<br/>
+ moteur d'inférence,n.m.<br/>
+<br/>   Domaine : Informatique - Intelligence artificielle.<br/>
+<br/>   Définition : Partie d'un système expert qui effectue la sélection et l'application des règles en vue de la résolution d'un problème donné.<br/>
+<br/>   Anglais : inference engine<br/>
+ schéma,n.m.<br/>
+<br/>   Voir : cadre<br/>
+ système expert,n.m.<br/>
+<br/>   Domaine : Informatique - Intelligence artificielle.<br/>
+<br/>   Définition : Ensemble de logiciels exploitant dans un domaine particulier des connaissances explicites et organisées, pouvant se substituer à un expert humain.<br/>
+<br/>   Anglais : expert system.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000884672" datesignatexte="1986-03-11" id="JORFTEXT000000884672" naturetexte="DECRET" nortexte="" num="" numtexte="86-439" sens="source" typelien="TXT_SOURCE">Décret 86-439 1986-03-11</LIEN>
+</LIENS>
+</ARTICLE>

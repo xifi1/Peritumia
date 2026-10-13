@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580844</ID>
+<ANCIEN_ID>RAA0XXXXXXX1062AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/08/LEGIARTI000006580844.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1062</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1959-12-27</DATE_DEBUT>
+<DATE_FIN>1992-01-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006138273">Chapitre III : Prestations familiales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006152104">Section 1 : Affiliations et cotisations.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-12-27" etat="MODIFIE" fin="1992-01-04" id="LEGIARTI000006580844" num="1062" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-01-04" etat="MODIFIE" fin="1994-01-01" id="LEGIARTI000006580845" num="1062" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-01-01" etat="MODIFIE" fin="1999-12-30" id="LEGIARTI000006580846" num="1062" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-12-30" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580847" num="1062" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'exploitant agricole ou l'artisan rural verse à la caisse de mutualité sociale agricole à laquelle il est affilié une cotisation unique, valable à la fois pour lui-même et pour les salariés qu'il occupe.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L741-3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 1939-07-29 art. 26 al. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000886689" datesignatexte="1958-12-30" id="JORFTEXT000000886689" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1374" sens="source" typelien="MODIFICATION">Ordonnance 58-1374 1958-12-30 art. 17 JORF 31 décembre 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000000874213" datesignatexte="1959-12-26" id="JORFTEXT000000874213" naturetexte="LOI" nortexte="" num="" numtexte="59-1454" sens="source" typelien="MODIFICATION">Loi 59-1454 1959-12-26 art. 58 JORF 27 décembre 1959</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585465" naturetexte="CODE" nortexte="" num="L731-25" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L731-25 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585668" naturetexte="CODE" nortexte="" num="L741-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L741-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

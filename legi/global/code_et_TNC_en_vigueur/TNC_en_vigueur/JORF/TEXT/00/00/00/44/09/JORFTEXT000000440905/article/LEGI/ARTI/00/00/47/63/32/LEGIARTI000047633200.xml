@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047633200</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/63/32/LEGIARTI000047633200.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-09-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000440905" date_publi="2004-10-07" date_signature="2004-10-05" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="DECRET" nor="ECOB0460009D" num="2004-1056" num_parution_jo="0234">
+<TITRE_TXT c_titre_court="Décret n° 2004-1056 du 5 octobre 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000440905">Décret n° 2004-1056 du 5 octobre 2004 relatif au régime des pensions des ouvriers des établissements industriels de l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2004-1056 du 5 octobre 2004" debut="2004-01-01" fin="2999-01-01" id_txt="LEGITEXT000005856403">Décret n°2004-1056 du 5 octobre 2004 relatif au régime des pensions des ouvriers des établissements industriels de l'Etat</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-01-01" fin="2999-01-01" id="LEGISCTA000006107636">TITRE III : MODALITÉS DE LIQUIDATION DE LA PENSION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-01-01" fin="2999-01-01" id="LEGISCTA000006127999">Chapitre Ier : Services et bonifications valables.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-01-01" etat="MODIFIE" fin="2023-09-01" id="LEGIARTI000006781479" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047633200" num="10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 13 du décret n° 2023-435 du 3 juin 2023, ces dispositions s'appliquent aux pensions prenant effet à compter du 1er septembre 2023. Se reporter aux conditions d’application prévues au II dudit article.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les périodes prises en compte dans la liquidation de la pension sont celles mentionnées aux articles 4, 5 et 7 et aux 1° et 3° de l'article 9 du présent décret, à l'exception des services militaires mentionnés au 2° de l'article L. 5 du code des pensions civiles et militaires de retraite s'ils ont été rémunérés soit par une pension, soit par une solde de réforme, sous réserve de la renonciation prévue à l'article L. 77 de ce code.</p>
+<p>La période pendant laquelle les intéressés ont été autorisés à accomplir un service à temps partiel dans les conditions prévues par le décret n° 84-105 du 13 février 1984 est également prise en compte pour la fraction de sa durée égale au rapport entre la durée hebdomadaire du service effectué et les obligations hebdomadaires de service réglementairement fixées pour les ouvriers de même groupe exerçant à plein temps les mêmes fonctions.</p>
+<p> Toutefois, les périodes de temps partiel donnant lieu à une prise en compte intégrale pour la constitution du droit à pension en application de l'article 5 sont également comptées en intégralité pour la liquidation de la pension.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000699367" datesignatexte="1984-02-13" id="JORFTEXT000000699367" naturetexte="DECRET" nortexte="" num="" numtexte="84-105" sens="source" typelien="CITATION">Décret n°84-105 du 13 février 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000440905" datesignatexte="2004-10-05" id="JORFTEXT000000440905" naturetexte="DECRET" nortexte="ECOB0460009D" num="" numtexte="2004-1056" sens="source" typelien="CITATION">Décret n° 2004-1056 du 5 octobre 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000047625502" datesignatexte="2023-06-03" id="LEGIARTI000047627242" naturetexte="DECRET" nortexte="MTRS2311543D" num="4" numtexte="2023-435" sens="cible" typelien="MODIFIE">Décret n°2023-435 du 3 juin 2023 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006070302" datesignatexte="2999-01-01" id="LEGIARTI000006362668" naturetexte="CODE" nortexte="" num="L5" numtexte="" sens="source" typelien="CITATION">Code des pensions civiles et militaires de retraite - art. L5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070302" datesignatexte="2999-01-01" id="LEGIARTI000006362835" naturetexte="CODE" nortexte="" num="L77" numtexte="" sens="source" typelien="CITATION">Code des pensions civiles et militaires de retraite - art. L77</LIEN>
+</LIENS>
+</ARTICLE>

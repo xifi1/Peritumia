@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027611601</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/61/16/LEGIARTI000027611601.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2013-06-27</DATE_DEBUT>
+<DATE_FIN>2025-01-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027607778" date_publi="2013-06-26" date_signature="2013-06-21" ministere="Ministère de la justice" nature="ARRETE" nor="JUST1316018A" num="" num_parution_jo="0146">
+<TITRE_TXT c_titre_court="Arrêté du 21 juin 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027607778">Arrêté du 21 juin 2013 portant communication par voie électronique entre les avocats et entre les avocats et la juridiction dans les procédures devant les tribunaux de commerce</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 juin 2013" debut="2013-06-27" fin="2999-01-01" id_txt="LEGITEXT000027611587">Arrêté du 21 juin 2013 portant communication par voie électronique entre les avocats et entre les avocats et la juridiction dans les procédures devant les tribunaux de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-06-27" fin="2999-01-01" id="LEGISCTA000027611596">Chapitre III : De l'identification des parties  à la communication électronique et de sa fiabilité</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-06-27" etat="MODIFIE" fin="2025-01-16" id="LEGIARTI000027611601" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050979100" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000027607797" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La sécurité de la connexion des avocats au RPVA est garantie par un dispositif d'authentification. Ce dispositif est fondé sur un service de certification garantissant l'authentification de la qualité d'avocat personne physique, au sens du décret du 30 mars 2001 susvisé. Le dispositif comporte une fonction de vérification de la validité du certificat électronique. Celui-ci est délivré par un prestataire de services de certification électronique agissant au nom du Conseil national des barreaux, autorité de certification.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000404810" datesignatexte="2001-03-30" id="JORFTEXT000000404810" naturetexte="DECRET" nortexte="JUSC0120141D" num="" numtexte="2001-272" sens="source" typelien="CITATION">Décret n°2001-272 du 30 mars 2001 (V)</LIEN>
+</LIENS>
+</ARTICLE>

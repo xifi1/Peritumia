@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018077768</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/07/77/LEGIARTI000018077768.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-02-03</DATE_DEBUT>
+<DATE_FIN>2014-10-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000428021" date_publi="2007-05-12" date_signature="2007-03-16" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="BUDL0753128A" num="" num_parution_jo="0110">
+<TITRE_TXT c_titre_court="Arrêté du 16 mars 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000428021">Arrêté du 16 mars 2007 portant création, par la direction générale des impôts, d'un traitement automatisé de données à caractère personnel dénommé « Opérations d'abonnement en ligne pour les entreprises - Opale »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 16 mars 2007" debut="2007-05-12" fin="2014-10-03" id_txt="LEGITEXT000006056255">Arrêté du 16 mars 2007 portant création, par la direction générale des impôts, d'un traitement automatisé de données à caractère personnel dénommé " Opérations d'abonnement en ligne pour les entreprises - Opale ".</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-12" etat="MODIFIE" fin="2008-02-03" id="LEGIARTI000006264469" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-02-03" etat="ABROGE" fin="2014-10-03" id="LEGIARTI000018077768" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001286930" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les informations et catégories de données à caractère personnel sont les suivantes :</p>
+<p>1. Pour les données relatives aux adhérents et administrateurs suppléants :</p>
+<p>- numéro d'inscription ;</p>
+<p>- civilité, nom, prénom ;</p>
+<p>- adresse professionnelle ;</p>
+<p>- numéro de téléphone professionnel ;</p>
+<p>- adresse de messagerie électronique professionnelle ;</p>
+<p>- numéro de certificat ;</p>
+<p>- nom de l'autorité de certification ;</p>
+<p>- date de création et de fin de validité du certificat ;</p>
+<p>- identifiant de renouvellement ;</p>
+<p>- réponses aux trois questions de confiance ;</p>
+<p>- qualité de l'adhérent : représentant légal ou personne mandatée.</p>
+<p>En outre, pour les entrepreneurs individuels titulaires d'un certificat TéléIR :</p>
+<p>- identité du titulaire du certificat ;</p>
+<p>- mention du certificat TéléIR.</p>
+<p>Pour les titulaires d'un certificat "DGI PRO" :</p>
+<p>- numéro SPI ;</p>
+<p>- numéro de télédéclarant. </p>
+<p>2. Pour les données relatives à la population des entreprises :</p>
+<p>- identifiant de l'entreprise (SIREN, NIC, NUMACT, NUMSEQ) ;</p>
+<p>- titre, dénomination de l'entreprise ou civilité.</p>
+<p>3. Pour les données relatives à la localisation des entreprises et des services, les données topographiques littérales correspondant aux codes adresses et aux services de l'administration afférents.</p>
+<p>4. Pour les données relatives aux adhésions, substitutions et aux habilitations découlant des adhésions et substitutions :</p>
+<p>- numéro du formulaire d'adhésion ou de substitution ;</p>
+<p>- demande(s) d'adhésion, de substitution aux services ;</p>
+<p>- numéro SIREN de l'entreprise ;</p>
+<p>- rôle de l'adhérent.</p>
+<p>5. Pour les données relatives à la gestion des comptes bancaires :</p>
+<p>- numéro du compte ;</p>
+<p>- nom, dénomination du débiteur ;</p>
+<p>- adresse du débiteur ;</p>
+<p>- nom, dénomination du teneur ;</p>
+<p>- adresse du teneur.</p>
+<p>6. Pour les données relatives à la compétence de la direction des grandes entreprises :</p>
+<p>- début, fin de compétence de la direction des grandes entreprises ;</p>
+<p>- date de prise en charge, date de fin de prise en charge de l'établissement à la direction des grandes entreprises.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018049206" datesignatexte="2008-01-17" id="LEGIARTI000018050804" naturetexte="ARRETE" nortexte="BCFL0802059A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 17 janvier 2008 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000029527495" datesignatexte="2014-09-11" id="LEGIARTI000029528296" naturetexte="ARRETE" nortexte="FCPE1422070A" num="9" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 11 septembre 2014 - art. 9</LIEN>
+</LIENS>
+</ARTICLE>

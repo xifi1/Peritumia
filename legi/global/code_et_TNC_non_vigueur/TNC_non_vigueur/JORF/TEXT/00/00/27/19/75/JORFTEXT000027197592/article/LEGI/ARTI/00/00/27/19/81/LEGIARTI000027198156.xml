@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027198156</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/19/81/LEGIARTI000027198156.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-03-22</DATE_DEBUT>
+<DATE_FIN>2017-01-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027197592" date_publi="2013-03-21" date_signature="2013-03-12" ministere="Ministère de la justice" nature="ARRETE" nor="JUSC1306242A" num="" num_parution_jo="0068">
+<TITRE_TXT c_titre_court="Arrêté du 12 mars 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027197592">Arrêté du 12 mars 2013 relatif aux caractéristiques techniques de l'application permettant la communication électronique devant le Conseil d'Etat, les cours administratives d'appel et les tribunaux administratifs</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 mars 2013" debut="2013-03-22" fin="2017-01-26" id_txt="LEGITEXT000027198135">Arrêté du 12 mars 2013 relatif aux caractéristiques techniques de l'application permettant la communication électronique devant le Conseil d'Etat, les cours administratives d'appel et les tribunaux administratifs</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-03-22" etat="ABROGE" fin="2017-01-26" id="LEGIARTI000027198156" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000027197610" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les requêtes, mémoires et correspondances communiqués à une juridiction sous forme dématérialisée peuvent être signés électroniquement.<br/> Conformément au deuxième alinéa de l'article 22 du décret du 2 février 2010 susvisé, les informations relatives à la délivrance et à la validation des certificats électroniques employés pour procéder à la signature électronique des documents transmis sont mises à la disposition des utilisateurs de l'application dans un document dit de « politique de signature », disponible par voie électronique sur le site internet de Télérecours.<br/> La signature de documents effectuée dans l'application Télérecours répond aux spécificités suivantes :<br/> ― signature effectuée au moyen d'un composant de signature intégré à l'application Télérecours ;<br/> ― utilisation d'un certificat délivré par une autorité reconnue par l'application, au sens du document de « politique de signature » mentionné au deuxième alinéa ;<br/> ― horodatage de la signature ;<br/> ― vérification de l'intégrité de la signature et de son horodatage ;<br/> ― vérification de la non-révocation du certificat selon un délai de grâce (J + 1 jour).<br/> Pour les documents qui ont fait l'objet d'une signature électronique en dehors de l'application Télérecours au moyen d'un dispositif de signature externe, par l'utilisation d'un certificat délivré par une autorité reconnue par l'application, au sens du document de « politique de signature » mentionné au deuxième alinéa, la validité du certificat est évaluée à la date de transmission du document à la juridiction administrative.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021779444" datesignatexte="2010-02-02" id="JORFARTI000021779485" naturetexte="DECRET" nortexte="PRMX0909445D" num="22" numtexte="2010-112" sens="source" typelien="CITATION">Décret n°2010-112 du 2 février 2010 - art. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000033913177" datesignatexte="2017-01-20" id="LEGIARTI000033914630" naturetexte="ARRETE" nortexte="JUSE1701039A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 20 janvier 2017 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

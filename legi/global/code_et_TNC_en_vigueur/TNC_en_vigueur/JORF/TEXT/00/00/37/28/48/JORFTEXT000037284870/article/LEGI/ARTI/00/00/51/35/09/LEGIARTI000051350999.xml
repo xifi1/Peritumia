@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051350999</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/35/09/LEGIARTI000051350999.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-03-17</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000037284870" date_publi="2018-08-05" date_signature="2018-08-03" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TREP1726535A" num="" num_parution_jo="0179">
+<TITRE_TXT c_titre_court="Arrêté du 3 août 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000037284870">Arrêté du 3 août 2018 relatif aux installations de combustion d'une puissance thermique nominale totale supérieure ou égale à 50 MW soumises à autorisation au titre de la rubrique 3110</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 août 2018" debut="2018-12-20" fin="2999-01-01" id_txt="LEGITEXT000037296582">Arrêté du 3 août 2018 relatif aux installations de combustion d'une puissance thermique nominale totale supérieure ou égale à 50 MW soumises à autorisation au titre de la rubrique 3110</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2018-12-20" fin="2999-01-01" id="LEGISCTA000037296605">Titre II : PRÉVENTION DE LA POLLUTION ATMOSPHÉRIQUE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-12-20" fin="2999-01-01" id="LEGISCTA000037296591">Chapitre V : Conditions de rejet à l'atmosphère</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-12-20" etat="MODIFIE" fin="2025-03-17" id="LEGIARTI000037296666" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-03-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051350999" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000037284951" num="22" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Cheminées</p>
+<p>I. - Pour les cheminées construites avant le 20 juin 2002, les dispositions définies dans l'arrêté préfectoral du site s'appliquent.</p>
+<p>Pour les cheminées construites entre le 20 juin 2002 et le 20 décembre 2018, les dispositions du présent article s'appliquent, sauf en ce qui concerne les dispositions du 6e alinéa du VII du présent article, qui sont remplacées par les dispositions suivantes :</p>
+<p>-“ ils sont vus de la cheminée considérée sous un angle supérieur à 15° dans le plan horizontal ; ”</p>
+<p>Pour les cheminées construites à compter du 20 décembre 2018, les dispositions du présent article s'appliquent.</p>
+<p>La hauteur de la cheminée (différence entre l'altitude du débouché à l'air libre et l'altitude moyenne du sol à l'endroit considéré) exprimée en mètres est déterminée, d'une part, en fonction du niveau des émissions de polluants à l'atmosphère, d'autre part, en fonction de l'existence d'obstacles susceptibles de gêner la dispersion des gaz. Elle est fixée par l'arrêté d'autorisation conformément au présent article.</p>
+<p>II. - La hauteur de la cheminée, qui ne peut être inférieure à 10 mètres, peut être déterminée par une étude des conditions de dispersion des fumées adaptée au site, réalisée conformément au III du présent article.</p>
+<p>III. - Cette étude est obligatoire pour les rejets qui dépassent l'une des valeurs suivantes :</p>
+<p>- 200 kg/h de SO<sub>2</sub> ;<br/>
+- 200 kg/h de NO<sub>X</sub> ;<br/>
+- 150 kg/h de composés organiques ;<br/>
+- 50 kg/h de poussières ;<br/>
+- 50 kg/h de composés inorganiques gazeux du chlore ;<br/>
+- 25 kg/h de fluor et composés du fluor ;<br/>
+- 1 kg/h de métaux tels que définis au titre II.</p>
+<p>Elle est également obligatoire dans les vallées encaissées ainsi que lorsqu'il y a un ou des obstacles de hauteur supérieure à 28 mètres à proximité de l'installation.</p>
+<p>En l'absence d'étude des conditions de dispersion des fumées, la hauteur de cheminée est fixée par les points IV à VII du présent article.</p>
+<p>IV. - On calcule d'abord la quantité s = k × q/cm pour chacun des principaux polluants où :</p>
+<p>- k est un coefficient qui vaut 340 pour les polluants gazeux et 680 pour les poussières ;<br/>
+- q est le débit théorique instantané maximal du polluant considéré émis à la cheminée, exprimé en kilogrammes par heure ;<br/>
+- cm est la concentration maximale du polluant considérée comme admissible au niveau du sol du fait de l'installation, exprimée en milligrammes par mètre cube normal ;<br/>
+- cm est égale à cr-co où cr est une valeur de référence donnée par le tableau ci-dessous et où co est la moyenne annuelle de la concentration mesurée au lieu considéré.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Polluants</th>
+<th>Valeur de cr</th>
+</tr>
+<tr>
+<td align="left">Dioxyde de soufre</td>
+<td align="center">0,15</td>
+</tr>
+<tr>
+<td align="left">Oxydes d'azote</td>
+<td align="center">0,14</td>
+</tr>
+<tr>
+<td align="left">Poussières</td>
+<td align="center">0,15</td>
+</tr>
+<tr>
+<td align="left">Acide chlorhydrique</td>
+<td align="center">0,05</td>
+</tr>
+<tr>
+<td align="left">Composés organiques</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Métaux toxiques (Pb, As, Hg, Cd)</td>
+<td align="center">0,0005</td>
+</tr>
+</tbody>
+</table>
+
+<p>En l'absence de mesures de la pollution, co peut être prise forfaitairement de la manière suivante :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th> </th>
+<th>SO2</th>
+<th>NOX</th>
+<th>Poussières</th>
+</tr>
+<tr>
+<td align="left">Zone peu polluée</td>
+<td align="center">0,01</td>
+<td align="center">0,01</td>
+<td align="center">0,01</td>
+</tr>
+<tr>
+<td align="left">Zone moyennement urbanisée ou moyennement industrialisée</td>
+<td align="center">0,04</td>
+<td align="center">0,05</td>
+<td align="center">0,04</td>
+</tr>
+<tr>
+<td align="left">Zone très urbanisée ou très industrialisée</td>
+<td align="center">0,07</td>
+<td align="center">0,10</td>
+<td align="center">0,08</td>
+</tr>
+</tbody>
+</table>
+
+<p>Pour les autres polluants, en l'absence de mesure, co peut être négligée.</p>
+<p>On détermine ensuite S, qui est égal à la plus grande des valeurs de s calculées pour chacun des principaux polluants.</p>
+<p>V. - La hauteur de la cheminée, exprimée en mètres, est au moins égale à la valeur hp ainsi calculée :</p>
+<p>hp = S<sup>1/2</sup>(R.DT<sup>)-1/6</sup>, où :<br/>
+- S est défini au IV du présent article ;<br/>
+- R est le débit de gaz exprimé en mètres cubes par heure et compté à la température effective d'éjection des gaz ;<br/>
+- DT est la différence exprimée en Kelvin entre la température au débouché de la cheminée et la température moyenne annuelle de l'air ambiant. Si DT est inférieure à 50 Kelvin, on adopte la valeur de 50 pour le calcul.</p>
+<p>VI. - Si une installation est équipée de plusieurs cheminées ou s'il existe dans son voisinage d'autres rejets des mêmes polluants à l'atmosphère, le calcul de la hauteur de la cheminée considérée est effectué comme suit :</p>
+<p>Deux cheminées i et j, de hauteurs respectives hi et hj, calculées conformément au V du présent article, sont considérées comme dépendantes si les trois conditions suivantes sont simultanément remplies :<br/>
+- la distance entre les axes des deux cheminées est inférieure à la somme (hi + hj + 10), exprimée en mètres ;<br/>
+- hi est supérieure à la moitié de hj ;<br/>
+- hj est supérieure à la moitié de hi.</p>
+<p>On détermine ainsi l'ensemble des cheminées dépendantes de la cheminée considérée. La hauteur de cette cheminée est au moins égale à la valeur de hp, calculée pour la somme des débits massiques du polluant considéré et la somme des débits volumiques des gaz émis par l'ensemble de ces cheminées.</p>
+<p>VII. - S'il y a dans le voisinage des obstacles naturels ou artificiels de nature à perturber la dispersion des gaz, la hauteur de la cheminée est corrigée comme suit :</p>
+<p>- on calcule la valeur hp définie au V du présent article ci-dessus en tenant compte des autres rejets lorsqu'il y en a, comme indiqué au VI du présent article ;<br/>
+- on considère comme obstacles les reliefs, les structures et les immeubles, et notamment celui abritant l'installation étudiée, remplissant simultanément les conditions suivantes :<br/>
+- ils sont situés à une distance horizontale (exprimée en mètres) inférieure à 10 hp + 50 de l'axe de la cheminée considérée ;<br/>
+- ils ont une largeur supérieure à 2 mètres ;<br/>
+- ils ont une largeur supérieure à la largeur de leur intersection avec un cône d'axe horizontal et d'angle 15 degrés dont le sommet est le débouché de la cheminée.<br/>
+- soit hi l'altitude (exprimée en mètres et prise par rapport au niveau moyen du sol à l'endroit de la cheminée considérée) d'un point d'un obstacle situé à une distance horizontale di (exprimée en mètres) de l'axe de la cheminée considérée, et soit Hi défini comme suit :<br/>
+- si di est inférieure ou égale à 2 hp + 10, Hi = hi + 5 ;<br/>
+- si di est comprise entre 2 hp + 10 et 10 hp + 50, Hi = 5/4 (hi + 5) (1 - di/ (10 hp + 50) ) ;<br/>
+- soit Hp la plus grande des valeurs Hi calculées pour tous les points de tous les obstacles définis ci-dessus ;<br/>
+- la hauteur de la cheminée est supérieure ou égale à la plus grande des valeurs Hp et hp.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051330573" datesignatexte="2025-01-30" id="LEGIARTI000051332815" naturetexte="ARRETE" nortexte="TECP2503275A" num="26" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 janvier 2025 - art. 26</LIEN>
+</LIENS>
+</ARTICLE>

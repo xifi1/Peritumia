@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021547421</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/54/74/LEGIARTI000021547421.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R221-37</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-12-30</DATE_DEBUT>
+<DATE_FIN>2012-07-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2012-01-22" id="LEGISCTA000006121447">Livre II : Santé publique vétérinaire et protection des végétaux</TITRE_TM>
+<TITRE_TM debut="2012-01-22" fin="2999-01-01" id="LEGISCTA000025193004">Livre II : Alimentation, santé publique, vétérinaire et protection des végétaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2012-07-02" id="LEGISCTA000006138394">Titre II : La lutte contre les maladies des animaux</TITRE_TM>
+<TITRE_TM debut="2012-07-02" fin="2999-01-01" id="LEGISCTA000026139287">Titre II : Mesures de prévention, de surveillance et de lutte contre les dangers zoosanitaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006152481">Chapitre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2009-12-30" id="LEGISCTA000006168802">Section 3 : Les mesures techniques et administratives générales</TITRE_TM>
+<TITRE_TM debut="2009-12-30" fin="2012-07-02" id="LEGISCTA000021547425">Section 3 : Les mesures de nettoyage et de désinfection</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-11-04" etat="MODIFIE" fin="2001-06-28" id="LEGIARTI000006589186" num="R*221-37" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-06-28" etat="ABROGE" fin="2003-08-07" id="LEGIARTI000006589187" num="R221-37" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-08-07" etat="MODIFIE" fin="2009-12-30" id="LEGIARTI000006589188" num="R221-37" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-12-30" etat="ABROGE" fin="2012-07-02" id="LEGIARTI000021547421" num="R221-37" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Tous les lieux d'hébergement temporaire des animaux durant leur transport ainsi que le matériel ayant servi à leur entretien doivent être nettoyés et désinfectés, après chaque usage, par l'opérateur. </p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000511857" datesignatexte="1972-04-27" id="JORFTEXT000000511857" naturetexte="DECRET" nortexte="" num="" numtexte="72-334" sens="source" typelien="CONCORDANCE">Décret 72-334 1972-04-27 art. 23 al. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000021533848" datesignatexte="2009-12-18" id="LEGIARTI000021544262" naturetexte="DECRET" nortexte="AGRG0900037D" num="1" numtexte="2009-1658" sens="cible" typelien="MODIFIE">Décret n°2009-1658
+ du 18 décembre 2009 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000026090033" datesignatexte="2012-06-30" id="LEGIARTI000026104256" naturetexte="DECRET" nortexte="AGRG1207100D" num="7" numtexte="2012-842" sens="cible" typelien="ABROGE">Décret n°2012-842
+ du 30 juin 2012 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGITEXT000006074220" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement R221-37</LIEN>
+</LIENS>
+</ARTICLE>

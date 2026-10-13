@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006318793</ID>
+<ANCIEN_ID>FAEFZXXXXXXD01AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/87/LEGIARTI000006318793.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-06-23</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000362947" date_publi="1993-06-23" date_signature="1993-06-22" ministere="" nature="LOI" nor="BUDX9300070L" num="93-859" num_parution_jo="143">
+<TITRE_TXT c_titre_court="Loi n°93-859" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000362947">LOI de finances rectificative pour 1993 (n° 93-859 du 22 juin 1993) (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 93-859 du 22 juin 1993" debut="1993-06-23" fin="2999-01-01" id_txt="LEGITEXT000006082273">Loi n° 93-859 du 22 juin 1993 de finances rectificative pour 1993 (1)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-06-23" fin="2022-01-01" id="LEGISCTA000006084554">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-06-23" fin="2022-01-01" id="LEGISCTA000006114710">ANNEXE A LA LOI DE FINANCES RECTIFICATIVE POUR 1993 (ARTICLE 35) : Circulaires et leurs annexes relatives aux taxes sur les véhicules à moteur</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-06-23" fin="2022-01-01" id="LEGISCTA000006134079">CIRCULAIRE N° 77-191 DU 23 DECEMBRE 1977 RELATIVE A L'EVALUATION DE LA PUISSANCE ADMINISTRATIVE DE CERTAINES CATEGORIES DE VEHICULES : (Journal officiel - N.C. du 8 février 1978).</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-06-23" fin="2022-01-01" id="LEGISCTA000006147457">ANNEXE RELATIVE AU CALCUL DU PARAMETRE K.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-06-23" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000006318793" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le paramètre K est généralement défini comme la moyenne arithmétique pondérée des vitesses exprimées en kilomètres par heure, théoriquement atteintes par le véhicule au régime du moteur de 1 000 tours par minute pour les différents rapports de la boîte de vitesses en marche avant.<br/>
+<br/>   Le calcul du paramètre K est effectué en prenant la valeur nominale de la circonférence de roulement sous charge du type de pneumatique équipant le véhicule. Si le constructeur prévoit la possibilité d'équiper le même type de véhicule avec des types différents de pneumatiques, le calcul du paramètre K, caractérisant la transmission du mouvement, est effectué en ne retenant, parmi toutes les valeurs nominales de circonférences de roulement sous charges, que la valeur minimale.<br/>
+<br/>   (Alinéa abrogé par la circulaire n° 88-04 du 12 janvier 1988.)<br/>
+<br/>   Le mode de calcul du paramètre K est le suivant pour les différentes catégories de transmissions :<br/>
+<br/>   1. Cas d'une boîte de vitesses mécanique dont le nombre de rapports en marche avant est inférieur ou égal à quatre :<br/>
+ K est égal à la moyenne arithmétique des vitesses, soit dans le cas d'une boîte de vitesses à quatre rapports en marche avant :<br/>
+<br/>   K = k1 + k2 + k3 + k4 / 4<br/>
+<br/>   où k1, k2, k3 et k4 sont les vitesses, exprimées en kilomètres par heure, théoriquement atteintes par le véhicule, au régime du moteur de 1 000 tours par minute, correspondant à chaque rapport de démultiplication de la boîte de vitesses, en marche avant.<br/>
+<br/>   2. Cas d'une boîte de vitesses mécanique dont le nombre de rapports en marche avant est égal à cinq :<br/>
+<br/>   K = k1 + k2 + k3 + k5 / 4<br/>
+<br/>   si k5 est inférieur ou égal à 1,25 k4 (2)<br/>
+<br/>   K = k1 + k2 + k3 + 1,25 k4 / 4<br/>
+<br/>   si k5 est supérieur à 1,25 k4 (3)<br/>
+<br/>   où k1, k2, k3, k4 et k5 sont les vitesses à 1 000 tours par minute, par ordre de valeurs croissantes, correspondant aux cinq rapports en marche avant.<br/>
+<br/>   3. Cas d'une boîte de vitesses mécanique à quatre rapports en marche avant et comportant un dispositif de surmultiplication agissant sur un ou plusieurs rapports.<br/>
+<br/>   Seule la surmultiplication agissant sur le quatrième rapport (correspondant à la vitesse non surmultipliée la plus élevée) est retenue. La boîte de vitesses est alors considérée comme une boîte à cinq rapports et les formules (2) ou (3) du paragraphe 2 ci-dessus sont applicables.<br/>
+<br/>   4. Cas d'une boîte de vitesses automatique ou semi-automatique comportant deux rapports en marche avant :<br/>
+<br/>   K = k1 + k2 / 2,7<br/>
+<br/>   5. Cas d'une boîte de vitesses automatique ou semi-automatique comportant trois rapports en marche avant :<br/>
+<br/>   K = k1 + k2 + k3 / 3,48<br/>
+<br/>   6. (Circulaire du 15 avril 1983.) "Cas d'une boîte de vitesses automatique ou semi-automatique comportant quatre rapports en marche avant :<br/>
+<br/>   K = k1 + k2 + k4 / 3,48<br/>
+<br/>   si k4 est inférieur ou égal à 1,4 k3<br/>
+<br/>   K = k1 + k2 + 1,4 k3 / 3,48<br/>
+<br/>   si k4 est supérieur ou égal à 1,4 k3<br/>
+ où k 1, k 2, k 3, k 4 sont les vitesses à 1 000 tours par minute, par ordre de valeurs croissantes, correspondant aux quatre rapports en marche avant".<br/>
+<br/>   7. Cas d'une transmission automatique à variation continue du rapport de démultiplication :<br/>
+<br/>   K = (km + kM) / 2,3<br/>
+<br/>   où km et kM désignent les vitesses théoriquement atteintes à 1 000 tours par minute par le véhicule correspondant aux deux rapports extrêmes qui définissent la plage de variation du système.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Circulaire 1983-04-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000509320" datesignatexte="1993-06-22" id="JORFTEXT000000509320" naturetexte="LOI" nortexte="BUDR9300070L" num="" numtexte="93-859" sens="source" typelien="CREATION">LOI 93-859 1993-06-22 Finances rectificative pour 1993 JORF 23 juin 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000727925" datesignatexte="1988-01-12" id="JORFTEXT000000727925" naturetexte="CIRCULAIRE" nortexte="EQUS8810005C" num="" numtexte="88-04" sens="source" typelien="CITATION">Circulaire n°88-04 du 12 janvier 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000044590225" datesignatexte="2021-12-22" id="LEGIARTI000044595152" naturetexte="ORDONNANCE" nortexte="ECOE2120672R" num="36" numtexte="2021-1843" sens="cible" typelien="ABROGE">Ordonnance n°2021-1843 du 22 décembre 2021 - art. 36 (V)</LIEN>
+</LIENS>
+</ARTICLE>

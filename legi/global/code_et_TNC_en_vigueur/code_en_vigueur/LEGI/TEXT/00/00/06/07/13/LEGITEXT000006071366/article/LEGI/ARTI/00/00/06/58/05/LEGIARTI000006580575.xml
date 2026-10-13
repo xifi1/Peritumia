@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580575</ID>
+<ANCIEN_ID>RAA0XXXXXXX0983AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/05/LEGIARTI000006580575.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>983</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1975-08-03</DATE_DEBUT>
+<DATE_FIN>1995-02-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006121385">Titre Ier : Régime du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="1995-02-02" id="LEGISCTA000006138263">Chapitre Ier : Procédure d'établissement des règlements du travail.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1975-08-03" etat="MODIFIE" fin="1995-02-02" id="LEGIARTI000006580575" num="983" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-02-02" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580576" num="983" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Il est institué dans chaque département, par arrêté préfectoral, une commission paritaire de travail en agriculture composée en nombre égal de représentants des employeurs et des salariés de l'agriculture.<br/>
+<br/>   Cette commission est composée de membres titulaires et de membres suppléants, désignés sur la proposition des organisations professionnelles les plus représentatives dans les conditions fixées par arrêté du ministre de l'agriculture.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L715-1</LIEN>
+<LIEN cidtexte="JORFTEXT000000339790" datesignatexte="1945-07-07" id="JORFARTI000002084094" naturetexte="ORDONNANCE" nortexte="" num="1" numtexte="45-1490" sens="source" typelien="CONCORDANCE">Ordonnance n°45-1490 du 7 juillet 1945 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000863877" datesignatexte="1975-07-30" id="JORFTEXT000000863877" naturetexte="DECRET" nortexte="" num="" numtexte="75-694" sens="source" typelien="MODIFICATION">Décret 75-694 1975-07-30 art. 1 JORF 3 août 1975</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585134" naturetexte="CODE" nortexte="" num="L715-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L715-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

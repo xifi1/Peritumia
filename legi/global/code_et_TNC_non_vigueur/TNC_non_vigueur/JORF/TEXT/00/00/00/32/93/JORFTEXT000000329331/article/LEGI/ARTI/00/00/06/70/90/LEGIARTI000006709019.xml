@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006709019</ID>
+<ANCIEN_ID>SPHPFXXXXXX013AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/90/LEGIARTI000006709019.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1979-02-15</DATE_DEBUT>
+<DATE_FIN>1992-04-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000329331" date_publi="1972-05-04" date_signature="1972-05-02" ministere="" nature="DECRET" nor="" num="72-350" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°72-350 du 2 mai 1972" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000329331">Décret n°72-350 du 2 mai 1972 RELATIF AUX CONSEILS D'ADMINISTRATION DES ETABLISSEMENTS OU GROUPES D'ETABLISSEMENTS D'HOSPITALISATION PUBLICS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°72-350 du 2 mai 1972" debut="1972-05-04" fin="1992-04-03" id_txt="LEGITEXT000006061930">Décret n°72-350 du 2 mai 1972 relatif aux conseils d'administration des établissements ou groupes d'établissements d'hospitalisation publics.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-05-04" fin="1992-04-03" id="LEGISCTA000006104323">Chapitre 1er : Composition des conseils d'administration</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1972-05-04" etat="MODIFIE" fin="1979-02-15" id="LEGIARTI000006709018" num="13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1979-02-15" etat="ABROGE" fin="1992-04-03" id="LEGIARTI000006709019" num="13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>    Nul ne peut être membre d'un conseil d'administration d'un établissement d'hospitalisation public à plus d'un titre.<br/>
+    Nul ne peut être membre d'un conseil d'administration d'un établissement d'hospitalisation public s'il a personnellement ou par l'intermédiaire de son conjoint, de ses ascendants ou descendants en ligne directe un intérêt direct ou indirect dans la gestion d'un établissement de soins privé. Toutefois, cette incompatibilité n'est pas applicable aux membres élus par la commission médicale consultative lorsqu'il s'agit :<br/>
+    a. D'établissements de soins privés à but non lucratif participant à l'exécution du service public hospitalier dans les formes prévues par l'article 41 de la loi du 31 décembre 1970 ;<br/>
+    b. D'établissements de soins privés à but lucratif titulaires d'un contrat de concession pour l'exécution du service public hospitalier dans les conditions prévues par l'article 42 de la loi du 31 décembre 1970 ;<br/>
+    Nul ne peut être membre d'un conseil d'administration d'un établissement d'hospitalisation public s'il est fournisseur de biens ou de services, preneur de bail à ferme ou agent salarié de l'établissement. Toutefois, l'incompatibilité résultant de la qualité d'agent salarié n'est pas applicable :<br/>
+    a. Au président et au vice-président de la commission médicale consultative.<br/>
+    b. Au directeur de l'unité d'enseignement et de recherche ou au président du Comité de coordination de l'enseignement médical.<br/>
+    c. Aux membres élus par la commission médicale consultative et aux représentants des autres personnels titulaires de l'établissement.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000874228" datesignatexte="1970-12-31" id="JORFTEXT000000874228" naturetexte="LOI" nortexte="" num="" numtexte="70-1318" sens="source" typelien="TXT_SOURCE">Loi 70-1318 1970-12-31</LIEN>
+<LIEN cidtexte="JORFTEXT000000874228" datesignatexte="1970-12-31" id="LEGIARTI000006695730" naturetexte="LOI" nortexte="" num="41" numtexte="70-1318" sens="source" typelien="CITATION">Loi n°70-1318 du 31 décembre 1970 - art. 41 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000874228" datesignatexte="1970-12-31" id="LEGIARTI000006695733" naturetexte="LOI" nortexte="" num="42" numtexte="70-1318" sens="source" typelien="CITATION">Loi n°70-1318 du 31 décembre 1970 - art. 42 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000329331" datesignatexte="1972-05-02" id="LEGIARTI000006709022" naturetexte="DECRET" nortexte="" num="15" numtexte="72-350" sens="cible" typelien="CITATION">Décret n°72-350 du 2 mai 1972 - art. 15 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000331889" datesignatexte="1992-04-01" id="JORFTEXT000000331889" naturetexte="DECRET" nortexte="SANT9200725D" num="" numtexte="92-371" sens="source" typelien="ABROGATION">Décret 92-371 1992-04-01 art. 2 JORF 3 avril 1992</LIEN>
+</LIENS>
+</ARTICLE>

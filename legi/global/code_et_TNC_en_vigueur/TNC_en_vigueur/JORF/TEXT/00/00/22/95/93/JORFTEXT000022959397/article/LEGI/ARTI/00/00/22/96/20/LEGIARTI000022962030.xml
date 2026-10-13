@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022962030</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/96/20/LEGIARTI000022962030.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-10-28</DATE_DEBUT>
+<DATE_FIN>2014-12-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000022959397" date_publi="2010-10-27" date_signature="2010-10-26" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVU1026270A" num="" num_parution_jo="0250">
+<TITRE_TXT c_titre_court="Arrêté du 26 octobre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000022959397">Arrêté du 26 octobre 2010 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 octobre 2010" debut="2010-10-28" fin="2999-01-01" id_txt="LEGITEXT000022961510">Arrêté du 26 octobre 2010 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2010-10-28" fin="2999-01-01" id="LEGISCTA000022961537">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-10-28" etat="MODIFIE" fin="2014-12-25" id="LEGIARTI000022962030" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-12-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030072633" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">RÉCAPITULATIF STANDARDISÉ D'ÉTUDE THERMIQUE</p>
+<p align="left">1. Pour chaque bâtiment faisant l'objet d'une justification selon les modalités du I de l'article 7 du présent arrêté, le récapitulatif standardisé de l'étude thermique est un fichier informatique au format XML, comportant les éléments suivants :<br/>
+<br/>Chapitre 1er : données administratives du bâtiment. <br/>
+<br/>Chapitre 2 : exigences de performance énergétique du titre II et les caractéristiques thermiques et exigences de moyens du titre III du présent arrêté et comportant :<br/>
+<br/>- les valeurs du Bbio, Bbiomax, Cep et Cepmax du bâtiment en kWh d'énergie primaire par mètre carré de SHONRT ;<br/>
+<br/>- la valeur de la SHONRT du bâtiment utilisée dans les calculs ;<br/>
+<br/>- pour les zones ou parties de zones de catégorie CE1 et pour chacune des zones du bâtiment définies par leur usage, les valeurs de Tic et Ticréf ;<br/>
+<br/>- le statut du projet de bâtiment vis-à-vis de chacune des exigences de moyens, définies au titre III du présent arrêté, auquel le projet est soumis.<br/>
+<br/>Chapitre 3 : indicateurs pédagogiques représentant, entre autres sous forme graphique, la décomposition du besoin bioclimatique, Bbio, de la consommation conventionnelle d'énergie, Cep, et la température intérieure conventionnelle, Tic, du bâtiment.<br/>
+<br/>Chapitre 4 : détail des entrées et sorties des calculs réglementaires, notamment :<br/>
+<br/>- la décomposition des caractéristiques de l'enveloppe du bâtiment, par catégorie de paroi (surfaces, orientations, caractéristiques énergétiques...) ;<br/>
+<br/>- la décomposition des caractéristiques des systèmes énergétiques du bâtiment ;<br/>
+<br/>- la décomposition des besoins, consommations et productions d'énergie du bâtiment, entre autres par type d'usage et par énergie ;<br/>
+<br/>- pour chaque projet, bâtiment, zones, groupes et locaux, l'intégralité des caractéristiques telles que définies dans la méthode Th-BCE 2012.<br/>
+<br/>Chapitre 5, calculé de manière optionnelle : impact de différents paramètres sur les résultats conventionnels (Bbio, Cep et Tic) :<br/>
+<br/>- à but pédagogique pour les concepteurs, sensibilités des résultats de calcul à des modifications de caractéristiques techniques du bâtiment ;<br/>
+<br/>- à but pédagogique pour les futurs occupants, pour les bâtiments à usage d'habitation, sensibilités des résultats de calcul à des comportements différents des comportements conventionnels servant de base au calcul réglementaire.<br/>
+<br/>2. Pour chaque bâtiment faisant l'objet d'une justification par un mode d'application simplifié selon les modalités du II de l'article 7 du présent arrêté, le récapitulatif standardisé d'étude thermique doit préciser toutes les données utilisées ainsi que les résultats obtenus permettant de justifier du respect du mode d'application simplifié tant du point de vue champ d'application que des dispositions techniques et architecturales à mettre en œuvre.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

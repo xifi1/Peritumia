@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018509415</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/50/94/LEGIARTI000018509415.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R822-42</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1984-05-01</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2008-05-01" id="LEGISCTA000018509695">Livre VIII : Dispositions spéciales aux départements d'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-05-01" fin="2008-05-01" id="LEGISCTA000018509577">Titre II : Réglementation du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-05-01" fin="2008-05-01" id="LEGISCTA000018509575">Chapitre II : Médecine du travail.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-05-01" fin="2008-05-01" id="LEGISCTA000018509426">Section 5 : Des missions des services médicaux du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-05-01" fin="2008-05-01" id="LEGISCTA000018509424">Sous-section 1 : Action sur le milieu du travail.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1984-05-01" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018509415" num="R822-42" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le médecin du travail est obligatoirement associé :<br/>
+<br/>   1° A l'étude de toute nouvelle technique de production ;<br/>
+<br/>   2° A la formation prévue à l'article L. 231-3-1 et à celle des secouristes mentionnés aux articles R. 822-39 et R. 822-40.<br/>
+<br/>   Il est consulté sur les projets :<br/>
+<br/>   1° De construction ou d'aménagements nouveaux ;<br/>
+<br/>   2° De modifications à apporter aux équipements.<br/>
+<br/>   Afin d'éviter toute altération de la santé des salariés du fait de leur travail, il est informé :<br/>
+<br/>   1° De la nature et de la composition des produits utilisés ainsi que de leurs modalités d'emploi, indépendamment des dispositions de l'article L. 231-7 et des règlement pris pour son application ;<br/>
+<br/>   2° Des résultats de toutes les mesures et analyses effectuées dans les domaines définis à l'article R. 822-41.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647943" naturetexte="CODE" nortexte="" num="L231-3-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L231-3-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647639" naturetexte="CODE" nortexte="" num="L231-7" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L231-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006810904" naturetexte="CODE" nortexte="" num="R822-39" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R822-39</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006810905" naturetexte="CODE" nortexte="" num="R822-40" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R822-40</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006810906" naturetexte="CODE" nortexte="" num="R822-41" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R822-41</LIEN>
+</LIENS>
+</ARTICLE>

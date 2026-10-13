@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023722495</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/72/24/LEGIARTI000023722495.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>55</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-09-18</DATE_DEBUT>
+<DATE_FIN>1991-10-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000494091" date_publi="1985-09-18" date_signature="1985-09-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000494091">Arrêté du 13 septembre 1985 PORTANT REGLEMENT DU PARI MUTUEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2011-03-08" fin="2017-11-30" id_txt="LEGITEXT000023831675">Arrêté du 13 septembre 1985 portant règlement du pari mutuel urbain et sur les hippodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="1985-09-18" fin="2011-03-08" id_txt="LEGITEXT000023710733">Arrêté du 13 septembre 1985 portant règlement du pari mutuel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023711416">Titre II : Les paris</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="1991-10-25" id="LEGISCTA000023722477">Chapitre V : Pari super-couplé</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-09-18" etat="ABROGE" fin="1991-10-25" id="LEGIARTI000023722495" num="55" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Formules. - Les parieurs peuvent enregistrer leurs paris "super-couplé" soit sous forme d'un pari minimum combinant trois des chevaux partants, soit sous forme de formules dites "combinées" ou "champ".</p>
+<p>Un pari minimum de trois chevaux englobe quatre combinaisons unitaires : les trois combinaisons obtenues en combinant les trois chevaux deux à deux et la combinaison formée de l'ensemble des trois chevaux.</p>
+<p>Une formule combinée englobe l'ensemble des combinaisons unitaires qui peuvent être formées en combinant à la fois trois à trois et deux à deux un certain nombre de chevaux sélectionnés par le parieur.</p>
+<p>Ainsi une formule combinée comportant K chevaux sélectionnés englobe</p>
+<p>(K + 1) x K x (K - 1) / 6 combinaisons unitaires</p>
+<p>Une formule "champ total de deux chevaux" englobe : d'une part, l'ensemble des paris unitaires combinant trois à trois les deux chevaux de base désignés par le parieur avec tous les autres chevaux officiellement partants ; d'autre part, l'ensemble des paris unitaires combinant deux à deux chacun des chevaux de base avec tous les autres chevaux officiellement partants ; enfin, la combinaison des deux chevaux de base entre eux.</p>
+<p>Si la course comporte N chevaux officiellement partants, le "champ total de deux chevaux de base" englobe ainsi . (3N - 5) combinaisons unitaires.</p>
+<p>La valeur des formules "champ total de deux chevaux de base" est déterminée dès qu'est connu le nombre de chevaux déclarés partants. Cette valeur ne peut plus être modifiée, même si avant le départ de la course certains chevaux sont retirés.</p>
+<p>Une formule "champ partiel de deux chevaux" englobe d'une part, l'ensemble des paris unitaires combinant trois à trois les deux chevaux de base avec une sélection des autres chevaux officiellement partants, désignés par le parieur ; d'autre part, l'ensemble des paris unitaires combinant deux à deux l'un ou l'autre des chevaux de base avec la sélection des autres chevaux officiellement partants ; enfin, la combinaison des deux chevaux de base entre eux. Si la sélection comporte P chevaux, le "champ partiel de deux chevaux de base" englobe ainsi (3P + 1) combinaisons unitaires.</p>
+<p>Ceux des paris unitaires englobés dans une formule qui comportent un ou plusieurs chevaux n'ayant pas participé à la course sont traités selon les dispositions de l'article 52 relatif aux chevaux non partants.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000506473" datesignatexte="1991-09-20" id="LEGIARTI000006522940" naturetexte="ARRETE" nortexte="AGRH9102118A" num="4" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 20 septembre 1991 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025121280</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/12/12/LEGIARTI000025121280.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-01-09</DATE_DEBUT>
+<DATE_FIN>2013-12-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023317192" date_publi="2010-12-30" date_signature="2010-12-29" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="DECRET" nor="DEVR1024885D" num="2010-1664" num_parution_jo="0302">
+<TITRE_TXT c_titre_court="Décret n°2010-1664 du 29 décembre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023317192">Décret n° 2010-1664 du 29 décembre 2010 relatif aux certificats d'économies d'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2010-1664 du 29 décembre 2010" debut="2011-01-01" fin="2999-01-01" id_txt="LEGITEXT000023398807">Décret n° 2010-1664 du 29 décembre 2010 relatif aux certificats d'économies d'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-01-09" fin="2999-01-01" id="LEGISCTA000025117392">Chapitre Ier : Délivrance des certificats d'économies d'énergie</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-01-01" etat="MODIFIE" fin="2012-01-09" id="LEGIARTI000023398818" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-09" etat="MODIFIE" fin="2013-12-23" id="LEGIARTI000025121280" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-12-23" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000028361990" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-01-01" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000029968833" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023317199" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Peut donner lieu à la délivrance des certificats d'économies d'énergie prévus à l'article 15 de la loi du 13 juillet 2005 susvisée : <br/>― toute action d'une personne physique ou morale visée à l'article 3 du décret n° 2010-1663 du 29 décembre 2010 susvisé ou de l'Agence nationale de l'habitat permettant de réaliser des économies d'énergie et répondant aux conditions fixées par le présent décret ; <br/>― toute action, ayant le même objet et répondant aux mêmes conditions, réalisée par un organisme visé à l'article L. 411-2 du code de la construction et de l'habitation ou une société d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux ; <br/>― toute action, ayant le même objet et répondant aux mêmes conditions, réalisée par une collectivité territoriale ou un groupement de collectivités territoriales ou un de leurs établissements publics, dès lors qu'elle porte sur son propre patrimoine ou qu'elle est effectuée dans le cadre de ses compétences.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000813253" datesignatexte="2005-07-13" id="LEGIARTI000006628591" naturetexte="LOI" nortexte="ECOX0400059L" num="15" numtexte="2005-781" sens="source" typelien="CITATION">LOI n° 2005-781 du 13 juillet 2005 - art. 15</LIEN>
+<LIEN cidtexte="JORFTEXT000023317151" datesignatexte="2010-12-29" id="JORFARTI000023317165" naturetexte="DECRET" nortexte="DEVR1024897D" num="3" numtexte="2010-1663" sens="source" typelien="CITATION">Décret n°2010-1663 du 29 décembre 2010 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000025114619" datesignatexte="2012-01-06" id="LEGIARTI000025117349" naturetexte="DECRET" nortexte="DEVR1130946D" num="2" numtexte="2012-23" sens="cible" typelien="DEPLACE">Décret n°2012-23
+ du 6 janvier 2012 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825181" naturetexte="CODE" nortexte="" num="L411-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L411-2</LIEN>
+</LIENS>
+</ARTICLE>

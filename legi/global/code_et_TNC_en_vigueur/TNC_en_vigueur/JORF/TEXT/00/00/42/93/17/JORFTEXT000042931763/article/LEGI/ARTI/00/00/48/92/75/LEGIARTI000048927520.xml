@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048927520</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/92/75/LEGIARTI000048927520.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2024-01-01</DATE_DEBUT>
+<DATE_FIN>2025-02-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042931763" date_publi="2021-01-12" date_signature="2020-12-31" ministere="Ministère de l'enseignement supérieur, de la recherche et de l'innovation" nature="ARRETE" nor="ESRS2035793A" num="" num_parution_jo="0010">
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042931763">Arrêté du 31 décembre 2020 portant création d'un traitement automatisé de données à caractère personnel dénommé « Parcoursup »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2020" debut="2021-01-13" fin="2999-01-01" id_txt="LEGITEXT000043049965">Arrêté du 31 décembre 2020 portant création d'un traitement automatisé de données à caractère personnel dénommé « Parcoursup »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-01-13" fin="2999-01-01" id="LEGISCTA000043049970">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-01-13" etat="MODIFIE" fin="2024-01-01" id="LEGIARTI000043049985" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-01-01" etat="MODIFIE" fin="2025-02-07" id="LEGIARTI000048927520" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-02-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051140272" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042931778" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE<br/>
+<br/>
+DONNÉES CONTENUES DANS LE TRAITEMENT</p>
+<br/>
+<p>A.- Données relatives à la personne qui consulte l'offre de formation, sans être candidate à la procédure nationale de préinscription dans une formation du premier cycle de l'enseignement supérieur :<br/>
+<br/>
+ Données d'identification (adresse courriel ; mot de passe).<br/>
+<br/>
+ Choix de la série de baccalauréat.<br/>
+<br/>
+ Données relatives aux formations que la personne a consultées et dont elle souhaite conserver le descriptif.<br/>
+<br/>
+ Données de connexion (adresse IP, dates et heures de connexion, média de connexion).<br/>
+<br/>
+B.- Données relatives au candidat à une formation post-baccalauréat et à ses responsables :<br/>
+<br/>
+Données d'identification (numéro d'inscription, mot de passe, numéro d'identifiant élève ou étudiant, numéro campus études en France).<br/>
+<br/>
+Identité (civilité, nom, prénoms, date de naissance, sexe).<br/>
+<br/>
+Etat civil (pays, département et commune de naissance, nationalité).<br/>
+<br/>
+Coordonnées personnelles (adresse postale, coordonnées téléphoniques (portable et fixe), académie ou bassin de résidence, adresse courriel).<br/>
+<br/>
+Version en format pdf d'un justificatif d'identité pour les candidats sollicitant une formation dans un lycée militaire.<br/>
+<br/>
+Identité des responsables du candidat (lien de parenté, nom, prénoms, catégorie socio-professionnelle, adresse postale, coordonnées téléphoniques, adresse courriel).<br/>
+<br/>
+Données relatives aux formations dont le candidat souhaite conserver le descriptif.<br/>
+<br/>
+Données relatives à la fraude ou tentative de fraude commise à l'occasion de la procédure de préinscription dans une formation initiale du premier cycle de l'enseignement supérieur.<br/>
+<br/>
+Informations relatives aux candidats boursiers :<br/>
+<br/>
+Pour tous les candidats : revenu brut global, avis d'imposition de l'année précédente, nombre de frères et sœurs à charge, nombre de frères et sœurs scolarisés dans l'enseignement supérieur, avis conditionnel d'attribution de bourse.<br/>
+<br/>
+Pour les boursiers du second degré : échelon de bourse en année n.<br/>
+<br/>
+Pour les étudiants en réorientation, boursiers de l'enseignement supérieur : nombre de parts.<br/>
+<br/>
+Données relatives aux agents bénéficiant d'un accès à l'application Parcoursup :<br/>
+<br/>
+Civilité, nom, prénom, téléphone (portable et fixe), adresse courriel, identifiant de connexion, mot de passe et profil d'habilitation.<br/>
+<br/>
+Données liées aux demandes d'assimilation à des candidats résidant dans l'académie où se situe la formation sollicitée :<br/>
+<br/>
+Référence de l'académie demandée ou du bassin de recrutement de la formation s'il diffère de l'académie.<br/>
+<br/>
+Motif de la demande d'assimilation.<br/>
+<br/>
+Justificatifs liés à la demande d'assimilation (avis de mutation ou attestation d'emploi du responsable du candidat, justificatif de domicile récent au nom du responsable du candidat, copie du livret de famille, attestation du statut de sportif de haut niveau, attestation de recrutement du club sportif).<br/>
+<br/>
+Etat de la demande d'assimilation.<br/>
+<br/>
+Motif du refus de demande d'assimilation.<br/>
+<br/>
+Données liées aux demandes de réexamen des candidatures auprès de la commission d'accès à l'enseignement supérieur :<br/>
+<br/>
+Motif de la demande d'examen.<br/>
+<br/>
+Justificatifs liés à la demande de réexamen sollicités par la CAES.<br/>
+<br/>
+Etat de la demande de réexamen.<br/>
+<br/>
+Motif du refus de la demande de réexamen.<br/>
+<br/>
+Information sur le paiement des frais de dossier et d'inscription :<br/>
+<br/>
+Type de paiement.<br/>
+<br/>
+Paiement effectué.<br/>
+<br/>
+Montant du paiement.<br/>
+<br/>
+Date du paiement.<br/>
+<br/>
+Données relatives au parcours du candidat :<br/>
+<br/>
+Curriculum vitae.<br/>
+<br/>
+Lettre de motivation.<br/>
+<br/>
+Fiche de liaison permettant de mentionner l'existence d'un handicap ou d'un trouble de santé invalidant, le cas échéant.<br/>
+<br/>
+Attestations de formations, de titres ou qualifications divers.<br/>
+<br/>
+Informations relatives aux activités sportives et artistiques (niveau de pratique, inscription sur une liste de sportifs de haut niveau ou une autre liste de sportifs identifiés par le ministère chargé des sports, discipline, résultat, performance, prix obtenus, personnes référentes dans l'institution sportive ou artistique).<br/>
+<br/>
+Informations relatives aux expériences et engagements divers.<br/>
+<br/>
+Type de pièces complémentaires recueillies par l'établissement et mode de collecte retenu.<br/>
+<br/>
+Données relatives à la scolarité du candidat :<br/>
+<br/>
+Parcours scolaire (informations relatives à l'établissement scolaire, niveaux, cursus suivis, enseignements de spécialités, options, langues vivantes, y compris pour les bacheliers, la participation aux dispositifs d'accompagnement mis en place entre les établissements d'enseignement pour garantir l'égalité des chances).<br/>
+<br/>
+Résultats scolaires (notes, moyennes, classements, appréciations des professeurs).<br/>
+<br/>
+Avis d'orientation du conseil de classe dans le cadre de l'expérimentation de modalités d'admission dans une section de techniciens supérieurs pour les titulaires d'un baccalauréat professionnel.<br/>
+<br/>
+Proposition de l'équipe pédagogique et avis du chef de l'établissement lorsque le candidat, bachelier professionnel ou technologique, a suivi une formation complémentaire de type classe passerelle lui permettant d'acquérir les connaissances et compétences attendues pour la réussite dans la spécialité de section de techniciens supérieurs.<br/>
+<br/>
+Données relatives à la fiche AVENIR (éléments d'appréciation des professeurs qui assurent les enseignements pour les candidats ou qui les accompagnent dans leur orientation, avis et éléments d'appréciation du chef d'établissement).<br/>
+<br/>
+Données relatives au parcours du candidat étudiant en réorientation ou mise à niveau :<br/>
+<br/>
+Informations relatives à l'établissement, niveaux, cursus suivis, options.<br/>
+<br/>
+Résultats, diplômes et qualifications obtenus.<br/>
+<br/>
+Fiche de suivi permettant de préciser son projet d'orientation, le cas échéant.<br/>
+<br/>
+Données relatives au parcours du candidat non scolarisé souhaitant reprendre des études :<br/>
+<br/>
+Informations relatives au parcours scolaire, universitaire et professionnel.<br/>
+<br/>
+Résultats, diplômes et qualification obtenus.<br/>
+<br/>
+Fiche de suivi permettant de préciser son projet d'orientation, le cas échéant.<br/>
+<br/>
+Informations relatives aux expériences et engagements divers.<br/>
+<br/>
+Données relatives à la situation et aux besoins exprimés par les étudiants en réorientation et aux candidats non scolarisés souhaitant reprendre des études et intéressés par la mise en relation avec des formations et services adaptés à leurs besoins :<br/>
+<br/>
+Informations relatives à la situation personnelle au regard de l'emploi.<br/>
+<br/>
+Informations concernant les besoins exprimés en termes de formations, d'activités et de services.<br/>
+<br/>
+Informations relatives au baccalauréat :<br/>
+<br/>
+Académie et centre d'examen.<br/>
+<br/>
+Série, dominante, enseignements de spécialité, spécialités et options.<br/>
+<br/>
+Date d'obtention.<br/>
+<br/>
+Numéro d'inscription.<br/>
+<br/>
+Liste des épreuves, résultat et moyenne générale par épreuve.<br/>
+<br/>
+Mention obtenue au baccalauréat ou diplôme équivalent.<br/>
+<br/>
+Groupe de passage à l'oral, le cas échéant.<br/>
+<br/>
+Niveau de langue française (tests et résultats, dispense éventuelle).<br/>
+<br/>
+Données relatives aux justificatifs à produire par le candidat :<br/>
+<br/>
+Possession du certificat médical (Oui, Non).<br/>
+<br/>
+Existence d'un avis des commissions des droits et de l'autonomie des personnes handicapées (CDAPH) pour les candidats sollicitant un aménagement des conditions d'examen ou de concours d'entrée dans une filière sélective (Oui, Non).<br/>
+<br/>
+Pour les candidats à une inscription dans un établissement relevant du ministère des armées : visite médicale effectuée (Oui, Non) et date de rendez-vous.<br/>
+<br/>
+Données de connexion :<br/>
+<br/>
+Adresse IP.<br/>
+<br/>
+Dates et heures des connexions.<br/>
+<br/>
+Traces des actions sur le dossier du candidat.<br/>
+<br/>
+Média de connexion.<br/>
+<br/>
+Données liées aux vœux et sous-vœux des vœux multiples (éléments pour chaque vœu/sous-vœu) :<br/>
+<br/>
+Sélectivité de la candidature.<br/>
+<br/>
+Demande d'accueil en internat.<br/>
+<br/>
+Distance entre le domicile et l'établissement de formation demandé.<br/>
+<br/>
+Classement ou état du dossier du candidat.<br/>
+<br/>
+Libellé du groupe.<br/>
+<br/>
+Date de formulation et de confirmation du vœu.<br/>
+<br/>
+Année d'entrée en seconde.<br/>
+<br/>
+Informations liées à la formation en apprentissage.<br/>
+<br/>
+Demande de césure.<br/>
+<br/>
+Préférence exprimée par le candidat dans la perspective d'un examen éventuel par la commission d'accès à l'enseignement supérieur.<br/>
+<br/>
+Préférence exprimée par le candidat dans le cadre de l'activation du répondeur automatique.<br/>
+<br/>
+Données liées à la proposition d'admission :<br/>
+<br/>
+Libellé de l'établissement d'accueil et de la formation.<br/>
+<br/>
+Rang de classement dans le groupe et rang sur liste d'attente.<br/>
+<br/>
+Libellé et date de la réponse faite par le candidat.<br/>
+<br/>
+Réponse de l'établissement.<br/>
+<br/>
+Justification et nature de l'admission.<br/>
+<br/>
+Justification de l'abandon de la procédure par le candidat.<br/>
+<br/>
+Etat de l'inscription administrative.<br/>
+<br/>
+Présence ou absence du candidat admis le jour de la rentrée fixé par l'établissement.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048736193" datesignatexte="2023-12-18" id="LEGIARTI000048920429" naturetexte="ARRETE" nortexte="ESRS2334688A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 décembre 2023 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021758705</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/75/87/LEGIARTI000021758705.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>228-9.12 bis</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2003-01-01</DATE_DEBUT>
+<DATE_FIN>2012-04-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-01-01" fin="2999-01-01" id="LEGISCTA000021755173">Division 228 : Navires de pêche de longueur égale ou supérieure à 24 mètres.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-01-01" fin="2999-01-01" id="LEGISCTA000021758659">Chapitre 228-9 : Radiocommunications.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-01-01" fin="2999-01-01" id="LEGISCTA000021758685">Partie B : Prescriptions applicables aux navires.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-01-01" etat="MODIFIE" fin="2012-04-07" id="LEGIARTI000021758705" num="228-9.12 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-04-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025672179" num="228-9.12 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Source d'énergie - prescriptions supplémentaires </p>
+<p>
+<br/>Nonobstant les dispositions de l'article 228-9.12, il est fait application des prescriptions supplémentaires ci-dessous. </p>
+<p>
+<br/>1. Généralités <br/>Les équipements obligatoires, y compris ceux de duplication, le Navtex et le système de radio-positionnement sont alimentés par : <br/>-La source principale d'énergie électrique ; <br/>-La source d'énergie électrique de secours ; <br/>-La source d'énergie électrique de réserve provenant de la batterie radio. <br/>Il doit exister une commutation automatique entre les sources d'énergie, sans qu'il y ait perte des données pendant la période de commutation, afin d'alimenter en permanence l'installation radioélectrique obligatoire. <br/>L'installation radioélectrique obligatoire comprend les équipements requis au titre du présent chapitre et les appareils nécessaires à leur fonctionnement tels que micro-ordinateurs, imprimantes, antennes actives, gyrocompas, alarmes, pupitre de détresse et éclairage de secours. <br/>La source d'énergie principale est fournie par l'intermédiaire du tableau électrique principal. <br/>La source d'énergie de secours est fournie par l'intermédiaire du tableau de secours. <br/>La source d'énergie de réserve est constituée de batteries d'accumulateurs spécifiques, Ces batteries ne doivent pas être placées au-dessous du niveau du local où sont installés les appareils constituant l'installation radioélectrique, sauf dérogation accordée par l'Administration. En aucun cas elles ne devront être placées en-dessous du pont principal.<br/>Cette source d'énergie de réserve ne doit alimenter l'équipement radio obligatoire qu'en cas d'absence des sources d'énergie principales et de secours. </p>
+<p>
+<br/>2. Circuits d'alimentations <br/>Ils doivent être conçus conformément aux normes en vigueur et leur structure adaptée aux courants transportés. Leurs chemins devront être le plus éloigné possible des circuits à courants faibles. S'ils génèrent des perturbations électromagnétiques, ils devront avoir un blindage efficace. Les circuits de liaison entre la batterie et les équipements devront être le plus courts possible et ne pas cohabiter avec des circuits non dédiés à l'installation radioélectrique. <br/>Les câbles et fils de blindage doivent être au moins du type non propagateur de flamme. </p>
+<p>
+<br/>3. Onduleurs - convertisseurs <br/>Si des équipements nécessitent une modification de leur tension d'alimentation, les convertisseurs, onduleurs et autres seront dédiés à ces équipements et leurs connexes. Ceux-ci devront être conçus de manière à faire fonctionner les équipements de manière satisfaisante et ne pas engendrer de perturbations à l'environnement. Ils seront disposés afin d'être convenablement ventilés et accessibles. </p>
+<p>
+<br/>4. Chargeurs <br/>La batterie d'accumulateurs de réserve doit être maintenue en charge en permanence par l'intermédiaire d'un chargeur dédié. <br/>Le chargeur doit être protégé contre les surcharges électriques. Toute défaillance intervenant au niveau des circuits de charge ne doit pas endommager la batterie de réserve. L'alimentation du chargeur doit pouvoir être mise hors circuit manuellement. <br/>La ventilation des circuits électroniques devra être réalisée de telle sorte qu'ils ne puissent être endommagés et leur degrés de protection procuré par les enveloppes devront être au moins égal à l'indice de protection IP12 conformément à la norme CEI 60529. </p>
+<p>
+<br/>5. Tableaux de distribution <br/>Les appareils sont alimentés par l'intermédiaire de tableaux de distribution dédiés a l'installation radioélectrique. <br/>Il doit exister un tableau par tension regroupant : <br/>-Les contrôles de tension et d'intensité de départ vers les appareils ; <br/>-Les sécurités protégeant les appareils. <br/>Chaque équipement, et ceux associés, doit avoir son propre circuit d'alimentation facilement repérable. Les tableaux doivent être placés le plus près possible de l'installation radioélectrique et être facilement accessibles. <br/>Les borniers équipés de disjoncteurs ou fusibles intégrés dans les consoles peuvent être admis comme tableau de distribution à condition qu'ils soient facilement accessibles. </p>
+<p>
+<br/>6. Alarmes <br/>Il doit exister au poste de navigation habituel du navire, des alarmes sonores et visuelles pour signaler : <br/>- une interruption de l'alimentation du ou des chargeurs ; <br/>- des niveaux de tensions anormales basses de la batterie de réserve. <br/>Ces alarmes ne doivent pas pouvoir être mises hors circuit. On ne doit pouvoir acquitter l'alarme et supprimer le signal sonore que manuellement. </p>
+<p>
+<br/>7. Batteries d accumulateurs de réserve <br/>Les batteries d'accumulateurs qui constituent la source d'énergie de réserve doivent être conçues pour l'environnement marin conformément à la norme CEI 92305. Celles qui n'offrent pas un niveau de sécurité suffisant pour assurer le service requis sont prohibées. A cet effet, les spécifications techniques du constructeur devront être disponibles à bord, avec notamment les courbes caractéristiques de charge et de décharge. <br/>Les batteries dont la conception ne permet pas de vérifier la densité de l'électrolyte à tout moment doivent être équipées d'un dispositif fixe de contrôle de charge permettant d'établir une courbe de décharge. </p>
+<p>
+<br/>7.1 Emplacement <br/>Les batteries d'accumulateurs sont situées : <br/>- soit dans un local spécifique aux batteries, repéré, convenablement ventilé avec des aérations hautes et basses. La cohabitation de batteries de natures différentes est interdite. Les éclairages, moteurs électriques, relais devront être d'un type de sécurité pour installation en zone dangereuse. <br/>- soit dans un caisson, repéré, convenablement ventilé avec des aérations hautes et basses. Les batteries devront être placées dans des bacs permettant la rétention de l'électrolyte, quelque soit la conception de la batterie. </p>
+<p>7.2 Capacité <br/>La capacité de la source d'énergie de réserve doit être suffisante pour alimenter simultanément les équipements obligatoires et ceux qui sont connectés, y compris les onduleurs lorsqu'ils existent, dans leur configuration de consommation maximale pendant au moins les durées prévues à l'article 228-9.12.2 : <br/>Pour déterminer la charge électrique que la source d'énergie de réserve doit assurer pour chaque installation radioélectrique requise en condition de détresse, il faut appliquer la formule suivante : <br/>½ de la consommation de courant nécessaire pour l'émission <br/>+ consommation nécessaire pour la réception <br/>+ consommation de courant de toutes charges additionnelles </p>
+<p>Pour les navires assurant la maintenance par duplication de matériel, la source d'énergie de réserve doit avoir une capacité augmentée de 30%. </p>
+<p>
+<br/>7.3 Maintenance <br/>Hormis les courbes constructeurs, il devra être établi une courbe de décharge au neuvage de la batterie. <br/>Pour les batteries au plomb à électrolyte liquide dont les éléments sont vérifiables, une courbe de décharge sera produite tous les 24 mois et un relevé mensuel des densités de chaque élément sera consigné dans un carnet d'entretien. <br/>Pour toutes les autres batteries, une courbe de décharge sera effectuée avant chaque visite périodique. <br/>Les courbes de décharge seront effectuées à quai, sachant que les batteries devront être rechargées pour l'appareillage <br/>La courbe constructeur, la courbe du neuvage, les courbes périodiques ainsi que le carnet des relevés mensuels, devront être disponibles lors de chaque visite périodique. <br/>Dans la mesure où le système le permet, il doit exister un dispositif adapté afin d'opérer une décharge volontaire de la batterie de réserve. </p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000234462" datesignatexte="2002-11-26" id="JORFARTI000002249614" naturetexte="ARRETE" nortexte="EQUH0201830A" num="4" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 26 novembre 2002 - art. 4, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

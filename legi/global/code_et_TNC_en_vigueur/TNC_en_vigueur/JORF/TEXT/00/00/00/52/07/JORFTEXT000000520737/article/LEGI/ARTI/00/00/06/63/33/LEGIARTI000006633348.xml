@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006633348</ID>
+<ANCIEN_ID>RIHJJXXXXXX1S036XXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/33/LEGIARTI000006633348.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>36</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-09-26</DATE_DEBUT>
+<DATE_FIN>2021-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000520737" date_publi="1980-05-10" date_signature="1980-05-07" ministere="" nature="DECRET" nor="" num="80-331" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 80-331 du 7 mai 1980" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000520737">Décret n° 80-331 du 7 mai 1980 portant règlement général des industries extractives</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°80-331 du 7 mai 1980" debut="1984-11-10" fin="2999-01-01" id_txt="LEGITEXT000006063237">Décret n° 80-331 du 7 mai 1980 portant règlement général des industries extractives</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-11-06" fin="2999-01-01" id="LEGISCTA000006100285">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-09-27" fin="2021-01-01" id="LEGISCTA000006123132">Titre : Electricité EL-1-R</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-09-27" fin="2021-01-01" id="LEGISCTA000006139575">Section 1 : Dispositions communes à tous les travaux et installations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-26" fin="2021-01-01" id="LEGISCTA000006153749">Chapitre V : Protection contre les risques de contact indirect</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-09-26" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000006633348" num="36" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Protection sans mise à la terre et sans coupure de l'alimentation : 1. Sous réserve que les matériels ne soient pas utilisés dans des conditions d'influences externes plus sévères que celles pour lesquelles ils sont construits et installés, la protection contre les contacts indirects peut être assurée :</p>
+<br/>
+<p>- soit par une double isolation ou une isolation renforcée des parties actives ;</p>
+<br/>
+<p>- soit par une isolation supplémentaire ajoutée à l'isolation principale lors de l'installation du matériel.</p>
+<br/>
+<p>2. Sous réserve qu'un matériel ne soit pas utilisé dans des conditions d'influences externes plus sévères que celles pour lesquelles il est construit, la protection contre les contacts indirects de ce matériel peut être considérée comme assurée pour les parties conductrices accessibles séparées des parties actives par une impédance de protection assurant une protection au moins égale à celle procurée par une double isolation.</p>
+<br/>
+<p>3. Lorsqu'il est fait usage des mesures de protection prévues aux paragraphes 1 et 2, mais que des nécessités impérieuses conduisent à soumettre le matériel électrique à des conditions d'influences externes plus sévères que celles prévues par le constructeur, une protection complémentaire doit être assurée soit par un dispositif différentiel de coupure à haute sensibilité, soit par l'application des dispositions du paragraphe 4.</p>
+<br/>
+<p>4. Il est admis de ne pas réaliser la mise à la terre des masses et la coupure automatique, prévues respectivement à l'article 31, paragraphes 1 et 2, dans les installations du domaine BTA qui sont constituées par des circuits de faible étendue alimentés par des groupes moteur-génératrice ou des transformateurs à enroulements séparés par une double isolation ou une isolation renforcée. Le circuit séparé doit présenter un niveau d'isolement élevé et ne doit être relié, en aucun de ses points, ni à la terre ni à d'autres circuits ; le bon état de l'isolation doit être vérifié régulièrement.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000539039" datesignatexte="1991-09-23" id="JORFTEXT000000539039" naturetexte="DECRET" nortexte="INDD9100641D" num="" numtexte="91-986" sens="source" typelien="CREATION">Décret 91-986 1991-09-23 annexe JORF 27 septembre 1991 en vigueur le 27 septembre 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000000399809" datesignatexte="2000-03-22" id="LEGIARTI000006630175" naturetexte="DECRET" nortexte="ECOI0000034D" num="5" numtexte="2000-278" sens="source" typelien="MODIFICATION">Décret n°2000-278 du 22 mars 2000 - art. 5 () JORF 26 mars 2000 en vigueur le 26 septembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000042625031" datesignatexte="2020-12-07" id="LEGIARTI000043686614" naturetexte="DECRET" nortexte="TREP2019067D" num="7" numtexte="2020-1529" sens="cible" typelien="ABROGE">Décret n°2020-1529 du 7 décembre 2020 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

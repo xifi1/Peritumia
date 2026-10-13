@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006888559</ID>
+<ANCIEN_ID>UTIGIXXXXXX034AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/85/LEGIARTI000006888559.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>34</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1979-12-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000832659" date_publi="1978-06-20" date_signature="1978-05-26" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 26 mai 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000832659">Arrêté du 26 mai 1978 CONDITIONS TECHNIQUES AUXQUELLES DOIVENT SATISFAIRE LES DISTRIBUTIONS D'ENERGIE ELECTRIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 mai 1978" debut="1979-12-20" fin="2999-01-01" id_txt="LEGITEXT000006075052">Arrêté du 26 mai 1978 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-20" fin="2999-01-01" id="LEGISCTA000006112275">TITRE II : OUVRAGES DE DISTRIBUTION ET OUVRAGES D'ALIMENTATION DE LA TRACTION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-12-20" fin="2999-01-01" id="LEGISCTA000006131794">CHAPITRE II : DISPOSITIONS APPLICABLES AUX OUVRAGES DE TOUTES CATÉGORIES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-12-20" fin="2999-01-01" id="LEGISCTA000006145122">SECTION I : Lignes électriques aériennes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-12-20" fin="2999-01-01" id="LEGISCTA000006160397">   Voisinage de lignes électriques aériennes placées sur supports    indépendants.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1979-12-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006888559" num="34" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   § 1er. - Les prescriptions du présent article s'appliquent aux voisinages de lignes électriques aériennes en conducteurs nus placés sur des supports indépendants, à l'exception des lignes aériennes parallèles de même catégorie.<br/>
+<br/>   § 2. - La distance de base par rapport à une ligne électrique aérienne voisine est :<br/>
+<br/>
+<br/>   b = 1 + 2 da (0,5 3f - 1 ) avec minimum de 1 mètre et, en mètres :<br/>
+<br/>   d, distance au support le plus proche ;<br/>
+<br/>   a, longueur de la portée ;<br/>
+<br/>   f, flèche de la portée pour la température maximale des conducteurs.<br/>
+<br/>   La distance de tension est t3 en cas de croisement et t2 en cas de voisinage latéral, la tension nominale à retenir pour déterminer ces distances étant la plus grande des tensions nominales des deux lignes.<br/>
+<br/>   La distance totale D = b + t ne peut être inférieure à 2 mètres si l'une des lignes est de 2e ou de 3e catégorie.<br/>
+<br/>   § 3. - Les distances minimales prescrites au paragraphe précédent doivent être respectées, pour chacune des lignes par rapport à l'autre, pour les positions des conducteurs électriques de la ligne considérée correspondant :<br/>
+<br/>   En cas de croisement supérieur, à leur température maximale et à l'absence de vent ;<br/>
+<br/>   En cas de voisinage latéral, à une température de ces conducteurs de 15 °C et à toutes les pressions de vent inférieures ou égales à 240 Pa dans les zones à vent normal et à 360 Pa dans les zones à vent fort. Les zones de vent sont celles définies à l'article 13 ;<br/>
+<br/>   En cas de croisement inférieur, à une température de ses conducteurs de - 10 °C et à l'absence de vent.<br/>
+<br/>   Dans tous les cas, l'autre ligne est considérée comme fixe, dans sa position à 15 °C, sans vent.<br/>
+<br/>   § 4. - Les conducteurs d'une ligne aérienne de 1re catégorie ne doivent pas surplomber les conducteurs nus d'une ligne électrique aérienne de 2e ou de 3e catégorie, sauf si la ligne surplombante est construite en suivant les règles fixées pour la catégorie de la ligne surplombée.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1978-05-26 art. 13</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1978-05-26 art. 22, art. 98, art. 99, art. 99 bis, art. 100</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Arrêté 1978-05-26, commentaire</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 1906-06-15 art. 19</LIEN>
+</LIENS>
+</ARTICLE>

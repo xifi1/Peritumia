@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023822170</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/82/21/LEGIARTI000023822170.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-01-27</DATE_DEBUT>
+<DATE_FIN>2017-11-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000494091" date_publi="1985-09-18" date_signature="1985-09-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000494091">Arrêté du 13 septembre 1985 PORTANT REGLEMENT DU PARI MUTUEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2011-03-08" fin="2017-11-30" id_txt="LEGITEXT000023831675">Arrêté du 13 septembre 1985 portant règlement du pari mutuel urbain et sur les hippodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="1985-09-18" fin="2011-03-08" id_txt="LEGITEXT000023710733">Arrêté du 13 septembre 1985 portant règlement du pari mutuel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023710756">Titre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023710823">Chapitre Ier : Enregistrement des paris</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-11-29" etat="MODIFIE" fin="2004-07-10" id="LEGIARTI000023786736" num="15-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-07-10" etat="MODIFIE" fin="2005-06-27" id="LEGIARTI000023802898" num="15-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-06-27" etat="MODIFIE" fin="2006-03-16" id="LEGIARTI000023815818" num="15-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-16" etat="MODIFIE" fin="2008-01-27" id="LEGIARTI000023818119" num="15-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-01-27" etat="ABROGE" fin="2017-11-30" id="LEGIARTI000023822170" num="15-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'enregistrement de certains paris, par l'intermédiaire d'un système d'aide au pari dénommé "Pariez SpOt", peut être proposé aux parieurs dans les postes d'enregistrement du Pari mutuel urbain, aux guichets des hippodromes connectés au système central du Pari mutuel urbain fonctionnant en temps réel et sur tout ou partie des moyens d'enregistrement visés au titre III.  </p>
+<p>Dans ce cas, pour un type de pari donné, les paris sont générés, en tout ou partie, par le système central du Pari mutuel urbain, en fonction des paris du même type, engagés par les parieurs sans l'intermédiaire de ce système d'aide au pari.</p>
+<p>Tout ou partie des modes d'enregistrement suivants peuvent être proposés au parieur :</p>
+<p>- si le parieur désire engager une formule unitaire ou combinée sans désigner lui-même aucun des chevaux qui la composent, le système d'aide au pari détermine automatiquement l'ensemble des chevaux constituant la formule ;</p>
+<p>- si le parieur désire engager une formule unitaire ou combinée en désignant une partie seulement des chevaux devant composer la combinaison qu'il choisit, les autres chevaux complétant cette combinaison sont déterminés par le système d'aide au pari. </p>
+<p>Les heures d'ouverture de l'enregistrement par le système d'aide au pari, ainsi que les paris acceptés et le numéro des courses sur lesquelles ce service est proposé, ainsi que les moyens d'enregistrement le permettant, sont portés à la connaissance des parieurs. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000017991312" datesignatexte="2008-01-14" id="JORFARTI000017991321" naturetexte="ARRETE" nortexte="AGRF0801444A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 14 janvier 2008 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036108931" datesignatexte="2017-11-22" id="LEGIARTI000036110212" naturetexte="ARRETE" nortexte="AGRT1729145A" num="3" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 22 novembre 2017 - art. 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

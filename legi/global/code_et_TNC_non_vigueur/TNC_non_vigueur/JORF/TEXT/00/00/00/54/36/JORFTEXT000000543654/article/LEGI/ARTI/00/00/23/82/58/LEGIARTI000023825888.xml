@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023825888</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/82/58/LEGIARTI000023825888.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-04-08</DATE_DEBUT>
+<DATE_FIN>2017-07-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000543654" date_publi="1993-01-16" date_signature="1993-01-08" ministere="" nature="ARRETE" nor="SPSI9300037A" num="" num_parution_jo="13">
+<TITRE_TXT c_titre_court="Arrêté du 8 janvier 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000543654">Arrêté du 8 janvier 1993 relatif au traitement informatisé d'une enquête statistique périodique sur la clientèle des établissements sociaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 janvier 1993" debut="1993-01-16" fin="2017-07-07" id_txt="LEGITEXT000006080870">Arrêté du 8 janvier 1993 relatif au traitement informatisé d'une enquête statistique périodique sur la clientèle des établissements sociaux</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-01-16" etat="MODIFIE" fin="2011-04-08" id="LEGIARTI000006925446" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-04-08" etat="ABROGE" fin="2017-07-07" id="LEGIARTI000023825888" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001963750" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les indicateurs synthétiques de clientèle par établissements sont diffusés auprès des services de l'Etat ou des départements assurant la tutelle des établissements.</p>
+<br/>
+<p>Les tableaux statistiques produits à partir de ces fichiers sont diffusables sans restriction. Aucun tableau n'est fait sur une population comportant dix personnes ou moins.</p>
+<p>Les agences régionales de santé sont destinataires des données de l'enquête relatives à leur ressort de compétence. Sur leur demande et sous réserve d'une déclaration de leur traitement à la Commission nationale de l'informatique et des libertés, elles sont rendues destinataires des données nationales.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023823360" datesignatexte="2011-03-25" id="LEGIARTI000023823926" naturetexte="ARRETE" nortexte="SCSE1108258A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 25 mars 2011 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000035104107" datesignatexte="2017-06-27" id="LEGIARTI000035107446" naturetexte="ARRETE" nortexte="SSAE1716860A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 juin 2017 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580744</ID>
+<ANCIEN_ID>RAA0XXXXXXX1021AAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/07/LEGIARTI000006580744.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1021</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1984-01-03</DATE_DEBUT>
+<DATE_FIN>1994-02-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006138271">Chapitre Ier : Elections composition et fonctionnement des assemblées générales et des conseils d'administration.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1955-04-19" etat="MODIFIE" fin="1984-01-03" id="LEGIARTI000006580743" num="1021" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-03" etat="MODIFIE" fin="1994-02-11" id="LEGIARTI000006580744" num="1021" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-02-11" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580745" num="1021" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les caisses de mutualité sociale agricole supportent, sur leur budget de fonctionnement, les dépenses administratives nécessitées par les opérations électorales prévues au présent chapitre, ainsi que les frais de déplacement et de séjour des délégués à l'assemblée générale départementale.<br/>
+<br/>   Toutefois, les caisses centrales de secours mutuels agricoles et d'allocations familiales agricoles ainsi que la caisse nationale d'assurance vieillesse mutuelle agricole supportent les dépenses administratives nécessitées par les opérations électorales prévues à l'article 1011 ainsi que les frais de déplacement et de séjour des délégués à l'assemblée générale centrale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 1011</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-26</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585297" naturetexte="CODE" nortexte="" num="L723-26" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-26 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1949-06-08 art. 21</LIEN>
+<LIEN cidtexte="JORFTEXT000000320199" datesignatexte="1984-01-02" id="JORFTEXT000000320199" naturetexte="LOI" nortexte="" num="" numtexte="84-1" sens="source" typelien="MODIFICATION">Loi 84-1 1984-01-02 art. 1 JORF 3 janvier 1984</LIEN>
+</LIENS>
+</ARTICLE>

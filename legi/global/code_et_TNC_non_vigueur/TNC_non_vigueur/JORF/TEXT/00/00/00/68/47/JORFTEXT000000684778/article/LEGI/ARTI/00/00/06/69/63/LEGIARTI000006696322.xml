@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006696322</ID>
+<ANCIEN_ID>SPEB3XXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/69/63/LEGIARTI000006696322.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1984-05-31</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684778" date_publi="1979-07-03" date_signature="1979-07-02" ministere="" nature="LOI" nor="" num="79-520" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°79-520 du 2 juillet 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000684778">Loi n°79-520 du 2 juillet 1979 RELATIVE A LA VACCINATION ANTIVARIOLIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°79-520 du 2 juillet 1979" debut="1979-07-03" fin="2000-06-22" id_txt="LEGITEXT000006068670">Loi n°79-520 du 2 juillet 1979 relative à la vaccination antivariolique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1984-05-31" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006696322" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les obligations de vaccination antivariolique et de renouvellement de cette vaccination, instituées par le premier alinéa de l'article L. 5 et par l'article L. 10 du code de la santé publique sont suspendues.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000878036" datesignatexte="1984-05-30" id="JORFTEXT000000878036" naturetexte="LOI" nortexte="" num="" numtexte="84-404" sens="source" typelien="MODIFICATION">Loi 84-404 1984-05-30 article unique JORF 31 mai 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000217229" datesignatexte="2999-01-01" id="JORFTEXT000000217229" naturetexte="RAPPORT" nortexte="MESX0000036P" num="" numtexte="" sens="source" typelien="ABROGATION">Ordonnance 2000-548 2000-06-15 art. 4 II JORF 22 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000400219" datesignatexte="2000-06-15" id="LEGIARTI000006698234" naturetexte="ORDONNANCE" nortexte="MESX0000036R" num="4" numtexte="2000-548" sens="cible" typelien="CITATION">Rapport - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006687791" naturetexte="CODE" nortexte="" num="L3111-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. L3111-8 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006692166" naturetexte="CODE" nortexte="" num="L10" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L10 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006687791" naturetexte="CODE" nortexte="" num="L3111-8" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. L3111-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006692160" naturetexte="CODE" nortexte="" num="L5" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

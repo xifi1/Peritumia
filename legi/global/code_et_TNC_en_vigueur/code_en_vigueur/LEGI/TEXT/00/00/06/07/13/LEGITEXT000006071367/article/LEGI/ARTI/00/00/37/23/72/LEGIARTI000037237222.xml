@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037237222</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/23/72/LEGIARTI000037237222.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R511-45-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-07-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-09-30" fin="2999-01-01" id="LEGISCTA000006121475">Livre V : Organismes professionnels agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-16" fin="2999-01-01" id="LEGISCTA000006138425">Titre Ier : Du réseau des chambres d'agriculture</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-16" fin="2011-05-29" id="LEGISCTA000006152607">Chapitre Ier : Chambres départementales</TITRE_TM>
+<TITRE_TM debut="2011-05-29" fin="2999-01-01" id="LEGISCTA000024095038">Chapitre Ier : Chambres départementales et interdépartementales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-16" fin="2999-01-01" id="LEGISCTA000006168813">Section 3 : Elections</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-16" fin="2999-01-01" id="LEGISCTA000006184002">Sous-section 6 : Opérations de vote</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-16" fin="2017-12-29" id="LEGISCTA000006193849">Paragraphe 2 : Electeurs votant individuellement.</TITRE_TM>
+<TITRE_TM debut="2017-12-29" fin="2999-01-01" id="LEGISCTA000036459026">Paragraphe 2 : Déroulement des opérations</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-07-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037237222" num="R511-45-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le système de vote électronique comporte les mesures techniques et organisationnelles permettant d'assurer la confidentialité des données transmises, notamment la confidentialité des fichiers constitués pour établir les listes électorales, ainsi que la sécurité de l'adressage des moyens d'authentification, de l'émargement, de l'enregistrement et du dépouillement des votes.<br/>
+<br/>
+ Le bulletin de vote est protégé en confidentialité et en intégrité et fait l'objet d'un chiffrement dès son émission sur le terminal utilisé par l'électeur. La liaison entre ce terminal et le serveur hébergeant l'urne électronique est également chiffrée et le bulletin demeure chiffré au sein de l'urne jusqu'au dépouillement.<br/>
+<br/>
+ Les fonctions de sécurité du système de vote électronique doivent être conformes au référentiel général de sécurité prévu à l'article 9 de l'ordonnance n° 2005-1516 du 8 décembre 2005, au règlement général de protection des données et à tout texte de référence européen en matière de protection des données à caractère personnel.<br/>
+<br/>
+ Les obligations de confidentialité et de sécurité mentionnées au premier alinéa s'imposent à l'ensemble des personnes intervenant sur le système de vote électronique, notamment aux agents des chambres d'agriculture et des services de la préfecture et à ceux du prestataire, si ces opérations lui ont été confiées.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000636232" datesignatexte="2005-12-08" id="LEGIARTI000006317203" naturetexte="ORDONNANCE" nortexte="ECOX0500286R" num="9" numtexte="2005-1516" sens="source" typelien="CITATION">Ordonnance n° 2005-1516 du 8 décembre 2005 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000037235256" datesignatexte="2018-07-19" id="LEGIARTI000037236668" naturetexte="DECRET" nortexte="AGRT1815748D" num="3" numtexte="2018-640" sens="cible" typelien="CREE">Décret n°2018-640 du 19 juillet 2018 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

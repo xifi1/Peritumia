@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020749580</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/74/95/LEGIARTI000020749580.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>42</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2009-06-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000610915" date_publi="2004-04-01" date_signature="2004-03-25" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="ARRETE" nor="DEVN0430016A" num="" num_parution_jo="0078">
+<TITRE_TXT c_titre_court="Arrêté du 25 mars 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000610915">Arrêté du 25 mars 2004 fixant les règles générales de fonctionnement et les caractéristiques générales des installations des établissements zoologiques à caractère fixe et permanent, présentant au public des spécimens vivants de la faune locale ou étrangère et relevant de la rubrique 21-40 de la nomenclature des installations classées pour la protection de l'environnement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 mars 2004" debut="2009-06-14" fin="2999-01-01" id_txt="LEGITEXT000020749569">Arrêté du 25 mars 2004 fixant les règles générales de fonctionnement et les caractéristiques générales des installations des établissements zoologiques à caractère fixe et permanent, présentant au public des spécimens vivants de la faune locale ou étrangère.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 mars 2004" debut="2004-04-01" fin="2009-06-14" id_txt="LEGITEXT000005765649">Arrêté du 25 mars 2004 fixant les règles générales de fonctionnement et les caractéristiques générales des installations des établissements zoologiques à caractère fixe et permanent, présentant au public des spécimens vivants de la faune locale ou étrangère et relevant de la rubrique 21-40 de la nomenclature des installations classées pour la protection de l'environnement.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-04-01" fin="2999-01-01" id="LEGISCTA000006111475">Chapitre 5 : De la surveillance sanitaire des animaux, de la prévention et des soins des maladies.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-04-01" etat="MODIFIE" fin="2009-06-14" id="LEGIARTI000006877809" num="42" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2009-06-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000020749580" num="42" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les établissements s'attachent les soins d'un vétérinaire investi du mandat sanitaire instauré par l'article L. 221-11 du code rural, pour le contrôle régulier de l'état de santé des animaux. </p>
+<p>Ce vétérinaire est également chargé, conjointement avec les responsables des établissements, de la mise en oeuvre et du contrôle des programmes mentionnés à l'article précédent. </p>
+<p>Des visites régulières de ce vétérinaire doivent être programmées. </p>
+<p>Toute suspicion de maladie réputée contagieuse mentionnée à l'article D. 223-21 du code rural, ainsi que toute confirmation de maladie à déclaration obligatoire mentionnée à l'article D. 223-1 du code rural, doit faire l'objet d'une déclaration immédiate au directeur départemental des services vétérinaires. </p>
+<p>Au cas où la prévention et le traitement des maladies de certaines espèces nécessiteraient des compétences particulières, les établissements bénéficient du concours d'un spécialiste, apte à assurer de telles missions.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020735788" datesignatexte="2009-05-19" id="LEGIARTI000020741841" naturetexte="ARRETE" nortexte="DEVN0830765A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 19 mai 2009 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006588115" naturetexte="CODE" nortexte="" num="D223-1" numtexte="" sens="source" typelien="CITATION">Code rural - art. D223-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006588117" naturetexte="CODE" nortexte="" num="D223-21" numtexte="" sens="source" typelien="CITATION">Code rural - art. D223-21 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006582293" naturetexte="CODE" nortexte="" num="L221-11" numtexte="" sens="source" typelien="CITATION">Code rural - art. L221-11 (V)</LIEN>
+</LIENS>
+</ARTICLE>

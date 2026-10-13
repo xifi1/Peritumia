@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043932555</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/93/25/LEGIARTI000043932555.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-08-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043931329" date_publi="2021-08-12" date_signature="2021-08-11" ministere="Ministère de la transition écologique Logement" nature="DECRET" nor="LOGL2110476D" num="2021-1070" num_parution_jo="0186">
+<TITRE_TXT c_titre_court="Décret n°2021-1070 du 11 août 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043931329">Décret n° 2021-1070 du 11 août 2021 fixant les modalités d'octroi de l'aide à la relance de la construction durable</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2021-1070 du 11 août 2021" debut="2021-08-13" fin="2999-01-01" id_txt="LEGITEXT000043932489">Décret n° 2021-1070 du 11 août 2021 fixant les modalités d'octroi de l'aide à la relance de la construction durable</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-08-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043932555" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043931341" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'aide accordée à la commune est égale à la somme des aides calculées par projet bénéficiaire selon les modalités suivantes.<br/>Pour chaque projet éligible, une aide forfaitaire d'un montant de 100 € est accordée à chaque mètre carré de surface de plancher de logement nouvellement créé et dépassant le seuil de densité.<br/>Les projets ayant pour objet la transformation, en tout ou partie, de surfaces de bureau en surfaces de logement, bénéficient d'un montant d'aide majoré à 150 € par mètre carré.<br/>Ces montants d'aide sont bonifiés de 20 % pour tous les projets hormis ceux relatifs à de nouvelles constructions sur terrain nu tels que définis au 2e alinéa de l'article 3, situés sur le territoire des communes signataires au 1er septembre 2021 d'un contrat de projet partenarial d'aménagement défini à l'article L. 312-1 du code de l'urbanisme ou d'une convention d'opération de revitalisation de territoire définie à l'article L. 303-2 du code de la construction et de l'habitation.<br/>Le montant de l'aide accordée au titre du projet objet d'une autorisation d'urbanisme est calculé selon la formule suivante :<br/>Aide = SLaidé × Am2<br/>où :</p>
+<p>
+<br/>- Am2 est le montant d'aide unitaire par m2 de surface de plancher de logement applicable au projet ;<br/>- SLaidé est le nombre de m2 de la surface de plancher des logements aidés. Il correspond à la valeur minimale entre le nombre total de m2 de surface de plancher de logements après travaux dépassant le seuil de densité fixé et le nombre de m2 de surface de plancher de logements nouvellement créés, soit :</p>
+<p>
+<br/>SLaidé = MIN (SLogtot - D0 × ST ; SLognouv)<br/>où :</p>
+<p>
+<br/>- SLogtot est le nombre total de m2 de surface de plancher de logements après travaux autorisés (m2 existants non supprimés et m2 créés) ;<br/>- SLognouv est le nombre de m2 de surface de plancher de logements créés par l'autorisation d'urbanisme ;<br/>- D0 est la valeur du seuil de densité applicable en fonction de la catégorie dont relève la commune sur laquelle le projet est situé ;<br/>- ST est le nombre de m2 de la surface du terrain d'assiette du projet.</p>
+<p>
+<br/>Le résultat de (D0 × ST) est arrondi à l'entier inférieur.<br/>Soit la formule complète suivante :<br/>Aide = MIN (SLogtot - D0 × ST ; SLognouv) × Am2</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006815437" naturetexte="CODE" nortexte="" num="L312-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L312-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000037653135" naturetexte="CODE" nortexte="" num="L303-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L303-2 (M)</LIEN>
+</LIENS>
+</ARTICLE>

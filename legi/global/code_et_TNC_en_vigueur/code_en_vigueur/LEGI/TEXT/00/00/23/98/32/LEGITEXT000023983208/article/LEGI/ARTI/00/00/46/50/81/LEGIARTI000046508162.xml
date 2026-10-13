@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046508162</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/50/81/LEGIARTI000046508162.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D336-44</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748265">LIVRE III : LES DISPOSITIONS RELATIVES À L'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748669">TITRE III : LA COMMERCIALISATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748859">Chapitre VI : L'accès régulé à l'électricité nucléaire historique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748963">Section 7 : Sociétés ayant pour activité l'acquisition de contrats d'approvisionnement à long terme d'électricité</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-11-21" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000042541312" num="D336-44" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046508162" num="D336-44" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 2 du décret n° 2022-1380 du 29 octobre 2022, ces dispositions entrent en vigueur le 1er janvier 2023.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas de la conclusion d'un nouveau contrat d'approvisionnement à long terme ne permettant pas à l'actionnaire de respecter le délai mentionné à l'article D. 336-41, pour les fournisseurs des sites concernés, la Commission de régulation de l'énergie ajoute, pour le calcul de la quantité “ E ” mentionnée au cinquième alinéa de l'article R. 336-33, à la somme des quantités théoriques mentionnée au même alinéa, la quantité de produit théorique, calculée conformément à la méthode mentionnée à l'article R. 336-14, sur la base de la puissance de référence qui n'avait pas été anticipée et pour la période comprise entre la date de démarrage du nouveau contrat et la fin du semestre en cours. </p>
+<p>Si nécessaire, la Commission de régulation de l'énergie précise les modalités de calcul. </p>
+<p>La Commission de régulation de l'énergie veille à ce que la valorisation sur le marché prévue à l'article R. 336-35 soit adaptée au décompte correspondant.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046503702" datesignatexte="2022-10-29" id="LEGIARTI000046505155" naturetexte="DECRET" nortexte="ENER2226601D" num="1" numtexte="2022-1380" sens="cible" typelien="MODIFIE">Décret n°2022-1380 du 29 octobre 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748973" naturetexte="CODE" nortexte="" num="336-44" numtexte="" sens="cible" typelien="CONCORDE">Code de l'énergie - art. 336-44 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748967" naturetexte="CODE" nortexte="" num="D336-41" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D336-41</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748947" naturetexte="CODE" nortexte="" num="R336-33" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R336-33</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037075</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/70/LEGIARTI000042037075.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>99</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359359">Titre II : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES SYSTÈMES EN COURANT CONTINU À HAUTE TENSION ET DES PARCS NON SYNCHRONES DE GÉNÉRATEURS RACCORDÉS EN COURANT CONTINU</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359366">Chapitre unique : Dispositions applicables aux utilisateurs soumis aux codes de réseaux européens</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037075" num="99" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032336" num="99" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour la mise en œuvre des exigences de l'article 24 et de l'article 50 du règlement UE n° 2016/1447, les prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'électricité d'une installation de production d'énergie électrique établies au chapitre II du titre Ier du présent arrêté sont applicables aux systèmes à haute tension en courant continu.<br/>
+<br/>
+De plus, les dispositions ci-après doivent aussi être respectées en HTB2 et HTB3 :</p>
+<br/>
+<p>- Harmoniques : tensions harmoniques générées par la station de conversion</p>
+<br/>
+<p>Pour chacune des liaisons, le fonctionnement d'une installation, de puissance Pmax supérieure ou égale à 500 MW quel que soit le nombre de pôles, ne doit pas engendrer une augmentation<br/>
+<br/>
+supérieure à 0,2% des tensions harmoniques préexistantes dans la zone de raccordement, cela pour chaque rang harmonique jusqu'au rang 50. L'augmentation du THD doit être inférieure à 0.3 %.<br/>
+<br/>
+Pour une installation dont la puissance totale est inférieure à 500 MW quel que soit le nombre de pôles, ces limites pourraient être revues à la baisse, donc plus contraignantes.<br/>
+<br/>
+Le THD est calculé conformément à la CEI 61000-3-6 :</p>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<p>avec :<br/>
+<br/>
+Q1 : tension RMS du fondamental<br/>
+<br/>
+Qh : tension harmonique RMS du rang h<br/>
+<br/>
+h : rang harmonique<br/>
+<br/>
+H : rang harmonique max = 50</p>
+<p>- Harmoniques : Prise en compte des tensions harmoniques sur le réseau public de transport d'électricité</p>
+<p>Pour chacune des liaisons pour la conception de la station, le Propriétaire devra prendre en compte dans la conception de sa station de conversion la potentielle augmentation des tensions harmoniques au poste de raccordement pendant la durée de vie de la station de conversion. A titre indicatif, les taux de tensions harmoniques ne devraient pas dépasser les valeurs dans le tableau ci-dessous:</p>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<p>Avec un taux global maximal g max ne dépassant pas 6 %.</p>
+<p>- Prise en compte de la séquence inverse maximale de la tension alternative :</p>
+<p>La conformité aux exigences relatives aux harmoniques, tensions et courants, doit être garantie pour une valeur maximale de taux de composante inverse de la tension alternative au PDR de 1 %.<br/>
+<br/>
+La liaison doit par ailleurs être capable de rester connectée et en fonctionnement stable pour des valeurs de taux de composante inverse de la tension alternative au PDR jusqu'à 2 %.<br/>
+<br/>
+Pour la mise en œuvre des exigences de l'article 25 du règlement UE n° 2016/1447, chaque système à haute tension en courant continu doit rester connecté au réseau public de transport et fonctionner dans un état stable et sans blocage pour tout creux de tension symétrique ou dissymétrique d'amplitude inférieure ou égale au gabarit suivant.<br/>
+<br/>
+La tension phase-phase de la séquence directe donnée au point de raccordement du système à haute tension en courant continu.<br/>
+<br/>
+Les limites du gabarit de la figure suivante sont définies comme suit :</p>
+<p>- creux de tension de 100 % pendant 250 millisecondes<br/>
+<br/>
+- retour linéaire à 85 % de la tension pendant les 2,750 secondes suivantes.</p>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<p>Dans le cas d'un court-circuit, ce gabarit est applicable pour les cas de défaut symétrique et dissymétrique.<br/>
+<br/>
+Le système à haute tension en courant continu doit rester connecté liaison devra supporter plusieurs gabarits de creux de tension consécutifs liés aux réenclenchements sur des défauts permanents monophasés, biphasés et triphasés (3 creux de tension successifs avec 5 secondes d'intervalle entre chaque).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

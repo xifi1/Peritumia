@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036390439</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/39/04/LEGIARTI000036390439.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000699946" date_publi="1977-09-30" date_signature="1977-09-26" ministere="" nature="ORDONNANCE" nor="" num="77-1102" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n° 77-1102 du 26 septembre 1977" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000699946">Ordonnance n° 77-1102 du 26 septembre 1977 portant extension et adaptation au département de Saint-Pierre-et-Miquelon de diverses dispositions relatives aux affaires sociales </TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 77-1102 du 26 septembre 1977" debut="1977-09-30" fin="2999-01-01" id_txt="LEGITEXT000006069302">Ordonnance n° 77-1102 du 26 septembre 1977 PORTANT EXTENSION ET ADAPTATION AU DEPARTEMENT DE SAINT-PIERRE-ET-MIQUELON DE DIVERSES DISPOSITIONS RELATIVES AUX AFFAIRES SOCIALES</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-01-01" fin="2999-01-01" id="LEGISCTA000006103181">TITRE Ier : DISPOSITIONS RELATIVES A LA SECURITE SOCIALE, A LA FAMILLE ET A L'AIDE SOCIALE.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-01-04" etat="MODIFIE" fin="2000-12-14" id="LEGIARTI000006682468" num="11-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-12-14" etat="MODIFIE" fin="2007-03-01" id="LEGIARTI000006682469" num="11-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-01" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006682470" num="11-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-01-01" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000036390439" num="11-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le versement des prestations familiales prévues à l'article 11 est subordonné à la justification préalable du paiement par les exploitants agricoles des cotisations prévues à l'article L. 731-10 du code rural, et par les employeurs et les travailleurs indépendants des cotisations prévues au 2° de l'article L. 241-6 et à l'article L. 613-1 du code de la sécurité sociale.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural L731-10</LIEN>
+<LIEN cidtexte="JORFTEXT000000699946" datesignatexte="1977-09-26" id="LEGIARTI000006682465" naturetexte="ORDONNANCE" nortexte="" num="11" numtexte="77-1102" sens="source" typelien="CITATION">Ordonnance n° 77-1102 du 26 septembre 1977 - art. 11</LIEN>
+
+<LIEN cidtexte="JORFTEXT000036339090" datesignatexte="2017-12-30" id="LEGIARTI000042683772" naturetexte="LOI" nortexte="CPAX1725580L" num="8" numtexte="2017-1836" sens="cible" typelien="MODIFIE">LOI n°2017-1836 du 30 décembre 2017 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000046791754" datesignatexte="2022-12-23" id="LEGIARTI000046796315" naturetexte="LOI" nortexte="ECOX2225094L" num="93" numtexte="2022-1616" sens="cible" typelien="ABROGE">LOI n°2022-1616 du 23 décembre 2022 - art. 93 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741909" naturetexte="CODE" nortexte="" num="L241-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L241-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741999" naturetexte="CODE" nortexte="" num="L242-11" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L242-11</LIEN>
+</LIENS>
+</ARTICLE>

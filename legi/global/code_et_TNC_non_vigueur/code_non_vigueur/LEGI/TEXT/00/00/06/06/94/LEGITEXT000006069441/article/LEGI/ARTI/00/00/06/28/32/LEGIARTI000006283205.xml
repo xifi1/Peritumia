@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006283205</ID>
+<ANCIEN_ID>ARAXXXXXXXX5X00012AAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/32/LEGIARTI000006283205.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-02-13</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069441" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="1807-09-20" fin="2000-09-21" id_txt="LEGITEXT000006069441">Code de commerce (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1807-09-20" fin="2000-09-21" id="LEGISCTA000006083845">Livre I : Du commerce en général</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-05-03" fin="2000-09-21" id="LEGISCTA000006114095">Titre II : De la comptabilité des commerçants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-02-13" fin="2000-09-21" id="LEGISCTA000006133400">Section I : Des obligations comptables applicables à tous les commerçants.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1807-09-20" etat="MODIFIE" fin="1983-05-03" id="LEGIARTI000006283204" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-02-13" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006283205" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   A leur date d'entrée dans le patrimoine de l'entreprise, les biens acquis à titre onéreux sont enregistrés à leur coût d'acquisition, les biens acquis à titre gratuit à leur valeur vénale et les biens produits à leur coût de production.<br/>
+<br/>   Pour les éléments d'actif immobilisés, les valeurs retenues dans l'inventaire doivent, s'il y a lieu, tenir compte des plans d'amortissement. Si la valeur d'un élément de l'actif devient inférieure à sa valeur nette comptable, cette dernière est ramenée à la valeur d'inventaire à la clôture de l'exercice, que la dépréciation soit définitive ou non.<br/>
+<br/>   Les biens fongibles sont évalués soit à leur coût moyen pondéré d'acquisition ou de production, soit en considérant que le premier bien sorti est le premier bien entré.<br/>
+<br/>   La  plus-value constatée entre la valeur d'inventaire d'un bien et sa valeur d'entrée n'est pas comptabilisée. S'il est procédé à une réévaluation de l'ensemble des immobilisations corporelles et financières, l'écart de réévaluation entre la valeur actuelle et la valeur nette comptable ne peut être utilisé à compenser les pertes ; il est inscrit distinctement au passif du bilan.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504454" datesignatexte="1983-04-30" id="JORFTEXT000000504454" naturetexte="LOI" nortexte="" num="" numtexte="83-353" sens="source" typelien="SPEC_APPLI">Loi 83-353 1983-04-30 *mise en harmonie des obligations comptables des commerçants et de certaines sociétés avec la IVe directive adoptée par le Conseil des communautés européennes le 25 juillet 1978*, art. 18 *date d'application - délai*</LIEN>
+<LIEN cidtexte="JORFTEXT000000504454" datesignatexte="1983-04-30" id="LEGIARTI000006306859" naturetexte="LOI" nortexte="" num="1" numtexte="83-353" sens="source" typelien="MODIFICATION">Loi n°83-353 du 30 avril 1983 - art. 1 () JORF 3 mai 1983</LIEN>
+<LIEN cidtexte="JORFTEXT000000504454" datesignatexte="1983-04-30" id="LEGIARTI000006306868" naturetexte="LOI" nortexte="" num="2" numtexte="83-353" sens="source" typelien="MODIFICATION">Loi n°83-353 du 30 avril 1983 - art. 2 () JORF 3 mai 1983</LIEN>
+<LIEN cidtexte="JORFTEXT000000165840" datesignatexte="1994-02-11" id="LEGIARTI000006314579" naturetexte="LOI" nortexte="COMX9300154L" num="20" numtexte="94-126" sens="source" typelien="MODIFICATION">Loi n°94-126 du 11 février 1994 - art. 20 () JORF 13 février 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006219310" naturetexte="CODE" nortexte="" num="L123-18" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L123-18 (V)</LIEN>
+</LIENS>
+</ARTICLE>

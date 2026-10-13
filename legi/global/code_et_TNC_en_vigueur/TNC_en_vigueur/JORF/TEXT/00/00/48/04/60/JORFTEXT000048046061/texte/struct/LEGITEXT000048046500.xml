@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000048046500</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/48/04/65/LEGITEXT000048046500.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000048046061</CID>
+<NUM>2023-856</NUM>
+<NUM_PARUTION>0206</NUM_PARUTION>
+<NUM_SEQUENCE>6</NUM_SEQUENCE>
+<NOR>ESRH2204355D</NOR>
+<DATE_PUBLI>2023-09-06</DATE_PUBLI>
+<DATE_TEXTE>2023-09-05</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-09-07</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0206 du 6 septembre 2023</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000048046061" num="2023-856"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2023-09-07" fin="2999-01-01" id="LEGITEXT000048046500" num="2023-856"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2023-09-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048046562" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000048046074" debut="2023-09-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048046511" niv="1" url="/LEGI/SCTA/00/00/48/04/65/LEGISCTA000048046511.xml">Chapitre Ier : Dispositions relatives à la composition et au fonctionnement du Conseil national de l'enseignement supérieur et de la recherche statuant en matière disciplinaire</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048046075" debut="2023-09-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048046512" niv="1" url="/LEGI/SCTA/00/00/48/04/65/LEGISCTA000048046512.xml">Chapitre II : Dispositions relatives à la composition et au fonctionnement des sections disciplinaires compétentes pour les enseignants-chercheurs et les agents exerçant des fonctions d'enseignement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048046076" debut="2023-09-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048046513" niv="1" url="/LEGI/SCTA/00/00/48/04/65/LEGISCTA000048046513.xml">Chapitre III : Dispositions relatives aux mesures conservatoires et à la procédure disciplinaire applicable aux usagers des établissements publics d'enseignement supérieur placés sous la tutelle du ministre chargé de l'enseignement supérieur</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048046077" debut="2023-09-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048046514" niv="1" url="/LEGI/SCTA/00/00/48/04/65/LEGISCTA000048046514.xml">Chapitre IV : Dispositions applicables dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000048046078" debut="2023-09-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048046515" niv="1" url="/LEGI/SCTA/00/00/48/04/65/LEGISCTA000048046515.xml">Chapitre V : Dispositions transitoire et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

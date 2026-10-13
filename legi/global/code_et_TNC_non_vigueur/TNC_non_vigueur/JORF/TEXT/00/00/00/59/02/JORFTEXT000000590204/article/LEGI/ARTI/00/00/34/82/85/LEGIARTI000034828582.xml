@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034828582</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/82/85/LEGIARTI000034828582.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-04-01</DATE_DEBUT>
+<DATE_FIN>2023-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000590204" date_publi="2002-05-02" date_signature="2002-04-24" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nor="DEFP0201456A" num="" num_parution_jo="0102">
+<TITRE_TXT c_titre_court="Arrêté du 24 avril 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000590204">Arrêté du 24 avril 2002 fixant les taux de l'indemnité spéciale de sécurité aérienne</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 avril 2002" debut="2002-05-03" fin="2023-10-01" id_txt="LEGITEXT000019597183">Arrêté du 24 avril 2002 fixant les taux de l'indemnité spéciale de sécurité aérienne</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-05-03" etat="MODIFIE" fin="2017-04-01" id="LEGIARTI000019597187" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-04-01" etat="ABROGE" fin="2023-10-01" id="LEGIARTI000034828582" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001437233" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="left">Les taux de l'indemnité spéciale de sécurité aérienne prévus à l'article 1er du décret du 20 mai 1969 susvisé sont les suivants :</p>
+<p>-taux n° 1 : 25 % de la solde mensuelle soumise à retenue pour pension ;<br/>
+<br/>
+-taux n° 2 : 20 % de la solde mensuelle soumise à retenue pour pension.<br/>
+<br/>
+ Toutefois, la solde mensuelle soumise à retenue pour pension à prendre en considération ne peut être supérieure à celle afférente au 1er échelon du grade de capitaine.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071356" datesignatexte="1969-05-20" id="LEGIARTI000006571642" naturetexte="DECRET" nortexte="" num="1" numtexte="69-448" sens="source" typelien="CITATION">Décret n°69-448 du 20 mai 1969 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000034677572" datesignatexte="2017-05-09" id="LEGIARTI000034772855" naturetexte="ARRETE" nortexte="DEFH1712684A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 9 mai 2017 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000047584523" datesignatexte="2023-05-24" id="LEGIARTI000047587244" naturetexte="ARRETE" nortexte="ARMH2310716A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 24 mai 2023 - art. 2 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

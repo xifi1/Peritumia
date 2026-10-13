@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006069146</ID>
+<ANCIEN_ID>FAEGB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/91/LEGITEXT000006069146.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000684770</CID>
+<NUM>93-1353</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>BUDX9300185L</NOR>
+<DATE_PUBLI>1993-12-31</DATE_PUBLI>
+<DATE_TEXTE>1993-12-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2022-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000684770" num="93-1353"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1993-12-31" fin="2999-01-01" id="LEGITEXT000006069146" num="93-1353"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006275732" num="1" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318945" num="2" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006275733" num="3" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318946" num="4" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318947" num="5" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318948" num="6" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318949" num="7" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006275734" num="8" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318950" num="9" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318951" num="10" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318952" num="11" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318953" num="12" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318954" num="13" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318955" num="14" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318956" num="15" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318957" num="16" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006275735" num="17" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318958" num="18" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318959" num="19" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318960" num="20" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006275736" num="21" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318961" num="22" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318962" num="23" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318963" num="24" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318964" num="25" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006275737" num="26" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006318965" num="27" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000006318966" num="28" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318967" num="29" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318968" num="30" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006275738" num="31" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318969" num="32" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318970" num="33" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318971" num="34" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318972" num="35" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006275739" num="36" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318973" num="37" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318974" num="38" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318975" num="39" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006275740" num="40" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000006318977" num="41" origine="LEGI"/>
+<LIEN_ART debut="2013-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022335935" num="41" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318978" num="42" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318979" num="43" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318980" num="44" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006275741" num="45" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318981" num="46" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318982" num="47" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318983" num="48" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006275742" num="49" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318984" num="50" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318986" num="51" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318987" num="52" origine="LEGI"/>
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="LEGIARTI000006318988" num="53" origine="LEGI"/>
+<LIEN_ART debut="1994-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006275744" num="54" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="MODIFIE" fin="1994-12-30" id="LEGIARTI000006275743" num="54" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318989" num="55" origine="LEGI"/>
+<LIEN_ART debut="1993-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006318990" num="56" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

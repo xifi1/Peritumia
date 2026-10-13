@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028184038</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/18/40/LEGIARTI000028184038.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-11-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000677576" date_publi="1967-11-09" date_signature="1967-11-03" ministere="" nature="DECRET" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret du 3 novembre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000677576">Décret du 3 novembre 1967 AUTORISANT LE CEA A APPORTER UNE MODIFICATION AUX INSTALLATIONS DE L'USINE DE TRAITEMENT DES COMBUSTIBLES IRRADIES DE LA HAGUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 3 novembre 1967" debut="1967-11-10" fin="2999-01-01" id_txt="LEGITEXT000028182821">Décret du 3 novembre 1967 autorisant le commissariat à l'énergie atomique à apporter une modification aux installations de l'usine de traitement de combustibles irradiés de La Hague</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1967-11-10" etat="MODIFIE" fin="2013-11-11" id="LEGIARTI000028182826" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-11-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028184038" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le commissariat à l'Energie Atomique est autorisé à modifier les installations du Centre de La Hague par la création d'un atelier dénommé ELAN II B destiné à la fabrication de sources de césium, de strontium ou d'autres produits de fission.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028172743" datesignatexte="2013-11-08" id="LEGIARTI000028182817" naturetexte="DECRET" nortexte="DEVP1323246D" num="9" numtexte="2013-998" sens="cible" typelien="MODIFIE">Décret n°2013-998 du 8 novembre 2013 - art. 9</LIEN>
+</LIENS>
+</ARTICLE>

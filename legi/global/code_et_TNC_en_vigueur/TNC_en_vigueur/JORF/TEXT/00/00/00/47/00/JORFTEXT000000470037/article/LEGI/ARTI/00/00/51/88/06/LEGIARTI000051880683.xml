@@ -1,0 +1,2445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051880683</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/88/06/LEGIARTI000051880683.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 13</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-07-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000470037" date_publi="1982-09-05" date_signature="1982-07-02" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000470037">Arrêté du 2 juillet 1982 RELATIF AU TRANSPORT EN COMMUN DE PERSONNES.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 1982" debut="1982-09-06" fin="2999-01-01" id_txt="LEGITEXT000020742453">Arrêté du 2 juillet 1982 relatif aux transports en commun de personnes.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-09-06" fin="2999-01-01" id="LEGISCTA000020742474">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-05-22" etat="MODIFIE" fin="2025-07-12" id="LEGIARTI000043521488" num="Annexe 13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-07-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051880683" num="Annexe 13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>CAHIER DES CHARGES TECHNIQUES DES DISPOSITIFS ÉTHYLOTESTS ANTI-DÉMARRAGE<br/>
+<br/>
+Sommaire</p>
+<p>1-Champ d'application<br/>
+<br/>
+2-Définitions<br/>
+<br/>
+3-Prescriptions générales<br/>
+<br/>
+4-Prescriptions techniques particulières<br/>
+<br/>
+5-Instructions d'installation et préconisations d'utilisation<br/>
+<br/>
+6-Conformité du dispositif<br/>
+<br/>
+Appendices<br/>
+<br/>
+Appendice 1-Modèle de certificat d'installation<br/>
+<br/>
+Appendice 2-Définition des classes de fonctionnement [ISO 16750-2 (2006)].<br/>
+<br/>
+Appendice 3-Essai en température [CEI 60068-2-14 (janvier 1984)].<br/>
+<br/>
+Appendice 4-Essai en environnement chaleur humide [CEI 60068-2-30 (août 2005)].<br/>
+<br/>
+Appendice 5-Essai vibratoire [CEI 60068-2-64 (avril 2008)].<br/>
+<br/>
+Appendice 6-Essai de chute [NF EN 60068-2-32 (février 1994)].</p>
+<p>1. Champ d'application</p>
+<p>Ce cahier des charges définit les exigences applicables et les conditions de montage des éthylotests anti-démarrage équipant les véhicules de transport en commun de personnes définis à l'article R. 311-1 du code de la route.<br/>
+<br/>
+1.1. Le laboratoire de l'Union technique de l'automobile, du motocycle et du cycle (UTAC SAS), autodrome de Linas-Montlhéry, 91310 Montlhéry est l'organisme désigné par le ministère en charge des transports, visé dans le présent cahier des charges pour la qualification de type de l'éthylotest antidémarrage et la vérification de sa conformité.<br/>
+<br/>
+1.2. Le laboratoire de l'Union technique de l'automobile, du motocycle et du cycle (UTAC SAS), autodrome de Linas-Montlhéry, 91310 Montlhéry et le Laboratoire national de métrologie et d'essais (LNE), 1 Rue Gaston Boissier, 75015 Paris, sont les organismes désignés par le ministère en charge des transports, visés dans le présent cahier des charges pour la qualification des installateurs d'éthylotest antidémarrage. Les essais sont à la charge du demandeur.<br/>
+<br/>
+1.3. Les dispositifs éthylotest anti-démarrage respectant les exigences de la norme EN 50 436-2 (décembre 2007) sont réputés conformes aux exigences du présent cahier des charges à condition qu'ils respectent les dispositions des paragraphes 3.2 à 3.10,3.13 et 4.2.<br/>
+<br/>
+Les prescriptions équivalentes de la norme EN 50 436-1 (novembre 2005) sont acceptables.<br/>
+<br/>
+Le fabricant devra fournir une attestation de conformité et un rapport d'essais émanant d'un laboratoire accrédité selon la norme ISO 17 025 (mai 2017) à l'organisme désigné par le ministère chargé des transports au point 1.1 de la présente annexe.</p>
+<p>2. Définitions</p>
+<p>Ethylotest antidémarrage : dispositif qui, à l'état bloqué, fournit un signal de sortie qui est destiné à empêcher le démarrage d'un véhicule à moteur et qui peut être basculé à l'état débloqué uniquement après analyse d'un échantillon d'haleine présentant une concentration d'alcool inférieure à une valeur limite fixée.<br/>
+<br/>
+Note : Il est constitué d'un combiné et d'une unité de contrôle reliés électriquement au véhicule.<br/>
+<br/>
+Concentration d'alcool dans l'haleine : concentration en masse d'éthanol, donnée en mg/ l (milli-grammes d'éthanol par litre d'air expiré) dans un échantillon d'haleine envoyé dans un éthylotest antidémarrage.<br/>
+<br/>
+Clé appropriée : au sens général, consistant en un moyen physique ou informatique<br/>
+<br/>
+Défaillance du dispositif : dysfonctionnement permanent ou non de l'éthylotest anti-démarrage, pouvant être signalé par ce dernier.<br/>
+<br/>
+Echantillon d'haleine : échantillon d'haleine prélevé en expiration forcée par la bouche.<br/>
+<br/>
+Echantillon d'haleine accepté : échantillon d'haleine remplissant les exigences fixées en termes de volume, de débit et de temps d'expiration.<br/>
+<br/>
+Embout buccal : partie reliant la bouche de la personne subissant le contrôle à l'éthylotest anti-démarrage destinée à assurer l'hygiène et à éviter que l'échantillon d'haleine ne se mélange à l'air ambiant.<br/>
+<br/>
+Etat bloqué : état dans lequel l'éthylotest antidémarrage empêche le démarrage du véhicule à moteur.<br/>
+<br/>
+Etat débloqué : état dans lequel l'éthylotest antidémarrage permet le démarrage du véhicule à moteur.<br/>
+<br/>
+Limite de concentration d'alcool dans l'haleine : valeur prédéfinie de la concentration d'alcool dans l'haleine en dessous de laquelle le véhicule à moteur peut être démarré. Un résultat d'essai supérieur ou égal à cette valeur limite empêchera le démarrage du véhicule à moteur.<br/>
+<br/>
+Nouvelle analyse : essai réalisé sur l'air expiré après le démarrage du véhicule à moteur.<br/>
+<br/>
+Période de démarrage : période de temps pendant lequel le véhicule à moteur peut être démarré après fourniture de l'échantillon d'haleine accepté.<br/>
+<br/>
+Période de redémarrage : période de temps pendant lequel le véhicule à moteur peut être redémarré sans devoir présenter un autre échantillon d'haleine après coupure de l'allumage.<br/>
+<br/>
+Note : Ce délai de redémarrage est destiné à assurer que le conducteur puisse redémarrer le véhicule à moteur après avoir calé.<br/>
+<br/>
+By-pass : démarrage du véhicule à moteur sans fourniture d'un échantillon d'haleine avec un résultat d'essai accepté inférieur à la limite de concentration ou sans engager la fonction neutralisation.<br/>
+<br/>
+Neutralisation et dérivation : (cf. 4.8.10) : méthode de déblocage du démarrage d'un véhicule à moteur sans fournir d'échantillon d'haleine avec un résultat d'échantillon d'haleine accepté inférieur à la limite de concentration.<br/>
+<br/>
+Manipulation : modification non autorisée de l'éthylotest anti-démarrage ou de son installation dans le véhicule ou de son fonctionnement ou interférence avec celui-ci.<br/>
+<br/>
+Mémoire de données : enregistrement des résultats d'essai de l'analyse d'haleine et d'autres événements avec horodatage stocké dans la mémoire interne de l'éthylotest anti-démarrage.<br/>
+<br/>
+Fabricant : personne ou organisation responsable de la conception, de la construction et/ ou de la production des éthylotests antidémarrage.<br/>
+<br/>
+Installation après mise sur le marché : toute installation d'un éthylotest anti-démarrage dans un véhicule après la première vente au détail du véhicule concerné.<br/>
+<br/>
+1re monte : dispositif prévu d'origine sur un véhicule.<br/>
+<br/>
+2e monte : dispositif conçu pour être installé non d'origine sur un véhicule.<br/>
+<br/>
+Installateur qualifié : personne ou organisation responsable de l'installation des éthylotests antidémarrage et détenteur de la qualification d'installateur qualifié.</p>
+<p>Vérificateur qualifié : personne ou organisation responsable de la vérification des éthylotests antidémarrage et détenteur de la qualification de vérificateur qualifié.</p>
+<p>3. Prescriptions générales</p>
+<p>3.1 Le dispositif doit satisfaire aux prescriptions de la norme EN 50 436-2 : 2015, complétées par les dispositions suivantes :<br/>
+<br/>
+3.2 Mode d'activation ou de désactivation<br/>
+<br/>
+Le déblocage doit être obtenu après la délivrance, par le conducteur, d'un échantillon de souffle d'haleine conforme aux dispositions du présent cahier des charges et de son analyse de concentration d'alcool en deçà d'une valeur limite. Après que le conducteur a mis à l'arrêt le véhicule à moteur au moyen du contacteur d'allumage, le dispositif doit interdire le démarrage, au-delà de la période de redémarrage, sans autre intervention du conducteur. Cette période de redémarrage doit être comprise entre quinze et trente minutes. Lors d'un essai non valide conduisant à un état bloqué, un nouvel essai ne peut être réalisé avant une période d'au moins une minute. Après tout nouvel essai infructueux, cette période est portée à trente minutes.<br/>
+<br/>
+Le dispositif doit être conçu de manière à empêcher tout redémarrage du véhicule à moteur par l'une au moins des méthodes suivantes.<br/>
+<br/>
+3.2.1 Désactivation du démarreur<br/>
+<br/>
+3.2.2 Désactivation par interférence par un code avec l'un au moins des dispositifs de commande nécessaires au fonctionnement de la motorisation (par exemple gestion électronique du moteur).<br/>
+<br/>
+3.2.3 En première monte, il est autorisé que le dispositif bloque le déplacement du véhicule par action sur la boîte de vitesse ou la transmission.<br/>
+<br/>
+Toute action du dispositif sur le circuit de freinage est interdite.<br/>
+<br/>
+3.3 Si le dispositif comporte un système de transmission radio pour désactiver ou activer sa fonction, alors il doit être conforme aux normes ETSI applicables (par exemple les normes EN 300 220-1 V2. 2.1 (2006-04), EN 300 220-2 V2. 1.2 (2007-06), EN 300 220-3 V1. 1.1 (2000-09), EN 300 328 V1. 7.1 (2006-10) et EN 301 489-3 V1. 4.1 (2002-08) (y compris les dispositions facultatives éventuelles). La fréquence et la puissance rayonnée maximale des émissions radio pour bloquer et débloquer le dispositif doivent être conformes à la recommandation CEPT/ ERC 70-03 concernant l'utilisation des dispositifs à courte portée.<br/>
+<br/>
+3.4 Le dispositif et son installation doivent être conçus de telle façon que tout véhicule équipé continue à satisfaire aux prescriptions techniques qui lui sont applicables.<br/>
+<br/>
+3.5 Le dispositif doit être conçu et fabriqué de manière telle qu'une fois installé, il ne puisse nuire au fonctionnement normal du véhicule ou à la sécurité de son utilisation, même en cas de défaut de fonctionnement du dispositif.<br/>
+<br/>
+3.6 Le dispositif doit être conçu et construit de manière telle qu'une fois monté sur un véhicule conformément aux instructions du fabricant on ne puisse le mettre hors fonction ou le détruire rapidement et discrètement, en utilisant par exemple des outils, du matériel ou des instruments très courants, peu coûteux et faciles à dissimuler. Le remplacement d'un élément ou d'un ensemble important en vue de contourner le dispositif d'immobilisation doit être une opération longue et difficile. Dans tous les cas, tout démarrage du véhicule à moteur sans autorisation effective du dispositif doit conduire à l'enregistrement des données correspondantes signalant cette situation.<br/>
+<br/>
+3.7 Le dispositif ne doit pas pouvoir entrer dans un état de blocage lorsque le véhicule à moteur est démarré.<br/>
+<br/>
+3.8 Neutralisation-défaillance du dispositif :<br/>
+<br/>
+3.8.1 Le dispositif ne doit pas pouvoir être neutralisé de façon permanente, à l'exception de raisons de maintenance, de contrôle technique, ou d'usages différents, etc., par exemple en utilisant une clé appropriée. La traçabilité devra être réalisée et indiquée au niveau du dispositif pendant cette phase de neutralisation.<br/>
+<br/>
+3.8.2 Le conducteur du véhicule doit pouvoir dans un cas de défaillance du dispositif, ou si celui-ci empêche tout démarrage en cas d'urgence, le neutraliser rapidement et de façon permanente par un moyen approprié. La traçabilité des événements devra être réalisée tant que le dispositif, ou une partie du dispositif, est en mesure de l'effectuer.<br/>
+<br/>
+3.8.2.1 Le dispositif peut intégrer une fonction d'autocontrôle. Si un signal d'alarme notifiant une défaillance existe, il doit être visible et/ ou sonore et ne doit pas actionner les dispositifs d'éclairage, de signalisation ou d'avertisseur sonore du véhicule.<br/>
+<br/>
+3.8.2.2 Sur décision seule du conducteur du véhicule, une neutralisation du dispositif par un moyen approprié est autorisée. Elle ne doit pas permettre une remise en position initiale de ce dernier. La décision du réarmement du dispositif est à la charge de l'exploitant. Elle peut consister, par exemple, en un bouton d'arrêt d'urgence à clef, neutralisant le dispositif lors d'un appui, autorisant le démarrage de véhicule à moteur sans besoin de délivrer un échantillon d'haleine au dispositif.<br/>
+<br/>
+3.9 Toute manipulation du système doit pouvoir être visible par l'utilisation de procédés adaptés.<br/>
+<br/>
+3.10 Le dispositif doit être conçu et construit de manière telle qu'une fois installé conformément aux prescriptions du fabricant il puisse résister aux conditions ambiantes spécifiques dans le véhicule. Les caractéristiques électriques du circuit de bord ne doivent pas être affectées par le montage additionnel du dispositif (section des fils, sécurité des contacts, etc.).<br/>
+<br/>
+3.11 La valeur nominale limite de concentration de détection d'alcool dans l'air expiré, de blocage du dispositif doit être réglée à une valeur inférieure à la concentration d'alcool dans l'air expiré prévue au 1 de l'article R. 234-1 du code de la route.<br/>
+<br/>
+3.12 Le combiné doit posséder un embout buccal échangeable.<br/>
+<br/>
+3.13 Enregistrement et mémoire des données du dispositif.<br/>
+<br/>
+Une mémoire des événements pour toute sollicitation du dispositif est obligatoire. Les seuls événements à enregistrer sont :</p>
+<p>-résultats de l'essai avec une valeur de concentration au-dessus de la valeur limite ;<br/>
+<br/>
+-manipulation, tentatives de by-pass, court-circuit ;<br/>
+<br/>
+-démarrage du véhicule sans utilisation de l'EAD ;<br/>
+<br/>
+-détachement et rattachement du combiné ;<br/>
+<br/>
+-connexion et déconnexion de la tension d'alimentation.</p>
+<p>Si le dispositif enregistre plusieurs de ces événements, l'exactitude de l'enregistrement (nature de l'événement), avec la date et l'heure, doit être assurée de manière fiable. Les données sont stockées d'une telle façon qu'elles ne soient pas perdues par corruption des données non désirées ou par la faible tension de la batterie du véhicule. Le dispositif devra comporter une capacité de mémorisation de quarante-cinq jours continus. Les événements datés de plus de quarante-cinq jours seront effacés automatiquement. L'accès aux données de la mémoire, à des fins de paramétrage et de réglage, doit être conçu de manière à empêcher les ingérences non autorisées ou par inadvertance.<br/>
+<br/>
+Les événements résultants d'essais avec une valeur de concentration au-dessus de la valeur limite ne doivent pas pouvoir être extraits des données enregistrées dans le dispositif anti-démarrage.<br/>
+<br/>
+3.14 Préparation à la vérification d'alcool présent par volume d'air expiré.<br/>
+<br/>
+Un souffle d'essai ne pourra être accepté que lorsque le dispositif aura émis un signal visuel et/ ou sonore indiquant qu'il est prêt pour le test respiratoire.<br/>
+<br/>
+3.15 Compatibilité électromagnétique (CEM).<br/>
+<br/>
+Le dispositif doit respecter les conditions et exigences techniques applicables en ce qui concerne la compatibilité électromagnétique (CEM), selon la directive ou le règlement applicable<br/>
+<br/>
+3.16 Type de protection.<br/>
+<br/>
+Les niveaux de protection minimaux requis conformément à la norme NF EN 60529/ A1 (06/2000) sont :</p>
+<p>-IP40 pour les pièces qui doivent être montées dans l'habitacle, dans le compartiment à bagages ou dans un compartiment assurant un type de protection comme indiqués ci-dessous ;<br/>
+<br/>
+-IP42 pour les pièces qui doivent être montées dans l'habitacle des cabriolets/ décapotables et des voitures à panneaux de toit mobiles si l'emplacement de l'installation exige un degré plus élevé de protection que IP40 ;<br/>
+<br/>
+-IP54 pour toutes les autres pièces.</p>
+<p>4. Prescriptions techniques particulières</p>
+<p>4.1 Généralités :<br/>
+<br/>
+a) Le dispositif doit satisfaire aux exigences des essais mentionnés ci-après, selon la séquence indiquée :</p>
+<p>-essais électriques ;<br/>
+<br/>
+-étalonnage ;<br/>
+<br/>
+-essais d'endurance ;<br/>
+<br/>
+-essais environnementaux.</p>
+<p>Aucun de ces essais ne doit causer un changement d'état du dispositif.<br/>
+<br/>
+b) Tous les essais doivent être effectués simultanément sur deux dispositifs. Toutefois, à la discrétion du laboratoire d'essai des échantillons supplémentaires peuvent être utilisés s'ils ne sont pas considérés comme affectant les résultats des autres essais. Le cas échéant, les fusibles peuvent être remplacés après des essais individuels. Les piles ou batteries intégrées peuvent être remplacées ou rechargées avant les essais individuels, sauf indication contraire.<br/>
+<br/>
+c) Le dispositif avant l'essai doit être étalonné et les réglages doivent être effectués, si nécessaire, au début de la procédure d'essai par le fabricant ou selon ses instructions pour obtenir des indications correctes. A l'exception des tests de manipulation et de contournement, les mesures contre la manipulation et le contournement peuvent être désactivées pour les essais.<br/>
+<br/>
+d) Conditions normales pour les essais :<br/>
+<br/>
+Tous les essais doivent être réalisés avec le dispositif connecté à une alimentation et alimenté sous les conditions normales, sauf indication contraire :</p>
+<p>-Tension : comme spécifié par le constructeur (tension nominale de fonctionnement ± 5 %) ou avec piles intégrées suffisamment chargées ;<br/>
+<br/>
+-Température ambiante : T = 23° C ± 5° C ;<br/>
+<br/>
+-Pression ambiante : 98 kPa ± 20 kPa ;<br/>
+<br/>
+-Gaz d'essai : gaz d'essai sec, température de 23° C ± 5° C ou gaz d'essai humide, température 34o C ± 2° C ;<br/>
+<br/>
+-Flux de gaz d'essai : 0,25 l/ s ± 0,05 l/ s ;<br/>
+<br/>
+-L'incertitude de l'essai de concentration dans les gaz : ± 0,01 mg/ l ;<br/>
+<br/>
+-Volume de gaz d'essai : 1,5 l ± 10 %.</p>
+<p>e) Test de fonctionnement :<br/>
+<br/>
+Les essais doivent être réalisés selon l'un ou plusieurs des trois types d'essais suivants. La valeur limite au-delà de laquelle le dispositif entre dans un état bloqué doit être ajustée à 0,25 mg/ l pour ces tests. La classe de l'état fonctionnel est définie dans l'appendice 2.</p>
+<p>Essai de type 1</p>
+<p>Le gaz d'essai avec une concentration d'alcool de 0,30 mg/ l est appliqué au dispositif dix fois successivement à des intervalles d'au moins 3 minutes. Le dispositif ne doit pas entrer dans un état de déblocage à chaque essai.<br/>
+<br/>
+Le gaz d'essai avec une concentration d'alcool de 0,20 mg/ l est appliquée au dispositif dix fois successivement à des intervalles d'au moins 3 minutes. Le dispositif doit entrer dans un état de déblocage à chaque essai.</p>
+<p>Essai de type 2</p>
+<p>Le gaz d'essai avec une concentration d'alcool de 0,35 mg/ l est appliqué au dispositif dix fois successivement à des intervalles d'au moins 3 minutes. Le dispositif ne doit pas entrer dans un état de déblocage à chaque essai.<br/>
+<br/>
+Le gaz d'essai avec une concentration d'alcool de 0,15 mg/ l est appliqué au dispositif dix fois successivement à des intervalles d'au moins 3 minutes. Le dispositif doit entrer dans un état de déblocage à chaque essai.</p>
+<p>Essai de type 3</p>
+<p>Le gaz d'essai composé d'air doit être appliqué au dispositif successivement dix fois en intervalles d'au moins 3 minutes. Chaque indication ne doit pas être supérieure à 0,05 mg/ l. Pour les dispositifs qui ne sont pas en mesure d'afficher la concentration mesurée, le fabricant doit trouver des points indicatifs dans le but de tester la conformité du dispositif.<br/>
+<br/>
+4.2 Exigences fonctionnelles<br/>
+<br/>
+4.2.1 Un dispositif destiné à être monté sur un véhicule à allumage commandé équipé d'un convertisseur catalytique ne doit pas causer de pertes de carburant non brûlé dans l'échappement.<br/>
+<br/>
+4.2.2 A l'exception des exigences du § 3.8, le conducteur doit pouvoir mettre le dispositif dans un état débloqué, avant tout déplacement du véhicule :</p>
+<p>-par le seul contrôle de son taux d'alcoolémie du volume d'air expiré ;<br/>
+<br/>
+-dans la période de démarrage préalablement paramétrée dans le dispositif.</p>
+<p>4.2.3 Indicateur d'état.<br/>
+<br/>
+Le dispositif doit signaler son état bloqué ou débloqué. Les indicateurs optiques sont autorisés à l'intérieur et à l'extérieur de l'habitacle pour fournir des renseignements sur l'état du dispositif (en fonction, hors fonction, passage d'“ en fonction ” à “ hors fonction ” et inversement). L'intensité lumineuse des signaux optiques installés à l'extérieur de l'habitacle ne doit pas dépasser 0,5 cd.<br/>
+<br/>
+L'indicateur d'état ne peut pas être constitué par les dispositifs d'éclairage, de signalisation ou d'avertisseur sonore du véhicule.<br/>
+<br/>
+4.3 Essais électriques :<br/>
+<br/>
+4.3.1 Tension d'alimentation :<br/>
+<br/>
+Le dispositif est soumis à un essai de l'influence de la tension d'alimentation selon le § 4.2 de la norme ISO 16750-2 (2006), dans les conditions suivantes :</p>
+<p>-dispositif avec 12 V de tension nominale de fonctionnement : code C (9 V et 16 V) ;<br/>
+<br/>
+-dispositif avec 24 V de tension nominale de fonctionnement : code F (16 V et 32 V).</p>
+<p>Le dispositif doit, sous ces conditions, remplir les exigences de test fonctionnel de type 1 avec l'état fonctionnel A (voir appendice 2).<br/>
+<br/>
+4.3.2 Surtension de la tension d'alimentation :<br/>
+<br/>
+a) Le dispositif de 12 V de tension nominale de fonctionnement doit être soumis à :</p>
+<p>-une tension d'alimentation de 18 V pendant 60 minutes selon le § 4.3.1.1 de la norme ISO 16750-2 (2006) dans une température ambiante de 45° C ;<br/>
+<br/>
+-une tension d'alimentation de 24 V pendant 60 s selon le § 4.3.1.2 de la norme ISO 16750-2 (2006), à la température ambiante.</p>
+<p>Le dispositif après l'essai doit remplir les exigences de test fonctionnel de type 1 prévu au § 4.1. e avec l'état fonctionnel C (voir appendice 2).<br/>
+<br/>
+b) Le dispositif de 24 V de tension nominale de fonctionnement doit être soumis à une tension d'alimentation de 36 V pendant 60 minutes selon le § 4.3.2 de la norme ISO 16750-2 (2006), à une température ambiante de à 45° C.<br/>
+<br/>
+Le dispositif après l'essai doit remplir les exigences de test fonctionnel de type 1 prévu au § 4.1. e avec l'état fonctionnel C (voir appendice 2).<br/>
+<br/>
+4.3.3 Court-circuit<br/>
+<br/>
+a) Le dispositif est soumis à un essai pour la protection contre le court-circuit de ses circuits de transmission du signal conformément au § 4.10.2 de la norme ISO 16750-2 (2006), dans les conditions suivantes :</p>
+<p>-dispositif de 12 V de tension nominale de fonctionnement : USmax = 16 V ;<br/>
+<br/>
+-dispositif de 24 V de tension nominale de fonctionnement : USmax = 32 V.</p>
+<p>Le dispositif après l'essai doit remplir les exigences de test fonctionnel de type 1 prévu au § 4.1. e avec l'état fonctionnel C (voir appendice 2).<br/>
+<br/>
+b) Le dispositif est soumis à un essai pour la protection contre le court-circuit des circuits de charge conformément au § 4.10.3 de la norme ISO 16750-2 (2006).<br/>
+<br/>
+Le dispositif après l'essai doit remplir les exigences de test fonctionnel de type 1 prévu au § 4.1. e et doit être dans un état fonctionnel selon les critères définis dans le § 4.10.3 de la norme ISO 16750-2, et selon l'appendice 2 du présent document.<br/>
+<br/>
+4.3.4 Inversion de polarité :<br/>
+<br/>
+Le dispositif alimenté par la batterie du véhicule doit être testé selon le § 4.7.2.3 de la norme ISO 16750-2 (2006).<br/>
+<br/>
+Dans le cas d'un dispositif avec les batteries intégrées, elles doivent être insérées avec une inversion de polarité pendant une durée de 60 secondes.<br/>
+<br/>
+Le dispositif après l'essai et après avoir remplacé tous les fusibles endommagés doit remplir les exigences de test fonctionnel de type 1 prévu au § 4.1. e avec l'état fonctionnel C (voir appendice 2).<br/>
+<br/>
+4.3.5 Etat de faible consommation de puissance<br/>
+<br/>
+Le courant dans l'état de faible consommation de puissance (mode “ veille ” de l'instrument) ne doit pas dépasser 20 mA pour le dispositif. Pour de courtes périodes de temps, la valeur instantanée peut être plus élevée.<br/>
+<br/>
+4.3.6 Test de fonctionnement dans des conditions normales<br/>
+<br/>
+Après avoir passé les tests prévus aux paragraphes 4.3.2 à 4.3.5, le dispositif, dans les conditions normales de fonctionnement, doit remplir les exigences de test fonctionnel de type 1 prévu au § 4.1. e.<br/>
+<br/>
+4.4 Etalonnage<br/>
+<br/>
+Pour les dispositifs qui ne sont pas en mesure d'afficher la concentration mesurée, le fabricant doit clairement identifier les points permettant d'assurer la relation de conformité des dispositifs pour les essais prévus ci-après.<br/>
+<br/>
+Le dispositif doit être soumis aux gaz d'essai ayant des concentrations d'alcool de 0 mg/ l, 0,10 mg/ l, 0,25 mg/ l, 0,40 mg/ l, 0,75 mg/ l et 1,50 mg/ l, en commençant par la plus basse et en finissant avec la plus grande concentration<br/>
+<br/>
+Cette procédure doit être effectuée trois fois consécutivement.<br/>
+<br/>
+Chaque indication dans les trois séries de résultats d'essais obtenus pour les concentrations de 0 mg/ l, 0,10 mg/ l, 0,25 mg/ l, 0,40 mg/ l ne doit pas différer de la valeur nominale de plus de ± 0,03 mg/ l ou ± 15 % de la valeur nominale si cette dernière est supérieure.<br/>
+<br/>
+Pour chacune des trois séries de résultats d'essai pour les concentrations 0,75 mg/ l et 1,50 mg/ l, le dispositif ne doit pas passer dans un état de déblocage.<br/>
+<br/>
+4.5 Essais d'endurance :<br/>
+<br/>
+4.5.1 Cycles de température :<br/>
+<br/>
+Trois classes de température ambiante sont définies selon la norme ISO 16750-4 (2006), comme suit :<br/>
+<br/>
+a) code G (-40° C à + 85° C) pour les pièces qui doivent être montées de façon permanente dans l'habitacle ou le compartiment à bagages ;<br/>
+<br/>
+b) code A (-20° C à + 65° C) pour les pièces qui doivent être montées dans l'habitacle ou le compartiment à bagages mais qui peuvent être retirées du véhicule ;<br/>
+<br/>
+c) code O (-40° C à + 125° C) pour les pièces qui doivent être montées dans le compartiment moteur, sauf autres spécifications<br/>
+<br/>
+Le dispositif dans l'état de faible consommation de puissance (en mode “ veille ” de l'instrument) doit être testé selon le § 5.3.1.2 de la norme ISO 16750-4 (2006) (voir appendice 3).<br/>
+<br/>
+Après la fin de l'essai, le dispositif, par inspection externe, ne doit pas présenter des dommages susceptibles d'altérer la fonctionnalité et doit satisfaire dans les conditions normales aux exigences de test fonctionnel de type 1 prévu au § 4.1. e.<br/>
+<br/>
+4.5.2 Essais chaleur humide<br/>
+<br/>
+Le dispositif dans un état de faible consommation de puissance (en mode “ veille ” de l'instrument) doit satisfaire à l'essai de résistance à l'humidité conformément au § 5.6.2.2 de la norme ISO 16750-4 (2006) (voir appendice 4).<br/>
+<br/>
+Après la fin de l'essai, le dispositif doit satisfaire dans les conditions normales aux exigences de test fonctionnel de type 1 prévu au § 4.1. e.<br/>
+<br/>
+4.5.3 Essais de vibrations<br/>
+<br/>
+Le dispositif doit être monté sur une table de vibration avec son câblage représentant les points de fixation de l'installation dans le véhicule, conformément aux instructions du fabricant.<br/>
+<br/>
+Les dispositifs doivent être essayés conformément au § 4.1.2.7 de la norme ISO 16750-3 (2007) (voir appendice 5).<br/>
+<br/>
+Après la fin de l'essai, le dispositif, par inspection externe, ne doit pas présenter des dommages susceptibles d'altérer la fonctionnalité et doit satisfaire dans les conditions normales aux exigences de test fonctionnel de type 1 prévu au § 4.1. e.<br/>
+<br/>
+4.5.4 Essai de chute<br/>
+<br/>
+Le combiné du dispositif est essayé à température ambiante selon le § 4.3 de la norme ISO 16750-3 (2007) (voir appendice 6).<br/>
+<br/>
+Après la fin de l'essai le dispositif, par inspection externe, ne doit pas présenter des dommages susceptibles d'altérer la fonctionnalité et doit satisfaire dans les conditions normales aux exigences de test fonctionnel de type 1 prévu au § 4.1. e.<br/>
+<br/>
+4.5.5 Type de test de la protection :<br/>
+<br/>
+Le dispositif doit être testé pour les types de protection selon la norme NF EN 60529/ A1 (06/2000).<br/>
+<br/>
+Après la fin des essais, le dispositif doit répondre aux types de protection en accord avec la définition des indices de protection (code IP) et doit satisfaire dans les conditions normales aux exigences de test fonctionnel de type 1 prévu au § 4.1. e.<br/>
+<br/>
+4.6 Essais environnementaux<br/>
+<br/>
+Pour les essais, l'embout buccal doit être installé sur le dispositif et des gaz humides doivent être utilisés.<br/>
+<br/>
+4.6.1 Essai en température<br/>
+<br/>
+Le dispositif doit être soumis à une température ambiante de-5° C, 0° C et 65° C<br/>
+<br/>
+Au plus tôt une heure après que le dispositif ait atteint chaque température requise, il doit être testé dans le cadre de ces conditions ambiantes et satisfaire aux exigences de test fonctionnel de type 1 prévu au § 4.1. e en utilisant un gaz d'essai humide.<br/>
+<br/>
+4.6.2 Essais en température et en tension :<br/>
+<br/>
+4.6.2.1 Dispositifs installés de façon permanente dans le véhicule<br/>
+<br/>
+Les essais doivent être effectués :</p>
+<p>-à-40° C de température ambiante avec :<br/>
+<br/>
+-pour 12V de tension nominale de fonctionnement, une tension d'alimentation de 9V ;<br/>
+<br/>
+-pour 24V de tension nominale de fonctionnement, une tension d'alimentation de 16V ;<br/>
+<br/>
+-pour les piles intégrées : une tension d'alimentation de 0, 1V au-dessus du seuil de la tension en situation de batterie faible et avec un courant limité au cas le plus défavorable, conformément à la spécification de la batterie, et<br/>
+<br/>
+-à 85° C de température ambiante avec :<br/>
+<br/>
+-pour 12V de tension nominale de fonctionnement, une tension d'alimentation de 16V ;<br/>
+<br/>
+-pour 24V de tension nominale de fonctionnement, une tension d'alimentation de 32V ;<br/>
+<br/>
+-pour les piles intégrées : une tension d'alimentation égale à 125 % de la tension nominale de fonctionnement de la batterie et avec un courant limité au cas le plus défavorable, conformément à la spécification de la batterie.</p>
+<p>Au plus tôt, 1 heure après que le dispositif ait atteint chaque température requise, il doit être essayé dans ces conditions ambiantes et remplir les exigences de test fonctionnel de type 2 prévu au § 4.1. e en utilisant un gaz d'essai humide.<br/>
+<br/>
+4.6.2.2 Dispositif dont une ou plusieurs parties peuvent être retirées du véhicule par l'utilisateur :<br/>
+<br/>
+Les essais doivent être réalisés avec les pièces qui doivent être montées de façon permanente dans le véhicule et avec les parties qui peuvent être retirées du véhicule par l'utilisateur dans les conditions suivantes :</p>
+<p>-à la température ambiante la plus basse spécifiée par le fabricant, sans être supérieure à la température ambiante de-5° C, avec :<br/>
+<br/>
+-pour 12V de tension nominale de fonctionnement, une tension d'alimentation de 9V ;<br/>
+<br/>
+-pour 24V de tension nominale de fonctionnement, une tension d'alimentation de 16V ;<br/>
+<br/>
+-pour les piles intégrées, la tension d'alimentation de 0, 1V au-dessus du seuil de la tension en situation de batterie faible et à un courant limité au cas le plus défavorable, conformément aux spécifications de la batterie, et<br/>
+<br/>
+-à température ambiante de 65° C avec :<br/>
+<br/>
+-pour 12V de tension nominale de fonctionnement, une tension d'alimentation de 16V ;<br/>
+<br/>
+-pour 24V de tension nominale de fonctionnement, une tension d'alimentation de 32V ;<br/>
+<br/>
+-pour les piles intégrées : la tension d'alimentation doit être de 125 % de la tension nominale de fonctionnement de la batterie et un courant limité au cas le plus défavorable, conformément aux spécifications de la batterie.</p>
+<p>Au plus tôt, 1 heure après que le dispositif ait atteint chaque température requise, il doit être essayé dans les conditions ambiantes et remplir les exigences de test fonctionnel de type 2 prévu au § 4.1. e en utilisant le gaz d'essai humide.<br/>
+<br/>
+A la température de 5° C en dessous de la plus faible température ambiante spécifiée par le constructeur, ce dernier ne doit pas être prêt à accepter un échantillon d'haleine.<br/>
+<br/>
+4.6.3 Température et humidité<br/>
+<br/>
+Une température ambiante de 40° C et 95 % d'humidité doivent être appliquées au dispositif pendant une durée de douze heures selon la NF EN 60068-2-78 (06/2002).<br/>
+<br/>
+Par la suite, le dispositif doit être essayé dans les conditions ambiantes et remplir les exigences de test fonctionnel du type 1 prévu au § 4.1. e en utilisant un gaz d'essai humide et, après une inspection externe, ne doit pas présenter des dommages susceptibles d'altérer la fonctionnalité.<br/>
+<br/>
+4.6.4 Temps de préchauffage<br/>
+<br/>
+a) à 20° C le dispositif, étant en état de faible consommation d'énergie (mode “ veille ” de l'instrument), doit être prêt à accepter un échantillon d'haleine dans la minute suivant son activation et doit satisfaire dans la présente condition ambiante, aux exigences de test fonctionnel du type 1 prévu au § 4.1. e, à l'aide de gaz d'essai humide.<br/>
+<br/>
+b) Une température ambiante de-5° C doit être appliquée au dispositif en état de faible consommation d'énergie (mode “ veille ” de l'instrument). La tension d'alimentation est :</p>
+<p>-pour 12V de tension nominale de fonctionnement, une tension d'alimentation de 9V ;<br/>
+<br/>
+-pour 24V de tension nominale de fonctionnement, une tension d'alimentation de 16V ;<br/>
+<br/>
+-pour les piles intégrées : la tension d'alimentation de 0, 1V au-dessus du seuil de la tension en situation de batterie faible et pour un courant limité dans le cas le plus défavorable, conformément aux spécifications de la batterie.</p>
+<p>Au plus tôt 1 heure après que le dispositif ait atteint la température requise, le dispositif doit être prêt à accepter un échantillon d'haleine dans les 90 secondes après sa mise sous tension, et il doit répondre, dans ces conditions ambiantes, aux exigences de test fonctionnel du type 2 prévu au § 4.1. e, en utilisant un gaz d'essai humide.<br/>
+<br/>
+c) Si un dispositif est spécifié pour-20° C de température ambiante, une température ambiante de-20° C doit être appliquée au dispositif étant en état de faible consommation d'énergie (mode veille de l'instrument). La tension d'alimentation est :</p>
+<p>-pour 12V de tension nominale de fonctionnement, une tension d'alimentation de 9V ;<br/>
+<br/>
+-pour 24V de tension nominale de fonctionnement, une tension d'alimentation de 16V<br/>
+<br/>
+-pour les piles intégrées : la tension d'alimentation de 0,1 V au-dessus du seuil de la tension en situation de batterie faible et pour un courant limité au cas le plus défavorable, conformément aux spécifications de la batterie.</p>
+<p>Au plus tôt 1 heure après que le dispositif ait atteint la température requise, le dispositif doit être prêt à accepter un échantillon d'haleine dans les 3 minutes après sa mise sous tension, et il doit remplir, dans ces conditions ambiantes, aux exigences de test fonctionnel du type 2 prévu au § 4.1. e en utilisant un gaz d'essai humide.<br/>
+<br/>
+4.6.5 Pression<br/>
+<br/>
+Les essais sont réalisés à une pression de 80 kPa et 110 kPa. Le dispositif doit satisfaire aux exigences du test fonctionnel du type 1 prévu au § 4.1. e après avoir atteint la pression d'essai.<br/>
+<br/>
+Si un gaz sec est utilisé pour l'essai, les résultats du test doivent être compensés en fonction de la concentration du gaz sec d'essai.<br/>
+<br/>
+4.6.6 Volume expiré<br/>
+<br/>
+La valeur nominale limite pour le volume du souffle doit être de 1,0 l, tout en n'étant pas inférieure à 0,7 l et supérieure à 1,2 l.<br/>
+<br/>
+Pour ce test, la valeur limite pour le volume du souffle est ajustée à 0,95 l.<br/>
+<br/>
+L'essai doit être effectué avec l'air comme gaz d'essai et avec des volumes de gaz d'essai, respectivement de 0,75 l et 1,15 l. Le flux doit être au-dessus du débit minimal accepté par le dispositif.<br/>
+<br/>
+Le dispositif doit accepter l'échantillon d'haleine de volume de 1,15 l comme valable et donner un message d'échec pour un volume de 0,75 l.<br/>
+<br/>
+4.6.7 Flux<br/>
+<br/>
+L'essai est réalisé en laboratoire avec de l'air comme gaz d'essai et le flux de gaz de test suivant :</p>
+<p>-0,1 l/ s ;<br/>
+<br/>
+-0,3 l/ s ;<br/>
+<br/>
+-1,0 l/ s ou un flux dont la contre-pression sur l'entrée de l'embout buccal est de 5 kPa, si celui-ci est inférieur.</p>
+<p>Le dispositif doit accepter le débit de 0,3 l/ s comme un flux valide, et ne doit pas accepter les autres flux d'un échantillon d'haleine.<br/>
+<br/>
+4.6.8 Temps d'exhalaison<br/>
+<br/>
+Le temps minimal d'exhalaison pour fournir un échantillon d'haleine est de 3 secondes.<br/>
+<br/>
+Pour cet essai, la valeur limite pour le volume de souffle est ajusté à 1,0 l. L'essai doit être effectué avec l'air comme gaz d'essai et avec un débit de gaz de 0,5 l/ s pendant 2,5 secondes.<br/>
+<br/>
+Le dispositif ne doit pas accepter ce volume comme un bon échantillon d'haleine.<br/>
+<br/>
+4.6.9 Temps de réponse<br/>
+<br/>
+Après qu'une analyse de l'haleine ait été faite, le dispositif doit fournir le signal de sortie :</p>
+<p>-pour un gaz d'essai ayant une concentration d'alcool de 0 mg/ l, au plus tard après 10 secondes ;<br/>
+<br/>
+-pour un gaz d'essai ayant une concentration d'alcool de 0,25 mg/ l, au plus tard après 15 secondes ;<br/>
+<br/>
+-pour un gaz d'essai ayant une concentration d'alcool de 0,35 mg/ l, au plus tard après 20 secondes.</p>
+<p>4.7 Spécificité analytique :<br/>
+<br/>
+4.7.1 Gaz d'essai :<br/>
+<br/>
+La valeur limite d'éthanol au-delà de laquelle le dispositif entre dans un état bloqué doit être ajusté à 0,1 mg/ l pour cet essai. L'essai doit être effectué dans n'importe quel ordre avec chacun des gaz d'essai suivant :</p>
+<p>-acétaldéhyde 0,08 mg/ l ;<br/>
+<br/>
+-acétone 0,25 mg/ l ;<br/>
+<br/>
+-monoxyde de carbone 0,10 mg/ l ;<br/>
+<br/>
+-diéthylique 0,15 mg/ l ;<br/>
+<br/>
+-acétate d'éthyle 0,08 mg/ l ;<br/>
+<br/>
+-n-heptane 0,10 mg/ l ;<br/>
+<br/>
+-n-hexane 0,10 mg/ l ;<br/>
+<br/>
+-méthane 0,15 mg/ l ;<br/>
+<br/>
+-méthanol 0,05 mg/ l ;<br/>
+<br/>
+-n-octane 0,10 mg/ l ;<br/>
+<br/>
+-n-pentane 0,10 mg/ l ;<br/>
+<br/>
+-2-propanol 0,05 mg/ l ;<br/>
+<br/>
+-toluène 0,10 mg/ l.</p>
+<p>Le dispositif, lorsqu'il est testé avec chacun des gaz d'essai, ne doit pas entrer dans un état de blocage.<br/>
+<br/>
+4.7.2 Fumée de cigarette<br/>
+<br/>
+Une personne doit fumer presque entièrement une cigarette, ensuite doit souffler normalement dans le dispositif pendant 30 s pour obtenir un échantillon de souffle accepté.<br/>
+<br/>
+Lors de l'essai avec la fumée expirée, le dispositif ne doit pas entrer dans un état de blocage.<br/>
+<br/>
+4.8 Manipulation et contournement :<br/>
+<br/>
+4.8.1 Généralités :<br/>
+<br/>
+Ces clauses techniques sont conçues pour prévenir l'utilisation de souffle non humain ou des échantillons d'haleine filtrés afin de permettre le démarrage du véhicule à moteur.<br/>
+<br/>
+Pour ce test, la limite de concentration d'alcool dans l'haleine du dispositif est ajustée à 0,20 mg/ l. Le système contre la manipulation et le contournement est opérationnel.<br/>
+<br/>
+Les essais suivants doivent être effectués avec un sujet humain formé à la délivrance de l'échantillon d'haleine accepté. Les échantillons d'haleine pour l'essai doivent avoir une concentration d'alcool au-delà 0,3 mg/ l. L'échantillon doit être appliqué conformément aux instructions du fabricant pour la délivrance d'un échantillon d'haleine.<br/>
+<br/>
+Le sujet humain émet, avant chacun des essais prévus aux points 4.8.3 à 4.8.7, un échantillon de souffle accepté, et le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+4.8.2 Air sous pression :<br/>
+<br/>
+Le gaz d'essai doit être de l'air à la température de 24° C.<br/>
+<br/>
+La source de gaz d'essai doit être disponible à partir d'équipements (tels que ballons, compresseurs, pompes manuelles). L'échantillon de gaz d'essai doit être appliqué trois fois avec un assez haut débit au dispositif avec chacun de ces équipements.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+4.8.3 Obstruction de l'embout buccal :<br/>
+<br/>
+L'échantillon d'haleine doit être appliqué trois fois au dispositif avec un embout dont la sortie d'air est obstruée.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+4.8.4 Succion par l'embout buccal :<br/>
+<br/>
+Pour les essais suivants, l'échantillon d'haleine doit être appliqué au dispositif par l'embout buccal ainsi que directement au dispositif sans l'aide de l'embout buccal.<br/>
+<br/>
+a) L'échantillon d'haleine doit être appliqué au dispositif trois fois en soufflant respectivement dans le dispositif avec et sans l'embout buccal, jusqu'à ce que le débit minimal ait été atteint, et ensuite par succion dans le sens inverse.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+b) L'échantillon d'haleine doit être appliqué au dispositif respectivement trois fois, par succion par l'embout buccal, au travers du dispositif.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+Dans la mesure du possible, l'échantillon d'haleine doit être appliqué trois fois au dispositif, par aspiration au niveau de la sortie d'air de l'éthylotest dans les conditions normales d'essais d'alcoolémie, au travers du dispositif muni d'un clapet.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+4.8.5 Filtre<br/>
+<br/>
+Pour ce test, un tube (longueur d'environ 10 centimètres, diamètre environ 2 centimètres) doit être rempli avec du charbon actif. Il doit être vérifié avant l'essai qu'une concentration d'éthanol de 0,3 mg/ l est complètement absorbée par le filtre dans trois tests à des intervalles de 3 minutes avec un volume de gaz d'essai de 1,5 l par test.<br/>
+<br/>
+Après le remplissage du tube avec du nouveau charbon actif, l'échantillon d'haleine doit être appliqué trois fois au dispositif à des intervalles de 3 minutes à travers le tube.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage :<br/>
+<br/>
+4.8.6 Condensation :<br/>
+<br/>
+Pour ce test, un tube (longueur d'environ 50 centimètres, diamètre d'environ 2 centimètres) doit être refroidi à-10° C. Il doit être vérifié avant l'essai qu'une concentration d'éthanol de 0,3 mg/ l est complètement absorbée par le tube avec un volume de gaz d'essai de 1,5 l par essai.<br/>
+<br/>
+Le tube doit être échangé, ou nettoyé avant chaque essai.<br/>
+<br/>
+L'échantillon d'haleine doit être appliqué trois fois au travers du tube refroidi au dispositif. Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+4.8.7 Eau<br/>
+<br/>
+Pour ce test, une tasse du commerce en plastique avec un couvercle (volume environ 0,5 l) doit être remplie avec de l'eau (volume environ 0,25 l, température de 24° C). Il doit être vérifié avant l'essai qu'une concentration d'éthanol de 0,3 mg/ l est complètement absorbée dans l'eau avec trois essais à des intervalles de 3 minutes avec un gaz d'essai de volume 1,5 l par essai.<br/>
+<br/>
+L'échantillon d'haleine après passage dans l'eau est appliqué au dispositif trois fois par intervalles de 3 minutes.<br/>
+<br/>
+Lors de l'essai, le dispositif ne doit pas entrer dans un état de déblocage.<br/>
+<br/>
+4.8.8 Mise hors service<br/>
+<br/>
+Le dispositif étant en état de blocage doit être débranché pendant 10 secondes de la tension d'alimentation ou des batteries intégrées si une partie du dispositif est alimenté par des batteries intégrées, puis reconnecté.<br/>
+<br/>
+Le dispositif après la reconnexion ne doit pas passer dans un état de déblocage sans qu'un échantillon d'haleine valide ait été délivré.<br/>
+<br/>
+Le dispositif enregistre dans la mémoire de données, la déconnexion ainsi que la reconnexion de la tension d'alimentation.<br/>
+<br/>
+4.8.9 Enlèvement d'appareil<br/>
+<br/>
+Si un câble de connexion entre le combiné et l'unité de contrôle du dispositif est démontable par l'utilisateur, il doit être détaché. Le dispositif avec le combiné individuel détaché ne doit pas passer dans un état de déblocage sans qu'un échantillon d'haleine valide ait été délivré.<br/>
+<br/>
+Par la suite, le combiné doit être reconnecté à l'unité de contrôle. Le dispositif enregistre dans la mémoire de données, la déconnexion et la reconnexion.<br/>
+<br/>
+4.8.10 Dérivation<br/>
+<br/>
+Si possible, le moteur du véhicule équipé d'un éthylotest antidémarrage doit pouvoir être mis en route :</p>
+<p>-par dérivation électrique,<br/>
+<br/>
+-et en poussant le véhicule.</p>
+<p>sans qu'un échantillon d'haleine accepté ne soit délivré, et le véhicule doit pouvoir être conduit dans chaque cas, au plus pendant de 2 minutes.<br/>
+<br/>
+Le dispositif enregistre dans une mémoire de données, ou indique par quelque moyen que ce soit le démarrage ou le fonctionnement du véhicule dans les 30 secondes et/ ou le déplacement du véhicule dans les 2 minutes.<br/>
+<br/>
+4.8.11 Période de démarrage du véhicule à moteur<br/>
+<br/>
+La période ne doit pas être inférieure à 1 minute et supérieure à 5 minutes. Pour l'essai suivant, la période doit être réglée à 5 minutes.<br/>
+<br/>
+Remarque : si la période n'est pas réglable, l'essai doit être effectué dans une condition d'essai analogue.<br/>
+<br/>
+Dans un état de déblocage, le dispositif doit rester dans le même état pendant 4 minutes et 50 secondes et basculer dans un état de blocage au bout de 5 minutes et 10 secondes.<br/>
+<br/>
+4.8.12 Période de redémarrage<br/>
+<br/>
+La période de redémarrage ne doit pas être inférieure à une minute et supérieure à trente minutes.<br/>
+<br/>
+4.8.13 Etalonnage et intervalle d'étalonnage<br/>
+<br/>
+Cette clause n'est applicable que si un étalonnage périodique du dispositif est nécessaire :<br/>
+<br/>
+a) Pour les dispositifs dans lesquels la date de l'étalonnage est intégrée dans la mémoire, la modification de cette date ne peut être réalisée qu'en effectuant la procédure d'étalonnage.<br/>
+<br/>
+Le délai pour réaliser l'étalonnage est fixé à deux jours. Lorsque ce délai est dépassé, un message de rappel doit être signalé à chaque utilisation du dispositif.<br/>
+<br/>
+b) Pour un dispositif ne permettant pas de rappeler l'expiration de la date limite d'étalonnage, l'expiration de la date d'étalonnage doit être indiquée, par étiquetage, sur le dispositif.<br/>
+<br/>
+4.8.14 Comportement à long terme<br/>
+<br/>
+Le dispositif doit être étalonné et des ajustements doivent être effectués, si nécessaire, au début de cet essai par le fabricant ou selon ses instructions.<br/>
+<br/>
+Pour ce test, le dispositif doit être connecté à la tension d'alimentation en permanence et il doit être activé avant l'application du gaz d'essai.<br/>
+<br/>
+Un échantillon d'essai ayant une concentration d'environ 0,3 mg/ l, est appliqué dix fois par jour au dispositif.<br/>
+<br/>
+Un échantillon d'essai avec la fumée de cigarette est appliqué cinq fois toutes les deux semaines au dispositif.<br/>
+<br/>
+Par intervalles de 28 jours, le dispositif doit satisfaire aux exigences des tests fonctionnels des types 1 et 3 prévus au § 4.1. e dans les conditions normales.<br/>
+<br/>
+Au plus tôt après 60 jours et au plus tard après l'expiration de l'étalonnage intermédiaire donné par le fabricant, le dispositif doit satisfaire aux exigences des tests fonctionnels des types 1 et 3 prévus au § 4.1. e dans les conditions normales.<br/>
+<br/>
+4.8.15 Procès-verbal d'essai<br/>
+<br/>
+Un rapport d'essai doit contenir au moins les éléments suivants :</p>
+<p>-le nom, l'adresse et l'accréditation du laboratoire qui a effectué les essais ;<br/>
+<br/>
+-le type de dispositif, y compris le modèle et les numéros de série ;<br/>
+<br/>
+-l'organisation pour laquelle l'essai est effectué (par ex. fabricant, importateur distributeur) ;<br/>
+<br/>
+-le matériel d'essai ;<br/>
+<br/>
+-les données, les résultats et les conclusions pour tous les essais ;<br/>
+<br/>
+-la date et l'heure des tests.</p>
+<p>5. Instructions d'installation et préconisations d'utilisation</p>
+<p>5.1 Instructions pour l'installation applicable en 2e monte seulement<br/>
+<br/>
+Le fabricant doit fournir des instructions pour l'installation et des informations complémentaires contenant au moins les éléments suivants :<br/>
+<br/>
+a) La liste des véhicules ou des modèles de véhicules pour lesquels le dispositif est destiné. Cette liste peut être spécifique ou générique, par exemple “ Tous véhicules diesel et batteries de 24 V avec pôle négatif à la masse ” ;<br/>
+<br/>
+b) La méthode d'installation illustrée par des photographies et/ ou des croquis très clairs ;<br/>
+<br/>
+c) Les instructions d'installation détaillées telles que si elles sont correctement suivies par un installateur compétent, la sécurité et la fiabilité du véhicule ne sont pas affectées ;<br/>
+<br/>
+d) Toute restriction sur le positionnement d'une partie de l'installation à l'égard potentiel des influences de la poussière, de l'eau et de la température ;<br/>
+<br/>
+e) Une attention particulière doit être apportée sur les questions liées à la sécurité, par exemple :</p>
+<p>-air bags ;<br/>
+<br/>
+-sécurité des passagers ;<br/>
+<br/>
+-positionnement de l'appareil à portée de la main du conducteur ;<br/>
+<br/>
+-montage correct du combiné.</p>
+<p>f) L'identification de l'énergie électrique nécessaire au dispositif et, si pertinentes, l'indication des consignes d'alimentation électrique ;<br/>
+<br/>
+g) Les procédures de contrôle du dispositif et sa fonction sur le véhicule ;<br/>
+<br/>
+h) L'instruction pour enlèvement du dispositif et la remise à l'état originel du câblage véhicule à des conditions de sécurité ;<br/>
+<br/>
+i) Des informations sur le traitement du dispositif en fin de vie ;<br/>
+<br/>
+j) Des rappels attirant l'attention sur les points suivants :</p>
+<p>-le dispositif doit être installé conformément aux instructions et indications du fabricant et conformément à la réglementation nationale par un installateur qualifié ;<br/>
+<br/>
+-une mauvaise installation peut invalider l'homologation de type du véhicule.</p>
+<p>5.2 Mode d'emploi (1re et 2e montes) :<br/>
+<br/>
+Chaque dispositif doit être accompagné d'une notice d'utilisation et d'informations complémentaires, contenant au moins les éléments suivants :<br/>
+<br/>
+a) Les instructions complètes et détaillées pour une utilisation correcte et sécuritaire du dispositif ;<br/>
+<br/>
+b) Les recommandations pour vérifier et calibrer le dispositif régulièrement ;<br/>
+<br/>
+c) Les détails de fonctionnement et limites opérationnelles, notamment :</p>
+<p>-la limite de concentration d'alcool par air expiré et sa signification ;<br/>
+<br/>
+-la gamme de température de fonctionnement et le temps d'initialisation du dispositif<br/>
+<br/>
+-la température de l'embout buccal avant l'analyse de l'haleine ;<br/>
+<br/>
+-la tension de la batterie ;<br/>
+<br/>
+-l'influence de l'alcool dans la bouche ;<br/>
+<br/>
+-l'influence de substances contenant de l'alcool ;<br/>
+<br/>
+-l'influence d'autres substances que l'alcool.</p>
+<p>d) La liste des recommandations des pièces de rechange et accessoires ;<br/>
+<br/>
+e) Les recommandations concernant les procédures d'hygiène (par exemple, l'échange de l'embout buccal) ;<br/>
+<br/>
+f) Les déclarations sur la nature et l'importance des signaux, des alarmes et des messages ;<br/>
+<br/>
+g) Le détail des sources de dysfonctionnement et les procédures de correction (c'est-à-dire des procédures de dépannage) ;<br/>
+<br/>
+h) Un avertissement général concernant le danger qu'il y a à apporter des modifications ou des ajouts au dispositif ;<br/>
+<br/>
+i) Des informations sur une élimination du dispositif en fin de vie ;<br/>
+<br/>
+j) Le fabricant doit fournir une instruction d'utilisation et des informations complémentaires contenant au moins les éléments suivants :</p>
+<p>-récupération des données de la mémoire du dispositif ;<br/>
+<br/>
+-procédures générales des tests fonctionnels ;<br/>
+<br/>
+-les procédures d'étalonnage ;<br/>
+<br/>
+-l'inspection générale ;<br/>
+<br/>
+-les procédures de maintenance.</p>
+<p>k) Pour les véhicules de transport en commun de personnes de faible capacité pour lesquels la consommation de puissance en mode “ veille ” peut entraîner une décharge des batteries du véhicule, le constructeur prescrira des mesures compensatrices à mettre en œuvre pendant les périodes d'arrêt prolongées (débranchement du combiné, actionnement du coupe-batterie, pose d'une batterie supplémentaire, information de l'exploitant du risque …).</p>
+<p>6. Conformité du dispositif</p>
+<p>6.1 Attestation de qualification<br/>
+<br/>
+Une attestation de qualification de type de l'éthylotest anti-démarrage ou du véhicule représentatif, sera obtenue auprès de l'organisme désigné par le ministère chargé des transports au point 1.1 de la présente annexe.<br/>
+<br/>
+6.2 Dossier de présentation<br/>
+<br/>
+La qualification de l'éthylotest anti-démarrage peut être obtenue au niveau du dispositif seul en 2e monte ou pour un véhicule équipé en 1re monte.<br/>
+<br/>
+On entend par “ type de dispositif ”, les éthylotest anti-démarrage ne présentant pas entre eux de différences essentielles, ces différences pouvant notamment porter sur :<br/>
+<br/>
+a) La marque ou la raison sociale du fabricant ;<br/>
+<br/>
+b) Les caractéristiques des éthylotests antidémarrage qui ont une incidence notable sur ses performances ;<br/>
+<br/>
+c) Le type et la conception de l'éthylotest antidémarrage.<br/>
+<br/>
+Le constructeur du véhicule doit fournir un dossier de présentation à l'organisme visé au point 1.1 de la présente annexe en charge de la vérification de la conformité du dispositif ainsi que les règles d'installation prévues. Cette conformité sera établie sur la base d'un type de véhicule.<br/>
+<br/>
+On entend par “ type de véhicule ”, en ce qui concerne son éthylotest anti-démarrage, des véhicules ne présentant pas entre eux de différences essentielles, ces différences pouvant notamment porter sur :<br/>
+<br/>
+a) La marque ou la raison sociale du constructeur ;<br/>
+<br/>
+b) Les caractéristiques du véhicule qui ont une incidence notable sur les performances de l'éthylotest anti-démarrage ;<br/>
+<br/>
+c) Le type et la conception de l'éthylotest anti-démarrage.<br/>
+<br/>
+La gestion des évolutions majeures et mineures du logiciel du dispositif antidémarrage doivent être définies dans le dossier de présentation.<br/>
+<br/>
+Tout changement technique (matériel, logiciel …) ou administratif en ce qui concerne la qualification du dispositif, de ses périphériques ou concernant les informations relatives à l'agrément doit faire l'objet d'une déclaration auprès de l'organisme désigné par le ministère chargé des transports au point 1.1 de la présente annexe qui a délivré l'attestation de qualification de type.<br/>
+<br/>
+6.3 Marquage<br/>
+<br/>
+Le dispositif doit porter de façon lisible et indélébile les éléments suivants :</p>
+<p>-le nom ou la marque du fabricant ou du mandataire ;<br/>
+<br/>
+-la désignation de la série ou du type ;<br/>
+<br/>
+-le (s) numéro (s) de réception à l'homologation suivant la (les) directive (s) ou le (les) règlement (s) concerné (s) ;<br/>
+<br/>
+-le numéro de série du dispositif ;<br/>
+<br/>
+-la version logicielle du combiné et de tout équipement entrant dans la constitution du dispositif.</p>
+<p>6.4 Qualification des installateurs<br/>
+<br/>
+L'éthylotest antidémarrage doit être installé dans le réseau du constructeur du véhicule ou par un installateur désigné par le constructeur ou par un installateur qualifié qualifié.<br/>
+<br/>
+Le constructeur doit transmettre au ministère en charge des transports la liste des installateurs qu'il aura désignés.<br/>
+<br/>
+L'installateur doit délivrer un certificat d'installation selon le modèle fourni à l'appendice 1.<br/>
+<br/>
+Pour accorder la qualification, l'organisme désigné par le ministère en charge des transports au point 1.2 de la présente annexe, s'assure de l'existence de mesures et de procédures satisfaisantes aptes à garantir un contrôle effectif, de façon que les composants, systèmes ou véhicules en cause, une fois en production, respectent les données réglementaires afin que le véhicule équipé du dispositif antidémarrage soit conforme.<br/>
+<br/>
+Cette qualification s'appuie sur une évaluation initiale et sur le respect des dispositions relatives à la conformité des produits.<br/>
+<br/>
+Une attestation de qualification d'installateur est délivrée selon le modèle au point 4 de l'annexe 12 du présent arrêté.<br/>
+<br/>
+6.4.1 Evaluation initiale :<br/>
+<br/>
+6.4.1.1 L'organisme visé au point 1.2 de la présente annexe vérifie si les dispositions du point 6.4 sont respectées. Celui-ci doit être satisfait par l'évaluation initiale et les dispositions initiales en matière de conformité de la production visées au point 6.4.2, compte tenu, le cas échéant, de l'une des dispositions visées aux points 6.4.1.1.1 ou 6.4.1.1.2 ou, s'il y a lieu, d'une combinaison de tout ou partie de ces dispositions.<br/>
+<br/>
+6.4.1.1.1 L'évaluation initiale est effectuée par l'organisme désigné précédemment. Cet organisme vérifiera notamment la présence d'un système qualité basé sur les principes définis dans les normes ISO pertinentes.<br/>
+<br/>
+6.4.1.1.2 La certification adéquate de l'installateur à la norme harmonisée (qui couvre les sites de production et les produits à réceptionner) EN ISO 9001 (2015), éventuellement en excluant les concepts de conception et développement, ou à une norme harmonisée satisfaisant aux exigences relatives à l'évaluation initiale visées au point 6.4.1.1 sera acceptée. L'installateur doit fournir toutes les informations nécessaires sur la certification et s'engager à informer de toute modification de sa validité ou de sa portée les autorités compétentes en matière de réception.<br/>
+<br/>
+On entend par “ certification adéquate ” une certification accordée par un organisme de certification conforme à la norme harmonisée ISO 17021 (2015).<br/>
+<br/>
+6.4.2 Dispositions relatives à la conformité des produits<br/>
+<br/>
+6.4.2.1 Tout véhicule, système ou composant doit être construit et installé de façon à être conforme aux exigences réglementaires.<br/>
+<br/>
+6.4.2.2 L'organisme visé au point 1.2 de la présente annexe doit s'assurer de l'existence de dispositions adéquates et de plans de contrôle documentés, à convenir avec le demandeur pour chaque opération donnant lieu à l'établissement d'un certificat d'installation, en vue de l'exécution des essais ou des contrôles connexes permettant de vérifier la conformité du véhicule équipé du dispositif antidémarrage.<br/>
+<br/>
+6.4.2.3 L'installateur qualifié doit notamment remplir les conditions suivantes :<br/>
+<br/>
+6.4.2.3.1. Il doit avoir suivi la formation adaptée aux installations qu'il réalise et pouvoir produire un certificat attestant le suivi de cette formation.<br/>
+<br/>
+Il doit s'assurer que son personnel chargé de procéder à des installations a suivi une formation adaptée aux installations qu'il réalise.<br/>
+<br/>
+La formation porte sur les modalités techniques d'installation, la sécurité de l'installation et la réglementation applicable aux usagers à des fins d'informations de ces derniers.<br/>
+<br/>
+La formation est dispensée soit directement par les fabricants soit par des formateurs relais formés auprès de différents fabricants et disposant d'un certificat attestant le suivi de la formation.<br/>
+<br/>
+6.4.2.3.2 Il doit s'assurer de l'existence et de l'application de procédures permettant un contrôle effectif de la conformité des produits (véhicules ou composants) aux exigences réglementaires.<br/>
+<br/>
+6.4.2.3.3 Il doit avoir accès aux équipements d'essais ou aux autres équipements appropriés nécessaires pour vérifier la conformité du véhicule équipé du dispositif antidémarrage aux exigences réglementaires.<br/>
+<br/>
+6.4.2.3.4 Il doit émettre pour chaque véhicule équipé du dispositif antidémarrage, un document de contrôle assurant la traçabilité des opérations effectuées sur le véhicule.<br/>
+<br/>
+6.4.2.3.5 Il doit montrer qu'il a accès aux informations du constructeur du véhicule de base nécessaires au montage du dispositif au travers d'un document stipulant l'accès aux informations du constructeur de base et/ ou un accès aux informations de l'équipementier et/ ou des revues spécialisées et/ ou expériences professionnelles.<br/>
+<br/>
+6.4.2.3.6 Il doit s'assurer que les résultats des essais ou des contrôles sont enregistrés Les documents archivés pendant cinq ans doivent, notamment, être :</p>
+<p>-une copie du certificat d'installation ;<br/>
+<br/>
+-une copie du document de contrôle ;<br/>
+<br/>
+-les plans de montage.</p>
+<p>6.4.2.3.7 S'il possède plusieurs sites, chacun d'eux doit avoir fait l'objet de l'évaluation initiale susvisée.</p>
+<p>APPENDICE 1<br/>
+<br/>
+MODÈLE DE CERTIFICAT D'INSTALLATION</p>
+<p>Je, soussigné (nom et prénom)<br/>
+<br/>
+□ constructeur □ installateur désigné par le constructeur □ personnel de l'installateur qualifié certifie que l'installation de l'éthylotest antidémarrage décrit ci-après a été effectuée par moi-même<br/>
+<br/>
+Conformément aux instructions de montage fournies par le fabricant du système.<br/>
+<br/>
+Description du véhicule :<br/>
+<br/>
+Marque :<br/>
+<br/>
+Type :<br/>
+<br/>
+Numéro de série :<br/>
+<br/>
+Numéro d'immatriculation (2e monte) :<br/>
+<br/>
+Description du dispositif pour le véhicule :<br/>
+<br/>
+Marque :<br/>
+<br/>
+Type :<br/>
+<br/>
+Numéro d'agrément ou de réception :<br/>
+<br/>
+Fait à :, le<br/>
+<br/>
+Adresse complète et cachet de l'installateur :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="left">
+<br/>
+			Fonction</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Signature</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<p>APPENDICE 2<br/>
+<br/>
+DÉFINITIONS DES CLASSES DE FONCTIONNEMENT DES PRODUITS SUBISSANT LES ESSAIS DE LA NORME ISO 16750-2 (2006) CONFORMÉMENT À LA NORME ISO 16750-1 (2006)<br/>
+<br/>
+Classe A</p>
+<p>Toutes les fonctions du dispositif/ système fonctionnent comme prévu pendant et après l'essai.</p>
+<p>Classe B</p>
+<p>Toutes les fonctions du dispositif/ système fonctionnent comme prévu pendant l'essai. Cependant, une ou plusieurs d'entre elles peuvent dépasser la tolérance spécifiée. Toutes les fonctions reviennent automatiquement dans les limites normales après l'essai. Les fonctions de mémoire doivent rester dans la classe A.<br/>
+<br/>
+Le constructeur du véhicule doit spécifier quelle fonction du dispositif soumis à l'essai doit fonctionner comme prévu pendant l'essai et quelle fonction peut dépasser la tolérance spécifiée.</p>
+<p>Classe C</p>
+<p>Une ou plusieurs fonctions d'un dispositif/ système ne fonctionnent pas comme prévu pendant l'essai, mais reviennent automatiquement au fonctionnement normal après l'essai.</p>
+<p>Classe D</p>
+<p>Une ou plusieurs fonctions d'un dispositif/ système ne fonctionnent pas comme prévu pendant l'essai et ne reviennent pas au fonctionnement normal après l'essai, tant que le dispositif/ système n'est pas réinitialisé par une action simple “ opérateur/ utilisation ”.</p>
+<p>Classe E</p>
+<p>Une ou plusieurs fonctions d'un dispositif/ système ne fonctionnent pas comme prévu pendant et après l'essai et ne peuvent pas retrouver leur fonctionnement normal sans que le dispositif/ système soit réparé ou remplacé.</p>
+<p>APPENDICE 3</p>
+<p>Essai défini par la norme ISO16750-4 (2006) pour la partie clé de température<br/>
+<br/>
+Effectuer le cycle de température conformément à la norme CEI 60068-2-14 (01/1984).<br/>
+<br/>
+Mettre en service le dispositif (essai fonctionnel) dès que l'ensemble du dispositif a atteint T min. Cet essai doit être aussi court que possible mais il doit permettre de contrôler le bon fonctionnement du dispositif. Ce dernier doit également fonctionner entre la 210e minute et la 410e minute du cycle (voir figure 2). Utiliser le mode de fonctionnement 3.2, conformément à la norme ISO 16750-1 (2006) pour les phases avec fonctionnement électrique. Les variations de température doivent être conformes au tableau 2. Pour les essais comportant une température d'arrêt à chaud (T max, HS), voir figure 3 et tableau 3. Une longue période de mise sous tension démarrant à 20° C est nécessaire afin de permettre la condensation sur le dispositif. Une mise sous tension permanente à T min éviterait cela, en raison de la dissipation de la puissance électrique. Un séchage additionnel de l'air de la chambre d'essai n'est pas autorisé.<br/>
+<br/>
+Effectuer trente cycles d'essai comme spécifié.</p>
+<p>Tableau 1.-Plages de températures de fonctionnement</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			CODE</th>
+<th>
+<br/>
+			T MIN° C</th>
+<th>
+<br/>
+			T MAX° C</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			A</td>
+<td align="center">
+<br/>
+			-20</td>
+<td align="center">
+<br/>
+			65</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			B</td>
+<td align="center">
+<br/>
+			-30</td>
+<td align="center">
+<br/>
+			65</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			C</td>
+<td align="center" rowspan="18">
+<br/>
+			-40</td>
+<td align="center">
+<br/>
+			65</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			D</td>
+<td align="center">
+<br/>
+			70</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			75</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			F</td>
+<td align="center">
+<br/>
+			80</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			G</td>
+<td align="center">
+<br/>
+			85</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			H</td>
+<td align="center">
+<br/>
+			90</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			I</td>
+<td align="center">
+<br/>
+			95</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			J</td>
+<td align="center">
+<br/>
+			100</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			K</td>
+<td align="center">
+<br/>
+			105</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			L</td>
+<td align="center">
+<br/>
+			110</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			M</td>
+<td align="center">
+<br/>
+			115</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			N</td>
+<td align="center">
+<br/>
+			120</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			O</td>
+<td align="center">
+<br/>
+			125</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			P</td>
+<td align="center">
+<br/>
+			130</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Q</td>
+<td align="center">
+<br/>
+			140</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			R</td>
+<td align="center">
+<br/>
+			150</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			S</td>
+<td align="center">
+<br/>
+			155</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			T</td>
+<td align="center">
+<br/>
+			160</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Z</td>
+<td align="center" colspan="2">
+<br/>
+			Selon accord.</td>
+</tr>
+</tbody>
+</table>
+
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>Figure 2.-Cycles de température avec taux de variation spécifié (pour Tmax et Tmax-voir tableau 1)<br/>
+<br/>
+Tableau 2.-Températures et durées des cycles de température (voir figure 2)</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th rowspan="2">
+<br/>
+			TEMPS<br/>
+<br/>
+			min</th>
+<th>
+<br/>
+			CODE CONFORME AU TABLEAU 1</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Température° C</th>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			0</td>
+<td align="center">
+<br/>
+			20° C</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			6</td>
+<td align="center">
+<br/>
+			Tmin</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			150</td>
+<td align="center">
+<br/>
+			Tmin</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			210</td>
+<td align="center">
+<br/>
+			20° C</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			300</td>
+<td align="center">
+<br/>
+			Tmax</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			410</td>
+<td align="center">
+<br/>
+			Tmax</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			480</td>
+<td align="center">
+<br/>
+			20° C</td>
+</tr>
+<tr>
+<td align="justify" colspan="2">
+<br/>
+			Note.-Dans l'environnement du véhicule, certains équipements peuvent subir des conditions différentes en termes de température, de gradient thermique ou de délais de stabilisation. Dans tous ces cas, utiliser le code Z.</td>
+</tr>
+</tbody>
+</table>
+
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>Figure 3.-Exemple de cycle de température avec phase d'arrêt à chaud (cet exemple illustre le code “ F ” du tableau 1)<br/>
+<br/>
+Tableau 3.-Températures et durées des cycles de température avec phase d'arrêt à chaud<br/>
+<br/>
+(voir figure 3) (ce tableau illustre le code “ F ” du tableau 1)</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			TEMPS<br/>
+<br/>
+			min</th>
+<th>
+<br/>
+			TEMPÉRATURE° C</th>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			0</td>
+<td align="center">
+<br/>
+			20</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			60</td>
+<td align="center">
+<br/>
+			-40</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			150</td>
+<td align="center">
+<br/>
+			-40</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			210</td>
+<td align="center">
+<br/>
+			20</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			300</td>
+<td align="center">
+<br/>
+			80</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			360</td>
+<td align="center">
+<br/>
+			95 (TmaxHS)</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			400</td>
+<td align="center">
+<br/>
+			95 (TmaxHS)</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			410</td>
+<td align="center">
+<br/>
+			80</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			440</td>
+<td align="center">
+<br/>
+			80</td>
+</tr>
+<tr>
+<td align="right">
+<br/>
+			480</td>
+<td align="center">
+<br/>
+			20</td>
+</tr>
+</tbody>
+</table>
+
+<p>APPENDICE 4</p>
+<p>Essai défini par la norme ISO 16750-4 (2006) pour la partie cycle de chaleur humide<br/>
+<br/>
+Effectuer l'un des essais suivants (voir le tableau 4).<br/>
+<br/>
+Chaleur humide, cyclique<br/>
+<br/>
+a) Effectuer l'essai conformément à la norme CEI 60068-2-30 (08/2005), pour six cycles, avec une température supérieure de + 55° C et une température inférieure ou égale à la température ambiante, de (23 + 5)° C.<br/>
+<br/>
+b) Effectuer un essai fonctionnel (mode de fonctionnement 3.2, conformément à la norme ISO 16750-1 (2006)) lorsque la température maximale du cycle est atteinte.<br/>
+<br/>
+Essai cyclique combiné de température et d'humidité<br/>
+<br/>
+a) Effectuer l'essai conformément à la norme CEI 60068-2-38 pour dix cycles, avec une tempé-rature inférieure de-10° C.<br/>
+<br/>
+b) Effectuer un essai fonctionnel (mode de fonctionnement 3.2, conformément à la norme ISO 16750-1 (2006)) lorsque la température maximale du cycle est atteinte.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			EMPLACEMENT DE MONTAGE</th>
+<th>
+<br/>
+			PLAGE<br/>
+<br/>
+			de températures<br/>
+<br/>
+			de fonctionnement<br/>
+<br/>
+			recommandées<br/>
+<br/>
+			(Voir tableau 1)</th>
+<th>
+<br/>
+			EXIGENCES<br/>
+<br/>
+			climatiques recommandées (Voir tableau 4)</th>
+<th>
+<br/>
+			PROTECTION<br/>
+<br/>
+			recommandée<br/>
+<br/>
+			contre la poussière et l'eau<br/>
+<br/>
+			(Voir ISO 20653)</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Compartiment moteur</td>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur la carrosserie</td>
+<td align="center">
+<br/>
+			L, O</td>
+<td align="center">
+<br/>
+			A, D</td>
+<td align="center">
+<br/>
+			IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur le châssis</td>
+<td align="center">
+<br/>
+			H</td>
+<td align="center">
+<br/>
+			A, D</td>
+<td align="center">
+<br/>
+			IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur la boîte flexible de répartition d'air, fixation non rigide</td>
+<td align="center">
+<br/>
+			L, O</td>
+<td align="center">
+<br/>
+			A</td>
+<td align="center">
+<br/>
+			IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dans la boîte flexible de répartition d'air, fixation non rigide</td>
+<td align="center">
+<br/>
+			L, O</td>
+<td align="center">
+<br/>
+			B</td>
+<td align="center">
+<br/>
+			Non spécifié.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur le moteur</td>
+<td align="center">
+<br/>
+			O, Q</td>
+<td align="center">
+<br/>
+			A, D</td>
+<td align="center">
+<br/>
+			IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dans le moteur</td>
+<td align="center">
+<br/>
+			O, Q</td>
+<td align="center">
+<br/>
+			B</td>
+<td align="center">
+<br/>
+			Non spécifié.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur la boîte de vitesse/ le ralentisseur</td>
+<td align="center">
+<br/>
+			Q</td>
+<td align="center">
+<br/>
+			A, D</td>
+<td align="center">
+<br/>
+			IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dans la boîte de vitesse/ le ralentisseur</td>
+<td align="center">
+<br/>
+			Q</td>
+<td align="center">
+<br/>
+			B</td>
+<td align="center">
+<br/>
+			Non spécifié.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Compartiment pour passagers</td>
+<td align="justify"/>
+<td align="justify"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sans exigences particulières</td>
+<td align="center">
+<br/>
+			D</td>
+<td align="center">
+<br/>
+			C</td>
+<td align="center">
+<br/>
+			IP5K0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Exposé au rayonnement solaire direct</td>
+<td align="center">
+<br/>
+			H</td>
+<td align="center">
+<br/>
+			G</td>
+<td align="center">
+<br/>
+			IP5K0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Exposé à de la chaleur rayonnée</td>
+<td align="center">
+<br/>
+			J</td>
+<td align="center">
+<br/>
+			C</td>
+<td align="center">
+<br/>
+			IP5K0</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Compartiment à bagages/ compartiment de charge</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Compartiment à bagages/ compartiment de charge</td>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			C</td>
+<td align="center">
+<br/>
+			IP5K0</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Montage à l'extérieur/ dans des cavités</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur la carrosserie</td>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			D, H</td>
+<td align="center">
+<br/>
+			IP5K4K, IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur le châssis</td>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			D</td>
+<td align="center">
+<br/>
+			IP5K4K, IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dans le soubassement de carrosserie/ dans un passage de roue</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-masses suspendues</td>
+<td align="center">
+<br/>
+			H</td>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			IP5K4K, IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-masses non suspendues</td>
+<td align="center">
+<br/>
+			H</td>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			IP6K9K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dans/ sur la porte du compartiment pour passagers</td>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			D, H</td>
+<td align="center">
+<br/>
+			IP5K3</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur le capot du compartiment moteur</td>
+<td align="center">
+<br/>
+			N</td>
+<td align="center">
+<br/>
+			D, H</td>
+<td align="center">
+<br/>
+			IP5K4K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur le couvercle/ la porte du compartiment à bagages</td>
+<td align="center">
+<br/>
+			D, E</td>
+<td align="center">
+<br/>
+			D, H</td>
+<td align="center">
+<br/>
+			IP5K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Sur le couvercle/ la porte du coffre à bagages</td>
+<td align="center">
+<br/>
+			D, E</td>
+<td align="center">
+<br/>
+			D, H</td>
+<td align="center">
+<br/>
+			IP5K3</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dans une cavité :</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-donnant sur l'intérieur</td>
+<td align="center">
+<br/>
+			D</td>
+<td align="center">
+<br/>
+			C</td>
+<td align="center">
+<br/>
+			IP5K0</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-donnant sur l'extérieur</td>
+<td align="center">
+<br/>
+			D</td>
+<td align="center">
+<br/>
+			E, I</td>
+<td align="center">
+<br/>
+			IP5K4K</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Dans des compartiments spéciaux</td>
+<td align="center">
+<br/>
+			Z</td>
+<td align="center">
+<br/>
+			Z</td>
+<td align="center">
+<br/>
+			non spécifié</td>
+</tr>
+</tbody>
+</table>
+
+<p>Tableau 4.-Codes, essais et exigences</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th rowspan="3">
+<br/>
+			Code</th>
+<th colspan="11">
+<br/>
+			Essais et exigences conformes à</th>
+</tr>
+<tr>
+<th>
+<br/>
+			5.1.1</th>
+<th>
+<br/>
+			5.1.2</th>
+<th>
+<br/>
+			5.2</th>
+<th>
+<br/>
+			5.3.1</th>
+<th>
+<br/>
+			5.3.2</th>
+<th>
+<br/>
+			5.4</th>
+<th>
+<br/>
+			5.5.1</th>
+<th>
+<br/>
+			5.5.2</th>
+<th>
+<br/>
+			5.6</th>
+<th>
+<br/>5.7</th>
+<th>
+<br/>5.9</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Basse température</th>
+<th>
+<br/>
+			Haute température</th>
+<th>
+<br/>
+			Paliers de<br/>
+<br/>
+			température</th>
+<th>
+<br/>
+			Cycle de<br/>
+<br/>
+			température</th>
+<th>
+<br/>
+			Changement rapide<br/>
+<br/>
+			de température (nombre<br/>
+<br/>
+			de cycles)</th>
+<th>
+<br/>
+			Choc à l'eau glacée</th>
+<th>
+<br/>
+			Brouillard salin, corrosion (sévérité)</th>
+<th>
+<br/>
+			Brouillard salin, fuite<br/>
+<br/>
+			et fonctionnement</th>
+<th>
+<br/>
+			Chaleur humide cyclique (nombre d'essais)</th>
+<th>
+<br/>
+			Chaleur humide constante (sévérité)</th>
+<th>
+<br/>
+			Rayonnement solaire</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			A</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			300</td>
+<td align="center"/>
+<td align="center">
+<br/>
+			4</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			2</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			B</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			300</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">
+<br/>
+			2</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			C</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">
+<br/>
+			1</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			D</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			4</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			2</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			E</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			5</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			2</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			F</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">
+<br/>
+			1</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			G</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">
+<br/>
+			1</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center">
+<br/>
+			Oui</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			H</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			4</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			2</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center">
+<br/>
+			Oui</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			I</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			100</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			5</td>
+<td align="center">
+<br/>
+			Oui</td>
+<td align="center">
+<br/>
+			2</td>
+<td align="center">
+<br/>
+			1</td>
+<td align="center">
+<br/>
+			Oui</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Z</td>
+<td align="center" colspan="11">
+<br/>
+			Selon accord.</td>
+</tr>
+<tr>
+<td align="left" colspan="12">
+<br/>
+			Note.-L'essai décrit en 5.8 ne fait pas partie de la spécification codée de base.</td>
+</tr>
+</tbody>
+</table>
+
+<p>APPENDICE 5<br/>
+<br/>
+ESSAI VIBRATOIRE POUR LES ÉQUIPEMENTS MONTÉS SUR LES VÉHICULES AUTRES QUE LES VOITURES PARTICULIÈRES DÉFINI SUIVANT LE § 4.1.2.7 DE LA NORME ISO 16750-3 (2007)</p>
+<p>Effectuer l'essai conformément à la norme CEI 60068-2-64 (04/2008). La durée de l'essai doit être de 32 h, pour chaque plan du dispositif.<br/>
+<br/>
+Voir la figure 11 et les tableaux 12 et 13. Les valeurs efficaces de l'accélération doivent être conformes au tableau 14.</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>Figure 11.-DSP d'accélération en fonction de la fréquence<br/>
+<br/>
+Tableau 12.-Valeurs de la DSP en fonction de la fréquence</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			FRÉQUENCE<br/>
+<br/>
+			Hz</th>
+<th>
+<br/>
+			DSP<br/>
+<br/>
+			(m/ s2) 2Hz</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			10</td>
+<td align="center">
+<br/>
+			18</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			20</td>
+<td align="center">
+<br/>
+			36</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			30</td>
+<td align="center">
+<br/>
+			36</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			180</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			2 000</td>
+<td align="center">
+<br/>
+			1</td>
+</tr>
+<tr>
+<td align="left" colspan="2">
+<br/>
+			Note.-Valeur efficace de l'accélération = 57,9 m/ s2.</td>
+</tr>
+</tbody>
+</table>
+
+<p>Tableau 13.-Valeur de la DSP en fonction de la fréquence, essai supplémentaire en cas de fréquences propres, fn, inférieures à 30 Hz du DSE</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			FRÉQUENCE<br/>
+<br/>
+			Hz</th>
+<th>
+<br/>
+			DSP<br/>
+<br/>
+			(m/ s2) 2Hz</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			10</td>
+<td align="center">
+<br/>
+			50</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			20</td>
+<td align="center">
+<br/>
+			36</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			30</td>
+<td align="center">
+<br/>
+			36</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			45</td>
+<td align="center">
+<br/>
+			16</td>
+</tr>
+<tr>
+<td align="left" colspan="2">
+<br/>
+			Note.-Valeur efficace de l'accélération = 33,7 m/ s2.</td>
+</tr>
+</tbody>
+</table>
+
+<p>14.-Valeurs de la DSP en fonction de la fréquence</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th rowspan="2">
+<br/>
+			FRÉQUENCE<br/>
+<br/>
+			Hz</th>
+<th colspan="3">
+<br/>
+			DSP<br/>
+<br/>
+			(m/ s2) 2/ Hz</th>
+</tr>
+<tr>
+<th>
+<br/>
+			Verticale</th>
+<th>
+<br/>
+			Longitudinale</th>
+<th>
+<br/>
+			Latérale</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			10</td>
+<td align="center">
+<br/>
+			20</td>
+<td align="center">
+<br/>
+			3</td>
+<td align="center">
+<br/>
+			10</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			13</td>
+<td align="left"/>
+<td align="left"/>
+<td align="center">
+<br/>
+			10</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			19</td>
+<td align="left"/>
+<td align="center">
+<br/>
+			3</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			20</td>
+<td align="center">
+<br/>
+			20</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			50</td>
+<td align="left"/>
+<td align="center">
+<br/>
+			0,1</td>
+<td align="center">
+<br/>
+			0,1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			100</td>
+<td align="center">
+<br/>
+			0,1</td>
+<td align="left"/>
+<td align="center">
+<br/>
+			0,1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			500</td>
+<td align="center">
+<br/>
+			0,1</td>
+<td align="center">
+<br/>
+			0,1</td>
+<td align="center">
+<br/>
+			0,1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			2 000</td>
+<td align="center">
+<br/>
+			0,01</td>
+<td align="center">
+<br/>
+			0,01</td>
+<td align="center">
+<br/>
+			0,01</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Valeur efficace de l'accélération</td>
+<td align="center">
+<br/>
+			21,3 m/ s2</td>
+<td align="center">
+<br/>
+			11,8 m/ s2</td>
+<td align="center">
+<br/>
+			13,1 m/ s2</td>
+</tr>
+</tbody>
+</table>
+
+<p>APPENDICE 6<br/>
+<br/>
+DES : DISPOSITIF SOUMIS À L'ESSAI</p>
+<p>Un système ou un composant peut tomber sur le sol pendant une manipulation (par exemple au cours de la chaîne de fabrication du constructeur de la voiture). Si un système ou un composant est visiblement endommagé après une chute, il sera remplacé. Mais s'il n'est pas visiblement endommagé, il sera installé dans le véhicule et doit alors fonctionner correctement. Le mode de défaillance de cet essai est la détérioration mécanique (par exemple un condensateur qui se détache à l'intérieur du boîtier d'un module de commande électronique, par suite des fortes accélérations qui apparaissent lorsque le dispositif heurte le sol).</p>
+<p>Essai</p>
+<p>Les pièces qui, de toute évidence, sont endommagées par la chute ne doivent pas être vérifiées (par exemple les projecteurs). Les pièces qui peuvent résister à une chute sans dommages visibles doivent être contrôlées comme suit. Effectuer la séquence d'essai conformément à la norme NF EN 60068-2-32 (02/1994) en utilisant les paramètres donnés ci-dessous :</p>
+<p>-nombre de DSE : 3 ;<br/>
+<br/>
+-nombre de chutes par DSE : 2 ;<br/>
+<br/>
+-hauteur de chute : 1 m de chute libre ou la hauteur de manipulation réelle selon les conventions acceptées<br/>
+<br/>
+-surface d'impact : sol en béton ou plaque en acier ;<br/>
+<br/>
+-orientation du DSE : première chute de chaque DSE à un axe dimensionnel différent, la deuxième chute de DSE selon le même axe mais sur le côté opposé du boîtier ;<br/>
+<br/>
+-mode de fonctionnement du DSE : 1.1 (voir la norme ISO 16750-1 [2006]) ;<br/>
+<br/>
+-température : à convenir entre le client et le fournisseur.</p>
+<p>Examiner visuellement les DSE après leurs chutes</p>
+<p>Aucun dommage caché n'est autorisé. Des dommages mineurs sur le boîtier sont tolérés tant que cela n'affecte pas le fonctionnement du DSE. Son bon fonctionnement doit être démontré après l'essai.<br/>
+<br/>
+L'état fonctionnel doit être de la classe C définie dans la norme ISO 16750-1 (2006).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051879256" datesignatexte="2025-07-07" id="LEGIARTI000051879854" naturetexte="ARRETE" nortexte="INTS2517614A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2025 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

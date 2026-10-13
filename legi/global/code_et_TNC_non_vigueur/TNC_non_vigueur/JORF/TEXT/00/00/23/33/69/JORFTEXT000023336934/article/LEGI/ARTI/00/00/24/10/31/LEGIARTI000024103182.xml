@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024103182</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/10/31/LEGIARTI000024103182.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-06-02</DATE_DEBUT>
+<DATE_FIN>2012-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023336934" date_publi="2011-01-01" date_signature="2010-12-29" ministere="Ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat" nature="ARRETE" nor="BCRE1033945A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 29 décembre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023336934">Arrêté du 29 décembre 2010 fixant l'assignation des dépenses et des recettes des ordonnateurs secondaires des services civils de l'Etat</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 décembre 2010" debut="2011-01-02" fin="2012-01-01" id_txt="LEGITEXT000023407854">Arrêté du 29 décembre 2010 fixant l'assignation des dépenses et des recettes des ordonnateurs secondaires des services civils de l'Etat</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-01-02" etat="MODIFIE" fin="2011-06-02" id="LEGIARTI000023407860" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-06-02" etat="ABROGE" fin="2012-01-01" id="LEGIARTI000024103182" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023336942" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'assignation des dépenses, hors dépenses précisées à l'annexe G, d'ordonnateurs secondaires spécifiques est fixée en annexe F.</p>
+<p>Les ordres de recettes de ces mêmes ordonnateurs, hors recettes des services des douanes et celles précisées à l'annexe G, sont prises en charge par les comptables indiqués en annexe F. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024099596" datesignatexte="2011-05-19" id="LEGIARTI000024100665" naturetexte="ARRETE" nortexte="BCRE1113946A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 19 mai 2011 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000025105668" datesignatexte="2011-12-30" id="LEGIARTI000025125121" naturetexte="ARRETE" nortexte="BCRE1132624A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 30 décembre 2011 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

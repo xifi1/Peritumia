@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000035805798</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/35/80/57/LEGITEXT000035805798.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000035802881</CID>
+<NUM>2017-1470</NUM>
+<NUM_PARUTION>0241</NUM_PARUTION>
+<NUM_SEQUENCE>71</NUM_SEQUENCE>
+<NOR>CPAF1708139D</NOR>
+<DATE_PUBLI>2017-10-14</DATE_PUBLI>
+<DATE_TEXTE>2017-10-12</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-10-15</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0241 du 14 octobre 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000035802881" num="2017-1470"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2017-10-15" fin="2999-01-01" id="LEGITEXT000035805798" num="2017-1470"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000035802898" debut="2017-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035805814" niv="1" url="/LEGI/SCTA/00/00/35/80/58/LEGISCTA000035805814.xml">Chapitre Ier : Dispositions modifiant le décret n° 2005-902 du 2 août 2005 pris pour l'application de l'article 22 bis de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l'état</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035802899" debut="2017-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035805815" niv="1" url="/LEGI/SCTA/00/00/35/80/58/LEGISCTA000035805815.xml">Chapitre II : Dispositions modifiant le décret n° 2005-904 du 2 août 2005 pris pour l'application de l'article 38 bis de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035802900" debut="2017-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035805816" niv="1" url="/LEGI/SCTA/00/00/35/80/58/LEGISCTA000035805816.xml">Chapitre III : Dispositions modifiant le décret n° 2005-900 du 2 août 2005 pris pour l'application de l'article 32-2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000035802901" debut="2017-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035805817" niv="1" url="/LEGI/SCTA/00/00/35/80/58/LEGISCTA000035805817.xml">Chapitre IV : Dispositions transitoires et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

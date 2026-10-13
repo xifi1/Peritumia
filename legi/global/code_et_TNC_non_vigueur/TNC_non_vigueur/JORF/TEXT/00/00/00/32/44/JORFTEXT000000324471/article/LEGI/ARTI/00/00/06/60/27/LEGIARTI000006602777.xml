@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006602777</ID>
+<ANCIEN_ID>RAHEBXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/60/27/LEGIARTI000006602777.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-10-07</DATE_DEBUT>
+<DATE_FIN>1996-03-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000324471" date_publi="1985-11-01" date_signature="1985-10-30" ministere="" nature="DECRET" nor="" num="85-1144" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 85-1144 du 30 octobre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000324471">Décret n° 85-1144 du 30 octobre 1985 relatif à l'amélioration matérielle de l'exploitation agricole et portant modification du décret n° 84-84 du 1er février 1984 concernant l'octroi d'une indemnité annuelle de départ ayant le caractère d'un complément de retraite aux chefs d'exploitation agricole âgés cessant leur activité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-1144 du 30 octobre 1985" debut="1990-10-07" fin="1996-03-17" id_txt="LEGITEXT000006064735">Décret n°85-1144 du 30 octobre 1985 relatif à l'amélioration matérielle de l'exploitation agricole</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-11-01" etat="MODIFIE" fin="1990-10-07" id="LEGIARTI000006602776" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-10-07" etat="ABROGE" fin="1996-03-17" id="LEGIARTI000006602777" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En vue de favoriser la modernisation de leurs exploitations et l'amélioration de leurs conditions de travail, les agriculteurs peuvent bénéficier :<br/>
+<br/>   1° D'aides aux investissements : ces aides sont plus importantes lorsqu'elles sont attribuées dans le cadre d'un plan d'amélioration matérielle de l'exploitation agricole, ci-après dénommé P.A.M. répondant aux conditions du titre 1er ci-dessous ;<br/>
+<br/>   2° D'autres aides à la modernisation.<br/>
+<br/>   Le montant de ces aides peut être modulé selon les zones géographiques mentionnées à l'article 10 du présent décret.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000328141" datesignatexte="1984-02-01" id="JORFTEXT000000328141" naturetexte="DECRET" nortexte="" num="" numtexte="84-84" sens="source" typelien="TXT_SOURCE">Décret 84-84 1984-02-01</LIEN>
+<LIEN cidtexte="JORFTEXT000000324471" datesignatexte="1985-10-30" id="LEGIARTI000006602798" naturetexte="DECRET" nortexte="" num="10" numtexte="85-1144" sens="source" typelien="CITATION">Décret n°85-1144 du 30 octobre 1985 - art. 10 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000324471" datesignatexte="1985-10-30" id="LEGIARTI000006602782" naturetexte="DECRET" nortexte="" num="2" numtexte="85-1144" sens="cible" typelien="CITATION">Décret n°85-1144 du 30 octobre 1985 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000351565" datesignatexte="1990-10-01" id="LEGIARTI000006775430" naturetexte="DECRET" nortexte="AGRS9000877D" num="1" numtexte="90-902" sens="source" typelien="MODIFICATION">Décret n°90-902 du 1 octobre 1990 - art. 1 () JORF 7 octobre 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000558907" datesignatexte="1996-03-15" id="LEGIARTI000006605013" naturetexte="DECRET" nortexte="AGRD9502507D" num="3" numtexte="96-205" sens="source" typelien="ABROGATION">Décret n°96-205 du 15 mars 1996 - art. 3 (V) JORF 17 mars 1996</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006591589" naturetexte="CODE" nortexte="" num="R344-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. R344-1 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural R344-1</LIEN>
+</LIENS>
+</ARTICLE>

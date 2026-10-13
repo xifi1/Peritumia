@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047953586</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/95/35/LEGIARTI000047953586.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2222-02-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032036363" date_publi="2016-02-12" date_signature="2016-01-29" ministere="Ministère des affaires étrangères et du développement international" nature="ARRETE" nor="MAEA1602038A" num="" num_parution_jo="0036">
+<TITRE_TXT c_titre_court="Arrêté du 29 janvier 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032036363">Arrêté du 29 janvier 2016 fixant les règles générales d'organisation, la nature et le programme des épreuves des concours externe et interne de secrétaire des systèmes d'information et de communication de 2e classe</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 janvier 2016" debut="2016-02-13" fin="2999-01-01" id_txt="LEGITEXT000032043311">Arrêté du 29 janvier 2016 fixant les règles générales d'organisation, la nature et le programme des épreuves des concours externe et interne de secrétaire des systèmes d'information et de communication de 2e classe</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-02-13" fin="2999-01-01" id="LEGISCTA000032043323">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2016-02-13" etat="ABROGE_DIFF" fin="2222-02-22" id="LEGIARTI000032043343" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2222-02-22" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000047953586" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032036387" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 3 de l’arrêté du 8 août 2023 (NOR : EAEA2318003A), ces dispositions entrent en vigueur à compter de la date de publication du prochain arrêté autorisant l'ouverture des concours externe et interne pour l'accès au grade de secrétaire des systèmes d'information et de communication de 2e classe.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">ANNEXES<br/>
+ANNEXE I<br/>
+PROGRAMME DES ÉPREUVES<br/>
+I. - Deuxième épreuve d'admissibilité<br/>
+A. - Programme commun aux deux options<br/>
+1. Gestion de projet</p>
+<p>Organisation :<br/>
+Démarche de conduite de projet (1) ; notions de maîtrise d'ouvrage (MOA) et de maîtrise d'œuvre (MOE).<br/>
+Outil de planification (Gantt) : tâches professionnelles, jalons, livrables…<br/>
+Budgétisation : gestion des ressources humaines, matérielles et logicielles.<br/>
+Gestion des commandes ; fournisseurs, prestataires externes…<br/>
+Répartition des tâches professionnelles : découpage fonctionnel et définition des interfaces.<br/>
+Revues de projet.<br/>
+Gestion collaborative informatisée de projets.<br/>
+Documentation :<br/>
+Documents de suivi de projet.<br/>
+Outils de génération de documentation logicielle.<br/>
+Outils de suivi des versions (versioning).<br/>
+Documents techniques (NFX 60-200) (2) : Documentation d'exploitation et de maintenance : documents techniques à remettre aux utilisateurs de biens durables à usage industriel et professionnel…</p>
+<p align="center">2. Développement logiciel</p>
+<p>Principes de base :<br/>
+Organisation des fichiers dans un projet logiciel ; chaîne de développement (préprocesseur, compilateur, éditeur de lien, chargeur, etc.).<br/>
+Stockage sur mémoire de masse et exécution (runtime) d'un programme : zone de code, zones mémoire, etc.<br/>
+Représentation et codage des informations : bases de calcul (2,10,16), types scalaires, réels, caractères, etc.<br/>
+Gestion mémoire : adresse/valeur, pointeurs, variables statiques, allocations automatique et dynamique (pile/tas), etc.<br/>
+Variables ; durée de vie, visibilité.<br/>
+Organisation des programmes : point d'entrée et arguments de la ligne de commande, prototypes, fonctions, paramètres, valeur de retour.<br/>
+Variables d'environnement.<br/>
+Flux d'entrée et de sortie de base : terminaux, fichiers, réseau, etc. (spécifications POSIX).<br/>
+Algorithmique :<br/>
+Structures fondamentales : enchaînements, alternatives, itérations, etc.<br/>
+Représentation graphique (organigrammes).<br/>
+Manipulations de texte (chaînes de caractères).<br/>
+Algorithmes de tri/de recherche.<br/>
+Modèle canonique de gestion d'E/S :</p>
+<p>- ouvrir, lire, écrire, fermer.</p>
+<p>Bibliothèque standard (ANSI C).<br/>
+Structure et gestion des données :<br/>
+Types dérivés : tableaux, énumérations, enregistrements.<br/>
+Structures de données et méthodes d'accès directe et/ou indirecte :</p>
+<p>- liste, file, pile, tableau, etc.</p>
+<p>Structures dynamiques : listes chaînées.<br/>
+Formats de fichier : texte (human readable), binaire.<br/>
+Formats multimédia (image, vidéo, son…).<br/>
+Techniques de cryptage et de compression des données.<br/>
+Bases de données : différents types (relationnelles, objets…), organisation et techniques de mise à jour (tables, liens, MCD, requêtes…).<br/>
+Bases de données : liaison et communication avec une application logicielle (MySQL, SQLite…).<br/>
+Programmation procédurale :<br/>
+Manipulations de données ( quoi ) en pseudo-langage.<br/>
+Transcription d'algorithmes ( comment ) en pseudo-langage.<br/>
+Développement de programmes console avec gestion des arguments de la ligne de commande.<br/>
+Réalisation :<br/>
+Connaissance des langages de programmation (java, PHP et javascript).<br/>
+Outils d'aide à la conception, la réalisation et la validation des applications informatiques (atelier de génie logiciel, outils de test, etc.).<br/>
+Concepts des langages orientés objet et applets.<br/>
+Langages de programmation :<br/>
+Utilisation d'un langage objet (Java, javascript, php).<br/>
+SQL.<br/>
+Web statique : HTML/XML.<br/>
+Langages graphiques par flux de données (simulation et instrumentation virtuelle).<br/>
+Outils de génération de code :<br/>
+Atelier de génie logiciel (AGL).<br/>
+Gestionnaire de projets logiciels (make).<br/>
+Outils RAD, générateurs d'IHM, boîtes de dialogue standards.<br/>
+Génération de bibliothèques statiques et/ou dynamiques.<br/>
+Chaînes de développement croisé.<br/>
+Programmation événementielle :<br/>
+Gestion des événements, signaux et interruptions.<br/>
+Environnement multitâche : traitements parallèles (thread, sémaphores, tubes…).<br/>
+Environnement temps réel : espace utilisateur, espace noyau, etc.<br/>
+Applications multi-fenêtres.<br/>
+Qualité logicielle :<br/>
+Gestion des erreurs/exceptions.<br/>
+Documentation des programmes.<br/>
+Intégration logicielle.<br/>
+Outils de déverminage<br/>
+Procédures de test et de stress.</p>
+<p align="center">3. Solutions constructives des systèmes d'information</p>
+<p>Architecture matérielle du traitement de l'information :<br/>
+Constituants d'un système de traitement de l'information.<br/>
+Complexes (logiques et/ou analogiques).<br/>
+Circuits mémoire (RAM, flash...), mémoires de masse.<br/>
+Traitement logiciel des E/S :<br/>
+Modes d'accès : scrutation, interruption, DMA.<br/>
+Pilotes (driver).<br/>
+Bibliothèques de composants réutilisables.<br/>
+Structures matérielles des E/S :<br/>
+Détecteurs/capteurs industriels : position, vitesse, accélération…<br/>
+Capteurs et périphériques multimédia : écrans, caméras, micros, hauts parleurs…<br/>
+Conditionnement et traitement du signal : amplification, filtrage analogique et numérique, compression.<br/>
+Conversion de données : échantillonnage, CAN/CNA, CODEC.<br/>
+Adaptation de niveau et de puissance (BF et HF).<br/>
+Préactionneurs industriels.<br/>
+Supervision d'un process :<br/>
+Supervision passive (surveillance) ou active (contrôle-commande).<br/>
+Mesures (gestion d'E/S).<br/>
+Journalisation (log), alarmes.<br/>
+Sécurité des informations :<br/>
+Locaux, sécurité physique, sécurité logique.<br/>
+Informatique distribuée, infonuagique (cloud computing).<br/>
+Architectures durcies : alimentations redondantes...<br/>
+Disques logiques et volumes.<br/>
+Solutions de stockage : RAID, SAN, NAS...<br/>
+Adaptation de l'énergie :<br/>
+Alimentations autonomes, onduleurs.<br/>
+Gestion de l'énergie.</p>
+<p align="center">4. Systèmes d'exploitation</p>
+<p>Notions fondamentales :<br/>
+Caractéristiques et critères de choix d'un système d'exploitation.<br/>
+Système de droits des utilisateurs.<br/>
+Administration système : shell scripts.<br/>
+Ergonomie des interfaces graphiques.<br/>
+S.E. multi-tâches professionnelles :<br/>
+Processus lourds/légers, diagramme des états d'une tâche.<br/>
+Accès concurrents aux ressources partagées, section critique, exclusion mutuelle.<br/>
+Règles d'échange de données : modèles producteur/consommateur, modèle lecteur/rédacteur.<br/>
+Ordonnancement des processus.<br/>
+Méthodes de synchronisation des tâches professionnelles.<br/>
+Communications interprocessus (IPC).<br/>
+Gestion des entrées/sorties.<br/>
+Machines virtuelles :<br/>
+Installation/configuration.<br/>
+MV parallèles/MV applicatives.<br/>
+Simulateurs.<br/>
+Programmation réseau concept client/serveur :<br/>
+Sockets POSIX.<br/>
+Systèmes d'exploitation réseau :<br/>
+Sécurisation des réseaux.<br/>
+Administration réseau.<br/>
+Interopérabilité en environnement hétérogène.<br/>
+Qualité de service (QoS) : buts, moyens techniques…<br/>
+Applications utilisateur :<br/>
+Protocoles applicatifs : telnet, FTP, etc.<br/>
+Messagerie : SMTP, POP, etc.<br/>
+Applications du web : HTTP, etc.<br/>
+Réseaux virtuels (VPN).<br/>
+Services web :<br/>
+Principes des environnements distribués.<br/>
+Standards et protocoles.</p>
+<p align="center">B. - Programme propre à l'option conception logicielle<br/>
+1. Modélisation</p>
+<p>Modélisation orientée objet :<br/>
+Paradigme objet, concepts : abstraction de données, objets, classes, généralisation, spécialisation, interfaces et implémentations, niveaux de protection.<br/>
+Caractérisation des objets : identité, état, comportement.<br/>
+Communication entre objets, catégories de messages : constructeurs, destructeurs, sélecteurs, modificateurs, itérateurs.<br/>
+Synchronisation des messages : synchrone, asynchrone…<br/>
+Relations entre classes : association, agrégation, composition.<br/>
+Représentation UML :<br/>
+Démarche d'élaboration d'un modèle, formalisme.<br/>
+Liste des acteurs, cas d'utilisation.<br/>
+Diagrammes de séquences.<br/>
+Diagrammes d'états-transitions.<br/>
+Spécificités UML :<br/>
+Diagrammes de déploiement.<br/>
+Diagrammes de classes et/ou d'objets.</p>
+<p align="center">C. - Programme propre à l'option infrastructures des systèmes d'information et de communication<br/>
+1. Réseaux, télécommunications et modes de transmission</p>
+<p>Concepts fondamentaux de la transmission :<br/>
+Supports de transmission filaires :<br/>
+Technologie des câbles et de la connectique/normalisation.<br/>
+Caractéristiques (impédance caractéristique, atténuation, bande passante, diaphonie, etc.).<br/>
+Supports de transmission optiques :<br/>
+Technologie des fibres et des connecteurs.<br/>
+Transducteurs optiques modes de propagation.<br/>
+Concepts fondamentaux des réseaux :<br/>
+Télécommunications, architecture (architecture des réseaux de télécommunications).<br/>
+Types de réseaux : du PAN au WAN.<br/>
+Topologies (bus, étoile, etc.).<br/>
+Equipements réseau : connecteur, carte réseau, commutateur, pont, routeur, etc.<br/>
+Modèles de référence (OSI, etc.).<br/>
+Classification et critères déterminants de choix.<br/>
+Modèle en couches et protocoles de l'Internet : IP, ICMP, ARP, UDP, TCP, etc.<br/>
+Internet - intranet - extranet :<br/>
+Principes de fonctionnement et d'utilisation, protocoles.<br/>
+Approche des techniques : HTTP, HTML, XML, URL, DNS.<br/>
+Serveurs web, pare-feu, proxy, FTP, etc.<br/>
+Réseaux et sous-réseaux, plan d'adressage.<br/>
+Types d'accès.<br/>
+Identifiant de session.<br/>
+Sécurité internet et intranet : filtres, firewalls, proxies, DMZ.<br/>
+Translation d'adresse, IPSec, SSH, SSL, SHTTP, etc.<br/>
+Gestion de la mobilité et du nomadisme, accès distants.<br/>
+Protocoles de bas niveau :<br/>
+Synchrone/asynchrone, half/full duplex, bipoint/multipoints…<br/>
+Liaisons RS232C, RS485,, rj45, rj11, SPI, etc.<br/>
+Configuration matérielle/logicielle.<br/>
+Transmission sans fil :<br/>
+Type IEEE 802.15.x bluetooth.<br/>
+Type IEEE 802.11 wifi, zigbee, etc.<br/>
+Télécommunication :<br/>
+RTC.<br/>
+De l'ADSL au FTTH.<br/>
+Téléphonie/vidéo sur IP.<br/>
+TNT, radio numérique, réception satellite.<br/>
+Réseaux locaux industriels (RLI) :<br/>
+Ethernet, Ethernet industriel temps réel, CAN, I2C, ASI, etc.<br/>
+Configuration matérielle/logicielle.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032036363" datesignatexte="2016-01-29" id="JORFTEXT000032036363" naturetexte="ARRETE" nortexte="MAEA1602038A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 29 janvier 2016</LIEN>
+<LIEN cidtexte="JORFTEXT000047952284" datesignatexte="2023-08-08" id="LEGIARTI000047953095" naturetexte="ARRETE" nortexte="EAEA2318003A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 août 2023 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045561364</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/56/13/LEGIARTI000045561364.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-04-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000045551195" date_publi="2022-04-13" date_signature="2022-04-04" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAD2208266A" num="" num_parution_jo="0087">
+<TITRE_TXT c_titre_court="Arrêté du 4 avril 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000045551195">Arrêté du 4 avril 2022 relatif à des moyens d'identification électronique immatériels mis à disposition des professionnels, personnes physiques des secteurs sanitaire, social et médico-social pour l'utilisation des services numériques en santé</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 avril 2022" debut="2022-04-14" fin="2999-01-01" id_txt="LEGITEXT000045561341">Arrêté du 4 avril 2022 relatif à des moyens d'identification électronique immatériels mis à disposition des professionnels, personnes physiques des secteurs sanitaire, social et médico-social pour l'utilisation des services numériques en santé</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-04-14" fin="2999-01-01" id="LEGISCTA000045561349">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-04-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045561364" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000045551218" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE</p>
+<p>
+<br clear="none"/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>SOMMAIRE</p>
+<p>1. Pro Santé Connect<br clear="none"/>
+1.1. Qu'est-ce que PSC ?<br clear="none"/>
+1.2. Qu'est-ce qu'un Fournisseur de service et un Fournisseur de données ?<br clear="none"/>
+1.3. Documentation et liens utiles<br clear="none"/>
+2. Le référentiel PSC<br clear="none"/>
+2.1. Objet du référentiel<br clear="none"/>
+2.2. Destinataires du document<br clear="none"/>
+2.3. Portée des exigences et recommandations du référentiel<br clear="none"/>
+2.4. Eligibilité à PSC et procédure de candidature<br clear="none"/>
+2.5. Modalités de raccordement technique<br clear="none"/>
+2.6. Bac à Sable<br clear="none"/>
+2.7. Production<br clear="none"/>
+2.8. Paramétrage des requêtes<br clear="none"/>
+2.9. Utilisation des données du jeton<br clear="none"/>
+2.10. Gestion et fusion des comptes avec d'autres systèmes d'authentification électronique<br clear="none"/>
+2.11. Déconnexion<br clear="none"/>
+2.12. Sécurité<br clear="none"/>
+2.13. Identité visuelle<br clear="none"/>
+3. Glossaire</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC XX</td>
+<td align="left">L'ensemble des exigences du référentiel est identifiable par un encadré gris</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Il est à noter que la numérotation des exigences du référentiel PSC est faite de manière à garantir l'absence de renumérotation. Ainsi en cas de publication d'une nouvelle version du référentiel et de l'ajout de nouvelles exigences, ces dernières seront numérotées de manière incrémentale par rapport aux exigences préexistantes.</p>
+<p>1. Pro Santé Connect<br clear="none"/>
+1.1. Qu'est-ce que PSC ?</p>
+<p>Pro Santé Connect (PSC) est le fédérateur d'identités des professionnels des secteurs sanitaire, médico-social et social enregistrés au Répertoire partagé des professionnels de santé (RPPS). Ce service socle est proposé par l'Agence du numérique en santé (ANS).<br clear="none"/>
+Il leur offre une manière simple, sécurisée et unifiée de se connecter à tous leurs services numériques en santé, en pouvant passer de l'un à l'autre de manière particulièrement fluide.<br clear="none"/>
+Ces derniers peuvent implémenter gratuitement ce service socle basé sur des technologies standardisées. PSC leur permet :</p>
+<p>- une sécurisation de l'identification électronique des professionnels, protégeant les données de santé éventuellement traitées, et leur garantissant une conformité réglementaire sur le niveau de garantie de l'identification électronique de leurs usagers professionnels ;<br clear="none"/>
+- un engagement de leurs utilisateurs, familiers de ce mode d'identification électronique communs à de nombreux services ;<br clear="none"/>
+- de récupérer les attributs de l'identité sectorielle (profession, savoir-faire, situation d'exercice, …) ce qui leur permet notamment :<br clear="none"/>
+- de les référencer dans leur version la plus récente, en certifiant au passage l'identité professionnelle nationale dans le compte de l'utilisateur professionnel de leur service ;<br clear="none"/>
+- d'automatiser leur contrôle d'accès sur certains attributs professionnels (profession, activités, etc.) ;<br clear="none"/>
+- l'échange de données entre fournisseurs de données et fournisseurs de service, au travers des interfaces de programmation d'application (API) Pro Santé Connectées.</p>
+<p>A compter du 1er janvier 2023, l'implémentation de PSC sera obligatoire pour les services numériques en santé nationaux, territoriaux, ainsi que pour les services locaux qui y sont fortement intégrés.<br clear="none"/>
+PSC a fait l'objet d'une homologation RGS.<br clear="none"/>
+PSC est un service de haute disponibilité, redondé sur plusieurs environnements. Des plans de continuité d'activité et de reprise d'activité à forts niveaux d'exigences sont définis. L'hébergement est assuré par un Organisme d'Importance Vitale qui est en mesure d'apporter les réponses à cette contrainte aussi bien en ce qui concerne l'architecture technique qu'au niveau organisationnel.</p>
+<p>1.2. Qu'est-ce qu'un Fournisseur de service et un Fournisseur de données ?</p>
+<p>Par Fournisseur de Service (FS) est désignée toute personne morale immatriculée dans l'Union européenne, fournissant un service numérique à des utilisateurs professionnels intervenant dans les secteurs sanitaire, médico-social et social, et habilitée à utiliser Pro Santé Connect conformément aux CGU.<br clear="none"/>
+Par Fournisseur de Données (FD) est désignée toute personne morale immatriculée dans l'Union européenne, fournissant à des FS, via un mécanisme impliquant Pro Santé Connect, des données supplémentaires à celles du jeton Pro Santé Connect, relatives à des utilisateurs professionnels intervenant dans les secteurs sanitaire, médico-social et social, et habilitée à utiliser Pro Santé Connect conformément aux CGU.</p>
+<p>1.3. Documentation et liens utiles</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="left">Documentation juridique</td>
+<td align="left">Article L. 1470-3 du code de la santé publique :
+			<p>
+https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043497483?init=true&amp;page=1&amp;query=Article+L.1470-3+&amp;searchField=ALL&amp;tab_selection=all
+</p>
+			Règlement eIDAS : https://www.ssi.gouv.fr/administration/reglementation/confiance-numerique/le-reglement-eidas/
+</td>
+</tr>
+<tr>
+<td align="left">Plateforme API.Gouv</td>
+<td align="left">
+<p>
+https://api.gouv.fr/les-api/api-pro-sante-connect
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Référentiels PGSSI-S sur l'identification électronique</td>
+<td align="left">
+<p>
+https://esante.gouv.fr/offres-services/pgssi-s/espace-de-publication
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Référentiel d'interopérabilité</td>
+<td align="left">
+<p>
+https://esante.gouv.fr/services/referentiels/ci-sis/espace-publication/couche-transport
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">MOS/NOS</td>
+<td align="left">
+<p>
+https://esante.gouv.fr/services/referentiels/ci-sis/espace-publication/couche-transport
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Plateforme IGC Santé</td>
+<td align="left">
+<p>
+https://pfc.eservices.esante.gouv.fr/
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Documentation technique de PSC</td>
+<td align="left">
+<p>
+https://industriels.esante.gouv.fr/produits-et-services/pro-sante-connect/documentation-technique
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Conditions Générales d'Utilisation de PSC</td>
+<td align="left">
+<p>
+https://industriels.esante.gouv.fr/produits-et-services/pro-sante-connect/conditions-generale-d-utilisation-pro-sante-connect
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Charte graphique de PSC</td>
+<td align="left">
+<p>
+https://industriels.esante.gouv.fr/produits-et-services/pro-sante-connect/charte-graphique-pro-sante-connect
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Services raccordés à PSC</td>
+<td align="left">
+<p>
+https://esante.gouv.fr/securite/e-cps/services-raccordes-a-pro-sante-connect
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">OpenID</td>
+<td align="left">
+<p>
+https://openid.net/connect/
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Implémentations OIDC</td>
+<td align="left">
+<p>
+https://openid.net/developers/certified/
+</p>
+</td>
+</tr>
+<tr>
+<td align="left">Client-Initiated Backchannel Authentication</td>
+<td align="left">
+<p>
+https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>2. Le référentiel PSC<br clear="none"/>
+2.1. Objet du référentiel</p>
+<p>Le référentiel PSC décrit les exigences à respecter et apporte des préconisations pour un fournisseur de service (FS) ou un fournisseur de données (FD) souhaitant implémenter PSC.</p>
+<p>2.2. Destinataires du document</p>
+<p>Le référentiel PSC s'adresse aux FS et aux FD voulant implémenter le fédérateur de moyens d'identité électroniques PSC.</p>
+<p>2.3. Portée des exigences et recommandations du référentiel</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>EXIGENCE</th>
+<th>Applicable aux FS</th>
+<th>Applicable aux FD</th>
+</tr>
+<tr>
+<td align="center">EXI PSC 01</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 02</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 03</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 04</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 05</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 06</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 07</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 08</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 09</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 10</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 11</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 12</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 13</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 14</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 15</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 16</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 17</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 18</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 19</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 20</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 21</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 22</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 23</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 24</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 25</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 26</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 27</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 28</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 29</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 30</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 31</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 32</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">EXI PSC 33</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">RECO PSC 01</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">RECO PSC 02</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">RECO PSC 03</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">RECO PSC 04</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+<tr>
+<td align="center">RECO PSC 05</td>
+<td align="center">Oui</td>
+<td align="center">Oui</td>
+</tr>
+<tr>
+<td align="center">RECO PSC 06</td>
+<td align="center">Oui</td>
+<td align="center">Non</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>2.4. Eligibilité à PSC et procédure de candidature</p>
+<p>Pour intégrer PSC, le FS et le service doivent satisfaire plusieurs prérequis, détaillés ci-après.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 01</td>
+<td align="left">Le Fournisseur de Service DOIT être une personne morale (entreprise, association, groupement d'intérêt économique, etc.) de droit privé ou public, immatriculée dans l'Union Européenne</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 02</td>
+<td align="left">Le Fournisseur de Service DOIT s'engager à ne pas prononcer des propos ou proposer des contenus contrevenant aux droits d'autrui ou à caractère diffamatoire, injurieux, obscène, offensant, violent ou incitant à la violence, politique, raciste ou xénophobe et de manière générale tous propos ou contenus contraires à l'objet du service, aux lois et règlements en vigueur, aux droits des personnes ou aux bonnes mœurs</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 03</td>
+<td align="left">Le service DOIT être proposé en langue française</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 04</td>
+<td align="left">Le service DOIT proposer à des utilisateurs professionnels intervenant dans les secteurs sanitaire, médico-social et social, des fonctionnalités qui nécessitent leur identification électronique</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 05</td>
+<td align="left">Le Fournisseur de Service DOIT respecter la loi du 6 janvier 1978, dite Informatique et Libertés , ainsi que le Règlement Général sur la Protection des Données (RGPD) en particulier en ce qui concerne l'information des utilisateurs</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 06</td>
+<td align="left">Le service DOIT, lorsqu'il traite de données de santé, assurer leur confidentialité et leur intégrité, tout en assurant leur hébergement par un hébergeur agréé ou certifié HDS</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Pour candidater, le FS remplit un dossier, dans le cadre d'un parcours qui commence sur API.gouv.fr où il fournit plusieurs documents, en particulier :</p>
+<p>- un extrait K bis de la personne morale portant le service, responsable du traitement de données du service, ou toute pièce justifiant l'identité de l'organisme demandeur et son immatriculation au niveau européen ou international ;<br clear="none"/>
+- un descriptif du service, indiquant le nom du traitement de données, ses finalités, ainsi qu'une description du type d'utilisateurs professionnels par codes (nomenclatures NOS - TRE_G15, TRE_R94, TRE_R95, TRE_R291), ainsi que les modalités prévues en termes de gestion des contrôles d'accès ;<br clear="none"/>
+- fournir le nom public du service, le logo du service et un descriptif d'une ligne du service, en vue de leur mention sur les pages de l'ANS (1) et de l'application mobile e-CPS listant les FS raccordés à PSC. Cette mention est obligatoire pour implémenter le service PSC ;<br clear="none"/>
+- fournir une adresse générique du délégué à la protection des données du FS, ainsi que le nom actuel du titulaire du poste ;<br clear="none"/>
+- fournir une adresse générique du contact opérationnel pour tout besoin d'échange entre le FS et PSC, ainsi que le nom actuel du titulaire du poste.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 07</td>
+<td align="left">Le Fournisseur de Service DOIT prévenir l'ANS dans le cas où le service ne serait plus conforme à une des exigences du présent Référentiel et/ou en cas de changement dans les informations qui ont été déclarées lors de la candidature au raccordement à Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>En cas de modifications ayant pour impact de ne plus respecter les exigences du présent référentiel, PSC se réserve le droit de bloquer l'accès du FS à PSC.<br clear="none"/>
+L'ANS se réserve le droit d'auditer les FS selon les conditions énoncées dans les CGU.</p>
+<p>2.5. Modalités de raccordement technique</p>
+<p>Pour être raccordé, le FS remplit un dossier, dans le cadre d'un parcours qui commence sur API.gouv.fr où il fournit, en particulier :</p>
+<p>- une URL de redirection (callback endpoint) et une URL de déconnexion (logout endpoint) de test ;<br clear="none"/>
+- une URL de redirection (callback endpoint) et une URL de déconnexion (logout endpoint) de production.</p>
+<p>Le protocole OpenID Connect (OIDC) (2) est au cœur du fonctionnement de PSC. C'est une surcouche d'identification au protocole OAuth 2.0 (3). Il permet à des Clients (ici, les FS) d'accéder à l'identité des utilisateurs finaux (les professionnels intervenant en santé) par l'intermédiaire d'un fédérateur de fournisseur d'identité, PSC.<br clear="none"/>
+Un FS est considéré comme un client OpenID Connect s'il implémente le standard OpenID. Il est préférable d'utiliser une implémentation proposée dans une librairie certifiée par la fondation OpenID plutôt que d'en développer une spécifiquement pour le service.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 08</td>
+<td align="left">Le Fournisseur de Service DOIT être client OpenID Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>La liste des implémentations certifiées par la fondation OpenID Connect est disponible sur le site officiel.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">RECO PSC 01</td>
+<td align="left">Le Fournisseur de Service DEVRAIT utiliser une implémentation parmi celles qui sont certifiées par la fondation OpenID Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Le protocole OpenID Connect définit 3 appels REST faits par le FS, et 5 endpoints, un du côté FS, et quatre du côté PSC.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 09</td>
+<td align="left">Le Fournisseur de Service DOIT respecter les flux standards OpenID</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>PSC implémente le flux standard OpenID flux code d'autorisation . Lorsque le professionnel de santé clique sur le bouton d'authentification du FS, le flux est le suivant :</p>
+<p>- le FS fait une redirection vers le endpoint d'autorisation de PSC avec son client id et son url de redirection. PSC redirige alors le professionnel intervenant en santé vers sa mire d'authentification. Si l'utilisateur se connecte correctement, PSC renvoie un code d'autorisation au FS ;<br clear="none"/>
+- le FS fait un appel vers le token endpoint du provider avec le code d'autorisation reçu, et authentifie cette requête avec son client id et son client secret. PSC retourne un token d'accès (une chaîne de caractères encodés en base64), un token id (sous la forme d'un Json Web Token), et un token de rafraichissement (une chaîne de caractères en base64) ;<br clear="none"/>
+- le FS fait un appel vers l'endpoint ‘UserInfo'de PSC avec le token d'accès reçu, et PSC renvoie les informations de l'utilisateur au FS.</p>
+<p>Au cours de l'année 2022, PSC implémentera le flux OpenID Client Initiated Backchannel Authentication (CIBA).</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 10</td>
+<td align="left">Le Fournisseur de Service DOIT utiliser les flux OpenID définis par Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Dans le cadre de la gestion de session PSC il est offert au FS la possibilité de rafraichir son jeton d'accès grâce au endpoint refresh, conformément à la norme OpenID, afin de maintenir la validité du jeton d'accès pendant toute la période où l'utilisateur est actif sur le service.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 11</td>
+<td align="left">Le Fournisseur de Service DOIT rafraîchir périodiquement les informations d'authentification auprès de Pro Santé Connect uniquement lorsque l'utilisateur utilise activement son service</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>L'ANS pourra étudier à titre d'exception la levée de cette exigence dans le cadre de demandes et de situations justifiées.</p>
+<p>2.6. Bac à Sable</p>
+<p>Les tests sur l'environnement PSC dit Bac à Sable permettent de valider le bon déroulé de la cinématique d'authentification à l'aide d'identités de test basée sur le flux standard OpenID.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 12</td>
+<td align="left">Le Fournisseur de Service DOIT avoir testé avec succès son service avec les endpoints de Pro Santé Connect Bac à Sable, préalablement à toute connexion à la production</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 13</td>
+<td align="left">Le Fournisseur de Service DOIT donner accès à l'ANS à son service de test</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>La vérification de ces exigences conditionne la délivrance des éléments nécessaires à l'accès à PSC Production.</p>
+<p>2.7. Production</p>
+<p>Sur l'environnement de Production, la cinématique d'authentification doit également respecter le flux standard OpenID.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 14</td>
+<td align="left">Le Fournisseur de Service DOIT contacter les endpoints de Pro Santé Connect Production</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>2.8. Paramétrage des requêtes</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 15</td>
+<td align="left">Le Fournisseur de Service DOIT paramétrer ses requêtes de token (token ID, token d'accès, token UserInfo) suivant le standard OpenID</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Comme la norme ne prévoit pas aujourd'hui de mesures techniques particulières pour préciser le niveau d'authentification souhaité, PSC utilise le claim optionnel acr (4) de la norme OpenID Connect. Pour le FS, cela veut dire remplir acr_values lors de la demande d'authentification.<br clear="none"/>
+Au sujet de acr_values, on notera que c'est, selon la norme, un voluntary claim qui théoriquement traduit une préférence et non une exigence. Cependant, ce champ est nécessaire à l'utilisation de PSC.<br clear="none"/>
+Actuellement, PSC n'accepte que eidas1 .<br clear="none"/>
+Dans le cadre d'évolution future, il est envisagé que PSC acceptera aussi eidas2 . Actuellement, PSC est conforme à la réglementation en vigueur (référentiel PGSSI-S sur l'identification électronique des acteurs de santé personnes physiques).</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 16</td>
+<td align="left">Le Fournisseur de Service DOIT utiliser le paramètre acr_values lors de la demande d'authentification avec la valeur eidas1 </td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>PSC propose au FS un ensemble d'informations professionnelles de référence sur l'utilisateur identifié électroniquement. Afin de simplifier son usage par un FS, PSC propose ces traits dans un scope : scope_all<br clear="none"/>
+Si un FS envoie une valeur de scope autre que les scopes attendus, PSC retournera un message d'erreur.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 17</td>
+<td align="left">Le Fournisseur de Service DOIT paramétrer ses requêtes d'autorisation avec les scopes “openid” et “scope_all”</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>2.9. Utilisation des données du jeton</p>
+<p>L'identité du professionnel intervenant en santé fournie dans scope_all est issue du répertoire sectoriel de référence RPPS. Chaque professionnel y est enregistré avec un identifiant national unique, l'idNat_PS (5), qui sera bientôt quasi exclusivement sous le format chiffre 8 + N° RPPS. Le numéro RPPS est un identifiant pérenne, constitué de 11 caractères non significatifs (numéro d'ordre sur 10 caractères + clé de Luhn sur 1 caractère).</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 18</td>
+<td align="left">Le Fournisseur de Service DOIT utiliser le champ SubjectNameID pour récupérer l'identifiant unique de l'identité, et référencer cet identifiant dans sa traçabilité interne</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>PSC propose un service d'identification électronique des utilisateurs professionnels. Il ne constitue pas un fournisseur d'autorisations d'accès à tel ou tel service, ou telles ou telles données.<br clear="none"/>
+Il appartient à chaque FS, sous sa propre responsabilité, de mettre en place des contrôles d'accès pour ses utilisateurs. Ces dernières peuvent par exemple être gérées par des administrateurs locaux ou les personnes directement concernées par les données (patients, professionnels, etc.). Ils peuvent également être automatisés sur la base d'attributs de l'identité sectorielle (profession, savoir-faire, situation d'exercice…) fournis par PSC.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">RECO PSC 02</td>
+<td align="left">Le Fournisseur de Service PEUT mettre en place un contrôle d'accès sur des attributs de l'identification électronique (profession, secteur d'activité, etc.) issus du jeton Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>A toutes fins utiles, il est fréquent que des services utilisent la profession ou le rôle professionnel (nomenclatures NOS - TRE_G15, TRE_R94, TRE_R95, TRE_R291) ou d'autres éléments de la nomenclature MOS (6)/NOS utilisée par l'ANS et véhiculée dans le scope_all.<br clear="none"/>
+Pour gérer les cas de mésusages éventuels, il est fortement recommandé que le service mette en œuvre un mécanisme de blocage des utilisateurs indélicats.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">RECO PSC 05</td>
+<td align="left">Le Fournisseur de Service PEUT mettre en place un mécanisme de blocage des utilisateurs indélicats</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>2.10. Gestion et fusion des comptes avec d'autres systèmes d'authentification électronique</p>
+<p>Un FS dispose généralement de systèmes d'identification électroniques préexistants et/ou complémentaires à PSC. Il peut les maintenir s'ils sont conformes aux référentiels sur l'identification électroniques. La fusion des comptes doit alors être effectuée.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">RECO PSC 03</td>
+<td align="left">Le Fournisseur de Service PEUT utiliser d'autres systèmes d'identification électronique que Pro Santé Connect, notamment pour permettre à des utilisateurs professionnels non encore enregistrés au RPPS d'accéder au service, et/ou de palier à des indisponibilités de Pro Santé Connect ou de connexion réseau</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 19</td>
+<td align="left">Le Fournisseur de Service DOIT alors fusionner ses comptes autour de l'identifiant pivot RPPS, afin de permettre à ses utilisateurs de ne garder qu'un seul compte dans l'outil, quel que soit leur modalité de connexion</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">RECO PSC 04</td>
+<td align="left">Pour les cas où la gestion du compte utilisateur ne disposaient pas auparavant du numéro RPPS enregistré, le Fournisseur de Service PEUT demander à l'utilisateur final de se connecter avec Pro Santé Connect et une des autres modalités de connexion disponibles successivement afin d'effectuer l'appariement autour de l'identifiant pivot RPPS</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>L'identifiant Adeli peut également être utilisé en transitoire pour les professionnels qui n'ont pas encore migré sur un identifiant RPPS.</p>
+<p>2.11. Déconnexion</p>
+<p>Déconnexions par l'utilisateur au service et à PSC<br clear="none"/>
+PSC implémente la section sur la déconnexion en cours de spécification dans la norme OpenID Connect (7). La cinématique globale est la suivante :<br clear="none"/>
+1. L'utilisateur clique sur un lien de déconnexion présenté par le FS ;<br clear="none"/>
+2. Le FS doit déconnecter l'utilisateur de son application et de sa session PSC, en utilisant l'URL de déconnexion dédiée ;<br clear="none"/>
+3. L'utilisateur est redirigé vers la page de retour du FS.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 20</td>
+<td align="left">Le Fournisseur de Service DOIT offrir à l'utilisateur la possibilité de se déconnecter, quel que soit le moyen de connexion utilisé au préalable. S'il s'agit de Pro Santé Connect, le Fournisseur de Service doit déconnecter l'utilisateur à la fois du service et de Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Par ailleurs, PSC ne gère pas la déconnexion de l'usager au service PSC à la fermeture du navigateur tant qu'une session est active.<br clear="none"/>
+De son côté, le FS peut avoir un mécanisme pour détecter cette fermeture du navigateur. Dans ce cas, il ne doit pas propager cette déconnexion à PSC au cas où l'utilisateur utiliserait d'autres services, par exemple dans d'autres navigateurs, sur cette même session.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">RECO PSC 06</td>
+<td align="left">Le Fournisseur de Service PEUT déconnecter l'utilisateur du service à la fermeture du navigateur ou du client lourd, sans clôturer la session propre à Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Déconnexion automatique de l'utilisateur du service et de PSC<br clear="none"/>
+PSC dispose d'un mécanisme de déconnexion automatique de la session PSC au bout d'une certaine durée sans rafraîchissement de la part du ou des FS de cette session (8).<br clear="none"/>
+Par ailleurs, le FS doit avoir un mécanisme similaire, sans néanmoins propager cette déconnexion à PSC au cas où l'utilisateur utiliserait d'autres services, par exemple dans d'autres onglets, sur cette même session.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 32</td>
+<td align="left">Le Fournisseur de Service DOIT déconnecter l'utilisateur automatiquement de son service après une période d'inactivité, sans clôturer la session propre à Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>2.12. Sécurité</p>
+<p>Après approbation d'une demande de raccordement par PSC, un client ID et un Secret sont fournis au FS afin qu'il puisse communiquer avec PSC.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 21</td>
+<td align="left">Le Fournisseur de Service DOIT utiliser les informations de raccordement : client ID et Secret fournis par Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Pour des questions de sécurité, le client ID et le Secret ne doivent jamais être localisé sur l'appareil de l'utilisateur final.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 22</td>
+<td align="left">Le Fournisseur de Service DOIT conserver le client ID et le Secret au niveau d'un serveur</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Quel que soit la solution implémentée par l'industriel, PSC ne sera en contact qu'avec un seul serveur, jamais avec un client local.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 23</td>
+<td align="left">Le Fournisseur de Service DOIT proposer un unique point de contact à Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Les paramètres de sécurité de la protection des flux entre le FS et PSC suivent les préconisations de l'ANSSI : TLS1.2 au minimum, et nécessite l'obtention d'un certificat de AUTH_CLI de l'offre ORG de l'IGC-Santé (9). Un certificat de l'IGC-Santé peut être obtenu en utilisant la Plateforme IGC-Santé (https://pfc.eservices.esante.gouv.fr/).</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 24</td>
+<td align="left">Le Fournisseur de Service DOIT communiquer avec Pro Santé Connect via une connexion sécurisée au minimum via TLS 1.2 par un certificat AUTH_CLI de l'offre ORG de l'IGC-Santé</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Dans la suite du document un ‘client lourd' est défini comme une application native ne s'appuyant pas sur un navigateur internet de l'appareil de l'utilisateur. A titre d'exemple, les applications installées sur l'appareil de l'utilisateur ou les applications mobiles déployées par les magasins logiciels des systèmes d'exploitation sont considérés dans le cadre de référentiel PSC comme des clients lourds.<br clear="none"/>
+PSC permet aux FS client lourds de se raccorder en flux de redirection web ou en flux CIBA.<br clear="none"/>
+L'utilisation de composants tels que les “webviews” (visualisation du navigateur web dans une application) n'est pas suffisamment sécurisée.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 25</td>
+<td align="left">Le Fournisseur de Service de type client lourd DOIT utiliser une autre méthode que l'intégration native d'un composant navigateur à l'intérieur de son applicatif pour le déroulé de la cinématique de connexion Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Le FS pourra ouvrir un navigateur extérieur et implémenter un mécanisme d'échange entre le serveur et son service client lourd.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 26</td>
+<td align="left">Le Fournisseur de Service de type client lourd DOIT utiliser un navigateur extérieur à son application pour la cinématique "flux code d'autorisation” de Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>L'ANS se laisse le droit de faire évoluer les modalités techniques du service PSC, notamment vis à vis d'améliorations de sécurité liées aux préconisations de la PGSSI-S (10).</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 33</td>
+<td align="left">Le Fournisseur de Service DOIT se maintenir conforme aux préconisations sécuritaires du service Pro Santé Connect prononcées et signifiées par l'ANS auprès du responsable technique du Fournisseur de Service</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Par ailleurs, en cas d'incident de sécurité sur son service, en particulier si cet incident a un lien avec PSC, le FS doit le signaler à l'ANS.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 27</td>
+<td align="left">Le Fournisseur de Service DOIT prévenir l'ANS sous 12h en cas de détection d'un incident de sécurité et/ou impliquant une violation de données à caractère personnel</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>2.13. Identité visuelle</p>
+<p>PSC peut être proposé aux côtés d'autres modalités d'identification électronique. Dans ce cas, il est obligatoire d'intégrer les boutons officiels de PSC au même niveau que les autres méthodes de connexions proposées par le service : dans une même zone graphique, l'ensemble des moyens d'authentification doit être visible et mis sur un pied d'égalité.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 28</td>
+<td align="left">Le Fournisseur de Service DOIT intégrer l'identification électronique par Pro Santé Connect au même niveau que les autres modalités d'identification électronique proposées aux utilisateurs professionnels</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>PSC propose des boutons officiels à destination des FS. Il n'est pas permis d'utiliser d'autres boutons que ceux proposés. Ce référentiel met à disposition cette charte graphique (https://industriels.esante.gouv.fr/produits-et-services/pro-sante-connect/charte-graphique-pro-sante-connect).</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 29</td>
+<td align="left">Le Fournisseur de Service DOIT utiliser l'un des éléments graphiques fournis par Pro Santé Connect pour l'intégration Pro Santé Connect conformément à la charte graphique de l'ANS</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 30</td>
+<td align="left">Le Fournisseur de Service DOIT respecter la charte graphique Pro Santé Connect</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">EXI PSC 31</td>
+<td align="left">Le Fournisseur de Service DOIT disposer de conditions générales d'utilisation et y insérer le paragraphe type sur Pro Santé Connect (Identification électronique par Pro Santé Connect)</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="justify">Identification électronique par Pro Santé Connect<br clear="none"/>
+			Pro Santé Connect est un téléservice mis en œuvre par l'Agence du Numérique en Santé (ANS) contribuant à simplifier l'identification électronique des professionnels intervenant en santé.<br clear="none"/>
+			L'utilisateur peut se connecter grâce à son application mobile e-CPS ou sa carte CPS, avec un lecteur de cartes et les composants nécessaires.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>3. Glossaire</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">ANS</td>
+<td align="left">Agence du Numérique en Santé</td>
+</tr>
+<tr>
+<td align="center">API PSConnectée</td>
+<td align="left">Interface de Programmation d'Application référencée dans PSC</td>
+</tr>
+<tr>
+<td align="center">CIBA</td>
+<td align="left">Client Initiated Backchannel Authentication</td>
+</tr>
+<tr>
+<td align="center">CGU</td>
+<td align="left">Conditions Générales d'Utilisation</td>
+</tr>
+<tr>
+<td align="center">Endpoint</td>
+<td align="left">Point d'entrée</td>
+</tr>
+<tr>
+<td align="center">FD</td>
+<td align="left">Fournisseur de Données</td>
+</tr>
+<tr>
+<td align="center">FS</td>
+<td align="left">Fournisseur de Service</td>
+</tr>
+<tr>
+<td align="center">JSON</td>
+<td align="left">JavaScript Object Notation</td>
+</tr>
+<tr>
+<td align="center">PGSSI-S</td>
+<td align="left">Politique Générale de Sécurité du Système d'Information de Santé</td>
+</tr>
+<tr>
+<td align="center">PS</td>
+<td align="left">Professionnel de Santé</td>
+</tr>
+<tr>
+<td align="center">PSC</td>
+<td align="left">Pro Santé Connect</td>
+</tr>
+<tr>
+<td align="center">REST</td>
+<td align="left">REpresentational State Transfer</td>
+</tr>
+<tr>
+<td align="center">RPPS</td>
+<td align="left">Répertoire Partagé des Professionnels de Santé</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>(1) https://esante.gouv.fr/securite/e-cps/services-raccordes-a-pro-sante-connect.<br clear="none"/>
+(2) https://openid.net/connect/.<br clear="none"/>
+(3) https://oauth.net/2/.<br clear="none"/>
+(4) https://openid.net/specs/openid-connect-basic-1_0.html#RequestParameters.<br clear="none"/>
+(5) https://mos.esante.gouv.fr/2.html#_8f7f21e6-0c8e-44f4-b77d-35c58b2e12cf.<br clear="none"/>
+(6) https://mos.esante.gouv.fr/.<br clear="none"/>
+(7) http://openid.net/specs/openid-connect-session-1_0.html#RPLogout.<br clear="none"/>
+(8) https://industriels.esante.gouv.fr/produits-et-services/pro-sante-connect/documentation-technique.<br clear="none"/>
+(9) https://industriels.esante.gouv.fr/produits-et-services/igc-sante-certificats-personnes-morales-et-serveurs.<br clear="none"/>
+(10) https://esante.gouv.fr/offres-services/pgssi-s/espace-de-publication.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="JORFTEXT000000886460" naturetexte="LOI" nortexte="" num="" numtexte="78-17" sens="source" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGITEXT000006072665" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la santé publique (V)</LIEN>
+</LIENS>
+</ARTICLE>

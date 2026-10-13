@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000027543455</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/27/54/34/LEGITEXT000027543455.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000027541839</CID>
+<NUM/>
+<NUM_PARUTION>0136</NUM_PARUTION>
+<NUM_SEQUENCE>30</NUM_SEQUENCE>
+<NOR>ESRH1311316A</NOR>
+<DATE_PUBLI>2013-06-14</DATE_PUBLI>
+<DATE_TEXTE>2013-06-11</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2013-06-15</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0136 du 14 juin 2013</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000027541839" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2013-06-15" fin="2999-01-01" id="LEGITEXT000027543455" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000027541851" debut="2013-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027543467" niv="1" url="/LEGI/SCTA/00/00/27/54/34/LEGISCTA000027543467.xml">Chapitre Ier : Dispositions relatives à l'examen professionnalisé réservé  pour l'accès au corps des conservateurs des bibliothèques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027541852" debut="2013-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027543468" niv="1" url="/LEGI/SCTA/00/00/27/54/34/LEGISCTA000027543468.xml">Chapitre II : Dispositions relatives à l'examen professionnalisé réservé  pour l'accès au corps des bibliothécaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027541853" debut="2013-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027543469" niv="1" url="/LEGI/SCTA/00/00/27/54/34/LEGISCTA000027543469.xml">Chapitre III : Dispositions relatives à l'examen professionnalisé réservé  pour l'accès au grade de bibliothécaire assistant spécialisé de classe normale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027541854" debut="2013-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027543470" niv="1" url="/LEGI/SCTA/00/00/27/54/34/LEGISCTA000027543470.xml">Chapitre IV : Dispositions relatives à l'examen professionnalisé réservé  pour l'accès au grade de magasinier des bibliothèques principal de 2e classe</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000027541855" debut="2013-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027543471" niv="1" url="/LEGI/SCTA/00/00/27/54/34/LEGISCTA000027543471.xml">Chapitre V : Dispositions relatives aux recrutements sans concours réservés  pour l'accès au grade de magasinier des bibliothèques de 2e classe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

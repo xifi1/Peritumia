@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026245870</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/24/58/LEGIARTI000026245870.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-08-02</DATE_DEBUT>
+<DATE_FIN>2017-07-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000807782" date_publi="2004-09-28" date_signature="2004-09-13" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0403671A" num="" num_parution_jo="0226">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000807782">Arrêté du 13 septembre 2004 relatif aux conditions de recrutement, d'études et de délivrance des diplômes applicables aux élèves de formation initiale dans les écoles nationales supérieures des techniques industrielles et des mines d'Albi-Carmaux, d'Alès, de Douai et de Nantes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 2004" debut="2012-08-02" fin="2017-07-06" id_txt="LEGITEXT000026245851">Arrêté du 13 septembre 2004 relatif aux conditions de recrutement, d'études et de délivrance des diplômes applicables aux élèves de formation initiale dans les écoles nationales supérieures des mines d'Albi-Carmaux, d'Alès, de Douai et de Nantes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 2004" debut="2004-09-29" fin="2012-08-02" id_txt="LEGITEXT000022975222">Arrêté du 13 septembre 2004 relatif aux conditions de recrutement, d'études et de délivrance des diplômes applicables aux élèves de formation initiale dans les écoles nationales supérieures des techniques industrielles et des mines d'Albi-Carmaux, d'Alès, de Douai et de Nantes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-09-29" fin="2017-07-06" id="LEGISCTA000022975233">TITRE IV :   ÉVALUATION DES ÉLÈVES DU CYCLE INGÉNIEUR   ET CONDITIONS DE DÉLIVRANCE DES DIPLÔMES</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-09-29" etat="MODIFIE" fin="2012-08-02" id="LEGIARTI000022975246" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-08-02" etat="ABROGE" fin="2017-07-06" id="LEGIARTI000026245870" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001478458" num="12" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Conformément aux décrets du 8 octobre 1991 et du 11 janvier 1993 susvisés, le diplôme d'ingénieur de chaque école est décerné par arrêté du ministre chargé de l'industrie.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000355276" datesignatexte="1991-10-08" id="JORFTEXT000000355276" naturetexte="DECRET" nortexte="INDA9100582D" num="" numtexte="91-1034" sens="source" typelien="CITATION">Décret n° 91-1034 du 8 octobre 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000000543599" datesignatexte="1993-01-11" id="JORFTEXT000000543599" naturetexte="DECRET" nortexte="INDA9201010D" num="" numtexte="93-38" sens="source" typelien="CITATION">Décret n°93-38 du 11 janvier 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000026242047" datesignatexte="2012-07-19" id="LEGIARTI000026243332" naturetexte="ARRETE" nortexte="PROG1230018A" num="10" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 19 juillet 2012 - art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000035096566" datesignatexte="2017-06-19" id="LEGIARTI000035096992" naturetexte="ARRETE" nortexte="ECOG1717349A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 19 juin 2017 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

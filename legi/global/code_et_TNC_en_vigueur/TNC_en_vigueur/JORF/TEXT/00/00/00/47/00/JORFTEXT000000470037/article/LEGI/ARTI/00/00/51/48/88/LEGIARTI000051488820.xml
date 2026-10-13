@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051488820</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/48/88/LEGIARTI000051488820.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>75</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-04-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000470037" date_publi="1982-09-05" date_signature="1982-07-02" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000470037">Arrêté du 2 juillet 1982 RELATIF AU TRANSPORT EN COMMUN DE PERSONNES.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 1982" debut="1982-09-06" fin="2999-01-01" id_txt="LEGITEXT000020742453">Arrêté du 2 juillet 1982 relatif aux transports en commun de personnes.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-09-06" fin="2999-01-01" id="LEGISCTA000020742468">Titre II :  Exploitation et entretien.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-09-06" fin="2999-01-01" id="LEGISCTA000020749628">Chapitre Ier : Véhicules de transport en commun de personnes.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-09-06" fin="2999-01-01" id="LEGISCTA000020749686">Deuxième partie : Spécifications particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-09-06" fin="2999-01-01" id="LEGISCTA000020749696">4° Transport en commun d'enfants.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-09-06" etat="MODIFIE" fin="2009-07-03" id="LEGIARTI000020753558" num="75" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-07-03" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000020813112" num="75" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-01-01" etat="MODIFIE" fin="2025-04-19" id="LEGIARTI000033549489" num="75" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-04-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051488820" num="75" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Transport d'enfants debout.</p>
+<p>Pour les transports en commun d'enfants définis au présent arrêté, les enfants sont transportés assis. Pour les véhicules totalement automatisés en l'absence de conducteur à bord du véhicule, le transport en commun d'enfants est réalisé en présence d'un accompagnateur.</p>
+<p>Toutefois, à l'initiative de l'autorité organisatrice de transports concernée, les véhicules affectés à des transports scolaires au sens des articles R. 3111-5 ou R. 3111-31 du code des transports peuvent exceptionnellement transporter des enfants debout aux conditions définies à l'article 71.</p>
+<p>Le nombre d'enfants transportables est alors calculé selon les prescriptions de l'article 50 du présent arrêté et ne peut excéder celui qui résulte de l'application de l'article 6 et de l'article 35 d en substituant la valeur de 150 centimètres à celle de 190 centimètres citée au premier alinéa de cet article 35 d. L'usage du siège de convoyeur prévu à l'article 46 du présent arrêté est interdit.</p>
+<p>En aucun cas les enfants ne doivent prendre place sur les marches donnant accès aux portes.</p>
+<p>Pour les véhicules totalement automatisés en l'absence de conducteur à bord du véhicule, l'exploitant définit et met en œuvre une procédure relative à l'avertissement des passagers de l'interdiction d'usage du siège de convoyeur et de l'interdiction de prendre place sur les marches donnant accès aux portes, et visant le respect de ces interdictions par les passagers. Cette procédure est décrite dans le système de gestion de la sécurité en exploitation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000051484842" datesignatexte="2025-04-15" id="LEGIARTI000051485333" naturetexte="ARRETE" nortexte="ATDT2509763A" num="13" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 15 avril 2025 - art. 13</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000033449663" naturetexte="CODE" nortexte="" num="R3111-31" numtexte="" sens="source" typelien="CITATION">Code des transports - art. R3111-31</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000033449597" naturetexte="CODE" nortexte="" num="R3111-5" numtexte="" sens="source" typelien="CITATION">Code des transports - art. R3111-5</LIEN>
+</LIENS>
+</ARTICLE>

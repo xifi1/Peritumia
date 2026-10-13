@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006708873</ID>
+<ANCIEN_ID>SPHP3XXXXXX016AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/88/LEGIARTI000006708873.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1974-05-05</DATE_DEBUT>
+<DATE_FIN>2005-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886021" date_publi="1974-05-05" date_signature="1974-04-29" ministere="" nature="DECRET" nor="" num="74-369" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°74-369 du 29 avril 1974" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886021">Décret n°74-369 du 29 avril 1974 COMMISSION DE CONCILIATION INSTITUEE PAR L'ART. 4 DE L'ORDONNANCE 581373 DU 30-12-1958</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°74-369 du 29 avril 1974" debut="1974-05-05" fin="2005-07-26" id_txt="LEGITEXT000006062183">Décret n°74-369 du 29 avril 1974 portant application de l'article 4 de l'ordonnance n° 58-1373 du 30 décembre 1958 relatif aux conventions régissant les centres hospitaliers et universitaires ainsi que de la loi n° 71-536 du 7 juillet 1971 relative à l'enseignement de la biologie et au statut des laboratoires hospitaliers de biologie.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1974-05-05" fin="2005-07-26" id="LEGISCTA000006104314">II - DISPOSITIONS PARTICULIERES AUX CONVENTIONS CONCERNANT L'ENSEIGNEMENT DE LA BIOLOGIE DANS LES LABORATOIRES HOSPITALIERS DE BIOLOGIE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1974-05-05" etat="ABROGE" fin="2005-07-26" id="LEGIARTI000006708873" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   A titre transitoire et jusqu'à une date qui sera fixée par un arrêté conjoint du ministre de l'éducation nationale et du ministre chargé de la santé publique, les membres de la commission mentionnés au 1° de l'article 7 ci-dessus sont élus en son sein par un collège comprenant :<br/>
+    - les pharmaciens-résidents exerçant des fonctions de biologistes ou chargés d'effectuer des analyses biologiques ;<br/>
+    - les pharmaciens chefs de laboratoires ou assistants de biologie nommés par concours antérieurement au 31 décembre 1962 ;<br/>
+    - les biologistes pharmaciens soumis soit aux dispositions du décret susvisé du 17 avril 1943, soit aux dispositions du décret susvisé du 24 août 1961.<br/>
+    Pour être électeurs les intéressés doivent exercer leurs fonctions dans un centre hospitalier régional de ville siège d'unités d'enseignement et de recherche de médecine et de pharmacie ou d'unités d'enseignement et de recherche mixtes de médecine et pharmacie.<br/>
+    Pour être éligibles, ils doivent en outre exercer des fonctions d'enseignement dans une unité d'enseignement et de recherche de pharmacie ou dans la section pharmacie d'une unité d'enseignement et de recherche mixte de médecine et de pharmacie.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret 1943-04-17</LIEN>
+<LIEN cidtexte="JORFTEXT000000886688" datesignatexte="1958-12-30" id="JORFARTI000002479369" naturetexte="ORDONNANCE" nortexte="" num="4" numtexte="58-1373" sens="source" typelien="TXT_SOURCE">Ordonnance n°58-1373 du 30 décembre 1958 - art. 4, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000314252" datesignatexte="1961-08-24" id="JORFTEXT000000314252" naturetexte="DECRET" nortexte="" num="" numtexte="61-946" sens="source" typelien="CITATION">Décret 61-946 1961-08-24</LIEN>
+<LIEN cidtexte="JORFTEXT000000321858" datesignatexte="1971-07-07" id="JORFTEXT000000321858" naturetexte="LOI" nortexte="" num="" numtexte="71-536" sens="source" typelien="TXT_SOURCE">Loi 71-536 1971-07-07</LIEN>
+<LIEN cidtexte="JORFTEXT000000289133" datesignatexte="1974-04-29" id="LEGIARTI000006721671" naturetexte="ARRETE" nortexte="" num="9" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 avril 1974 - art. 9 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886021" datesignatexte="1974-04-29" id="JORFTEXT000000886021" naturetexte="DECRET" nortexte="" num="" numtexte="74-369" sens="source" typelien="CITATION">Décret 74-369 1974-04-29 art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000000814956" datesignatexte="2005-07-20" id="LEGIARTI000006243154" naturetexte="DECRET" nortexte="SANP0522707D" num="5" numtexte="2005-840" sens="source" typelien="ABROGATION">Décret n°2005-840 du 20 juillet 2005 - art. 5 (V) JORF 26 juillet 2005</LIEN>
+</LIENS>
+</ARTICLE>

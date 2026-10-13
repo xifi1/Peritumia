@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000029188234</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/29/18/82/LEGITEXT000029188234.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000029186708</CID>
+<NUM/>
+<NUM_PARUTION>0153</NUM_PARUTION>
+<NUM_SEQUENCE>34</NUM_SEQUENCE>
+<NOR>DEFH1412527A</NOR>
+<DATE_PUBLI>2014-07-04</DATE_PUBLI>
+<DATE_TEXTE>2014-06-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-05-17</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0153 du 4 juillet 2014</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000029186708" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2014-07-05" fin="2999-01-01" id="LEGITEXT000029188234" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2014-07-05" etat="MODIFIE" fin="2017-05-17" id="LEGIARTI000029188249" num="1" origine="LEGI"/>
+<LIEN_ART debut="2017-05-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034829969" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000029188278" debut="2014-07-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029188278" niv="1" url="/LEGI/SCTA/00/00/29/18/82/LEGISCTA000029188278.xml">A. - Dispositions générales&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188281" debut="2014-07-05" etat="MODIFIE" fin="2017-05-17" id="LEGISCTA000029188281" niv="1" url="/LEGI/SCTA/00/00/29/18/82/LEGISCTA000029188281.xml">B. - Dispositions relatives au recrutement réservé sans concours dans le grade d'agent des services hospitaliers qualifié civil du ministère de la défense&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188281" debut="2017-05-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034829983" niv="1" url="/LEGI/SCTA/00/00/34/82/99/LEGISCTA000034829983.xml">B. - Dispositions relatives au recrutement réservé sans concours dans le grade d'agent des services hospitaliers qualifié civil de classe normale du ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188288" debut="2014-07-05" etat="MODIFIE" fin="2017-05-17" id="LEGISCTA000029188288" niv="1" url="/LEGI/SCTA/00/00/29/18/82/LEGISCTA000029188288.xml">C. - Dispositions relatives à l'examen professionnalisé réservé pour l'accès au grade d'aide-soignant civil de classe normale du ministère de la défense&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188288" debut="2017-05-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034829977" niv="1" url="/LEGI/SCTA/00/00/34/82/99/LEGISCTA000034829977.xml">C. - Dispositions relatives à l'examen professionnalisé réservé pour l'accès au grade d'aide-soignant civil du ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029186738" debut="2014-07-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029188244" niv="1" url="/LEGI/SCTA/00/00/29/18/82/LEGISCTA000029188244.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

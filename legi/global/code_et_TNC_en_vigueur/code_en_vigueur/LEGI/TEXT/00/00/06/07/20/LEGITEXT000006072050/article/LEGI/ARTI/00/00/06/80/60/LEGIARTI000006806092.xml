@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006806092</ID>
+<ANCIEN_ID>TXXXXXXXXXX0122R0100XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/60/LEGIARTI000006806092.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R122-10</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1978-02-02</DATE_DEBUT>
+<DATE_FIN>1991-05-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2008-05-01" id="LEGISCTA000018506203">Livre Ier : Conventions relatives au travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018505631">Titre II : Contrat de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018505629">Chapitre II : Contrat de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1991-05-07" id="LEGISCTA000006174913">Section 3 : Protection de la maternité et éducation des enfants.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1978-02-02" id="LEGIARTI000006806091" num="R122-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1978-02-02" etat="MODIFIE" fin="1991-05-07" id="LEGIARTI000006806092" num="R122-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-05-07" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018505546" num="R122-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les propositions d'embauchage par priorité faites par l'employeur conformément à l'article L. 122-28 doivent être envoyées au salarié par lettre recommandée avec demande d'avis de réception.<br/>
+<br/>   Le refus par le salarié de ces propositions doit être envoyé à l'employeur dans la même forme.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000694028" datesignatexte="1968-07-09" id="JORFTEXT000000694028" naturetexte="DECRET" nortexte="" num="" numtexte="68-643" sens="source" typelien="CONCORDANCE">Décret 68-643 1968-07-09 ART. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000696159" datesignatexte="1978-01-25" id="JORFTEXT000000696159" naturetexte="DECRET" nortexte="" num="" numtexte="78-103" sens="source" typelien="CREATION">Décret 78-103 1978-01-25 JORF 2 FEVRIER 1978 RECTIFICATIF JORF 26 FEVRIER</LIEN>
+<LIEN cidtexte="JORFTEXT000000885346" datesignatexte="1984-07-16" id="JORFTEXT000000885346" naturetexte="DECRET" nortexte="" num="" numtexte="84-631" sens="source" typelien="SPEC_APPLI">Décret 84-631 1984-07-16 ART. 1 : dispositions applicables dans le territoire de la Nouvelle-Calédonie</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646771" naturetexte="CODE" nortexte="" num="L122-28" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L122-28 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018505542" naturetexte="CODE" nortexte="" num="R122-11" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R122-11 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Code du travail R152-3 : SANCTIONS PENALES</LIEN>
+</LIENS>
+</ARTICLE>

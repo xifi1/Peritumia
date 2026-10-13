@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006852614</ID>
+<ANCIEN_ID>UPHBAXXXXXX018AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/26/LEGIARTI000006852614.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE ART. 16</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1972-07-21</DATE_DEBUT>
+<DATE_FIN>2000-04-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000855022" date_publi="1972-07-21" date_signature="1972-06-27" ministere="" nature="DECRET" nor="" num="72-676" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°72-676 du 27 juin 1972" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000855022">Décret n°72-676 du 27 juin 1972 PORTANT APPROBATION DU CAHIER DES CHARGES TYPE POUR L'EXPLOITATION D'INSTALLATIONS DE TRAITEMENT PAR COMPOSTAGE DES RESIDUS URBAINS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°72-676 du 27 juin 1972" debut="1972-07-21" fin="2000-04-09" id_txt="LEGITEXT000006061972">Décret n°72-676 du 27 juin 1972 portant approbation du cahier des charges type pour l'exploitation d'installations de traitement par compostage des résidus urbains</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-07-21" fin="2000-04-09" id="LEGISCTA000006109214">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-07-21" fin="2000-04-09" id="LEGISCTA000006129381">Dispositions financières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-07-21" fin="2000-04-09" id="LEGISCTA000006144197">Révision des prix</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1972-07-21" etat="ABROGE" fin="2000-04-09" id="LEGIARTI000006852614" num="ANNEXE ART. 16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les redevances définies aux articles 13 et 15 ci-dessus seront révisées à la fin de chaque exercice à compter de la date de la prise en charge de l'exploitation de l'usine de traitement. La valeur des paramètres à introduire dans les formules de révision des prix sera la moyenne prorata temporis correspond à chaque exercice annuel.<br/>
+<br/>   Les formules de révision de prix, précisées aux paragraphes a, b et c sont les suivantes :<br/>
+<br/>   Variante "A"    a) Partie forfaitaire annuelle :<br/>
+<br/>                       S        Psd C     P = P1 (0,10 + a' --- + b' -------)                        S1       Psd C1 dans laquelle a' + b' = 0,90.<br/>
+<br/>    b) Partie proportionnelle :<br/>
+<br/>                             S        I        F        Psd B     P = P1 (0,10 + 0,90 (a' --- + b' --- + c' --- + d' -------))                              S1       I1       F1       Psd B1 dans laquelle a' + b' + c' + d' = 1.<br/>
+<br/>   Variante "B"    a) Partie forfaitaire annuelle "exploitation" :<br/>
+<br/>                               Psd C    P = P1 (0,10 + a' --- + b' -------)                       S1       Psd C1 dans laquelle a' + b' = 0,90.<br/>
+<br/>   b) Partie proportionnelle "exploitation " :<br/>
+<br/>                            S        I        F        Psd B    P = P1 (0,10 + 0,90 (a' --- + b' --- + c' --- + d' -------)                             S1       I1       F1       Psd B1 dans laquelle a' + b' + c' + d' = 1.<br/>
+<br/>   c) Partie forfaitaire annuelle et partie proportionnelle "gros entretien et renouvellement" :<br/>
+<br/>                       S        Tma    P = P1 ( 0,10 + a' --- + b' -----)                        S1       Tma1 dans laquelle a' + b' = 0,90.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000855022" datesignatexte="1972-06-27" id="JORFTEXT000000855022" naturetexte="DECRET" nortexte="" num="" numtexte="72-676" sens="source" typelien="CITATION">Décret 72-676 1972-06-27 ANNEXE ART. 13, ART. 15</LIEN>
+<LIEN cidtexte="JORFTEXT000000399814" datesignatexte="2000-04-07" id="LEGIARTI000006344082" naturetexte="DECRET" nortexte="INTX0004021D" num="4" numtexte="2000-318" sens="source" typelien="ABROGATION">Décret n°2000-318 du 7 avril 2000 - art. 4 (V) JORF 9 avril 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000399814" datesignatexte="2000-04-07" id="LEGIARTI000006344083" naturetexte="DECRET" nortexte="INTX0004021D" num="5" numtexte="2000-318" sens="source" typelien="SPEC_APPLI">Décret n°2000-318 du 7 avril 2000 - art. 5 (V)</LIEN>
+</LIENS>
+</ARTICLE>

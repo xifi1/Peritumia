@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006787943</ID>
+<ANCIEN_ID>AHAXXXXXXXX4X331A05AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/79/LEGIARTI000006787943.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A331-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1994-08-08</DATE_DEBUT>
+<DATE_FIN>2006-07-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128179">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006142569">Titre III : Régime financier.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031773014">Titre III : Régime prudentiel applicable aux entreprises ne relevant pas du régime dit "Solvabilité 2"</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006156999">Chapitre Ier : Les engagements réglementés.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2007-01-01" id="LEGISCTA000006173853">Section II : Provisions techniques des opérations d'assurance sur la vie, d'assurance nuptialité-natalité et de capitalisation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1984-12-26" etat="ABROGE" fin="1993-07-01" id="LEGIARTI000006787942" num="A331-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-08-08" etat="MODIFIE" fin="2006-07-27" id="LEGIARTI000006787943" num="A331-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-07-27" etat="MODIFIE" fin="2007-05-02" id="LEGIARTI000006787944" num="A331-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-02" etat="MODIFIE" fin="2010-08-01" id="LEGIARTI000006787945" num="A331-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-08-01" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000022616078" num="A331-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le montant minimal annuel de la participation aux résultats est le solde créditeur du compte de participation aux résultats défini à l'article A. 331-4.<br/>
+<br/>   Le montant minimal annuel de la participation aux bénéfices est égal au montant défini à l'alinéa précédent diminué du montant des intérêts crédités aux provisions mathématiques.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1976-07-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Arrêté 1978-06-09 art. 4</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TRANSFERT">Arrêté 1994-08-08 art. 10 III JORF 23 août 1994</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006786139" naturetexte="CODE" nortexte="" num="A132-3" numtexte="" sens="source" typelien="CONCORDANCE">Code des assurances - art. A132-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006787930" naturetexte="CODE" nortexte="" num="A331-4" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. A331-4 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006788690" naturetexte="CODE" nortexte="" num="A335-6" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. A335-6 (M)</LIEN>
+</LIENS>
+</ARTICLE>

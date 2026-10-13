@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047298078</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/29/80/LEGIARTI000047298078.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-03-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047294766" date_publi="2023-03-11" date_signature="2999-01-01" ministere="Ministère des armées" nature="ACCORD_FONCTION_PUBLIQUE" nor="ARMH2304348O" num="" num_parution_jo="0060">
+<TITRE_TXT c_titre_court="Accord collectif" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047294766">Accord relatif au télétravail au sein du ministère des armées</TITRE_TXT>
+<TITRE_TXT c_titre_court="Accord collectif" debut="2023-03-12" fin="2999-01-01" id_txt="LEGITEXT000047298048">Accord relatif au télétravail au sein du ministère des armées</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2023-03-12" fin="2999-01-01" id="LEGISCTA000047298054">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-03-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047298078" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047294795" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE 4<br/>CHARTE FIXANT LES RÈGLES D'UTILISATION DE L'ULTRA-PORTABLE SMOBI POUR LES EMPLOYEURS DÉPENDANT DES SERVICES DU SGA</p>
+<p>
+<br/>RÈGLES D'USAGE SMOBI RÉGISSANT LES SERVICES DE MOBILITÉ SÉCURISÉE DE L'INTRADEF</p>
+<p>
+<br/>PRÉAMBULE<br/>L'opérateur DIRISI met en œuvre une solution permettant aux agents du ministère d'accéder en tout temps et en tout lieu au réseau Intradef.<br/>Cette solution, dénommée SMOBI (Solution de MOBilité de l'Intradef), répond aux problématiques de nomadisme du concept d'emploi des services de mobilité cosigné par le SGA et l'EMA (1).<br/>La solution SMOBI est également conforme aux exigences SSI imposées pour traiter des informations sensibles non classifiées de Défense et notamment à la directive DGSIC sur la mobilité (2).<br/>Il est rappelé que cette solution est exclusivement destinée à satisfaire des besoins professionnels, prévus dans le concept d'emploi.<br/>La solution SMOBI est constituée d'une part d'une passerelle composée d'un ensemble d'équipements et de logiciels appartenant à l'administration et administré et géré par l'opérateur DIRISI au sein d'un centre national de mise en œuvre. Cette passerelle est raccordée d'un côté à l'Internet et au réseau 3G/4G et de l'autre à l'Intradef.<br/>La solution SMOBI est constituée d'autre part de terminaux mobiles (3) ou de stations de travail nomades (4).<br/>La solution SMOBI crée, le plus souvent automatiquement, des journaux d'activités (« logs ») qui peuvent être traités par des SI de gestion de traces. Ces derniers ont été préalablement déclarés auprès de la CNIL (5).</p>
+<p class="note">
+<br/>(1) N° D-11-004205/DEF/EMA/CPI/AUT/NP du 13 mai 2011 - N° 000878/DEF/SGA/ADJ du 19 mai 2011.<br/>(2) Directive du 29 mars 2012 n° 25/DEF/DGSIC modifiant la directive n° 12/DEF/DGSIC du 1er juin 2010 portant sur la mobilité.<br/>(3) Les terminaux mobiles qualifiés par l'opérateur DIRISI font l'objet d'une liste publiée sur le portail SMOBI et dans la fiche catalogue ; ils sont fournis par l'opérateur DIRISI, sous réserve de la prise en charge par l'utilisateur des frais d'abonnement 3G et d'acquisition du terminal.<br/>(4) Ce sont des postes de travail de l'Intradef issus du plan de renouvellement bureautique, conformes aux exigences de l'opérateur DIRISI, et bénéficiant de l'offre de service SMOBI sur PC (l'ajout d'une clé 3G/4G est également possible mais son acquisition et les frais d'abonnement sont à la charge de l'utilisateur par l'intermédiaire éventuel de sa chaîne soutien).<br/>(5) Arrêté du 26 juillet 2013 portant création, par le ministère de la défense, d'un traitement automatisé de données à caractère personnel relatif à la gestion des traces générées par l'utilisation des moyens informatiques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Directive du 29 mars 2012 n° 25/DEF</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">directive n° 12/DEF</LIEN>
+</LIENS>
+</ARTICLE>

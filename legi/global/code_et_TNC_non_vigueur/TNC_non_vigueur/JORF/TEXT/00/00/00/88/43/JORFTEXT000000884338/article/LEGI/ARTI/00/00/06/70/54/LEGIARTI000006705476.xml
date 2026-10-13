@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006705476</ID>
+<ANCIEN_ID>SPHFBXXXXXX009AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/54/LEGIARTI000006705476.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-02-12</DATE_DEBUT>
+<DATE_FIN>2005-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000884338" date_publi="1983-02-17" date_signature="1983-02-15" ministere="" nature="DECRET" nor="" num="83-104" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°83-104 du 15 février 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000884338">Décret n°83-104 du 15 février 1983 RELATIF AU CONTROLE DE LA BONNE EXECUTION DES ANALYSES DE BIOLOGIE MEDICALE PREVU PAR L'ART. L761-13 DU CODE DE LA SANTE PUBLIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°83-104 du 15 février 1983" debut="1983-02-17" fin="2005-07-26" id_txt="LEGITEXT000006063982">Décret n°83-104 du 15 février 1983 relatif au contrôle de la bonne exécution des analyses de biologie médicale prévu par l'article L. 761-13 du code de la santé publique.</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°83-104 du 15 février 1983" debut="1983-02-17" fin="2005-07-26" id_txt="LEGITEXT000006063983">Décret n°83-104 du 15 février 1983 relatif au contrôle de la bonne exécution des analyses de biologie médicale prévu par l'article L. 761-13 du code de la santé publique.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-02-17" etat="MODIFIE" fin="1989-02-12" id="LEGIARTI000006705477" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-02-17" etat="MODIFIE" fin="1989-02-12" id="LEGIARTI000006705475" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1983-02-17" etat="ABROGE" fin="2005-07-26" id="LEGIARTI000006705478" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-02-12" etat="ABROGE" fin="2005-07-26" id="LEGIARTI000006705476" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Lorsque le contrôle porte sur un laboratoire privé, les conclusions de ce contrôle font l'objet d'un compte rendu communiqué par le préfet au directeur du laboratoire.<br/>
+    Lorsque les résultats du contrôle font apparaître que les analyses de biologie médicale ne sont pas effectuées de manière satisfaisante, le directeur du laboratoire concerné dispose d'un délai d'un mois à compter de la notification des résultats pour faire valoir par écrit ses observations et indiquer les mesures de redressement qu'il compte appliquer.<br/>
+    Si le préfet estime ces mesures insuffisantes, il met en demeure le directeur du laboratoire de les renforcer et l'avertit qu'au terme d'un nouveau délai d'un mois un second contrôle de bonne exécution sera effectué.<br/>
+    Si les conclusions de ce second contrôle, auquel sont associés des experts autres que ceux qui avaient participé au premier, confirment les résultats du premier contrôle, le préfet peut procéder à un retrait de l'autorisation de fonctionnement, total ou partiel, temporaire ou définitif.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000860847" datesignatexte="1976-11-04" id="LEGIARTI000006702041" naturetexte="DECRET" nortexte="" num="24" numtexte="76-1004" sens="cible" typelien="CITATION">Décret n°76-1004 du 4 novembre 1976 - art. 24 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000336665" datesignatexte="1989-02-10" id="LEGIARTI000006708557" naturetexte="DECRET" nortexte="SPSP8900006D" num="3" numtexte="89-92" sens="source" typelien="MODIFICATION">Décret n°89-92 du 10 février 1989 - art. 3 () JORF 12 février 1989</LIEN>
+<LIEN cidtexte="JORFTEXT000000814956" datesignatexte="2005-07-20" id="LEGIARTI000006243154" naturetexte="DECRET" nortexte="SANP0522707D" num="5" numtexte="2005-840" sens="source" typelien="ABROGATION">Décret n°2005-840 du 20 juillet 2005 - art. 5 (V) JORF 26 juillet 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006919177" naturetexte="CODE" nortexte="" num="D6213-6" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. D6213-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694515" naturetexte="CODE" nortexte="" num="L761-13" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la santé publique - art. L761-13 (M)</LIEN>
+</LIENS>
+</ARTICLE>

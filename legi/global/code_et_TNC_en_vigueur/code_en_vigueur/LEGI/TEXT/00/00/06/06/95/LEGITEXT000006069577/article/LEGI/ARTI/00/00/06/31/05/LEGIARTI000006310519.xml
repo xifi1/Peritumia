@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006310519</ID>
+<ANCIEN_ID>FAAACGIXXXX0814ABXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/05/LEGIARTI000006310519.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>814 A</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1980-10-25</DATE_DEBUT>
+<DATE_FIN>1985-07-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1959-01-09" fin="1982-12-30" id="LEGISCTA000006084250">ASSIETTE ET LIQUIDATION DE L'IMPOT</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-12-29" fin="1982-12-30" id="LEGISCTA000006114499">IMPOTS D'ETAT</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="1983-01-01" id="LEGISCTA000006133871">DROITS D'ENREGISTREMENT ET TAXE DE PUBLICITE FONCIERE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="1983-01-01" id="LEGISCTA000006147148">LES TARIFS ET LEUR APPLICATION.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1980-10-25" id="LEGIARTI000006310518" num="814 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-10-25" etat="MODIFIE" fin="1985-07-12" id="LEGIARTI000006310519" num="814 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-07-12" etat="MODIFIE" fin="1987-08-10" id="LEGIARTI000006310520" num="814 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-08-10" etat="ABROGE" fin="1991-12-31" id="LEGIARTI000006310521" num="814 A" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sont exonérées du droit d'apport les augmentations de capital réalisées :<br/>
+<br/>   - en application des articles 208-9 et suivants, relatifs à l'émission d'actions réservées aux salariés de la loi n° 66-537 du 24 juillet 1966 sur les sociétés commerciales ;<br/>
+<br/>   - en application de la loi n° 80-834 du 24 octobre 1980 créant une distribution d'actions en faveur des salariés des entreprises industrielles et commerciales ;<br/>
+<br/>   - ou dans les conditions prévues au Titre II, chapitre III de la loi n° 78-763 du 19 juillet 1978 portant statut des sociétés coopératives ouvrières de production.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 208 9</LIEN>
+<LIEN cidtexte="JORFTEXT000000692245" datesignatexte="1966-07-24" id="JORFTEXT000000692245" naturetexte="LOI" nortexte="" num="" numtexte="66-537" sens="source" typelien="CITATION">LOI 66-537 1966-07-24</LIEN>
+<LIEN cidtexte="JORFTEXT000000339242" datesignatexte="1978-07-19" id="JORFTEXT000000339242" naturetexte="LOI" nortexte="" num="" numtexte="78-763" sens="source" typelien="CITATION">LOI 78-763 1978-07-19 TITRE II, CHAPITRE III</LIEN>
+<LIEN cidtexte="JORFTEXT000000339466" datesignatexte="1980-10-24" id="JORFTEXT000000339466" naturetexte="LOI" nortexte="" num="" numtexte="80-834" sens="source" typelien="CITATION">LOI 80-834 1980-10-24</LIEN>
+<LIEN cidtexte="JORFTEXT000000339466" datesignatexte="1980-10-24" id="JORFTEXT000000339466" naturetexte="LOI" nortexte="" num="" numtexte="80-834" sens="source" typelien="MODIFICATION">LOI 80-834 1980-10-24 ART. 12 JORF 25 OCTOBRE 1980</LIEN>
+<LIEN cidtexte="JORFTEXT000000701296" datesignatexte="1981-09-15" id="JORFTEXT000000701296" naturetexte="DECRET" nortexte="" num="" numtexte="81-866" sens="source" typelien="CODIFICATION">Décret 81-866 1981-09-15</LIEN>
+</LIENS>
+</ARTICLE>

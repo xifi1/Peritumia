@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006429692</ID>
+<ANCIEN_ID>PCIKMXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/96/LEGIARTI000006429692.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-12-05</DATE_DEBUT>
+<DATE_FIN>1991-11-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000507151" date_publi="1989-12-05" date_signature="1989-11-22" ministere="" nature="ARRETE" nor="PTTT8901066A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 22 novembre 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000507151">Arrêté du 22 novembre 1989 PORTANT OUVERTURE A TITRE EXPERIMENTAL DU SERVICE A GARANTIE DE TEMPS D'INTERVENTION SUR LIAISONS SPECIALISEES ET SUR LE SERVICE TRANSFIX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 novembre 1989" debut="1989-12-05" fin="1991-11-23" id_txt="LEGITEXT000006059309">Arrêté du 22 novembre 1989 portant ouverture à titre expérimental du service à garantie de temps d'intervention sur liaisons spécialisées et sur le service Transfix</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-12-05" etat="ABROGE" fin="1991-11-23" id="LEGIARTI000006429692" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La redevance mensuelle d'abonnement à l'option est fixée par liaison spécialisée ou par liaison Transfix suivant sa longueur à vol d'oiseau, son débit d'utilisation et l'option d'intervention adoptée.<br/>
+<br/>   Tarifs mensuels en francs hors taxes (le tarif toutes taxes comprises s'obtient par application de la T.V.A. au taux de 18,6 p. 100) :<br/>
+<br/>
+ OPTION<br/>
+ DISTANCE<br/>
+<br/>
+<br/>   &lt; 10 km<br/>
+<br/>   &gt; 10 km et &lt; 50km<br/>
+<br/>   &gt; 50 km<br/>
+<br/>
+ LS analogique 2 fils et 4 fils et Transfix bas débits.<br/>
+ S 1  300  850  1 300<br/>
+ S 2  200  425  600<br/>
+<br/>
+ Transfix moyens débits + Transfix 128 kbit/s.<br/>
+ S 1  800  1 400  2 000<br/>
+ S 2  350  575  800<br/>
+<br/>
+ Transfix hauts débits &gt; 128 kbit/s.<br/>
+ S 1  1 500  2 750  4 000<br/>
+ S 2  700  1 100  1 500<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1991-10-31 art. 1 JORF 23 novembre 1991</LIEN>
+</LIENS>
+</ARTICLE>

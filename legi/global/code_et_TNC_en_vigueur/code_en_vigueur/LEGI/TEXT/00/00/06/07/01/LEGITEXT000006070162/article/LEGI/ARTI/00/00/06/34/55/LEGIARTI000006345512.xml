@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006345512</ID>
+<ANCIEN_ID>MCXXXXXXXXX1X142L12AAXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/34/55/LEGIARTI000006345512.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L142-12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1986-01-04</DATE_DEBUT>
+<DATE_FIN>1996-02-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070162" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des communes" debut="1977-03-20" fin="2999-01-01" id_txt="LEGITEXT000006070162">Code des communes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="2999-01-01" id="LEGISCTA000006085621">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1996-02-24" id="LEGISCTA000006115366">LIVRE 1 : Organisation communale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1996-02-24" id="LEGISCTA000006134585">TITRE 4 : Stations classées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1996-02-24" id="LEGISCTA000006147956">CHAPITRE 2 : Dispositions communes aux stations classées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1996-02-24" id="LEGISCTA000006163350">SECTION 2 : Office de tourisme.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-03-20" etat="MODIFIE" fin="1986-01-04" id="LEGIARTI000006345511" num="L142-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-04" etat="ABROGE" fin="1996-02-24" id="LEGIARTI000006345512" num="L142-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Des décrets en Conseil d'Etat déterminent les conditions d'application de la présente section et ses modalités d'adaptation aux différentes catégories de stations classées.<br/>
+<br/>   Ces décrets prévoient notamment l'adaptation des dispositions de la présente section :<br/>
+<br/>   1° Aux stations dont le ressort s'étend sur plusieurs communes ou fractions de commune. Dans ce cas, ils doivent prescrire la consultation préalable des conseils municipaux intéressés ainsi que le cas échéant, leur représentation équitable dans le comité de direction.<br/>
+<br/>   2° Aux stations dont l'équipement et l'exploitation ont fait l'objet de concessions de la commune ou des communes intéressées.<br/>
+<br/>   3° Aux communes littorales, au sens de la loi n° 86-2 du 3 janvier 1986 précité qui ne sont pas des stations classées.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000701049" datesignatexte="1977-01-27" id="JORFTEXT000000701049" naturetexte="DECRET" nortexte="" num="" numtexte="77-90" sens="source" typelien="CODIFICATION">Décret 77-90 1977-01-27</LIEN>
+<LIEN cidtexte="JORFTEXT000000317531" datesignatexte="1986-01-03" id="JORFTEXT000000317531" naturetexte="LOI" nortexte="" num="" numtexte="86-2" sens="source" typelien="CITATION">Loi 86-2 1986-01-03</LIEN>
+<LIEN cidtexte="JORFTEXT000000317531" datesignatexte="1986-01-03" id="LEGIARTI000006847702" naturetexte="LOI" nortexte="" num="23" numtexte="86-2" sens="source" typelien="MODIFICATION">Loi n°86-2 du 3 janvier 1986 - art. 23 () JORF 4 janvier 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000559120" datesignatexte="1996-02-21" id="LEGIARTI000006340192" naturetexte="LOI" nortexte="INTX9400076L" num="12" numtexte="96-142" sens="source" typelien="ABROGATION">Loi n°96-142 du 21 février 1996 - art. 12 (V) JORF 24 février 1996</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390452" naturetexte="CODE" nortexte="" num="L2231-16" numtexte="" sens="cible" typelien="CONCORDANCE">Code général des collectivités territoriales - art. L2231-16 (MMN)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390450" naturetexte="CODE" nortexte="" num="L2231-16" numtexte="" sens="source" typelien="CONCORDE">Code général des collectivités territoriales - art. L2231-16 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">LOI 64-898 1964-07-10 art. 8</LIEN>
+</LIENS>
+</ARTICLE>

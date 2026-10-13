@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035948661</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/94/86/LEGIARTI000035948661.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-11-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031501387" date_publi="2015-11-21" date_signature="2015-11-06" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTS1521604A" num="" num_parution_jo="0270">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 6 novembre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031501387">Arrêté du 6 novembre 2015 fixant les caractéristiques du numéro des avis de paiement et les spécifications techniques mentionnées à l'article R. 2333-120-10 du code général des collectivités territoriales</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 6 novembre 2015" debut="2016-10-01" fin="2999-01-01" id_txt="LEGITEXT000031504175">Arrêté du 6 novembre 2015 fixant les caractéristiques du numéro des avis de paiement et les spécifications techniques mentionnées à l'article R. 2333-120-10 du code général des collectivités territoriales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-10-01" fin="2999-01-01" id="LEGISCTA000031504616">Titre II : DISPOSITIONS RELATIVES AUX SPÉCIFICATIONS TECHNIQUES CONCERNANT LES ÉCHANGES D'INFORMATIONS ENTRE L'AGENCE NATIONALE DE TRAITEMENT AUTOMATISÉ DES INFRACTIONS ET L'AUTORITÉ DONT RELÈVENT LES AGENTS ASSERMENTÉS</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-10-01" etat="MODIFIE" fin="2017-11-04" id="LEGIARTI000031504194" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-11-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035948661" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031501407" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>I.-Afin de garantir la fiabilité et la sécurisation des échanges d'informations entre l'Agence nationale de traitement automatisé des infractions et l'autorité dont relèvent les agents assermentés ayant porté les mentions sur l'avis de paiement du forfait de post-stationnement, des spécifications techniques sont établies par l'agence de façon transparente, non discriminatoire et dans le respect des dispositions pertinentes du référentiel général de sécurité prévu par le décret du 2 février 2010 susvisé et des exigences prévues au II du présent article. </p>
+<p>Les spécifications techniques sont mises à disposition du public par l'agence par voie électronique, après consultation des personnes directement intéressées par la spécification envisagée en leur qualité d'associations représentatives de collectivités territoriales ou des métiers du stationnement. </p>
+<p>Les modalités pratiques de mise en œuvre de ces spécifications sont précisées par voie de convention conclue entre l'agence et chaque collectivité territoriale concernée. </p>
+<p>II.-Tout dispositif informatique mis en place par la collectivité territoriale et destiné à transmettre les informations nécessaires à l'édition et la délivrance des avis de paiement par l'Agence nationale de traitement automatisé des infractions, doit être raccordé au centre national de traitement de l'agence au moyen d'une liaison informatique qui permette l'authentification des parties de manière sécurisée. Cette liaison et la manière dont sont transmises les données doit garantir l'intégrité et la confidentialité des données fournies par la collectivité territoriale, ainsi que la traçabilité de l'échange informatique. </p>
+<p>Les données permettant la délivrance par l'agence de l'avis de paiement contiennent en leur sein, et quelle que soit leur forme (données nominatives alphanumériques, identifiant non ambigu unique ou signature manuscrite numérisée), l'identité de l'agent les ayant validées, et qui engage la collectivité territoriale. Ces éléments permettent à la collectivité territoriale de retracer les opérations si besoin est. </p>
+<p>Dans tous les cas, la validité de l'identité de l'agent relève de la seule responsabilité juridique et technique de la collectivité territoriale pour le compte de laquelle il agit, l'agence n'ayant pas à la contrôler. A cette fin, la collectivité territoriale met en œuvre ou s'assure de la mise en œuvre par son tiers contractant d'une procédure d'authentification forte, au sens des normes techniques applicables en matière de sécurité des systèmes d'information, des agents chargés d'établir les avis de paiement. </p>
+<p>La collectivité territoriale veille à garantir l'intégrité, la confidentialité, la traçabilité des données communiquées au centre national de traitement pour la délivrance de l'avis de paiement. La validité des données est réputée vérifiée et endossée par la collectivité territoriale dès lors qu'elles ont été transmises à l'agence par une liaison conforme au premier alinéa du II du présent article. </p>
+<p>III.-Les dispositions prévues au I et au II du présent article s'appliquent également aux avis de paiement rectificatifs prévus à l'article R. 2333-120-13 du code général des collectivités territoriales.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021779444" datesignatexte="2010-02-02" id="JORFTEXT000021779444" naturetexte="DECRET" nortexte="PRMX0909445D" num="" numtexte="2010-112" sens="source" typelien="CITATION">Décret n°2010-112
+ du 2 février 2010 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000035943767" datesignatexte="2017-10-24" id="LEGIARTI000035946848" naturetexte="ARRETE" nortexte="INTS1709872A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 24 octobre 2017 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000030622745" naturetexte="CODE" nortexte="" num="R2333-120-13" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. R2333-120-13 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

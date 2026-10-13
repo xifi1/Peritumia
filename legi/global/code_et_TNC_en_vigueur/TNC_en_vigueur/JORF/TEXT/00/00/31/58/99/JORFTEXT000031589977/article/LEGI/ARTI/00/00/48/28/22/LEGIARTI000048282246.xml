@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048282246</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/28/22/LEGIARTI000048282246.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-08-25</DATE_DEBUT>
+<DATE_FIN>2024-05-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031589977" date_publi="2015-12-10" date_signature="2015-11-27" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVR1529777A" num="" num_parution_jo="0286">
+<TITRE_TXT c_titre_court="Arrêté du 27 novembre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031589977">Arrêté du 27 novembre 2015 relatif à la valorisation des recettes des concessions hydroélectriques mentionnées à l'article L. 523-2 du code de l'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 novembre 2015" debut="2023-08-25" fin="2999-01-01" id_txt="LEGITEXT000048282911">Arrêté du 27 novembre 2015 relatif aux modalités de calcul des redevances mentionnées aux articles L. 523-2 et L. 523-3 du code de l'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 novembre 2015" debut="2015-12-11" fin="2023-08-25" id_txt="LEGITEXT000047989825">Arrêté du 27 novembre 2015 relatif à la valorisation des recettes des concessions hydroélectriques mentionnées à l'article L. 523-2 du code de l'énergie</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-08-25" etat="MODIFIE" fin="2024-05-12" id="LEGIARTI000048282246" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-05-12" etat="MODIFIE" fin="2024-12-30" id="LEGIARTI000049531116" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050865103" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 6 de l'arrêté du 3 août 2023 (NOR : ENER2315061A), ces dispositions sont applicables à compter de la redevance due au titre de l'année 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour le calcul de la redevance proportionnelle mentionnée à l'article L. 523-2 du code de l'énergie, les prix constatés sur le marché utilisés pour la valorisation de la production d'électricité sont les prix résultant des ventes d'électricité issues de l'exploitation de la concession. Une attestation de conformité est délivrée par les commissaires aux comptes.<br/>
+<br/>
+ Dans l'impossibilité dûment justifiée de produire une telle attestation, les prix constatés sur le marché utilisés pour la valorisation de la production sont pris égaux aux moyennes pour la zone France des cotations à terme des années N-1 et N-2 par rapport à l'année sur laquelle est calculée la redevance et des prix spots horaires pour livraison le lendemain, constatés sur la bourse de l'électricité EPEX Spot SE de l'année sur laquelle est calculée la redevance. Ces prix sont pondérés en fonction du type de production de chaque installation hydroélectrique de la concession selon le tableau suivant :<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Type d'installation<br/>
+<br/>
+			hydroélectrique</th>
+<th>
+<br/>
+			Moyenne de la cotation à terme, pour la zone France, de l'année N-2 par rapport à l'année sur laquelle est calculée<br/>
+<br/>
+			la redevance</th>
+<th>
+<br/>
+			Moyenne de la cotation à terme, pour la zone France, de l'année N-1 par rapport à l'année sur laquelle est calculée<br/>
+<br/>
+			la redevance</th>
+<th>
+<br/>
+			Moyenne des prix spots horaires pour livraison le lendemain constatés sur la bourse de l'électricité EPEX Spot SE pour la zone France, de l'année<br/>
+<br/>
+			sur laquelle est calculée la redevance</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Fil de l'eau</td>
+<td align="justify">
+<br/>
+			50 %</td>
+<td align="justify">
+<br/>
+			50 %</td>
+<td align="left">
+<br/>
+			0 % + (CoeffPlacement-1)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Eclusée</td>
+<td align="justify">
+<br/>
+			50 %</td>
+<td align="justify">
+<br/>
+			50 %</td>
+<td align="justify">
+<br/>
+			0 % + (CoeffPlacement-1)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Lac</td>
+<td align="justify">
+<br/>
+			45 %</td>
+<td align="justify">
+<br/>
+			45 %</td>
+<td align="justify">
+<br/>
+			10 % + (CoeffPlacement-1)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Station de transfert d'énergie par pompage</td>
+<td align="justify">
+<br/>
+			0 %</td>
+<td align="justify">
+<br/>
+			0 %</td>
+<td align="justify">
+<br/>
+			CoeffPlacement</td>
+</tr>
+</tbody>
+</table>
+
+<p> Pour chaque installation de la concession, le CoeffPlacement est égal au rapport entre la moyenne des prix spots horaires pour livraison le lendemain, constatés sur la bourse de l'électricité EPEX Spot SE pour la zone France, pondérée à la production horaire et la moyenne annuelle de ces mêmes prix.<br/>
+<br/>
+ Les prix constatés sur le marché utilisés pour la valorisation des achats d'électricité liés aux pompages sont les prix spot horaires pour livraison le lendemain, constatés sur la bourse de l'électricité EPEX Spot SE pour la zone France.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047989302" datesignatexte="2023-08-03" id="LEGIARTI000048281065" naturetexte="ARRETE" nortexte="ENER2315061A" num="3" numtexte="" sens="cible" typelien="CREE">Arrêté du 3 août 2023 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000050854973" datesignatexte="2024-12-20" id="LEGIARTI000050864306" naturetexte="ARRETE" nortexte="TECR2431163A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 20 décembre 2024 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000027720235" naturetexte="CODE" nortexte="" num="L523-2" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L523-2</LIEN>
+</LIENS>
+</ARTICLE>

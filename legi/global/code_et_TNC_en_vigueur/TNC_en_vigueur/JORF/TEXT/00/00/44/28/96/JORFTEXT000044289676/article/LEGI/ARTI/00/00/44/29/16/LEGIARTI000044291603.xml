@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044291603</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/29/16/LEGIARTI000044291603.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-11-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000044289676" date_publi="2021-11-05" date_signature="2021-10-27" ministere="Ministère du travail, de l'emploi et de l'insertion" nature="ARRETE" nor="MTRD2129937A" num="" num_parution_jo="0258">
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000044289676">Arrêté du 27 octobre 2021 portant création du titre professionnel d'administrateur système DEVOPS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 octobre 2021" debut="2021-11-06" fin="2999-01-01" id_txt="LEGITEXT000044291592">Arrêté du 27 octobre 2021 portant création du titre professionnel d'administrateur système DEVOPS</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-11-06" fin="2999-01-01" id="LEGISCTA000044291597">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-11-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044291603" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000044289687" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE <br/>INFORMATIONS REQUISES POUR L'INSCRIPTION DU TITRE PROFESSIONNEL AU RÉPERTOIRE NATIONAL DES CERTIFICATIONS PROFESSIONNELLES </p>
+<p>
+<br/>Intitulé : <br/>Titre professionnel : Administrateur système DevOps <br/>Niveau : 6 <br/>Code NSF : 326 <br/>Résumé du référentiel d'emploi : <br/>L'administrateur système DevOps automatise le déploiement des infrastructures sur un cloud privé, public ou hybride. <br/>Lorsqu'il travaille chez un éditeur de logiciel ou dans une DSI en relation avec les équipes de développeurs, l'administrateur système DevOps déploie en continu les applications. <br/>Il supervise les services déployés et traite les alertes remontées. <br/>Afin d'automatiser le déploiement des infrastructures sur le cloud, l'administrateur système DevOps automatise la création de serveurs à l'aide de scripts, il les configure et les connecte entre eux, puis il utilise une plateforme de type Ansible pour configurer le déploiement et contrôler celui-ci. <br/>Lorsqu'il est chargé de déployer une application en continu, en relations avec les équipes de développeurs, il prépare des environnements de tests et de pré-production. <br/>Il prépare les différents serveurs de données et le stockage associé, ainsi que les containers destinés à recevoir l'application. <br/>Ensuite il migre les données et déploie l'application dans l'environnement de pré-production. <br/>Il échange en permanence avec l'équipe des développeurs pour corriger les dysfonctionnements découverts lors des différentes phases de tests. <br/>A l'aide d'une plateforme de type Kubernetes, il déploie l'application et ses mises à jour successives sur l'environnement de production. <br/>L'administrateur système DevOps supervise les infrastructures et applications qu'il a déployées, pour ce faire, il définit les indicateurs à surveiller et installe et configure une solution de supervision. <br/>Lorsqu'il constate une anomalie ou qu'une alerte est remontée, il corrige ou fait corriger le problème. <br/>Afin de résoudre un problème de configuration, comprendre la cause d'un dysfonctionnement ou installer un nouvel outil, il échange sur les forums des communautés professionnelles, éventuellement en anglais. <br/>La plupart des documentations techniques sont rédigées en anglais, l'administrateur système DevOps doit être capable de les lire pour y retrouver l'information qu'il recherche et interpréter correctement les conseils qui y sont donnés. Cela correspond au niveau B2 du cadre européen pour la compréhension écrite. <br/>Il devra parfois poser des questions ou apporter une réponse sur des forums d'utilisateurs en langue anglaise, le niveau B1 du cadre européen pour l'expression écrite est suffisant. <br/>Il utilise une démarche logique pour diagnostiquer la cause d'un dysfonctionnement et y remédier, il effectue une veille active pour maintenir à jour ses compétences. <br/>Cet emploi nécessite la maitrise de nombreux outils et langages ainsi que la compréhension de concepts abstraits. <br/>L'administrateur système DevOps est en contact avec les équipes de développeurs, son responsable technique, les équipes réseau et sécurité, les fournisseurs des solutions d'hébergement, les communautés professionnelles des outils qu'il utilise. <br/>L'administrateur système DevOps travaille dans une entreprise de services du numérique (ESN), chez un opérateur Cloud, chez un éditeur de logiciel ou dans la DSI d'une grande entreprise. <br/>Il travaille en équipe sous la responsabilité du responsable technique ou du directeur des systèmes d'information de son entreprise. <br/>Dans certains cas, cette activité se réalise entièrement à distance. <br/>Capacités attestées et descriptif des composantes de la certification : <br/>1. Automatiser le déploiement d'une infrastructure dans le cloud <br/>Automatiser la création de serveurs à l'aide de scripts. <br/>Automatiser le déploiement d'une infrastructure. <br/>Sécuriser l'infrastructure. <br/>Mettre l'infrastructure en production dans le cloud. <br/>2. Déployer en continu une application <br/>Préparer un environnement de test. <br/>Gérer le stockage des données. <br/>Gérer des containers. <br/>Automatiser la mise en production d'une application avec une plateforme. <br/>3. Superviser les services déployés <br/>Définir et mettre en place des statistiques de services. <br/>Exploiter une solution de supervision. <br/>Echanger sur des réseaux professionnels éventuellement en anglais. <br/>Secteurs d'activités et types d'emploi accessibles par le détenteur du titre :</p>
+<p>
+<br/>-une entreprise de services du numérique (ESN) ;<br/>-une ESN spécialisée qui offre des prestations d'hébergement Cloud (Cloud Provider) ;<br/>-un éditeur de logiciel ;<br/>-la DSI d'une entreprise qui possède un service dédié aux développements informatiques ;<br/>-ingénieur DEVOPS ;<br/>-SysOPS DEVOPS ;<br/>-ingénieur système DEVOPS ;<br/>-ingénieur Cloud ;<br/>-développeur Cloud. </p>
+<p>
+<br/>Codes ROME : <br/>M1802 Conseil et maîtrise d'ouvrage en systèmes d'information ; <br/>M1801 Administration de systèmes d'information. <br/>Réglementation de l'activité : <br/>Néant. <br/>Autorité responsable de la certification : <br/>Ministère chargé de l'emploi. <br/>Bases légales et réglementaires : <br/>
+Code de l'éducation, notamment les articles L. 335-5, L. 335-6 et R. 338-1 et suivants ; <br/>
+Arrêté du 22 décembre 2015 relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi ; <br/>
+Arrêté du 21 juillet 2016 portant règlement général des sessions d'examen pour l'obtention du titre professionnel du ministère chargé de l'emploi.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031733810" datesignatexte="2015-12-22" id="JORFTEXT000031733810" naturetexte="ARRETE" nortexte="ETSD1530457A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 22 décembre 2015 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000032939185" datesignatexte="2016-07-21" id="JORFTEXT000032939185" naturetexte="ARRETE" nortexte="ETSD1611386A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 21 juillet 2016 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGITEXT000006071191" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'éducation (V)</LIEN>
+</LIENS>
+</ARTICLE>

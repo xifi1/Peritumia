@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046662777</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/66/27/LEGIARTI000046662777.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000788395" date_publi="2006-09-28" date_signature="2006-09-15" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0611881A" num="" num_parution_jo="0225">
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000788395">Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2021-07-01" fin="2999-01-01" id_txt="LEGITEXT000043357616">Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d'habitation existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2006-09-29" fin="2021-07-01" id_txt="LEGITEXT000020491551">Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2006-09-29" fin="2999-01-01" id="LEGISCTA000020491589">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-09-29" etat="MODIFIE" fin="2012-03-16" id="LEGIARTI000020491592" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-16" etat="MODIFIE" fin="2013-08-07" id="LEGIARTI000025624087" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-08-07" etat="MODIFIE" fin="2021-07-01" id="LEGIARTI000027812363" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-07-01" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000043357651" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046662777" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 4 de l’arrêté du 3 novembre 2022 (NOR : TREL2227760A), ces dispositions entrent en vigueur le 1er janvier 2023.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">ÉTIQUETTE CLIMAT POUR LES ÉMISSIONS<br/>
+DE GAZ À EFFET DE SERRE</p>
+<p align="center"> </p>
+<p>1. Facteurs de conversion des kilowattheures<br/>
+finaux en émissions de gaz à effet de serre</p>
+<p align="center">
+<br/>
+Les émissions de gaz à effet de serre considérées se réduisent à celles de dioxyde de carbone (CO2) consécutives aux consommations d'énergie.</p>
+<p>1.1. Facteurs de conversion à utiliser pour le cas où les consommations sont estimées<br/>
+au moyen d'une méthode de calcul</p>
+<p>En kilogramme de CO2 par kilowattheure PCI d'énergie finale :</p>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">
+<br/>
+			Bois-Bûches</td>
+<td align="center">
+<br/>
+			0,03</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Bois-Granulés (pellets) ou briquettes</td>
+<td align="center">
+<br/>
+			0,03</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Bois-Plaquettes forestières</td>
+<td align="center">
+<br/>
+			0,024</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Bois-Plaquettes d'industrie</td>
+<td align="center">
+<br/>
+			0,024</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Gaz naturel</td>
+<td align="center">
+<br/>
+			0,227</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Fioul domestique</td>
+<td align="center">
+<br/>
+			0,324</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Charbon</td>
+<td align="center">
+<br/>
+			0,385</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Gaz propane ou butane</td>
+<td align="center">
+<br/>
+			0,272</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Autres combustibles fossiles</td>
+<td align="center">
+<br/>
+			0,324</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Électricité d'origine renouvelable produite sur site et autoconsommée</td>
+<td align="center">
+<br/>
+			0</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Électricité (hors électricité d'origine renouvelable produite sur site et autoconsommée)-Chauffage</td>
+<td align="center">
+<br/>
+			0,079</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Électricité (hors électricité d'origine renouvelable produite sur site et autoconsommée)-Production d'eau chaude sanitaire</td>
+<td align="center">
+<br/>
+			0,065</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Électricité (hors électricité d'origine renouvelable produite sur site et autoconsommée)-Refroidissement</td>
+<td align="center">
+<br/>
+			0,064</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Électricité (hors électricité d'origine renouvelable produite sur site et autoconsommée)-Éclairage</td>
+<td align="center">
+<br/>
+			0,069</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Électricité (hors électricité d'origine renouvelable produite sur site et autoconsommée)-Auxiliaires</td>
+<td align="center">
+<br/>
+			0,064</td>
+</tr>
+</tbody>
+</table>
+<p>Pour les réseaux de chaleur ou de froid, pour lesquels la dispersion du contenu CO2 est importante, la valeur à retenir est précisée à l'annexe 7.</p>
+<p>Pour figurer dans cette annexe, les gestionnaires de réseaux doivent faire parvenir le contenu en CO2 de leur réseau et les justifications correspondantes à la direction générale de l'énergie et du climat (DGEC).</p>
+<p>Pour les réseaux de chaleur ou de froid qui ne figurent pas à l'annexe 7, la valeur est fixée par défaut au contenu CO2 le plus élevé, celui du charbon.</p>
+<p align="center">
+<br/>
+1.2. Facteurs de conversion "climat" pour le cas<br/>
+où les consommations sont relevées par factures ou mesures</p>
+<p>Les facteurs de conversion sont exprimés en kilogramme de CO2 par kilowattheure PCI d'énergie finale.</p>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">
+<br/>
+			Électricité (hors autoconsommation) tous usages confondus</td>
+<td align="center">
+<br/>
+			0,064</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Gaz méthane (naturel) issu des réseaux</td>
+<td align="center">
+<br/>
+			0,227</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Gaz butane</td>
+<td align="center">
+<br/>
+			0,272</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Gaz propane</td>
+<td align="center">
+<br/>
+			0,272</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Fioul domestique</td>
+<td align="center">
+<br/>
+			0,324</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Charbon (anthracite)</td>
+<td align="center">
+<br/>
+			0,385</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Bois, biomasse-Plaquettes d'industrie (10-15 % humidité)</td>
+<td align="center">
+<br/>
+			0,024</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Bois, biomasse-Plaquettes forestières (25 % humidité)</td>
+<td align="center">
+<br/>
+			0,024</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Bois, biomasse-Granulés (pellets) ou briquettes (8 % humidité)</td>
+<td align="center">
+<br/>
+			0,03</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Bois, biomasse-Buche (20 % humidité)</td>
+<td align="center">
+<br/>
+			0,03</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Autres combustibles fossiles</td>
+<td align="center">
+<br/>
+			0,324</td>
+</tr>
+</tbody>
+</table>
+<div>
+<p>Pour les réseaux de chaleur ou de froid, pour lesquels la dispersion du contenu CO2 est importante, la valeur à retenir est précisée à l'annexe 7.</p>
+</div>
+<p>Pour figurer dans cette annexe, les gestionnaires de réseaux doivent faire parvenir le contenu en CO2 de leur réseau et les justifications correspondantes à la direction générale de l'énergie et du climat (DGEC).</p>
+<p>Pour les réseaux de chaleur ou de froid qui ne figurent pas à l'annexe 7, la valeur est fixée par défaut au contenu CO2 le plus élevé, celui du charbon.<br/>
+<br/>
+Pour la réalisation d'un diagnostic de performance énergétique pour les maisons individuelles neuves et pour les bâtiments ou parties de bâtiments neufs à usage d'habitation, détaillée dans le titre III de l'arrêté du 31 mars 2021 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiments à usage d'habitation en France métropolitaine susvisé, et pour la réalisation d'un diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d'habitation neufs, détaillée dans l'arrêté du 21 septembre 2007 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d'habitation neufs en France métropolitaine, les facteurs de conversion des énergies finales en émission de gaz à effet de serre et taux d'énergies renouvelables et de récupération des réseaux de chaleur et de froid sont ceux issus du récapitulatif standardisé d'étude thermique ou énergétique.</p>
+<p align="center">
+<br/>
+2. Echelle des émissions de gaz à effet de serre</p>
+<p>2.1. Généralités</p>
+<p>Le classement de la quantité totale d'émissions de gaz à effet de serre se fait selon une échelle de sept classes, appelée "étiquette climat". La quantité d'émissions est croissante, partant de la classe A (la plus performante, figurant en mauve clair), à la classe G (la moins performante, figurant en mauve foncé).</p>
+<p>Les couleurs qui doivent être utilisées pour l'impression de l'étiquette énergie sont les suivantes :</p>
+<p>- pour la section représentant la classe A : 5 % cyan, 10 % magenta, 0 % jaune, 10 % noir ;</p>
+<p>- pour la section représentant la classe B : 10 % cyan, 35 % magenta, 0 % jaune, 10 % noir ;</p>
+<p>- pour la section représentant la classe C : 15 % cyan, 50 % magenta, 0 % jaune, 15 % noir ;</p>
+<p>- pour la section représentant la classe D : 20 % cyan, 65 % magenta, 0 % jaune, 15 % noir ;</p>
+<p>- pour la section représentant la classe E : 20 % cyan, 80 % magenta, 0 % jaune, 15 % noir ;</p>
+<p>- pour la section représentant la classe F : 25 % cyan, 95 % magenta, 0 % jaune, 20 % noir ;</p>
+<p>- pour la section représentant la classe G : 35 % cyan, 100 % magenta, 0 % jaune, 20 % noir ;</p>
+<p>- pour le contenu : 100 % cyan, 0 % magenta, 70 % jaune, 0 % noir.</p>
+<p>Tout le texte doit être rédigé en caractères noirs, à l'exception du curseur situant le niveau d'émission dans l'échelle et du texte situé dans la barre représentant la classe G. Ce curseur comporte du texte blanc sur fond noir, composé d'un nombre entier relatif issu de l'extraction de la partie entière du nombre calculé. Le fond de l'étiquette doit être blanc.</p>
+<p>Une reproduction lisible en noir et blanc de l'étiquette peut être produite, ainsi que de l'ensemble du diagnostic.</p>
+<br/>
+<p align="center">2.2. Limites des classes de l'étiquette climat</p>
+<br/>
+<p>2.2.a. Pour les bâtiments à usage principal d'habitation</p>
+<p>La structuration des classes de l'étiquette climat est la suivante :</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<td align="center">DÉSIGNATION DE LA CLASSE</td>
+<td align="center">PLAGE DE CONSOMMATIONS (kgéqCO2/ m ². an)</td>
+</tr>
+<tr>
+<td align="center">
+<p>A</p>
+</td>
+<td align="center">
+<br/>
+			inférieur ou égal à 5</td>
+</tr>
+<tr>
+<td align="center">
+<p>B</p>
+</td>
+<td align="center">
+<br/>
+			6 à 10</td>
+</tr>
+<tr>
+<td align="center">
+<p>C</p>
+</td>
+<td align="center">
+<br/>
+			11 à 20</td>
+</tr>
+<tr>
+<td align="center">
+<p>D</p>
+</td>
+<td align="center">
+<br/>
+			21 à 35</td>
+</tr>
+<tr>
+<td align="center">
+<p>E</p>
+</td>
+<td align="center">
+<br/>
+			36 à 55</td>
+</tr>
+<tr>
+<td align="center">
+<p>F</p>
+</td>
+<td align="center">
+<br/>
+			56 à 80</td>
+</tr>
+<tr>
+<td align="center">
+<p>G</p>
+</td>
+<td align="center">
+<br/>
+			Strictement supérieur à 80</td>
+</tr>
+</tbody>
+</table>
+
+<p align="center">
+<br/>
+2.2.b. Pour les bâtiments à usage principal autre<br/>
+que d'habitation, à l'exception des centres commerciaux</p>
+<p>i) Bâtiments à usage principal de bureau, d'administration ou d'enseignement.</p>
+<p>Pour ces bâtiments, la structuration des classes de l'étiquette climat est la suivante :</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<td align="center">DÉSIGNATION DE LA CLASSE</td>
+<td align="center">PLAGE DE CONSOMMATIONS (kgéqCO2/ m ². an)</td>
+</tr>
+<tr>
+<td align="center">
+<p>A</p>
+</td>
+<td align="center">
+<br/>
+			Inférieur ou égal à 5</td>
+</tr>
+<tr>
+<td align="center">
+<p>B</p>
+</td>
+<td align="center">
+<br/>
+			De 6 à 15</td>
+</tr>
+<tr>
+<td align="center">
+<p>C</p>
+</td>
+<td align="center">
+<br/>
+			De 16 à 30</td>
+</tr>
+<tr>
+<td align="center">
+<p>D</p>
+</td>
+<td align="center">
+<br/>
+			De 31 à 60</td>
+</tr>
+<tr>
+<td align="center">
+<p>E</p>
+</td>
+<td align="center">
+<br/>
+			De 61 à 100</td>
+</tr>
+<tr>
+<td align="center">
+<p>F</p>
+</td>
+<td align="center">
+<br/>
+			De 101 à 145</td>
+</tr>
+<tr>
+<td align="center">
+<p>G</p>
+</td>
+<td align="center">
+<br/>
+			Strictement supérieur à 145</td>
+</tr>
+</tbody>
+</table>
+
+<p>ii) Bâtiments à occupation continue (par exemple : hôpitaux, hôtels, internats, maisons de retraite, etc.).</p>
+<p>Pour ces bâtiments, la structuration des classes de l'étiquette climat est la suivante :</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<td align="center">DÉSIGNATION DE LA CLASSE</td>
+<td align="center">PLAGE DE CONSOMMATIONS (kgéqCO2/ m ². an)</td>
+</tr>
+<tr>
+<td align="center">
+<p>A</p>
+</td>
+<td align="center">
+<br/>
+			Inférieur ou égal à 12</td>
+</tr>
+<tr>
+<td align="center">
+<p>B</p>
+</td>
+<td align="center">
+<br/>
+			De 13 à 30</td>
+</tr>
+<tr>
+<td align="center">
+<p>C</p>
+</td>
+<td align="center">
+<br/>
+			De 31 à 65</td>
+</tr>
+<tr>
+<td align="center">
+<p>D</p>
+</td>
+<td align="center">
+<br/>
+			De 66 à 110</td>
+</tr>
+<tr>
+<td align="center">
+<p>E</p>
+</td>
+<td align="center">
+<br/>
+			De 111 à 160</td>
+</tr>
+<tr>
+<td align="center">
+<p>F</p>
+</td>
+<td align="center">
+<br/>
+			De 161 à 220</td>
+</tr>
+<tr>
+<td align="center">
+<p>G</p>
+</td>
+<td align="center">
+<br/>
+			Strictement supérieur à 220</td>
+</tr>
+</tbody>
+</table>
+
+<p>iii) Autres bâtiments non mentionnés dans les deux précédents cas (par exemple : théâtres, salles de sport, restauration, commerces individuels, etc.).</p>
+<p>Pour ces bâtiments, la structuration des classes de l'étiquette climat est la suivante :</p>
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<td align="center">DÉSIGNATION DE LA CLASSE</td>
+<td align="center">PLAGE DE CONSOMMATIONS (kgéqCO2/ m ². an)</td>
+</tr>
+<tr>
+<td align="center">
+<p>A</p>
+</td>
+<td align="center">
+<br/>
+			Inférieur ou égal à 3</td>
+</tr>
+<tr>
+<td align="center">
+<p>B</p>
+</td>
+<td align="center">
+<br/>
+			De 4 à 10</td>
+</tr>
+<tr>
+<td align="center">
+<p>C</p>
+</td>
+<td align="center">
+<br/>
+			De 11 à 25</td>
+</tr>
+<tr>
+<td align="center">
+<p>D</p>
+</td>
+<td align="center">
+<br/>
+			De 26 à 45</td>
+</tr>
+<tr>
+<td align="center">
+<p>E</p>
+</td>
+<td align="center">
+<br/>
+			De 46 à 70</td>
+</tr>
+<tr>
+<td align="center">
+<p>F</p>
+</td>
+<td align="center">
+<br/>
+			De 71 à 95</td>
+</tr>
+<tr>
+<td align="center">
+<p>G</p>
+</td>
+<td align="center">
+<br/>
+			Strictement supérieur à 95</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000822038" datesignatexte="2007-05-03" id="LEGIARTI000006832701" naturetexte="ARRETE" nortexte="SOCU0751057A" num="ANNEXE 4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 3 mai 2007 - art. ANNEXE 4 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000017754607" datesignatexte="2007-09-21" id="LEGIARTI000017771758" naturetexte="ARRETE" nortexte="DEVU0763823A" num="Annexe 4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 septembre 2007 - art. Annexe 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000044501492" datesignatexte="2021-12-09" id="LEGIARTI000044503079" naturetexte="ARRETE" nortexte="LOGL2114163A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 9 décembre 2021 - art. 3 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000046658332" datesignatexte="2022-11-03" id="LEGIARTI000046660929" naturetexte="ARRETE" nortexte="TREL2227760A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 novembre 2022 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000049925781" datesignatexte="2024-07-05" id="LEGITEXT000049944271" naturetexte="ARRETE" nortexte="TRER2416274A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 5 juillet 2024 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000051520810" datesignatexte="2025-04-11" id="LEGITEXT000051524156" naturetexte="ARRETE" nortexte="ECOR2506297A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 11 avril 2025 (V)</LIEN>
+</LIENS>
+</ARTICLE>

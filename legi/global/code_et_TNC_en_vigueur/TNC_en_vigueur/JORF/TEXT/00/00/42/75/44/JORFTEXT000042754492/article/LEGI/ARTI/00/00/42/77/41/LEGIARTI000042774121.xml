@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042774121</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/77/41/LEGIARTI000042774121.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-12-31</DATE_DEBUT>
+<DATE_FIN>2021-05-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042754492" date_publi="2020-12-30" date_signature="2020-12-29" ministere="Ministère de la transition écologique" nature="ARRETE" nor="TRER2027662A" num="" num_parution_jo="0315">
+<TITRE_TXT c_titre_court="Arrêté du 29 décembre 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042754492">Arrêté du 29 décembre 2020 fixant les termes et modalités de publication du pourcentage de véhicules à faibles et à très faibles émissions parmi les véhicules intégrés dans un renouvellement de parc</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 décembre 2020" debut="2020-12-31" fin="2999-01-01" id_txt="LEGITEXT000042774113">Arrêté du 29 décembre 2020 fixant les termes et modalités de publication du pourcentage de véhicules à faibles et à très faibles émissions parmi les véhicules intégrés dans un renouvellement de parc</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-12-31" fin="2999-01-01" id="LEGISCTA000042774120">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-12-31" etat="MODIFIE" fin="2021-05-07" id="LEGIARTI000042774121" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-05-07" etat="MODIFIE" fin="2022-04-17" id="LEGIARTI000043478599" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-04-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045599799" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042754504" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE<br/>
+RÉFERENTIEL DU FORMAT DES DONNÉES<br/>
+Généralités</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">REGLES DE GESTION LIEES AU FICHIER CSV</td>
+</tr>
+<tr>
+<td align="center">Jeu de caractères (encoding) : UTF-8</td>
+</tr>
+<tr>
+<td align="center">Séparateur : point-virgule ( ; )</td>
+</tr>
+<tr>
+<td align="center">Aucune valeur ne peut contenir le caractère " point-virgule " choisi comme séparateur</td>
+</tr>
+<tr>
+<td align="center">En-tête de colonne sur la première ligne : oui (obligatoire)</td>
+</tr>
+<tr>
+<td align="center">Données tabulaires, une ligne par numéro SIREN couvert. Une déclaration est donc décrite sur autant de lignes qu'elle couvre de numéros SIREN.</td>
+</tr>
+<tr>
+<td align="center">La présence de tous les champs est obligatoire.<br/>
+			Si le champ n'est pas applicable, alors laisser le champ vide et conserver les séparateurs ( ; ).<br/>
+			Si le champ est applicable mais que sa valeur est nulle, alors entrer la valeur ‘0'<br/>
+			Lorsque les valeurs des champs relatifs au nombre de véhicules entrés dans le parc au cours de l'année N-1 sont livrées agrégées au niveau du numéro SIREN de la personne morale déclarante en sa qualité de personne visée par l'une des obligations mentionnées aux articles L. 224-7, L. 224-8 ou L. 224-10 du code de l'environnement, ces mêmes champs peuvent être laissés vides dans les lignes affectées aux numéros SIREN des personnes couvertes par la déclaration.</td>
+</tr>
+<tr>
+<td align="center">Nom du fichier : VFE_profil_sirenDeclarant_AAAAMMJJ.csv</td>
+</tr>
+<tr>
+<td align="center">Avec profil =</td>
+</tr>
+<tr>
+<td align="justify">- " public " s'il s'agit d'une personne visée à l'article L. 224-7 ou à l'article L. 224-8 du code de l'environnement.<br/>
+			- " privé " s'il s'agit d'une personne visée à l'article L. 224-10 du code de l'environnement</td>
+</tr>
+<tr>
+<td align="center">Avec sirenDeclarant = le numéro SIREN de la personne morale déclarante</td>
+</tr>
+<tr>
+<td align="center">Exemple : VFE_public_110068012_20210220.csv</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>Données</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Identification<br/>
+			du champ</th>
+<th>Description</th>
+<th>Format</th>
+<th>Norme et nomenclature<br/>
+			de référence</th>
+</tr>
+<tr>
+<td align="center" colspan="4">Informations relatives à l'identité des personnes morales (obligatoires)</td>
+</tr>
+<tr>
+<td align="justify">sirenDeclarant</td>
+<td align="left">Numéro SIREN de la personne morale déclarante</td>
+<td align="left">Texte (9 caractères)<br/>
+			Répété sur autant de lignes qu'il couvre de sirenCouvert différents</td>
+<td align="left">Identifiant du Système d'identification du répertoire des entreprises (Sirene)<br/>
+ http://xml.insee.fr/schema/siret.html#SIREN_stype
+</td>
+</tr>
+<tr>
+<td align="justify">sirenCouvert</td>
+<td align="left">Numéro SIREN couvert sous la déclaration du sirenDéclarant</td>
+<td align="left">Texte (9 caractères)</td>
+<td align="left">Identifiant du Système d'identification du répertoire des entreprises (Sirene)<br/>
+ http://xml.insee.fr/schema/siret.html#SIREN_stype
+</td>
+</tr>
+<tr>
+<td align="justify">nom</td>
+<td align="left">Dénomination officielle de la personne morale</td>
+<td align="left">Texte</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">naf</td>
+<td align="left">Code d'activité principale exercée</td>
+<td align="left">Texte (6 caractères)<br/>
+			Exemple : 47.72B</td>
+<td align="left">Nomenclature d'activité française (NAF) 2008, niveau 732<br/>
+ http://xml.insee.fr/schema/naf.html#SousClasseNAF2008_stype
+</td>
+</tr>
+<tr>
+<td align="justify">cj</td>
+<td align="left">Catégorie juridique Insee</td>
+<td align="left">Texte (4 caractères)<br/>
+			Exemple : 5710</td>
+<td align="left">Position de niveau III<br/>
+ http://xml.insee.fr/schema/cj.html#CategorieJuridiqueNiveauIII_stype
+</td>
+</tr>
+<tr>
+<td align="justify">zone</td>
+<td align="left">Situation géographique s'agissant des transports publics</td>
+<td align="left">Texte<br/>
+			Valeurs possibles : - Zone A (1) - Zone B (2) - Zone C (3)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="center" colspan="4">Informations relatives au nombre de véhicules entrés dans le parc au cours de l'année N-1 (*)</td>
+</tr>
+<tr>
+<td align="justify">nbVP</td>
+<td align="left">Nombre de voitures particulières (VP)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbVPEL</td>
+<td align="left">Nombre de VP électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbVPH2</td>
+<td align="left">Nombre de VP à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbVPclean</td>
+<td align="left">Nombre de VP à faibles émissions (4)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1</td>
+<td align="left">Nombre de camionnettes (VUL)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1inf</td>
+<td align="left">Nombre de VUL de PTAC inférieur à 2,6 tonnes</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1infEL</td>
+<td align="left">Nombre de VUL de PTAC inférieur à 2,6 tonnes électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1infH2</td>
+<td align="left">Nombre de VUL de PTAC inférieur à 2,6 tonnes à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1infclean</td>
+<td align="left">Nombre de VUL de PTAC inférieur à 2,6 tonnes à faibles émissions (4)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1sup</td>
+<td align="left">Nombre de VUL de PTAC supérieur ou égal à 2,6 tonnes</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1supEL</td>
+<td align="left">Nombre de VUL de PTAC supérieur ou égal à 2,6 tonnes électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1supH2</td>
+<td align="left">Nombre de VUL de PTAC supérieur ou égal à 2,6 tonnes à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN1supclean</td>
+<td align="left">Nombre de VUL de PTAC supérieur ou égal à 2,6 tonnes à faibles émissions (4)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbL</td>
+<td align="left">Nombre de véhicules de catégories L1e-B, L2e-P, L2e-U et L3a-A1 (2-3RM)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbLEL</td>
+<td align="left">Nombre de 2-3RM électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbLH2</td>
+<td align="left">Nombre de 2-3RM à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23</td>
+<td align="left">Nombre de véhicules de catégories N2 et N3 (PL)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23EL</td>
+<td align="left">Nombre de PL électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23H2</td>
+<td align="left">Nombre de PL à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23EHRE</td>
+<td align="left">Nombre de PL électriques hybrides rechargeables de l'extérieur</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23GNV</td>
+<td align="left">Nombre de PL au GNV/bioGNV</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23GPL</td>
+<td align="left">Nombre de PL au GPL</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23Bio</td>
+<td align="left">Nombre de PL exclusivement aux biocarburants avancés (5)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbN23XTL</td>
+<td align="left">Nombre de PL exclusivement à carburants de synthèse ou paraffiniques</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBus</td>
+<td align="left">Nombre de véhicules de catégories M2 et M3 de classe I ou A (autobus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2</td>
+<td align="left">Nombre d'autobus M2</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2EL</td>
+<td align="left">Nombre d'autobus M2 électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2H2</td>
+<td align="left">Nombre d'autobus M2 à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2clean</td>
+<td align="left">Nombre d'autobus M2 à faibles émissions (6)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2EHRE</td>
+<td align="left">Nombre d'autobus M2 électriques hybrides rechargeables de l'extérieur</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2GNV</td>
+<td align="left">Nombre d'autobus M2 au GNV</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2bioGNV</td>
+<td align="left">Nombre d'autobus M2 au GNV contenant une fraction d'origine renouvelable d'au moins 20 %</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2GPL</td>
+<td align="left">Nombre d'autobus M2 au GPL</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2Bio</td>
+<td align="left">Nombre d'autobus M2 exclusivement aux biocarburants avancés (5)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM2XTL</td>
+<td align="left">Nombre d'autobus M2 exclusivement à carburants de synthèse ou paraffiniques</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3</td>
+<td align="left">Nombre d'autobus M3</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3EL</td>
+<td align="left">Nombre d'autobus M3 électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3H2</td>
+<td align="left">Nombre d'autobus M3 à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3EHRE</td>
+<td align="left">Nombre d'autobus M3 électriques hybrides rechargeables de l'extérieur</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3GNV</td>
+<td align="left">Nombre d'autobus M3 au GNV</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3bioGNV</td>
+<td align="left">Nombre d'autobus M3 au GNV contenant une fraction d'origine renouvelable d'au moins 20 %</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3GPL</td>
+<td align="left">Nombre d'autobus M3 au GPL</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3Bio</td>
+<td align="left">Nombre d'autobus M3 exclusivement aux biocarburants avancés (5)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbBusM3XTL</td>
+<td align="left">Nombre d'autobus M3 exclusivement à carburants de synthèse ou paraffiniques</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCar</td>
+<td align="left">Nombre de véhicules de catégories M2 et M3 d'autres classes (autocars)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarM2</td>
+<td align="left">Nombre d'autocars M2</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarM2EL</td>
+<td align="left">Nombre d'autocars M2 électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarM2H2</td>
+<td align="left">Nombre d'autocars M2 à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarM2clean</td>
+<td align="left">Nombre d'autocars M2 à faibles émissions (6)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarEL</td>
+<td align="left">Nombre d'autocars électriques purs</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarH2</td>
+<td align="left">Nombre d'autocars à hydrogène (hybrides inclus)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarEHRE</td>
+<td align="left">Nombre d'autocars électriques hybrides rechargeables de l'extérieur</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarGNV</td>
+<td align="left">Nombre d'autocars au GNV</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarbioGNV</td>
+<td align="left">Nombre d'autocars au GNV contenant une fraction d'origine renouvelable d'au moins 20 %</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarGPL</td>
+<td align="left">Nombre d'autocars au GPL</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarBio</td>
+<td align="left">Nombre d'autocars exclusivement aux biocarburants avancés (5)</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">nbCarsXTL</td>
+<td align="left">Nombre d'autocars exclusivement à carburants de synthèse ou paraffiniques</td>
+<td align="left">Nombre entier</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="center" colspan="4">Pourcentage de véhicules à faibles et à très faibles émissions parmi les véhicules entrés dans le parc au cours de l'année N-1 (*)</td>
+</tr>
+<tr>
+<td align="justify">pcentLDVFE</td>
+<td align="left">Part de véhicules à faibles émissions dans le renouvellement des flottes de véhicules de PTAC inférieur ou égal à 3,5 tonnes (VP+VUL)<br/>
+			Correspond au quotient rapporté sur 100 de la somme des valeurs des champs nbVPclean, nbN1infclean et nbN1supclean sur la somme des valeurs des champs nbVP et nbN1 (7)</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">pcentLDVTFE</td>
+<td align="left">Part de véhicules à très faibles émissions dans le renouvellement des flottes de véhicules de PTAC inférieur ou égal à 3,5 tonnes (VP+VUL)<br/>
+			Correspond au quotient rapporté sur 100 de la somme des valeurs des champs nbVPEL, nbVEH2, nbN1infEL, nbN1infH2, nbN1supEL et nbN1supH2, sur la somme des valeurs des champs nbVP et nbN1 (8)</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">pcentLDVclean</td>
+<td align="left">Part de véhicules à faibles émissions dans le renouvellement des flottes de véhicules légers (6)<br/>
+			Correspond au quotient rapporté sur 100 de la somme des valeurs des champs nbVPclean, nbN1infclean, nbN1supclean, nbBusM2clean et nbCarM2clean, sur la somme des valeurs des champs nbVP, nbN1, nbBusM2 et nbCarM2</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">pcent23RMTFE</td>
+<td align="left">Part de véhicules à très faibles émissions dans le renouvellement des flottes de 2-3RM<br/>
+			Correspond au quotient rapporté sur 100 de la somme des valeurs des champs nbLEL et nbLH2 sur la valeur du champ nbL</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">pcentPLclean</td>
+<td align="left">Part de véhicules à faibles émissions dans le renouvellement des flottes de PL<br/>
+			Correspond au quotient rapporté sur 100 de la somme des valeurs des champs nbN23EL, nbN23H2, nbN23EHRE, nbN23GNV, nbN23GPL, nbN23Bio et nbN23XTL sur la valeur du champ nbN23</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">pcentTCFE</td>
+<td align="left">Part de véhicules à faibles émissions dans le renouvellement des flottes d'autobus et autocars<br/>
+			Correspond, en fonction de la valeur du champ zone, au quotient rapporté sur 100 de la somme des valeurs des champs relatifs aux autobus et autocars, à l'exception des champs nbBusM2clean, nbCarM2EL, nbCarM2H2 et nbCarM2clean, permettant de répondre aux dispositions pertinentes prévues aux articles D. 224-15-3, D. 224-15-4 et D. 224-15-6 du code de l'environnement, sur la somme des valeurs des champs nbBus et nbCar</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">pcentBusclean</td>
+<td align="left">Part de véhicules à faibles émissions dans le renouvellement des flottes d'autobus<br/>
+			Correspond au quotient rapporté sur 100 de la somme des valeurs des champs nbBusM3EL, nbBusM3H2, nbBusM3EHRE, nbBusM3GNV, nbBusM3bioGNV, nbBusM3GPL, nbBusM3Bio et nbBusM3XTL sur la valeur du champ nbBusM3</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">pcentBusTFE</td>
+<td align="left">Part de véhicules à très faibles émissions dans le renouvellement des flottes d'autobus<br/>
+			Correspond au quotient rapporté sur 100 de la somme des valeurs des champs nbBusM3EL et nbBusM3H2 sur la valeur du champ nbBusM3</td>
+<td align="left">Décimal<br/>
+			Le séparateur des décimales est la virgule</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>(*) Ces véhicules ont fait l'objet d'un contrat d'achat, de location, de crédit-bail ou de location-vente, ou leur utilisation a fait l'objet d'un engagement contractuel pour la fourniture d'un service acheté.<br/>
+(1) au sens de l'article D. 224-15-3 du code de l'environnement.<br/>
+(2) au sens de l'article D. 224-15-4 du code de l'environnement.<br/>
+(3) au sens de l'article D. 224-15-6 du code de l'environnement.<br/>
+(4) au sens de l'article D. 224-15-11 du code de l'environnement.<br/>
+(5) définis à l'article 2, point 34) de la directive (UE) 2018/2001.<br/>
+(6) au sens où :<br/>
+i) leurs émissions de gaz à effet de serre mesurées à l'échappement conformément au règlement (UE) 2017/1151 modifié sont inférieures à 50 gCO2/km, et<br/>
+ii) leurs émissions maximales en conditions de conduite réelle (RDE) de particules et d'oxydes d'azote respectivement exprimées en nombre par kilomètre et en milligramme par km, déclarées au point 48.2 du certificat de conformité, comme décrit dans l'annexe VIII du règlement d'exécution (UE) 2020/683 de la Commission ou l'annexe IX de la directive 2007/46/CE du Parlement européen et du Conseil pour les trajets complets et urbains, sont inférieures à 0,8 fois la limite d'émission applicable figurant à l'annexe I du règlement (CE) n° 715/2007 du Parlement européen et du Conseil ou dans les versions ultérieures.<br/>
+(7) Pour les personnes dont le profil est " privé ", la prise en compte des champs nbN1supclean et nbN1sup n'est obligatoire qu'à partir du 1er janvier 2024.<br/>
+(8) Pour les personnes dont le profil est " privé ", la prise en compte des champs nbN1supEL, nbN1supH2 et nbN1sup n'est obligatoire qu'à partir du 1er janvier 2024.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033858510" naturetexte="CODE" nortexte="" num="D224-15-11" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. D224-15-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033858434" naturetexte="CODE" nortexte="" num="D224-15-3" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. D224-15-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033858436" naturetexte="CODE" nortexte="" num="D224-15-4" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. D224-15-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033858440" naturetexte="CODE" nortexte="" num="D224-15-6" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. D224-15-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000031051048" naturetexte="CODE" nortexte="" num="L224-7" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L224-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000031051055" naturetexte="CODE" nortexte="" num="L224-8" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L224-8 (V)</LIEN>
+</LIENS>
+</ARTICLE>

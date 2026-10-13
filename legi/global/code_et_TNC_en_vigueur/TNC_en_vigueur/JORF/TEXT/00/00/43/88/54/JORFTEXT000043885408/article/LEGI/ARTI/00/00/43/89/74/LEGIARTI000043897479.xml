@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043897479</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/89/74/LEGIARTI000043897479.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-08-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043885408" date_publi="2021-08-03" date_signature="2021-07-02" ministere="Ministère de l'économie, des finances et de la relance Petites et moyennes entreprises" nature="ARRETE" nor="PMEI2123057A" num="" num_parution_jo="0178">
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043885408">Arrêté du 2 juillet 2021 fixant les conditions du vote par correspondance pour les élections des membres des chambres de métiers et de l'artisanat de région et de leurs chambres de niveau départemental</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 juillet 2021" debut="2021-08-04" fin="2999-01-01" id_txt="LEGITEXT000043897474">Arrêté du 2 juillet 2021 fixant les conditions du vote par correspondance pour les élections des membres des chambres de métiers et de l'artisanat de région et de leurs chambres de niveau départemental</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-08-04" fin="2999-01-01" id="LEGISCTA000043897478">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-08-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043897479" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043885441" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0178 du 03/08/2021 (legifrance.gouv.fr)
+</p>
+<p>ANNEXE TECHNIQUE<br/>
+Elections eVote des membres des CMA 2021<br/>
+Spécifications du fichier des candidatures</p>
+<p>1. Fichier candidats<br/>
+1.1. Caractéristiques</p>
+<p>Format du fichier :</p>
+<p>-nom du fichier : " aaaa-mm-jj-EVOTE _ CMA-CandidatsXXX. csv ", où aaaa-mm-jj désigne la date de création du fichier et XXX désigne le code de la CMAR (voir plus bas).<br/>
+-format du fichier :. CSV (avec séparateur point-virgule) encodé en UTF8. Une vérification manuelle peut être réalisée via le logiciel NotePad + + mais pas avec EXCEL qui modifie la présentation des données. Sinon, les caractères accentués ne seront pas pris en compte correctement.<br/>
+-1re ligne avec les intitulés exacts des colonnes : Voir tableau ci-dessous. Le fichier doit contenir exactement le nombre de colonnes requis.<br/>
+-1 fichier par CMA Régionale avec autant de sections départementales (même code CMA départementale) que de départements dans la région.<br/>
+-1 ligne par candidat.<br/>
+-chaque section départementale doit contenir le nombre requis de candidats. Le fichier d'une liste se présentant dans une région à 5 départements doit donc contenir 5 sections départementales de 35 candidats (plus la ligne d'en-tête).<br/>
+-dans chaque section départementale, chaque candidat doit avoir un numéro d'ordre unique (dans cette section) numéroté de 1 à NN où NN est le nombre de candidats de la section départementale (35 dans la plupart des cas).<br/>
+-l'ordre des sections départementales n'a pas d'importance.</p>
+<p>Code de la CMAR :<br/>
+971 GUADELOUPE<br/>
+972 MARTINIQUE<br/>
+973 GUYANE<br/>
+974 LA REUNION<br/>
+750 ILE DE FRANCE<br/>
+450 CENTRE VAL DE LOIRE<br/>
+210 BOURGOGNE FRANCHE COMTE<br/>
+760 NORMANDIE<br/>
+590 HAUTS DE FRANCE<br/>
+670 GRAND EST<br/>
+440 PAYS DE LA LOIRE<br/>
+350 BRETAGNE<br/>
+330 NOUVELLE AQUITAINE<br/>
+310 OCCITANIE<br/>
+690 AUVERGNE RHONE ALPES<br/>
+130 PROVENCE ALPES COTE D AZUR<br/>
+200 CORSE<br/>
+Code de la CMA de niveau départemental :<br/>
+Le code de chaque chambre de niveau départemental est constitué :</p>
+<p>-pour les chambres d'outre-mer par le même code que le code CMAR correspondant, et le même libellé que le libellé CMAR correspondant ;<br/>
+-pour les chambres de niveau départemental de métropole hormis la Corse, par les 2 premiers chiffres du code postal du département suivi de " 1 " (ex. 011 pour l'Ain, 171 pour la Charente-maritime) ;<br/>
+-pour les chambres de niveau départemental de Corse, par 201 pour la Haute-Corse et 202 pour la Corse-du-sud.</p>
+<p>1.2. Description</p>
+<p>Titre du tableau :</p>
+<p>-colonne : Lettre de la colonne sur EXCEL<br/>
+-champ : Intitulé de la colonne<br/>
+-format :<br/>
+-N : Numérique ;<br/>
+-AN : AlphaNumérique.<br/>
+-longueur : Nombre de caractères attendus. La longueur indiquée est la longueur maximale. La longueur réelle peut être inférieure.<br/>
+-obligatoire/ Facultatif :<br/>
+-O : Obligatoire ;<br/>
+-F : Facultatif.</p>
+<p>Les champs dont le nom est en gras figureront sur le bulletin de vote tel qu'il se présentera sur le site de vote, et devront présenter la même information que sur le bulletin de vote papier (a l'exception de la commune/ code postal et de la catégorie d'activité). Les autres champs sont utilisés pour l'enregistrement de la liste.</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Col.</th>
+<th>Champ</th>
+<th>Format</th>
+<th>Longueur</th>
+<th>Obligatoire<br/>
+			/ Facultatif</th>
+<th>Commentaires</th>
+</tr>
+<tr>
+<td align="left">A</td>
+<td align="left">CODE CMA REGIONALE</td>
+<td align="center">Numérique</td>
+<td align="center">3</td>
+<td align="center">Obligatoire</td>
+<td align="left">Code unique régional de référence de la CMA Régionale (voir plus haut)<br/>
+			Exemple : 971,670, etc.</td>
+</tr>
+<tr>
+<td align="left">B</td>
+<td align="left">LIBELLE CMA REGIONALE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">100</td>
+<td align="center">Obligatoire</td>
+<td align="left">Nom de la CMA Régionale<br/>
+			Exemple : CMA Ile de France</td>
+</tr>
+<tr>
+<td align="left">C</td>
+<td align="left">CODE CMA DEPARTEMENTALE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">3</td>
+<td align="center">Obligatoire</td>
+<td align="left">Code unique départemental de référence de la CMA Départementale, voir plus haut<br/>
+			Exemple : 011</td>
+</tr>
+<tr>
+<td align="left">D</td>
+<td align="left">LIBELLE CMA DEPARTEMENTALE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">45</td>
+<td align="center">Obligatoire</td>
+<td align="left">Nom de la CMA Départementale<br/>
+			Exemple : CMA Seine-Saint-Denis</td>
+</tr>
+<tr>
+<td align="left">E</td>
+<td align="left">ORDRE APPARITION DE LA LISTE</td>
+<td align="center">Numérique</td>
+<td align="center">2</td>
+<td align="center">Obligatoire</td>
+<td align="left">L'ordre d'apparition de la liste. Mettre ce champs à " 01 "</td>
+</tr>
+<tr>
+<td align="left">F</td>
+<td align="left">NOM DE LA LISTE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">255</td>
+<td align="center">Obligatoire</td>
+<td align="left">Le nom de la liste<br/>
+			Exemples :<br/>
+			-Liste XXX des Hauts de France : " L'Artisanat de proximité, c'est nous "<br/>
+			-Liste " Fiers d'être artisans "</td>
+</tr>
+<tr>
+<td align="left">G</td>
+<td align="left">SIGLE DE LA LISTE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">10</td>
+<td align="center">Obligatoire</td>
+<td align="left">Ce sigle est constitué uniquement de lettres et de chiffres (aucun signe de ponctuation) sert à nommer les fichiers de logo, profession de foi et liste régionale. Il n'apparait pas sur le bulletin de vote.<br/>
+			Exemples : U2P, CPME, UNION _ XXX</td>
+</tr>
+<tr>
+<td align="left">H</td>
+<td align="left">AFFILIATION DE LA LISTE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">255</td>
+<td align="center">Facultative</td>
+<td align="left">L'affiliation régionale de la liste, peut ne pas être rempli<br/>
+			Exemples :<br/>
+			-Liste présentée par la XXXX<br/>
+			-Liste présentée par l'AAA, la YYYY et les fédérations du ZZZZZ</td>
+</tr>
+<tr>
+<td align="left">I</td>
+<td align="left">NOM DU CANDIDAT TÊTE DE LISTE RÉGIONALE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">255</td>
+<td align="center">Obligatoire</td>
+<td align="left">Nom du candidat tête de liste régionale<br/>
+			Exemples :<br/>
+			-Liste régionale conduite par Jean DURAND, fondeur à Rochefort (17)<br/>
+			-Tête de liste régionale : Jean DURAND, fondeur à Rochefort (17)</td>
+</tr>
+<tr>
+<td align="left">J</td>
+<td align="left">NOM DU CANDIDAT TÊTE DE SECTION DÉPARTEMENTALE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">255</td>
+<td align="center">Obligatoire</td>
+<td align="left">Nom du candidat tête de liste de la section départementale<br/>
+			Exemples :<br/>
+			-Liste départementale conduite par Eric CHAPON, boulanger à Royan (17)<br/>
+			-Tête de liste départementale : Eric CHAPON, boulanger à Royan (17)</td>
+</tr>
+<tr>
+<td align="left">K</td>
+<td align="left">ORDRE APPARITION DU CANDIDAT</td>
+<td align="center">Numérique</td>
+<td align="center">2</td>
+<td align="center">Obligatoire</td>
+<td align="left">L'ordre d'apparition du candidat dans la section de niveau départemental, numéroté de " 01 " à " 35 ", sans doublon à l'intérieur d'une section départementale</td>
+</tr>
+<tr>
+<td align="left">L</td>
+<td align="left">NOM</td>
+<td align="center">Alphanumérique</td>
+<td align="center">100</td>
+<td align="center">Obligatoire</td>
+<td align="left">Le nom d'usage du candidat tel qu'il doit apparaître sur le bulletin de vote</td>
+</tr>
+<tr>
+<td align="left">M</td>
+<td align="left">PRENOM</td>
+<td align="center">Alphanumérique</td>
+<td align="center">100</td>
+<td align="center">Obligatoire</td>
+<td align="left">Le prénom du candidat tel qu'il doit apparaître sur le bulletin de vote</td>
+</tr>
+<tr>
+<td align="left">N</td>
+<td align="left">SEXE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">1</td>
+<td align="center">Obligatoire</td>
+<td align="left">" H " pour un homme<br/>
+			" F " pour une femme</td>
+</tr>
+<tr>
+<td align="left">O</td>
+<td align="left">DATE DE NAISSANCE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">JJ/ MM/ AAAA</td>
+<td align="center">Obligatoire</td>
+<td align="left">La date de naissance du candidat sous le format JJ/ MM/ AAAA</td>
+</tr>
+<tr>
+<td align="left">P</td>
+<td align="left">LIEU DE NAISSANCE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">50</td>
+<td align="center">Obligatoire</td>
+<td align="left">Lieu de naissance du candidat</td>
+</tr>
+<tr>
+<td align="left">Q</td>
+<td align="left">CATEGORIE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">45</td>
+<td align="center">Obligatoire</td>
+<td align="left">La catégorie du candidat éventuellement complétée de la mention " ‘ Métier d'Art "<br/>
+			Exemple : Alimentation, Bâtiment, Fabrication, Services, Services-métiers d'art</td>
+</tr>
+<tr>
+<td align="left">R</td>
+<td align="left">PROFESSION</td>
+<td align="center">Alphanumérique</td>
+<td align="center">100</td>
+<td align="center">Obligatoire</td>
+<td align="left">La profession du candidat telle qu'elle doit figurer sur le bulletin de vote</td>
+</tr>
+<tr>
+<td align="left">S</td>
+<td align="left">NUMERO IMMATRICULATION AU RM</td>
+<td align="center">Alphanumérique</td>
+<td align="center">15</td>
+<td align="center">Obligatoire</td>
+<td align="left">Numéro d'immatriculation du candidat au répertoire des métiers</td>
+</tr>
+<tr>
+<td align="left">T</td>
+<td align="left">ADRESSE DU SIEGE DESTINATAIRE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">38</td>
+<td align="center">Obligatoire</td>
+<td align="left">Destinataire (CIVILITE-NOM-PRENOM).</td>
+</tr>
+<tr>
+<td align="left">U</td>
+<td align="left">ADRESSE DU SIEGE COMPLEMENT 1</td>
+<td align="center">Alphanumérique</td>
+<td align="center">38</td>
+<td align="center">Facultative</td>
+<td align="left">Eléments situés à l'intérieur d'un bâtiment (N° APP ou BAL-ETAGE-COULOIR-ESC)</td>
+</tr>
+<tr>
+<td align="left">V</td>
+<td align="left">ADRESSE DU SIEGE COMPLEMENT 2</td>
+<td align="center">Alphanumérique</td>
+<td align="center">38</td>
+<td align="center">Facultative</td>
+<td align="left">Eléments situés à l'extérieur d'un bâtiment (ENTREE-BATIMENT-IMMEUBLE-RESIDENCE)</td>
+</tr>
+<tr>
+<td align="left">W</td>
+<td align="left">ADRESSE DU SIEGE VOIE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">38</td>
+<td align="center">Facultative</td>
+<td align="left">Voie (NUMERO-LIBELLE DE LA VOIE)</td>
+</tr>
+<tr>
+<td align="left">X</td>
+<td align="left">ADRESSE DU SIEGE LIEU DIT</td>
+<td align="center">Alphanumérique</td>
+<td align="center">38</td>
+<td align="center">Facultative</td>
+<td align="left">Lieu-dit (ou Service particulier de distribution)</td>
+</tr>
+<tr>
+<td align="left">Y</td>
+<td align="left">ADRESSE DU SIEGE CODE POSTAL</td>
+<td align="center">Alphanumérique</td>
+<td align="center">5</td>
+<td align="center">Obligatoire</td>
+<td align="left">Code Postal (ou Code Cedex)</td>
+</tr>
+<tr>
+<td align="left">Z</td>
+<td align="left">ADRESSE DU SIEGE COMMUNE</td>
+<td align="center">Alphanumérique</td>
+<td align="center">32</td>
+<td align="center">Obligatoire</td>
+<td align="left">Localité de destination</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>1.3. Logo, profession de foi et la liste régionale</p>
+<p>Chaque liste régionale peut fournir à la préfecture un fichier contenant un logo qui sera affiché sur le site de vote. Ce logo doit être au format JPG couleur et avoir une taille de 160 pixels de haut sur 1000 pixels de large. Ce fichier doit être nommé LogoXXX-sigledelaliste. jpg où XXX est le code de la CMAR.<br/>
+Chaque liste régionale doit fournir à la préfecture un fichier contenant la profession de foi de la liste régionale (dite propagande électorale). Ce fichier doit être au format PDF, noir et blanc ou couleur. Afin qu'il soit téléchargeable par les électeurs le plus simplement possible, il est recommandé que ce fichier ait une taille raisonnable. En particulier, le scan de la profession de foi papier est totalement déconseillé. Ce fichier doit être nommé PFRXXX-sigledelaliste. pdf où XXX est le code de la CMAR.<br/>
+Chaque liste régionale doit fournir à la préfecture un fichier contenant la liste régionale des candidats. Ce fichier doit être au format PDF et reprendre les mêmes informations que celle présentes sur le bulletin de vote papier. Afin qu'il soit téléchargeable par les électeurs le plus simplement possible, il est recommandé que ce fichier ait une taille raisonnable. En particulier, le scan de la profession de foi papier est totalement déconseillé. Ce fichier doit être nommé LISTE-REGXXX-sigledelaliste. pdf où XXX est le code de la CMAR.</p>
+<p>1.4. Exemple présentation du bulletin de vote du site de vote</p>
+<p>Exemple de présentation indicative de la liste et des candidats de la section départementale à partir des informations issues du fichier des candidats (à partir des exemples ci-dessus).<br/>
+Liste XXX des Pays de la Loire : " L'Artisanat de proximité, c'est nous "<br/>
+Liste présentée par l'AAA, la YYYY et les fédérations du ZZZZZ<br/>
+Liste régionale conduite par Jean DURAND, fondeur à Rochefort (17)<br/>
+Liste départementale conduite par Eric CHAPON, boulanger à Royan (17)</p>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>Consulter la profession de foi</p>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>Consulter la liste régionale<br/>
+CHAPON Eric (H) Boulanger Alimentaire-Royan<br/>
+Nom Prénom Sexe Profession Catégorie (métier d'art)-Commune du candidat n° 2 de la section départementale<br/>
+Etc …<br/>
+Nom Prénom Sexe Profession Catégorie (métier d'art)-Commune du candidat n° 35 de la section départementale</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

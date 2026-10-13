@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006705550</ID>
+<ANCIEN_ID>SPHFHXXXXXX005AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/55/LEGIARTI000006705550.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1988-09-01</DATE_DEBUT>
+<DATE_FIN>2004-08-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000504158" date_publi="1957-09-06" date_signature="1957-08-28" ministere="" nature="DECRET" nor="" num="57-994" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°57-994 du 28 août 1957" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000504158">Décret n°57-994 du 28 août 1957 ANT LES MODALITES DES ELECTIONS AUX DIFFERENTS CONSEILS DE L'ORDRE DES MEDECINS ET DE L'ORDRE DES CHIRURGIENS-DENTISTES (ELECTIONS DES CONSEILS DEPARTEMENTAUX, ELECTIONS AU CONSEIL REGIONAL, ELECTIONS AU CONSEIL NATIONAL)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°57-994 du 28 août 1957" debut="1957-09-06" fin="2004-08-08" id_txt="LEGITEXT000006060809">Décret n°57-994 du 28 août 1957 réglementant les modalités des élections aux différents conseils de l'ordre des médecins et de l'ordre des chirurgiens dentistes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1957-09-06" fin="2004-08-08" id="LEGISCTA000006104085">Elections des conseils départementaux</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1957-09-06" etat="MODIFIE" fin="1988-09-01" id="LEGIARTI000006705549" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-09-01" etat="ABROGE" fin="2004-08-08" id="LEGIARTI000006705550" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Le président du conseil départemental ou, à défaut, le président du conseil national envoie, quinze jours au moins avant la date de l'élection, un exemplaire de la liste des candidats, imprimée par ordre alphabétique sur papier blanc, en indiquant leur adresse, leur date de naissance et, le cas échéant, leur qualification et leurs fonctions dans les organismes professionnels. Cette liste peut servir de bulletin de vote.<br/>
+    Le président envoie en même temps aux électeurs deux enveloppes opaques. La première est destinée à contenir le bulletin de vote et ne doit comporter aucun signe de reconnaissance. La seconde est destinée à contenir la première enveloppe et porter les suscriptions suivantes :<br/>
+    Conseil départemental du (nom du département).<br/>
+    Adresse.<br/>
+    Election du (date de l'élection).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504158" datesignatexte="1957-08-28" id="LEGIARTI000006705558" naturetexte="DECRET" nortexte="" num="11" numtexte="57-994" sens="cible" typelien="CITATION">Décret n°57-994 du 28 août 1957 - art. 11 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000504158" datesignatexte="1957-08-28" id="LEGIARTI000006705566" naturetexte="DECRET" nortexte="" num="17" numtexte="57-994" sens="cible" typelien="CITATION">Décret n°57-994 du 28 août 1957 - art. 17 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000504158" datesignatexte="1957-08-28" id="LEGIARTI000006705552" naturetexte="DECRET" nortexte="" num="6" numtexte="57-994" sens="cible" typelien="CITATION">Décret n°57-994 du 28 août 1957 - art. 6 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000316201" datesignatexte="1988-04-22" id="LEGIARTI000006705574" naturetexte="DECRET" nortexte="ASEP8800369D" num="1" numtexte="88-452" sens="source" typelien="MODIFICATION">Décret n°88-452 du 22 avril 1988 - art. 1 () JORF 28 avril 1988 en vigueur le 1er septembre 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000000787339" datesignatexte="2004-07-29" id="JORFTEXT000000787339" naturetexte="DECRET" nortexte="SANP0422530D" num="" numtexte="2004-802" sens="source" typelien="ABROGATION">Décret 2004-802 2004-07-29 art. 5 A JORF 8 août 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006912710" naturetexte="CODE" nortexte="" num="R4123-4" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R4123-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006912710" naturetexte="CODE" nortexte="" num="R4123-4" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R4123-4 (M)</LIEN>
+</LIENS>
+</ARTICLE>

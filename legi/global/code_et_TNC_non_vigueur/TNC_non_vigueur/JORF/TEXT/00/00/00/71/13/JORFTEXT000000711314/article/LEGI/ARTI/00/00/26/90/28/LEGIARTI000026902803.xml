@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026902803</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/90/28/LEGIARTI000026902803.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-12-31</DATE_DEBUT>
+<DATE_FIN>2016-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000711314" date_publi="1993-03-24" date_signature="1993-03-15" ministere="" nature="ARRETE" nor="ENEH9300262A" num="" num_parution_jo="70">
+<TITRE_TXT c_titre_court="Arrêté du 15 mars 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000711314">Arrêté du 15 mars 1993 relatif à la constitution des stocks stratégiques pétroliers en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 mars 1993" debut="2000-07-14" fin="2016-04-15" id_txt="LEGITEXT000006081543">Arrêté du 15 mars 1993 relatif à la constitution des stocks stratégiques pétroliers en France métropolitaine</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-24" etat="MODIFIE" fin="2012-12-31" id="LEGIARTI000006928837" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-12-31" etat="ABROGE" fin="2016-04-15" id="LEGIARTI000026902803" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000000967414" num="9" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les produits pris en compte pour constituer des stocks stratégiques pétroliers doivent appartenir à l'une des catégories définies à l'article 1er. Toutefois, les produits qui peuvent entrer dans l'une de ces catégories par simple mélange entre eux peuvent être admis pour constituer des stocks stratégiques pétroliers, sous réserve que tous les produits entrant dans la composition du mélange soient localisés dans le même lieu et en quantité suffisante. </p>
+<p>Les produits intermédiaires du raffinage mentionnés au II de l'article D. 1336-51 du code de la défense sont les charges destinées par traitement autre qu'un simple mélange à être transformées à plus de 75 % de leur masse en produits visés à l'alinéa précédent. </p>
+<p>Les produits pris en compte pour constituer les stocks spécifiques mentionnés à l'article 1 bis du décret n° 93-1442 du 27 décembre 1993 susvisé sont les essences moteurs, les gazoles et fiouls domestiques et les carburéacteurs type kérosène.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026864367" datesignatexte="2012-12-28" id="LEGIARTI000026899531" naturetexte="ARRETE" nortexte="DEVR1240210A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 décembre 2012 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000032396413" datesignatexte="2016-03-25" id="LEGIARTI000032399075" naturetexte="ARRETE" nortexte="DEVR1530073A" num="32" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 25 mars 2016 - art. 32</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006574550" naturetexte="CODE" nortexte="" num="D1336-51" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. D1336-51</LIEN>
+</LIENS>
+</ARTICLE>

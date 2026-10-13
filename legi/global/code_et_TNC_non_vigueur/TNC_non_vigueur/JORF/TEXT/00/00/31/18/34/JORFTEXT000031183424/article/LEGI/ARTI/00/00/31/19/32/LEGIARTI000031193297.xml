@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031193297</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/19/32/LEGIARTI000031193297.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-09-20</DATE_DEBUT>
+<DATE_FIN>2017-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031183424" date_publi="2015-09-19" date_signature="2015-09-08" ministere="Ministère des finances et des comptes publics" nature="ARRETE" nor="FCPE1521491A" num="" num_parution_jo="0217">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 8 septembre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031183424">Arrêté du 8 septembre 2015 portant création d'un traitement automatisé de données à caractère personnel dénommé « FIABPERS » relatif à l'enregistrement et au suivi des anomalies d'identification des personnes</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 8 septembre 2015" debut="2015-09-20" fin="2017-12-01" id_txt="LEGITEXT000031193293">Arrêté du 8 septembre 2015 portant création d'un traitement automatisé de données à caractère personnel dénommé « FIABPERS » relatif à l'enregistrement et au suivi des anomalies d'identification des personnes</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-09-20" etat="ABROGE" fin="2017-12-01" id="LEGIARTI000031193297" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031183428" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Les données à caractère personnel relatives traitées sont les suivantes :<br/>1° Données d'identification :</p>
+<p>
+<br/>- civilité ;<br/>- nom de naissance ;<br/>- prénoms ;<br/>- nom d'usage ;<br/>- numéro fiscal ;<br/>- date de naissance ;<br/>- département de naissance ;<br/>- libellé de la commune de naissance ou du pays si né à l'étranger ;</p>
+<p>
+<br/>2° Données relatives à la vie familiale :</p>
+<p>
+<br/>- nom du conjoint ;<br/>- n° et libellé de la voie ;<br/>- code département ;<br/>- libellé commune ;</p>
+<p>
+<br/>3° Données économiques et financières :</p>
+<p>
+<br/>- nature de l'impôt.</p>
+<p>
+<br/>II. - Les données à caractère personnel relatives aux agents signalant l'anomalie de la direction générale des finances publiques sont les suivantes :</p>
+<p>
+<br/>- adresse IP ;<br/>- nom, prénom, adresse de messagerie électronique de l'agent ;<br/>- coordonnées du service de l'agent.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036114798" datesignatexte="2017-10-27" id="LEGIARTI000036116928" naturetexte="ARRETE" nortexte="CPAE1730628A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 octobre 2017 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

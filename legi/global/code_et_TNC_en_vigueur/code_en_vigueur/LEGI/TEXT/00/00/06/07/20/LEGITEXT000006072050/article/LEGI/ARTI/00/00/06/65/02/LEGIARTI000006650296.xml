@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006650296</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X523L08AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/02/LEGIARTI000006650296.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L523-8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>1982-11-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1987-07-16" id="LEGISCTA000006123889">CONFLITS DU TRAVAIL</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1987-07-16" id="LEGISCTA000006139849">CONFLITS COLLECTIFS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1982-11-14" id="LEGISCTA000006154220">CONCILIATION .</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1973-11-23" etat="ABROGE" fin="1982-11-14" id="LEGIARTI000006650296" num="L523-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-11-14" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006650297" num="L523-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Un règlement d'administration publique précise la composition, le fonctionnement et la compétence territoriale des commissions de conciliation. Il peut prévoir l'organisation, au sein des commissions régionales, de sections compétentes pour des circonscriptions départementales, dont la composition correspond à celle des commissions régionales.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000693160" datesignatexte="1950-02-11" id="JORFTEXT000000693160" naturetexte="LOI" nortexte="" num="" numtexte="50-205" sens="source" typelien="CONCORDANCE">LOI 50-205 1950-02-11 ART. 7 PAR. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000000514726" datesignatexte="1973-11-15" id="JORFTEXT000000514726" naturetexte="DECRET" nortexte="" num="" numtexte="73-1047" sens="source" typelien="CODIFICATION">Décret 73-1047 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000319756" datesignatexte="1982-11-13" id="JORFTEXT000000319756" naturetexte="LOI" nortexte="" num="" numtexte="82-957" sens="source" typelien="ABROGATION">LOI 82-957 1982-11-13 ART. 16 JORF 14 NOVEMBRE 1982</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902398" naturetexte="CODE" nortexte="" num="L2522-9" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L2522-9 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902398" naturetexte="CODE" nortexte="" num="L2522-9" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. L2522-9 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650300" naturetexte="CODE" nortexte="" num="L523-10" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. L523-10 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650300" naturetexte="CODE" nortexte="" num="L523-10" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. L523-10 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650303" naturetexte="CODE" nortexte="" num="L523-11" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L523-11 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Code du travail R523-1 A R523-26</LIEN>
+</LIENS>
+</ARTICLE>

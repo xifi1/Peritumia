@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828425</ID>
+<ANCIEN_ID>UCIBRXXXXXXA00AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/84/LEGIARTI000006828425.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1986-09-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000474032" date_publi="1986-03-05" date_signature="1986-01-31" ministere="" nature="ARRETE" nor="LGFX0474032A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 31 janvier 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000474032">Arrêté du 31 janvier 1986 relatif à la protection contre l'incendie des bâtiments d'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 janvier 1986" debut="1986-03-05" fin="2999-01-01" id_txt="LEGITEXT000006074143">Arrêté du 31 janvier 1986 relatif à la protection contre l'incendie des bâtiments d'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-03-05" fin="2999-01-01" id="LEGISCTA000006108275">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-03-05" etat="MODIFIE" fin="1986-09-21" id="LEGIARTI000006828424" num="annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1986-09-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006828425" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">
+<strong>Désenfumage des circulations horizontales par deux ouvrants situés sur des façades opposées</strong>
+</p>
+<p>(Art. 39)</p>
+<br/>
+<p>L'exigence minimale de l'article 39 b est réputée satisfaite lorsque les ouvrants ouvrent à au moins 60° et libèrent pour l'évacuation des fumées une surface géométrique minimale de 2 mètres carrés située à plus de 2 mètres de hauteur et, pour l'amenée d'air, une surface géométrique minimale de 4 mètres carrés située en dessous de 2 mètres de hauteur.</p>
+<br/>
+<p>S'il peut être fait état pour l'ouvrant d'une détermination expérimentale du coefficient aéraulique ou si la hauteur de la circulation sous-plafond excède 2,50 mètres, on peut utiliser les formules suivantes :</p>
+<br/>
+<p>Symboles :</p>
+<p>hm : hauteur moyenne de l'ouvrant (mètres) ;</p>
+<p>Couv : coefficient aéraulique de l'ouvrant (sans unité) ;</p>
+<p>Surface géométrique de l'ouvrant comptant pour l'évacuation des fumées (mètres carrés) :</p>
+<p>1) 1 / (hm - 2)1/2</p>
+<p>Surface géométrique de l'ouvrant comptant pour l'évacuation des fumées :</p>
+<p>2) 1 / Couv</p>
+<p>Surface géométrique de l'ouvrant comptant pour l'évacuation des fumées (mètres carrés) :</p>
+<p>3) 1 / 2 X Couv X(hm - 2)1/2</p>
+<br/>
+<p>La surface géométrique de l'ouvrant comptant pour l'amenée d'air est, dans le cas de l'utilisation des formules précédentes, prise égale au double de celle calculée pour l'évacuation des fumées ; elle doit être située en dessous de 2 mètres de hauteur.</p>
+<br/>
+<p>La formule 1 s'applique si hm est supérieur à 2,25 mètres et si Couv n'est pas connu ;</p>
+<br/>
+<p>La formule 2 s'applique si hm n'est pas connu et si Couv est supérieur à 0,5 (déterminé expérimentalement) ; </p>
+<br/>
+<p>La formule 3 s'applique si hm est supérieur à 2,25 mètres et si Couv est supérieur à 0,5 (déterminé expérimentalement).</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1986-01-31 art. 39 b</LIEN>
+<LIEN cidtexte="JORFTEXT000000317710" datesignatexte="1986-08-18" id="JORFTEXT000000317710" naturetexte="ARRETE" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 18 août 1986, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGITEXT000006074096" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation R111-13, R121-1 à R121-13, R122-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896045" naturetexte="CODE" nortexte="" num="R122-2" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation. - art. R122-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

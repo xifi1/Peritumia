@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006875869</ID>
+<ANCIEN_ID>URAXXXXXXXX2X201R00AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/58/LEGIARTI000006875869.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R201</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-12-23</DATE_DEBUT>
+<DATE_FIN>2001-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074947" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la route" debut="1954-07-10" fin="2001-06-01" id_txt="LEGITEXT000006074947">Code de la route (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1954-07-10" fin="2001-06-01" id="LEGISCTA000006111306">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-07-10" fin="2001-06-01" id="LEGISCTA000006131033">LIVRE Ier : CONDITIONS DE LA CIRCULATION.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-16" fin="2001-06-01" id="LEGISCTA000006144816">TITRE VI : DISPOSITIONS SPÉCIALES APPLICABLES AUX VÉHICULES À TRACTION ANIMALE ET AUX VOITURES À BRAS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-16" fin="2001-06-01" id="LEGISCTA000006160245">PARAGRAPHE Ier : NOMBRE D'ANIMAUX D'UN ATTELAGE.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1958-12-16" etat="MODIFIE" fin="2000-12-23" id="LEGIARTI000006875868" num="R201" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-12-23" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006875869" num="R201" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sauf dans les cas prévus aux articles R. 48, R. 50, R. 52 et R. 204 du présent code, il ne peut être attelé :<br/>
+<br/>   1° Aux véhicules servant au transport des marchandises, plus de cinq chevaux ou bêtes de trait s'il s'agit de véhicule à deux roues, plus de six boeufs ou de huit chevaux ou autres bêtes de trait s'il s'agit de véhicules à quatre roues sans que, dans ce dernier cas, il puisse y avoir plus de cinq animaux en enfilade ;<br/>
+<br/>   2° Aux véhicules servant au transport de personnes, plus de trois chevaux s'il s'agit de véhicules à deux roues, plus de six s'il s'agit de véhicules à quatre roues.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000670475" datesignatexte="1958-12-15" id="JORFTEXT000000670475" naturetexte="DECRET" nortexte="" num="" numtexte="58-1217" sens="source" typelien="CODIFICATION">Décret 58-1217 1958-12-15 JORF 16 décembre 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000000402545" datesignatexte="2000-12-21" id="LEGIARTI000006883371" naturetexte="DECRET" nortexte="EQUS0001819D" num="4" numtexte="2000-1256" sens="source" typelien="MODIFICATION">Décret n°2000-1256 du 21 décembre 2000 - art. 4 () JORF 23 décembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000578193" datesignatexte="2001-03-22" id="JORFTEXT000000578193" naturetexte="DECRET" nortexte="EQUS0100055D" num="" numtexte="2001-251" sens="source" typelien="ABROGATION">Décret 2001-251 2001-03-22 art. 5 JORF 25 mars 2001 en vigueur le 1er juin 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la route R48, R50, R52, R204</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006842366" naturetexte="CODE" nortexte="" num="R434-1" numtexte="" sens="source" typelien="CONCORDE">Code de la route. - art. R434-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

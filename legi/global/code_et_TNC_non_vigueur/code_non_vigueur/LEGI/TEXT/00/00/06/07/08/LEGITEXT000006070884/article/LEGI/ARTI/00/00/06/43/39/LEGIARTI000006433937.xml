@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006433937</ID>
+<ANCIEN_ID>PEAXXXXXXXX1X020L00AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/39/LEGIARTI000006433937.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1999-11-11</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070884" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice militaire" debut="1983-05-01" fin="2007-05-12" id_txt="LEGITEXT000006070884">Code de justice militaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-05-01" fin="2007-05-12" id="LEGISCTA000006090526">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-05-01" fin="2007-05-12" id="LEGISCTA000006117974">Livre Ier : Organisation et compétence de la justice militaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-05-01" fin="2007-05-12" id="LEGISCTA000006136293">Titre Ier : Organisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-11-11" fin="2007-05-12" id="LEGISCTA000006150217">Chapitre Ier : Du tribunal aux armées en temps de paix</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-11-11" fin="2007-05-12" id="LEGISCTA000006165572">Section V : Incompatibilités.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-05-01" etat="MODIFIE" fin="1999-11-11" id="LEGIARTI000006433936" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-11-11" etat="MODIFIE" fin="2001-01-01" id="LEGIARTI000006433937" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-01-01" etat="ABROGE" fin="2007-05-12" id="LEGIARTI000006433938" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Nul ne peut, à peine de nullité, siéger comme président ou juge ou remplir les fonctions de juge d'instruction dans une affaire soumise à un tribunal aux armées :<br/>
+<br/>   1° S'il est parent ou allié du prévenu jusqu'au degré de cousin issu de germain inclusivement ;<br/>
+<br/>   2° S'il a porté plainte ou mis en mouvement l'action publique ou a été entendu comme témoin ou, en ce qui concerne seulement les présidents et juges, s'il a participé officiellement à l'enquête ;<br/>
+<br/>   3° Si, dans les cinq ans qui ont précédé le jugement, il a été engagé dans un procès contre le prévenu ;<br/>
+<br/>   4° S'il a précédemment connu de l'affaire comme administrateur ou comme président ou juge de la chambre de l'instruction.<br/>
+<br/>   Les parents et alliés, jusqu'au degré d'oncle et de neveu inclusivement, ne peuvent, à peine de nullité, être membres d'un même tribunal aux armées.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000331734" datesignatexte="1982-11-19" id="JORFTEXT000000331734" naturetexte="DECRET" nortexte="" num="" numtexte="82-984" sens="source" typelien="CODIFICATION">Décret 82-984 1982-11-19</LIEN>
+<LIEN cidtexte="JORFTEXT000000580549" datesignatexte="1999-11-10" id="LEGIARTI000006493225" naturetexte="LOI" nortexte="JUSX9600164L" num="3" numtexte="99-929" sens="source" typelien="MODIFICATION">Loi n°99-929 du 10 novembre 1999 - art. 3 () JORF 11 novembre 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000580549" datesignatexte="1999-11-10" id="LEGIARTI000006493295" naturetexte="LOI" nortexte="JUSX9600164L" num="66" numtexte="99-929" sens="source" typelien="SPEC_APPLI">Loi n°99-929 du 10 novembre 1999 - art. 66 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070884" datesignatexte="2999-01-01" id="LEGIARTI000006433941" naturetexte="CODE" nortexte="" num="21" numtexte="" sens="cible" typelien="CITATION">Code de justice militaire - art. 21 (Ab)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Nouveau code de justice militaire L111-15</LIEN>
+</LIENS>
+</ARTICLE>

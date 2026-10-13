@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006281100</ID>
+<ANCIEN_ID>APEAEXXXXXX022AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/11/LEGIARTI000006281100.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-06-27</DATE_DEBUT>
+<DATE_FIN>1990-11-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000317285" date_publi="1968-01-03" date_signature="1968-01-02" ministere="" nature="LOI" nor="" num="68-1" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°68-1 du 2 janvier 1968" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000317285">Loi n°68-1 du 2 janvier 1968 TENDANT A VALORISER L'ACTIVITE INVENTIVE ET A MODIFIER LE REGIME DES BREVETS D'INVENTION</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°68-1 du 2 janvier 1968" debut="1979-07-01" fin="1992-07-03" id_txt="LEGITEXT000006068313">Loi n°68-1 du 2 janvier 1968 sur les brevets d'invention</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="1992-07-03" id="LEGISCTA000006083683">Titre II : Délivrance des brevets.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1990-06-27" id="LEGIARTI000006281099" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-06-27" etat="ABROGE" fin="1990-11-28" id="LEGIARTI000006281100" num="22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les mentions relatives à la délivrance des brevets sont publiées au Bulletin officiel de la propriété industrielle.<br/>
+<br/>   La date de l'autorisation mentionnée au premier alinéa de l'article 3 bis est publiée au Bulletin avec l'indication du brevet correspondant, dans des conditions fixées par décret.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000317285" datesignatexte="1968-01-02" id="JORFTEXT000000317285" naturetexte="LOI" nortexte="" num="" numtexte="68-1" sens="source" typelien="CITATION">Loi 68-1 1968-01-02 art. 3 bis</LIEN>
+<LIEN cidtexte="JORFTEXT000000525711" datesignatexte="1990-06-25" id="LEGIARTI000006281308" naturetexte="LOI" nortexte="INDX9010205L" num="3" numtexte="90-510" sens="source" typelien="MODIFICATION">Loi n°90-510 du 25 juin 1990 - art. 3 () JORF 27 juin 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000353071" datesignatexte="1990-11-26" id="LEGIARTI000006281388" naturetexte="LOI" nortexte="INDX8900121L" num="51" numtexte="90-1052" sens="cible" typelien="CITATION">Loi n°90-1052 du 26 novembre 1990 - art. 51 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000353071" datesignatexte="1990-11-26" id="LEGIARTI000006281388" naturetexte="LOI" nortexte="INDX8900121L" num="51" numtexte="90-1052" sens="source" typelien="ABROGATION">Loi n°90-1052 du 26 novembre 1990 - art. 51 (Ab) JORF 28 novembre 1990</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034763603</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/76/36/LEGIARTI000034763603.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D322-16</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748265">LIVRE III : LES DISPOSITIONS RELATIVES À L'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748461">TITRE II : LE TRANSPORT ET LA DISTRIBUTION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748519">Chapitre II : La distribution</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-07-01" fin="2017-05-12" id="LEGISCTA000034450763">Section 3 : Priorité d'appel dans les zones non interconnectées </TITRE_TM>
+<TITRE_TM debut="2017-07-01" fin="2999-01-01" id="LEGISCTA000034763612">Section 3 : Accès aux données de consommation par les gestionnaires des réseaux publics de distribution d'électricité</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2017-07-01" etat="MODIFIE_MORT_NE" fin="2017-05-12" id="LEGIARTI000034450759" num="D322-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034763603" num="D322-16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cadre du droit d'utilisation des données conféré aux gestionnaires des réseaux publics de distribution d'électricité par le deuxième alinéa de l'article R. 341-5, ces derniers peuvent collecter les courbes de charge définies à l'article D. 341-21 pour l'accomplissement des missions mentionnées aux 1°, 6°, 8° et 9° de l'article L. 322-8 et au premier alinéa de l'article L. 322-9. </p>
+<p>Les gestionnaires des réseaux de distribution ne peuvent collecter la courbe de charge de manière systématique et généralisée. Cette collecte est limitée à l'objet de la mission considérée et proportionnée à sa finalité. Les données ainsi recueillies ne sont conservées que le temps nécessaire à l'accomplissement des finalités pour lesquelles elles ont été recueillies</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034674826" datesignatexte="2017-05-10" id="LEGIARTI000034724799" naturetexte="DECRET" nortexte="DEVR1706764D" num="2" numtexte="2017-948" sens="cible" typelien="MODIFIE">Décret n°2017-948 du 10 mai 2017 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000034763593" naturetexte="CODE" nortexte="" num="D341-21" numtexte="" sens="cible" typelien="CITATION">Code de l'énergie - art. D341-21 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986513" naturetexte="CODE" nortexte="" num="L322-8" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L322-8 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986516" naturetexte="CODE" nortexte="" num="L322-9" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L322-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749067" naturetexte="CODE" nortexte="" num="R341-5" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R341-5 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020675672</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/67/56/LEGIARTI000020675672.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L113-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-11-01</DATE_DEBUT>
+<DATE_FIN>2016-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2017-07-01" id="LEGISCTA000006084133">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2017-07-01" id="LEGISCTA000006114371">Livre Ier : Information des consommateurs et formation des contrats</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2017-07-01" id="LEGISCTA000006133620">Titre Ier : Information des consommateurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2016-07-01" id="LEGISCTA000006146553">Chapitre III : Prix et conditions de vente</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-06-22" etat="MODIFIE" fin="2004-07-10" id="LEGIARTI000006291887" num="L113-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-07-10" etat="MODIFIE" fin="2009-11-01" id="LEGIARTI000006291888" num="L113-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-11-01" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000020675672" num="L113-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Tout opérateur de service téléphonique au public au sens des 7° et 15° de l'article L. 32 du code des postes et des communications électroniques est tenu de proposer de manière équitable au consommateur, lors de la souscription d'un service téléphonique au public, une offre dans laquelle les communications au départ du réseau auquel le consommateur a été raccordé par son opérateur et à destination du territoire national sont facturées à la seconde, dès la première seconde, hors éventuellement un coût fixe de connexion. </p>
+<p>Les consommateurs ayant opté pour un mode de règlement prépayé bénéficient d'une facturation à la seconde, dès la première seconde, de leurs communications de téléphonie vocale au départ du réseau auquel le consommateur a été raccordé par son opérateur et à destination du territoire national. Ces consommateurs peuvent bénéficier, sur demande, de tout autre mode de facturation proposé par l'opérateur. </p>
+<p>Le présent article ne s'applique pas aux appels vers les numéros pouvant être surtaxés. </p>
+<p>La comptabilisation des communications fait l'objet d'une information claire préalable à toute souscription de service, quel que soit le mode de règlement choisi.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000439399" datesignatexte="2004-07-09" id="LEGIARTI000006421611" naturetexte="LOI" nortexte="ECOX0300083L" num="1" numtexte="2004-669" sens="cible" typelien="CITATION">Loi n°2004-669 du 9 juillet 2004 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020671201" datesignatexte="2009-05-27" id="LEGIARTI000020672283" naturetexte="LOI" nortexte="IOCX0810789L" num="27" numtexte="2009-594" sens="cible" typelien="MODIFIE">LOI n°2009-594 du 27 mai 2009 - art. 27 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="2016-03-14" id="LEGIARTI000032216175" naturetexte="ORDONNANCE" nortexte="EINC1602822R" num="34" numtexte="2016-301" sens="cible" typelien="ABROGE">Ordonnance n°2016-301 du 14 mars 2016 - art. 34 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032227319" naturetexte="CODE" nortexte="" num="L112-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. L112-7 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465394" naturetexte="CODE" nortexte="" num="L32" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L32</LIEN>
+</LIENS>
+</ARTICLE>

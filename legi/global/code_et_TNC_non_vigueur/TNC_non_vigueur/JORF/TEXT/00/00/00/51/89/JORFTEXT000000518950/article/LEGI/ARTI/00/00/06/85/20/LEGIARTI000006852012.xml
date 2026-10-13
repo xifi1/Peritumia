@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006852012</ID>
+<ANCIEN_ID>UPHAGXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/20/LEGIARTI000006852012.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-10-01</DATE_DEBUT>
+<DATE_FIN>1986-09-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000518950" date_publi="1977-11-27" date_signature="1977-11-25" ministere="" nature="DECRET" nor="" num="77-1299" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°77-1299 du 25 novembre 1977" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000518950">Décret n°77-1299 du 25 novembre 1977 PRIS POUR L'APPLICATION DE LA LOI 76629 DU 10-07-1976 CONCERNANT LA PROCEDURE SIMPLIFIEE APPLICABLE AUX CONTRAVENTIONS DANS LES PARCS NATIONAUX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°77-1299 du 25 novembre 1977" debut="1977-11-27" fin="1986-09-19" id_txt="LEGITEXT000006062600">Décret n°77-1299 du 25 novembre 1977 pris pour l'application de la loi n° 76-629 du 10 juillet 1976 relative à la protection de la nature et concernant la procédure simplifiée applicable aux contraventions dans les parcs nationaux</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-11-27" etat="MODIFIE" fin="1985-10-01" id="LEGIARTI000006852011" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-10-01" etat="ABROGE" fin="1986-09-19" id="LEGIARTI000006852012" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La procédure de l'amende forfaitaire est applicable aux contraventions commises dans les parcs nationaux punies d'une amende d'un montant maximum de 2500 F.<br/>
+<br/>   Elle n'est toutefois pas applicable dans les cas prévus à l'article 530 du code de procédure pénale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684998" datesignatexte="1976-07-10" id="JORFTEXT000000684998" naturetexte="LOI" nortexte="" num="" numtexte="76-629" sens="source" typelien="TXT_SOURCE">LOI 76-629 1976-07-10</LIEN>
+<LIEN cidtexte="JORFTEXT000000323581" datesignatexte="1985-09-11" id="JORFTEXT000000323581" naturetexte="DECRET" nortexte="" num="" numtexte="85-956" sens="source" typelien="MODIFICATION">Décret 85-956 1985-09-11 art. 10, art. 12 JORF 12 septembre 1985    en vigueur le 1er octobre 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000312353" datesignatexte="1986-09-18" id="LEGIARTI000006495673" naturetexte="DECRET" nortexte="" num="5" numtexte="86-1044" sens="source" typelien="ABROGATION">Décret n°86-1044 du 18 septembre 1986 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000312353" datesignatexte="1986-09-18" id="LEGIARTI000006495674" naturetexte="DECRET" nortexte="" num="6" numtexte="86-1044" sens="source" typelien="SPEC_APPLI">Décret n°86-1044 du 18 septembre 1986 - art. 6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006576831" naturetexte="CODE" nortexte="" num="530" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 530 (M)</LIEN>
+</LIENS>
+</ARTICLE>

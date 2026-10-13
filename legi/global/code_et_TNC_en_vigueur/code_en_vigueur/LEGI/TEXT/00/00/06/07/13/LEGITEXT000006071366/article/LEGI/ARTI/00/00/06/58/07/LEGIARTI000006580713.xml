@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580713</ID>
+<ANCIEN_ID>RAA0XXXXXXX1010AAXXXXXAE</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/07/LEGIARTI000006580713.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1010</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-07-10</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006138271">Chapitre Ier : Elections composition et fonctionnement des assemblées générales et des conseils d'administration.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1955-04-19" etat="MODIFIE" fin="1984-01-03" id="LEGIARTI000006580709" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-03" etat="MODIFIE" fin="1987-07-31" id="LEGIARTI000006580710" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-07-31" etat="MODIFIE" fin="1994-02-11" id="LEGIARTI000006580711" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-02-11" etat="MODIFIE" fin="1999-07-10" id="LEGIARTI000006580712" num="1010" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-07-10" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580713" num="1010" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque la circonscription des caisses de mutualité sociale agricole s'étend sur deux ou plusieurs départements, le conseil d'administration comprend :<br/>
+<br/>   1° Trente membres élus en nombre égal par les délégués cantonaux de chaque collège de chacun des départements réunis en assemblée générale de la caisse pluridépartementale, selon les modalités prévues à l'article 1009, pour cinq ans, à raison de : douze représentants du premier collège, douze représentants du deuxième collège et six représentants du troisième collège ;<br/>
+<br/>   2° Trois représentants des familles dont au moins un salarié et un non-salarié désignés conjointement par les unions départementales des associations familiales concernées sur proposition des associations familiales rurales.<br/>
+<br/>   Siègent également, avec voix consultative, trois représentants du personnel de la caisse, désignés par le comité d'entreprise et pris en son sein, à raison de deux représentants des employés et assimilés et d'un représentant des cadres et assimilés.<br/>
+<br/>   En ce qui concerne les caisses de mutualité sociale agricole d'Ile-de-France, de la Haute-Saône et du territoire de Belfort, les représentants des trois collèges pourront être élus dans les conditions prévues par l'article 1009.<br/>
+<br/>   Les administrateurs des deuxième et troisième collèges ainsi que le ou les administrateurs représentants des familles, qui appartiennent au deuxième collège, forment le comité de la protection sociale des salariés agricoles.<br/>
+<br/>   Les administrateurs des premier et troisième collèges et le ou les administrateurs représentants des familles, qui relèvent des premier ou troisième collèges, forment le comité de la protection sociale des non-salariés agricoles.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585303" naturetexte="CODE" nortexte="" num="L723-30" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-30 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585308" naturetexte="CODE" nortexte="" num="L723-31" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-31 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 1009</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-30</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-31</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1949-06-08 art. 7, art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000000395813" datesignatexte="1999-07-09" id="LEGIARTI000006600392" naturetexte="LOI" nortexte="AGRX9800053L" num="55" numtexte="99-574" sens="source" typelien="MODIFICATION">Loi n°99-574 du 9 juillet 1999 - art. 55 () JORF 10 juillet 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000583733" datesignatexte="2000-06-15" id="LEGIARTI000006601338" naturetexte="ORDONNANCE" nortexte="AGRX0000054R" num="6" numtexte="2000-550" sens="source" typelien="ABROGATION">Rapport - art. 6 (V) JORF 22 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+</LIENS>
+</ARTICLE>

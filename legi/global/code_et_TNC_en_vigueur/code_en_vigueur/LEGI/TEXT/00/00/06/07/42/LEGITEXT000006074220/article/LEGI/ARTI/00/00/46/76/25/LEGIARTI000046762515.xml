@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046762515</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/76/25/LEGIARTI000046762515.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R556-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2024-07-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006129034">Livre V : Prévention des pollutions, des risques et des nuisances</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006143788">Titre V : Dispositions particulières à certains ouvrages ou certaines installations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-01-05" fin="2999-01-01" id="LEGISCTA000026909500">Chapitre VI : Sites et sols pollués</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-01-05" etat="MODIFIE" fin="2015-10-29" id="LEGIARTI000026909507" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-10-29" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000031391884" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-01-01" etat="MODIFIE" fin="2024-07-08" id="LEGIARTI000046762515" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049913967" num="R556-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 13 du décret n° 2022-1588 du 19 décembre 2022, ces dispositions entrent en vigueur le 1er janvier 2023.</p>
+<p>Se reporter aux conditions d'application prévues au même article.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'un maître d'ouvrage est à l'origine d'un changement d'usage dans les conditions définies par l'article L. 556-1, il définit, le cas échéant sur la base d'une étude de sols comprenant les éléments mentionnés à l'article R. 556-2, les éventuelles mesures de gestion de la pollution des sols, y compris les eaux souterraines, qui permettent d'assurer la compatibilité entre l'état des sols et la protection des intérêts mentionnés au premier alinéa de l'article L. 556-1, au regard du nouvel usage projeté.</p>
+<p>Dès lors que l'un des nouveaux usages projetés est un usage d'accueil de populations sensibles, au sens du 6° du I de l'article D. 556-1 A, le maître d'ouvrage à l'initiative du changement d'usage transmet, pour information, l'attestation prévue à l'article L. 556-1 à l'inspection des installations classées et à l'Agence régionale de santé dans les quinze jours suivant sa réception par le maître d'ouvrage ou, au plus tard, le jour du dépôt de la demande de permis de construire ou d'aménager ou de la déclaration préalable. Dans le cas où une étude de sol a été réalisée, le maitre d'ouvrage la transmet à l'Agence régionale de santé si elle en fait la demande.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000046761045" datesignatexte="2022-12-19" id="LEGIARTI000046761743" naturetexte="DECRET" nortexte="TREP2211324D" num="11" numtexte="2022-1588" sens="cible" typelien="MODIFIE">Décret n°2022-1588 du 19 décembre 2022 - art. 11</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000023687440" naturetexte="CODE" nortexte="" num="L556-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L556-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000046762519" naturetexte="CODE" nortexte="" num="R556-2" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R556-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000050932641" naturetexte="CODE" nortexte="" num="R1333-95" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R1333-95 (V)</LIEN>
+</LIENS>
+</ARTICLE>

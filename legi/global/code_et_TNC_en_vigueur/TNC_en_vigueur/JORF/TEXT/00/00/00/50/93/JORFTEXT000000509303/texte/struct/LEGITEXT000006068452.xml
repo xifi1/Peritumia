@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006068452</ID>
+<ANCIEN_ID>PFEAX</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/84/LEGITEXT000006068452.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000509303</CID>
+<NUM>72-662</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1972-07-14</DATE_PUBLI>
+<DATE_TEXTE>1972-07-13</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2005-07-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000509303" num="72-662"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1972-07-14" fin="2999-01-01" id="LEGITEXT000006068452" num="72-662"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1972-07-14" etat="MODIFIE" fin="2004-12-21" id="LEGIARTI000006450960" num="1" origine="LEGI"/>
+<LIEN_ART debut="2004-12-21" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006450961" num="1" origine="LEGI"/>
+<LIEN_ART debut="2003-01-01" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006450963" num="2" origine="LEGI"/>
+<LIEN_ART debut="1972-07-14" etat="MODIFIE" fin="2003-01-01" id="LEGIARTI000006450962" num="2" origine="LEGI"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006450964" num="3" origine="LEGI"/>
+<LIEN_ART debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006450965" num="4" origine="LEGI"/>
+<LIEN_ART debut="1975-10-31" etat="ABROGE" fin="2005-07-01" id="LEGIARTI000006450966" num="5" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006091547" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091547" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091547.xml">Titre Ier : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091548" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091548" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091548.xml">Titre II : Dispositions statutaires concernant les militaires de carrière officiers et sous-officiers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091549" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091549" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091549.xml">Titre III : Dispositions concernant les militaires servant en vertu d'un contrat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091550" debut="1997-11-08" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091550" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091550.xml">Titre III bis : Dispositions concernant les volontaires dans les armées</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091551" debut="1972-07-14" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091551" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091551.xml">Titre IV : Dispositions concernant les personnels accomplissant le service militaire dans les conditions prévues par le code du service national et les militaires de réserve.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091552" debut="1972-07-14" etat="ABROGE" fin="1999-10-23" id="LEGISCTA000006091552" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091552.xml">Titre IV : Dispositions concernant les personnels accomplissant le service militaire dans les conditions prévues par le code du service national et les militaires des réserves.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091553" debut="2003-01-01" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091553" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091553.xml">Titre V : Dispositions concernant les fonctionnaires en détachement pour exercer, en qualité de militaires, certaines fonctions spécifiques nécessaires aux forces armées</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091554" debut="1972-07-14" etat="ABROGE" fin="2003-01-01" id="LEGISCTA000006091554" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091554.xml">Titre V : Dispositions diverses et dispositions transitoires.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091556" debut="2003-01-01" etat="ABROGE" fin="2005-07-01" id="LEGISCTA000006091556" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091556.xml">Titre VI : Dispositions diverses et dispositions transitoires.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006091555" debut="1972-07-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006091555" niv="1" url="/LEGI/SCTA/00/00/06/09/15/LEGISCTA000006091555.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

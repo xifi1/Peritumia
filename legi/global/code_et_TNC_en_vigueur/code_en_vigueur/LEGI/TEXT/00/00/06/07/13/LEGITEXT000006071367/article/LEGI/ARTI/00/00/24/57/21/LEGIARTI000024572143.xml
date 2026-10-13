@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024572143</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/57/21/LEGIARTI000024572143.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R631-11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-09-18</DATE_DEBUT>
+<DATE_FIN>2019-04-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-12-01" fin="2999-01-01" id="LEGISCTA000006098287">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-06" fin="2999-01-01" id="LEGISCTA000006121478">Livre VI : Production et marchés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-06" fin="2999-01-01" id="LEGISCTA000006138436">Titre III : Les accords interprofessionnels agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-06" fin="2999-01-01" id="LEGISCTA000023383675">Chapitre Ier : Le régime contractuel en agriculture</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-04-01" fin="2999-01-01" id="LEGISCTA000023383693">Section 2 : Les contrats de vente de produits agricoles.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-04-01" fin="2019-04-14" id="LEGISCTA000023384822">Sous-Section 2 : Les contrats de vente de fruits et légumes frais</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-04-01" etat="MODIFIE" fin="2011-09-18" id="LEGIARTI000023384835" num="R631-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-09-18" etat="ABROGE" fin="2019-04-14" id="LEGIARTI000024572143" num="R631-11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>On entend par fruits et légumes, au sens de la présente sous-section, les produits mentionnés à la partie IX de l'annexe I au règlement (CE) n° 1234/2007 du Conseil du 22 octobre 2007 portant organisation commune des marchés dans le secteur agricole et dispositions spécifiques en ce qui concerne certains produits de ce secteur (règlement OCM unique). </p>
+<p>On entend par producteur toute personne qui exerce une activité agricole au sens de l'article L. 311-1 et qui vend les fruits ou les légumes qu'elle a produits dans le cadre de cette activité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024564720" datesignatexte="2011-09-15" id="LEGIARTI000024566401" naturetexte="DECRET" nortexte="AGRT1114771D" num="1" numtexte="2011-1108" sens="cible" typelien="MODIFIE">Décret n°2011-1108
+ du 15 septembre 2011 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000038369687" datesignatexte="2019-04-11" id="LEGIARTI000038372221" naturetexte="DECRET" nortexte="AGRT1817011D" num="1" numtexte="2019-310" sens="cible" typelien="ABROGE">Décret n°2019-310 du 11 avril 2019 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006583302" naturetexte="CODE" nortexte="" num="L311-1" numtexte="" sens="source" typelien="CITATION">Code rural - art. L311-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000023384843" naturetexte="CODE" nortexte="" num="R631-14" numtexte="" sens="cible" typelien="CITATION">Code rural et de la pêche maritime - art. R631-14 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

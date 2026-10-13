@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047345181</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/34/51/LEGIARTI000047345181.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R166</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-03-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006115480">Livre II  : Election des sénateurs des départements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006134815">Titre IV : Election des sénateurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006148596">Chapitre VII : Opérations de vote</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-03-30" etat="MODIFIE" fin="2006-10-13" id="LEGIARTI000006354878" num="R*166" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-10-13" etat="MODIFIE" fin="2014-05-28" id="LEGIARTI000006354879" num="R166" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-05-28" etat="MODIFIE" fin="2023-03-26" id="LEGIARTI000028104338" num="R166" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-03-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047345181" num="R166" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le président de chaque section a la police de l'assemblée qu'il préside.</p>
+<p>Il exerce ses pouvoirs conformément aux dispositions législatives et réglementaires en vigueur, et notamment aux dispositions de l'article R. 49, R. 51, R. 52 et R. 60.</p>
+<p>Les membres du bureau et les électeurs composant le collège électoral du département, les candidats ou leurs représentants et les représentants du préfet ont seuls accès aux salles de vote.</p>
+<p>Le bureau statue sur toutes les difficultés et contestations qui peuvent s'élever au cours de l'élection.</p>
+<p>Les délégués qui ne figurent pas sur la liste électorale sont admis à voter sur présentation des pièces établissant leur qualité.</p>
+<p>Le suppléant d'un délégué empêché, pour l'une des raisons énumérées à l'article R. 162, postérieurement à la division en section de la liste d'émargement par le préfet, peut être admis à voter sur présentation des justificatifs démontrant la réalité de cet empêchement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret n°64-1087 du 27 octobre 1964</LIEN>
+
+
+<LIEN cidtexte="JORFTEXT000047340945" datesignatexte="2023-03-23" id="LEGIARTI000047344056" naturetexte="DECRET" nortexte="IOMA2302289D" num="3" numtexte="2023-198" sens="cible" typelien="MODIFIE">Décret n°2023-198 du 23 mars 2023 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354536" naturetexte="CODE" nortexte="" num="R49" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R49</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354538" naturetexte="CODE" nortexte="" num="R51" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R51</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354557" naturetexte="CODE" nortexte="" num="R60" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R60</LIEN>
+</LIENS>
+</ARTICLE>

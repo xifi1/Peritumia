@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023410386</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/41/03/LEGIARTI000023410386.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D75</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-12-29</DATE_DEBUT>
+<DATE_FIN>2021-09-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2010-12-29" id="LEGISCTA000006150965">Chapitre II : De l'exécution des peines privatives de liberté</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410368">Chapitre II : Des conditions générales de détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-12-09" fin="2999-01-01" id="LEGISCTA000006166154">Section 2 : De la procédure d'orientation et des décisions d'affectation des condamnés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-12-09" fin="2022-06-09" id="LEGISCTA000006182167">Paragraphe 2 : La procédure d'orientation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-08-08" etat="MODIFIE" fin="1998-12-09" id="LEGIARTI000006515293" num="D75" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-12-09" etat="MODIFIE" fin="2010-04-03" id="LEGIARTI000006515294" num="D75" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-04-03" etat="MODIFIE" fin="2010-12-29" id="LEGIARTI000022052581" num="D75" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-12-29" etat="MODIFIE" fin="2021-09-30" id="LEGIARTI000023410386" num="D75" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-09-30" etat="ABROGE" fin="2022-06-09" id="LEGIARTI000043616937" num="D75" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La procédure d'orientation est obligatoirement mise en oeuvre pour les condamnés dont le temps d'incarcération restant à subir est supérieur à deux ans. Pour les condamnés mineurs, elle est obligatoire si le temps d'incarcération à subir est supérieur à trois mois. </p>
+<p>Elle s'opère dans les conditions définies aux articles D. 76 à D. 79, à l'aide des renseignements qui sont fournis par l'autorité judiciaire et par l'administration pénitentiaire sur les intéressés, et, éventuellement, grâce aux examens auxquels ces derniers sont soumis au centre national d'évaluation de l'administration pénitentiaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023304857" datesignatexte="2010-12-23" id="LEGIARTI000023353163" naturetexte="DECRET" nortexte="JUSK1014573D" num="6" numtexte="2010-1635" sens="cible" typelien="MODIFIE">Décret n°2010-1635 du 23 décembre 2010 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006515290" naturetexte="CODE" nortexte="" num="D74" numtexte="" sens="source" typelien="CONCORDANCE">CODE DE PROCEDURE PENALE - art. D74 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006515296" naturetexte="CODE" nortexte="" num="D76" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D76</LIEN>
+</LIENS>
+</ARTICLE>

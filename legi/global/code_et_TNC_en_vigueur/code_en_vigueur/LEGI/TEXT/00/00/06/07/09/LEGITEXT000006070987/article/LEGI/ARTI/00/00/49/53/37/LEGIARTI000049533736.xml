@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049533736</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/53/37/LEGIARTI000049533736.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R9-12-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-05-21" fin="2999-01-01" id="LEGISCTA000006118613">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006136656">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006150699">Chapitre II : Régime juridique.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-20" fin="2999-01-01" id="LEGISCTA000020101234">Section 1 : Réseaux et services</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-01" fin="2999-01-01" id="LEGISCTA000037811133">Paragraphe III bis : Dispositions relatives à la prévention des menaces affectant la sécurité des systèmes d'information&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-01-01" etat="MODIFIE" fin="2024-12-31" id="LEGIARTI000037811157" num="R9-12-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049533736" num="R9-12-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 3 du décret n° 2024-421 du 10 mai 2024, ces dispositions entrent en vigueur le 31 décembre 2024.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'elle demande aux opérateurs mentionnés au premier alinéa de l'article L. 33-14, conformément au deuxième alinéa du même article, d'exploiter des marqueurs techniques qu'elle leur fournit, l'Agence nationale de la sécurité des systèmes d'information précise la durée pour laquelle ils doivent être mis en œuvre ainsi que, le cas échéant, les éléments relatifs à la menace susceptible de porter atteinte à la sécurité des systèmes d'information qu'ils doivent permettre de détecter.</p>
+<p>Les opérateurs, après avoir vérifié l'innocuité des marqueurs techniques fournis par l'Agence nationale de la sécurité des systèmes d'information pour leurs réseaux et services, les mettent en œuvre pour la durée indiquée. Ils tiennent à la disposition de l'agence une situation à jour de l'exploitation des marqueurs techniques fournis et justifient toute non-utilisation, même temporaire, de ces derniers.</p>
+<p>Lorsque l'utilisation d'un marqueur technique fourni par l'Agence nationale de la sécurité des systèmes d'information est à l'origine d'une alerte pour la sécurité des systèmes d'information d'un abonné, l'opérateur en informe celle-ci sans délai. Il lui transmet la date et l'horaire de l'alerte associés au marqueur technique qui en est à l'origine ainsi que les données techniques permettant d'identifier l'utilisateur ou le détenteur du système d'information affecté par l'événement détecté.</p>
+<p>A la demande de l'agence, si l'événement concerne une autorité publique, un opérateur mentionné aux articles L. 1332-1 et L. 1332-2 du code de la défense ou à l'article 5 de la loi n° 2018-133 du 26 février 2018 portant diverses dispositions d'adaptation au droit de l'Union européenne dans le domaine de la sécurité, les opérateurs communiquent à l'agence, dans les mêmes conditions, les données mentionnées à l'article R. 10-15 associées à cette alerte.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036644772" datesignatexte="2018-02-26" id="JORFARTI000036644795" naturetexte="LOI" nortexte="INTX1728622L" num="5" numtexte="2018-133" sens="source" typelien="CITATION">LOI n° 2018-133 du 26 février 2018 - art. 5</LIEN>
+
+<LIEN cidtexte="JORFTEXT000049523217" datesignatexte="2024-05-10" id="LEGIARTI000049526729" naturetexte="DECRET" nortexte="PRMD2407081D" num="1" numtexte="2024-421" sens="cible" typelien="CITATION">Décret n°2024-421 du 10 mai 2024 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000049523217" datesignatexte="2024-05-10" id="LEGIARTI000049526731" naturetexte="DECRET" nortexte="PRMD2407081D" num="2" numtexte="2024-421" sens="cible" typelien="MODIFIE">Décret n°2024-421 du 10 mai 2024 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000050036675" datesignatexte="2024-07-19" id="LEGIARTI000050039894" naturetexte="DECRET" nortexte="PRMD2416738D" num="2" numtexte="2024-847" sens="cible" typelien="CITATION">Décret n°2024-847 du 19 juillet 2024 - art. 2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000049533833" naturetexte="CODE" nortexte="" num="R2321-1-15" numtexte="" sens="cible" typelien="CITATION">Code de la défense. - art. R2321-1-15 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000049533777" naturetexte="CODE" nortexte="" num="R10-15" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. R10-15 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000037196098" naturetexte="CODE" nortexte="" num="L33-14" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L33-14</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006539687" naturetexte="CODE" nortexte="" num="L1332-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L1332-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006539689" naturetexte="CODE" nortexte="" num="L1332-2" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L1332-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000028343125" naturetexte="CODE" nortexte="" num="L2321-3" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L2321-3</LIEN>
+</LIENS>
+</ARTICLE>

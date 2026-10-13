@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000038202153</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/38/20/21/LEGITEXT000038202153.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000038200717</CID>
+<NUM>2019-162</NUM>
+<NUM_PARUTION>0055</NUM_PARUTION>
+<NUM_SEQUENCE>3</NUM_SEQUENCE>
+<NOR>JUSC1826704D</NOR>
+<DATE_PUBLI>2019-03-06</DATE_PUBLI>
+<DATE_TEXTE>2019-03-05</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2019-03-07</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0055 du 6 mars 2019</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000038200717" num="2019-162"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2019-03-07" fin="2999-01-01" id="LEGITEXT000038202153" num="2019-162"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2019-03-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038202164" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000038200723" debut="2019-03-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038202158" niv="1" url="/LEGI/SCTA/00/00/38/20/21/LEGISCTA000038202158.xml">Chapitre Ier : Dispositions applicables aux départements et régions d'outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038200724" debut="2019-03-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038202159" niv="1" url="/LEGI/SCTA/00/00/38/20/21/LEGISCTA000038202159.xml">Chapitre II : Dispositions relatives à la nomination des greffiers de tribunaux de commerce</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038200725" debut="2019-03-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038202160" niv="1" url="/LEGI/SCTA/00/00/38/20/21/LEGISCTA000038202160.xml">Chapitre III : Dispositions relatives aux sociétés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038200726" debut="2019-03-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038202161" niv="1" url="/LEGI/SCTA/00/00/38/20/21/LEGISCTA000038202161.xml">Chapitre IV : Dispositions relatives au salariat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038200727" debut="2019-03-07" etat="MODIFIE" fin="2020-01-01" id="LEGISCTA000038202162" niv="1" url="/LEGI/SCTA/00/00/38/20/21/LEGISCTA000038202162.xml">Chapitre V : Dispositions relatives à la modification du ressort d'un tribunal de commerce ou d'un tribunal de grande instance statuant en matière commerciale, à la création d'un tribunal de commerce et au transfert du greffe des tribunaux mixtes de commerce</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038200727" debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000039424318" niv="1" url="/LEGI/SCTA/00/00/39/42/43/LEGISCTA000039424318.xml">Chapitre V : Dispositions relatives à la modification du ressort d'un tribunal de commerce ou d'un tribunal judiciaire statuant en matière commerciale, à la création d'un tribunal de commerce et au transfert du greffe des tribunaux mixtes de commerce</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038200728" debut="2019-03-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038202163" niv="1" url="/LEGI/SCTA/00/00/38/20/21/LEGISCTA000038202163.xml">Chapitre VI : Dispositions transitoires</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

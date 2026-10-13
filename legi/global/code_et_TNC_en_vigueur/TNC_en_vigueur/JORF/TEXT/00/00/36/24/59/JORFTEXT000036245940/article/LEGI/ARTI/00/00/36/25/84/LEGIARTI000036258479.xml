@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036258479</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/25/84/LEGIARTI000036258479.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-12-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036245940" date_publi="2017-12-22" date_signature="2017-12-11" ministere="Ministère de l'action et des comptes publics" nature="ARRETE" nor="CPAE1735690A" num="" num_parution_jo="0298">
+<TITRE_TXT c_titre_court="Arrêté du 11 décembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036245940">Arrêté du 11 décembre 2017 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel permettant la gestion en ligne du prélèvement à la source de l'impôt sur le revenu</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 décembre 2017" debut="2017-12-23" fin="2999-01-01" id_txt="LEGITEXT000036258472">Arrêté du 11 décembre 2017 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel permettant la gestion en ligne du prélèvement à la source de l'impôt sur le revenu</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-12-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036258479" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036245947" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Les données à caractère personnel traitées sont :<br/>1° Les données d'identification de l'usager : nom et prénom de l'usager et de son conjoint, identifiants fiscaux (numéro SPI, identifiant technique ITIP) de l'usager et de son conjoint, adresses de messagerie électronique de l'usager et de son conjoint ;<br/>2° La situation familiale, le nombre de personnes à charge et leur année de naissance ;<br/>3° Les données à caractère économique et financier :</p>
+<p>
+<br/>- retenues : date, montant, détail catégoriel des acomptes, coordonnées bancaires du compte prélevé, incidents de prélèvement, taux, base imposable, base de calcul des acomptes, référence unique de mandat, date du mandat et numéro de l'opération ;<br/>- événements impliquant une modification du taux : nature et date de l'événement, origine, date de prise d'effet, revenus concernés, coordonnées du tiers collecteur ;<br/>- date de fin de validité du compte bancaire.</p>
+<p>
+<br/>II. - Les connexions effectuées par les usagers font l'objet d'une journalisation qui se traduit par la conservation, pour chaque connexion, de l'adresse IP de l'usager, de la date et de l'heure ainsi que des données de la connexion.<br/>Les actions effectuées par les agents de la direction générale des finances publiques font l'objet d'une journalisation qui se traduit par la conservation, pour chaque connexion, des éléments d'identification de l'auteur, des références et de la nature des actions effectuées ainsi que de la date et de l'heure de la connexion.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

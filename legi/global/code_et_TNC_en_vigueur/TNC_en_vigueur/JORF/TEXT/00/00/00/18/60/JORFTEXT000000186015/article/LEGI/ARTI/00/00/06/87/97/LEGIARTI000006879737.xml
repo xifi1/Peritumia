@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006879737</ID>
+<ANCIEN_ID>AIILSXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/97/LEGIARTI000006879737.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1995-01-17</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000186015" date_publi="1995-01-17" date_signature="1995-01-06" ministere="MINISTERE DU BUDGET" nature="ARRETE" nor="MICT9500002A" num="" num_parution_jo="0014">
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 1995" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000186015">Arrêté du 6 janvier 1995 fixant les conditions, les modalités de dépôt et les    normes techniques en matière de dépôt légal à l'Institut national de    l'audiovisuel</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 1995" debut="1995-01-17" fin="2999-01-01" id_txt="LEGITEXT000005617518">Arrêté du 6 janvier 1995 fixant les conditions, les modalités de dépôt et les normes techniques en matière de dépôt légal à l'Institut national de l'audiovisuel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1995-01-17" fin="2999-01-01" id="LEGISCTA000006111696">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1995-01-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006879737" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La présente annexe décrit les opérations à effectuer pour que les documents audiovisuels déposés soient techniquement "conformes dépôt légal" (C.D.L.).<br/>
+<br/>   Le format est le format cassette 1/2 pouce Betacam métal SP professionnel.<br/>
+<br/>   1. Support magnétique :<br/>
+<br/>   Les supports utilisés sont neufs et conformes aux spécifications du format Betacam SP. Après enregistrement, les cassettes versées devront être protégées contre de nouveaux enregistrements à l'aide de l'ergot de protection.<br/>
+<br/>   2. Document et support :<br/>
+<br/>   Un support ne doit contenir qu'un seul document audiovisuel ou une partie de celui-ci si sa durée excède 104 minutes.<br/>
+<br/>   3. Affectation des pistes audio :<br/>
+<br/>   En monophonie, le signal audio est enregistré sur les pistes 1 et 3 à l'identique et en phase.<br/>
+<br/>   Un silence électronique est enregistré sur les pistes inutilisées (pistes 2 et 4). En stéréophonie, le canal gauche correspond aux pistes 1 et 3 et le canal droit aux pistes 2 et 4.<br/>
+<br/>   4. Code temporel :<br/>
+<br/>   Le code temporel est longitudinal (L.T.C.) sur la piste réservée à cet effet et encodé (V.I.T.C.) sur les lignes 19 et 21 de la suppression trame du signal vidéo. Ces deux codes (L.T.C. et V.I.T.C.) sont identiques en ce qui concerne les informations temporelles.<br/>
+<br/>   Présent dès le début de l'amorce technique, le code temporel est continu, croissant et correspond à l'horaire de diffusion sur les zones de garde et sur le document audiovisuel proprement dit.<br/>
+<br/>   Pour faciliter la réalisation des cassettes C.D.L., une discontinuité de code est tolérée entre la fin de l'amorce technique et le début de l'intervalle de garde avant. Dans ce cas, le code temporel de l'amorce technique doit être inférieur à celui du document audiovisuel enregistré et de sa zone de garde, le cas échéant.<br/>
+<br/>   5. Amorces techniques :<br/>
+<br/>   Afin de garantir la qualité des documents versés et de permettre un réglage optimal à la relecture, chaque cassette est précédée d'une amorce technique. Cette amorce est effectuée de préférence sur le magnétoscope qui enregistre le document audiovisuel. Obligatoire dès le début magnétique de la cassette, l'amorce technique comprend :<br/>
+<br/>   a) Piste image : 60 secondes d'enregistrement vidéo d'un signal de mire de barres couleur (100 p. 100 de luminance et 75 p. 100 de chrominance).<br/>
+<br/>   Piste son (avec Dolby) utilisée : 60 secondes de fréquence audible (1 000 Hz à zéro vu). En monophonie, ce signal est continu sur les piste utilisées. En stéréophonie, ce signal est interrompu sur les pistes gauche de 0,25 seconde toutes les 3 secondes. Il est continu sur les pistes droite.<br/>
+<br/>   b) Piste image : 30 secondes de noir. Pistes son utilisées : 30 secondes de silence.<br/>
+<br/>   L'enregistrement de toute cassette se termine par un minimum de 30 secondes de noir avec silence sur toutes les pistes audio disponibles et avec code temporel.<br/>
+<br/>   6. Zones de garde :<br/>
+<br/>   Afin de garantir l'intégralité de son enregistrement, tout document audiovisuel déposé est immédiatement précédé d'une zone de garde avant de 20 secondes au moins et de 60 secondes au plus, pouvant correspondre à la fin de l'émission précédente et immédiatement suivi d'une zone de garde arrière de 10 secondes au moins et de 30 secondes au plus pouvant correspondre au début de l'émission suivante.<br/>
+<br/>   7. Zone de recouvrement pour un document comportant plus d'une cassette :<br/>
+<br/>   a) Chaque cassette comporte les amorces techniques de début et de fin définies ci-dessus.<br/>
+<br/>   b) Chaque cassette suivante reprend les deux dernières minutes utiles (image, son et code temporel) de la cassette précédente.<br/>
+<br/>   c) Les zones de garde avant et arrière précédemment définies sont respectivement présentes sur les première et dernière cassettes.<br/>
+<br/>   8. Cassette :<br/>
+<br/>   Les cassettes utilisées sont de type Betacam SP grand format.<br/>
+<br/>   9. Boîtier de cassette :<br/>
+<br/>   Les cassettes devront être insérées dans des boîtiers de type professionnel.<br/>
+<br/>   10. Etiquetage et identification des matériels :<br/>
+<br/>   a) Les matériels déposés sont numérotés à l'initiative de la société versante. Devront être portées sur le matériel et, le cas échéant, sur chacun de ses éléments les mentions définies dans l'arrêté n° ... fixant les mentions obligatoires devant figurer sur les documents versés à l'I.N.A.<br/>
+<br/>   b) Une étiquette auto-adhésive comportant les mentions visées ci-dessus est collée sur la cassette. Les dimensions de l'étiquette sont voisines, et en tout état de cause inférieures, de celles de la zone d'étiquetage prévue par le constructeur, environ : 9,9 x 7 centimètres.<br/>
+<br/>   c) Une étiquette comportant les mêmes informations que celles de la cassette est glissée sous le plastique réservé à cet effet sur la face avant du boîtier. Cette étiquette peut être identique à celle de la cassette. Une troisième étiquette, comportant le numéro du document précédé des lettres DL, est glissée sous le plastique sur la tranche du boîtier.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000723108" datesignatexte="1992-06-20" id="JORFTEXT000000723108" naturetexte="LOI" nortexte="MENX9100198L" num="" numtexte="92-546" sens="source" typelien="TXT_SOURCE">Loi 92-546 1992-06-20</LIEN>
+<LIEN cidtexte="JORFTEXT000000545429" datesignatexte="1993-12-31" id="JORFTEXT000000545429" naturetexte="DECRET" nortexte="MCCB9300385D" num="" numtexte="93-1429" sens="source" typelien="TXT_SOURCE">Décret 93-1429 1993-12-31</LIEN>
+</LIENS>
+</ARTICLE>

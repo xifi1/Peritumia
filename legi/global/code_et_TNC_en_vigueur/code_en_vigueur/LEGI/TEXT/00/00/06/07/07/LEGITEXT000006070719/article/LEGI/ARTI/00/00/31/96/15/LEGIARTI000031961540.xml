@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031961540</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/96/15/LEGIARTI000031961540.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R226-12</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-02-01</DATE_DEBUT>
+<DATE_FIN>2019-12-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006117614">Livre II : Des crimes et délits contre les personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006136067">Titre II : Des atteintes à la personne humaine</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006149911">Chapitre VI : Des atteintes à la personnalité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006165405">Section 1 : De l'atteinte à la vie privée</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2016-02-01" id="LEGIARTI000006419449" num="R226-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-02-01" etat="MODIFIE" fin="2019-12-08" id="LEGIARTI000031961540" num="R226-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-12-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039458692" num="R226-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les personnes qui fabriquent, importent, détiennent, exposent, offrent, louent ou vendent des appareils ou des dispositifs techniques figurant sur la liste prévue à l'article R. 226-1 doivent se mettre en conformité avec les prescriptions de la présente section en sollicitant les autorisations nécessaires dans un délai de trois mois à compter de la publication de l'arrêté prévu à l'article R. 226-1. </p>
+<p>Si l'autorisation n'est pas délivrée, ces personnes disposent d'un délai d'un mois pour procéder à la destruction de ces appareils ou dispositifs techniques ou pour les vendre ou les céder à une personne titulaire de l'une des autorisations prévues à l'article R. 226-3 ou à l'article R. 226-7. Il en est de même dans les cas d'expiration ou de retrait de l'autorisation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000729725" datesignatexte="1993-03-29" id="JORFTEXT000000729725" naturetexte="DECRET" nortexte="JUSX9300012Z" num="" numtexte="93-726" sens="source" typelien="CODIFICATION">Décret n° 93-726 du 29 mars 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000031940885" datesignatexte="2016-01-29" id="LEGIARTI000031944260" naturetexte="DECRET" nortexte="PRMX1528649D" num="6" numtexte="2016-67" sens="cible" typelien="MODIFIE">Décret n°2016-67 du 29 janvier 2016 - art. 6</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417928" naturetexte="CODE" nortexte="" num="226-1" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 226-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000031961604" naturetexte="CODE" nortexte="" num="R226-3" numtexte="" sens="source" typelien="CITATION">Code pénal - art. R226-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006419441" naturetexte="CODE" nortexte="" num="R226-7" numtexte="" sens="source" typelien="CITATION">Code pénal - art. R226-7</LIEN>
+</LIENS>
+</ARTICLE>

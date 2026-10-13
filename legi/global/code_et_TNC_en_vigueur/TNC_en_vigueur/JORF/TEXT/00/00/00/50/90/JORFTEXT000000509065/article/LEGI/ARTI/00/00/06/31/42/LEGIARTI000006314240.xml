@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006314240</ID>
+<ANCIEN_ID>AAEDDXXXXXX031AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/42/LEGIARTI000006314240.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>31</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>1989-10-01</DATE_DEBUT>
+<DATE_FIN>1989-08-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000509065" date_publi="1988-12-31" date_signature="1988-12-23" ministere="" nature="LOI" nor="ECOX8800123L" num="88-1201" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 88-1201 du 23 décembre 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000509065">Loi n° 88-1201 du 23 décembre 1988 relative aux organismes de placement collectif en valeurs mobilières et portant création des fonds communs de créances </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 88-1201 du 23 décembre 1988" debut="1988-12-31" fin="2999-01-01" id_txt="LEGITEXT000006069032">Loi n° 88-1201 du 23 décembre 1988 relative aux organismes de placement collectif en valeurs mobilières et portant création des fonds communs de créances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1989-08-04" fin="2001-01-01" id="LEGISCTA000006084295">Chapitre VI : Des dispositions communes.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1989-10-01" etat="MODIFIE_MORT_NE" fin="1989-08-04" id="LEGIARTI000006314240" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-08-04" etat="MODIFIE" fin="1989-12-30" id="LEGIARTI000006314241" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-12-30" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006314242" num="31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les sommes distribuables sont égales au résultat net augmenté du report à nouveau et majoré ou diminué du solde du compte de régularisation des revenus afférents à l'exercice clos. Elles doivent être intégralement distribuées, à l'exception des lots et primes de remboursement qui peuvent être distribués au titre d'un exercice ultérieur et du produit de la vente des droits de souscription et des valeurs provenant d'attributions gratuites.<br/>
+<br/>   La mise en paiement des sommes distribuables est effectuée dans un délai maximal de cinq mois suivant la clôture de l'exercice.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000509065" datesignatexte="1988-12-23" id="JORFTEXT000000509065" naturetexte="LOI" nortexte="ECOX8800123L" num="" numtexte="88-1201" sens="source" typelien="CREATION">Loi 88-1201 1988-12-23 JORF 31 décembre 1988 en vigueur le 1er octobre 1989 rectificatif JORF 17 juin 1989</LIEN>
+<LIEN cidtexte="JORFTEXT000000509065" datesignatexte="1988-12-23" id="LEGIARTI000006314185" naturetexte="LOI" nortexte="ECOX8800123L" num="2" numtexte="88-1201" sens="cible" typelien="CITATION">Loi n°88-1201 du 23 décembre 1988 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006308546" naturetexte="CODE" nortexte="" num="208 A" numtexte="" sens="cible" typelien="CITATION">CODE GENERAL DES IMPOTS, CGI. - art. 208 A (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006310637" naturetexte="CODE" nortexte="" num="831" numtexte="" sens="cible" typelien="CITATION">CODE GENERAL DES IMPOTS, CGI. - art. 831 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006648798" naturetexte="CODE" nortexte="" num="L214-10" numtexte="" sens="cible" typelien="CONCORDANCE">Code monétaire et financier - art. L214-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006648798" naturetexte="CODE" nortexte="" num="L214-10" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L214-10 (V)</LIEN>
+</LIENS>
+</ARTICLE>

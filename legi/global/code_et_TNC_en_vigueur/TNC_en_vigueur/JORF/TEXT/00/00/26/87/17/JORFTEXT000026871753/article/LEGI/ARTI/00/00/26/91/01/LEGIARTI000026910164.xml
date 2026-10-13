@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026910164</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/91/01/LEGIARTI000026910164.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-01-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026871753" date_publi="2013-01-01" date_signature="2012-12-28" ministere="Ministère de l'égalité des territoires et du logement" nature="ARRETE" nor="ETLL1233337A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 28 décembre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026871753">Arrêté du 28 décembre 2012 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments autres que ceux concernés par l'article 2 du décret du 26 octobre 2010 relatif aux caractéristiques thermiques et à la performance énergétique des constructions</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 décembre 2012" debut="2013-01-02" fin="2999-01-01" id_txt="LEGITEXT000026910098">Arrêté du 28 décembre 2012 relatif aux caractéristiques thermiques et aux exigences de performance énergétique des bâtiments nouveaux et des parties nouvelles de bâtiments autres que ceux concernés par l'article 2 du décret du 26 octobre 2010 relatif aux caractéristiques thermiques et à la performance énergétique des constructions</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-01-02" fin="2999-01-01" id="LEGISCTA000026910118">TITRE III : CARACTÉRISTIQUES THERMIQUES  ET EXIGENCES DE MOYENS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-01-02" fin="2999-01-01" id="LEGISCTA000026910113">Chapitre Ier : Isolation thermique</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-01-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026910164" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026871817" num="16" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le ratio de transmission thermique linéique moyen global, Ratio<sub>Ψ</sub>, des ponts thermiques du bâtiment n'excède pas 0,28 W/ (m ² S<sub>RT</sub>. K). </p>
+<p>
+<br/>Ce ratio est la somme des coefficients de transmission thermique linéiques multipliés par leurs longueurs respectives, pour l'intégralité des ponts thermiques linéaires du bâtiment, dus à la liaison d'au moins deux parois, dont l'une au moins est en contact avec l'extérieur ou un local non chauffé. </p>
+<p>
+<br/>Sur justification écrite du maître d'ouvrage, ce ratio maximal peut être porté à 0,5 W/ (m ² S<sub>RT</sub>. K) dans le cas où l'application de l'article R. 112-1 ou des articles R. 121-1 à R. 123-55 du code de la construction et de l'habitation, conduirait à l'absence de technique disponible permettant de traiter les ponts thermiques des planchers bas et/ ou intermédiaires. <br/>De plus, le coefficient de transmission thermique linéique moyen des liaisons entre les planchers intermédiaires et les murs donnant sur l'extérieur ou un local non chauffé, Ψ9, n'excède pas 0,6 W/ (ml. K).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027332264" datesignatexte="2012-12-28" id="JORFARTI000027332265" naturetexte="ARRETE" nortexte="ETLL1233337Z" num="" numtexte="" sens="source" typelien="RECTIFICATION">Arrêté du 28 décembre 2012 - art., v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006895993" naturetexte="CODE" nortexte="" num="R112-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R112-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896031" naturetexte="CODE" nortexte="" num="R121-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R121-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

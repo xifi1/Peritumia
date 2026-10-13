@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006466191</ID>
+<ANCIEN_ID>PGAXXXXXXXX2X009R01AXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/61/LEGIARTI000006466191.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*9-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-05-29</DATE_DEBUT>
+<DATE_FIN>2017-05-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-05-21" fin="2999-01-01" id="LEGISCTA000006118613">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006136656">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-10-09" fin="2999-01-01" id="LEGISCTA000006150753">Chapitre Ier : Définitions et principes.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-12-31" etat="MODIFIE" fin="1997-03-19" id="LEGIARTI000006466188" num="R*9-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-03-19" etat="MODIFIE" fin="2005-05-21" id="LEGIARTI000006466189" num="R*9-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-05-21" etat="ABROGE" fin="2005-05-29" id="LEGIARTI000006466190" num="R*9-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-05-29" etat="ABROGE" fin="2017-05-07" id="LEGIARTI000006466191" num="R*9-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Les enquêtes mentionnées à l'article L. 32-4 sont menées par les fonctionnaires et agents du ministère chargé des communications électroniques et de l'Autorité de régulation des communications électroniques et des postes habilités à cet effet par le ministre chargé des communications électroniques et assermentés dans les conditions prévues aux articles R. 20-44-1 à R. 20-44-4.
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000812869" datesignatexte="2005-05-27" id="LEGIARTI000006241744" naturetexte="DECRET" nortexte="INDI0505086D" num="3" numtexte="2005-605" sens="source" typelien="MODIFICATION">Décret n°2005-605 du 27 mai 2005 - art. 3 () JORF 29 mai 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000034598662" datesignatexte="2017-05-04" id="LEGIARTI000034606056" naturetexte="DECRET" nortexte="ECFI1703977D" num="1" numtexte="2017-768" sens="cible" typelien="ABROGE">Décret n°2017-768 du 4 mai 2017 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070763" datesignatexte="1962-03-12" id="LEGITEXT000006070763" naturetexte="DECRET" nortexte="" num="" numtexte="62-274" sens="source" typelien="CODIFICATION">Décret 62-274 1962-03-12</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465736" naturetexte="CODE" nortexte="" num="L32-4" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L32-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006466404" naturetexte="CODE" nortexte="" num="R20-44-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. R20-44-1</LIEN>
+</LIENS>
+</ARTICLE>

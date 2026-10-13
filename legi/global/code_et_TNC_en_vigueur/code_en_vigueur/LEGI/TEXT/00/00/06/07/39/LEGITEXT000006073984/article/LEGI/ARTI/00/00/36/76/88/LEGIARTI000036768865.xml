@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036768865</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/76/88/LEGIARTI000036768865.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R250-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-04-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128518">Livre II : Assurances obligatoires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-01-01" fin="2999-01-01" id="LEGISCTA000006143142">Titre V : Dispositions relatives au Bureau central de tarification.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-01-01" etat="MODIFIE" fin="2018-04-01" id="LEGIARTI000006812330" num="R250-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036768865" num="R250-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les cas prévus aux quatrième et cinquième alinéas de l'article L. 125-6, l'entreprise d'assurance ne peut saisir le Bureau central de tarification aux fins d'apporter au contrat d'assurance une dérogation aux dispositions du second alinéa de l'article L. 125-2 qu'après avoir notifié cette proposition de dérogation à l'assuré par lettre recommandée ou par envoi recommandé électronique, avec avis de réception.</p>
+<p>La dérogation peut porter soit sur l'exclusion d'un bien mentionné au contrat, soit sur le montant de la franchise qui en cas de sinistre demeure à la charge de l'assuré, soit sur l'un et l'autre de ces éléments du contrat. Le montant de la franchise objet de la dérogation peut être supérieur à celui mentionné dans les clauses types prévues à l'article L. 125-3 sans pouvoir excéder une limite fixée pour chaque catégorie de contrats par arrêté du ministre de l'économie et des finances.</p>
+<p>Pour l'application de l'alinéa précédent, les contrats sont rangés en quatre catégories : dommages aux corps de véhicules terrestres à moteur, dommages aux biens à usage non professionnel, dommages aux biens à usage professionnel, pertes d'exploitation.</p>
+<p>A peine d'irrecevabilité, la saisine du bureau doit intervenir dans un délai de vingt et un jours à compter de la date de notification de la proposition de dérogation à l'assuré.</p>
+<p>Le Bureau central de tarification peut accorder la dérogation sollicitée s'il estime, compte tenu des circonstances de l'espèce, que les risques concernés présentent une gravité exceptionnelle.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret n° 76-666 du 16 juillet 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000036756145" datesignatexte="2018-03-30" id="LEGIARTI000036760032" naturetexte="DECRET" nortexte="ECOT1803578D" num="11" numtexte="2018-229" sens="cible" typelien="MODIFIE">Décret n°2018-229 du 30 mars 2018 - art. 11</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006792615" naturetexte="CODE" nortexte="" num="L125-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L125-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006792618" naturetexte="CODE" nortexte="" num="L125-3" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L125-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006792622" naturetexte="CODE" nortexte="" num="L125-6" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L125-6</LIEN>
+</LIENS>
+</ARTICLE>

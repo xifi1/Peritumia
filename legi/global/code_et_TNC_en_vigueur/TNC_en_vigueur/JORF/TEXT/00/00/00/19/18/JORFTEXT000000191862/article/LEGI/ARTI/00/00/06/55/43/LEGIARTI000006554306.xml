@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006554306</ID>
+<ANCIEN_ID>PRIQUXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/55/43/LEGIARTI000006554306.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1996-03-21</DATE_DEBUT>
+<DATE_FIN>2002-04-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000191862" date_publi="1996-03-21" date_signature="1996-03-08" ministere="MINISTERE DU BUDGET" nature="ARRETE" nor="BUDZ9600005A" num="" num_parution_jo="0069">
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000191862">Arrêté du 8 mars 1996 régissant le traitement informatisé de la taxe    d'habitation à la direction générale des impôts</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 1996" debut="2008-08-09" fin="2999-01-01" id_txt="LEGITEXT000019323409">Arrêté du 8 mars 1996 régissant le traitement informatisé de la taxe d'habitation à la   direction générale des finances publiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 8 mars 1996" debut="1996-03-21" fin="2008-08-09" id_txt="LEGITEXT000005620597">Arrêté du 8 mars 1996 régissant le traitement informatisé de la taxe d'habitation à la direction générale des impôts</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-03-21" etat="MODIFIE" fin="2002-04-18" id="LEGIARTI000006554306" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-04-18" etat="MODIFIE" fin="2003-08-01" id="LEGIARTI000006554307" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-08-02" etat="MODIFIE" fin="2006-02-08" id="LEGIARTI000006554308" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-02-08" etat="MODIFIE" fin="2008-08-09" id="LEGIARTI000006554310" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-08-09" etat="MODIFIE" fin="2011-03-12" id="LEGIARTI000019323403" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-03-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023688505" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'application Taxe d'habitation est destinataire de certaines informations issues des traitements suivants :<br/>
+<br/>   Fichier d'identification des personnes (FIP) : informations relatives à l'identité et à l'adresse des contribuables ;<br/>
+<br/>   Impôt sur le revenu (IR) : situation au regard de l'impôt sur le revenu (imposable ou non), revenu imposable, cotisation d'impôt sur le revenu spécifique retenue pour le calcul des allégements de taxe d'habitation, année correspondant à l'imposition ou à la non-imposition, situation familiale, nombre et année de naissance des personnes à charge, date de naissance du déclarant et de son conjoint, numéro de rôle ;<br/>
+<br/>   Gestion des informations cadastrales (MAJIC 2) : caractéristiques foncières et fiscales des locaux à usage d'habitation et informations relatives à l'identité et à l'adresse des propriétaires.<br/>
+<br/>   L'application Taxe d'habitation communique des informations aux applications suivantes :<br/>
+<br/>   Gestion du droit de bail (Droit de bail 2) : code d'occupation des locaux loués à usage d'habitation à des fins d'édition des déclarations de droit de bail ;<br/>
+<br/>   Modèle fiscal lourd : informations concernant la valeur locative de la résidence principale et montant de la cotisation de la taxe d'habitation ;<br/>
+<br/>   Simplification des procédures d'imposition (SPI) : informations relatives à l'occupation des locaux pour la prise en compte puis la mise à jour des occurrences fiscales TH de SPI ;<br/>
+<br/>   Traitement automatisé de l'impôt de solidarité sur la fortune (ISF) : communication du fichier TH pour permettre à l'application ISF de déterminer les redevables potentiels pouvant entrer dans le champ d'application de l'ISF ;<br/>
+<br/>   Informatisation de l'inspection d'assiette et de documentation (ILIAD) : toutes les données sur les personnes et les locaux destinées à initialiser annuellement les bases locales ;<br/>
+<br/>   MAJIC 2 : les données relatives à l'usage et la valeur locative permettant d'enrichir les microfiches descriptives des locaux ainsi que les informations utiles à l'attribution des exonérations de taxes foncières bâties aux contribuables âgés et de condition modeste.<br/>
+<br/>   En outre, les organismes débiteurs du revenu minimum d'insertion et du Fonds national de solidarité communiquent chaque année la liste de leurs allocataires à la direction générale des impôts pour que celle-ci procède au dégrèvement d'office de la taxe d'habitation prévu pour ceux-ci.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

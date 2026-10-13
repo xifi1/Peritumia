@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041404794</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/40/47/LEGIARTI000041404794.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R269</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006115486">Livre V : Dispositions applicables à la Nouvelle-Calédonie, à la Polynésie française et aux îles  Wallis et Futuna</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006134835">Titre VI : Dispositions applicables à l'élection des conseillers municipaux en Nouvelle-Calédonie et en Polynésie française</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2020-01-01" id="LEGISCTA000006148631">Chapitre III : Dispositions particulières à la Polynésie française</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000041404812">Chapitre III : Dispositions particulières à la Polynésie française</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-26" etat="ABROGE" fin="2006-10-13" id="LEGIARTI000006355113" num="R269" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2014-03-23" etat="MODIFIE_MORT_NE" fin="2014-03-10" id="LEGIARTI000028104381" num="R269" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-10" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000028702185" num="R269" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041404794" num="R269" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 2 du décret n° 2019-1569 du 30 décembre 2019 relatif aux élections municipales en Nouvelle-Calédonie et en Polynésie française, ces dispositions sont applicables à compter du prochain renouvellement général des conseillers municipaux.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'arrêté répartissant le nombre de sièges à pourvoir pris par le haut-commissaire en application du dernier alinéa de l'article L. 260 tel que complété par l'article L. 438 est publié au Journal officiel de la Polynésie française au plus tard la sixième semaine précédant le premier tour de scrutin. <br/>
+<br/>Un extrait de cet arrêté est notifié au maire délégué de chaque commune associée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret n°64-1087 du 27 octobre 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000039701604" datesignatexte="2019-12-30" id="LEGIARTI000041403122" naturetexte="DECRET" nortexte="MOMS1932635D" num="1" numtexte="2019-1569" sens="cible" typelien="MODIFIE">Décret n°2019-1569 du 30 décembre 2019 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353607" naturetexte="CODE" nortexte="" num="L260" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L260</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354152" naturetexte="CODE" nortexte="" num="L438" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L438</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354743" naturetexte="CODE" nortexte="" num="R127-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R127-1</LIEN>
+</LIENS>
+</ARTICLE>

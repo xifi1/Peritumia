@@ -1,0 +1,1159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006684183</ID>
+<ANCIEN_ID>SMHCUXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/68/41/LEGIARTI000006684183.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1997-04-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000199307" date_publi="1997-04-30" date_signature="1997-04-28" ministere="MINISTERE DU TRAVAIL ET DES AFFAIRES SOCIALES" nature="DECRET" nor="TASA9721345D" num="97-427" num_parution_jo="0101">
+<TITRE_TXT c_titre_court="Décret n°97-427 du 28 avril 1997" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000199307">Décret no 97-427 du 28 avril 1997 portant application de certaines    dispositions de la loi no 97-60 du 24 janvier 1997 tendant, dans l'attente du    vote de la loi instituant une prestation d'autonomie pour les personnes âgées    dépendantes, à mieux répondre aux besoins des personnes âgées par    l'institution d'une prestation spécifique dépendance</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°97-427 du 28 avril 1997" debut="1997-04-30" fin="2999-01-01" id_txt="LEGITEXT000005623386">Décret n°97-427 du 28 avril 1997 portant application de certaines dispositions de la loi n° 97-60 du 24 janvier 1997 tendant, dans l'attente du vote de la loi instituant une prestation d'autonomie pour les personnes âgées dépendantes, à mieux répondre aux besoins des personnes âgées par l'institution d'une prestation spécifique dépendance</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1997-04-30" fin="2999-01-01" id="LEGISCTA000006103297">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-30" fin="2999-01-01" id="LEGISCTA000006125246">ALGORITHME DE LA GRILLE AGGIR</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1997-04-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006684183" num="ANNEXE II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>   La publication de l'algorithme de la grille AGGIR, ci-dessous, a été autorisée par son propriétaire, le Syndicat national de gérontologie clinique. Mis à la disposition des services de l'Etat et des collectivités territoriales, cet outil ne saurait être utilisé par d'autres personnes, en particulier à des fins lucratives, sans autorisation préalable et écrite du Syndicat national de gérontologie clinique.</p>
+<p align="center">  1. Calcul des rangs</p>
+<br/>
+<br/>
+<p>   Chaque variable est affectée d'une modalité A, B ou C conformément au guide de l'évaluation de la personne âgée dépendante, fixé par arrêté.</p>
+<br/>
+<br/>
+<p align="center"> GROUPE A</p>
+<p align="center"> </p>
+<div align="center">
+<table border="1">
+<tbody>
+<tr>
+<td align="center">VARIABLES <br/>
+</td>
+<td align="center">MODALITE <br/>
+</td>
+<td align="center">VALEUR <br/>
+</td>
+</tr>
+<tr>
+<td align="left"> Cohérence</td>
+<td align="center"> C</td>
+<td align="center">  2 000</td>
+</tr>
+<tr>
+<td align="left"> Orientation</td>
+<td align="center">C <br/>
+</td>
+<td align="center"> 1 200</td>
+</tr>
+<tr>
+<td align="left"> Toilette</td>
+<td align="center"> C </td>
+<td align="center"> 40 </td>
+</tr>
+<tr>
+<td align="left"> Habillage</td>
+<td align="center">C  <br/>
+</td>
+<td align="center">    40</td>
+</tr>
+<tr>
+<td align="left"> Alimentation</td>
+<td align="center">C  <br/>
+</td>
+<td align="center">    60</td>
+</tr>
+<tr>
+<td align="left"> Elimination</td>
+<td align="center">C  <br/>
+</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td align="left"> Transfert</td>
+<td align="center">C  <br/>
+</td>
+<td align="center">   800</td>
+</tr>
+<tr>
+<td align="left"> Déplacement intérieur  </td>
+<td align="center">C  <br/>
+</td>
+<td align="center"> 200</td>
+</tr>
+<tr>
+<td align="left"> Déplacement extérieur</td>
+<td align="center">C  <br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td align="left"> Communication</td>
+<td align="center">C  <br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td align="left"> Cohérence</td>
+<td align="center"> B<br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td align="left"> Orientation</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td align="left"> Toilette</td>
+<td align="center"> B</td>
+<td align="center"> 16</td>
+</tr>
+<tr>
+<td align="left"> Habillage</td>
+<td align="center"> B</td>
+<td align="center"> 16</td>
+</tr>
+<tr>
+<td align="left"> Alimentation</td>
+<td align="center"> B</td>
+<td align="center">    20</td>
+</tr>
+<tr>
+<td align="left"> Elimination</td>
+<td align="center"> B</td>
+<td align="center">    16</td>
+</tr>
+<tr>
+<td align="left"> Transfert</td>
+<td align="center"> B</td>
+<td align="center">   120</td>
+</tr>
+<tr>
+<td align="left"> Déplacement intérieur</td>
+<td align="center"> B</td>
+<td align="center"> 32</td>
+</tr>
+<tr>
+<td align="left"> Déplacement extérieur <br/>
+</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td align="left"> Communication</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 4 380 : rang 1 ;</p>
+<p>   - comprise entre 4 380 (exclus) et 4 140 (inclus) : rang 2 ;</p>
+<p>   - comprise entre 4 140 (exclus) et 3 390 (inclus) : rang 3 ;</p>
+<p>   - inférieure à 3 390 : tester les valeurs du groupe B.</p>
+<br/>
+<br/>
+<p align="center">GROUPE B</p>
+<p align="center"> </p>
+<p align="center"> </p>
+<div>
+<table border="1">
+<tbody>
+<tr align="center">
+<td align="center">VARIABLES <br/>
+</td>
+<td align="center"> MODALITE</td>
+<td align="center">VALEUR <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Cohérence</td>
+<td align="center"> C</td>
+<td align="center">1 500 <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Orientation</td>
+<td align="center"> C</td>
+<td align="center">1 200 <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Toilette</td>
+<td align="center"> C</td>
+<td align="center">    40</td>
+</tr>
+<tr align="center">
+<td align="left"> Habillage</td>
+<td align="center"> C</td>
+<td align="center">    40</td>
+</tr>
+<tr align="center">
+<td align="left"> Alimentation</td>
+<td align="center"> C</td>
+<td align="center">    60</td>
+</tr>
+<tr align="center">
+<td align="left"> Elimination</td>
+<td align="center"> C</td>
+<td align="center"> 100</td>
+</tr>
+<tr align="center">
+<td align="left"> Transfert</td>
+<td align="center"> C</td>
+<td align="center">  800 <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Déplacement intérieur  </td>
+<td align="center"> C</td>
+<td align="center">- 80 <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Déplacement extérieur <br/>
+</td>
+<td align="center"> C</td>
+<td align="center">     0</td>
+</tr>
+<tr align="center">
+<td align="left"> Communication</td>
+<td align="center"> C</td>
+<td align="center">     0</td>
+</tr>
+<tr align="center">
+<td align="left"> Cohérence</td>
+<td align="center"> B</td>
+<td align="center">  320</td>
+</tr>
+<tr align="center">
+<td align="left"> Orientation</td>
+<td align="center"> B</td>
+<td align="center">  120 </td>
+</tr>
+<tr align="center">
+<td align="left"> Toilette</td>
+<td align="center"> B</td>
+<td align="center">    16</td>
+</tr>
+<tr align="center">
+<td align="left"> Habillage</td>
+<td align="center">B <br/>
+</td>
+<td align="center">  16</td>
+</tr>
+<tr align="center">
+<td align="left"> Alimentation</td>
+<td align="center"> B</td>
+<td align="center"> 0</td>
+</tr>
+<tr align="center">
+<td align="left"> Elimination</td>
+<td align="center"> B</td>
+<td align="center"> 16 </td>
+</tr>
+<tr align="center">
+<td align="left"> Transfert</td>
+<td align="center"> B</td>
+<td align="center">  120 <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Déplacement  intérieur</td>
+<td align="center"> B</td>
+<td align="center">   - 40</td>
+</tr>
+<tr align="center">
+<td align="left"> Déplacement extérieur</td>
+<td align="center"> B</td>
+<td align="center">      0</td>
+</tr>
+<tr>
+<td align="left"> Communication</td>
+<td align="center"> B</td>
+<td align="center">      0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br/>
+<br/>
+<p>   Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 2 016 : rang 4 ;</p>
+<p>   - inférieure à 2 016 : tester les valeurs du groupe C.</p>
+<br/>
+<br/>
+<p align="center">GROUPE C</p>
+<p align="center"> </p>
+<p align="center"> </p>
+<div>
+<table border="1">
+<tbody>
+<tr align="center">
+<td>VARIABLES <br/>
+</td>
+<td>MODALITE <br/>
+</td>
+<td> VALEUR</td>
+</tr>
+<tr align="center">
+<td align="left"> Cohérence</td>
+<td> C</td>
+<td>    0 <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Orientation</td>
+<td> C</td>
+<td>    0 <br/>
+</td>
+</tr>
+<tr align="center">
+<td align="left"> Toilette</td>
+<td> C</td>
+<td>    40</td>
+</tr>
+<tr align="center">
+<td align="left"> Habillage</td>
+<td> C</td>
+<td>    40</td>
+</tr>
+<tr align="center">
+<td align="left"> Alimentation</td>
+<td> C</td>
+<td>    60</td>
+</tr>
+<tr>
+<td align="left"> Elimination</td>
+<td align="center"> C</td>
+<td align="center"> 160</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center"> C</td>
+<td align="center"> 1 000</td>
+</tr>
+<tr>
+<td> Déplacement intérieur </td>
+<td align="center">C <br/>
+</td>
+<td align="center">   400</td>
+</tr>
+<tr>
+<td> Déplacement extérieur <br/>
+</td>
+<td align="center">C <br/>
+</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center">C <br/>
+</td>
+<td align="center">      0</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center"> B</td>
+<td align="center"> 0</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> B</td>
+<td align="center">   16 <br/>
+</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> B</td>
+<td align="center">    16</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> B</td>
+<td align="center"> 20</td>
+</tr>
+<tr>
+<td>  Elimination</td>
+<td align="center"> B</td>
+<td align="center"> 20</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center"> B</td>
+<td align="center"> 200</td>
+</tr>
+<tr>
+<td> Déplacement  intérieur</td>
+<td align="center"> B</td>
+<td align="center">    40</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center"> B</td>
+<td align="center"> 0</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br/>
+<br/>
+<p>   Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 1 700 : rang 5 ;</p>
+<p>   - comprise entre 1 700 (exclus) et 1 432 (inclus) : rang 6 ;</p>
+<p>   - inférieure à 1 432 : tester les valeurs du groupe D.</p>
+<p align="center">GROUPE D</p>
+<p align="center"> </p>
+<p align="center"> </p>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">VARIABLES <br/>
+</td>
+<td align="center">MODALITE <br/>
+</td>
+<td align="center">VALEUR <br/>
+</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center">C <br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> C</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> C</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> C</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> C</td>
+<td align="center"> 2 000</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center"> C</td>
+<td align="center">   400</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center"> C</td>
+<td align="center">2 000 <br/>
+</td>
+</tr>
+<tr>
+<td> Déplacement intérieur </td>
+<td align="center"> C</td>
+<td align="center">  200 <br/>
+</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center"> C</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center"> C</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center"> B</td>
+<td align="center">     0 <br/>
+</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> B</td>
+<td align="center"> 200</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center"> B</td>
+<td align="center">   200</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center"> B</td>
+<td align="center">200 <br/>
+</td>
+</tr>
+<tr>
+<td> Déplacement intérieur</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center"> B</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center"> B</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center"> </p>
+<br/>
+<br/>
+<p>   Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 2 400 : rang 7 ;</p>
+<p>   - inférieure à 2 400 : tester les valeurs du groupe E.</p>
+<br/>
+<br/>
+<p align="center">GROUPE E</p>
+<div align="center">
+<br/>
+</div>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">VARIABLES <br/>
+</td>
+<td align="center"> MODALITE</td>
+<td align="center"> VALEUR</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center">  C</td>
+<td align="center">   400</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center">  C</td>
+<td align="center"> 400</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center">  C</td>
+<td align="center">   400</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center">  C</td>
+<td align="center">400 <br/>
+</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center">  C</td>
+<td align="center"> 400</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center">  C</td>
+<td align="center"> 800</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center">  C</td>
+<td align="center">800 <br/>
+</td>
+</tr>
+<tr>
+<td> Déplacement intérieur </td>
+<td align="center"> C</td>
+<td align="center">   200</td>
+</tr>
+<tr>
+<td> Déplacement  extérieur</td>
+<td align="center"> C</td>
+<td align="center"> 0</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center"> C</td>
+<td align="center">      0</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center"> B</td>
+<td align="center"> 0</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> B</td>
+<td align="center"> 0</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center">B <br/>
+</td>
+<td align="center">  100 <br/>
+</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> B</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> B</td>
+<td align="center">100 <br/>
+</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center"> B</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center"> B</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td> Déplacement intérieur</td>
+<td align="center"> B</td>
+<td align="center">0 <br/>
+</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center"> B</td>
+<td align="center">0 <br/>
+</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<br/>
+<p>   Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 1 200 : rang 8 ;</p>
+<p>   - inférieure à 1 200 : tester les valeurs du groupe F.</p>
+<br/>
+<br/>
+<p align="center">GROUPE F</p>
+<br/>
+<br/>
+<div>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">VARIABLES <br/>
+</td>
+<td align="center">MODALITE <br/>
+</td>
+<td align="center">VALEUR <br/>
+</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center"> C</td>
+<td align="center">   200</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> C</td>
+<td align="center"> 200</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> C</td>
+<td align="center">  500 <br/>
+</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> C</td>
+<td align="center">   500</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> C</td>
+<td align="center"> 500</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center"> C</td>
+<td align="center">500 <br/>
+</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center"> C</td>
+<td align="center"> 500</td>
+</tr>
+<tr>
+<td> Déplacement intérieur </td>
+<td align="center">C <br/>
+</td>
+<td align="center">500 <br/>
+</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center">C <br/>
+</td>
+<td align="center">   200</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center">C <br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center"> B</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Orientation </td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center">B <br/>
+</td>
+<td align="center">100 <br/>
+</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> B</td>
+<td align="center">100 <br/>
+</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> B</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center"> B</td>
+<td align="center">100 <br/>
+</td>
+</tr>
+<tr>
+<td> Transfert </td>
+<td align="center"> B</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td> Déplacement intérieur</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td>  Communication</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br/>
+<br/>
+<p>   Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 800 : rang 9 ;</p>
+<p>   - inférieure à 800 : tester les valeurs du groupe G.</p>
+<p align="center">GROUPE G</p>
+<br/>
+<br/>
+<div>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">VARIABLES <br/>
+</td>
+<td align="center"> MODALITE</td>
+<td align="center">VALEUR <br/>
+</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center">C <br/>
+</td>
+<td align="center">150 <br/>
+</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> C</td>
+<td align="center"> 150</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> C</td>
+<td align="center"> 300</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> C</td>
+<td align="center"> 300</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> C</td>
+<td align="center">   500</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center"> C</td>
+<td align="center">   500</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center">C <br/>
+</td>
+<td align="center"> 400</td>
+</tr>
+<tr>
+<td> Déplacement intérieur</td>
+<td align="center"> C</td>
+<td align="center">200 <br/>
+</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center"> C</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center"> C</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> B</td>
+<td align="center">200 <br/>
+</td>
+</tr>
+<tr>
+<td>  Habillage</td>
+<td align="center"> B</td>
+<td align="center">200 <br/>
+</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center"> B</td>
+<td align="center"> 200</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center"> B</td>
+<td align="center"> 200</td>
+</tr>
+<tr>
+<td>  Transfert</td>
+<td align="center"> B</td>
+<td align="center">  200 <br/>
+</td>
+</tr>
+<tr>
+<td>  Déplacement intérieur</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 100</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center">B <br/>
+</td>
+<td align="center">      0</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br/>
+<br/>
+<p>   Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 650 : rang 10 ;</p>
+<p>   - inférieure à 650 : tester les valeurs du groupe H.</p>
+<p align="center">GROUPE H</p>
+<br/>
+<br/>
+<div>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">VARIABLES <br/>
+</td>
+<td align="center"> MODALITE</td>
+<td align="center">VALEUR <br/>
+</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center"> C</td>
+<td align="center">    0 <br/>
+</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> C</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> C</td>
+<td align="center"> 3 000</td>
+</tr>
+<tr>
+<td> Habillage</td>
+<td align="center"> C</td>
+<td align="center"> 3 000</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center">C <br/>
+</td>
+<td align="center"> 3 000</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center">C <br/>
+</td>
+<td align="center"> 3 000</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center">C <br/>
+</td>
+<td align="center"> 1 000</td>
+</tr>
+<tr>
+<td> Déplacement intérieur </td>
+<td align="center">C <br/>
+</td>
+<td align="center"> 1 000</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center">C <br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center">C <br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Cohérence</td>
+<td align="center">B</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Orientation</td>
+<td align="center"> B</td>
+<td align="center">      0</td>
+</tr>
+<tr>
+<td> Toilette</td>
+<td align="center"> B</td>
+<td align="center"> 2 000</td>
+</tr>
+<tr>
+<td>  Habillage</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 2 000</td>
+</tr>
+<tr>
+<td> Alimentation</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 2 000</td>
+</tr>
+<tr>
+<td> Elimination</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 2 000</td>
+</tr>
+<tr>
+<td> Transfert</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 2 000</td>
+</tr>
+<tr>
+<td> Déplacement intérieur</td>
+<td align="center">B <br/>
+</td>
+<td align="center"> 1 000</td>
+</tr>
+<tr>
+<td> Déplacement extérieur</td>
+<td align="center">B <br/>
+</td>
+<td align="center">     0</td>
+</tr>
+<tr>
+<td> Communication</td>
+<td align="center"> B</td>
+<td align="center"> 0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br/>
+<br/>
+<p>   Sommation des valeurs des variables :</p>
+<p>   - supérieure ou égale à 4 000 : rang 11 ;</p>
+<p>   - comprise entre 4 000 (exclus) et 2 000 (inclus) : rang 12 ;</p>
+<p>   - inférieure à 2 000 (exclus) : rang 13.</p>
+<br/>
+<br/>
+<p align="center">2. Passage des rangs aux groupes</p>
+<br/>
+<div>
+<table border="1">
+<tbody>
+<tr>
+<td align="center">      RANGS <br/>
+</td>
+<td align="center"> GROUPES</td>
+</tr>
+<tr>
+<td align="center"> 1</td>
+<td align="center">    1</td>
+</tr>
+<tr>
+<td align="center"> 2, 3, 4, 5, 6, 7 <br/>
+</td>
+<td align="center">    2</td>
+</tr>
+<tr>
+<td align="center">       8, 9</td>
+<td align="center">    3</td>
+</tr>
+<tr>
+<td align="center">      10, 11</td>
+<td align="center"> 4</td>
+</tr>
+<tr>
+<td align="center">        12</td>
+<td align="center">    5</td>
+</tr>
+<tr>
+<td align="center"> 13</td>
+<td align="center">    6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000747703" datesignatexte="1997-01-24" id="JORFTEXT000000747703" naturetexte="LOI" nortexte="TASX9601721L" num="" numtexte="97-60" sens="source" typelien="TXT_SOURCE">Loi 97-60 1997-01-24</LIEN>
+</LIENS>
+</ARTICLE>

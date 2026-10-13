@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025495525</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/49/55/LEGIARTI000025495525.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>66</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-03-14</DATE_DEBUT>
+<DATE_FIN>2017-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320434" date_publi="1984-01-27" date_signature="1984-01-26" ministere="" nature="LOI" nor="" num="84-53" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 84-53 du 26 janvier 1984" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000320434">LOI n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 84-53 du 26 janvier 1984" debut="1984-01-27" fin="2222-02-22" id_txt="LEGITEXT000006068842">Loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale (1).</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1984-01-27" fin="2999-01-01" id="LEGISCTA000006086317">Chapitre V : Positions.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-01-27" fin="2022-03-01" id="LEGISCTA000006115819">Section II : Détachement.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-27" etat="MODIFIE" fin="1985-01-26" id="LEGIARTI000006366881" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-01-26" etat="MODIFIE" fin="1987-07-13" id="LEGIARTI000006366882" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-07-16" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000006366883" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-08-07" etat="MODIFIE" fin="2012-03-14" id="LEGIARTI000020958539" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-03-14" etat="MODIFIE" fin="2017-04-15" id="LEGIARTI000025495525" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-04-15" etat="MODIFIE" fin="2019-08-08" id="LEGIARTI000034424023" num="66" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-08-08" etat="ABROGE" fin="2022-03-01" id="LEGIARTI000038923641" num="66" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le fonctionnaire détaché peut, sur sa demande ou avec son accord, être intégré dans le cadre d'emplois ou corps de détachement. Il est tenu compte, lors de son intégration, du grade et de l'échelon qu'il a atteints dans le corps ou cadre d'emplois d'origine sous réserve qu'ils lui soient plus favorables. </p>
+<p>Le renouvellement du détachement est prononcé selon les modalités de classement mentionnées à l'alinéa précédent. </p>
+<p>Le fonctionnaire détaché est soumis aux règles régissant la fonction qu'il exerce par l'effet de son détachement, à l'exception des dispositions des articles L. 1234-9, L. 1243-1 à L. 1243-4 et L. 1243-6 du code du travail ou de toute disposition législative, réglementaire ou conventionnelle prévoyant le versement d'indemnité de licenciement ou de fin de carrière.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025489865" datesignatexte="2012-03-12" id="LEGIARTI000025491990" naturetexte="LOI" nortexte="MFPF1116839L" num="72" numtexte="2012-347" sens="cible" typelien="MODIFIE">LOI n°2012-347
+ du 12 mars 2012 - art. 72</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901122" naturetexte="CODE" nortexte="" num="L1234-9" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1234-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901212" naturetexte="CODE" nortexte="" num="L1243-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1243-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901217" naturetexte="CODE" nortexte="" num="L1243-6" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1243-6</LIEN>
+</LIENS>
+</ARTICLE>

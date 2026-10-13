@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022805646</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/80/56/LEGIARTI000022805646.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2010-03-03</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021889026" date_publi="2010-03-02" date_signature="2010-01-04" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat" nature="ARRETE" nor="DEVO1000634A" num="" num_parution_jo="0051">
+<TITRE_TXT c_titre_court="Arrêté du 4 janvier 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021889026">Arrêté du 4 janvier 2010 relatif au protocole d'échanges de données entre ordonnateur et comptable public pour le calcul des encaissements des redevances perçues en application des articles L. 213-10-3 et L. 213-10-6 du code de l'environnement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 janvier 2010" debut="2010-03-03" fin="2999-01-01" id_txt="LEGITEXT000021898867">Arrêté du 4 janvier 2010 relatif au protocole d'échanges de données entre ordonnateur et comptable public pour le calcul des encaissements des redevances perçues en application des articles L. 213-10-3 et L. 213-10-6 du code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2010-03-03" fin="2999-01-01" id="LEGISCTA000021898870">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-03-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022805646" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>AUTOCONTRÔLE PAR MODULO 11</p>
+<p>
+<br/>Ce modulo dépiste pratiquement toutes les erreurs de transcription et les inversions de chiffres simples et doubles. Il dépiste aussi 90 % des autre erreurs.</p>
+<p>
+<br/>Le chiffre d'autocontrôle est le résultat des opérations arithmétiques suivantes :</p>
+<p>
+<br/>1. Multiplication par les chiffres 2, 3, 4, 5, 6 et 7 respectivement des chiffres du nombre dont l'exactitude doit être vérifiée en commençant par celui des unités. Si le nombre comporte plus de 6 chiffres, recommencer au 7e la première séquence des multiplications.</p>
+<p>
+<br/>2. Addition des produits de ces multiplications.</p>
+<p>
+<br/>3. Division du total par 11.</p>
+<p>
+<br/>4. a) Lorsque ce total est exactement divisible par 11, le chiffre d'autocontrôle est 0.</p>
+<p>
+<br/>b) Dans le cas contraire, déduire le reste de la division du nombre 11 : la différence est le chiffre d'autocontrôle.</p>
+<p>
+<br/>Exemple : soit à déterminer le chiffre d'autocontrôle du nombre 453 267.</p>
+<p>
+<br/>Multiplications à effectuer :</p>
+<p>
+<br/>(7 × 2) ; (6 × 3) ; (2 × 4) ; (3 × 5) ; (5 × 6) ; (4 × 7)</p>
+<p>
+<br/>Produits obtenus :</p>
+<p>
+<br/>14 ; 18 ; 8 ; 15 ; 30 ; 28.</p>
+<p>
+<br/>Total de ces produits = 113.</p>
+<p>
+<br/>Reste de la division de 113 par 11 = 3.</p>
+<p>
+<br/>Déduire 3 de → 11 la différence = 8 est le chiffre d'autocontrôle.</p>
+<p>
+<br/>Le nombre devient : 4 532 678 ou 8 453 267.</p>
+<p>
+<br/>NB : Lorsque la division donne 1 comme reste, le nombre ne peut être contrôlé par modulo 11 au moyen d'un seul chiffre car, dans ce cas, la différence entre le nombre 11 et le reste 1 est 10, nombre à 2 chiffres. Par convention, la clé sera alors également le chiffre 1.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

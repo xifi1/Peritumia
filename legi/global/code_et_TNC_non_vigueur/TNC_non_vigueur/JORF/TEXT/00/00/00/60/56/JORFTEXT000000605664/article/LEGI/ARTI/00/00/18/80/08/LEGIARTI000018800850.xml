@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018800850</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/80/08/LEGIARTI000018800850.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-05-17</DATE_DEBUT>
+<DATE_FIN>2024-12-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000605664" date_publi="2006-04-07" date_signature="2006-03-21" ministere="MINISTERE DES AFFAIRES ETRANGERES" nature="ARRETE" nor="MAEF0610000A" num="" num_parution_jo="0083">
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000605664">Arrêté du 21 mars 2006 portant création d'un système informatisé de fabrication et de gestion des titres de voyage (PHILEAS) et modifiant l'arrêté du 30 mars 2005 relatif au système informatique de traitement des données relatives aux Français établis hors de France</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 2006" debut="2006-04-08" fin="2024-12-28" id_txt="LEGITEXT000018798984">Arrêté du 21 mars 2006 portant création d'un système informatisé de fabrication et de gestion des titres de voyage (PHILEAS) et modifiant l'arrêté du 30 mars 2005 relatif au système informatique de traitement des données relatives aux Français établis hors de France</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-04-08" etat="MODIFIE" fin="2008-05-17" id="LEGIARTI000018798987" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-05-17" etat="ABROGE" fin="2024-12-28" id="LEGIARTI000018800850" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001851184" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Les catégories d'informations enregistrées et utilisées sont : <br/>a) Données à caractère personnel relatives au titulaire d'un passeport d'urgence, d'un laissez-passer ou d'un passeport diplomatique :<br/>-nom de famille, prénoms et, s'il le demande, nom dont l'usage est autorisé par la loi, date et lieu de naissance ;<br/>-sexe, couleur des yeux, taille ;<br/>-image numérisée le représentant de face et tête nue ;<br/>-le cas échéant, nationalité du titulaire d'un laissez-passer lorsqu'il n'a pas la nationalité française ;<br/>-adresse ;</p>
+<p align="left">-signature numérisée du titulaire ; </p>
+<p align="left">
+<br/>b) Données relatives au passeport d'urgence, au laissez-passer et au passeport diplomatique : <br/>1. Données communes :<br/>-numéro du titre de voyage ;<br/>-autorité, date et lieu de délivrance ;<br/>-nature et date de l'événement qui motive la demande ;<br/>-mention de l'acquittement des droits de chancellerie ;<br/>-références de la décision attestant la capacité juridique du demandeur d'un titre de voyage au nom d'un mineur ou d'un majeur sous tutelle ; <br/>2. Données relatives au passeport d'urgence : mention et résultat de la consultation de l'autorité ayant délivré le précédent passeport ; <br/>3. Données relatives au laissez-passer :<br/>-date d'expiration ;<br/>-le cas échéant, point d'entrée obligatoire sur le territoire national ;<br/>-résultat de la consultation effectuée en application de l'article 8 du décret du 30 décembre 2004 susvisé ; <br/>c) Données relatives à l'agent (nom, prénom et fonction) qui a établi le titre de voyage.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000257604" datesignatexte="2004-12-30" id="LEGIARTI000006203091" naturetexte="DECRET" nortexte="MAEF0410088D" num="8" numtexte="2004-1543" sens="source" typelien="CITATION">Décret n°2004-1543 du 30 décembre 2004 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000018798205" datesignatexte="2008-05-05" id="LEGIARTI000018798959" naturetexte="ARRETE" nortexte="MAEA0811336A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 5 mai 2008 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000050842598" datesignatexte="2024-12-23" id="LEGIARTI000050844837" naturetexte="ARRETE" nortexte="EAEF2435041A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 décembre 2024 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

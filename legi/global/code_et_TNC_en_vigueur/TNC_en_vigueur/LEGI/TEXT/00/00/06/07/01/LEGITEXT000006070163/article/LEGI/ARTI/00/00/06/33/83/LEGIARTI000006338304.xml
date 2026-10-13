@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006338304</ID>
+<ANCIEN_ID>AAHHMXXXXXX018AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/83/LEGIARTI000006338304.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>18</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1993-02-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070163" date_publi="2999-01-01" date_signature="1956-01-11" ministere="" nature="DECRET" nor="" num="56-27" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°56-27 du 11 janvier 1956" debut="1956-01-12" fin="2999-01-01" id_txt="LEGITEXT000006070163">Décret n°56-27 du 11 janvier 1956 relatif à la procédure à suivre en cas de dépossession de titres au porteur ou de coupons</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-02-20" fin="2999-01-01" id="LEGISCTA000006085306">Section 5 : Contradiction à l'opposition.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1956-01-12" etat="ABROGE" fin="1993-02-20" id="LEGIARTI000006338303" num="18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1993-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006338304" num="18" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les titres sont remis au tiers porteur si celui-ci justifie à la personne morale émettrice, dans les délais indiqués à l'article précédent, avoir acquis régulièrement ces titres antérieurement à la publication de l'opposition, ou à cette opposition s'il n'y a pas eu de publication. En ce cas, il n'est pas dérogé à l'article 2280 du code civil.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000178582" datesignatexte="1993-02-16" id="LEGIARTI000006332295" naturetexte="DECRET" nortexte="ECOT9220018D" num="8" numtexte="93-225" sens="source" typelien="MODIFICATION">Décret n°93-225 du 16 février 1993 - art. 8 () JORF 20 février 1993</LIEN>
+<LIEN cidtexte="LEGITEXT000006070163" datesignatexte="1956-01-11" id="LEGITEXT000006070163" naturetexte="DECRET" nortexte="" num="" numtexte="56-27" sens="source" typelien="CONCORDANCE">Décret 56-27 1956-01-11 art. 28 (1ère version)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070163" datesignatexte="1956-01-11" id="LEGIARTI000006338408" naturetexte="DECRET" nortexte="" num="23" numtexte="56-27" sens="cible" typelien="CITATION">Décret n°56-27 du 11 janvier 1956 - art. 23 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006447962" naturetexte="CODE" nortexte="" num="2280" numtexte="" sens="source" typelien="CITATION">Code civil - art. 2280 (M)</LIEN>
+</LIENS>
+</ARTICLE>

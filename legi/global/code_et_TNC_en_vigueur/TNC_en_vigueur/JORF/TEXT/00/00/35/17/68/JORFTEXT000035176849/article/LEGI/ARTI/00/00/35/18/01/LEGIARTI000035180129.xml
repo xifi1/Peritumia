@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035180129</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/18/01/LEGIARTI000035180129.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-07-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000035176849" date_publi="2017-07-13" date_signature="2017-06-27" ministere="Ministère de l'action et des comptes publics" nature="ARRETE" nor="CPAE1719703A" num="" num_parution_jo="0163">
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000035176849">Arrêté du 27 juin 2017 portant création d'un traitement automatisé de données à caractère personnel dénommé Accès des notaires au fichier immobilier</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2017" debut="2017-07-14" fin="2999-01-01" id_txt="LEGITEXT000035180121">Arrêté du 27 juin 2017 portant création d'un traitement automatisé de données à caractère personnel dénommé Accès des notaires au fichier immobilier</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-07-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035180129" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000035176857" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Les données traitées sont les suivantes :</p>
+<p>
+<br/>- données d'identification de l'office notarial : dénomination de l'office, numéro CRPCEN, références bancaires ;<br/>- données relatives aux personnes physiques : nom, prénom, date et lieu de naissance, rôle de la personne dans la disposition, régime matrimonial, code droit de la personne sur le bien ;<br/>- données relatives aux personnes morales : numéro SIREN, dénomination, forme juridique, date de début d'existence, type d'immatriculation, ville de déclaration d'existence, adresse ;<br/>- données relatives à la demande de renseignements : numéro d'identification de la demande de renseignements interne au système d'information de l'office notarial, type de dossier, horodatage de transmission, période de recherche, code SAGES du service de publicité foncière concerné par la demande de renseignements, avis d'opéré ou de virement ;<br/>- données d'identification de la réquisition : référence du dossier, code type de dossier, numéro de réquisition, point de départ, terme, code SAGES, date d'enregistrement, dernière date de publication clôturée, horodatage de la demande et de la réponse ;<br/>- données professionnelles : dernière date d'enregistrement clôturée par le service de publicité foncière, dernière date de publication arrêtée par le service, dispositions publiées, dispositions déposées, images des fiches hypothécaires, référence de la demande initiale ;<br/>- les références cadastrales de l'immeuble : code département et code commune, préfixe de section cadastrale, code section cadastrale, numéro de plan cadastral, numéro du lot, numéro de volume, indicateur de fiche générale ;<br/>- données relatives à l'immeuble : nature de l'immeuble et nombre de formalités ;<br/>- données relatives aux formalités liées à un immeuble : référence d'enliassement, référence de dépôt, nature de l'acte, rédacteur de l'acte, indicateur de formalité reportée ;<br/>- les dispositions contenues dans chaque formalité : libellé de la disposition, état civil, rôle et numéro de la personne physique dans la disposition, numéro SIREN, dénomination et numéro de la personne morale dans la disposition, éléments relatifs à l'immeuble (lien entre le bénéficiaire et l'immeuble, code droit, code département, code commune, préfixe section, section, numéro de plan, numéro de lot, numéro de volume), éléments descriptifs de la disposition (prix et évaluation de la transaction, montant, devise, commentaire de la disposition).</p>
+<p>
+<br/>II. - Dans le cadre du traitement automatisé des demandes de renseignements des offices notariaux et des états-réponses qui leur sont retournés, font l'objet d'une journalisation les données suivantes : données d'identification de l'office notarial (dénomination, références bancaires, numéro CRPCEN), numéro de la demande de renseignements, période de recherche, paramètre de la demande, horodatage de la transmission, numéro de l'avis d'opéré, code SAGES du service de publicité foncière interrogé, clé d'identification du notaire.<br/>Dans le cadre de la consultation des fiches hypothécaires numérisées, font l'objet d'une journalisation les données suivantes : données d'identification du notaire, date de consultation, référence de la demande de renseignements attribuée par le traitement, paramètres d'interrogation renseignés, images récupérées par le notaire au cours d'une session.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

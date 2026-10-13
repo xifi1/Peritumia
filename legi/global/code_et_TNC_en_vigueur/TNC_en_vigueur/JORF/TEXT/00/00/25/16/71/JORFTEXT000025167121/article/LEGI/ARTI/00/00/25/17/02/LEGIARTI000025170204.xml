@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025170204</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/17/02/LEGIARTI000025170204.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>GH 44</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-04-01</DATE_DEBUT>
+<DATE_FIN>2024-05-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025167121" date_publi="2012-01-18" date_signature="2011-12-30" ministere="Ministère de l'intérieur, de l'outre-mer, des collectivités territoriales et de l'immigration" nature="ARRETE" nor="IOCE1117012A" num="" num_parution_jo="0015">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025167121">Arrêté du 30 décembre 2011 portant règlement de sécurité pour la construction des immeubles de grande hauteur et leur protection contre les risques d'incendie et de panique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2011" debut="2012-04-01" fin="2999-01-01" id_txt="LEGITEXT000025169092">Arrêté du 30 décembre 2011 portant règlement de sécurité pour la construction des immeubles de grande hauteur et leur protection contre les risques d'incendie et de panique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-04-01" fin="2999-01-01" id="LEGISCTA000025169099">Règlement de sécurité pour la construction des immeubles de grande hauteur et leur protection contre les risques d'incendie et de panique (IGH) </TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-04-01" fin="2999-01-01" id="LEGISCTA000025169212">Titre Ier : GH : Mesures générales communes à toutes les classes d'immeubles de grande hauteur</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-04-01" fin="2999-01-01" id="LEGISCTA000025169277">Chapitre II : Construction</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-04-01" fin="2999-01-01" id="LEGISCTA000025170171">Section VIII : Installations électriques et éclairage</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-01" etat="MODIFIE" fin="2024-05-24" id="LEGIARTI000025170204" num="GH 44" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-05-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049576779" num="GH 44" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Circuits d'alimentation en énergie des installations de sécurité</p>
+<p>
+<br/>§ 1. Chaque installation de sécurité visée à l'article GH 3, à l'exception de l'éclairage minimal et de celles possédant une alimentation électrique de sécurité spécifique telles que le système de détection incendie, l'équipement d'alarme et le centralisateur de mise en sécurité incendie, est alimentée par deux canalisations issues chacune des tableaux de sécurité définis à l'article GH 3.<br/>
+<br/>Ces canalisations sont sélectivement protégées, suivre des parcours distincts et aboutir au tableau situé à proximité immédiate de chaque installation de sécurité sur un dispositif commutant automatiquement l'alimentation sur la canalisation restant alimentée en cas d'absence de tension sur l'autre.<br/>
+<br/>§ 2. Les installations ne comportent que des canalisations fixes, posées suivant les dispositions de la partie 5-52 de la norme NF C 15-100. Toutes les canalisations alimentant les installations de sécurité sont de catégorie C2, exclusivement installées dans des cheminements techniques protégés avec des parois coupe-feu de degré deux heures ou EI 120.<br/>
+<br/>Il n'est pas nécessaire de placer ces canalisations à l'intérieur d'un cheminement ou d'un volume technique protégé lorsqu'elles sont situées à l'intérieur du même compartiment que les équipements qu'elles alimentent. Les canalisations alimentant les diffuseurs non autonomes de l'équipement d'alarme incendie sont de catégorie CR 1.<br/>
+<br/>§ 3. Chaque circuit est protégé de telle manière que tout incident électrique l'affectant, par surintensité, rupture ou défaut à la terre, n'interrompe pas l'alimentation des autres circuits de sécurité alimentés par la même source.<br/>
+<br/>§ 4. Les canalisations électriques alimentant les ventilateurs de désenfumage ne doivent pas comporter de protection contre les surcharges, mais seulement contre les courts-circuits. En conséquence, elles sont dimensionnées en fonction des plus fortes surcharges, estimées à 1,5 fois le courant nominal que peuvent supporter les moteurs.<br/>
+<br/>§ 5. L'alimentation électrique des installations de sécurité réalisées à partir des tableaux de sécurité visés à l'article GH 3 se fait :<br/>
+<br/>- soit suivant le schéma IT ;<br/>
+<br/>- soit suivant le schéma TN. Si l'équipement de sécurité concerné ne fonctionne qu'en cas de sinistre (cas des ventilateurs de désenfumage), son isolement par rapport à la terre est surveillé en permanence pendant les périodes de non-utilisation par un contrôleur permanent d'isolement associé à un dispositif de signalisation.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

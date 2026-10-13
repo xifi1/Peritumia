@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030080713</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/08/07/LEGIARTI000030080713.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-01-01</DATE_DEBUT>
+<DATE_FIN>2018-09-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025178242" date_publi="2012-01-21" date_signature="2012-01-06" ministere="Ministère des solidarités et de la cohésion sociale" nature="ARRETE" nor="SCSA1135502A" num="" num_parution_jo="0018">
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025178242">Arrêté du 6 janvier 2012 relatif à la rémunération des personnes physiques exerçant l'activité de mandataire judiciaire à la protection des majeurs à titre individuel</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 2012" debut="2012-01-22" fin="2018-09-03" id_txt="LEGITEXT000025190795">Arrêté du 6 janvier 2012 relatif à la rémunération des personnes physiques exerçant l'activité de mandataire judiciaire à la protection des majeurs à titre individuel</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-22" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000025190800" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-01-01" etat="ABROGE" fin="2018-09-03" id="LEGIARTI000030080713" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025178244" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. ― La rémunération du mandataire judiciaire à la protection des majeurs mentionnée à l'article R. 472-8 du code de l'action sociale et des familles est constituée d'un tarif mensuel qui est calculé selon la formule suivante : </p>
+<p>T = TR × (1 + A) × (1 + B) × (1 + C) × (1 + D) </p>
+<p>où : <br/>T est le tarif ; <br/>TR est le tarif de référence. Il est égal à 142,95 € ;<br/>A est le taux mentionné dans le tableau 1A annexé au présent arrêté ; <br/>B est le taux mentionné dans le tableau 2 annexé au présent arrêté ; <br/>C est le taux mentionné dans le tableau 3 annexé au présent arrêté ; <br/>D est le taux mentionné dans le tableau 4 annexé au présent arrêté. <br/>II.-Par dérogation au I, lorsque la mission du mandataire judiciaire à la protection des majeurs porte seulement sur l'une des missions mentionnées au e du 1° du I de l'article R. 472-8 susmentionné, le tarif mensuel est calculé selon la formule suivante : </p>
+<p>T = TR × (1 + A) × (1 + A') × (1 + B) × (1 + C) × (1 + D) </p>
+<p>où A'est le taux mentionné dans le tableau n° 1B annexé au présent arrêté. <br/>III.-Le montant du tarif mensuel calculé en application de la formule mentionnée au I ou au II ne peut être supérieur au montant du prélèvement calculé conformément aux dispositions de l'article R. 471-5-2 sur les ressources d'une personne protégée dont les revenus sont au moins égaux à six fois le montant brut annuel du salaire minimum interprofessionnel de croissance en vigueur au 1er janvier de l'année de perception.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030026217" datesignatexte="2014-12-29" id="LEGIARTI000030074578" naturetexte="ARRETE" nortexte="AFSA1427427A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 29 décembre 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000037360111" datesignatexte="2018-08-31" id="LEGIARTI000037361613" naturetexte="ARRETE" nortexte="SSAA1816998A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 août 2018 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000020059463" naturetexte="CODE" nortexte="" num="R471-5-2" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. R471-5-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000020063529" naturetexte="CODE" nortexte="" num="R472-8" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. R472-8</LIEN>
+</LIENS>
+</ARTICLE>

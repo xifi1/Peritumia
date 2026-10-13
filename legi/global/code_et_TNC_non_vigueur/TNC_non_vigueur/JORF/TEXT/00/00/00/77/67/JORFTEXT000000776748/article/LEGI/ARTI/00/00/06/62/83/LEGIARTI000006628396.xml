@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006628396</ID>
+<ANCIEN_ID>RIEBDXXXXXX017AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/62/83/LEGIARTI000006628396.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-06-09</DATE_DEBUT>
+<DATE_FIN>2011-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000776748" date_publi="2003-01-04" date_signature="2003-01-03" ministere="" nature="LOI" nor="ECOX0200139L" num="2003-8" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°2003-8 du 3 janvier 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000776748">LOI n° 2003-8 du 3 janvier 2003 relative aux marchés du gaz et de l'électricité et au service public de l'énergie (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 2003-8 du 3 janvier 2003" debut="2003-01-04" fin="2016-01-01" id_txt="LEGITEXT000005633839">Loi n° 2003-8 du 3 janvier 2003 relative aux marchés du gaz et de l'électricité et au service public de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-01-04" fin="2016-01-01" id="LEGISCTA000006099999">Titre III : Le service public du gaz naturel.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-01-04" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006628394" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2005-06-09" id="LEGIARTI000006628395" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-06-09" etat="ABROGE" fin="2011-06-01" id="LEGIARTI000006628396" num="17" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Des conventions peuvent être conclues entre les bailleurs publics et privés gérant un parc de plus de 100 logements sociaux et les distributeurs en vue d'améliorer la sécurité des personnes et des installations intérieures de gaz naturel dans les logements concernés, et la maîtrise de la demande d'énergie.<br/>
+<br/>   Les conventions prévues par l'article 6-3 de la loi n° 90-449 du 31 mai 1990 visant à la mise en oeuvre du droit au logement peuvent prévoir des diagnostics permettant d'assurer la sécurité des installations intérieures de gaz naturel et, le cas échéant, une aide pour leur mise en conformité.<br/>
+<br/>   Les modalités d'application du présent article font l'objet d'un décret en Conseil d'Etat.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000159413" datesignatexte="1990-05-31" id="JORFTEXT000000159413" naturetexte="LOI" nortexte="EQUX8900132L" num="" numtexte="90-449" sens="source" typelien="CITATION">Loi n° 90-449 du 31 mai 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000629680" datesignatexte="2005-06-08" id="LEGIARTI000006826606" naturetexte="ORDONNANCE" nortexte="SOCX0500056R" num="23" numtexte="2005-655" sens="source" typelien="MODIFICATION">Ordonnance n°2005-655 du 8 juin 2005 - art. 23 () JORF 9 juin 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000023974937" datesignatexte="2011-05-09" id="LEGIARTI000023977696" naturetexte="ORDONNANCE" nortexte="INDR1111324R" num="4" numtexte="2011-504" sens="cible" typelien="ABROGE">Ordonnance n°2011-504
+ du 9 mai 2011 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023985638" naturetexte="CODE" nortexte="" num="L121-34" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'énergie - art. L121-34 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006441953" naturetexte="CODE" nortexte="" num="1643" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1643</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006645561</ID>
+<ANCIEN_ID>SAAXXXXXXXX3X981D13AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/55/LEGIARTI000006645561.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D981-13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-02-24</DATE_DEBUT>
+<DATE_FIN>1994-03-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006123869">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-04-28" fin="2004-09-15" id="LEGISCTA000006139761">Titre VIII : Des formations professionnelles en alternance.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-02-24" etat="ABROGE" fin="1994-03-31" id="LEGIARTI000006645561" num="D981-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-01-16" etat="MODIFIE" fin="2004-09-15" id="LEGIARTI000006645562" num="D981-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-09-15" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018518294" num="D981-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>      Lorsque le contrat d'insertion professionnelle est assorti d'un projet professionnel, le tuteur, dont les missions et la qualification sont définies à l'article D. 981-4 du présent code, est chargé du suivi de ce projet. Il aide le bénéficiaire du contrat à le réaliser.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000181858" datesignatexte="1994-02-23" id="LEGIARTI000006666287" naturetexte="DECRET" nortexte="TEFE9400159D" num="1" numtexte="94-160" sens="source" typelien="CREATION">Décret n°94-160 du 23 février 1994 - art. 1 () JORF 24 février 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000182323" datesignatexte="1994-03-30" id="LEGIARTI000006666536" naturetexte="DECRET" nortexte="TEFX9400143D" num="1" numtexte="94-255" sens="source" typelien="ABROGATION">Décret n°94-255 du 30 mars 1994 - art. 1 (V) JORF 31 mars 1994</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006645553" naturetexte="CODE" nortexte="" num="D981-10" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D981-10 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006645606" naturetexte="CODE" nortexte="" num="D981-4" numtexte="" sens="source" typelien="CITATION">Code du travail - art. D981-4 (Ab)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1046 1973-11-15</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049604931</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/60/49/LEGIARTI000049604931.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1983-12-07</DATE_DEBUT>
+<DATE_FIN>1993-06-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000679672" date_publi="1983-12-07" date_signature="1983-12-01" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 1 décembre 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000679672">Arrêté du 1er décembre 1983 déterminant les conditions techniques et d’exploitation des stations radio-électriques d’amateur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 décembre 1983" debut="1983-12-07" fin="2999-01-01" id_txt="LEGITEXT000049601463">Arrêté du 1er décembre 1983 déterminant les conditions techniques et d’exploitation des stations radio-électriques d’amateur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-12-07" fin="2999-01-01" id="LEGISCTA000049602843">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-12-07" etat="MODIFIE" fin="1993-06-09" id="LEGIARTI000049604931" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>La présente annexe a été publiée au Journal officiel, édition des Documents administratifs n° 143 en date du 31 décembre 1983.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Tableau des puissances autorisées (exprimées en watts) en fonction des groupes et classes d'émission.</p>
+<table align="center" border="1" cellpadding="1" cellspacing="1">
+<tbody>
+<tr>
+<td align="center">GROUPES</td>
+<td align="center">FRÉQUENCES<br/>
+			(En MHz.)</td>
+<td align="center">CLASSE D'ÉMISSION</td>
+<td align="center">PUISSANCE<br/>
+			d'alimentation en discontinu de l'étage final (1) (1e).</td>
+<td align="center">PUISSANCE<br/>
+			moyenne d'alimentation de l'étage final (1) (1b).</td>
+<td align="center">PUISSANCE<br/>
+			moyenne de sortie<br/>
+			(2)</td>
+<td align="center">PUISSANCE<br/>
+			de sortie en crête deux signaux<br/>
+			(3).</td>
+<td align="center">PUISSANCE<br/>
+			de dissipation maximale<br/>
+			(4) (5)</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">A</td>
+<td rowspan="2">
+<p>144,525, 144,575, 144,625, 144,675</p>
+</td>
+<td>A 3 E, F 3 E, G 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center"/>
+<td align="center">20</td>
+</tr>
+<tr>
+<td>R 3 E, J 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center">20</td>
+</tr>
+<tr>
+<td>144,325, 144,375</td>
+<td>J 3 E, R 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center">20</td>
+</tr>
+<tr>
+<td>144,500, 145,525, 145,550, 145,575 (cf. annexe I-1)</td>
+<td>F 3 E, G 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center"/>
+<td align="center">20</td>
+</tr>
+<tr>
+<td align="center" rowspan="5">B</td>
+<td>Inférieure à 28,100, 144,050 à 144,090</td>
+<td>A 1 A</td>
+<td align="center">30</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">20</td>
+</tr>
+<tr>
+<td>28,400 à 29</td>
+<td>A 3 E, F 3 E, G 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center"/>
+<td align="center">20</td>
+</tr>
+<tr>
+<td>144,525, 144,575, 144,625, 144,675</td>
+<td>J 3 E, R 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center">20</td>
+</tr>
+<tr>
+<td>144,325 à 144,375</td>
+<td>J 3 E, R 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center">20</td>
+</tr>
+<tr>
+<td>145,500, 145,525, 145,550, 145,575 (cf. annexe I-1)</td>
+<td>F 3 E, G 3 E</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">10</td>
+<td align="center"/>
+<td align="center">20</td>
+</tr>
+<tr>
+<td align="center" rowspan="6">C</td>
+<td rowspan="3">De 29,7 à 440</td>
+<td>A 1 A, A 1 B, J 1 D</td>
+<td align="center">200</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">100</td>
+</tr>
+<tr>
+<td>A 2 B, A 2 A, A 3 E, A 3 C, R 3 C, J 3 C, F 2 A, F 3 E, F 3 C, F 1 A, R 3 D, A 1 D</td>
+<td align="center"/>
+<td align="center">100</td>
+<td align="center">80</td>
+<td align="center"/>
+<td align="center">100</td>
+</tr>
+<tr>
+<td>R 3 E, J 3 E</td>
+<td align="center">200</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">100</td>
+<td align="center">100</td>
+</tr>
+<tr>
+<td rowspan="3">Supérieur à 440</td>
+<td>A 1 E</td>
+<td align="center">100</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">100</td>
+</tr>
+<tr>
+<td>A 2 B, A 2 A, A 3 E, A 3 C, R 3 C, F 1 A, F 2 A, F 3 E, F 3 C, F 1 B, F 2 B, G 3 E, G 3 C</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">50</td>
+<td align="center">100</td>
+</tr>
+<tr>
+<td>R 3 E, J 3 E</td>
+<td align="center">100</td>
+<td align="center">50</td>
+<td align="center">40</td>
+<td align="center"/>
+<td align="center">100</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">D</td>
+<td rowspan="3">Inférieures à 29,7</td>
+<td>A 1 A</td>
+<td align="center">200</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">100</td>
+</tr>
+<tr>
+<td>A 2 A, A 3 E, A 3 C, R 3 C, J 3 C, F 1 A, F 2 A, F 3 E, F 3 C</td>
+<td align="center"/>
+<td align="center">100</td>
+<td align="center">80</td>
+<td align="center"/>
+<td align="center">100</td>
+</tr>
+<tr>
+<td>R 3 E, J 3 E, F 7 B</td>
+<td align="center">200</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">100</td>
+<td align="center">100</td>
+</tr>
+<tr>
+<td colspan="7">Pour les fréquences supérieures à 29,7, les classes d'émission et les puissances sont identiques à celles du groupe C.</td>
+</tr>
+<tr>
+<td align="center" rowspan="4">E (6)</td>
+<td rowspan="3">Inférieures à 29,7</td>
+<td>A 1 A</td>
+<td align="center">500</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center"/>
+<td align="center">250</td>
+</tr>
+<tr>
+<td>A 2 A, A 3 E, A 3 C, R 3 C, J 3 C, F 1 A, F 2 A, F 3 E, F 3 C</td>
+<td align="center"/>
+<td align="center">250</td>
+<td align="center">200</td>
+<td align="center"/>
+<td align="center">250</td>
+</tr>
+<tr>
+<td>R 3 E, J 3 E, J 7 B</td>
+<td align="center">500</td>
+<td align="center"/>
+<td align="center"/>
+<td align="center">250</td>
+<td align="center">250</td>
+</tr>
+<tr>
+<td colspan="7">Pour le fréquences supérieures à 29,7, les classes d'émission et les puissances sont identiques à celles du groupe C.</td>
+</tr>
+<tr>
+<td colspan="8">NOTA.-Le texte des renvois figure en annexe.<br/>
+			Pour les stations fonctionnant en télévision (classe d'émission 3 F ; C 3 F ; F 3 F), la puissance fournie, soit à l'anode (ou aux anodes) du tube (ou des tubes), soit au collecteur (ou aux collecteurs) du transistor (ou des transistors) de l'étage attaquant le dispositif rayonnant de la station est limitée à 100 watts au moment où la puissance émise est maximale.<br/>
+			Des dérogations pourront être accordées sur demande pour des effets spéciaux.</td>
+</tr>
+</tbody>
+</table>
+<p align="center">
+<em>Renvois du tableau de l'annexe II. </em>
+</p>
+<p>(1) Cette puissance est la puissance fournie soit à l'anode (ou aux anodes) du tube (ou des tubes), soit au collecteur (ou aux collecteurs) du transistor (ou des transistors), soit à tout autre élément équivalent attaquant le dispositif rayonnant.</p>
+<p>(1a) Cette valeur de puissance est la valeur mesurée pendant les moments d'émission en modulant l'émetteur en classe A 1 A par un signal télégraphique composé de moments de travail et de moments de repos d'égale durée.</p>
+<p>(1b) Cette valeur de puissance est la valeur mesurée en modulant l'émetteur par une fréquence acoustique à un niveau convenable (correspondant à un fonctionnement normal en utilisation continue).</p>
+<p>(2) Puissance moyenne de la porteuse en l'absence de modulation.</p>
+<p>(3) Le rapport entre la puissance moyenne et la puissance en crête de modulation est donnée par l'avis 326-3 du C. C. I. R. (1978) en modulant l'émetteur, à sa puissance de crête, par deux signaux sinusoïdaux.</p>
+<p>(4) Un dépassement éventuel de ces valeurs peut être autorisé dans le cas où les possibilités techniques d'usage courant satisfont aux limites fixées à la colonne " puissance moyenne de sortie ".</p>
+<p>(5) Le choix du tube, du transistor ou de l'élément équivalent de l'étage final doit être tel que la possibilité maximale de dissipation sur l'anode du tube ou sur le collecteur du transistor ou sur l'élément équivalent de cet étage (ou la somme des dissipations s'il y a plusieurs tubes, transistors ou éléments) ne puisse pas dépasser la valeur indiquée dans cette colonne. Cette valeur de dissipation est à vérifier dans un catalogue dans les conditions normales de fonctionnement.</p>
+<p>(6) En cas de perturbations d'autres services de radiocommunication, cette puissance devra être ramenée sur injonction de l'administration des P. T. T. à celle du groupe C jusqu'à la détermination et la mise en oeuvre, sous le contrôle des services compétents, de la solution ou des solutions à apporter tant au niveau des installations pertubratices que perturbées.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Annexe publiée aux Documents administratifs, édition n° 143 en date du 31 décembre 1983.</LIEN>
+<LIEN cidtexte="JORFTEXT000000679672" datesignatexte="1983-12-01" id="LEGIARTI000049601607" naturetexte="ARRETE" nortexte="" num="10" numtexte="" sens="cible" typelien="CITATION">Arrêté du 1 décembre 1983 - art. 10 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000679672" datesignatexte="1983-12-01" id="LEGIARTI000049604914" naturetexte="ARRETE" nortexte="" num="Annexe I-1" numtexte="" sens="source" typelien="CITATION">Arrêté du 1 décembre 1983 - art. Annexe I-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

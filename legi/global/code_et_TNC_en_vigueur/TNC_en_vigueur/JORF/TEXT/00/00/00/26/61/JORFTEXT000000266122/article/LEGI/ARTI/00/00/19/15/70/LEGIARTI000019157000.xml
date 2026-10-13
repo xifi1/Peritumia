@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019157000</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/15/70/LEGIARTI000019157000.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-06-09</DATE_DEBUT>
+<DATE_FIN>2008-07-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000266122" date_publi="2006-06-08" date_signature="2006-05-22" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="BUDL0600073A" num="" num_parution_jo="0131">
+<TITRE_TXT c_titre_court="Arrêté du 22 mai 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000266122">Arrêté du 22 mai 2006 relatif à la mise en service par la direction générale des impôts d'un traitement automatisé de données personnelles dénommé « Télé@ctes »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 mai 2006" debut="2008-07-12" fin="2999-01-01" id_txt="LEGITEXT000019158990">Arrêté du 22 mai 2006 relatif à la mise en service par la   direction générale des finances publiques d'un traitement automatisé de données personnelles dénommé « Télé@ctes »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 mai 2006" debut="2006-06-09" fin="2008-07-12" id_txt="LEGITEXT000019156997">Arrêté du 22 mai 2006 relatif à la mise en service par la direction générale des impôts d'un traitement automatisé de données personnelles dénommé « Télé@ctes »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-06-09" etat="MODIFIE" fin="2008-07-12" id="LEGIARTI000019157000" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-07-12" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000019158997" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-09" etat="MODIFIE" fin="2017-11-10" id="LEGIARTI000025886668" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-11-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035991844" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001879068" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>I. - Les données à caractère personnel traitées sont :<br/> 1. En ce qui concerne les agents des impôts :<br/> - identifiant professionnel ;<br/> - nom et prénom usuels ;<br/> - grade ;<br/> - code SAGES ;<br/> - service d'affectation ;<br/> - type d'affectation, principale ou secondaire ;<br/> - profil utilisateur.<br/> 2. En ce qui concerne l'acte ou la réquisition :<br/> - nom et titre du rédacteur ou requérant ;<br/> - adresse professionnelle de l'étude notariale ;<br/> - référence notariale de la formalité ;<br/> - pour l'acte de vente :<br/>  - date de l'acte :<br/>  - qualification juridique de l'acte (vente) ;<br/>  - intitulé du dossier ;<br/>  - certificat d'identité des parties ;<br/>  - certificat de conformité à la minute ;<br/> - pour la réquisition :<br/>  - période de certification ;<br/>  - libellé du dossier ;<br/>  - coût de la demande ;<br/>  - indicateur des frais de correspondance ;<br/> <br/> 3. En ce qui concerne les personnes parties à l'acte :<br/> - pour l'acte de vente :<br/> Identité personnes physiques :<br/>  - nom patronymique ;<br/>  - prénoms ;<br/>  - civilité ;<br/>  - profession (facultatif) ;<br/>  - date de naissance ;<br/>  - commune de naissance ;<br/>  - département de naissance ;<br/>  - pays de naissance ;<br/>  - qualité de la personne (disposant ou bénéficiaire) ;<br/>  - nom patronymique du conjoint ;<br/>  - liste des prénoms du conjoint ;<br/>  - libellé du régime matrimonial.<br/> Identité personnes morales :<br/>  - numéro SIREN ;<br/>  - dénomination ;<br/>  - sigle de la société ;<br/>  - catégorie et forme juridiques ;<br/>  - date de début d'existence ;<br/>  - date de dissolution ;<br/>  - type d'immatriculation ;<br/>  - ville de déclaration d'existence ;<br/>  - qualité de la personne (disposant ou bénéficiaire).<br/> Adresse :<br/>  - numéro de voirie ;<br/>  - type de voie ;<br/>  - libellé de la voie ;<br/>  - compléments d'adresse ;<br/>  - code postal ;<br/>  - libellé de la commune ;<br/>  - libellé du pays ;<br/>  - code INSEE de la commune ;<br/>  - code voie ;<br/>  - code direction TOPAD ;<br/>  - code département.<br/> Mentions :<br/>  - référence de publication du titre constituant l'origine de propriété immédiate et prix d'acquisition ;<br/>  - prix et modalités de paiement (prêt, comptant, hors la vue du notaire, rente viagère, inconnu) :<br/>  - déclarations fiscales nécessaires à la liquidation et à l'assiette de tous salaires, impôts, droits et taxes ;<br/>  - projet de liquidation des droits (art. 255, annexe III, du code général des impôts) ;<br/>  - articles du code général des impôts correspondant aux régimes fiscaux ;<br/> - pour la réquisition :<br/> Identité personnes physiques :<br/>  - nom patronymique ;<br/>  - prénoms ;<br/>  - date de naissance ;<br/>  - commune de naissance ;<br/>  - département de naissance ;<br/>  - pays de naissance.<br/> Identité personnes morales :<br/>  - numéro SIREN ;<br/>  - dénomination ;<br/>  - forme juridique ;<br/>  - date de début d'existence ;<br/>  - type d'immatriculation ;<br/>  - ville de déclaration d'existence.<br/> 4. En ce qui concerne le bien immobilier :<br/> - les références cadastrales ;<br/> - les données de la parcelle ;<br/> - les données de la subdivision fiscale ;<br/> - nature et descriptif des biens.<br/> II. - Les données traitées relatives à la réponse de la conservation des hypothèques sont :<br/> Outre les données telles que transmises par le notaire, <br/> 1. En ce qui concerne l'acte de vente :<br/> - nom, prénom et grade de l'agent signataire de la réponse ;<br/> - nom, prénom et grade du délégataire avec transfert de responsabilité ;<br/> - date et lieu de dépôt ;<br/> - date et référence de publication ;<br/> - nom de la conservation des hypothèques ;<br/> - date de la validation par le conservateur de la réponse ;<br/> - base et taux d'imposition ;<br/> - droits perçus ;<br/> - si rejet, date du rejet et numéro de dépôt ;<br/> - si régularisation, date de la régularisation et référence de l'acte de régularisation.<br/> 2. En ce qui concerne la réquisition :<br/> - numéro de dossier FIDGI ;<br/> - date de dépôt ;<br/> - référence FIDGI de la réquisition ;<br/> - référence FIDGI de la réquisition initiale (si prorogation) ;<br/> - libellé de la conservation des hypothèques ;<br/> - libellé cause de refus ;<br/> - date de la validation par le conservateur de la réponse.<br/>
+<br/> <br/> III. - Les données relatives au paiement sont :<br/> - numéro CRPCEN identifiant de l'étude ;<br/> - nom de l'étude notariale ;<br/> - titre (forme juridique) ;<br/> - adresse mél de l'étude notariale ;<br/> - numéro de télécopie de l'étude notariale ;<br/> - numéro de téléphone de l'étude notariale ;<br/> - RIB de l'étude notariale ;<br/> - référence du virement ;<br/> - montant du virement déclaré ;<br/> - libellé du virement ;<br/> - numéro du compte client ;<br/> - référence du modèle 1 ;<br/> - référence de la demande de renseignement initiale (prorogation) ;<br/> - indicateur de transfert de propriété ;<br/> - indicateur d'acte mixte à caractère professionnel ;<br/> - indicateur de prix partiel (prix d'acquisition).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

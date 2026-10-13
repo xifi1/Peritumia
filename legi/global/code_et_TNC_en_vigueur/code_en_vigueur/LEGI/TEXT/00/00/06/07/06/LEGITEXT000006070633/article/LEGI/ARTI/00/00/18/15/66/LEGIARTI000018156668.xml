@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018156668</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/15/66/LEGIARTI000018156668.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R2213-60</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-02-22</DATE_DEBUT>
+<DATE_FIN>2014-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070633" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des collectivités territoriales" debut="1996-02-24" fin="2999-01-01" id_txt="LEGITEXT000006070633">Code général des collectivités territoriales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006088021">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006116647">DEUXIEME PARTIE : LA COMMUNE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006135532">LIVRE II : ADMINISTRATION ET SERVICES COMMUNAUX</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006149390">TITRE Ier : POLICE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006164958">CHAPITRE III : Pouvoirs de police portant sur des objets particuliers</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2014-01-01" id="LEGISCTA000006181433">Section 3 : Police dans les campagnes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-09-28" etat="MODIFIE" fin="2008-02-22" id="LEGIARTI000006395997" num="R2213-60" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-02-22" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000018156668" num="R2213-60" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les gardes champêtres peuvent constater par procès-verbal, en application des dispositions de l'article L. 2213-18 du présent code, lorsqu'elles sont commises sur le territoire pour lequel ils sont assermentés et qu'elles ne nécessitent pas de leur part d'actes d'enquête, les contraventions prévues par le code pénal et énumérées par l'article R. 15-33-29-3 du code de procédure pénale. </p>
+<p>Ils peuvent également constater par procès-verbal, conformément aux dispositions du premier alinéa de l'article L. 2213-18 du présent code, les contraventions mentionnées à l'article R. 610-5 du code pénal, relatives aux arrêtés de police municipale pris par le maire ou par le préfet en application des 1° à 3° de l'article L. 2215-1 du présent code, ainsi que les contraventions au code de la route mentionnées à l'article R. 130-3 de ce code et les contraventions relatives à l'interdiction de fumer dans les lieux affectés à un usage collectif prévues par les articles R. 3512-1 et R. 3512-2 du code de la santé publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018151470" datesignatexte="2008-02-19" id="LEGIARTI000018152590" naturetexte="DECRET" nortexte="JUSD0770028D" num="3" numtexte="2008-150" sens="cible" typelien="MODIFIE">Décret n°2008-150 du 19 février 2008 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000028276865" datesignatexte="2013-12-04" id="LEGIARTI000028281569" naturetexte="DECRET" nortexte="INTD1312013D" num="9" numtexte="2013-1113" sens="cible" typelien="ABROGE">Décret n°2013-1113
+ du 4 décembre 2013 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000028286216" naturetexte="CODE" nortexte="" num="R521-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la sécurité intérieure - art. R521-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390199" naturetexte="CODE" nortexte="" num="L2213-18" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L2213-18</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390225" naturetexte="CODE" nortexte="" num="L2215-1" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L2215-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006419486" naturetexte="CODE" nortexte="" num="R610-5" numtexte="" sens="source" typelien="CITATION">Code pénal - art. R610-5</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517009" naturetexte="CODE" nortexte="" num="R15-33-29-3" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R15-33-29-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006912316" naturetexte="CODE" nortexte="" num="R3512-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R3512-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006841294" naturetexte="CODE" nortexte="" num="R130-3" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. R130-3</LIEN>
+</LIENS>
+</ARTICLE>

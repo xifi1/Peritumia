@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828386</ID>
+<ANCIEN_ID>UCIBHXXXXXX001AAXXXXXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/83/LEGIARTI000006828386.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-12-30</DATE_DEBUT>
+<DATE_FIN>2009-02-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074134" date_publi="2999-01-01" date_signature="1986-03-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 mars 1986" debut="2001-03-03" fin="2011-03-21" id_txt="LEGITEXT000006074135">Arrêté du 13 mars 1986 déterminant le prix du loyer des logements locatifs sociaux construits dans les départements d'outre-mer</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 mars 1986" debut="1986-03-15" fin="2001-03-03" id_txt="LEGITEXT000006074134">Arrêté du 13 mars 1986 déterminant le prix du loyer des logements locatifs sociaux construits dans les départements d'outre-mer</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-03-15" etat="MODIFIE" fin="1995-05-07" id="LEGIARTI000006828383" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-05-07" etat="MODIFIE" fin="2001-03-03" id="LEGIARTI000006828384" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-03-03" etat="MODIFIE" fin="2006-12-30" id="LEGIARTI000006828385" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-12-30" etat="MODIFIE" fin="2009-02-01" id="LEGIARTI000006828386" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-02-01" etat="ABROGE" fin="2011-03-21" id="LEGIARTI000020195468" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   a) La valeur maximale du loyer annuel de base au mètre carré de surface financée des logements locatifs sociaux dans les départements d'outre-mer est déterminée pour chaque programme par la formule suivante :<br/>
+ 0,05  ((Amax  CM) - Sub.)/SF<br/>
+ dans laquelle :<br/>
+<br/>   Amax est l'assiette de subvention définie à la section III de l'arrêté du 13 mars 1986 modifié relatif aux caractéristiques techniques et de prix de revient des logements locatifs sociaux dans les départements d'outre-mer.<br/>
+<br/>   CM est un coefficient multiplicateur.<br/>
+<br/>   Sub. est le montant de la subvention complémentaire telle que calculée en application de l'article R. 372-11 du code de la construction et de l'habitation,<br/>
+<br/>   SF est la surface financée telle qu'elle est prise en compte au titre du calcul de l'assiette de subvention en application de l'arrêté du 13 mars 1986 modifié susvisé.<br/>
+<br/>   Le coefficient multiplicateur précité est fixé à 1,21 en Guyane, et à 1,28 dans les autres départements d'outre-mer.<br/>
+<br/>   b) Le taux de 80 % prévu au dernier alinéa de l'article R. 372-7 du code précité pour déterminer les loyers des logements qui sont adaptés aux besoins de ménages qui rencontrent des difficultés d'insertion particulières est appliqué à la valeur maximale définie au a ci-dessus.<br/>
+<br/>   La valeur maximale définie au a est notifiée par l'organisme bailleur au représentant de l'Etat dans le département au plus tard à la date de déclaration d'achèvement des travaux.<br/>
+<br/>   Cette valeur ainsi notifiée est révisée le 1er juillet de chaque année en fonction des variations de la moyenne sur quatre trimestres de l'indice du coût de la construction publié par l'INSEE. Cette moyenne est celle de l'indice à la date de référence et des indices des trois trimestres qui la précèdent. La date de référence de l'indice est celle du quatrième trimestre de l'année précédente.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1986-03-13</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2006-12-23 art. 2 JORF 30 décembre 2006</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006898084" naturetexte="CODE" nortexte="" num="R372-11" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R372-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006898078" naturetexte="CODE" nortexte="" num="R372-7" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R372-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

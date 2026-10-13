@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026627390</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/62/73/LEGIARTI000026627390.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R334-10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2017-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006129032">Livre III : Espaces naturels</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006143777">Titre III : Parcs et réserves</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-10-17" fin="2017-01-01" id="LEGISCTA000006159391">Chapitre IV : Agence des aires marines protégées et parcs naturels marins</TITRE_TM>
+<TITRE_TM debut="2017-01-01" fin="2999-01-01" id="LEGISCTA000033701705">Chapitre IV : Aires marines protégées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-10-17" fin="2017-01-01" id="LEGISCTA000006176871">Section 1 : Agence des aires marines protégées</TITRE_TM>
+<TITRE_TM debut="2017-01-01" fin="2999-01-01" id="LEGISCTA000033701703">Section 1 : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-10-17" fin="2017-01-01" id="LEGISCTA000006188774">Sous-section 2 : Le conseil d'administration</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-10-17" fin="2017-01-01" id="LEGISCTA000006195377">Paragraphe 2 : Attributions</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-10-17" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000006837591" num="R334-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000026627390" num="R334-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le conseil d'administration peut également consentir la délégation d'attribution prévue par l'article R. 334-9 au profit du directeur de l'établissement, à l'exception, en outre, des attributions mentionnées aux 7°, 9° et 10° du I de l'article R. 334-8, ainsi que de celles mentionnées au II du même article. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000633739" datesignatexte="2005-08-02" id="JORFTEXT000000633739" naturetexte="DECRET" nortexte="DEVG0530078D" num="" numtexte="2005-935" sens="source" typelien="CODIFICATION">Décret n°2005-935 du 2 août 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000026597385" datesignatexte="2012-11-07" id="LEGIARTI000026602228" naturetexte="DECRET" nortexte="EFIX1207333D" num="31" numtexte="2012-1247" sens="cible" typelien="MODIFIE">Décret n°2012-1247
+ du 7 novembre 2012 - art. 31</LIEN>
+<LIEN cidtexte="JORFTEXT000033691496" datesignatexte="2016-12-26" id="LEGIARTI000033696327" naturetexte="DECRET" nortexte="DEVL1629480D" num="2" numtexte="2016-1842" sens="cible" typelien="ABROGE">Décret n°2016-1842 du 26 décembre 2016 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837589" naturetexte="CODE" nortexte="" num="R334-8" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R334-8</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837590" naturetexte="CODE" nortexte="" num="R334-9" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R334-9</LIEN>
+</LIENS>
+</ARTICLE>

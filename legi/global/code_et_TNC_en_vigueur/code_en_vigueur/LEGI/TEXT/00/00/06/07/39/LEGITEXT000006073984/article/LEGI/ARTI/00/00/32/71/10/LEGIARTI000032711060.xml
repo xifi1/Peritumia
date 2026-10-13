@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032711060</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/71/10/LEGIARTI000032711060.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A512-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-07-01</DATE_DEBUT>
+<DATE_FIN>2022-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-11-07" fin="2999-01-01" id="LEGISCTA000006128326">Livre V : Intermédiaires d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-11-07" fin="2999-01-01" id="LEGISCTA000006142607">Titre Ier : Intermédiation en assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-11-07" fin="2999-01-01" id="LEGISCTA000006157071">Chapitre II : Principes généraux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-11-07" fin="2999-01-01" id="LEGISCTA000006173948">Section I : Obligation d'immatriculation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-11-07" etat="MODIFIE" fin="2012-04-01" id="LEGIARTI000006789921" num="A512-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-01" etat="MODIFIE" fin="2016-07-01" id="LEGIARTI000025440828" num="A512-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE" fin="2022-04-01" id="LEGIARTI000032711060" num="A512-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044399519" num="A512-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Le renouvellement de l'immatriculation, mentionné à l'article L. 512-1, est effectué au 1er mars de chaque année. La demande de renouvellement est adressée par l'intermédiaire ou le mandant au moins un mois avant l'expiration de l'immatriculation. Elle est accompagnée des éléments suivants : <br/>
+<br/>1° L'identité du demandeur mentionné aux 1° et 2° de l'article A. 512-1, son adresse, le cas échéant la forme juridique, la dénomination sociale, le sigle, l'enseigne et le nom commercial ; <br/>
+<br/>2° Le numéro d'immatriculation et la ou les catégories concernées ; <br/>
+<br/>3° Le cas échéant, l'attestation d'assurance de responsabilité civile prévue à l'article R. 512-14 ; <br/>
+<br/>4° Le cas échéant, l'attestation de garantie financière prévue à l'article R. 512-15 ; <br/>
+<br/>5° Le règlement des frais d'inscription.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1976-07-16</LIEN>
+<LIEN cidtexte="JORFTEXT000032675862" datesignatexte="2016-06-09" id="LEGIARTI000032697353" naturetexte="ARRETE" nortexte="FCPT1613759A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 9 juin 2016 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006789913" naturetexte="CODE" nortexte="" num="A512-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. A512-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006803698" naturetexte="CODE" nortexte="" num="L512-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L512-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006824239" naturetexte="CODE" nortexte="" num="R512-14" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R512-14</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006824260" naturetexte="CODE" nortexte="" num="R512-15" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R512-15</LIEN>
+</LIENS>
+</ARTICLE>

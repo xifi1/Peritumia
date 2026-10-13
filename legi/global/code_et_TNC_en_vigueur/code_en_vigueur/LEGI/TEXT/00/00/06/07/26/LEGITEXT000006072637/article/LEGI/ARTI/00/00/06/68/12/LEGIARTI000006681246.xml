@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006681246</ID>
+<ANCIEN_ID>SMAXXXXXXXX5X0100CAAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/68/12/LEGIARTI000006681246.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>100-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1959-01-06</DATE_DEBUT>
+<DATE_FIN>1986-01-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072637" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la famille et de l'aide sociale." debut="1956-01-24" fin="2999-01-01" id_txt="LEGITEXT000006072637">Code de la famille et de l'aide sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1956-01-24" fin="1986-01-08" id="LEGISCTA000006103090">Titre II : Protection sociale de l'enfance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-01-28" fin="1986-01-08" id="LEGISCTA000006125113">Chapitre IV : Protection des mineurs placés hors du domicile paternel</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-01-06" fin="1986-01-08" id="LEGISCTA000006140517">Section 2 : Contrôle des oeuvres d'adoption</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-01-06" etat="MODIFIE" fin="1986-01-08" id="LEGIARTI000006681246" num="100-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-08" etat="MODIFIE" fin="1996-07-06" id="LEGIARTI000006681247" num="100-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1996-07-06" etat="ABROGE" fin="2000-12-23" id="LEGIARTI000006681248" num="100-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Quiconque se livre aux activités définies à l'article ci-dessus sans y avoir été autorisé est puni des peines prévues à l'article 99 du présent code.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503662" datesignatexte="1956-01-24" id="JORFTEXT000000503662" naturetexte="DECRET" nortexte="" num="" numtexte="56-149" sens="source" typelien="CODIFICATION">Décret 56-149 1956-01-24 JORF 28 janvier 1956</LIEN>
+<LIEN cidtexte="JORFTEXT000000704661" datesignatexte="1989-02-10" id="LEGIARTI000006683740" naturetexte="DECRET" nortexte="SPSA8801866D" num="8" numtexte="89-95" sens="cible" typelien="CITATION">Décret n°89-95 du 10 février 1989 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006796870" naturetexte="CODE" nortexte="" num="L225-17" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'action sociale et des familles - art. L225-17 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072637" datesignatexte="2999-01-01" id="LEGIARTI000006681243" naturetexte="CODE" nortexte="" num="100-1" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code de la famille et de l'aide sociale. - art. 100-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072637" datesignatexte="2999-01-01" id="LEGIARTI000006681239" naturetexte="CODE" nortexte="" num="99" numtexte="" sens="source" typelien="CITATION">Code de la famille et de l'aide sociale. - art. 99 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006796870" naturetexte="CODE" nortexte="" num="L225-17" numtexte="" sens="source" typelien="CONCORDE">Code de l'action sociale et des familles - art. L225-17 (T)</LIEN>
+</LIENS>
+</ARTICLE>

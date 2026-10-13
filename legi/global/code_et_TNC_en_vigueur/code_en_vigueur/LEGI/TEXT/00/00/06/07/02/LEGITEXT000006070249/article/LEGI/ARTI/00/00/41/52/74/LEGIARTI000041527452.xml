@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041527452</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/52/74/LEGIARTI000041527452.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D131-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-31</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070249" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des juridictions financières" debut="1994-12-06" fin="2999-01-01" id_txt="LEGITEXT000006070249">Code des juridictions financières</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-04-16" fin="2999-01-01" id="LEGISCTA000006085911">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-16" fin="2999-01-01" id="LEGISCTA000006115552">LIVRE Ier : La Cour des comptes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-16" fin="2999-01-01" id="LEGISCTA000006134868">TITRE III : Compétences et attributions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-16" fin="2023-01-01" id="LEGISCTA000006148694">CHAPITRE Ier : Compétences juridictionnelles</TITRE_TM>
+<TITRE_TM debut="2023-01-01" fin="2999-01-01" id="LEGISCTA000046788311">CHAPITRE Ier : Accès aux comptes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-16" fin="2023-01-01" id="LEGISCTA000006164164">Section 1 : Jugement des comptes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-16" fin="2017-05-01" id="LEGISCTA000006180758">Sous-section 2 : Jugement des gestions de fait.</TITRE_TM>
+<TITRE_TM debut="2017-05-01" fin="2023-01-01" id="LEGISCTA000034608196">Sous-section 2 : Dispositions concernant les receveurs des administrations financières</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-05-01" etat="MODIFIE" fin="2020-01-31" id="LEGIARTI000034533396" num="D131-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-31" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000041527452" num="D131-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>La Cour des comptes, au vu du compte du comptable centralisateur compétent, statue sur les états annexes visés à l'article précédent présentés par les comptables secondaires relevant d'une même direction interrégionale ou régionale ou d'un même service à compétence nationale.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041496823" datesignatexte="2020-01-29" id="LEGIARTI000041499589" naturetexte="DECRET" nortexte="PRMX1933847D" num="9" numtexte="2020-57" sens="cible" typelien="MODIFIE">Décret n°2020-57 du 29 janvier 2020 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000046778561" datesignatexte="2022-12-22" id="LEGIARTI000046781987" naturetexte="DECRET" nortexte="PRMX2229277D" num="8" numtexte="2022-1604" sens="cible" typelien="ABROGE">Décret n°2022-1604 du 22 décembre 2022 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000041527456" naturetexte="CODE" nortexte="" num="D131-5" numtexte="" sens="cible" typelien="CITATION">Code des juridictions financières - art. D131-5 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000030840913" naturetexte="CODE" nortexte="" num="D131-9" numtexte="" sens="cible" typelien="CONCORDE">Code des juridictions financières - art. D131-9 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070249" datesignatexte="2999-01-01" id="LEGIARTI000034608582" naturetexte="CODE" nortexte="" num="D142-2" numtexte="" sens="cible" typelien="CITATION">Code des juridictions financières - art. D142-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

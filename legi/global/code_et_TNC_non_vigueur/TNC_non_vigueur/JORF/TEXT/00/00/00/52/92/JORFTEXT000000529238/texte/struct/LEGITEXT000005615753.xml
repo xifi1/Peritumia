@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005615753</ID>
+<ANCIEN_ID>RAHFN</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/61/57/LEGITEXT000005615753.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000529238</CID>
+<NUM>94-359</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRG9400189D</NOR>
+<DATE_PUBLI>1994-05-07</DATE_PUBLI>
+<DATE_TEXTE>1994-05-05</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2003-08-07</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000529238" num="94-359"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1994-05-07" fin="2003-08-07" id="LEGITEXT000005615753" num="94-359"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1994-05-07" etat="ABROGE" fin="2003-08-07" id="LEGIARTI000006603171" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006098565" debut="1994-05-07" etat="ABROGE" fin="2003-08-07" id="LEGISCTA000006098565" niv="1" url="/LEGI/SCTA/00/00/06/09/85/LEGISCTA000006098565.xml">Titre Ier : Dispositions à l'expérimentation et à l'autorisation de mise sur le marché de produits phytopharmaceutiques non composés d'organismes génétiquement modifiés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006098566" debut="1994-05-07" etat="ABROGE" fin="2003-08-07" id="LEGISCTA000006098566" niv="1" url="/LEGI/SCTA/00/00/06/09/85/LEGISCTA000006098566.xml">Titre II : dispositions à la dissémination et à l'autorisation de mise sur le marché des produits phytopharmaceutiques composés en tout ou partie d'organismes génétiquement modifiés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006098567" debut="1994-05-07" etat="ABROGE" fin="2003-08-07" id="LEGISCTA000006098567" niv="1" url="/LEGI/SCTA/00/00/06/09/85/LEGISCTA000006098567.xml">Titre III : La reconnaissance des essais et analyses des produits phytopharmaceutiques.</LIEN_SECTION_TA>
+<LIEN_ART debut="1994-05-07" etat="ABROGE" fin="2003-08-07" id="LEGIARTI000006603170" num="66" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

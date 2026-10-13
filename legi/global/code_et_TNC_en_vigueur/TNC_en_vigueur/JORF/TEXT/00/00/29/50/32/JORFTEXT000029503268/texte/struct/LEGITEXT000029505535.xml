@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000029505535</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/29/50/55/LEGITEXT000029505535.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000029503268</CID>
+<NUM>2014-1090</NUM>
+<NUM_PARUTION>0224</NUM_PARUTION>
+<NUM_SEQUENCE>35</NUM_SEQUENCE>
+<NOR>AFSX1415328R</NOR>
+<DATE_PUBLI>2014-09-27</DATE_PUBLI>
+<DATE_TEXTE>2014-09-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2015-08-07</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0224 du 27 septembre 2014</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>15732</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>15738</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000029503268" num="2014-1090"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2014-09-28" fin="2999-01-01" id="LEGITEXT000029505535" num="2014-1090"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000029503277" debut="2014-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029505544" niv="1" url="/LEGI/SCTA/00/00/29/50/55/LEGISCTA000029505544.xml">Chapitre Ier : Dispositions relatives aux obligations d'accessibilité applicables au cadre bâti et aux agendas d'accessibilité programmée pour les établissements recevant du public et les installations ouvertes au public</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029503278" debut="2014-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029505545" niv="1" url="/LEGI/SCTA/00/00/29/50/55/LEGISCTA000029505545.xml">Chapitre II : Dispositions relatives aux obligations d'accessibilité en matière de transport public et aux schémas directeurs d'accessibilité des services-agendas d'accessibilité programmée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029503279" debut="2014-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029505547" niv="1" url="/LEGI/SCTA/00/00/29/50/55/LEGISCTA000029505547.xml">Chapitre III : Dispositions diverses</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029503280" debut="2014-09-28" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029505546" niv="1" url="/LEGI/SCTA/00/00/29/50/55/LEGISCTA000029505546.xml">Chapitre IV : Dispositions relatives à l'outre-mer et à l'entrée en vigueur de l'ordonnance</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

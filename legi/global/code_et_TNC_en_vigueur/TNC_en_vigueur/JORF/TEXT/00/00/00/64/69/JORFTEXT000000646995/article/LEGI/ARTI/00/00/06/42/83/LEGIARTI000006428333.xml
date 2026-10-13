@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006428333</ID>
+<ANCIEN_ID>PCHYDXXXXXX091AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/83/LEGIARTI000006428333.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2007-05-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000646995" date_publi="2007-05-04" date_signature="2007-05-02" ministere="Premier ministre" nature="DECRET" nor="PRMD0751412D" num="2007-663" num_parution_jo="0104">
+<TITRE_TXT c_titre_court="Décret n°2007-663 du 2 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000646995">Décret n° 2007-663 du 2 mai 2007 pris pour l'application des articles 30, 31 et 36 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique et relatif aux moyens et aux prestations de cryptologie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-663 du 2 mai 2007" debut="2007-05-04" fin="2999-01-01" id_txt="LEGITEXT000006056084">Décret n°2007-663 du 2 mai 2007 pris pour l'application des articles 30, 31 et 36 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique et relatif aux moyens et aux prestations de cryptologie.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-04" fin="2999-01-01" id="LEGISCTA000006090175">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-04" fin="2999-01-01" id="LEGISCTA000006117886">OPÉRATIONS DE TRANSFERT VERS UN ÉTAT MEMBRE DE LA COMMUNAUTÉ EUROPÉENNE OU D'EXPORTATION SOUMISES À DÉCLARATION.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-05-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006428333" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>OPERATIONS<br/>
+ A. - Le transfert vers un Etat membre de la Communauté européenne ou l'exportation vers l'Australie, le Canada, les Etats-Unis d'Amérique, le Japon, la Nouvelle-Zélande, la Norvège ou la Suisse des catégories de moyens de cryptologie suivantes : <br/>
+ CATEGORIE 1 :<br/>
+ Moyens de cryptologie n'assurant pas exclusivement des fonctions d'authentification ou de contrôle d'intégrité et mettant en oeuvre :<br/>
+ a) soit un algorithme cryptographique symétrique employant une clé de longueur supérieure à 56 bits ;<br/>
+ b) soit un algorithme cryptographique asymétrique fondé soit sur la factorisation d'entiers de taille supérieure à 512 bits, soit sur le calcul de logarithme discret dans un groupe multiplicatif d'un corps fini de taille supérieure à 512 bits ou dans un autre type de groupe de taille supérieure à 112 bits. <br/>
+ CATEGORIE : 2<br/>
+ Moyens de cryptologie permettant de générer un code d'étalement de fréquences y compris un code de saut de fréquences ou permettant de générer un code de découpage en canaux, un code de brouillage, ou un code d'identification de réseau, pour des systèmes de modulation ultra-large bande et présentant l'une des caractéristiques suivantes :<br/>
+ a) une bande passante supérieure à 500 MHz ;<br/>
+ b)  une bande passante fractionnelle, définie comme la bande passante pour laquelle la puissance demeure constante à 3 dB, divisée par la fréquence centrale et exprimée en pourcentage, de 20 % ou plus. <br/>
+OPERATIONS<br/>
+ B. - L'exportation vers un Etat autre que ceux mentionnés au A ci-dessus de la catégorie de moyens de cryptologie suivante : <br/>
+ CATEGORIE : 3<br/>
+ Moyens de cryptologie relevant des catégories 1 ou 2 de la présente annexe et pour lesquels toutes les conditions ci-après sont remplies :<br/>
+ a) sont couramment à la disposition du public en étant vendus directement sur stock, sans restriction, à des points de vente au détail, que cette vente soit effectuée en magasin, par correspondance, par transaction électronique ou par téléphone ;<br/>
+ b) la fonctionnalité cryptographique ne peut pas être modifiée facilement par l'utilisateur ;<br/>
+ c) sont conçus pour être installés par l'utilisateur sans assistance ultérieure importante de la part du fournisseur. <br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000646995" datesignatexte="2007-05-02" id="JORFTEXT000000646995" naturetexte="DECRET" nortexte="PRMD0751412D" num="" numtexte="2007-663" sens="source" typelien="CITATION">Décret 2007-663 2007-05-02 annexe</LIEN>
+</LIENS>
+</ARTICLE>

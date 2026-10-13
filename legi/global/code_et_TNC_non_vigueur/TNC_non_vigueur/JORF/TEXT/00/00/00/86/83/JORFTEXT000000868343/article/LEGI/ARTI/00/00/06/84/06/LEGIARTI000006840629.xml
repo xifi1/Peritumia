@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006840629</ID>
+<ANCIEN_ID>UEHAGXXXXXX003AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/84/06/LEGIARTI000006840629.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1981-03-11</DATE_DEBUT>
+<DATE_FIN>1992-12-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000868343" date_publi="1968-05-02" date_signature="1968-04-26" ministere="" nature="DECRET" nor="" num="68-386" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°68-386 du 26 avril 1968" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000868343">Décret n°68-386 du 26 avril 1968 PORTANT APPLICATION DE L'ART. 10 DE LA LOI 62933 DU 08-08-1962</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°68-386 du 26 avril 1968" debut="1968-05-02" fin="1992-12-12" id_txt="LEGITEXT000006061548">Décret n°68-386 du 26 avril 1968 portant application de l'article 10 de la loi n° 62-933 du 8 août 1962 complémentaire à la loi d'orientation agricole en ce qui concerne l'exécution de travaux de remembrement autres que ceux nécessités par la création d'autoroutes</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1968-05-02" etat="MODIFIE" fin="1981-03-11" id="LEGIARTI000006840628" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1981-03-11" etat="ABROGE" fin="1992-12-12" id="LEGIARTI000006840629" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le préfet constitue d'office, dans chacune des communes intéressées, la commission communale d'aménagement foncier prévue à l'article 1er bis du code rural.<br/>
+<br/>   Il peut instituer des commissions intercommunales lorsqu'il y a lieu, pour plusieurs communes limitrophes, de poursuivre en commun des opérations de remembrement.<br/>
+<br/>   Un représentant du maître de l'ouvrage et un représentant de l'administration chargés du contrôle de l'opération sont désignés par le préfet pour siéger, à titre consultatif, au sein de chaque commission communale ou intercommunale.<br/>
+<br/>   La commission se prononce dans le délai qui lui est fixé par le préfet et qui ne peut excéder deux mois, à compter de sa constitution sur l'opportunité de procéder ou non à des opérations de remembrement, conformément aux dispositions du chapitre III du titre Ier du livre Ier du code rural.<br/>
+<br/>   Si la commission ne s'est pas prononcée dans le délai qui lui est imparti, elle est regardée comme ayant refusé les opérations de remembrement.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 1 bis</LIEN>
+<LIEN cidtexte="JORFTEXT000000313972" datesignatexte="1962-08-08" id="JORFTEXT000000313972" naturetexte="LOI" nortexte="" num="" numtexte="62-933" sens="source" typelien="TXT_SOURCE">LOI 62-933 1962-08-08 ART. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000000868343" datesignatexte="1968-04-26" id="LEGIARTI000006840624" naturetexte="DECRET" nortexte="" num="1" numtexte="68-386" sens="cible" typelien="CITATION">Décret n°68-386 du 26 avril 1968 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000862692" datesignatexte="1981-03-10" id="JORFTEXT000000862692" naturetexte="DECRET" nortexte="" num="" numtexte="81-220" sens="source" typelien="MODIFICATION">Décret 81-220 1981-03-10 ART. 3 JORF 11 MARS 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000000726025" datesignatexte="1992-12-11" id="LEGIARTI000006604851" naturetexte="DECRET" nortexte="AGRD9202321D" num="4" numtexte="92-1290" sens="source" typelien="ABROGATION">Décret n°92-1290 du 11 décembre 1992 - art. 4 (V) JORF 12 décembre 1992</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006587114" naturetexte="CODE" nortexte="" num="R*123-41" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. R*123-41 (M)</LIEN>
+</LIENS>
+</ARTICLE>

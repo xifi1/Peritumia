@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029227742</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/22/77/LEGIARTI000029227742.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L3561-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-07-12</DATE_DEBUT>
+<DATE_FIN>2016-07-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071307" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la défense." debut="2004-12-21" fin="2999-01-01" id_txt="LEGITEXT000006071307">Code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006096399">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006120660">PARTIE 3 : LE MINISTÈRE DE LA DÉFENSE ET LES ORGANISMES SOUS TUTELLE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006137718">LIVRE V : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006151514">TITRE VI : DISPOSITIONS APPLICABLES EN NOUVELLE-CALÉDONIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006166966">Chapitre unique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2007-03-30" id="LEGIARTI000006540235" num="L3561-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000006540236" num="L3561-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-08-07" etat="MODIFIE" fin="2014-07-12" id="LEGIARTI000020958780" num="L3561-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-07-12" etat="MODIFIE" fin="2016-07-22" id="LEGIARTI000029227742" num="L3561-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-22" etat="MODIFIE" fin="2018-07-15" id="LEGIARTI000032920967" num="L3561-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-07-15" etat="ABROGE" fin="2019-12-13" id="LEGIARTI000037201473" num="L3561-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont applicables en Nouvelle-Calédonie les dispositions des articles L. 3125-1 à L. 3125-4, L. 3211-1 à L. 3211-3, L. 3225-1 et L. 3421-1 à L. 3422-7 du code de la défense.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029218284" datesignatexte="2014-07-10" id="LEGIARTI000029220159" naturetexte="ORDONNANCE" nortexte="DEFX1411031R" num="28" numtexte="2014-792" sens="cible" typelien="MODIFIE">ORDONNANCE n°2014-792 du 10 juillet 2014 - art. 28</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006540190" naturetexte="CODE" nortexte="" num="L3125-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L3125-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006540193" naturetexte="CODE" nortexte="" num="L3211-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L3211-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000020955634" naturetexte="CODE" nortexte="" num="L3225-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L3225-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006540208" naturetexte="CODE" nortexte="" num="L3421-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L3421-1</LIEN>
+</LIENS>
+</ARTICLE>

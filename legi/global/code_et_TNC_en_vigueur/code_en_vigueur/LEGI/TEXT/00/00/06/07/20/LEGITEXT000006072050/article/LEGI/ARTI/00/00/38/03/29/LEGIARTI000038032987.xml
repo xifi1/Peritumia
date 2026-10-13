@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038032987</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/03/29/LEGIARTI000038032987.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R5426-8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-01-01</DATE_DEBUT>
+<DATE_FIN>2025-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018464861">Partie réglementaire  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018527320">Cinquième partie : L'emploi </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018525234">Livre IV : Le demandeur d'emploi </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2019-11-01" id="LEGISCTA000018525151">Titre II : Indemnisation des travailleurs involontairement privés d'emploi </TITRE_TM>
+<TITRE_TM debut="2019-11-01" fin="2999-01-01" id="LEGISCTA000038892951">Titre II : Indemnisation des travailleurs privés d'emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018524742">Chapitre VI : Contrôle et sanctions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2019-01-01" id="LEGISCTA000018524734"> Section 2 : Réduction, suspension ou suppression du revenu de remplacement.</TITRE_TM>
+<TITRE_TM debut="2019-01-01" fin="2999-01-01" id="LEGISCTA000038032978">Section 2 : Suppression du revenu de remplacement.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-05-01" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000018524722" num="R5426-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000019648364" num="R5426-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-01-01" etat="ABROGE" fin="2025-06-01" id="LEGIARTI000038032987" num="R5426-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément aux dispositions des I et II de l’article 10 du décret n° 2018-1335 du 28 décembre 2018, ces dispositions entrent en vigueur le 1er janvier 2019.<br clear="none"/>
+Par dérogation au I, à compter du 1er janvier 2019, les préfets et les préfets de région demeurent compétents pour connaître des recours administratifs et défendre en cas de recours juridictionnel formé à l'encontre des décisions de suppression du revenu de remplacement et de pénalité administrative antérieures au 1er janvier 2019.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'il envisage de prendre une décision de suppression du revenu de remplacement, le directeur mentionné à l'article R. 5312-26 informe préalablement l'intéressé par tout moyen donnant date certaine des faits qui lui sont reprochés et de la durée de la suppression envisagée, en lui indiquant qu'il dispose d'un délai de dix jours pour présenter des observations écrites ou, s'il le souhaite, pour demander à être entendu, le cas échéant assisté d'une personne de son choix.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037883906" datesignatexte="2018-12-28" id="LEGIARTI000038009247" naturetexte="DECRET" nortexte="MTRD1831534D" num="4" numtexte="2018-1335" sens="cible" typelien="MODIFIE">Décret n°2018-1335 du 28 décembre 2018 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000051672648" datesignatexte="2025-05-30" id="LEGIARTI000051676599" naturetexte="DECRET" nortexte="TSSD2508895D" num="4" numtexte="2025-478" sens="cible" typelien="ABROGE">Décret n°2025-478 du 30 mai 2025 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514111" naturetexte="CODE" nortexte="" num="R351-33" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. R351-33 III (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018495868" naturetexte="CODE" nortexte="" num="R5312-26" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R5312-26</LIEN>
+</LIENS>
+</ARTICLE>

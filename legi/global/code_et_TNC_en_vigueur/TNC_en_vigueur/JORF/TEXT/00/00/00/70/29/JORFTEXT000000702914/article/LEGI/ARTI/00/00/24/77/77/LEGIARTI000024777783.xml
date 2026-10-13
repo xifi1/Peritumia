@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024777783</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/77/77/LEGIARTI000024777783.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>90</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-11-11</DATE_DEBUT>
+<DATE_FIN>2016-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000702914" date_publi="1967-11-04" date_signature="1967-10-27" ministere="" nature="DECRET" nor="" num="67-967" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 67-967 du 27 octobre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000702914">Décret n° 67-967 du 27 octobre 1967 portant statut des navires et autres bâtiments de mer</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°67-967 du 27 octobre 1967" debut="1968-02-04" fin="2999-01-01" id_txt="LEGITEXT000006061498">Décret n°67-967 du 27 octobre 1967 relatif au statut des navires et autres bâtiments de mer</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-11-11" fin="2016-12-30" id="LEGISCTA000024776694">Chapitre VIII : Obligations d'assurance générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1968-02-04" etat="TRANSFERE" fin="2011-11-11" id="LEGIARTI000006879768" num="90" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-11-11" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000024777783" num="90" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La décision d'expulsion d'un navire prévue à l'article L. 5123-5 du code des transports est prise par le préfet du département du port d'escale. Elle comporte mise en demeure de quitter le port dans un délai de 48 heures. Elle est immédiatement notifiée au capitaine du navire, à l'autorité portuaire, au préfet maritime, à l'Etat du pavillon ou au représentant consulaire ou diplomatique de ce dernier, à la Commission européenne et aux autres Etats membres. </p>
+<br/>
+<p>Le capitaine est informé des sanctions prévues en cas de non-exécution de la mise en demeure, ainsi que de son droit de recours.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000702914" datesignatexte="1967-10-27" id="LEGIARTI000006879677" naturetexte="DECRET" nortexte="" num="7" numtexte="67-967" sens="cible" typelien="CITATION">Décret n°67-967 du 27 octobre 1967 - art. 7 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000702914" datesignatexte="1967-10-27" id="LEGIARTI000024777780" naturetexte="DECRET" nortexte="" num="95" numtexte="67-967" sens="source" typelien="CONCORDE">Décret n°67-967 du 27 octobre 1967 - art. 95 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000716047" datesignatexte="1990-06-12" id="LEGIARTI000006889728" naturetexte="ARRETE" nortexte="BUDD9070007V" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 juin 1990 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000024772858" datesignatexte="2011-11-09" id="LEGIARTI000024773440" naturetexte="DECRET" nortexte="TRAT1116468D" num="1" numtexte="2011-1485" sens="cible" typelien="MODIFIE">Décret n°2011-1485
+ du 9 novembre 2011 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033740739" datesignatexte="2016-12-28" id="LEGIARTI000033742104" naturetexte="DECRET" nortexte="DEVK1525391D" num="4" numtexte="2016-1893" sens="cible" typelien="ABROGE">Décret n°2016-1893 du 28 décembre 2016 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069569" datesignatexte="2999-01-01" id="LEGIARTI000006294268" naturetexte="CODE" nortexte="" num="171 AG" numtexte="" sens="cible" typelien="CITATION">CODE GENERAL DES IMPOTS ANNEXE 2, CGIAN2. - art. 171 AG (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000033744123" naturetexte="CODE" nortexte="" num="R5123-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R5123-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000024148853" naturetexte="CODE" nortexte="" num="L5123-5" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L5123-5</LIEN>
+</LIENS>
+</ARTICLE>

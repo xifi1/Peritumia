@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051868737</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/86/87/LEGIARTI000051868737.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R764-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-07-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000045476241" date_publi="2022-04-06" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénitentiaire" debut="2022-05-01" fin="2999-01-01" id_txt="LEGITEXT000045476241">Code pénitentiaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045494553">PARTIE RÉGLEMENTAIRE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491515">Livre VII : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491243">Titre VI : DISPOSITIONS APPLICABLES EN POLYNÉSIE FRANÇAISE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491157">Chapitre IV : DISPOSITIONS SPÉCIFIQUES RELATIVES AU LIVRE III</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-05-01" etat="MODIFIE" fin="2024-11-28" id="LEGIARTI000045491155" num="R764-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-11-28" etat="MODIFIE" fin="2025-07-10" id="LEGIARTI000050665934" num="R764-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-07-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051868737" num="R764-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sous réserve des adaptations prévues par le présent chapitre, les dispositions suivantes sont applicables en Polynésie française dans leur rédaction résultant du décret en Conseil d'Etat n° 2022-479 du 30 mars 2022 sauf mention contraire dans le tableau ci-dessous :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Articles applicables</th>
+<th>Dans leur rédaction résultant du décret</th>
+</tr>
+<tr>
+<td align="justify">R. 311-1 à R. 312-2</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">R. 313-1</td>
+<td align="left">
+Décret n° 2025-620 du 8 juillet 2025
+</td>
+</tr>
+<tr>
+<td align="justify">R. 313-2 à R. 321-6</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">R. 322-1</td>
+<td align="left">
+Décret n° 2024-1062 du 25 novembre 2024
+</td>
+</tr>
+<tr>
+<td align="justify">R. 322-2 à R. 322-12</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">R. 322-31 à R. 382-1</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045471364" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n°2022-479 du 30 mars 2022 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000050662820" datesignatexte="2024-11-25" id="JORFTEXT000050662820" naturetexte="DECRET" nortexte="JUSK2413227D" num="" numtexte="2024-1062" sens="source" typelien="CITATION">Décret n°2024-1062 du 25 novembre 2024</LIEN>
+<LIEN cidtexte="JORFTEXT000050662820" datesignatexte="2024-11-25" id="LEGIARTI000050664267" naturetexte="DECRET" nortexte="JUSK2413227D" num="4" numtexte="2024-1062" sens="cible" typelien="CITATION">Décret n°2024-1062 du 25 novembre 2024 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000051861954" datesignatexte="2025-07-08" id="JORFTEXT000051861954" naturetexte="DECRET" nortexte="JUSK2516807D" num="" numtexte="2025-620" sens="source" typelien="CITATION">Décret n°2025-620 du 8 juillet 2025</LIEN>
+<LIEN cidtexte="JORFTEXT000051861954" datesignatexte="2025-07-08" id="LEGIARTI000051863868" naturetexte="DECRET" nortexte="JUSK2516807D" num="5" numtexte="2025-620" sens="cible" typelien="MODIFIE">Décret n°2025-620 du 8 juillet 2025 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024744508</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/74/45/LEGIARTI000024744508.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R332-2-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-11-04</DATE_DEBUT>
+<DATE_FIN>2013-08-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128519">Livre III : Les entreprises</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006143342">Titre III : Régime financier.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000030583549">Titre III : Régime prudentiel applicable aux entreprises ne relevant pas du régime dit "Solvabilité II".</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006158684">Chapitre II : Réglementation des placements et autres éléments d'actif</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006175708">Section I : Eléments d'actif admis en représentation des engagements réglementés.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-11-10" fin="2999-01-01" id="LEGISCTA000019749771">Sous-section 1 : Dispositions applicables aux entreprises d'assurance.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-07-20" etat="MODIFIE" fin="2008-11-10" id="LEGIARTI000019237098" num="R332-2-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-11-10" etat="MODIFIE" fin="2011-11-04" id="LEGIARTI000019749760" num="R332-2-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-11-04" etat="MODIFIE" fin="2013-08-08" id="LEGIARTI000024744508" num="R332-2-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027813933" num="R332-2-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Lorsqu'une entreprise investit, directement ou indirectement, dans des obligations, des parts ou actions mentionnées au 2° du A de l'article R. 332-2 ainsi que dans des titres de créances négociables mentionnés au 2° bis du A du même article, émis par un véhicule de titrisation mentionné à l'article L. 310-1-2, supportant des risques d'assurance transférés par cette même entreprise ou une entreprise appartenant au même périmètre de combinaison ou de consolidation tel que défini par l'article L. 345-2, le montant de ces investissements est déduit des actifs admis en représentation des engagements réglementés.</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024742102" datesignatexte="2011-10-31" id="LEGIARTI000024742739" naturetexte="DECRET" nortexte="EFIT1107334D" num="1" numtexte="2011-1418" sens="cible" typelien="MODIFIE">Décret n°2011-1418
+ du 31 octobre 2011 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000019003108" naturetexte="CODE" nortexte="" num="L310-1-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L310-1-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006799118" naturetexte="CODE" nortexte="" num="L345-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L345-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816320" naturetexte="CODE" nortexte="" num="R*332-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R*332-2</LIEN>
+</LIENS>
+</ARTICLE>

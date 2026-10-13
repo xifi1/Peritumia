@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006077033</ID>
+<ANCIEN_ID>AKEAU</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/70/LEGITEXT000006077033.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000718250</CID>
+<NUM>90-1259</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>JUSX9000027L</NOR>
+<DATE_PUBLI>1991-01-05</DATE_PUBLI>
+<DATE_TEXTE>1990-12-31</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1992-01-04</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000718250" num="90-1259"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1991-01-05" fin="2999-01-01" id="LEGITEXT000006077033" num="90-1259"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006112903" debut="1991-01-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112903" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112903.xml">Titre Ier : Modifications de la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112904" debut="1991-01-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112904" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112904.xml">Titre II : Modifications du code de la sécurité sociale et dispositions relatives aux régimes d'assurance vieillesse et invalidité de la profession d'avocat.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112905" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112905" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112905.xml">Titre III : Dispositions relatives au notariat.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112906" debut="1991-01-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112906" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112906.xml">Titre III : Disposition relative au notariat.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112907" debut="1991-01-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112907" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112907.xml">Titre IV : Modifications de la loi n° 85-99 du 25 janvier 1985 relative aux administrateurs judiciaires, mandataires-liquidateurs et experts en diagnostics d'entreprise.</LIEN_SECTION_TA>
+<LIEN_ART debut="1991-01-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006905280" num="58" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006112908" debut="1991-01-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112908" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112908.xml">Titre IV : Modifications de la loi n° 85-99 du 25 janvier 1985 relative aux administrateurs judiciaires, mandataires-liquidateurs et experts en diagnostic d'entreprise.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112909" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112909" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112909.xml">Titre V : Dispositions relatives aux greffiers des tribunaux de commerce.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112910" debut="1991-01-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112910" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112910.xml">Titre VI : Dispositions diverses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112911" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112911" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112911.xml">Titre V : Dispositions diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

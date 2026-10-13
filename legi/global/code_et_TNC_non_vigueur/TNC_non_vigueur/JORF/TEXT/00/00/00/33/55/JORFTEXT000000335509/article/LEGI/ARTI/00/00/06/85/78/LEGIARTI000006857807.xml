@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006857807</ID>
+<ANCIEN_ID>UPHTBXXXXXX012AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/78/LEGIARTI000006857807.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-02-12</DATE_DEBUT>
+<DATE_FIN>2007-03-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000335509" date_publi="1993-10-23" date_signature="1993-10-21" ministere="" nature="DECRET" nor="ENVE9310013D" num="93-1182" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°93-1182 du 21 octobre 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000335509">Décret n°93-1182 du 21 octobre 1993 RELATIF A LA PROCEDURE APPLICABLE AUX OPERATIONS ENTREPRISES DANS LE CADRE DE L'ART. 31 DE LA LOI 923 DU 03-01-1992 SUR L'EAU</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°93-1182 du 21 octobre 1993" debut="2005-02-12" fin="2007-03-23" id_txt="LEGITEXT000006067824">Décret n°93-1182 du 21 octobre 1993 relatif à la procédure applicable aux opérations entreprises dans le cadre de l'article L. 211-7 du code de l'environnement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°93-1182 du 21 octobre 1993" debut="1993-10-23" fin="2005-02-12" id_txt="LEGITEXT000006067823">Décret n°93-1182 du 21 octobre 1993 relatif à la procédure applicable aux opérations entreprises dans le cadre de l'article L. 211-7 du code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-02-12" fin="2007-03-23" id="LEGISCTA000006109742">Chapitre III : Dispositions particulières aux opérations non soumises à autorisation au titre de l'article L. 211-7 du code de l'environnement.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-10-23" etat="MODIFIE" fin="2005-02-12" id="LEGIARTI000006857806" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-02-12" etat="ABROGE" fin="2007-03-23" id="LEGIARTI000006857807" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque l'opération mentionnée à l'article 1er est soumise à déclaration au titre des articles L. 214-1 à L. 214-6 du code de l'environnement, le dossier de l'enquête mentionné à l'article 4 comprend les pièces suivantes :<br/>
+<br/>   1. Le dossier de déclaration prévu par l'article 29 du décret du 29 mars 1993 susvisé ;<br/>
+<br/>   2. Les pièces mentionnées au 1 de l'article 10 ;<br/>
+<br/>   3. S'il y a lieu, les pièces mentionnées au 2 de l'article 10.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000727760" datesignatexte="1993-03-29" id="JORFTEXT000000727760" naturetexte="DECRET" nortexte="ENVE9310043D" num="" numtexte="93-742" sens="source" typelien="CITATION">Décret 93-742 1993-03-29 art. 29</LIEN>
+<LIEN cidtexte="JORFTEXT000000335509" datesignatexte="1993-10-21" id="JORFTEXT000000335509" naturetexte="DECRET" nortexte="ENVE9310013D" num="" numtexte="93-1182" sens="source" typelien="CITATION">Décret 93-1182 1993-10-21 art. 1, art. 4, art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000000335509" datesignatexte="1993-10-21" id="LEGIARTI000006857811" naturetexte="DECRET" nortexte="ENVE9310013D" num="14" numtexte="93-1182" sens="cible" typelien="CITATION">Décret n°93-1182 du 21 octobre 1993 - art. 14 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000335509" datesignatexte="1993-10-21" id="LEGIARTI000006857813" naturetexte="DECRET" nortexte="ENVE9310013D" num="15" numtexte="93-1182" sens="cible" typelien="CITATION">Décret n°93-1182 du 21 octobre 1993 - art. 15 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000335509" datesignatexte="1993-10-21" id="LEGIARTI000006857787" naturetexte="DECRET" nortexte="ENVE9310013D" num="4" numtexte="93-1182" sens="source" typelien="CITATION">Décret n°93-1182 du 21 octobre 1993 - art. 4 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000605087" datesignatexte="2005-02-07" id="JORFTEXT000000605087" naturetexte="DECRET" nortexte="DEVO0420065D" num="" numtexte="2005-115" sens="source" typelien="MODIFICATION">Décret 2005-115 2005-02-07 art. 1 I, XI JORF 12 février 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000000605087" datesignatexte="2005-02-07" id="LEGIARTI000006238626" naturetexte="DECRET" nortexte="DEVO0420065D" num="1" numtexte="2005-115" sens="source" typelien="MODIFICATION">Décret n°2005-115 du 7 février 2005 - art. 1 () JORF 12 février 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000000248208" datesignatexte="2007-03-22" id="LEGIARTI000006868687" naturetexte="DECRET" nortexte="DEVG0710017D" num="4" numtexte="2007-397" sens="source" typelien="ABROGATION">Décret n°2007-397 du 22 mars 2007 - art. 4 (V) JORF 23 mars 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837075" naturetexte="CODE" nortexte="" num="R214-101" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'environnement - art. R214-101 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006832992" naturetexte="CODE" nortexte="" num="L211-7" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L211-7 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837075" naturetexte="CODE" nortexte="" num="R214-101" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement - art. R214-101 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGITEXT000006074220" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'environnement L211-7, L214-1 à L214-6</LIEN>
+</LIENS>
+</ARTICLE>

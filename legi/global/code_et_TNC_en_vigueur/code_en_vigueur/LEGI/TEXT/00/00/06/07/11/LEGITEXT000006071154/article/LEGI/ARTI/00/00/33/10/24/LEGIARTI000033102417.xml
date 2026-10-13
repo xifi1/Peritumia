@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033102417</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/10/24/LEGIARTI000033102417.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D46</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-09-09</DATE_DEBUT>
+<DATE_FIN>2019-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2009-01-01" id="LEGISCTA000019933279">Livre II</TITRE_TM>
+<TITRE_TM debut="2009-01-01" fin="2999-01-01" id="LEGISCTA000020056442">Livre II : Des juridictions de jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-01-01" fin="2016-09-09" id="LEGISCTA000020056438">Titre II</TITRE_TM>
+<TITRE_TM debut="2016-09-09" fin="2999-01-01" id="LEGISCTA000033102421">Titre II : Du jugement des délits</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-09-09" fin="2999-01-01" id="LEGISCTA000033101733">Chapitre II :  De l'appel</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-03-02" etat="MODIFIE" fin="1998-12-29" id="LEGIARTI000006514916" num="D46" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-12-29" etat="MODIFIE" fin="2001-06-03" id="LEGIARTI000006514917" num="D46" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-06-03" etat="MODIFIE" fin="2008-01-01" id="LEGIARTI000006514918" num="D46" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2008-01-01" etat="TRANSFERE" fin="2016-09-09" id="LEGIARTI000017784978" num="D46" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-09-09" etat="MODIFIE" fin="2019-06-01" id="LEGIARTI000033102417" num="D46" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-01" etat="MODIFIE" fin="2020-03-24" id="LEGIARTI000038568537" num="D46" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-03-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041539282" num="D46" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La déclaration d'appel formée par une personne détenue en application de l'article 503 est transmise le jour même ou le premier jour ouvrable suivant par le chef de l'établissement pénitentiaire au greffe de la juridiction qui a rendu la décision attaquée. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033101027" datesignatexte="2016-09-07" id="LEGIARTI000033101400" naturetexte="DECRET" nortexte="JUSD1620366D" num="8" numtexte="2016-1202" sens="cible" typelien="MODIFIE">Décret n°2016-1202 du 7 septembre 2016 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006514913" naturetexte="CODE" nortexte="" num="D45" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D45</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000033102413" naturetexte="CODE" nortexte="" num="D45-1" numtexte="" sens="source" typelien="CONCORDE">Code de procédure pénale - art. D45-1 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000041539278" naturetexte="CODE" nortexte="" num="D45-26" numtexte="" sens="source" typelien="CONCORDE">Code de procédure pénale - art. D45-26 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

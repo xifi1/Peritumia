@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030239047</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/23/90/LEGIARTI000030239047.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-02-16</DATE_DEBUT>
+<DATE_FIN>2016-10-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000848756" date_publi="1955-10-27" date_signature="1955-10-22" ministere="" nature="DECRET" nor="" num="55-1397" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 55-1397 du 22 octobre 1955" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000848756">Décret n° 55-1397 du 22 octobre 1955 instituant la carte nationale d'identité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°55-1397 du 22 octobre 1955" debut="1999-11-30" fin="2999-01-01" id_txt="LEGITEXT000006060725">Décret n°55-1397 du 22 octobre 1955 instituant la carte nationale d'identité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1999-11-30" fin="2021-03-15" id="LEGISCTA000006096442">Titre II : Dispositions relatives aux cartes nationales d'identité sécurisées</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-11-30" etat="MODIFIE" fin="2007-03-23" id="LEGIARTI000006541048" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-23" etat="MODIFIE" fin="2014-01-01" id="LEGIARTI000006541049" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2015-02-16" id="LEGIARTI000028350893" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-02-16" etat="ABROGE" fin="2016-10-31" id="LEGIARTI000030239047" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les données à caractère personnel contenues dans le système de gestion informatisée ne peuvent faire l'objet d'aucune interconnexion avec un autre fichier ni d'aucune cession à des tiers.</p>
+<p>Le système de gestion informatisée transmet au système d'information Schengen les informations relatives aux numéros des cartes nationales d'identité perdues, volées ou invalidées et au pays émetteur de ces titres.</p>
+<p>La lecture de la carte nationale d'identité à l'aide de procédés optiques ne peut être utilisée pour accéder à tout autre fichier ou pour y mettre en mémoire des informations mentionnées sur la carte. Toutefois, la lecture à l'aide de procédés optiques peut être utilisée pour :</p>
+<p>1° L'accès au système de gestion informatisée dans les conditions prévues à l'article 10 ;</p>
+<p>2° La consultation du fichier des personnes recherchées et du fichier des cartes perdues ou volées par les fonctionnaires de la police nationale ou les militaires de la gendarmerie nationale ayant la qualité d'officier ou d'agent de police judiciaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000848756" datesignatexte="1955-10-22" id="LEGIARTI000030767578" naturetexte="DECRET" nortexte="" num="10" numtexte="55-1397" sens="source" typelien="CITATION">Décret n°55-1397 du 22 octobre 1955 - art. 10 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000313115" datesignatexte="1987-03-19" id="LEGIARTI000006531474" naturetexte="DECRET" nortexte="INTD8700076D" num="8" numtexte="87-178" sens="source" typelien="CONCORDANCE">Décret n°87-178 du 19 mars 1987 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000030236445" datesignatexte="2015-02-13" id="LEGIARTI000030238364" naturetexte="DECRET" nortexte="INTD1500489D" num="1" numtexte="2015-174" sens="cible" typelien="MODIFIE">DÉCRET n°2015-174 du 13 février 2015 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000033318345" datesignatexte="2016-10-28" id="LEGIARTI000033326510" naturetexte="DECRET" nortexte="INTD1619701D" num="19" numtexte="2016-1460" sens="cible" typelien="ABROGE">Décret n°2016-1460 du 28 octobre 2016 - art. 19</LIEN>
+</LIENS>
+</ARTICLE>

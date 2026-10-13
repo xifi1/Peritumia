@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024817400</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/81/74/LEGIARTI000024817400.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024813713" date_publi="2011-11-19" date_signature="2011-10-28" ministere="Ministère du travail, de l'emploi et de la santé" nature="ARRETE" nor="ETSN1131364A" num="" num_parution_jo="0268">
+<TITRE_TXT c_titre_court="Arrêté du 28 octobre 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024813713">Arrêté du 28 octobre 2011 relatif à la mise en place d'un traitement automatisé pour la mise en œuvre de l'organisation des élections professionnelles, par vote électronique à distance par internet, des représentants élus des praticiens hospitaliers à chaque section de la commission statutaire nationale et à chaque section du conseil de discipline</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 octobre 2011" debut="2011-11-20" fin="2999-01-01" id_txt="LEGITEXT000024817380">Arrêté du 28 octobre 2011 relatif à la mise en place d'un traitement automatisé pour la mise en œuvre de l'organisation des élections professionnelles, par vote électronique à distance par internet, des représentants élus des praticiens hospitaliers à chaque section de la commission statutaire nationale et à chaque section du conseil de discipline</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-11-20" fin="2999-01-01" id="LEGISCTA000024817387">Chapitre III : Les expertises</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-11-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024817400" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024813727" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'expertise initiale du logiciel de vote porte notamment sur les points suivants :<br/> ― le code source du logiciel, y compris dans le cas de l'utilisation d'un logiciel libre ;<br/> ― les mécanismes de scellement utilisés aux différentes étapes du scrutin ;<br/> ― le système informatique sur lequel le vote va se dérouler, et notamment le fait que le scrutin se déroule sur un système isolé ;<br/> ― les échanges réseau ;<br/> ― les mécanismes de chiffrement utilisé, notamment pour le chiffrement du bulletin de vote sur le poste de l'électeur ;<br/> ― le système de vote, son installation (locaux, environnement technique), son dispositif de secours et son paramétrage ainsi que sur le dispositif de scellement.<br/> Le code source du système est accessible à l'expert.<br/> A l'issue de cette expertise, un rapport d'expertise initiale est remis au Centre national de gestion qui le transmet à la Commission nationale de l'informatique et des libertés.<br/> L'expert vérifie la conformité des développements ou modifications du système de vote dans les conditions prévues au chapitre II. Il s'agit des expertises supplémentaires.<br/> Avec l'accord du comité technique d'organisation des élections, sur demande de ce dernier ou du bureau de vote, l'expert réalise des contrôles complémentaires qui portent notamment sur :<br/> ― la vérification des urnes avant l'ouverture des scrutins ;<br/> ― les scellements du système avant, pendant et après les scrutins, pour vérifier leur intégrité ;<br/> ― les conditions de remise et de conservation des clés de déchiffrement ;<br/> ― la sécurité du dispositif (matériels et système de vote) pendant la durée des opérations électorales et jusqu'à la destruction des données ;<br/> ― le respect de l'intégrité de la liste des électeurs ;<br/> ― la conformité des données de la liste d'émargement avec les données de la liste des électeurs ;<br/> ― la confirmation que les urnes dépouillées sont bien celles contenant les votes des électeurs et qu'elles ne contiennent que ces votes ;<br/> ― la confirmation qu'aucun dépouillement partiel n'a été effectué durant les scrutins ;<br/> ― l'analyse du rapport des incidents d'exploitation fourni par le prestataire de services ;<br/> ― le contrôle du dépouillement par les clés de déchiffrement ;<br/> ― le respect de la sécurité de la conservation des données après le vote.<br/> Dans tous les cas, l'expertise établit que :<br/> ― l'anonymat du vote est garanti par la mise en œuvre de procédés rendant impossible l'établissement d'un lien entre le nom de l'électeur et l'expression de son vote. Il en résulte que la gestion du fichier des votes et celle de la liste d'émargement sont réalisées sur des systèmes informatiques distincts, dédiés et isolés par des dispositifs appropriés. Ces fichiers font l'objet de mesures de chiffrement selon un algorithme réputé fort ;<br/> ― le système de vote électronique fait l'objet d'un scellement permettant de garantir que toute intervention ou modification effectuée sur le paramétrage du système de vote est détectée et tracée ;<br/> ― le prestataire ou l'hébergeur du système de vote met en œuvre toutes les mesures physiques et logistiques au niveau des serveurs du dispositif afin de garantir la sécurité et la confidentialité des données traitées, notamment contre les intrusions extérieures. Les algorithmes et les fonctions de chiffrement doivent être publics et réputés forts ;<br/> ― le système de vote électronique comporte un dispositif de secours susceptible de prendre le relais du système principal en cas de panne de celui-ci ou d'indisponibilité de la connexion permettant de l'atteindre et qui offre les mêmes garanties et les mêmes caractéristiques que le système principal.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

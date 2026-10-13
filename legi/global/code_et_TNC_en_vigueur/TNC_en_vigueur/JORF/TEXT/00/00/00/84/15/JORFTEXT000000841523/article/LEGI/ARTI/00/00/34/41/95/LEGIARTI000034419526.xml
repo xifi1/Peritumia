@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034419526</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/41/95/LEGIARTI000034419526.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>210.18</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-04-07</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-06-12" fin="2999-01-01" id="LEGISCTA000027537105">Division 210 : Jaugeage maritime </TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-06-12" fin="2999-01-01" id="LEGISCTA000027537139">Chapitre III : Jaugeage national &#13;
+&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-06-12" etat="MODIFIE" fin="2017-04-07" id="LEGIARTI000027537147" num="210.18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-04-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034419526" num="210.18" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Calcul de la jauge brute.</p>
+<p align="left">1. Navires de pêche d'une longueur hors tout égale ou supérieure à 15 mètres et autres navires de longueur de référence supérieure ou égale à 24 mètres.</p>
+<p align="left">La jauge brute des navires d'une longueur hors tout égale ou supérieure à 15 mètres est calculée conformément aux dispositions du chapitre II de la présente division.</p>
+<p align="left">Toutefois, la jauge brute (GT) ainsi calculée s'exprime avec deux décimales, la deuxième étant augmentée d'une unité si la troisième est supérieure ou égale à cinq.</p>
+<p align="left">2. Navires de pêche d'une longueur hors tout inférieure à 15 mètres et autres navires de longueur de référence supérieure ou égale à 24 mètres.</p>
+<p align="left">La jauge brute (GT) des navires d'une longueur hors tout inférieure à 15 mètres est calculée selon la formule suivante :</p>
+<p align="left">GT = K1. V,</p>
+<p align="left">Dans laquelle K1 = 0,2 + 0,02. log10V ;</p>
+<p align="left">et V = a1. (L. B. T),</p>
+<p align="left">et où :</p>
+<p align="left">L est la longueur hors tout du navire ;</p>
+<p align="left">B est la largeur du navire ;</p>
+<p align="left">T est le creux du navire ;</p>
+<p align="left">a1 = 0,5194 + 0,0145. L.</p>
+<p align="left">La valeur du facteur a1 doit être ramenée à 0,6 lorsque son calcul conduit à une valeur inférieure.</p>
+<p align="left">Pour les navires multicoque, le volume V entrant dans le calcul de GT correspond à la somme des volumes de chaque coque et de l'entre-coque calculés selon la même formule.</p>
+<p align="left">La jauge brute (GT) s'exprime avec deux décimales, la deuxième étant augmentée d'une unité si la troisième est supérieure ou égale à cinq.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034371822" datesignatexte="2017-03-27" id="LEGIARTI000034372465" naturetexte="ARRETE" nortexte="DEVT1708571A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 27 mars 2017 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

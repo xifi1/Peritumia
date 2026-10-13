@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006611412</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X133R01BXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/14/LEGIARTI000006611412.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R133-1-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-03-28</DATE_DEBUT>
+<DATE_FIN>2003-10-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121948">Livre Ier : Régime forestier.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138715">Titre III : Forêts et terrains à boiser du domaine de l'Etat.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006152886">Chapitre III : Aménagement et assiette des coupes.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-03-28" etat="ABROGE" fin="2003-10-03" id="LEGIARTI000006611412" num="R133-1-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-04-20" etat="MODIFIE" fin="2006-07-14" id="LEGIARTI000006611413" num="R*133-1-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-07-14" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006611414" num="R133-1-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'arrêté d'aménagement fixe, pour les zones qui le nécessitent, la réglementation opposable au public des activités susceptibles de compromettre la réalisation de l'aménagement.<br/>
+<br/>   Les préfets des départements et les maires des communes de situation des zones concernées sont préalablement consultés sur le projet de réglementation.<br/>
+<br/>   Faute d'avis donné dans un délai de trois mois il est passé outre.<br/>
+<br/>   La réglementation opposable au public est portée à sa connaissance par sa publication au recueil des actes administratifs de la préfecture du ou des départements de situation de la forêt et par affichage en mairie de toutes les communes intéressées.<br/>
+<br/>   Toute infraction à la réglementation prévue ci-dessus est punie de la peine d'amende prévue pour les contraventions de la 4e classe.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret 79-114 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000362519" datesignatexte="1993-03-27" id="LEGIARTI000006614004" naturetexte="DECRET" nortexte="AGRR9300413D" num="4" numtexte="93-604" sens="source" typelien="CREATION">Décret n°93-604 du 27 mars 1993 - art. 4 () JORF 28 mars 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000415889" datesignatexte="2003-09-30" id="LEGIARTI000006224222" naturetexte="DECRET" nortexte="AGRF0301551D" num="1" numtexte="2003-941" sens="source" typelien="ABROGATION">Décret n°2003-941 du 30 septembre 2003 - art. 1 () JORF 3 octobre 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517387" naturetexte="CODE" nortexte="" num="R48-1" numtexte="" sens="cible" typelien="CITATION">CODE DE PROCEDURE PENALE - art. R48-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000025799783" naturetexte="CODE" nortexte="" num="D143-1" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. D143-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006611783" naturetexte="CODE" nortexte="" num="R*143-1" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R*143-1 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000024751845" naturetexte="CODE" nortexte="" num="R133-1" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R133-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612327" naturetexte="CODE" nortexte="" num="R222-1" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R222-1 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028824371</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/82/43/LEGIARTI000028824371.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5.03</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-21</DATE_DEBUT>
+<DATE_FIN>2013-11-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020413946" date_publi="2009-03-20" date_signature="2008-12-30" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVT0828761A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020413946">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-11-11" fin="2018-12-07" id_txt="LEGITEXT000021248962">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-03-21" fin="2009-11-11" id_txt="LEGITEXT000020414683">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685169">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2013-11-09" id="LEGISCTA000028775682">Annexe 3 : Prescriptions applicables aux feux de signalisation, aux installations radar et aux indicateurs de vitesse de giration</TITRE_TM>
+<TITRE_TM debut="2013-11-09" fin="2018-12-07" id="LEGISCTA000028884605">Annexe 3 : Prescriptions applicables aux équipements radar et aux indicateurs de vitesse de giration</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2013-11-09" id="LEGISCTA000028821531">Partie III : Prescriptions minimales et conditions d'essais relatives aux appareils radar de navigation pour la navigation intérieure</TITRE_TM>
+<TITRE_TM debut="2013-11-09" fin="2018-12-07" id="LEGISCTA000028889513">Partie III : Prescriptions relatives au montage et au contrôle de fonctionnement d'équipements radar et d'indicateurs de vitesse de giration utilisés à bord des bateaux de la navigation intérieure</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2013-11-09" id="LEGISCTA000028824355">Chapitre  5 : Conditions et procédure d'essai des appareils radar</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-21" etat="ABROGE" fin="2013-11-09" id="LEGIARTI000028824371" num="5.03" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Procédure d'essai des appareils radar</p>
+<p align="left">1. Le polygone de mesure pour les essais des appareils radar doit être aménagé sur un plan d'eau aussi calme que possible d'au moins 1,5 km de longueur et de 0,3 km de largeur ou sur un terrain à qualité de réflexion équivalente.</p>
+<p align="left">2. Par réflecteur standard, on entend un réflecteur radar qui, pour une longueur d'onde de 3,2 cm, présente une surface de diffusion équivalente de 10 m<sup>2</sup>.</p>
+<p align="left">Le calcul de la surface de diffusion équivalente (sigma) d'un réflecteur radar en forme de trièdre à faces triangulaires pour une fréquence de 9 GHz (3,2 cm) s'effectue selon la formule suivante :</p>
+<p align="center">φ = 4 . π . a<sup>4</sup>/ 3 . 0,032<sup>2</sup>
+</p>
+<p align="left">a = longueur d'arête en m</p>
+<p align="left">Pour les réflecteurs standard à surfaces triangulaires, la longueur d'arête a est de 0,222 m.</p>
+<p align="left">Les dimensions fixées pour les réflecteurs utilisés pour la mesure de la portée et des pouvoirs discriminateurs avec une longueur d'onde de 3,2 cm seront les mêmes lorsque le radar à contrôler fonctionne sur une autre longueur d'onde que 3,2 cm.</p>
+<p align="left">3. Un réflecteur standard doit être placé à chacune des distances de 15 m, 30 m, 45 m, 60 m, 85 m, 300 m, 800 m, 1170 m, 1185 m et 1200 m par rapport à l'emplacement de l'antenne. À côté du réflecteur standard à 85 m sont placés, des deux côtés, à une distance de 5 m perpendiculairement au gisement, des réflecteurs standard.</p>
+<p align="left">À côté du réflecteur standard à 300 m est placé, à une distance de 18 m perpendiculairement au gisement, un réflecteur d'une surface de diffusion équivalente de 300 m<sup>2</sup>.</p>
+<p align="left">D'autres réflecteurs d'une surface de diffusion équivalente de 1 m<sup>2</sup> et 1000 m<sup>2</sup> sont placés à des angles de 15 degrés l'un par rapport à l'autre à la même distance de 300 m par rapport à l'antenne.</p>
+<p align="left">À côté du réflecteur standard à 1200 m sont placés, des deux côtés, à une distance de 30 m perpendiculairement au gisement, des réflecteurs standards et un réflecteur d'une surface de diffusion équivalente de 1 m<sup>2</sup>.</p>
+<p align="left">4. L'installation de radar doit être réglée à la meilleure qualité d'image. L'amplification doit être réglée de manière qu'immédiatement au-delà de la portée efficace du système d'atténuation aucun clapotis ne soit perceptible.</p>
+<p align="left">Le dispositif d'atténuation de l'écho des vagues (STC) doit être réglé au minimum et le dispositif d'atténuation de l'écho de la pluie (FTC) doit être mis hors service. Tous les organes de commande ayant une influence sur la qualité de l'image ne doivent plus être manipulés pendant la durée de l'essai avec une hauteur déterminée de l'antenne et doivent être fixés de manière appropriée.</p>
+<p align="left">5. L'antenne doit être placée à n'importe quelle hauteur comprise entre 5 et 10 m au-dessus du plan d'eau ou de la surface du terrain. Les réflecteurs doivent être placés à une hauteur telle au-dessus du plan d'eau ou du terrain que leur réflexion effective corresponde à la valeur indiquée au paragraphe 2.</p>
+<p align="left">6. Tous les réflecteurs placés à l'intérieur du domaine choisi doivent, pour toutes les portées jusqu'à 1200 m inclus, être clairement représentés sur l'écran comme des objectifs distincts, indépendamment de la situation du polygone de mesure par rapport à la ligne de foi.</p>
+<p align="left">Les signaux des balises à réponse radar visées à l'article 3.11 doivent être représentés sans perturbations.</p>
+<p align="left">Il doit être satisfait à toutes les exigences des présentes prescriptions pour toute hauteur de l'antenne comprise entre 5 et 10 m, étant entendu que seuls les réglages des organes de commande éventuellement nécessaires sont autorisés.</p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028169885" datesignatexte="2013-10-22" id="LEGIARTI000028170265" naturetexte="ARRETE" nortexte="TRAT1325191A" num="Annexe 4" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 22 octobre 2013 - art.  annexe 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

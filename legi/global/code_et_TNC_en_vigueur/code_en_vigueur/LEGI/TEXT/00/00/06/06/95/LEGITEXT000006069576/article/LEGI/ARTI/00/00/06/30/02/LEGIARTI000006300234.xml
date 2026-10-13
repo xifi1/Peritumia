@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006300234</ID>
+<ANCIEN_ID>FAAEXXXXXXX0004BAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/02/LEGIARTI000006300234.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4 O</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1992-11-11</DATE_DEBUT>
+<DATE_FIN>2016-10-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069576" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe IV, CGIANIV." debut="1975-12-31" fin="2999-01-01" id_txt="LEGITEXT000006069576">Code général des impôts, annexe IV</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-12-31" fin="2999-01-01" id="LEGISCTA000006084212">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-03-11" fin="2999-01-01" id="LEGISCTA000006114464">Première partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133783">Titre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006146900">Chapitre premier : Impôt sur le revenu</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162377">Section I bis : Bénéfice de l'exploitation agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-11-11" fin="2018-06-26" id="LEGISCTA000006179541">3° : Passage du régime du forfait à un régime de bénéfice réel</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1992-11-11" id="LEGIARTI000006300233" num="4 O" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1992-11-11" etat="ABROGE" fin="2016-10-23" id="LEGIARTI000006300234" num="4 O" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas de passage d'un exploitant agricole du régime du forfait à un régime d'imposition d'après le bénéfice réel, les produits de la viticulture en stock à la date de ce changement de régime sont évalués en appliquant au cours du jour du vin en vrac à la même date une décote calculée comme suit :</p>
+<p>1° Décote applicable aux vins :</p>
+<p>a) Vins provenant de la dernière récolte levée à la date du changement de régime : 0% ;</p>
+<p>b) Vins provenant de la deuxième et de la troisième récolte antérieure au changement de régime : 8% ;</p>
+<p>c) Vins provenant de la quatrième, de la cinquième et de la sixième récolte antérieure au changement de régime : 20% ;</p>
+<p>d) Vins provenant d'une récolte plus ancienne : 30%.</p>
+<p>2° Décote applicable aux eaux-de-vie :</p>
+<p>a) Eaux-de-vie provenant de la dernière récolte levée à la date du changement de régime : 0% ;</p>
+<p>b) Eaux-de-vie provenant de la deuxième et de la troisième récolte antérieure au changement de régime : 5% ;</p>
+<p>c) Eaux-de-vie provenant de la quatrième récolte antérieure au changement de régime : 10% ;</p>
+<p>d) Eaux-de-vie provenant de la cinquième récolte antérieure au changement de régime : 15% ;</p>
+<p>e)Eaux-de-vie provenant d'une récolte plus ancienne : 20%.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1992-11-04 art. 1 JORF 11 novembre 1992</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1993-09-24</LIEN>
+<LIEN cidtexte="JORFTEXT000033283955" datesignatexte="2016-10-20" id="LEGIARTI000033286987" naturetexte="DECRET" nortexte="ECFE1604891D" num="1" numtexte="2016-1415" sens="cible" typelien="ABROGE">Décret n°2016-1415 du 20 octobre 2016 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

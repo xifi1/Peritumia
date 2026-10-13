@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006228560</ID>
+<ANCIEN_ID>SRICCXXXXXX003AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/22/85/LEGIARTI000006228560.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-03-14</DATE_DEBUT>
+<DATE_FIN>2007-02-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000800592" date_publi="2004-02-11" date_signature="2003-12-31" ministere="MINISTERE DE LA SANTE, DE LA FAMILLE ET DES PERSONNES HANDICAPEES" nature="ARRETE" nor="SANH0420068A" num="" num_parution_jo="0035">
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000800592">Arrêté du 31 décembre 2003 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en médecine, chirurgie ou obstétrique et à la transmission d'informations issues de ce traitement dans les conditions définies à l'article L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2003" debut="2004-02-11" fin="2008-03-01" id_txt="LEGITEXT000005765351">Arrêté du 31 décembre 2003 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en médecine, chirurgie ou obstétrique et à la transmission d'informations issues de ce traitement dans les conditions définies à l'article L. 6113-8 du code de la santé publique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-02-11" etat="MODIFIE" fin="2006-03-14" id="LEGIARTI000006228559" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-14" etat="MODIFIE" fin="2007-02-28" id="LEGIARTI000006228560" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-02-28" etat="ABROGE" fin="2008-03-01" id="LEGIARTI000006228561" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002456096" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - Dans chaque unité médicale de médecine, chirurgie ou obstétrique, les catégories d'informations enregistrées dans le RUM sont les suivantes :<br/>
+<br/>   1. Informations relatives à l'identification des patients :<br/>
+<br/>   identifiants, correspondant à l'ensemble du séjour dans les unités de médecine, chirurgie ou obstétrique de l'établissement, que sont le numéro administratif local de séjour fourni par le service des admissions de l'établissement et le numéro de RSS défini au II de l'article 4 ci dessous ;<br/>
+<br/>   - sexe du patient ;<br/>
+<br/>   - type d'autorisation de l'unité médicale ;<br/>
+<br/>   - type d'autorisation des lits dédiés ; <br/>
+<br/>   - date de naissance du patient ;<br/>
+<br/>   - code postal du lieu de résidence du patient ou code du pays de résidence du patient.<br/>
+<br/>   2. Autres informations :<br/>
+<br/>   - numéro de l'établissement de santé dans le fichier national des établissements sanitaires et sociaux ;<br/>
+<br/>   - numéro de l'unité médicale (unité définie au gré de l'établissement pour les besoins du codage médical des séjours et conformément aux dispositions du II de l'article 1er) ;<br/>
+<br/>   - date et mode d'entrée dans l'unité ;<br/>
+<br/>   - date et mode de sortie de l'unité ;<br/>
+<br/>   - provenance/destination (si le mode d'entrée/sortie le nécessite) ;<br/>
+<br/>   - nombre de séances ;<br/>
+<br/>   - diagnostics : diagnostic principal et, s'il y a lieu, diagnostics relié, associé(s) significatif(s) ;<br/>
+<br/>   - données associées documentaires, s'il y a lieu ;<br/>
+<br/>   - actes médicaux réalisés au cours du séjour, dont les actes nécessaires au groupage du séjour (affectation du séjour à un groupe homogène de malades, ou GHM) ;<br/>
+<br/>   - pour chaque acte mentionné, nombre d'occurrences ;<br/>
+<br/>   - poids à l'entrée dans l'unité médicale pour les nouveau-nés ;<br/>
+<br/>   - indice de gravité simplifié : pour les patients faisant l'objet de soins de réanimation, de soins intensifs ou de surveillance continue.<br/>
+<br/>   Ces informations doivent être conformes au contenu du dossier du patient.<br/>
+<br/>   II. - Par exception au I.1 ci-dessus, si la personne a été soignée sous le couvert de l'anonymat, les informations d'identité sont limitées à l'année de naissance, au sexe et numéro d'hospitalisation.<br/>
+<br/>   III. - Par exception au I.2 ci-dessus, pour les traitements de nature itérative constitués chacun d'une série de séances semblables concernant le même malade, il peut être fait un RSS unique pour plusieurs séances réalisées dans le même trimestre civil. Dans ce cas, la date d'entrée portée sur le RSS correspond à la première séance et la date de sortie à la dernière séance de la période considérée.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2003-12-31 art. 4, art. 1</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2006-02-28 art. 1 III JORF 14 mars 2006</LIEN>
+</LIENS>
+</ARTICLE>

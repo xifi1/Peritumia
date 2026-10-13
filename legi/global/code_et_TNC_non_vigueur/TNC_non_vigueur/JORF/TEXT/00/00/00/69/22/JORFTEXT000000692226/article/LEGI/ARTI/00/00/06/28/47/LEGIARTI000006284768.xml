@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006284768</ID>
+<ANCIEN_ID>ARECMXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/47/LEGIARTI000006284768.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>unique</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1966-06-10</DATE_DEBUT>
+<DATE_FIN>2022-02-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000692226" date_publi="1966-06-10" date_signature="1966-06-09" ministere="" nature="LOI" nor="" num="66-360" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°66-360 du 9 juin 1966" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000692226">Loi n°66-360 du 9 juin 1966 EXTENSION AUX TOM DE L'ART. 23 DU CODE PENAL TEL QU'IL A ETE COMPLETE PAR LA LOI 65423 DU 04-06-1965</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 66-360 du 9 juin 1966" debut="1966-06-10" fin="2022-02-16" id_txt="LEGITEXT000006068270">Loi n° 66-360 du 9 juin 1966 étendant aux territoires d'outre-mer l'application des dispositions de l'article 23 du code pénal (1).</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1966-06-10" etat="ABROGE" fin="2022-02-16" id="LEGIARTI000006284768" num="unique" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dispositions prévues à l'article 23 du code pénal, tel qu'il a été complété par la loi n° 65-423 du 4 juin 1965, sont applicables dans les territoires d'outre-mer.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320172" datesignatexte="1965-06-04" id="JORFTEXT000000320172" naturetexte="LOI" nortexte="" num="" numtexte="65-423" sens="source" typelien="CITATION">Loi n°65-423 du 4 juin 1965</LIEN>
+<LIEN cidtexte="JORFTEXT000045167534" datesignatexte="2022-02-14" id="LEGIARTI000045168380" naturetexte="LOI" nortexte="TFPX2117307L" num="unique" numtexte="2022-171" sens="cible" typelien="ABROGE">LOI n°2022-171 du 14 février 2022 - art. unique (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGITEXT000006070719" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code pénal</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGITEXT000006070719" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code pénal 23</LIEN>
+</LIENS>
+</ARTICLE>

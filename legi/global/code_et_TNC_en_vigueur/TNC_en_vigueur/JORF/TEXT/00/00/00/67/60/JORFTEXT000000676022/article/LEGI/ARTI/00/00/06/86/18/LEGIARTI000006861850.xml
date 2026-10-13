@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861850</ID>
+<ANCIEN_ID>UPIIGXXXXXX014AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/18/LEGIARTI000006861850.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1979-08-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000676022" date_publi="1979-08-18" date_signature="1979-07-03" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 juillet 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000676022">Arrêté du 3 juillet 1979 GENERAL DE MESURE RELATIF AU BRUIT AERIEN EMIS PAR LES MATERIELS ET ENGINS DE CHANTIER</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 juillet 1979" debut="1979-08-18" fin="2999-01-01" id_txt="LEGITEXT000006074524">Arrêté du 3 juillet 1979 fixant le code général de mesure relatif au bruit aérien émis par les matériels et engins de chantier.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-08-18" fin="2999-01-01" id="LEGISCTA000006110146">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-08-18" fin="2999-01-01" id="LEGISCTA000021064645">Annexe I</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1979-08-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006861850" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">
+<b>11. Méthode de calcul du niveau moyen correspondant à la moyenne quadratique de différentes pressions acoustiques</b>. </p>
+<br/>
+<br/>
+<p>   Pour établir le niveau moyen correspondant à la moyenne quadratique des différentes pressions acoustiques résultant soit d'une série de mesures faites en un seul point (moyenne temporelle), soit d'une série de mesures faites en différents points situés sur la surface de mesure (moyenne spatiale), on peut appliquer la formule suivante :</p>
+<br/>
+<br/>
+<p>   [(formule non reproduite ; voir JONC 18 août 1979 page 7143)].</p>
+<br/>
+<br/>
+<p>   où</p>
+<br/>
+<br/>
+<p>   Lp delta 1 est le niveau de pression acoustique de la mesure de rang 1 ;</p>
+<br/>
+<br/>
+<p>   Lp delta 0 est le niveau de pression acoustique auxiliaire pour simplifier le calcul (par exemple la plus petite valeur des Lp delta 1) ;</p>
+<br/>
+<br/>
+<p>   g1 est la quantité auxiliaire pour la mesure de rang 1 ;</p>
+<br/>
+<br/>
+<p>   g1 = 10 puissance 0,1 (LpA1-LpAO)</p>
+<br/>
+<br/>
+<p>   [(formule non reproduite ; voir JONC 18 août 1979 page 7143)]</p>
+<br/>
+<br/>
+<p>   On appelera delta L la quantité delta L = LpA1 - LpA0.</p>
+<br/>
+<br/>
+<p>   Le tableau III donne les valeurs de g pour différentes valeurs de delta L.[Tableau non reproduit].</p>
+<p>   [(Figures suivantes non reproduites, voir JONC 18 août 1979, page 7143)]</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000500110" datesignatexte="1969-04-18" id="JORFTEXT000000500110" naturetexte="DECRET" nortexte="" num="" numtexte="69-380" sens="source" typelien="TXT_SOURCE">Décret 69-380 1969-04-18</LIEN>
+</LIENS>
+</ARTICLE>

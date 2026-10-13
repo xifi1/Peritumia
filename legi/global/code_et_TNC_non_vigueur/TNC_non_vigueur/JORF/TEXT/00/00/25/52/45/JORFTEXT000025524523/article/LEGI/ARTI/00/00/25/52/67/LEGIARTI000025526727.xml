@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025526727</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/52/67/LEGIARTI000025526727.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-03-18</DATE_DEBUT>
+<DATE_FIN>2014-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025524523" date_publi="2012-03-17" date_signature="2012-03-07" ministere="Ministère du budget, des comptes publics et de la réforme de l'Etat" nature="ARRETE" nor="BCRS1202087A" num="" num_parution_jo="0066">
+<TITRE_TXT c_titre_court="Arrêté du 7 mars 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025524523">Arrêté du 7 mars 2012 relatif au taux de la cotisation d'allocations familiales du personnel des industries électriques et gazières</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 mars 2012" debut="2012-03-18" fin="2014-01-01" id_txt="LEGITEXT000025526723">Arrêté du 7 mars 2012 relatif au taux de la cotisation d'allocations familiales du personnel des industries électriques et gazières</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-03-18" etat="ABROGE" fin="2014-01-01" id="LEGIARTI000025526727" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025524526" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le taux de la cotisation d'allocations familiales due par les entreprises mentionnées à l'article D. 212-4 du code de la sécurité sociale est fixé à 5,20 % pour les rémunérations versées jusqu'à la date du transfert aux caisses d'allocations familiales du service des prestations prévue par les conventions mentionnées au II de l'article 7 de l'ordonnance du 24 janvier 1996 susvisée, et au plus tard jusqu'au 1er janvier 2013 pour les employeurs des salariés relevant du statut des industries électriques et gazières.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000190293" datesignatexte="1996-01-24" id="LEGIARTI000006759780" naturetexte="ORDONNANCE" nortexte="TASX9500195R" num="7" numtexte="96-51" sens="source" typelien="CITATION">Ordonnance n° 96-51 du 24 janvier 1996 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000028408343" datesignatexte="2013-12-27" id="LEGIARTI000028435521" naturetexte="ARRETE" nortexte="BUDS1331381A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 décembre 2013 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006735977" naturetexte="CODE" nortexte="" num="D212-4" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. D212-4</LIEN>
+</LIENS>
+</ARTICLE>

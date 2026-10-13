@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861085</ID>
+<ANCIEN_ID>UPIEHXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/10/LEGIARTI000006861085.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1976-03-19</DATE_DEBUT>
+<DATE_FIN>2004-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074439" date_publi="2999-01-01" date_signature="1974-02-26" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 26 février 1974" debut="1974-03-18" fin="2004-07-26" id_txt="LEGITEXT000006074439">Arrêté du 26 février 1974 fixant les règles techniques et de sécurité applicables au stockage et à l'utilisation de produits pétroliers dans les lieux non visés par la législation des établissements dangereux, insalubres ou incommodes et de la réglementation des établissements recevant du public - Annexe A.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1974-03-18" fin="2004-07-26" id="LEGISCTA000006110089">Règles de construction et d'essais des différents types de réservoirs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-03-22" fin="2004-07-26" id="LEGISCTA000006130033">Réservoirs fermés métalliques à simple paroi de type "ordinaire".</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1974-03-22" etat="MODIFIE" fin="1976-03-19" id="LEGIARTI000049236869" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-03-19" etat="ABROGE" fin="2004-07-26" id="LEGIARTI000006861085" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les réservoirs fermés métalliques à simple paroi de type "ordinaire" ont la forme d'un cylindre de section circulaire avec des fonds bombés et sont généralement installés en position horizontale. Ils doivent être conformes à la norme française NF M 88515 à laquelle doit se substituer la norme française NF M 88512 lorsque celle-ci sera homologuée.<br/>
+<br/>   La résistance et l'étanchéité de chaque réservoir doivent être vérifiées par le constructeur sous une pression hydraulique de 3 bars. Pour cet essai, l'épreuve pneumatique n'est pas admise.<br/>
+<br/>   L'essai ne doit provoquer en aucune partie du réservoir de déformation permanente appréciable ni susceptible d'en altérer la résistance.<br/>
+<br/>  Le réservoir doit être protégé contre la corrosion externe au moyen d'un revêtement. Ce revêtement doit être vérifié soit au peigne électrique sous une tension minimale de 2500 volts, soit par tout autre moyen équivalent reconnu par le ministre chargé des carburants, après avis du comité technique de l'utilisation des produits pétroliers.<br/>
+<br/>   Après la mise en place du réservoir chez l'utilisateur, il appartient à l'installateur de s'assurer qu'aucune partie de la couche protectrice n'a été endommagée à charge par cette entreprise de remédier à tous défauts de protection facilement contrôlables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Arrêté 1968-03-21</LIEN>
+<LIEN cidtexte="JORFTEXT000000673018" datesignatexte="1962-11-07" id="JORFTEXT000000673018" naturetexte="DECRET" nortexte="" num="" numtexte="62-1297" sens="source" typelien="TXT_SOURCE">Décret 62-1297 1962-11-07</LIEN>
+<LIEN cidtexte="JORFTEXT000000308581" datesignatexte="1976-03-03" id="LEGIARTI000049134385" naturetexte="ARRETE" nortexte="" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 mars 1976 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000437731" datesignatexte="2004-07-01" id="LEGIARTI000020342736" naturetexte="ARRETE" nortexte="INDI0403209A" num="34" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 1 juillet 2004 - art. 34</LIEN>
+</LIENS>
+</ARTICLE>

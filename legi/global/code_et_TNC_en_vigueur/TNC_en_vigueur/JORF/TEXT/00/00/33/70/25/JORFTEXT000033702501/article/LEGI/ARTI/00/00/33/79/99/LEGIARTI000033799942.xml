@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033799942</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/79/99/LEGIARTI000033799942.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-12-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033702501" date_publi="2016-12-28" date_signature="2016-12-15" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVP1636784A" num="" num_parution_jo="0301">
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033702501">Arrêté du 15 décembre 2016 modifiant l'arrêté du 5 mars 2014 définissant les modalités d'application du chapitre V du titre V du livre V du code de l'environnement et portant règlement de la sécurité des canalisations de transport de gaz naturel ou assimilé, d'hydrocarbures et de produits chimiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 2016" debut="2016-12-29" fin="2999-01-01" id_txt="LEGITEXT000033799891">Arrêté du 15 décembre 2016 modifiant l'arrêté du 5 mars 2014 définissant les modalités d'application du chapitre V du titre V du livre V du code de l'environnement et portant règlement de la sécurité des canalisations de transport de gaz naturel ou assimilé, d'hydrocarbures et de produits chimiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-12-29" fin="2999-01-01" id="LEGISCTA000033799911">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033799942" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033702570" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Dans les cas mentionnés au § B-1 comme au § B-2 ci-dessus, le transporteur doit fournir pour chacune des communes concernées par la modification prévue (y compris les communes touchées par les SUP modifiées sans être traversées par les éventuels tronçons modifiés) les données géométriques et attributaires mentionnées au § A mises à jour en tenant compte de la modification prévue. Si le transporteur communique, lors de la mise à jour, un extrait SIG portant sur un territoire plus grand que celui concerné par des modifications effectives (autrement dit s'il communique des données sur des communes dans lesquelles aucune modification n'est intervenue), il y joint la liste de toutes les communes concernées par au moins une modification de données parmi celles figurant dans la présente annexe. Pour faciliter le travail de prise en compte des modifications, les transporteurs sont invités autant que possible à fournir, lors de chaque mise à jour, les données SIG de l'ensemble de leur réseau, plutôt que des extraits géographiques, en y joignant la liste des communes concernées par au moins une modification. Dans le cas d'un transporteur non soumis à SIG et non doté d'un SIG, les données relatives aux modifications éventuelles sont fournies sous la même forme que l'envoi initial, conformément au § A-1-b.<br/>S'agissant du cas particulier des canalisations ou tronçons nouveaux, qui nécessitent un arrêté préfectoral de servitudes à l'issue de la procédure d'autorisation, les transporteurs sont invités, autant que possible, à les fournir, sans attendre le délai réglementaire de un an, dans le fichier global du SIG du réseau concerné.</p>
+<p class="note">
+<br/>(1) Rubrique obligatoire dans le cas d'une canalisation nouvelle ou modifiée après le 31 décembre 2015 (mentionner la date prévisionnelle de la pose effective lorsque celle-ci n'a pas encore eu lieu)</p>
+<p class="note">
+<br/>(2) Si cette information n'est pas fournie, la précision du tracé sera considérée par défaut en classe de précision B (+/- 1,5m) pour l'ensemble du tracé de la canalisation</p>
+<p class="note">
+<br/>(3) Les données attributaires relatives aux SUP fournies par les transporteurs ne sont pas augmentées de l'incertitude de positionnement du tracé ; cette augmentation est effectuée par le service national de gestion des SUP uniquement sur la donnée vectorielle de localisation de la SUP 1 </p>
+<p class="note">
+<br/>(4) Les SUP 2 et 3 seront intégrées dans la base des SUP validées ainsi que dans les tableaux de largeurs de SUP inclus dans les arrêtés préfectoraux de SUP, mais elles ne seront pas représentées dans les cartographies annexées aux arrêtés préfectoraux de SUP.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

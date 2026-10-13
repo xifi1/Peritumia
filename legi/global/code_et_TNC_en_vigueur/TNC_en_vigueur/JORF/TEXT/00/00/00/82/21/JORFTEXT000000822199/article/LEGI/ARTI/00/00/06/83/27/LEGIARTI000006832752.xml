@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006832752</ID>
+<ANCIEN_ID>UCIUQXXXXXX093AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/83/27/LEGIARTI000006832752.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE IV</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>2007-05-17</DATE_DEBUT>
+<DATE_FIN>2018-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108615">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006128982">PRISE EN COMPTE DE LA RÉSISTANCE THERMIQUE ADDITIONNELLE D'UNE FERMETURE DANS LE CALCUL DE LA PERFORMANCE D'UNE PAROI VITRÉE.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2007-05-17" etat="TRANSFERE" fin="2018-01-01" id="LEGIARTI000006832752" num="ANNEXE IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La performance de l'ensemble composé d'une fenêtre et de sa fermeture est caractérisée par le coefficient U moyen jour-nuit, défini comme suivant :</p>
+<p>U<sub>jn</sub> = U<sub>w</sub> + U<sub>wf</sub>/2</p>
+<p>où</p>
+<p>Uw est le coefficient de la paroi vitrée nue, en W/(m2.K)</p>
+<p>Uwf est le coefficient de la paroi vitrée avec fermeture, en W/(m2.K), donnée par la relation :</p>
+<p>U<sub>wf</sub> =1/(1/U<sub>w</sub> + ΔR)</p>
+<p>Avec ΔR la résistance thermique additionnelle, en m2.K/W, apportée par la fermeture.</p>
+<p>Lorsque le rôle de la fermeture est pris en compte, l'exigence de l'article 7 s'exprime donc en Ujn plutôt qu'en Uw. Le coefficient Ujn, exprimé en watt par mètre carré.kelvin (W/m2.K), doit donc être inférieur ou égal à la valeur donnée dans le tableau suivant :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="269">
+<p align="center">TYPE DE BAIE</p>
+</td>
+<td valign="top" width="374">
+<p align="center">UJN MAXIMAL</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="269">
+<p>Ouvrants à menuiserie coulissante</p>
+</td>
+<td valign="top" width="374">
+<p align="center">2,6</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="269">
+<p>Autres cas</p>
+</td>
+<td valign="top" width="374">
+<p align="center">2,3, sauf pour les menuiseries métalliques jusqu'au 30 juin 2008 : 2,4.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>A défaut de valeur fournies par le fabricant, les valeurs de ΔR du tableau suivant peuvent être utilisées :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="387">
+<p align="center">FERMETURES</p>
+</td>
+<td valign="top" width="123">
+<p align="center">TYPE</p>
+</td>
+<td valign="top" width="132">
+<p align="center">ΔR</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="387">
+<p>Jalousie accordéon, fermeture à lames orientables, y compris les vénitiens extérieurs tout métal, volets battants ou persiennes avec ajours fixes</p>
+</td>
+<td valign="top" width="123">
+<p align="center">A</p>
+</td>
+<td valign="top" width="132">
+<p align="center">0,08</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="387">
+<p>Fermeture sans ajours en position déployée, volets roulants Alu</p>
+</td>
+<td valign="top" width="123">
+<p align="center">B</p>
+</td>
+<td valign="top" width="132">
+<p align="center">0,14</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="387">
+<p>Volet roulant PVC (e ≤ 12 mm), persienne coulissante ou volet battant PVC, volet battant bois, (e ≤ 22 mm)</p>
+</td>
+<td valign="top" width="123">
+<p align="center">C</p>
+</td>
+<td valign="top" width="132">
+<p align="center">0,19</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="387">
+<p>Persienne coulissante PVC et volet battant bois, (e &gt; 2 mm) - Volet roulant PVC (e &gt; 2 mm)</p>
+</td>
+<td valign="top" width="123">
+<p align="center">D</p>
+</td>
+<td valign="top" width="132">
+<p align="center">0,25</p>
+</td>
+</tr>
+</tbody>
+</table>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2007-05-03 art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000000822199" datesignatexte="2007-05-03" id="LEGIARTI000034310785" naturetexte="ARRETE" nortexte="SOCU0751906A" num="ANNEXE III" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 3 mai 2007 - art. ANNEXE III (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000034271631" datesignatexte="2017-03-22" id="LEGIARTI000034280661" naturetexte="ARRETE" nortexte="LHAL1614615A" num="10" numtexte="" sens="cible" typelien="TRANSFERE">Arrêté du 22 mars 2017 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037560823</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/56/08/LEGIARTI000037560823.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-10-31</DATE_DEBUT>
+<DATE_FIN>2022-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032657578" date_publi="2016-06-08" date_signature="2016-05-31" ministere="Ministère de l'agriculture, de l'agroalimentaire et de la forêt" nature="ARRETE" nor="AGRG1614721A" num="" num_parution_jo="0132">
+<TITRE_TXT c_titre_court="Arrêté du 31 mai 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032657578">Arrêté du 31 mai 2016 fixant des mesures de prévention, de surveillance et de lutte contre la rhinotrachéite infectieuse bovine (IBR)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 mai 2016" debut="2016-07-01" fin="2022-05-01" id_txt="LEGITEXT000032659373">Arrêté du 31 mai 2016 fixant des mesures de prévention, de surveillance et de lutte contre la rhinotrachéite infectieuse bovine (IBR)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2018-10-31" id="LEGISCTA000032659379">Chapitre II : Dispositions relatives au dépistage annuel des effectifs de bovinés</TITRE_TM>
+<TITRE_TM debut="2018-10-31" fin="2022-05-01" id="LEGISCTA000037560819">Chapitre II : Dispositions relatives au dépistage des effectifs de bovinés</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE" fin="2018-10-31" id="LEGIARTI000032659397" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-10-31" etat="ABROGE" fin="2022-05-01" id="LEGIARTI000037560823" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032657597" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Tout troupeau indemne d'IBR, indemne vacciné, en cours de qualification d'IBR ou en cours de qualification indemne vacciné IBR doit être contrôlé vis-à-vis de l'IBR selon les dispositions prévues par le cahier des charges technique IBR :</p>
+<p>
+<br/>
+- soit par analyses sérologiques annuelles sur mélanges de sérums, pratiquées sur les bovinés de l'élevage âgés de vingt-quatre mois ou plus, obligatoirement complétées par des analyses sur chacun des sérums composant les mélanges ayant présenté un résultat non négatif ;<br/>
+<br/>
+- soit par analyses sérologiques semestrielles sur le lait de mélange produit par le troupeau contrôlé, obligatoirement complétées par des analyses sur sérums en cas de résultat sur lait de mélange confirmé non négatif ;</p>
+<p>Le cas échéant, les bovinés âgés de vingt-quatre mois ou plus et vaccinés avec un vaccin permettant de distinguer la souche sauvage de la souche vaccinale doivent être contrôlés par analyse sérologique annuelle sur sérum individuel.</p>
+<p>II. - Tout autre troupeau doit être contrôlé vis-à-vis de l'IBR dans les conditions prévues au I pour les bovinés de l'élevage âgés de douze mois ou plus.</p>
+<p>III. - Dans les départements ou les zones à situation épidémiologique favorable tels que définis au II de l'article 6, la qualification de l'IBR est maintenue sous réserve de contrôle :</p>
+<p>- soit par analyses sérologiques annuelles sur mélange de sérums, pratiquées sur 20 % des bovinés de l'élevage âgés de vingt-quatre mois ou plus, obligatoirement complétées par des analyses sur chacun des sérums composant les mélanges ayant présenté un résultat non négatif ;</p>
+<p>- soit par analyses sérologiques annuelles sur le lait de mélange produit par le troupeau contrôlé, obligatoirement complétées par des analyses sur sérums en cas de résultat sur lait de mélange non négatif.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037538956" datesignatexte="2018-10-25" id="LEGIARTI000037554538" naturetexte="ARRETE" nortexte="AGRG1829403A" num="6" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 25 octobre 2018 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000044319474" datesignatexte="2021-11-05" id="LEGIARTI000044321142" naturetexte="ARRETE" nortexte="AGRG2133295A" num="23" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 5 novembre 2021 - art. 23</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000042559513</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/42/55/95/LEGITEXT000042559513.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000042558333</CID>
+<NUM>2020-1430</NUM>
+<NUM_PARUTION>0285</NUM_PARUTION>
+<NUM_SEQUENCE>4</NUM_SEQUENCE>
+<NOR>ECOP2021529D</NOR>
+<DATE_PUBLI>2020-11-25</DATE_PUBLI>
+<DATE_TEXTE>2020-11-24</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000042558333" num="2020-1430"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2020-11-26" fin="2999-01-01" id="LEGITEXT000042559513" num="2020-1430"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000042558341" debut="2020-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042559522" niv="1" url="/LEGI/SCTA/00/00/42/55/95/LEGISCTA000042559522.xml">Chapitre Ier : Dispositions relatives aux fonctionnaires régis par le décret n° 2004-765 du 29 juillet 2004 relatif aux dispositions statutaires applicables au corps des collaborateurs et agents de maîtrise de France Télécom</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000042558342" debut="2020-11-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042559523" niv="1" url="/LEGI/SCTA/00/00/42/55/95/LEGISCTA000042559523.xml">Chapitre II : Dispositions relatives aux fonctionnaires régis par le décret n° 2004-767 du 29 juillet 2004 relatif aux dispositions statutaires applicables au corps des cadres supérieurs de France Télécom</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000042558343" debut="2020-11-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042559524" niv="1" url="/LEGI/SCTA/00/00/42/55/95/LEGISCTA000042559524.xml">Chapitre III : Dispositions relatives aux fonctionnaires régis par le décret n° 2004-768 du 29 juillet 2004 relatif aux dispositions statutaires applicables au corps des cadres de France Télécom</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000042558344" debut="2020-11-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042559525" niv="1" url="/LEGI/SCTA/00/00/42/55/95/LEGISCTA000042559525.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

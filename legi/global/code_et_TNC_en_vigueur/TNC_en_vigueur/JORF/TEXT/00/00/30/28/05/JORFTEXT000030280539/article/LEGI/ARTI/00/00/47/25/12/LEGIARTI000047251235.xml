@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047251235</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/25/12/LEGIARTI000047251235.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030280539" date_publi="2015-02-24" date_signature="2015-02-19" ministere="Ministère des affaires sociales, de la santé et des droits des femmes" nature="ARRETE" nor="AFSH1504915A" num="" num_parution_jo="0046">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 19 février 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030280539">Arrêté du 19 février 2015 relatif aux forfaits alloués aux établissements de santé mentionnés à l'article L. 162-22-6 du code de la sécurité sociale ayant des activités de médecine, chirurgie, obstétrique et odontologie ou ayant une activité d'hospitalisation à domicile</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 19 février 2015" debut="2015-02-25" fin="2999-01-01" id_txt="LEGITEXT000030281198">Arrêté du 19 février 2015 relatif aux forfaits alloués aux établissements de santé mentionnés à l'article L. 162-22-6 du code de la sécurité sociale ayant des activités de médecine, chirurgie, obstétrique et odontologie ou ayant une activité d'hospitalisation à domicile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2015-02-25" fin="2999-01-01" id="LEGISCTA000030281216">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-02-25" etat="MODIFIE" fin="2023-03-01" id="LEGIARTI000030281244" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047251235" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030280582" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 3 de l’arrêté du 1er mars 2023 (SPRH2305803A), ces dispositions entrent en vigueur au 1er mars 2023.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>LISTE 1 : ACTES PERMETTANT LA VALORISATION D'UNE SÉANCE DE RADIOTHÉRAPIE EN SUS DU GHS COUVRANT LES PRESTATIONS DE SÉJOUR ET DE SOINS DÉLIVRÉES AU PATIENT</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			CODE</th>
+<th>
+<br/>
+			EXT. PMSI</th>
+<th>
+<br/>
+			LIBELLÉ DE L'ACTE</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			AZNL001</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe du névraxe [irradiation craniospinale]</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			QZNL001</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation cutanée totale</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL045</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par protons</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL046</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par neutrons</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL047</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation corporelle totale [ICT]</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL048</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire de puissance égale ou supérieure à 5 mégavolts [MV], équipé d'un collimateur multilame</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL050</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire avec modulation d'intensité, sans contrôle de la position de la cible</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL051</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par machine dédiée produisant des photons avec modulation d'intensité et contrôle de la position de la cible par imagerie [IGRT]</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL052</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe en conditions stéréotaxiques par machine produisant des photons avec guidage par imagerie, avec synchronisation avec la respiration</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL053</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire de puissance égale ou supérieure à 5 mégavolts [MV], sans système de contrôle du positionnement</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL054</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire avec modulation d'intensité, avec contrôle de la position de la cible</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL058</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe en conditions stéréotaxiques par machine produisant des photons avec guidage par imagerie, sans synchronisation avec la respiration</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL059</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe en conditions stéréotaxiques par machine dédiée produisant des photons avec guidage par imagerie, sans synchronisation avec la respiration</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL060</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe en conditions stéréotaxiques par machine dédiée produisant des photons avec guidage par imagerie, avec synchronisation avec la respiration</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL061</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par machine de puissance inférieure à 5 mégavolts [MV]</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL062</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire de puissance égale ou supérieure à 5 mégavolts [MV], équipé d'un système de repositionnement</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL063</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire de puissance égale ou supérieure à 5 mégavolts [MV], équipé d'un système de repositionnement guidé par imagerie [IGRT]</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL064</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire de puissance égale ou supérieure à 5 mégavolts [MV], équipé d'imagerie portale</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL065</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation externe par accélérateur linéaire de puissance égale ou supérieure à 5 mégavolts [MV], équipé d'un collimateur multilame et d'imagerie portale</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			ZZNL066</td>
+<td align="left"/>
+<td align="left">
+<br/>
+			Séance d'irradiation de contact endocavitaire</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+LISTE 2 : GHS EXCLUANT LE PAIEMENT DES ACTES DE RADIOTHÉRAPIE EN SUS</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			GHM</th>
+<th>
+<br/>
+			LIBELLÉ DU GHM</th>
+<th>
+<br/>
+			GHS</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			28Z10Z</td>
+<td align="left">
+<br/>
+			Curiethérapie, en séances</td>
+<td align="center">
+<br/>
+			9609</td>
+</tr>
+<tr>
+<td align="center" rowspan="6">
+<br/>
+			28Z11Z</td>
+<td align="left" rowspan="6">
+<br/>
+			Techniques spéciales d'irradiation externe, en séances</td>
+<td align="center">
+<br/>
+			9610</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9619</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9620</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9621</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9623</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9639</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">
+<br/>
+			28Z18Z</td>
+<td align="left" rowspan="2">
+<br/>
+			Radiothérapie conformationnelle avec modulation d'intensité, en séances</td>
+<td align="center">
+<br/>
+			9622</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9625</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">
+<br/>
+			28Z19Z</td>
+<td align="left" rowspan="2">
+<br/>
+			Préparations à une irradiation externe par RCMI ou techniques spéciales</td>
+<td align="center">
+<br/>
+			9626</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			9627</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			28Z20Z</td>
+<td align="left">
+<br/>
+			Préparations à une irradiation externe avec dosimétrie tridimensionnelle avec HDV</td>
+<td align="center">
+<br/>
+			9628</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			28Z21Z</td>
+<td align="left">
+<br/>
+			Préparations à une irradiation externe avec dosimétrie tridimensionnelle sans HDV</td>
+<td align="center">
+<br/>
+			9629</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			28Z22Z</td>
+<td align="left">
+<br/>
+			Autres préparations à une irradiation externe</td>
+<td align="center">
+<br/>
+			9630</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			28Z23Z</td>
+<td align="left">
+<br/>
+			Techniques complexes d'irradiation externe avec repositionnement, en séances</td>
+<td align="center">
+<br/>
+			9631</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			28Z24Z</td>
+<td align="left">
+<br/>
+			Techniques complexes d'irradiation externe sans repositionnement, en séances</td>
+<td align="center">
+<br/>
+			9632</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			28Z25Z</td>
+<td align="left">
+<br/>
+			Autres techniques d'irradiation externe, en séances</td>
+<td align="center">
+<br/>
+			9633</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047247331" datesignatexte="2023-03-01" id="LEGIARTI000047248959" naturetexte="ARRETE" nortexte="SPRH2305803A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 1er mars 2023 - art.</LIEN>
+</LIENS>
+</ARTICLE>

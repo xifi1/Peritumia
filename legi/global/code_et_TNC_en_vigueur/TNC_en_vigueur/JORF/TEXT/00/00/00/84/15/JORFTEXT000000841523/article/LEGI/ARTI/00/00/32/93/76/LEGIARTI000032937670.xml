@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032937670</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/93/76/LEGIARTI000032937670.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>341-5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-07-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021826223">Livre III : Règles d'approbation des équipements marins</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-27" fin="2017-04-07" id="LEGISCTA000032937567">Division 341 : Systèmes de visualisation des cartes marine</TITRE_TM>
+<TITRE_TM debut="2017-04-07" fin="2999-01-01" id="LEGISCTA000034419587">Division 341 : Systèmes de visualisation des cartes électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-27" fin="2999-01-01" id="LEGISCTA000032937627">Chapitre 2 : Exigences relatives à l'équipement et a son installation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032937670" num="341-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>(1) Cf. publication S-66 de l'Organisation hydrographique internationale (OHI). </p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Exigences relatives à l'installation. </p>
+<p>A. - Connectivité &amp; amp ; sources d'informations : </p>
+<p>Les systèmes de visualisation des cartes électroniques sont raccordés afin de recevoir au moins les informations des appareils suivants :</p>
+<br/>
+<p>- géopositionnement par satellite (Global Positioning System-GPS) ;</p>
+<p>- appareil de mesure de la vitesse et de la distance sur l'eau (Marine Speed and Distance Measuring Equipment-SDME), lorsqu'il est prescrit ;</p>
+<p>- système d'identification automatique (Automatic Identification System-AIS), lorsqu'il est prescrit ;</p>
+<p>- gyrocompas, lorsqu'il est prescrit. </p>
+<br/>
+<p>B. - Interface : </p>
+<p>L'interfaçage des systèmes de visualisation des cartes électroniques et des appareils raccordés doit être conforme aux normes suivantes :</p>
+<br/>
+<p>- CEI 61162-1 éd4. 0 (2010-11)-Partie 1 : </p>
+<p>"Emetteur unique et récepteurs multiples"</p>
+<br/>
+<p>- CEI 61162-2 éd1. 0 (1998-09)-Partie 2 : </p>
+<p>"Emetteur unique et récepteurs multiples, transfert rapide de données"</p>
+<br/>
+<p>- CEI 61162-3-Partie 3 : </p>
+<p>"Réseau par liaison de données série d'instruments"</p>
+<p>- éd1. 2 compilation avec :</p>
+<p>- amendement 1 éd. 1.0 (2010-11)</p>
+<p>- amendement 2 éd. 1.0 (2014-07)</p>
+<p>- éd1. 0 (2008-05)</p>
+<p>- am1 éd1. 0 (2010-06)-Amendement 1-Partie 3</p>
+<p>- am2 éd1. 0 (2014-07)-Amendement 2-Partie 3. </p>
+<br/>
+<p>C. - Tenue à jour des données cartographiques : </p>
+<p>L'armement doit être titulaire d'une licence contractée auprès d'un distributeur agréé (1) garantissant la mise à jour des données cartographiques avec une périodicité au plus trimestrielle. </p>
+<p>D. - Alimentation en énergie : </p>
+<p>Le dispositif doit être alimenté par une source d'énergie de secours permettant une autonomie de 6 heures. </p>
+<p>Une alarme signale toute perte d'alimentation par la source principale. </p>
+<p>Un second équipement alimenté par une source indépendante est une solution alternative pour satisfaire à l'exigence ci-dessus. </p>
+<p>E. - Manuel : </p>
+<p>Un manuel utilisateur doit être disponible à bord. </p>
+<p>Il est rédigé en français et précise :</p>
+<br/>
+<p>- les limites d'utilisation ; et</p>
+<p>- les opérations de maintenance préconisées. </p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032932844" datesignatexte="2016-07-11" id="LEGIARTI000032934303" naturetexte="ARRETE" nortexte="DEVT1619024A" num="7" numtexte="" sens="cible" typelien="CREE">Arrêté du 11 juillet 2016 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

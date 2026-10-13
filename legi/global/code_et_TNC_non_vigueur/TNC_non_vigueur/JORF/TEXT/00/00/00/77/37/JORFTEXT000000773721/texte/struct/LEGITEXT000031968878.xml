@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000031968878</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/31/96/88/LEGITEXT000031968878.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000773721</CID>
+<NUM/>
+<NUM_PARUTION>0250</NUM_PARUTION>
+<NUM_SEQUENCE>15</NUM_SEQUENCE>
+<NOR>MESH0123793A</NOR>
+<DATE_PUBLI>2001-10-27</DATE_PUBLI>
+<DATE_TEXTE>2001-10-23</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2019-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°250 du 27 octobre 2001</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>16957</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>16958</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000773721" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2001-10-28" fin="2019-01-01" id="LEGITEXT000031968878" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000031968900" debut="2001-10-28" etat="ABROGE" fin="2019-01-01" id="LEGISCTA000031968900" niv="1" url="/LEGI/SCTA/00/00/31/96/89/LEGISCTA000031968900.xml">I. - Modalités d'application des dispositions relatives aux postes à recrutement prioritaire prévues à l'article 5 du décret n° 84-131 du 24 février 1984 modifié portant statut des praticiens hospitaliers&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000031968921" debut="2016-10-28" etat="ABROGE" fin="2019-01-01" id="LEGISCTA000031968921" niv="1" url="/LEGI/SCTA/00/00/31/96/89/LEGISCTA000031968921.xml">II. - Modalités d'application des dispositions relatives aux postes à recrutement prioritaire prévues à l'article 3-1 du décret n° 85-384 du 29 mars 1985 modifié portant statut des praticiens exerçant leur activité à temps partiel dans les établissements d'hospitalisation publics&#13;
+</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029173562</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/17/35/LEGIARTI000029173562.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023311007" date_publi="2010-12-29" date_signature="2010-12-23" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVP1031533A" num="" num_parution_jo="0301">
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023311007">Arrêté du 23 décembre 2010 relatif aux obligations des exploitants d'ouvrages et des prestataires d'aide envers le téléservice « reseaux-et-canalisations.gouv.fr »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2010" debut="2025-01-01" fin="2999-01-01" id_txt="LEGITEXT000050867177">Arrêté du 23 décembre 2010 relatif aux obligations des exploitants d'ouvrages et des prestataires d'aide envers le téléservice « reseaux-et-canalisations.ineris.fr »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2010" debut="2011-01-29" fin="2025-01-01" id_txt="LEGITEXT000023312907">Arrêté du 23 décembre 2010 relatif aux obligations des exploitants d'ouvrages et des prestataires d'aide envers le téléservice « reseaux-et-canalisations.gouv.fr »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-01-29" etat="MODIFIE" fin="2014-07-01" id="LEGIARTI000023312914" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029173562" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023311014" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A des fins d'enregistrement, l'exploitant communique au téléservice, sous format numérique, le plan de la zone d'implantation de l'ouvrage en position géoréférencée établi avec une incertitude maximale de 10 mètres en plus ou en moins. </p>
+<p>Conformément au septième tiret de l'article R. 554-1 du code de l'environnement, la distance de 50 mètres au fuseau d'un ouvrage définissant la zone d'implantation de cet ouvrage peut être remplacée, sous la responsabilité de l'exploitant, par une distance ne dépassant pas les valeurs maximales suivantes : </p>
+<p>a) 500 mètres pour les ouvrages intéressant la défense ; </p>
+<p>b) 300 mètres pour les réseaux de distribution implantés dans les unités urbaines au sens de l'INSEE ; </p>
+<p>c) 150 mètres pour les canalisations de transport et les canalisations minières ; </p>
+<p>d) 15 mètres pour les ouvrages ou tronçons d'ouvrage rangés en totalité par leur exploitant, en ce qui concerne les coordonnées planimétriques, dans les classes de précision A ou B, branchements inclus. </p>
+<p>Pour les ouvrages mentionnés au a ci-dessus, l'incertitude maximale de position de la zone d'implantation peut en outre être portée à 50 mètres en plus ou en moins. </p>
+<p>Pour les ouvrages mentionnés au b ci-dessus, lorsque tous les points du territoire de la commune sont situés à moins de 300 mètres de l'ouvrage, l'exploitant en informe le téléservice. Cette information tient lieu de fourniture du plan de la zone d'implantation pour la commune considérée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029147263" datesignatexte="2014-06-18" id="LEGIARTI000029151886" naturetexte="ARRETE" nortexte="DEVP1330570A" num="4" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 18 juin 2014 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000023270513" naturetexte="CODE" nortexte="" num="R554-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R554-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

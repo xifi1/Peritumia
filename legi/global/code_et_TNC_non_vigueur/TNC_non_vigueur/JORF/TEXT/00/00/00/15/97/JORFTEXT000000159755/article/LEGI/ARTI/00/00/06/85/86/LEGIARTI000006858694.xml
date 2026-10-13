@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006858694</ID>
+<ANCIEN_ID>UPHXCXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/86/LEGIARTI000006858694.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE I</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-05-15</DATE_DEBUT>
+<DATE_FIN>2005-10-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000159755" date_publi="1990-05-15" date_signature="1990-05-11" ministere="Premier ministre" nature="DECRET" nor="PRMD9050002D" num="90-394" num_parution_jo="0112">
+<TITRE_TXT c_titre_court="Décret n°90-394 du 11 mai 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000159755">Décret  no 90-394 du 11 mai 1990    relatif au code d'alerte national</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°90-394 du 11 mai 1990" debut="1990-05-15" fin="2005-10-13" id_txt="LEGITEXT000006075830">Décret n°90-394 du 11 mai 1990 relatif au code d'alerte national</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-05-15" fin="2005-10-13" id="LEGISCTA000006109827">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-05-15" fin="2005-10-13" id="LEGISCTA000006129650">CARACTÉRISTIQUES TECHNIQUES : DU SIGNAL D'ALERTE NATIONAL.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-05-15" etat="ABROGE" fin="2005-10-13" id="LEGIARTI000006858694" num="ANNEXE I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>I. - Le signal d'alerte national<br/>
+<br/>   Le signal d'alerte national comporte trois cycles d'une durée d'une minute chacun, séparés par un intervalle de 5 secondes.<br/>
+<br/>   Les caractéristiques techniques d'un cycle sont les suivantes :<br/>
+<br/>   1° Le signal d'alerte national est un signal en " dent de scie " ;<br/>
+<br/>   2° La variation en fréquence s'étend dans une plage de 300 Hz (7 10 p. 100) à 600 Hz (7 7 p. 100) ;<br/>
+<br/>   3° Le temps de montée de 300 à 600 Hz est de 2 secondes (7 7 p. 100) ;<br/>
+<br/>   4° Le temps de descente de 600 à 300 Hz est de 2 secondes (7 7 p. 100) ;<br/>
+<br/>   5° La durée totale d'un cycle d'alerte : 60 secondes (7 10 p. 100) ;<br/>
+<br/>   6° La forme du signal de base (porteur) est carrée ;<br/>
+<br/>   7° le signal de base est modulé en fréquence avec les paramètres suivants :<br/>
+<br/>   - fréquence de modulation : 25 Hz (7 10 p. 100) ;<br/>
+<br/>   - excursion de modulation : 7 7,5 Hz (7 10 p. 100) ;<br/>
+<br/>   - indice de modulation : 0,30 (7 10 p. 100).<br/>
+ II. - Le signal de fin d'alerte<br/>
+<br/>   Le signal de fin d'alerte comporte une émission d'une durée de 30 secondes d'un son à la fréquence de 380 Hz.<br/>
+ III. - Le signal d'essai<br/>
+<br/>   Le signal d'essai, de forme carrée, comporte un cycle d'une durée d'une minute dont les caractéristiques techniques sont définies au paragraphe ci-dessus.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000449023" datesignatexte="2005-10-12" id="LEGIARTI000006551617" naturetexte="DECRET" nortexte="INTE0500249D" num="17" numtexte="2005-1269" sens="source" typelien="ABROGATION">Décret n°2005-1269 du 12 octobre 2005 - art. 17 (VT) JORF 13 octobre 2005</LIEN>
+</LIENS>
+</ARTICLE>

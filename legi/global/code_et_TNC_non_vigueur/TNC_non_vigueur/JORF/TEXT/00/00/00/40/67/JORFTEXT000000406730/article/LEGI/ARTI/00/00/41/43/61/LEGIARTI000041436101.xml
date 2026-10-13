@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041436101</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/43/61/LEGIARTI000041436101.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2024-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000406730" date_publi="2001-10-07" date_signature="2001-10-03" ministere="MINISTERE DE L'EDUCATION NATIONALE" nature="DECRET" nor="MENX0100098D" num="2001-916" num_parution_jo="0233">
+<TITRE_TXT c_titre_court="Décret n° 2001-916 du 3 octobre 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000406730">Décret n° 2001-916 du 3 octobre 2001 relatif au Muséum national d'histoire naturelle</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-916 du 3 octobre 2001" debut="2001-10-07" fin="2024-01-01" id_txt="LEGITEXT000005631536">Décret n°2001-916 du 3 octobre 2001 relatif au Muséum national d'histoire naturelle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-10-07" fin="2024-01-01" id="LEGISCTA000006096728">Titre Ier : Dispositions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-10-07" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006549830" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2024-01-01" id="LEGIARTI000041436101" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le Muséum est placé sous la tutelle conjointe des ministres chargés de l'enseignement supérieur, de l'environnement et de la recherche. Ces ministres exercent, en ce qui concerne le contrôle administratif de l'établissement, les compétences attribuées au recteur de région académique, chancelier des universités, par le code de l'éducation et les textes pris pour son application. </p>
+<p>Chacun de ces ministres peut exercer les pouvoirs définis au deuxième alinéa de l'article L. 719-7 du même code.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000406730" datesignatexte="2001-10-03" id="LEGIARTI000006549862" naturetexte="DECRET" nortexte="MENX0100098D" num="33" numtexte="2001-916" sens="cible" typelien="CITATION">Décret n°2001-916 du 3 octobre 2001 - art. 33 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000406730" datesignatexte="2001-10-03" id="LEGIARTI000006549864" naturetexte="DECRET" nortexte="MENX0100098D" num="35" numtexte="2001-916" sens="cible" typelien="CITATION">Décret n°2001-916 du 3 octobre 2001 - art. 35 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000039700158" datesignatexte="2019-12-30" id="LEGIARTI000041409839" naturetexte="DECRET" nortexte="MENG1931811D" num="18" numtexte="2019-1554" sens="cible" typelien="CITATION">Décret n°2019-1554 du 30 décembre 2019 - art. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000039700158" datesignatexte="2019-12-30" id="LEGIARTI000041409839" naturetexte="DECRET" nortexte="MENG1931811D" num="18" numtexte="2019-1554" sens="cible" typelien="MODIFIE">Décret n°2019-1554 du 30 décembre 2019 - art. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000048709359" datesignatexte="2023-12-27" id="LEGIARTI000048716107" naturetexte="DECRET" nortexte="ESRJ2227040D" num="9" numtexte="2023-1321" sens="cible" typelien="ABROGE">Décret n°2023-1321 du 27 décembre 2023 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006525393" naturetexte="CODE" nortexte="" num="L719-7" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L719-7</LIEN>
+</LIENS>
+</ARTICLE>

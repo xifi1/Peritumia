@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039141643</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/14/16/LEGIARTI000039141643.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE 1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-10-01</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000039138244" date_publi="2019-09-27" date_signature="2019-09-25" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAH1927614A" num="" num_parution_jo="0225">
+<TITRE_TXT c_titre_court="Arrêté du 25 septembre 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000039138244">Arrêté du 25 septembre 2019 relatif aux forfaits alloués aux établissements de santé dans le cadre de la prise en charge de patients atteints de maladie rénale chronique en application de l'article L. 162-22-6-2 du code de la sécurité sociale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 septembre 2019" debut="2024-05-16" fin="2999-01-01" id_txt="LEGITEXT000049536790">Arrêté du 25 septembre 2019 relatif aux forfaits alloués aux établissements de santé dans le cadre de la prise en charge de patients atteints de maladie rénale chronique en application de l'article L. 162-22-5-1 du code de la sécurité sociale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 septembre 2019" debut="2019-10-01" fin="2024-05-16" id_txt="LEGITEXT000039141597">Arrêté du 25 septembre 2019 relatif aux forfaits alloués aux établissements de santé dans le cadre de la prise en charge de patients atteints de maladie rénale chronique en application de l'article L. 162-22-6-2 du code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-10-01" fin="2999-01-01" id="LEGISCTA000039141606">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-10-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000039141643" num="ANNEXE 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2021-05-08" id="LEGIARTI000041461304" num="ANNEXE 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-05-08" etat="MODIFIE" fin="2024-05-16" id="LEGIARTI000043484278" num="ANNEXE 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-05-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049536809" num="ANNEXE 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000039138291" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>LISTE DES VARIABLES À RECUEILLIR</p>
+<p>Le recueil se mettant en place au 1er octobre 2019, les variables ci-dessous concernant le 1er semestre ne seront pas à recueillir pour l'année 2019.<br/>
+Données administratives :</p>
+<p>- FINESS juridique<br/>
+- FINESS géographique<br/>
+- Identifiant Permanent Patient (IPP)<br/>
+- Date de naissance<br/>
+- Sexe<br/>
+- Date de début de la prise en charge dans le parcours<br/>
+- Date de fin la prise en charge dans le parcours<br/>
+- Mode de sortie du patient du parcours<br/>
+- Patient bénéficiant de la CMU-c ou de l'ACS</p>
+<p>Caractéristiques patients :</p>
+<p>- Etiologie de la pathologie rénale<br/>
+- Stade de la MRC au 1er semestre<br/>
+- DFG au 1er semestre<br/>
+- Date DFG au 1er semestre<br/>
+- Test protéinurie des 24 heures ou test spot sur protéinurie/créatininurie au 1er semestre<br/>
+- Stade de la MRC au 2e semestre<br/>
+- DFG au 2e semestre<br/>
+- Date DFG au 2e semestre<br/>
+- Test protéinurie des 24 heures ou test spot sur protéinurie/créatininurie au 2e semestre<br/>
+- Liste de complications et comorbidités à cocher<br/>
+- Mobilité selon la classification ABM. Trois niveaux :<br/>
+- Marche autonome (même assistée d'une canne ou d'un déambulateur)<br/>
+- Aide d'une tierce personne requise pour les déplacements<br/>
+- Incapacité totale à marcher</p>
+<p>Activité :</p>
+<p>- Nombre de consultations de néphrologue<br/>
+- Nombre de séances avec un diététicien<br/>
+- Nombre de séances avec un IDE pour l'accompagnement du patient à la gestion de sa pathologie<br/>
+- Nombre d'entretiens avec une assistance sociale<br/>
+- Nombre de séances avec un psychologue</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006864312</ID>
+<ANCIEN_ID>UPIVHXXXXXX020AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/43/LEGIARTI000006864312.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe V</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-03-03</DATE_DEBUT>
+<DATE_FIN>2001-06-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074758" date_publi="2999-01-01" date_signature="1985-01-15" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 15 janvier 1985" debut="1985-03-03" fin="2001-06-03" id_txt="LEGITEXT000006074758">Arrêté du 15 janvier 1985 relatif à l'équipement des véhicules automobiles utilisant comme source d'énergie les gaz de pétrole liquéfiés *carburants*.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-03-03" fin="2001-06-03" id="LEGISCTA000006110331">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-03-03" fin="2001-06-03" id="LEGISCTA000006130316">EXEMPLE DE NOTE DE CALCUL DES ANCRAGES DU RESERVOIR</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-03-03" etat="ABROGE" fin="2001-06-03" id="LEGIARTI000006864312" num="Annexe V" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le calcul est effectué pour un réservoir rempli de gaz de pétrole liquéfié à 85 p. 100 de sa contenance totale.<br/>
+<br/>
+<br/>                    Caractéristiques d'études<br/>
+<br/>
+<br/>   Masse du réservoir vide                  m =       kg<br/>
+<br/>   Diamètre du réservoir                      =       mm<br/>
+<br/>   Contenance totale                        V =       l<br/>
+<br/>   Masse spécifique du gaz              = 0,568 kg/l<br/>
+<br/>   Accélération                             G = 30 x g<br/>
+<br/>
+<br/>   Elingue :<br/>
+<br/>
+<br/>   - matière<br/>
+<br/>   - limite élastique minimale             Re mini = N/mm<br/>
+<br/>   - nombre d'élingues                      n =<br/>
+<br/>   - dimensions <br/>
+<br/>
+<br/>   Tiges filetées =<br/>
+<br/>
+<br/>
+<br/>   - matière<br/>
+<br/>   - limite élastique minimale             Re mini = N/mm<br/>
+<br/>   - diamètre plein mini                   d = mm<br/>
+<br/>     ou section pleine mini               SP = mm2.<br/>
+<br/>   Schéma du montage :<br/>
+<br/>
+<br/>
+<br/>   Force F horizontale agissant sur le réservoir :<br/>
+<br/>             F = (m + (0,85V) x 30 x 9,81 =          N<br/>
+<br/>
+<br/>   Force Fl exercée sur chaque élingue :<br/>
+<br/>             F x a <br/>
+<br/>       F1 = ------- =                 N<br/>
+<br/>             n x b<br/>
+<br/>
+<br/>   Section minimale d'une élingue :<br/>
+<br/>             F1<br/>
+<br/>      s = -------- =            mm2<br/>
+<br/>           Re mini<br/>
+<br/>   En adoptant un coefficient de sécurité de 1,5 la section minimale sera :<br/>
+<br/>              S = 1,5 x s =       mm2<br/>
+<br/>   Section d'élingue choisie :    mm2 <br/>
+<br/>   Section pleine minimale des tiges filetées :<br/>
+<br/>             F1<br/>
+<br/>       SP = ----- =               mm2<br/>
+<br/>           re mini<br/>
+<br/>   En adoptant un coefficient de sécurité de 1,5 la section pleine minimale sera :<br/>
+<br/>       SP' = 1,5 SP =              mm2<br/>
+<br/>   Schéma d'une élingue :<br/>
+<br/>
+<br/>
+<br/>   Tôle à laquelle sont reliées les élingues :<br/>
+<br/>   - matière   <br/>
+<br/>   - résistance mini au cisaillement       Rc mini = N/mm2<br/>
+<br/>   - épaisseur               e = mm<br/>
+<br/>
+<br/>   Rondelle ou contre-plaque d'appui :<br/>
+<br/>   - matière<br/>
+<br/>   - diamètre (ou longueur x largeur )     d =     mm (ou L x l)<br/>
+<br/>   - épaisseur                             E =     mm <br/>
+<br/>   Calcul cisaillement rondelle (contre-plaque) - tôle :<br/>
+<br/>
+<br/>   SC = section soumise au cisaillement = d e (cas d'une       rondelle)<br/>
+<br/>
+<br/>   Rc mini supérieur ou égal à F1 / sc<br/>
+<br/>
+<br/>   Rc mini supérieur ou égal à F1 / d e<br/>
+<br/>   donc d supérieur ou égal à F1 / e Rc mini<br/>
+<br/>
+ avec un coefficient de sécurité de 1,5 on a :<br/>
+<br/>     d supérieur ou égal à 1,5 F1 / e Rc mini.<br/>
+<br/>   Nota - Cette note de calcul n'a qu'une valeur d'exemple. L'agent du service des mines chargé de la réception du véhicule vérifiera que la note de calcul présentée correspond bien au montage sur le véhicule.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1985-01-15 art. 9 : Application dans le temps</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2001-04-27 art. 10 JORF 3 juin 2001</LIEN>
+</LIENS>
+</ARTICLE>

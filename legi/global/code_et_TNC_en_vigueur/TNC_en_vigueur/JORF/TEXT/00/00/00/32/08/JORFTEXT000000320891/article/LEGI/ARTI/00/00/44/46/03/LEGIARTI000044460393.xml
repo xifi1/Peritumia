@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044460393</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/46/03/LEGIARTI000044460393.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-03-01</DATE_DEBUT>
+<DATE_FIN>2023-06-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320891" date_publi="1984-09-14" date_signature="1984-09-13" ministere="" nature="LOI" nor="" num="84-834" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°84-834 du 13 septembre 1984" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000320891">Loi n°84-834 du 13 septembre 1984 RELATIVE A LA LIMITE D'AGE DANS LA FONCTION PUBLIQUE ET LE SECTEUR PUBLIC</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 84-834 du 13 septembre 1984" debut="1984-09-14" fin="2999-01-01" id_txt="LEGITEXT000006068867">Loi n° 84-834 du 13 septembre 1984 relative à la limite d'âge dans la fonction publique et le secteur public</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-09-14" etat="MODIFIE" fin="2011-07-01" id="LEGIARTI000006274410" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-07-01" etat="MODIFIE" fin="2022-03-01" id="LEGIARTI000023031762" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-03-01" etat="MODIFIE" fin="2023-06-14" id="LEGIARTI000044460393" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-06-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047452964" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001681126" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 11 de l'ordonnance n° 2021-1574 du 24 novembre 2021, ces dispositions entrent en vigueur le 1er mars 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation aux dispositions de l'article L. 556-1 du code général de la fonction publique, la limite d'âge du vice-président du Conseil d'Etat, du premier président et du procureur général de la Cour des comptes reste fixée à soixante-huit ans.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320891" datesignatexte="1984-09-13" id="LEGIARTI000006450729" naturetexte="LOI" nortexte="" num="2" numtexte="84-834" sens="cible" typelien="CITATION">Loi n° 84-834 du 13 septembre 1984 - art. 2 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000023022127" datesignatexte="2010-11-09" id="JORFTEXT000023022127" naturetexte="LOI" nortexte="MTSX1016256L" num="" numtexte="2010-1330" sens="source" typelien="CITATION">LOI n° 2010-1330 du 9 novembre 2010</LIEN>
+<LIEN cidtexte="JORFTEXT000044411525" datesignatexte="2021-11-24" id="LEGIARTI000044415258" naturetexte="ORDONNANCE" nortexte="TFPF2121004R" num="9" numtexte="2021-1574" sens="cible" typelien="MODIFIE">Ordonnance n°2021-1574 du 24 novembre 2021 - art. 9</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021896683</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/89/66/LEGIARTI000021896683.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-12-29</DATE_DEBUT>
+<DATE_FIN>2010-02-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000017755016" date_publi="2007-12-28" date_signature="2007-12-24" ministere="Ministère de l'écologie, du développement et de l'aménagement durables" nature="ARRETE" nor="DEVE0772580A" num="" num_parution_jo="0301">
+<TITRE_TXT c_titre_court="Arrêté du 24 décembre 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000017755016">Arrêté du 24 décembre 2007 pris en application du décret n° 2007-1826 du 24 décembre 2007 relatif aux niveaux de qualité et aux prescriptions techniques en matière de qualité des réseaux publics de distribution et de transport d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 décembre 2007" debut="2007-12-29" fin="2999-01-01" id_txt="LEGITEXT000021896659">Arrêté du 24 décembre 2007 pris en application du décret n° 2007-1826 du 24 décembre 2007 relatif aux niveaux de qualité et aux prescriptions techniques en matière de qualité des réseaux publics de distribution et de transport d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-12-29" fin="2999-01-01" id="LEGISCTA000021896672">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-12-29" etat="MODIFIE" fin="2010-02-26" id="LEGIARTI000021896683" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-02-26" etat="MODIFIE" fin="2012-10-21" id="LEGIARTI000021933068" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-10-21" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000026513771" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029507288" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000017755036" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>MÉTHODES GÉNÉRALES TYPES D'ÉVALUATION DE LA TENUE GLOBALE DE LA TENSION SUR LES RÉSEAUX PUBLICS DE DISTRIBUTION D'ÉLECTRICITÉ COMMUNÉMENT ADMISES PAR LA PROFESSION</p>
+<p>
+<br/>Première méthode :<br/>(La méthode visée ci-dessous est inscrite à titre provisoire jusqu'au 29 décembre 2009. Passée cette date, elle devra avoir fait l'objet d'une complète évaluation par la profession pour être maintenue dans la présente annexe.)</p>
+<p>La GDO BT, méthode d'évaluation de la tenue globale de la tension sur les réseaux basse tension</p>
+<p>Les principes de base de la méthode :<br/>La méthode GDO BT , conçue par EDF dès les années 70 et régulièrement mise à jour et enrichie depuis lors, est une réponse à l'impossibilité pratique d'assurer un suivi exhaustif de la tenue de la tension sur un réseau étendu en s'appuyant uniquement sur un système de mesures. Elle consiste en une estimation, à caractère probabiliste, de la tenue de la tension en tous points d'un réseau. Elle est utilisée dans un double objectif :<br/>― outil de prévision d'un risque de contrainte électrique sur un réseau donné, et de calcul de la validité des renforcements envisagés ;<br/>― outil statistique d'évaluation globale de la performance d'un ensemble de réseaux et des besoins d'investissements correspondants.<br/>L'évaluation consiste à calculer les transits et les chutes de tension prévisibles à partir des éléments suivants :<br/>― la description fine du réseau et des caractéristiques électriques de chacun de ses constituants ; <br/>― les consommations des utilisateurs BT enregistrées par les compteurs d'énergie ; <br/>― la typologie de ces utilisateurs, impliquant des profils de consommation différents, et leur localisation précise sur le réseau.<br/>Les chutes de tension admissibles sur le réseau BT sont déterminées de façon à garantir aux utilisateurs une tension maintenue dans la plage contractuelle, en tenant compte des ajustements opérés par les dispositifs de réglage, situés dans le poste-source, et dans le poste HTA/BT, ainsi que du positionnement du poste HTA/BT sur le réseau HTA.<br/>Les dispositifs de réglage sont calés de façon que la tension en tête des départs BT se rapproche le plus possible, mais sans jamais risquer de la dépasser, de la butée haute de la plage contractuelle. On maximise ainsi la marge de chute de tension admissible sur le réseau BT, c'est-à-dire celle qui permet de respecter la butée basse de la plage contractuelle de tension.<br/>En conséquence, on considère qu'il suffit, connaissant la chute de tension sur le réseau HTA amont, de calculer celle sur le réseau BT (du transformateur HTA/BT au branchement de l'utilisateur), la chute de tension dans le branchement étant évaluée de façon forfaitaire.<br/>Les principaux éléments constitutifs de la méthode :<br/>Une base de données réseau :<br/>Aujourd'hui géographique, cette base comporte les caractéristiques techniques (natures de conducteurs, longueurs, impédances électriques, etc.) de tous les éléments constitutifs du réseau, ainsi que le repérage de chacun des utilisateurs.<br/>Un modèle de charge :<br/>Les puissances appelées à des points horaires significatifs en hiver, par chaque utilisateur en fonction des informations issues des données de consommation sont évaluées à l'aide d'un modèle de charge. La sensibilité de chaque utilisateur à la température est prise en compte grâce à une mise en relation (lorsque cela est possible) entre ses historiques de consommations et les chroniques de températures.<br/>Comme pour la reconstitution des flux d'énergie servant de base à la facturation des transactions commerciales entre les fournisseurs d'énergie et leurs clients, le modèle applique à chaque utilisateur un profil type ; les profils sont établis à partir de mesures de courbes de charge de puissances moyennées sur 10 minutes, faites sur des échantillons représentatifs des utilisateurs basse tension, selon leurs usages et leur consommation d'énergie électrique.<br/>Un modèle de calcul d'état électrique :<br/>A partir des puissances estimées au niveau de chaque point de charge, de la description du réseau, de la position des charges sur le réseau, du mode d'alimentation des utilisateurs, un modèle de calcul d'état électrique calcule les transits dans les différents éléments du réseau, et les chutes de tension cumulées au niveau de chaque utilisateur, sur les points jugés significatifs.<br/>Ce calcul permet de déterminer le nombre des utilisateurs d'un départ, ou d'une zone donnée, dont la chute de tension maximale dépasse la chute de tension maximale admissible.<br/>Nota. ― Un complément sur le gradient de tension.<br/>Le gradient de tension est le supplément de chute de tension calculé entre la tête du départ et l'aval d'un dipôle, lorsqu'une charge monophasée supplémentaire de 1 kW est raccordée à l'aval de ce dipôle.<br/>Lorsque le gradient de tension dépasse une certaine valeur (par exemple 2 %) au point de raccordement d'un utilisateur, on considère que cela provoque une variation gênante de l'intensité lumineuse. Cet aspect, qui ne dépend que des caractéristiques du réseau, indépendamment de la puissance transitée, peut être mis en évidence par le modèle de calcul.<br/>Pertinence et conditions de mise en &#156;uvre :<br/>La pertinence de la méthode repose essentiellement sur :<br/>― la qualité de la description et de la mise à jour de la base de données réseau ;<br/>― la qualité et la finesse du profilage des charges (modélisation statistique de la relation consommation/puissance).<br/>Le caractère statistique de cette modélisation implique, au niveau d'un calcul individuel, un risque d'écart avec la réalité fonction de la dispersion des comportements des utilisateurs par rapport à la moyenne. Ce risque est d'autant plus grand que le nombre d'utilisateurs est faible. En tant qu'outil d'évaluation de la qualité sur un réseau particulier, la méthode peut donc, autant que de besoin, être complétée par des mesures sur le terrain.<br/>En revanche, en tant qu'outil statistique, elle ne génère pas de biais, pour autant que les conditions de sa pertinence, indiquées ci-dessus, soit assurées.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000017790360" datesignatexte="2007-12-24" id="JORFTEXT000017790360" naturetexte="ARRETE" nortexte="DEVE0772580Z" num="" numtexte="" sens="source" typelien="RECTIFICATION">Arrêté du 24 décembre 2007, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

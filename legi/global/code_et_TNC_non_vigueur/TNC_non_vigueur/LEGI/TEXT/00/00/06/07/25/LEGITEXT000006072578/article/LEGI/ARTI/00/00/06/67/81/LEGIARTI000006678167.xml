@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006678167</ID>
+<ANCIEN_ID>SHIGTXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/81/LEGIARTI000006678167.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1968-06-08</DATE_DEBUT>
+<DATE_FIN>1999-04-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072578" date_publi="2999-01-01" date_signature="1968-04-19" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 19 avril 1968" debut="1968-06-08" fin="1999-04-28" id_txt="LEGITEXT000006072578">Arrêté du 19 avril 1968 fixant les conditions d'utilisation des dosimètres individuels destinés au contrôle des équivalents de dose reçus par les travailleurs directement affectés à des travaux sous rayonnements et exposés au risque d'irradiation externe, prescrit par le décret n° 67-228 du 15 mars 1967 relatif à la protection des travailleurs contre les dangers des rayonnements ionisants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1968-06-08" fin="1999-04-28" id="LEGISCTA000006102870">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1968-06-08" fin="1999-04-28" id="LEGISCTA000006124949">II Domaine d'application</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1968-06-08" etat="ABROGE" fin="1999-04-28" id="LEGIARTI000006678167" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  <br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   La dosimétrie individuelle doit être mise en oeuvre en cas de risque d'irradiation externe (rayonnements X, gamma, neutrons). Les rayonnements béta ne sont à prendre en considération, dans le cadre de ce contrôle, que pour les énergies supérieures à 100 keV. Quant à l'exposition au seul rayonnement alpha, elle ne peut entraîner d'irradiation externe à proprement parler et de plus, ce rayonnement n'est généralement pas détecté par les dosimètres individuels.<br/>
+    La mise en oeuvre d'un contrôle dosimétrique dans les cas d'exposition exclusive aux rayonnements alpha, et, ou béta d'énergie maximale faible n'est donc pas recommandée, car les résultats (dans tous les cas négatifs) de ce contrôle pourraient conduire à sous-estimer d'autres risques, en particulier celui de contamination interne lors de l'utilisation de sources non scellées.<br/>
+   Les spécifications particulières à la dosimétrie collective prévue à l'article 33 du décret du 15 mars 1967 font l'objet d'instructions définies par l'arrêté approuvant les methodes de contrôles prévues à l'article 19 dudit décret.<br/>
+    Enfin le contrôle d'ambiance prévu à l'article 22 du décret ne doit en aucun cas se substituer au contrôle dosimétrique individuel (en particulier, la présence d'un dosimètre d'ambiance à un poste de travail ne dispense en aucun cas l'agent affecté à ce poste du port du dosimètre individuel), ni aux examens prévus à l'article 28, avec les résultats desquels il doit être confronté.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1999-03-23 art. 3 JORF 28 avril 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000511148" datesignatexte="1967-03-15" id="JORFTEXT000000511148" naturetexte="DECRET" nortexte="" num="" numtexte="67-228" sens="source" typelien="TXT_SOURCE">Décret 67-228 1967-03-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000511148" datesignatexte="1967-03-15" id="LEGIARTI000006674299" naturetexte="DECRET" nortexte="" num="19" numtexte="67-228" sens="source" typelien="CITATION">Décret n°67-228 du 15 mars 1967 - art. 19 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000511148" datesignatexte="1967-03-15" id="LEGIARTI000006674302" naturetexte="DECRET" nortexte="" num="22" numtexte="67-228" sens="source" typelien="CITATION">Décret n°67-228 du 15 mars 1967 - art. 22 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000511148" datesignatexte="1967-03-15" id="LEGIARTI000006674308" naturetexte="DECRET" nortexte="" num="28" numtexte="67-228" sens="source" typelien="CITATION">Décret n°67-228 du 15 mars 1967 - art. 28 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000511148" datesignatexte="1967-03-15" id="LEGIARTI000006674313" naturetexte="DECRET" nortexte="" num="33" numtexte="67-228" sens="source" typelien="CITATION">Décret n°67-228 du 15 mars 1967 - art. 33 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

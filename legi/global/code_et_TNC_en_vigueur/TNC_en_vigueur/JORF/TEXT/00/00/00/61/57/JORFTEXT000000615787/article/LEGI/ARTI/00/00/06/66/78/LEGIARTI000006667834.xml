@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006667834</ID>
+<ANCIEN_ID>SEI56XXXXXX099AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/66/78/LEGIARTI000006667834.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-12-19</DATE_DEBUT>
+<DATE_FIN>2013-12-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000615787" date_publi="2007-10-23" date_signature="2007-10-12" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'EMPLOI" nature="ARRETE" nor="ECED0768186A" num="" num_parution_jo="0246">
+<TITRE_TXT c_titre_court="Arrêté du 12 octobre 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000615787">Arrêté du 12 octobre 2007 portant création du titre professionnel de concepteur-développeur informatique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 octobre 2007" debut="2008-12-19" fin="2999-01-01" id_txt="LEGITEXT000006057128">Arrêté du 12 octobre 2007 portant création du titre professionnel de concepteur-développeur informatique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-12-19" fin="2999-01-01" id="LEGISCTA000006102012">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-12-19" fin="2999-01-01" id="LEGISCTA000006124266">INFORMATIONS REQUISES POUR L'INSCRIPTION DU TITRE PROFESSIONNEL AU RÉPERTOIRE NATIONAL DES CERTIFICATIONS PROFESSIONNELLES</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-12-19" etat="MODIFIE" fin="2013-12-18" id="LEGIARTI000006667834" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-12-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027088244" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Intitulé : concepteur-développeur informatique.<br/>
+<br/>   Niveau : II.<br/>
+<br/>   Code NSF : 326 t (informatique, traitement de l'information, réseaux transmission).<br/>
+ Résumé du référentiel d'emploi<br/>
+<br/>   Le concepteur-développeur informatique prend en charge le développement d'applications informatiques suite à l'expression des exigences fournies par un client ou un chef de projet.<br/>
+<br/>   Il (elle) intervient sur les différentes phases du processus de développement logiciel :<br/>
+<br/>   - il (elle) définit ou participe à la définition de l'architecture (technique et logicielle) de l'application. Il (elle) modélise les données de l'application et réalise les diagrammes liés aux traitements en s'appuyant sur les exigences exprimées par le client ou par le chef de projet. Il (elle) met en place la base de données de tests ;<br/>
+<br/>   - dans l'architecture multiniveaux (appelée architecture x-tiers), il (elle) conçoit et réalise les composants de la couche présentation de façon conviviale pour l'utilisateur, les composants assurant la persistance des données dans des systèmes de gestion de base de données et les composants " métiers " qui automatisent les processus propres à l'entreprise cliente ;<br/>
+<br/>   - il (elle) assure les tests d'intégration et le déploiement des composants réalisés.<br/>
+<br/>   Il (elle) applique une " démarche qualité " tout au long du processus de développement. Il (elle) peut être force de proposition pour l'évolution des pratiques mises en oeuvre.<br/>
+<br/>   Il (elle) peut travailler pour une unité organisationnelle de l'entreprise où il (elle) est salarié, ou pour un client de la société de services qui l'emploie, ou pour un client direct, s'il est indépendant.<br/>
+<br/>   Il (elle) doit s'adapter rapidement aux évolutions technologiques du secteur informatique. La connaissance du métier du client pour lequel il (elle) réalise l'application est souvent demandée.<br/>
+<br/>   La réalisation du projet dont il (elle) a la charge nécessite de sa part organisation et gestion du temps, ainsi que, le cas échéant, le suivi des développeurs affectés au projet. Il (elle) prend en compte des contraintes économiques (coûts et délais).<br/>
+<br/>   Etant appelé(e) à assurer sa mission dans des entreprises et contextes professionnels extrêmement divers, il (elle) doit pouvoir s'adapter, être mobile géographiquement, faire preuve de capacités relationnelles, notamment l'écoute active des différents interlocuteurs (maîtrise d'ouvrage, utilisateurs, chef de projet, experts techniques, développeurs...) et la faculté d'arbitrer entre des besoins contradictoires.<br/>
+Capacités attestées et descriptif des composantes de la certification<br/>
+<br/>   1. Développer des composants d'interface<br/>
+<br/>   Maquetter l'application.<br/>
+<br/>   Programmer des formulaires et des états.<br/>
+<br/>   Programmer des pages Web.<br/>
+<br/>   Manipuler les données avec le langage de requête SQL.<br/>
+<br/>   Développer les composants d'accès aux données.<br/>
+<br/>   Installer les composants.<br/>
+<br/>   Assister les utilisateurs.<br/>
+<br/>   Organiser son temps.<br/>
+<br/>   Communiquer dans un contexte professionnel.<br/>
+<br/>   Utiliser l'anglais dans son activité professionnelle en informatique.<br/>
+<br/>   Actualiser ses compétences techniques.<br/>
+ 2. Développer la persistance des données<br/>
+<br/>   Modéliser les données.<br/>
+<br/>   Mettre en place la base de données.<br/>
+<br/>   Manipuler les données avec le langage de requête SQL.<br/>
+<br/>   Programmer dans le langage du SGBD : triggers et procédures stockées.<br/>
+<br/>   Organiser son temps.<br/>
+<br/>   Communiquer dans un contexte professionnel.<br/>
+<br/>   Utiliser l'anglais dans son activité professionnelle en informatique.<br/>
+<br/>   Actualiser ses compétences techniques.<br/>
+ 3. Développer une application x-tiers<br/>
+<br/>   Définir l'architecture de l'application.<br/>
+<br/>   Modéliser l'application à développer en utilisant UML.<br/>
+<br/>   Appliquer une démarche qualité.<br/>
+<br/>   Développer les composants métier.<br/>
+<br/>   Manipuler les données réparties dans une architecture client/serveur x-tiers.<br/>
+<br/>   Développer les composants de la couche de présentation (IHM).<br/>
+<br/>   Développer des composants intégrés à l'informatique nomade.<br/>
+<br/>   Réaliser un test d'intégration.<br/>
+<br/>   Déployer l'application.<br/>
+<br/>   Animer l'équipe de développement.<br/>
+<br/>   Communiquer dans un contexte professionnel.<br/>
+<br/>   Utiliser l'anglais dans son activité professionnelle en informatique.<br/>
+<br/>   Actualiser ses compétences techniques.<br/>
+Secteurs d'activités ou types d'emploi accessibles par le détenteur du titre<br/>
+<br/>   Société de services et d'ingénierie informatique (SSII) réalisant des prestations en régie ou en forfait dans le développement d'applications informatiques.<br/>
+<br/>   Structure utilisatrice, de type grand compte, qui possède un service dédié aux études et développements informatiques.<br/>
+<br/>   Activité d'informaticien d'études indépendant.<br/>
+<br/>   Code ROME :<br/>
+<br/>   3232 - Informaticien(ne) d'étude.<br/>
+<br/>   Réglementation de l'activité :<br/>
+<br/>   Néant.<br/>
+<br/>   Autorité responsable de la certification :<br/>
+<br/>   Ministère chargé de l'emploi.<br/>
+<br/>   Bases légales et réglementaires :<br/>
+<br/>   Articles L. 335-5, L. 335-6 et R. 335-13, R. 338-2 du code de l'éducation ;<br/>
+<br/>   Arrêté du 9 mars 2006 relatif aux conditions de délivrance du titre professionnel du ministre chargé de l'emploi.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2006-03-09</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524828" naturetexte="CODE" nortexte="" num="L335-5" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L335-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524831" naturetexte="CODE" nortexte="" num="L335-6" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L335-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526718" naturetexte="CODE" nortexte="" num="R335-13" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. R335-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526955" naturetexte="CODE" nortexte="" num="R338-2" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. R338-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

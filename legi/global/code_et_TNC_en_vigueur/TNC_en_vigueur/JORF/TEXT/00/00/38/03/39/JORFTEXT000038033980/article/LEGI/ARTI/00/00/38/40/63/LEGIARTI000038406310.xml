@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038406310</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/40/63/LEGIARTI000038406310.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038033980" date_publi="2019-01-22" date_signature="2019-01-14" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="ECOT1826266A" num="" num_parution_jo="0018">
+<TITRE_TXT c_titre_court="Arrêté du 14 janvier 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038033980">Arrêté du 14 janvier 2019 relatif à l'extension en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna de diverses dispositions en matière de normes de communication sécurisées et d'authentification forte des clients des prestataires de services de paiement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 janvier 2019" debut="2020-12-31" fin="2999-01-01" id_txt="LEGITEXT000038406291">Arrêté du 14 janvier 2019 relatif à l'extension en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna de diverses dispositions en matière de normes de communication sécurisées et d'authentification forte des clients des prestataires de services de paiement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-12-31" fin="2999-01-01" id="LEGISCTA000038406297">Chapitre II : MESURES DE SÉCURITÉ POUR L'APPLICATION DE LA PROCÉDURE D'AUTHENTIFICATION FORTE DU CLIENT</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038406310" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000038034001" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Lorsqu'ils appliquent la procédure d'authentification forte du client, conformément au 2° du I de l'article L. 133-44 du code monétaire et financier, les prestataires de services de paiement, outre les éléments exigés à l'article 4 du présent arrêté, prennent également des mesures de sécurité qui satisfont à chacune des exigences suivantes :<br/>1° Le payeur est informé du montant de l'opération de paiement et du bénéficiaire ;<br/>2° Le code d'authentification généré est spécifique au montant de l'opération de paiement et au bénéficiaire approuvé par le payeur lors de l'initiation de l'opération ;<br/>3° Le code d'authentification accepté par le prestataire de services de paiement correspond au montant spécifique initial de l'opération de paiement et à l'identité du bénéficiaire approuvé par le payeur ;<br/>4° Toute modification du montant ou du bénéficiaire entraîne l'invalidation du code d'authentification généré.<br/>II. - Pour l'application du I du présent article, les prestataires de services de paiement prennent des mesures de sécurité garantissant la confidentialité, l'authenticité et l'intégrité de chacun des éléments suivants :<br/>1° Le montant de l'opération et le bénéficiaire durant l'ensemble des phases de l'authentification ;<br/>2° Les informations qui s'affichent pour le payeur durant l'ensemble des phases de l'authentification, y compris la génération, la transmission et l'utilisation du code d'authentification.<br/>III. - Lorsque les prestataires de services de paiement appliquent l'authentification forte du client conformément au 2° du I de l'article L. 133-44 du code monétaire et financier, pour l'application du 2° du I du présent article, et les exigences suivantes sont applicables au code d'authentification :<br/>1° En ce qui concerne les opérations de paiement liées à une carte pour lesquelles le payeur a donné son consentement quant au montant exact des fonds à bloquer en vertu des articles L. 133-42 et L. 133-43 du code monétaire et financier, le code d'authentification est spécifique au montant au blocage duquel le payeur a donné son consentement et que le payeur a approuvé lors de l'initiation de l'opération ;<br/>2° En ce qui concerne les opérations de paiement pour lesquelles le payeur a donné son consentement à l'exécution d'une série d'opérations de paiement électronique à distance en faveur d'un ou de plusieurs bénéficiaires, le code d'authentification est spécifique au montant total de la série d'opérations de paiement et aux bénéficiaires désignés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000035407254" naturetexte="CODE" nortexte="" num="L133-42" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L133-42 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000035407256" naturetexte="CODE" nortexte="" num="L133-43" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L133-43 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000035407260" naturetexte="CODE" nortexte="" num="L133-44" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L133-44 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049917760</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/91/77/LEGIARTI000049917760.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-06-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024095828" date_publi="2011-05-31" date_signature="2011-03-31" ministere="Ministère de l'enseignement supérieur et de la recherche" nature="ARRETE" nor="ESRR1103737A" num="" num_parution_jo="0126">
+<TITRE_TXT c_titre_court="Arrêté du 31 mars 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024095828">Arrêté du 31 mars 2011 relatif à la réglementation technique en application du décret n° 2009-643 du 9 juin 2009 relatif aux autorisations délivrées en application de la loi n° 2008-518 du 3 juin 2008 relative aux opérations spatiales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 mars 2011" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000024098339">Arrêté du 31 mars 2011 relatif à la réglementation technique en application du décret n° 2009-643 du 9 juin 2009 relatif aux autorisations délivrées en application de la loi n° 2008-518 du 3 juin 2008 relative aux opérations spatiales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-06-01" fin="2999-01-01" id="LEGISCTA000024098364">PREMIERE PARTIE : DEFINITIONS ET DISPOSITIONS PRELIMINAIRES</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-01" etat="MODIFIE" fin="2017-08-05" id="LEGIARTI000024098370" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-08-05" etat="MODIFIE" fin="2024-06-30" id="LEGIARTI000035370245" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-06-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049917760" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024095838" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Définitions.</p>
+<p>Au sens du présent arrêté, outre les termes définis à l’article 1er de la loi du 3 juin 2008 relative aux opérations spatiales susvisée, on désigne par :<br/>
+<br/>
+" Allocation " : niveau de probabilité affecté à l’occurrence d’un événement redouté ou spécifié, lors de l’élaboration des objectifs de sécurité ;<br/>
+<br/>
+" Coefficient de sécurité " : rapport entre la limite admissible d’un paramètre caractérisant un système ou un élément et sa valeur maximale attendue en fonctionnement nominal. Sa valeur intègre la notion de dispersion propre à chaque domaine concerné ;<br/>
+<br/>
+" Constellation " : groupe d’objets spatiaux composé d’au moins dix objets spatiaux travaillant de concert pour une mission commune faisant l’objet d’un plan de déploiement en orbite prédéfini. Voir aussi Méga-constellations ;<br/>
+<br/>
+" Couloir de vol " : volume dans lequel le véhicule de lancement ou de rentrée est susceptible d’évoluer compte tenu des dispersions normales ;<br/>
+<br/>
+" Débris spatial " : tout objet spatial non fonctionnel d’origine humaine, y compris des fragments et des éléments de celui-ci, en orbite terrestre ou rentrant dans l’atmosphère terrestre ;<br/>
+<br/>
+" Déployeur " : Dispositif qui porte un ou des objets spatiaux dans le cadre d’un lancement multiple et les injecte sur les orbites demandées par le ou les clients. Un tel dispositif, équipé de propulsion ou non, qui libère un ou des objets spatiaux après sa séparation du lanceur est soumis aux exigences orbitales spécifiées dans la troisième partie du présent arrêté ;<br/>
+Note : Un dispositif non équipé de propulsion qui libère des objets spatiaux sans séparation ou avant séparation du lanceur relève des exigences sur les éléments du lanceur spécifiées dans la deuxième partie du présent arrêté.<br/>
+<br/>
+" Dispositif bord de neutralisation " : ensemble des moyens embarqués concourant à la neutralisation du véhicule de lancement ou de rentrée en vol ;<br/>
+Note : Le dispositif bord de neutralisation peut être télécommandé depuis un moyen externe ou autonome.<br/>
+<br/>
+" Dommage catastrophique " : perte de vie humaine, immédiate ou différée, ou blessures graves aux personnes (atteintes irréversibles à la santé, invalidité ou maladie professionnelle permanente) ;<br/>
+<br/>
+" Etage " : Elément d'un lanceur, propulsif ou non, et prévu de s'en détacher à l'issue de sa mission principale ;<br/>
+Note 1 : un étage orbital correspond à un étage séparé en orbite.<br/>
+Note 2 : une coiffe constitue un étage.</p>
+<p>" Fin de vie " : fin de la phase de retrait de service de l’objet spatial ou perte de contrôle de celui-ci ;<br/>
+<br/>
+" Instant irréversible " : pour une opération de lancement, instant de passage de l’ordre qui conduit irrémédiablement au décollage du véhicule de lancement.<br/>
+<br/>
+" Lanceur " : véhicule autopropulsé destiné à mettre en orbite des objets spatiaux ;<br/>
+<br/>
+" Lanceur réutilisable " : lanceur dont tout ou partie des éléments effectue une phase de récupération sur Terre afin d’être réutilisé lors d’une opération de lancement ultérieure ;<br/>
+<br/>
+" Marge de sécurité " : rapport entre la limite admissible d'un paramètre caractérisant un système ou un élément et sa valeur maximale attendue en fonctionnement normal multipliée par le coefficient de sécurité ;<br/>
+<br/>
+" Méga-constellation " : constellation contenant au minimum cent objets spatiaux ;<br/>
+<br/>
+" Mission d’un objet spatial " : pour chaque objet spatial, désigne l’ensemble des tâches ou fonctions réalisées pendant la phase opérationnelle de l’opération de maîtrise de cet objet ;<br/>
+<br/>
+" Neutralisation " : intervention sur le lanceur ou le véhicule de rentrée tendant à minimiser les dommages aux personnes et aux biens. Elle peut notamment se caractériser par une action permettant de provoquer la destruction ou l’arrêt de la poussée d’un véhicule de lancement ou de rentrée pour mettre fin au vol dudit véhicule ou d’un étage ne fonctionnant plus correctement ;<br/>
+<br/>
+" Nominal " : correspondant aux spécifications ou aux performances annoncées par l’opérateur ou le concepteur de l’objet spatial ;<br/>
+<br/>
+" Objet spatial " : tout objet d’origine humaine, fonctionnel ou non durant son lancement, son séjour dans l’espace extra-atmosphérique ou son retour, y compris les éléments d’un lanceur mis en orbite ;<br/>
+<br/>
+" Phase de récupération " : Au cours de la phase de lancement, phase débutant à la séparation de l’élément réutilisable du lanceur principal et se terminant à l’immobilisation de cet élément sur Terre ;<br/>
+<br/>
+" Phase de retrait de service " : phase finale de l’opération spatiale pendant laquelle sont menées les actions de mise en sécurité de l’objet spatial visant à limiter les risques liés aux débris spatiaux ;<br/>
+<br/>
+" Phase opérationnelle " : période de temps qui, dans le cadre d’une opération de maîtrise dans l’espace extra-atmosphérique, débute à l’instant où l’opérateur prend la maîtrise de l’objet spatial ou du groupe d’objets spatiaux coordonnés et s’achève au début de la phase de retrait de service ;<br/>
+<br/>
+" Régions protégées " :<br/>
+<br/>
+1. Région protégée A, orbite terrestre basse (LEO) ― région sphérique qui s’étend depuis la surface de la Terre jusqu’à une altitude de 2 000 km ;<br/>
+<br/>
+2. Région protégée B, région géosynchrone ― segment de l’enveloppe sphérique défini comme suit :<br/>
+<br/>
+― limite inférieure = altitude géostationnaire moins 200 km ;<br/>
+― limite supérieure = altitude géostationnaire plus 200 km ;<br/>
+― latitude comprise entre ― 15 et + 15 degrés ;<br/>
+― altitude géostationnaire " (GEO) = 35 786 km (altitude de l’orbite terrestre géostationnaire) ;<br/>
+<br/>
+" Rentrée contrôlée " : rentrée atmosphérique d’un objet spatial avec une zone prédite de contact ou d’impact sur Terre de l’objet ou de ses fragments. Une rentrée contrôlée peut se faire soit sur site avec précision, soit en visant une zone limitée avec un certain niveau de confiance.<br/>
+Note :<br/>
+• Exemples de rentrées sur site avec précision : étages réutilisables de lanceurs, objets spatiaux, etc.<br/>
+• Exemple de rentrées visant une zone limitée avec un certain niveau de confiance : rentrées contrôlées des étages orbitaux pour les lanceurs consommables, etc.<br/>
+<br/>
+" Rentrée non contrôlée " : rentrée atmosphérique d’un objet spatial pour laquelle il n’est pas possible de prédire la zone d’impact sur Terre de l’objet ou de ses fragments ;<br/>
+<br/>
+" Risque technique " : risque d’origine technologique, industrielle, opérationnelle, humaine ou naturelle. Expression utilisée pour différencier le risque de nature technique de tout autre type de risque, notamment à caractère financier ou lié à la sûreté des installations ;<br/>
+<br/>
+" Sécurité " : ensemble des dispositions destinées à maîtriser les risques dans le but d’assurer la protection des personnes, des biens et la protection de la santé publique et de l’environnement ;<br/>
+<br/>
+" Service en Orbite " : service réalisé par un véhicule de service et qui nécessite une phase de rendez-vous et/ou d'approche et/ou de contact avec un objet cible tels que : inspection, capture, amarrage, transfert en orbite, réparation, assemblage, transfert de fluides, désamarrage. A cet effet, les définitions suivantes s'appliquent :</p>
+<p>- " Opérateur du véhicule de service " : Entité qui conduit les activités de service en orbite.</p>
+<p>- " Véhicule de service " : Objet spatial qui réalise les opérations de service en orbite.</p>
+<p>- " Objet cible " : Objet spatial (y compris un débris spatial) servi par le véhicule de service.</p>
+<p>- " Composite " : Ensemble composé du véhicule de service et de l'objet cible après une Capture.</p>
+<p>- " Capture " : Action d'établir une connexion physique entre deux objets spatiaux.</p>
+<p>- " Zone de proximité " : Volume autour de l'objet cible dans lequel une série de manœuvres orbitales dictées par les positions, vitesses et attitudes relatives des deux objets, permet de placer et maintenir le véhicule de service à proximité immédiate de l'objet cible.</p>
+<p>- " Phase de Rendez-vous " : Phase pendant laquelle deux objets spatiaux sont intentionnellement rapprochés jusqu'à la zone de proximité par le biais d'une série de manœuvres orbitales à un instant et un endroit définis et planifiés.</p>
+<p>- " Phase d'Approche " : Série de manœuvres orbitales réalisées dans la Zone de proximité pour positionner et maintenir un véhicule dans l'environnement proche de l'objet cible selon une trajectoire planifiée et définie, pendant la durée nécessaire à la mission.</p>
+<p>- " Phase de Contact " : Phase constituée des 3 étapes suivantes :<br/>
+o Translation finale du véhicule de service vers l'objet cible au-delà du point de non-retour jusqu'au contact<br/>
+o Capture de l'objet cible,<br/>
+o Stabilisation du composite.</p>
+<p>- " Phase attachée " : Phase pendant laquelle les deux objets forment le composite.</p>
+<p>- " Phase de séparation et d'éloignement " : Séries de manœuvres permettant d'assurer la séparation physique de l’objet cible et du véhicule de service et l'éloignement du véhicule de service au-delà de la zone de proximité.</p>
+<p>- " Point de parking " : Zone d'attente en dehors de la zone de proximité visant à maintenir une distance relative constante avec l'objet cible pendant laquelle le véhicule de service est en attente avant d'enclencher des manœuvres l'amenant dans une zone de proximité</p>
+<p>- " Point de non-retour " : Instant au cours de la phase d'approche à partir duquel ou les manœuvres de repli sont exclues</p>
+<p>- " Corridor " : volume dans lequel le véhicule de service est susceptible d’évoluer compte tenu des dispersions normales ;<br/>
+<br/>
+" Système spatial " : ensemble constitué par un ou plusieurs objets spatiaux et par les équipements et installations qui leur sont associés pour remplir une mission déterminée.<br/>
+S’agissant d’une opération de lancement, le système spatial est un ensemble constitué du lanceur, de la base de lancement en interface, y compris les systèmes de poursuite (réseaux de stations sur Terre et satellites), et de l’objet ou des objets spatiaux destinés à être lancés ;<br/>
+S’agissant d’une opération de maîtrise, le système spatial est un ensemble constitué de l’objet ou des objets spatiaux et du segment sol en interface ;<br/>
+<br/>
+" Véhicule de lancement " : ensemble constitué du lanceur et des objets spatiaux destinés à être mis en orbite ;<br/>
+<br/>
+" Véhicule de rentrée " : Objet spatial, non constitutif du véhicule de lancement, conçu pour atterrir intègre sur Terre à l’issue d’une phase de vol orbitale ou suborbitale.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049831852" datesignatexte="2024-06-28" id="LEGIARTI000049855353" naturetexte="ARRETE" nortexte="ECOI2413938A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 juin 2024 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049689027</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/68/90/LEGIARTI000049689027.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D342-25</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-06-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748265">LIVRE III : LES DISPOSITIONS RELATIVES À L'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031749051">TITRE IV : L'ACCÈS ET LE RACCORDEMENT AUX RÉSEAUX</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031749075">Chapitre II : Le raccordement aux réseaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2024-06-10" fin="2999-01-01" id="LEGISCTA000049680690">Section 10 : Dispositions spécifiques à certains ouvrages du réseau de transport permettant le raccordement de plusieurs installations de consommation ou d'ouvrages du réseau public de distribution</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-01-01" etat="ABROGE" fin="2016-04-14" id="LEGIARTI000031749143" num="D342-25" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-12-22" etat="ABROGE" fin="2018-07-01" id="LEGIARTI000036441922" num="D342-25" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-06-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049689027" num="D342-25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La quote-part unitaire, calculée en euros par mégawatt, est définie comme le quotient du coût total des études et travaux de création de l'ensemble d'ouvrages mentionné au 1° du II de l'article D. 342-2 par la capacité globale de raccordement offerte par celui-ci. La quote-part unitaire peut être actualisée suivant des modalités fixées par la Commission de régulation de l'énergie. <br/>
+<br/>La Commission de régulation de l'énergie peut décider de plafonner cette quote-part pour les installations de consommation et les ouvrages du réseau public de distribution, dont le domaine de tension de raccordement est la haute tension (HTB1), lorsque cette quote-part intègre le coût d'ouvrages électriques du niveau de tension le plus élevé (HTB3). <br/>
+<br/>La contribution dont est redevable le demandeur au titre de l'article L. 342-17 est constituée du coût des ouvrages mentionnés au 2° du II de l'article D 342-2, et d'une quote-part égale au produit de la puissance de raccordement demandée par la quote-part unitaire, le cas échéant plafonnée, associée à l'ensemble d'ouvrages concerné.</p>
+<div>
+<br/>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049676067" datesignatexte="2024-06-07" id="LEGIARTI000049680168" naturetexte="DECRET" nortexte="ECOR2406464D" num="2" numtexte="2024-524" sens="cible" typelien="MODIFIE">Décret n°2024-524 du 7 juin 2024 - art. 2</LIEN>
+
+
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749081" naturetexte="CODE" nortexte="" num="D342-2" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D342-2</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000047990358" naturetexte="CODE" nortexte="" num="L342-17" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L342-17</LIEN>
+</LIENS>
+</ARTICLE>

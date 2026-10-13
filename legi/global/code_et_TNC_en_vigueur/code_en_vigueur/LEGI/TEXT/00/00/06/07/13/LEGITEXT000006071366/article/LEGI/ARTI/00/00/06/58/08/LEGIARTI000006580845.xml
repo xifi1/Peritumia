@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580845</ID>
+<ANCIEN_ID>RAA0XXXXXXX1062AAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/08/LEGIARTI000006580845.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1062</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1992-01-04</DATE_DEBUT>
+<DATE_FIN>1994-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006138273">Chapitre III : Prestations familiales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006152104">Section 1 : Affiliations et cotisations.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-12-27" etat="MODIFIE" fin="1992-01-04" id="LEGIARTI000006580844" num="1062" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-01-04" etat="MODIFIE" fin="1994-01-01" id="LEGIARTI000006580845" num="1062" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-01-01" etat="MODIFIE" fin="1999-12-30" id="LEGIARTI000006580846" num="1062" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-12-30" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580847" num="1062" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   Nota : Loi n° 91-1407 du 31 décembre 1991 art. 1 II : à compter du 1er janvier 1994, les cotisations, versées au titre des prestations familiales, mentionnées à l'article 1062 du code rural, à charge des chefs d'exploitation ou d'entreprise agricoles et des artisans ruraux sont constituées de deux éléments.<br/>
+<br/>   Le premier est calculé selon les modalités prévues à l'article 1063.<br/>
+<br/>   Le second est calculé, pour la cotisation versée par l'exploitant pour lui-même, en pourcentage des revenus professionnels ou de l'assiette forfaitaire, dans les conditions définies à l'article 1003-12 du même code et selon un taux défini par décret et, pour la cotisation versée pour les salariés que, le cas échéant, il emploie, en pourcentage de leurs rémunérations brutes, selon des modalités fixées par décret.<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le chef d'exploitation ou d'entreprise agricoles ou l'artisan rural verse à la caisse de mutualité sociale agricole à laquelle il est affilié :<br/>
+<br/>   1° une cotisation pour lui-même ;<br/>
+<br/>   2° une cotisation pour les salariés que, le cas échéant, il emploie.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L741-3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 1939-07-29 art. 26 al. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000537781" datesignatexte="1991-12-31" id="LEGIARTI000006757522" naturetexte="LOI" nortexte="AGRX9100106L" num="1" numtexte="91-1407" sens="source" typelien="MODIFICATION">Loi n°91-1407 du 31 décembre 1991 - art. 1 (Ab) JORF 4 janvier 1992</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585465" naturetexte="CODE" nortexte="" num="L731-25" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L731-25 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585668" naturetexte="CODE" nortexte="" num="L741-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L741-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

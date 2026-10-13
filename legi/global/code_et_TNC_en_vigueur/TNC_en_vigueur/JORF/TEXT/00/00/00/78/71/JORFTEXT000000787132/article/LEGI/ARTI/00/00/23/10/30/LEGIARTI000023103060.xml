@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023103060</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/10/30/LEGIARTI000023103060.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2005-11-09</DATE_DEBUT>
+<DATE_FIN>2010-11-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000787132" date_publi="2004-11-05" date_signature="2004-07-06" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOL0400080A" num="" num_parution_jo="0258">
+<TITRE_TXT c_titre_court="Arrêté du 6 juillet 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000787132">Arrêté du 6 juillet 2004 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé « Accès au dossier électronique des entreprises - ADÉLIE »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 juillet 2004" debut="2010-11-17" fin="2999-01-01" id_txt="LEGITEXT000023108196">Arrêté du 6 juillet 2004 portant création par la direction générale des finances publiques d'un traitement automatisé d'informations nominatives dénommé « Accès au dossier électronique des entreprises - ADÉLIE »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 juillet 2004" debut="2004-11-06" fin="2010-11-17" id_txt="LEGITEXT000023102386">Arrêté du 6 juillet 2004 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé « Accès au dossier électronique des entreprises - ADÉLIE »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-06" etat="MODIFIE" fin="2005-11-09" id="LEGIARTI000023102400" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-11-09" etat="MODIFIE" fin="2010-11-17" id="LEGIARTI000023103060" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-11-17" etat="MODIFIE" fin="2014-05-08" id="LEGIARTI000023108187" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-05-08" etat="MODIFIE" fin="2017-08-02" id="LEGIARTI000028906543" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035337388" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001915293" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Les informations traitées sont issues :</p>
+<p align="left">
+<br/>1. De l'application BIRDE pour la base des télédéclarations existante, pour les données afférentes aux entreprises, pour les déclarations de résultat et de TVA souscrites via les techniques de l'EDI ou de l'EFI ;</p>
+<p align="left">
+<br/>2. De l'application MEDOC s'agissant des déclarations de TVA reçues sous format papier et les informations relatives aux recouvrements effectués par la direction générale des impôts ;</p>
+<p align="left">
+<br/>3. De l'application FNDP pour les déclarations de résultat reçues sous format papier ;</p>
+<p align="left">
+<br/>4. De l'application BDRP pour la situation récapitulative ou rectifiée en matière d'impôt sur les sociétés ;</p>
+<p align="left">
+<br/>5. De l'application TP pour les données d'adresses d'imposition des entreprises ;</p>
+<p align="left">
+<br/>6. De l'application TOPAD, traitement non nominatif, pour les données permettant la localisation des biens et des services ;</p>
+<p align="left">
+<br/>7. De l'application REC/MEN pour les données relatives aux impositions de taxe professionnelle recouvrées, dans la phase amiable, par la direction générale de la comptabilité publique ;</p>
+<p align="left">
+<br/>8. De l'application RAR pour les données relatives aux impositions de taxe professionnelle recouvrées au cours de la phase contentieuse ;</p>
+<p align="left">
+<br/>9. Des applications "Annuaire DGI et "Annuaire DGCP pour les informations d'authentification et la définition des habilitations ;</p>
+<p align="left">
+<br/>10. De l'annuaire des adhérents professionnels pour les données d'adressage propres à chaque personne authentifiée, habilitée par l'entreprise pour laquelle elle travaille.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000634245" datesignatexte="2005-10-27" id="JORFARTI000002103158" naturetexte="ARRETE" nortexte="BUDL0500205A" num="3" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 27 octobre 2005 - art. 3, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

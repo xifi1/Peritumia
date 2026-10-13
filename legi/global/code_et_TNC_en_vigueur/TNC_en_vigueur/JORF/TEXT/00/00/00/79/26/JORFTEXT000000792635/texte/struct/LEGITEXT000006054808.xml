@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006054808</ID>
+<ANCIEN_ID>PBHQI</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/48/LEGITEXT000006054808.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000792635</CID>
+<NUM>2006-1467</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRS0602019D</NOR>
+<DATE_PUBLI>2006-11-29</DATE_PUBLI>
+<DATE_TEXTE>2006-11-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2006-11-29</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000792635" num="2006-1467"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2006-11-30" fin="2999-01-01" id="LEGITEXT000006054808" num="2006-1467"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006089449" debut="2006-11-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089449" niv="1" url="/LEGI/SCTA/00/00/06/08/94/LEGISCTA000006089449.xml">Chapitre Ier : Modification du décret n° 74-1000 du 14 novembre 1974 relatif au statut particulier du corps des chefs de district forestier de l'Office national des forêts.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089450" debut="2006-11-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089450" niv="1" url="/LEGI/SCTA/00/00/06/08/94/LEGISCTA000006089450.xml">Chapitre II : Modification du décret n° 96-1073 du 4 décembre 1996 portant statut particulier du corps des techniciens supérieurs forestiers de l'Office national des forêts.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089451" debut="2006-11-30" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089451" niv="1" url="/LEGI/SCTA/00/00/06/08/94/LEGISCTA000006089451.xml">Chapitre III : Dispositions modifiant le décret n° 2003-549 du 24 juin 2003 relatif au statut particulier du corps des techniciens opérationnels de l'Office national des forêts.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

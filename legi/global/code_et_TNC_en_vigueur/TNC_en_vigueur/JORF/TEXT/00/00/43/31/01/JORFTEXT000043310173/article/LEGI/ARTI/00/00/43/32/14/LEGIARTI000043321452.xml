@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043321452</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/32/14/LEGIARTI000043321452.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2021-07-01</DATE_DEBUT>
+<DATE_FIN>2024-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043310173" date_publi="2021-04-01" date_signature="2021-03-22" ministere="Premier ministre" nature="ARRETE" nor="PRMD2108928A" num="" num_parution_jo="0078">
+<TITRE_TXT c_titre_court="Arrêté du 22 mars 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043310173">Arrêté du 22 mars 2021 fixant les règles de sécurité et les modalités de déclaration des systèmes d'information d'importance vitale et des incidents de sécurité relatives au sous-secteur d'activités d'importance vitale « Activités militaires de l'Etat » et pris en application des articles R. 1332-41-1, R. 1332-41-2 et R. 1332-41-10 du code de la défense</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 mars 2021" debut="2021-07-01" fin="2999-01-01" id_txt="LEGITEXT000043321432">Arrêté du 22 mars 2021 fixant les règles de sécurité et les modalités de déclaration des systèmes d'information d'importance vitale et des incidents de sécurité relatives au sous-secteur d'activités d'importance vitale « Activités militaires de l'Etat » et pris en application des articles R. 1332-41-1, R. 1332-41-2 et R. 1332-41-10 du code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-07-01" fin="2999-01-01" id="LEGISCTA000043321446">Chapitre II : Déclaration des systèmes d'information d'importance vitale</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-07-01" etat="MODIFIE" fin="2024-03-01" id="LEGIARTI000043321452" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049216904" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043310193" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>
+<br/>
+Dans un délai de trois mois à compter de la date d'entrée en vigueur du présent arrêté ou de sa désignation comme opérateur d'importance vitale conformément aux dispositions de l'article R. 1332-3 du code de la défense, tout opérateur relevant du sous-secteur d'activités d'importance vitale " Activités militaires de l'Etat " adresse par courrier à l'Agence nationale de la sécurité des systèmes d'information la liste de systèmes d'information d'importance vitale prévue à l'article R. 1332-41-2 du code de la défense, ainsi que, pour chaque système, le formulaire de déclaration disponible sur le site internet de l'agence ( www.ssi.gouv.fr).<br/>
+<br/>
+Pour déterminer si un système d'information peut être qualifié d'importance vitale au sens des articles L. 1332-6-1 et R. 1332-41-2 du code de la défense, l'opérateur d'importance vitale mène une analyse des impacts sur les activités militaires de l'Etat en cas de dysfonctionnement ou d'atteinte à la sécurité de ses systèmes d'information, notamment ceux relevant des types de système d'information mentionnés à l'annexe III du présent arrêté.<br/>
+<br/>
+Lorsque, pour un type de système d'information mentionné à l'annexe III du présent arrêté, l'opérateur ne déclare aucun système d'information d'importance vitale relevant de ce type de système, il en précise les raisons.<br/>
+<br/>
+Les systèmes d'information relevant du contrôle gouvernemental de la dissuasion nucléaire prévu aux articles R.* 1411-7 et suivants du code de la défense n'entrent pas dans le champ d'application du présent arrêté.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000028342852" naturetexte="CODE" nortexte="" num="L1332-6-1" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. L1332-6-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006574611" naturetexte="CODE" nortexte="" num="R*1411-7" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. R*1411-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006574325" naturetexte="CODE" nortexte="" num="R1332-3" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. R1332-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000030407675" naturetexte="CODE" nortexte="" num="R1332-41-2" numtexte="" sens="source" typelien="CITATION">Code de la défense. - art. R1332-41-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

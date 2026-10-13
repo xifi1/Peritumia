@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042666432</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/66/64/LEGIARTI000042666432.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-12-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042665804" date_publi="2020-12-15" date_signature="2020-12-14" ministere="Ministère de la transition écologique Logement" nature="ARRETE" nor="LOGL2031320A" num="" num_parution_jo="0302">
+<TITRE_TXT c_titre_court="Arrêté du 14 décembre 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042665804">Arrêté du 14 décembre 2020 modifiant l'arrêté du 31 octobre 2019 précisant le format des tableaux relatifs aux transmissions d'informations prévues par les articles R. 324-2 et R. 324-3 du code du tourisme</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 décembre 2020" debut="2020-12-16" fin="2999-01-01" id_txt="LEGITEXT000042666424">Arrêté du 14 décembre 2020 modifiant l'arrêté du 31 octobre 2019 précisant le format des tableaux relatifs aux transmissions d'informations prévues par les articles R. 324-2 et R. 324-3 du code du tourisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-12-16" fin="2999-01-01" id="LEGISCTA000042666429">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042666432" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042665815" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE II<br/>TABLEAU RELATIF AU FORMAT DE LA RÉPONSE MENTIONNÉ À L'ARTICLE R. 324-3 DU CODE DU TOURISME
+</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>N° de colonne</th>
+<th>
+<br/>Information</th>
+<th>
+<br/>Nom du champ</th>
+<th>
+<br/>Modalités de renseignement</th>
+<th>
+<br/>Indications techniques</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3</td>
+<td align="left" rowspan="14" valign="middle">
+<br/>Eléments d'information relatifs à la réponse de l'intermédiaire de location pour l'ensemble des meublés concernés par la demande de la commune.</td>
+<td align="center" valign="middle">
+<br/>ad_ville</td>
+<td align="left"/>
+<td align="left" valign="middle">
+<br/>Commune.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4</td>
+<td align="center" valign="middle">
+<br/>ad_num_voie</td>
+<td align="left">
+<br/>Chaîne de quatre chiffres.<br/>Exemple : pour 23bis, rue de la Gare, renseigner « 0023 ».</td>
+<td align="left" valign="middle">
+<br/>Numéro de voie.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>5</td>
+<td align="center" valign="middle">
+<br/>ad_rep</td>
+<td align="left">
+<br/>Une lettre.<br/>Exemple : pour 23bis, rue de la Gare, renseigner « b ». Renseigner « 0 » si pas de complément.</td>
+<td align="left" valign="middle">
+<br/>Complément de répétition du numéro de voie.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>6</td>
+<td align="center" valign="middle">
+<br/>ad_voie</td>
+<td align="left">
+<br/>Exemple : « rue de la Gare ».</td>
+<td align="left" valign="middle">
+<br/>Type et nom de la voie.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>7</td>
+<td align="center" valign="middle">
+<br/>ad_cp</td>
+<td align="left">
+<br/>Chaîne de cinq chiffres.<br/>Exemple : « 75005 » ou « 97400 ».</td>
+<td align="left" valign="middle">
+<br/>Code postal.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>8</td>
+<td align="center" valign="middle">
+<br/>ad_ban</td>
+<td align="left">
+<br/>Chaîne alphanumérique de format « ADRNIVX_0000000000000000 »</td>
+<td align="left" valign="middle">
+<br/>Identifiant de l'adresse sur la base adresse nationale (BAN).<br/>Disponible sur adresse.data.gouv.fr Renseignement facultatif.<br/>Si renseigné, se substitue aux colonnes 4 à 8.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9</td>
+<td align="center" valign="middle">
+<br/>ad_bat</td>
+<td align="left">
+<br/>Si non précisé (maisons individuelles…), renseigner « 00 ».</td>
+<td align="left" valign="middle">
+<br/>Bâtiment (si l'intermédiaire de location en a connaissance et, si ce dernier fait partie d'un immeuble comportant plusieurs locaux).</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>10</td>
+<td align="center" valign="middle">
+<br/>ad_esc</td>
+<td align="left">
+<br/>Si non précisé (maisons individuelles…), renseigner « 00 ».</td>
+<td align="left" valign="middle">
+<br/>Escalier (si l'intermédiaire de location en a connaissance et, si ce dernier fait partie d'un immeuble comportant plusieurs locaux).</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>11</td>
+<td align="center" valign="middle">
+<br/>ad_etage</td>
+<td align="left">
+<br/>Si non précisé (maisons individuelles…), renseigner « 00 ».</td>
+<td align="left" valign="middle">
+<br/>Etage (si l'intermédiaire de location en a connaissance et si ce dernier fait partie d'un immeuble comportant plusieurs locaux).</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>12</td>
+<td align="center" valign="middle">
+<br/>ad_num_app</td>
+<td align="left">
+<br/>Si non précisé (maisons individuelles…), renseigner « 00 ».</td>
+<td align="left" valign="middle">
+<br/>Numéro de porte ou d'appartement (si l'intermédiaire de location en a connaissance et, si ce dernier fait partie d'un immeuble comportant plusieurs locaux).</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>13</td>
+<td align="center" valign="middle">
+<br/>ad_lot</td>
+<td align="left">
+<br/>Exemple : pour lot 27, renseigner « 27 ».<br/>Si non précisé (maisons individuelles…), renseigner « 00 ».</td>
+<td align="left" valign="middle">
+<br/>Identifiant de lot.<br/>Disponible sur les relevés du syndic, auprès du propriétaire.<br/>Renseignement facultatif.<br/>Si renseigné, se substitue aux colonnes 10 à 13.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>14</td>
+<td align="center" valign="middle">
+<br/>id_num</td>
+<td align="left">
+<br/>Chaîne de 13 caractères (11 chiffres et 2 caractères alphanumériques)<br/>Exemple : « 75005123456G7 ».<br/>Renseigner « 0000000000000 » si l'annonce ne comporte pas de numéro.</td>
+<td align="left" valign="middle">
+<br/>Numéro de déclaration du meublé. Lorsque l'intermédiaire de location en a connaissance</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>15</td>
+<td align="center" valign="middle">
+<br/>nuit_t1</td>
+<td align="left">
+<br/>Chaîne de trois chiffres.<br/>Exemple : pour 35 nuitées, renseigner « 035 ».</td>
+<td align="left" valign="middle">
+<br/>Nombre total de nuitées de location pour l'année de la demande (pour une période du 1er janvier à la date de la demande ou à une date précisée par la commune).</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>16</td>
+<td align="center" valign="middle">
+<br/>nuit_n-1</td>
+<td align="left">
+<br/>Chaîne de trois chiffres.<br/>Exemple : pour 35 nuitées, renseigner « 035 ».</td>
+<td align="left" valign="middle">
+<br/>Nombre total de nuitées de location pour l'année précédant la date de la demande.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>17</td>
+<td align="center" valign="middle">
+<br/>Nom du loueur</td>
+<td align="center" valign="middle">
+<br/>nom_loueur</td>
+<td align="left"/>
+<td align="left" valign="middle">
+<br/>Nom du loueur</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>18</td>
+<td align="center" valign="middle">
+<br/>Résidence principale</td>
+<td align="center" valign="middle">
+<br/>res_ppale</td>
+<td align="left">
+<br/>« oui » ou « non »</td>
+<td align="left" valign="middle">
+<br/>Si le local constitue ou non la résidence principale du loueur au sens de l'article 2 de la loi n° 89-462.</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000509310" datesignatexte="1989-07-06" id="LEGIARTI000006475019" naturetexte="LOI" nortexte="EQUX8910174L" num="2" numtexte="89-462" sens="source" typelien="CITATION">Loi n° 89-462 du 6 juillet 1989 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074073" datesignatexte="2999-01-01" id="LEGITEXT000006074073" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du tourisme.</LIEN>
+</LIENS>
+</ARTICLE>

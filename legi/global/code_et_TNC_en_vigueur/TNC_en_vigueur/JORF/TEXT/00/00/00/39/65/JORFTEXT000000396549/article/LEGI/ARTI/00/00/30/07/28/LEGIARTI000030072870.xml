@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030072870</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/07/28/LEGIARTI000030072870.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000396549" date_publi="2001-12-22" date_signature="2001-12-20" ministere="MINISTERE DE L'EQUIPEMENT, DES TRANSPORTS ET DU LOGEMENT" nature="DECRET" nor="EQUX0100133D" num="2001-1234" num_parution_jo="0297">
+<TITRE_TXT c_titre_court="Décret n°2001-1234 du 20 décembre 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000396549">Décret n° 2001-1234 du 20 décembre 2001 portant création de l’Établissement public foncier de Provence-Alpes-Côte d'Azur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-1234 du 20 décembre 2001" debut="2001-12-22" fin="2999-01-01" id_txt="LEGITEXT000005631880">Décret n°2001-1234 du 20 décembre 2001 portant création de l'Etablissement public foncier de Provence-Alpes-Côte d'Azur.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-12-22" etat="MODIFIE" fin="2009-12-14" id="LEGIARTI000006823110" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-12-14" etat="MODIFIE" fin="2010-05-08" id="LEGIARTI000021486637" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-05-08" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000022348262" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030072870" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Pour la réalisation des missions mentionnées à l'article 2, l'établissement peut recourir aux procédures mentionnées à l'article L. 321- 4 du code de l'urbanisme, qu'il s'agisse du recours à l'expropriation ou de l'exercice des droits de préemption et de priorité. Il dispose également du droit de préemption prévu par le 9° de l'article L. 143-2 du code rural et de la pêche maritime.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030007235" datesignatexte="2014-12-29" id="LEGIARTI000030054564" naturetexte="DECRET" nortexte="ETLL1402980D" num="1" numtexte="2014-1731" sens="cible" typelien="MODIFIE">DÉCRET n°2014-1731 du 29 décembre 2014 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006582054" naturetexte="CODE" nortexte="" num="L143-2" numtexte="" sens="source" typelien="CITATION">Code rural - art. L143-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006815258" naturetexte="CODE" nortexte="" num="L321-4" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L321-4</LIEN>
+</LIENS>
+</ARTICLE>

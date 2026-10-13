@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018518297</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/51/82/LEGIARTI000018518297.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D981-12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-09-15</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006123869">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-09-15" fin="2999-01-01" id="LEGISCTA000006139767">Titre VIII : Des contrats et des périodes de professionnalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-09-15" fin="2999-01-01" id="LEGISCTA000006153975">Chapitre Ier : Contrats d'insertion en alternance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-09-15" fin="2008-05-01" id="LEGISCTA000018518313">Section 3 : Contrat d'adaptation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-02-24" etat="ABROGE" fin="1994-03-31" id="LEGIARTI000006645558" num="D981-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-01-16" etat="MODIFIE" fin="2004-09-15" id="LEGIARTI000006645559" num="D981-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-09-15" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018518297" num="D981-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour bénéficier de l'aide prévue à l'article D. 981-11, les groupements d'employeurs doivent conclure une convention avec le représentant de l'Etat dans le département précisant :<br/>
+<br/>   1° Le nombre prévisionnel d'accompagnements dans l'année de jeunes de 16 à 25 ans et de demandeurs d'emploi âgés de 45 ans et plus, recrutés en contrat de professionnalisation ;<br/>
+<br/>   2° Les secteurs d'activité concernés, les qualifications préparées, les postes de travail sur lesquels les bénéficiaires du contrat sont embauchés ;<br/>
+<br/>   3° Le contenu et les modalités de mise en oeuvre de l'accompagnement personnalisé vers l'emploi, le nombre et la qualité des personnes chargées de l'accompagnement.<br/>
+<br/>   Les groupements d'employeurs bénéficiaires de l'aide sont tenus d'établir annuellement un bilan d'exécution de la convention.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret n°73-1048 du 15 novembre 1973, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000629213" datesignatexte="2004-09-13" id="LEGIARTI000006234324" naturetexte="DECRET" nortexte="SOCF0411476D" num="1" numtexte="2004-968" sens="source" typelien="MODIFICATION">Décret n°2004-968 du 13 septembre 2004 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018522975" naturetexte="CODE" nortexte="" num="D6325-24" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. D6325-24 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018522973" naturetexte="CODE" nortexte="" num="D6325-25" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. D6325-25 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006645555" naturetexte="CODE" nortexte="" num="D981-11" numtexte="" sens="source" typelien="CITATION">Code du travail - art. D981-11</LIEN>
+</LIENS>
+</ARTICLE>

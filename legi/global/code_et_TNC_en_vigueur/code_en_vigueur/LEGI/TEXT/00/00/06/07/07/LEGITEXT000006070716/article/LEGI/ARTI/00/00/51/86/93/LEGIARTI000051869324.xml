@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051869324</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/86/93/LEGIARTI000051869324.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>676</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2025-09-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006117241">Titre XVII : Délais, actes d'huissier de justice et notifications.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006135900">Chapitre III : La forme des notifications.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006149685">Section IV : Règles particulières à la notification des jugements.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="1976-01-01" etat="ABROGE_DIFF" fin="2025-09-01" id="LEGIARTI000006411064" num="676" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2025-09-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000051869324" num="676" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à la première phrase du I de l'article 14 du décret n° 2025-619 du 8 juillet 2025, sous réserve des dispositions d'entrée en vigueur prévues par la loi du 13 juin 2024 suvisée pour l'article 10, ces dispositions entrent en vigueur le 1<sup>er</sup> septembre 2025 et sont applicables aux instances en cours à cette date.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les jugements peuvent être notifiés par la remise d'une simple expédition. </p>
+<p>Lorsque le jugement est établi numériquement en application de l'article 456, sa notification peut être faite par la transmission d'un exemplaire dont la signature électronique est valide.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000051861897" datesignatexte="2025-07-08" id="LEGIARTI000051863456" naturetexte="DECRET" nortexte="JUSC2512289D" num="2" numtexte="2025-619" sens="cible" typelien="MODIFIE">Décret n°2025-619 du 8 juillet 2025 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000051869331" naturetexte="CODE" nortexte="" num="456" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 456 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

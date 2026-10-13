@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006737119</ID>
+<ANCIEN_ID>SSAXXXXXXXX3X524D01AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/73/71/LEGIARTI000006737119.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D524-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-01-31</DATE_DEBUT>
+<DATE_FIN>2009-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106031">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006126858">Livre V : Prestations familiales et prestations assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006141554">Titre II : Prestations générales d'entretien</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-18" fin="2009-06-01" id="LEGISCTA000006155865">Chapitre 4 : Allocation de parent isolé.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-04-18" etat="MODIFIE" fin="2007-01-31" id="LEGIARTI000006737118" num="D524-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-01-31" etat="ABROGE" fin="2009-06-01" id="LEGIARTI000006737119" num="D524-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le montant forfaitaire mensuel mentionné au deuxième alinéa de l'article L. 524-1 est fixé selon les dispositions prévues aux articles R. 262-4 et R. 262-7 du code de l'action sociale et des familles.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507924" datesignatexte="1985-12-17" id="JORFTEXT000000507924" naturetexte="DECRET" nortexte="" num="" numtexte="85-1354" sens="source" typelien="CODIFICATION">Décret 85-1354 1985-12-17</LIEN>
+<LIEN cidtexte="JORFTEXT000000641250" datesignatexte="2007-01-30" id="LEGIARTI000006259818" naturetexte="DECRET" nortexte="SANA0720357D" num="1" numtexte="2007-125" sens="source" typelien="MODIFICATION">Décret n°2007-125 du 30 janvier 2007 - art. 1 () JORF 31 janvier 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000020521930" datesignatexte="2009-04-15" id="LEGIARTI000020522721" naturetexte="DECRET" nortexte="PRMX0903263D" num="4" numtexte="2009-404" sens="cible" typelien="ABROGE">Décret n°2009-404
+ du 15 avril 2009 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006743298" naturetexte="CODE" nortexte="" num="L524-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L524-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006906112" naturetexte="CODE" nortexte="" num="R262-4" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. R262-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006906119" naturetexte="CODE" nortexte="" num="R262-7" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. R262-7</LIEN>
+</LIENS>
+</ARTICLE>

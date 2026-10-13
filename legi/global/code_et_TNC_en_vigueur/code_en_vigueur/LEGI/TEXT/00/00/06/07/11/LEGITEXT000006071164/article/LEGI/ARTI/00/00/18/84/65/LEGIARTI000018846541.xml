@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018846541</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/84/65/LEGIARTI000018846541.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*312-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-05-25</DATE_DEBUT>
+<DATE_FIN>2008-06-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071164" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'organisation judiciaire" debut="1978-03-18" fin="2999-01-01" id_txt="LEGITEXT000006071164">Code de l'organisation judiciaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-03-18" fin="2008-06-05" id="LEGISCTA000006095565">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2008-06-05" id="LEGISCTA000006120254">Livre III : Le tribunal de grande instance, le tribunal d'instance et la juridiction de proximité</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2008-06-05" id="LEGISCTA000006137518">Titre Ier : Le tribunal de grande instance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2008-06-05" id="LEGISCTA000006151197">Chapitre II : Dispositions particulières à certaines matières</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-10-22" fin="2008-06-05" id="LEGISCTA000006166509">Section IV : Dispositions particulières relatives à l'informatique, aux fichiers et aux libertés.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-03-18" etat="ABROGE" fin="1996-03-01" id="LEGIARTI000006519873" num="R*312-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-10-22" etat="MODIFIE" fin="2008-05-25" id="LEGIARTI000006519874" num="R*312-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-05-25" etat="ABROGE" fin="2008-06-05" id="LEGIARTI000018846541" num="R*312-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Lorsqu' elle vise des personnes ou des organismes autres que ceux mentionnés à l' article R. 555- 1 du code de justice administrative, la demande formée sur le fondement du III de l' article 45 de la loi n° 78- 17 du 6 janvier 1978 relative à l' informatique, aux fichiers et aux libertés est portée devant le président du tribunal de grande instance dans le ressort duquel est domicilié le défendeur. Le président du tribunal de grande instance ou le juge délégué par lui statue dans les conditions des articles 484 et suivants du code de procédure civile.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000855019" datesignatexte="1972-07-13" id="LEGIARTI000006922224" naturetexte="DECRET" nortexte="" num="1" numtexte="72-670" sens="source" typelien="CONCORDANCE">Décret n°72-670 du 13 juillet 1972 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528176" naturetexte="LOI" nortexte="" num="45" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978 - art. 45</LIEN>
+<LIEN cidtexte="JORFTEXT000018837937" datesignatexte="2008-05-22" id="LEGIARTI000018839465" naturetexte="DECRET" nortexte="JUSC0802578D" num="22" numtexte="2008-484" sens="cible" typelien="MODIFIE">Décret n°2008-484
+ du 22 mai 2008 - art. 22 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018897680" datesignatexte="2008-06-02" id="LEGIARTI000018898553" naturetexte="DECRET" nortexte="JUSB0769949D" num="1" numtexte="2008-522" sens="cible" typelien="ABROGE">Décret n°2008-522
+ du 2 juin 2008 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006410748" naturetexte="CODE" nortexte="" num="484" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 484</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006450044" naturetexte="CODE" nortexte="" num="R555-1" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. R555-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071164" datesignatexte="2999-01-01" id="LEGIARTI000018846487" naturetexte="CODE" nortexte="" num="R935-3" numtexte="" sens="cible" typelien="CITATION">CODE DE L'ORGANISATION JUDICIAIRE. - art. R935-3 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006274635</ID>
+<ANCIEN_ID>AAEDHXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/46/LEGIARTI000006274635.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-07-12</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000874464" date_publi="1985-07-12" date_signature="1985-07-11" ministere="" nature="LOI" nor="" num="85-698" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-698 du 11 juillet 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000874464">Loi n°85-698 du 11 juillet 1985 AUTORISANT L'EMISSION DE VALEURS MOBILIERES PAR CERTAINES ASSOCIATIONS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-698 du 11 juillet 1985" debut="1985-07-12" fin="2999-01-01" id_txt="LEGITEXT000006068910">Loi n° 85-698 du 11 juillet 1985 autorisant l'émission de valeurs mobilières par certaines associations</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-07-12" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006274635" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002279753" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les associations régies par la loi du 1er juillet 1901 relative au contrat d'association ou par les articles 21 à 79 du code civil local et la loi d'Empire du 19 avril 1908 applicables en Alsace-Lorraine peuvent, lorsqu'elles exercent, exclusivement ou non, une activité économique effective depuis au moins deux années, émettre des obligations dans les conditions prévues par la présente loi.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000874464" datesignatexte="1985-07-11" id="JORFTEXT000000874464" naturetexte="LOI" nortexte="" num="" numtexte="85-698" sens="source" typelien="TXT_ASSOCIE">Loi 85-698 1985-07-11 art. 16 *sanctions*</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="ABROGATION">Ordonnance 2000-1223 2000-12-14 art. 4 JORF 16 décembre 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006647844" naturetexte="CODE" nortexte="" num="L213-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code monétaire et financier - art. L213-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006647844" naturetexte="CODE" nortexte="" num="L213-8" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L213-8 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 1901-07-01</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 1908-04-19</LIEN>
+</LIENS>
+</ARTICLE>

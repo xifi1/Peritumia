@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046051250</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/05/12/LEGIARTI000046051250.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>54-5</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-07-17</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-01" fin="2999-01-01" id="LEGISCTA000036899681">LIVRE III : Autres services, dispositions communes et finales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-01" fin="2999-01-01" id="LEGISCTA000036899688">TITRE Ier : Autres services</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-01" fin="2022-07-17" id="LEGISCTA000036965439">Chapitre II : Service d'identification électronique</TITRE_TM>
+<TITRE_TM debut="2022-07-17" fin="2999-01-01" id="LEGISCTA000046051973">Chapitre II : Service d'identification électronique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-07-17" fin="2999-01-01" id="LEGISCTA000046051248">Section 2 :  Procédure de certification </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-07-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046051250" num="54-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La demande de certification, adressée à l'Agence nationale de la sécurité des systèmes d'information par le fournisseur de moyen d'identification électronique, comprend les documents suivants : <br/>
+<br/>1° Le formulaire de demande de certification complété et signé ; <br/>
+<br/>2° Une présentation générale du fournisseur de moyen d'identification électronique ; <br/>
+<br/>3° Une présentation technique du moyen d'identification électronique candidat à la certification ; <br/>
+<br/>4° Un extrait du registre du commerce et des sociétés ou, à défaut, un extrait d'un autre registre pertinent, d'un document équivalent délivré par l'autorité judiciaire ou administrative compétente du pays d'origine ou d'établissement du fournisseur de moyen d'identification électronique ; <br/>
+<br/>5° Une liste des tiers (sous-traitants, fournisseurs et prestataires) intervenant dans la conception, la mise en œuvre ou l'exploitation du moyen d'identification électronique ; <br/>
+<br/>6° L'engagement du fournisseur du moyen d'identification électronique complété et signé à respecter les exigences définies par le processus de certification et par le référentiel d'exigences mentionné à l'article R. 54-2 ou le cahier des charges défini aux articles R. 54-16 à R. 54-27 ; <br/>
+<br/>7° Un acte de délégation de pouvoir au signataire de l'engagement du fournisseur du moyen d'identification électronique. <br/>
+<br/>Lors du renouvellement de la certification du moyen d'identification électronique, la demande comprend, en plus des documents mentionnés du 1° au 7° du présent article, une analyse d'impact sur la sécurité de toutes les modifications, quelle que soit leur nature, intervenues entre la version du moyen d'identification électronique précédemment certifiée et la version objet de la demande.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046048607" datesignatexte="2022-07-15" id="LEGIARTI000046050871" naturetexte="DECRET" nortexte="PRMD2210493D" num="1" numtexte="2022-1004" sens="cible" typelien="CREE">Décret n°2022-1004 du 15 juillet 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000046051279" naturetexte="CODE" nortexte="" num="R54-16" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. R54-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006467068" naturetexte="CODE" nortexte="" num="R*54-2" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroni... - art. R54-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

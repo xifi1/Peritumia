@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006669134</ID>
+<ANCIEN_ID>SEIIMXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/66/91/LEGIARTI000006669134.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1989-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000327853" date_publi="1988-12-30" date_signature="1988-12-15" ministere="" nature="ARRETE" nor="TEFT8804184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000327853">Arrêté du 15 décembre 1988 FIXANT LES MODALITES PRATIQUES DE REALISATION DE MESURES DE PROTECTION CONTRE LES CONTACTS INDIRECTS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 1988" debut="1989-01-01" fin="2999-01-01" id_txt="LEGITEXT000006058677">Arrêté du 15 décembre 1988 fixant les modalités pratiques de réalisation de mesures de protection contre les contacts indirects</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1989-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006669134" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   Arrêté du 8 janvier 1992 art. 3 : les dispositions des articles 2,3 et 4 de l'arrêté du 15 décembre 1988 sont abrogées pour les installations visées par l'arrêté du 8 janvier 1992, mais restent applicables aux installations existantes ; cependant, toute modification, adjonction ou transformation de ces installations doit être réalisée en tenant compte de l'ensemble des dispositions des dispositions des articles 1er et 2 de l'arrêté du 8 janvier 1992.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La tension limite conventionnelle de sécurité en courant alternatif telle que définie à l'article 2 du décret susvisé est de :<br/>
+<br/>   25 volts pour les masses situées dans des locaux ou sur des emplacements de travail mouillés tels que définis au même article 2 ;<br/>
+<br/>   50 volts pour les autres locaux ou emplacements de travail.<br/>
+<br/>   Toute tension de contact égale ou supérieure à ces valeurs doit être coupée dans un temps au plus égal à celui défini par le tableau ci-dessous :<br/>
+ TENSIONS DE CONTACT (en volts) :<br/>
+ Masses situées dans des locaux ou sur des emplacements mouillés :<br/>
+ inférieure à 25; 25; 40; 50; 65; 96; 145; 195; 250; 370.<br/>
+ Masses situées dans des locaux ou sur des emplacements autres que mouillés :<br/>
+ inférieure à 50; 50; 75; 90; 110; 150; 220; 280; 350; 500.<br/>
+<br/>
+ TEMPS DE COUPURE MAXIMAL (en secondes) :<br/>
+ non limité; 5; 1; 0,5; 0,2; 0,1; 0,05, 0,03; 0,02; 0,01. <br/>
+<br/>   En courant continu lisse, les tensions limites conventionnelles sont respectivement de 60 volts et de 120 volts suivant qu'il s'agit de locaux ou emplacements de travail mouillés ou non.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="LEGIARTI000006675597" naturetexte="DECRET" nortexte="TEFT8804060D" num="2" numtexte="88-1056" sens="source" typelien="CITATION">Décret n°88-1056 du 14 novembre 1988 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="LEGIARTI000006675627" naturetexte="DECRET" nortexte="TEFT8804060D" num="30" numtexte="88-1056" sens="source" typelien="TXT_SOURCE">Décret n°88-1056 du 14 novembre 1988 - art. 30 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="LEGIARTI000006675603" naturetexte="DECRET" nortexte="TEFT8804060D" num="6" numtexte="88-1056" sens="source" typelien="TXT_SOURCE">Décret n°88-1056 du 14 novembre 1988 - art. 6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

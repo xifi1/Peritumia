@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000017840411</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/17/84/04/LEGIARTI000017840411.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-12-29</DATE_DEBUT>
+<DATE_FIN>2013-08-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000798761" date_publi="2004-01-07" date_signature="2003-12-06" ministere="MINISTERE DES AFFAIRES SOCIALES, DU TRAVAIL ET DE LA SOLIDARITE" nature="ARRETE" nor="SOCT0311946A" num="" num_parution_jo="0005">
+<TITRE_TXT c_titre_court="Arrêté du 6 décembre 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000798761">Arrêté du 6 décembre 2003 relatif aux conditions de délivrance du certificat et de l'agrément pour les organismes en charge de la surveillance individuelle de l'exposition des travailleurs aux rayonnements ionisants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 décembre 2003" debut="2004-01-07" fin="2013-08-07" id_txt="LEGITEXT000005763457">Arrêté du 6 décembre 2003 relatif aux conditions de délivrance du certificat et de l'agrément pour les organismes en charge de la surveillance individuelle de l'exposition des travailleurs aux rayonnements ionisants</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-01-07" fin="2013-08-07" id="LEGISCTA000006103044">TITRE Ier : DISPOSITIONS GÉNÉRALES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-01-07" etat="MODIFIE" fin="2007-12-29" id="LEGIARTI000006680408" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-12-29" etat="ABROGE" fin="2013-08-07" id="LEGIARTI000017840411" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dosimètres utilisés pour la mesure de l'exposition externe, les appareils d'anthroporadiométrie utilisés et les analyses radiotoxicologiques effectuées pour la mesure d'activité permettant l'évaluation de l'exposition interne, ainsi que leurs paramètres d'exploitation, doivent respecter les normes AFNOR, CEN, ISO ou CEI pertinentes, ou, à défaut, être caractérisés. </p>
+<p>Pour les dosimètres, sont définis les différents types de rayonnements et niveaux d'énergie mesurés, ainsi que les seuils de détection. Leur caractérisation tient notamment compte :</p>
+<p>-des essais de performance aux rayonnements ionisants ;</p>
+<p>-des essais de performance aux variations dues à l'environnement ;</p>
+<p>-des essais prenant en compte d'éventuelles interférences. </p>
+<p>Pour les appareils d'anthroporadiamétrie, la caractérisation tient notamment compte :</p>
+<p>-de l'appareillage mis en oeuvre ;</p>
+<p>-des radionucléides mesurés et de la performance des mesures. </p>
+<p>Pour les analyses radiotoxicologiques, la caractérisation tient notamment compte :</p>
+<p>-de la conformité à l'arrêté du 26 novembre 1999 relatif à la bonne exécution des analyses de biologie médicale ;</p>
+<p>-de l'appareillage mis en oeuvre ;</p>
+<p>-des radionucléides mesurés et de la performance des mesures. </p>
+<p>Les résultats de caractérisation sont conservés par l'organisme agréé, le service de santé au travail ou le laboratoire d'analyses de biologie médicale. </p>
+<p>L'adéquation des matériels et des méthodes utilisés avec la surveillance individuelle de l'exposition des travailleurs aux rayonnements ionisants fait l'objet d'un avis de l'Institut de radioprotection et de sûreté nucléaire. Cet avis est rendu dans un délai maximum de deux mois. Il tient notamment compte du périmètre de l'accréditation sollicité en application de l'article 7 par l'organisme agréé, le service de santé au travail ou le laboratoire d'analyses de biologie médicale ainsi que du résultat obtenu à l'intercomparaison prévu à l'article 4.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000580061" datesignatexte="1999-11-26" id="JORFTEXT000000580061" naturetexte="ARRETE" nortexte="MESP9923609A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 26 novembre 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000017755964" datesignatexte="2007-12-21" id="LEGIARTI000017790155" naturetexte="ARRETE" nortexte="MTST0773813A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 21 décembre 2007 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000027806070" datesignatexte="2013-06-21" id="LEGIARTI000027808368" naturetexte="ARRETE" nortexte="ETST1314141A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 21 juin 2013 - art. 10 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

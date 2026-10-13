@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031416771</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/41/67/LEGIARTI000031416771.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-11-02</DATE_DEBUT>
+<DATE_FIN>2016-12-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024042984" date_publi="2011-05-21" date_signature="2011-05-19" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVR1113733A" num="" num_parution_jo="0118">
+<TITRE_TXT c_titre_court="Arrêté du 19 mai 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024042984">Arrêté du 19 mai 2011 fixant les conditions d'achat de l'électricité produite par les installations qui valorisent le biogaz</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 mai 2011" debut="2011-05-22" fin="2016-12-15" id_txt="LEGITEXT000024046215">Arrêté du 19 mai 2011 fixant les conditions d'achat de l'électricité produite par les installations qui valorisent le biogaz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-05-22" fin="2016-12-15" id="LEGISCTA000024046219">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-09-28" etat="MODIFIE" fin="2013-03-01" id="LEGIARTI000024601756" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-03-01" etat="MODIFIE" fin="2013-08-08" id="LEGIARTI000027119129" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-08-08" etat="MODIFIE" fin="2015-11-02" id="LEGIARTI000027813824" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-11-02" etat="ABROGE" fin="2016-12-15" id="LEGIARTI000031416771" num="" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">TARIFS MENTIONNÉS À L'ARTICLE 3 DE L'ARRÊTÉ</p>
+<p align="center">I. - L'efficacité énergétique</p>
+<p>V est l'efficacité énergétique de l'installation calculée sur une base annuelle et est définie comme suit :</p>
+<p align="center">V = E<sub>th</sub> - E<sub>élec</sub>/0,97 x E<sub>p</sub>
+</p>
+<p>formule dans laquelle :<br clear="none"/>1° E<sub>th</sub> est l'énergie thermique valorisée autrement que par la production d'électricité, l'autoconsommation (1) ou la transformation des intrants. Pour le calcul de V, seule est comptabilisée l'énergie thermique qui alimente une activité consommatrice en chaleur créée en même temps que l'installation ou vient en substitution d'un moyen de production d'énergie thermique fossile (charbon, gaz, pétrole et leurs dérivés) ;</p>
+<p>2° E<sub>élec </sub>est l'énergie électrique produite nette, c'est-à-dire la production électrique totale produite laquelle on retire la consommation électrique des auxiliaires ;</p>
+<p>3° E<sub>p</sub> est l'énergie primaire en PCI du biogaz en entrée de centrale.</p>
+<p>A l'exception des phases de démarrage de l'installation, les besoins en énergie thermique nécessaires à la production du biogaz, tel que le chauffage des cuves de digestion pour une installation de méthanisation, sont obligatoirement satisfaits par l'énergie thermique dégagée de la valorisation du biogaz produit par cette même unité.</p>
+<p>Les modalités de contrôle du calcul de V sont précisées dans le contrat d'achat.</p>
+<p>(1) Consommations dédiées à l'alimentation des besoins en énergie thermique utiles à la production du biogaz et de l'électricité. </p>
+<p align="center">II. - La proportion d'effluent d'élevage</p>
+<p>Ef est la proportion d'effluents d'élevage (en tonnage des intrants) de l'approvisionnement de l'installation calculée sur une base annuelle. Les effluents d'élevage sont l'ensemble des déjections liquides ou solides, fumiers, eaux de pluie ruisselant sur les aires découvertes accessibles aux animaux, jus d'ensilage et eaux usées issues de l'activité d'élevage et de ses annexes.</p>
+<p>Les modalités de contrôle du calcul de Ef sont précisées dans le contrat d'achat.</p>
+<p align="center">III. - Calcul du tarif d'achat</p>
+<p>Exception faite du cas mentionné au IX, on note P<sub>max</sub> la puissance électrique maximale installée.</p>
+<p>1° A l'exception des installations de stockage de déchets non dangereux, le tarif applicable à E<sub>élec</sub> est égal à T, défini ci-dessous, auquel peuvent s'ajouter les primes Pe et Pr dont les définitions sont données respectivement en IV et V de cette annexe.</p>
+<table align="center" border="1" cellpadding="0" width="700">
+<tbody>
+<tr>
+<td>
+<p align="center">VALEUR<br clear="none"/>de P<sub>max</sub>
+</p>
+</td>
+<td>
+<p align="center">VALEUR<br clear="none"/>de T [c€/kWh]</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>P<sub>max</sub> ≤ 150 kW</p>
+</td>
+<td>
+<p align="center">13,37</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>P<sub>max</sub> = 300 kW</p>
+</td>
+<td>
+<p align="center">12,67</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>P<sub>max</sub> = 500 kW</p>
+</td>
+<td>
+<p align="center">12,18</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>P<sub>max</sub> = 1 000 kW</p>
+</td>
+<td>
+<p align="center">11,68</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>P<sub>max</sub> ≥ 2 000 kW</p>
+</td>
+<td>
+<p align="center">11,19</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Les valeurs intermédiaires sont déterminées par interpolation linéaire.</p>
+<p>2° Pour les installations de stockage de déchets non dangereux, le tarif applicable à E<sub>élec</sub> est égal à T<sub>ISDND</sub> auquel peut s'ajouter la prime Pe dont la définition est donnée en IV de cette annexe. T<sub>ISDND</sub> est défini de la manière suivante :</p>
+<table align="center" border="1" cellpadding="0" width="700">
+<tbody>
+<tr>
+<td>
+<p align="center">VALEUR<br clear="none"/>de P<sub>max</sub>
+</p>
+</td>
+<td>
+<p align="center">VALEUR<br clear="none"/>de TISND [c€/kWh]</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center">P<sub>max</sub> ≤ 150 kW</p>
+</td>
+<td>
+<p align="center">9,745</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center">P<sub>max</sub> ≥ 2 MW</p>
+</td>
+<td>
+<p align="center">8,121</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Les valeurs intermédiaires sont déterminées par interpolation linéaire.</p>
+<p align="center">IV. - La prime à l'efficacité énergétique</p>
+<p>Pe est la prime à l'efficacité énergétique et est définie de la façon suivante :</p>
+<table align="center" border="1" cellpadding="0" width="700">
+<tbody>
+<tr>
+<td>
+<p align="center">VALEUR<br clear="none"/>de V</p>
+</td>
+<td>
+<p align="center">VALEUR<br clear="none"/>de Pe [c€/kWh]</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center">V ≤ 35 %</p>
+</td>
+<td>
+<p align="center">0</p>
+</td>
+</tr>
+<tr>
+<td>
+<p align="center">V ≥ 70 %</p>
+</td>
+<td>
+<p align="center">4</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Les valeurs intermédiaires sont déterminées par interpolation linéaire.</p>
+<p align="center">V. - La prime pour le traitement d'effluents d'élevage</p>
+<p align="center"> </p>Pr est la prime pour le traitement d'effluents d'élevage dont la valeur maximale applicable à une installation est notée Pr<sub>max</sub> et est définie de la façon suivante : 
+<br clear="none"/>
+
+
+<table border="1">
+<tbody>
+<tr>
+<td>
+<p align="center">VALEUR DE P<sub>max</sub>
+</p>
+</td>
+<td>
+<p align="center">VALEUR DE Pr<sub>max</sub>
+</p>
+<p align="center">[c €/ kWh] </p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>P<sub>max</sub> ≤ 300 kW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>2,6 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>P<sub>max</sub> = 500 kW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>2,1 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>P<sub>max</sub> ≥ 1 000 kW <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<div align="left"/>
+<div align="left"/>
+<div align="left"/>
+<div align="left">.</div>
+<div align="left"/>
+<div align="left">Les valeurs intermédiaires de Pr<sub>max</sub> sont déterminées par interpolation linéaire. </div>
+<div align="left"/>
+<div align="left"/>
+<div align="left"/>
+<div align="left">La valeur de Pr applicable à une installation est définie de la façon suivante : </div>
+
+<table border="1">
+<tbody>
+<tr>
+<td>
+<p align="center">VALEUR DE Ef </p>
+</td>
+<td>
+<p align="center">VALEUR DE Pr </p>
+<p align="center">[c €/ kWh] <br clear="none"/>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>≤ 20 % <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>0 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br clear="none"/>≥ 60 % <br clear="none"/>
+</td>
+<td align="center">
+<br clear="none"/>Pr<sub>max</sub>
+<br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<p align="left">Les valeurs intermédiaires de Pr sont déterminées par interpolation linéaire. </p>
+<p align="left"> </p>
+VI. - Pièces justificatives
+<p align="left">L'exploitant tient à la disposition du préfet l'ensemble des justificatifs nécessaires au calcul du tarif d'achat de l'installation.</p>
+<p align="left">L'exploitant transmet annuellement au préfet (directeur régional de l'environnement, de l'aménagement et du logement ou directeur régional de l'industrie, de la recherche et de l'environnement) un rapport de synthèse sur le fonctionnement de l'installation permettant, le cas échéant, de justifier les valeurs de V et de Ef pour l'année écoulée.</p>
+VII. - Dispositions diverses
+<p align="left">Si l'une des pièces mentionnées en VI de la présente annexe est manquante ou incomplète, l'exploitant dispose d'un mois supplémentaire pour la fournir ou la compléter. A l'issue de ce délai, l'installation perd le bénéfice des primes dont la justification n'est faite jusqu'à correction de l'irrégularité.</p>
+<p align="left">Si, postérieurement à la deuxième année de contrat, V diminue du fait de la cessation d'activité d'un acheteur de chaleur, la diminution engendrée sur Pe par cette variation est réduite de moitié pendant deux années.</p>
+VIII. - Outre-mer
+<p align="left">T et T<sub>ISDND</sub> sont majorés de 10 % pour les installations situées dans les départements d'outre-mer et dans la collectivité territoriale de Saint-Pierre-et-Miquelon.</p>
+<p align="left">IX. - Installations de valorisation mixte du biogaz par injection de biométhane dans les réseaux de gaz naturel et production d'électricité</p>
+
+<p align="left">Pour les installations bénéficiant également d'un contrat souscrit en application de l'article L. 446-2 du code de l'énergie, P<sub>max</sub> est défini comme suit :</p>
+<p align="left">Vous pouvez consulter la formule dans le JO</p>
+<p align="left">n° 50 du 28/02/2013 texte numéro 42 à l'adresse suivante </p>
+<p align="left">
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20130228&amp;numTexte=42&amp;pageDebut=03762&amp;pageFin=03762
+</p>
+<p align="left">où :</p>
+<p align="left">1° Cinjection est la capacité maximale de production de biométhane de l'installation est exprimée en Nm³/h, dont la valeur est précisée dans le contrat d'achat mentionné à l'article 4 du décret n° 2011-1597 du 21 novembre 2011 relatif aux conditions de contractualisation entre producteurs de biométhane et fournisseurs de gaz naturel ;</p>
+<p align="left">2° Pcogénération est la puissance électrique maximale installée de l'installation, exprimée en kW ;</p>
+<p align="left">3° pinjection est le taux de pertes de méthane lors du processus d'épuration du biogaz en biométhane et ne faisant pas l'objet d'une valorisation ;</p>
+<p align="left">4° cogénération est le rendement électrique moyen du groupe de cogénération, défini comme la quantité brute d'électricité produite à partir d'un volume unitaire de biogaz en entrée de centrale, exprimée en kWh/Nm³, rapportée au pouvoir calorifique supérieur de ce biogaz, exprimé dans la même unité ;</p>
+<p align="left">5° PCSbiométhane représente le pouvoir calorifique supérieur du biométhane injecté par l'installation, exprimé en kWh/Nm³. Pour les installations situées en zone H, la valeur de PCSbiométhane est fixée à 10,8 kWh/Nm³. Pour les installations situées en zone B, la valeur de PCSbiométhane est fixée à 10 kWh/Nm³ ;</p>
+<p align="left">Pour le calcul de P<sub>max</sub>, le producteur communique à l'acheteur l'ensemble des pièces justificatives nécessaires prévues par le contrat d'achat et s'engage à informer l'acheteur des évolutions de son installation d'injection.</p>
+<p align="left"> </p>
+<div align="left">X. Avenant contractuel <br clear="none"/>
+</div>
+<div align="left">
+<br clear="none"/> Exception faite du cas mentionné au IX, on note Pmax la puissance électrique maximale installée. <br clear="none"/>
+<br clear="none"/> Le tarif applicable à Eélec pour les installations visées à l'article 5 bis du présent arrêté est égal à Tavenant défini ci-dessous, auquel peut s'ajouter la prime Pravenant pour le traitement d'effluents d'élevage dont la valeur applicable à une installation est définie ci-dessous. <br clear="none"/>
+<br clear="none"/> La valeur de Tavenant est définie de la façon suivante : <br clear="none"/>
+</div>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<th>
+<br clear="none"/>Valeur de Pmax <br clear="none"/>
+</th>
+<th>
+<br clear="none"/>Valeur de Tavenant <br clear="none"/>
+<br clear="none"/>[c €/ kWh] <br clear="none"/>
+</th>
+</tr>
+<tr>
+<td align="left">
+<p align="left">
+<br clear="none"/>Pmax ≤ 80 kW </p>
+</td>
+<td align="left">
+<br clear="none"/>18 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br clear="none"/>Pmax ≥ 300 kW <br clear="none"/>
+</td>
+<td align="left">
+<br clear="none"/>16,5 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<div align="left">
+<br clear="none"/> Les valeurs intermédiaires sont déterminées par interpolation linéaire. <br clear="none"/>
+<br clear="none"/> La valeur de Pravenant applicable à une installation est définie de la façon suivante : <br clear="none"/>
+</div>
+
+<table align="center" border="1" width="700">
+<tbody>
+<tr>
+<th>
+<br clear="none"/>Valeur de E ƒ <br clear="none"/>
+</th>
+<th>
+<br clear="none"/>Valeur de Pravenant <br clear="none"/>
+<br clear="none"/>[c €/ kWh] <br clear="none"/>
+</th>
+</tr>
+<tr>
+<td align="left">
+<br clear="none"/>0 % <br clear="none"/>
+</td>
+<td align="left">
+<br clear="none"/>0 <br clear="none"/>
+</td>
+</tr>
+<tr>
+<td align="left">
+<br clear="none"/>≥ 60 % <br clear="none"/>
+</td>
+<td align="left">
+<br clear="none"/>4 <br clear="none"/>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<p align="left">
+<br clear="none"/> Les valeurs intermédiaires de Pravenant sont déterminées par interpolation linaire. </p>
+
+
+
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024829828" datesignatexte="2011-11-21" id="JORFARTI000024829839" naturetexte="DECRET" nortexte="DEVR1126147D" num="4" numtexte="2011-1597" sens="source" typelien="CITATION">Décret n°2011-1597 du 21 novembre 2011 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000031402210" datesignatexte="2015-10-30" id="LEGIARTI000031404396" naturetexte="ARRETE" nortexte="DEVR1526133A" num="2" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 30 octobre 2015 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000033585226" datesignatexte="2016-12-13" id="LEGIARTI000033604298" naturetexte="ARRETE" nortexte="DEVR1636693A" num="16" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 13 décembre 2016 - art. 16 (V)</LIEN>
+</LIENS>
+</ARTICLE>

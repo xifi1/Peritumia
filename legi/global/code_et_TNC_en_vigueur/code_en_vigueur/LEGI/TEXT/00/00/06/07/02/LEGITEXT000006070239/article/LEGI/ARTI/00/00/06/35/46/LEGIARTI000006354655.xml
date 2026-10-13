@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006354655</ID>
+<ANCIEN_ID>MEAXXXXXXXX2X102R00AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/35/46/LEGIARTI000006354655.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*102</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1987-02-07</DATE_DEBUT>
+<DATE_FIN>2006-10-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2015-03-22" id="LEGISCTA000006115453">Livre Ier  : Election des députés, des conseillers généraux et des conseillers municipaux des départements</TITRE_TM>
+<TITRE_TM debut="2015-03-22" fin="2015-09-24" id="LEGISCTA000028113840">Livre Ier  : Election des députés, des conseillers départementaux, des conseillers municipaux et des conseillers communautaires des départements</TITRE_TM>
+<TITRE_TM debut="2015-09-24" fin="2999-01-01" id="LEGISCTA000031203898">Livre Ier : Election des députés,   des conseillers départementaux, des conseillers métropolitains de Lyon, des conseillers municipaux et des conseillers communautaires des départements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-03-30" fin="2999-01-01" id="LEGISCTA000006134808">Titre II : Dispositions spéciales à l'élection des députés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1987-02-07" fin="2999-01-01" id="LEGISCTA000006148646">Chapitre V : Déclarations de candidatures</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-03-30" etat="MODIFIE" fin="1985-11-26" id="LEGIARTI000006354653" num="R*102" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-11-26" etat="MODIFIE" fin="1987-02-07" id="LEGIARTI000006354654" num="R*102" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-02-07" etat="MODIFIE" fin="2006-10-13" id="LEGIARTI000006354655" num="R*102" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-10-13" etat="MODIFIE" fin="2007-11-28" id="LEGIARTI000006354656" num="R102" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2007-11-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006354657" num="R102" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsqu'il y a lieu à application de l'article L. 163, la désignation du remplaçant doit être notifiée au préfet au plus tard le cinquième jour précédant le scrutin.<br/>
+<br/>   Il est immédiatement procédé, dès enregistrement, à la publication du changement intervenu.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret 64-1087 1964-10-27 JORF 28 octobre 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000000333862" datesignatexte="1987-02-06" id="JORFTEXT000000333862" naturetexte="DECRET" nortexte="INTA8700029D" num="" numtexte="87-71" sens="source" typelien="MODIFICATION">Décret 87-71 1987-02-06 art. 2 JORF 7 février 1987</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000024365788" naturetexte="CODE" nortexte="" num="R173-5" numtexte="" sens="cible" typelien="CITATION">Code électoral - art. R173-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGITEXT000006070239" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code électoral L163 al. 1</LIEN>
+</LIENS>
+</ARTICLE>

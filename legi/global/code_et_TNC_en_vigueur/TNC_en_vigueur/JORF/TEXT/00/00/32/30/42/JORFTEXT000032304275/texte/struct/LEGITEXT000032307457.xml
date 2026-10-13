@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000032307457</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/32/30/74/LEGITEXT000032307457.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000032304275</CID>
+<NUM/>
+<NUM_PARUTION>0075</NUM_PARUTION>
+<NUM_SEQUENCE>55</NUM_SEQUENCE>
+<NOR>MCCB1607931A</NOR>
+<DATE_PUBLI>2016-03-30</DATE_PUBLI>
+<DATE_TEXTE>2016-03-18</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-03-31</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0075 du 30 mars 2016</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000032304275" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-03-31" fin="2999-01-01" id="LEGITEXT000032307457" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000032304280" debut="2016-03-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032307462" niv="1" url="/LEGI/SCTA/00/00/32/30/74/LEGISCTA000032307462.xml">Chapitre Ier : Date et modalités de l'élection des représentants du personnel à la commission administrative paritaire compétente à l'égard du corps des architectes et urbanistes de l'Etat relevant du ministère de la culture et de la communication</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032304281" debut="2016-03-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032307463" niv="1" url="/LEGI/SCTA/00/00/32/30/74/LEGISCTA000032307463.xml">Chapitre II : Dispositions modifiant l'arrêté du 10 novembre 2011 créant et fixant la composition des commissions administratives compétentes à l'égard des corps relevant du ministère chargé de la culture et de la communication</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

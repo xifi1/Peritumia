@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006400455</ID>
+<ANCIEN_ID>ABEACXXXXXX063AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/40/04/LEGIARTI000006400455.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>63</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-10-01</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000693911" date_publi="1985-01-26" date_signature="1985-01-25" ministere="" nature="LOI" nor="" num="85-98" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-98 du 25 janvier 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000693911">Loi n°85-98 du 25 janvier 1985 RELATIVE AU REDRESSEMENT ET A LA LIQUIDATION JUDICIAIRE DES ENTREPRISES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-98 du 25 janvier 1985" debut="1985-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068923">Loi n° 85-98 du 25 janvier 1985 relative au redressement et à la liquidation judiciaires des entreprises</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2999-01-01" id="LEGISCTA000006088096">Titre I : Régime général du redressement judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2000-09-21" id="LEGISCTA000006116791">Chapitre II : Le plan de continuation ou de cession de l'entreprise</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2000-09-21" id="LEGISCTA000006135675">Section I : Jugement arrêtant le plan.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-01" etat="MODIFIE" fin="1994-10-01" id="LEGIARTI000006400454" num="63" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-10-01" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006400455" num="63" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque le plan prévoit des licenciements pour motif économique, il ne peut être arrêté par le tribunal qu'après que le comité d'entreprise ou, à défaut, les délégués du personnel ainsi que l'autorité administrative compétente ont été informés et consultés conformément aux dispositions des articles L. 321-8 et L. 321-9 du code du travail.<br/>
+<br/>   Le plan précise notamment les licenciements qui doivent intervenir dans le délai d'un mois après le jugement. Dans ce délai, ces licenciements interviennent sur simple notification de l'administrateur, sans préjudice des droits de préavis prévus par la loi, les conventions ou accords collectifs du travail.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000688577" datesignatexte="1985-12-27" id="LEGIARTI000006407923" naturetexte="DECRET" nortexte="" num="64" numtexte="85-1388" sens="cible" typelien="CITATION">Décret n°85-1388 du 27 décembre 1985 - art. 64 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000731608" datesignatexte="1994-06-10" id="LEGIARTI000006403072" naturetexte="LOI" nortexte="JUSX9400223L" num="92" numtexte="94-475" sens="source" typelien="MODIFICATION">Loi n°94-475 du 10 juin 1994 - art. 92 () JORF 11 juin 1994 en vigueur au plus tard le 1er octobre 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648086" naturetexte="CODE" nortexte="" num="L321-7" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L321-7 (MMN)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648628" naturetexte="CODE" nortexte="" num="L321-8" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L321-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006235785" naturetexte="CODE" nortexte="" num="L621-64" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L621-64 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648631" naturetexte="CODE" nortexte="" num="L321-9" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L321-9 (M)</LIEN>
+</LIENS>
+</ARTICLE>

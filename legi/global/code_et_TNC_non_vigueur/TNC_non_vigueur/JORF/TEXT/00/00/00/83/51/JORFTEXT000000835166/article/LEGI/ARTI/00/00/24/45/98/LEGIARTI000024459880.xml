@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024459880</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/45/98/LEGIARTI000024459880.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-08-15</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000835166" date_publi="1973-11-27" date_signature="1973-11-23" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1973" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000835166">Arrêté du 23 novembre 1973 CONDITIONS D'UTILISATION DE L'AERODROME DE TOUSSUS-LE-NOBLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1973" debut="1973-11-27" fin="2021-07-01" id_txt="LEGITEXT000006075112">Arrêté du 23 novembre 1973 fixant les conditions d'utilisation de l'aérodrome de Toussus-le-Noble</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-27" etat="MODIFIE" fin="2011-08-15" id="LEGIARTI000006892493" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-08-15" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000024459880" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Des dérogations aux règles définies dans le présent arrêté peuvent être accordées à titre exceptionnel par le ministre chargé de l'aviation civile.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024453820" datesignatexte="2011-07-29" id="LEGIARTI000024454984" naturetexte="ARRETE" nortexte="DEVA1115690A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 29 juillet 2011 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000043679298" datesignatexte="2021-06-11" id="LEGIARTI000043682304" naturetexte="ARRETE" nortexte="TRAA2115677A" num="4" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 11 juin 2021 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

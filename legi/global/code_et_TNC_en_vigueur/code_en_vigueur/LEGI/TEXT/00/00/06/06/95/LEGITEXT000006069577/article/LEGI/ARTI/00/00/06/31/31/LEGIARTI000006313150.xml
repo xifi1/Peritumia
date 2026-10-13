@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006313150</ID>
+<ANCIEN_ID>FAAACGIXXXX1793ABXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/31/LEGIARTI000006313150.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1793 A</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1982-01-01</DATE_DEBUT>
+<DATE_FIN>2002-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006114518">Chapitre II : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006133937">Section II : Dispositions particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006147260">C : Contributions indirectes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-12-30" fin="2999-01-01" id="LEGISCTA000006162922">1 : Sanctions fiscales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006313149" num="1793 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006313150" num="1793 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-31" etat="MODIFIE" fin="2006-01-01" id="LEGIARTI000006313151" num="1793 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2023-07-20" id="LEGIARTI000006313152" num="1793 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-07-20" etat="ABROGE" fin="2025-07-01" id="LEGIARTI000047861271" num="1793 A" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les infractions commises en matière de tabacs donnent lieu à une pénalité dont le montant est compris entre une et trois fois l'amende de 100 F à 5 000 F prévue à l'article 1791, lorsqu'il ne peut être fait application des autres pénalités mentionnées à cet article (1).<br/>
+<br/>
+<br/>   (1) En ce qui concerne la recherche et la poursuite des infractions, voir l'article L. 212 A du livre des procédures fiscales.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 1791</LIEN>
+<LIEN cidtexte="JORFTEXT000000701296" datesignatexte="1981-09-15" id="JORFTEXT000000701296" naturetexte="DECRET" nortexte="" num="" numtexte="81-866" sens="source" typelien="CODIFICATION">Décret 81-866 1981-09-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006313909" naturetexte="CODE" nortexte="" num="1804 A" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 1804 A (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006304974" naturetexte="CODE" nortexte="" num="575 M" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 575 M (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000006315478" naturetexte="CODE" nortexte="" num="L212 A" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L212 A (V)</LIEN>
+</LIENS>
+</ARTICLE>

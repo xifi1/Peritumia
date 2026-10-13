@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045762233</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/76/22/LEGIARTI000045762233.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>41-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-05-07</DATE_DEBUT>
+<DATE_FIN>2022-12-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043575801" date_publi="2021-06-02" date_signature="2021-06-01" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAZ2116944A" num="" num_parution_jo="0126">
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043575801">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 juin 2021" debut="2022-08-01" fin="2999-01-01" id_txt="LEGITEXT000046118188">Arrêté du 1er juin 2021 relatif aux mesures d'organisation et de fonctionnement du système de santé maintenues en matière de lutte contre la covid 19</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2021-06-02" fin="2022-08-01" id_txt="LEGITEXT000043577203">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-06-02" fin="2999-01-01" id="LEGISCTA000043577234">Chapitre 14 : Dispositions relatives aux médicaments</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-11-24" etat="MODIFIE" fin="2022-01-28" id="LEGIARTI000044353001" num="41-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-28" etat="MODIFIE" fin="2022-05-07" id="LEGIARTI000045080468" num="41-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-05-07" etat="MODIFIE" fin="2022-12-11" id="LEGIARTI000045762233" num="41-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-12-11" etat="ABROGE" fin="2025-03-01" id="LEGIARTI000046723180" num="41-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Sauf si le prescripteur est en possession d'un résultat de test positif de détection du SARS-CoV-2 sur prélèvement nasopharyngé, la prescription de la spécialité Paxlovid ® 150 mg + 100 mg, comprimés pelliculés (code CIP 34009 302 455 1 4) est réalisée sur une ordonnance de dispensation conditionnelle mentionnée à l'article L. 5121-12-1-1 du code de la santé publique. Par dérogation à cet article, le recours à cette ordonnance de dispensation conditionnelle s'impose alors au prescripteur.<br/>
+<br/>
+ Cette ordonnance conditionne la délivrance de la spécialité à la réalisation d'un test antigénique covid-19 sur prélèvement nasopharyngé dont le résultat est positif ou à la détection du génome du SARS-CoV2 par RT-PCR dont le résultat est positif.<br/>
+<br/>
+ Elle devient caduque dans un délai maximum de cinq jours, à compter de la date de la prescription.<br/>
+<br/>
+ La mention à faire figurer sur l'ordonnance, rattachée à la dénomination commune du médicament, est la suivante : “ si test antigénique ou PCR positif sous cinq jours calendaires ”.<br/>
+<br/>
+ II.-Par dérogation au 7° de l'article L. 162-16-1 du code de la sécurité sociale, la dispensation de chaque conditionnement de la spécialité Paxlovid ® issu du stock national est facturée au patient 3,57 € toutes taxes comprises, le cas échéant majoré de l'un des coefficients mentionnés en annexe au présent article. S'ajoutent à ce montant les honoraires de dispensation liés à l'ordonnance, à la boîte et, s'il y a lieu, à l'âge, majorés, le cas échéant, du même coefficient. Ces frais sont pris en charge par l'assurance-maladie obligatoire selon les modalités prévues au I de l'article L. 160-13 du code de la sécurité sociale.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045757677" datesignatexte="2022-05-05" id="LEGIARTI000045759239" naturetexte="ARRETE" nortexte="SSAZ2213513A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 5 mai 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000043735853" naturetexte="CODE" nortexte="" num="R5121-69-2" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5121-69-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006914805" naturetexte="CODE" nortexte="" num="R5121-70" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5121-70</LIEN>
+</LIENS>
+</ARTICLE>

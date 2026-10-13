@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000043237825</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/43/23/78/LEGITEXT000043237825.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000043235630</CID>
+<NUM/>
+<NUM_PARUTION>0060</NUM_PARUTION>
+<NUM_SEQUENCE>46</NUM_SEQUENCE>
+<NOR>AGRE2106150A</NOR>
+<DATE_PUBLI>2021-03-11</DATE_PUBLI>
+<DATE_TEXTE>2021-03-08</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-06-11</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0060 du 11 mars 2021</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000043235630" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2021-03-12" fin="2021-06-11" id="LEGITEXT000043237825" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGIARTI000043237875" num="1" origine="LEGI"/>
+<LIEN_ART debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGIARTI000043237877" num="2" origine="LEGI"/>
+<LIEN_ART debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGIARTI000043237879" num="3" origine="LEGI"/>
+<LIEN_ART debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGIARTI000043237839" num="4" origine="LEGI"/>
+<LIEN_ART debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGIARTI000043237841" num="5" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000043235645" debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGISCTA000043237835" niv="1" url="/LEGI/SCTA/00/00/43/23/78/LEGISCTA000043237835.xml">Section 1 : Candidats scolarisés dans un établissement public ou privé sous contrat, aux candidats en formation professionnelle par la voie de l'apprentissage ou de la formation professionnelle continue au sein d'un établissement public ou privé habilité et inscrits à l'examen selon la modalité du contrôle en cours de formation (articles 6 à 11)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000043235646" debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGISCTA000043237836" niv="1" url="/LEGI/SCTA/00/00/43/23/78/LEGISCTA000043237836.xml">Section 2 : Candidats en formation à distance dans des établissements publics et privés sous contrat (article 12)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000043235647" debut="2021-03-12" etat="MODIFIE" fin="2021-04-18" id="LEGISCTA000043237837" niv="1" url="/LEGI/SCTA/00/00/43/23/78/LEGISCTA000043237837.xml">Section 3 : Candidats individuels (article 13)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000043235647" debut="2021-04-18" etat="ABROGE" fin="2021-06-11" id="LEGISCTA000043394088" niv="1" url="/LEGI/SCTA/00/00/43/39/40/LEGISCTA000043394088.xml">Section 3 : Candidats individuels et candidats inscrits dans un établissement privé hors contrat (article 13)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000043235648" debut="2021-03-12" etat="ABROGE" fin="2021-06-11" id="LEGISCTA000043237838" niv="1" url="/LEGI/SCTA/00/00/43/23/78/LEGISCTA000043237838.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

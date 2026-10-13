@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000038217070</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/38/21/70/LEGITEXT000038217070.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000038215176</CID>
+<NUM>2019-178</NUM>
+<NUM_PARUTION>0058</NUM_PARUTION>
+<NUM_SEQUENCE>32</NUM_SEQUENCE>
+<NOR>TRAT1817548D</NOR>
+<DATE_PUBLI>2019-03-09</DATE_PUBLI>
+<DATE_TEXTE>2019-03-08</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2019-03-10</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0058 du 9 mars 2019</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000038215176" num="2019-178"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2019-03-10" fin="2999-01-01" id="LEGITEXT000038217070" num="2019-178"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000038215184" debut="2019-03-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038217078" niv="1" url="/LEGI/SCTA/00/00/38/21/70/LEGISCTA000038217078.xml">Chapitre Ier : Dispositions modifiant la quatrième partie du code des transports : navigation intérieure et transport fluvial</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038215185" debut="2019-03-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038217079" niv="1" url="/LEGI/SCTA/00/00/38/21/70/LEGISCTA000038217079.xml">Chapitre II : Dispositions modifiant la cinquième partie du code des transports : transport et navigation maritimes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038215186" debut="2019-03-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038217080" niv="1" url="/LEGI/SCTA/00/00/38/21/70/LEGISCTA000038217080.xml">Chapitre III : Dispositions modifiant le décret du 27 septembre 1925 relatif à la constitution du port autonome de Strasbourg</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038215187" debut="2019-03-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038217081" niv="1" url="/LEGI/SCTA/00/00/38/21/70/LEGISCTA000038217081.xml">Chapitre IV : Dispositions modifiant le décret n° 84-810 du 30 août 1984 relatif à la sauvegarde de la vie humaine en mer, à la prévention de la pollution, à la sûreté et à la certification sociale des navires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000038215188" debut="2019-03-10" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000038217082" niv="1" url="/LEGI/SCTA/00/00/38/21/70/LEGISCTA000038217082.xml">Chapitre V : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006315273</ID>
+<ANCIEN_ID>AAFADXXXXXX011AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/52/LEGIARTI000006315273.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000339915" date_publi="1967-09-28" date_signature="1967-09-23" ministere="" nature="ORDONNANCE" nor="" num="67-821" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n°67-821 du 23 septembre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000339915">Ordonnance n°67-821 du 23 septembre 1967 SUR LES GROUPEMENTS D'INTERET ECONOMIQUE (CREATION,BUT,COMPOSITION,DISSOLUTION)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 67-821 du 23 septembre 1967" debut="1967-09-28" fin="2999-01-01" id_txt="LEGITEXT000006069290">Ordonnance n° 67-821 du 23 septembre 1967 sur les groupements d'intérêt économique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1967-09-28" etat="MODIFIE" fin="1989-06-15" id="LEGIARTI000006315271" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-06-15" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006315272" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006315273" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les actes et documents émanant du groupement et destinés aux tiers, notamment les lettres, factures, annonces et publications diverses, doivent indiquer lisiblement la dénomination du groupement suivie des mots : "groupement d'intérêt économique" ou du sigle :<br/>
+ "G.I.E.".<br/>
+<br/>   Toute infraction aux dispositions de l'alinéa ci-dessus est punie d'une amende de 25.000 F.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000321871" datesignatexte="1989-06-13" id="JORFTEXT000000321871" naturetexte="LOI" nortexte="JUSX8800150L" num="" numtexte="89-377" sens="source" typelien="SPEC_APPLI">Loi 89-377 1989-06-13 art. 25 *champ d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000321871" datesignatexte="1989-06-13" id="LEGIARTI000006314307" naturetexte="LOI" nortexte="JUSX8800150L" num="11" numtexte="89-377" sens="cible" typelien="CITATION">Loi n°89-377 du 13 juin 1989 - art. 11 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491860" naturetexte="LOI" nortexte="JUSX9200040L" num="322" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 322 (V) JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491867" naturetexte="LOI" nortexte="JUSX9200040L" num="329" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 329 (V) JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006231110" naturetexte="CODE" nortexte="" num="L251-17" numtexte="" sens="cible" typelien="CONCORDANCE">Code de commerce. - art. L251-17 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006231109" naturetexte="CODE" nortexte="" num="L251-17" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L251-17 (M)</LIEN>
+</LIENS>
+</ARTICLE>

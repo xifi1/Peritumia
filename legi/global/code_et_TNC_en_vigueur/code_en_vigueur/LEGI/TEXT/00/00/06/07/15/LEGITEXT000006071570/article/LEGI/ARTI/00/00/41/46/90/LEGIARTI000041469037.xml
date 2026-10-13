@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041469037</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/46/90/LEGIARTI000041469037.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>158 quater</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071570" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des douanes" debut="1949-01-01" fin="2999-01-01" id_txt="LEGITEXT000006071570">Code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-06-08" fin="2999-01-01" id="LEGISCTA000006099263">Titre V : Régimes douaniers économiques, exportation temporaire, dépôts spéciaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-04-01" fin="2022-01-01" id="LEGISCTA000021664397">Chapitre III bis : Régime général d'accise relatif aux produits énergétiques </TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-04-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000021664391" num="158 quater" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000041469037" num="158 quater" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. ― Pour l'application du présent chapitre, la France s'entend du territoire de la France métropolitaine.</p>
+<p>II. ― Pour l'application de ce même chapitre, le territoire communautaire s'entend :</p>
+<p>1° Du territoire de la Communauté européenne tel que défini par l'article 299 du traité instituant la Communauté européenne du 7 février 1992 modifié, à l'exclusion des départements français d'outre-mer, de l'île d'Helgoland, du territoire de Büsingen, de Livigno, de Ceuta, de Melilla, des îles Canaries, des îles Aland et des îles anglo-normandes ;</p>
+<p>2° De Jungholz, de Mittelberg, de l'île de Man, de Saint-Marin et des zones de souveraineté du Royaume-Uni d'Akrotiri et de Dhekelia.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022324417" datesignatexte="2010-06-09" id="LEGIARTI000036461637" naturetexte="DECRET" nortexte="BCRD1013677D" num="1" numtexte="2010-632" sens="cible" typelien="CITATION">Décret n°2010-632
+ du 9 juin 2010 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000039683923" datesignatexte="2019-12-28" id="LEGIARTI000039792919" naturetexte="LOI" nortexte="CPAX1925229L" num="64" numtexte="2019-1479" sens="cible" typelien="MODIFIE">LOI n° 2019-1479 du 28 décembre 2019 - art. 64</LIEN>
+<LIEN cidtexte="JORFTEXT000044590225" datesignatexte="2021-12-22" id="LEGIARTI000044595094" naturetexte="ORDONNANCE" nortexte="ECOE2120672R" num="7" numtexte="2021-1843" sens="cible" typelien="ABROGE">Ordonnance n°2021-1843 du 22 décembre 2021 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000044595989" datesignatexte="2999-01-01" id="LEGIARTI000044604023" naturetexte="CODE" nortexte="" num="L311-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code des impositions sur les biens et services - art. L311-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000044595989" datesignatexte="2999-01-01" id="LEGIARTI000044604021" naturetexte="CODE" nortexte="" num="L311-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code des impositions sur les biens et services - art. L311-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

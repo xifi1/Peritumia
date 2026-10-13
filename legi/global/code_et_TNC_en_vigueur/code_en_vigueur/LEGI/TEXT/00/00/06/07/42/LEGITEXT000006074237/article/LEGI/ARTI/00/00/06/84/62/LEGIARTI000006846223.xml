@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006846223</ID>
+<ANCIEN_ID>UNAXXXXXXXX5X143000AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/84/62/LEGIARTI000006846223.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>143</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2010-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074237" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du domaine public fluvial et de la navigation intérieure" debut="1956-10-13" fin="2999-01-01" id_txt="LEGITEXT000006074237">Code du domaine public fluvial et de la navigation intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2999-01-01" id="LEGISCTA000006108730">Livre II : Des bateaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2010-12-01" id="LEGISCTA000006129173">Titre II : Réglementation de l'usage d'appareils à pression de vapeur ou de gaz à bord, pénalités</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-10-16" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006846222" num="143" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2010-12-01" id="LEGIARTI000006846223" num="143" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Est puni de l'amende prévue au 5° de l'article 131-13 du code pénal pour les contraventions de la cinquième classe le capitaine d'un bateau à vapeur si, par suite de sa négligence :<br/>
+<br/>   1° La pression de la vapeur dans les chaudières a été portée au-dessus de la limite fixée par le permis de navigation ;<br/>
+<br/>   2° Les appareils prescrits soit pour limiter ou indiquer cette pression, soit pour indiquer le niveau de l'eau dans l'intérieur des chaudières, soit pour alimenter d'eau les chaudières, ont été faussés ou paralysés.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000877840" datesignatexte="1956-10-13" id="JORFTEXT000000877840" naturetexte="DECRET" nortexte="" num="" numtexte="56-1033" sens="source" typelien="CODIFICATION">Décret n° 56-1033 du 13 octobre 1956</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491864" naturetexte="LOI" nortexte="JUSX9200040L" num="326" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 326 (V) JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="cible" typelien="ABROGE">Ordonnance n° 2010-1307
+ du 28 octobre 2010 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417256" naturetexte="CODE" nortexte="" num="131-13" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 131-13</LIEN>
+<LIEN cidtexte="LEGITEXT000006074237" datesignatexte="2999-01-01" id="LEGIARTI000006846235" naturetexte="CODE" nortexte="" num="148" numtexte="" sens="cible" typelien="CITATION">Code du domaine public fluvial et de la navigat... - art. 148 (VT)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1856-07-21 art. 13</LIEN>
+</LIENS>
+</ARTICLE>

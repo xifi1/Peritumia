@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006677655</ID>
+<ANCIEN_ID>SHIESXXXXXXA04AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/76/LEGIARTI000006677655.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1985-08-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072517" date_publi="2999-01-01" date_signature="1985-06-25" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 25 juin 1985" debut="1985-08-02" fin="2999-01-01" id_txt="LEGITEXT000006072517">Arrêté du 25 juin 1985 fixant, par voie de dispositions générales, des mesures de prévention relatives aux téléphériques de service susceptibles de transporter des personnes.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-08-02" fin="2999-01-01" id="LEGISCTA000006102842">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-08-02" fin="2999-01-01" id="LEGISCTA000006124903">Mesures de prévention en matière de téléphériques de service susceptibles de transporter des personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-08-02" fin="2999-01-01" id="LEGISCTA000006140412">Chapitre II : Conditions techniques de construction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-08-02" fin="2999-01-01" id="LEGISCTA000006154860">Freins.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1985-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006677655" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Article 4<br/>
+<br/>   Les dispositifs de freinage de la station doivent comporter au moins deux freins entièrement distincts à action positive, à savoir :<br/>
+<br/>   1. Un frein de service agissant chaque fois que le moteur d'entraînement n'est plus alimenté.<br/>
+<br/>   2. Un frein de sécurité sur poulie motrice entrant automatiquement en action :<br/>
+<br/>   a) Pour toute cause dont l'effet affecte la liaison entre la poulie motrice et le moteur d'entraînement, à savoir :<br/>
+<br/>   - lorsque la vitesse du (ou des) câble(s) tracteur(s) dépasse de 10 p. 100 la vitesse nominale ;<br/>
+<br/>   - lorsque, au démarrage, le sens de marche ne correspond pas à celui qui a été préalablement sélectionné ;<br/>
+<br/>   - lors de toute manoeuvre sur les éléments de base de la chaîne cinématique.<br/>
+<br/>   b) Quand le (ou les) véhicule(s) atteint (atteignent) les dispositifs de fin de course.<br/>
+<br/>   Ce frein de sécurité doit être muni d'une commande manuelle à transmission positive.<br/>
+<br/>   Chacun des freins doit pouvoir assurer dans tous les cas l'arrêt après une décélération dont la valeur moyenne calculée sur l'ensemble du parcours d'arrêt soit comprise entre :<br/>
+<br/>   0,50 et 1,25 m/s2 pour une vitesse nominale supérieure à 4 m/s.<br/>
+<br/>             V + 1    V + 1<br/>
+<br/>             ----- et ----- m/s2<br/>
+<br/>               10       4<br/>
+ pour une vitesse égale ou inférieure à 4 m/s.<br/>
+<br/>   Les freins pneumatiques ou hydrauliques doivent fonctionner par dépression. Ils doivent comporter un dispositif provoquant l'arrêt de la marche de l'installation si la pression est insuffisante.<br/>
+<br/>   Commentaire de l'article 4 :<br/>
+<br/>
+<br/>                      Freins<br/>
+<br/>   Alinéa 1. - La commande dite "à action positive" suppose sur un frein :<br/>
+<br/>   - qu'en l'absence de la transmission de cette commande, le frein se serre automatiquement ;<br/>
+<br/>   - que le serrage de ce frein ne dépende d'aucune source d'énergie extérieure.<br/>
+<br/>   Alinéa 2. - Le frein de service en raison de sa valeur de décélération ne peut être utilisé pour le ralentissement d'approche en station sauf s'il possède une commande sensitive ne gênant en aucun cas sa caractéristique positive.<br/>
+<br/>   Alinéa 3. - Pendant la marche de l'installation un dispositif doit interrompre l'action du moteur d'entraînement en cas de fonctionnement de l'un des freins.<br/>
+<br/>   Alinéa 4. - La détection de la vitesse doit s'opérer le plus près possible du câble tracteur et en aucun cas au-delà de l'axe de la poulie motrice.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

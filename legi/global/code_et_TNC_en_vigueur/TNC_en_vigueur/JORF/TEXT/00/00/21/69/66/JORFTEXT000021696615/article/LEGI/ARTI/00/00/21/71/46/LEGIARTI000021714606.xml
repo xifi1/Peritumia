@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021714606</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/71/46/LEGIARTI000021714606.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe B</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2010-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021696615" date_publi="2010-01-17" date_signature="2010-01-15" ministere="Ministère de l'économie, de l'industrie et de l'emploi Industrie" nature="ARRETE" nor="INDI0931577A" num="" num_parution_jo="0014">
+<TITRE_TXT c_titre_court="Arrêté du 15 janvier 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021696615">Arrêté du 15 janvier 2010 d'application de l'article D. 98-6-2 du code des postes et des communications électroniques relatif à la publication des informations sur la couverture du territoire par les services de communications électroniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 janvier 2010" debut="2010-07-01" fin="2999-01-01" id_txt="LEGITEXT000021714457">Arrêté du 15 janvier 2010 d'application de l'article D. 98-6-2 du code des postes et des communications électroniques relatif à la publication des informations sur la couverture du territoire par les services de communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2010-07-01" fin="2999-01-01" id="LEGISCTA000021714462">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021714606" num="Annexe B" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Pour l'accès à internet en situation fixe par des réseaux filaires ou hertziens, une représentation est demandée pour chaque type d'infrastructure déployée par l'opérateur parmi la liste précisée en annexe A. Deux possibilités de représentation des zones de couverture par infrastructure sont possibles : surfacique (zone de couverture) ou ponctuelle (points de terminaison des lignes pour les technologies filaires).<br/>a) Représentation surfacique (zone de couverture) :<br/>- nom : "CONN_ZONE_NOMOPERATEUR_INFRASTRUCTURE_DATE" ;<br/>- géométrie : surfacique (polygone) ;<br/>- structure :<br/>
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>ATTRIBUT<br/>
+</th>
+<th>NOMENCLATURE<br/>
+</th>
+</tr>
+<tr>
+<td align="center">Classe<br/>
+</td>
+<td align="center">
+<br/>Cf. annexe A<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Services<br/>
+</td>
+<td align="center">
+<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>b) Représentation ponctuelle (points de terminaison) :<br/>- nom : "CONN_POINT_NOMOPERATEUR_INFRASTRUCTURE_DATE" ;<br/>- géométrie : symbolique (ponctuelle) <br/>- structure :<br/>
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>ATTRIBUT<br/>
+</th>
+<th>NOMENCLATURE<br/>
+</th>
+</tr>
+<tr>
+<td align="center">Classe<br/>
+</td>
+<td align="center">
+<br/>Cf. annexe A<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Services<br/>
+</td>
+<td align="center">
+<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037346260</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/34/62/LEGIARTI000037346260.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-08-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000037345568" date_publi="2018-08-29" date_signature="2018-08-06" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TREP1800557A" num="" num_parution_jo="0198">
+<TITRE_TXT c_titre_court="Arrêté du 6 août 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000037345568">Arrêté du 6 août 2018 fixant des prescriptions techniques relatives à la sécurité des barrages</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 août 2018" debut="2018-08-30" fin="2999-01-01" id_txt="LEGITEXT000037346204">Arrêté du 6 août 2018 fixant des prescriptions techniques relatives à la sécurité des barrages</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2018-08-30" fin="2999-01-01" id="LEGISCTA000037346220">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-08-30" fin="2999-01-01" id="LEGISCTA000037346217">Chapitre IX : PRESCRIPTIONS COMPLÉMENTAIRES RELATIVES AU COMPORTEMENT DU BARRAGE LORS D'UN SÉISME</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-08-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037346260" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000037345628" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>36. Pour les barrages de classe A qui sont situés dans les zones de sismicité 3 à 5 ainsi que pour les barrages de classe B qui sont situés dans les zones de sismicité 4 et 5, l'action sismique est évaluée par une étude spécifique dont les conclusions sont comparées à celles de l'approche forfaitaire visée au 15 du chapitre IV de l'annexe I dont les prescriptions s'appliquent avec les accélérations ci-après :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Zone de sismicité</th>
+<th colspan="2">
+<br/>Accélérations horizontales pour le SES (en m/s2) en fonction de la classe du barrage (au sens de l'art. R. 214-112)</th>
+<th colspan="2">
+<br/>Accélérations verticales pour le SES (en m/s2) en fonction de la classe du barrage (au sens de l'art. R. 214-112)</th>
+</tr>
+<tr>
+<th/>
+<th>
+<br/>Classe A</th>
+<th>
+<br/>Classe B</th>
+<th>
+<br/>Classe A</th>
+<th>
+<br/>Classe B</th>
+</tr>
+<tr>
+<td align="center">
+<br/>3</td>
+<td align="center">
+<br/>2,4</td>
+<td align="center"/>
+<td align="center">
+<br/>2,2</td>
+<td align="center"/>
+</tr>
+<tr>
+<td align="center">
+<br/>4</td>
+<td align="center">
+<br/>3,5</td>
+<td align="center">
+<br/>2,8</td>
+<td align="center">
+<br/>2,8</td>
+<td align="center">
+<br/>2,5</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5</td>
+<td align="center">
+<br/>6,6</td>
+<td align="center">
+<br/>4,3</td>
+<td align="center">
+<br/>5,3</td>
+<td align="center">
+<br/>3,5</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Lorsque l'étude spécifique est probabiliste, le tableau des périodes de retour à prendre en considération, figurant au II du 16 du chapitre IV de l'annexe I, est à remplacer par le tableau suivant :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Classe du barrage au sens de l'art. R. 214-112</th>
+<th>
+<br/>A</th>
+<th>
+<br/>B</th>
+<th>
+<br/>C</th>
+</tr>
+<tr>
+<td align="left">
+<br/>Période de retour (années)</td>
+<td align="center" valign="middle">
+<br/>5000</td>
+<td align="center" valign="middle">
+<br/>2500</td>
+<td align="center">
+<br/>1000</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Lorsque les conclusions de l'étude spécifique ou une partie de ses conclusions sont plus sévères que l'approche forfaitaire, lesdites conclusions plus sévères priment.<br/>Lorsque tout ou partie des conclusions de l'étude spécifique sont moins sévères que l'approche forfaitaire, l'étude spécifique est admissible dans les limites fixées ci-après.<br/>a) Les valeurs d'accélérations spectrales, pour les périodes situées dans l'intervalle [0,2T0, 2T0] où T0 représente la période fondamentale de l'ouvrage, et pour la période nulle, ne sont pas inférieures aux 2/3 des valeurs du spectre de réponse élastique défini au 15 du chapitre IV de l'annexe I, en tenant compte des accélérations définies ci-dessus.<br/>b) Pour tenir compte de l'effet de la variabilité spatiale du mouvement sismique lorsque les ouvrages ont une certaine emprise au sol, et pour les courtes périodes, l'abattement des 2/3 mentionné au a) peut être effectué à partir du spectre de réponse élastique défini au 15 du chapitre IV de l'annexe I dont les paramètres sont modifiés comme suit : le paramètre TB est pris égal à 0,1 seconde quelle que soit la classe de sol ;</p>
+<p>
+<br/>- il est introduit un paramètre TA défini comme suit : sur l'intervalle [0, TA], le spectre prend la valeur constante ag ; sur l'intervalle [TA,TB], l'accélération varie linéairement. Les valeurs de TA, exprimées en secondes, sont données dans le tableau suivant :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Classe de sol</th>
+<th>
+<br/>Valeur prise par le paramètre TA du mouvement sismique horizontal</th>
+<th>
+<br/>Valeur prise par le paramètre TA du mouvement sismique vertical</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>A</td>
+<td align="center" valign="middle">
+<br/>0,02</td>
+<td align="center" valign="middle">
+<br/>0,02</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>B</td>
+<td align="center" valign="middle">
+<br/>0,033</td>
+<td align="center" valign="middle">
+<br/>0,02</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>C</td>
+<td align="center" valign="middle">
+<br/>0,033</td>
+<td align="center" valign="middle">
+<br/>0,02</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>D</td>
+<td align="center" valign="middle">
+<br/>0,033</td>
+<td align="center" valign="middle">
+<br/>0,02</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>E</td>
+<td align="center" valign="middle">
+<br/>0,033</td>
+<td align="center" valign="middle">
+<br/>0,02</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Cet allégement est valable aux conditions suivantes :</p>
+<p>
+<br/>- l'accélération horizontale de calcul ag sur site rocheux définie au 15 du chapitre IV de l'annexe I et calculée en application de l'approche forfaitaire est inférieure à 3 m/s2 ;<br/>- la dimension caractéristique D du barrage au regard du phénomène de variabilité spatiale du mouvement sismique est au moins égale au 1/3 de la longueur d'onde des ondes S dans le sol pour une fréquence de 10 Hz. La dimension caractéristique D est définie par la valeur minimale de L et de 3H, L étant la longueur en crête du barrage en mètres, et H la hauteur sur fondations en mètres.</p>
+<p>
+<br/>37. Pour les barrages de classe A dans les zones de sismicité 1 et 2, de classe B dans les zones de sismicité 1 à 3, de classe C dans les zones 1 à 5, l'action sismique est évaluée au choix par une étude spécifique ou par référence à une approche forfaitaire. Dans ce dernier cas, les prescriptions prévues au 15 du chapitre IV de l'annexe I pour l'approche forfaitaire s'appliquent avec les accélérations ci-après :<br/>Pour un barrage de classe A :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Zone de sismicité</th>
+<th>
+<br/>Accélérations horizontales pour le SES (en m/s2)</th>
+<th>
+<br/>Accélérations verticales pour le SES (en m/s2)</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1</td>
+<td align="center">
+<br/>0,9</td>
+<td align="center">
+<br/>0,8</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2</td>
+<td align="center">
+<br/>1,5</td>
+<td align="center">
+<br/>1,4</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Pour un barrage de classe B :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Zone de sismicité</th>
+<th>
+<br/>Accélérations horizontales pour le SES (en m/s2)</th>
+<th>
+<br/>Accélérations verticales pour le SES (en m/s2)</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1</td>
+<td align="center">
+<br/>0,7</td>
+<td align="center">
+<br/>0,6</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2</td>
+<td align="center">
+<br/>1,2</td>
+<td align="center">
+<br/>1,1</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3</td>
+<td align="center">
+<br/>1,9</td>
+<td align="center">
+<br/>1,7</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Pour un barrage de classe C :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Zone de sismicité</th>
+<th>
+<br/>Accélérations horizontales pour le SES (en m/s2)</th>
+<th>
+<br/>Accélérations verticales pour le SES (en m/s2)</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1</td>
+<td align="center">
+<br/>0,5</td>
+<td align="center">
+<br/>0,5</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2</td>
+<td align="center">
+<br/>0,9</td>
+<td align="center">
+<br/>0,8</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3</td>
+<td align="center">
+<br/>1,4</td>
+<td align="center">
+<br/>1,3</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4</td>
+<td align="center">
+<br/>2,0</td>
+<td align="center">
+<br/>1,8</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5</td>
+<td align="center">
+<br/>3,5</td>
+<td align="center">
+<br/>2,8</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>En cas d'étude probabiliste, le temps de retour est de 5 000 ans pour un barrage de classe A, de 2 500 ans pour un barrage de classe B et de 1 000 ans pour un barrage de classe C.<br/>Pour les barrages de classe A et B, lorsque tout ou partie des conclusions de l'étude spécifique sont moins sévères que l'approche forfaitaire, l'étude spécifique est admissible dans les mêmes limites que celles fixées au 36 ci-avant.<br/>Pour les barrages de classe C, lorsque tout ou partie des conclusions de l'étude spécifique sont moins sévères que l'approche forfaitaire, l'étude spécifique est admissible.<br/>38. Dans ces situations de séisme, le barrage n'est pas réputé subir une crue telle que prévue au chapitre III de l'annexe I ni l'une quelconque des situations prévues au chapitre V de l'annexe I. L'action sismique est combinée avec l'action de l'eau comme en situation normale d'exploitation, et aux actions permanentes et variables qui s'appliquent à l'ouvrage.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

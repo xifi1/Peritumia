@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043094370</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/09/43/LEGIARTI000043094370.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-02-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043092856" date_publi="2021-02-04" date_signature="2021-02-01" ministere="Ministère de la culture" nature="ARRETE" nor="MICC2103494A" num="" num_parution_jo="0030">
+<TITRE_TXT c_titre_court="Arrêté du 1er février 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043092856">Arrêté du 1er février 2021 relatif au modèle de demande d'autorisation ou de déclaration préalable de travaux sur monuments historiques, de demande de subvention pour étude ou travaux sur monuments historiques et à leur enregistrement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er février 2021" debut="2021-02-05" fin="2999-01-01" id_txt="LEGITEXT000043094360">Arrêté du 1er février 2021 relatif au modèle de demande d'autorisation ou de déclaration préalable de travaux sur monuments historiques, de demande de subvention pour étude ou travaux sur monuments historiques et à leur enregistrement</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-02-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043094370" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043092862" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Dès réception, un numéro d'enregistrement de treize chiffres précédé de deux lettres indiquant la nature de l'opération est affecté aux demandes et aux déclarations préalables.<br/>Les deux lettres indiquant la nature de l'opération sont :<br/>a) AC pour une demande d'autorisation de travaux sur un immeuble classé ;<br/>b) AT pour une demande d'autorisation de travaux sur un immeuble classé relative à la mise en place d'installations ou de constructions temporaires d'une surface supérieure à 20 mètres carrés et d'une durée supérieure à un mois ;<br/>c) AM pour une demande d'autorisation de travaux sur un objet mobilier classé ;<br/>d) AO pour une demande d'autorisation de travaux sur un orgue classé ;<br/>e) AD pour une demande d'autorisation de détachement d'effet mobilier attaché à perpétuelle demeure sur immeuble classé ou inscrit ;<br/>f) DI pour une déclaration préalable de travaux sur un immeuble inscrit non soumis à formalité au titre du code de l'urbanisme ;<br/>g) DM pour une déclaration de travaux sur un objet mobilier inscrit ;<br/>h) DO pour une déclaration de travaux sur un orgue inscrit ;<br/>i) SU pour une demande de subvention seule.<br/>La structure de la séquence de treize chiffres est la suivante :</p>
+<p>
+<br/>- le numéro de code géographique INSEE du département (trois chiffres) ;<br/>- le numéro de code géographique INSEE de la commune (trois chiffres) ;<br/>- les deux derniers chiffres du millésime de l'année de dépôt de la demande (deux chiffres) ;<br/>- le numéro d'ordre du dossier composé de cinq chiffres utilisés pour une numérotation en continu.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGITEXT000006074075" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme (V)</LIEN>
+</LIENS>
+</ARTICLE>

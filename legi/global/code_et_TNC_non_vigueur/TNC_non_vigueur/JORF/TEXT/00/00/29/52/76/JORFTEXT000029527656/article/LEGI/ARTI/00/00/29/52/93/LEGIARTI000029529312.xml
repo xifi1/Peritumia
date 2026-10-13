@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029529312</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/52/93/LEGIARTI000029529312.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-10-03</DATE_DEBUT>
+<DATE_FIN>2020-08-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000029527656" date_publi="2014-10-02" date_signature="2014-09-23" ministere="Ministère des affaires sociales, de la santé et des droits des femmes" nature="ARRETE" nor="AFSS1422606A" num="" num_parution_jo="0228">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 septembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000029527656">Arrêté du 23 septembre 2014 relatif aux conditions et modalités de mise en œuvre du vote électronique par internet pour l'élection des membres au conseil d'administration de la Caisse nationale de retraites des agents des collectivités locales</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 septembre 2014" debut="2014-10-03" fin="2020-08-30" id_txt="LEGITEXT000029529268">Arrêté du 23 septembre 2014 relatif aux conditions et modalités de mise en œuvre du vote électronique par internet pour l'élection des membres au conseil d'administration de la Caisse nationale de retraites des agents des collectivités locales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-10-03" fin="2020-08-30" id="LEGISCTA000029529282">Chapitre Ier : Conditions de mise en œuvre du vote électronique par internet et garanties qui lui sont applicables</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-10-03" etat="ABROGE" fin="2020-08-30" id="LEGIARTI000029529312" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000029527674" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Préalablement à la mise en place ou à toute modification substantielle de sa conception, le système de vote électronique par internet fait l'objet d'une expertise indépendante destinée à vérifier le respect des garanties prévues par le présent arrêté. Conformément à la délibération n° 2010-371 du 21 octobre 2010 de la Commission nationale de l'informatique et des libertés, cette expertise couvre l'intégralité du dispositif installé avant le scrutin, les conditions d'utilisation du système de vote durant le scrutin, les conditions d'utilisation du poste dédié mentionné à l'article 17 du présent arrêté ainsi que les étapes postérieures au vote.<br/>Pour procéder à cette expertise, l'expert indépendant ou le collège d'experts indépendants a accès aux codes source de chaque système de vote, aux mécanismes de scellement et de chiffrement, aux systèmes informatiques mis en place, à l'enregistrement des événements et anomalies ainsi qu'aux échanges réseaux.<br/>Dans le cadre de ses missions, l'expert indépendant a accès aux différents locaux de l'administration où s'organisent les élections ainsi qu'aux locaux des entreprises prestataires.<br/>Le rapport d'expertise doit être communiqué par la Caisse des dépôts et consignations à la Commission nationale de l'informatique et des libertés.<br/>L'expert indépendant ou le collège d'experts indépendants doivent répondre aux critères d'indépendance suivants :<br/>1° Etre un informaticien spécialisé dans la sécurité ;<br/>2° Ne pas avoir d'intérêt financier dans la société qui a créé la solution de vote à expertiser ni dans la société responsable de traitement qui a décidé d'utiliser la solution de vote ;<br/>3° Posséder une expérience dans l'analyse des systèmes de vote, si possible en ayant expertisé les systèmes de vote électronique d'au moins deux prestataires différents ;<br/>4° Avoir suivi la formation dispensée par la Commission nationale de l'informatique et des libertés sur le vote électronique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023124205" datesignatexte="2010-10-21" id="JORFTEXT000023124205" naturetexte="DELIBERATION" nortexte="CNIA1000012X" num="" numtexte="2010-371" sens="source" typelien="CITATION">Délibération n° 2010-371
+ du 21 octobre 2010</LIEN>
+<LIEN cidtexte="JORFTEXT000042283806" datesignatexte="2020-08-25" id="LEGIARTI000042285935" naturetexte="ARRETE" nortexte="MTRS2022639A" num="43" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 25 août 2020 - art. 43</LIEN>
+</LIENS>
+</ARTICLE>

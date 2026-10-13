@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000034833048</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/34/83/30/LEGITEXT000034833048.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000034832438</CID>
+<NUM/>
+<NUM_PARUTION>0128</NUM_PARUTION>
+<NUM_SEQUENCE>3</NUM_SEQUENCE>
+<NOR>INTS1715177A</NOR>
+<DATE_PUBLI>2017-06-01</DATE_PUBLI>
+<DATE_TEXTE>2017-05-23</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-10-18</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0128 du 1 juin 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000034832438" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2017-06-02" fin="2999-01-01" id="LEGITEXT000034833048" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2017-06-02" etat="MODIFIE" fin="2017-08-14" id="LEGIARTI000034833066" num="1" origine="LEGI"/>
+<LIEN_ART debut="2017-08-14" etat="MODIFIE" fin="2017-11-06" id="LEGIARTI000035434124" num="1" origine="LEGI"/>
+<LIEN_ART debut="2017-11-06" etat="MODIFIE" fin="2023-10-18" id="LEGIARTI000035843123" num="1" origine="LEGI"/>
+<LIEN_ART debut="2023-10-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048211966" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000034832443" debut="2017-06-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034833052" niv="1" url="/LEGI/SCTA/00/00/34/83/30/LEGISCTA000034833052.xml">Section 1 : Traitement de données à caractère personnel relatif à la demande du code confidentiel SIV</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000034832444" debut="2017-06-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034833053" niv="1" url="/LEGI/SCTA/00/00/34/83/30/LEGISCTA000034833053.xml">Section 2 : Traitement automatisé de données à caractère personnel relatif à une demande de duplicata du certificat d'immatriculation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000035424682" debut="2017-08-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035424691" niv="1" url="/LEGI/SCTA/00/00/35/42/46/LEGISCTA000035424691.xml">Section 2-1 : Traitement automatisé de données à caractère personnel relatif à une demande de changement de l'adresse du titulaire du certificat d'immatriculation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000035424759" debut="2017-08-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035424762" niv="1" url="/LEGI/SCTA/00/00/35/42/47/LEGISCTA000035424762.xml">Section 2-2 : Traitement automatisé de données à caractère personnel relatif à une déclaration de cession du véhicule</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000035424784" debut="2017-08-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035424803" niv="1" url="/LEGI/SCTA/00/00/35/42/48/LEGISCTA000035424803.xml">Section 2-3 : Traitement automatisé de données à caractère personnel relatif à une demande de changement de titulaire du certificat d'immatriculation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000035842257" debut="2017-11-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000035842265" niv="1" url="/LEGI/SCTA/00/00/35/84/22/LEGISCTA000035842265.xml">Section 2-4 : Traitement automatisé de données à caractère personnel relatif aux autres démarches administratives relatives aux certificats d'immatriculation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000048211872" debut="2023-10-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048211872" niv="1" url="/LEGI/SCTA/00/00/48/21/18/LEGISCTA000048211872.xml">Section 2-5 : Traitement de données à caractère personnel relatif à la demande conjointe de certificat d'immatriculation et de quitus fiscal (articles 5-9 et 5-10)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000048211878" debut="2023-10-18" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048211878" niv="1" url="/LEGI/SCTA/00/00/48/21/18/LEGISCTA000048211878.xml">Section 2-6 : Traitement de données à caractère personnel relatif à une demande de quitus fiscal seul (articles 5-11 et 5-12)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000034832445" debut="2017-06-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034833054" niv="1" url="/LEGI/SCTA/00/00/34/83/30/LEGISCTA000034833054.xml">Section 3 : Dispositions communes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

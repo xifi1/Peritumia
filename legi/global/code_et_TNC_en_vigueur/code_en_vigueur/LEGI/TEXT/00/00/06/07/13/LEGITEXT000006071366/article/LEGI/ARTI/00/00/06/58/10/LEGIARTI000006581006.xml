@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006581006</ID>
+<ANCIEN_ID>RAA0XXXXXXX1120CAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/10/LEGIARTI000006581006.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1120-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1986-01-08</DATE_DEBUT>
+<DATE_FIN>1995-02-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006138276">Chapitre IV : Assurance vieillesse des personnes non salariées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2006-01-01" id="LEGISCTA000006152113">Section 1 : Prestations</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-07-18" fin="2004-08-25" id="LEGISCTA000006167569">Paragraphe 2 : Retraite.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-08" etat="MODIFIE" fin="1995-02-02" id="LEGIARTI000006581006" num="1120-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-02-02" etat="ABROGE" fin="2004-08-25" id="LEGIARTI000006581007" num="1120-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La pension de retraite peut être accordée à partir de l'âge de soixante ans aux assurés reconnus inaptes au travail dans les conditions prévues aux articles 1122-3 et 1122-4 ainsi qu'à ceux qui sont mentionnés au c et au e de l'article L. 332 du code de la sécurité sociale, dans des conditions fixées par décret.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 1122-3, 1122-4</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L732-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000317530" datesignatexte="1986-01-06" id="JORFTEXT000000317530" naturetexte="LOI" nortexte="" num="" numtexte="86-19" sens="source" typelien="CREATION">Loi 86-19 1986-01-06 art. 1 JORF 8 janvier 1986</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585538" naturetexte="CODE" nortexte="" num="L732-23" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L732-23 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGITEXT000006073189" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale L332</LIEN>
+</LIENS>
+</ARTICLE>

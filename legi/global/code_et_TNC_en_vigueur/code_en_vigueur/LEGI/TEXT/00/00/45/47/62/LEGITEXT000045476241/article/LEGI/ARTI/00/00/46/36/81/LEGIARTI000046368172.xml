@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046368172</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/36/81/LEGIARTI000046368172.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R777-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-10-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000045476241" date_publi="2022-04-06" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénitentiaire" debut="2022-05-01" fin="2999-01-01" id_txt="LEGITEXT000045476241">Code pénitentiaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045494553">PARTIE RÉGLEMENTAIRE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491515">Livre VII : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045491073">Titre VII : DISPOSITIONS APPLICABLES EN NOUVELLE-CALÉDONIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-05-01" fin="2999-01-01" id="LEGISCTA000045490904">Chapitre VII : DISPOSITIONS SPÉCIFIQUES RELATIVES AU LIVRE VI</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-05-01" etat="MODIFIE" fin="2022-10-06" id="LEGIARTI000045490902" num="R777-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-10-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046368172" num="R777-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sous réserve des adaptations prévues par le présent chapitre, les dispositions suivantes sont applicables en Nouvelle-Calédonie dans leur rédaction résultant du décret en Conseil d'Etat n° 2022-479 du 30 mars 2022 sauf mention contraire dans le tableau ci-dessous : </p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Articles applicables </th>
+<th>Dans leur rédaction résultant du décret </th>
+</tr>
+<tr>
+<td align="justify">
+R. 621-1 à R. 622-3 
+</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">
+R. 622-4 
+</td>
+<td align="left">
+Décret n° 2022-1287 du 4 octobre 2022 
+</td>
+</tr>
+<tr>
+<td align="justify">
+R. 622-6 à R. 642-4
+</td>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045471364" datesignatexte="2022-03-30" id="JORFTEXT000045471364" naturetexte="DECRET" nortexte="JUSK2200877D" num="" numtexte="2022-479" sens="source" typelien="CITATION">Décret n°2022-479 du 30 mars 2022</LIEN>
+<LIEN cidtexte="JORFTEXT000045471364" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n°2022-479 du 30 mars 2022 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045489928" naturetexte="CODE" nortexte="" num="R621-1" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. R621-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045489974" naturetexte="CODE" nortexte="" num="R622-4" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. R622-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045489980" naturetexte="CODE" nortexte="" num="R622-6" numtexte="" sens="source" typelien="CITATION">Code pénitentiaire - art. R622-6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000046362606" datesignatexte="2022-10-04" id="JORFTEXT000046362606" naturetexte="DECRET" nortexte="JUSK2212515D" num="" numtexte="2022-1287" sens="source" typelien="CITATION">Décret n°2022-1287 du 4 octobre 2022 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000046362606" datesignatexte="2022-10-04" id="LEGIARTI000046363165" naturetexte="DECRET" nortexte="JUSK2212515D" num="9" numtexte="2022-1287" sens="cible" typelien="MODIFIE">Décret n°2022-1287 du 4 octobre 2022 - art. 9</LIEN>
+</LIENS>
+</ARTICLE>

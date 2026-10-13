@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036517235</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/51/72/LEGIARTI000036517235.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2018-03-01</DATE_DEBUT>
+<DATE_FIN>2023-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033793709" date_publi="2017-01-05" date_signature="2016-12-23" ministere="Ministère des affaires sociales et de la santé" nature="ARRETE" nor="AFSH1638457A" num="" num_parution_jo="0004">
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033793709">Arrêté du 23 décembre 2016 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2016" debut="2017-03-01" fin="2024-01-01" id_txt="LEGITEXT000033838274">Arrêté du 23 décembre 2016 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-03-01" etat="MODIFIE" fin="2018-03-01" id="LEGIARTI000033838279" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-03-01" etat="MODIFIE" fin="2023-06-01" id="LEGIARTI000036517235" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-06-01" etat="ABROGE" fin="2024-01-01" id="LEGIARTI000044965310" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033793714" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>
+<br/>
+I. - Afin de procéder à l'analyse médico-économique de l'activité de soins réalisée en leur sein, les établissements de santé mettent en œuvre des traitements automatisés des données médicales nominatives suivantes : résumés hebdomadaires standardisés (RHS), assortis de volets identifiant les patients et leurs mouvements, pour tous les patients pris en charge dans des unités médicales de soins de suite et de réadaptation (SSR), en hospitalisation complète (ou de semaine) ou partielle (de jour et de nuit ainsi qu'en séance). La définition des unités médicales appartient en propre à chaque établissement de santé, sous réserve que chaque unité médicale corresponde à une ou plusieurs des autorisations mentionnées à l'article L. 6122-1 du code de la santé publique.<br/>
+<br/>
+II. - La mise en œuvre de ces traitements automatisés doit être précédée, de la part des établissements de santé concernés, d'une déclaration à la Commission nationale de l'informatique et des libertés (CNIL). Les établissements de santé ayant, à la date de publication du présent arrêté, effectué cette déclaration ne sont pas tenus à une nouvelle formalité.<br/>
+<br/>
+III. - Les établissements de santé prennent toutes dispositions utiles afin de permettre aux patients d'exercer auprès du médecin responsable de l'information médicale, par l'intermédiaire du praticien ayant constitué le dossier, leurs droits d'accès et de rectification tels que prévus aux articles 34 et 40 de la loi du 6 janvier 1978 susvisée.<br/>
+<br/>
+IV. - Après avoir été rendues anonymes, certaines des informations des résumés hebdomadaires standardisés sont communiquées aux agences régionales de santé, selon des modalités décrites à l'article 6. La communication de ces données se fait sous forme de résumés hebdomadaires anonymes (RHA) et chaînables, et sous forme de synthèses par séjour de résumés hebdomadaires anonymes (SSRHA), tels que décrits à l'article 5.<br/>
+<br/>
+V. - Les établissements de santé transmettent à l'agence, selon les modalités définies à l'article 6, les éléments suivants :</p>
+<p>
+<br/>
+- un fichier dénommé "FICHCOMP", comportant notamment les informations d'activité relatives aux spécialités pharmaceutiques mentionnées à l'article L. 162-22-7 du code de la sécurité sociale ainsi que celles figurant à l'annexe II du présent arrêté. Le fichier anonyme correspondant aux fichiers FICHCOMP comportant des informations à caractère personnel est dénommé "FICHCOMPA" ;<br/>
+<br/>
+- un fichier dénommé "RSF-ACE", comportant les informations d'activité relatives aux consultations et actes externes mentionnés à l'article L. 162-26 du code de la sécurité sociale, pour les établissements de santé mentionnés aux a, b et c de l'article L. 162-22-6 du code de la sécurité sociale. Le fichier anonyme correspondant au fichier RSF-ACE comportant des informations à caractère personnel est dénommé "RAFAEL" ;<br/>
+<br/>
+- des résumés standards de facturation (RSF) comportant les informations d'activité relatives aux consultations et actes externes mentionnés à l'article L. 162-26-1 du code de la sécurité sociale, pour les établissements de santé mentionnés au d de l'article L. 162-22-6 du même code. Le fichier anonyme correspondant au fichier RSF comportant des informations à caractère personnel est dénommé "RSFA" ;<br/>
+<br/>
+- un ou des résumés de facturation rendus anonymes, correspondant à chaque séjour d'un patient dans l'établissement, et dont le contenu est décrit dans l'annexe II du présent arrêté, pour les établissements de santé mentionnés aux d et e de l'article L. 162-22-6 du code de la sécurité sociale. Les informations contenues dans les résumés standardisés de facturation anonymes (RSFA) correspondent aux bordereaux de facturation transmis aux organismes d'assurance maladie.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036299584" datesignatexte="2017-12-27" id="LEGIARTI000036514641" naturetexte="ARRETE" nortexte="SSAH1736641A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 27 décembre 2017 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006690809" naturetexte="CODE" nortexte="" num="L6122-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L6122-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740658" naturetexte="CODE" nortexte="" num="L162-22-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-22-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741377" naturetexte="CODE" nortexte="" num="L162-22-7" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-22-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741578" naturetexte="CODE" nortexte="" num="L162-26" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-26</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000020881804" naturetexte="CODE" nortexte="" num="L162-26-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-26-1</LIEN>
+</LIENS>
+</ARTICLE>

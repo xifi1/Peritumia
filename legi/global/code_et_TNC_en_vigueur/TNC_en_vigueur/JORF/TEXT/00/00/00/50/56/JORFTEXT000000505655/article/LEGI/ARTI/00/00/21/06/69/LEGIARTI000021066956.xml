@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021066956</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/06/69/LEGIARTI000021066956.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-02-08</DATE_DEBUT>
+<DATE_FIN>2010-03-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000505655" date_publi="1988-08-20" date_signature="1988-07-25" ministere="" nature="ARRETE" nor="BUDZ8800008A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 25 juillet 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000505655">Arrêté du 25 juillet 1988 AUTORISANT LA CREATION D'UN TRAITEMENT AUTOMATISE RELATIF A L'INFORMATISATION DES INSPECTIONS D'ASSIETTE ET DE DOCUMENTATION</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 juillet 1988" debut="1988-08-21" fin="2999-01-01" id_txt="LEGITEXT000021066756">Arrêté du 25 juillet 1988 AUTORISANT LA CREATION D'UN TRAITEMENT AUTOMATISE RELATIF A L'INFORMATISATION DES INSPECTIONS D'ASSIETTE ET DE DOCUMENTATION</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-08-21" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000021066838" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-13" etat="MODIFIE" fin="2002-04-19" id="LEGIARTI000021066895" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-04-19" etat="MODIFIE" fin="2006-02-08" id="LEGIARTI000021066939" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-02-08" etat="MODIFIE" fin="2010-03-18" id="LEGIARTI000021066956" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-03-18" etat="MODIFIE" fin="2011-01-01" id="LEGIARTI000021983457" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-01-01" etat="MODIFIE" fin="2013-11-04" id="LEGIARTI000023434885" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-11-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028154276" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. L'application ILIAD reçoit des informations des applications suivantes :<br/>1. FIP (fichier départemental des contribuables à l'impôt sur le revenu et à la taxe d'habitation) ;<br/>IR (liquidation et taxation de l'impôt sur le revenu) ;<br/>TH (liquidation et taxation de la taxe d'habitation et de la redevance audiovisuelle).<br/>Ces applications fournissent au traitement ILIAD les données nécessaires à son initialisation sur une base annuelle et reçoivent périodiquement les informations de mise à jour de l'assiette de l'impôt sur le revenu, de la taxe d'habitation et de la redevance audiovisuelle.<br/>2. Le module n° 1 de l'application TRANSALP (traitement de répercussion des adresses nouvelles à partir de SPI pour l'amélioration de la localisation des propriétaires) permet de répercuter les changements d'adresse détectés lors de l'exploitation des déclarations des revenus n° 2042 par le traitement ILIAD et de les intégrer automatiquement dans le fichier des propriétaires issu du traitement MAJIC 2 (mise à jour de la documentation cadastrale).<br/>3. Le traitement SPI (simplification des procédures d'imposition) fournit à l'application ILIAD le numéro fiscal d'identification attribué à chaque contribuable.<br/>4. Le traitement FLR (fichier local de recoupement) fournit au traitement ILIAD les bulletins de recoupement provenant de la base SIR (système des informations de recoupement) et destinés à être intégrés dans le dossier 2004 informatique de chaque contribuable concerné.<br/>5. Le traitement "Télédéclaration IR fournit à l'application ILIAD les éléments d'identification, le code de télédéclaration, l'ensemble des revenus et charges du foyer fiscal correspondant à l'année d'imposition des contribuables ayant déclaré leurs revenus par internet. </p>
+<p>II. - L'application ILIAD communique à la base nationale des particuliers (ADONIS) les informations constitutives du dossier fiscal du contribuable.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000454793" datesignatexte="2005-10-25" id="JORFARTI000001685337" naturetexte="ARRETE" nortexte="BUDL0500217A" num="4" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 25 octobre 2005 - art. 4, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

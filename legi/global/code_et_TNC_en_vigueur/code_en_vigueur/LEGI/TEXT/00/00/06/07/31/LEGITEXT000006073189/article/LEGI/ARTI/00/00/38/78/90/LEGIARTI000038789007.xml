@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038789007</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/78/90/LEGIARTI000038789007.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D621-6</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-07-08</DATE_DEBUT>
+<DATE_FIN>2021-06-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106031">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2018-01-01" id="LEGISCTA000006126860">Livre 6 : Régimes des travailleurs non-salariés</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036475172">Livre VI : Dispositions applicables aux travailleurs indépendants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2018-01-01" id="LEGISCTA000006141568">Titre 2 : Généralités relatives aux organisations autonomes d'assurance vieillesse</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036475253">Titre II : Assurance maladie, maternité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2018-01-01" id="LEGISCTA000028171649">Chapitre 1 : Dispositions institutionnelles</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036475251">Chapitre 1 : Cotisations</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-01-01" etat="MODIFIE" fin="2019-07-08" id="LEGIARTI000036470773" num="D621-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-07-08" etat="MODIFIE" fin="2021-06-14" id="LEGIARTI000038789007" num="D621-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-06-14" etat="ABROGE" fin="2022-12-10" id="LEGIARTI000043656750" num="D621-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Le taux de la cotisation annuelle dont sont redevables les conjoints collaborateurs mentionnés à l'article D. 613-28 des assurés entrant dans le champ d'application de l'article L. 622-1 est fixé à 0,85 %. </p>
+<p>La cotisation prévue au premier alinéa est calculée sur une assiette égale à 40 % de la valeur annuelle du plafond de la sécurité sociale.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038731196" datesignatexte="2019-07-05" id="LEGIARTI000038733651" naturetexte="DECRET" nortexte="SSAS1909535D" num="6" numtexte="2019-718" sens="cible" typelien="MODIFIE">Décret n°2019-718 du 5 juillet 2019 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000043648366" datesignatexte="2021-06-12" id="LEGIARTI000043650442" naturetexte="DECRET" nortexte="SSAS2116609D" num="3" numtexte="2021-755" sens="cible" typelien="CITATION">Décret n°2021-755 du 12 juin 2021 - art. 3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000028456053" naturetexte="CODE" nortexte="" num="D612-9" numtexte="" sens="cible" typelien="CONCORDE">Code de la sécurité sociale. - art. D612-9 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000028455495" naturetexte="CODE" nortexte="" num="D613-28" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. D613-28 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006743653" naturetexte="CODE" nortexte="" num="L622-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L622-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

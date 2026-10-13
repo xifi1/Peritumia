@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035271186</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/27/11/LEGIARTI000035271186.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-07-26</DATE_DEBUT>
+<DATE_FIN>2025-03-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000459390" date_publi="2006-11-03" date_signature="2006-10-04" ministere="MINISTERE DE LA SANTE ET DES SOLIDARITES" nature="ARRETE" nor="SANH0624150A" num="" num_parution_jo="0255">
+<TITRE_TXT c_titre_court="Arrêté du 4 octobre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000459390">Arrêté du 4 octobre 2006 relatif aux modalités de composition des comités de coordination de lutte contre l'infection due au virus de l'immunodéficience humaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 octobre 2006" debut="2017-07-26" fin="2025-03-15" id_txt="LEGITEXT000035271179">Arrêté du 4 octobre 2006 relatif aux modalités de composition des comités de coordination de lutte contre les infections sexuellement transmissibles et le virus de l'immunodéficience humaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 octobre 2006" debut="2006-11-03" fin="2017-07-26" id_txt="LEGITEXT000006054645">Arrêté du 4 octobre 2006 relatif aux modalités de composition des comités de coordination de lutte contre l'infection due au virus de l'immunodéficience humaine</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-11-03" etat="MODIFIE" fin="2012-12-28" id="LEGIARTI000006256201" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-12-28" etat="MODIFIE" fin="2017-07-26" id="LEGIARTI000026840826" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-07-26" etat="ABROGE" fin="2025-03-15" id="LEGIARTI000035271186" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001495131" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le directeur général de l'agence régionale de santé de la région d'implantation du comité nomme, en veillant à une répartition géographique représentative et à une représentation des professionnels et/ ou structures qui prennent en charge des enfants, les membres titulaires et suppléants de chacun des collèges qui constituent le comité selon les modalités suivantes :</p>
+<p>- pour les membres des collèges mentionnés aux 1° et 2° de l'article D. 3121-37 susvisé, sur proposition des organismes, institutions, syndicats, associations et réseaux choisis en considération de l'implication des acteurs dans le dispositif régional (hospitalier et extrahospitalier) de lutte contre l'infection due au virus de l'immunodéficience humaine dans les domaines du soin, du dépistage, de la prévention et de l'éducation pour la santé, du soutien, de la recherche et du recueil des données médico-épidémiologiques ;</p>
+<p>- pour les membres du collège prévu au 3° de l'article D. 3121-37, sur proposition des associations mentionnées à l'article L. 1114-1 agréées au plan national ou dans l'une au moins des régions où le comité est implanté ;</p>
+<p>- pour les membres du collège mentionné au 4° de l'article D. 3121-37 en raison de leurs compétences, qualification, expérience particulière en matière de lutte contre l'infection due au virus de l'immunodéficience humaine.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000035268173" datesignatexte="2017-07-06" id="LEGIARTI000035269465" naturetexte="ARRETE" nortexte="SSAH1718284A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 6 juillet 2017 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000051272025" datesignatexte="2025-01-31" id="LEGIARTI000051280826" naturetexte="ARRETE" nortexte="TSSP2503555A" num="14" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 janvier 2025 - art. 14</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006911916" naturetexte="CODE" nortexte="" num="D3121-37" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. D3121-37</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006685816" naturetexte="CODE" nortexte="" num="L1114-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1114-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580021</ID>
+<ANCIEN_ID>RAA0XXXXXXX0341AAXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/00/LEGIARTI000006580021.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>341</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098248">Livre II : Des animaux et des végétaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006121365">Titre IX : Des pénalités.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-10-01" etat="MODIFIE" fin="1989-06-24" id="LEGIARTI000006580019" num="341" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-06-24" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006580020" num="341" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580021" num="341" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sous réserve des dispositions prévues aux articles 311-1 et 340-1, l'exercice illégal, avec ou sans rémunération, de la médecine ou de la chirurgie des animaux est puni d'une amende de 60 000 F et d'un emprisonnement de trois mois ou de l'une de ces deux peines seulement et, en cas de récidive, d'une amende de 120 000 F et d'un emprisonnement de six mois ou de l'une de ces deux peines seulement. Dans tous les cas, le tribunal peut ordonner la fermeture de l'établissement et prononcer la confiscation du matériel ayant permis l'exercice illégal.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 311-1, 340-1</LIEN>
+<LIEN cidtexte="JORFTEXT000000874889" datesignatexte="1947-08-23" id="JORFTEXT000000874889" naturetexte="LOI" nortexte="" num="" numtexte="47-1564" sens="source" typelien="CONCORDANCE">Loi 47-1564 1947-08-23 art. 22, art. 23</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491860" naturetexte="LOI" nortexte="JUSX9200040L" num="322" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 322 (V) JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000583733" datesignatexte="2000-06-15" id="LEGIARTI000006601339" naturetexte="ORDONNANCE" nortexte="AGRX0000054R" num="7" numtexte="2000-550" sens="source" typelien="ABROGATION">Ordonnance n°2000-550 du 15 juin 2000 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+</LIENS>
+</ARTICLE>

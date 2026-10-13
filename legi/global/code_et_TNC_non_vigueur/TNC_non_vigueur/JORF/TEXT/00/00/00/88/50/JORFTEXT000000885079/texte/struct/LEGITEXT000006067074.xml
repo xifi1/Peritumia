@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006067074</ID>
+<ANCIEN_ID>SPHEW</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/70/LEGITEXT000006067074.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000885079</CID>
+<NUM>89-3</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>SPSP8801764D</NOR>
+<DATE_PUBLI>1989-01-04</DATE_PUBLI>
+<DATE_TEXTE>1989-01-03</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2001-12-22</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000885079" num="89-3"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1989-01-04" fin="2001-12-22" id="LEGITEXT000006067074" num="89-3"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006104067" debut="1989-01-04" etat="ABROGE" fin="2001-12-22" id="LEGISCTA000006104067" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104067.xml">Section I : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104076" debut="1991-03-08" etat="ABROGE" fin="2001-12-22" id="LEGISCTA000006104076" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104076.xml">Section II : Dispositions relatives aux eaux douces superficielles utilisées ou destinées à être utilisées pour la production d'eau destinée à la consommation humaine</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104068" debut="1989-01-04" etat="ABROGE" fin="1991-03-08" id="LEGISCTA000006104068" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104068.xml">Section II : Dispositions relatives aux distributions collectives, publiques et privées.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104070" debut="1989-01-04" etat="ABROGE" fin="1991-03-08" id="LEGISCTA000006104070" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104070.xml">Section III : Dispositions relatives aux eaux conditionnées autres que les eaux minérales naturelles et à la glace alimentaire d'origine hydrique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104077" debut="1991-03-08" etat="ABROGE" fin="2001-12-22" id="LEGISCTA000006104077" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104077.xml">Section III : Dispositions relatives aux distributions collectives, publiques et privées.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104071" debut="1989-01-04" etat="ABROGE" fin="1991-03-08" id="LEGISCTA000006104071" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104071.xml">Section IV : Dispositions particulières.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104072" debut="1991-03-08" etat="ABROGE" fin="2001-12-22" id="LEGISCTA000006104072" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104072.xml">Section IV : Dispositions relatives aux eaux conditionnées autres que les eaux minérales naturelles et à la glace alimentaire d'origine hydrique.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104074" debut="1995-04-07" etat="ABROGE" fin="2001-12-22" id="LEGISCTA000006104074" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104074.xml">Section V : Dispositions concernant les règles d'hygiène applicables aux installations de distribution d'eaux destinées à la consommation humaine</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104073" debut="1991-03-08" etat="ABROGE" fin="1995-04-07" id="LEGISCTA000006104073" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104073.xml">Section V : Dispositions particulières.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104075" debut="1995-04-07" etat="ABROGE" fin="2001-12-22" id="LEGISCTA000006104075" niv="1" url="/LEGI/SCTA/00/00/06/10/40/LEGISCTA000006104075.xml">Section VI : Dispositions particulières.</LIEN_SECTION_TA>
+<LIEN_ART debut="1989-01-04" etat="ABROGE" fin="2001-12-22" id="LEGIARTI000006705094" num="38" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025191327</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/19/13/LEGIARTI000025191327.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>131-13</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-01-23</DATE_DEBUT>
+<DATE_FIN>2015-03-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-07-23" fin="2015-03-15" id="LEGISCTA000006117227">Titre VI bis : La médiation.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-07-23" etat="MODIFIE" fin="2012-01-23" id="LEGIARTI000006410252" num="131-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-23" etat="MODIFIE" fin="2015-03-15" id="LEGIARTI000025191327" num="131-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-03-15" etat="MODIFIE" fin="2022-02-27" id="LEGIARTI000030360404" num="131-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-02-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045268365" num="131-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A l'expiration de sa mission, le juge fixe la rémunération du médiateur. </p>
+<br/>
+<p>La charge des frais de la médiation est répartie conformément aux dispositions de l'article 22-2 de la loi n° 95-125 du 8 février 1995 relative à l'organisation des juridictions et à la procédure civile, pénale et administrative. </p>
+<br/>
+<p>Le juge autorise le médiateur à se faire remettre, jusqu'à due concurrence, les sommes consignées au greffe. </p>
+<br/>
+<p>Il ordonne, s'il y a lieu, le versement de sommes complémentaires en indiquant la ou les parties qui en ont la charge, ou la restitution des sommes consignées en excédent. </p>
+<br/>
+<p>Un titre exécutoire est délivré au médiateur, sur sa demande.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000000350926" datesignatexte="1995-02-08" id="LEGIARTI000024806434" naturetexte="LOI" nortexte="JUSX9400050L" num="22-2" numtexte="95-125" sens="source" typelien="CITATION">Loi n° 95-125 du 8 février 1995 - art. 22-2</LIEN>
+
+<LIEN cidtexte="JORFTEXT000025179010" datesignatexte="2012-01-20" id="LEGIARTI000025181032" naturetexte="DECRET" nortexte="JUSC1130962D" num="5" numtexte="2012-66" sens="cible" typelien="MODIFIE">Décret n°2012-66
+ du 20 janvier 2012 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000045268466" naturetexte="CODE" nortexte="" num="1565" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1565 (V)</LIEN>
+</LIENS>
+</ARTICLE>

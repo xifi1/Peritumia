@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006671058</ID>
+<ANCIEN_ID>SEIYEXXXXXXA03AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/10/LEGIARTI000006671058.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-04-28</DATE_DEBUT>
+<DATE_FIN>2004-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000210070" date_publi="1999-04-28" date_signature="1999-03-23" ministere="MINISTERE DE L'EMPLOI ET DE LA SOLIDARITE" nature="ARRETE" nor="MEST9910493A" num="" num_parution_jo="0099">
+<TITRE_TXT c_titre_court="Arrêté du 23 mars 1999" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000210070">Arrêté du 23 mars 1999 précisant les règles de la dosimétrie externe des travailleurs affectés à des travaux sous rayonnements en application des articles 20 bis et 25-I du décret du 28 avril 1975 modifié et des articles 31 bis et 34-I du décret du 2 octobre 1986 modifié</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 mars 1999" debut="1999-04-28" fin="2004-12-31" id_txt="LEGITEXT000005627861">Arrêté du 23 mars 1999 précisant les règles de la dosimétrie externe des travailleurs affectés à des travaux sous rayonnements en application des articles 20 bis et 25-I du décret du 28 avril 1975 modifié et des articles 31 bis et 34-I du décret du 2 octobre 1986 modifié</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1999-04-28" fin="2004-12-31" id="LEGISCTA000006102115">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-04-28" fin="2004-12-31" id="LEGISCTA000006124379">IV. - Règles pratiques pour la gestion des données.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-04-28" etat="ABROGE" fin="2004-12-31" id="LEGIARTI000006671058" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   4.1. La gestion des données de dosimétrie opérationnelle (active).<br/>
+<br/>   L'enregistrement des doses efficaces est réalisé au niveau local sous le contrôle d'une personne habilitée au sens des décrets de 1986 et de 1975 modifiés en dernier lieu par les décrets n°s 98-1185 et 98-1186 du 24 décembre 1998, exclusivement dans une perspective d'abaisser au niveau le plus bas raisonnablement possible les expositions individuelles et collectives (optimisation). Ces informations sont transmises à l'échelon national à l'OPRI qui gère un système centralisé permettant de connaître à tout moment le cumul des doses pour un individu.<br/>
+<br/>   Dans le respect des nouvelles règles posées par les décrets n° 98-1185 et 98-1186 du 24 décembre 1998 et des dispositions de la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés, le recueil, l'enregistrement et la transmission des données peuvent être réalisés :<br/>
+<br/>   - par la mise en place d'un système interne à l'entreprise concernée par les obligations en matière d'évaluation ;<br/>
+<br/>   - par le recours à un système géré par une autre entreprise (entreprise utilisatrice).<br/>
+<br/>   4.1.1. Gestion des données au niveau local.<br/>
+<br/>   1° Le système doit permettre la saisie des informations relatives à l'intervenant :<br/>
+<br/>   1. L'identité de l'intervenant (nom, prénoms, date et lieu de naissance) et son numéro d'identification issu du répertoire d'identification des personnes physiques (RNIPP) ;<br/>
+<br/>   2. L'entreprise à laquelle il appartient et son numéro d'identification (SIRET lorsqu'il existe) ainsi que sa profession ;<br/>
+<br/>   3. Son statut (CDD, CDC, intérim, CDI) ;<br/>
+<br/>   4. Son classement en catégorie A ou B et, le cas échéant, son numéro de carte de suivi médical ;<br/>
+<br/>   5. Le cumul des doses passées connues lorsqu'il s'agit d'un salarié étranger, notamment lorsqu'il s'agit d'un transfrontalier ;<br/>
+<br/>   6. Le médecin du travail ou le service de médecine du travail dont il relève.<br/>
+<br/>   2° Le système doit permettre la saisie des informations relatives à une opération, notamment :<br/>
+<br/>   1. L'identité de l'intervenant (nom, prénoms, date et lieu de naissance) et son numéro d'identification issu du répertoire d'identification des personnes physiques (RNIPP) ;<br/>
+<br/>   2. La dose efficace en millisieverts ;<br/>
+<br/>   3. La date et l'heure de début de période de l'intervention ;<br/>
+<br/>   4. La date et l'heure de fin de période de l'intervention ;<br/>
+<br/>   5. L'identification de l'entreprise (dont numéro de SIRET) dans laquelle se déroule l'opération (si différente de l'employeur) ;<br/>
+<br/>   6. Les caractéristiques de l'intervention (poste de travail, nature des travaux) ;<br/>
+<br/>   7. La date du dernier examen médical.<br/>
+<br/>   3° Le système informatique utilisé doit permettre la consolidation des données recueillies au niveau local, avant transmission hebdomadaire à l'OPRI des informations suivantes :<br/>
+<br/>   1. L'identité de l'intervenant (nom, prénoms, date et lieu de naissance) et son numéro d'identification issu du répertoire d'identification des personnes physiques (RNIPP) ;<br/>
+<br/>   2. L'entreprise à laquelle il appartient ;<br/>
+<br/>   3. Son statut (CDD, CDC, intérim, CDI) ;<br/>
+<br/>   4. L'ensemble des doses reçues au cours de la semaine par site d'intervention et la nature des travaux réalisés ;<br/>
+<br/>   5. La date du dernier examen médical ;<br/>
+<br/>   4° Le système informatisé local doit vérifier les conditions limitatives d'accès pour les personnes habilitées et les médecins du travail, aux données nominatives prévues par les décrets n°s 98-1185 et 98-1186 du 24 décembre 1998.<br/>
+<br/>   5° Le mode de gestion de ces données doit permettre les mises à jour périodiques et toute variation de paramètres (création d'intervenants, départs d'intervenants, seuils d'alertes...). Lorsque le salarié est détenteur d'un historique prescrit par la réglementation en vigueur et qui retrace les doses qu'il a reçues (carnet, carte, support électronique, etc.), celui-ci doit être mis à jour en fin d'opération, par la personne autorisée au sens des décrets n°s 98-1185 et 98-1186 du 24 décembre 1998.<br/>
+<br/>   Lorsque le gestionnaire du système n'est pas l'employeur, il doit tenir à disposition de la personne habilitée de l'entreprise intervenante, les informations dosimétriques non encore transmises à l'OPRI.<br/>
+<br/>   4.1.2. La consolidation des données de dosimétrie opérationnelle par l'OPRI.<br/>
+<br/>   Les gestionnaires des informations dosimétriques au niveau local transmettent à l'OPRI les données de la dosimétrie opérationnelle en se conformant aux exigences définies par l'office pour assurer la transmission informatique des données.<br/>
+<br/>   L'office est chargé de vérifier la cohérence des données transmises, de contribuer à la résolution des anomalies afin d'alimenter un système centralisé dont les conditions d'accès vérifient les dispositions limitatives prévues par les décrets du 24 décembre 1998 susvisés.<br/>
+<br/>   Sans préjudice de l'alimentation du système centralisé, l'OPRI conserve toutes les informations nécessaires aux études destinées à favoriser la connaissance du risque et l'application des limites de doses, notamment grâce à sa participation à des études épidémiologiques dans un cadre national ou international dans le respect des dispositions de la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés.<br/>
+<br/>   4.1.3. Gestion de l'information des salariés d'une entreprise établie en France intervenant à l'étranger.<br/>
+<br/>   Dans l'hypothèse où un salarié d'une entreprise établie en France est amené à travailler à l'étranger dans le cadre d'opérations sous rayonnements, il doit être en mesure de fournir à l'entreprise étrangère l'ensemble des éléments nécessaires à l'optimisation et à sa surveillance médicale.<br/>
+<br/>   A cet effet, l'OPRI lui fournit un état à jour de sa situation individuelle afin qu'il puisse les communiquer aux personnes chargées des fonctions équivalentes dans le domaine de la médecine du travail et de l'optimisation, dans le pays d'accueil.<br/>
+<br/>   Lors de son retour de mission à l'étranger, le salarié fait procéder à un enregistrement des nouvelles données le concernant par une personne habilitée de son entreprise.<br/>
+<br/>   4.2. La gestion des données de dosimétrie passive.<br/>
+<br/>   Le traitement de la dosimétrie passive est effectué par l'OPRI, par un laboratoire agréé ou dans les établissements bénéficiant d'une autorisation.<br/>
+<br/>   L'ensemble des informations issues de la dosimétrie passive sont enregistrées par l'OPRI en application des articles 49-II et 65-II des décrets de 1975 et de 1986 modifiés susvisés.<br/>
+<br/>   I. - Lorsque la dosimétrie passive est traitée par un organisme agréé ou par un employeur autorisé, les informations transmises à l'OPRI comportent notamment les éléments suivants :<br/>
+<br/>   1. Le type de dosimètre utilisé ;<br/>
+<br/>   2. La dose efficace enregistrée (dose poitrine) ;<br/>
+<br/>   3. Le cas échéant, des données complémentaires (localisation du dosimètre, dose surface et profondeur, dose béta et dose neutron) ;<br/>
+<br/>   4. La durée d'intégration de la dose (si différente du mois civil).<br/>
+<br/>   Ces informations sont accompagnées de données propres à individualiser le porteur et notamment :<br/>
+<br/>   1. L'identité de l'intervenant (nom, prénoms, date et lieu de naissance) et son numéro d'identification issu du répertoire d'identification des personnes physiques (RNIPP) ;<br/>
+<br/>   2. L'entreprise à laquelle il appartient et son numéro d'identification (SIRET lorsqu'il existe) ;<br/>
+<br/>   3. Le laboratoire émetteur ;<br/>
+<br/>   4. Le seuil d'enregistrement ;<br/>
+<br/>   II. - Lorsque la dosimétrie est traitée directement par l'OPRI dans le cadre d'un abonnement, l'employeur transmet à l'office les informations propres à individualiser le porteur et l'entreprise qui l'emploie.<br/>
+<br/>   III. - Lorsque le type de dosimètre le permet, le dosimètre passif doit être conservé durant au moins six mois pour pouvoir être relu. Dans le cas contraire, tous les paramètres de lecture et de calcul de dose doivent être conservés.<br/>
+<br/>   4.4. Articulation de la dosimétrie active et de la dosimétrie passive dans la gestion.<br/>
+<br/>   1. L'OPRI opère une confrontation systématique des résultats de la dosimétrie passive et de la dosimétrie active.<br/>
+<br/>   2. Lorsque, au niveau local, les résultats de la dosimétrie opérationnelle s'avèrent non conformes aux prévisions (anomalies de fonctionnement de l'appareil, exposition sous-évaluée, etc.), les personnes habilitées doivent opérer une confrontation avec la dosimétrie passive qui devra être exploitée par l'OPRI ou le laboratoire agréé dans les vingt-quatre heures suivant la réception du dosimètre.<br/>
+<br/>   3. La confrontation systématique par l'OPRI entre les résultats de la dosimétrie passive et de la dosimétrie opérationnelle peut, en outre, révéler des écarts significatifs dans les résultats.<br/>
+<br/>   Si tel est le cas, l'OPRI devra mener une enquête avec les différents acteurs concernés dans la perspective de statuer sur la dose à retenir.<br/>
+<br/>   4.5. La gestion des données relatives à l'exposition interne (contamination).<br/>
+<br/>   Lorsqu'elles existent, les données relatives à l'exposition interne obtenues selon les modalités de l'arrêté du 28 août 1991 doivent être transmises à l'OPRI à des fins d'enregistrement.<br/>
+<br/>   Les informations délivrées comportent les éléments suivants :<br/>
+<br/>   1. L'identité de l'intervenant (nom, prénoms, date et lieu de naissance) et son numéro d'identification issu du répertoire d'identification des personnes physiques (RNIPP) ;<br/>
+<br/>   2. L'entreprise à laquelle il appartient et son numéro d'identification (SIRET lorsqu'il existe) ;<br/>
+<br/>   3. La date des examens ;<br/>
+<br/>   4. Le résultat par radionucléide dosé ;<br/>
+<br/>   5. Le laboratoire ayant réalisé l'analyse ;<br/>
+<br/>   6. Le médecin du travail responsable.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1991-08-28</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1999-03-23 art. 49</LIEN>
+<LIEN cidtexte="JORFTEXT000000337858" datesignatexte="1975-04-28" id="JORFTEXT000000337858" naturetexte="DECRET" nortexte="" num="" numtexte="75-306" sens="source" typelien="CITATION">Décret 75-306 1975-04-28</LIEN>
+<LIEN cidtexte="JORFTEXT000000337858" datesignatexte="1975-04-28" id="JORFTEXT000000337858" naturetexte="DECRET" nortexte="" num="" numtexte="75-306" sens="source" typelien="TXT_SOURCE">Décret 75-306 1975-04-28 art. 20 bis, art. 25</LIEN>
+<LIEN cidtexte="JORFTEXT000000337858" datesignatexte="1975-04-28" id="LEGIARTI000006674499" naturetexte="DECRET" nortexte="" num="25" numtexte="75-306" sens="source" typelien="TXT_SOURCE">Décret n°75-306 du 28 avril 1975 - art. 25 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="JORFTEXT000000886460" naturetexte="LOI" nortexte="" num="" numtexte="78-17" sens="source" typelien="CITATION">Loi 78-17 1978-01-06</LIEN>
+<LIEN cidtexte="JORFTEXT000000504001" datesignatexte="1986-10-02" id="JORFTEXT000000504001" naturetexte="DECRET" nortexte="" num="" numtexte="86-1103" sens="source" typelien="CITATION">Décret 86-1103 1986-10-02</LIEN>
+<LIEN cidtexte="JORFTEXT000000504001" datesignatexte="1986-10-02" id="JORFTEXT000000504001" naturetexte="DECRET" nortexte="" num="" numtexte="86-1103" sens="source" typelien="TXT_SOURCE">Décret 86-1103 1986-10-02 art. 31 bis, art. 34</LIEN>
+<LIEN cidtexte="JORFTEXT000000504001" datesignatexte="1986-10-02" id="LEGIARTI000006675418" naturetexte="DECRET" nortexte="" num="34" numtexte="86-1103" sens="source" typelien="TXT_SOURCE">Décret n°86-1103 du 2 octobre 1986 - art. 34 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000209201" datesignatexte="1998-12-24" id="JORFTEXT000000209201" naturetexte="DECRET" nortexte="MEST9811156D" num="" numtexte="98-1185" sens="source" typelien="CITATION">Décret 98-1185 1998-12-24</LIEN>
+<LIEN cidtexte="JORFTEXT000000209345" datesignatexte="1998-12-24" id="JORFTEXT000000209345" naturetexte="DECRET" nortexte="MEST9811155D" num="" numtexte="98-1186" sens="source" typelien="CITATION">Décret 98-1186 1998-12-24</LIEN>
+</LIENS>
+</ARTICLE>

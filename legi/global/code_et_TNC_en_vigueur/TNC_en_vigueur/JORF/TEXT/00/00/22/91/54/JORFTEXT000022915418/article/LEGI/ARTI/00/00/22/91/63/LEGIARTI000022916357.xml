@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022916357</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/91/63/LEGIARTI000022916357.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2010-10-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000022915418" date_publi="2010-10-14" date_signature="2010-08-25" ministere="Ministère du budget, des comptes publics et de la réforme de l'Etat" nature="ARRETE" nor="BCRE1024779A" num="" num_parution_jo="0239">
+<TITRE_TXT c_titre_court="Arrêté du 25 août 2010" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000022915418">Arrêté du 25 août 2010 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel dénommé « PATRIM Colloc »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 août 2010" debut="2010-10-15" fin="2999-01-01" id_txt="LEGITEXT000022916344">Arrêté du 25 août 2010 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel dénommé « PATRIM Colloc »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000022916357" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000022915424" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories de données à caractère personnel traitées portent sur :<br/> ― l'adresse des biens : numéro de voie, indice de répétition, type de voie, code voie, libellé voie, code postal, libellé commune ;<br/> ― les références cadastrales : code département, code commune, préfixe de section, code section cadastrale, numéro de plan, numéro de lot et numéro volume ;<br/> ― le local : nombre de lots, numéro invariant du local, type de local, nature de culture, nature de culture spéciale ;<br/> ―  la partie évaluation : nombre de pièces principales, surface réelle, surface Carrez, surface terrain ;<br/> ― l'opération réalisée : références et date d'enregistrement du document, nature du document, montant de la disposition, article du code général des impôts.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGITEXT000006069577" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. (V)</LIEN>
+</LIENS>
+</ARTICLE>

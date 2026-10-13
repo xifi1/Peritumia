@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035527852</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/52/78/LEGIARTI000035527852.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-09-09</DATE_DEBUT>
+<DATE_FIN>2025-03-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000029953733" date_publi="2014-12-24" date_signature="2014-12-16" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVA1429893A" num="" num_parution_jo="0297">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 16 décembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000029953733">Arrêté du 16 décembre 2014 fixant le règlement, la nature et le programme des épreuves de l'examen professionnel pour l'accès au corps des ingénieurs électroniciens des systèmes de la sécurité aérienne</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 16 décembre 2014" debut="2014-12-25" fin="2999-01-01" id_txt="LEGITEXT000029990001">Arrêté du 16 décembre 2014 fixant le règlement, la nature et le programme des épreuves de l'examen professionnel pour l'accès au corps des ingénieurs électroniciens des systèmes de la sécurité aérienne</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-12-25" etat="MODIFIE" fin="2017-09-09" id="LEGIARTI000029990007" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-09-09" etat="MODIFIE" fin="2025-03-08" id="LEGIARTI000035527852" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-03-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051300873" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000029953737" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>(1) Qualifications de base définies dans le document EUROCONTROL Specification for Air Traffic Safety Electronics Personnel Common Core Content Initial Training. (2) Qualifications de domaines définies dans le document EUROCONTROL Specification for Air Traffic Safety Electronics Personnel Common Core Content Initial Training. </p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'examen professionnel comporte cinq épreuves orales obligatoires : trois épreuves techniques, un entretien professionnel et une épreuve d'anglais.<br/>
+<br/>
+Les épreuves techniques permettent :</p>
+<p>-de valider les connaissances relatives à la qualification de base CNS/ ATM (1) telle que définie dans l'arrêté du 11 septembre 2014 fixant les conditions de délivrance de la licence de personnel de maintenance et de suivi technique des systèmes de la navigation aérienne ;<br/>
+<br/>
+-d'estimer le potentiel du candidat à suivre avec succès une qualification dans les domaines suivants : communication, navigation, surveillance, traitement de données et supervision et surveillance des systèmes.</p>
+<p>Epreuve n° 1 : qualification de base CNS/ ATM (1) (durée : 30 minutes ; coefficient : 1).<br/>
+<br/>
+La qualification de base CNS/ ATM correspond aux objectifs du basic training, tels que définis dans le document EUROCONTROL “ Specification for Air Traffic Safety Electronics Personnel Common Core Content Initial Training ”, dans lequel les 11 sujets abordés dans les épreuves nos 2,3 et 4 sont décrits par objectifs et niveau de taxonomie (Annexe 1.-Basic Syllabus).<br/>
+<br/>
+Les connaissances du basic training qui sont validées dans cette épreuve portent sur les sujets IND, MTN, FAC, COM, DAT, SMC, ATF, AIS, MTO, NAV et SUR (cf. glossaire en annexe au présent arrêté).<br/>
+<br/>
+Epreuve n° 2 (durée : 40 minutes ; coefficient : 1) : porte sur les connaissances fondamentales correspondant à la partie réseaux du domaine Communication (2) et au domaine Traitement des données (2) des qualifications de domaines IESSA.<br/>
+<br/>
+L'objectif de cette épreuve est d'évaluer les connaissances suivantes :</p>
+<p>-notion sur la représentation des données : stockage et représentation de l'information, problématique de la représentation des nombres ;<br/>
+<br/>
+-notion sur l'architecture matérielle : fonction des différents composants d'un ordinateur ;<br/>
+<br/>
+-notion sur les systèmes d'exploitation : fonctions et caractéristiques des systèmes d'exploitation, principaux enjeux de l'administration système (utilisateurs, sauvegardes, sécurité) ;<br/>
+<br/>
+-notion de programmation : les différents types de langages et leurs caractéristiques, notion de compilation, notion de bibliothèque ;<br/>
+<br/>
+-notion sur les réseaux : les différents modèles, notion de réseau local, notion de réseau internet, identification d'une interface, les principaux protocoles, notion d'architecture client-serveur.</p>
+<p>Epreuve n° 3 (durée : 50 minutes ; coefficient : 1) : porte sur les connaissances fondamentales correspondant à la partie “ transmission de la voix ” du domaine Communication (2) aux domaines Navigation et Surveillance (2) des qualifications de domaines IESSA.<br/>
+<br/>
+L'objectif de cette épreuve est d'évaluer les connaissances suivantes :</p>
+<p>-notion de représentation des signaux (temporel, fréquentiel, vectoriel) ;<br/>
+<br/>
+-notion de traitement du signal et transmissions numériques ainsi que des outils associés (transformée de Fourrier, nombres complexes, etc.) ;<br/>
+<br/>
+-notion de modulation analogique et numérique ;<br/>
+<br/>
+-notion d'électronique haute fréquence, lignes de transmission et paramètres “ S ” ;<br/>
+<br/>
+-notion sur les circuits HF (coupleurs, pont, diviseurs, duplexeur, diplexeur, etc.) ;<br/>
+<br/>
+-notion d'antennes et propagation ;<br/>
+<br/>
+-notion de métrologie (oscilloscope, analyseur vectoriel, analyseur de signaux, mesure de puissance, etc.).</p>
+<p>Epreuve n° 4 (durée 40 minutes ; coefficient : 2) : entretien professionnel portant sur l'intégration du milieu professionnel IESSA.<br/>
+<br/>
+L'entretien débute par un exposé de quinze minutes. Le candidat présente son parcours professionnel en mettant en valeur la connaissance de son environnement de travail, ses qualités professionnelles, ses compétences techniques ainsi que les motivations qui le conduisent à se présenter à l'examen professionnel d'ingénieurs électroniciens des systèmes de la sécurité aérienne.<br/>
+<br/>
+A l'issue de cet exposé, un échange de vingt-cinq minutes avec le jury permet de cerner le profil du candidat. Il pourra être interrogé sur des questions relatives à l'organisation de la DGAC, le positionnement du corps des IESSA dans celle-ci, le déroulement de carrière et les fonctions occupées par les IESSA.<br/>
+<br/>
+Chacune de ces épreuves est notée de 0 à 20. Est éliminatoire une note inférieure à 14 sur 20 à l'épreuve n° 1, une note inférieure à 5 sur 20 aux épreuves nos 2, 3 et 4.<br/>
+<br/>
+Epreuve n° 5 : anglais (durée : 20 minutes, préparation : 10 minutes ; coefficient : 1).<br/>
+<br/>
+L'épreuve orale de langue anglaise permet de déterminer l'aptitude des candidats à s'exprimer correctement dans cette langue et à comprendre des documents écrits en anglais.<br/>
+<br/>
+Lors de cette épreuve le candidat est amené à lire un texte d'actualité en anglais et à le résumer dans cette langue. Il est ensuite interrogé par l'examinateur sur le sens et le contenu du texte afin d'appréhender le niveau de langue du candidat.<br/>
+<br/>
+L'épreuve d'anglais doit permettre au candidat de démontrer un niveau B1 du cadre européen commun de référence pour les langues (CECR) ou proche du B1 (cf. annexe 2).<br/>
+<br/>
+Une note chiffrée de 0 à 20 est appliquée. Une note inférieure à 8/20 est éliminatoire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000035526224" datesignatexte="2017-08-06" id="LEGIARTI000035527324" naturetexte="ARRETE" nortexte="TRAA1719562A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 6 août 2017 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

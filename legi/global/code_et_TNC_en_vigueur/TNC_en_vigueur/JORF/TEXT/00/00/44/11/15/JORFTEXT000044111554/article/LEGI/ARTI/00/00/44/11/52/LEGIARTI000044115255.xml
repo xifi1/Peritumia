@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044115255</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/11/52/LEGIARTI000044115255.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-09-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000044111554" date_publi="2021-09-29" date_signature="2021-08-24" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAZ2125845A" num="" num_parution_jo="0227">
+<TITRE_TXT c_titre_court="Arrêté du 24 août 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000044111554">Arrêté du 24 août 2021 pris en application du III de l'article 2-3 du décret n° 2021-699 du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de sortie de crise sanitaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 août 2021" debut="2021-09-30" fin="2999-01-01" id_txt="LEGITEXT000044115248">Arrêté du 24 août 2021 pris en application du III de l'article 2-3 du décret n° 2021-699 du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de sortie de crise sanitaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-09-30" fin="2999-01-01" id="LEGISCTA000044115251">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-09-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044115255" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000044111561" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>CHARTE APPLICABLE AUX DISPOSITIFS DE LECTURE DES JUSTIFICATIFS MENTIONNÉS À L'ARTICLE 2-2 DU DÉCRET N° 2021-699 DU 1ER JUIN 2021 MODIFIÉ PRESCRIVANT LES MESURES GÉNÉRALES NÉCESSAIRES À LA GESTION DE SORTIE DE CRISE SANITAIRE AUTRES QUE L'APPLICATION MOBILE DÉNOMMÉ "TOUSANTICOVID VERIF"</p>
+<p>Définitions</p>
+<p>Utilisateur : Est entendu dans la suite du document par le terme "utilisateur" tout personnel ou service chargé d'opérer un système de vérification<br/>
+Usager : Est entendue dans la suite du document par le terme "usager" toute personne présentant son passe sanitaire pour le contrôle d'accès à un lieu/activité/service<br/>
+Traitement du passe sanitaire : Est entendu dans la suite du document par le terme "traitement du passe sanitaire" tout traitement des données brutes présentes sur le passe sanitaire pour :</p>
+<p>- contrôle de l'authenticité de la preuve via la vérification cryptographique de la signature électronique ;<br/>
+- décompression du contenu du passe sanitaire ;<br/>
+- vérification de la conformité des données aux règles sanitaires en vigueur pour l'activité concernée.</p>
+<p>Respect des droits des usagers</p>
+<p>Les systèmes tiers mettant en œuvre un service de vérification du passe sanitaire s'engagent à mettre en place et à respecter des mesures protectrices des droits des usagers (notamment les droits d'accès, de rectification et de limitation, articles 15, 16 et 18 du RGPD) et à informer les usagers à propos du traitement réalisé sur leurs données d'une manière simple et accessible (article 14 du RGPD).</p>
+<p>Protection des données personnelles</p>
+<p>1. Les passes sanitaires (2DDOC et DCC) au format QR Code, DataMatrix, ou texte, ainsi que les données qui y sont encodées, constituent des données de santé ne pouvant être stockées sur un système non habilité HDS.<br/>
+2. Les données à caractère personnel présentes sur le DCC ne peuvent être transférées ou traitées pour d'autres finalités que le contrôle des règles sanitaires pour un accès à un lieu ou une activité soumis à la présentation d'un passe sanitaire, tel que prévu par la loi n° 2021-689 du 31 mai 2021 modifiée relative à la gestion de la sortie de la crise sanitaire.<br/>
+3. Les systèmes tiers mettant en œuvre un service de vérification de passe sanitaire s'engagent à :<br/>
+a) Respecter l'ensemble des conditions posées par la loi n° 2021-689 du 31 mai 2021 modifiée relative à la gestion de la sortie de la crise sanitaire, notamment le II de son article 1er, et le décret n° 2021-699 du 1er juin 2021 modifié prescrivant les mesures générales nécessaires à la gestion de sortie de crise sanitaire, notamment le III de son article 2-3, relatifs à la mise en œuvre de la vérification du passe sanitaire par des systèmes et application tiers ;<br/>
+b) Justifier du niveau de sécurité au regard des exigences de l'article 32 du RGPD ;<br/>
+c) Justifier de l'absence de transfert illicite de données en application du chapitre V du RGPD ;<br/>
+d) Ne pas conserver les données des passes sanitaires, ne pas les transmettre à des tiers ou les modifier ;<br/>
+e) Mettre en œuvre des mesures de sécurité conformes à l'article 32 du RGPD, notamment le recours à des algorithmes de chiffrement robustes et à l'état de l'art ;<br/>
+f) Ne pas transférer des données du passe sanitaire ou le résultat de son traitement en dehors de l'Union européenne, ou à défaut, justifier ces transferts et expliquer l'encadrement juridique et technique qui en garantie la licéité.<br/>
+4. Conformément au décret n° 2021-699 du 1er juin 2021 modifié prescrivant les mesures générales nécessaires à la gestion de sortie de crise sanitaire, notamment le III de son article 2-3, l'affichage des données du passe sanitaire et des résultats de son traitement doit respecter les restrictions en vigueur pour les activités soumises au contrôle du passe sanitaire :<br/>
+a) Les systèmes tiers mettant en œuvre un service de vérification de passe sanitaire dans le cadre du passe "activités" s'engagent à restreindre tout affichage des données du passe sanitaire au strict minimum pour opérer le contrôle (Noms, Prénoms, Date de naissance, Résultat de la vérification) ;<br/>
+b) Les systèmes tiers mettant en œuvre un service de vérification de passe sanitaire pour un opérateur de transport, s'engagent à restreindre tout affichage des données du passe sanitaire au strict minimum (Noms, Prénoms, Date de naissance, Résultat de la vérification) dans tous les cas de déplacements pour lesquels les règles sanitaires spécifiques prévues par le décret du 1er juin 2021 modifié sont automatiquement appliquées à destination ou en provenance du territoire hexagonal, de la Corse ou des Outre-mer dans un premier temps, et certains pays d'Europe à moyen terme. L'utilisateur doit dans tous les cas se référer aux règles sanitaires en vigueur adaptées au déplacement donnant lieu à vérification.<br/>
+5. Les personnes accédant aux résultats du traitement ou à toute information personnelle issue du passe sanitaire, doivent être identifiées, habilitées, et référencées dans un registre spécifique qui doit pouvoir être mis à disposition des autorités en cas de contrôle.<br/>
+6. Les systèmes de vérification tiers s'engagent à ne conserver que temporairement le résultat d'un traitement d'un passe sanitaire, pour la durée d'un seul et même contrôle d'un déplacement ou d'un accès à un lieu, établissement ou service visés par l'obligation de présentation du passe sanitaire.<br/>
+a) Le résultat de la vérification du passe sanitaire est assorti d'une date/heure de fin de validité, calculée en fonction de la règle sanitaire, et d'un maximum de 72h. (Durée de vie du résultat = minimum [t + durée de vie passe sanitaire selon la règle, t + 72h].)<br/>
+b) Ce résultat peut être conservé jusqu'à son utilisation pour le déplacement ou l'accès à un lieu, et au maximum jusqu'à son terme.<br/>
+c) Les informations relatives à la nature et attributs de l'acte médical concerné par la preuve (vaccination, dépistage, rétablissement) ne peuvent être conservées sans habilitation HDS des systèmes concernés et en aucun cas dans le cadre du passe "activités", Outre-mer et Corse.</p>
+<p>Sécurité des systèmes d'information</p>
+<p>Les systèmes tiers mettant en œuvre un service de vérification du passe sanitaire s'engagent à mettre en œuvre les mesures de sécurité nécessaires à la protection des mécanismes de vérification du passe sanitaire, en conformité avec le Référentiel général de sécurité (1) (RGS), les guides et recueils de bonnes pratiques de l'ANSSI (2), les recommandations de la CNIL (3) et notamment :</p>
+<p>- tout transfert ou traitement des données, dans le cadre de ces finalités, doit respecter les directives RGPD en termes d'hébergement ;<br/>
+- assurer la sécurité de l'exploitation des systèmes de transfert ou de traitement des données (veille vulnérabilités, application régulière des correctifs, etc.) ;<br/>
+- mettre en place les mesures de sécurisation des canaux informatiques et la surveillance du réseau hébergeant les systèmes de transfert et de traitement (firewalls, veille sécurité, etc.) ;<br/>
+- assurer la sécurité des postes d'administration et des serveurs d'hébergement des systèmes de transfert et de traitement contre les logiciels malveillants (cloisonnement réseau, filtrage des accès, antivirus si applicable, etc.) ;<br/>
+- assurer la sécurité physique et le contrôle d'accès physique aux équipements (systèmes informatiques, terminaux d'accès et d'administration, etc.) ;<br/>
+- mettre en place des politiques de protection de la vie privée et des libertés et en informer ses collaborateurs, et assurer la gestion et l'enregistrement des incidents de sécurité. Les personnels intervenants sur les systèmes de transfert et de traitement sont formés aux RGPD et aux obligations de protection de données ;<br/>
+- le code source des systèmes tiers doit être publiquement accessible, à l'exception des secrets cryptographiques et des éléments de configuration des systèmes assurant la sécurité des systèmes informatiques utilisés.</p>
+<p>Sous-traitance</p>
+<p>Toutes les relations de sous-traitance dans le cadre d'un traitement de données relatif au passe sanitaire font l'objet d'une contractualisation (article 28.3 du RGPD), qui porte notamment sur :</p>
+<p>- l'objet et la durée du traitement ;<br/>
+- la nature et la finalité du traitement ;<br/>
+- le type de données et les catégories de personnes concernées ;<br/>
+- les obligations et droits du responsable de traitement ;<br/>
+- les obligations et missions d'assistance du sous-traitant ;<br/>
+- le sort des données à l'issue du traitement ;<br/>
+- les conditions de sous-traitance de 2nd rang ;<br/>
+- et, le cas échéant, les conditions de transfert des données du passe sanitaire ou le résultat de son traitement en dehors de l'Union européenne, en justifiant ces transferts et en expliquant l'encadrement juridique et technique qui en garantie la licéité.</p>
+<p>Dossier type à transmettre à  tousanticovid-rgpd@sante.gouv.fr
+</p>
+<p>- La documentation des traitements et la cartographie des flux de données lors de la vérification ;<br/>
+- L'architecture dans laquelle le système est mis en œuvre (DAT) ;<br/>
+- L'architecture de sécurité et les mécanismes déployés pour répondre aux exigences de la charte en terme de SSI et de protection des données personnelles ;<br/>
+- Le code source composant logiciel intégré aux services IN Groupe et de toute fonction manipulant les données du passe sanitaire ou le résultat de sa vérification (ce code source ne sera utilisé qu'à des fins de vérification a priori par la direction générale de la santé).</p>
+<p>(1)  https://www.ssi.gouv.fr/entreprise/reglementation/confiance-numerique/le-referentiel-general-de-securite-rgs/
+<br/>
+(2)  https://www.ssi.gouv.fr/administration/bonnes-pratiques/.<br/>
+(3)  https://www.cnil.fr/fr/principes-cles/guide-de-la-securite-des-donnees-personnelles
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043567200" datesignatexte="2021-05-31" id="JORFTEXT000043567200" naturetexte="LOI" nortexte="PRMX2111684L" num="" numtexte="2021-689" sens="source" typelien="CITATION">LOI n°2021-689 du 31 mai 2021 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000043575238" datesignatexte="2021-06-01" id="JORFTEXT000043575238" naturetexte="DECRET" nortexte="SSAZ2116809D" num="" numtexte="2021-699" sens="source" typelien="CITATION">Décret n°2021-699 du 1er juin 2021 (V)</LIEN>
+</LIENS>
+</ARTICLE>

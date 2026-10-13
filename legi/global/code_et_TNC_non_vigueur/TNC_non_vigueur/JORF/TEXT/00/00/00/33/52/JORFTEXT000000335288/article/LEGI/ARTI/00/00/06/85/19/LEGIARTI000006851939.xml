@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006851939</ID>
+<ANCIEN_ID>UPHAEXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/19/LEGIARTI000006851939.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-04-01</DATE_DEBUT>
+<DATE_FIN>1989-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000335288" date_publi="1977-11-27" date_signature="1977-11-25" ministere="" nature="DECRET" nor="" num="77-1297" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°77-1297 du 25 novembre 1977" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000335288">Décret n°77-1297 du 25 novembre 1977 PRIS POUR L'APPLICATION DE L'ART 6 DE LA LOI 76629 DU 10-07-1976 RELATIVE A LA PROTECTION DE LA NATURE ET CONCERNANT LES ETABLISSEMENTS DETENANT DES ANIMAUX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°77-1297 du 25 novembre 1977" debut="1977-11-27" fin="1989-11-04" id_txt="LEGITEXT000006062598">Décret n°77-1297 du 25 novembre 1977 pris pour l'application de la loi n° 76-629 du 10 juillet 1976 relative à la protection de la nature et concernant les établissements détenant des animaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-11-27" fin="1989-11-04" id="LEGISCTA000006109166">Autorisation d'ouverture</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-11-27" etat="MODIFIE" fin="1987-04-01" id="LEGIARTI000006851938" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-04-01" etat="ABROGE" fin="1989-11-04" id="LEGIARTI000006851939" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'ouverture des établissements d'élevage, de vente, de location ou de transit d'animaux d'espèces non domestiques, ainsi que des établissements fixes ou mobiles destinés à la présentation au public de spécimens vivants de la faune locale ou étrangère doit faire l'objet d'une autorisation préalable dans les conditions définies au présent décret. Pour les établissements mobiles, cette autorisation peut spécifier que les animaux non domestiques présentés au public doivent participer à un spectacle dans les conditions prévues par le décret n°87-223 du 26 mars 1987 relatif aux conditions d'utilisation des animaux dans le spectacle.<br/>
+<br/>   Sont considérés comme appartenant à des espèces non domestiques les animaux n'ayant pas subi de modification par sélection de la part de l'homme.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural R213-5, 213-18</LIEN>
+<LIEN cidtexte="JORFTEXT000000684998" datesignatexte="1976-07-10" id="JORFTEXT000000684998" naturetexte="LOI" nortexte="" num="" numtexte="76-629" sens="source" typelien="TXT_SOURCE">LOI 76-629 1976-07-10</LIEN>
+<LIEN cidtexte="JORFTEXT000000335288" datesignatexte="1977-11-25" id="LEGIARTI000006851955" naturetexte="DECRET" nortexte="" num="16" numtexte="77-1297" sens="cible" typelien="CITATION">Décret n°77-1297 du 25 novembre 1977 - art. 16 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000335288" datesignatexte="1977-11-25" id="LEGIARTI000006851956" naturetexte="DECRET" nortexte="" num="17" numtexte="77-1297" sens="cible" typelien="CITATION">Décret n°77-1297 du 25 novembre 1977 - art. 17 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000286482" datesignatexte="1981-08-24" id="LEGIARTI000006862861" naturetexte="ARRETE" nortexte="" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 24 août 1981 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000517429" datesignatexte="1987-03-26" id="JORFTEXT000000517429" naturetexte="DECRET" nortexte="AGRG8700587D" num="" numtexte="87-223" sens="source" typelien="MODIFICATION">Décret 87-223 1987-03-26 art. 3 JORF 1er avril 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000336191" datesignatexte="1989-10-27" id="LEGIARTI000006605371" naturetexte="DECRET" nortexte="PRME8961350D" num="2" numtexte="89-805" sens="source" typelien="ABROGATION">Décret n°89-805 du 27 octobre 1989 - art. 2 (V) JORF 4 novembre 1989</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006588810" naturetexte="CODE" nortexte="" num="R*213-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. R*213-5 (M)</LIEN>
+</LIENS>
+</ARTICLE>

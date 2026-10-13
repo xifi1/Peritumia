@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018943004</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/94/30/LEGIARTI000018943004.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-07-01</DATE_DEBUT>
+<DATE_FIN>2013-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000725321" date_publi="1992-08-30" date_signature="1992-08-28" ministere="MINISTERE DE LA JUSTICE" nature="DECRET" nor="INTB9200383D" num="92-871" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Décret n°92-871 du 28 août 1992" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000725321">Décret  no 92-871 du 28 août 1992 portant statut particulier du cadre d'emplois des assistants territoriaux qualifiés de laboratoire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°92-871 du 28 août 1992" debut="1992-08-30" fin="2013-04-01" id_txt="LEGITEXT000006079774">Décret n°92-871 du 28 août 1992 portant statut particulier du cadre d'emplois des assistants territoriaux médico-techniques.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1992-08-30" fin="2008-07-01" id="LEGISCTA000006087002">TITRE III : NOMINATION ET TITULARISATION.</TITRE_TM>
+<TITRE_TM debut="2008-07-01" fin="2013-04-01" id="LEGISCTA000018942999">TITRE III : NOMINATION, TITULARISATION ET FORMATION OBLIGATOIRE.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-08-30" etat="MODIFIE" fin="1998-02-06" id="LEGIARTI000006375633" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-02-06" etat="MODIFIE" fin="2008-07-01" id="LEGIARTI000006375634" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-07-01" etat="ABROGE" fin="2013-04-01" id="LEGIARTI000018943004" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les candidats inscrits sur la liste d'aptitude prévue à l'article 4 ci-dessus et recrutés sur un emploi d'une des collectivités ou établissements publics mentionnés à l'article 2 de la loi du 26 janvier 1984 précitée sont nommés assistants territoriaux medico-techniques stagiaires pour une durée d'un an, par l'autorité territoriale investie du pouvoir de nomination. </p>
+<p>Au cours de leur stage, ils sont astreints à suivre une formation d'intégration, dans les conditions prévues par le décret n° 2008-512 du 29 mai 2008 relatif à la formation statutaire obligatoire des fonctionnaires territoriaux et pour une durée totale de cinq jours.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366546" naturetexte="LOI" nortexte="" num="2" numtexte="84-53" sens="source" typelien="CITATION">LOI n° 84-53 du 26 janvier 1984 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000018886243" datesignatexte="2008-05-29" id="LEGIARTI000018890028" naturetexte="DECRET" nortexte="IOCB0800626D" num="26" numtexte="2008-513" sens="cible" typelien="MODIFIE">Décret n°2008-513 du 29 mai 2008 - art. 26</LIEN>
+<LIEN cidtexte="JORFTEXT000027243366" datesignatexte="2013-03-27" id="LEGIARTI000027244904" naturetexte="DECRET" nortexte="RDFB1241901D" num="37" numtexte="2013-262" sens="cible" typelien="ABROGE">Décret n°2013-262
+ du 27 mars 2013 - art. 37</LIEN>
+</LIENS>
+</ARTICLE>

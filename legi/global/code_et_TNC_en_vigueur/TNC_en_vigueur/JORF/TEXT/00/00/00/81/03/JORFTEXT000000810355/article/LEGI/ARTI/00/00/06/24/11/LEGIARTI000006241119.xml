@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006241119</ID>
+<ANCIEN_ID>PSI4BXXXXXX005AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/24/11/LEGIARTI000006241119.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2005-05-18</DATE_DEBUT>
+<DATE_FIN>2011-10-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000810355" date_publi="2005-05-18" date_signature="2005-04-20" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="BUDL0500008A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 20 avril 2005" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000810355">Arrêté du 20 avril 2005 relatif à la mise en service par la direction générale des impôts d'un traitement automatisé d'informations nominatives de gestion des ressources humaines dénommé « AGORA »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 avril 2005" debut="2011-10-05" fin="2999-01-01" id_txt="LEGITEXT000024628563">Arrêté du 20 avril 2005 relatif à la mise en service par la direction générale des finances publiques d'un traitement automatisé d'informations nominatives de gestion des ressources humaines dénommé " AGORA ".</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 avril 2005" debut="2005-05-18" fin="2011-10-05" id_txt="LEGITEXT000006051686">Arrêté du 20 avril 2005 relatif à la mise en service par la direction générale des impôts d'un traitement automatisé d'informations nominatives de gestion des ressources humaines dénommé " AGORA ".</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-05-18" etat="MODIFIE" fin="2011-10-05" id="LEGIARTI000006241119" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-10-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024628553" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001677916" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - Les informations traitées sont issues :<br/>
+<br/>   1. De l'application AGADIR (aide à la gestion administrative des directions) pour l'initialisation ;<br/>
+<br/>   2. De l'application GIFP (gestion informatisée des fichiers du personnel) ;<br/>
+<br/>   3. De l'application FLORE (formation avec un logiciel en réseau) pour les données afférentes à la formation professionnelle ;<br/>
+<br/>   4. De l'application SIAM (système informatisé d'aide aux mutations) pour les données afférentes aux mouvements de mutation ;<br/>
+<br/>   5. De l'application EVALNOT pour les données afférentes à l'évaluation et à la notation des agents ;<br/>
+<br/>   6. De l'application LORCA pour les données afférentes aux concours de recrutement ;<br/>
+<br/>   7. De l'application " annuaire DGI " pour ce qui concerne les informations d'authentification relatives à chaque agent habilité de la direction générale des impôts ;<br/>
+<br/>   8. Des données communiquées directement par les agents.<br/>
+<br/>   II. - L'application communique des informations :<br/>
+<br/>   1. A l'application NAOS (traitement de gestion prévisionnelle des effectifs) pour assurer la gestion prévisionnelle des effectifs, des emplois et des compétences ;<br/>
+<br/>   2. A la mutuelle des agents des impôts afin d'établir le montant des cotisations mutualistes à retenir sur les traitements.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

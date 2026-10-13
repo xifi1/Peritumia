@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006318790</ID>
+<ANCIEN_ID>FAEFZXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/87/LEGIARTI000006318790.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-06-23</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000362947" date_publi="1993-06-23" date_signature="1993-06-22" ministere="" nature="LOI" nor="BUDX9300070L" num="93-859" num_parution_jo="143">
+<TITRE_TXT c_titre_court="Loi n°93-859" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000362947">LOI de finances rectificative pour 1993 (n° 93-859 du 22 juin 1993) (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 93-859 du 22 juin 1993" debut="1993-06-23" fin="2999-01-01" id_txt="LEGITEXT000006082273">Loi n° 93-859 du 22 juin 1993 de finances rectificative pour 1993 (1)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-06-23" fin="2022-01-01" id="LEGISCTA000006084554">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-06-23" fin="2022-01-01" id="LEGISCTA000006114710">ANNEXE A LA LOI DE FINANCES RECTIFICATIVE POUR 1993 (ARTICLE 35) : Circulaires et leurs annexes relatives aux taxes sur les véhicules à moteur</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-06-23" fin="2022-01-01" id="LEGISCTA000006134077">CIRCULAIRE N° 73-168 DU 19 SEPTEMBRE 1973 MODIFIANT LA CIRCULAIRE DU 28 DECEMBRE 1956 RELATIVE A L'EVALUATION DE LA PUISSANCE ADMINISTRATIVE DES DIFFERENTES CATEGORIES DE VEHICULES AUTOMOBILES.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-06-23" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000006318790" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Paris, le 19 septembre 1973.<br/>
+<br/>   Le ministre de l'aménagement du territoire, de l'équipement, du logement et du tourisme à Messieurs les préfets, messieurs les ingénieurs en chef des mines chargés d'un arrondissement minéralogique (pour valoir instruction).<br/>
+<br/>   La circulaire du 28 décembre 1956 ne traite pas du cas des véhicules équipés de moteurs à pistons rotatifs, qui n'existaient pas à l'époque. Pour tenir compte de l'apparition de ces nouveaux moteurs, le paragraphe I de la circulaire du 28 décembre 1956 est modifié comme suit :<br/>
+<br/>   I. Véhicules automobiles relevant du titre II du code de la route autres que les véhicules électriques.<br/>
+<br/>   I.1. Véhicules équipés de moteurs thermiques à pistons alternatifs Les dispositions contenues dans la circulaire du 28 décembre 1956  (Par. 1) demeurent valables pour ces véhicules.<br/>
+<br/>   I.2. Véhicules équipés de moteurs thermiques à pistons rotatifs trilobés ayant une surface extérieure épitrochoïdale, et dont les segments d'étanchéité sont sur les pistons.<br/>
+<br/>   La puissance administrative doit être calculée d'après la formule :<br/>
+<br/>   P = k n V omega<br/>
+<br/>   dans laquelle :<br/>
+<br/>   n est le nombre de rotors ;<br/>
+<br/>   V est le volume balayé d'une chambre, en centimètres cubes, déterminé par le calcul ;<br/>
+<br/>   omega est la vitesse de rotation, en tours par seconde ;<br/>
+<br/>   k est un coefficient numérique.<br/>
+<br/>   Valeur à retenir pour omega et pour k :<br/>
+<br/>   Pour omega, on prendra la même valeur que celle définie au paragraphe I.1 ci-dessus.<br/>
+<br/>   Pour k on prendra la valeur ci-dessous définie à partir du coefficient k du paragraphe I.1 ci-dessus, par la relation :<br/>
+<br/>   k = 8/Pi X K = 0,00038<br/>
+<br/>   Pour le ministre et par délégation :<br/>
+<br/>   Le directeur des routes et de la circulation routière, MICHEL FEVE<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Circulaire 1956-12-28</LIEN>
+<LIEN cidtexte="JORFTEXT000000509320" datesignatexte="1993-06-22" id="JORFTEXT000000509320" naturetexte="LOI" nortexte="BUDR9300070L" num="" numtexte="93-859" sens="source" typelien="CREATION">LOI 93-859 1993-06-22 Finances rectificative pour 1993 JORF 23 juin 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000044590225" datesignatexte="2021-12-22" id="LEGIARTI000044595152" naturetexte="ORDONNANCE" nortexte="ECOE2120672R" num="36" numtexte="2021-1843" sens="cible" typelien="ABROGE">Ordonnance n°2021-1843 du 22 décembre 2021 - art. 36 (V)</LIEN>
+</LIENS>
+</ARTICLE>

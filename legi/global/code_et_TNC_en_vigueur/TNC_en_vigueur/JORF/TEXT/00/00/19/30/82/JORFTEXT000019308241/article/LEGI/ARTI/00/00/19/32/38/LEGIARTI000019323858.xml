@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019323858</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/32/38/LEGIARTI000019323858.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2008-08-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000019308241" date_publi="2008-08-08" date_signature="2008-06-13" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVU0813714A" num="" num_parution_jo="0184">
+<TITRE_TXT c_titre_court="Arrêté du 13 juin 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000019308241">Arrêté du 13 juin 2008 relatif à la performance énergétique des bâtiments existants de surface supérieure à 1 000 mètres carrés, lorsqu'ils font l'objet de travaux de rénovation importants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 juin 2008" debut="2008-08-09" fin="2999-01-01" id_txt="LEGITEXT000019323702">Arrêté du 13 juin 2008 relatif à la performance énergétique des bâtiments existants de surface supérieure à 1 000 mètres carrés, lorsqu'ils font l'objet de travaux de rénovation importants</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-08-09" fin="2999-01-01" id="LEGISCTA000019323734">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2008-08-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000019323858" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<strong>SYNTHÈSE STANDARDISÉE D'ÉTUDE THERMIQUE</strong>
+</p>
+<p>1. Pour chaque bâtiment faisant l'objet d'une justification selon les modalités du deuxième alinéa de l'article 16, la synthèse d'étude thermique doit comporter :</p>
+<p>- les valeurs de Cep <sub>initial</sub>, si son calcul a été réalisé, et les valeurs de Cep <sub>projet</sub>, C<sub>epréf</sub> et C<sub>epmax</sub> du bâtiment en kWh d'énergie primaire par mètre carré de SHON ;</p>
+<p>- la valeur de la SHON du bâtiment utilisée dans le calcul ;</p>
+<p>- la valeur de la surface utile du bâtiment au sens de la méthode TH-C-E ex ;</p>
+<p>- les valeurs en kWh d'énergie finale et kWh d'énergie primaire des consommations conventionnelles d'énergie du bâtiment correspondant au chauffage, au refroidissement, à la production d'eau chaude sanitaire, à l'éclairage, aux auxiliaires de ventilation, aux auxiliaires de chauffage, aux auxiliaires de production d'eau chaude sanitaire et aux auxiliaires de refroidissement, et pour chacune d'entre elles le type d'énergie utilisée, ainsi que les éventuels apports d'énergie lié à la production d'électricité à demeure ;</p>
+<p>- les débits moyens annuels en occupation et inoccupation pour les postes suivants :</p>
+<p>- défaut d'étanchéité ;</p>
+<p>- entrées d'air ;</p>
+<p>- ouverture des fenêtres ;</p>
+<p>- système de ventilation ;</p>
+<p>- si le calcul a été effectué, les valeurs de T<sub>ic</sub> et T<sub>icréf</sub> de chaque zone de type CE1 ;</p>
+<p>- les valeurs de U<sub>bât</sub> et de U<sub>bâtréf</sub> du bâtiment en W/m².K ainsi que les pertes totales en W/K du bâtiment et de la référence ;</p>
+<p>- la décomposition du calcul de U<sub>bât</sub> faisant apparaître pour chaque catégorie de paroi et de linéique, le coefficient ai pris en référence pour le calcul de U<sub>bâtréf</sub> selon les articles 18 et 21, la surface ou le linéaire total et la valeur moyenne de transmission surfacique ou linéique ;</p>
+<p>- pour chaque projet bâtiment zone et groupe, l'ensemble des données caractéristiques telles que définies dans la règle de calcul TH-C-E ex ;</p>
+<p>La synthèse d'étude thermique doit également pouvoir présenter la sensibilité du coefficient Cep<sub>projet</sub> du bâtiment à des variations type des paramètres suivants :</p>
+<p>- U<sub>bât</sub> diminué de 10 % ;</p>
+<p>- perméabilité à l'air diminuée de 0,5 m³/(h.m²) (Q4Pa au sens des TH-C-E ex) si la valeur initiale est supérieure à 0,5 m³/(h.m²) ;</p>
+<p>- apports solaires et lumineux par les baies réduits de 20 % ;</p>
+<p>- puissance d'éclairage installée diminuée de 10 % ;</p>
+<p>- puissance totale des ventilateurs diminuée de 20 % ;</p>
+<p>- classe de variation spatiotemporelle des émetteurs de chaud améliorée de 1 K ;</p>
+<p>- classe de variation spatiotemporelle des émetteurs de froid améliorée de 1 K.</p>
+<p>2. Pour chaque bâtiment faisant l'objet d'une justification par solution technique selon les modalités du deuxième alinéa de l'article 12, la synthèse d'étude thermique doit préciser toutes les données utilisées ainsi que les résultats obtenus permettant de justifier du respect de la solution technique tant du point de vue du champ d'application que des dispositions techniques et architecturales à mettre en œuvre.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

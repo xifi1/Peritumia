@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000034616407</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/34/61/64/LEGITEXT000034616407.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000034601538</CID>
+<NUM>2017-790</NUM>
+<NUM_PARUTION>0108</NUM_PARUTION>
+<NUM_SEQUENCE>21</NUM_SEQUENCE>
+<NOR>MENE1710330D</NOR>
+<DATE_PUBLI>2017-05-07</DATE_PUBLI>
+<DATE_TEXTE>2017-05-05</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0108 du 7 mai 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000034601538" num="2017-790"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2017-01-01" fin="2999-01-01" id="LEGITEXT000034616407" num="2017-790"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000034601543" debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034616412" niv="1" url="/LEGI/SCTA/00/00/34/61/64/LEGISCTA000034616412.xml">Chapitre Ier : Dispositions relatives à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen du brevet professionnel dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000034601544" debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034616413" niv="1" url="/LEGI/SCTA/00/00/34/61/64/LEGISCTA000034616413.xml">Chapitre II : Dispositions relatives à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen du brevet des métiers d'art dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000034601545" debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034616414" niv="1" url="/LEGI/SCTA/00/00/34/61/64/LEGISCTA000034616414.xml">Chapitre III : Dispositions relatives à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen de la mention complémentaire dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience et aux conditions d'admission en formation préparatoire à ce diplôme</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000034601546" debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034616415" niv="1" url="/LEGI/SCTA/00/00/34/61/64/LEGISCTA000034616415.xml">Chapitre IV : Dispositions applicables dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

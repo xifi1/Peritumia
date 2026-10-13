@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024429968</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/42/99/LEGIARTI000024429968.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>885 V</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-07-31</DATE_DEBUT>
+<DATE_FIN>2013-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2018-01-01" id="LEGISCTA000006133850">Titre IV : Enregistrement, publicité foncière. Impôt de solidarité sur la fortune, timbre</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036611615">Titre IV : Enregistrement, publicité foncière, timbre, impôt sur la fortune, immobilière</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-28" fin="2018-01-01" id="LEGISCTA000006147067">Chapitre I bis : Impôt de solidarité sur la fortune</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-28" fin="2018-01-01" id="LEGISCTA000006162636">Section VI : Calcul de l'impôt</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-01" etat="ABROGE" fin="1983-12-30" id="LEGIARTI000006310969" num="885 V" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-12-28" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006310970" num="885 V" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-31" etat="MODIFIE" fin="2004-01-01" id="LEGIARTI000006310971" num="885 V" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-01-01" etat="MODIFIE" fin="2011-07-31" id="LEGIARTI000006310972" num="885 V" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-07-31" etat="ABROGE" fin="2013-01-01" id="LEGIARTI000024429968" num="885 V" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le montant de l'impôt de solidarité sur la fortune calculé dans les conditions prévues à l'article 885 U est réduit d'un montant de 300 € par personne à charge au sens de l'article 193 ter. La somme de 300 € est divisée par deux lorsqu'il s'agit d'un enfant réputé à charge égale de l'un et de l'autre de ses parents. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024413775" datesignatexte="2011-07-29" id="LEGIARTI000026947160" naturetexte="LOI" nortexte="BCRX1110529L" num="1" numtexte="2011-900" sens="cible" typelien="MODIFIE">LOI n° 2011-900 du 29 juillet 2011 - art. 1 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000026288927" datesignatexte="2012-08-16" id="LEGIARTI000026289963" naturetexte="LOI" nortexte="EFIX1227267L" num="4" numtexte="2012-958" sens="cible" typelien="CITATION">LOI n°2012-958
+ du 16 août 2012 - art. 4 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000026856853" datesignatexte="2012-12-29" id="LEGIARTI000026872661" naturetexte="LOI" nortexte="EFIX1234869L" num="13" numtexte="2012-1509" sens="cible" typelien="ABROGE">LOI n°2012-1509 du 29 décembre 2012 - art. 13 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

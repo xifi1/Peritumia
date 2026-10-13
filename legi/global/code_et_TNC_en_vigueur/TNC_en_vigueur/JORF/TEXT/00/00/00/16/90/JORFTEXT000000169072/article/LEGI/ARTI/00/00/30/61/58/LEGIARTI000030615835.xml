@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030615835</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/61/58/LEGIARTI000030615835.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-05-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000169072" date_publi="1995-09-13" date_signature="1995-08-21" ministere="" nature="ARRETE" nor="ECOR9507027A" num="" num_parution_jo="0213">
+<TITRE_TXT c_titre_court="Arrêté du 21 août 1995" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000169072">Arrêté du 21 août 1995 portant modification d'un traitement informatisé pour    la gestion du recouvrement contentieux de l'impôt direct (RAR: restes à    recouvrer)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 août 1995" debut="1995-09-13" fin="2999-01-01" id_txt="LEGITEXT000005619423">Arrêté du 21 août 1995 portant modification d'un traitement informatisé pour la gestion du recouvrement contentieux de l'impôt direct (RAR : restes à recouvrer)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-09-13" etat="MODIFIE" fin="2013-10-23" id="LEGIARTI000006553680" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-10-23" etat="MODIFIE" fin="2015-05-21" id="LEGIARTI000028106522" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-05-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030615835" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les comptes des contribuables défaillants sont constitués à partir des informations provenant de la phase amiable du recouvrement de l'impôt :</p>
+<p>-identité (n° SPI, nom, prénoms, sexe, date et lieu de naissance) ;</p>
+<p>-adresse ;</p>
+<p>-imposition (nature et montant des impositions dues). </p>
+<p>Les comptes d'impôts sont complétés d'informations nécessaires au recouvrement, collectées par les agents de la direction générale des finances publiques au cours de la phase du recouvrement forcé de l'impôt :</p>
+<p>-liens entre les personnes physiques (en cas de solidarité ou d'indivision) ;</p>
+<p>-n° Siret éventuellement ;</p>
+<p>-nom et adresse des tiers détenteurs de fonds (employeurs, organismes bancaires, officiers ministériels) ;</p>
+<p>-diligences et poursuites exercées ;</p>
+<p>- éléments d'identification de l'auteur de l'acte de la poursuite exercée et transmise à l'organisme bancaire concerné (prénom, nom, qualité et la mention du service auquel il appartient).</p>
+<p>-versements effectués ;</p>
+<p>-informations sur la situation financière du contribuable ; ces dernières, recueillies dans le cadre du droit de communication, sont exclusives de toute appréciation subjective et leur exploitation informatique est limitée à leur enregistrement, leur visualisation et leur effacement ;</p>
+<p>-ces informations donnent lieu à un droit d'accès immédiat, par la remise d'une recopie de l'écran obtenue sur l'imprimante connectée au terminal du poste comptable. </p>
+<p>Les données du fichier de gestion courante sont transférées au cours de l'année qui suit le dernier paiement ou l'admission en non-valeur ou la prescription de la créance dans un fichier des comptes apurés. Les données de ce fichier sont supprimées au bout de quatre ans. A l'exception des informations visées au dixième alinéa, elles sont parallèlement conservées sur microfiches pendant une durée de dix ans via un support physique ou dématérialisé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030613520" datesignatexte="2015-04-30" id="LEGIARTI000030615194" naturetexte="ARRETE" nortexte="FCPE1511435A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 30 avril 2015 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

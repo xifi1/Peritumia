@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006632291</ID>
+<ANCIEN_ID>RIHIAXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/22/LEGIARTI000006632291.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-01-17</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000797557" date_publi="2004-01-17" date_signature="2004-01-14" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="DECRET" nor="INDI0302207D" num="2004-66" num_parution_jo="0014">
+<TITRE_TXT c_titre_court="Décret n° 2004-66 du 14 janvier 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000797557">Décret n° 2004-66 du 14 janvier 2004 relatif au fonds de péréquation de l'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2004-66 du 14 janvier 2004" debut="2004-01-17" fin="2016-01-01" id_txt="LEGITEXT000005765198">Décret n°2004-66 du 14 janvier 2004 relatif au fonds de péréquation de l'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-01-17" fin="2016-01-01" id="LEGISCTA000006100255">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-01-17" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006632291" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le solde S, contributeur ou bénéficiaire, de la péréquation afférente à l'exploitation par un gestionnaire des réseaux publics de distribution d'électricité, visé à l'article 12, est établi conformément aux formules suivantes :<br/>
+<br/>   1. Cas d'un gestionnaire contributeur :<br/>
+ S = alpha (R - C), si (R - C) &lt; bêta R<br/>
+ S = alpha bêta R, si (R - C &gt; bêta R<br/>
+<br/>   2. Cas d'un gestionnaire bénéficiaire :<br/>
+ S = epsilon (C - R)<br/>
+ dans lesquelles :<br/>
+<br/>   R est le montant des recettes définies à l'article 10 ;<br/>
+<br/>   C est le montant des charges définies à l'article 11 et à l'annexe 1.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000797557" datesignatexte="2004-01-14" id="JORFTEXT000000797557" naturetexte="DECRET" nortexte="INDI0302207D" num="" numtexte="2004-66" sens="source" typelien="CITATION">Décret n° 2004-66 du 14 janvier 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000000797557" datesignatexte="2004-01-14" id="LEGIARTI000006227941" naturetexte="DECRET" nortexte="INDI0302207D" num="10" numtexte="2004-66" sens="source" typelien="CITATION">Décret n°2004-66 du 14 janvier 2004 - art. 10 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000797557" datesignatexte="2004-01-14" id="LEGIARTI000006227942" naturetexte="DECRET" nortexte="INDI0302207D" num="11" numtexte="2004-66" sens="source" typelien="CITATION">Décret n°2004-66 du 14 janvier 2004 - art. 11 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000797557" datesignatexte="2004-01-14" id="LEGIARTI000006227943" naturetexte="DECRET" nortexte="INDI0302207D" num="12" numtexte="2004-66" sens="source" typelien="CITATION">Décret n°2004-66 du 14 janvier 2004 - art. 12 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743213" naturetexte="DECRET" nortexte="DEVR1510508D" num="6" numtexte="2015-1823" sens="cible" typelien="ABROGE">Décret n°2015-1823 du 30 décembre 2015 - art. 6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

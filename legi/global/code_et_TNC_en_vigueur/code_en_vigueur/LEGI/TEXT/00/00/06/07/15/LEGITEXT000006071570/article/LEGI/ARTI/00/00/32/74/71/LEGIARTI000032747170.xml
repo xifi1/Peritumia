@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032747170</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/74/71/LEGIARTI000032747170.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>231</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-06-22</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071570" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des douanes" debut="1949-01-01" fin="2999-01-01" id_txt="LEGITEXT000006071570">Code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2999-01-01" id="LEGISCTA000006099270">Titre IX : Navigation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2999-01-01" id="LEGISCTA000006122114">Chapitre Ier : Régime administratif des navires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2022-01-01" id="LEGISCTA000006138891">Section 2 : Francisation des navires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1969-03-28" fin="2022-01-01" id="LEGISCTA000006153123">Paragraphe 7 : Ventes de navires francisés.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1969-03-28" etat="MODIFIE" fin="2016-06-22" id="LEGIARTI000006615738" num="231" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-06-22" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000032747170" num="231" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Tout acte de vente de navire ou de part de navire doit indiquer :</p>
+<br/>
+<p>a) le nom, le type et le modèle du navire ;</p>
+<br/>
+<p>b) la date et le numéro de l'acte de francisation ;</p>
+<br/>
+<p>c) Le bureau des douanes du port d'attache ;</p>
+<p> d) La date et le numéro d'immatriculation ;</p>
+<p> e) L'année de construction du navire et le type de construction, en précisant si la construction a été réalisée par un non-professionnel ou par un professionnel. </p>
+<br/>
+<p>2. L'acte de vente doit être présenté dans le délai d'un mois au service des douanes du port d'attache du navire.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031425234" datesignatexte="2015-11-05" id="LEGIARTI000049827241" naturetexte="DECRET" nortexte="FCPX1523631D" num="Annexe II" numtexte="2015-1415" sens="cible" typelien="CITATION">DÉCRET n°2015-1415 du 5 novembre 2015 - art. Annexe II (VD)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 48-1985 1948-12-08</LIEN>
+<LIEN cidtexte="JORFTEXT000032728685" datesignatexte="2016-06-20" id="LEGIARTI000032730875" naturetexte="LOI" nortexte="DEVX1600975L" num="6" numtexte="2016-816" sens="cible" typelien="MODIFIE">LOI n°2016-816 du 20 juin 2016 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000044590225" datesignatexte="2021-12-22" id="LEGIARTI000044595094" naturetexte="ORDONNANCE" nortexte="ECOE2120672R" num="7" numtexte="2021-1843" sens="cible" typelien="ABROGE">Ordonnance n°2021-1843 du 22 décembre 2021 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

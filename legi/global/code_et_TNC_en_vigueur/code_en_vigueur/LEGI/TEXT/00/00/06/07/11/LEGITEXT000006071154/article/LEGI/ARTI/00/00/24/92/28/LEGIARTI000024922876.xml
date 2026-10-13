@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024922876</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/92/28/LEGIARTI000024922876.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R82</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-12-05</DATE_DEBUT>
+<DATE_FIN>2014-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006095548">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006120203">Livre V : Des procédures d'exécution.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006137427">Titre VIII : Du casier judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-11-11" fin="2999-01-01" id="LEGISCTA000006151038">Chapitre VI : De la délivrance des bulletins n° 3 du casier judiciaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-09-01" etat="MODIFIE" fin="1998-07-25" id="LEGIARTI000006517922" num="R82" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-07-25" etat="MODIFIE" fin="2011-12-05" id="LEGIARTI000006517923" num="R82" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-12-05" etat="MODIFIE" fin="2014-12-01" id="LEGIARTI000024922876" num="R82" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-12-01" etat="MODIFIE" fin="2021-12-10" id="LEGIARTI000029826432" num="R82" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044456367" num="R82" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le bulletin n° 3 ne peut être demandé au service du casier judiciaire national automatisé que par la personne qu'il concerne, ou son représentant légal s'il s'agit d'un mineur ou d'un majeur sous tutelle.</p>
+<br/>
+<p>La demande, qui doit préciser l'état civil de l'intéressé, peut être faite par lettre ou par téléinformatique.</p>
+<br/>
+<p>Si le demandeur est né à l'étranger, si son lieu de naissance est inconnu ou s'il est âgé de moins de douze ans, la demande doit être accompagnée d'un justificatif d'identité.</p>
+<br/>
+<p>Le bulletin n° 3 peut également être obtenu si la personne qu'il concerne se présente au service du casier judiciaire national automatisé et justifie de son identité.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305974" datesignatexte="1959-02-23" id="JORFTEXT000000305974" naturetexte="DECRET" nortexte="" num="" numtexte="59-318" sens="source" typelien="CODIFICATION">Décret n° 59-318 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000024909200" datesignatexte="2011-12-02" id="LEGIARTI000024912995" naturetexte="DECRET" nortexte="JUST1119900D" num="19" numtexte="2011-1729" sens="cible" typelien="MODIFIE">Décret n°2011-1729
+ du 2 décembre 2011 - art. 19</LIEN>
+
+
+
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000044456383" naturetexte="CODE" nortexte="" num="R306" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R306 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000031793500" naturetexte="CODE" nortexte="" num="R84" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R84 (M)</LIEN>
+</LIENS>
+</ARTICLE>

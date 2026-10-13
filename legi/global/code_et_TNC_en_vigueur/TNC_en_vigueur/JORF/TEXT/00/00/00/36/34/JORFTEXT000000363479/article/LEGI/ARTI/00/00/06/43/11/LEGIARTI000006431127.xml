@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006431127</ID>
+<ANCIEN_ID>PCIUBXXXXXXA03AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/11/LEGIARTI000006431127.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1993-08-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000363479" date_publi="1993-08-08" date_signature="1993-07-15" ministere="" nature="ARRETE" nor="INDP9320351A" num="" num_parution_jo="182">
+<TITRE_TXT c_titre_court="Arrêté du 15 juillet 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000363479">Arrêté du 15 juillet 1993 portant autorisation de fourniture au public de services-supports</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 juillet 1993" debut="1993-08-08" fin="2999-01-01" id_txt="LEGITEXT000006082489">Arrêté du 15 juillet 1993 portant autorisation de fourniture au public de services-supports</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-08-08" fin="2999-01-01" id="LEGISCTA000006090307">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-08-08" fin="2999-01-01" id="LEGISCTA000006117931">ENSEMBLE MINIMAL DE SERVICES DE TRANSMISSION DE DONNÉES PAR COMMUTATION DE PAQUETS VISÉ À L'ARTICLE 2 DE L'ARRÊTÉ.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1993-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006431124" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1993-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006431125" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1993-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006431128" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1993-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006431127" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1993-08-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006431126" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>4. Caractéristiques techniques des services<br/>
+<br/>      4.1. Services devant être disponibles le 30 juin 1993 au plus tard :<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+ SERVICE<br/>
+ OFFRE<br/>
+<br/>
+<br/>
+ X. 25<br/>
+ Offre de base<br/>
+ Débits binaires d'accès : 2 400, 4 800, 9 600, 48 000 ou 64 000 bits/s.<br/>
+ Couche 3 pour CV (un canal logique).<br/>
+ Options utilisateur<br/>
+ Canaux logiques supplémentaires jusqu'à au moins 32 options pour 9 600 bits/s.<br/>
+ Au moins un total de 128 canaux logiques supplémentaires pour 48 000 ou 64 000 bits/s.<br/>
+ Options indiquées dans CEPT T/TE 08-02 sous E ou AE sauf utilisation internationale des services de taxation à l'arrivée (remplacer utilisation internationale par utilisation intracommunautaire pour les GFU).<br/>
+<br/>
+ X. 28<br/>
+ Appel<br/>
+ entrant uniquement<br/>
+ Offre de base<br/>
+ Débits binaires d'accès : 300 bits/s (modem V. 21), 1 200 bits/s (modem V. 22).<br/>
+ Profils de terminaux standard X. 28.<br/>
+ Options utilisateur<br/>
+ NUI.<br/>
+ Sélection de profils standardisés supplémentaires (pour l'utilisation nationale).<br/>
+ Taxation à l'arrivée (pour l'utilisation nationale).<br/>
+<br/>
+ X. 32<br/>
+ Service non identifié<br/>
+ Offre de base<br/>
+ Utilisation nationale d'au moins l'un des deux ensembles :<br/>
+ 1. 2 400 bits/s (modem V. 22 bis ou modem V. 32).<br/>
+ 2. 4 800, 9 600 bits/s (modem V. 32).<br/>
+ Un canal logique ou plus.<br/>
+ Taxation à l'arrivée.<br/>
+ Mode CV.<br/>
+<br/>
+ X. 32<br/>
+ Service identifié<br/>
+ Appel<br/>
+entrant uniquement<br/>
+ Offre de base<br/>
+ Vitesses de transfert et modems comme pour les services non identifiés.<br/>
+ Identification par NUI ou XID.<br/>
+ Support des ETTD comme pour les cas non identifiés.<br/>
+ Un canal logique ou plus, mode CV.<br/>
+<br/>
+<br/>
+<br/>
+<br/>   4.2. Services devant être disponibles le 31 décembre 1993 au plus tard :<br/>
+<br/>
+<br/>
+ SERVICE<br/>
+ OFFRE<br/>
+<br/>
+<br/>
+ X. 25<br/>
+ Options utilisateur<br/>
+ Utilisation intracommunautaire des services de taxation à l'arrivée.<br/>
+<br/>
+ X. 28<br/>
+ Appel<br/>
+ entrant uniquement<br/>
+ Offre de base<br/>
+ Débit binaire d'accès : 2 400 bits/s (modem V. 22 bis).<br/>
+ Options utilisateur<br/>
+ Utilisation intracommunautaire des services de taxation à l'arrivée.<br/>
+<br/>
+ X. 32<br/>
+ Service non identifié<br/>
+ Offre de base<br/>
+ Utilisation intracommunautaire du service.<br/>
+<br/>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

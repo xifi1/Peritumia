@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006272622</ID>
+<ANCIEN_ID>ANIAAXXXXXX021AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/26/LEGIARTI000006272622.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>21</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-09-08</DATE_DEBUT>
+<DATE_FIN>2006-05-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000663053" date_publi="1987-09-08" date_signature="1987-08-05" ministere="" nature="ARRETE" nor="INDD8700474A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 5 août 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000663053">Arrêté du 5 août 1987 RELATIF AUX ENSEMBLES DE CORRECTION DE VOLUME DE GAZ</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 août 1987" debut="1987-09-08" fin="2006-05-24" id_txt="LEGITEXT000006057710">Arrêté du 5 août 1987 relatif aux ensembles de correction de volume de gaz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-09-08" fin="2006-05-24" id="LEGISCTA000006083364">TITRE IV : APPROBATION DE MODELE DES ENSEMBLES DE CORRECTION DE TYPE 1.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-09-08" etat="ABROGE" fin="2006-05-24" id="LEGIARTI000006272622" num="21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   NOTA : L'abrogation a lieu sans préjudice de l'article 22 et, le cas échéant, du dernier alinéa de l'article 20 du décret n° 2006-447 du 12 avril 2006.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les essais de perturbations consistent à appliquer les perturbations définies ci-après, les grandeurs caractéristiques mesurées étant maintenues constantes aux valeurs maximales admissibles par l'ensemble de correction.<br/>
+<br/>   Lors de ces essais, l'ensemble de correction doit continuer à fonctionner ou signaler qu'il ne peut effectuer les calculs de manière satisfaisante et s'arrêter de fonctionner ; si l'ensemble de correction fonctionne normalement après ces essais, les paramètres mémorisés dans le calculateur ne doivent avoir subi aucune modification.<br/>
+<br/>   Dans le cas où l'ensemble de correction continue à fonctionner, l'écart relatif relevé entre l'indication en présence et en absence de perturbations doit être inférieur à 0,6 p. 100.<br/>
+<br/>   21.1. - Surcharge en pression statique.<br/>
+<br/>   La pression appliquée est égale à une fois et demie la pression statique la plus élevée pour laquelle le transducteur de pression statique fait l'objet des essais prescrits à l'article 19.1.<br/>
+<br/>   21.2. - Courtes interruptions d'alimentation lorsque l'ensemble est alimenté en courant alternatif.<br/>
+<br/>   La méthodologie de cet essai est décrite au point A.2.7. du Document international n° 11 de l'Organisation internationale de métrologie légale "Prescriptions générales pour les instruments de mesure électroniques".<br/>
+<br/>   21.3. - Impulsions.<br/>
+<br/>   La méthodologie de cet essai est décrite au point A.2.8.1. du Document international n° 11 de l'Organisation internationale de métrologie légale "Prescriptions générales pour les instruments de mesure électroniques".<br/>
+<br/>   21.4. - Décharges électrostatiques.<br/>
+<br/>   La méthodologie de cet essai est décrite au point A.2.9. du Document international n° 11 de l'Organisation internationale de métrologie légale "Prescriptions générales pour les instruments de mesure électroniques".<br/>
+<br/>   La tension d'essai en continu est de 8 kV.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2006-04-28 art. 17 JORF 24 mai 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000497219" datesignatexte="1972-09-06" id="JORFTEXT000000497219" naturetexte="DECRET" nortexte="" num="" numtexte="72-866" sens="source" typelien="TXT_SOURCE">Décret 72-866 1972-09-06</LIEN>
+</LIENS>
+</ARTICLE>

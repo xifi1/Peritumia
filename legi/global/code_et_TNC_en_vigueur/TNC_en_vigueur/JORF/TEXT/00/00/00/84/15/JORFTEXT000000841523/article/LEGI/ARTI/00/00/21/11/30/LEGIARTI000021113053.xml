@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021113053</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/11/30/LEGIARTI000021113053.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>213-1.25</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1988-02-28</DATE_DEBUT>
+<DATE_FIN>2023-03-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2023-03-29" id="LEGISCTA000021107305">Division 213 : Prévention de la pollution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2023-03-29" id="LEGISCTA000021108670">Chapitre 213-1 : Prévention de la pollution par les hydrocarbures</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2023-03-29" id="LEGISCTA000021112997">Partie 4 : Prescriptions applicables à la tranche de la cargaison des pétroliers</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2023-03-29" id="LEGISCTA000021113002">Partie A : Construction</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-02-28" etat="ABROGE" fin="2023-03-29" id="LEGIARTI000021113053" num="213-1.25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Fuites hypothétiques d'hydrocarbures</p>
+<p align="left">Voir interprétation uniforme 47</p>
+<p align="left">1 Les fuites hypothétiques d'hydrocarbures dues aux avaries de bordé (Oc) ou de fond (Os) sont calculées à l'aide des formules suivantes pour les compartiments endommagés à la suite d'une avarie survenue en tout emplacement possible de la longueur du navire, dans la mesure définie à l'article 213-1.24 du présent chapitre.</p>
+<p align="left">1 Avaries de bordé :<br/>OC = ∑Wi + ∑ KiCi (I)<br/>2 Avaries de fond :<br/>OS = 1/3 (∑ ZiWi + ∑ ZiCi) (II)</p>
+<p align="left">dans ces formules :</p>
+<p align="left">Wi = volume, en m3 , d'une citerne latérale en état d'avarie après la brèche hypothétique mentionnée à l'article 213-1.24 du présent chapitre ; dans le cas d'une citerne à ballast séparé, Wi peut être pris égal à zéro.<br/>Ci = volume, en m3 , d'une citerne centrale en état avarie après la brèche hypothétique mentionnée à l'article 213-1.24 du présent chapitre ; dans le cas d'une citerne à ballast séparé, Ci peut être pris égal à zéro.<br/>Ki = 1 - bi/tC lorsque bi est égal ou supérieur à tC, Ki doit être pris égal à zéro.<br/>Zi = 1 - hi/ vS lorsque hi est égal ou supérieur à vS, Zi doit être pris égal à zéro.<br/>bi = Largeur, en m, de la citerne latérale considérée, mesurée à partir du bordé vers l'intérieur et perpendiculairement à l'axe longitudinal du navire au niveau correspondant au franc-bord d'été assigné.<br/>hi = hauteur minimale, en m, des doubles fonds considérés. Lorsqu'il n'existe pas de doubles fonds, hi doit être pris égal à zéro.<br/>Partout où des symboles utilisés dans le présent paragraphe figurent dans la présente partie, ils ont le sens défini dans le présent article.</p>
+<p align="left">Voir interprétation uniforme 48</p>
+<p align="left">2 Si un espace vide ou une citerne à ballast séparé dont la longueur est inférieure à la longueur lC définie à l'article 213-1.24 du présent chapitre se situe entre des citernes latérales d'hydrocarbures, la valeur OC de la formule (I) peut être calculée en prenant le volume Wi égal au volume réel de l'une des deux citernes adjacentes à l'espace considéré (lorsqu'elles ont la même capacité) ou de la plus petite de celles-ci (si elles n'ont pas la même capacité), multiplié par Si défini ci-après, et en prenant pour toutes les autres citernes latérales touchées par l'abordage la valeur du volume total réel.</p>
+<p align="left">Si = l - li/lc<br/>Dans cette formule :<br/>li = longueur, en m, de l'espace vide ou de la citerne à ballast séparé considérée.</p>
+<p align="left">3.1 Il n'y a lieu de tenir compte des citernes de doubles fonds vides ou transportant de l'eau propre que lorsque les citernes situées au-dessus contiennent une cargaison.</p>
+<p align="left">3.2 Lorsque les doubles fonds ne s'étendent pas sur toute la longueur et sur toute la largeur de la citerne considérée, on estime qu'il n'y a pas de doubles fonds et il convient alors d'inclure dans la formule (II) le volume des citernes situées au-dessus de l'avarie de fond, même si l'on ne considère pas la citerne comme endommagée, en raison de la présence de ces doubles fonds partiels.</p>
+<p align="left">3.3 Il n'y a pas lieu de tenir compte des puisards dans le calcul de la valeur de hi lorsque ceux-ci ont une surface qui n'est pas excessive et ont un creux minimal, par rapport à la citerne, en tout cas inférieur à la moitié de celui des doubles fonds. Si le creux d'un puisard est supérieur à la moitié de celui des doubles fonds, hi doit être pris égal au creux des doubles fonds moins celui du puisard.</p>
+<p align="left">Les tuyautages desservant ces puisards doivent, s'ils sont installés à l'intérieur des doubles fonds, être pourvus de vannes ou autres dispositifs de fermeture au point où ils pénètrent dans la citerne desservie, pour empêcher toute fuite d'hydrocarbures en cas d'avarie aux tuyautages. Ces tuyautages doivent être aussi éloignés que possible du bordé des fonds du navire. Ces vannes doivent être fermées en permanence en mer, lorsque les citernes contiennent des hydrocarbures. Toutefois, elles peuvent être ouvertes dans le seul cas où un transfert de cargaison est nécessaire pour rétablir l'assiette du navire.</p>
+<p align="left">Voir interprétation uniforme 49</p>
+<p align="left">4 Lorsque l'avarie de fond atteint simultanément quatre citernes centrales, la valeur OS peut être calculée à l'aide de la formule suivante :</p>
+<p align="left">OS = ¼ (∑ZiWi + ∑ZiCi) (III)</p>
+<p align="left">5 Une Autorité peut considérer comme étant de nature à limiter les fuites d'hydrocarbures en cas d'avarie de fond la présence à bord d'un dispositif de transfert de la cargaison ayant, en cas d'urgence, une forte puissance d'aspiration dans chaque citerne à cargaison, qui permette de transférer les hydrocarbures d'une ou plusieurs citernes endommagées vers des citernes à ballast séparé ou vers les citernes à cargaison partiellement remplies, si on peut s'assurer que ces dernières ont une capacité disponible suffisante. Cette hypothèse n'est toutefois valable que s'il est possible de transférer en deux heures un volume d'hydrocarbures égal à la moitié de la capacité de la plus grande des citernes endommagées et si les citernes de ballast ou à cargaison peuvent absorber ce volume. De plus, l'Autorité ne peut adopter cette hypothèse que pour autoriser le calcul de OS d'après la formule (III). Les tuyautages d'aspiration doivent être installés à une hauteur au moins égale à la hauteur de la brèche dans le fond vS. L'Autorité doit communiquer à l'Organisation les renseignements sur les dispositions qu'elle adopte, aux fins de diffusion aux autres Parties à la Convention.</p>
+<p align="left">6 Le présent article ne s'applique pas aux pétroliers livrés le 1er janvier 2010 ou après cette date, tels que définis à l'article 213-1.01.28.8.</p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047350731" datesignatexte="2023-01-10" id="LEGIARTI000047354606" naturetexte="ARRETE" nortexte="PRMM2300931A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 10 janvier 2023 - art. 1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

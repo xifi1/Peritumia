@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021745512</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/74/55/LEGIARTI000021745512.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>227-2.06</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1992-05-17</DATE_DEBUT>
+<DATE_FIN>2012-04-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-05-17" fin="2999-01-01" id="LEGISCTA000021745219">Division 227 : Navires de pêche de longueur inférieure à 12 mètres.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-05-17" fin="2999-01-01" id="LEGISCTA000021745237">Chapitre 227-2 : Stabilité, Franc-bord, limite de charge</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-05-17" etat="MODIFIE" fin="2012-04-23" id="LEGIARTI000021745512" num="227-2.06" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-23" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000025894531" num="227-2.06" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2015-01-01" etat="TRANSFERE" fin="2015-12-31" id="LEGIARTI000030113779" num="227-2.06" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034051649" num="227-2.06" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Prise en compte des effets des charges suspendues </p>
+<p align="left">
+<br/>Pour les navires pratiquant les arts traînants, lorsqu'ils remontent à bord les dragues ou culs de chalut, la stabilité résiduelle résultant de l'effet des charges suspendues doit être égale ou supérieure à 0,50 m.<br/>Cette stabilité résiduelle GM2 est, en mètres, égale à : <br/>GM 2 = GM1 -∆GM <br/>où : <br/>GM1 est, en mètres, le GM initial mesuré pour le cas de chargement défini à l'article 227-2.04 en considérant la charge maximale pouvant être suspendue reposant sur le pont à la verticale du point de suspension.<br/>∆GM est, en mètres, la réduction du GM correspondant à l'effet de la suspension de cette charge maximale.<br/>∆GM est donné par la formule : <br/>∆GM = P × h/D <br/>où :<br/>D est, en tonnes, le déplacement correspondant à l'état de chargement défini à l'article 227-2.04 incluant la charge suspendue ;<br/>P la valeur en tonnes de la charge suspendue ;<br/>h la hauteur, en mètres, au-dessus du pont, du point de suspension de la charge. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000841523" datesignatexte="1987-11-23" id="LEGIARTI000030113783" naturetexte="ARRETE" nortexte="MERR8700184A" num="227-2.04" numtexte="" sens="cible" typelien="CONCORDE">Arrêté du 23 novembre 1987 - art. 227-2.04 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000841523" datesignatexte="1987-11-23" id="LEGIARTI000031889118" naturetexte="ARRETE" nortexte="MERR8700184A" num="227-2.07" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 23 novembre 1987 - art. 227-2.07 (M)</LIEN>
+</LIENS>
+</ARTICLE>

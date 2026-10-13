@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038406328</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/40/63/LEGIARTI000038406328.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>32</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-12-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038033980" date_publi="2019-01-22" date_signature="2019-01-14" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="ECOT1826266A" num="" num_parution_jo="0018">
+<TITRE_TXT c_titre_court="Arrêté du 14 janvier 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038033980">Arrêté du 14 janvier 2019 relatif à l'extension en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna de diverses dispositions en matière de normes de communication sécurisées et d'authentification forte des clients des prestataires de services de paiement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 janvier 2019" debut="2020-12-31" fin="2999-01-01" id_txt="LEGITEXT000038406291">Arrêté du 14 janvier 2019 relatif à l'extension en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna de diverses dispositions en matière de normes de communication sécurisées et d'authentification forte des clients des prestataires de services de paiement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-12-31" fin="2999-01-01" id="LEGISCTA000038406300">Chapitre V : NORMES OUVERTES COMMUNES ET SÉCURISÉES DE COMMUNICATION</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038406328" num="32" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000038034033" num="32" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Sous réserve du respect des articles 30 et 31 du présent arrêté, les prestataires de services de paiement gestionnaires de comptes qui ont mis en place une interface dédiée veillent à ce que celle-ci offre à tout moment le même niveau de disponibilité et de performances, assistance comprise, que les interfaces mises à la disposition de l'utilisateur de services de paiement pour accéder directement à son compte de paiement en ligne.<br/>II. - Les prestataires de services de paiement gestionnaires de comptes qui ont mis en place une interface dédiée définissent des indicateurs de performance clés et des valeurs cibles de niveau de service qui soient transparents et au moins aussi exigeants que ceux fixés pour l'interface utilisée par leurs utilisateurs de services de paiement, tant sur le plan de la disponibilité que des données fournies conformément à l'article 36. Ces interfaces, indicateurs et valeurs cibles sont contrôlés par les autorités compétentes et soumis à un test de résistance.<br/>III. - Les prestataires de services de paiement gestionnaires de comptes qui ont mis en place une interface dédiée veillent à ce que cette interface n'entrave pas la prestation de services d'initiation de paiement et d'information sur les comptes. Les entraves peuvent consister notamment à empêcher l'utilisation par les prestataires de services de paiement visés au I de l'article 30, des données de sécurité émises par les prestataires de services de paiement gestionnaires de comptes à l'intention de leurs clients, à imposer la redirection vers l'authentification ou d'autres fonctions du prestataire de services de paiement gestionnaire du compte, à exiger des agréments et enregistrements en plus de ceux prévus aux articles L. 522-6, L. 522-8, L. 522-10, L. 612-2, L. 612-21 et R. 612-20 du code monétaire et financier ou à demander des contrôles supplémentaires du consentement donné par les utilisateurs de services de paiement aux prestataires de services d'initiation de paiement et d'information sur les comptes.<br/>IV. - Pour l'application des I et II du présent article, les prestataires de services de paiement gestionnaires de comptes contrôlent la disponibilité et les performances de l'interface dédiée. Les prestataires de services de paiement gestionnaires de comptes publient sur leur site internet des statistiques trimestrielles concernant la disponibilité et les performances de l'interface dédiée et de l'interface utilisée par leurs utilisateurs de services de paiement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020862314" naturetexte="CODE" nortexte="" num="L522-10" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L522-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020862306" naturetexte="CODE" nortexte="" num="L522-6" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L522-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020862310" naturetexte="CODE" nortexte="" num="L522-8" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L522-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006659437" naturetexte="CODE" nortexte="" num="L612-2" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L612-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000021722288" naturetexte="CODE" nortexte="" num="L612-21" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L612-21 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000021904527" naturetexte="CODE" nortexte="" num="R612-20" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. R612-20 (V)</LIEN>
+</LIENS>
+</ARTICLE>

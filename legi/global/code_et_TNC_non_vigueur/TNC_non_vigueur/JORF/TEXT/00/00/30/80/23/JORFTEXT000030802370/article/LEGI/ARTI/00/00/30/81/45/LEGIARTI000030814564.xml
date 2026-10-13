@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030814564</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/81/45/LEGIARTI000030814564.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-07-01</DATE_DEBUT>
+<DATE_FIN>2016-07-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030802370" date_publi="2015-06-30" date_signature="2015-06-24" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVR1511312A" num="" num_parution_jo="0149">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 24 juin 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030802370">Arrêté du 24 juin 2015 relatif aux tarifs réglementés de vente du gaz naturel en distribution publique de Regiongaz</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 24 juin 2015" debut="2015-07-01" fin="2016-07-04" id_txt="LEGITEXT000030814557">Arrêté du 24 juin 2015 relatif aux tarifs réglementés de vente du gaz naturel en distribution publique de Regiongaz</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-07-01" etat="ABROGE" fin="2016-07-04" id="LEGIARTI000030814564" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030802375" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>L'évolution de la variable « m » représentant les coûts d'approvisionnement en gaz naturel est fonction :</p>
+<p>
+<br/>- du taux de change dollar US contre euro, constaté sur la période de huit mois se terminant un mois avant la date du mouvement tarifaire ;<br/>- des prix, convertis en euros et constatés sur la période de huit mois se terminant un mois avant la date du mouvement tarifaire, d'un panier de produits pétroliers ;<br/>- du prix côté aux Pays-Bas du contrat futur mensuel de gaz naturel, correspondant au mois du mouvement, tel qu'il est constaté sur la période d'un mois se terminant un mois avant la date du mouvement tarifaire ;<br/>- du prix côté aux Pays-Bas du contrat futur trimestriel de gaz naturel, correspondant au trimestre calendaire du mouvement, tel qu'il est constaté sur la période d'un mois se terminant un mois avant le trimestre calendaire du mouvement.<br/>- du prix coté aux Pays-Bas du contrat futur annuel de gaz naturel, correspondant à l'année gazière du mouvement, tel qu'il est constaté sur la période de onze mois se terminant un mois avant l'année gazière du mouvement, l'année gazière étant définie comme la période s'étendant d'octobre à septembre.</p>
+<p>
+<br/>Elle s'établit selon la formule suivante :<br/>∆m = ΔFOD€/t*0,005 46 + ΔFOL€/t*0,004 31+ΔBRENT€/bl*0,055 97+ ΔTTFQ€/MWh*0,112 92 + ΔTTFM€/MWh*0,455 72 + ΔTTFA€/MWh*0,029 36 + ΔUSDEUR*1,163 32<br/>où :<br/>Δ m représente l'évolution du terme représentant les coûts d'approvisionnement en gaz naturel ;<br/>∆FOD€/t représente l'évolution de la cotation du fioul domestique à 0,1 % en euros par tonne ;<br/>∆FOL€/t représente l'évolution de la cotation du fioul lourd basse teneur en soufre en euros par tonne ;<br/>∆BRENT€/bl représente l'évolution de la cotation du baril de pétrole en euros par baril ;<br/>∆TTFQ€/MWh représente l'évolution de la cotation des contrats futurs trimestriels de gaz naturel en euros par MWh ;<br/>∆TTFM€/MWh représente l'évolution de la cotation des contrats futurs mensuels de gaz naturel en euros par MWh ;<br/>∆TTFA€/MWh représente l'évolution de la cotation des contrats futurs annuels de gaz naturel en euros par MWh ;<br/>∆USDEUR représente l'évolution du taux de change dollar US contre euro.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032825499" datesignatexte="2016-06-29" id="LEGIARTI000037177500" naturetexte="ARRETE" nortexte="DEVR1615523A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 juin 2016 - art. 6</LIEN>
+</LIENS>
+</ARTICLE>

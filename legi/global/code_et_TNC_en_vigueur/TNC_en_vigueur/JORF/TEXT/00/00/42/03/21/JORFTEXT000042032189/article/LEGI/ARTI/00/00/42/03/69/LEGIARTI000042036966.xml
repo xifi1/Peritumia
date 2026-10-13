@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042036966</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/69/LEGIARTI000042036966.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>76</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036842">Titre IER : PRESCRIPTIONS TECHNIQUES DE CONCEPTION ET DE FONCTIONNEMENT POUR LE RACCORDEMENT AU RÉSEAU PUBLIC D'ÉLECTRICITÉ D'UNE INSTALLATION DE PRODUCTION D'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036825">Chapitre III : Dispositions complémentaires applicables aux utilisateurs non soumis aux codes de réseaux européens</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036830">Section 3 : Prescriptions techniques particulières applicables aux installations de production situées dans une zone du territoire non interconnectée au réseau métropolitain continental et raccordées en HTB</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036837">Sous-section 2 : Fonctionnalités et performances des installations de production</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042036966" num="76" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032311" num="76" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les obligations du producteur résultant des dispositions de l'article 5 du décret n° 2015-1084 susvisé sont réputées satisfaites, pour ce qui concerne le raccordement de toute installation de production au réseau, lorsque les perturbations provoquées par celle-ci, mesurées au droit du point de raccordement au réseau, restent dans les limites fixées ci-après. <br/>A-coups de tension : l'amplitude de tout à-coup de tension ne doit pas dépasser 5 % de la tension au point de raccordement. <br/>Papillotement (" flicker ") : les fluctuations de tension engendrées par l'installation de production doivent rester à un niveau tel que le paramètre " Pst ", au sens de la norme CEI 61000-4-15, mesuré au point de raccordement, reste inférieur à 1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031112671" datesignatexte="2015-08-27" id="JORFARTI000031112695" naturetexte="DECRET" nortexte="EINI1426176D" num="5" numtexte="2015-1084" sens="source" typelien="CITATION">DÉCRET n°2015-1084 du 27 août 2015 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

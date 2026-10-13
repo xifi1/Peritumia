@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020019741</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/01/97/LEGIARTI000020019741.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-12-29</DATE_DEBUT>
+<DATE_FIN>2009-06-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000687688" date_publi="1988-12-03" date_signature="1988-12-01" ministere="" nature="LOI" nor="DOMX8800018L" num="88-1089" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°88-1089 du 1 décembre 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000687688">Loi n°88-1089 du 1 décembre 1988 RELATIVE AUX COMPETENCES DE LA COLLECTIVITE TERRITORIALE DE MAYOTTE EN MATIERE DE FORMATION PROFESSIONNELLE ET D'APPRENTISSAGE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°88-1089 du 1 décembre 1988" debut="1988-12-03" fin="2009-06-13" id_txt="LEGITEXT000006069025">Loi n°88-1089 du 1 décembre 1988 relative aux compétences de la collectivité territoriale de Mayotte en matière de formation professionnelle et d'apprentissage</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-12-03" etat="MODIFIE" fin="2000-04-01" id="LEGIARTI000006671257" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-04-01" etat="MODIFIE" fin="2008-12-29" id="LEGIARTI000006671258" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-12-29" etat="ABROGE" fin="2009-06-13" id="LEGIARTI000020019741" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il est créé un fonds de l'apprentissage de Mayotte qui est géré par le conseil général.</p>
+<br/>
+<p>Ce fonds est destiné à financer le programme d'apprentissage établi par la collectivité territoriale en application de l'article 3.</p>
+<br/>
+<p>Il est alimenté chaque année par :</p>
+<br/>
+<p>1. La participation de l'Etat qui évolue dans les conditions prévues au dernier alinéa de l'article 85 de la loi n° 83-8 du 7 janvier 1983 précitée. A titre dérogatoire, cette évolution ne s'applique pas en 2009 ;</p>
+<br/>
+<p>2. Les crédits votés à cet effet par le conseil général de Mayotte ;</p>
+<br/>
+<p>3. Le cas échéant, les autres ressources susceptibles de lui être régulièrement attribuées.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320197" datesignatexte="1983-01-07" id="JORFTEXT000000320197" naturetexte="LOI" nortexte="" num="" numtexte="83-8" sens="source" typelien="CITATION">Loi n° 83-8 du 7 janvier 1983</LIEN>
+<LIEN cidtexte="JORFTEXT000000687688" datesignatexte="1988-12-01" id="LEGIARTI000006671253" naturetexte="LOI" nortexte="DOMX8800018L" num="3" numtexte="88-1089" sens="source" typelien="CITATION">Loi n°88-1089 du 1 décembre 1988 - art. 3</LIEN>
+
+<LIEN cidtexte="JORFTEXT000019995721" datesignatexte="2008-12-27" id="LEGIARTI000020000081" naturetexte="LOI" nortexte="BCFX0821595L" num="43" numtexte="2008-1425" sens="cible" typelien="MODIFIE">LOI n°2008-1425 du 27 décembre 2008 - art. 43</LIEN>
+<LIEN cidtexte="JORFTEXT000020728509" datesignatexte="2009-06-11" id="LEGIARTI000020729291" naturetexte="ORDONNANCE" nortexte="IOCX0829765R" num="5" numtexte="2009-664" sens="cible" typelien="ABROGE">Ordonnance n°2009-664
+ du 11 juin 2009 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

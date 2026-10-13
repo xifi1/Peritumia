@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022376873</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/37/68/LEGIARTI000022376873.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R223-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-06-21</DATE_DEBUT>
+<DATE_FIN>2016-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006084139">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2017-07-15" id="LEGISCTA000006114379">Livre II : Qualité des produits et des services</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2016-07-01" id="LEGISCTA000006133644">Titre II : Sécurité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-04-03" fin="2016-07-01" id="LEGISCTA000006146620">Chapitre III : Sanctions</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-12-30" etat="MODIFIE" fin="2010-06-21" id="LEGIARTI000006293002" num="R223-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-06-21" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000022376873" num="R223-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les personnes morales déclarées responsables pénalement, dans les conditions prévues par l'article 121-2 du code pénal, des infractions définies aux articles R. 223-1 et R. 223-2 encourent, outre l'amende suivant les modalités prévues par l'article 131-41 du code pénal, la peine de confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est le produit. </p>
+<p>La récidive de cette même contravention est réprimée conformément à l'article 132-15 du code pénal.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022363168" datesignatexte="2010-06-18" id="LEGIARTI000022365252" naturetexte="DECRET" nortexte="JUSD0920843D" num="5" numtexte="2010-671" sens="cible" typelien="MODIFIE">Décret n°2010-671
+ du 18 juin 2010 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000032797752" datesignatexte="2016-06-29" id="LEGIARTI000032803154" naturetexte="DECRET" nortexte="EINC1608218D" num="8" numtexte="2016-884" sens="cible" typelien="ABROGE">Décret n°2016-884 du 29 juin 2016 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000006292997" naturetexte="CODE" nortexte="" num="R223-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. R223-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000006292999" naturetexte="CODE" nortexte="" num="R223-2" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. R223-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032808086" naturetexte="CODE" nortexte="" num="R452-4" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. R452-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417202" naturetexte="CODE" nortexte="" num="121-2" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 121-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417342" naturetexte="CODE" nortexte="" num="131-41" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 131-41</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417377" naturetexte="CODE" nortexte="" num="132-15" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 132-15</LIEN>
+</LIENS>
+</ARTICLE>

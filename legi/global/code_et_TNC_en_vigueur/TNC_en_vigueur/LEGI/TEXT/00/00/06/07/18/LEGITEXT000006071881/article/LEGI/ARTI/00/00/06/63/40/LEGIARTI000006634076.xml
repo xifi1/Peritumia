@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006634076</ID>
+<ANCIEN_ID>ADIVNXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/63/40/LEGIARTI000006634076.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1994-12-28</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071881" date_publi="2999-01-01" date_signature="1994-12-06" ministere="" nature="ARRETE" nor="ECOC9410261R" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 6 décembre 1994" debut="1994-12-28" fin="2999-01-01" id_txt="LEGITEXT000006071881">Arrêté du 6 décembre 1994 relatif à l'automatisation d'un traitement d'informations nominatives dont l'objet est la gestion du parc matériel et des logiciels informatiques de la D.G.C.C.R.F.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1994-12-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006634076" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les catégories d'informations enregistrées sont les suivantes :<br/>
+<br/>   - l'unité centrale : code du poste, date de l'observation, site, entité, emplacement, nom utilisateur, modèle, marque et numéro de série du matériel, processeur, écran, mémoires, disques durs, lecteurs, sorties, fichiers autoexec.bat et config.sys ;<br/>
+<br/>   - le disque dur : code du poste, date de l'observation, lettre disque, disque local ou réseau, type, nom volume, taille totale disponible et libre, répertoires (fichiers, taille) ;<br/>
+<br/>   - les périphériques : code du poste, date de l'observation, code, marque et modèle du périphérique, numéro de série, caractéristiques ;<br/>
+<br/>   - les logiciels : code du poste, date de l'observation, lettre du disque, nom, numéro de série, numéro de version du logiciel installé, taille fichiers programme, taille fichiers données.<br/>
+<br/>   Les informations enregistrées sont conservées pendant la durée de vie des matériels.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Arrêté 1994-12-06 BOCC n° 24 28 décembre 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000880395" datesignatexte="1982-10-19" id="JORFTEXT000000880395" naturetexte="LOI" nortexte="" num="" numtexte="82-890" sens="source" typelien="TXT_SOURCE">Loi 82-890 1982-10-19</LIEN>
+</LIENS>
+</ARTICLE>

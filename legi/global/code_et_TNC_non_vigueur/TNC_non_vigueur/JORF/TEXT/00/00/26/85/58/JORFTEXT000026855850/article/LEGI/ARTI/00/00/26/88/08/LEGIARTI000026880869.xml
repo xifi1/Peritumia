@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026880869</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/88/08/LEGIARTI000026880869.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-04-01</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026855850" date_publi="2012-12-29" date_signature="2012-12-24" ministere="Ministère de l'égalité des territoires et du logement" nature="ARRETE" nor="ETLL1242680A" num="" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Arrêté du 24 décembre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026855850">Arrêté du 24 décembre 2012 relatif à la base de données introduite par le décret n° 2011-807 du 5 juillet 2011 relatif à la transmission des diagnostics de performance énergétique à l'Agence de l'environnement et de la maîtrise de l'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 décembre 2012" debut="2012-12-30" fin="2021-07-01" id_txt="LEGITEXT000026880865">Arrêté du 24 décembre 2012 relatif à la base de données introduite par le décret n° 2011-807 du 5 juillet 2011 relatif à la transmission des diagnostics de performance énergétique à l'Agence de l'environnement et de la maîtrise de l'énergie</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-04-01" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000026880869" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026855853" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le diagnostic de performance énergétique prévu par l'article L. 134-1 susvisé est transmis à l'Agence de l'environnement et de la maîtrise de l'énergie au moyen d'un logiciel validé par le ministre en charge de la construction conformément à l'arrêté du 27 janvier 2012 susvisé, par envoi électronique du récapitulatif standardisé dont le contenu et le format sont décrits en annexe.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025347975" datesignatexte="2012-01-27" id="JORFTEXT000025347975" naturetexte="ARRETE" nortexte="DEVL1135797A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 27 janvier 2012</LIEN>
+<LIEN cidtexte="JORFTEXT000043353381" datesignatexte="2021-03-31" id="LEGIARTI000043356288" naturetexte="ARRETE" nortexte="LOGL2106175A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 mars 2021 - art. 5 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006824336" naturetexte="CODE" nortexte="" num="L134-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L134-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023458201</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/45/82/LEGIARTI000023458201.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-01-22</DATE_DEBUT>
+<DATE_FIN>2019-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000428384" date_publi="2007-05-12" date_signature="2007-05-11" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="DECRET" nor="DEVP0752822D" num="2007-830" num_parution_jo="0110">
+<TITRE_TXT c_titre_court="Décret n°2007-830 du 11 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000428384">Décret n° 2007-830 du 11 mai 2007 relatif à la nomenclature des installations nucléaires de base</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2007-830 du 11 mai 2007" debut="2007-05-12" fin="2019-04-01" id_txt="LEGITEXT000006056283">Décret n°2007-830 du 11 mai 2007 relatif à la nomenclature des installations nucléaires de base.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-12" fin="2019-04-01" id="LEGISCTA000006110765">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-12" etat="MODIFIE" fin="2011-01-22" id="LEGIARTI000006868753" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-01-22" etat="ABROGE" fin="2019-04-01" id="LEGIARTI000023458201" num="" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">A.-Définitions </p>
+<p align="left">Pour l'application du présent décret : </p>
+<p align="left"> </p>
+<p align="left">1° Les termes " substances radioactives ", " déchets radioactifs ", " entreposage " et " stockage de déchets radioactifs " sont définis à l'article L. 542-1-1 du code de l'environnement. </p>
+<p align="left"> </p>
+<p align="left">Les termes " accélérateur ", " activité ", " nucléide ", " radioactivité ", " radionucléide ", " source radioactive non scellée " et " source radioactive scellée " sont définis à l'annexe 13-7 à la première partie du code de la santé publique ; </p>
+<p align="left"> </p>
+<p align="left">2° Les opérations de préparation, d'enrichissement, de fabrication, de traitement ou d'entreposage de combustibles nucléaires comprennent l'ensemble des opérations pratiquées en vue : </p>
+<p align="left"> </p>
+<p align="left">a) De produire du combustible nucléaire utilisable en réacteur nucléaire, à l'exclusion de l'extraction minière soumise au code minier ; </p>
+<p align="left"> </p>
+<p align="left">b) D'extraire des matières valorisables du combustible nucléaire ou d'entreposer ces matières ; </p>
+<p align="left"> </p>
+<p align="left">3° Les produits de traitement du minerai d'uranium naturel sont l'ensemble des produits non enrichis en isotope 235 de l'uranium obtenus à partir de ce minerai en vue de leur utilisation ; </p>
+<p align="left"> </p>
+<p align="left">4° La puissance d'un faisceau de particules est le produit de l'énergie communiquée à chaque particule et du nombre maximal de particules pouvant arriver par unité de temps sur une cible virtuelle interceptant la totalité du faisceau. </p>
+<p align="center">B.-Méthode de prise en compte des radionucléides <br/>présents dans l'installation </p>
+<p align="left"> </p>
+<p align="left">1° Valeurs de référence : </p>
+<p align="left"> </p>
+<p align="left">A chaque radionucléide est associée une valeur de référence en becquerels. </p>
+<p align="left"> </p>
+<p align="left">Pour les radionucléides figurant au tableau A de l'annexe 13-8 à la première partie du code de la santé publique ou dans un arrêté pris en application de l'article R. 1333-27 de ce code, la valeur de référence est égale au seuil d'exemption en quantité fixé par cette annexe ou cet arrêté. </p>
+<p align="left"> </p>
+<p align="left">Toutefois, pour le tritium, la valeur de référence est fixée à 10<sup>7</sup> Bq. </p>
+<p align="left"> </p>
+<p align="left">La valeur de référence des autres radionucléides peut être fixée par décision de l'Autorité de sûreté nucléaire en fonction des impératifs de radioprotection. A défaut, la valeur de référence est fixée à 1 000 Bq. </p>
+<p align="left"> </p>
+<p align="left">2° Quantification de l'activité des radionucléides présents dans une installation : </p>
+<p align="left"> </p>
+<p align="left">Dans une installation où sont présents un ou plusieurs radionucléides, le coefficient Q mentionné à l'article 2 du présent décret est calculé selon la formule : </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<div align="left">
+<table align="center" border="0">
+<tbody>
+<tr>
+<td>Q </td>
+<td>= </td>
+<td>Σ (A <sub>i</sub>/ Aref <sub>i</sub>) </td>
+</tr>
+<tr>
+<td/>
+<td/>
+<td>i </td>
+</tr>
+</tbody>
+</table>
+</div>
+<p align="left"> </p>
+<p align="left">dans laquelle Ai représente l'activité (en Bq) du radionucléide i et Arefi représente la valeur de référence du radionucléide i. </p>
+<p align="left"> </p>
+<p align="left">Pour les radionucléides de filiation en équilibre avec leur radionucléide père, la valeur de référence Arefi du radionucléide père prend en compte la radiotoxicité des radionucléides de filiation. L'activité de ces derniers ne doit donc pas être prise en compte pour le calcul du coefficient Q. Pour le radionucléide père, la valeur de référence est notée Arefi (+) ou Arefi (sec) selon les conventions de notation définies par les textes réglementaires mentionnés au 1° du B. </p>
+<p align="left">3° Exclusions : </p>
+<p>La présence de sources radioactives dans les installations mentionnées aux quatre derniers alinéas de l'article 2, lorsque ces sources sont exclusivement utilisées pour l'étalonnage, les tests, la détection et les mesures, ne fait pas obstacle à ce que ces installations soient exclues du champ d'application des installations nucléaires de base. Mais ces sources sont prises en compte pour la détermination du coefficient Q. </p>
+<p>Les radionucléides contenus dans des substances radioactives dont l'activité massique totale est inférieure à 100 kBq par kilogramme ne sont pris en compte ni dans le calcul du coefficient Q ni pour l'application des seuils mentionnés au 5° de l'article 2. </p>
+<p>Il en est de même des radionucléides naturels contenus dans des substances radioactives qui ne sont pas ou n'ont jamais été utilisées pour leurs propriétés radioactives, fissiles ou fertiles.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023455094" datesignatexte="2011-01-19" id="LEGIARTI000023456806" naturetexte="DECRET" nortexte="DEVP1008035D" num="2" numtexte="2011-73" sens="cible" typelien="MODIFIE">Décret n°2011-73 du 19 janvier 2011 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000038232601" datesignatexte="2019-03-14" id="LEGIARTI000038235790" naturetexte="DECRET" nortexte="TREP1804022D" num="5" numtexte="2019-190" sens="cible" typelien="ABROGE">Décret n°2019-190 du 14 mars 2019 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006910029" naturetexte="CODE" nortexte="" num="R1333-27" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1333-27</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834544" naturetexte="CODE" nortexte="" num="L542-1-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L542-1-1</LIEN>
+</LIENS>
+</ARTICLE>

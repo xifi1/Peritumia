@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006077407</ID>
+<ANCIEN_ID>MSHHU</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/74/LEGITEXT000006077407.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000718718</CID>
+<NUM>91-298</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>INTB9100078D</NOR>
+<DATE_PUBLI>1991-03-22</DATE_PUBLI>
+<DATE_TEXTE>1991-03-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-03-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000718718" num="91-298"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1991-03-22" fin="2999-01-01" id="LEGITEXT000006077407" num="91-298"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1991-03-22" etat="MODIFIE" fin="2020-02-20" id="LEGIARTI000006373049" num="1" origine="LEGI"/>
+<LIEN_ART debut="2020-02-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041604341" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006086710" debut="1991-03-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086710" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086710.xml">CHAPITRE Ier : Dispositions communes applicables à l'ensemble des agents rémunérés dans des emplois permanents à temps non complet.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086711" debut="1991-03-22" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086711" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086711.xml">CHAPITRE II : Dispositions applicables aux fonctionnaires mentionnés à l'article 108 de la loi du 26 janvier 1984 modifiée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086716" debut="1998-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086716" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086716.xml">CHAPITRE III : Dispositions applicables aux fonctionnaires non intégrés dans les cadres d'emplois.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086712" debut="1991-03-22" etat="ABROGE" fin="1998-12-09" id="LEGISCTA000006086712" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086712.xml">CHAPITRE III: Dispositions applicables aux fonctionnaires ne relevant pas de l'article 108 de la loi du 26 janvier 1984 modifiée.</LIEN_SECTION_TA>
+<LIEN_ART debut="1998-12-09" etat="MODIFIE" fin="2020-02-20" id="LEGIARTI000006373106" num="33-1" origine="LEGI"/>
+<LIEN_ART debut="2020-02-20" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000041604395" num="33-1" origine="LEGI"/>
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050931481" num="33-1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006086714" debut="1998-12-09" etat="ABROGE" fin="2020-02-20" id="LEGISCTA000006086714" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086714.xml">CHAPITRE  IV : Dispositions applicables aux fonctionnaires territoriaux ne relevant pas de l'article 108 de la loi du 26 janvier 1984 modifiée.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006086715" debut="1998-12-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006086715" niv="1" url="/LEGI/SCTA/00/00/06/08/67/LEGISCTA000006086715.xml">CHAPITRE  IV : Dispositions relatives à la protection sociale des fonctionnaires territoriaux ne relevant pas du régime de retraite de la caisse nationale de retraites des agents de collectivités locales.</LIEN_SECTION_TA>
+<LIEN_ART debut="1991-03-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006373048" num="46" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

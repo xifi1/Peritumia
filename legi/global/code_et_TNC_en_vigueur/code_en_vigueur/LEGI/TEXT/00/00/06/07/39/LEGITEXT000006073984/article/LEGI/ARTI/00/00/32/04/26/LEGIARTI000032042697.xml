@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032042697</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/04/26/LEGIARTI000032042697.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L121-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-10-01</DATE_DEBUT>
+<DATE_FIN>2025-06-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128391">Livre Ier : Le contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2012-07-01" id="LEGISCTA000006142679">Titre II : Règles relatives aux assurances de dommages non maritimes</TITRE_TM>
+<TITRE_TM debut="2012-07-01" fin="2999-01-01" id="LEGISCTA000024376800">Titre II : Règles relatives aux assurances de dommages</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006157222">Chapitre Ier : Dispositions générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="2016-10-01" id="LEGIARTI000006792251" num="L121-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-10-01" etat="MODIFIE" fin="2025-06-25" id="LEGIARTI000032042697" num="L121-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-06-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051786018" num="L121-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>L'assureur est garant des pertes et dommages causés par des personnes dont l'assuré est civilement responsable en vertu de l'article 1242 du code civil, quelles que soient la nature et la gravité des fautes de ces personnes.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret n° 76-666 du 16 juillet 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000032004939" datesignatexte="2016-02-10" id="LEGIARTI000032006581" naturetexte="ORDONNANCE" nortexte="JUSC1522466R" num="6" numtexte="2016-131" sens="cible" typelien="MODIFIE">Ordonnance n°2016-131 du 10 février 2016 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006437058" naturetexte="CODE" nortexte="" num="1242" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1242 (VT)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1930-07-13 art. 13</LIEN>
+</LIENS>
+</ARTICLE>

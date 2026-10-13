@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028771402</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/77/14/LEGIARTI000028771402.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22.03</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-21</DATE_DEBUT>
+<DATE_FIN>2018-12-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020413946" date_publi="2009-03-20" date_signature="2008-12-30" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVT0828761A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020413946">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-11-11" fin="2018-12-07" id_txt="LEGITEXT000021248962">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2008" debut="2009-03-21" fin="2009-11-11" id_txt="LEGITEXT000020414683">Arrêté du 30 décembre 2008 relatif aux prescriptions techniques de sécurité applicables aux bateaux de marchandises, aux bateaux à passagers et aux engins flottants naviguant ou stationnant sur les eaux intérieures</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685169">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685178">Annexe 1 : Prescriptions techniques minimales applicables aux bâtiments titulaires d’un certificat communautaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028685375">Partie II</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-21" fin="2018-12-07" id="LEGISCTA000028771392">Chapitre 22 : Stabilité des bateaux transportant des conteneurs</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-21" etat="ABROGE" fin="2018-12-07" id="LEGIARTI000028771402" num="22.03" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Conditions limites et mode de calcul pour la justification de la stabilité<br/>en cas de transport de conteneurs fixés </p>
+<p align="left">1. Dans le cas de conteneurs fixés tout mode de calcul appliqué pour déterminer la stabilité du bateau doit être conforme aux conditions limites suivantes :</p>
+<p align="left">a) La hauteur métacentrique MG ne doit pas être inférieure à 0,50 m.</p>
+<p align="left">b) Sous l'action conjuguée de la force centrifuge résultant de la giration du bateau, de la poussée du vent et des surfaces libres occupées par de l'eau, aucune ouverture de la coque ne doit être immergée. </p>
+<p align="left">c) Les bras de levier d'inclinaison résultant de la force centrifuge due à la giration du bateau, de la poussée du vent et des surfaces libres exposées à l'eau doivent être déterminés selon les formules visées à l'article 22.02, paragraphe 1, points c) à e). </p>
+<p align="left">d) Pour chaque cas de chargement, il faut prendre en compte la moitié de l'approvisionnement en carburant et en eau douce. </p>
+<p align="left">2. La stabilité d'un bateau chargé de conteneurs fixés est considérée comme suffisante lorsque la KG effective est inférieure ou égale à la KGzul résultant de la formule. La KGzul doit être calculée pour différents déplacements couvrant l'ensemble des enfoncements possibles : </p>
+<p align="left">a) KG <sub>ZUl</sub> = KM - I - i/2∀ (1 - 1,5 F/F') + 0,75 B <sub>WL</sub>/F' (Z . T <sub>m</sub>/2 - h <sub>KW</sub> - h <sub>KfO</sub>)<br/>/0,75 . B <sub>WL</sub>/F' . Z + 1</p>
+<p align="left">Pour  B <sub>WL</sub>/F' , il ne sera pas pris de valeur inférieure à 6,6 et</p>
+<p align="left">Pour I - i/2∀ (1 - 1,5 F/F') il ne sera pas pris de valeur inférieure à 0. </p>
+<p align="left">b) KG <sub>zul</sub> =KM - 0,50 [m]. </p>
+<p align="left">La plus petite des valeurs de KG <sub>zul</sub> selon la formule a) ou b) est déterminante.</p>
+<p align="left">Dans ces formules :</p>
+<p align="left">I moment d'inertie transversal de la ligne de flottaison Tm [m<sup>4</sup>] (pour la formule d'approximation, voir le paragraphe 3) ;</p>
+<p align="left">i moment d'inertie transversal de la ligne de flottaison parallèle à la base, à la hauteur </p>
+<p align="left">T <sub>m</sub> +2/3 F' [m<sup>4</sup>]</p>
+<p align="left">∀ déplacement d'eau du bateau à Tm [m<sup>3</sup>] ; </p>
+<p align="left">F' franc-bord idéal F' = H' - Tm [m] ou F' = a . B <sub>WL</sub> / 2 . b [m], la plus petite valeur  étant déterminante ;</p>
+<p align="left">a distance verticale entre l'arête inférieure de l'ouverture immergée en premier lieu en cas d'inclinaison et la ligne de flottaison en position normale du bateau [m] ;</p>
+<p align="left">b distance de cette même ouverture à partir du milieu du bateau [m] ;</p>
+<p align="left">H' hauteur latérale idéale H' = H + q / 0,9 . L . B <sub>WL</sub> [m] ;</p>
+<p align="left">q somme des volumes des roufs, écoutilles, trunks et autres superstructures jusqu'à une hauteur de 1,0 m au-dessus de H ou jusqu'à l'ouverture la plus basse du volume considéré, la plus petite valeur étant déterminante. Des parties de volumes situées dans un secteur de 0,05 L à partir des extrémités du bateau ne sont pas prises en considération [m<sup>3</sup>]. </p>
+<p align="left">3. Formule d'approximation pour I</p>
+<p align="left">Lorsqu'il n'y a pas de plan des courbes, la valeur nécessaire au calcul, visé au paragraphe 2, du moment I d'inertie latéral de la ligne de flottaison ci-dessus peut être obtenue à partir des formules d'approximation suivantes : </p>
+<p align="left">a) bateaux en forme de ponton </p>
+<p align="center">I = B<sup>2</sup>
+<sub>WL</sub> . ∀ / (12,5 - T <sub>m</sub>/H) . T <sub>m</sub> [m<sup>4</sup>].</p>
+<p align="left">b) autres bateaux</p>
+<p align="center">I = B<sup>2</sup>
+<sub>WL</sub> . ∀ / (12,7 - 1,2 . T <sub>m</sub>/H) . T <sub>m</sub> [m<sup>4</sup>].</p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037738393" datesignatexte="2018-11-05" id="LEGIARTI000037746825" naturetexte="ARRETE" nortexte="TRAT1826430A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 5 novembre 2018 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

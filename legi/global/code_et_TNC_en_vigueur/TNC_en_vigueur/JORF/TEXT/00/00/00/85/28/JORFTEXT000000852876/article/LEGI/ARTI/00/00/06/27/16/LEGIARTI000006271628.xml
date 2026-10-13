@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006271628</ID>
+<ANCIEN_ID>ANHARXXXXXX009AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/16/LEGIARTI000006271628.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1965-10-01</DATE_DEBUT>
+<DATE_FIN>1971-09-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000852876" date_publi="1965-06-29" date_signature="1965-06-18" ministere="" nature="DECRET" nor="" num="65-487" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°65-487 du 18 juin 1965" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000852876">Décret n°65-487 du 18 juin 1965 ANT LA CATEGORIE D'INSTRUMENTS DE MESURE : INSTRUMENTS DE PESAGE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°65-487 du 18 juin 1965" debut="1965-06-29" fin="2999-01-01" id_txt="LEGITEXT000006061281">Décret n°65-487 du 18 juin 1965 réglementant la catégorie d'instruments de mesure :  instruments de pesage</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1965-10-01" fin="2999-01-01" id="LEGISCTA000006083314">Titre II : Instruments de pesage à fonctionnement non automatique.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1965-10-01" etat="ABROGE" fin="1971-09-05" id="LEGIARTI000006271628" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le nombre conventionnel d'échelons de vérification et la portée minimale des instruments de pesage gradués sont fixés comme suit pour les instruments dont le nombre d'échelons réels est au plus égal à ce nombre conventionnel :<br/>
+<br/>   1° Précision ordinaire :<br/>
+<br/>   a) Instruments de pesage à équilibre non automatique : 400 échelons de vérification.<br/>
+<br/>   b) Instruments de pesage à équilibre automatique : 100 échelons de vérification.<br/>
+<br/>   La portée minimale est, dans les deux cas, égale à 10 échelons réels.<br/>
+<br/>   2° Précision moyenne :<br/>
+<br/>   a) Instruments de pesage à équilibre non automatique : 1.000 échelons de vérification.<br/>
+<br/>   Toutefois, les instruments de portée maximale inférieure à 100 grammes, sont considérés comme ayant un échelon de vérification de 1 décigramme.<br/>
+<br/>   La portée minimale est égale à 50 échelons réels.<br/>
+<br/>   b) Instruments de pesage à équilibre automatique :<br/>
+<br/>   200 échelons de vérification pour les instruments de portée maximale inférieure à 2 kilogrammes.<br/>
+<br/>   500 échelons de vérification pour les instruments de portée maximale égale ou supérieure à 2 kilogrammes.<br/>
+<br/>   La portée minimale est égale à 50 échelons réels ; toutefois, elle est ramenée à 20 échelons réels pour les instruments de portée maximale inférieure à 30 kilogrammes.<br/>
+<br/>   3° Précision in fine :<br/>
+<br/>   10.000 échelons de vérification pour les instruments de portée maximale supérieure à 500 grammes.<br/>
+<br/>   La portée minimale reste alors fixée à 500 échelons réels.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000852876" datesignatexte="1965-06-18" id="LEGIARTI000006271631" naturetexte="DECRET" nortexte="" num="11" numtexte="65-487" sens="cible" typelien="CITATION">Décret n°65-487 du 18 juin 1965 - art. 11 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000852876" datesignatexte="1965-06-18" id="LEGIARTI000006271623" naturetexte="DECRET" nortexte="" num="6" numtexte="65-487" sens="cible" typelien="CITATION">Décret n°65-487 du 18 juin 1965 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495080" datesignatexte="1971-08-31" id="JORFTEXT000000495080" naturetexte="DECRET" nortexte="" num="" numtexte="71-717" sens="source" typelien="ABROGATION">Décret 71-717 1971-08-31 art. 2 JORF 5 septembre 1971</LIEN>
+<LIEN cidtexte="JORFTEXT000000688264" datesignatexte="1975-12-04" id="LEGIARTI000006271593" naturetexte="DECRET" nortexte="" num="17" numtexte="75-1201" sens="cible" typelien="CITATION">Décret n°75-1201 du 4 décembre 1975 - art. 17 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000861310" datesignatexte="1975-12-11" id="JORFTEXT000000861310" naturetexte="DECRET" nortexte="" num="" numtexte="75-1202" sens="source" typelien="SPEC_APPLI">Décret 75-1202 1975-12-11 art. 7 *dispositions abrogées en tant qu'elles s'appliquent aux instruments de pesage totalisateurs continus sur transporteur à bande*</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 1919-04-02</LIEN>
+</LIENS>
+</ARTICLE>

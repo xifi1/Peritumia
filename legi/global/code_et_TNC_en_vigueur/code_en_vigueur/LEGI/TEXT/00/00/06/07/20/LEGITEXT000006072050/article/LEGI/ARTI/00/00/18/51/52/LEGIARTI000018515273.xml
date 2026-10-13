@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018515273</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/51/52/LEGIARTI000018515273.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R322-14</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-10-27</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128496">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018515576">Titre II : Emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-07-24" fin="2008-05-01" id="LEGISCTA000018515463">Chapitre II : Fonds national de l'emploi.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1989-11-04" fin="2008-05-01" id="LEGISCTA000018515287">Section 3 : Dispositions générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1977-01-09" id="LEGIARTI000006809147" num="R322-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1977-01-09" etat="ABROGE" fin="1983-07-24" id="LEGIARTI000006809148" num="R322-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-07-24" etat="MODIFIE" fin="1989-11-04" id="LEGIARTI000006809149" num="R322-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-11-04" etat="MODIFIE" fin="2006-01-01" id="LEGIARTI000006809150" num="R322-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2006-10-27" id="LEGIARTI000006809151" num="R322-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-10-27" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018515273" num="R322-14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La formation plénière et la commission permanente du Comité supérieur de l'emploi sont convoquées par leur président, sur l'initiative de celui-ci ou à la demande de la majorité de leurs membres.<br/>
+<br/>   Elles peuvent, sur décision de leur président, entendre toute personne extérieure dont l'audition est de nature à éclairer leurs délibérations.<br/>
+<br/>   Le directeur général de l'Agence nationale pour l'emploi et le directeur général de l'Association nationale pour la formation professionnelle des adultes, ou leur représentant, participent à ces instances avec voix consultative.<br/>
+<br/>   Des groupes de travail peuvent être créés pour l'étude de questions particulières.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000275170" datesignatexte="2006-10-25" id="LEGIARTI000006255945" naturetexte="DECRET" nortexte="SOCF0611986D" num="3" numtexte="2006-1307" sens="source" typelien="MODIFICATION">Décret n°2006-1307 du 25 octobre 2006 - art. 3 () JORF 27 octobre 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809135" naturetexte="CODE" nortexte="" num="R322-11" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R322-11 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809142" naturetexte="CODE" nortexte="" num="R322-13" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R322-13 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809118" naturetexte="CODE" nortexte="" num="R322-24" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. R322-24 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809118" naturetexte="CODE" nortexte="" num="R322-24" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. R322-24 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018527273" naturetexte="CODE" nortexte="" num="R5112-10" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R5112-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018527279" naturetexte="CODE" nortexte="" num="R5112-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R5112-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018527277" naturetexte="CODE" nortexte="" num="R5112-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R5112-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018527275" naturetexte="CODE" nortexte="" num="R5112-9" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R5112-9 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret  1970-03-16 ART. 14</LIEN>
+</LIENS>
+</ARTICLE>

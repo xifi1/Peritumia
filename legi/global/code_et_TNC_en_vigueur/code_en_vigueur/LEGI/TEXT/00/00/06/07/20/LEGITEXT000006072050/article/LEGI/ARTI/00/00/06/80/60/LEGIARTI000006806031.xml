@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006806031</ID>
+<ANCIEN_ID>TXXXXXXXXXX0119R0270XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/60/LEGIARTI000006806031.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R119-27</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1978-01-01</DATE_DEBUT>
+<DATE_FIN>1983-06-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2008-05-01" id="LEGISCTA000018506203">Livre Ier : Conventions relatives au travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018506171">Titre Ier : CONTRAT D'APPRENTISSAGE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018506169">Dispositions applicables aux contrats conclus à partir du 1er juillet 1972</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1988-10-13" id="LEGISCTA000006174902">B - Mesures provisoires d'adaptation en matière d'apprentissage</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1983-06-05" id="LEGISCTA000006187499">Section 1 : Des accords provisoires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1983-06-05" id="LEGISCTA000006195140">Section 3 : Dispositions transitoires relatives aux exonérations de la taxe d'apprentissage.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1977-02-05" etat="MODIFIE" fin="1978-01-01" id="LEGIARTI000006806030" num="R119-27" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-01-01" etat="ABROGE" fin="1983-06-05" id="LEGIARTI000006806031" num="R119-27" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Sont admis en exonération de la taxe d'apprentissage et pris en compte pour la détermination de la fraction de taxe prévue à l'article L. 118-3.<br/>
+    a) Les concours financiers versés aux organismes bénéficiant d'un accord de transformation ou d'un avenant d'adaptation ;<br/>
+    c) Les salaires versés aux apprentis inscrits dans lesdits organismes, dans les limites fixées à l'article R. 119-2, a.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Circulaire 1972-10-24</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 72-281 1972-04-12 ART. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000000322078" datesignatexte="1971-07-16" id="JORFTEXT000000322078" naturetexte="LOI" nortexte="" num="" numtexte="71-576" sens="source" typelien="CONCORDANCE">LOI 71-576 1971-07-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000876770" datesignatexte="1983-06-01" id="JORFTEXT000000876770" naturetexte="DECRET" nortexte="" num="" numtexte="83-447" sens="source" typelien="ABROGATION">Décret 83-447 1983-06-01 ART. 15 JORF 5 JUIN 1983</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006645817" naturetexte="CODE" nortexte="" num="L118-3" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L118-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006806007" naturetexte="CODE" nortexte="" num="R119-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R119-2 (M)</LIEN>
+</LIENS>
+</ARTICLE>

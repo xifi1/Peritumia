@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050932089</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/93/20/LEGIARTI000050932089.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043370640" date_publi="2021-04-15" date_signature="2021-04-06" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAH2111000A" num="" num_parution_jo="0089">
+<TITRE_TXT c_titre_court="Arrêté du 6 avril 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043370640">Arrêté du 6 avril 2021 relatif aux modalités de financement mentionnées à l'article L. 162-22-8-2 du code de la sécurité sociale des structures des urgences et des structures mobiles d'urgence et de réanimation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 avril 2021" debut="2021-04-16" fin="2999-01-01" id_txt="LEGITEXT000045040535">Arrêté du 6 avril 2021 relatif aux modalités de financement mentionnées à l'article L. 162-22-8-2 du code de la sécurité sociale des structures des urgences et des structures mobiles d'urgence et de réanimation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-04-13" fin="2999-01-01" id="LEGISCTA000049407118">Annexe 7</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-04-13" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000049407120" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050932089" num="" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>INDICATEUR PART DE L'UHCD DANS LES PASSAGES DES PATIENTS DE 75 ANS ET PLUS SUIVIS D'HOSPITALISATION</p>
+<p>L'indicateur mesure le niveau d'utilisation de l'UHCD pour les patients de 75 ans hospitalisés. Le périmètre de calcul inclut les patients hospitalisés, ainsi que les patients décédés (mode de sortie codé ‘ 6', ‘ 7'ou ‘ 9'). Les patients qui transitent par l'UHCD sont identifiés via la variable ‘ orientation'et la modalité ‘ UHCD ‘.</p>
+<p>Les RPU dont la variable mode de sortie, l'âge et l'orientation sont mal codés sont exclus du périmètre de calcul de l'indicateur.</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible au lien suivant :</p>
+<p>
+ https://www.legifrance.gouv.fr/download/pdf?id=Jo1UJTY9SbF2fbpIwW8qSQhkMGXvloayWa1qxvoKnTc=
+</p>
+<p>Pour les établissements qui sous-déclarent les passages par l'UHCD ou dont la pratique de codage de l'UHCD évolue trop fortement entre 2021 et 2022, l'indicateur est considéré comme non calculable. Les établissements concernés sont exclus de l'incitation financière prévue pour cet indicateur.</p>
+<p>La sous-déclaration de codage de l'UHCD est identifiée en standardisant le résultat observé pour ce même établissement de la manière suivante :</p>
+<p>1. On calcule par diagnostic principal un pourcentage de passage par l'UHCD-sur le même périmètre que l'indicateur mais en enlevant les RPU avec le diagnostic principal non renseigné-au niveau national sur les années 2021,2022 et 2023 ;</p>
+<p>2. On applique ce pourcentage à chaque établissement-sur le même périmètre que l'indicateur mais en enlevant les RPU avec le diagnostic principal non renseigné-et pour chaque diagnostic principal. On obtient ainsi un nombre attendu de patients de 75 ans et plus hospitalisés qui passent par l'UHCD ;</p>
+<p>3. On calcule le ratio entre le nombre attendu de patients de 75 ans et plus qui transitent par l'UHCD et le nombre observé de patients de 75 ans et plus qui transitent par l'UHCD ;</p>
+<p>4. Le seuil de sous-déclaration de l'UHCD est fixé à partir de la distribution de ce ratio par établissement au niveau national ;</p>
+<p>5. Les établissements qui sous-déclarent les passages par l'UHCD sont ceux dont le ratio est supérieur à la valeur du 3e quartile + 1,5 × (écart interquartile).</p>
+<p>De même, les établissements dont le résultat à l'indicateur varie de plus de 50 % entre les 2 années observées sont considérés comme ayant volontairement modifié la pratique de codage sans que cela ne reflète la réalité des prises en charge. Ils sont exclus de l'incitation financière prévue pour cet indicateur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000050871986" datesignatexte="2024-12-20" id="LEGIARTI000050928884" naturetexte="ARRETE" nortexte="TSSH2434582A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 20 décembre 2024 - art.</LIEN>
+</LIENS>
+</ARTICLE>

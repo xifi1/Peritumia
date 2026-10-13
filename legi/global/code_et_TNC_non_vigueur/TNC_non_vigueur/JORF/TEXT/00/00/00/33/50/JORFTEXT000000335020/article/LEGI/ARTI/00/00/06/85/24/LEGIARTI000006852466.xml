@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006852466</ID>
+<ANCIEN_ID>UPHASXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/24/LEGIARTI000006852466.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1975-01-04</DATE_DEBUT>
+<DATE_FIN>1995-05-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000335020" date_publi="1975-01-04" date_signature="1974-12-31" ministere="" nature="DECRET" nor="" num="74-1181" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°74-1181 du 31 décembre 1974" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000335020">Décret n°74-1181 du 31 décembre 1974 RELATIF AUX REJETS D'EFFLUENTS LIQUIDES RADIOACTIFS PROVENANT D'INSTALLATIONS NUCLEAIRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°74-1181 du 31 décembre 1974" debut="1975-01-04" fin="1995-05-06" id_txt="LEGITEXT000006062162">Décret n°74-1181 du 31 décembre 1974 relatif aux rejets d'effluents radioactifs liquides provenant d'installations nucléaires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-01-04" fin="1995-05-06" id="LEGISCTA000006109197">Dispositions générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1975-01-04" etat="ABROGE" fin="1995-05-06" id="LEGIARTI000006852466" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dispositions ci-après fixent les règles applicables à tous rejets, notamment par voie de déversements, écoulements, jets, dépôts directs ou indirects, d'effluents radioactifs liquides provenant des installations nucléaires de base définies à l'article 2 du décret susvisé du 11 décembre 1963 relatif aux installations nucléaires, modifié par le décret du 27 mars 1973, ainsi que des autres installations nucléaires implantées sur le même site.<br/>
+<br/>   Elles ne sont pas applicables aux opérations de transport des effluents radioactifs, qui sont et demeurent soumises à la réglementation du transport des matières dangereuses.<br/>
+<br/>   Le décret susvisé du 23 février 1973 portant application des articles 2 et 6 (1°) de la loi n° 64-1245 du 16 décembre 1964 susvisée n'est applicable aux rejets d'effluents radioactifs que dans les cas expressément prévus par le présent décret.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000490634" datesignatexte="1963-12-11" id="LEGIARTI000006854062" naturetexte="DECRET" nortexte="" num="2" numtexte="63-1228" sens="source" typelien="CITATION">Décret n°63-1228 du 11 décembre 1963 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000509753" datesignatexte="1964-12-16" id="JORFTEXT000000509753" naturetexte="LOI" nortexte="" num="" numtexte="64-1245" sens="source" typelien="CITATION">LOI 64-1245 1964-12-16 ART. 2 ET ART. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000000509753" datesignatexte="1964-12-16" id="LEGIARTI000006846605" naturetexte="LOI" nortexte="" num="2" numtexte="64-1245" sens="source" typelien="TXT_SOURCE">Loi n°64-1245 du 16 décembre 1964 - art. 2 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000509753" datesignatexte="1964-12-16" id="LEGIARTI000006846611" naturetexte="LOI" nortexte="" num="6" numtexte="64-1245" sens="source" typelien="TXT_SOURCE">Loi n°64-1245 du 16 décembre 1964 - art. 6 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000509753" datesignatexte="1964-12-16" id="LEGIARTI000006846613" naturetexte="LOI" nortexte="" num="9" numtexte="64-1245" sens="source" typelien="TXT_SOURCE">Loi n°64-1245 du 16 décembre 1964 - art. 9 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000306076" datesignatexte="1973-02-23" id="JORFTEXT000000306076" naturetexte="DECRET" nortexte="" num="" numtexte="73-218" sens="source" typelien="CITATION">Décret 73-218 1973-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000335020" datesignatexte="1974-12-31" id="LEGIARTI000006852467" naturetexte="DECRET" nortexte="" num="3" numtexte="74-1181" sens="cible" typelien="CITATION">Décret n°74-1181 du 31 décembre 1974 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000189281" datesignatexte="1995-05-04" id="LEGIARTI000006851399" naturetexte="DECRET" nortexte="INDF9500356D" num="23" numtexte="95-540" sens="source" typelien="ABROGATION">Décret n°95-540 du 4 mai 1995 - art. 23 (V) JORF 6 mai 1994</LIEN>
+<LIEN cidtexte="LEGITEXT000006074286" datesignatexte="1973-03-27" id="LEGITEXT000006074286" naturetexte="DECRET" nortexte="" num="" numtexte="73-405" sens="source" typelien="CITATION">Décret 73-405 1973-03-27</LIEN>
+</LIENS>
+</ARTICLE>

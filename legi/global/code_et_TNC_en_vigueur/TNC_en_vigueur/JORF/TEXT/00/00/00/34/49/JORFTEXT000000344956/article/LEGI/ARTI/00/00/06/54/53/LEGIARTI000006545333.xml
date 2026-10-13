@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006545333</ID>
+<ANCIEN_ID>PQIFVXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/54/53/LEGIARTI000006545333.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1992-06-07</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000344956" date_publi="1992-06-07" date_signature="1992-04-29" ministere="MINISTERE DU LOGEMENT DES TRANSPORTS ET DE LA MER" nature="ARRETE" nor="INDI9200233A" num="" num_parution_jo="0132">
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 1992" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000344956">Arrêté du 29 avril 1992    relatif à la terminologie des composants électroniques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 1992" debut="1992-06-07" fin="2999-01-01" id_txt="LEGITEXT000006079205">Arrêté du 29 avril 1992 relatif à la terminologie des composants électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1992-06-07" fin="2999-01-01" id="LEGISCTA000006096619">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1992-06-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006545333" num="ANNEXE II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Index des termes étrangers remplacés<br/>
+<br/>
+ TERMES ET SIGLES angloaméricains à remplacer<br/>
+ ÉQUIVALENTS FRANçAIS<br/>
+<br/>
+<br/>
+<br/>
+ analogue simulator.<br/>
+ simulateur analogique.<br/>
+<br/>
+<br/>
+ ASIC (Application Specific Integrated Circuit).<br/>
+ circuit intégré spécifique.<br/>
+<br/>
+<br/>
+ assembly.<br/>
+ assemblage, montage.<br/>
+<br/>
+<br/>
+ bench tester.<br/>
+ vérificateur de prototype, testeur de prototype.<br/>
+<br/>
+<br/>
+ built-in self test.<br/>
+ test intégré.<br/>
+<br/>
+<br/>
+ cell.<br/>
+ cellule.<br/>
+<br/>
+<br/>
+ cell array, gate array.<br/>
+ circuit intégré prédiffusé, prédiffusé.<br/>
+<br/>
+<br/>
+ cell based circuit, cell based, standard cell.<br/>
+ circuit intégré précaractérisé, précaractérisé.<br/>
+<br/>
+<br/>
+ cell library.<br/>
+ bibliothèque de cellules.<br/>
+<br/>
+<br/>
+ characterization.<br/>
+ caractérisation.<br/>
+<br/>
+<br/>
+ compilable cell.<br/>
+ cellule compilable.<br/>
+<br/>
+<br/>
+ design.<br/>
+ conception.<br/>
+<br/>
+<br/>
+ design centre.<br/>
+ centre de conception.<br/>
+<br/>
+<br/>
+ design for testability (DFT).<br/>
+ testabilisation, conception en vue du test.<br/>
+<br/>
+<br/>
+ design house.<br/>
+ société de conception.<br/>
+<br/>
+<br/>
+ design rule checking (DRC).<br/>
+ vérification des règles de dessin, V.R.D.<br/>
+<br/>
+<br/>
+ diffusion.<br/>
+ diffusion.<br/>
+<br/>
+<br/>
+ direct writing.<br/>
+ écriture directe.<br/>
+<br/>
+<br/>
+ DRC/ERC.<br/>
+ vérification des règles de conception, V.R.C.<br/>
+<br/>
+<br/>
+ dynamic test.<br/>
+ test dynamique.<br/>
+<br/>
+<br/>
+ electrical rule checking (ERC).<br/>
+ vérification des règles d'interconnexion.<br/>
+<br/>
+<br/>
+ electronic computer aided design (ECAD).<br/>
+ CAO électronique, CAOE.<br/>
+<br/>
+<br/>
+ epitaxy.<br/>
+ épitaxie.<br/>
+<br/>
+<br/>
+ erasable programmable logic device (EPLD).<br/>
+ circuit logique programmable effaçable.<br/>
+<br/>
+<br/>
+ etching.<br/>
+gravure.<br/>
+<br/>
+<br/>
+ field programmable gate array (FPGA).<br/>
+ prédiffusé programmable.<br/>
+<br/>
+<br/>
+ floorplan.<br/>
+ plan de masse.<br/>
+<br/>
+<br/>
+ full custom circuit.<br/>
+ circuit intégré à la demande.<br/>
+<br/>
+<br/>
+ functional test.<br/>
+ test fonctionnel.<br/>
+<br/>
+<br/>
+ gate.<br/>
+ porte.<br/>
+<br/>
+<br/>
+ gate array.<br/>
+ réseau prédiffusé, réseau de portes.<br/>
+<br/>
+<br/>
+ layout.<br/>
+ topologie.<br/>
+<br/>
+<br/>
+ layout versus schematic (LVS).<br/>
+ logiciel de vérification de schéma, L.V.S.<br/>
+<br/>
+<br/>
+ logic simulator.<br/>
+ simulateur logique.<br/>
+<br/>
+<br/>
+ mask.<br/>
+ masque.<br/>
+<br/>
+<br/>
+ mask pattern generator.<br/>
+ générateur de dessin de masques, G.D.M.<br/>
+<br/>
+<br/>
+ megacell.<br/>
+ mégacellule.<br/>
+<br/>
+<br/>
+ metallization.<br/>
+ métallisation.<br/>
+<br/>
+<br/>
+ netlist.<br/>
+ liste d'interconnexions.<br/>
+<br/>
+<br/>
+ node.<br/>
+ noeud.<br/>
+<br/>
+<br/>
+ packaging, encapsulation.<br/>
+ encapsulation, mise en boitier.<br/>
+<br/>
+<br/>
+ pattern.<br/>
+ motif.<br/>
+<br/>
+<br/>
+ personalization.<br/>
+ personnalisation.<br/>
+<br/>
+<br/>
+ placement.<br/>
+ placement.<br/>
+<br/>
+<br/>
+ programmable logic device (PLD), programmable logic array (PLA).<br/>
+ réseau logique programmable.<br/>
+<br/>
+<br/>
+ router.<br/>
+ routeur.<br/>
+<br/>
+<br/>
+ routing.<br/>
+ routage.<br/>
+<br/>
+<br/>
+ schematic capture.<br/>
+ saisie de schéma, saisie graphique.<br/>
+<br/>
+<br/>
+ sea of gates.<br/>
+ mer de portes, mer de silicium.<br/>
+<br/>
+<br/>
+ semi-custom circuit.<br/>
+ circuit intégré semi-personnalisé, semi-personnalisé.<br/>
+<br/>
+<br/>
+ silicon compiler.<br/>
+ compilateur de silicium.<br/>
+<br/>
+<br/>
+ silicon founder.<br/>
+fondeur de silicium.<br/>
+<br/>
+<br/>
+ silicon foundry.<br/>
+ fonderie de silicium.<br/>
+<br/>
+<br/>
+ simulation.<br/>
+ simulation.<br/>
+<br/>
+<br/>
+ static test.<br/>
+ test statique.<br/>
+<br/>
+<br/>
+ stimulus.<br/>
+ stimulus.<br/>
+<br/>
+<br/>
+ structural test.<br/>
+ test structurel.<br/>
+<br/>
+<br/>
+ substrate.<br/>
+ substrat.<br/>
+<br/>
+<br/>
+ test pattern.<br/>
+ séquence de test.<br/>
+<br/>
+<br/>
+ test pattern generation (TPG).<br/>
+ génération de vecteurs de test, G.V.T.<br/>
+<br/>
+<br/>
+ test postprocessor.<br/>
+ post-processeur de test, traducteur de test.<br/>
+<br/>
+<br/>
+ test vector.<br/>
+ vecteur de test.<br/>
+<br/>
+<br/>
+ testability.<br/>
+ testabilité.<br/>
+<br/>
+<br/>
+ tester.<br/>
+ testeur.<br/>
+<br/>
+<br/>
+ user specific integrated circuit (USIC), customer specific IC.<br/>
+ circuit intégré client, circuit client.<br/>
+<br/>
+<br/>
+<br/>
+ A N N E X E   I I I<br/>
+ Index des termes et impropriétés à éviter<br/>
+<br/>
+<br/>
+<br/>
+ FORME  IMPROPRE<br/>
+ FORME  RETENUE<br/>
+<br/>
+<br/>
+<br/>
+ circuit full custom.<br/>
+ circuit intégré à la demande, circuit à la demande.<br/>
+<br/>
+<br/>
+ circuit semi-custom.<br/>
+ circuit intégré semi-personnalisé, circuit semi-personnalisé, semi-personnalisé.<br/>
+<br/>
+<br/>
+ pattern de test.<br/>
+ séquence de test.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

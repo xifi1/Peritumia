@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006278346</ID>
+<ANCIEN_ID>ANIGZXXXXXX015AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/83/LEGIARTI000006278346.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-02-08</DATE_DEBUT>
+<DATE_FIN>2006-05-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000683116" date_publi="1987-02-08" date_signature="1987-01-06" ministere="" nature="ARRETE" nor="INDD8700024A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000683116">Arrêté du 6 janvier 1987 RELATIF A LA CONSTRUCTION ET A L'APPROBATION DE TYPES DE COMPTEURS D'ENERGIE ELECTRIQUE FONDES SUR UN PRINCIPE ELECTRONIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 janvier 1987" debut="1987-02-08" fin="2006-05-24" id_txt="LEGITEXT000006057272">Arrêté du 6 janvier 1987 relatif à la construction et à l'approbation de types de compteurs d'énergie électrique fondés sur un principe électronique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-02-08" etat="ABROGE" fin="2006-05-24" id="LEGIARTI000006278346" num="15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   NOTA : L'abrogation a lieu sans préjudice de l'article 22 et, le cas échéant, du dernier alinéa de l'article 20 du décret n° 2006-447 du 12 avril 2006.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les essais d'exactitude comprennent le tracé des courbes d'erreurs suivantes (Vn = tension de référence) donnant l'erreur relative sur la mesure de l'énergie en fonction de l'intensité du courant :<br/>
+<br/>   Courbes, tension, fréquence HZ, facteur de puissance :<br/>
+<br/>   Q 1 : Vn           50         1.<br/>
+<br/>   Q 2 : Vn           50         0,5 (inductif).<br/>
+<br/>   R 1 : 0,8 Vn       50         1.<br/>
+<br/>   R 2 : 0,8 Vn       50         0,5 (inductif).<br/>
+<br/>   S 1 : 1,2 Vn       50         1.<br/>
+<br/>   S 2 : 1,2 Vn       50         0,5 (inductif).<br/>
+<br/>   T 1 : Vn           47,5       1.<br/>
+<br/>   T 2 : Vn           47,5       0,5 (inductif).<br/>
+<br/>   Ces courbes sont tracées sans interruption des mesures, pour des courants croissants puis décroissants, entre 1/50 du courant de base et le courant limite défini comme le courant pour lequel la courbe Q1 atteint la valeur de plus ou moins 3 %.<br/>
+<br/>   Lorsque la courbe Q1 n'atteint pas cette valeur, le courant limite est fixé conventionnellement à 1,5 fois le courant maximal.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2006-04-28 art. 17 JORF 24 mai 2006</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Décret 1935-12-28 art. 1</LIEN>
+</LIENS>
+</ARTICLE>

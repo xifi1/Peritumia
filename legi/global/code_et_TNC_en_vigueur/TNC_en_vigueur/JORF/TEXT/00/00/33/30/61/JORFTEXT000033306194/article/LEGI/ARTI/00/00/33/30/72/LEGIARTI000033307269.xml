@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033307269</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/30/72/LEGIARTI000033307269.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-10-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033306194" date_publi="2016-10-26" date_signature="2016-10-10" ministere="Ministère du logement et de l'habitat durable" nature="ARRETE" nor="LHAL1626110A" num="" num_parution_jo="0250">
+<TITRE_TXT c_titre_court="Arrêté du 10 octobre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033306194">Arrêté du 10 octobre 2016 relatif au traitement de données à caractère personnel intitulé « registre national d'immatriculation des syndicats de copropriétaires » pris en application des articles R. 711-1 à R. 711-21 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 octobre 2016" debut="2016-10-27" fin="2999-01-01" id_txt="LEGITEXT000033307228">Arrêté du 10 octobre 2016 relatif au traitement de données à caractère personnel intitulé « registre national d'immatriculation des syndicats de copropriétaires » pris en application des articles R. 711-1 à R. 711-21 du code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-10-27" fin="2999-01-01" id="LEGISCTA000033307248">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-10-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033307269" num="Annexe 3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033306247" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE 3</p>
+<p>
+<br/>1° Définition des informations devant être fournies par le représentant légal lors de l'immatriculation initiale ou lorsqu'il n'a pas été déclaré par son prédécesseur :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>INTITULÉ DE LA DONNÉE</th>
+<th>
+<br/>DÉFINITION</th>
+<th>
+<br/>FORMAT</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Nature du rattachement demandé</td>
+<td align="center" valign="middle">
+<br/>Le télédéclarant agit-il dans le cadre d'une mission d'administration provisoire ?</td>
+<td align="center" valign="middle">
+<br/>Choix entre oui et non</td>
+</tr>
+<tr>
+<td align="justify" rowspan="3" valign="middle">
+<br/>Données relatives à la pièce justificative mentionnée au II de l'article 4</td>
+<td align="center" valign="middle">
+<br/>Choix du type de la pièce justificative mentionnée à l'article 4</td>
+<td align="center" valign="middle">
+<br/>Choix entre le contrat ou le(s) procès-verbal (aux) ou l'ordonnance</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Nom de la pièce justificative<br/>(à l'initiative du télédéclarant)</td>
+<td align="center" valign="middle">
+<br/>255 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Format de la pièce justificative mentionnée à l'article 4</td>
+<td align="center" valign="middle">
+<br/>Fichier au format PDF, dont la taille ne doit pas excéder 5 mégaoctets</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de début du mandat en cours pour un syndic ou de la mission en cours pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de début de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de début de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de fin du mandat en cours pour un syndic ou de la mission en cours pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de fin de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de fin de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>2° Définition des informations devant être fournies par un syndic ou un administrateur provisoire renouvelant son mandat ou sa mission :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>INTITULÉ DE LA DONNÉE</th>
+<th>
+<br/>DÉFINITION</th>
+<th>
+<br/>FORMAT</th>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de début du mandat renouvelé pour un syndic ou de la mission prolongée pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de début de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de début de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de fin du mandat renouvelé pour un syndic ou de la mission prolongée pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de fin de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de fin de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>3° Définition des informations devant être fournies par un syndic ou un administrateur provisoire déclarant son successeur :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>INTITULÉ DE LA DONNÉE</th>
+<th>
+<br/>DÉFINITION</th>
+<th>
+<br/>FORMAT</th>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de fin du mandat ou de la mission en cours du représentant légal déclarant son successeur</td>
+<td align="center" valign="middle">
+<br/>Date de fin de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de fin de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Nature du rattachement du prochain représentant légal</td>
+<td align="center" valign="middle">
+<br/>Le télédéclarant agit-il dans le cadre d'une mission d'administration provisoire ?</td>
+<td align="center" valign="middle">
+<br/>Choix entre oui ou non</td>
+</tr>
+<tr>
+<td align="justify" rowspan="3" valign="middle">
+<br/>Informations concernant le successeur</td>
+<td align="center" valign="middle">
+<br/>Le représentant légal est-il un syndic bénévole ou un télédéclarant professionnel mentionné au 1° de l'annexe 1 ?</td>
+<td align="justify" valign="middle">
+<br/>Choix entre syndic bénévole ou télédéclarant professionnel</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Pour un télédéclarant professionnel : la raison sociale, et les civilité, nom et prénom du représentant légal de la société ou du dirigeant de l'établissement<br/>Pour un syndic bénévole, ses civilité, nom et prénom</td>
+<td align="center" valign="middle">
+<br/>Les formats sont indiqués à l'annexe 1</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Une adresse obligatoire (celle de l'établissement pour une personne morale) :<br/>- l'adresse électronique,<br/>- ou à défaut l'adresse postale.</td>
+<td align="center" valign="middle">
+<br/>Les formats sont indiqués à l'annexe 1</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>4° Définition des informations devant être fournies par un syndic ou un administrateur provisoire confirmant le rattachement du dossier d'immatriculation d'une copropriété à son compte de télédéclarant suite à la déclaration réalisée par son prédécesseur, sauf si ce dernier est le syndic provisoire de la copropriété :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>INTITULÉ DE LA DONNÉE</th>
+<th>
+<br/>DÉFINITION</th>
+<th>
+<br/>FORMAT</th>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de fin du mandat en cours pour un syndic ou de la mission en cours pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de fin de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de fin de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de début du mandat en cours pour un syndic ou de la mission en cours pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de début de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de début de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Nature du rattachement du prochain représentant légal</td>
+<td align="center" valign="middle">
+<br/>Il s'agit soit d'un mandat de syndic, soit d'une mission d'administration provisoire</td>
+<td align="justify" valign="middle">
+<br/>Choix entre mandat de syndic ou mission d'administration provisoire</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>5° Définition des informations devant être fournies par le premier représentant légal de la copropriété suite à la déclaration par le syndic provisoire ou à sa désignation par le notaire lors d'une immatriculation d'office :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>INTITULÉ DE LA DONNÉE</th>
+<th>
+<br/>DÉFINITION</th>
+<th>
+<br/>FORMAT</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Nature du rattachement demandé</td>
+<td align="center" valign="middle">
+<br/>Le télédéclarant agit-il dans le cadre d'une mission d'administration provisoire ?</td>
+<td align="center" valign="middle">
+<br/>Choix entre oui ou non</td>
+</tr>
+<tr>
+<td align="justify" rowspan="3" valign="middle">
+<br/>Données relatives à la pièce justificative mentionnée au II de l'article 4</td>
+<td align="center" valign="middle">
+<br/>Choix du type de la pièce justificative mentionnée à l'article 4</td>
+<td align="justify" valign="middle">
+<br/>Choix entre le contrat ou le(s) procès-verbal (aux) ou l'ordonnance</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Nom de la pièce justificative<br/>(à l'initiative du télédéclarant)</td>
+<td align="justify" valign="middle">
+<br/>255 caractères alphanumériques maximum</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Format de la pièce justificative mentionnée à l'article 4</td>
+<td align="justify" valign="middle">
+<br/>Fichier au format PDF, dont la taille ne doit pas excéder 5 mégaoctets</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de début du mandat en cours pour un syndic ou de la mission en cours pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de début de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de début de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>Date de fin du mandat en cours pour un syndic ou de la mission en cours pour un administrateur provisoire</td>
+<td align="center" valign="middle">
+<br/>Date de fin de mandat mentionnée sur le contrat de syndic ou à défaut sur le procès-verbal de l'assemblée générale ayant approuvé le mandat du syndic<br/>ou<br/>Date de fin de la mission mentionnée sur l'ordonnance de nomination signée par le juge en application de l'article 29-1 de la loi du 10 juillet 1965 ou de l'article 47 du décret du 17 mars 1967 susvisés</td>
+<td align="center" valign="middle">
+<br/>Format de date<br/>JJ/MM/AAAA</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

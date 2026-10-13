@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049235436</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/23/54/LEGIARTI000049235436.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1700</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1950-04-30</DATE_DEBUT>
+<DATE_FIN>1954-10-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006084265">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1969-12-27" fin="2999-01-01" id="LEGISCTA000006114517">Chapitre premier : Paiement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006133932">Section III : Contributions indirectes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1950-04-30" etat="MODIFIE" fin="1954-10-19" id="LEGIARTI000049235436" num="1700" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1954-10-19" etat="MODIFIE" fin="1979-07-01" id="LEGIARTI000049493879" num="1700" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="2025-01-01" id="LEGIARTI000006313635" num="1700" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le mode de perception, par voie d’exercice ou par abonnement, des établissements assujettis à l’impôt établi par les articles 1559 et 1561 du présent code est déterminé par voie d’arrêtés ministériels.</p>
+<p>En cas de contestation pour la fixation du montant des abonnements prévus au paragraphe précédent, le conseil de préfecture est appelé à statuer, sauf recours au conseil d’Etat.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000496040" datesignatexte="1950-04-06" id="LEGIARTI000047498856" naturetexte="DECRET" nortexte="" num="Annexe" numtexte="50-478" sens="source" typelien="CREATION">Décret n° 50-478 du 6 avril 1950 - art. Annexe</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000006301681" naturetexte="CODE" nortexte="" num="152" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 4, CGIAN4. - art. 152 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000039278599" naturetexte="CODE" nortexte="" num="L199" numtexte="" sens="cible" typelien="CITATION">Livre des procédures fiscales - art. L199 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

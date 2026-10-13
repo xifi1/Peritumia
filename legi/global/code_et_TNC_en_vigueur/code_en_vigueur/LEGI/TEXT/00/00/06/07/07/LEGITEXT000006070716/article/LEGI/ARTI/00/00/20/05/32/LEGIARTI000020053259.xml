@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020053259</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/05/32/LEGIARTI000020053259.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1512</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2009-01-01</DATE_DEBUT>
+<DATE_FIN>2011-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-10-21" fin="2999-01-01" id="LEGISCTA000006089136">Livre VI : Dispositions relatives à l'outre-mer.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-10-21" fin="2999-01-01" id="LEGISCTA000006117276">Titre II : Dispositions applicables aux îles Wallis et Futuna.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-10-21" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000006412728" num="1512" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2011-05-01" id="LEGIARTI000020053259" num="1512" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-05-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023450563" num="1512" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le présent code est applicable aux îles Wallis et Futuna, à l'exception des dispositions des titres IV et V du livre II, du chapitre IV du titre II du livre III et de la section II bis du chapitre IX du titre Ier du livre III, dans les conditions définies au présent livre.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020017199" datesignatexte="2008-12-30" id="LEGIARTI000020049618" naturetexte="DECRET" nortexte="JUSF0823972D" num="6" numtexte="2008-1486" sens="cible" typelien="MODIFIE">Décret n°2008-1486
+ du 30 décembre 2008 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000023417517" datesignatexte="2011-01-13" id="LEGIARTI000023419082" naturetexte="DECRET" nortexte="JUSC1025421D" num="1" numtexte="2011-48" sens="cible" typelien="TRANSFERE">Décret n°2011-48 du 13 janvier 2011 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000023419400" naturetexte="CODE" nortexte="" num="1575" numtexte="" sens="cible" typelien="CONCORDANCE">Code de procédure civile - art. 1575 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000042597478" naturetexte="CODE" nortexte="" num="1575" numtexte="" sens="source" typelien="CONCORDE">Code de procédure civile - art. 1575 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

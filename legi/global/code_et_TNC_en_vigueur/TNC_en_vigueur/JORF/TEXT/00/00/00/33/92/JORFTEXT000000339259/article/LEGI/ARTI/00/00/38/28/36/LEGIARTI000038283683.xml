@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038283683</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/28/36/LEGIARTI000038283683.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2025-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000339259" date_publi="1958-12-23" date_signature="1958-12-22" ministere="" nature="ORDONNANCE" nor="" num="58-1270" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n° 58-1270 du 22 décembre 1958" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000339259">Ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 58-1270 du 22 décembre 1958" debut="1958-12-23" fin="2999-01-01" id_txt="LEGITEXT000006069212">Ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-23" fin="2999-01-01" id="LEGISCTA000006091591">Chapitre I : Dispositions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1958-12-23" etat="MODIFIE" fin="1992-02-29" id="LEGIARTI000006451681" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1992-02-29" etat="PERIME" fin="2002-01-01" id="LEGIARTI000006451682" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2016-08-12" id="LEGIARTI000006451683" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-08-12" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000033041034" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2020-01-01" etat="ABROGE_DIFF" fin="2025-12-31" id="LEGIARTI000038283683" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2025-12-31" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000048434796" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La hiérarchie du corps judiciaire comprend deux grades. L'accès du second au premier grade est subordonné à l'inscription à un tableau d'avancement.</p>
+<p>Nul magistrat ne peut être promu au premier grade dans la juridiction où il est affecté depuis plus de sept années, à l'exception de la Cour de cassation.</p>
+<p>A l'intérieur de chaque grade sont établis des échelons d'ancienneté.</p>
+<p>Les fonctions exercées par les magistrats de chaque grade sont définies par un décret en Conseil d'Etat.</p>
+<p>Nul magistrat ne peut être nommé dans un emploi correspondant aux fonctions de président de tribunal judiciaire ou de tribunal de première instance et à celles de procureur de la République dans la juridiction où il est affecté. Toutefois, cette disposition n'est pas applicable au magistrat qui remplit l'une de ces fonctions lorsque l'emploi correspondant est élevé au niveau hiérarchique supérieur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339259" datesignatexte="1958-12-22" id="LEGIARTI000006451785" naturetexte="ORDONNANCE" nortexte="" num="28" numtexte="58-1270" sens="cible" typelien="CITATION">Ordonnance n°58-1270 du 22 décembre 1958 - art. 28 (P)</LIEN>
+<LIEN cidtexte="JORFTEXT000000339259" datesignatexte="1958-12-22" id="LEGIARTI000006451972" naturetexte="ORDONNANCE" nortexte="" num="80" numtexte="58-1270" sens="cible" typelien="CITATION">Ordonnance n°58-1270 du 22 décembre 1958 - art. 80 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000038261612" datesignatexte="2019-03-23" id="LEGIARTI000038263143" naturetexte="LOI" nortexte="JUSB1807186L" num="8" numtexte="2019-221" sens="cible" typelien="MODIFIE">LOI n°2019-221 du 23 mars 2019 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000038435890" datesignatexte="2019-04-30" id="LEGIARTI000038436655" naturetexte="DECRET" nortexte="JUSB1903568D" num="1" numtexte="2019-399" sens="cible" typelien="CITATION">Décret n°2019-399 du 30 avril 2019 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

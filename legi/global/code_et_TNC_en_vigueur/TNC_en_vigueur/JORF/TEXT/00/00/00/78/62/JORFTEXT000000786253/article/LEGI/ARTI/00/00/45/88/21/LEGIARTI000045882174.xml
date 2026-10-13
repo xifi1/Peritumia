@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045882174</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/88/21/LEGIARTI000045882174.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2022-06-09</DATE_DEBUT>
+<DATE_FIN>2025-02-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000786253" date_publi="2003-07-19" date_signature="2003-07-18" ministere="MINISTERE DE LA SANTE, DE LA FAMILLE ET DES PERSONNES HANDICAPEES" nature="DECRET" nor="SANH0322153D" num="2003-655" num_parution_jo="0165">
+<TITRE_TXT c_titre_court="Décret n°2003-655 du 18 juillet 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000786253">Décret n° 2003-655 du 18 juillet 2003 relatif aux commissions administratives paritaires locales et départementales de la fonction publique hospitalière</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2003-655 du 18 juillet 2003" debut="2003-07-19" fin="2025-02-01" id_txt="LEGITEXT000005634787">Décret n°2003-655 du 18 juillet 2003 relatif aux commissions administratives paritaires locales et départementales de la fonction publique hospitalière</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-07-19" fin="2025-02-01" id="LEGISCTA000006105389">TITRE II : COMPOSITION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-07-19" fin="2025-02-01" id="LEGISCTA000006126436">Chapitre II : Désignation des représentants de l'administration.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-07-19" etat="MODIFIE" fin="2017-07-30" id="LEGIARTI000006725705" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-07-30" etat="MODIFIE" fin="2022-06-09" id="LEGIARTI000035341422" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2022-06-09" etat="ABROGE_DIFF" fin="2025-02-01" id="LEGIARTI000045882174" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les représentants titulaires de l'administration au sein des commissions administratives paritaires locales sont désignés : </p>
+<p>a) Pour la moitié des sièges à pourvoir, parmi les membres de l'assemblée délibérante, à l'exception de ceux qui y représentent le personnel ; le président de cette assemblée ou son représentant est membre de droit ; </p>
+<p>b) Pour le reste des sièges à pourvoir, parmi les agents titulaires de catégorie A de l'établissement et, au cas où le nombre de ces agents est insuffisant, parmi les agents titulaires de la même catégorie de l'un des établissements mentionnés à l'article L. 5 du code général de la fonction publique, exerçant leurs fonctions dans le département, après accord des assemblées délibérantes de ces établissements. </p>
+<p>Toutefois, le directeur de l'établissement, ou, le cas échéant, l'autorité distincte de celui-ci investie du pouvoir de nomination, ne peut être désigné en qualité de représentant de l'administration. </p>
+<p>Les représentants suppléants sont désignés dans les mêmes conditions. </p>
+<p>Pour la désignation de ses représentants, l'administration respecte la proportion de 40 % fixée à l'article L. 262-2 du même code. Cette proportion est calculée sur l'ensemble des membres représentant l'administration, titulaires et suppléants.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000044421422" naturetexte="CODE" nortexte="" num="L262-2" numtexte="" sens="source" typelien="CITATION">Code général de la fonction publique - art. L262-2</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000044420589" naturetexte="CODE" nortexte="" num="L5" numtexte="" sens="source" typelien="CITATION">Code général de la fonction publique - art. L5</LIEN>
+<LIEN cidtexte="JORFTEXT000045873388" datesignatexte="2022-06-07" id="LEGIARTI000045875238" naturetexte="DECRET" nortexte="SPRH2208144D" num="18" numtexte="2022-857" sens="cible" typelien="MODIFIE">Décret n°2022-857 du 7 juin 2022 - art. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000050510977" datesignatexte="2024-11-06" id="LEGIARTI000050525114" naturetexte="DECRET" nortexte="TFPF2409103D" num="29" numtexte="2024-1038" sens="cible" typelien="ABROGE">Décret n°2024-1038 du 6 novembre 2024 - art. 29</LIEN>
+</LIENS>
+</ARTICLE>

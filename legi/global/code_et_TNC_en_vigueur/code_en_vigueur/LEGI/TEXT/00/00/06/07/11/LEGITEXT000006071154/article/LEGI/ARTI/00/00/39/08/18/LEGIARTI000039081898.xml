@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039081898</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/08/18/LEGIARTI000039081898.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A53-4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-09-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095533">Partie Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-26" fin="2999-01-01" id="LEGISCTA000024251091">Livre V bis : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-26" fin="2019-09-13" id="LEGISCTA000024251093">Chapitre unique : Dispositions relatives à la signature électronique, la signature numérique et l'archivage&#13;
+&#13;
+&#13;
+</TITRE_TM>
+<TITRE_TM debut="2019-09-13" fin="2021-08-01" id="LEGISCTA000039081926">Chapitre unique : Dispositions relatives à la procédure numérique</TITRE_TM>
+<TITRE_TM debut="2021-08-01" fin="2999-01-01" id="LEGISCTA000043894445">Chapitre Ier : Dispositions relatives à la procédure numérique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-26" fin="2999-01-01" id="LEGISCTA000024251095">Section 1 : Dispositions relatives à la signature électronique&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-26" etat="MODIFIE" fin="2019-09-13" id="LEGIARTI000024251101" num="A53-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-09-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039081898" num="A53-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le dispositif technique mentionné à l'article D. 589-4 permet de recueillir la signature manuscrite de toute personne, y compris de celle concourant à la procédure au sens de l'article 11, afin d'en faire une image numérique intégrée au corps de l'un des actes mentionnés au premier alinéa du I de l'article 801-1. <br/>
+<br/>Le recueil sous forme numérique d'une ou plusieurs signatures manuscrites se fait sous le contrôle de la personne chargée d'apposer sa signature électronique sur l'acte, conformément au deuxième alinéa de l'article D. 589-4. <br/>
+<br/>L'identité de celui qui procède à une signature manuscrite recueillie sous forme numérique est obligatoirement mentionnée dans l'acte. Le cas échéant, il est mentionné si cette identité est présumée ou inconnue. <br/>
+<br/>Après l'apposition de la signature électronique, l'ensemble des éléments que l'acte contient, dont les signatures manuscrites recueillies sous forme numérique, ne peut être altéré. <br/>
+<br/>Lorsque, pour la tenue de l'acte, il est recouru à des moyens de télécommunication audiovisuelle en application de l'article 706-71, le recueil sous forme numérique de la signature manuscrite peut se faire avec l'assistance d'une personne, non partie à la procédure, présente aux côtés du signataire. <br/>
+<br/>Les dispositions du présent article ne sont pas applicables aux signatures manuscrites recueillies sous forme numérique par l'appareil mentionné à l'article R. 49-1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000039079290" datesignatexte="2019-09-06" id="LEGIARTI000039081530" naturetexte="ARRETE" nortexte="JUSD1922014A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 6 septembre 2019 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006574845" naturetexte="CODE" nortexte="" num="11" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577767" naturetexte="CODE" nortexte="" num="706-71" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 706-71</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000020619637" naturetexte="CODE" nortexte="" num="801-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 801-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000024251105" naturetexte="CODE" nortexte="" num="A53-5" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. A53-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000038552679" naturetexte="CODE" nortexte="" num="D589-4" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D589-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517399" naturetexte="CODE" nortexte="" num="R49-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R49-1</LIEN>
+</LIENS>
+</ARTICLE>

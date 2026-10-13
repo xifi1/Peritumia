@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022417463</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/41/74/LEGIARTI000022417463.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-05-08</DATE_DEBUT>
+<DATE_FIN>2016-08-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020060242" date_publi="2009-01-10" date_signature="2009-01-09" ministere="Ministère de l'agriculture et de la pêche" nature="ARRETE" nor="AGRE0828794A" num="" num_parution_jo="0008">
+<TITRE_TXT c_titre_court="Arrêté du 9 janvier 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020060242">Arrêté du 9 janvier 2009 relatif au plan de professionnalisation personnalisé prévu à l'article D. 343-4 du code rural</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 janvier 2009" debut="2010-05-08" fin="2016-08-24" id_txt="LEGITEXT000022417550">Arrêté du 9 janvier 2009 relatif au plan de professionnalisation personnalisé prévu à l'article D. 343-4 du code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 janvier 2009" debut="2009-01-15" fin="2010-05-08" id_txt="LEGITEXT000020095183">Arrêté du 9 janvier 2009 relatif au plan de professionnalisation personnalisé prévu à l'article D. 343-4 du code rural</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-15" etat="MODIFIE" fin="2010-05-08" id="LEGIARTI000020095187" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-05-08" etat="ABROGE" fin="2016-08-24" id="LEGIARTI000022417463" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020060246" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le plan de professionnalisation personnalisé peut imposer au candidat aux aides à l'installation : <br/>― des stages d'application en exploitation agricole en France ou à l'étranger, d'une durée comprise entre un et six mois ; <br/>― des stages en entreprise autres qu'en exploitation agricole d'une durée comprise entre une semaine et trois mois ; <br/>― des actions de formation continue au sens de l'article L. 6313-1 du code du travail, individuelles ou collectives, en présence d'un formateur ou dans le cadre de formation à distance, pouvant comporter des périodes en centre et des périodes en entreprise ; <br/>― des actions de tutorat ; <br/>― des actions visant à l'obtention d'un diplôme conférant la capacité professionnelle agricole au sens de l'article D. 343-4-1 du  code rural et de la pêche maritime. <br/>En outre, un stage de parrainage peut être proposé dans la mesure où sont respectées les conditions prévues dans le cadre des programmes pour l'installation et le développement des initiatives locales. <br/>Dans tous les cas, le plan de professionnalisation personnalisé comprend le suivi obligatoire d'un stage collectif dont la durée est fixée à 21 heures. Ce stage collectif fait l'objet d'un cahier des charges national complété en tant que de besoin au niveau régional.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022176680" datesignatexte="2010-05-06" id="LEGIARTI000022195080" naturetexte="ORDONNANCE" nortexte="AGRS1007353R" num="1" numtexte="2010-462" sens="source" typelien="MODIFICATION">Ordonnance n°2010-462 du 6 mai 2010 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000033057810" datesignatexte="2016-08-22" id="LEGIARTI000033058854" naturetexte="ARRETE" nortexte="AGRE1611987A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 22 août 2016 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006591521" naturetexte="CODE" nortexte="" num="D343-4-1" numtexte="" sens="source" typelien="CITATION">Code rural - art. D343-4-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904130" naturetexte="CODE" nortexte="" num="L6313-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L6313-1</LIEN>
+</LIENS>
+</ARTICLE>

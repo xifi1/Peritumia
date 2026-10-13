@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006062891</ID>
+<ANCIEN_ID>SPHK2</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/28/LEGITEXT000006062891.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000864373</CID>
+<NUM>78-517</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1978-04-06</DATE_PUBLI>
+<DATE_TEXTE>1978-03-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1990-04-10</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000864373" num="78-517"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1978-04-06" fin="1990-04-10" id="LEGITEXT000006062891" num="78-517"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1978-04-06" etat="ABROGE" fin="1990-04-10" id="LEGIARTI000006707683" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006104229" debut="1978-04-06" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104229" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104229.xml">Titre 1er : Actions de formation organisées ou agréées par les établissements, collectivités ou syndicats interhospitaliers</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104230" debut="1978-04-06" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104230" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104230.xml">Titre II : Participation des agents non titulaires aux cycles ou stages offerts ou agréés par les établissements, collectivités ou syndicats interhospitaliers pour la préparation aux titres, concours ou examens en vue de l'accès aux emplois</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104231" debut="1978-04-06" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104231" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104231.xml">Titre III : Actions choisies par les agents non titulaires en vue de leur formation personnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104232" debut="1978-04-06" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104232" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104232.xml">Titre IV : Participation des agents non titulaires exerçant à temps plein aux stages de conversion ou de promotion professionnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006104233" debut="1978-04-06" etat="ABROGE" fin="1990-04-10" id="LEGISCTA000006104233" niv="1" url="/LEGI/SCTA/00/00/06/10/42/LEGISCTA000006104233.xml">Titre V : Dispositions diverses</LIEN_SECTION_TA>
+<LIEN_ART debut="1978-04-06" etat="ABROGE" fin="1990-04-10" id="LEGIARTI000006707682" num="19" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

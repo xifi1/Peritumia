@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045400894</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/40/08/LEGIARTI000045400894.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-07-01</DATE_DEBUT>
+<DATE_FIN>2022-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000225940" date_publi="2002-06-30" date_signature="2002-06-18" ministere="MINISTERE DE LA SANTE, DE LA FAMILLE ET DES PERSONNES HANDICAPEES" nature="ARRETE" nor="SANP0221898A" num="" num_parution_jo="0151">
+<TITRE_TXT c_titre_court="Arrêté du 18 juin 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000225940">Arrêté du 18 juin 2002 relatif au système informatique commun des centres antipoison</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 18 juin 2002" debut="2002-07-01" fin="2022-12-31" id_txt="LEGITEXT000045400884">Arrêté du 18 juin 2002 relatif au système informatique commun des centres antipoison</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-07-01" etat="ABROGE" fin="2022-12-31" id="LEGIARTI000045400894" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002416401" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 8 de l'arrêté du 21 février 2022 (NOR : SSAP2201963A), le présent arrêté est abrogé à la date de déploiement complet du système d'information des centres antipoison et de toxicovigilance.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Le système informatique des centres antipoison, prévu à l'article D. 711-9-11 du code de la santé publique, comprend :<br/> 1. Dans chaque centre antipoison, un système informatique à usage local destiné à apporter une aide à la réponse à l'urgence, utilisant un logiciel commun à l'ensemble des centres antipoison.<br/> Ce système informatique comprend également dans chacun des centres une base locale des produits et compositions (BLPC) constituant une base de données de référence des agents relatifs aux cas d'intoxications et aux demandes d'information et une base locale des cas d'intoxication et des demandes d'informations toxicologiques (BLCIT) recueillis par chaque centre antipoison. Il est géré par le centre antipoison, assisté par le service informatique de l'établissement dont il dépend.<br/> 2. Une base nationale des produits et compositions (BNPC) qui rassemble les informations validées utiles aux médecins des centres antipoison dans l'exercice de leurs activités de réponse téléphonique à l'urgence toxicologique, d'information et d'expertise toxicologique, de toxicovigilance, de prévention des intoxications. Elle constitue également la base nationale de référence des agents relatifs aux cas d'intoxications et aux demandes d'informations toxicologiques. Elle est gérée par un centre antipoison désigné à l'article 9 du présent arrêté. Le centre gestionnaire de la BNPC dispose d'un médecin administrateur de la base, correspondant des autres centres antipoison et du centre gestionnaire de la base nationale des cas d'intoxications et des demandes d'informations toxicologiques, définie à l'alinéa 3 du présent article. Chaque centre antipoison dispose d'une copie de la BNPC.<br/> 3. Une base nationale des cas d'intoxication et des demandes d'informations toxicologiques (BNCIT), contenant les informations, rendues anonymes, issues des bases locales des cas d'intoxications et d'informations toxicologiques constituées par chacun des centres antipoison. Elle constitue un outil de travail pour les enquêtes de toxicovigilance. Elle est gérée par un centre antipoison désigné à l'article 9 du présent arrêté. Le centre antipoison gestionnaire de la BNCIT dispose d'un médecin administrateur de la base, correspondant des autres centres antipoison et de la base nationale des produits et compositions. Chaque centre antipoison a accès aux données contenues dans la BNCIT. Le centre antipoison gestionnaire de la BNCIT assure également la coordination médicale et informatique du système informatique commun des centres antipoison.<br/> 4. L'accès aux différentes bases de données est limité, dans chaque centre antipoison, aux personnes dûment authentifiées, participant à la réponse téléphonique ou aux études de toxicovigilance, désignées par le responsable du centre antipoison et sous sa responsabilité.<br/> L'accès aux informations relatives aux préparations est enregistré de manière à retrouver trace de cet accès. Les échanges entre les centres antipoison et les centres gestionnaires des bases nationales sont sécurisés.<br/> 5. L'installation, le paramétrage, le fonctionnement et la maintenance de ces bases informatiques sont assurés par les établissements de santé où siègent des centres antipoison en fonction de dispositions matérielles et financières définies à l'article 8.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045398455" datesignatexte="2022-02-21" id="LEGIARTI000045400749" naturetexte="ARRETE" nortexte="SSAP2201963A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 21 février 2022 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

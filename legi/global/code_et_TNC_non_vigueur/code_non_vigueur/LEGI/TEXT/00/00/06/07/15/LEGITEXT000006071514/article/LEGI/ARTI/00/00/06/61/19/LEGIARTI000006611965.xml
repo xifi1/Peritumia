@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006611965</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X151R08AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/19/LEGIARTI000006611965.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R151-8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-10-01</DATE_DEBUT>
+<DATE_FIN>2003-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121948">Livre Ier : Régime forestier.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-06-22" fin="2012-07-01" id="LEGISCTA000006138752">Titre V : Dispositions communes aux forêts et terrains relevant du régime forestier.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-06-22" fin="2012-07-01" id="LEGISCTA000006152975">Chapitre Ier : Protection.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2003-06-22" id="LEGISCTA000006168915">Section 1 : Construction à distance prohibée.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-02-07" etat="MODIFIE" fin="1980-07-23" id="LEGIARTI000006611963" num="R151-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-07-23" etat="MODIFIE" fin="1985-10-01" id="LEGIARTI000006611964" num="R151-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-10-01" etat="ABROGE" fin="2003-06-22" id="LEGIARTI000006611965" num="R151-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Tout arbre, bille ou tronce ne peut être reçu dans les scieries dont il est fait mention à l'article R. 151-7 sans avoir été marqué conformément aux dispositions dudit article, sous peine d'une amende de 2500 à 5000 F contre les exploitants de ces scieries. En cas de récidive, la suppression de la scierie peut être ordonnée par le tribunal.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000300725" datesignatexte="1958-12-23" id="LEGIARTI000006495632" naturetexte="DECRET" nortexte="" num="8" numtexte="58-1303" sens="source" typelien="CONCORDANCE">Décret n°58-1303 du 23 décembre 1958 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret 79-114 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000323581" datesignatexte="1985-09-11" id="JORFTEXT000000323581" naturetexte="DECRET" nortexte="" num="" numtexte="85-956" sens="source" typelien="MODIFICATION">Décret 85-956 1985-09-11 art. 2 JORF 12 septembre 1985 en vigueur le 1er octobre 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000422289" datesignatexte="2003-06-20" id="LEGIARTI000006220113" naturetexte="DECRET" nortexte="AGRF0300906D" num="7" numtexte="2003-539" sens="source" typelien="ABROGATION">Décret n°2003-539 du 20 juin 2003 - art. 7 () JORF 22 juin 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000026128920" naturetexte="CODE" nortexte="" num="R275-15" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier (nouveau) - art. R275-15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006611962" naturetexte="CODE" nortexte="" num="R151-7" numtexte="" sens="source" typelien="CITATION">Code forestier - art. R151-7 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

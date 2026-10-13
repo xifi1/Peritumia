@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029972797</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/97/27/LEGIARTI000029972797.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D522</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006137373">Titre III : De la libération conditionnelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2999-01-01" id="LEGISCTA000006150998">Chapitre Ier : De la procédure relative aux demandes de libération conditionnelle</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-01-16" etat="MODIFIE" fin="2001-01-01" id="LEGIARTI000006516601" num="D522" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006516602" num="D522" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2006-03-31" id="LEGIARTI000006516603" num="D522" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-31" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000006516604" num="D522" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029972797" num="D522" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour faciliter le contrôle de la situation des condamnés au regard de la libération conditionnelle, un fichier est tenu dans tous les établissements pénitentiaires qui fait apparaître la date prévisible de leur libération et la date de l'expiration du temps d'épreuve ou de la période de sûreté. </p>
+<p>Le greffe de l'établissement pénitentiaire avise en temps utile les condamnés qu'ils sont admissibles à la libération conditionnelle. </p>
+<p>Ce fichier est présenté au juge de l'application des peines ainsi qu'aux autorités judiciaires et administratives inspectant ces établissements. Il peut être également présenté, sur leur demande, aux parlementaires visitant des établissements en application de l'article 719. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret n° 59-322 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000029958364" datesignatexte="2014-12-23" id="LEGIARTI000029960615" naturetexte="DECRET" nortexte="JUSD1427412D" num="27" numtexte="2014-1582" sens="cible" typelien="MODIFIE">DÉCRET n°2014-1582 du 23 décembre 2014 - art. 27</LIEN>
+
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045492165" naturetexte="CODE" nortexte="" num="D422-5" numtexte="" sens="cible" typelien="CITATION">Code pénitentiaire - art. D422-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577936" naturetexte="CODE" nortexte="" num="719" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 719</LIEN>
+</LIENS>
+</ARTICLE>

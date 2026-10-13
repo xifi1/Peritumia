@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033711003</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/71/10/LEGIARTI000033711003.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R20-30-13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-12-29</DATE_DEBUT>
+<DATE_FIN>2021-09-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092429">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-05-21" fin="2999-01-01" id="LEGISCTA000006118613">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-03-19" fin="2999-01-01" id="LEGISCTA000006136656">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-19" fin="2999-01-01" id="LEGISCTA000006150700">Chapitre III : Les obligations de service public.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-11-19" fin="2021-09-03" id="LEGISCTA000006165965">Section 1 : Le service universel et les modalités de désignation des opérateurs chargés du service universel.</TITRE_TM>
+<TITRE_TM debut="2021-09-03" fin="2999-01-01" id="LEGISCTA000044015650">Section 1 : Fourniture d'un service universel des communications électroniques abordable aux utilisateurs finals à faibles revenus ou ayant des besoins sociaux particuliers</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-01" etat="MODIFIE" fin="2016-12-29" id="LEGIARTI000025605234" num="R20-30-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-12-29" etat="ABROGE" fin="2021-09-03" id="LEGIARTI000033711003" num="R20-30-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La cession d'une partie des actifs de réseau d'accès local à une entité juridique distincte en application de l'article L. 35-2-1 est considérée comme substantielle dès lors qu'elle est de nature à empêcher l'opérateur chargé, en application de l'article L. 35-2, de fournir la composante ou un des éléments de la composante du service universel mentionnée au 1° de l'article L. 35-1  de le faire sans le concours de cette entité juridique distincte. </p>
+<p>Le projet de cession est notifié par l'opérateur au ministre chargé des communications électroniques ainsi qu'à l'Autorité de régulation des communications électroniques et des postes dès que le cessionnaire est pressenti et au plus tard quatre mois avant la date envisagée pour la prise d'effet de la cession. L'opérateur leur communique toutes les informations de nature à permettre d'évaluer les effets du projet de cession sur la fourniture de la composante ou d'un des éléments de la composante du service universel mentionnée au 1° de l'article L. 35-1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033702687" datesignatexte="2016-12-26" id="LEGIARTI000033704584" naturetexte="DECRET" nortexte="ECFI1614902D" num="3" numtexte="2016-1870" sens="cible" typelien="MODIFIE">Décret n°2016-1870 du 26 décembre 2016 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000044010875" datesignatexte="2021-08-31" id="LEGIARTI000044011833" naturetexte="DECRET" nortexte="ECOI2106815D" num="7" numtexte="2021-1136" sens="cible" typelien="ABROGE">Décret n°2021-1136 du 31 août 2021 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465416" naturetexte="CODE" nortexte="" num="L35-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L35-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465807" naturetexte="CODE" nortexte="" num="L35-2" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L35-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000024503742" naturetexte="CODE" nortexte="" num="L35-2-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L35-2-1</LIEN>
+</LIENS>
+</ARTICLE>

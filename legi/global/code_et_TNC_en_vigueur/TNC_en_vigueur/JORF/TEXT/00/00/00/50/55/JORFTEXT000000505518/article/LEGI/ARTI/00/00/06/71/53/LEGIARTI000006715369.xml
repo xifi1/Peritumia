@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006715369</ID>
+<ANCIEN_ID>SPI6ZXXXXXXE00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/71/53/LEGIARTI000006715369.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe V</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1991-07-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000505518" date_publi="1991-07-27" date_signature="1991-06-28" ministere="" nature="ARRETE" nor="SPSG9101467A" num="" num_parution_jo="0174">
+<TITRE_TXT c_titre_court="Arrêté du 28 juin 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000505518">Arrêté du 28 juin 1991 FIXANT L'ORGANISATION ET LE PROGRAMME DES CONCOURS DE RECRUTEMENT DES INSPECTEURS DES AFFAIRES SANITAIRES ET SOCIALES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 juin 1991" debut="1991-07-27" fin="2999-01-01" id_txt="LEGITEXT000006059687">Arrêté du 28 juin 1991 fixant l'organisation et le programme des concours de recrutement des inspecteurs des affaires sanitaires et sociales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1991-07-27" fin="2999-01-01" id="LEGISCTA000006104733">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-27" fin="2999-01-01" id="LEGISCTA000006126040">Annexe de l'arrêté du 28 juin 1991 relatif au programme du concours d'inspecteur des affaires sanitaires et sociales : Ecrit (troisième épreuve)</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-27" fin="2999-01-01" id="LEGISCTA000006141014">Programme relatif à la composition portant au choix du candidat sur la matière suivante</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-07-27" fin="2999-01-01" id="LEGISCTA000006155463">Questions de techniques quantitatives.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1991-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006715369" num="Annexe V" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>I. - Statistique descriptive<br/>
+<br/>   1. Concepts généraux :<br/>
+<br/>   - population, sous-population, unités ;<br/>
+<br/>   - caractères : classifications (qualitatif, quantitatif) [continu, discret].<br/>
+<br/>   2. Séries statistiques simples (unidimensionnelles) :<br/>
+<br/>   - résumés graphiques : diagrammes, histogrammes, courbes ;<br/>
+<br/>   - résumés numériques :<br/>
+<br/>      - tableaux de fréquences, indicateurs ou caractéristiques de position ou valeur centrale ;<br/>
+<br/>      - indicateurs ou caractéristiques de dispersion, indicateurs de forme et de concentration.<br/>
+<br/>   3. Séries statistiques doubles (bidimensionnelles) :<br/>
+<br/>   - tableaux de fréquence à double entrée ;<br/>
+<br/>   - distribution conjointe ;<br/>
+<br/>   - distributions conditionnelles ;<br/>
+<br/>   - distributions marginales.<br/>
+<br/>   4. Etude de liaison entre deux caractères :<br/>
+<br/>   - tables de contingence ;<br/>
+<br/>   - cas de deux caractères totalement ordonnés ;<br/>
+<br/>   - rapports de corrélation ;<br/>
+<br/>   - étude de la liaison linéaire : coefficient de corrélation linéaire ;<br/>
+<br/>   - détermination des droites de régression par la méthode des moindres carrés.<br/>
+<br/>   5. Séries chronologiques :<br/>
+<br/>   - études des éléments constitutifs : tendance, variations saisonnières, variations résiduelles ;<br/>
+<br/>   - méthodes des moyennes mobiles.<br/>
+<br/>   6. Les nombres indices :<br/>
+<br/>   - définitions et propriétés ;<br/>
+<br/>   - indices usuels : Laspeyre, Paasche, Fischer.<br/>
+ II. - Concepts fondamentaux de la théorie des probabilités<br/>
+<br/>   1. Espace de probabilité :<br/>
+<br/>   - représentation d'une expérience aléatoire par un ensemble fondamental, un ensemble d'événements et une mesure de probabilité. Axiomatique élémentaire.<br/>
+<br/>   2. Variable aléatoire :<br/>
+<br/>   - définition. Fonction de répartition ;<br/>
+<br/>   - espace mathématique ;<br/>
+<br/>   - variances.<br/>
+<br/>   3. Notions de probabilité conditionnelle et d'indépendance stochastique :<br/>
+<br/>   - loi des grands nombres ;<br/>
+<br/>   - loi unidimensionnelles typiques ;<br/>
+<br/>   - lois discrètes : uniforme, de Bernouilli, binominale, hypergéométrique, Pascal, Poisson ;<br/>
+<br/>   - lois continues : uniforme, normale, log-normale, Pareto, lois du Chicarre, de Fischer-Snedecor.<br/>
+<br/>   4. Couples de variables aléatoires :<br/>
+<br/>   - généralités : loi conjointe, lois marginales, lois conditionnelles ;<br/>
+<br/>   - liaison, corrélation linéaire, indépendance ;<br/>
+<br/>   - cas particulier des lois normales bidimensionnelles.<br/>
+III. - Inférence statistique<br/>
+<br/>   1. Généralités sur l'échantillonnage :<br/>
+<br/>   - théorie de l'estimation : estimation ponctuelle et par intervalle de confiance ;<br/>
+<br/>   - applications à la théorie de sondage et à la régression linéaire.<br/>
+<br/>   2. Théorie des tests d'hypothèse :<br/>
+<br/>   - concept d'hypothèse statistique. Problématique des tests. Etude des classes typiques de tests ;<br/>
+<br/>   - application aux problèmes de comparaison des paramètres des lois de probabilité et à la régression linéaire.<br/>
+ IV. - Technique de la décision publique :<br/>
+ Méthodes du calcul économique<br/>
+<br/>   1. Les raisonnements de base en matière de choix des investissements :<br/>
+<br/>   - actualisation (utilisation des tables) ;<br/>
+<br/>   - critères de choix simples des investissements (bénéfice actualisé, taux de rentabilité, méthodes de classification des projets) ;<br/>
+<br/>   - critères de choix spécifiques à l'économie publique, concepts de la théorie du surplus.<br/>
+<br/>   2. Evaluation des biens non marchands :<br/>
+<br/>   - les différentes pratiques tarifaires en économique publique ;<br/>
+<br/>   - les notions de coûts généralisés.<br/>
+<br/>   3. Technique d'analyse globale du calcul économique :<br/>
+<br/>   - résolution de programmes d'investissements à long terme. Utilisation de la programmation linéaire ;<br/>
+<br/>   - méthodes R.C.B. et coûts-avantages ;<br/>
+<br/>   - éléments sur les méthodes d'analyse multicritères.<br/>
+<br/>   Note. - Les notions mathématiques nécessaires à la compréhension et à la mise en oeuvre de ces instruments sont supposées connues.<br/>
+<br/>   Les candidats ayant choisi l'option techniques quantitatives sont autorisés à faire usage pour cette épreuve des tables de logarithmes, tables de Barlow, règles à calcul, et calculatrices électroniques de poche non imprimantes, à alimentation autonome, à entrée unique par clavier, non programmables, et sans document d'accompagnement. Les possibilités de ces calculatrices devront être limitées aux capacités de calcul suivantes :<br/>
+<br/>   - 4 opérations ;<br/>
+<br/>   - racine carrée ;<br/>
+<br/>   - fonctions usuelles (trigonométriques, logarithmes, exponentielles) ;<br/>
+<br/>   - changement de signe ;<br/>
+<br/>   - notation scientifique (virgule flottante).<br/>
+<br/>   Les matériels pourront faire l'objet de vérifications et le prêt ou l'échange en seront interdits.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

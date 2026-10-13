@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006056589</ID>
+<ANCIEN_ID>URIFX</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/65/LEGITEXT000006056589.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000276647</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>DEVO0754085A</NOR>
+<DATE_PUBLI>2007-07-14</DATE_PUBLI>
+<DATE_TEXTE>2007-06-22</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000276647" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2007-07-14" fin="2016-01-01" id="LEGITEXT000006056589" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006266212" num="1" origine="LEGI"/>
+<LIEN_ART debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006266213" num="2" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006111544" debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006111544" niv="1" url="/LEGI/SCTA/00/00/06/11/15/LEGISCTA000006111544.xml">Chapitre 1er : Prescriptions techniques communes applicables à la collecte, au transport et au traitement des eaux usées des agglomérations d'assainissement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111545" debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006111545" niv="1" url="/LEGI/SCTA/00/00/06/11/15/LEGISCTA000006111545.xml">Chapitre 2 : Prescriptions techniques particulières applicables à la collecte et au transport des eaux usées des agglomérations d'assainissement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111546" debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006111546" niv="1" url="/LEGI/SCTA/00/00/06/11/15/LEGISCTA000006111546.xml">Chapitre 3 : Prescriptions techniques particulières applicables aux stations d'épuration des eaux usées des agglomérations d'assainissement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111547" debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006111547" niv="1" url="/LEGI/SCTA/00/00/06/11/15/LEGISCTA000006111547.xml">Chapitre 4 : Prescriptions techniques applicables aux systèmes d'assainissement non collectif.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111548" debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006111548" niv="1" url="/LEGI/SCTA/00/00/06/11/15/LEGISCTA000006111548.xml">Chapitre 5 : Surveillance des systèmes de collecte, des stations d'épuration des agglomérations d'assainissement et des eaux réceptrices des eaux usées.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111549" debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006111549" niv="1" url="/LEGI/SCTA/00/00/06/11/15/LEGISCTA000006111549.xml">Chapitre 6 : Dispositions finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006878216" num="25" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006111550" debut="2007-07-14" etat="ABROGE" fin="2016-01-01" id="LEGISCTA000006111550" niv="1" url="/LEGI/SCTA/00/00/06/11/15/LEGISCTA000006111550.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006824065</ID>
+<ANCIEN_ID>UBIDMXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/40/LEGIARTI000006824065.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1998-12-16</DATE_DEBUT>
+<DATE_FIN>2023-04-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000743266" date_publi="1998-12-16" date_signature="1998-12-15" ministere="MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DE L'ENVIRONNEMENT" nature="ARRETE" nor="ATEP9870002A" num="" num_parution_jo="0291">
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 1998" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000743266">Arrêté du 15 décembre 1998 pris en application du décret no 98-1143 du 15 décembre 1998 relatif aux prescriptions applicables aux établissements ou locaux recevant du public et diffusant à titre habituel de la musique amplifiée, à l'exclusion des salles dont l'activité est réservée à l'enseignement de la musique et de la danse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 1998" debut="1998-12-16" fin="2023-04-27" id_txt="LEGITEXT000005627110">Arrêté du 15 décembre 1998 pris en application du décret n° 98-1143 du 15 décembre 1998 relatif aux prescriptions applicables aux établissements ou locaux recevant du public et diffusant à titre habituel de la musique amplifiée, à l'exclusion des salles dont l'activité est réservée à l'enseignement de la musique et de la danse</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-12-16" etat="ABROGE" fin="2023-04-27" id="LEGIARTI000006824065" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque le local où s'exerce l'activité est soit contigu, soit situé à l'intérieur de bâtiments visés à l'article 3 du décret du 15 décembre 1998 susvisé, l'isolement entre le local d'émission et le local de réception doit être tel que l'isolement normalisé DnT par bande d'octave soit supérieur aux valeurs de référence exprimées dans le tableau ci-dessous.<br/>
+<br/>   (Tableau non reproduit - consulter le fac-similé)<br/>
+<br/>   Cette valeur peut être modifiée, sur justification des personnes visées au deuxième alinéa de l'article 1er du décret du 15 décembre 1998 susvisé, selon la formule ci-dessous en fonction du niveau moyen Lf en exploitation dans chaque bande d'octave :<br/>
+<br/>   (Formule non reproduite - consulter le fac-similé)<br/>
+<br/>   où Lf est le niveau moyen sur la bande d'octave centrée sur la fréquence f.<br/>
+<br/>   Dans le cas où le DnT dans une ou plusieurs bandes d'octave ne peut être calculé du fait du bruit résiduel lors des mesurages, l'émergence doit être inférieure aux valeurs mentionnées à l'article 3 du décret du 15 décembre 1998 susvisé, en justifiant d'un niveau d'émission minimal.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000197582" datesignatexte="1998-12-15" id="LEGIARTI000006866633" naturetexte="DECRET" nortexte="ATEP9860003D" num="1" numtexte="98-1143" sens="source" typelien="CITATION">Décret n°98-1143 du 15 décembre 1998 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000197582" datesignatexte="1998-12-15" id="LEGIARTI000006866635" naturetexte="DECRET" nortexte="ATEP9860003D" num="3" numtexte="98-1143" sens="source" typelien="CITATION">Décret n°98-1143 du 15 décembre 1998 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000047490690" datesignatexte="2023-04-17" id="LEGIARTI000047491925" naturetexte="ARRETE" nortexte="TREP2211743A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 17 avril 2023 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

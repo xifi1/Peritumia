@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034310728</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/31/07/LEGIARTI000034310728.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>28</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108610">Chapitre IV : Eau chaude sanitaire.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832732" num="28" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034310728" num="28" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour les chauffe-eau électriques à accumulation installés ou remplacés, les pertes maximales Qpr exprimées en kWh par 24 heures au sens de la norme NF-EN 60 379 sont les suivantes :<br/>
+<br/>   Chauffe-eau de V inférieur à 75 litres :<br/>
+<br/> 0,147 4 + 0,071 9 V2/3 ;<br/>
+<br/>   Chauffe-eau horizontal de V supérieur ou égal à 75 litres :<br/>
+<br/> 0,75 + 0,008 V ;<br/>
+<br/>   Chauffe-eau vertical de V supérieur ou égal à 75 litres :<br/>
+<br/> 0,22 + 0,057 V 2/3.<br/>
+<br/>   Où V est la capacité de stockage du ballon en litres.<br/>
+<br/>   Ces dispositions peuvent ne pas s'appliquer pour les bâtiments achevés depuis moins de 15 ans par rapport à la date des travaux d'installation ou de remplacement de l'équipement visé.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000822199" datesignatexte="2007-05-03" id="LEGIARTI000006832734" naturetexte="ARRETE" nortexte="SOCU0751906A" num="30" numtexte="" sens="cible" typelien="CONCORDE">Arrêté du 3 mai 2007 - art. 30 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000034271631" datesignatexte="2017-03-22" id="LEGIARTI000034280651" naturetexte="ARRETE" nortexte="LHAL1614615A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 mars 2017 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

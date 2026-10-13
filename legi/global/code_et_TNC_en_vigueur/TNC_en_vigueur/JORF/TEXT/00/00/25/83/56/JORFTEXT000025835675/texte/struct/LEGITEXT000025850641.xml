@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000025850641</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/25/85/06/LEGITEXT000025850641.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000025835675</CID>
+<NUM>2012-732</NUM>
+<NUM_PARUTION>0109</NUM_PARUTION>
+<NUM_SEQUENCE>52</NUM_SEQUENCE>
+<NOR>IOCA1207956D</NOR>
+<DATE_PUBLI>2012-05-10</DATE_PUBLI>
+<DATE_TEXTE>2012-05-09</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2012-05-11</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0109 du 10 mai 2012</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>8691</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>8692</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000025835675" num="2012-732"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2012-05-11" fin="2999-01-01" id="LEGITEXT000025850641" num="2012-732"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000025835684" debut="2012-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025850651" niv="1" url="/LEGI/SCTA/00/00/25/85/06/LEGISCTA000025850651.xml">Chapitre Ier : Extension des missions territoriales du service régional de la police des transports de la préfecture de police sur les lignes de transports en commun de voyageurs par voie ferrée</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025835685" debut="2012-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025850652" niv="1" url="/LEGI/SCTA/00/00/25/85/06/LEGISCTA000025850652.xml">Chapitre II : Création du groupement de gendarmerie  du département du Nord</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025835686" debut="2012-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025850653" niv="1" url="/LEGI/SCTA/00/00/25/85/06/LEGISCTA000025850653.xml">Chapitre III : Subdélégation de signature par le commandement  du groupement de gendarmerie départementale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025835687" debut="2012-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025850654" niv="1" url="/LEGI/SCTA/00/00/25/85/06/LEGISCTA000025850654.xml">Chapitre IV : Appellation des directions et services actifs de la préfecture de police et du groupement de gendarmerie dans les départements de Paris, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000025835688" debut="2012-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025850655" niv="1" url="/LEGI/SCTA/00/00/25/85/06/LEGISCTA000025850655.xml">Chapitre V : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

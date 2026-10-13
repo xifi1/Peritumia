@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036133496</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/13/34/LEGIARTI000036133496.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-12-04</DATE_DEBUT>
+<DATE_FIN>2019-03-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036128734" date_publi="2017-12-03" date_signature="2017-11-30" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER1706923A" num="" num_parution_jo="0282">
+<TITRE_TXT c_titre_court="Arrêté du 30 novembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036128734">Arrêté du 30 novembre 2017 relatif à la prise en charge des coûts de raccordements aux réseaux publics d'électricité, en application de l'article L. 341-2 du code de l'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 novembre 2017" debut="2017-12-04" fin="2999-01-01" id_txt="LEGITEXT000036133484">Arrêté du 30 novembre 2017 relatif à la prise en charge des coûts de raccordements aux réseaux publics d'électricité, en application de l'article L. 341-2 du code de l'énergie</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-12-04" etat="MODIFIE" fin="2019-03-29" id="LEGIARTI000036133496" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2019-03-29" etat="TRANSFERE" fin="2022-03-27" id="LEGIARTI000038339328" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045417542" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036128743" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les taux de réfaction applicables aux coûts de raccordement des installations des producteurs d'électricité à partir de sources d'énergie renouvelable, relevant du deuxième alinéa de l'article L. 342-12 du code de l'énergie, d'une puissance installée supérieure à 100 kilovoltampères et inférieure à 1 mégawatt, sont déterminés par le barème suivant :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Puissance de l'installation (P)</th>
+<th>Réfaction sur les ouvrages propres tels que définis<br/>
+			au <br/>
+premier alinéa de l'article D. 342-22
+			du code de l'énergie
+</th>
+<th>Réfaction sur la quote part, telle que définie<br/>
+			au <br/>
+deuxième alinéa de l'article D. 342-22
+			du code de l'énergie
+</th>
+</tr>
+<tr>
+<td align="center">
+<p>100 kVA &lt; P ≤ 500 kW</p>
+</td>
+<td align="center" rowspan="3">40 %</td>
+<td align="center">40 %</td>
+</tr>
+<tr>
+<td align="center">500 kW &lt; P &lt; 1 MW</td>
+<td align="center">interpolation linéaire</td>
+</tr>
+<tr>
+<td align="center">P = 1 MW</td>
+<td align="center">20 %</td>
+</tr>
+<tr>
+<td align="center">1MW &lt; P ≤ 3 MW</td>
+<td align="center" rowspan="2">interpolation linéaire</td>
+<td align="center">Interpolation linéaire</td>
+</tr>
+<tr>
+<td align="center">3 MW &lt; P &lt; 5 MW</td>
+<td align="center">Pas de réfaction</td>
+</tr>
+<tr>
+<td align="center">P ≥ 5 MW</td>
+<td align="center" colspan="2">Pas de réfaction</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036128734" datesignatexte="2017-11-30" id="LEGIARTI000045417558" naturetexte="ARRETE" nortexte="TRER1706923A" num="3" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 30 novembre 2017 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000036128734" datesignatexte="2017-11-30" id="LEGIARTI000041922009" naturetexte="ARRETE" nortexte="TRER1706923A" num="5" numtexte="" sens="cible" typelien="CONCORDE">Arrêté du 30 novembre 2017 - art. 5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749137" naturetexte="CODE" nortexte="" num="D342-22" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D342-22</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986765" naturetexte="CODE" nortexte="" num="L342-12" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L342-12</LIEN>
+</LIENS>
+</ARTICLE>

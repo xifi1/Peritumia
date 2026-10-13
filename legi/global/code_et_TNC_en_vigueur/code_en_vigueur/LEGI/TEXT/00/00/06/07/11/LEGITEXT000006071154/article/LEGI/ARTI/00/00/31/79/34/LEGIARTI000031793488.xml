@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031793488</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/79/34/LEGIARTI000031793488.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R83</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006095548">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006120203">Livre V : Des procédures d'exécution.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006137427">Titre VIII : Du casier judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-11-11" fin="2999-01-01" id="LEGISCTA000006151038">Chapitre VI : De la délivrance des bulletins n° 3 du casier judiciaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-09-01" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000006517924" num="R83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031793488" num="R83" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La vérification d'identité prévue par l'article R. 77 doit être effectuée avant l'établissement du bulletin n° 3 des personnes nées en France. Si le résultat de cet examen s'avère négatif, le service du casier judiciaire national automatisé ne délivrera le bulletin n° 3 qu'au vu d'un acte de naissance.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305974" datesignatexte="1959-02-23" id="JORFTEXT000000305974" naturetexte="DECRET" nortexte="" num="" numtexte="59-318" sens="source" typelien="CODIFICATION">Décret n° 59-318 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000031740220" datesignatexte="2015-12-30" id="LEGIARTI000031783542" naturetexte="DECRET" nortexte="JUSD1523175D" num="4" numtexte="2015-1841" sens="cible" typelien="MODIFIE">Décret n°2015-1841 du 30 décembre 2015 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006518389" naturetexte="CODE" nortexte="" num="R307" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R307 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006518487" naturetexte="CODE" nortexte="" num="R393" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. R393 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517904" naturetexte="CODE" nortexte="" num="R77" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R77</LIEN>
+</LIENS>
+</ARTICLE>

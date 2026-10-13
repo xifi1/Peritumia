@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006628024</ID>
+<ANCIEN_ID>RIEAXXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/62/80/LEGIARTI000006628024.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2000-02-11</DATE_DEBUT>
+<DATE_FIN>2003-01-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000868448" date_publi="1946-04-09" date_signature="1946-04-08" ministere="" nature="LOI" nor="" num="46-628" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 46-628 du 8 avril 1946" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000868448">LOI n° 46-628 du 8 avril 1946 sur la nationalisation de l'électricité et du gaz</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 46-628 du 8 avril 1946" debut="1946-04-09" fin="2999-01-01" id_txt="LEGITEXT000006068019">Loi n° 46-628 du 8 avril 1946 sur la nationalisation de l'électricité et du gaz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1946-04-09" fin="2999-01-01" id="LEGISCTA000006099972">Titre Ier : De la nationalisation des entreprises d'électricité et de gaz.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1946-04-09" etat="MODIFIE" fin="2000-02-11" id="LEGIARTI000006628023" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-02-11" etat="MODIFIE" fin="2003-01-04" id="LEGIARTI000006628024" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-01-04" etat="ABROGE" fin="2011-06-01" id="LEGIARTI000006628025" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   A partir de la promulgation de la présente loi, sont nationalisés :<br/>
+<br/>   1° La production, le transport, la distribution, l'importation et l'exportation d'électricité ;<br/>
+<br/>   2° La production, le transport, la distribution, l'importation et l'exportation de gaz combustible.<br/>
+<br/>   Toutefois, à compter de la date d'entrée en vigueur de la loi n° 2000-108 du 10 février 2000 relative à la modernisation et au développement du service public de l'électricité, les activités de production, d'importation et d'exportation d'électricité, ainsi que les activités de fourniture aux clients éligibles sont exercées dans les conditions déterminées par cette même loi.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000868448" datesignatexte="1946-04-08" id="LEGIARTI000006628058" naturetexte="LOI" nortexte="" num="15" numtexte="46-628" sens="cible" typelien="CITATION">Loi n°46-628 du 8 avril 1946 - art. 15 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000868448" datesignatexte="1946-04-08" id="LEGIARTI000006628110" naturetexte="LOI" nortexte="" num="46" numtexte="46-628" sens="cible" typelien="CITATION">Loi n°46-628 du 8 avril 1946 - art. 46 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000750321" datesignatexte="2000-02-10" id="JORFTEXT000000750321" naturetexte="LOI" nortexte="ECOX9800166L" num="" numtexte="2000-108" sens="source" typelien="CITATION">Loi 2000-108 2000-02-10</LIEN>
+<LIEN cidtexte="JORFTEXT000000750321" datesignatexte="2000-02-10" id="LEGIARTI000006628295" naturetexte="LOI" nortexte="ECOX9800166L" num="53" numtexte="2000-108" sens="source" typelien="MODIFICATION">Loi n°2000-108 du 10 février 2000 - art. 53 (VT) JORF 11 février 2000</LIEN>
+</LIENS>
+</ARTICLE>

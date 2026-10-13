@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033799934</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/79/99/LEGIARTI000033799934.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-12-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033702501" date_publi="2016-12-28" date_signature="2016-12-15" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVP1636784A" num="" num_parution_jo="0301">
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033702501">Arrêté du 15 décembre 2016 modifiant l'arrêté du 5 mars 2014 définissant les modalités d'application du chapitre V du titre V du livre V du code de l'environnement et portant règlement de la sécurité des canalisations de transport de gaz naturel ou assimilé, d'hydrocarbures et de produits chimiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 décembre 2016" debut="2016-12-29" fin="2999-01-01" id_txt="LEGITEXT000033799891">Arrêté du 15 décembre 2016 modifiant l'arrêté du 5 mars 2014 définissant les modalités d'application du chapitre V du titre V du livre V du code de l'environnement et portant règlement de la sécurité des canalisations de transport de gaz naturel ou assimilé, d'hydrocarbures et de produits chimiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-12-29" fin="2999-01-01" id="LEGISCTA000033799911">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033799934" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033702567" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>2. Informations attributaires à fournir (cf. article 16 de l'arrêté multifluide et § 3.1 du guide SIG)</p>
+<p>
+<br/>a. Attributs attachés à l'ensemble d'une canalisation (ou d'un réseau) et non modifiables dans les segments :<br/>1. Nom du transporteur ;<br/>2. Catégorie de fluide : gaz naturel ou assimilé, hydrocarbure, produit chimique ;<br/>3. Phase du produit tel que transporté : gazeux, liquide, liquéfié ;<br/>4. Nature du fluide : liste fermée (gaz naturel, essence…).<br/>b. Attributs attachés à chacun des segments homogènes en termes de largeur de SUP, ou communs à l'ensemble d'une canalisation :<br/>1. Identifiant attribué à la canalisation ou au segment dans le SIG et dans l'étude de dangers (EDD) ;<br/>2. Désignation donnée à la canalisation ou au segment par le transporteur (même si cette donnée est « facultative », il est fortement conseillé de la fournir pour une meilleure lisibilité des arrêtés préfectoraux de SUP) ;<br/>3. Diamètre nominal (DN) maximal, en équivalent mm ;<br/>4. Pression maximale en service (PMS administrative, retenue dans les EDD pour calculer les distances d'effets) ;<br/>5. Année de pose (1) ;<br/>6. Incertitude maximale de positionnement x, y du tracé de la canalisation au sens de la réglementation DT-DICT (classe de précision A, B ou C) (2) ;<br/>7. Distances d'effets des phénomènes accidentels (arrondies aux 5 mètres supérieurs pour toute valeur inférieure à 5 m ou supérieure à 15 m) :</p>
+<p>
+<br/>- PEL « sans éloignement » du scénario majorant (projet de SUP 1) (3) ;<br/>- PEL « avec éloignement » du scénario réduit (projet de SUP 2) (4) ;<br/>- ELS « avec éloignement » du scénario réduit (projet de SUP 3) ;</p>
+<p>
+<br/>8. Mode d'implantation : enterré, aérien, installation annexe ;<br/>9. Coefficient de sécurité réglementaire (ex-catégorie d'emplacement) : A, B, C ;<br/>10. Coefficient de sécurité réel : A, B, C ;<br/>11. Matériau ;<br/>12. Epaisseur ;<br/>13. Profondeur nominale de pose ;<br/>14. Température ;<br/>15. Existence ou projet de mesure compensatoire : oui (en place), non (en projet ou non prévues par l'EDD).</p>
+<p class="note">
+<br/>Nota 4. - Les attributs prévus aux points 9 à 15 ne figureront pas dans la base agrégée gérée par le service national de gestion des SUP.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

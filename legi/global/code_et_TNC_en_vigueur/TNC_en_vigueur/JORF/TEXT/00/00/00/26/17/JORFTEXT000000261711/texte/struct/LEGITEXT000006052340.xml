@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006052340</ID>
+<ANCIEN_ID>SPFBB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/23/LEGITEXT000006052340.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000261711</CID>
+<NUM>2005-1087</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>SANX0500159R</NOR>
+<DATE_PUBLI>2005-09-02</DATE_PUBLI>
+<DATE_TEXTE>2005-09-01</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2005-09-02</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000261711" num="2005-1087"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2005-09-02" fin="2999-01-01" id="LEGITEXT000006052340" num="2005-1087"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006103649" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006103649" niv="1" url="/LEGI/SCTA/00/00/06/10/36/LEGISCTA000006103649.xml">Chapitre Ier : Dispositions relatives à l'Agence française de sécurité sanitaire de l'environnement et du travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103650" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006103650" niv="1" url="/LEGI/SCTA/00/00/06/10/36/LEGISCTA000006103650.xml">Chapitre II : Dispositions relatives à l'Agence française de sécurité sanitaire des produits de santé.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103651" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006103651" niv="1" url="/LEGI/SCTA/00/00/06/10/36/LEGISCTA000006103651.xml">Chapitre III : Dispositions relatives à l'Etablissement français du sang.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103652" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006103652" niv="1" url="/LEGI/SCTA/00/00/06/10/36/LEGISCTA000006103652.xml">Chapitre IV : Dispositions relatives à l'Agence française de sécurité sanitaire des aliments.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103653" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006103653" niv="1" url="/LEGI/SCTA/00/00/06/10/36/LEGISCTA000006103653.xml">Chapitre V : Harmonisation de diverses dispositions relatives aux établissements publics nationaux à caractère sanitaire.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103654" debut="2005-09-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006103654" niv="1" url="/LEGI/SCTA/00/00/06/10/36/LEGISCTA000006103654.xml">Chapitre VI : Dispositions relatives à certains contentieux concernant les transfusions sanguines.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006103655" debut="2005-09-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006103655" niv="1" url="/LEGI/SCTA/00/00/06/10/36/LEGISCTA000006103655.xml">Chapitre VII : Dispositions transitoires et finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="2005-09-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006698383" num="18" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

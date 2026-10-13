@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021202809</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/20/28/LEGIARTI000021202809.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-10-25</DATE_DEBUT>
+<DATE_FIN>2018-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000434192" date_publi="2004-01-29" date_signature="2004-01-27" ministere="MINISTERE DE L'INTERIEUR, DE LA SECURITE INTERIEURE ET DES LIBERTES LOCALES" nature="ARRETE" nor="INTE0400025A" num="" num_parution_jo="0024">
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000434192">Arrêté du 27 janvier 2004 fixant les modalités de répartition de la prime de vol applicable aux personnels navigants contractuels de la base d'avions de la sécurité civile au groupement des moyens aériens</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2004" debut="2004-01-30" fin="2018-01-01" id_txt="LEGITEXT000019588939">Arrêté du 27 janvier 2004 fixant les modalités de répartition de la prime de vol applicable aux personnels navigants contractuels de la base d'avions de la sécurité civile au groupement des moyens aériens</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-01-30" etat="MODIFIE" fin="2009-10-25" id="LEGIARTI000019588942" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-10-25" etat="ABROGE" fin="2018-01-01" id="LEGIARTI000021202809" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001669105" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les coefficients prévus à l'article 3 du décret n° 2004-88 du 27 janvier 2004 susvisé et affectant le taux horaire de base sont fixés dans le tableau ci-dessous : </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>FONCTION EXERCÉE</th>
+<th>
+<br/>COEFFICIENT</th>
+</tr>
+<tr>
+<td align="center">
+<br/>Pilotes d'avions<br/>Chef des moyens opérationnels</td>
+<td align="center">
+<br/>46,328</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Officier de sécurité aérienne</td>
+<td align="center">
+<br/>45,448</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Chef du personnel navigant</td>
+<td align="center">
+<br/>45,448</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Chef du personnel navigant adjoint </td>
+<td align="center">
+<br/>44,068</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Chef de secteur</td>
+<td align="center">
+<br/>10</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Chef pilote de secteur</td>
+<td align="center">
+<br/>8,8</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Instructeur examinateur pilote (TRE ou CRE)</td>
+<td align="center">
+<br/>20,93</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Instructeur pilote (CRI ou TRI)</td>
+<td align="center">
+<br/>20,37</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Chef de détachement</td>
+<td align="center">
+<br/>2,90</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Officier de sécurité aérienne de secteur</td>
+<td align="center">
+<br/>5</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000800774" datesignatexte="2004-01-27" id="JORFARTI000001093458" naturetexte="DECRET" nortexte="INTE0400008D" num="3" numtexte="2004-88" sens="source" typelien="CITATION">Décret n° 2004-88 du 27 janvier 2004 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000021190367" datesignatexte="2009-10-22" id="LEGIARTI000021202485" naturetexte="ARRETE" nortexte="IOCE0916730A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 octobre 2009 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000037554139" datesignatexte="2018-10-31" id="LEGIARTI000048657127" naturetexte="ARRETE" nortexte="INTE1826567A" num="9" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 octobre 2018 - art. 9 (V)</LIEN>
+</LIENS>
+</ARTICLE>

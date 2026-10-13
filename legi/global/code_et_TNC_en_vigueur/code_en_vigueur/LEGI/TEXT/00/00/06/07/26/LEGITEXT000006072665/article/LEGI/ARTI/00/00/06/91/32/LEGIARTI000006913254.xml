@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006913254</ID>
+<ANCIEN_ID>YXXXXXXXXXX4133D0290XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/91/32/LEGIARTI000006913254.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D4133-29</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-06-03</DATE_DEBUT>
+<DATE_FIN>2012-01-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006112927">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-08-08" fin="2999-01-01" id="LEGISCTA000006132386">Quatrième partie : Professions de santé</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-08-08" fin="2999-01-01" id="LEGISCTA000006145486">Livre Ier : Professions médicales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-08-08" fin="2999-01-01" id="LEGISCTA000006160994">Titre III : Profession de médecin</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-08-08" fin="2012-01-02" id="LEGISCTA000006178612">Chapitre III : Formation médicale continue</TITRE_TM>
+<TITRE_TM debut="2012-01-02" fin="2999-01-01" id="LEGISCTA000025112205">Chapitre III : Développement professionnel continu</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-06-03" fin="2012-01-02" id="LEGISCTA000006191009">Section 5 : Evaluation des pratiques professionnelles.</TITRE_TM>
+<TITRE_TM debut="2012-01-02" fin="2999-01-01" id="LEGISCTA000025112140">Section 5 : Modalités d'application aux médecins   non inscrits à l'ordre</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-07-26" etat="MODIFIE" fin="2006-06-03" id="LEGIARTI000006913253" num="D4133-29" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-06-03" etat="ABROGE" fin="2012-01-02" id="LEGIARTI000006913254" num="D4133-29" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les organismes qui concourent à l'évaluation des pratiques professionnelles sont agréés par la Haute Autorité de santé, après avis des conseils nationaux de la formation médicale continue, dans des conditions et pour une durée définie par son règlement intérieur.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000787339" datesignatexte="2004-07-29" id="JORFTEXT000000787339" naturetexte="DECRET" nortexte="SANP0422530D" num="" numtexte="2004-802" sens="source" typelien="CODIFICATION">Décret n°2004-802 du 29 juillet 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000000788483" datesignatexte="2006-06-02" id="LEGIARTI000006251931" naturetexte="DECRET" nortexte="SANP0620810D" num="1" numtexte="2006-650" sens="source" typelien="MODIFICATION">Décret n°2006-650 du 2 juin 2006 - art. 1 () JORF 3 juin 2006</LIEN>
+
+
+
+
+
+<LIEN cidtexte="JORFTEXT000025062446" datesignatexte="2011-12-30" id="LEGIARTI000025103018" naturetexte="DECRET" nortexte="ETSH1125194D" num="1" numtexte="2011-2116" sens="cible" typelien="ABROGE">Décret n°2011-2116 du 30 décembre 2011 - art. 1</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006913232" naturetexte="CODE" nortexte="" num="D4133-0-5" numtexte="" sens="cible" typelien="CONCORDE">Code de la santé publique - art. D4133-0-5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006913232" naturetexte="CODE" nortexte="" num="D4133-0-5" numtexte="" sens="source" typelien="CONCORDANCE">Code de la santé publique - art. D4133-0-5 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006913244" naturetexte="CODE" nortexte="" num="D4133-25" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. D4133-25 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

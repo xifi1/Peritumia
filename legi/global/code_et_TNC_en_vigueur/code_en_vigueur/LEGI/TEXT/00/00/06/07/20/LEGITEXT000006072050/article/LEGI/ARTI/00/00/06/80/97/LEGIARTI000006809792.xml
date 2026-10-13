@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006809792</ID>
+<ANCIEN_ID>TXXXXXXXXXX0351R0280XX0A</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/97/LEGIARTI000006809792.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R351-28</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>1979-10-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1985-04-04" id="LEGISCTA000006128500">PLACEMENT ET EMPLOI</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1985-04-04" id="LEGISCTA000006143041">TRAVAILLEURS PRIVES D'EMPLOI</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1984-11-23" id="LEGISCTA000006158088">GARANTIES DE RESSOURCES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1979-10-04" id="LEGISCTA000006175150">ALLOCATION D'AIDE PUBLIQUE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1979-10-04" id="LEGISCTA000006187755">PRIVATION PARTIELLE D'EMPLOI .</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1973-11-23" etat="PERIME" fin="1979-10-04" id="LEGIARTI000006809792" num="R351-28" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-11-23" etat="MODIFIE" fin="1992-02-06" id="LEGIARTI000006809793" num="R351-28" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-02-06" etat="MODIFIE" fin="2005-08-05" id="LEGIARTI000006809794" num="R351-28" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-08-05" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018514131" num="R351-28" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les allocations pour privation partielle d'emploi peuvent exceptionnellement être versées en cas d'arrêt total provisoire de tout ou partie de l'établissement. Toutefois, elles ne sont accordées que dans la limite *320 heures* prévue par l'arrêté mentionné à l'alinéa 3 de l'article R. 351-26 ci-dessus et pour deux quatorzaines *durée*, au maximum, si aucun emploi provisoire ne peut être procuré aux travailleurs intéressés.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006808523" naturetexte="CODE" nortexte="" num="R311-3-5" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R311-3-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018515694" naturetexte="CODE" nortexte="" num="R311-3-7" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R311-3-7 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809797" naturetexte="CODE" nortexte="" num="R351-29" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R351-29 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514111" naturetexte="CODE" nortexte="" num="R351-33" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R351-33 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail R351-26 AL. 3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 67-806 1967-09-25 ART. 31</LIEN>
+</LIENS>
+</ARTICLE>

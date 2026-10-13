@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000026230542</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/26/23/05/LEGITEXT000026230542.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000283739</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR/>
+<DATE_PUBLI>1954-07-20</DATE_PUBLI>
+<DATE_TEXTE>1954-07-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-05-31</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>6857</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000283739" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1954-07-21" fin="2999-01-01" id="LEGITEXT000026230542" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000026230552" debut="1954-07-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026230552" niv="1" url="/LEGI/SCTA/00/00/26/23/05/LEGISCTA000026230552.xml">Titre Ier : Dispositions applicables aux véhicules automobiles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230605" debut="1954-07-21" etat="MODIFIE" fin="1956-09-06" id="LEGISCTA000026230605" niv="1" url="/LEGI/SCTA/00/00/26/23/06/LEGISCTA000026230605.xml">Titre II : Dispositions spéciales aux véhicules et appareils agricoles et aux matériels de travaux publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230605" debut="1956-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000043477385" niv="1" url="/LEGI/SCTA/00/00/43/47/73/LEGISCTA000043477385.xml">Titre II : Dispositions spéciales aux véhicules agricoles et aux matériels de travaux publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230607" debut="1954-07-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026230607" niv="1" url="/LEGI/SCTA/00/00/26/23/06/LEGISCTA000026230607.xml">Titre III : Dispositions spéciales aux motocyclettes, vélomoteurs, tricycles et quadricycles à moteur et à leurs remorques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230609" debut="1954-07-21" etat="MODIFIE" fin="2020-07-08" id="LEGISCTA000026230609" niv="1" url="/LEGI/SCTA/00/00/26/23/06/LEGISCTA000026230609.xml">Titre IV : Dispositions spéciales aux cycles et cyclomoteurs</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230609" debut="2020-07-08" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042090950" niv="1" url="/LEGI/SCTA/00/00/42/09/09/LEGISCTA000042090950.xml">Titre IV : Dispositions spéciales aux cycles, engins de déplacement personnel motorisés et cyclomoteurs</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230611" debut="1954-07-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026230611" niv="1" url="/LEGI/SCTA/00/00/26/23/06/LEGISCTA000026230611.xml">Titre V : Dispositions spéciales aux véhicules à traction animale et aux voitures à bras</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000043563894" debut="2021-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000043563894" niv="1" url="/LEGI/SCTA/00/00/43/56/38/LEGISCTA000043563894.xml">Titre VI : Dispositions spécifiques pour certains véhicules d'intervention</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230614" debut="1954-07-21" etat="MODIFIE" fin="2021-05-31" id="LEGISCTA000026230614" niv="1" url="/LEGI/SCTA/00/00/26/23/06/LEGISCTA000026230614.xml">Titre VI : Dispositions transitoires et diverses. – Délais d’application</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000026230614" debut="2021-05-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000043570787" niv="1" url="/LEGI/SCTA/00/00/43/57/07/LEGISCTA000043570787.xml">Titre VII : Dispositions transitoires et diverses. – Délais d’application</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044056672</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/05/66/LEGIARTI000044056672.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2023-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000692493" date_publi="1983-07-21" date_signature="1983-07-20" ministere="" nature="LOI" nor="" num="83-657" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 83-657 du 20 juillet 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000692493">Loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale </TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-657 du 20 juillet 1983" debut="1983-07-21" fin="2999-01-01" id_txt="LEGITEXT000006068815">Loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-07-21" fin="2023-07-01" id="LEGISCTA000006084200">Titre Ier : Statut des coopératives artisanales et de leurs unions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-07-21" fin="2023-07-01" id="LEGISCTA000006114446">Chapitre II : Constitution.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-07-21" etat="MODIFIE" fin="1992-07-14" id="LEGIARTI000006299919" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-07-14" etat="MODIFIE" fin="2004-03-27" id="LEGIARTI000006299920" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-03-27" etat="MODIFIE" fin="2008-08-06" id="LEGIARTI000006299921" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-08-06" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000019293630" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-01-01" etat="ABROGE" fin="2023-07-01" id="LEGIARTI000044056672" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>
+<font color="black">Conformément à l’article 47 de l'ordonnance n° 2021-1189 du 15 septembre 2021, ces dispositions entrent en vigueur le 1er janvier 2023</font>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Seuls peuvent être associés d'une société coopérative artisanale ;</p>
+<p>1° Les artisans, personnes physiques ou morales immatriculées au registre national des entreprises en tant qu'entreprise du secteur des métiers et de l'artisanat ainsi que les personnes, régulièrement établies sur le territoire d'un autre Etat membre de la Communauté européenne ou partie à l'accord sur l'Espace économique européen, qui exercent des activités identiques à celles prévues pour l'immatriculation à ce même registre ;</p>
+<p>2° (Abrogé)</p>
+<p>3° Les personnes physiques ou morales dont l'activité est identique ou complémentaire à celle des personnes mentionnées au 1° ci-dessus. Toutefois, le montant total des opérations réalisées avec une société coopérative par les associés de cette catégorie ne peut dépasser le quart du chiffre d'affaires annuel de cette coopérative ;</p>
+<p>4° Les personnes physiques ou morales intéressées à l'objet des sociétés coopératives artisanales. Ces associés sont dits associés non coopérateurs. Ils ne peuvent ni participer aux opérations ni bénéficier des services mentionnés au premier alinéa de l'article 1er. Ils jouissent de tous les autres droits reconnus aux associés coopérateurs. Les statuts peuvent prévoir que, par dérogation aux dispositions du deuxième alinéa de l'article premier et pour les parts sociales de cette seule catégorie d'associés, il sera fait application des dispositions de l'article 14 de la loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération ;</p>
+<p>5° D'autres sociétés coopératives artisanales et leurs unions.</p>
+<p>Les conditions de l'admission ou de son maintien pour les catégories d'associés mentionnées aux 3° et 4° ci-dessus sont fixées par les statuts. Le nombre de ces associés ne peut excéder le quart du nombre total des associés de la société coopérative.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684004" datesignatexte="1947-09-10" id="LEGIARTI000006288758" naturetexte="LOI" nortexte="" num="14" numtexte="47-1775" sens="source" typelien="CITATION">Loi n° 47-1775 du 10 septembre 1947 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000044044119" datesignatexte="2021-09-15" id="LEGIARTI000044045305" naturetexte="ORDONNANCE" nortexte="ECOI2117910R" num="40" numtexte="2021-1189" sens="cible" typelien="MODIFIE">Ordonnance n°2021-1189 du 15 septembre 2021 - art. 40</LIEN>
+<LIEN cidtexte="JORFTEXT000047358025" datesignatexte="2023-03-28" id="LEGIARTI000047361634" naturetexte="ORDONNANCE" nortexte="ECOI2234224R" num="5" numtexte="2023-208" sens="cible" typelien="ABROGE">Ordonnance n°2023-208 du 28 mars 2023 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006075116" datesignatexte="2999-01-01" id="LEGIARTI000047362316" naturetexte="CODE" nortexte="" num="L134-6" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'artisanat - art. L134-6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

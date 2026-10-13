@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047426532</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/42/65/LEGIARTI000047426532.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-04-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047422562" date_publi="2023-04-08" date_signature="2023-04-07" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREL2232681A" num="" num_parution_jo="0084">
+<TITRE_TXT c_titre_court="Arrêté du 7 avril 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047422562">Arrêté du 7 avril 2023 relatif aux systèmes d'automatisation et de contrôle des bâtiments tertiaires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 avril 2023" debut="2023-04-09" fin="2999-01-01" id_txt="LEGITEXT000047426520">Arrêté du 7 avril 2023 relatif aux systèmes d'automatisation et de contrôle des bâtiments tertiaires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2023-04-09" fin="2999-01-01" id="LEGISCTA000047426524">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-04-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047426532" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047422582" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<br/>
+<br/>
+MODALITÉS DE CALCUL DU TEMPS DE RETOUR SUR INVESTISSEMENT</p>
+<p>
+<br/>
+La justification de l'absence de rentabilité repose sur un calcul du temps de retour sur investissement. La méthode et les hypothèses suivantes sont à utiliser pour effectuer le calcul.<br/>
+<br/>
+Lorsque le temps de retour sur investissement est strictement supérieur à 10 ans, l'absence de rentabilité est avérée.<br/>
+<br/>
+TRI = S/ (Σ énergie Génergie * Cénergie)<br/>
+<br/>
+Avec :</p>
+<p>
+<br/>
+-TRI : le temps de retour sur investissement, un entier arrondi au chiffre supérieur exprimé en années ;<br/>
+<br/>
+-S : le surcoût induit par l'installation ou le changement du système d'automatisation et de contrôle du bâtiment, exprimé en euros ;<br/>
+<br/>
+-Génergie : le gain énergétique induit par l'installation ou le changement du système d'automatisation et de contrôle du bâtiment, exprimé en kWh d'énergie finale, pour chaque énergie utilisée par le (s) système (s) technique (s) relié (s) au système d'automatisation et de contrôle du bâtiment ;<br/>
+<br/>
+-Cénergie : le coût du kWh énergétique, en €/ kWh pour chaque énergie utilisée. Le coût à prendre en compte est la moyenne du coût facturé pour chaque énergie pour l'année durant laquelle le calcul est réalisé ;</p>
+<p>
+<br/>
+Le surcoût induit par l'installation ou le changement du système d'automatisation et de contrôle du bâtiment (S) est évalué déduction faite des aides financières possibles :<br/>
+<br/>
+S = I-A<br/>
+<br/>
+Avec :</p>
+<p>
+<br/>
+-I : le coût de l'installation ou du changement du système d'automatisation et de contrôle du bâtiment. Ce coût prend en compte le matériel installé, son installation et son paramétrage, ainsi qu'une analyse fonctionnelle. Il doit comprendre le raccordement uniquement aux systèmes techniques mentionnés à l'article R. 175-1 du code de la construction et de l'habitation. Le coût est établi à partir d'au moins deux devis réels qui ne mentionnent que les éléments précédemment décrits, en retenant le coût le plus faible des devis. Les devis utilisés doivent présenter la mention suivante : " Le présent devis est émis uniquement au regard de l'obligation décrite aux articles R. 175-1 à R. 175-5-1 du code de la construction et de l'habitation et n'inclut pas de matériels ou prestations qui ne sauraient entrer dans le champ de cette obligation. " ;<br/>
+<br/>
+-A : le gain en euros lié aux aides obtenues par le propriétaire du système d'automatisation et de contrôle du bâtiment dans le cadre de son installation. Dès lors que l'installation ou le changement du système peut faire l'objet d'aides, celles-ci doivent être prises en compte.</p>
+<p>
+<br/>
+L'évaluation du gain énergétique induit par l'installation ou le changement du système d'automatisation et de contrôle du bâtiment pour chaque énergie (Génergie) est réalisée sur la base d'une moyenne des consommations énergétiques des deux dernières années pour chacun des systèmes techniques qui seront reliés par la suite :<br/>
+<br/>
+Génergie = G * Σ i = 1 ; 2 Σ Ci, j/2<br/>
+<br/>
+Avec :</p>
+<p>
+<br/>
+-Ci, j : la consommation énergétique annuelle de chacun des systèmes techniques j qui seront par la suite reliés au système d'automatisation et de contrôle du bâtiment, à l'année i, avant installation ou changement du système d'automatisation et de contrôle du bâtiment, en kWh (énergie finale) ;<br/>
+<br/>
+-G : le gain permis par l'installation ou changement du système d'automatisation et de contrôle, exprimé en pourcentage, pris égal à 15 % ou estimé sur la base des résultats d'un audit énergétique.</p>
+<p>
+<br/>
+Dans le cas où des travaux de rénovation énergétique ont été réalisés dans les deux dernières années, l'évaluation du gain énergétique induit par l'installation du système d'automatisation et de contrôle du bâtiment pour chaque énergie (Génergie) s'effectue sur la base de la consommation énergétique de l'année la plus récente et non des deux dernières années.<br/>
+<br/>
+Dans le cas où le bâtiment n'aurait pas été occupé durant une des deux dernières années, seules les consommations énergétiques des années occupées sont prises en compte pour réaliser la moyenne des consommations énergétiques.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000043819537" naturetexte="CODE" nortexte="" num="R175-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R175-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

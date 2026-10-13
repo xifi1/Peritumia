@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037200888</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/20/08/LEGIARTI000037200888.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L132</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-07-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092423">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-12-31" fin="2016-10-09" id="LEGISCTA000006118610">LIVRE III : Dispositions communes et finales</TITRE_TM>
+<TITRE_TM debut="2016-10-09" fin="2999-01-01" id="LEGISCTA000033220029">LIVRE III : Autres services, dispositions communes et finales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-12-31" fin="2016-10-09" id="LEGISCTA000006136642">TITRE Ier : Dispositions communes</TITRE_TM>
+<TITRE_TM debut="2016-10-09" fin="2999-01-01" id="LEGISCTA000033220027">TITRE II : Dispositions communes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-12-31" etat="MODIFIE" fin="2017-01-22" id="LEGIARTI000006466021" num="L132" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-01-22" etat="MODIFIE" fin="2018-07-15" id="LEGIARTI000033911993" num="L132" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-07-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037200888" num="L132" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les personnels des services de l'autorité sont tenus au secret professionnel pour les faits, actes et renseignements dont ils ont pu avoir connaissance en raison de leurs fonctions.</p>
+<p>Lorsque l'accomplissement de leur mission l'exige, ces personnels sont habilités au secret de la défense nationale.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+
+
+<LIEN cidtexte="JORFTEXT000037192797" datesignatexte="2018-07-13" id="LEGIARTI000037194663" naturetexte="LOI" nortexte="ARMX1800503L" num="34" numtexte="2018-607" sens="cible" typelien="MODIFIE">LOI n°2018-607 du 13 juillet 2018 - art. 34</LIEN>
+<LIEN cidtexte="LEGITEXT000006070762" datesignatexte="1962-03-12" id="LEGITEXT000006070762" naturetexte="DECRET" nortexte="" num="" numtexte="62-273" sens="source" typelien="CODIFICATION">Décret n°62-273 du 12 mars 1962</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465836" naturetexte="CODE" nortexte="" num="L36-3" numtexte="" sens="source" typelien="CONCORDANCE">Code des postes et des communications électronique - art. L36-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465837" naturetexte="CODE" nortexte="" num="L36-3" numtexte="" sens="cible" typelien="CONCORDE">Code des postes et des communications électronique - art. L36-3 (T)</LIEN>
+</LIENS>
+</ARTICLE>

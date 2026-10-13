@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042549692</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/54/96/LEGIARTI000042549692.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>30</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-01-01</DATE_DEBUT>
+<DATE_FIN>2025-02-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000879673" date_publi="1982-05-30" date_signature="1982-05-28" ministere="" nature="DECRET" nor="" num="82-451" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 82-451 du 28 mai 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000879673">Décret n° 82-451 du 28 mai 1982 relatif aux commissions administratives paritaires </TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°82-451 du 28 mai 1982" debut="1982-05-30" fin="2025-02-01" id_txt="LEGITEXT000006063789">Décret n°82-451 du 28 mai 1982 relatif aux commissions administratives paritaires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-05-30" fin="2025-02-01" id="LEGISCTA000006091925">Titre IV : fonctionnement.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-05-30" etat="MODIFIE" fin="2021-01-01" id="LEGIARTI000006454789" num="30" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-01-01" etat="ABROGE" fin="2025-02-01" id="LEGIARTI000042549692" num="30" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au 2<sup>e</sup> alinéa de l’article 33 du décret n° 2020-1426 du 20 novembre 2020, les présentes dispositions entrent en vigueur le 1<sup>er</sup> janvier 2021.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La commission administrative paritaire se réunit sur convocation de son président. L'acte portant convocation est adressé par voie électronique aux membres de la commission au moins huit jours avant la séance. Il fixe l'ordre du jour.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000763190" datesignatexte="1999-12-29" id="LEGIARTI000006513203" naturetexte="DECRET" nortexte="MAEA9920519D" num="19" numtexte="99-1153" sens="cible" typelien="CITATION">Décret n°99-1153 du 29 décembre 1999 - art. 19 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000229291" datesignatexte="2003-03-31" id="LEGIARTI000019871968" naturetexte="ARRETE" nortexte="AGRA0300575A" num="5" numtexte="" sens="cible" typelien="CITATION">Arrêté du 31 mars 2003 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000793409" datesignatexte="2007-09-28" id="LEGIARTI000021150111" naturetexte="DECRET" nortexte="MCCB0761126D" num="1er-1" numtexte="2007-1405" sens="cible" typelien="CITATION">Décret n°2007-1405 du 28 septembre 2007 - art. 1er-1 (Ab)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000042545784" datesignatexte="2020-11-20" id="LEGIARTI000042546684" naturetexte="DECRET" nortexte="TFPF2020771D" num="25" numtexte="2020-1426" sens="cible" typelien="MODIFIE">Décret n°2020-1426 du 20 novembre 2020 - art. 25</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050550563" naturetexte="CODE" nortexte="" num="R264-37" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. R264-37 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050550565" naturetexte="CODE" nortexte="" num="R264-38" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. R264-38 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000050510977" datesignatexte="2024-11-06" id="LEGIARTI000050525114" naturetexte="DECRET" nortexte="TFPF2409103D" num="29" numtexte="2024-1038" sens="cible" typelien="ABROGE">Décret n°2024-1038 du 6 novembre 2024 - art. 29</LIEN>
+</LIENS>
+</ARTICLE>

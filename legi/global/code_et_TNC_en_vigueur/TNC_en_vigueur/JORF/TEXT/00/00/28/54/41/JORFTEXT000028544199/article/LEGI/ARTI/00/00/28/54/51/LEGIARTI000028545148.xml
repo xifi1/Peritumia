@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028545148</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/54/51/LEGIARTI000028545148.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-02-03</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000028544199" date_publi="2014-02-02" date_signature="2014-01-27" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="EFID1401327A" num="" num_parution_jo="0028">
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000028544199">Arrêté du 27 janvier 2014  fixant les règles d'organisation générale, la nature et le programme des épreuves des concours réservés pour l'accès au grade d'inspecteur des douanes et droits indirects</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2014" debut="2014-02-03" fin="2999-01-01" id_txt="LEGITEXT000028545030">Arrêté du 27 janvier 2014  fixant les règles d'organisation générale, la nature et le programme des épreuves des concours réservés pour l'accès au grade d'inspecteur des douanes et droits indirects</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-02-03" fin="2999-01-01" id="LEGISCTA000028545043">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-02-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028545148" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>PROGRAMME DE L'ÉPREUVE ÉCRITE DU CONCOURS RÉSERVÉ POUR LE RECRUTEMENT D'INSPECTEURS DES DOUANES ET DROITS INDIRECTS, OPTION 2 : TRAITEMENT DE L'INFORMATION, ANALYSTE</p>
+<p>I. - Techniques de l'analyse</p>
+<p>1. Organisation du système d'information.<br/>
+<br/>A. - Le système d'information :<br/>
+<br/>- les processus métiers ;<br/>- la structuration des données métiers ;<br/>- la définition, le rôle, les composantes ;<br/>- la décomposition des processus en tâches et activités ;<br/>- le diagramme d'activité ;<br/>- les méthodes de modélisation données et procédures.<br/>
+<br/>B. - Définition des objectifs :<br/>
+<br/>- le schéma directeur informatique ;<br/>- le budget informatique et l'analyse des coûts informatiques.<br/>
+<br/>C. - Organisation du projet informatique :<br/>
+<br/>- la planification d'un projet (cycle de vie) ;<br/>- les méthodes d'évaluation d'un projet.<br/>
+<br/>D. - Etude et critique du système d'information existant :<br/>
+<br/>- support de l'information ;<br/>- schéma de circulation ;<br/>- mesure des performances ;<br/>- l'analyse critique de l'existant.<br/>
+<br/>E. - Conception du système d'information :<br/>
+<br/>- la démarche de conception : architecture technique ;<br/>- la démarche de conception : architecture applicative.<br/>
+<br/>F. - Spécifications du système d'information (cahier des charges) :<br/>
+<br/>- évaluation des objectifs et des contraintes ;<br/>- organisation des données ;<br/>- les spécifications fonctionnelles des traitements ;<br/>- le schéma conceptuel des données ;<br/>- les spécifications techniques des traitements ;<br/>- l'architecture technique ;<br/>- mode de rédaction des spécifications.<br/>
+<br/>G. - La documentation de synthèse (rôle, contenu, mode d'établissement, tenue à jour) :<br/>
+<br/>- le dossier d'analyse ;<br/>- le dossier de programmation ;<br/>- le dossier d'architecture ;<br/>- le dossier d'exploitation ;<br/>- les fiches de procédure et de séquencement.<br/>
+<br/>H. - Méthodes d'investigation :<br/>
+<br/>- document d'information (fiche de données, dictionnaire des données) ;<br/>- outils de modélisation.<br/>
+<br/>I. - Tests et recettes :<br/>
+<br/>- organisation des tests ;<br/>- plan de tests ;<br/>- jeux d'essais ;<br/>- outils de tests.<br/>
+<br/>2. Organisation du système technique.<br/>
+<br/>A. - Définition des objectifs :<br/>
+<br/>- identification des exigences techniques du logiciel.<br/>
+<br/>B. - Les structures de données et leurs utilisations :<br/>
+<br/>- base de données relationnelles ;<br/>- fichiers (structuration [plat, XML...]).<br/>
+<br/>C. - Organisation des traitements :<br/>
+<br/>- la conception des interfaces homme-machine ;<br/>- la conception des traitements par lots.<br/>
+<br/>D. - Sécurité des données et des traitements :<br/>
+<br/>- politique de sauvegarde ;<br/>- intégrité des données ;<br/>- architectures techniques de confiance ;<br/>- surveillance des processus ;<br/>- plan de reprise d'activité.<br/>
+<br/>E. - Maintenance :<br/>
+<br/>- maintenance corrective, évolutive ;<br/>- contrat de maintenance ;<br/>- tierce maintenance applicative.</p>
+<p>II. - Logiciel</p>
+<p>1. Le traitement de l'information.<br/>
+<br/>Algorithmes ou modèles en couche.<br/>Méthode d'organisation des traitements.<br/>Programmation des traitements, utilisation de patterns de réalisation.<br/>Les frameworks.<br/>Interrogation des bases de données.<br/>Les différents types de langage applicables à la gestion.<br/>
+<br/>2. Les différents types de logiciel :<br/>
+<br/>Système d'exploitation.<br/>Programmes utilitaires.<br/>Middlewares.<br/>Systèmes de gestion de base de données.<br/>Programme d'application.<br/>Progiciels.<br/>
+<br/>3. Notions générales sur les systèmes :<br/>
+<br/>Système temps réel.<br/>Temps partagé.<br/>Transfert de données.<br/>Parallélisation des traitements.<br/>Standard des couches réseau.</p>
+<p>III. - Matériel</p>
+<p>1. Les mémoires :<br/>
+<br/>Les principes de fonctionnement.<br/>
+<br/>2. Les organes de traitement.<br/>
+<br/>3. Les unités périphériques :<br/>
+<br/>Les canaux.<br/>Les unités d'entrée et de sortie.<br/>Les unités de stockage d'information.<br/>
+<br/>4. Les différents types de machines :<br/>
+<br/>Réseaux de transmission de données et architectures de réseaux.</p>
+<p>IV. - Centre de traitement de l'information</p>
+<p>1. Objectifs et structure d'un centre de traitement de l'information.<br/>
+<br/>2. Sécurité des locaux, des matériels et des données.<br/>
+<br/>3. Organisation du travail, tâches et qualification.<br/>
+<br/>4. Le contrôle.</p>
+<p>V. - Le droit de l'informatique</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

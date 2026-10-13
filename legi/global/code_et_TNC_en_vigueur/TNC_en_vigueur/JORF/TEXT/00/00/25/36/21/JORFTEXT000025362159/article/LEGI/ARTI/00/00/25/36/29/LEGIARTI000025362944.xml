@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025362944</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/36/29/LEGIARTI000025362944.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe A</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2012-02-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025362159" date_publi="2012-02-14" date_signature="2012-02-09" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVA1203103A" num="" num_parution_jo="0038">
+<TITRE_TXT c_titre_court="Arrêté du 9 février 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025362159">Arrêté du 9 février 2012 relatif à la communication de données par les transporteurs aériens et les exploitants d'aérodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 février 2012" debut="2012-02-15" fin="2999-01-01" id_txt="LEGITEXT000025362896">Arrêté du 9 février 2012 relatif à la communication de données par les transporteurs aériens et les exploitants d'aérodromes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-02-15" fin="2999-01-01" id="LEGISCTA000025362906">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-02-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000025362944" num="Annexe A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025362187" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>DONNÉES PAR VOL TRANSMISES POUR LES VOLS DE TRANSPORT AÉRIEN PUBLIC</p>
+<p>Aérodrome où a lieu le vol, dénommé  aérodrome source  (code OACI).</p>
+<p>
+<br/>Transporteur(s) aérien(s) (code OACI ou, à défaut, nom du transporteur) :</p>
+<p>
+<br/>― transporteur aérien sous la responsabilité économique duquel s'effectue l'exploitation du vol ;</p>
+<p>
+<br/>― transporteur aérien affrété (en cas d'affrètement) ;</p>
+<p>
+<br/>― transporteur aérien franchiseur (en cas de franchise).</p>
+<p>
+<br/>Identification des vols assurés par un service routier (fret camionné).</p>
+<p>
+<br/>Nature du vol : régulier, non régulier.</p>
+<p>
+<br/>Identification des vols charter (codification IATA).</p>
+<p>
+<br/>Classification du vol : mixte, cargo, postal, autre.</p>
+<p>
+<br/>Numéro de vol.</p>
+<p>
+<br/>Circonstance du vol : vol en déroutement (oui/non).</p>
+<p>
+<br/>Type du mouvement : vol au départ ou à l'arrivée.</p>
+<p>
+<br/>Pour les escales successives du vol :</p>
+<p>
+<br/>― identification de l'escale identifiée par son code OACI ;</p>
+<p>
+<br/>― nombre de passagers locaux à cette escale ;</p>
+<p>
+<br/>― nombre et poids (kg) des bagages à cette escale (*) ;</p>
+<p>
+<br/>― fret direct (kg) à cette escale ;<br/>― poste directe (kg) à cette escale ;</p>
+<p>
+<br/>― passagers en correspondance arrivant et partant en moins de vingt-quatre heures sur un aéronef différent, ou sur un même aéronef portant des numéros de vol différents, la destination finale de son voyage étant différente de son origine.</p>
+<p>
+<br/>Nombre de passagers en transit sur l'étape de vol.</p>
+<p>
+<br/>Nombre de passagers de moins de deux ans (*) sur l'étape de vol.</p>
+<p>
+<br/>Fret en transit (en kg) sur l'étape de vol.</p>
+<p>
+<br/>Poste en transit (en kg) sur l'étape de vol.</p>
+<p>
+<br/>Nombre de sièges passagers offerts à la vente sur le vol au sens du règlement (CE) 437/2003.</p>
+<p>
+<br/>Immatriculation de l'aéronef.</p>
+<p>
+<br/>Type d'aéronef (code OACI).</p>
+<p>
+<br/>Date et horaire réels bloc (en heure locale).</p>
+<p>
+<br/>Date et horaire réels piste (en heure locale).</p>
+<p>
+<br/>Date et horaire programmés (en heure locale).</p>
+<p>
+<br/>Cause(s) de retard du vol (code IATA).</p>
+<p>
+<br/>Indicatif navigation aérienne du vol (*).</p>
+<p>
+<br/>Piste utilisée : orientation ou QFU (*).</p>
+<p>
+<br/>Régime de vol : IFR/VFR (*).</p>
+<p>
+<br/>Balisage : en service ou non (*).</p>
+<p>
+<br/>Visibilité horizontale (*).</p>
+<p>
+<br/>Aérogare utilisée (*).</p>
+<p>
+<br/>Terminal utilisé (*).</p>
+<font color="#808080" size="1">
+<em>(*) Données facultatives. </em>
+</font>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041501558</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/50/15/LEGIARTI000041501558.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-19</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021277131" date_publi="2009-11-17" date_signature="2009-11-05" ministere="Ministère de la culture et de la communication" nature="ARRETE" nor="MCCB0919169A" num="" num_parution_jo="0266">
+<TITRE_TXT c_titre_court="Arrêté du 5 novembre 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021277131">Arrêté du 5 novembre 2009 fixant les conditions et la procédure d'attribution des bourses et aides attribuées aux étudiants des établissements d'enseignement supérieur relevant du ministère chargé de la culture</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 novembre 2009" debut="2009-11-18" fin="2023-01-01" id_txt="LEGITEXT000021279114">Arrêté du 5 novembre 2009 fixant les conditions et la procédure d'attribution des bourses et aides attribuées aux étudiants des établissements d'enseignement supérieur relevant du ministère chargé de la culture</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-11-18" fin="2011-05-13" id="LEGISCTA000021279119">CHAPITRE 1ER : CONDITIONS D'ATTRIBUTION DES BOURSES D'ENSEIGNEMENT  SUPERIEUR SUR CRITERES SOCIAUX</TITRE_TM>
+<TITRE_TM debut="2011-05-13" fin="2023-01-01" id="LEGISCTA000023994406">CHAPITRE 1ER : CONDITIONS D'ATTRIBUTION DES BOURSES D'ENSEIGNEMENT  SUPERIEUR SUR CRITERES SOCIAUX ET DE L'AIDE AU MERITE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-11-18" etat="MODIFIE" fin="2020-01-19" id="LEGIARTI000021279124" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-19" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000041501558" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000021277142" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour une première demande de bourse sur critères sociaux, les étudiants doivent être âgés de moins de vingt-huit ans au 1er octobre de l'année d'étude ou de formation pour laquelle la bourse est demandée. <br/>A compter de l'âge de vingt-huit ans, les étudiants ne doivent pas interrompre leurs études pour continuer à bénéficier d'une bourse. <br/>L'âge limite de vingt-huit ans est reculé d'un an par enfant élevé. <br/>La limite d'âge peut être reculée en fonction de la durée du service civique, prévu aux articles L. 120-1 et suivants du code du service national, du volontariat dans les armées, prévu aux articles L. 121-1 et suivants du même code, ou du volontariat international, prévu aux articles L. 122-1 et suivants du même code. <br/>Aucune limite d'âge n'est opposable à l'étudiant atteint d'un handicap reconnu par la commission des droits et de l'autonomie des personnes handicapées.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041423044" datesignatexte="2020-01-06" id="LEGIARTI000041486771" naturetexte="ARRETE" nortexte="MICB1937679A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 6 janvier 2020 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000046807238" datesignatexte="2022-12-23" id="LEGIARTI000047103716" naturetexte="ARRETE" nortexte="MICB2236084A" num="12" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 décembre 2022 - art. 12</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000021956514" naturetexte="CODE" nortexte="" num="L120-1" numtexte="" sens="source" typelien="CITATION">Code du service national - art. L120-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000006555957" naturetexte="CODE" nortexte="" num="L121-1" numtexte="" sens="source" typelien="CITATION">Code du service national - art. L121-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000006555966" naturetexte="CODE" nortexte="" num="L122-1" numtexte="" sens="source" typelien="CITATION">Code du service national - art. L122-1</LIEN>
+</LIENS>
+</ARTICLE>

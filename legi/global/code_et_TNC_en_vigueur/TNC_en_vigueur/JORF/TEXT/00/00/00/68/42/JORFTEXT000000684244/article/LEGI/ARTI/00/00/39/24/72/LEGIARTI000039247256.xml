@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039247256</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/24/72/LEGIARTI000039247256.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-10-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000684244" date_publi="1947-04-03" date_signature="1947-04-02" ministere="" nature="LOI" nor="" num="47-585" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 47-585 du 2 avril 1947" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000684244">LOI n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 47-585 du 2 avril 1947" debut="1947-04-03" fin="2999-01-01" id_txt="LEGITEXT000006068035">Loi n° 47-585 du 2 avril 1947 relative au statut des entreprises de groupage et de distribution des journaux et publications périodiques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1947-04-03" fin="2019-10-20" id="LEGISCTA000006089711">Titre Ier : Statut des sociétés coopératives de messageries de presse.</TITRE_TM>
+<TITRE_TM debut="2019-10-20" fin="2999-01-01" id="LEGISCTA000039247288">Titre Ier : La distribution de la presse imprimée</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-10-20" fin="2999-01-01" id="LEGISCTA000039243613">Chapitre II : Le groupage par des coopératives</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1947-04-03" etat="ABROGE" fin="2015-04-19" id="LEGIARTI000006419896" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-10-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039247256" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La société coopérative de groupage de presse est tenue d'admettre tout journal ou périodique qui offre de conclure avec elle un contrat de groupage sur la base des conditions générales et du barème des tarifs d'une ou de plusieurs sociétés agréées de distribution de la presse assurant la distribution des titres qu'elle groupe.</p>
+<p>Toutefois, si ce journal ou périodique a donné lieu à une condamnation prononcée en application de l'article 227-24 du Code pénal, entre dans le champ du premier alinéa de l'article 14 de la loi n° 49-956 du 16 juillet 1949 sur les publications destinées à la jeunesse ou a fait l'objet de deux des interdictions prévues aux troisième à cinquième alinéas du même article 14, il devra être exclu de la société coopérative et ne pourra être admis dans aucune autre, sous peine de 4 500 euros d'amende. Si le journal ou périodique a fait l'objet de la seule mesure d'interdiction de vente aux mineurs prévue aux premier et troisième alinéas de l'article 14 de la loi n° 49-956 du 16 juillet 1949 sur les publications destinées à la jeunesse, tout dépositaire ou vendeur sera, nonobstant toute stipulation contraire du contrat qui le lie avec la société coopérative, exonéré de l'obligation de participer à la vente de cette publication.</p>
+<p>A cette fin, la condamnation mentionnée à l'alinéa précédent sera portée par le parquet à la connaissance du ministre chargé de la communication, qui la notifiera à toutes les sociétés coopératives de groupage de presse et sociétés agréées de distribution de la presse mentionnées à l'article 3 de la présente loi.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684244" datesignatexte="1947-04-02" id="LEGIARTI000030508014" naturetexte="LOI" nortexte="" num="6" numtexte="47-585" sens="cible" typelien="CONCORDE">Loi n° 47-585 du 2 avril 1947 - art. 6 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000684244" datesignatexte="1947-04-02" id="LEGIARTI000006419891" naturetexte="LOI" nortexte="" num="3" numtexte="47-585" sens="cible" typelien="TXT_ASSOCIE">Loi n°47-585 du 2 avril 1947 - art. 3 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000039241255" datesignatexte="2019-10-18" id="LEGIARTI000039242943" naturetexte="LOI" nortexte="MICE1906427L" num="1" numtexte="2019-1063" sens="cible" typelien="MODIFIE">LOI n°2019-1063 du 18 octobre 2019 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006228807" naturetexte="CODE" nortexte="" num="L231-3" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. L231-3</LIEN>
+</LIENS>
+</ARTICLE>

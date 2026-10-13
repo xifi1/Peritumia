@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041605165</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/60/51/LEGIARTI000041605165.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>221-II-1/06</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021247583">Division 221 : Navires à passagers effectuant des voyages internationaux et navires de charge de jauge brute égale ou supérieure à 500</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021247626">Chapitre 221-II-1 : Construction - Structure, compartimentage et stabilité, machines et installations électriques.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021247677">Partie B-1 : Stabilités.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-02-28" etat="MODIFIE" fin="2020-01-12" id="LEGIARTI000021247680" num="221-II-1/06" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041605165" num="221-II-1/06" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Indice de compartimentage requis R (*)</p>
+<p align="left">1 Le compartimentage d'un navire est jugé suffisant si l'indice de compartimentage obtenu A, calculé conformément aux dispositions de l'article 221-II-1/07, n'est pas inférieur à l'indice de compartimentage requis R calculé conformément aux dispositions du présent article et si, de plus, les indices partiels As, Ap et Al ne sont pas inférieurs à 0,9 R dans le cas des navires à passagers et à 0,5 R dans le cas des navires de charge.</p>
+<p align="left">2. Pour les navires auxquels s'appliquent les prescriptions relatives à la stabilité après avarie de la présente partie, le degré de compartimentage que doit avoir le navire est donné par l'indice de compartimentage requis R calculé comme suit :<br/>
+.1 dans le cas des navires de charge d'une longueur (Ls) supérieure à 100 mètres :</p>
+<p align="left">R = (1 - (128/Ls + 152))</p>
+<p align="left">.2 dans le cas des navires de charge d'une longueur (L) égale ou supérieure à 80 mètres et d'une longueur (Ls) ne dépassant pas 100 mètres :</p>
+<p align="left">R = 1 [1/(1 + Ls/100 x Ro/1 - Ro)]</p>
+<p align="left">Ro étant la valeur R calculée conformément à la formule donnée à l'alinéa .1</p>
+<p>.3 dans le cas des navires à passagers :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Personnes à bord</th>
+<th>
+<br/>
+			R</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			N &lt; 400</td>
+<td align="center">
+<br/>
+			R = 0,722</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			400 ≤ N ≤ 1350</td>
+<td align="center">
+<br/>
+			R = N / 7580 + 0,66923</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			1350 &lt; N ≤ 6000</td>
+<td align="center">
+<br/>
+			R = 0,0369 x Ln (N + 89,048) + 0,579</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			N &gt; 6000</td>
+<td align="center">
+<br/>
+			R = 1 - (852,5 + 0,03875 x N) / (N + 5000)</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+Dans cette formule :<br/>
+<br/>
+N = étant le nombre de personnes à bord</p>
+<p align="left">(*) Lorsqu'il a adopté les règles qui figurent dans les parties B à B-4, le Comité de la sécurité maritime a invité les Administrations à noter qu'il faudrait appliquer ces règles conjointement avec les notes explicatives que l'Organisation a élaborées pour garantir leur application uniforme.</p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000039810272" datesignatexte="2019-12-30" id="LEGIARTI000041484263" naturetexte="ARRETE" nortexte="TRET1937917A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 décembre 2019 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

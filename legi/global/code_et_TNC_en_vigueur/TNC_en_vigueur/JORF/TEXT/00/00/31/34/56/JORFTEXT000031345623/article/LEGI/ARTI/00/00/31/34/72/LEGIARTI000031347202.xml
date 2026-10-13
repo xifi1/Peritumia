@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031347202</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/34/72/LEGIARTI000031347202.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2015-10-22</DATE_DEBUT>
+<DATE_FIN>2017-08-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031345623" date_publi="2015-10-21" date_signature="2015-10-05" ministere="Ministère des finances et des comptes publics" nature="ARRETE" nor="FCPE1524279A" num="" num_parution_jo="0244">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 5 octobre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031345623">Arrêté du 5 octobre 2015 portant création par la direction générale des finances publiques d'un traitement automatisé d'échange automatique des informations dénommé « EAI »</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 5 octobre 2015" debut="2015-10-22" fin="2999-01-01" id_txt="LEGITEXT000031347179">Arrêté du 5 octobre 2015 portant création par la direction générale des finances publiques d'un traitement automatisé d'échange automatique des informations dénommé « EAI »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-10-22" etat="MODIFIE" fin="2017-08-04" id="LEGIARTI000031347202" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-08-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035362668" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031345648" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Les données à caractère personnel collectées et transmises aux autorités fiscales américaines sont :<br/>1. les données d'identification :</p>
+<p>
+<br/>- identification du déclarant : numéro d'enregistrement du déclarant attribué par l'administration fiscale américaine (Global Intermediary Identification Number, numéro GIIN), nom, adresse ;<br/>- identification du mandataire : numéro GIIN, nom, adresse ;<br/>- identification de l'intermédiaire le cas échéant : numéro GIIN, nom, adresse ;<br/>- identification du titulaire du compte :<br/>- pour les personnes physiques : numéro d'identification fiscal américain (numéro NIF), nom de famille, prénom, adresse, date de naissance ;<br/>- pour les entités américaines : numéro NIF, nom légal, adresse ;<br/>- pour les entités américaines détenues par une « personne américaine déterminée » : numéro NIF, nom légal, adresse de l'entité et de chacune des personnes déterminées et le cas échéant date de naissance des personnes physiques concernées.</p>
+<p>
+<br/>2. Les données à caractère économique et financier : numéro de compte, solde du compte ou de la valeur portée sur le compte, valeur de rachat d'un contrat d'assurance vie, d'un contrat ou bon de capitalisation, valeur de capitalisation d'un contrat de rente, intérêts, dividendes, produits bruts et rachat sur contrat d'assurance vie, contrats ou bons de capitalisation, autres revenus de capitaux mobiliers, montant de la cession ou du rachat d'un bien inscrit sur le compte conservateur.<br/>II. - Les données à caractère personnel transmises par les autorités fiscales américaines sont :</p>
+<p>
+<br/>- les données d'identification du titulaire du compte, bénéficiaire du revenu ou détenteur du bien : numéro NIF, nom (pour une personne morale) ou nom de famille, prénom, date de naissance le cas échéant, adresse ;<br/>- les données à caractère économique et financier : numéro du compte, nom et numéro d'identification de l'institution financière déclarante américaine, montant brut des intérêts versés, montant brut des dividendes de source américaine versés ou crédités sur les comptes, montant brut des autres revenus de source américaine versés ou crédités sur le compte.</p>
+<p>
+<br/>III. - Dans le cadre des échanges automatiques avec les Etats membres de l'Union européenne, les données à caractère personnel traitées sont :</p>
+<p>
+<br/>- les données d'identification du titulaire du compte, bénéficiaire du revenu ou détenteur du bien : nom, prénom, numéro d'identification fiscal de l'Etat destinataire, adresse, date et lieu de naissance ;<br/>- les données à caractère économique et financier : revenu professionnel (montant, date du versement, numéro de compte bancaire du bénéficiaire, nom, adresse et numéro d'identification fiscal de l'établissement payeur le cas échéant), jeton de présence (montant, date du versement, numéro de compte bancaire du bénéficiaire, nom, adresse et numéro d'identification fiscal de l'établissement payeur), produits d'assurance sur la vie (montant, date du versement, numéro de compte bancaire du bénéficiaire, nom et adresse et numéro d'identification fiscal de l'établissement payeur), les pensions (montant, date du versement, numéro de compte bancaire du bénéficiaire, nom, adresse et numéro d'identification fiscal de l'établissement payeur le cas échéant), la propriété et les revenus de biens immobiliers (valeur et montant, date de la transaction et du versement le cas échéant, numéro de compte bancaire du bénéficiaire, nom, adresse et numéro d'identification fiscal de l'établissement payeur le cas échéant).</p>
+<p>
+<br/>IV. - Les interrogations effectuées par les agents font l'objet d'une journalisation qui se traduit par la conservation, pour chaque connexion, de l'identifiant de l'auteur, de la nature, de la date et de l'heure des consultations effectuées.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019384833</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/38/48/LEGIARTI000019384833.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-08-29</DATE_DEBUT>
+<DATE_FIN>2012-03-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000430257" date_publi="2003-10-02" date_signature="2003-08-26" ministere="MINISTERE DE L'EQUIPEMENT, DES TRANSPORTS, DU LOGEMENT, DU TOURISME ET DE LA MER" nature="ARRETE" nor="EQUT0301021A" num="" num_parution_jo="0228">
+<TITRE_TXT c_titre_court="Arrêté du 26 août 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000430257">Arrêté du 26 août 2003 relatif aux modalités d'exploitation du réseau ferré national</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 août 2003" debut="2003-10-02" fin="2012-03-29" id_txt="LEGITEXT000005667733">Arrêté du 26 août 2003 relatif aux modalités d'exploitation du réseau ferré national.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-10-02" fin="2012-03-29" id="LEGISCTA000006112703">TITRE V : TRAITEMENT DES ACCIDENTS ET INCIDENTS.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-10-02" etat="MODIFIE" fin="2008-08-29" id="LEGIARTI000006895139" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-08-29" etat="ABROGE" fin="2012-03-29" id="LEGIARTI000019384833" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En application des dispositions de l'article 15 du décret du 19 octobre 2006 susvisé, chaque gestionnaire d'infrastructure et chaque entreprise ferroviaire signale immédiatement au bureau d'enquête sur les accidents de transport terrestre et au gestionnaire d'infrastructure délégué les accidents et incidents graves suivants :<br clear="none"/>
+<br clear="none"/>-tout déraillement sur voie principale ou déraillement entraînant un engagement d'au moins une voie principale ;<br clear="none"/>
+<br clear="none"/>-toute collision de train sur voie principale ;<br clear="none"/>
+<br clear="none"/>-toute dérive de matériel roulant sur voie principale ;<br clear="none"/>
+<br clear="none"/>-tout accident dont les dégâts sont estimés à au moins 2 millions d'euros ;<br clear="none"/>
+<br clear="none"/>-toute collision sur un passage à niveau avec des conséquences corporelles ;<br clear="none"/>
+<br clear="none"/>-tout accident à signaler au titre de l'article 16 de l'arrêté (RID) du 5 juin 2001 modifié relatif au transport de marchandises dangereuses par chemin de fer ;<br clear="none"/>
+<br clear="none"/>-tout incendie de matériel roulant ayant nécessité l'intervention des services de secours publics ou l'évacuation des voyageurs ;<br clear="none"/>
+<br clear="none"/>-tout accident ayant entraîné la présence d'un nombre conséquent de voyageurs sur des voies principales ;<br clear="none"/>
+<br clear="none"/>-tout accident ou incident qui aurait pu, dans des circonstances légèrement différentes, avoir des conséquences graves, telles notamment qu'une collision de train ou un déraillement sur voie principale. <br clear="none"/>
+<br clear="none"/>Le gestionnaire d'infrastructure délégué informe sans délai le ministre chargé des transports, l'EPSF et RFF de la survenance des accidents et incidents graves qui lui sont signalés ou qu'il constate lui-même.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000406703" datesignatexte="2001-06-05" id="JORFTEXT000000406703" naturetexte="ARRETE" nortexte="EQUT0100810A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 5 juin 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000000788918" datesignatexte="2006-10-19" id="LEGIARTI000006885021" naturetexte="DECRET" nortexte="EQUX0600135D" num="15" numtexte="2006-1279" sens="source" typelien="CITATION">Décret n°2006-1279 du 19 octobre 2006 - art. 15</LIEN>
+<LIEN cidtexte="JORFTEXT000019383600" datesignatexte="2008-08-12" id="LEGIARTI000019383875" naturetexte="ARRETE" nortexte="DEVT0819962A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 12 août 2008 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000025582663" datesignatexte="2012-03-19" id="LEGIARTI000025584423" naturetexte="ARRETE" nortexte="TRAT1208556A" num="124" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 19 mars 2012 - art. 124 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

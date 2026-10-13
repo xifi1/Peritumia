@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032526102</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/52/61/LEGIARTI000032526102.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-01-01</DATE_DEBUT>
+<DATE_FIN>2019-02-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030830379" date_publi="2015-07-03" date_signature="2015-07-01" ministere="Ministère des affaires sociales, de la santé et des droits des femmes" nature="DECRET" nor="AFSR1509750D" num="2015-802" num_parution_jo="0152">
+<TITRE_TXT c_titre_court="DÉCRET n°2015-802 du 1er juillet 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030830379">Décret n° 2015-802 du 1er juillet 2015 portant statut particulier du corps des éducateurs spécialisés des instituts nationaux de jeunes sourds et de l'Institut national des jeunes aveugles</TITRE_TXT>
+<TITRE_TXT c_titre_court="DÉCRET n°2015-802 du 1er juillet 2015" debut="2015-08-01" fin="2019-02-01" id_txt="LEGITEXT000030833615">Décret n° 2015-802 du 1er juillet 2015 portant statut particulier du corps des éducateurs spécialisés des instituts nationaux de jeunes sourds et de l'Institut national des jeunes aveugles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2015-08-01" fin="2019-02-01" id="LEGISCTA000030833628">Chapitre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-08-01" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000030833634" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-01-01" etat="ABROGE" fin="2019-02-01" id="LEGIARTI000032526102" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030830398" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Le corps des éducateurs spécialisés des instituts nationaux de jeunes sourds et de l'Institut national des jeunes aveugles, classé dans la catégorie B prévue à l'article 29 de la loi du 11 janvier 1984 susvisée, est régi par les dispositions du présent décret et par celles du décret n° 2016-584 du 11 mai 2016 portant dispositions statutaires communes aux corps de fonctionnaires de la catégorie B de la fonction publique de l'Etat à caractère socio-éducatif et modifiant les décrets relatifs à l'organisation de leurs carrières. </CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000501099" datesignatexte="1984-01-11" id="LEGIARTI000006450564" naturetexte="LOI" nortexte="" num="29" numtexte="84-16" sens="source" typelien="CITATION">LOI n° 84-16 du 11 janvier 1984 - art. 29</LIEN>
+<LIEN cidtexte="JORFTEXT000032520478" datesignatexte="2016-05-11" id="LEGIARTI000032524620" naturetexte="DECRET" nortexte="RDFF1604220D" num="14" numtexte="2016-584" sens="cible" typelien="MODIFIE">Décret n°2016-584 du 11 mai 2016 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000032520478" datesignatexte="2016-05-11" id="JORFTEXT000032520478" naturetexte="DECRET" nortexte="RDFF1604220D" num="" numtexte="2016-584" sens="source" typelien="CITATION">Décret n°2016-584 du 11 mai 2016</LIEN>
+<LIEN cidtexte="JORFTEXT000038456314" datesignatexte="2019-05-07" id="LEGIARTI000038457766" naturetexte="DECRET" nortexte="SSAR1908088D" num="13" numtexte="2019-420" sens="cible" typelien="ABROGE">Décret n°2019-420 du 7 mai 2019 - art. 13 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023501187</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/50/11/LEGIARTI000023501187.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe A</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-01-31</DATE_DEBUT>
+<DATE_FIN>2016-05-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023491803" date_publi="2011-01-30" date_signature="2011-01-27" ministere="Ministère de l'écologie, du développement durable, des transports et du logement" nature="ARRETE" nor="DEVR1102089A" num="" num_parution_jo="0025">
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023491803">Arrêté du 27 janvier 2011 fixant les conditions d'achat de l'électricité produite par les installations utilisant à titre principal l'énergie dégagée par la combustion de matières non fossiles d'origine végétale ou animale telles que visées au 4° de l'article 2 du décret n° 2000-1196 du 6 décembre 2000</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 janvier 2011" debut="2011-01-31" fin="2016-05-30" id_txt="LEGITEXT000023501169">Arrêté du 27 janvier 2011 fixant les conditions d'achat de l'électricité produite par les installations utilisant à titre principal l'énergie dégagée par la combustion de matières non fossiles d'origine végétale ou animale telles que visées au 4° de l'article 2 du décret n° 2000-1196 du 6 décembre 2000</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-01-31" fin="2016-05-30" id="LEGISCTA000023501173">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-01-31" etat="ABROGE" fin="2016-05-30" id="LEGIARTI000023501187" num="Annexe A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023491821" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>TARIFS MENTIONNÉS À L'ARTICLE 3 DE L'ARRÊTÉ</p>
+<p>1re partie<br/>Calcul de l'efficacité énergétique</p>
+<p>On note V l'efficacité énergétique de l'installation. S'il s'agit d'un projet valorisant la chaleur uniquement à travers un réseau de chauffage urbain, V est calculée du 1er novembre au 31 mars. Dans les autres cas, V est calculée sur une base annuelle.<br/>V est définie comme suit :</p>
+<br/>
+<p>V = E<sub>th</sub> + E<sub>élec</sub>/E<sub>p</sub> x 100</p>
+<br/>
+<p>formule dans laquelle :<br/>1° Eth est l'énergie thermique valorisée autrement que par la production d'électricité, l'autoconsommation ou la transformation de la biomasse entrante ;<br/>2° Eélec est l'énergie électrique produite nette, c'est-à-dire la production électrique totale produite laquelle on retire la consommation électrique des auxiliaires ;<br/>3° Ep est l'énergie primaire en entrée de centrale calculée sur la base du pouvoir calorifique inférieur des intrants.<br/>Les modalités de contrôle du calcul de V sont précisées dans le contrat d'achat.</p>
+<p>2e partie<br/>Calcul du tarif d'achat</p>
+<p>Eélec est facturée à l'acheteur sur la base du tarif défini ci-dessous.<br/>Ce tarif peut inclure une prime X si l'ensemble des conditions listées en 3e partie de l'annexe sont satisfaites.<br/>Le tarif applicable à l'énergie fournie est égal à T + X, formule dans laquelle :<br/>1° T = 4,34 c€/kWh ;<br/>2° X = 7,71 + 0,964 * (V-50)/10 c€/kWh.</p>
+<p>3e partie<br/>Conditions d'éligibilité à la prime X</p>
+<p>On note Pmax la puissance électrique maximale installée.<br/>Pmax doit être supérieure ou égale à 5 MW.<br/>Toutefois, dans le cas d'une installation exploitée par une entreprise référencée sous le code NAF 1610A dont l'énergie thermique est exclusivement valorisée pour le séchage et autres traitements thermiques de la production de cette même entreprise, Pmax doit être supérieure ou égale à 1 MW.<br/>De plus, le bénéfice de la prime X est conditionné au respect des clauses suivantes :<br/>i) La biomasse utilisée répond aux exigences de l'annexe B ;<br/>ii) V doit être supérieure ou égale à 50 ;<br/>iii) Les rejets atmosphériques répondent aux exigences de l'annexe C.<br/>Le préfet notifie à l'acheteur les non-conformités constatées aux conditions définies ci-dessus.</p>
+<p>4e partie<br/>Pièces à fournir par l'exploitant</p>
+<p>L'exploitant transmet chaque année au préfet un rapport dans lequel :<br/>― pour chaque type de combustible utilisé, il en précise le volume et la proportion dans l'approvisionnement total, l'origine géographique, le fournisseur et le prix (livraison comprise) ;<br/>― il démontre la conformité de son approvisionnement à l'annexe B ;<br/>― il justifie le calcul de V ;<br/>― il joint à son rapport un plan d'approvisionnement prévisionnel portant au minimum sur les deux années à venir.<br/>Une copie des rapports sur les mesures d'émissions de poussières réalisés dans le cadre de la réglementation liée aux installations classées pour la protection de l'environnement (ICPE) est également transmise au préfet.<br/>Si l'une des pièces ci-dessus est manquante ou incomplète, l'exploitant dispose de un mois supplémentaire pour la fournir ou la compléter. A l'issue de ce délai, l'installation est jugée non conforme aux conditions mentionnées en 3e partie.</p>
+<p>5e partie<br/>Sanctions</p>
+<p>Sous réserve des alinéas suivants, le non-respect des conditions définies en 3e partie entraîne la perte de la prime X jusqu'à correction des non-conformités.<br/>Si V devient inférieure à 50 entre les troisième et dixième année après la mise en service de l'installation du fait de la cessation d'activité d'un acheteur de chaleur, X est fixé à 7,71 c€/kWh pendant deux ans, puis, X est égal à 7,11 c€/ kWh chaque année où V est inférieure à 50.<br/>A partir de la onzième année après la mise en service de l'installation, X est fixé à 7,71 c€/kWh chaque année où V est inférieure à 50.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023491803" datesignatexte="2011-01-27" id="JORFTEXT000023491803" naturetexte="ARRETE" nortexte="DEVR1102089A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 27 janvier 2011</LIEN>
+<LIEN cidtexte="JORFTEXT000032592588" datesignatexte="2016-05-28" id="LEGIARTI000032596629" naturetexte="DECRET" nortexte="DEVR1527456D" num="7" numtexte="2016-691" sens="cible" typelien="ABROGE">Décret n°2016-691 du 28 mai 2016 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

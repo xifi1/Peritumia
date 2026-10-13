@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006515141</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X049D45A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/51/LEGIARTI000006515141.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D49-45</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-05-05</DATE_DEBUT>
+<DATE_FIN>2021-09-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006137366">Titre Ier : De l'exécution des sentences pénales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-05" fin="2999-01-01" id="LEGISCTA000006150963">Chapitre III : Des juridictions de l'application des peines</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-05" fin="2021-09-30" id="LEGISCTA000006166221">Section 3 : Dispositions applicables aux mineurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-05-05" fin="2021-09-30" id="LEGISCTA000006182164">Paragraphe 1 : Dispositions générales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2007-05-05" id="LEGIARTI000006515140" num="D49-45" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-05-05" etat="ABROGE" fin="2021-09-30" id="LEGIARTI000006515141" num="D49-45" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>En cas de condamnation prononcée par une juridiction spécialisée pour mineurs, le juge des enfants et le tribunal pour enfants exercent les fonctions respectivement dévolues au juge de l'application des peines et au tribunal de l'application des peines conformément aux dispositions de l'article 20-9 de l'ordonnance n° 45-174 du 2 février 1945 relative à l'enfance délinquante et selon les critères de compétence territoriale fixés par l'article 712-10 du présent code. <br/>
+<br/>Le juge des enfants préside notamment la commission de l'application des peines lorsque celle-ci examine la situation d'un condamné relevant de la compétence de ce magistrat.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000517521" datesignatexte="1945-02-02" id="LEGIARTI000006495345" naturetexte="ORDONNANCE" nortexte="" num="20-9" numtexte="45-174" sens="source" typelien="CITATION">Ordonnance n° 45-174 du 2 février 1945 - art. 20-9</LIEN>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret n° 59-322 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000000823037" datesignatexte="2007-05-03" id="LEGIARTI000006501045" naturetexte="DECRET" nortexte="JUSD0730029D" num="8" numtexte="2007-699" sens="source" typelien="MODIFICATION">Décret n°2007-699 du 3 mai 2007 - art. 8 () JORF 5 mai 2007</LIEN>
+
+<LIEN cidtexte="LEGITEXT000039086952" datesignatexte="2999-01-01" id="LEGIARTI000039088497" naturetexte="CODE" nortexte="" num="L611-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la justice pénale des mineurs - art. L611-2 (VD)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000043555232" datesignatexte="2021-05-27" id="LEGIARTI000043608453" naturetexte="DECRET" nortexte="JUSF2033479D" num="2" numtexte="2021-683" sens="cible" typelien="ABROGE">Décret n°2021-683 du 27 mai 2021 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577890" naturetexte="CODE" nortexte="" num="712-10" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 712-10</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050393652</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/39/36/LEGIARTI000050393652.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-10-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046216807" date_publi="2022-08-26" date_signature="2022-05-23" ministere="Ministère de l'enseignement supérieur et de la recherche" nature="ARRETE" nor="ESRS2131879A" num="" num_parution_jo="0197">
+<TITRE_TXT c_titre_court="Arrêté du 23 mai 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046216807">Arrêté du 23 mai 2022 portant création par le ministère de l'enseignement supérieur et de la recherche d'un traitement de données à caractère personnel dénommé « SUPDATA »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 mai 2022" debut="2022-08-27" fin="2999-01-01" id_txt="LEGITEXT000046217672">Arrêté du 23 mai 2022 portant création par le ministère de l'enseignement supérieur et de la recherche d'un traitement de données à caractère personnel dénommé « SUPDATA »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-08-27" etat="MODIFIE" fin="2024-10-25" id="LEGIARTI000046217679" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-10-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050393652" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046216814" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les données à caractère personnel enregistrées dans le traitement sont les suivantes :<br/>
+<br/>
+1° S'agissant des données relatives aux étudiants :<br/>
+<br/>
+a) Données relatives à l'identification : identifiant national étudiant (INE) ;<br/>
+<br/>
+b) Données relatives à l'identité : nom, prénoms, date et lieu de naissance, sexe ;<br/>
+<br/>
+c) Données relatives à l'inscription : statut de l'inscription (inscrit ou préinscrit), régime d'inscription (formation initiale sous statut étudiant ou en apprentissage, formation continue avec ou sans contrat de professionnalisation), dates de début et de fin d'inscription, établissement fréquenté (UAI établissement, code commune INSEE), formation suivie (diplôme, cursus, niveau d'étude).<br/>
+Ces données peuvent être issues des traitements de données à caractère personnel dénommés INES et SIECLE, mis en œuvre respectivement par le ministère chargé de l'enseignement supérieur et celui de l'enseignement scolaire, ou collectées auprès des établissements proposant une formation d'enseignement supérieur ou importées des traitements mis en œuvre par leurs ministères de tutelle.<br/>
+<br/>
+2° S'agissant des données relatives aux personnes des établissements proposant une formation d'enseignement supérieur habilitées à renseigner les données des étudiants dans SUPDATA :<br/>
+<br/>
+a) Données de connexion : Numéro UAI de l'établissement, nom de fournisseur d'identité (IDP), mot de passe, adresse IP ;<br/>
+<br/>
+b) Coordonnées : adresse mail ;<br/>
+<br/>
+c) Logs de connexion : date et heure de connexion, date de la mise à jour de l'inscription, date et heure de transmission des informations.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000050392702" datesignatexte="2024-10-17" id="LEGIARTI000050393564" naturetexte="ARRETE" nortexte="ESRS2422201A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 17 octobre 2024 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

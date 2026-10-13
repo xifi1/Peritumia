@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006799269</ID>
+<ANCIEN_ID>SXXXXXXXXXX5016R0000XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/92/LEGIARTI000006799269.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R5016</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1988-05-03</DATE_DEBUT>
+<DATE_FIN>1993-08-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006128471">Livre 5 : Pharmacie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-11-28" fin="2004-08-08" id="LEGISCTA000006142895">Titre 1 : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-11-28" fin="2004-08-08" id="LEGISCTA000006157743">Chapitre 2 : De l'Ordre national des pharmaciens</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-11-28" fin="2004-08-08" id="LEGISCTA000006174498">Section 3 : Fonctionnement des chambres de discipline des conseils de l'ordre national des pharmaciens</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-11-28" fin="2004-08-08" id="LEGISCTA000006187101">Paragraphe 1 : Fonctionnement des chambres de discipline des conseils régionaux et centraux</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-11-28" etat="MODIFIE" fin="1988-05-03" id="LEGIARTI000006799268" num="R*5016" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-05-03" etat="MODIFIE" fin="1993-08-07" id="LEGIARTI000006799269" num="R5016" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-08-07" etat="MODIFIE" fin="1999-03-05" id="LEGIARTI000006799270" num="R5016" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-03-05" etat="MODIFIE" fin="2003-03-22" id="LEGIARTI000006799271" num="R5016" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-03-22" etat="ABROGE" fin="2004-08-08" id="LEGIARTI000006799272" num="R5016" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Cette plainte est adressée au président du Conseil national ou au président d'un conseil central ou régional ; si elle est adressée au président du Conseil national ou au président du conseil central "A", elle est transmise au conseil compétent.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (Décret de codification)</LIEN>
+<LIEN cidtexte="JORFTEXT000000691926" datesignatexte="1988-04-27" id="JORFTEXT000000691926" naturetexte="DECRET" nortexte="" num="" numtexte="88-484" sens="source" typelien="MODIFICATION">Décret 88-484 1988-04-27 art. 19 JORF 3 mai 1988</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006913595" naturetexte="CODE" nortexte="" num="R4234-1" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R4234-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006913596" naturetexte="CODE" nortexte="" num="R4234-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R4234-1 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 58-356 1958-04-03 (Loi de validation)</LIEN>
+</LIENS>
+</ARTICLE>

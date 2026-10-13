@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006823824</ID>
+<ANCIEN_ID>UBIACXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/38/LEGIARTI000006823824.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2002-01-01</DATE_DEBUT>
+<DATE_FIN>2002-01-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000495135" date_publi="1986-09-18" date_signature="1986-09-05" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 5 septembre 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000495135">Arrêté du 5 septembre 1986 RELATIF AUX OPERATIONS IMMOBILIERES POURSUIVIES PAR LES COLLECTIVITES ET ORGANISMES PUBLICS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 septembre 1986" debut="1986-09-18" fin="2017-01-01" id_txt="LEGITEXT000006074089">Arrêté du 5 septembre 1986 relatif aux opérations immobilières poursuivies par les collectivités et organismes publics</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-09-18" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006823823" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE_MORT_NE" fin="2002-01-02" id="LEGIARTI000006823824" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-02" etat="ABROGE" fin="2017-01-01" id="LEGIARTI000006823825" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le chiffre limite visé à l'article 5 (1°) du décret du 14 mars 1986 est fixé à 8 000 euros.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2001-09-03 art. 6 III JORF 11 septembre 2001 en vigueur le 1er janvier 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000884834" datesignatexte="1986-03-14" id="JORFTEXT000000884834" naturetexte="DECRET" nortexte="" num="" numtexte="86-455" sens="source" typelien="TXT_SOURCE">Décret 86-455 1986-03-14</LIEN>
+<LIEN cidtexte="JORFTEXT000000884834" datesignatexte="1986-03-14" id="JORFTEXT000000884834" naturetexte="DECRET" nortexte="" num="" numtexte="86-455" sens="source" typelien="CITATION">Décret 86-455 1986-03-14 art. 5 1°</LIEN>
+</LIENS>
+</ARTICLE>

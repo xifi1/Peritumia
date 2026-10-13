@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041866530</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/86/65/LEGIARTI000041866530.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-05-12</DATE_DEBUT>
+<DATE_FIN>2020-05-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041865607" date_publi="2020-05-12" date_signature="2020-05-11" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTD2011561A" num="" num_parution_jo="0116">
+<TITRE_TXT c_titre_court="Arrêté du 11 mai 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041865607">Arrêté du 11 mai 2020 fixant le modèle de déclaration de déplacement hors du département et à plus de 100 kilomètres du lieu de résidence</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 mai 2020" debut="2020-05-12" fin="2020-05-13" id_txt="LEGITEXT000041866522">Arrêté du 11 mai 2020 fixant le modèle de déclaration de déplacement hors du département et à plus de 100 kilomètres du lieu de résidence</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-05-12" etat="ABROGE" fin="2020-05-13" id="LEGIARTI000041866530" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041865613" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le modèle de déclaration indiquant le motif de déplacement hors du département et à plus de 100 kilomètres du lieu de résidence, mentionné au III de l'article 3 du décret n° 2020-548 du 11 mai 2020 susvisé, est annexé au présent arrêté.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041865329" datesignatexte="2020-05-11" id="JORFARTI000041865359" naturetexte="DECRET" nortexte="SSAZ2011695D" num="3" numtexte="2020-548" sens="source" typelien="CITATION">Décret n°2020-548 du 11 mai 2020 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000041870128" datesignatexte="2020-05-12" id="LEGIARTI000041871108" naturetexte="ARRETE" nortexte="INTD2011774A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 12 mai 2020 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

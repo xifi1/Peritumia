@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041888620</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/88/86/LEGIARTI000041888620.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-09-01</DATE_DEBUT>
+<DATE_FIN>2024-08-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027605751" date_publi="2013-06-25" date_signature="2013-06-11" ministere="Ministère de l'écologie, du développement durable et de l'énergie Transports, mer et pêche" nature="ARRETE" nor="TRAA1312846A" num="" num_parution_jo="0145">
+<TITRE_TXT c_titre_court="Arrêté du 11 juin 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027605751">Arrêté du 11 juin 2013  portant classification des avions légers selon leur indice de performance sonore</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 juin 2013" debut="2013-07-01" fin="2024-08-16" id_txt="LEGITEXT000027606083">Arrêté du 11 juin 2013  portant classification des avions légers selon leur indice de performance sonore</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-07-01" etat="MODIFIE" fin="2016-06-09" id="LEGIARTI000032659215" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-06-09" etat="MODIFIE" fin="2020-09-01" id="LEGIARTI000032660217" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-09-01" etat="ABROGE" fin="2024-08-16" id="LEGIARTI000041888620" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Table des matières<br/>
+<br/>
+Modalités de classification d'un avion<br/>
+<br/>
+Protocole de mesure CALIPSO</p>
+<p>1. Champ d'application<br/>
+<br/>
+2. Evaluation du bruit<br/>
+<br/>
+3. Procédure d'essai et de mesure<br/>
+<br/>
+4. Survols de référence<br/>
+<br/>
+4.1. Avions dont la masse est supérieure à 490 kg<br/>
+<br/>
+4.1.1. Avions équipés d'une hélice dont le calage est fixe ou réglable au sol<br/>
+<br/>
+4.1.2. Avions équipés d'hélice à calage variable<br/>
+<br/>
+4.2. Avions dont la masse est inférieure à 490 kg<br/>
+<br/>
+5. Appareillage de mesure<br/>
+<br/>
+5.1. Sonomètre et système de calibrage<br/>
+<br/>
+5.1.1. Classe de précision<br/>
+<br/>
+5.1.2. Caractéristiques de pondération<br/>
+<br/>
+5.1.3. Mémorisation du niveau maximal de pression acoustique pondérée<br/>
+<br/>
+5.1.4. Vérifications sur site<br/>
+<br/>
+5.2. Station météorologique<br/>
+<br/>
+5.3. Dispositif de mesure de la hauteur et de l'écart latéral de l'aéronef<br/>
+<br/>
+5.4. Tachymètre<br/>
+<br/>
+6. Conditions d'essai<br/>
+<br/>
+6.1. Point de mesure du bruit<br/>
+<br/>
+6.2. Conditions météorologiques<br/>
+<br/>
+6.3. Bruit résiduel<br/>
+<br/>
+7. Détermination de l'indice de performance (IP)<br/>
+<br/>
+7.1. Modélisation des niveaux de bruit mesurés<br/>
+<br/>
+7.2. Majoration des niveaux de pression acoustique<br/>
+<br/>
+7.3. Discrétisation de la courbe de régression majorée<br/>
+<br/>
+7.4. Indice de performance non corrigé (IPNC)<br/>
+<br/>
+7.5. Indice de performance (IP)<br/>
+<br/>
+8. Corrections des résultats d'essai<br/>
+<br/>
+9. Communication des données<br/>
+<br/>
+1. Correction de hauteur (Δ 1)<br/>
+<br/>
+2. Correction du nombre de Mach périphérique de l'hélice (Δ 2)<br/>
+<br/>
+2.1. Calcul du nombre de Mach périphérique de l'hélice<br/>
+<br/>
+2.2. Avions à calage fixe et réglable au sol<br/>
+<br/>
+2.3. Avions équipés d'hélice à calage variable<br/>
+<br/>
+3. Correction de puissance (Δ 3)<br/>
+<br/>
+3.1. Avions à calage fixe et réglable au sol<br/>
+<br/>
+3.2. Avions équipés d'hélice à calage variable<br/>
+<br/>
+4. Correction de performances au décollage et en montée<br/>
+<br/>
+5. Relation entre vitesses indiquées et vitesses conventionnelles<br/>
+<br/>
+6. Méthode de calcul des intervalles de confiance à 90 %<br/>
+<br/>
+7. Calcul de la hauteur et de l'écart latéral de l'aéronef en vol<br/>
+<br/>
+8. Calcul de la vitesse vraie<br/>
+<br/>
+9. Calcul de la vitesse du son en fonction de la hauteur<br/>
+<br/>
+10. Calcul de la température absolue en fonction de la hauteur<br/>
+<br/>
+11. Calcul de la densité de l'air dans les conditions de test</p>
+<p>Modalités de classification d'un avion</p>
+<p>Le postulant désireux de faire classer son avion suit la procédure suivante :<br/>
+<br/>
+1. Il formule sa demande de classification auprès de la DGAC sur la rubrique CALIPSO du site internet du ministère de la transition écologique et solidaire.<br/>
+<br/>
+2. La DGAC détermine la méthode de classification :<br/>
+<br/>
+a) La classification de l'avion est établie par rapprochement (avion d'ores et déjà classé, présentant des caractéristiques acoustiques identiques ou très similaires) ;<br/>
+<br/>
+b) La classification de l'avion nécessite des mesures acoustiques. Pour ce faire le postulant s'adresse au service technique de l'aviation civile (STAC) ou tout autre laboratoire acoustique référencé par la DGAC. Le laboratoire remet un rapport de mesures acoustiques au postulant qui le soumet à la DGAC pour examen et approbation.<br/>
+<br/>
+3. La DGAC délivre au postulant une attestation de classification et renseigne la base de données publique CALIPSO.</p>
+<p align="center">ANNEXE</p>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié à l'adresse suvante :  https://www.legifrance.gouv.fr/jo_pdf.do?id=JORFTEXT000041885414
+</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041885414" datesignatexte="2020-05-12" id="LEGIARTI000041887140" naturetexte="ARRETE" nortexte="TREA1929023A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 12 mai 2020 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000050099839" datesignatexte="2024-07-17" id="LEGIARTI000050100420" naturetexte="ARRETE" nortexte="TREA2327144A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 17 juillet 2024 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

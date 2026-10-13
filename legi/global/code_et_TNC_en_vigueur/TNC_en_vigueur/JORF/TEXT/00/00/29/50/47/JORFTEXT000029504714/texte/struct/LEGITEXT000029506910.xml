@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000029506910</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/29/50/69/LEGITEXT000029506910.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000029504714</CID>
+<NUM>2014-1097</NUM>
+<NUM_PARUTION>0225</NUM_PARUTION>
+<NUM_SEQUENCE>31</NUM_SEQUENCE>
+<NOR>EINM1412633D</NOR>
+<DATE_PUBLI>2014-09-28</DATE_PUBLI>
+<DATE_TEXTE>2014-09-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2014-10-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>15782</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>15788</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000029504714" num="2014-1097"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2014-10-01" fin="2999-01-01" id="LEGITEXT000029506910" num="2014-1097"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000029504729" debut="2014-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029506924" niv="1" url="/LEGI/SCTA/00/00/29/50/69/LEGISCTA000029506924.xml">Chapitre Ier : Dispositions modifiant le code des marchés publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029504730" debut="2014-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029506925" niv="1" url="/LEGI/SCTA/00/00/29/50/69/LEGISCTA000029506925.xml">Chapitre II : Dispositions modifiant le décret n° 2005-1308 du 20 octobre 2005 relatif aux marchés passés par les entités adjudicatrices mentionnées à l'article 4 de l'ordonnance n° 2005-649 du 6 juin 2005 relative aux marchés passés par certaines personnes publiques ou privées non soumises au code des marchés publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029504731" debut="2014-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029506926" niv="1" url="/LEGI/SCTA/00/00/29/50/69/LEGISCTA000029506926.xml">Chapitre III : Dispositions modifiant le décret n° 2005-1742 du 30 décembre 2005 modifie fixant les règles applicables aux marchés passés par les pouvoirs adjudicateurs mentionnés a l'article 3 de l'ordonnance n° 2005-649 du 6 juin 2005 relative aux marchés passés par certaines personnes publiques ou privées non soumises au code des marchés publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029522018" debut="2014-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029522018" niv="1" url="/LEGI/SCTA/00/00/29/52/20/LEGISCTA000029522018.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

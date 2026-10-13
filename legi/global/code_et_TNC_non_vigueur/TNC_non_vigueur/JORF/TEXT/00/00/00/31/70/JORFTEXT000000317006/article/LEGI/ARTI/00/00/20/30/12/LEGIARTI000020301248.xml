@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020301248</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/30/12/LEGIARTI000020301248.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-02-22</DATE_DEBUT>
+<DATE_FIN>2013-08-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000317006" date_publi="1985-10-20" date_signature="1985-10-18" ministere="" nature="DECRET" nor="" num="85-1118" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°85-1118 du 18 octobre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000317006">Décret n° 85-1118 du 18 octobre 1985 relatif aux activités de formation continue dans les établissements publics d'enseignement supérieur relevant du ministre de l’éducation nationale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-1118 du 18 octobre 1985" debut="1985-10-20" fin="2013-08-21" id_txt="LEGITEXT000006064724">Décret n°85-1118 du 18 octobre 1985 relatif aux activités de formation continue dans les établissements publics d'enseignement supérieur relevant du ministre de l'éducation nationale.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-10-20" etat="MODIFIE" fin="2009-02-22" id="LEGIARTI000006444228" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-02-22" etat="ABROGE" fin="2013-08-21" id="LEGIARTI000020301248" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le présent décret fixe, d'une part, les dispositions générales permettant à l'enseignement supérieur d'assurer la mission de formation continue définie par l'article L. 123-3 du code de l'éducation et, d'autre part, les dispositions spécifiques applicables aux universités conformément à L. 714-1 du même code. Il précise enfin les modalités de coopération entre les établissements. </p>
+<br/>
+<p>Il a pour objet de permettre aux établissements d'assurer les missions de formation professionnelle continue et d'éducation permanente définies au livre IX du code du travail et de favoriser la participation de leurs diverses composantes à ces missions, dans le cadre des orientations arrêtées par le conseil d'administration. </p>
+<br/>
+<p>Les conventions auxquelles ces établissements sont parties prennent en compte les orientations prioritaires de l'Etat et des régions et les besoins des entreprises. </p>
+<br/>
+<p>Elles sont conclues en application du titre II du livre IX de code du travail.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000317006" datesignatexte="1985-10-18" id="LEGIARTI000006444239" naturetexte="DECRET" nortexte="" num="12" numtexte="85-1118" sens="cible" typelien="CITATION">Décret n°85-1118 du 18 octobre 1985 - art. 12 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000020287555" datesignatexte="2009-02-19" id="LEGIARTI000020289688" naturetexte="DECRET" nortexte="ESRS0901572D" num="4" numtexte="2009-207" sens="cible" typelien="MODIFIE">Décret n°2009-207 du 19 février 2009 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000027854364" datesignatexte="2013-08-19" id="LEGIARTI000027857616" naturetexte="DECRET" nortexte="ESRJ1235816D" num="4" numtexte="2013-756" sens="cible" typelien="ABROGE">Décret n°2013-756
+ du 19 août 2013 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000027866340" naturetexte="CODE" nortexte="" num="D714-55" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'éducation - art. D714-55 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524410" naturetexte="CODE" nortexte="" num="L123-3" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L123-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006525376" naturetexte="CODE" nortexte="" num="L714-1" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L714-1</LIEN>
+</LIENS>
+</ARTICLE>

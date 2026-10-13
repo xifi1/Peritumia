@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041891855</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/89/18/LEGIARTI000041891855.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-05-19</DATE_DEBUT>
+<DATE_FIN>2020-07-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041746744" date_publi="2020-03-24" date_signature="2020-03-23" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAX2007864A" num="" num_parution_jo="0072">
+<TITRE_TXT c_titre_court="Arrêté du 23 mars 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041746744">Arrêté du 23 mars 2020 prescrivant les mesures d'organisation et de fonctionnement du système de santé nécessaires pour faire face à l'épidémie de covid-19 dans le cadre de l'état d'urgence sanitaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 mars 2020" debut="2020-03-24" fin="2020-07-11" id_txt="LEGITEXT000041748109">Arrêté du 23 mars 2020 prescrivant les mesures d'organisation et de fonctionnement du système de santé nécessaires pour faire face à l'épidémie de covid-19 dans le cadre de l'état d'urgence sanitaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-03-24" fin="2020-07-11" id="LEGISCTA000041748118">Chapitre 2 : Dispositions concernant les pharmacies d'officine, les pharmacies à usage intérieur, les prestataires de services et les distributeurs de matériels</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-03-24" etat="MODIFIE" fin="2020-04-02" id="LEGIARTI000041748127" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-04-02" etat="MODIFIE" fin="2020-05-19" id="LEGIARTI000041779487" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-05-19" etat="ABROGE" fin="2020-07-11" id="LEGIARTI000041891855" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041746763" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les solutions hydro-alcooliques destinées à l'hygiène humaine peuvent être préparées, en cas de rupture de leur approvisionnement :<br/>
+<br/>
+1° Par les pharmacies d'officine et les pharmacies à usage intérieur mentionnées aux articles L. 5125-1 et L. 5126-1 du code de la santé publique ;<br/>
+<br/>
+2° Par les unités de formation et de recherche de pharmacie ou les composantes d'université assurant cette formation, sous la responsabilité du directeur de l'unité de formation et de recherche ou de la composante concernée et du président de l'université.<br/>
+<br/>
+Les solutions hydro-alcooliques sont préparées dans les conditions recommandées par l'Organisation mondiale de la santé, précisées en annexes I et II du présent arrêté.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041889362" datesignatexte="2020-05-18" id="LEGIARTI000041890409" naturetexte="ARRETE" nortexte="SSAZ2011564A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 mai 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042106233" datesignatexte="2020-07-10" id="LEGIARTI000042154045" naturetexte="ARRETE" nortexte="SSAZ2018110A" num="36" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 10 juillet 2020 - art. 36</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006690015" naturetexte="CODE" nortexte="" num="L5125-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5125-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006690064" naturetexte="CODE" nortexte="" num="L5126-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5126-1</LIEN>
+</LIENS>
+</ARTICLE>

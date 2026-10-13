@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042982468</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/98/24/LEGIARTI000042982468.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R115-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-01-02</DATE_DEBUT>
+<DATE_FIN>2021-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074236" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du patrimoine" debut="2004-02-24" fin="2999-01-01" id_txt="LEGITEXT000006074236">Code du patrimoine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024239714">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024239716">LIVRE Ier : DISPOSITIONS COMMUNES À L'ENSEMBLE  DU PATRIMOINE CULTUREL</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2999-01-01" id="LEGISCTA000024239718">TITRE Ier : PROTECTION DES BIENS CULTURELS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-27" fin="2021-07-26" id="LEGISCTA000024239975">Chapitre V : Commission scientifique nationale des collections</TITRE_TM>
+<TITRE_TM debut="2021-07-26" fin="2024-02-01" id="LEGISCTA000043855470">Chapitre V : Déclassement</TITRE_TM>
+<TITRE_TM debut="2024-02-01" fin="2999-01-01" id="LEGISCTA000048887525">Chapitre V : Sortie des collections publiques d'un bien culturel</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-05-27" etat="MODIFIE" fin="2021-01-02" id="LEGIARTI000024239983" num="R115-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-01-02" etat="ABROGE" fin="2021-07-26" id="LEGIARTI000042982468" num="R115-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-02-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048887508" num="R115-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La commission scientifique nationale des collections se réunit sur convocation de son président, qui fixe l'ordre du jour. Cette convocation peut être envoyée par tous moyens, y compris par télécopie ou courrier électronique. Il en est de même des pièces ou documents nécessaires à la préparation de la réunion ou établis à l'issue de celle-ci. </p>
+<p>La commission est convoquée à la demande du propriétaire intéressé ou de son représentant pour donner les avis prévus aux 2°, 3° et 4° de l'article L. 115-1. 
+</p>
+<p>La commission ne peut valablement délibérer qu'en présence de la moitié au moins de ses membres. </p>
+<p>Toutes les délibérations de la commission sont adoptées à la majorité des deux tiers des voix des membres qui la composent. </p>
+<p>Les votes s'effectuent à bulletin secret. </p>
+<p>La commission peut, sur proposition de son président, entendre tout expert qui serait utile à l'examen des dossiers qui lui sont soumis. </p>
+<p>Le secrétariat de la commission est assuré par le service des musées de France à la   direction générale des patrimoines et de l'architecture.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023565147" datesignatexte="2011-02-08" id="LEGIARTI000023565668" naturetexte="DECRET" nortexte="MCCB1028544D" num="3" numtexte="2011-160" sens="source" typelien="CONCORDANCE">Décret n°2011-160 du 8 février 2011 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000024232917" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n° 2011-574 du 24 mai 2011 Annexe - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000042845513" datesignatexte="2020-12-31" id="LEGIARTI000042974786" naturetexte="DECRET" nortexte="MICB2033247D" num="12" numtexte="2020-1831" sens="cible" typelien="MODIFIE">Décret n°2020-1831 du 31 décembre 2020 - art. 12 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000043852534" datesignatexte="2021-07-23" id="LEGIARTI000043853895" naturetexte="DECRET" nortexte="MICB2114712D" num="1" numtexte="2021-979" sens="cible" typelien="ABROGE">Décret n°2021-979 du 23 juillet 2021 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000022231309" naturetexte="CODE" nortexte="" num="L115-1" numtexte="" sens="source" typelien="CITATION">Code du patrimoine - art. L115-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026923667</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/92/36/LEGIARTI000026923667.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R327-32</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2018-11-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072052" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail applicable à Mayotte." debut="1991-03-06" fin="2020-01-01" id_txt="LEGITEXT000006072052">Code du travail applicable à Mayotte</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1991-12-19" fin="2012-11-01" id="LEGISCTA000006101393">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TITRE_TM debut="2012-11-01" fin="2018-11-07" id="LEGISCTA000026563665">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-12-19" fin="2018-11-07" id="LEGISCTA000006123946">LIVRE III : Emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-07-13" fin="2018-11-07" id="LEGISCTA000006140054">TITRE II : Aides à l'emploi, intervention du Fonds national de l'emploi et de la collectivité départementale</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-01-29" fin="2018-11-07" id="LEGISCTA000006154658">CHAPITRE VII : Indemnisation du chômage</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-01-01" fin="2018-11-07" id="LEGISCTA000026910076">Section 4 : Dispositions particulières à certains salariés du secteur public</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2012-07-01" etat="TRANSFERE" fin="2013-01-01" id="LEGIARTI000026559007" num="R327-32" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2018-11-07" id="LEGIARTI000026923667" num="R327-32" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas de réadmission intervenant alors que le travailleur privé d'emploi n'a pas épuisé les droits ouverts lors d'une précédente admission, l'allocation accordée correspond au montant global le plus élevé, après comparaison entre le montant global du reliquat des droits ouverts au titre de la précédente admission et le montant global des droits ouverts au titre de la nouvelle admission. </p>
+<p>Lorsque le montant le plus élevé est celui du reliquat des droits de la précédente admission, l'allocation est à la charge de l'employeur ou de Pôle emploi pour le compte de l'organisme mentionné à l'article L. 327-54 qui a décidé la précédente admission. Lorsque le montant le plus élevé correspond aux droits ouverts au titre de la nouvelle admission, l'allocation est à la charge de l'employeur ou de Pôle emploi pour le compte de l'organisme mentionné à l'article L. 327-54 qui décide la nouvelle admission, après application des dispositions des articles R. 327-28 à R. 327-31.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026872016" datesignatexte="2012-12-31" id="LEGIARTI000026896351" naturetexte="DECRET" nortexte="ETSD1240201D" num="7" numtexte="2012-1566" sens="cible" typelien="MODIFIE">Décret n°2012-1566 du 31 décembre 2012 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000037558787" datesignatexte="2018-10-31" id="LEGIARTI000037560121" naturetexte="DECRET" nortexte="MTRD1815972D" num="56" numtexte="2018-953" sens="cible" typelien="ABROGE">Décret n°2018-953 du 31 octobre 2018 - art. 56</LIEN>
+<LIEN cidtexte="LEGITEXT000006072052" datesignatexte="2999-01-01" id="LEGIARTI000025957921" naturetexte="CODE" nortexte="" num="L327-54" numtexte="" sens="source" typelien="CITATION">Code du travail applicable à Mayotte. - art. L327-54</LIEN>
+<LIEN cidtexte="LEGITEXT000006072052" datesignatexte="2999-01-01" id="LEGIARTI000026923736" naturetexte="CODE" nortexte="" num="R327-23" numtexte="" sens="source" typelien="CONCORDE">Code du travail applicable à Mayotte. - art. R327-23 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072052" datesignatexte="2999-01-01" id="LEGIARTI000026923690" naturetexte="CODE" nortexte="" num="R327-28" numtexte="" sens="source" typelien="CITATION">Code du travail applicable à Mayotte. - art. R327-28 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

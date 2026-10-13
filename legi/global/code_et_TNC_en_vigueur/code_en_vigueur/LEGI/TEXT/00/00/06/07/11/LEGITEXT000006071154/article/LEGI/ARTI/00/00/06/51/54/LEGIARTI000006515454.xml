@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006515454</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X115D16A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/54/LEGIARTI000006515454.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D115-16</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-05-05</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2010-12-29" id="LEGISCTA000006150965">Chapitre II : De l'exécution des peines privatives de liberté</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410368">Chapitre II : Des conditions générales de détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2999-01-01" id="LEGISCTA000006166159">Section 6 : Des réductions de peine</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2023-01-01" id="LEGISCTA000006182093">Sous-section 1 : Du crédit de réduction de peine.</TITRE_TM>
+<TITRE_TM debut="2023-01-01" fin="2999-01-01" id="LEGISCTA000046342489">Sous-section 1 : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2023-01-01" id="LEGISCTA000006193067">Paragraphe 2 : Du retrait du crédit de réduction de peine.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2023-01-01" id="LEGISCTA000006197855">b) Du retrait ordonné par la juridiction de jugement après la libération du condamné.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2007-05-05" id="LEGIARTI000006515453" num="D115-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-05-05" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000006515454" num="D115-16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Le délai pendant lequel, en application du cinquième alinéa de l'article 721, la commission d'une nouvelle infraction par le condamné peut donner lieu à une décision de retrait par la juridiction de jugement n'est pas suspendu en cas de nouvelle incarcération de ce dernier.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret 59-322 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000823037" datesignatexte="2007-05-03" id="LEGIARTI000006501051" naturetexte="DECRET" nortexte="JUSD0730029D" num="13" numtexte="2007-699" sens="source" typelien="MODIFICATION">Décret n°2007-699 du 3 mai 2007 - art. 13 () JORF 5 mai 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000046337964" datesignatexte="2022-09-28" id="LEGIARTI000046338648" naturetexte="DECRET" nortexte="JUSD2220712D" num="3" numtexte="2022-1261" sens="cible" typelien="ABROGE">Décret n°2022-1261 du 28 septembre 2022 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006515582" naturetexte="CODE" nortexte="" num="D147-8" numtexte="" sens="cible" typelien="CITATION">CODE DE PROCEDURE PENALE - art. D147-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577967" naturetexte="CODE" nortexte="" num="721" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 721</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048867717</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/86/77/LEGIARTI000048867717.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R5122-22</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2024-01-01</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018464861">Partie réglementaire  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018527320">Cinquième partie : L'emploi </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018527318">Livre Ier : Les dispositifs en faveur de l'emploi </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018527249">Titre II : Aides au maintien et à la sauvegarde de l'emploi </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2013-07-01" id="LEGISCTA000018527180">Chapitre II : Aides aux salariés en chômage partiel</TITRE_TM>
+<TITRE_TM debut="2013-07-01" fin="2999-01-01" id="LEGISCTA000027628846">Chapitre II : Aide aux salariés placés en activité partielle</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-05-01" etat="ABROGE" fin="2013-07-01" id="LEGIARTI000018527124" num="R5122-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-07-02" etat="MODIFIE" fin="2024-01-01" id="LEGIARTI000029172371" num="R5122-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-01-01" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000048867717" num="R5122-22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050943094" num="R5122-22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A l'exception du numéro d'inscription au répertoire national d'identification des personnes physiques, sont destinataires des données du traitement pour les nécessités liées aux seules finalités mentionnées à l'article R. 5122-20, les agents des administrations et organismes mentionnés ci-après, désignés et habilités par l'autorité responsable de ces administrations et organismes :</p>
+<p>1° La délégation générale à l'emploi et à la formation professionnelle ;</p>
+<p>2° L'organisme gestionnaire du régime d'assurance chômage ;</p>
+<p>3° Les services déconcentrés du ministère chargé de l'emploi ;</p>
+<p>4° Les services de l'inspection du travail.</p>
+<p>Par dérogation au premier alinéa, les agents de l'administration mentionnée au 1° sont destinataires du numéro d'inscription au répertoire national d'identification des personnes physiques pour les nécessités liées à la seule finalité mentionnée au 3° de l'article R. 5122-20.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048736062" datesignatexte="2023-12-29" id="LEGIARTI000048853946" naturetexte="DECRET" nortexte="MTRD2309852D" num="1" numtexte="2023-1397" sens="cible" typelien="MODIFIE">Décret n°2023-1397 du 29 décembre 2023 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000050934700" datesignatexte="2024-12-31" id="LEGIARTI000050936371" naturetexte="DECRET" nortexte="TSSD2430504D" num="9" numtexte="2024-1268" sens="cible" typelien="CITATION">Décret n°2024-1268 du 31 décembre 2024 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514050" naturetexte="CODE" nortexte="" num="R351-53" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. R351-53 III al 3 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018494246" naturetexte="CODE" nortexte="" num="R5122-20" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R5122-20</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021489474</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/48/94/LEGIARTI000021489474.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-08-31</DATE_DEBUT>
+<DATE_FIN>2009-12-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000795938" date_publi="2007-08-30" date_signature="2007-08-28" ministere="MINISTERE DE L'ECOLOGIE, DU DEVELOPPEMENT ET DE L'AMENAGEMENT DURABLES" nature="ARRETE" nor="DEVE0757947A" num="" num_parution_jo="0200">
+<TITRE_TXT c_titre_court="Arrêté du 28 août 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000795938">Arrêté du 28 août 2007 fixant les principes de calcul de la contribution mentionnée aux articles 4 et 18 de la loi n° 2000-108 du 10 février 2000 relative à la modernisation et au développement du service public de l'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 août 2007" debut="2007-08-31" fin="2999-01-01" id_txt="LEGITEXT000021489470">Arrêté du 28 août 2007 fixant les principes de calcul de la contribution mentionnée aux articles 4 et 18 de la loi n° 2000-108 du 10 février 2000 relative à la modernisation et au développement du service public de l'électricité</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-08-31" etat="MODIFIE" fin="2009-12-18" id="LEGIARTI000021489474" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2009-12-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021489772" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002450321" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Lorsque la puissance de raccordement demandée par l'utilisateur est inférieure ou égale à 36kVA et lorsque la longueur cumulée du branchement et de l'extension du raccordement de référence est inférieure ou égale à 100 mètres, les montants C et P des contributions pour l'extension et le branchement d'une opération de raccordement en basse tension sont calculés au moyen des formules suivantes :<br/> C = (1 - r) . (CfE + CvE x LE)<br/> Où LE est la longueur de l'extension, CfE et CvE sont des éléments du barème élaboré par le gestionnaire de réseau public de distribution. CfE et CvE dépendent de la puissance de raccordement et le cas échéant, de la zone d'aire urbaine au sens de l'INSEE où se situera le raccordement.<br/> P = (1 - s) (CfB + LB x CvB)<br/> Où LB est la longueur du branchement, CfB et CvB sont des éléments du barème élaboré par le gestionnaire de réseau public de distribution. CfB et CvB dépendent de la puissance de raccordement et, le cas échéant, de la zone d'aire urbaine au sens de l'INSEE où se situera le raccordement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

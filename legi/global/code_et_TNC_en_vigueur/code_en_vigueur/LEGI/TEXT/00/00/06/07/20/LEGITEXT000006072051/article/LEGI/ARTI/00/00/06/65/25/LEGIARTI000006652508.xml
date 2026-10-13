@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006652508</ID>
+<ANCIEN_ID>SBAXXXXXXXX5X04800AAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/25/LEGIARTI000006652508.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>48</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1926-12-15</DATE_DEBUT>
+<DATE_FIN>1993-09-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072051" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail maritime" debut="1926-02-15" fin="2999-01-01" id_txt="LEGITEXT000006072051">Code du travail maritime</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1926-12-15" fin="1997-11-19" id="LEGISCTA000006101381">Titre 4 : Obligations de l'armateur envers le marin</TITRE_TM>
+<TM>
+<TITRE_TM debut="1926-12-15" fin="1997-11-19" id="LEGISCTA000006123917">Chapitre 1 : Salaires fixes, profits éventuels et autres rémunérations</TITRE_TM>
+<TM>
+<TITRE_TM debut="1926-12-15" fin="1997-11-19" id="LEGISCTA000006139991">Section 2 : Suspension et rétention des salaires</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-12-15" etat="MODIFIE" fin="1993-09-02" id="LEGIARTI000006652508" num="48" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-09-02" etat="ABROGE" fin="2010-12-01" id="LEGIARTI000006652509" num="48" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Le marin qui, étant de service, s'absente sans autorisation ou qui se trouve absent, sans autorisation, au moment où il doit prendre son service, perd le droit aux salaires afférents au temps de son absence. <br/>
+<br/>
+   L'armateur peut, s'il y a lieu, réclamer des dommages-intérêts pour le préjudice qu'aura pu lui causer le marin qui, étant de service, s'absente du bord sans autorisation, ou le marin qui n'étant pas de service, s'absente du bord en inobservation des mesures prises par le capitaine, conformément aux dispositions de l'article 19.<br/>
+    Le marin perd son salaire à partir du moment où il a été privé de sa liberté comme inculpé en raison d'une infraction à la loi pénale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684474" datesignatexte="1926-12-13" id="JORFTEXT000000684474" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi du 13 décembre 1926, v. init.</LIEN>
+<LIEN cidtexte="LEGITEXT000006072051" datesignatexte="2999-01-01" id="LEGIARTI000006652616" naturetexte="CODE" nortexte="" num="105" numtexte="" sens="cible" typelien="CITATION">Code du travail maritime - art. 105 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072051" datesignatexte="2999-01-01" id="LEGIARTI000006652405" naturetexte="CODE" nortexte="" num="19" numtexte="" sens="source" typelien="CITATION">Code du travail maritime - art. 19 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072051" datesignatexte="2999-01-01" id="LEGITEXT000006072051" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Code du travail maritime 105 : non application au capitaine</LIEN>
+</LIENS>
+</ARTICLE>

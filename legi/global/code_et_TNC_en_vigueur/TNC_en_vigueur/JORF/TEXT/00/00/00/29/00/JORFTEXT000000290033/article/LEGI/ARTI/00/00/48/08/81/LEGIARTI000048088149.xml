@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048088149</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/08/81/LEGIARTI000048088149.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>EL 3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-09-20</DATE_DEBUT>
+<DATE_FIN>2024-05-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000290033" date_publi="1980-08-14" date_signature="1980-06-25" ministere="" nature="ARRETE" nor="LGFX0290033A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 25 juin 1980" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000290033">Arrêté du 25 juin 1980 portant approbation des dispositions générales du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP).</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 juin 1980" debut="1980-08-15" fin="2999-01-01" id_txt="LEGITEXT000020303557">Arrêté du 25 juin 1980 portant approbation des dispositions générales du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP).</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1980-08-15" fin="2999-01-01" id="LEGISCTA000020303815">Règlement&#13;
+de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP) approuvé par arrêté du 25 juin 1980.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1980-08-15" fin="2999-01-01" id="LEGISCTA000020303869">Livre II : Dispositions applicables aux établissements des quatre premières catégories.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1980-08-15" fin="2999-01-01" id="LEGISCTA000020303871">Titre  Ier : Dispositions générales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1980-08-15" fin="2999-01-01" id="LEGISCTA000020314177">Chapitre VII : Installations électriques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1980-08-15" fin="2999-01-01" id="LEGISCTA000020314179">Section 1 : Généralités</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-08-15" etat="MODIFIE" fin="2023-09-20" id="LEGIARTI000020314191" num="EL 3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-09-20" etat="MODIFIE" fin="2024-05-24" id="LEGIARTI000048088149" num="EL 3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-05-24" etat="MODIFIE" fin="2024-07-04" id="LEGIARTI000049576766" num="EL 3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049865157" num="EL 3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Définitions</p>
+<p>Pour l'application du présent règlement, on appelle :</p>
+<p>- source normale : source constituée généralement par un raccordement au réseau électrique de distribution publique haute tension ou basse tension ;</p>
+<p>- source de remplacement : source délivrant l'énergie électrique permettant de poursuivre tout ou partie de l'exploitation de l'établissement en cas de défaillance de la source normale. Durant la période d'exploitation de l'établissement, l'énergie électrique provient soit de la source normale, soit de la source de remplacement (si cette dernière existe). Cet ensemble est appelé "source normal-remplacement" ;</p>
+<p>- source de sécurité : source prévue pour maintenir le fonctionnement des matériels concourant à la sécurité contre les risques d'incendie et de panique en cas de défaillance de la source "normal-remplacement" ;</p>
+<p>- temps de commutation : intervalle de temps entre le moment où apparaît une défaillance de l'alimentation normale et le moment où la tension est disponible aux bornes de la source de sécurité ;</p>
+<p>- alimentation normale : alimentation provenant de la source normale ;</p>
+<p>- alimentation de remplacement : alimentation provenant de la source de remplacement ;</p>
+<p>- alimentation électrique de sécurité (AES) : dispositif qui fournit l'énergie électrique nécessaire au fonctionnement des installations de sécurité définies ci-après afin de leur permettre d'assurer leur fonction aussi bien en marche normale, lorsque l'énergie provient de la source normal-remplacement, qu'en marche en sécurité lorsque l'énergie provient de la source de sécurité ;</p>
+<p>- installations de sécurité : installations qui doivent être mises ou maintenues en service pour assurer l'évacuation du public et faciliter l'intervention des secours. Elles comprennent :</p>
+<p>- l'éclairage de sécurité ;</p>
+<p>- les installations du système de sécurité incendie (SSI) ;</p>
+<p>- les ascenseurs devant être utilisés en cas d'incendie ;</p>
+<p>- les secours en eau (surpresseurs d'incendie, pompes de réalimentation en eau, compresseurs d'air des systèmes d'extinction automatique du type sprinkleur, etc.) ;</p>
+<p>- les pompes d'exhaure ;</p>
+<p>- d'autres équipements de sécurité spécifiques de l'établissement considéré à condition qu'ils concourent à la sécurité contre les risques d'incendie et de panique ;</p>
+<p>- les dispositifs destinés à donner l'alerte visés au paragraphe 2, premier tiret, de l'article MS 70 ;</p>
+<p>- tableau électrique : ensemble de dispositifs de commande, de protection, de distribution de l'énergie électrique regroupés sur un même support. Il peut être disposé dans une enveloppe telle que armoire, coffret. Il est dit "de sécurité" lorsque les dispositifs précités concernent exclusivement des installations de sécurité. Il est dit "normal" dans le cas contraire. Les dispositifs de commande, même groupés, ne constituent pas un tableau ;</p>
+<p>- canalisation électrique : ensemble constitué par un ou plusieurs conducteurs électriques et les éléments assurant leur fixation et, le cas échéant, leur protection mécanique. Les conditions d'essais, de classification et les niveaux d'attestation de conformité relatifs au comportement au feu des câbles électriques ainsi que l'agrément des laboratoires d'essais sont fixés dans l'arrêté du 21 juillet 1994.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048086110" datesignatexte="2023-09-11" id="LEGIARTI000048086438" naturetexte="ARRETE" nortexte="IOME2315408A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 11 septembre 2023 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000049861861" datesignatexte="2024-06-28" id="LEGIARTI000049864872" naturetexte="ARRETE" nortexte="IOME2401960A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 juin 2024 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

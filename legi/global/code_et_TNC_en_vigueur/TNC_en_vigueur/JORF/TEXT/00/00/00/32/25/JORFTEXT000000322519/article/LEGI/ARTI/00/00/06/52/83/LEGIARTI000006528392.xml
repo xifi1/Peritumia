@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006528392</ID>
+<ANCIEN_ID>PPEAYXXXXXX031AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/52/83/LEGIARTI000006528392.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>31</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2002-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000322519" date_publi="1979-01-05" date_signature="1979-01-03" ministere="" nature="LOI" nor="" num="79-18" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 79-18 du 3 janvier 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000322519">LOI n° 79-18 du 3 janvier 1979 sur les archives</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 79-18 du 3 janvier 1979" debut="1979-01-05" fin="2999-01-01" id_txt="LEGITEXT000006068663">Loi n° 79-18 du 3 janvier 1979 sur les archives.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-01-05" fin="2004-02-24" id="LEGISCTA000006095912">Titre V : Dispositions pénales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-10-01" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006528391" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-03-01" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006528392" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-01" etat="ABROGE" fin="2004-02-24" id="LEGIARTI000006528393" num="31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Toute infraction aux dispositions des articles 14 (troisième alinéa) et 16 de la présente loi est passible de 25.000 F d'amende.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000322519" datesignatexte="1979-01-03" id="LEGIARTI000006528365" naturetexte="LOI" nortexte="" num="14" numtexte="79-18" sens="source" typelien="CITATION">Loi n°79-18 du 3 janvier 1979 - art. 14 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000322519" datesignatexte="1979-01-03" id="LEGIARTI000006528367" naturetexte="LOI" nortexte="" num="16" numtexte="79-18" sens="source" typelien="CITATION">Loi n°79-18 du 3 janvier 1979 - art. 16 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000680396" datesignatexte="1979-12-03" id="LEGIARTI000006531374" naturetexte="DECRET" nortexte="" num="8" numtexte="79-1040" sens="cible" typelien="CITATION">Décret n°79-1040 du 3 décembre 1979 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491860" naturetexte="LOI" nortexte="JUSX9200040L" num="322" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 322 (V) JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000193176" datesignatexte="1996-03-28" id="LEGIARTI000006495418" naturetexte="ORDONNANCE" nortexte="JUSX9500191R" num="13" numtexte="96-267" sens="source" typelien="SPEC_APPLI">Ordonnance n°96-267 du 28 mars 1996 - art. 13 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000006845624" naturetexte="CODE" nortexte="" num="L214-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code du patrimoine. - art. L214-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000006845624" naturetexte="CODE" nortexte="" num="L214-5" numtexte="" sens="source" typelien="CONCORDE">Code du patrimoine. - art. L214-5 (V)</LIEN>
+</LIENS>
+</ARTICLE>

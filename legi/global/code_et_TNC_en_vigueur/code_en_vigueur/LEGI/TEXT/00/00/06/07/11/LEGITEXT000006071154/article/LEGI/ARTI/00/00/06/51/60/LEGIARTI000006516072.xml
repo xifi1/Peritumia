@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006516072</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X310D00A0XAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/60/LEGIARTI000006516072.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D310</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1959-03-02</DATE_DEBUT>
+<DATE_FIN>2003-03-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2010-12-29" id="LEGISCTA000006150970">Chapitre VI : Des mouvements de détenus</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410825">Chapitre VI : Des mouvements de personnes détenues</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006166186">Section 2 : Des transfèrements et des extractions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2022-06-09" id="LEGISCTA000006182131">Paragraphe 2 : Transfèrements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2022-06-09" id="LEGISCTA000006193084">C : Exécution des transfèrements par l'administration pénitentiaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-03-02" etat="MODIFIE" fin="2003-03-22" id="LEGIARTI000006516072" num="D310" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-03-22" etat="ABROGE" fin="2022-06-09" id="LEGIARTI000006516073" num="D310" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Le chef de l'établissement remet au chef de l'escorte des détenus à transférer les extraits de jugement ou d'arrêt et les autres pièces figurant au dossier individuel des intéressés, ainsi que les effets ou objets leur appartenant, à l'exclusion de l'argent qui est transmis par virement postal.<br/>
+    Indépendamment de l'application éventuelle des dispositions de l'article R101, le poids et le volume des objets ainsi transportés sont toutefois limités dans les conditions précisées par l'instruction de service.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret 59-322 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="SPEC_APPLI">Décret 59-322 1959-02-23 art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517976" naturetexte="CODE" nortexte="" num="R101" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. R101 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000023410846" naturetexte="CODE" nortexte="" num="D334" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. D334 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGITEXT000006071154" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de procédure pénale 714 à 728</LIEN>
+</LIENS>
+</ARTICLE>

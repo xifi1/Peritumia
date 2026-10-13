@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006315197</ID>
+<ANCIEN_ID>AAFADXXXXXX010ABXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/51/LEGIARTI000006315197.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1988-01-06</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000339915" date_publi="1967-09-28" date_signature="1967-09-23" ministere="" nature="ORDONNANCE" nor="" num="67-821" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n°67-821 du 23 septembre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000339915">Ordonnance n°67-821 du 23 septembre 1967 SUR LES GROUPEMENTS D'INTERET ECONOMIQUE (CREATION,BUT,COMPOSITION,DISSOLUTION)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 67-821 du 23 septembre 1967" debut="1967-09-28" fin="2999-01-01" id_txt="LEGITEXT000006069290">Ordonnance n° 67-821 du 23 septembre 1967 sur les groupements d'intérêt économique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-03-01" etat="MODIFIE" fin="1988-01-06" id="LEGIARTI000006315196" num="10-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-01-06" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006315197" num="10-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Dans les groupements qui répondent à l'un des critères définis à l'article 340-1 de la loi 66-537 du 24 juillet 1966 sur les sociétés commerciales, les administrateurs sont tenus d'établir une situation de l'actif réalisable et disponible, valeurs d'exploitation exclues, et du passif exigible, un compte de résultat prévisionnel, un tableau de financement en même temps que le bilan annuel et un plan de financement prévisionnel.<br/>
+<br/>   Un décret en Conseil d'Etat précisera la périodicité, les délais et les modalités d'établissement de ces documents.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000692245" datesignatexte="1966-07-24" id="JORFTEXT000000692245" naturetexte="LOI" nortexte="" num="" numtexte="66-537" sens="source" typelien="CITATION">Loi 66-537 1966-07-24 art. 340-1</LIEN>
+<LIEN cidtexte="JORFTEXT000000339915" datesignatexte="1967-09-23" id="LEGIARTI000006315211" naturetexte="ORDONNANCE" nortexte="" num="10-2" numtexte="67-821" sens="cible" typelien="CITATION">Ordonnance n°67-821 du 23 septembre 1967 - art. 10-2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000501098" datesignatexte="1984-03-01" id="LEGIARTI000006301848" naturetexte="LOI" nortexte="" num="34" numtexte="84-148" sens="cible" typelien="CITATION">Loi n°84-148 du 1 mars 1984 - art. 34 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000516041" datesignatexte="1985-03-01" id="LEGIARTI000006355986" naturetexte="DECRET" nortexte="" num="20" numtexte="85-295" sens="cible" typelien="CITATION">Décret n°85-295 du 1 mars 1985 - art. 20 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000684065" datesignatexte="1988-01-05" id="JORFTEXT000000684065" naturetexte="LOI" nortexte="COMX8700028L" num="" numtexte="88-15" sens="source" typelien="SPEC_APPLI">Loi 88-15 1988-01-05 art. 52 II * champ d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000684065" datesignatexte="1988-01-05" id="LEGIARTI000006314125" naturetexte="LOI" nortexte="COMX8700028L" num="35" numtexte="88-15" sens="source" typelien="MODIFICATION">Loi n°88-15 du 5 janvier 1988 - art. 35 () JORF 6 janvier 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006649734" naturetexte="CODE" nortexte="" num="L432-4" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L432-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006231061" naturetexte="CODE" nortexte="" num="L251-13" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L251-13 (V)</LIEN>
+</LIENS>
+</ARTICLE>

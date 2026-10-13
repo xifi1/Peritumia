@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047883322</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/88/33/LEGIARTI000047883322.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>245-5.14</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-07-27</DATE_DEBUT>
+<DATE_FIN>2023-09-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-09-02" fin="2999-01-01" id="LEGISCTA000031120208">Division 245 : Référentiel technique des navires et embarcations de plaisance exclus du marquage CE de longueur de coque inférieure ou égale à 24 mètres</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-09-02" fin="2999-01-01" id="LEGISCTA000031120635">Chapitre V : Exigences relatives aux équipements et à leur installation&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-09-02" fin="2999-01-01" id="LEGISCTA000031120665">Section 3 : Circuits électriques&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-09-02" etat="MODIFIE" fin="2023-07-27" id="LEGIARTI000031120669" num="245-5.14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-07-27" etat="MODIFIE" fin="2023-09-23" id="LEGIARTI000047883322" num="245-5.14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-09-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048098458" num="245-5.14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Caractéristiques générales des installations électriques</p>
+<p>Les installations utilisent les tensions de 12 V, 24 V et 48 V en courant continu, et 230 V monophasé en courant alternatif. Toutefois, les installations de propulsion électrique peuvent utiliser des tensions différentes. Les installations en courant triphasé doivent assurer la sécurité à bord du navire. Le respect de la norme NF EN 60092-507 : 2015 est présumé satisfaire à cette exigence.</p>
+<p>I.-Installations à courant continu.</p>
+<p>Les installations à courant continu ont une tension nominale inférieure ou égale à 50 V.</p>
+<p>Tous les matériels doivent fonctionner sans dommage dans la plage de tension comprise entre la tension de fin de charge et la tension d'arrêt de la batterie d'accumulateur.</p>
+<p>Toutes les installations électriques en courant continu, sauf l'appareillage électrique des machines de propulsion, sont à deux pôles isolés sans retour par la masse. Pour les navires de construction métallique, tous les accessoires de la propulsion sont également à deux pôles isolés sans retour par la masse, sauf l'allumage des moteurs à explosion et les démarreurs qui sont munis d'un relais bipolaire.</p>
+<p>Les installations électriques en courant continu qui répondent à la norme EN ISO 10133 satisfont de manière équivalente aux dispositions du présent article.</p>
+<p>II.-Installations à courant alternatif.</p>
+<p>Les installations à courant alternatif monophasé ont une tension nominale inférieure ou égale à 250 V.</p>
+<p>Les canalisations sont prévues pour que la chute de tension maximale ne dépasse pas 5 %.</p>
+<p>Un réseau à courant alternatif utilise des circuits monophasés avec neutre à la terre (TN-S) est constitué de circuits à trois conducteurs (Terre, N, Ph).</p>
+<p>Toutes les installations électriques en courant alternatif sont sans retour par la masse. Le conducteur neutre d'un réseau à courant alternatif est relié à la terre uniquement à la source de l'alimentation, par exemple au niveau d'un générateur. Lorsqu'un navire est connecté à l'alimentation par le quai, le neutre est seulement relié à la terre à la source d'alimentation par le quai par l'intermédiaire du câble d'alimentation.</p>
+<p>Les installations à courant alternatif triphasé doivent assurer la sécurité à bord du navire. Le respect de la norme NF EN 60092-507 : 2015 est présumé satisfaire à cette exigence.</p>
+<p>Les autres installations à courant alternatif qui répondent à la norme EN ISO 13297 satisfont de manière équivalente aux dispositions du présent article.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047881986" datesignatexte="2023-07-13" id="LEGIARTI000047883234" naturetexte="ARRETE" nortexte="ECOI2316176A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 13 juillet 2023 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

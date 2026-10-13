@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006826670</ID>
+<ANCIEN_ID>UCHABXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/66/LEGIARTI000006826670.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1978-04-04</DATE_DEBUT>
+<DATE_FIN>1988-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000702667" date_publi="1978-04-04" date_signature="1978-03-30" ministere="" nature="DECRET" nor="" num="78-499" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°78-499 du 30 mars 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000702667">Décret n°78-499 du 30 mars 1978 REGULATION DES INSTALLATIONS DE CHAUFFAGE DES LOCAUX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°78-499 du 30 mars 1978" debut="1978-04-04" fin="1988-04-15" id_txt="LEGITEXT000006062884">Décret n°78-499 du 30 mars 1978 relatif à la régulation des installations de chauffage des locaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-04-04" fin="1988-04-15" id="LEGISCTA000006108185">Locaux existants</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-04-04" etat="ABROGE" fin="1988-04-15" id="LEGIARTI000006826670" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>       I - Toute installation de chauffage d'une puissance supérieure à 30 kW doit comporter une régulation.<br/>
+<br/>       II - Toute installation de chauffage d'une puissance supérieure à 250 kW et desservant des locaux d'habitation doit comporter une régulation en fonction au moins de la température extérieure.<br/>
+<br/>       III - Toute installation de chauffage d'une puissance supérieure à 1500 kW doit comporter une régulation soit par bâtiment, soit par ensemble de bâtiments ayant la même destination, les mêmes conditions d'occupation et les mêmes caractéristiques de construction.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000888776" datesignatexte="1974-10-29" id="JORFTEXT000000888776" naturetexte="LOI" nortexte="" num="" numtexte="74-908" sens="source" typelien="TXT_SOURCE">LOI 74-908 1974-10-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000702667" datesignatexte="1978-03-30" id="LEGIARTI000006826671" naturetexte="DECRET" nortexte="" num="8" numtexte="78-499" sens="source" typelien="TXT_ASSOCIE">Décret n°78-499 du 30 mars 1978 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000702667" datesignatexte="1978-03-30" id="LEGIARTI000006826671" naturetexte="DECRET" nortexte="" num="8" numtexte="78-499" sens="cible" typelien="CITATION">Décret n°78-499 du 30 mars 1978 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000315731" datesignatexte="1988-04-12" id="JORFTEXT000000315731" naturetexte="DECRET" nortexte="INDU8700876D" num="" numtexte="88-355" sens="source" typelien="ABROGATION">Décret 88-355 1988-04-12 art. 7 JORF 15 avril 1988</LIEN>
+</LIENS>
+</ARTICLE>

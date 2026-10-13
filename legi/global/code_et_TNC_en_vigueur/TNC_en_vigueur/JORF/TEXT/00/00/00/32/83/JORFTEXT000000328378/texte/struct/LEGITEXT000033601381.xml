@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000033601381</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/33/60/13/LEGITEXT000033601381.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000328378</CID>
+<NUM>84-810</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1984-09-01</DATE_PUBLI>
+<DATE_TEXTE>1984-08-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000328378" num="84-810"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-12-11" fin="2999-01-01" id="LEGITEXT000033601381" num="84-810"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1984-09-01" fin="2016-12-11" id="LEGITEXT000006064603" num="84-810"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1999-06-12" etat="MODIFIE" fin="2010-02-13" id="LEGIARTI000006272309" num="1" origine="LEGI"/>
+<LIEN_ART debut="2010-02-13" etat="MODIFIE" fin="2012-02-03" id="LEGIARTI000021822173" num="1" origine="LEGI"/>
+<LIEN_ART debut="2012-02-03" etat="MODIFIE" fin="2013-06-12" id="LEGIARTI000025337707" num="1" origine="LEGI"/>
+<LIEN_ART debut="2013-06-12" etat="MODIFIE" fin="2014-12-04" id="LEGIARTI000027533127" num="1" origine="LEGI"/>
+<LIEN_ART debut="2014-12-04" etat="MODIFIE" fin="2016-12-11" id="LEGIARTI000029837128" num="1" origine="LEGI"/>
+<LIEN_ART debut="2016-12-11" etat="MODIFIE" fin="2018-07-01" id="LEGIARTI000033601383" num="1" origine="LEGI"/>
+<LIEN_ART debut="2018-07-01" etat="MODIFIE" fin="2019-10-01" id="LEGIARTI000036810591" num="1" origine="LEGI"/>
+<LIEN_ART debut="2019-10-01" etat="MODIFIE" fin="2020-05-22" id="LEGIARTI000038450892" num="1" origine="LEGI"/>
+<LIEN_ART debut="2020-05-22" etat="MODIFIE" fin="2021-01-01" id="LEGIARTI000041913362" num="1" origine="LEGI"/>
+<LIEN_ART debut="2021-01-01" etat="MODIFIE" fin="2024-05-25" id="LEGIARTI000042923909" num="1" origine="LEGI"/>
+<LIEN_ART debut="2024-05-25" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000049589679" num="1" origine="LEGI"/>
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050813463" num="1" origine="LEGI"/>
+<LIEN_ART debut="1996-10-03" etat="MODIFIE" fin="1999-06-12" id="LEGIARTI000006272308" num="1" origine="LEGI"/>
+<LIEN_ART debut="1984-09-01" etat="MODIFIE" fin="1996-10-03" id="LEGIARTI000006272307" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006109610" debut="1984-09-01" etat="MODIFIE" fin="2014-12-04" id="LEGISCTA000006109610" niv="1" url="/LEGI/SCTA/00/00/06/10/96/LEGISCTA000006109610.xml">Titre I : Titres de sécurité et certificats de prévention de la pollution - Contrôles des navires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109610" debut="2014-12-04" etat="MODIFIE" fin="2016-12-11" id="LEGISCTA000029837151" niv="1" url="/LEGI/SCTA/00/00/29/83/71/LEGISCTA000029837151.xml">Titre I : Titres de sécurité, certificat de prévention de la pollution et certificat de travail maritime -Contrôles des navires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109610" debut="2016-12-11" etat="MODIFIE" fin="2018-07-01" id="LEGISCTA000033601404" niv="1" url="/LEGI/SCTA/00/00/33/60/14/LEGISCTA000033601404.xml">Titre I :  Titres de sécurité, de sûreté, certificat de prévention de la pollution et certificat de travail maritime-Contrôles des navires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109610" debut="2018-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036810589" niv="1" url="/LEGI/SCTA/00/00/36/81/05/LEGISCTA000036810589.xml">Titre I : Titres de sécurité, de sûreté, certificat de prévention de la pollution et certification sociale des navires - Contrôles des navires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025275797" debut="2012-02-03" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000025275797" niv="1" url="/LEGI/SCTA/00/00/25/27/57/LEGISCTA000025275797.xml">Titre I bis : Autres titres et certificats</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109614" debut="1984-09-01" etat="MODIFIE" fin="2014-12-04" id="LEGISCTA000006109614" niv="1" url="/LEGI/SCTA/00/00/06/10/96/LEGISCTA000006109614.xml">Titre II : Règles générales de sécurité et de la prévention de la pollution</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109614" debut="2014-12-04" etat="MODIFIE" fin="2016-12-11" id="LEGISCTA000029837263" niv="1" url="/LEGI/SCTA/00/00/29/83/72/LEGISCTA000029837263.xml">Titre II : Règles générales de sécurité, de prévention de la pollution et de certification sociale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109614" debut="2016-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000033601612" niv="1" url="/LEGI/SCTA/00/00/33/60/16/LEGISCTA000033601612.xml">Titre II : Règles générales de sécurité, de sûreté, de prévention de la pollution et de certification sociale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109615" debut="1984-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006109615" niv="1" url="/LEGI/SCTA/00/00/06/10/96/LEGISCTA000006109615.xml">Titre III : Dispositions pénales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006109616" debut="1984-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006109616" niv="1" url="/LEGI/SCTA/00/00/06/10/96/LEGISCTA000006109616.xml">Titre IV : Dispositions diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

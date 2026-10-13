@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006860716</ID>
+<ANCIEN_ID>UPIDNXXXXXX035AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/07/LEGIARTI000006860716.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>35</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1967-10-06</DATE_DEBUT>
+<DATE_FIN>2010-11-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074417" date_publi="2999-01-01" date_signature="1967-09-04" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 4 septembre 1967" debut="1967-10-06" fin="2010-11-17" id_txt="LEGITEXT000006074417">Arrêté du 4 septembre 1967 relatif aux règles d'aménagement et d'exploitation des usines de traitement de pétrole brut de ses dérivés et résidus - Annexe.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1967-10-06" fin="2010-11-17" id="LEGISCTA000006110036">Règles de construction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-10-06" fin="2010-11-17" id="LEGISCTA000006129934">Matériel électrique</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-10-06" fin="2010-11-17" id="LEGISCTA000006144428">Protection contre la foudre, l'électricité statique et les courants de circulation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1967-10-06" etat="ABROGE" fin="2010-11-17" id="LEGIARTI000006860716" num="35" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les mesures suivantes (liaisons électriques, mises à la terre) sont prises pour minimiser les effets de l'électricité statique, des courants de circulation et de la chute de la foudre sur les installations.<br/>
+<br/>   Est considéré comme "à la terre" tout équipement dont la résistance de mise à la terre est inférieure ou égale à 20 ohms.<br/>
+<br/>   Ces mises à la terre, dont il est question ci-dessous, sont faites par des prises de terre particulières ou par des liaisons aux conducteurs de terre créés en vue de la protection des travailleurs par application du décret n° 62-1454 du 14 novembre 1962.<br/>
+<br/>   Une consigne précise la périodicité des vérifications des prises de terre et de la continuité des conducteurs de mise à la terre.<br/>
+<br/>   35.1. Protection contre la foudre.<br/>
+<br/>   On considère que la mise à la terre d'un équipement métallique crée un cône de protection de révolution, dont le sommet est le sommet de la construction, l'axe est vertical et le rayon de base égal à deux fois la hauteur de cette structure.<br/>
+<br/>   Les équipements ou les structures métalliques situés en dehors des cônes de protection définis ci-dessus doivent être mis à la terre.<br/>
+<br/>   35.2. Protection contre l'électricité statique.<br/>
+<br/>   (Voir la cinquième partie (par. D) du titre VI relative au chargement des hydrocarbures).<br/>
+<br/>   35.3. Protection contre les courants de circulation.<br/>
+<br/>   Des dispositions doivent être prises en vue de réduire les effets des courants de circulation.<br/>
+<br/>   Les courants de circulation volontairement créés (protection électrique destinée à éviter la corrosion, par exemple) ne doivent pas constituer de source de danger.<br/>
+<br/>   Des joints isolants peuvent être utilisés.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1967-09-04 ANNEXE ART. 62 à ART. 66</LIEN>
+<LIEN cidtexte="JORFTEXT000000852836" datesignatexte="1962-11-14" id="JORFTEXT000000852836" naturetexte="DECRET" nortexte="" num="" numtexte="62-1454" sens="source" typelien="CITATION">Décret 62-1454 1962-11-14</LIEN>
+<LIEN cidtexte="JORFTEXT000023081678" datesignatexte="2010-10-03" id="LEGIARTI000023100877" naturetexte="ARRETE" nortexte="DEVP1025848A" num="64" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 3 octobre 2010 - art. 64</LIEN>
+</LIENS>
+</ARTICLE>

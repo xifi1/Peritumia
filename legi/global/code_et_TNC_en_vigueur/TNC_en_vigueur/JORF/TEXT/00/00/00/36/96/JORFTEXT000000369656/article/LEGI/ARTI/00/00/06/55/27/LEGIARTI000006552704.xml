@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006552704</ID>
+<ANCIEN_ID>PRIDRXXXXXX003AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/55/27/LEGIARTI000006552704.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2004-11-04</DATE_DEBUT>
+<DATE_FIN>2010-11-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000369656" date_publi="1995-02-18" date_signature="1995-02-09" ministere="MINISTERE DU BUDGET" nature="ARRETE" nor="BUDL9500016A" num="" num_parution_jo="0042">
+<TITRE_TXT c_titre_court="Arrêté du 9 février 1995" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000369656">Arrêté du 9 février 1995 autorisant le traitement automatisé relatif à la    tenue du fichier des redevables professionnels et à la gestion des opérations    de recouvrement de la direction générale des impôts dénommé MEDOC</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 février 1995" debut="1995-02-18" fin="2999-01-01" id_txt="LEGITEXT000005617803">Arrêté du 9 février 1995 autorisant le traitement automatisé relatif à la tenue du fichier des redevables professionnels et à la gestion des opérations de recouvrement de la direction générale des impôts dénommé MEDOC</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-02-18" etat="MODIFIE" fin="2004-11-04" id="LEGIARTI000006552703" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-04" etat="MODIFIE" fin="2010-11-14" id="LEGIARTI000006552704" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-11-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023098791" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   1. Les informations gérées dans le fichier des redevables professionnels sont les suivantes :<br/>
+<br/>   a) Informations pouvant être transmises au répertoire informatique géré par le traitement SPI (simplification des procédures d'imposition) :<br/>
+<br/>   - nom, prénom ou dénomination ;<br/>
+<br/>   - adresses ;<br/>
+<br/>   - numéro SIRET ou, à défaut, le numéro provisoire délivré par le centre de formalité des entreprises ;<br/>
+<br/>   - code A.P.E. (activité principale exercée) ou code particulier pour les professions non commerciales ;<br/>
+<br/>   - date et lieu de la création ou de dépôt des statuts ;<br/>
+<br/>   - date de cession ou de cessation ;<br/>
+<br/>   - forme juridique de l'entreprise ;<br/>
+<br/>   - régime d'imposition à l'impôt sur le revenu (revenus professionnels) ou à l'impôt sur les sociétés ;<br/>
+<br/>   - régime d'imposition aux taxes sur le chiffre d'affaires, aux taxes sur les salaires ;<br/>
+<br/>   - indication du numéro d'inscription à une chambre de métiers et de l'artisanat ;<br/>
+<br/>   - assujettissement à la taxe d'apprentissage et à la participation des employeurs au financement de la formation professionnelle continue ;<br/>
+<br/>   - bénéficiaire du remboursement forfaitaire agricole (RFA).<br/>
+<br/>   b) Autres informations :<br/>
+<br/>   - numéro d'identification au FRP (code département et service des impôts ; numéro de dossier à la recette) ;<br/>
+<br/>   - numéro fiscal attribué par tirage aléatoire, délivré par le répertoire informatique géré par le traitement SPI ;<br/>
+<br/>   - numéro d'identification à la taxe sur la valeur ajoutée intracommunautaire, nom ou dénomination, adresse, dates auxquelles le numéro d'identification a été attribué et retiré ;<br/>
+<br/>   - nature de l'activité (prestation de services ou vente) ;<br/>
+<br/>   - nom et adresse du mandataire ;<br/>
+<br/>   - éléments d'assiette de la taxe sur la valeur ajoutée et des taxes annexes ;<br/>
+<br/>   - montant de l'impôt à payer ;<br/>
+<br/>   - informations nécessaires à la poursuite du recouvrement et à l'apurement des recettes ;<br/>
+<br/>   - montants des livraisons et acquisitions intracommunautaires déclarés ;<br/>
+<br/>   - montants créditeurs et débiteurs de taxe sur la valeur ajoutée nationale et intracommunautaire déclarés.<br/>
+<br/>   2. Les informations gérées dans le fichier national des assujettis français et monégasques à la taxe sur la valeur ajoutée intracommunautaire sont les suivantes :<br/>
+<br/>   - nom ou dénomination de l'assujetti ;<br/>
+<br/>   - adresse ;<br/>
+<br/>   - numéro d'identification à la taxe sur la valeur ajoutée intracommunautaire ;<br/>
+<br/>   - dates de délivrance et de cessation de validité du numéro.<br/>
+<br/>   3. Les informations gérées dans le fichier des opérateurs intracommunautaires sont les suivantes :<br/>
+<br/>   - nom ou dénomination de l'opérateur ;<br/>
+<br/>   - adresse ;<br/>
+<br/>   - numéro d'identification à la taxe sur la valeur ajoutée intracommunautaire ;<br/>
+<br/>   - montant des livraisons et des acquisitions intracommunautaires du trimestre écoulé.<br/>
+<br/>   4. Les informations traitées au titre des autres fonctions du traitement par MEDOC sont les suivantes :<br/>
+<br/>   - nom, prénom ou dénomination ;<br/>
+<br/>   - adresse ;<br/>
+<br/>   - informations nécessaires à l'accomplissement de la formalité de l'enregistrement et de la délivrance des actes authentiques et sous seing privé ou à la saisie des déclarations pour les régimes déclaratifs ;<br/>
+<br/>   - montant de l'impôt à payer ;<br/>
+<br/>   - montant des obligations cautionnées ;<br/>
+<br/>   - montant des droits et pénalités restant dus ;<br/>
+<br/>   - informations nécessaires au suivi des procédures de recouvrement (avis de mise en recouvrement et de mise en demeure) et à l'apurement des recettes.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000607119" datesignatexte="2004-11-02" id="LEGIARTI000006289896" naturetexte="DECRET" nortexte="PMEA0420016D" num="1" numtexte="2004-1164" sens="source" typelien="MODIFICATION">Décret n°2004-1164 du 2 novembre 2004 - art. 1 () JORF 4 novembre 2004</LIEN>
+</LIENS>
+</ARTICLE>

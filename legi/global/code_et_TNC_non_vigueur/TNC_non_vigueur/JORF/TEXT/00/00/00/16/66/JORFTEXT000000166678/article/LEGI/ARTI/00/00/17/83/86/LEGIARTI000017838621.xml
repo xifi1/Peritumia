@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000017838621</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/17/83/86/LEGIARTI000017838621.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-01-01</DATE_DEBUT>
+<DATE_FIN>2016-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000166678" date_publi="1990-02-10" date_signature="1990-02-09" ministere="MINISTERE DE L'INTERIEUR" nature="DECRET" nor="INTA9000027D" num="90-126" num_parution_jo="0035">
+<TITRE_TXT c_titre_court="Décret n° 90-126 du 9 février 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000166678">Décret  n° 90-126 du 9 février 1990 portant statut particulier du cadre d'emplois des ingénieurs territoriaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°90-126 du 9 février 1990" debut="2003-11-01" fin="2016-03-01" id_txt="LEGITEXT000006075394">Décret n°90-126 du 9 février 1990 portant statut particulier du cadre d'emplois des ingénieurs territoriaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-02-10" fin="2016-03-01" id="LEGISCTA000006086654">TITRE Ier : DISPOSITIONS GÉNÉRALES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-02-10" etat="MODIFIE" fin="2000-09-29" id="LEGIARTI000006372312" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-09-29" etat="MODIFIE" fin="2001-07-19" id="LEGIARTI000006372313" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-19" etat="MODIFIE" fin="2003-11-01" id="LEGIARTI000006372314" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-11-01" etat="MODIFIE" fin="2007-01-01" id="LEGIARTI000006372315" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-01-01" etat="MODIFIE" fin="2008-01-01" id="LEGIARTI000006372316" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-01-01" etat="ABROGE" fin="2016-03-01" id="LEGIARTI000017838621" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les fonctionnaires ayant le grade d'ingénieur en chef exercent leurs fonctions dans les régions, les départements, les communes de plus de 40 000 habitants et les offices publics d'habitations à loyer modéré de plus de 10 000 logements. Ils exercent également leurs fonctions dans les établissements publics locaux assimilés à une commune de plus de 40 000 habitants dans les conditions fixées par le décret n° 2000-954 du 22 septembre 2000 relatif aux règles d'assimilation des établissements publics locaux aux collectivités territoriales pour la création de certains grades de fonctionnaires territoriaux. </p>
+<p>En outre, ils peuvent occuper l'emploi de directeur général des services techniques des villes ou de directeur général des services techniques des établissements publics de coopération intercommunale à fiscalité propre de plus de 40 000 habitants.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000219015" datesignatexte="2000-09-22" id="JORFTEXT000000219015" naturetexte="DECRET" nortexte="FPPA0010013D" num="" numtexte="2000-954" sens="source" typelien="CITATION">Décret n° 2000-954 du 22 septembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000017755057" datesignatexte="2007-12-24" id="LEGIARTI000017787652" naturetexte="DECRET" nortexte="IOCB0761118D" num="12" numtexte="2007-1828" sens="cible" typelien="MODIFIE">Décret n°2007-1828 du 24 décembre 2007 - art. 12</LIEN>
+<LIEN cidtexte="JORFTEXT000032111484" datesignatexte="2016-02-26" id="LEGIARTI000032117112" naturetexte="DECRET" nortexte="RDFB1518886D" num="37" numtexte="2016-201" sens="cible" typelien="ABROGE">Décret n°2016-201 du 26 février 2016 - art. 37</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042312151</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/31/21/LEGIARTI000042312151.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-09-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000037909942" date_publi="2019-01-01" date_signature="2018-12-21" ministere="Ministère de la transition écologique et solidaire Transports" nature="ARRETE" nor="TRAA1831343A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000037909942">Arrêté du 21 décembre 2018 relatif au codage et à l'enregistrement, aux fins de recherche et sauvetage des aéronefs, des balises de détresse fonctionnant sur 406 MHz</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2019-01-02" fin="2999-01-01" id_txt="LEGITEXT000038018374">Arrêté du 21 décembre 2018 relatif au codage et à l'enregistrement, aux fins de recherche et sauvetage des aéronefs, des balises de détresse fonctionnant sur 406 MHz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-01-02" fin="2999-01-01" id="LEGISCTA000038018385">Annexe</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-02" fin="2999-01-01" id="LEGISCTA000038018384">Chapitre 3 : BALISES DE DÉTRESSE AVEC DONNÉES DE NAVIGATION</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-01-02" etat="MODIFIE" fin="2020-09-06" id="LEGIARTI000038018415" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042312151" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000037909970" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Nota.-La valeur par défaut pour les bits de 108 à 119 est : 011111110000.<br clear="none"/>
+<br clear="none"/>
+La valeur par défaut pour les bits de 120 à 132 est : 0111111110000.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas des balises de détresse qui contiennent des données de navigation, on utilisera le format de message long.</p>
+<p>3.1. Balises avec protocole de localisation d'usager</p>
+<p>Lorsqu'il s'agit du protocole de localisation d'usager (user location protocol), la précision issue des indications fournies par un dispositif de navigation est moins précise que dans le cas du protocole de localisation normalisé (standard location protocol) décrit au 3.2.</p>
+<p>3.1.1. Format de message court</p>
+<p>Dans ce cas, le champ de données protégé (PDF1) est le même que dans le cas d'un message court (cf. supra chapitre 2), à l'exception du bit 25 qui prend la valeur 1 pour indiquer le protocole de localisation d'usager impliquant un format de message long.</p>
+<p>3.1.2. Format de message long</p>
+<p>Ce champ de données protégé (PDF2) fournit une information de position avec une résolution de 4 minutes.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Bits</th>
+<th>
+<br/>
+			Valeurs</th>
+<th>
+<br/>
+			Observations</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			107</td>
+<td align="center">
+<br/>
+			Source</td>
+<td align="left">
+<br/>
+			0 indique que la position est issue d'un dispositif de navigation externe ;<br/>
+<br/>
+			1 indique que la position est issue d'un dispositif de navigation interne.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			108</td>
+<td align="center">
+<br/>
+			N/ S</td>
+<td align="left">
+<br/>
+			0 indique qu'il s'agit d'une latitude Nord ;<br/>
+<br/>
+			1 indique qu'il s'agit d'une latitude Sud.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			109 à 115</td>
+<td align="center">
+<br/>
+			Degrés</td>
+<td align="left">
+<br/>
+			position en degrés (0° à 90°) par incrémentation de 1°</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			116 à 119</td>
+<td align="center">
+<br/>
+			Minutes</td>
+<td align="left">
+<br/>
+			position en minutes (0'à 56') par incrémentation de 4'.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			120</td>
+<td align="center">
+<br/>
+			E/ W</td>
+<td align="left">
+<br/>
+			0 indique qu'il s'agit d'une longitude Est<br/>
+<br/>
+			1 indique qu'il s'agit d'une longitude Ouest.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			121 à128</td>
+<td align="center">
+<br/>
+			Degrés</td>
+<td align="left">
+<br/>
+			position en degrés (0° à 180°) par incrémentation de 1°.</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			129 à 132</td>
+<td align="center">
+<br/>
+			Minutes</td>
+<td align="left">
+<br/>
+			position en minutes (0'à 56') par incrémentation de 4'.</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042310442" datesignatexte="2020-08-14" id="LEGIARTI000042311665" naturetexte="ARRETE" nortexte="TRAA2009528A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 14 août 2020 - art.</LIEN>
+</LIENS>
+</ARTICLE>

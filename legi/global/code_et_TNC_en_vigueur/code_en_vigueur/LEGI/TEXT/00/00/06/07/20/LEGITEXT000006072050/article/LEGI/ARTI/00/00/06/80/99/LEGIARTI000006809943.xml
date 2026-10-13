@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006809943</ID>
+<ANCIEN_ID>TXXXXXXXXXX0365R0010XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/99/LEGIARTI000006809943.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R365-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1979-10-04</DATE_DEBUT>
+<DATE_FIN>1989-07-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128496">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006143031">Titre VI : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-04" fin="2008-05-01" id="LEGISCTA000018513973">Chapitre V : Travailleurs privés d'emploi.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1979-10-04" id="LEGIARTI000006809942" num="R365-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-10-04" etat="MODIFIE" fin="1989-07-28" id="LEGIARTI000006809943" num="R365-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-07-28" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018513963" num="R365-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   L'employeur qui aura contrevenu aux dispositions du premier alinéa de l'article L. 351-3, des articles L. 351-14, R. 351-11, R. 351-12, R. 351-13, R. 351-14 et du dernier alinéa de l'article R. 351-21 sera puni d'une amende de 2.500 F à 5.000 F.<br/>
+<br/>
+<br/>   L'employeur qui aura indûment retenu par devers lui la contribution ouvrière instituée par l'article L. 351-12 et précomptée sur le salaire sera puni d'un emprisonnement de dix jours à un mois et d'une amende de 2.500 F à 5.000 F, ou de l'une de ces deux peines seulement.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648928" naturetexte="CODE" nortexte="" num="L351-12" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-12 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648942" naturetexte="CODE" nortexte="" num="L351-14" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-14 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648859" naturetexte="CODE" nortexte="" num="L351-3" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648868" naturetexte="CODE" nortexte="" num="L351-4" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. L351-4 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648873" naturetexte="CODE" nortexte="" num="L351-5" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. L351-5 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809711" naturetexte="CODE" nortexte="" num="R351-11" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R351-11 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809717" naturetexte="CODE" nortexte="" num="R351-12" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R351-12 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809721" naturetexte="CODE" nortexte="" num="R351-13" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R351-13 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809731" naturetexte="CODE" nortexte="" num="R351-14" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R351-14 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514361" naturetexte="CODE" nortexte="" num="R351-2" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. R351-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809770" naturetexte="CODE" nortexte="" num="R351-21" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R351-21 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809677" naturetexte="CODE" nortexte="" num="R351-3" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. R351-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514355" naturetexte="CODE" nortexte="" num="R351-4" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. R351-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514348" naturetexte="CODE" nortexte="" num="R351-5" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. R351-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514050" naturetexte="CODE" nortexte="" num="R351-53" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. R351-53 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018509185" naturetexte="CODE" nortexte="" num="R833-7" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R833-7 (VT)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 72-985 1972-10-24 ART. 39</LIEN>
+</LIENS>
+</ARTICLE>

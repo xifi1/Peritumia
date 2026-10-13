@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006799604</ID>
+<ANCIEN_ID>SXXXXXXXXXX5089R0010XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/96/LEGIARTI000006799604.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R5089-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-03-09</DATE_DEBUT>
+<DATE_FIN>1999-03-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006128471">Livre 5 : Pharmacie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-03-09" fin="1999-03-05" id="LEGISCTA000006142898">Titre 1 bis : Agence du médicament</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-03-09" fin="1999-03-05" id="LEGISCTA000006157753">Chapitre 1 : Dispositions générales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-03-09" etat="ABROGE" fin="1999-03-05" id="LEGIARTI000006799604" num="R5089-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-03-23" etat="ABROGE" fin="2004-08-08" id="LEGIARTI000006799605" num="R5089-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'Agence du médicament est un établissement public de l'Etat à caractère administratif placé sous la tutelle du ministre chargé de la santé et du ministre chargé de la sécurité sociale.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (décret de codification)</LIEN>
+<LIEN cidtexte="JORFTEXT000000179546" datesignatexte="1993-03-08" id="LEGIARTI000006712855" naturetexte="DECRET" nortexte="SANC9300746D" num="1" numtexte="93-295" sens="source" typelien="CREATION">Décret n°93-295 du 8 mars 1993 - art. 1 () JORF 9 mars 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000554860" datesignatexte="1995-06-01" id="LEGIARTI000006541584" naturetexte="DECRET" nortexte="SANX9500082D" num="2" numtexte="95-755" sens="cible" typelien="CITATION">Décret n°95-755 du 1 juin 1995 - art. 2 (P)</LIEN>
+<LIEN cidtexte="JORFTEXT000000758692" datesignatexte="1999-03-04" id="LEGIARTI000006723497" naturetexte="DECRET" nortexte="MESP9824089D" num="7" numtexte="99-142" sens="source" typelien="ABROGATION">Décret n°99-142 du 4 mars 1999 - art. 7 () JORF 5 mars 1999</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799616" naturetexte="CODE" nortexte="" num="R5089-6" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R5089-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006915174" naturetexte="CODE" nortexte="" num="R5125-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R5125-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006915174" naturetexte="CODE" nortexte="" num="R5125-1" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R5125-1 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 58-356 1958-04-03 (loi de validation)</LIEN>
+</LIENS>
+</ARTICLE>

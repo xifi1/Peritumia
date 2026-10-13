@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042686405</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/68/64/LEGIARTI000042686405.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L732-41-1</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2020-12-16</DATE_DEBUT>
+<DATE_FIN>2026-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-12-01" fin="2999-01-01" id="LEGISCTA000006098262">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006121425">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006138365">Titre III : Protection sociale des personnes non salariées des professions agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006152347">Chapitre II : Prestations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-01-01" fin="2010-11-11" id="LEGISCTA000006167891">Section 3 : Assurance vieillesse</TITRE_TM>
+<TITRE_TM debut="2010-11-11" fin="2999-01-01" id="LEGISCTA000023034858">Section 3 : Assurance vieillesse et assurance veuvage</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-01-01" fin="2026-01-01" id="LEGISCTA000006183063">Sous-section 1 : Assurance vieillesse</TITRE_TM>
+<TITRE_TM debut="2026-01-01" fin="2999-01-01" id="LEGISCTA000051289365">Sous-section 1 : Ouverture du droit, liquidation et calcul des pensions de retraite</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-07-01" fin="2026-01-01" id="LEGISCTA000006193353">Paragraphe 3 : Pension de réversion.</TITRE_TM>
+<TITRE_TM debut="2026-01-01" fin="2999-01-01" id="LEGISCTA000051289483">Paragraphe 3 : Pension pour inaptitude</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-12-30" etat="MODIFIE" fin="2020-12-16" id="LEGIARTI000039775459" num="L732-41-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2020-12-16" etat="ABROGE_DIFF" fin="2026-01-01" id="LEGIARTI000042686405" num="L732-41-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'article L. 732-41 n'est pas applicable dans le cas où le conjoint survivant a été définitivement condamné à la peine complémentaire d'interdiction de percevoir la pension due au conjoint survivant ou divorcé prévue aux articles 221-9-2 ou 222-48-3 du code pénal.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042665307" datesignatexte="2020-12-14" id="LEGIARTI000042667356" naturetexte="LOI" nortexte="ECOX2023815L" num="103" numtexte="2020-1576" sens="cible" typelien="MODIFIE">LOI n°2020-1576 du 14 décembre 2020 - art. 103</LIEN>
+<LIEN cidtexte="JORFTEXT000051269481" datesignatexte="2025-02-28" id="LEGIARTI000051273880" naturetexte="LOI" nortexte="ECOX2421198L" num="87" numtexte="2025-199" sens="cible" typelien="ABROGE">LOI n°2025-199 du 28 février 2025 - art. 87 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000042669999" naturetexte="CODE" nortexte="" num="221-9-2" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 221-9-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000042670005" naturetexte="CODE" nortexte="" num="222-48-3" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 222-48-3</LIEN>
+</LIENS>
+</ARTICLE>

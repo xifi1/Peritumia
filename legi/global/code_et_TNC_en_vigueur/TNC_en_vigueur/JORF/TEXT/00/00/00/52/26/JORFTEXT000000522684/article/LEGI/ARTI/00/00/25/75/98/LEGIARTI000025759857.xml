@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025759857</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/75/98/LEGIARTI000025759857.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-04-28</DATE_DEBUT>
+<DATE_FIN>2025-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000522684" date_publi="1923-12-29" date_signature="1923-12-27" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 27 décembre 1923" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000522684">Loi du 27 décembre 1923 SUPPLEANCE DES HUISSIERS BLESSES ET CREATION DE CLERCS ASSERMENTES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 27 décembre 1923" debut="1923-12-29" fin="2999-01-01" id_txt="LEGITEXT000006071036">Loi du 27 décembre 1923 relative à la suppléance des huissiers blessés et à la création des clercs assermentés.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1923-12-29" fin="2999-01-01" id="LEGISCTA000006094062">CHAPITRE III.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-01-04" etat="MODIFIE" fin="2012-04-28" id="LEGIARTI000006492956" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-04-28" etat="ABROGE" fin="2025-04-01" id="LEGIARTI000025759857" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La présente loi est applicable aux départements de la Réunion, de la Guadeloupe, de la Martinique, de la Guyane et au Département de Mayotte.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025752673" datesignatexte="2012-04-26" id="LEGIARTI000025754707" naturetexte="DECRET" nortexte="JUSC1202678D" num="4" numtexte="2012-580" sens="cible" typelien="MODIFIE">Décret n°2012-580
+ du 26 avril 2012 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000051362622" datesignatexte="2025-03-21" id="LEGIARTI000051364353" naturetexte="DECRET" nortexte="JUSC2428147D" num="5" numtexte="2025-258" sens="cible" typelien="ABROGE">Décret n°2025-258 du 21 mars 2025 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

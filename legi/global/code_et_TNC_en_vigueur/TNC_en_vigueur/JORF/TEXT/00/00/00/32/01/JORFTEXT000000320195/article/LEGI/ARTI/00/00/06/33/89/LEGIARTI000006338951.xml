@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006338951</ID>
+<ANCIEN_ID>MCEAIXXXXXX012AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/89/LEGIARTI000006338951.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1983-07-23</DATE_DEBUT>
+<DATE_FIN>1985-01-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320195" date_publi="1983-07-23" date_signature="1983-07-22" ministere="" nature="LOI" nor="" num="83-663" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 83-663 du 22 juillet 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000320195">Loi n° 83-663 du 22 juillet 1983 complétant la loi n° 83-8 du 7 janvier 1983 relative à la répartition des ‎compétences entre les communes, les départements, les régions et l'Etat (1)‎</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-663 du 22 juillet 1983" debut="1983-07-22" fin="2999-01-01" id_txt="LEGITEXT000006068817">Loi n° 83-663 du 22 juillet 1983 complétant la loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l'Etat (1).</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-07-22" fin="2999-01-01" id="LEGISCTA000006085316">Titre II : Des compétences nouvelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-07-23" fin="2000-06-22" id="LEGISCTA000006115197">Section 2 : De l'enseignement public.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-07-23" etat="MODIFIE" fin="1985-01-26" id="LEGIARTI000006338951" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-01-26" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006338952" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Il est institué dans chaque département et dans chaque académie un conseil de l'éducation nationale.<br/>
+    Ce conseil comprend des représentants des communes, départements et régions, des personnels et des usagers *composition*.<br/>
+    La présidence est exercée par le représentant de l'Etat ou le représentant de la collectivité concernée selon que les questions soumises aux délibérations du conseil sont de la compétence de l'Etat, du département ou de la région.<br/>
+    Un décret en Conseil d'Etat précise notamment l'organisation et les compétences de ce conseil, les conditions dans lesquelles lui sont dévolues les attributions exercées par les divers organismes compétents en matière scolaire, en particulier celles assurées par le conseil départemental de l'enseignement primaire institué par la loi du 30 octobre 1886 et par le conseil académique institué par la loi du 27 février 1880.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000021342388" naturetexte="CODE" nortexte="" num="L814-4" numtexte="" sens="cible" typelien="CITATION">Code rural - art. L814-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524661" naturetexte="CODE" nortexte="" num="L234-1" numtexte="" sens="source" typelien="CONCORDE">Code de l'éducation - art. L234-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524673" naturetexte="CODE" nortexte="" num="L235-1" numtexte="" sens="source" typelien="CONCORDE">Code de l'éducation - art. L235-1 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">LOI 1880-02-07</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">LOI 1886-10-30</LIEN>
+</LIENS>
+</ARTICLE>

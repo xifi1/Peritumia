@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006077779</ID>
+<ANCIEN_ID>PJEBE</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/77/LEGITEXT000006077779.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000537611</CID>
+<NUM>91-647</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>JUSX9100049L</NOR>
+<DATE_PUBLI>1991-07-13</DATE_PUBLI>
+<DATE_TEXTE>1991-07-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2024-07-15</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000537611" num="91-647"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1992-01-01" fin="2999-01-01" id="LEGITEXT000006077779" num="91-647"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1993-09-02" etat="MODIFIE" fin="1998-12-22" id="LEGIARTI000006491167" num="1" origine="LEGI"/>
+<LIEN_ART debut="1998-12-22" etat="MODIFIE" fin="1999-06-24" id="LEGIARTI000006491168" num="1" origine="LEGI"/>
+<LIEN_ART debut="1992-01-01" etat="MODIFIE" fin="1993-09-02" id="LEGIARTI000006491166" num="1" origine="LEGI"/>
+<LIEN_ART debut="1999-06-24" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000006491169" num="1" origine="LEGI"/>
+<LIEN_ART debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030022911" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006093967" debut="1992-01-01" etat="MODIFIE" fin="2020-12-31" id="LEGISCTA000006093967" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093967.xml">Première partie : L'aide juridictionnelle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093967" debut="2020-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042915705" niv="1" url="/LEGI/SCTA/00/00/42/91/57/LEGISCTA000042915705.xml">Première partie : L'aide juridictionnelle et l'aide à l'intervention de l'avocat dans les procédures non juridictionnelles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093968" debut="1992-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093968" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093968.xml">Deuxième partie : L'aide à l'accès au droit.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093970" debut="1998-12-22" etat="ABROGE" fin="1999-06-24" id="LEGISCTA000006093970" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093970.xml">Troisième partie : Aide à l'intervention de l'avocat au cours de la garde à vue et en matière de médiation pénale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093969" debut="1993-09-02" etat="ABROGE" fin="1998-12-22" id="LEGISCTA000006093969" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093969.xml">Troisième partie : Aide à l'intervention de l'avocat au cours de la garde à vue</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093971" debut="2001-12-29" etat="MODIFIE" fin="2010-03-12" id="LEGISCTA000006093971" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093971.xml">Troisième partie : Aide à l'intervention de l'avocat au cours de la garde à vue, en matière de médiation pénale et de composition pénale ainsi que pour l'assistance aux détenus au cours de procédures disciplinaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093971" debut="2010-03-12" etat="MODIFIE" fin="2011-06-01" id="LEGISCTA000021958619" niv="1" url="/LEGI/SCTA/00/00/21/95/86/LEGISCTA000021958619.xml">Troisième partie : Aide à l'intervention de l'avocat au cours de la garde à vue, en matière de médiation pénale et de composition pénale ainsi que pour l'assistance aux détenus au cours de procédures disciplinaires et aux personnes placées en rétention de sûreté</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093971" debut="2011-06-01" etat="MODIFIE" fin="2013-01-02" id="LEGISCTA000023876878" niv="1" url="/LEGI/SCTA/00/00/23/87/68/LEGISCTA000023876878.xml">Troisième partie : Aide à l'intervention de l'avocat au cours de la garde à vue ou de la retenue douanière, en matière de médiation pénale et de composition pénale ainsi que pour l'assistance aux détenus au cours de procédures disciplinaires et aux personnes placées en rétention de sûreté</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093971" debut="2013-01-02" etat="MODIFIE" fin="2015-01-01" id="LEGISCTA000026911152" niv="1" url="/LEGI/SCTA/00/00/26/91/11/LEGISCTA000026911152.xml">Troisième partie : Aide à l'intervention de l'avocat au cours de la garde à vue, de la retenue aux fins de vérification du droit de circulation ou de séjour ou de la retenue douanière, en matière de médiation pénale et de composition pénale ainsi que pour l'assistance aux détenus au cours de procédures disciplinaires et aux personnes placées en rétention de sûreté</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093971" debut="2015-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029001008" niv="1" url="/LEGI/SCTA/00/00/29/00/10/LEGISCTA000029001008.xml">Troisième partie : L'aide à l'intervention de l'avocat dans les procédures non juridictionnelles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000031742731" debut="2016-01-01" etat="ABROGE" fin="2020-12-31" id="LEGISCTA000031742731" niv="1" url="/LEGI/SCTA/00/00/31/74/27/LEGISCTA000031742731.xml">Quatrième partie : L'aide à la médiation &#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093976" debut="1999-06-24" etat="ABROGE" fin="2001-12-29" id="LEGISCTA000006093976" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093976.xml">Troisième partie : Aide à l'intervention de l'avocat au cours de la garde à vue et en matière de médiation pénale et de la composition pénale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093972" debut="1992-01-01" etat="ABROGE" fin="1993-09-02" id="LEGISCTA000006093972" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093972.xml">Troisième partie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093973" debut="1993-09-02" etat="MODIFIE" fin="2016-01-01" id="LEGISCTA000006093973" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093973.xml">Quatrième partie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093973" debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031780740" niv="1" url="/LEGI/SCTA/00/00/31/78/07/LEGISCTA000031780740.xml">Cinquième partie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093974" debut="2007-03-23" etat="MODIFIE" fin="2012-03-25" id="LEGISCTA000006093974" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093974.xml">Cinquième partie : Dispositions applicables en Polynésie française</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093974" debut="2012-03-25" etat="MODIFIE" fin="2016-01-01" id="LEGISCTA000025579252" niv="1" url="/LEGI/SCTA/00/00/25/57/92/LEGISCTA000025579252.xml">Cinquième partie : Dispositions applicables en Polynésie française et à Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093974" debut="2016-01-01" etat="MODIFIE" fin="2021-12-24" id="LEGISCTA000031780737" niv="1" url="/LEGI/SCTA/00/00/31/78/07/LEGISCTA000031780737.xml">Sixième partie : Dispositions applicables en Polynésie française et à Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093974" debut="2021-12-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000044570125" niv="1" url="/LEGI/SCTA/00/00/44/57/01/LEGISCTA000044570125.xml">Sixième partie : Dispositions applicables en Polynésie française, à Mayotte et en Nouvelle-Calédonie</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093975" debut="1992-01-01" etat="ABROGE" fin="1993-09-02" id="LEGISCTA000006093975" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093975.xml">Quatrième partie : Dispositions transitoires et diverses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093977" debut="1993-09-02" etat="ABROGE" fin="2007-03-23" id="LEGISCTA000006093977" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093977.xml">Cinquième partie : Dispositions transitoires et diverses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093978" debut="2007-03-23" etat="MODIFIE" fin="2016-01-01" id="LEGISCTA000006093978" niv="1" url="/LEGI/SCTA/00/00/06/09/39/LEGISCTA000006093978.xml">Sixième partie : Dispositions transitoires et diverses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093978" debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031780735" niv="1" url="/LEGI/SCTA/00/00/31/78/07/LEGISCTA000031780735.xml">Septième partie : Dispositions transitoires et diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

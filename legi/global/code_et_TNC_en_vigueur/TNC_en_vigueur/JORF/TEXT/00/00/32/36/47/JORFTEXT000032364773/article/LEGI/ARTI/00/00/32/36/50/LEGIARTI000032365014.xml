@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032365014</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/36/50/LEGIARTI000032365014.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-04-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032364773" date_publi="2016-04-05" date_signature="2016-03-25" ministere="Ministère de l'économie, de l'industrie et du numérique" nature="ARRETE" nor="EINI1608520A" num="" num_parution_jo="0080">
+<TITRE_TXT c_titre_court="Arrêté du 25 mars 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032364773">Arrêté du 25 mars 2016 portant création d'un traitement automatisé de données à caractère personnel permettant la gestion de l'aide à la réception permettant la continuité de la réception des services de télévision en clair diffusés par voie hertzienne terrestre à l'occasion d'un réaménagement de fréquences pour tenir compte d'une réaffectation de fréquences</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 mars 2016" debut="2016-04-06" fin="2999-01-01" id_txt="LEGITEXT000032365004">Arrêté du 25 mars 2016 portant création d'un traitement automatisé de données à caractère personnel permettant la gestion de l'aide à la réception permettant la continuité de la réception des services de télévision en clair diffusés par voie hertzienne terrestre à l'occasion d'un réaménagement de fréquences pour tenir compte d'une réaffectation de fréquences</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-04-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032365014" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032364785" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories de données à caractère personnel enregistrées, relatives au demandeur de l'aide, sont les suivantes : <br/>1° Pour la gestion de l'identification du demandeur :</p>
+<p>
+<br/>-civilité ;<br/>-nom, nom d'usage ;<br/>-prénom ;<br/>-date et lieu de naissance ;<br/>-adresses postales (numéro voie, code postal, localité, code INSEE, code RIVOLI) ;<br/>-type d'habitat (individuel ou collectif) ;<br/>-numéro de téléphone fixe ; </p>
+<p>
+<br/>2° Pour la vérification de l'éligibilité du demandeur :</p>
+<p>
+<br/>-identifiant fiscal en application de l'article L. 166 B du livre des procédures fiscales (l'avis d'imposition ou l'avis de taxe d'habitation du demandeur) ;<br/>-indicateur EXO/ DEG pour savoir si le téléspectateur a bénéficié d'une exonération ou d'un dégrèvement de contribution à l'audiovisuel public ;<br/>-coordonnées GPS de l'adresse du domicile ;<br/>-données relatives à l'antenniste étant intervenu : raison sociale, SIRET, adresse (numéro voie, code postal, localité), email, téléphone fixe et téléphone mobile ;<br/>-situation de primodéclarant ;<br/>-composition du foyer fiscal ; </p>
+<p>
+<br/>3° Pour le suivi de l'état d'avancement de la demande (uniquement si le demandeur le souhaite) :</p>
+<p>
+<br/>-adresse électronique ;<br/>-numéro de téléphone portable ; </p>
+<p>
+<br/>4° Pour le paiement de l'aide au demandeur :</p>
+<p>
+<br/>-coordonnées bancaires (relevé d'identité bancaire) ; </p>
+<p>
+<br/>5° Pour les données de connexion :</p>
+<p>
+<br/>-identifiants de connexion ;<br/>-information d'horodatage.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006069583" datesignatexte="2999-01-01" id="LEGIARTI000021492064" naturetexte="CODE" nortexte="" num="L166 B" numtexte="" sens="source" typelien="CITATION">Livre des procédures fiscales - art. L166 B (V)</LIEN>
+</LIENS>
+</ARTICLE>

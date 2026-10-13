@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006544788</ID>
+<ANCIEN_ID>PQIBEXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/54/47/LEGIARTI000006544788.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-01-01</DATE_DEBUT>
+<DATE_FIN>2020-12-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000161951" date_publi="1991-10-01" date_signature="1991-09-10" ministere="MINISTERE DE L'EDUCATION NATIONALE" nature="ARRETE" nor="MENT9102183A" num="" num_parution_jo="0229">
+<TITRE_TXT c_titre_court="Arrêté du 10 septembre 1991" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000161951">Arrêté du 10 septembre 1991 portant création d'un traitement automatisé des    thèses soutenues en France</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 septembre 1991" debut="1991-10-01" fin="2020-12-25" id_txt="LEGITEXT000006078104">Arrêté du 10 septembre 1991 portant création d'un traitement automatisé des thèses soutenues en France</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-10-01" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006544787" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-01-01" etat="ABROGE" fin="2020-12-25" id="LEGIARTI000006544788" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les catégories d'informations nominatives enregistrées sont les suivantes :<br/>
+<br/>   - identité de l'auteur de la thèse : nom de famille, éventuellement nom marital, prénom, titre de la thèse, discipline, date et établissement de soutenance, type de doctorat ;<br/>
+<br/>   - identité du directeur de thèse, nom, prénom.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000237596" datesignatexte="2004-10-29" id="LEGIARTI000006286409" naturetexte="DECRET" nortexte="JUSC0420812D" num="19" numtexte="2004-1159" sens="source" typelien="MODIFICATION">Décret n°2004-1159 du 29 octobre 2004 - art. 19 (V) JORF 31 octobre 2004 en vigueur le 1er janvier 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000042731374" datesignatexte="2020-11-27" id="LEGIARTI000042989473" naturetexte="ARRETE" nortexte="ESRS2030799A" num="12" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 novembre 2020 - art. 12 (V)</LIEN>
+</LIENS>
+</ARTICLE>

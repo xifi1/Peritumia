@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000020137069</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/20/13/70/LEGITEXT000020137069.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000529571</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>TEFT9400404A</NOR>
+<DATE_PUBLI>1994-05-08</DATE_PUBLI>
+<DATE_TEXTE>1994-04-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2013-10-26</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000529571" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2009-01-23" fin="2999-01-01" id="LEGITEXT000020137069" num=""/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1994-05-08" fin="2009-01-23" id="LEGITEXT000005615764" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006102096" debut="1994-05-08" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006102096" niv="1" url="/LEGI/SCTA/00/00/06/10/20/LEGISCTA000006102096.xml">Titre Ier : Objet et champ d'application.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006102097" debut="1994-05-08" etat="MODIFIE" fin="2009-01-23" id="LEGISCTA000006102097" niv="1" url="/LEGI/SCTA/00/00/06/10/20/LEGISCTA000006102097.xml">Titre II : Informations à fournir en application du I de l'article R. 231-52 et règles de classification des substances.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006102097" debut="2009-01-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000020137125" niv="1" url="/LEGI/SCTA/00/00/20/13/71/LEGISCTA000020137125.xml">Titre II : Informations à fournir dans le cadre des essais et de l'évaluation des propriétés des substances et règles de classification des substances dangereuses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006102098" debut="1994-05-08" etat="ABROGE" fin="2009-01-23" id="LEGISCTA000006102098" niv="1" url="/LEGI/SCTA/00/00/06/10/20/LEGISCTA000006102098.xml">Titre III : Conservation et exploitation des dossiers de déclarations reçus par les organismes agréés prévus aux I et II de l'article R. 231-52 du code du travail.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006102099" debut="1994-05-08" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006102099" niv="1" url="/LEGI/SCTA/00/00/06/10/20/LEGISCTA000006102099.xml">Titre IV : Conditions d'étiquetage et d'emballage des substances dangereuses.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006102100" debut="1994-05-08" etat="ABROGE" fin="2009-01-23" id="LEGISCTA000006102100" niv="1" url="/LEGI/SCTA/00/00/06/10/21/LEGISCTA000006102100.xml">Titre V : Dispositions finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="1994-05-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006670335" num="26" origine="LEGI"/>
+<LIEN_ART debut="1994-05-08" etat="MODIFIE" fin="2009-12-17" id="LEGIARTI000021485547" num="Annexes" origine="LEGI"/>
+<LIEN_ART debut="2009-12-17" etat="MODIFIE" fin="2013-10-26" id="LEGIARTI000021486916" num="Annexes" origine="LEGI"/>
+<LIEN_ART debut="2013-10-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028114195" num="Annexes" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

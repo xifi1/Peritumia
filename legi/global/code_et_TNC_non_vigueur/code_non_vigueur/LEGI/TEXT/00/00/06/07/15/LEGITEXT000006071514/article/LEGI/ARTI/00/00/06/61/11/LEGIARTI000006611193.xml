@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006611193</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X004R05AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/11/LEGIARTI000006611193.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R4-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-01-20</DATE_DEBUT>
+<DATE_FIN>2012-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-08-10" fin="2012-07-01" id="LEGISCTA000006121947">Livre préliminaire : Principes fondamentaux de la politique forestière.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-08-10" fin="2012-07-01" id="LEGISCTA000006138711">Chapitre Ier : Dispositions générales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-08-10" fin="2012-07-01" id="LEGISCTA000006152876">Section 2 : Commissions régionales de la forêt et des produits forestiers.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-08-10" etat="MODIFIE" fin="2006-06-08" id="LEGIARTI000006611191" num="R4-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-06-08" etat="MODIFIE" fin="2007-01-20" id="LEGIARTI000006611192" num="R4-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-01-20" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006611193" num="R4-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  Décret 2006-665 2006-06-07 art. 61 : Spécificités d'application.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La commission régionale de la forêt et des produits forestiers peut siéger en formation restreinte pour exercer les attributions mentionnées au troisième alinéa de l'article R. 4-1.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret n° 79-114 du 25 janvier 1979</LIEN>
+<LIEN cidtexte="JORFTEXT000000645927" datesignatexte="2007-01-18" id="LEGIARTI000006259485" naturetexte="DECRET" nortexte="AGRS0700034D" num="4" numtexte="2007-70" sens="source" typelien="MODIFICATION">Décret n°2007-70 du 18 janvier 2007 - art. 4 () JORF 20 janvier 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000026120331" datesignatexte="2012-06-29" id="LEGIARTI000026124107" naturetexte="DECRET" nortexte="AGRS1202581D" num="6" numtexte="2012-836" sens="cible" typelien="ABROGE">Décret n°2012-836
+ du 29 juin 2012 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000026127342" naturetexte="CODE" nortexte="" num="D113-14" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier (nouveau) - art. D113-14 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006611180" naturetexte="CODE" nortexte="" num="R4-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. R4-1</LIEN>
+</LIENS>
+</ARTICLE>

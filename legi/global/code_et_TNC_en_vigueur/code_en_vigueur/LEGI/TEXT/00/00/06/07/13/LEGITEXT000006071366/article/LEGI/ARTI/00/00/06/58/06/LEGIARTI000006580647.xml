@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580647</ID>
+<ANCIEN_ID>RAA0XXXXXXX1002CAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/06/LEGIARTI000006580647.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1002-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-07-10</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-02-11" etat="MODIFIE" fin="1999-07-10" id="LEGIARTI000006580646" num="1002-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-07-10" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580647" num="1002-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En cas de fusion de plusieurs caisses de mutualité sociale agricole, la circonscription de la nouvelle caisse ainsi créée est constituée par l'ensemble des circonscriptions des caisses fusionnées. Les modalités selon lesquelles sont attribués les biens, droits et obligations des caisses intéressées par la fusion sont fixées par décret. Les opérations entraînées par ce transfert, qui n'apporte aucune modification à l'affectation définitive des ressources attribuées à chacun des régimes précédemment gérés par lesdites caisses, bénéficient de l'exonération prévue par l'article 1085 du code général des impôts.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 1085</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585250" naturetexte="CODE" nortexte="" num="L723-4" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-4 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-4</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000395813" datesignatexte="1999-07-09" id="LEGIARTI000006600391" naturetexte="LOI" nortexte="AGRX9800053L" num="54" numtexte="99-574" sens="source" typelien="MODIFICATION">Loi n°99-574 du 9 juillet 1999 - art. 54 () JORF 10 juillet 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000583733" datesignatexte="2000-06-15" id="LEGIARTI000006601338" naturetexte="ORDONNANCE" nortexte="AGRX0000054R" num="6" numtexte="2000-550" sens="source" typelien="ABROGATION">Rapport - art. 6 (V) JORF 22 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+</LIENS>
+</ARTICLE>

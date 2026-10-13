@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023276383</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/27/63/LEGIARTI000023276383.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>125</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-09-01</DATE_DEBUT>
+<DATE_FIN>2013-03-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074237" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du domaine public fluvial et de la navigation intérieure" debut="1956-10-13" fin="2999-01-01" id_txt="LEGITEXT000006074237">Code du domaine public fluvial et de la navigation intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2999-01-01" id="LEGISCTA000006108730">Livre II : Des bateaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2999-01-01" id="LEGISCTA000006129172">Titre Ier : Régime juridique des bateaux de navigation intérieure</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-10-16" fin="2999-01-01" id="LEGISCTA000006144140">Chapitre V : De la saisie et de la vente forcée</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-10-16" etat="MODIFIE" fin="2011-09-01" id="LEGIARTI000006846191" num="125" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-09-01" etat="ABROGE" fin="2013-03-28" id="LEGIARTI000023276383" num="125" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Loi n° 2010-1609 du 22 décembre 2010 article 43 : l'article 10 de la présente loi entre en vigueur dans les conditions fixées par un décret nécessaire à son application et au plus tard le 1er septembre 2011.</p>
+<p>Conformément à l'article 9 de l'ordonnance n° 2010-1307 du 28 octobre   2010, l'article 125 abrogé par l'article 7 de ladite ordonnance est   maintenu en vigueur jusqu'à la publication des dispositions   réglementaires du code des transports.  </p>
+<p>Le décret  n° 2013-253 du 25 mars 2013 relatif aux dispositions de la     quatrième  partie réglementaire du code des transports a été publié au     JORF n°  73 du 27 mars 2013.    </p>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La vente sur saisie se fait à l'audience des criées du juge de l'exécution quinze jours après une apposition d'affiche et une insertion de cette affiche ;</p>
+<br/>
+<p>1° Dans un des journaux désignés pour recevoir les annonces judiciaires dans le ressort du tribunal de grande instance où la vente a lieu ;</p>
+<br/>
+<p>2° Dans un journal spécial de navigation intérieure.</p>
+<br/>
+<p>Néanmoins, le juge peut ordonner que la vente soit faite ou devant un autre juge de l'exécution ou en l'étude et par le ministère soit d'un notaire, soit d'un autre officier public, au lieu où se trouve le bateau saisi.</p>
+<br/>
+<p>Dans ces divers cas, le jugement réglemente la publicité locale.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000877840" datesignatexte="1956-10-13" id="JORFTEXT000000877840" naturetexte="DECRET" nortexte="" num="" numtexte="56-1033" sens="source" typelien="CODIFICATION">Décret n° 56-1033 du 13 octobre 1956</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1917-07-05 art. 39</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="cible" typelien="ABROGE">Ordonnance n° 2010-1307 du 28 octobre 2010 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000023273986" datesignatexte="2010-12-22" id="LEGIARTI000023274808" naturetexte="LOI" nortexte="JUSX0903630L" num="10" numtexte="2010-1609" sens="cible" typelien="MODIFIE">LOI n°2010-1609
+ du 22 décembre 2010 - art. 10</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000027232420" naturetexte="CODE" nortexte="" num="R4123-9" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R4123-9 (V)</LIEN>
+</LIENS>
+</ARTICLE>

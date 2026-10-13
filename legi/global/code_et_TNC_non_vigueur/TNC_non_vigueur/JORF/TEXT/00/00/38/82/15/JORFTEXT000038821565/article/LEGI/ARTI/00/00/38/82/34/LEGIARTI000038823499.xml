@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038823499</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/82/34/LEGIARTI000038823499.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-07-27</DATE_DEBUT>
+<DATE_FIN>2022-02-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038821565" date_publi="2019-07-26" date_signature="2019-03-07" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAS1907112A" num="" num_parution_jo="0172">
+<TITRE_TXT c_titre_court="Arrêté du 7 mars 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038821565">Arrêté du 7 mars 2019 fixant les données de la déclaration sociale nominative adressées aux administrations et organismes compétents</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 mars 2019" debut="2019-07-27" fin="2022-02-23" id_txt="LEGITEXT000038823489">Arrêté du 7 mars 2019 fixant les données de la déclaration sociale nominative adressées aux administrations et organismes compétents</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-07-27" fin="2022-02-23" id="LEGISCTA000038823497">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-07-27" etat="ABROGE" fin="2022-02-23" id="LEGIARTI000038823499" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000038821582" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>CATEGORIE<br/>
+			DES INFORMATIONS</th>
+<th>NATURE<br/>
+			DES INFORMATIONS</th>
+<th>DESTINATAIRES<br/>
+			DES INFORMATIONS</th>
+</tr>
+<tr>
+<td align="left" rowspan="4">IDENTITE DU SALARIE</td>
+<td align="left">Nom de famille, nom d'usage ou marital, prénoms, date, lieu de naissance (commune, département et pays de naissance), sexe, adresse postale, adresse courriel</td>
+<td align="left">ACOSS sauf l'adresse courriel, MSA, CNAM (maladie), CNAV, CNAF uniquement le nom, prénom et date de naissance, POLE EMPLOI, DGFIP sauf l'adresse courriel, INSEE sauf l'adresse courriel, DARES sauf l'adresse postale, l'adresse courriel et le lieu de naissance, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG sauf adresse courriel, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, ASP sauf adresse postale et l'adresse courriel, DGCS uniquement la date de naissance et le sexe, DGOS uniquement la date de naissance et le sexe DGEFP sauf l'adresse postale et l'adresse courriel, CDC (CPF) sauf l'adresse postale et l'adresse courriel,</td>
+</tr>
+<tr>
+<td align="left">NIR (numéro d'inscription au répertoire), Numéro technique temporaire (NTT pour les salariés sans NIR)</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP), CNAF uniquement le NIR, CNAV, POLE EMPLOI uniquement le NIR, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, ASP sauf NTT, CDC (CPF)</td>
+</tr>
+<tr>
+<td align="left">Matricule attribué au salarié par l'employeur</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAV (AT-MP), CNAF, POLE EMPLOI, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPNPAC, CPRPSNCF</td>
+</tr>
+<tr>
+<td align="left">Qualité de ressortissant d'un Etat membre de l'UE ou de ressortissant d'un Etat non membre de l'UE</td>
+<td align="left">ACOSS, MSA, CNAV, POLE EMPLOI, DARES, INSEE, AGIRC-ARRCO, IRCANTEC sauf NTT, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF</td>
+</tr>
+<tr>
+<td align="left" rowspan="7">IDENTITE DE L'ENTREPRISE ET<br/>
+			DE L'ETABLISSEMENT D'AFFECTATION</td>
+<td align="left">SIREN, SIRET, code APEN et APET</td>
+<td align="left">ACOSS, MSA, CNAM (maladie) sauf code APET, CNAM (AT-MP) uniquement SIREN ET SIRET, CNAV, CNAF sauf code APEN, POLE EMPLOI, DGFIP, INSEE, DARES sauf code APEN, OC, AGIRC-ARRCO, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPCEN sauf code APEN, CRPNPAC, CPRPSNCF, DGT sauf code APEN, ASP sauf APEN et APET, DGCS sauf code APEN, DGOS sauf code APEN, DGEFP sauf code APET, CDC (CPF)</td>
+</tr>
+<tr>
+<td align="left">Adresse postale (entreprise et établissement)</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAV, POLE EMPLOI, DGFIP, INSEE, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG uniquement l'adresse de l'entreprise, CAMIEG uniquement l'adresse de l'entreprise, CRPCEN, CRPNPAC, CPRPSNCF, DGEFP uniquement l'adresse de l'entreprise</td>
+</tr>
+<tr>
+<td align="left">Adresse postale de l'établissement uniquement</td>
+<td align="left">CNAF, CNAM (AT-MP) uniquement la commune de l'établissement, DARES uniquement la commune de l'adresse, DGT, DGCS, DGOS, CDC (CPF), ASP</td>
+</tr>
+<tr>
+<td align="justify">Données de gestion de la CVAE</td>
+<td align="left">DGFIP, INSEE.</td>
+</tr>
+<tr>
+<td align="left">Qualité de l'employeur (public, privé, établissement privé à capitaux majoritaires publics, entreprise étrangère)</td>
+<td align="left">ACOSS, MSA, CNAM (maladie) sauf les entreprises étrangères, CNAV, POLE EMPLOI, AGIRC-ARRCO, OC, DGFIP uniquement les entreprises étrangères INSEE, DARES uniquement les entreprises étrangères, CAISSE DES CONGES SPECTACLES, , IRCANTEC, CNIEG uniquement les entreprises étrangères CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF</td>
+</tr>
+<tr>
+<td align="left">Date de clôture de l'exercice comptable</td>
+<td align="left">ACOSS, MSA, DARES, DGFIP, INSEE, AGIRC-ARRCO, CAISSE DES CONGES SPECTACLES, CRPCEN, CRPNPAC</td>
+</tr>
+<tr>
+<td align="left">Coordonnées bancaires de l'employeur</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, CRPCEN, CRPNPAC</td>
+</tr>
+<tr>
+<td align="left">COTISATIONS SOCIALES</td>
+<td align="left">Organisme du recouvrement (SIRET)<br/>
+			Montant des cotisations et détail du versement (montant, période, assiette)</td>
+<td align="left">ACOSS, MSA, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC</td>
+</tr>
+<tr>
+<td align="left">AUTRES TAXES</td>
+<td align="left">Taxe d'apprentissage, contribution supplémentaire à l'apprentissage, participation des employeurs à l'effort de construction, participation à la formation professionnelle continue, taxe sur les salaires</td>
+<td align="left">ACOSS, DGFIP, INSEE, DGEFP, DGCS</td>
+</tr>
+<tr>
+<td align="left" rowspan="39">SITUATION PROFESSIONNELLE<br/>
+			DU SALARIE</td>
+<td align="left" colspan="2">DONNEES RELATIVES AU CONTRAT OU A LA RELATION DE TRAVAIL</td>
+</tr>
+<tr>
+<td align="left">Type de contrat de travail, numéro de contrat, date de début du contrat, libellé de l'emploi</td>
+<td align="left">ACOSS, MSA, CNAM (maladie) sauf le numéro de contrat, CNAM (AT-MP), CNAF, CNAV, POLE EMPLOI, , DARES, OC, DGFIP, INSEE AGIRC-ARRCO, CAISSE DES CONGES SPECTACLES, ASP, IRCANTEC, CNIEG, CAMIEG sauf le libellé de l'emploi, CRPCEN, CRPNPAC, CPRPSNCF, DGEFP, DGCS, DGOS, CDC (CPF) sauf le numéro de contrat</td>
+</tr>
+<tr>
+<td align="left">Salarié multi-employeur</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAV, POLE EMPLOI, DGFIP, INSEE, DARES, OC, AGIRC-ARRCO, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CRPCEN, CRPNPAC, CPRPSNCF</td>
+</tr>
+<tr>
+<td align="left">Motif de recours à un contrat à durée déterminée ou à un contrat de mission</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP), CNAV, POLE EMPLOI, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, DGFIP, IRCANTEC, DGEFP</td>
+</tr>
+<tr>
+<td align="left">Convention collective applicable (IDCC)</td>
+<td align="left">ACOSS, MSA, CNAV (AT-MP), POLE EMPLOI, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, DGT, DGCS, DGOS, DGEFP, CDC (CPF), ASP</td>
+</tr>
+<tr>
+<td align="left">Statut du salarié</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP), CNAV, CNAF, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, DGCS, DGOS</td>
+</tr>
+<tr>
+<td align="left">Echelon et coefficient dans la convention collective</td>
+<td align="left">ACOSS, MSA, DARES, INSEE, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, CRPCEN</td>
+</tr>
+<tr>
+<td align="left">Affiliation à un régime de retraite complémentaire légalement obligatoire</td>
+<td align="left">ACOSS, MSA, POLE EMPLOI, INSEE, OC, AGIRC-ARRCO, IRCANTEC, CRPCEN, CRPNPAC</td>
+</tr>
+<tr>
+<td align="left">Code profession et catégorie socioprofessionnelle (PCS-ESE), code complément PCS-ESE</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP) uniquement code complément PCS-ESE, CNAV, POLE EMPLOI, INSEE, DARES, OC, AGIRC-ARRCO, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, DGOS, CDC (CPF), ASP</td>
+</tr>
+<tr>
+<td align="left">Ancienneté du salarié</td>
+<td align="left">ACOSS, MSA, INSEE, DARES, CNIEG, CAMIEG, OC</td>
+</tr>
+<tr>
+<td align="left">Affiliation à une caisse professionnelle de congés-payés</td>
+<td align="left">ACOSS, MSA, POLE EMPLOI, DARES, INSEE, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES</td>
+</tr>
+<tr>
+<td align="left">Lieu de travail</td>
+<td align="left">ACOSS, MSA, CNAM (AT-MP), CNAV, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, CAMIEG, CPRPSNCF, ASP</td>
+</tr>
+<tr>
+<td align="left">Taux de la déduction forfaitaire spécifique pour frais professionnels</td>
+<td align="left">ACOSS, MSA, POLE EMPLOI, INSEE, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, CRPNPAC</td>
+</tr>
+<tr>
+<td align="left">Identification des salariés détachés, expatriés ou frontaliers</td>
+<td align="left">ACOSS, MSA, CNAV, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, CRPCEN, CRPNPAC, CPRPSNCF</td>
+</tr>
+<tr>
+<td align="left">Durée de travail applicable (contrat, entreprise)</td>
+<td align="left">ACOSS, MSA, CNAM (maladie) sauf entreprise, CNAM (AT-MP), CNAV, CNAF sauf entreprise, POLE EMPLOI, , DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, ASP sauf entreprise</td>
+</tr>
+<tr>
+<td align="left">Travail à temps partiel ou temps plein</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP), CNAV, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF DGCS, DGOS, DGEFP, CDC (CPF),</td>
+</tr>
+<tr>
+<td align="left">Identification du régime de base d'assurance maladie (y compris Alsace-Moselle) et du régime de base du risque vieillesse</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAV, POLE EMPLOI, INSEE, DARES uniquement risque maladie, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLES, CNIEG, CAMIEG sauf risque vieillesse, CRPCEN, CRPNPAC sauf risque maladie, CPRPSNCF</td>
+</tr>
+<tr>
+<td align="left">Organisme délégataire du régime général d'assurance maladie</td>
+<td align="left">MSA, CNAM (maladie), CNAV, INSEE, DARES, OC, POLE EMPLOI, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF,</td>
+</tr>
+<tr>
+<td align="left">Données de gestion des contrats complémentaires ou supplémentaires collectifs (dont la situation des ayants droits le cas échéant)</td>
+<td align="left">OC, MSA</td>
+</tr>
+<tr>
+<td align="left">Couverture de l'assurance-chômage</td>
+<td align="left">ACOSS, MSA, CNAV, POLE EMPLOI, INSEE, AGIRC-ARRCO, CAISSE DES CONGES SPECTACLES</td>
+</tr>
+<tr>
+<td align="left">Taux, code risque et couverture du risque accident du travail</td>
+<td align="left">ACOSS, MSA, CNAM (AT-MP), DARES uniquement le code risque, OC uniquement le taux de la cotisation accident du travail, AGIRC-ARRCO, CAISSE DES CONGES SPECTACLES, CNIEG, CPRPSNCF,</td>
+</tr>
+<tr>
+<td align="left">Facteurs d'exposition à la pénibilité</td>
+<td align="left">ACOSS, MSA, CNAV, INSEE, DARES</td>
+</tr>
+<tr>
+<td align="left" colspan="2">DONNEES RELATIVES A L'ARRET DE TRAVAIL</td>
+</tr>
+<tr>
+<td align="left">Motif de l'arrêt, dernier jour du travail effectif précédent l'arrêt de travail, date de fin prévisionnelle</td>
+<td align="left">ACOSS sauf date de fin prévisionnelle MSA, CNAM (maladie), CNAF sauf date de fin prévisionnelle, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, IRCANTEC, CNIEG, CRPCEN, CRPNPAC, CPRPSNCF, DGOS, CPF (CDC) sauf date de fin prévisionnelle</td>
+</tr>
+<tr>
+<td align="left">Subrogation</td>
+<td align="left">CNAM (maladie), MSA, OC,</td>
+</tr>
+<tr>
+<td align="left">Date et motif de la reprise</td>
+<td align="left">ACOSS uniquement la date de la reprise, MSA, CNAM (maladie), CNAF uniquement la date de la reprise, POLE EMPLOI, DGFIP, INSEE, DARES, AGIR-ARRCO, OC, IRCANTEC, CNIEG, CRPCEN, CRPNPAC, CPRPSNCF, CPF (CDC) uniquement la date de la reprise</td>
+</tr>
+<tr>
+<td align="left">Date de l'accident ou de la première constatation médicale de la maladie professionnelle</td>
+<td align="left">CNAM (maladie), OC, MSA</td>
+</tr>
+<tr>
+<td align="left" colspan="2">DONNEES RELATIVES A LA RUPTURE, AU TRANSFERT OU A LA SUSPENSION DU CONTRAT DE TRAVAIL</td>
+</tr>
+<tr>
+<td align="left">Date de fin prévisionnelle du contrat, date de la fin ou du transfert du contrat de travail ou de la relation de travail</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP) uniquement la date de fin de contrat de travail, CNAV, CNAF, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLE, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, ASP, DGOS</td>
+</tr>
+<tr>
+<td align="left">Motif de la rupture</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAV, CNAF, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLE, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, ASP, DGOS</td>
+</tr>
+<tr>
+<td align="left">Procédure de licenciement, rupture conventionnelle, transaction, caractéristiques du préavis et montant, salaire net horaire du salarié, statut particulier du salarié (mandat social, actionnaire)</td>
+<td align="left">POLE EMPLOI, MSA</td>
+</tr>
+<tr>
+<td align="left">Motif et période de suspension</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAF, POLE EMPLOI, DGFIP DARES, INSEE, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLE, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, DGOS, CDC (CPF)</td>
+</tr>
+<tr>
+<td align="justify" colspan="2">DONNEES RELATIVES A LA REMUNERATION, AU VERSEMENT ET AUX COTISATIONS</td>
+</tr>
+<tr>
+<td align="left">Date et numéro du versement, rémunération nette fiscale, période de paie</td>
+<td align="left">ACOSS, MSA, CNAM (maladie) uniquement date de versement, CNAM (AT-MP) uniquement date et numéro de versement, CNAF, POLE EMPLOI, DGFIP, INSEE, DARES sauf le numéro de versement, AGIRC-ARRCO, OC, IRCANTEC, CNIEG, CAMIEG sauf le numéro de versement, CRPCEN sauf le numéro de versement, CRPNPAC, CPRPSNCF, DGOS uniquement la rémunération nette fiscale, DGCS uniquement la rémunération nette fiscale, ASP uniquement la date de versement et la période de paie</td>
+</tr>
+<tr>
+<td align="left">Montant du net versé</td>
+<td align="left">DARES, CNAF, DGOS</td>
+</tr>
+<tr>
+<td align="left">Détail de la rémunération, primes, indemnités</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP) uniquement le détail de la rémunération, CNAF, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CRPCEN, CRPNPAC, CPRPSNCF, DGOS, CDC (CPF), DGCS uniquement les primes et les indemnités, ASP uniquement la rémunération brute</td>
+</tr>
+<tr>
+<td align="left">Autres éléments de revenus (dont avantages en nature, frais professionnels, épargne salariale)</td>
+<td align="left">ACOSS, MSA, CNAV, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, IRCANTEC, CNIEG, CRPCEN, CRPNPAC, CPRPSNCF, DGCS, DGOS,</td>
+</tr>
+<tr>
+<td align="left">Décompte de l'activité, détail et montant des heures supplémentaires, d'équivalence, d'habillage et de déshabillage</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP), CNAF, POLE EMPLOI, DGFIP uniquement le décompte de l'activité, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES, SPECTACLE, IRCANTEC uniquement les heures supplémentaires etc., CNIEG, CRPCEN uniquement le décompte de l'activité, CRPNPAC, CPRPSNCF, CNAV, DGOS, CDC (CPF), DGCS uniquement le décompte de l'activité</td>
+</tr>
+<tr>
+<td align="left">Cotisations et contributions sociales, taxes</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP), CNAV, POLE EMPLOI, DGFIP, INSEE, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLE, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, DGCS, DGOS, ASP</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">DONNEES TRANSMISES DANS LA DSN<br/>
+			AU CHOIX DE L'EMPLOYEUR</td>
+<td align="left">Bénéficiaires d'honoraires et de droits d'auteurs</td>
+<td align="left">ACOSS, DGFIP, INSEE, CRPCEN</td>
+</tr>
+<tr>
+<td align="left">Actionnariat salarié, bons de souscription de parts de créateurs d'entreprise</td>
+<td align="left">ACOSS, DGFIP, INSEE</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">DONNEES DE GESTION DE LA DSN</td>
+<td align="left">Données techniques nécessaires à l'exploitation de la DSN</td>
+<td align="left">ACOSS, MSA CNAM (maladie), CNAM (AT-MP), CNAV, POLE EMPLOI, DGFIP, INSEE, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLE, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, ASP</td>
+</tr>
+<tr>
+<td align="left">Identification de l'émetteur de la DSN (dont tiers-déclarant)</td>
+<td align="left">ACOSS, MSA, CNAM (maladie), CNAM (AT-MP), CNAV, POLE EMPLOI, DGFIP, DARES, AGIRC-ARRCO, OC, CAISSE DES CONGES SPECTACLE, IRCANTEC, CNIEG, CAMIEG, CRPCEN, CRPNPAC, CPRPSNCF, ASP, DGEFP, CDC (CPF)</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045198014" datesignatexte="2022-02-09" id="LEGIARTI000045201755" naturetexte="ARRETE" nortexte="SSAS2201705A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 février 2022 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

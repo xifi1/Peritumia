@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028987929</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/98/79/LEGIARTI000028987929.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-05-28</DATE_DEBUT>
+<DATE_FIN>2022-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021312171" date_publi="2009-11-25" date_signature="2009-11-24" ministere="" nature="LOI" nor="JUSX0814219L" num="2009-1436" num_parution_jo="0273">
+<TITRE_TXT c_titre_court="LOI n° 2009-1436 du 24 novembre 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021312171">LOI n° 2009-1436 du 24 novembre 2009  pénitentiaire (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="LOI n° 2009-1436 du 24 novembre 2009" debut="2009-11-26" fin="2999-01-01" id_txt="LEGITEXT000021329505">LOI n° 2009-1436 du 24 novembre 2009 pénitentiaire (1)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-11-26" fin="2999-01-01" id="LEGISCTA000021329532">TITRE IER : DISPOSITIONS RELATIVES AU SERVICE PUBLIC PENITENTIAIRE ET A LA CONDITION DE LA PERSONNE DETENUE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-11-26" fin="2022-05-01" id="LEGISCTA000021329506">CHAPITRE IER : DISPOSITIONS RELATIVES AUX MISSIONS ET A L'ORGANISATION DU SERVICE PUBLIC PENITENTIAIRE</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-11-26" etat="MODIFIE" fin="2014-05-28" id="LEGIARTI000021329547" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-05-28" etat="ABROGE" fin="2022-05-01" id="LEGIARTI000028987929" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000021312199" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le Contrôleur général des lieux de privation de liberté contrôle les conditions de prise en charge et de transfèrement des personnes privées de liberté confiées à l'administration pénitentiaire, afin de s'assurer du respect de leurs droits fondamentaux. <br/>La possibilité de contrôler les communications téléphoniques, les correspondances et tout autre moyen de communication ne s'applique pas aux échanges entre le Contrôleur général des lieux de privation de liberté et les personnes détenues. La méconnaissance de cette disposition est passible des peines prévues à l'article 432-9 du code pénal.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028986483" datesignatexte="2014-05-26" id="LEGIARTI000028987129" naturetexte="LOI" nortexte="JUSX1402092L" num="10" numtexte="2014-528" sens="cible" typelien="MODIFIE">LOI n°2014-528
+ du 26 mai 2014 - art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000045470750" datesignatexte="2022-03-30" id="LEGIARTI000045475800" naturetexte="ORDONNANCE" nortexte="JUSK2200873R" num="7" numtexte="2022-478" sens="cible" typelien="ABROGE">Ordonnance n°2022-478 du 30 mars 2022 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045480496" naturetexte="CODE" nortexte="" num="L133-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code pénitentiaire - art. L133-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000045476241" datesignatexte="2999-01-01" id="LEGIARTI000045480494" naturetexte="CODE" nortexte="" num="L133-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code pénitentiaire - art. L133-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006418511" naturetexte="CODE" nortexte="" num="432-9" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 432-9</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018706774</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/70/67/LEGIARTI000018706774.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-04-26</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000412257" date_publi="2003-03-16" date_signature="2003-03-13" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="DECRET" nor="INDI0301060D" num="2003-229" num_parution_jo="0064">
+<TITRE_TXT c_titre_court="Décret n° 2003-229 du 13 mars 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000412257">Décret n° 2003-229 du 13 mars 2003 relatif aux prescriptions techniques générales de conception et de fonctionnement auxquelles doivent satisfaire les installations en vue de leur raccordement aux réseaux publics de distribution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2003-229 du 13 mars 2003" debut="2003-03-16" fin="2016-01-01" id_txt="LEGITEXT000005634097">Décret n°2003-229 du 13 mars 2003 relatif aux prescriptions techniques générales de conception et de fonctionnement auxquelles doivent satisfaire les installations en vue de leur raccordement aux réseaux publics de distribution</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-03-16" fin="2016-01-01" id="LEGISCTA000006087071">Chapitre Ier : Champ d'application.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-03-16" etat="MODIFIE" fin="2008-04-26" id="LEGIARTI000006376454" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-04-26" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000018706774" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A défaut de précisions contraires, le mot installation au sens du présent décret désigne, les installations des consommateurs, les circuits d'interconnexion et les lignes directes mentionnées à l'article 24 de la loi du 10 février 2000 susvisée. </p>
+<p>Pour l'application du présent décret, les termes mentionnés ci-dessous ont les significations suivantes :</p>
+<p>-contrat de fourniture : engagement entre le distributeur et l'utilisateur basé sur des clauses types fixant les conditions de la fourniture d'énergie à l'utilisateur. Pour les consommateurs non éligibles, au sens de la loi du 10 février 2000 susvisée, le contrat de fourniture peut tenir lieu de convention de raccordement et de convention d'exploitation ;</p>
+<p>-convention d'exploitation : document contractuel liant, le cas échéant, l'utilisateur au gestionnaire du réseau public de distribution. La convention d'exploitation précise en particulier les règles nécessaires pour permettre l'exploitation de l'installation de l'utilisateur en cohérence avec les règles d'exploitation du réseau électrique ;</p>
+<p>-convention de raccordement : document contractuel liant, le cas échéant, l'utilisateur au gestionnaire du réseau public de distribution. La convention de raccordement précise les modalités techniques, juridiques et financières du raccordement et, en particulier, les caractéristiques auxquelles doit satisfaire l'installation afin qu'elle puisse être raccordée au réseau ;</p>
+<p>-domaines de tension : pour l'application du présent décret, les domaines de tension des réseaux publics de distribution sont définis par le tableau ci-dessous :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td width="302">
+<p align="center">TENSION DU RÉSEAU (U)</p>
+<p align="center">en courant alternatif</p>
+</td>
+<td width="302">
+<p align="center">DOMAINE DE TENSION</p>
+</td>
+</tr>
+<tr>
+<td width="302">
+<p align="center">U ≤ 1 kV</p>
+</td>
+<td width="302">
+<p align="center">BT</p>
+</td>
+</tr>
+<tr>
+<td width="302">
+<p align="center">1 kV &lt; U ≤ 50 kV</p>
+</td>
+<td width="302">
+<p align="center">HTA</p>
+</td>
+</tr>
+<tr>
+<td width="302">
+<p align="center">U &gt; 50 kV</p>
+</td>
+<td width="302">
+<p align="center">HTB</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>-fonction de découplage : fonction obtenue par un ensemble de dispositifs ayant pour objet de détecter l'existence d'une situation critique qui nécessite de séparer l'installation de l'utilisateur du réseau ;</p>
+<p>-groupe de production : ensemble composé d'un générateur éventuellement entraîné par une ou plusieurs machines motrices et, le cas échéant, son électronique de puissance ;</p>
+<p>-installation de consommation : unité ou ensemble d'unités de consommation de l'électricité installé sur un même site, exploité par le même utilisateur et bénéficiant d'une convention de raccordement unique ;</p>
+<p>-point de comptage (PdC) : point physique où sont placés les réducteurs de mesures ou, à défaut, les compteurs, destinés au comptage de l'énergie ;</p>
+<p>-point de livraison (PdL) : point physique de réseau où les caractéristiques techniques et commerciales d'une fourniture sont spécifiées. Le point de livraison peut différer du point frontière entre le réseau du distributeur et l'installation de l'utilisateur ou de son point de comptage ;</p>
+<p>-point de raccordement : point physique projeté pour la connexion de l'installation au réseau public par l'intermédiaire d'ouvrages de raccordement à construire ;</p>
+<p>-régime normal : régime de fonctionnement au cours duquel les caractéristiques fondamentales d'un système restent dans des plages, dites normales, ciblées par l'exploitant. </p>
+<p>Dans le cadre de ce décret, on distingue : </p>
+<p>Le régime normal d'alimentation d'une installation : </p>
+<p>Régime au cours duquel la tension, le courant et la fréquence d'alimentation sont compris dans les limites réglementaires ou contractuelles, et les éventuelles liaisons de secours sont disponibles. </p>
+<p>Le régime normal d'un réseau de distribution : </p>
+<p>Régime au cours duquel :</p>
+<p>-les utilisateurs raccordés au réseau ont un régime normal d'alimentation ;</p>
+<p>-aucun ouvrage n'est en régime de surcharge ;</p>
+<p>-les critères de sûreté de fonctionnement et de secours sont assurés. </p>
+<p>Le régime normal du système électrique : </p>
+<p>Régime au cours duquel :</p>
+<p>-la fréquence et la tension sont maintenues à l'intérieur de leur plage de variations normales, réglementaires ou normatives, en tout point du système ;</p>
+<p>-les réserves de production et de réglage sont disponibles ;</p>
+<p>-les critères de sûreté de fonctionnement et de secours sont assurés ;</p>
+<p>-régime exceptionnel (d'alimentation, d'un réseau, ou du système électrique) : régime de fonctionnement au cours duquel certaines caractéristiques fondamentales sortent, du fait des réseaux, pour des durées limitées des valeurs ou états fixés pour le régime normal ;</p>
+<p>-régime de surcharge (d'intensité) : pour des durées limitées les ouvrages de réseau peuvent être soumis à des intensités supérieures à celles assignées par le constructeur en régime permanent, ils sont alors en régime de surcharge ;</p>
+<p>-réseau interconnecté : ensemble des ouvrages de transport ou de distribution de l'électricité reliés par des liaisons à courant alternatif. Le grand réseau interconnecté est constitué par l'ensemble des réseaux des pays européens fonctionnant de manière synchrone ;</p>
+<p>-services auxiliaires : contributions élémentaires fournies par les installations de production qui permettent de constituer les services système. Il s'agit principalement des contributions au réglage de la fréquence et de la puissance active et au réglage de la tension et de la puissance réactive, ainsi que de la participation à la reconstitution du réseau suite à un incident ;</p>
+<p>-situation de défaut d'isolement : situation provoquée par un aléa, d'origine électrique ou non, qui génère, quelque part sur le réseau ou dans les installations raccordées, une défectuosité de l'isolement. L'occurrence d'un défaut conduit généralement à un courant anormal ou à des décharges disruptives là où a lieu le défaut et provoque le fonctionnement du système de protection. Durant cette période, et selon le type de défaut (monophasé, polyphasé), des surintensités, surtensions et baisses de tension affectent le réseau et ses utilisateurs.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000750321" datesignatexte="2000-02-10" id="LEGIARTI000006628207" naturetexte="LOI" nortexte="ECOX9800166L" num="24" numtexte="2000-108" sens="source" typelien="CITATION">LOI n° 2000-108 du 10 février 2000 - art. 24</LIEN>
+<LIEN cidtexte="JORFTEXT000018692779" datesignatexte="2008-04-23" id="LEGIARTI000018694999" naturetexte="DECRET" nortexte="DEVE0806640D" num="17" numtexte="2008-386" sens="cible" typelien="MODIFIE">Décret n°2008-386
+ du 23 avril 2008 - art. 17 (Ab)</LIEN>
+
+
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743213" naturetexte="DECRET" nortexte="DEVR1510508D" num="6" numtexte="2015-1823" sens="cible" typelien="ABROGE">Décret n°2015-1823 du 30 décembre 2015 - art. 6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

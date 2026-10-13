@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006673902</ID>
+<ANCIEN_ID>SHHBBXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/39/LEGIARTI000006673902.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1963-06-05</DATE_DEBUT>
+<DATE_FIN>1989-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000852836" date_publi="1962-12-05" date_signature="1962-11-14" ministere="" nature="DECRET" nor="" num="62-1454" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°62-1454 du 14 novembre 1962" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000852836">Décret n°62-1454 du 14 novembre 1962 PORTANT RAP POUR L'EXECUTION DES DISPOSITIONS DU LIVRE II DU CODE DU TRAVAIL (TITRE 2: HYGIENE ET SECURITE DES TRAVAILLEURS) EN CE QUI CONCERNE LA PROTECTION DES TRAVAILLEURS DANS LES ETABLISSEMENTS QUI METTENT EN OEUVRE DES COURANTS ELECTRIQUES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°62-1454 du 14 novembre 1962" debut="1963-06-05" fin="1989-01-01" id_txt="LEGITEXT000006061075">Décret n°62-1454 du 14 novembre 1962 portant règlement d'administration publique pour l'exécution des dispositions du livre 2 du code du travail en ce qui concerne la protection des travailleurs dans les établissements qui mettent en oeuvre des courants électriques.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1963-06-05" fin="1989-01-01" id="LEGISCTA000006102457">SECTION 2 : CONDITIONS GENERALES AUXQUELLES DOIVENT SATISFAIRE LES INSTALLATIONS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1963-06-05" fin="1989-01-01" id="LEGISCTA000006124480">INSTALLATIONS A TRES BASSE TENSION.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1963-06-05" etat="ABROGE" fin="1989-01-01" id="LEGIARTI000006673902" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Par. 1. Les installations de la classe TBT ne sont astreintes à aucune des prescriptions qui suivent, à l'exception de celles qui le spécifient expressément, si elles satisfont simultanément aux conditions suivantes :<br/>
+    a) Ne pas être alimentées à partir d'installations de tension plus élevée par l'intermédiaire de résistances ou d'auto-transformateurs ; en courant alternatif, n'être alimentées que par des générateurs particuliers ou par l'intermédiaire de convertisseurs à enroulements séparés ou de transformateurs de sécurité conformes à la norme concernant ces appareils, aucun point du circuit de la classe TBT n'étant mis à la terre ;<br/>
+    b) Ne pas être en liaison électrique avec des conducteurs quelconques appartenant à des installations soumises à des tensions de classe plus élevée, y compris leurs conducteurs de protection ;<br/>
+    c) Ne comporter aucun conducteur torsadé ou ligaturé avec des conducteurs actifs soumis à une tension d'une autre classe, à moins que ce soit dans des câbles de fabrication industrielle conçus et exécutés en fonction de la tension la plus élevée mise en jeu.<br/>
+   Par. 2. Si l'une quelconque des conditions a, b et c précédentes n'est pas satisfaite, les installations de classe TBT sont assujetties aux prescriptions concernant la classe pour laquelle cette condition n'est pas réalisée.<br/>
+    Toutefois, les installations servant exclusivement à la télécommande, aux télécommunications, à la signalisation ou à la protection électrique, peuvent avoir un point relié à un conducteur de protection ou à une prise de terre.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000852836" datesignatexte="1962-11-14" id="LEGIARTI000006673903" naturetexte="DECRET" nortexte="" num="8" numtexte="62-1454" sens="cible" typelien="CITATION">Décret n°62-1454 du 14 novembre 1962 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000688014" datesignatexte="1981-02-24" id="JORFTEXT000000688014" naturetexte="DECRET" nortexte="" num="" numtexte="81-181" sens="source" typelien="SPEC_APPLI">Décret 81-181 1981-02-24 : dispositions étendues aux établissements agricoles</LIEN>
+<LIEN cidtexte="JORFTEXT000000880312" datesignatexte="1982-05-13" id="JORFTEXT000000880312" naturetexte="DECRET" nortexte="" num="" numtexte="82-407" sens="source" typelien="SPEC_APPLI">Décret 82-407 1982-05-13 : dispositions étendues à Saint-Pierre-et-Miquelon</LIEN>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="LEGIARTI000006675660" naturetexte="DECRET" nortexte="TEFT8804060D" num="59" numtexte="88-1056" sens="source" typelien="ABROGATION">Décret n°88-1056 du 14 novembre 1988 - art. 59 (V) JORF 24 novembre 1988 en vigueur le 1er janvier 1989</LIEN>
+</LIENS>
+</ARTICLE>

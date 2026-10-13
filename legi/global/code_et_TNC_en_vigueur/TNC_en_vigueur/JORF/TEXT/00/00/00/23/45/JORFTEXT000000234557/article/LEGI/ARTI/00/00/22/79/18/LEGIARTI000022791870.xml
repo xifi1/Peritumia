@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022791870</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/79/18/LEGIARTI000022791870.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-11-01</DATE_DEBUT>
+<DATE_FIN>2016-12-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000234557" date_publi="2002-12-01" date_signature="2002-09-20" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="ARRETE" nor="DEVP0210351A" num="" num_parution_jo="0280">
+<TITRE_TXT c_titre_court="Arrêté du 20 septembre 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000234557">Arrêté du 20 septembre 2002 relatif aux installations d'incinération et de co-incinération de déchets non dangereux et aux installations incinérant des déchets d'activités de soins à risques infectieux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 septembre 2002" debut="2002-12-02" fin="2999-01-01" id_txt="LEGITEXT000022739665">Arrêté du 20 septembre 2002 relatif aux installations d'incinération et de co-incinération de déchets non dangereux et aux installations incinérant des déchets d'activités de soins à risques infectieux </TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-11-01" etat="MODIFIE" fin="2016-12-11" id="LEGIARTI000022791870" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033600754" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">PERFORMANCE ÉNERGÉTIQUE<br/>D'UNE INSTALLATION D'INCINÉRATION</p>
+<p align="left">La performance énergétique d'une installation d'incinération est calculée avec la formule suivante :</p>
+<p align="left">Pe = (Ep - (Ef + Ei))/0,97 (Ew + Ef)</p>
+<p align="left">Où :</p>
+<p align="left">Pe représente la performance énergétique de l'installation ;</p>
+<p align="left">Ep représente la production annuelle d'énergie sous forme de chaleur ou d'électricité. Elle est calculée en multipliant par 2,6 l'énergie produite sous forme d'électricité et par 1,1 l'énergie produite sous forme de chaleur pour une exploitation commerciale (GJ/an) ;</p>
+<p align="left">Ef représente l'apport énergétique annuel du système en combustibles servant à la production de vapeur (GJ/an) ;</p>
+<p align="left">Ew représente la quantité annuelle d'énergie contenue dans les déchets traités, calculée sur la base du pouvoir calorifique inférieur des déchets (GJ/an) ;</p>
+<p align="left">Ei représente la quantité annuelle d'énergie importée, hors Ew et Ef (GJ/an) ;</p>
+<p align="left">0,97 est un coefficient prenant en compte les déperditions d'énergie dues aux mâchefers d'incinération et au rayonnement.</p>
+<p align="left">Pour l'application de la formule de calcul de la performance énergétique, on considère que :</p>
+<p align="left">Ep - (Ef + Ei)/0,97 (Ew + Ef) =</p>
+<p align="left">[ (2,6 Ee.p + 1,1 Eth.p) - (2,6 Ee.a + 1,1 Eth.a + Ec.a)]/2,3 T</p>
+<p align="left">Où :</p>
+<p align="left">Ee.p représente l'électricité produite par l'installation (MWh/an) ;</p>
+<p align="left">Eth.p représente la chaleur produite par l'installation (MWh/an) ;</p>
+<p align="left">Ee.a représente l'énergie électrique externe achetée par l'installation (MWh/an) ;</p>
+<p align="left">Eth.a représente l'énergie thermique externe apportée pour assurer le fonctionnement de l'installation (MWh/an) ;</p>
+<p align="left">Ec.a représente l'énergie externe apportée pour assurer le fonctionnement de l'installation (MWh/an) ;</p>
+<p align="left">2,3 étant un facteur multiplicatif intégrant un PCI générique des déchets de 2 044 th/t ;</p>
+<p align="left">T représentant le tonnage de déchets réceptionnés dans l'année. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022727297" datesignatexte="2010-08-03" id="LEGIARTI000022743057" naturetexte="ARRETE" nortexte="DEVP1019586A" num="17" numtexte="" sens="cible" typelien="CREE">Arrêté du 3 août 2010 - art. 17</LIEN>
+</LIENS>
+</ARTICLE>

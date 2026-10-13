@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042036974</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/69/LEGIARTI000042036974.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>70</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036842">Titre IER : PRESCRIPTIONS TECHNIQUES DE CONCEPTION ET DE FONCTIONNEMENT POUR LE RACCORDEMENT AU RÉSEAU PUBLIC D'ÉLECTRICITÉ D'UNE INSTALLATION DE PRODUCTION D'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036825">Chapitre III : Dispositions complémentaires applicables aux utilisateurs non soumis aux codes de réseaux européens</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036830">Section 3 : Prescriptions techniques particulières applicables aux installations de production situées dans une zone du territoire non interconnectée au réseau métropolitain continental et raccordées en HTB</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000042036837">Sous-section 2 : Fonctionnalités et performances des installations de production</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042036974" num="70" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032305" num="70" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I.-Pour l'application des dispositions du présent article, la fréquence sur le réseau est réputée à l'intérieur de sa plage de variation normale, c'est-à-dire comprise entre 48 Hz et 52 Hz. En outre, Udim désigne la valeur de la tension de dimensionnement qui est déterminée comme indiqué à l'article 8 du présent arrêté et U la valeur de la tension au point de raccordement. <br/>II.-Les dispositions du présent II sont applicables dans le cas général <br/>Quelle que soit la puissance active fournie, l'installation de production doit être capable de fonctionner dans les conditions suivantes : <br/>a) Lorsque U est égale à Udim, la puissance réactive de l'installation doit pouvoir prendre toute valeur comprise dans l'intervalle [-0,5 × Pinstallée, + 0,43 × Pinstallée] ; <br/>b) Lorsque U est égale à 0,9 × Udim, l'installation doit pouvoir fournir une puissance réactive égale à 0,38 × Pinstallée ; <br/>c) Pour toute valeur de U comprise entre 0,9 × Udim et 1,1 × Udim, et dans les limites de la plage normale de variation de la tension qui est fixée dans le tableau de l'article 67 en fonction du domaine de tension, l'installation de production doit pouvoir moduler sa production et sa consommation de puissance réactive dans les limites du domaine de fonctionnement minimal défini dans la documentation technique de référence du gestionnaire du réseau sous la forme d'un diagramme [U, Q]. <br/>III.-Lorsque les besoins du réseau l'exigent dans les cas spécifiés par son gestionnaire au vu de l'étude de raccordement, ce dernier peut demander un décalage de la plage de réactif fournie par l'installation de production. Les prescriptions du II sont modifiées par un accord entre le gestionnaire du réseau et le producteur dans les limites suivantes : <br/>a) L'intervalle visé au II-a est remplacé par l'intervalle [d-0,5 × Pinstallée, d + 0,43 × Pinstallée], où " d " est un décalage de la puissance réactive exprimé en pourcentage de Pmax qui prend une valeur définie par le gestionnaire du réseau au vu des résultats de l'étude de raccordement et pouvant être fixée entre 0 et + 0,05 × Pinstallée ; <br/>b) La valeur " 0,38 × Pmax " visée au II-b est remplacée par la valeur : " d + 0,38 Pinstallée " ; <br/>c) Le diagramme [U, Q] visés au II-c est décalé de la valeur d, sa forme restant inchangée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

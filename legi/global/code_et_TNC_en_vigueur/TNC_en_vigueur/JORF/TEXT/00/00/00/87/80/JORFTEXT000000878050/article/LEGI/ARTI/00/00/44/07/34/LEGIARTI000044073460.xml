@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044073460</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/07/34/LEGIARTI000044073460.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000878050" date_publi="1984-07-13" date_signature="1984-07-12" ministere="" nature="LOI" nor="" num="84-595" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°84-595 du 12 juillet 1984" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000878050">Loi n°84-595 du 12 juillet 1984 DEFINISSANT LA LOCATION-ACCESSION A LA PROPRIETE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 84-595 du 12 juillet 1984" debut="1984-07-13" fin="2999-01-01" id_txt="LEGITEXT000006068850">Loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1984-07-13" fin="2999-01-01" id="LEGISCTA000006092693">Chapitre III : Garantie des contractants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-07-13" fin="2999-01-01" id="LEGISCTA000006118784">Section 2 : Cession des droits et aliénation de l'immeuble.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-07-13" etat="MODIFIE" fin="2006-03-24" id="LEGIARTI000006470847" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-24" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000006470848" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044073460" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 37 de l'ordonnance n° 2021-1192 du 15 septembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'aliénation de l'immeuble substitue de plein droit le nouveau propriétaire dans les droits et obligations du vendeur.</p>
+<p>Si la garantie de remboursement ne revêt pas la forme de l'hypothèque légale du 6° de l'article 2402 du code civil dans les conditions fixées à l'article 16, l'aliénation est subordonnée à la fourniture, par le nouveau propriétaire, de l'une des autres garanties prévues par la présente loi.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000878050" datesignatexte="1984-07-12" id="LEGIARTI000044073464" naturetexte="LOI" nortexte="" num="16" numtexte="84-595" sens="source" typelien="CITATION">Loi n° 84-595 du 12 juillet 1984 - art. 16 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000044044441" datesignatexte="2021-09-15" id="LEGIARTI000044045496" naturetexte="ORDONNANCE" nortexte="JUSC2113814R" num="35" numtexte="2021-1192" sens="cible" typelien="MODIFIE">Ordonnance n°2021-1192 du 15 septembre 2021 - art. 35</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006449080" naturetexte="CODE" nortexte="" num="2374" numtexte="" sens="source" typelien="CITATION">Code civil - art. 2374</LIEN>
+</LIENS>
+</ARTICLE>

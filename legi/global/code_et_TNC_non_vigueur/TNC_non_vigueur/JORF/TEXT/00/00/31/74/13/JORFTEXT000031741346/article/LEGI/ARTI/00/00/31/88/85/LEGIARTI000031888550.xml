@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031888550</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/88/85/LEGIARTI000031888550.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-01-23</DATE_DEBUT>
+<DATE_FIN>2020-10-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031741346" date_publi="2015-12-31" date_signature="2015-12-23" ministere="Ministère de l'agriculture, de l'agroalimentaire et de la forêt" nature="ARRETE" nor="AGRG1529387A" num="" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031741346">Arrêté du 23 décembre 2015 relatif aux mesures visant à éviter l'introduction et la propagation dans l'Union de Xylella fastidiosa (Wells et al.)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2015" debut="2016-01-01" fin="2020-10-25" id_txt="LEGITEXT000031887897">Arrêté du 23 décembre 2015 relatif aux mesures visant à éviter l'introduction et la propagation dans l'Union de Xylella fastidiosa (Wells et al.)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2016-01-23" id="LEGIARTI000031887899" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-01-23" etat="ABROGE" fin="2020-10-25" id="LEGIARTI000031888550" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031741348" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En application de l'article 4 de la décision 2015/789 modifiée susvisée, le préfet de région fixe par arrêté le périmètre de la zone délimitée, en listant les communes concernées par la zone infectée et les communes concernées par la zone délimitée et en annexant une cartographie de ces zones.<br/>Cet arrêté mentionne la sous-espèce concernée de Xylella fastidiosa si elle identifiée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031886250" datesignatexte="2016-01-12" id="LEGIARTI000031887803" naturetexte="ARRETE" nortexte="AGRG1600204A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 12 janvier 2016 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042459755" datesignatexte="2020-10-19" id="LEGIARTI000042462040" naturetexte="ARRETE" nortexte="AGRG2027014A" num="4" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 19 octobre 2020 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

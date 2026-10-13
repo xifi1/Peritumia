@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006820240</ID>
+<ANCIEN_ID>UBAXXXXXXXX2X441R07EXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/02/LEGIARTI000006820240.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*441-7-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1986-03-16</DATE_DEBUT>
+<DATE_FIN>1987-10-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-03-16" fin="1987-10-31" id="LEGISCTA000006128601">LIVRE IV : Règles relatives à l'acte de construire et à certains mode            d'utilisation du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-03-16" fin="1987-10-31" id="LEGISCTA000006143434">TITRE IV : Dispositions relatives aux modes particuliers            d'utilisation du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-03-16" fin="1987-10-31" id="LEGISCTA000006158924">CHAPITRE I : Clôture</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-04-01" etat="MODIFIE" fin="1986-07-19" id="LEGIARTI000006820239" num="R*441-7-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-03-16" etat="ABROGE" fin="1987-10-31" id="LEGIARTI000006820240" num="R*441-7-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Dans les communes où un plan d'occupation des sols n'a pas été approuvé, la décision est prise par le maire au nom de l'Etat ; toutefois, elle est prise par le commissaire de la République dans les cas suivants :<br/>
+    1° Lorsque le maire et le responsable du service de l'Etat dans le département, chargé de l'urbanisme, ont émis des avis en sens contraire ;<br/>
+    2° Lorsqu'une dérogation ou une adaptation mineure aux dispositions mentionnées au deuxième alinéa de l'article R. 441-6-3 est nécessaire ; dans ce cas, la décision d'octroi de l'autorisation doit indiquer les motifs de la dérogation accordée ;<br/>
+    3° Lorsque le projet se situe dans un périmètre déterminé où le commissaire de la République exerce les pouvoirs de police généralement impartis au maire par l'article L. 131-2 du code des communes, notamment dans le cas prévu à l'article L. 213-2 du code de l'aviation civile ;<br/>
+    4° Lorsque l'installation qui fait l'objet de la demande d'autorisation entre dans le champ d'application de l'article 50 du code du domaine public fluvial et de la navigation intérieure et des textes pris pour son application ;<br/>
+    5° Lorsqu'il y a lieu de prendre une décision de sursis à statuer.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000692517" datesignatexte="1986-03-14" id="LEGIARTI000006272383" naturetexte="DECRET" nortexte="" num="4" numtexte="86-514" sens="source" typelien="MODIFICATION">Décret n°86-514 du 14 mars 1986 - art. 4 () JORF 16 mars 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000884863" datesignatexte="1987-10-30" id="LEGIARTI000006821677" naturetexte="DECRET" nortexte="EQUU8700933D" num="11" numtexte="87-885" sens="source" typelien="ABROGATION">Décret n°87-885 du 30 octobre 1987 - art. 11 ()</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datesignatexte="2999-01-01" id="LEGIARTI000006345467" naturetexte="CODE" nortexte="" num="L131-2" numtexte="" sens="source" typelien="CITATION">CODE DES COMMUNES. - art. L131-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGITEXT000006074075" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme R441-6-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGIARTI000006844160" naturetexte="CODE" nortexte="" num="L213-2" numtexte="" sens="source" typelien="CITATION">Code de l'aviation civile - art. L213-2 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du domaine public fluvial 50</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1023 1973-11-08</LIEN>
+</LIENS>
+</ARTICLE>

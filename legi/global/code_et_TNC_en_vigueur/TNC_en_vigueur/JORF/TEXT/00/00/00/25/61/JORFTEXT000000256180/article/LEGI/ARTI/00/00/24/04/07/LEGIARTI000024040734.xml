@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024040734</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/04/07/LEGIARTI000024040734.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-05-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000256180" date_publi="2004-12-10" date_signature="2004-12-09" ministere="" nature="LOI" nor="FPPX0400010L" num="2004-1343" num_parution_jo="0287">
+<TITRE_TXT c_titre_court="Loi n° 2004-1343 du 9 décembre 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000256180">Loi n° 2004-1343 du 9 décembre 2004  de simplification du droit</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 2004-1343 du 9 décembre 2004" debut="2004-12-10" fin="2999-01-01" id_txt="LEGITEXT000005925370">Loi n° 2004-1343 du 9 décembre 2004 de simplification du droit.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-12-10" fin="2999-01-01" id="LEGISCTA000006095997">Chapitre Ier : Mesures de simplification en faveur des usagers.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-12-10" etat="MODIFIE" fin="2011-05-19" id="LEGIARTI000006529532" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-05-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024040734" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>   I. - Dans les conditions prévues par l'article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, dans le respect des règles de protection de la liberté individuelle et de la vie privée établies par la législation relative à l'informatique, aux fichiers et aux libertés, les mesures nécessaires :</p>
+<br/>
+<p>   1° Pour assurer la sécurité des informations échangées par voie électronique entre les usagers et les autorités administratives, ainsi qu'entre les autorités administratives ;</p>
+<br/>
+<p>   2° Pour simplifier l'exercice des démarches administratives, en permettant aux usagers de les faire par voie électronique et en définissant les conditions d'une interopérabilité des services offerts sous cette forme par les autorités administratives ;</p>
+<br/>
+<p>   3° Pour permettre que, dans le cadre des procédures de contrôle, les échanges entre les autorités administratives et les usagers et les échanges entre autorités administratives soient réalisés par voie électronique ;</p>
+<br/>
+<p>   4° Pour mettre à la disposition des usagers un dispositif leur donnant la possibilité de stocker sous forme électronique les documents et données les intéressant et susceptibles d'être transmis, à leur initiative, aux destinataires qu'ils auront désignés ;</p>
+<br/>
+<p>   5° Pour faire en sorte que les usagers puissent déclarer, en une seule opération, leur changement d'adresse ou leur changement de situation familiale aux autorités administratives ainsi que, le cas échéant, à tout organisme chargé d'une mission de service public et à des organismes de droit privé ;</p>
+<br/>
+<p>   6° Pour permettre et favoriser la signature électronique des actes des autorités administratives.</p>
+<br/>
+<p>   Sont considérés comme autorités administratives au sens des 1° à 6° les administrations de l'Etat, les collectivités territoriales, les établissements publics à caractère administratif, les organismes gérant des régimes de protection sociale relevant du code de la sécurité sociale et du code rural ou mentionnés aux articles L. 223-16 et L. 351-21 du code du travail et les autres organismes chargés de la gestion d'un service public administratif.</p>
+<br/>
+<p>   II. - (Abrogé).</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000024021430" datesignatexte="2011-05-17" id="LEGIARTI000024023724" naturetexte="LOI" nortexte="BCRX0929142L" num="118" numtexte="2011-525" sens="cible" typelien="MODIFIE">LOI n°2011-525 du 17 mai 2011 - art. 118</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647427" naturetexte="CODE" nortexte="" num="L223-16" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L223-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648852" naturetexte="CODE" nortexte="" num="L351-21" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-21</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026617099</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/61/70/LEGIARTI000026617099.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2024-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000884328" date_publi="1982-11-25" date_signature="1982-11-24" ministere="" nature="DECRET" nor="" num="82-993" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°82-993 du 24 novembre 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000884328">Décret n°82-993 du 24 novembre 1982 PORTANT ORGANISATION ET FONCTIONNEMENT DU CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE (CNRS)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°82-993 du 24 novembre 1982" debut="1982-11-25" fin="2024-01-01" id_txt="LEGITEXT000006063967">Décret n°82-993 du 24 novembre 1982 portant organisation et fonctionnement du Centre national de la recherche scientifique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-11-25" fin="2024-01-01" id="LEGISCTA000006097244">TITRE III : Organisation générale du centre</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-02-14" fin="2009-11-02" id="LEGISCTA000006120988">Chapitre Ier : Le président du centre</TITRE_TM>
+<TITRE_TM debut="2009-11-02" fin="2024-01-01" id="LEGISCTA000021240150">Chapitre Ier :  La direction du centre.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-10-28" etat="MODIFIE" fin="2007-02-14" id="LEGIARTI000006562583" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-02-14" etat="MODIFIE" fin="2009-11-02" id="LEGIARTI000006562584" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-11-02" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000021240156" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2024-01-01" id="LEGIARTI000026617099" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le centre est soumis aux dispositions des titres Ier et III du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, sous réserve des dispositions du décret n° 2002-252 du 22 février 2002 relatif au régime budgétaire, financier et comptable des établissements publics à caractère scientifique et technologique. </p>
+<p>Des comptables secondaires peuvent être désignés par le président du centre après avis de l'agent comptable principal et avec l'agrément du ministre chargé du budget.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000593918" datesignatexte="2002-02-22" id="JORFTEXT000000593918" naturetexte="DECRET" nortexte="RECR0200060D" num="" numtexte="2002-252" sens="source" typelien="CITATION">Décret n°2002-252 du 22 février 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000026597385" datesignatexte="2012-11-07" id="LEGIARTI000026602833" naturetexte="DECRET" nortexte="EFIX1207333D" num="101" numtexte="2012-1247" sens="cible" typelien="MODIFIE">Décret n°2012-1247
+ du 7 novembre 2012 - art. 101</LIEN>
+<LIEN cidtexte="JORFTEXT000026597003" datesignatexte="2012-11-07" id="JORFTEXT000026597003" naturetexte="DECRET" nortexte="EFIX1205948D" num="" numtexte="2012-1246" sens="source" typelien="CITATION">Décret n° 2012-1246 du 7 novembre 2012</LIEN>
+<LIEN cidtexte="JORFTEXT000048709359" datesignatexte="2023-12-27" id="LEGIARTI000048716107" naturetexte="DECRET" nortexte="ESRJ2227040D" num="9" numtexte="2023-1321" sens="cible" typelien="ABROGE">Décret n°2023-1321 du 27 décembre 2023 - art. 9 (V)</LIEN>
+</LIENS>
+</ARTICLE>

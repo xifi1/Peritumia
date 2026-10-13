@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006677164</ID>
+<ANCIEN_ID>SHICNXXXXXXA27AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/71/LEGIARTI000006677164.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>27</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1974-08-28</DATE_DEBUT>
+<DATE_FIN>1985-08-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072451" date_publi="2999-01-01" date_signature="1974-07-24" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 24 juillet 1974" debut="1974-08-28" fin="1985-08-02" id_txt="LEGITEXT000006072451">Arrêté du 24 juillet 1974 fixant, par voie de dispositions générales, des mesures de prévention relatives aux téléphériques de service susceptibles de transporter des personnes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1974-08-28" fin="1985-08-02" id="LEGISCTA000006102777">CHAPITRE 2 : CONDITIONS TECHNIQUES DE CONSTRUCTION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-08-28" fin="1985-08-02" id="LEGISCTA000006124834">Surcharges climatiques</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1974-08-28" etat="ABROGE" fin="1985-08-02" id="LEGIARTI000006677164" num="27" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Pour calculer les efforts de vent et de givre sur les ouvrages, on pourra adopter, sans justifications spéciales, les bases de calcul suivantes qui sont appliquées en matière de construction de téléphériques pour voyageurs (installations de transport mises à la disposition du public).<br/>
+    1. Vent hors période d'exploitation<br/>
+ Pression sur surface frappée à prendre en compte :<br/>
+ Ouvrage de ligne et bâtiment en station, véhicules :<br/>
+    Vent transversal : 2500 Pa ;<br/>
+    Vent ascendant ou descendant : 500 Pa.<br/>
+ Câble nu :<br/>
+    Vent transversal avec coefficient aérodynamique de deux tiers :<br/>
+    1500 Pa ;<br/>
+    Vent ascendant ou descendant avec coefficient aérodynamique de    deux tiers : 500 Pa.<br/>
+   2. Vent en période d'exploitation<br/>
+ Sur ouvrage de ligne et bâtiment en station, véhicules :<br/>
+    Vent latéral : 300 Pa ;<br/>
+    Vent ascendant ou descendant : 300 Pa,<br/>
+ avec coefficient aérodynamique de deux tiers.<br/>
+    L'exploitation doit être interrompue, notamment si la pression du vent dépasse 300 Pa sur une surface normale à sa direction égale à la surface de la cabine et si, sans même que cette valeur soit atteinte, l'inclinaison de la cabine sur la verticale dépasse ou risque de dépasser 20 p. 100, compte tenu des oscillations (voir art. 25).<br/>
+    L'exploitation doit être également interrompue s'il y a menace manifeste d'orage ou de tempête même si une des deux éventualités précédentes n'est pas réalisée.<br/>
+   3. Surcharge de givre<br/>
+    Il y a lieu de tenir compte pour tous les câbles, en dehors des périodes d'exploitation, d'une surcharge de givre correspondant à une gaine de glace ayant une épaisseur de 2,5 cm et une densité de 0,5.<br/>
+   4. Coexistence des effets du vent et du givre<br/>
+    La surcharge de givre définie ci-dessus peut coexister, en dehors des périodes d'exploitation, avec un vent susceptible d'exercer les pressions suivantes :<br/>
+    Sur ouvrage de ligne, bâtiment de station, véhicules, câbles :<br/>
+     Vent transversal : 1000 Pa ;<br/>
+     Vent vertical : 300 Pa,<br/>
+ avec, pour les câbles, un coefficient aérodynamique de deux tiers.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1974-07-24 art. 25</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1985-06-25 ART. 1 JORF 2 AOUT 1985</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1985-06-25 ART. 2 : Les présentes dispositions demeurent applicables aux téléphériques existant, durant une période de deux ans à compter de la publication du présent arrêté</LIEN>
+</LIENS>
+</ARTICLE>

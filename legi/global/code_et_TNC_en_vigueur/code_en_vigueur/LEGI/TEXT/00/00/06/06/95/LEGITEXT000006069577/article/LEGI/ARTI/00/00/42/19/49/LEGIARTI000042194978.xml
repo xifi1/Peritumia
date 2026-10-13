@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042194978</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/19/49/LEGIARTI000042194978.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>575 I</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-08-01</DATE_DEBUT>
+<DATE_FIN>2020-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1970-07-05" fin="2999-01-01" id="LEGISCTA000006133849">Titre III : Contributions indirectes et taxes diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006147062">Chapitre IV : Tabacs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162624">Section I : Tabacs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2025-07-01" id="LEGISCTA000006179712">III : Circulation, détention et commerce des tabacs</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1979-07-01" etat="ABROGE" fin="1987-03-01" id="LEGIARTI000006310128" num="575 I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-10-25" etat="MODIFIE" fin="2020-08-01" id="LEGIARTI000037526480" num="575 I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-08-01" etat="MODIFIE" fin="2020-12-31" id="LEGIARTI000042194978" num="575 I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-12-31" etat="MODIFIE" fin="2020-12-31" id="LEGIARTI000042915207" num="575 I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-12-31" etat="ABROGE" fin="2024-03-29" id="LEGIARTI000048638198" num="575 I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Est réputée détenir des tabacs manufacturés à des fins commerciales au sens du 4° du 1 du I de l'article 302 D toute personne qui transporte dans un moyen de transport individuel affecté au transport de personnes plus de :</p>
+<p>1° Deux cents cigarettes ;</p>
+<p>2° Cent cigarillos, c'est-à-dire de cigares d'un poids maximal de trois grammes par pièce ;</p>
+<p>3° Cinquante cigares, autres que les cigarillos ;</p>
+<p>4° Deux cent cinquante grammes de tabac à fumer.</p>
+<p>Ces dispositions s'appliquent également à toute personne qui transporte ces quantités à bord d'un moyen de transport collectif.</p>
+<p>2. Le 1 s'applique à toute personne qui introduit en France des tabacs manufacturés, quelle que soit sa provenance.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042176557" datesignatexte="2020-07-30" id="LEGIARTI000042178869" naturetexte="LOI" nortexte="ECOX2013576L" num="51" numtexte="2020-935" sens="cible" typelien="MODIFIE">LOI n°2020-935 du 30 juillet 2020 - art. 51</LIEN>
+<LIEN cidtexte="JORFTEXT000049338930" datesignatexte="2024-03-27" id="LEGITEXT000049340121" naturetexte="DECRET" nortexte="ECOD2407798D" num="" numtexte="2024-276" sens="cible" typelien="CITATION">Décret n°2024-276 du 27 mars 2024 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006304673" naturetexte="CODE" nortexte="" num="302 D" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 302 D</LIEN>
+</LIENS>
+</ARTICLE>

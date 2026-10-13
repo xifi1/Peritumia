@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033307270</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/30/72/LEGIARTI000033307270.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-10-27</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033306194" date_publi="2016-10-26" date_signature="2016-10-10" ministere="Ministère du logement et de l'habitat durable" nature="ARRETE" nor="LHAL1626110A" num="" num_parution_jo="0250">
+<TITRE_TXT c_titre_court="Arrêté du 10 octobre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033306194">Arrêté du 10 octobre 2016 relatif au traitement de données à caractère personnel intitulé « registre national d'immatriculation des syndicats de copropriétaires » pris en application des articles R. 711-1 à R. 711-21 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 octobre 2016" debut="2016-10-27" fin="2999-01-01" id_txt="LEGITEXT000033307228">Arrêté du 10 octobre 2016 relatif au traitement de données à caractère personnel intitulé « registre national d'immatriculation des syndicats de copropriétaires » pris en application des articles R. 711-1 à R. 711-21 du code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-10-27" fin="2999-01-01" id="LEGISCTA000033307248">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-10-27" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000033307270" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039348914" num="Annexe 4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033306248" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE 4 </p>
+<p>Définition des données à déclarer lors de l'immatriculation initiale du syndicat de copropriétaires et de la déclaration annuelle mentionnée à l'article R. 711-10 du code de la construction et de l'habitation : </p>
+<p>
+<br/>Identification de la copropriété : </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>INTITULÉ DE LA DONNÉE <br/>
+</th>
+<th>DÉFINITION <br/>
+</th>
+<th>FORMAT <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">Nom d'usage de la copropriété <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">50 caractères alphanumériques maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Adresse de référence <br/>
+</td>
+<td align="center" valign="middle">1re adresse figurant au règlement de copropriété <br/>
+</td>
+<td align="center" valign="middle">Voie avec 1 seul numéro de rue <br/>Code postal <br/>Commune <br/>
+</td>
+</tr>
+<tr>
+<td valign="middle">Adresses complémentaires facultatives <br/>
+</td>
+<td align="center" valign="middle">Autres adresses figurant au règlement de copropriété <br/>
+</td>
+<td align="center" valign="middle">Voie avec plage de numéros autorisée <br/>Code postal <br/>Commune <br/>
+</td>
+</tr>
+<tr>
+<td rowspan="6" valign="middle">Références cadastrales figurant sur le règlement de copropriété, telles qu'enregistrées au cadastre <br/>(champ obligatoire uniquement lorsque l'adresse est provisoire ou non localisée) <br/>
+</td>
+<td align="center" valign="middle">Code postal <br/>
+</td>
+<td align="center" valign="middle">5 chiffres <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Commune <br/>
+</td>
+<td align="center" valign="middle">Caractères alphanumériques <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Commune absorbée <br/>
+</td>
+<td align="center" valign="middle">Caractères alphanumériques <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Préfixe <br/>
+</td>
+<td align="center" valign="middle">3 caractères alphanumériques maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Section <br/>
+</td>
+<td align="center" valign="middle">2 caractères alphanumériques maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Numéro parcelle <br/>
+</td>
+<td align="center" valign="middle">4 caractères alphanumériques maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Date du règlement de copropriété <br/>
+</td>
+<td align="center" valign="middle">Date figurant sur le règlement de copropriété <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td valign="middle">N° SIRET du syndicat de copropriétaires le cas échéant <br/>
+</td>
+<td align="center" valign="middle">S'il existe, numéro d'identité du syndicat de copropriétaires mentionné au deuxième alinéa de l'article R. 123-222 du code de commerce <br/>
+</td>
+<td align="center" valign="middle">14 chiffres <br/>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="middle">Statut du syndicat de copropriétaires <br/>
+</td>
+<td align="center" valign="middle">Résidence-service relevant de l'article 41-1 de la loi du 10 juillet 1965 susvisée <br/>
+</td>
+<td align="center" valign="middle">Choix entre oui ou non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Pour un syndic non professionnel : syndicat coopératif relevant du deuxième alinéa de l'article 14 de la loi du 10 juillet 1965 susvisée <br/>
+</td>
+<td align="center" valign="middle">Choix entre oui ou non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Syndicat principal ou syndicat secondaire au sens de l'article 27 de la loi du 10 juillet 1965 susvisée <br/>
+</td>
+<td align="center" valign="middle">Choix entre principal ou secondaire <br/>
+</td>
+</tr>
+<tr>
+<td valign="middle">Si secondaire, n° d'immatriculation du principal <br/>
+</td>
+<td align="center" valign="middle">Champ facultatif <br/>
+</td>
+<td align="center" valign="middle">9 caractères <br/>(2 lettres, 7 chiffres) <br/>
+</td>
+</tr>
+<tr>
+<td valign="middle">Nombre d'ASL auxquelles est rattaché le syndicat de copropriétaires <br/>
+</td>
+<td align="center" valign="middle">Rattachement du syndicat de copropriétaires à l'une des associations prévues par l'ordonnance du 1er juillet 2004 susvisée <br/>
+</td>
+<td align="center" valign="middle">Chiffre inférieur ou égal à 99 <br/>
+</td>
+</tr>
+<tr>
+<td valign="middle">Nombre d'AFUL auxquelles est rattaché le syndicat de copropriétaires <br/>
+</td>
+<td align="center" valign="middle">Rattachement du syndicat de copropriétaires à l'une des associations prévues par l'article L. 322 du code de l'urbanisme <br/>
+</td>
+<td align="center" valign="middle">Chiffre inférieur ou égal à 99 <br/>
+</td>
+</tr>
+<tr>
+<td valign="middle">Nombre d'unions de syndicats auxquelles est rattaché le syndicat de copropriétaires <br/>
+</td>
+<td align="center" valign="middle">Rattachement du syndicat de copropriétaires à une union de syndicats mentionnée au II de l'article 28 de la loi du 10 juillet 1965 susvisée <br/>
+</td>
+<td align="center" valign="middle">Chiffre inférieur ou égal à 99 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Nombre total de lots <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">Chiffre inférieur ou égal à 99999 <br/>
+</td>
+</tr>
+<tr>
+<td valign="middle">Nombre total de lots à usage d'habitation, de bureaux ou de commerces <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">Chiffre inférieur ou égal à 99999 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Nombre de lots à usage d'habitation <br/>
+</td>
+<td valign="middle">Il s'agit des lots à usage total ou partiel d'habitation. <br/>Le nombre de lots à usage d'habitation comprend ainsi les lots à usage mixte, incluant de l'habitation et une autre activité (par exemple habitation et profession libérale). <br/>
+</td>
+<td align="center" valign="middle">Chiffre inférieur ou égal à 99999 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Nombre de lots de stationnement <br/>
+</td>
+<td align="center" valign="middle">Tout type de stationnement : aérien ou protégé, y compris garages <br/>
+</td>
+<td align="center" valign="middle">Chiffre inférieur ou égal à 99999 <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>Procédures administratives et judiciaires en cours : </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>INTITULÉ DE LA DONNÉE <br/>
+</th>
+<th>DÉFINITION <br/>
+</th>
+<th>FORMAT <br/>
+</th>
+</tr>
+<tr>
+<td rowspan="3" valign="middle">Arrêtés relevant du code de la santé publique en cours <br/>
+</td>
+<td align="center" valign="middle">Situations prévues aux articles L. 1331-24, L. 1331-26, L. 1331-26-1, L. 1334-2 ou L. 1334-16 du code de la santé publique <br/>
+</td>
+<td align="center" valign="middle">Choix entre oui ou non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de chaque arrêté <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de chaque mainlevée <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="middle">Arrêtés de péril sur les parties communes en cours <br/>
+</td>
+<td align="center" valign="middle">Situations prévues aux articles L. 511-2 ou L. 511-3 du code de la construction et de l'habitation <br/>
+</td>
+<td align="center" valign="middle">Choix entre oui et non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de chaque arrêté <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de chaque mainlevée (facultatif) <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td rowspan="3" valign="middle">Arrêtés sur les équipements communs en cours <br/>
+</td>
+<td align="center" valign="middle">Situations prévues aux articles L. 129-1 ou 129-3 ou L. 129-4-1 du code de la construction et de l'habitation <br/>
+</td>
+<td align="center" valign="middle">Choix entre oui et non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de chaque arrêté <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de chaque mainlevée <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" rowspan="3" valign="middle">Mandat ad hoc, si procédure en cours <br/>
+</td>
+<td align="center" valign="middle">Tel que prévu à l'article 29-1-A de la loi du 10 juillet 1965 susvisée <br/>
+</td>
+<td align="center" valign="middle">Choix entre oui et non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de l'ordonnance de nomination <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de fin de mission indiquée dans l'ordonnance de nomination <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">Ordonnance de carence <br/>
+</td>
+<td align="center" valign="middle">Telle que prévue à l'article L. 615-6 du code de la construction et de l'habitation 
+<br/>
+</td>
+<td align="center" valign="middle">Choix entre oui et non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Si oui : date de l'ordonnance du président du tribunal de grande instance <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>Données financières : </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>INTITULÉ DE LA DONNÉE <br/>
+</th>
+<th>DÉFINITION <br/>
+</th>
+<th>FORMAT <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">Date de début de l'exercice comptable <br/>
+</td>
+<td valign="middle">Champ obligatoire lors de l'immatriculation si la durée du mandat n'est pas de douze mois, si la date annuelle de clôture d'exercice a été modifiée depuis la précédente déclaration de mise à jour annuelle et si la date de fin du dernier exercice comptable déclaré date de plus de 18 mois <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Date de fin de l'exercice comptable <br/>
+</td>
+<td valign="middle"/>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Date de l'assemblée générale approuvant les comptes <br/>
+</td>
+<td valign="middle">Il s'agit de l'assemblée générale qui a approuvé les comptes du dernier exercice clos <br/>
+</td>
+<td align="center" valign="middle">Format de date <br/>JJ/ MM/ AAAA <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Charges pour opérations courantes de l'exercice clos <br/>
+</td>
+<td valign="middle">Montant correspondant au total I du budget réalisé pour l'exercice clos de l'annexe comptable n° 2 du décret du 14 mars 2005 susvisé <br/>
+</td>
+<td align="center" valign="middle">Nombre à 10 chiffres maximum dans sa partie entière et à 2 décimales maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Charges pour travaux et opérations exceptionnelles de l'exercice clos <br/>
+</td>
+<td valign="middle">Montant correspondant au total II du budget réalisé pour l'exercice clos de l'annexe comptable n° 2 du décret du 14 mars 2005 susvisé <br/>
+</td>
+<td align="center" valign="middle">Nombre à 14 chiffres maximum dans sa partie entière et à 2 décimales maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Montant des dettes fournisseurs, rémunérations et autres <br/>
+</td>
+<td valign="middle">Montant des factures parvenues lors du dernier exercice clos et non réglées, des rémunérations dues au titre du dernier exercice et non versées et des autres dettes du syndicat de copropriétaires (comptes 401 et comptes 42 à 44) figurant dans l'annexe 1 du décret du 14 mars 2005 susvisé <br/>
+</td>
+<td align="center" valign="middle">Nombre à 12 chiffres maximum dans sa partie entière et à 2 décimales maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Montant des impayés par les copropriétaires (*) <br/>
+</td>
+<td valign="middle">Montant, après répartition des charges, des créances du syndicat de copropriétaires à l'encontre des copropriétaires sur l'ensemble des sommes exigées au titre du dernier exercice comptable clos, correspondant au montant ou au solde des comptes 450 et 459 figurant dans l'annexe 1 du décret du 14 mars 2005 susvisé <br/>
+</td>
+<td align="center" valign="middle">Nombre à 12 chiffres maximum dans sa partie entière et à 2 décimales maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Nombre de copropriétaires en situation d'impayé (*) <br/>
+</td>
+<td valign="middle">Nombre total de copropriétaires débiteurs de plus de 300 € vis-à-vis du syndicat de copropriétaires à la date de fin de l'exercice comptable clos <br/>
+</td>
+<td align="center" valign="middle">Entier positif ou nul <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Montant du fonds de travaux <br/>
+</td>
+<td valign="middle">Montant du fonds de travaux prévu au II de l'article 58 de la loi n° 2014-366 du 24 mars 2014 et modifiant l'article 14-2 de la loi du 10 juillet 1965 susvisée (dispositions applicables à partir du 1er janvier 2017). <br/>Dans l'attente de l'entrée en vigueur du fonds de travaux, la valeur à renseigner est 0 €. <br/>
+</td>
+<td align="center" valign="middle">Nombre à 12 chiffres maximum dans sa partie entière et à 2 décimales maximum <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">Présence de personnel (s) employé (s) par le syndicat de copropriétaires <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">Choix entre oui et non <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>(*) Données que les syndicats de copropriétaires relevant du deuxième alinéa de l'article 14-3 de la loi n° 65-557 du 10 juillet 1965 ne sont pas tenus de fournir. </p>
+<br/>
+<br/>
+<p>Données techniques : </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>INTITULÉ DE LA DONNÉE <br/>
+</th>
+<th>
+<br/>DÉFINITION <br/>
+</th>
+<th>
+<br/>FORMAT <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Période de construction <br/>
+</td>
+<td valign="middle">
+<br/>Période temporelle au cours de laquelle l'immeuble a été construit. <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Choix entre : <p>Avant 1949 </p>
+<p>De 1949 à 1960 </p>
+<p>De 1961 à 1974 </p>
+<p>De 1975 à 1993 </p>
+<p>De 1994 à 2000 </p>
+<p>De 2001 à 2010 </p>
+<p>Après 2011 </p>
+<p>Non connue <br/>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Nombre de bâtiments par valeur d'Etiquette énergie <br/>
+</td>
+<td valign="middle">
+<br/>La valeur d'Etiquette énergie est établie dans le cadre d'un audit énergétique pour les copropriétés de plus de 50 lots et dont le permis de construire a été déposé avant le 30 juin 2001, ou dans les diagnostics de performance énergétique collectif pour les copropriétés munies d'une installation collective de chauffage ou de refroidissement. <p>Elle correspond à la valeur à jour du classement énergétique de chaque bâtiment prévu au e de l'article R. 134-2 du code de la construction et de l'habitation, selon la nomenclature prévue par l'article annexe 3.2 de l'arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine. </p>
+<p>Pour chaque valeur d'Etiquette énergie, il est demandé de renseigner le nombre de bâtiments concernés, le terme bâtiment désignant une construction immobilière autonome. </p>
+<p>Si aucun diagnostic n'a été réalisé, le nombre total de bâtiments doit être reporté en face de la mention non déterminé. <br/>
+</p>
+</td>
+<td align="center" valign="middle">
+<br/>Nombre à 3 chiffres <p>Le nombre total de bâtiments est strictement positif <br/>
+</p>
+</td>
+</tr>
+<tr>
+<td align="left" valign="middle">
+<br/>Type de chauffage <br/>
+</td>
+<td valign="middle">
+<br/>Chauffage individuel, collectif ou mixte <p>Chauffage mixte : chauffage collectif avec régulation individuelle <br/>
+</p>
+</td>
+<td align="center" valign="middle">
+<br/>Choix entre individuel, collectif ou mixte <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Pour un chauffage collectif (partiel ou total) : ce chauffage est-il urbain ? <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Choix entre oui ou non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Pour un chauffage collectif (partiel ou total) non urbain : énergie utilisée <br/>
+</td>
+<td valign="middle">
+<br/>Catégories mentionnées à l'annexe 3 de l'arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Choix entre bois de chauffage, gaz naturel, gaz propane, butane, fioul domestique, charbon, électricité et autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Nombre d'ascenseurs <br/>
+</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Entier positif ou nul<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880200" datesignatexte="1965-07-10" id="JORFTEXT000000880200" naturetexte="LOI" nortexte="" num="" numtexte="65-557" sens="source" typelien="CITATION">Loi n° 65-557 du 10 juillet 1965 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000028772256" datesignatexte="2014-03-24" id="JORFARTI000028773543" naturetexte="LOI" nortexte="ETLX1313501L" num="58" numtexte="2014-366" sens="source" typelien="CITATION">LOI n°2014-366  du 24 mars 2014 - art. 58 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGITEXT000006072665" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la santé publique (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686559" naturetexte="CODE" nortexte="" num="L1331-24" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1331-24 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686570" naturetexte="CODE" nortexte="" num="L1331-26" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1331-26 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686819" naturetexte="CODE" nortexte="" num="L1331-26-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1331-26-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000020888362" naturetexte="CODE" nortexte="" num="L1334-16" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1334-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686739" naturetexte="CODE" nortexte="" num="L1334-2" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1334-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006824282" naturetexte="CODE" nortexte="" num="L129-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L129-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006824293" naturetexte="CODE" nortexte="" num="L129-4-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L129-4-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825803" naturetexte="CODE" nortexte="" num="L511-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L511-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825765" naturetexte="CODE" nortexte="" num="L511-3" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L511-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825823" naturetexte="CODE" nortexte="" num="L615-6" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L615-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000033073009" naturetexte="CODE" nortexte="" num="R711-10" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R711-10 (V)</LIEN>
+</LIENS>
+</ARTICLE>

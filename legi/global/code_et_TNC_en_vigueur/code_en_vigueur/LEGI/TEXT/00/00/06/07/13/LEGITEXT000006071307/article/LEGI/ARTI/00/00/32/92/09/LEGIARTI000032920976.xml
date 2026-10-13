@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032920976</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/92/09/LEGIARTI000032920976.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L3551-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-07-22</DATE_DEBUT>
+<DATE_FIN>2018-07-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071307" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la défense." debut="2004-12-21" fin="2999-01-01" id_txt="LEGITEXT000006071307">Code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006096399">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006120660">PARTIE 3 : LE MINISTÈRE DE LA DÉFENSE ET LES ORGANISMES SOUS TUTELLE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006137718">LIVRE V : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006151513">TITRE V : DISPOSITIONS APPLICABLES EN POLYNÉSIE FRANCAISE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006166965">Chapitre unique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2007-03-30" id="LEGIARTI000006540233" num="L3551-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-03-30" etat="MODIFIE" fin="2009-08-07" id="LEGIARTI000006540234" num="L3551-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-08-07" etat="MODIFIE" fin="2014-07-12" id="LEGIARTI000020958786" num="L3551-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-07-12" etat="MODIFIE" fin="2016-07-22" id="LEGIARTI000029227748" num="L3551-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-22" etat="MODIFIE" fin="2018-07-15" id="LEGIARTI000032920976" num="L3551-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-07-15" etat="ABROGE" fin="2019-12-13" id="LEGIARTI000037201480" num="L3551-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont applicables en Polynésie française les dispositions des articles L. 3125-1 à L. 3125-4, L. 3211-1 à L. 3211-3, L. 3225-1 et L. 3421-1 à L. 3422-7 du code de la défense.</p>
+<p>Les dispositions des articles L. 3125-1, L. 3211-1 à L. 3211-2 et L. 3421-2 sont applicables dans leur rédaction résultant de l'ordonnance n° 2016-982 du 20 juillet 2016 prise en application de l'article 30 de la loi n° 2015-917 du 28 juillet 2015.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030943133" datesignatexte="2015-07-28" id="JORFARTI000030943253" naturetexte="LOI" nortexte="DEFX1510920L" num="30" numtexte="2015-917" sens="source" typelien="CITATION">LOI n° 2015-917 du 28 juillet 2015 - art. 30</LIEN>
+<LIEN cidtexte="JORFTEXT000032918268" datesignatexte="2016-07-20" id="JORFTEXT000032918268" naturetexte="ORDONNANCE" nortexte="DEFD1611824R" num="" numtexte="2016-982" sens="source" typelien="CITATION">Ordonnance n° 2016-982 du 20 juillet 2016</LIEN>
+<LIEN cidtexte="JORFTEXT000032918268" datesignatexte="2016-07-20" id="LEGIARTI000032918790" naturetexte="ORDONNANCE" nortexte="DEFD1611824R" num="15" numtexte="2016-982" sens="cible" typelien="MODIFIE">Ordonnance n°2016-982 du 20 juillet 2016 - art. 15</LIEN>
+</LIENS>
+</ARTICLE>

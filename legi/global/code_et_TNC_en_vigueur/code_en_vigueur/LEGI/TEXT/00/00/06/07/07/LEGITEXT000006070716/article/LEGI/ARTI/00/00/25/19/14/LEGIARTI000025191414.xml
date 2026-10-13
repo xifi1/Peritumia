@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025191414</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/19/14/LEGIARTI000025191414.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>47</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-01-23</DATE_DEBUT>
+<DATE_FIN>2017-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006117223">Titre III : La compétence.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006135862">Chapitre II : La compétence territoriale.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="2012-01-23" id="LEGIARTI000006410146" num="47" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-23" etat="MODIFIE" fin="2017-09-01" id="LEGIARTI000025191414" num="47" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034757114" num="47" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'un magistrat ou un auxiliaire de justice est partie à un litige qui relève de la compétence d'une juridiction dans le ressort de laquelle celui-ci exerce ses fonctions, le demandeur peut saisir une juridiction située dans un ressort limitrophe. </p>
+<p>Le défendeur ou toutes les parties en cause d'appel peuvent demander le renvoi devant une juridiction choisie dans les mêmes conditions. A peine d'irrecevabilité, la demande est présentée dès que son auteur a connaissance de la cause de renvoi. En cas de renvoi, il est procédé comme il est dit à l'article 97.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000025179010" datesignatexte="2012-01-20" id="LEGIARTI000025180979" naturetexte="DECRET" nortexte="JUSC1130962D" num="26" numtexte="2012-66" sens="cible" typelien="MODIFIE">Décret n°2012-66
+ du 20 janvier 2012 - art. 26</LIEN>
+
+<LIEN cidtexte="JORFTEXT000044214185" datesignatexte="2021-10-16" id="LEGIARTI000044215995" naturetexte="DECRET" nortexte="JUSC2123781D" num="15" numtexte="2021-1354" sens="cible" typelien="CITATION">Décret n°2021-1354 du 16 octobre 2021 - art. 15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000029174182" naturetexte="CODE" nortexte="" num="R662-3-1" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. R662-3-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039623401" naturetexte="CODE" nortexte="" num="771" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 771 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000049887215" naturetexte="CODE" nortexte="" num="789" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 789 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006410204" naturetexte="CODE" nortexte="" num="97" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 97</LIEN>
+</LIENS>
+</ARTICLE>

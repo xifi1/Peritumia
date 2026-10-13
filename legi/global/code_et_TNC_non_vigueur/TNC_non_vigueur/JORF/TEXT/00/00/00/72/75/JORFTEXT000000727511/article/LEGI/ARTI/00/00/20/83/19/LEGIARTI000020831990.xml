@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020831990</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/83/19/LEGIARTI000020831990.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-07-12</DATE_DEBUT>
+<DATE_FIN>2010-01-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000727511" date_publi="1993-06-24" date_signature="1993-05-10" ministere="" nature="ARRETE" nor="MJSK9370110A" num="" num_parution_jo="144">
+<TITRE_TXT c_titre_court="Arrêté du 10 mai 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000727511">Arrêté du 10 mai 1993 fixant les conditions de délivrance des diplômes d'aspirant guide et de guide de haute montagne du brevet d'Etat d'alpinisme</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 mai 1993" debut="1993-06-25" fin="2010-01-29" id_txt="LEGITEXT000020831859">Arrêté du 10 mai 1993 fixant les conditions de délivrance des diplômes d'aspirant guide et de guide de haute montagne du brevet d'Etat d'alpinisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-06-25" fin="2010-01-29" id="LEGISCTA000020831870">TITRE IV :  			 STAGE DE SKI DE MONTAGNE ASPIRANT GUIDE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-06-25" etat="MODIFIE" fin="2000-04-27" id="LEGIARTI000020831885" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-04-27" etat="MODIFIE" fin="2002-07-12" id="LEGIARTI000020831968" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-07-12" etat="ABROGE" fin="2010-01-29" id="LEGIARTI000020831990" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001773273" num="10" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le candidat est évalué au cours des deuxième et troisième semaines sur :</p>
+<p>- des épreuves techniques (coefficient 3) : aptitude au ski de montagne (coefficient 2), sauvetage (coefficient 0,5) et alpinisme hivernal (coefficient 0,5) ; </p>
+<p>- des épreuves théoriques (coefficient 1) : interrogation écrite portant sur la pratique du ski de montagne et de la montagne enneigée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000231560" datesignatexte="2002-06-14" id="JORFARTI000001852760" naturetexte="ARRETE" nortexte="SPRK0270146A" num="6" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 14 juin 2002 - art. 6, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000021751797" datesignatexte="2010-01-11" id="LEGIARTI000021752468" naturetexte="ARRETE" nortexte="SASF1001075A" num="22" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 11 janvier 2010 - art. 22</LIEN>
+</LIENS>
+</ARTICLE>

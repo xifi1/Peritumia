@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044353001</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/35/30/LEGIARTI000044353001.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>41-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2021-11-24</DATE_DEBUT>
+<DATE_FIN>2022-01-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043575801" date_publi="2021-06-02" date_signature="2021-06-01" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAZ2116944A" num="" num_parution_jo="0126">
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043575801">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 juin 2021" debut="2022-08-01" fin="2999-01-01" id_txt="LEGITEXT000046118188">Arrêté du 1er juin 2021 relatif aux mesures d'organisation et de fonctionnement du système de santé maintenues en matière de lutte contre la covid 19</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2021-06-02" fin="2022-08-01" id_txt="LEGITEXT000043577203">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-06-02" fin="2999-01-01" id="LEGISCTA000043577234">Chapitre 14 : Dispositions relatives aux médicaments</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-11-24" etat="MODIFIE" fin="2022-01-28" id="LEGIARTI000044353001" num="41-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-28" etat="MODIFIE" fin="2022-05-07" id="LEGIARTI000045080468" num="41-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-05-07" etat="MODIFIE" fin="2022-12-11" id="LEGIARTI000045762233" num="41-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-12-11" etat="ABROGE" fin="2025-03-01" id="LEGIARTI000046723180" num="41-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation aux dispositions du II de l'article R. 5121-69-2 du code de la santé publique, les traitements antiviraux par voie orale bénéficiant d'une indication thérapeutique dans la prise en charge de la covid-19 et disposant, pour cette indication, de l'autorisation d'accès précoce prévue à l'article L. 5121-12 du même code, peuvent être dispensés en pharmacie d'officine.<br/>
+<br/>
+ Le pharmacien d'officine qui dispense ces spécialités pharmaceutiques respecte les obligations prévues par le protocole d'utilisation thérapeutique et de recueil de données mentionné à l'article R. 5121-70 du code de la santé publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044352504" datesignatexte="2021-11-22" id="LEGIARTI000044352976" naturetexte="ARRETE" nortexte="SSAZ2134819A" num="1" numtexte="" sens="cible" typelien="CREE">Arrêté du 22 novembre 2021 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000043735853" naturetexte="CODE" nortexte="" num="R5121-69-2" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5121-69-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006914805" naturetexte="CODE" nortexte="" num="R5121-70" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5121-70</LIEN>
+</LIENS>
+</ARTICLE>

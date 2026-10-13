@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006873641</ID>
+<ANCIEN_ID>UQIQLXXXXXX053AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/36/LEGIARTI000006873641.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>53</NUM>
+
+<ETAT>ANNULE</ETAT>
+
+<DATE_DEBUT>1993-03-28</DATE_DEBUT>
+<DATE_FIN>1996-10-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000544737" date_publi="1993-03-28" date_signature="1993-03-01" ministere="" nature="ARRETE" nor="ENVP9320125A" num="" num_parution_jo="74">
+<TITRE_TXT c_titre_court="Arrêté du 1 mars 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000544737">Arrêté du 1er mars 1993 relatif aux prélèvements et à la consommation d'eau ainsi qu'aux rejets de toute nature des installations classées pour la protection de l'environnement soumises à autorisation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 mars 1993" debut="1993-03-28" fin="1996-10-21" id_txt="LEGITEXT000006081819">Arrêté du 1 mars 1993 relatif aux prélèvements et à la consommation d'eau ainsi qu'aux rejets de toute nature des installations classées pour la protection de l'environnement soumises à autorisation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-03-28" fin="1996-10-21" id="LEGISCTA000006111140">CHAPITRE V : Conditions de rejet.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ANNULE">
+<LIEN_ART debut="1993-03-28" etat="ANNULE" fin="1996-10-21" id="LEGIARTI000006873641" num="53" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   On calcule d'abord la quantité s = k q/cm pour chacun des principaux polluants où :<br/>
+<br/>   k est un coefficient qui vaut 340 pour les polluants gazeux et 680 pour les poussières ;<br/>
+<br/>   q est le débit théorique instantané maximal du polluant considéré émis à la cheminée exprimé en kilogrammes par heure ;<br/>
+<br/>   cm est la concentration maximale du polluant considérée comme admissible au niveau du sol du fait de l'installation exprimée en milligrammes par mêtre cube normal ;<br/>
+<br/>   cm est égale à cr - co, où cr est une valeur de référence donnée par le tableau ci-dessous et où co est la moyenne annuelle de la concentration mesurée au lieu considéré.<br/>
+<br/>   (tableau non reproduit)<br/>
+<br/>   En l'absence de mesures de la pollution, Co peut être prise forfaitairement de la manière suivante :<br/>
+<br/>   (tableau non reproduit)<br/>
+<br/>   Pour les autres polluants, en l'absence de mesure, Co pourra être négligée.<br/>
+<br/>   On détermine ensuite s, qui est égal à la plus grande des valeurs de s calculées pour chacun de principaux polluants.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1993-03-01 art. 27-7-1, art. 27-7-2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ANNULATION">Conseil d'Etat n° 153782 1996-10-21</LIEN>
+</LIENS>
+</ARTICLE>

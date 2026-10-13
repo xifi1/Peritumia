@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006786451</ID>
+<ANCIEN_ID>AHAXXXXXXXX4X142A05AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/64/LEGIARTI000006786451.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A142-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-07-27</DATE_DEBUT>
+<DATE_FIN>2015-03-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128160">Livre Ier : Le contrat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1995-09-01" fin="2999-01-01" id="LEGISCTA000006142545">Titre IV : Les assurances de groupe</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-07-27" fin="2015-03-31" id="LEGISCTA000006156967">Chapitre II : Règles particulières aux contrats d'assurance sur la vie diversifiés</TITRE_TM>
+<TITRE_TM debut="2019-08-12" fin="2999-01-01" id="LEGISCTA000038933724">Chapitre II : Plan d'épargne retraite donnant lieu à l'adhésion à un contrat d'assurance de groupe</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-07-27" etat="ABROGE" fin="2015-03-31" id="LEGIARTI000006786451" num="A142-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Arrêté du 12 septembre 2014 JORF du 13 septembre 2014, art. 5 : Les contrats relevant du chapitre II du titre IV du livre Ier du code des assurances dans sa rédaction antérieure à l'ordonnance n° 2014-696 du 26 juin 2014 peuvent demeurer régis par les dispositions des articles A. 142-1 et A. 132-5-2 dans leur rédaction antérieure au présent arrêté jusqu'au 31 mars 2015.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'écart-type mentionné au III de l'article R. 142-13 est calculé conformément à la première phrase de l'article 411-35 du règlement général de l'Autorité des marchés financiers, repris à l'annexe de l'arrêté du 12 novembre 2004 portant homologation des livres II à VI de ce règlement. Pour l'application de cette phrase, il y a lieu d'entendre "le contrat mentionné à l'article R. 142-12" là où est mentionné "l'OPCVM", et "la valeur de réalisation" là où est mentionnée "la valeur liquidative". L'écart type ainsi calculé, conformément à l'instruction mentionnée dans l'article précité, ne peut dépasser la plus haute des deux valeurs suivantes :<br/>
+<br/>   1 % ;<br/>
+<br/>   5 % de la volatilité de l'indice de référence.<br/>
+<br/>   En cas de non-respect de ces seuils, l'entreprise d'assurance doit être en mesure de justifier l'origine de ces dépassements. Les adhérents sont informés sans délai de ce dépassement.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029446963" datesignatexte="2014-09-12" id="LEGIARTI000029449893" naturetexte="ARRETE" nortexte="FCPT1421675A" num="5" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 12 septembre 2014 - art. 5</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1976-07-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2004-11-12 annexe</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Arrêté 2006-07-26 art. 1 2° JORF 27 juillet 2006</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006812024" naturetexte="CODE" nortexte="" num="R142-12" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R142-12</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006812025" naturetexte="CODE" nortexte="" num="R142-13" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. R142-13</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023847151</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/84/71/LEGIARTI000023847151.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-04-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023845188" date_publi="2011-04-12" date_signature="2011-03-03" ministere="Ministère de la justice et des libertés" nature="ARRETE" nor="JUST1105534A" num="" num_parution_jo="0086">
+<TITRE_TXT c_titre_court="Arrêté du 3 mars 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023845188">Arrêté du 3 mars 2011 portant création d'un traitement automatisé de données à caractère personnel visant à la dématérialisation des échanges entre les huissiers de justice et les tribunaux d'instance ou juridictions de proximité relatifs aux requêtes en injonctions de payer et à leur traitement, dénommé « IPWEB »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mars 2011" debut="2011-04-13" fin="2999-01-01" id_txt="LEGITEXT000023847137">Arrêté du 3 mars 2011 portant création d'un traitement automatisé de données à caractère personnel visant à la dématérialisation des échanges entre les huissiers de justice et les tribunaux d'instance ou juridictions de proximité relatifs aux requêtes en injonctions de payer et à leur traitement, dénommé « IPWEB »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-04-13" fin="2999-01-01" id="LEGISCTA000023847140">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-04-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023847151" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023845202" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+</p>
+<p>Liste des informations et des données à caractère personnel enregistrées dans le traitement IPWEB<br/>
+</p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">Informations gérées relatives aux personnes physiques<br/>
+</td>
+<td align="center">Détail des informations<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Identité<br/>
+</td>
+<td align="center">Civilité<br/>Nom de famille<br/>Nom d'usage<br/>Prénoms<br/>Nationalité (exclusivement pour le créancier)<br/>Date de naissance (exclusivement pour le créancier)<br/>Lieu de naissance (exclusivement pour le créancier)<br/>Identifiant de la personne physique spécifique à la juridiction<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Situation administrative<br/>
+</td>
+<td align="center">Indicateur de mesure de protection pour un débiteur ou un créancier (personne protégée)<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Logement<br/>
+</td>
+<td align="center">Numéro<br/>Type de voie<br/>Complément d'adresse<br/>Code postal<br/>Commune<br/>Pays<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Vie professionnelle<br/>
+</td>
+<td align="center">Profession du créancier<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations concernant la mesure de protection <br/>
+</td>
+<td align="center">Indicateur personne protégée<br/>Coordonnées personne chargée de la mesure :<br/>― civilité ;<br/>― nom de famille ;<br/>― nom d'usage ;<br/>― prénoms ;<br/>― fonction adresse ;<br/>― commentaire relatif à la mesure de protection<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations en rapport avec la créance<br/>
+</td>
+<td align="center">Indicateur du créancier, débiteur, mandataire habituel<br/>Type de débiteur<br/>Montant<br/>Devise<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations gérées relatives aux personnes morales<br/>
+</td>
+<td align="center">Détail des informations<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Nom<br/>
+</td>
+<td align="center">Dénomination<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Statut juridique<br/>
+</td>
+<td align="center">Forme<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Sigle<br/>
+</td>
+<td align="center">Identifiant de la personne morale spécifique à la juridiction<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Adresse<br/>
+</td>
+<td align="center">Numéro<br/>Type de voie<br/>Complément d'adresse<br/>Code postal<br/>Commune<br/>Pays<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations concernant le représentant légal<br/>
+</td>
+<td align="center">Qualité<br/>Civilité<br/>Nom de famille<br/>Nom d'usage<br/>Prénom <br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations en rapport avec la créance <br/>
+</td>
+<td align="center">Indicateur du créancier, débiteur, mandataire habituel<br/>Type de débiteur<br/>Montant<br/>Devise<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations concernant la requête enregistrée<br/>et identifiée par son numéro de répertoire général (RG)<br/>
+<br/>
+</td>
+<td align="center">Détail des informations<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Nom du tribunal <br/>
+</td>
+<td align="center">
+<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Type de juridiction <br/>
+</td>
+<td align="center">Numéro de registre du répertoire général<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Identifiant de la requête (art. 726 CPC)<br/>
+</td>
+<td align="center">Numéro d'inscription au répertoire général (art. 726 CPC)<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Indicateur de filière de  réception  de la requête<br/>
+</td>
+<td align="center">Indicateur de l'origine de la requête en flux dématérialisée<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Indicateur de l'état de la requête <br/>
+</td>
+<td align="center">
+<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Indicateur de renvoi de compétence<br/>
+</td>
+<td align="center">Indicateur de renvoi de compétence<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Identifiant de l'agent ayant enregistré les données de la requête<br/>
+</td>
+<td align="center">Initiale du prénom suivie des deux premières lettres du nom de l'agent ayant saisi la requête<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Identifiant de l'agent chargé du suivi de la requête <br/>
+</td>
+<td align="center">Initiale du prénom suivie des deux premières lettres du nom du dernier agent ayant modifiée une donnée relative à la requête<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations concernant la requête enregistrée<br/>et identifiée par son numéro de répertoire général (RG)<br/>
+</td>
+<td align="center">Détail des informations<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives à l'objet de la demande (art. 58-2° CPC)<br/>
+</td>
+<td align="center">Montant principal<br/>Devise principal<br/>Montant accessoire<br/>Devise accessoire<br/>Indicateur taux intérêt légal<br/>Montant intérêt légal sollicité<br/>Devise intérêt légal<br/>Indicateur taux contractuel<br/>Montant et % taux contractuel<br/>Période intérêt<br/>Devise taux<br/>Champ libre " autre "<br/>Montant " autre "<br/>Devise " autre "<br/>Numéros de contrat<br/>Montant article 700<br/>Devise article 700<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Identifiant du juge ayant à connaître de l'affaire (art. 729 CPC)<br/>
+</td>
+<td align="center">Initiale du prénom suivie des deux premières lettres du juge<br/>Date de la distribution au juge<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives aux pièces justificatives pour chaque pièce demandée en original ou complémentaire<br/>
+</td>
+<td align="center">Type de pièce<br/>Date de la demande de pièces originale<br/>Date de la demande de pièces complémentaires<br/>Date d'expiration de la demande<br/>Date d'arrivée de la pièce complémentaire<br/>Date de restitution des pièces<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives à la décision<br/>
+</td>
+<td align="center">Type de décision<br/>Détail de la décision<br/>Date de la décision<br/>Motivation de la décision (2000 c)<br/>Date de la signature (validation) de l'ordonnance<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives à la décision pour chaque débiteur<br/>
+</td>
+<td align="center">Type de débiteur<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives à l'exécution<br/>
+</td>
+<td align="center">Date de la demande d'exécutoire<br/>Date de délivrance de l'exécutoire<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives à l'huissier signifiant<br/>
+</td>
+<td align="center">Identification de l'huissier signifiant<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives à la signification pour chaque débiteur<br/>
+</td>
+<td align="center">Date de signification<br/>Mode de signification<br/>
+</td>
+</tr>
+<tr>
+<td align="center">Informations relatives à l'opposition pour chaque débiteur<br/>
+</td>
+<td align="center">Mode d'opposition<br/>Date d'opposition<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+<p>
+<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

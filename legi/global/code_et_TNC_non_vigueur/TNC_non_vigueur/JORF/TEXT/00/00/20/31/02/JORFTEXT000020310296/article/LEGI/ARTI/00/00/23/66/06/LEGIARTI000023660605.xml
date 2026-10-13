@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023660605</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/66/06/LEGIARTI000023660605.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-03-01</DATE_DEBUT>
+<DATE_FIN>2015-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020310296" date_publi="2009-02-26" date_signature="2009-02-19" ministere="Ministère de la santé et des sports" nature="ARRETE" nor="SASH0904095A" num="" num_parution_jo="0048">
+<TITRE_TXT c_titre_court="Arrêté du 19 février 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020310296">Arrêté du 19 février 2009 relatif à la classification et à la prise en charge des prestations d'hospitalisation pour les activités de médecine, chirurgie, obstétrique et odontologie et pris en application de l'article L. 162-22-6 du code de la sécurité sociale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 février 2009" debut="2009-02-27" fin="2015-03-01" id_txt="LEGITEXT000020310902">Arrêté du 19 février 2009 relatif à la classification et à la prise en charge des prestations d'hospitalisation pour les activités de médecine, chirurgie, obstétrique et odontologie et pris en application de l'article L. 162-22-6 du code de la sécurité sociale</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-02-27" etat="MODIFIE" fin="2010-03-01" id="LEGIARTI000020310931" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2010-03-01" etat="TRANSFERE" fin="2011-03-01" id="LEGIARTI000021864792" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-03-01" etat="ABROGE" fin="2015-03-01" id="LEGIARTI000023660605" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020310319" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La catégorie de prestations mentionnée au 6° de l'article R. 162-32 du code de la sécurité sociale donnant lieu à une prise en charge par les régimes obligatoires de sécurité sociale est couverte par un forfait dénommé " administration de produits et prestations en environnement hospitalier (APE) ".</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020310296" datesignatexte="2009-02-19" id="LEGIARTI000023660599" naturetexte="ARRETE" nortexte="SASH0904095A" num="7" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 19 février 2009 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000023646287" datesignatexte="2011-02-28" id="LEGIARTI000023650170" naturetexte="ARRETE" nortexte="ETSH1105214A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 février 2011 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000030280539" datesignatexte="2015-02-19" id="LEGIARTI000030281232" naturetexte="ARRETE" nortexte="AFSH1504915A" num="24" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 19 février 2015 - art. 24</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006748357" naturetexte="CODE" nortexte="" num="R162-32" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. R162-32</LIEN>
+</LIENS>
+</ARTICLE>

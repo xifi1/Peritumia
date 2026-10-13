@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038225603</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/22/56/LEGIARTI000038225603.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>79</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1949-02-23</DATE_DEBUT>
+<DATE_FIN>1955-05-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000698857" date_publi="1945-10-06" date_signature="1945-10-04" ministere="" nature="ORDONNANCE" nor="" num="45-2250" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n° 45-2250 du 4 octobre 1945" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000698857">Ordonnance n° 45-2250 du 4 octobre 1945 portant organisation de la sécurité sociale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 45-2250 du 4 octobre 1945" debut="1945-10-07" fin="2999-01-01" id_txt="LEGITEXT000038152117">Ordonnance n° 45-2250 du 4 octobre 1945 portant organisation de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1945-10-07" fin="2999-01-01" id="LEGISCTA000038193999">Titre VII : Dispositions transitoires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1945-10-07" fin="2999-01-01" id="LEGISCTA000038194170">Chapitre II : Opérations des directions régionales</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1945-10-07" etat="MODIFIE" fin="1949-02-23" id="LEGIARTI000038194188" num="79" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1949-02-23" etat="ABROGE" fin="1955-05-23" id="LEGIARTI000038225603" num="79" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Jusqu’à une date fixée par décret, les directions régionales procèdent au recouvrement des cotisations d’assurance sociale et des contributions spéciales visées à l’ordonnance du 30 décembre 1944 sur le financement de l’allocation aux vieux travailleurs salariés.</p>
+<p>Elles pourront être également chargées par décret du recouvrement de tout ou partie des cotisations prévues à l'article 35.</p>
+<p>Les dispositions des titres IV et V sont applicables à leurs opérations.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000310032" datesignatexte="1949-02-21" id="JORFTEXT000000310032" naturetexte="LOI" nortexte="" num="" numtexte="49-229" sens="source" typelien="MODIFICATION">Loi n°49-229 du 21 février 1949, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000329601" datesignatexte="1955-05-20" id="JORFTEXT000000329601" naturetexte="DECRET" nortexte="" num="" numtexte="55-676" sens="source" typelien="ABROGATION">Décret n°55-676 du 20 mai 1955, v. init. (art. 6)</LIEN>
+</LIENS>
+</ARTICLE>

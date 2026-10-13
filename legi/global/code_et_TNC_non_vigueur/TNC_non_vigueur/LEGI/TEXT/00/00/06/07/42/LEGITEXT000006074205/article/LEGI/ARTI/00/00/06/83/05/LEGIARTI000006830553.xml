@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006830553</ID>
+<ANCIEN_ID>UCIIMXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/83/05/LEGIARTI000006830553.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1978-05-28</DATE_DEBUT>
+<DATE_FIN>1996-04-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074205" date_publi="2999-01-01" date_signature="1978-05-03" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 1978" debut="1991-09-22" fin="1996-04-03" id_txt="LEGITEXT000006074205">Arrêté du 3 mai 1978 relatif aux dispositifs de sécurité des chauffe-eau instantanés à gaz d'une puissance inférieure ou égale à 8,72 kW et non raccordés à un conduit d'évacuation des produits de combustion</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-05-28" fin="1996-04-03" id="LEGISCTA000006108430">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-05-28" fin="1996-04-03" id="LEGISCTA000006128924">ANNEXE TECHNIQUE N° 2</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-05-28" fin="1996-04-03" id="LEGISCTA000006143717">Schéma méthodologique pour les essais de dispositif de sécurité contre le risque d'encrassement d'un chauffe-eau à gaz de puissance inférieure ou égale à 8,72 kW.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-05-28" etat="ABROGE" fin="1996-04-03" id="LEGIARTI000006830553" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le dispositif doit être conçu et réalisé de façon, soit à ne pas pouvoir s'encrasser, soit à provoquer la mise en sécurité totale de l'appareil en cas d'encrassement du dispositif.<br/>
+ 1. Moyens d'essais<br/>
+<br/>   a) Concernant l'environnement du chauffe-eau : local ventilé, local étanche, prélèvement, brassage, équipements divers et installations du chauffe-eau : se reporter au chapitre 4, paragraphes 4.1 à 4.5, de l'annexe technique n° 1.<br/>
+<br/>   b) Concernant la simulation de l'encrassement : on obturera le conduit d'évacuation des produits de la combustion du chauffe-eau par un dispositif s'opposant à l'écoulement de ces produits, réglable de manière à faire varier la partie libre de ce conduit ; une sonde de prélèvement sera prévue au voisinage amont du dispositif.<br/>
+ 2. Essais de fonctionnement de l'appareil<br/>
+<br/>   a) En local ventilé :<br/>
+<br/>   L'appareil étant en fonctionnement, suivant un régime déterminé de débit Q et de pression P d'un gaz donné, on agira progressivement sur le dispositif D s'opposant à l'évacuation des fumées ; lorsque le dispositif de sécurité interrompra le fonctionnement de l'appareil, on repérera l'état S du dispositif D et on notera la teneur en monoxyde de carbone (CO) des fumées.<br/>
+<br/>   b) En chambre étanche :<br/>
+<br/>   On installera l'appareil toujours muni du dispositif D de simulation d'encrassement dans l'état S, dans le local étanche. Après une variation faible, soit sur le débit Q, soit sur la pression P, soit sur l'état S, permettant à l'appareil d'être remis en route, on le mettra en service dans ces conditions. Lorsque l'appareil sera mis en arrêt de sécurité, on mesurera dans les conditions de l'annexe technique n° 1, la teneur en CO de la chambre étanche.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1978-05-03 annexe</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-03-04 art. 9 JORF 3 avril 1996</LIEN>
+<LIEN cidtexte="JORFTEXT000000670587" datesignatexte="1962-05-23" id="JORFTEXT000000670587" naturetexte="DECRET" nortexte="" num="" numtexte="62-608" sens="source" typelien="TXT_SOURCE">Décret 62-608 1962-05-23</LIEN>
+</LIENS>
+</ARTICLE>

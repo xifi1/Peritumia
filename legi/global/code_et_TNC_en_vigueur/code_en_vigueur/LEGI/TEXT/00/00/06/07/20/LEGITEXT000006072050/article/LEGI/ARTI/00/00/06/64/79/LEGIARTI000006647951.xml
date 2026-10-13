@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006647951</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X310L02AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/79/LEGIARTI000006647951.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L310-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1986-12-21</DATE_DEBUT>
+<DATE_FIN>2005-01-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006123879">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000006139809">Titre Ier : Placement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000006154101">Chapitre préliminaire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-12-21" etat="MODIFIE" fin="2005-01-19" id="LEGIARTI000006647951" num="L310-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-01-19" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006647952" num="L310-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le placement est gratuit, sous réserve des exceptions prévues par le présent code.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000333549" datesignatexte="1986-12-20" id="JORFTEXT000000333549" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="86-1286" sens="source" typelien="CREATION">Ordonnance 86-1286 1986-12-20 art. 1 JORF 21 décembre 1986</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647988" naturetexte="CODE" nortexte="" num="L312-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L312-2 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648497" naturetexte="CODE" nortexte="" num="L361-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L361-1 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006903780" naturetexte="CODE" nortexte="" num="L5321-2" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L5321-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006903781" naturetexte="CODE" nortexte="" num="L5321-3" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L5321-3 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018515752" naturetexte="CODE" nortexte="" num="R312-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R312-1 (VT)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1046 1973-11-15</LIEN>
+</LIENS>
+</ARTICLE>

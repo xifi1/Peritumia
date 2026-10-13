@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039623788</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/62/37/LEGIARTI000039623788.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>826</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2020-01-01" id="LEGISCTA000006117248">Titre Ier : Dispositions particulières au tribunal de grande instance.</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039623532">Titre Ier : Dispositions particulières au tribunal judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2020-01-01" id="LEGISCTA000006135913">Sous-titre III : Dispositions diverses.</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039623607">Sous-titre III : La procédure orale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2020-01-01" id="LEGISCTA000006149699">Chapitre Ier : Constitution d'avocat et conclusions.</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039623605">Chapitre Ier : La procédure ordinaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039499914">Section 1 : La tentative préalable de conciliation </TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039499633">Sous-section 3 : La demande aux fins de jugement en cas d'échec de la conciliation </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-08-17" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006411319" num="826" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006411320" num="826" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039623788" num="826" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 55 du décret n° 2019-1333 du 11 décembre 2019, les présentes dispositions entrent en vigueur le 1er janvier 2020 et sont applicables aux instances en cours à cette date.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas d'échec total ou partiel de la tentative préalable de conciliation, le demandeur peut saisir la juridiction aux fins de jugement de tout ou partie de ses prétentions initiales. <br/>
+<br/>La saisine de la juridiction est faite selon les modalités prévues par l'article 818.<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000039480084" datesignatexte="2019-12-11" id="LEGIARTI000039482395" naturetexte="DECRET" nortexte="JUSC1927307D" num="4" numtexte="2019-1333" sens="cible" typelien="MODIFIE">Décret n°2019-1333 du 11 décembre 2019 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411304" naturetexte="CODE" nortexte="" num="818" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 818 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039623805" naturetexte="CODE" nortexte="" num="823" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 823 (V)</LIEN>
+</LIENS>
+</ARTICLE>

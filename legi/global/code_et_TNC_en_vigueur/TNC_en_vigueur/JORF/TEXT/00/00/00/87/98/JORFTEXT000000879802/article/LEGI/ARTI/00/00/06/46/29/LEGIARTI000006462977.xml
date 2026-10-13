@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006462977</ID>
+<ANCIEN_ID>ACEAAXXXXXX008AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/29/LEGIARTI000006462977.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1962-08-07</DATE_DEBUT>
+<DATE_FIN>1986-12-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000879802" date_publi="1948-09-02" date_signature="1948-09-01" ministere="" nature="LOI" nor="" num="48-1360" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 48-1360 du 1er septembre 1948" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000879802">Loi n° 48-1360 du 1er septembre 1948 portant modification et codification de la législation relative aux rapports des bailleurs et locataires ou occupants de locaux d'habitation ou à usage professionnel et instituant des allocations de logement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 48-1360 du 1 septembre 1948" debut="1948-09-02" fin="2999-01-01" id_txt="LEGITEXT000006068038">Loi n° 48-1360 du 1 septembre 1948 portant modification et codification de la législation relative aux rapports des bailleurs et locataires ou occupants de locaux d'habitation ou à usage professionnel et instituant des allocations de logement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1948-09-02" fin="2999-01-01" id="LEGISCTA000006092379">Titre I : Des rapports des bailleurs et locataires ou occupants de locaux d'habitation ou à usage professionnel</TITRE_TM>
+<TM>
+<TITRE_TM debut="1948-09-02" fin="2999-01-01" id="LEGISCTA000006118576">Chapitre I : Du maintien dans les lieux.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1962-08-07" etat="ABROGE" fin="1986-12-24" id="LEGIARTI000006462977" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1991-07-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006462978" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le maintien dans les lieux est accordé aux personnes morales occupant des locaux à usage professionnel ainsi qu'aux personnes morales exerçant une activité désintéressée, notamment aux associations déclarées et aux syndicats professionnels si ces personnes remplissent les conditions prévues à l'article 4. Toutefois, le droit au maintien dans les lieux, reconnu aux personnes morales exerçant une activité désintéressée ne sera en aucun cas opposable au propriétaire de nationalité française qui veut habiter par lui-même son immeuble ou le faire habiter par son conjoint, ses ascendants ou descendants, ou par ceux de son conjoint.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000879802" datesignatexte="1948-09-01" id="JORFTEXT000000879802" naturetexte="LOI" nortexte="" num="" numtexte="48-1360" sens="source" typelien="CREATION">Loi 48-1360 1948-09-01 JORF 2 septembre 1948 rectificatif JORF 10 septembre, 27 octobre 1948</LIEN>
+<LIEN cidtexte="JORFTEXT000000879802" datesignatexte="1948-09-01" id="JORFTEXT000000879802" naturetexte="LOI" nortexte="" num="" numtexte="48-1360" sens="source" typelien="CITATION">Loi 48-1360 1948-09-01 art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000879802" datesignatexte="1948-09-01" id="LEGIARTI000006463369" naturetexte="LOI" nortexte="" num="37" numtexte="48-1360" sens="cible" typelien="CITATION">Loi n°48-1360 du 1 septembre 1948 - art. 37 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000692704" datesignatexte="1957-07-04" id="LEGIARTI000006826201" naturetexte="LOI" nortexte="" num="2" numtexte="57-746" sens="cible" typelien="CITATION">Loi n°57-746 du 4 juillet 1957 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000684498" datesignatexte="1962-08-04" id="JORFTEXT000000684498" naturetexte="LOI" nortexte="" num="" numtexte="62-902" sens="source" typelien="MODIFICATION">Loi 62-902 1962-08-04 JORF 7 août 1962 rectificatif JORF 15 août 1962</LIEN>
+<LIEN cidtexte="JORFTEXT000000874247" datesignatexte="1986-12-23" id="LEGIARTI000006274732" naturetexte="LOI" nortexte="" num="26" numtexte="86-1290" sens="source" typelien="ABROGATION">Loi n°86-1290 du 23 décembre 1986 - art. 26 () JORF 24 décembre 1986</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825910" naturetexte="CODE" nortexte="" num="L641-12" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. L641-12 (V)</LIEN>
+</LIENS>
+</ARTICLE>

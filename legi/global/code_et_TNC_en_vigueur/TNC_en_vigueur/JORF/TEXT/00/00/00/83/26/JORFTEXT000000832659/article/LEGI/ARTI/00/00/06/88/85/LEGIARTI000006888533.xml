@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006888533</ID>
+<ANCIEN_ID>UTIGIXXXXXX012AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/85/LEGIARTI000006888533.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1979-12-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000832659" date_publi="1978-06-20" date_signature="1978-05-26" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 26 mai 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000832659">Arrêté du 26 mai 1978 CONDITIONS TECHNIQUES AUXQUELLES DOIVENT SATISFAIRE LES DISTRIBUTIONS D'ENERGIE ELECTRIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 mai 1978" debut="1979-12-20" fin="2999-01-01" id_txt="LEGITEXT000006075052">Arrêté du 26 mai 1978 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-05-26" fin="2999-01-01" id="LEGISCTA000006112274">TITRE Ier : DISPOSITIONS GÉNÉRALES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-12-20" fin="2999-01-01" id="LEGISCTA000006131790">CHAPITRE III : PROTECTION CONTRE LES RISQUES DE CONTACT AVEC DES CONDUCTEURS ACTIFS OU DES PIÈCES CONDUCTRICES HABITUELLEMENT SOUS TENSION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-12-20" fin="2999-01-01" id="LEGISCTA000006145111">   Mise hors de portée par éloignement.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1979-12-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006888533" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La distance minimale D à respecter entre les conducteurs ou pièces sous tension d'un ouvrage de tension nominale U et le sol ou une installation quelconque est égale à la somme :</p>
+<br/>
+<p>D'une distance b dite " distance de base " ;</p>
+<br/>
+<p>Et, si les conducteurs sont nus, d'une distance t dite " distance de tension ".</p>
+<br/>
+<p>Les valeurs à prendre en compte pour b et t sont spécifiées, pour la plupart des voisinages, dans le présent arrêté.</p>
+<br/>
+<p>La distance de base b est déterminée par des considérations d'encombrement à partir de l'affectation du sol et de la nature des installations qu'il comporte. Elle est fonction aussi du risque à prendre en compte, qui découle du niveau de tension et de l'isolement éventuel des conducteurs.</p>
+<br/>
+<p>La distance de tension t est fonction de la tension nominale U des ouvrages et de la probabilité que, dans un laps de temps donné, une personne ou un objet soit situé à la distance de base b du sol ou de l'installation considérée. Il convient d'adopter pour la distance t l'une des trois évaluations t1, t2 ou t3 selon que la probabilité de voisinage est faible, moyenne ou forte :</p>
+<br/>
+<p>t1 = 0,0025 U</p>
+<br/>
+<p>t2 = 0,005 U</p>
+<br/>
+<p>t3 = 0,0075 U</p>
+<p>t1, t2, t3 sont exprimés en mètres ; U est exprimé en kilovolts.</p>
+<br/>
+<p>Les distances de tension ainsi calculées sont applicables aux lignes électriques aériennes de tension nominale ne dépassant pas 750 kV, sous réserve toutefois que, pour les lignes de tension nominale supérieure à 700 kV, le facteur de surtension de manoeuvre ne dépasse pas 2,4.</p>
+<br/>
+<p>La distance de tension est arrondie au décimètre le plus proche et n'est prise en compte que si cette valeur arrondie dépasse 0,1 mètre.</p>
+<br/>
+<p>Lorsque la distance minimale D ainsi déterminée pour un conducteur aérien isolé est faible, il faut considérer les risques éventuels d'usure ou de détérioration de l'isolement par frottement ou contact et s'en prémunir, s'il y a lieu, par exemple par une distance supérieure suffisante ou par un revêtement mécanique approprié.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Arrêté 1978-05-26 art. 30</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1978-05-26 art. 98, art. 99, art. 99 bis, art. 100</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Arrêté 1978-05-26, commentaire</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 1906-06-15 art. 19</LIEN>
+</LIENS>
+</ARTICLE>

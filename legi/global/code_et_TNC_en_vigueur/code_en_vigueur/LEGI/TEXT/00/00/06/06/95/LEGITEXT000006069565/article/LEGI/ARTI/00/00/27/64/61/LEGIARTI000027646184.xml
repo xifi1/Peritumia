@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027646184</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/64/61/LEGIARTI000027646184.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L333-1-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-01-01</DATE_DEBUT>
+<DATE_FIN>2016-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2017-07-01" id="LEGISCTA000006084133">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2017-07-01" id="LEGISCTA000006114373">Livre III : Endettement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2017-07-01" id="LEGISCTA000006133629">Titre III : Traitement des situations de surendettement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-27" fin="2016-07-01" id="LEGISCTA000006146589">Chapitre III : Dispositions communes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-19" etat="MODIFIE" fin="2014-01-01" id="LEGIARTI000006292587" num="L333-1-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-01-01" etat="ABROGE" fin="2016-07-01" id="LEGIARTI000027646184" num="L333-1-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les procédures ouvertes en application du présent titre, les créances des bailleurs sont réglées prioritairement aux créances des établissements de crédit et des sociétés de financement et aux crédits visés aux articles L. 311-1 et suivants.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000529228" datesignatexte="1993-07-26" id="JORFTEXT000000529228" naturetexte="LOI" nortexte="ECOX9300016L" num="" numtexte="93-949" sens="source" typelien="CODIFICATION">Loi n° 93-949 du 26 juillet 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000027617519" datesignatexte="2013-06-27" id="LEGIARTI000027619870" naturetexte="ORDONNANCE" nortexte="EFIT1309910R" num="6" numtexte="2013-544" sens="cible" typelien="MODIFIE">Ordonnance n°2013-544
+ du 27 juin 2013 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="2016-03-14" id="LEGIARTI000032216175" naturetexte="ORDONNANCE" nortexte="EINC1602822R" num="34" numtexte="2016-301" sens="cible" typelien="ABROGE">Ordonnance n°2016-301 du 14 mars 2016 - art. 34 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000006292377" naturetexte="CODE" nortexte="" num="L311-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L311-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032236612" naturetexte="CODE" nortexte="" num="L331-6" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L331-6 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032224593" naturetexte="CODE" nortexte="" num="L711-6" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. L711-6 (V)</LIEN>
+</LIENS>
+</ARTICLE>

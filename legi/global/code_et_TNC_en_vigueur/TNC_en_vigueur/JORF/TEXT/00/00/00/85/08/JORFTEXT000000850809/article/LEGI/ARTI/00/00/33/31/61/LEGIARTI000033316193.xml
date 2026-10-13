@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033316193</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/31/61/LEGIARTI000033316193.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2010-12-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000850809" date_publi="1938-06-29" date_signature="1938-06-17" ministere="" nature="DECRET_LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret-loi du 17 juin 1938" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000850809">Décret-loi du 17 juin 1938 relatif à la réorganisation et à l'unification du régime d'assurance ‎des marins</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 17 juin 1938" debut="1938-06-29" fin="2999-01-01" id_txt="LEGITEXT000006073400">Décret du 17 juin 1938  RELATIF A LA REORGANISATION ET A L'UNIFICATION DU REGIME D'ASSURANCE DES MARINS</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1938-06-29" fin="2999-01-01" id="LEGISCTA000006106884">TITRE IER : DISPOSITIONS GENERALES</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-11" etat="MODIFIE" fin="1999-07-01" id="LEGIARTI000006766439" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-07-01" etat="MODIFIE" fin="2010-12-01" id="LEGIARTI000006766440" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-12-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033316193" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour le calcul des pensions, rentes et allocations servies par la caisse générale de prévoyance, le salaire annuel s'entend du salaire défini conformément à l'article L. 5553-5 du code des transports, et correspondant à la dernière activité professionnelle antérieure soit à l'accident, soit au débarquement pour maladie, soit au début de l'incapacité de travail, soit au décès et ayant servi de base aux cotisations et contributions dues à l'établissement national des invalides de la marine. </p>
+<p>En cas de rechute d'une affection de longue durée, le salaire forfaitaire servant de base de calcul des pensions et prestations servies par la caisse générale de prévoyance est le salaire correspondant à la catégorie dans laquelle le marin était classé lorsqu'a été constatée pour la première fois l'affection de longue durée, sauf si la fonction exercée lors de la rechute correspond à une catégorie plus favorable. </p>
+<p>Ce salaire ne peut, en aucun cas, être inférieur au salaire annuel minimum applicable en vertu de l'article L. 434-16 du code de la sécurité sociale. </p>
+<p>Le salaire journalier s'entend du quotient obtenu en divisant le salaire annuel par 360.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993560" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="3" numtexte="2010-1307" sens="source" typelien="MODIFICATION">Ordonnance n° 2010-1307 du 28 octobre 2010 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000031251396" datesignatexte="2015-09-29" id="LEGIARTI000031253966" naturetexte="DECRET" nortexte="DEVT1514209D" num="4" numtexte="2015-1202" sens="cible" typelien="CITATION">DÉCRET n°2015-1202 du 29 septembre 2015 - art. 4 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006743072" naturetexte="CODE" nortexte="" num="L434-16" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L434-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023074691" naturetexte="CODE" nortexte="" num="L5553-5" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L5553-5 (V)</LIEN>
+</LIENS>
+</ARTICLE>

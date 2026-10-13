@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038568480</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/56/84/LEGIARTI000038568480.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D32-13</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-06-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006120178">Livre Ier : De l'exercice de l'action publique et de l'instruction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006137354">Titre III : Des juridictions d'instruction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006150953">Chapitre Ier : Du juge d'instruction : juridiction d'instruction du premier degré</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-11-18" fin="2010-04-04" id="LEGISCTA000006166131">Section 7 : Du contrôle judiciaire et de la détention provisoire</TITRE_TM>
+<TITRE_TM debut="2010-04-04" fin="2999-01-01" id="LEGISCTA000022072332">Section 7 : Du contrôle judiciaire, de l'assignation à résidence avec surveillance électronique et de la détention provisoire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-04-04" fin="2999-01-01" id="LEGISCTA000022072328">Sous-section 2 : De l'assignation à résidence avec surveillance électronique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-04-04" fin="2999-01-01" id="LEGISCTA000022072402">Paragraphe 3 : Placement sous assignation à résidence &#13;
+avec surveillance électronique &#13;
+&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-04-04" etat="MODIFIE" fin="2019-06-01" id="LEGIARTI000022072373" num="D32-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038568480" num="D32-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Si l'assignation à résidence avec surveillance électronique est ordonnée à l'occasion d'une mise en liberté, les informations prévues par les articles D. 32-11 et D. 32-12 figurent dans l'ordonnance. </p>
+<p>Le juge d'instruction ou le juge des libertés et de la détention peut décider que son ordonnance est prise sous condition suspensive d'installation du dispositif prévu à l'article 723-8 et que la mise en liberté de la personne est subordonnée à la pose du bracelet comportant un émetteur prévu à l'article R. 57-11. Dans ce cas, l'ordonnance indique que cette pose ne peut être effectuée sans le consentement de la personne, mais que si celle-ci la refuse, l'ordonnance sera caduque.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038505025" datesignatexte="2019-05-24" id="LEGIARTI000038547527" naturetexte="DECRET" nortexte="JUSD1914030D" num="2" numtexte="2019-508" sens="cible" typelien="MODIFIE">Décret n°2019-508 du 24 mai 2019 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578035" naturetexte="CODE" nortexte="" num="723-8" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 723-8</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000022071337" naturetexte="CODE" nortexte="" num="D32-11" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D32-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000022071339" naturetexte="CODE" nortexte="" num="D32-12" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D32-12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517741" naturetexte="CODE" nortexte="" num="R57-11" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R57-11</LIEN>
+</LIENS>
+</ARTICLE>

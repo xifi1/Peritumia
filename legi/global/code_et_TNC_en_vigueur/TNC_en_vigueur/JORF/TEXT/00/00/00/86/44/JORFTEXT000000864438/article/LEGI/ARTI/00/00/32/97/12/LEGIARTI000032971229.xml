@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032971229</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/97/12/LEGIARTI000032971229.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-08-05</DATE_DEBUT>
+<DATE_FIN>2020-11-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000864438" date_publi="1982-06-22" date_signature="1982-06-14" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 14 juin 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000864438">Arrêté du 14 juin 1982 RELATIF A L'EXTENSION D'UN SYSTEME AUTOMATISE DE GESTION DU FICHIER DES COMPTES BANCAIRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 juin 1982" debut="1982-06-22" fin="2999-01-01" id_txt="LEGITEXT000006069767">Arrêté du 14 juin 1982 relatif à l'extension d'un système automatisé de gestion du fichier des comptes bancaires.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-06-22" etat="MODIFIE" fin="1992-09-02" id="LEGIARTI000006327134" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-09-02" etat="MODIFIE" fin="2008-01-13" id="LEGIARTI000006327135" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-01-13" etat="MODIFIE" fin="2016-08-05" id="LEGIARTI000017987232" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-08-05" etat="MODIFIE" fin="2020-11-12" id="LEGIARTI000032971229" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-11-12" etat="MODIFIE" fin="2025-01-06" id="LEGIARTI000042513799" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050931842" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le droit d'accès aux informations figurant dans l'application FICOBA2 concernant le titulaire des comptes spécifiés s'exerce auprès de la Commission nationale de l'informatique et des libertés dans les conditions de l'article 42 de la loi du 6 janvier 1978 modifiée, sauf en ce qui concerne les données d'identification pour lequel le droit d'accès s'exerce auprès du centre des finances publiques du domicile du requérant.</p>
+<p>Le droit d'accès s'exerce par les ayants droit en vue du règlement de la succession, dans les conditions posées à l'article 39 de la loi du 6 janvier 1978 modifiée, auprès du Centre national de traitement FBFV, BP 31, 77421 Marne-la-Vallée Cedex 02).  </p>
+<p>Le droit de rectification, prévu par la loi du 6 janvier 1978 modifiée, s'exerce par le titulaire ou ses héritiers en application de l'article 40 de la loi précitée auprès du centre des finances publiques du domicile du requérant. </p>
+<p>Lorsque des rectifications sont à apporter, la demande doit ensuite en être faite par le titulaire ou ses héritiers directement auprès de l'établissement bancaire de domiciliation du ou des comptes concernés. </p>
+<p>En outre, le droit d'opposition prévu par l'article 38 de la loi du 6 janvier 1978 susvisée ne s'applique pas au traitement mis en oeuvre.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528139" naturetexte="LOI" nortexte="" num="38" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978 - art. 38</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528144" naturetexte="LOI" nortexte="" num="40" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978 - art. 40</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528166" naturetexte="LOI" nortexte="" num="42" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978 - art. 42</LIEN>
+<LIEN cidtexte="JORFTEXT000032965386" datesignatexte="2016-07-25" id="LEGIARTI000032965858" naturetexte="ARRETE" nortexte="FCPE1621508A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 25 juillet 2016 - art. 3</LIEN>
+
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032926089</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/92/60/LEGIARTI000032926089.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-07-23</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032823768" date_publi="2016-07-02" date_signature="2016-06-22" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVR1617698A" num="" num_parution_jo="0153">
+<TITRE_TXT c_titre_court="Arrêté du 22 juin 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032823768">Arrêté du 22 juin 2016 relatif aux modalités des mesures réalisées en application du décret n° 2016-812 du 17 juin 2016 portant application de l'article 65 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 juin 2016" debut="2016-07-03" fin="2999-01-01" id_txt="LEGITEXT000032840986">Arrêté du 22 juin 2016 relatif aux modalités des mesures réalisées en application du décret n° 2016-812 du 17 juin 2016 portant application de l'article 65 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-03" fin="2999-01-01" id="LEGISCTA000032840995">Annexe I</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-03" etat="MODIFIE" fin="2016-07-23" id="LEGIARTI000032841004" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-07-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032926089" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032823789" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">MATÉRIELS, PROTOCOLES D'ESSAI ET MODES D'EXPLOITATION DES DONNÉES</p>
+<p align="center">Matériel de type A</p>
+<p align="left">Fabricant<br/>Société ACTIA AUTOMOTIVE.<br/>Type de matériel<br/>Station comprenant :</p>
+<p align="left">- un analyseur "cinq gaz" permettant la mesure des taux de monoxyde de carbone, hydrocarbures imbrûlés, oxydes d'azote, dioxyde de carbone et oxygène ;<br/>- un ordinateur permettant l'acquisition automatique des données au cours de chaque essai ;<br/>- une liaison informatique permettant une prise en main et une récupération des données à distance.</p>
+<p align="left">Modes de carburation compatibles<br/>Matériel compatible avec les véhicules à moteur à allumage commandé (essence) et les véhicules à moteur à allumage par compression (diesel).<br/>Protocole d'essai<br/>Procédure basée sur la méthode "ASM 5015/2525" pour les véhicules essence et diesel.<br/>Données acquises et enregistrées au cours de chaque essai<br/>Numéro d'immatriculation du véhicule.<br/>Date et heure de début et de fin de la procédure.<br/>Taux d'émission de monoxyde de carbone, d'hydrocarbures imbrûlés, d'oxydes d'azote, de dioxyde de carbone et d'oxygène au cours des différentes phases du protocole d'essai.<br/>Valeur du lambda, au cours des différentes phases du protocole d'essai.<br/>Exploitation des données<br/>Les données mesurées et collectées sont enregistrées sous forme de fichiers tableurs, récupérables à distance par l'organisme technique central.</p>
+<p align="center">Matériel de type B</p>
+<p align="left">Fabricants<br/>Sociétés BOSCH AUTOMOTIVE SERVICE SOLUTIONS et SPHERETECH EUROPE SAS.<br/>Type de matériel<br/>Station comprenant :</p>
+<p align="left">- un analyseur "cinq gaz" permettant la mesure des taux de monoxyde de carbone, hydrocarbures imbrûlés, oxydes d'azote, dioxyde de carbone et oxygène ;<br/>- un ordinateur permettant l'acquisition automatique des données au cours de chaque essai ;<br/>- une liaison informatique permettant une prise en main et une récupération des données à distance.</p>
+<p align="left">Modes de carburation compatibles<br/>Matériel compatible avec les véhicules à moteur à allumage commandé (essence) et les véhicules à moteur à allumage par compression (diesel).<br/>Protocole d'essai<br/>Succession de régimes de ralentis et de ralentis accélérés.<br/>Données acquises et enregistrées au cours de chaque essai<br/>Numéro d'immatriculation du véhicule.<br/>Date et heure de début et de fin de la procédure.<br/>Taux d'émission de monoxyde de carbone, d'hydrocarbures imbrûlés, d'oxydes d'azote, de dioxyde de carbone et d'oxygène au cours des différentes phases du protocole d'essai.<br/>Valeur du lambda, au cours des différentes phases du protocole d'essai.<br/>Exploitation des données<br/>Les données mesurées et collectées sont enregistrées sous forme de fichiers tableurs, récupérables à distance par l'organisme technique central.</p>
+<p align="center">Matériel de type C</p>
+<p align="left">Fabricant<br/>Société CAPELEC.<br/>Type de matériel<br/>Station comprenant :</p>
+<p align="left">- un opacimètre conforme aux exigences du projet de norme NF R10-025-2 : 2016 et équipé d'une sonde constituée d'oxyde de zirconium, permettant la mesure de l'opacité des fumées et du taux d'émission d'oxydes d'azote ;<br/>- un dispositif de diagnostic des systèmes embarqués de contrôle des émissions polluantes ;<br/>- un ordinateur permettant l'acquisition automatique des données au cours de chaque essai ;<br/>- une liaison informatique permettant une prise en main et une récupération des données à distance.</p>
+<p align="left">Modes de carburation compatibles<br/>Matériel compatible avec les véhicules à moteur à allumage commandé (essence) et les véhicules à moteur à allumage par compression (diesel).<br/>Protocole d'essai<br/>Succession de régimes de ralentis et de ralentis accélérés, puis mise en œuvre de la procédure conforme au projet de norme NF R10-025-3 : 2016. Les taux d'émission d'oxydes d'azote, pics d'opacité, taux de remplissage, régimes moteur et données fournies par le dispositif de diagnostic des systèmes embarqués de contrôle des émissions polluantes sont mesurés ou collectés tout au long de chaque essai.<br/>Données acquises et enregistrées au cours de chaque essai<br/>Numéro d'immatriculation du véhicule.<br/>Date et heure de l'essai.<br/>Taux d'émission d'oxydes d'azote, tout au long de l'essai.<br/>Vitesse de rotation du moteur, tout au long de l'essai.<br/>Taux de remplissage du moteur, obtenu tout au long de l'essai par calcul à l'aide de la cylindrée du véhicule et des données issues du dispositif de diagnostic des systèmes embarqués de contrôle des émissions polluantes.<br/>Pics d'opacité, tout au long de l'essai.<br/>Données issues du dispositif de diagnostic des systèmes embarqués de contrôle des émissions polluantes : codes défauts standards (DTC), test et statut de fonctionnement, statut du voyant indicateur de dysfonctionnement (MIL), position de la vanne de recirculation des gaz d'échappement (EGR) et consigne de cette vanne.<br/>Exploitation des données<br/>Les données mesurées et collectées sont enregistrées sous forme de fichiers tableurs, récupérables à distance par l'organisme technique central.</p>
+<p align="center">Matériel de type D</p>
+<p align="left">Fabricant<br/>Sociétés AVL DITEST GmbH et SPHERETECH EUROPE SAS.<br/>Type de matériel<br/>Station comprenant :</p>
+<p align="left">- un analyseur "cinq gaz" permettant la mesure des taux de monoxyde de carbone, hydrocarbures imbrûlés, oxydes d'azote, dioxyde de carbone et oxygène ;<br/>- un ordinateur permettant l'acquisition automatique des données au cours de chaque essai ;<br/>- une liaison informatique permettant une prise en main et une récupération des données à distance.</p>
+<p align="left">Modes de carburation compatibles<br/>Matériel compatible avec les véhicules à moteur à allumage commandé (essence) et les véhicules à moteur à allumage par compression (diesel).<br/>Protocole d'essai<br/>Succession de régimes de ralentis et de ralentis accélérés.<br/>Données acquises et enregistrées au cours de chaque essai<br/>Numéro d'immatriculation du véhicule.<br/>Date et heure de début et de fin de la procédure.<br/>Taux d'émission de monoxyde de carbone, d'hydrocarbures imbrûlés, d'oxydes d'azote, de dioxyde de carbone et d'oxygène au cours des différentes phases du protocole d'essai.<br/>Valeur du lambda, au cours des différentes phases du protocole d'essai.<br/>Exploitation des données<br/>Les données mesurées et collectées sont enregistrées sous forme de fichiers tableurs, récupérables à distance par l'organisme technique central.</p>
+<p align="center">Matériel de type E</p>
+<p align="left">Fabricant<br/>Société NOUVELLE FOG AUTOMOTIVE SAS.<br/>Type de matériel<br/>Station comprenant :</p>
+<p align="left">- un analyseur "cinq gaz" permettant la mesure des taux de monoxyde de carbone, hydrocarbures imbrûlés, oxydes d'azote, dioxyde de carbone et oxygène ;<br/>- un ordinateur permettant l'acquisition automatique des données au cours de chaque essai ;<br/>- une liaison informatique permettant une prise en main et une récupération des données à distance.</p>
+<p align="left">Modes de carburation compatibles<br/>Matériel compatible avec les véhicules à moteur à allumage commandé (essence).<br/>Protocole d'essai<br/>Succession de régimes de ralentis et de ralentis accélérés.<br/>Données acquises et enregistrées au cours de chaque essai<br/>Numéro d'immatriculation du véhicule.<br/>Date et heure de début et de fin de la procédure.<br/>Taux d'émission de monoxyde de carbone, d'hydrocarbures imbrûlés, d'oxydes d'azote, de dioxyde de carbone et d'oxygène au cours des différentes phases du protocole d'essai.<br/>Valeur du lambda, au cours des différentes phases du protocole d'essai.<br/>Exploitation des données<br/>Les données mesurées et collectées sont enregistrées sous forme de fichiers tableurs, récupérables à distance par l'organisme technique central.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032922191" datesignatexte="2016-07-08" id="LEGIARTI000032924859" naturetexte="ARRETE" nortexte="DEVR1619824A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 juillet 2016 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

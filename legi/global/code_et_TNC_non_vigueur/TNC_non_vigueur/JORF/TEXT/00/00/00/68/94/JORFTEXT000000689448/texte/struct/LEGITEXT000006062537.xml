@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006062537</ID>
+<ANCIEN_ID>PPHQJ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/25/LEGITEXT000006062537.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000689448</CID>
+<NUM>76-901</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1976-10-01</DATE_PUBLI>
+<DATE_TEXTE>1976-09-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1984-06-19</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000689448" num="76-901"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1976-10-01" fin="1984-06-19" id="LEGITEXT000006062537" num="76-901"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006096232" debut="1976-10-01" etat="ABROGE" fin="1984-06-19" id="LEGISCTA000006096232" niv="1" url="/LEGI/SCTA/00/00/06/09/62/LEGISCTA000006096232.xml">Chapitre 1er : Rôle des commissions de l'informatique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006096233" debut="1976-10-01" etat="ABROGE" fin="1984-06-19" id="LEGISCTA000006096233" niv="1" url="/LEGI/SCTA/00/00/06/09/62/LEGISCTA000006096233.xml">Chapitre II : Composition du comité interministériel chargé de donner un avis sur les projets informatiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006096234" debut="1976-10-01" etat="ABROGE" fin="1984-06-19" id="LEGISCTA000006096234" niv="1" url="/LEGI/SCTA/00/00/06/09/62/LEGISCTA000006096234.xml">Chapitre III : Examen par le comité interministériel des projets informatiques ayant fait l'objet d'un avis d'une commission de l'informatique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006096235" debut="1976-10-01" etat="ABROGE" fin="1984-06-19" id="LEGISCTA000006096235" niv="1" url="/LEGI/SCTA/00/00/06/09/62/LEGISCTA000006096235.xml">Chapitre IV : Examen par le comité interministériel des projets informatiques des entreprises nationales et des établissements publics dotés du caractère industriel et commercial</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

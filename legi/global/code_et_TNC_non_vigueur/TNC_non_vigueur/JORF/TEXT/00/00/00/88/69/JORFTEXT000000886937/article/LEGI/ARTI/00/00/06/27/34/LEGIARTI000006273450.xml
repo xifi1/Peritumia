@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006273450</ID>
+<ANCIEN_ID>UPEBPXXXXXX005AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/34/LEGIARTI000006273450.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-03-01</DATE_DEBUT>
+<DATE_FIN>2004-12-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886937" date_publi="1980-07-26" date_signature="1980-07-25" ministere="" nature="LOI" nor="" num="80-572" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°80-572 du 25 juillet 1980" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886937">Loi n°80-572 du 25 juillet 1980 SUR LA PROTECTION ET LE CONTROLE DES MATIERES NUCLEAIRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°80-572 du 25 juillet 1980" debut="1980-07-26" fin="2007-04-24" id_txt="LEGITEXT000006068700">Loi n°80-572 du 25 juillet 1980 sur la protection et le contrôle des matières nucléaires</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-07-26" etat="MODIFIE" fin="1994-03-01" id="LEGIARTI000006273449" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-03-01" etat="ABROGE" fin="2004-12-21" id="LEGIARTI000006273450" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001117191" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les agents exerçant ce contrôle sont titulaires d'une habilitation conférée par les autorités de l'Etat, assermentés et astreints au secret professionnel dans les conditions et sous les sanctions prévues à l'article 226-13 du code pénal.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="JORFTEXT000000177662" naturetexte="LOI" nortexte="JUSX9200040L" num="" numtexte="92-1336" sens="source" typelien="SPEC_APPLI">Loi 92-1336 1992-12-16 art. 373</LIEN>
+<LIEN cidtexte="JORFTEXT000000177662" datesignatexte="1992-12-16" id="LEGIARTI000006491872" naturetexte="LOI" nortexte="JUSX9200040L" num="333" numtexte="92-1336" sens="source" typelien="MODIFICATION">Loi n°92-1336 du 16 décembre 1992 - art. 333 (V) JORF 23 décembre 1992 en vigueur le 1er mars 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000238564" datesignatexte="2004-12-20" id="LEGIARTI000006236766" naturetexte="ORDONNANCE" nortexte="DEFX0400190R" num="5" numtexte="2004-1374" sens="source" typelien="ABROGATION">Ordonnance n°2004-1374 du 20 décembre 2004 - art. 5 (V) JORF 21 décembre 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000006539709" naturetexte="CODE" nortexte="" num="L1333-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la défense. - art. L1333-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417944" naturetexte="CODE" nortexte="" num="226-13" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 226-13 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006784318</ID>
+<ANCIEN_ID>SSIAMYXXXXX002AXXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/43/LEGIARTI000006784318.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1986-03-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073850" date_publi="2999-01-01" date_signature="1986-03-05" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 5 mars 1986" debut="1986-03-15" fin="2999-01-01" id_txt="LEGITEXT000006073850">Arrêté du 5 mars 1986 portant création d'un système de gestion automatisée des commissions techniques régionales d'invalidité, d'incapacité et d'inaptitude au sein des directions régionales des affaires sanitaires et sociales.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1986-03-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006784318" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Ce système comprend six fichiers :<br/>
+    - le fichier des recours contient seulement les informations suivantes : numéros du dossier, identité du bénéficiaire (nom, prénoms, numéro d'immatriculation, adresse, date de naissance), identité du représentant (pour certaines personnes handicapées), identité des organismes payeur et décideur (code, références du dossier), identité du médecin du bénéficiaire (si celui-ci le désigne), décision contestée (nature et date du recours, date d'accident de travail), décision de la commission régionale (mêmes informations) et des informations administratives (degré d'avancement du dossier, numéro de séance et date, montant et date du règlement des indemnités) ;<br/>
+    - le fichier des appels contient seulement les informations suivantes : numéro du dossier, position du dossier, date d'appel, nature et date de la décision de la Commission nationale technique, dates à chaque stade d'avancement du dossier ;<br/>
+   - le fichier des employeurs requérants (cas où l'employeur est le requérant) contient seulement les informations suivantes :<br/>
+ numéro du dossier, identité de l'employeur (raison sociale, adresse), identité du médecin désigné éventuellement par l'employeur (nom, prénoms, adresse) ;<br/>
+    - le fichier des séances contient seulement les informations suivantes : numéro de séance et date, liste des numéros de dossiers convoqués, nom des membres de la commission ;<br/>
+    - le fichier répertoire général, qui est un historique conservé sur cinq ans permettant l'accès au dossier, contient seulement les informations suivantes : numéro du dossier, nom et prénoms du bénéficiaire, numéro d'immatriculation, date d'accident de travail, numéro de séance, code position du dossier, date d'arrêt de la Commission nationale technique (CNT) ;<br/>
+    - le fichier "tables" contient les fichiers internes suivants :<br/>
+    - adresse et lieux de commission ;<br/>
+    - fichier des organismes (caisses de sécurité sociale, Cotorep, CDES) ;<br/>
+    - fichier des membres de commission ;<br/>
+    - fichier des bases de calcul des indemnités.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006644440</ID>
+<ANCIEN_ID>SAAXXXXXXXX3X321D08AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/44/LEGIARTI000006644440.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D321-8</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1993-01-22</DATE_DEBUT>
+<DATE_FIN>1998-12-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018517886">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018517848">Titre II : Emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018517828">Chapitre Ier : Contrôle de l'emploi.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-07-30" etat="MODIFIE" fin="1993-01-22" id="LEGIARTI000006644439" num="D321-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-01-22" etat="MODIFIE" fin="1998-12-29" id="LEGIARTI000006644440" num="D321-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-12-29" etat="MODIFIE" fin="1999-09-29" id="LEGIARTI000006644441" num="D321-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-09-29" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018517810" num="D321-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le montant de la cotisation prévue à l'article L. 321-13 est fixé à :<br/>
+<br/>   Un mois de salaire brut pour le salarié âgé de cinquante ans ou plus et de moins de cinquante-deux ans ;<br/>
+<br/>   Deux mois de salaire brut pour le salarié âgé de cinquante-deux ans ou plus et de moins de cinquante-quatre ans ;<br/>
+<br/>   Quatre mois de salaire brut pour le salarié âgé de cinquante-quatre ans et de moins de cinquante-cinq ans ;<br/>
+<br/>   Cinq mois de salaire brut pour le salarié âgé de cinquante-cinq ans et de moins de cinquante-six ans ;<br/>
+<br/>   Six mois de salaire brut pour le salarié âgé de cinquante-six ans et plus.<br/>
+<br/>   L'âge du salarié s'apprécie à la date à laquelle le contrat de travail prend fin.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000176818" datesignatexte="1993-01-20" id="LEGIARTI000006925731" naturetexte="DECRET" nortexte="TEFC9300032D" num="1" numtexte="93-85" sens="source" typelien="MODIFICATION">Décret n°93-85 du 20 janvier 1993 - art. 1 () JORF 22 janvier 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000575322" datesignatexte="1998-12-28" id="LEGITEXT000005627211" naturetexte="DECRET" nortexte="MESF9811371D" num="" numtexte="98-1201" sens="cible" typelien="TXT_SOURCE">Décret n°98-1201 du 28 décembre 1998</LIEN>
+<LIEN cidtexte="JORFTEXT000000213532" datesignatexte="1999-09-28" id="LEGITEXT000005628586" naturetexte="DECRET" nortexte="MESF9911095D" num="" numtexte="99-840" sens="cible" typelien="TXT_SOURCE">Décret n°99-840 du 28 septembre 1999</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648060" naturetexte="CODE" nortexte="" num="L321-13" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L321-13 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648060" naturetexte="CODE" nortexte="" num="L321-13" numtexte="" sens="source" typelien="TXT_SOURCE">Code du travail - art. L321-13 (M)</LIEN>
+</LIENS>
+</ARTICLE>

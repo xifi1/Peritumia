@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006277840</ID>
+<ANCIEN_ID>ANIEVXXXXXX005AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/78/LEGIARTI000006277840.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-03-13</DATE_DEBUT>
+<DATE_FIN>2010-08-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000727773" date_publi="1993-03-13" date_signature="1993-02-10" ministere="" nature="ARRETE" nor="INDB9300136A" num="" num_parution_jo="61">
+<TITRE_TXT c_titre_court="Arrêté du 10 février 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000727773">Arrêté du 10 février 1993 relatif à la construction et au contrôle des humidimètres pour grains de céréales et graines oléagineuses</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 février 1993" debut="1993-03-13" fin="2010-08-06" id_txt="LEGITEXT000006081377">Arrêté du 10 février 1993 relatif à la construction et au contrôle des humidimètres pour grains de céréales et graines oléagineuses</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-03-13" fin="2010-08-06" id="LEGISCTA000006083549">Titre II : Prescriptions générales de construction et d'utilisation.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-03-13" etat="ABROGE" fin="2010-08-06" id="LEGIARTI000006277840" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les humidimètres doivent être conformes à la norme NF V 03-761 :<br/>
+ Céréales et graines oléagineuses - Humidimètres - Spécifications - Construction et utilisation.<br/>
+<br/>   Si un dispositif de pesée séparé de l'humidimètre est utilisé pour déterminer la masse de l'échantillon à introduire dans l'humidimètre, il est soumis aux dispositions réglementaires applicables aux instruments visés au 1 de l'article 1er du décret n° 91-330 du 27 mars 1991 relatif aux instruments de pesage à fonctionnement non automatique et aux dispositions de la norme précitée.<br/>
+<br/>   L'identification des courbes d'étalonnage définies dans la norme précitée ne doit pas être ambiguë, notamment s'il existe plusieurs courbes d'étalonnage pour une même espèce.<br/>
+<br/>   Un humidimètre ne doit pas permettre le mesurage du titre en eau de grains de céréales ou le titre en eau et matières volatiles de graines oléagineuses d'espèces autres que celles figurant sur sa plaque d'identification.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000717544" datesignatexte="1991-03-27" id="JORFTEXT000000717544" naturetexte="DECRET" nortexte="INDD9100113D" num="" numtexte="91-330" sens="source" typelien="CITATION">Décret n° 91-330 du 27 mars 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000022668079" datesignatexte="2010-07-01" id="LEGIARTI000022669932" naturetexte="ARRETE" nortexte="ECEI1016856A" num="24" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 1er juillet 2010 - art. 24</LIEN>
+</LIENS>
+</ARTICLE>

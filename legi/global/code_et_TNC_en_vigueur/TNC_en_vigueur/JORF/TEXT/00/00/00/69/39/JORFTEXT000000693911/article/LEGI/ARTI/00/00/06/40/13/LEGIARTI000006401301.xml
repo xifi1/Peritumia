@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006401301</ID>
+<ANCIEN_ID>ABEACXXXXXX161AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/40/13/LEGIARTI000006401301.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>161</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-10-01</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000693911" date_publi="1985-01-26" date_signature="1985-01-25" ministere="" nature="LOI" nor="" num="85-98" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-98 du 25 janvier 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000693911">Loi n°85-98 du 25 janvier 1985 RELATIVE AU REDRESSEMENT ET A LA LIQUIDATION JUDICIAIRE DES ENTREPRISES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-98 du 25 janvier 1985" debut="1985-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068923">Loi n° 85-98 du 25 janvier 1985 relative au redressement et à la liquidation judiciaires des entreprises</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2000-09-21" id="LEGISCTA000006088209">Titre III : La liquidation judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2000-09-21" id="LEGISCTA000006116831">Chapitre III : L'apurement du passif</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2000-09-21" id="LEGISCTA000006135697">Section I : Le réglement des créanciers.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="2000-09-21" id="LEGISCTA000006149570">Sous-section I : Droit de poursuite individuelle.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-01" etat="MODIFIE" fin="1994-10-01" id="LEGIARTI000006401300" num="161" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-10-01" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006401301" num="161" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les créanciers titulaires d'un privilège spécial, d'un nantissement ou d'une hypothèque et le Trésor public pour ses créances privilégiées peuvent, dès lors qu'ils ont déclaré leurs créances même s'ils ne sont pas encore admis, exercer leur droit de poursuite individuelle si le liquidateur n'a pas entrepris la liquidation des biens grevés dans le délai de trois mois à compter du jugement qui ouvre ou prononce la liquidation judiciaire.<br/>
+<br/>   En cas de vente d'immeubles, les dispositions des premier, troisième et cinquième alinéas de l'article 154 sont applicables. Lorsqu'une procédure de saisie immobilière a été engagée avant le jugement d'ouverture, le créancier titulaire d'une hypothèque est dispensé, lors de la reprise des poursuites individuelles, des actes et formalités effectués avant ce jugement.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000693911" datesignatexte="1985-01-25" id="JORFTEXT000000693911" naturetexte="LOI" nortexte="" num="" numtexte="85-98" sens="source" typelien="CITATION">Loi 85-98 1985-01-25 art. 154</LIEN>
+<LIEN cidtexte="JORFTEXT000000688577" datesignatexte="1985-12-27" id="LEGIARTI000006408727" naturetexte="DECRET" nortexte="" num="125" numtexte="85-1388" sens="cible" typelien="CITATION">Décret n°85-1388 du 27 décembre 1985 - art. 125 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000731608" datesignatexte="1994-06-10" id="LEGIARTI000006403022" naturetexte="LOI" nortexte="JUSX9400223L" num="73" numtexte="94-475" sens="source" typelien="MODIFICATION">Loi n°94-475 du 10 juin 1994 - art. 73 () JORF 11 juin 1994 en vigueur au plus tard le 1er octobre 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006236720" naturetexte="CODE" nortexte="" num="L622-23" numtexte="" sens="cible" typelien="CONCORDANCE">Code de commerce. - art. L622-23 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006236720" naturetexte="CODE" nortexte="" num="L622-23" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L622-23 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044604083</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/60/40/LEGIARTI000044604083.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L162-7</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2027-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000044595989" date_publi="2021-12-30" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des impositions sur les biens et services" debut="2022-01-01" fin="2999-01-01" id_txt="LEGITEXT000044595989">Code des impositions sur les biens et services</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000044604259">PARTIE LÉGISLATIVE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000044604257">Livre Ier : DISPOSITIONS GÉNÉRALES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000044604111">Titre VI : CONSTATATION DE L'IMPÔT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2027-01-01" id="LEGISCTA000044604101">Chapitre II : RÉGIME SIMPLIFIÉ DE DÉCLARATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2027-01-01" id="LEGISCTA000044604093">Section 2 : Conditions du régime</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2022-01-01" etat="ABROGE_DIFF" fin="2027-01-01" id="LEGIARTI000044604083" num="L162-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Au cours de l'année civile précédant l'exercice comptable, le montant de taxe sur la valeur ajoutée devenu exigible n'excède pas 15 000 €.<br/>Toutefois, lorsque le déclarant relève du régime simplifié au cours de l'exercice comptable précédent, le seuil est apprécié au titre de cet exercice.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044590225" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n°2021-1843 du 22 décembre 2021 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000044590225" datesignatexte="2021-12-22" id="LEGIARTI000044595168" naturetexte="ORDONNANCE" nortexte="ECOE2120672R" num="" numtexte="2021-1843" sens="cible" typelien="CREE">Ordonnance n°2021-1843 du 22 décembre 2021 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000044595989" datesignatexte="2999-01-01" id="LEGIARTI000049803758" naturetexte="CODE" nortexte="" num="D162-8" numtexte="" sens="cible" typelien="CITATION">Code des impositions sur les biens et services - art. D162-8 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000044595989" datesignatexte="2999-01-01" id="LEGIARTI000049803762" naturetexte="CODE" nortexte="" num="D162-9" numtexte="" sens="cible" typelien="CITATION">Code des impositions sur les biens et services - art. D162-9 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000051168007" datesignatexte="2025-02-14" id="LEGIARTI000051173121" naturetexte="LOI" nortexte="ECOX2423405L" num="38" numtexte="2025-127" sens="cible" typelien="ABROGE">LOI n°2025-127 du 14 février 2025 - art. 38 (V)</LIEN>
+</LIENS>
+</ARTICLE>

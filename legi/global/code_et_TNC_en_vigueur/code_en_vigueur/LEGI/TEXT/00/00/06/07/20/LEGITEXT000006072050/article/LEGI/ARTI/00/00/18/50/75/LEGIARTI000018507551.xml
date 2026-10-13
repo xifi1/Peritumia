@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018507551</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/50/75/LEGIARTI000018507551.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R513-100</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-11-01</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2008-05-01" id="LEGISCTA000018507991">Livre V : Conflits du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-15" fin="2008-05-01" id="LEGISCTA000018507989">Titre Ier : Conflits individuels - Conseils de prud'hommes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-06-11" fin="2008-05-01" id="LEGISCTA000018507852">Chapitre III : Election des prud'hommes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-09-09" fin="2008-05-01" id="LEGISCTA000018507731">Section 2 : Opérations électorales, installation des conseillers prud'hommes, élections complémentaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-09-09" fin="2008-05-01" id="LEGISCTA000018507729">Sous-section 1 : Scrutin</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-09-09" fin="2008-05-01" id="LEGISCTA000018507651">Paragraphe 4 : Vote</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-09-09" fin="2008-05-01" id="LEGISCTA000018507579">III - Dépouillement des votes.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-09-09" etat="MODIFIE" fin="2007-11-01" id="LEGIARTI000006805219" num="R513-100" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-11-01" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018507551" num="R513-100" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsqu'il y a plusieurs bureaux de vote dans la commune, le bureau installé à la mairie de la commune est le bureau centralisateur pour les deux collèges. Les procès-verbaux établis dans chacun des bureaux de vote sont transmis au bureau centralisateur pour les deux collèges, qui recense les résultats de la commune.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret n°73-1048 du 15 novembre 1973, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000426473" datesignatexte="2007-07-23" id="LEGIARTI000006672552" naturetexte="DECRET" nortexte="MTST0759831D" num="22" numtexte="2007-1130" sens="cible" typelien="CITATION">Décret n°2007-1130 du 23 juillet 2007 - art. 22 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000279918" datesignatexte="2007-10-30" id="LEGIARTI000006269274" naturetexte="DECRET" nortexte="MTST0750749D" num="41" numtexte="2007-1548" sens="source" typelien="MODIFICATION">Décret n°2007-1548 du 30 octobre 2007 - art. 41</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018536242" naturetexte="CODE" nortexte="" num="D1441-155" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. D1441-155 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

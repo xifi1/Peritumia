@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020461847</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/46/18/LEGIARTI000020461847.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D1273-6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-04-01</DATE_DEBUT>
+<DATE_FIN>2019-03-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018464861">Partie réglementaire  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018538094">Première partie : Les relations individuelles de travail </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018537950">Livre II : Le contrat de travail </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000018537060">Titre VII : Chèques et titres simplifiés de travail </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2009-04-01" id="LEGISCTA000018536957">Chapitre III : Titre emploi-entreprise</TITRE_TM>
+<TITRE_TM debut="2009-04-01" fin="2019-03-18" id="LEGISCTA000020509248">Chapitre III : Titre emploi-service entreprise</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-05-01" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000018536945" num="R1273-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2009-04-01" id="LEGIARTI000019562445" num="R1273-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-04-01" etat="ABROGE" fin="2019-03-18" id="LEGIARTI000020461847" num="D1273-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le centre national compétent pour le secteur professionnel auquel appartient l'employeur lui adresse, pour le compte de l'organisme habilité pour recouvrer les cotisations et les contributions dues au titre de l'emploi du salarié, dans les trois jours ouvrés qui suivent la réception de la déclaration mensuelle prévue à l'article D. 133-6 du code de la sécurité sociale, le bulletin de paie à remettre au salarié. En outre, pour les salariés mentionnés au 2° de l'article L. 1273-2 du code du travail dont la période d'emploi n'excède pas trente et un jours calendaires, le bulletin de paie est adressé directement au salarié. </p>
+<p>Ce bulletin de paie comporte les mentions prévues à l'article R. 3243-1 du code du travail.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020446437" datesignatexte="2009-03-27" id="LEGIARTI000020451586" naturetexte="DECRET" nortexte="BCFS0829475D" num="4" numtexte="2009-342" sens="cible" typelien="MODIFIE">Décret n°2009-342 du 27 mars 2009 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000038234868" datesignatexte="2019-03-15" id="LEGIARTI000038236632" naturetexte="DECRET" nortexte="CPAS1834261D" num="2" numtexte="2019-198" sens="cible" typelien="ABROGE">Décret n°2019-198 du 15 mars 2019 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901414" naturetexte="CODE" nortexte="" num="L1273-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1273-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018487282" naturetexte="CODE" nortexte="" num="R3243-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R3243-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006735241" naturetexte="CODE" nortexte="" num="D133-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. D133-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000018503503" naturetexte="CODE" nortexte="" num="R133-16" numtexte="" sens="source" typelien="CONCORDANCE">Code de la sécurité sociale. - art. R133-16 (V)</LIEN>
+</LIENS>
+</ARTICLE>

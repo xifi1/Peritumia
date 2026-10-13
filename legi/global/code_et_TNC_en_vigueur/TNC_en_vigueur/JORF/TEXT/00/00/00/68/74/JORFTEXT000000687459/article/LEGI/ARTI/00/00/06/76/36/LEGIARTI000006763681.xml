@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006763681</ID>
+<ANCIEN_ID>SSHAH5XXXXX050AXXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/76/36/LEGIARTI000006763681.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>50</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-02-23</DATE_DEBUT>
+<DATE_FIN>2005-04-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000687459" date_publi="1955-06-03" date_signature="1955-05-31" ministere="" nature="DECRET" nor="" num="55-753" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°55-753 du 31 mai 1955" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000687459">Décret n°55-753 du 31 mai 1955 TENDANT A MODIFIER ET A COMPLETER LE DECRET 521166 DU 18-10-1952 ET FIXANT LES CONDITIONS D'APPLICATION DE LA LOI DU 05-01-1955 RELATIVE A L'ALLOCATION VIEILLESSE AGRICOLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°55-753 du 31 mai 1955" debut="1955-06-03" fin="2999-01-01" id_txt="LEGITEXT000006060747">Décret n°55-753 du 31 mai 1955  TENDANT A MODIFIER ET A COMPLETER LE   DU 18 OCTOBRE 1952 ET FIXANT LES CONDITIONS D'APPLICATION DE LA LOI DU 5 JANVIER 1955 RELATIVE A L'ALLOCATION VIEILLESSE AGRICOLE.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-06-03" fin="2999-01-01" id="LEGISCTA000006106694">Titre 3 : Prestations</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-10-25" fin="2005-04-22" id="LEGISCTA000006127518">Chapitre 4 : Assurance volontaire vieillesse.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-10-25" etat="MODIFIE" fin="2001-02-23" id="LEGIARTI000006763680" num="50" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-02-23" etat="ABROGE" fin="2005-04-22" id="LEGIARTI000006763681" num="50" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'assurance volontaire donne droit, dans les mêmes conditions que l'assurance obligatoire, aux prestations de l'assurance vieillesse.<br/>
+<br/>   Le nombre de points de retraite proportionnelle acquis annuellement en contrepartie des cotisations prévues aux b, c et d de l'article 45 est déterminé en fonction du revenu retenu comme assiette pour le calcul desdites cotisations en application de l'article 46.<br/>
+<br/>   Les périodes d'assurance obligatoire et d'assurance volontaire se cumulent pour l'ouverture du droit aux prestations et pour le calcul de celles-ci.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural D732-101, D732-102</LIEN>
+<LIEN cidtexte="JORFTEXT000000687459" datesignatexte="1955-05-31" id="LEGIARTI000006763672" naturetexte="DECRET" nortexte="" num="45" numtexte="55-753" sens="source" typelien="CITATION">Décret n°55-753 du 31 mai 1955 - art. 45 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000687459" datesignatexte="1955-05-31" id="LEGIARTI000006763674" naturetexte="DECRET" nortexte="" num="46" numtexte="55-753" sens="source" typelien="CITATION">Décret n°55-753 du 31 mai 1955 - art. 46 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000578808" datesignatexte="2001-02-21" id="LEGIARTI000006779999" naturetexte="DECRET" nortexte="AGRS0100183D" num="9" numtexte="2001-170" sens="source" typelien="MODIFICATION">Décret n°2001-170 du 21 février 2001 - art. 9 () JORF 23 février 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000000257037" datesignatexte="2005-04-19" id="JORFTEXT000000257037" naturetexte="DECRET" nortexte="AGRD0500695D" num="" numtexte="2005-368" sens="source" typelien="ABROGATION">Décret 2005-368 2005-04-19 art. 3 JORF 22 avril 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006597520" naturetexte="CODE" nortexte="" num="D732-101" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. D732-101 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022361554</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/36/15/LEGIARTI000022361554.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-05-08</DATE_DEBUT>
+<DATE_FIN>2014-01-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018393189" date_publi="2008-03-23" date_signature="2008-01-24" ministere="Ministère de l'agriculture et de la pêche" nature="ARRETE" nor="AGRF0805398A" num="" num_parution_jo="0071">
+<TITRE_TXT c_titre_court="Arrêté du 24 janvier 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000018393189">Arrêté du 24 janvier 2008 relatif à l'insémination artificielle dans les espèces équine et asine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 janvier 2008" debut="2008-03-24" fin="2014-01-31" id_txt="LEGITEXT000018394083">Arrêté du 24 janvier 2008 relatif à l'insémination artificielle dans les espèces équine et asine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-03-24" fin="2014-01-31" id="LEGISCTA000018394089"> Chapitre Ier  Mise en place de la semence</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-03-24" etat="MODIFIE" fin="2010-05-08" id="LEGIARTI000018394093" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-05-08" etat="ABROGE" fin="2014-01-31" id="LEGIARTI000022361554" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000018393198" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Afin d'assurer la traçabilité des doses de semence jusqu'à leur mise en place, tout opérateur détenant des doses est tenu d'en assurer l'inventaire. Les éleveurs tiennent cet inventaire à jour dans le registre d'élevage prévu par l'article L. 214-9 du code rural et de la pêche maritime.<br/>
+<br/>L'inventaire est constitué de fiches de stock contenant notamment les informations suivantes : <br/>
+<br/>― le numéro d'identification du reproducteur ; <br/>― le nombre et l'identification des doses ; <br/>― la date d'entrée en stock de la semence ; <br/>― la date et la destination de la semence (mise en place, destruction, perte, retour au centre de production). <br/>
+<br/>Après chaque opération réalisée par ses soins, l'inséminateur met à jour les fiches de stock. <br/>
+<br/>Les fiches de stock sont conservées pendant cinq ans au minimum.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022176680" datesignatexte="2010-05-06" id="LEGIARTI000022195080" naturetexte="ORDONNANCE" nortexte="AGRS1007353R" num="1" numtexte="2010-462" sens="source" typelien="MODIFICATION">Ordonnance n°2010-462 du 6 mai 2010 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000028535400" datesignatexte="2014-01-21" id="LEGIARTI000028535928" naturetexte="ARRETE" nortexte="AGRE1401814A" num="15" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 21 janvier 2014 - art. 15</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006583116" naturetexte="CODE" nortexte="" num="L214-9" numtexte="" sens="source" typelien="CITATION">Code rural - art. L214-9</LIEN>
+</LIENS>
+</ARTICLE>

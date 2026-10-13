@@ -1,0 +1,6122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033825026</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/82/50/LEGIARTI000033825026.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 2-8</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074069" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'action sociale et des familles" debut="2000-12-23" fin="2999-01-01" id_txt="LEGITEXT000006074069">Code de l'action sociale et des familles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-13" fin="2999-01-01" id="LEGISCTA000018780362">Annexe </TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-01" etat="MODIFIE" fin="2011-08-05" id="LEGIARTI000023650012" num="Annexe 2-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-08-05" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000024439231" num="Annexe 2-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033825026" num="Annexe 2-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">LISTE DES INFORMATIONS ANONYMISÉES </p>
+<p align="center"> </p>
+<p align="center"> </p>
+<p align="center"> </p>
+<p align="center"> </p>
+<p align="center">1. Informations préalables </p>
+<p>NUMDEP : code du département ou de la collectivité territoriale (selon le code officiel géographique de l'INSEE)</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>XXX <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Code du département ou de la collectivité territoriale (selon le code officiel géographique de l'INSEE) <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>NUMANONYM : numéro d'anonymat du mineur/ majeur </p>
+<p>NUMANONYMANT : numéro d'anonymat antérieur du mineur/majeur lors de l'extraction précédente </p>
+<p>TYPEV : codification du type d'événement </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Mesure ou prestation en protection de l'enfance <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Renouvellement d'une mesure ou d'une prestation en protection de l'enfance <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Fin d'une mesure ou d'une prestation en protection de l'enfance <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>2. Informations concernant le mineur/majeur </p>
+<p>a) Caractéristiques du mineur/majeur </p>
+<p>SEXE : sexe du mineur/majeur </p>
+<p align="center"> </p>
+<p align="center"> </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Garçon <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Fille <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Non connu à ce jour <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ANAIS : année de naissance du mineur/majeur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>Année de naissance du mineur/majeur <br/>
+<br/>
+<p>9999 si valeur non connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>MNAIS : mois de naissance du mineur/majeur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>mm <br/>
+</td>
+<td align="center">
+<br/>Mois de naissance du mineur/majeur <br/>
+<br/>
+<p>99 si valeur non connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>b) Situation scolaire du mineur/majeur </p>
+<p>MODACC : mode d'accueil pour les mineurs de moins de 6 ans non scolarisés</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Gardé par un des parents au domicile <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Gardé par un autre adulte au domicile <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Accueilli en établissement d'accueil du jeune enfant <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Accueilli par une assistante maternelle <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>5 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Accueilli par un membre de la famille <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>6 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Autre mode de garde <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>SCODTCOM : le mineur/majeur est scolarisé en milieu ordinaire (y compris scolarisation au sein d'un dispositif spécifique et scolarisation au CNED)</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>NIVSCO : si le mineur/majeur est scolarisé en milieu ordinaire ou dans le cadre d'une unité d'enseignement hors milieu ordinaire, préciser le niveau selon la nomenclature de l'éducation nationale </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>200 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ecole maternelle <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>310 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>CP <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>320 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>CE1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>330 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>CE2 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>340 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>CM1 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>350 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>CM2 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>399 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ecole élémentaire sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>410 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>6e (dont SEGPA) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>420 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>5e (dont SEGPA) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>430 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>4e (dont SEGPA) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>440 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>3e (dont 3e découverte professionnelle et SEGPA) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>499 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Collège, sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>510 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Seconde générale et technologique <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>520 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Première générale <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>530 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Première technologique <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>550 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Terminale générale <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>560 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Terminale technologique <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>599 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Lycée d'enseignement général et technologique, sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>610 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>CAP <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>620 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>BEP <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>630 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Bac professionnel <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>699 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Lycée professionnel, sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>710 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>CAP en alternance <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>740 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Bac professionnel en alternance <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>750 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>769 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Formation en alternance sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>770 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Post-bac <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>999 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>SCOCLASPE : le mineur/majeur est scolarisé en milieu ordinaire avec un dispositif spécifique</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>TYPCLASSPE : si le mineur/majeur est scolarisé avec un dispositif spécifique, préciser le type de dispositif </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>11 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Dispositif pour le handicap (ULIS ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>12 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Dispositif pour l'adaptation scolaire (SEGPA, EREA ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>13 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Dispositif pour les élèves allophones nouvellement arrivés (UPE2A ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>14 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Dispositif relais de lutte contre le décrochage scolaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>15 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Autre dispositif spécifique <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>99 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ETABSCOSPE : le mineur/majeur est scolarisé dans le cadre d'une unité d'enseignement hors milieu ordinaire </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>TYPETABSPE : si le mineur/majeur est scolarisé dans le cadre d'une unité d'enseignement hors milieu ordinaire ou instruit à domicile, préciser l'établissement ou le service de rattachement de l'unité d'enseignement</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>850 <br/>
+</td>
+<td align="center">
+<br/>Etablissement ou service sanitaire et médico-social (ITEP, IME, SESSAD, <br/>
+<br/>
+<p>hôpital ...) en scolarité exclusive <br/>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>860 <br/>
+</td>
+<td align="center">
+<br/>Etablissement ou service sanitaire et médico-social (ITEP, IME, SESSAD, <br/>
+<br/>
+<p>hôpital ...) en scolarité partagée <br/>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>870 <br/>
+</td>
+<td align="center">
+<br/>Etablissement pénitentiaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>880 <br/>
+</td>
+<td align="center">
+<br/>Etablissement PJJ (CER, CEF ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>890 <br/>
+</td>
+<td align="center">
+<br/>Etablissement ou service sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>900 <br/>
+</td>
+<td align="center">
+<br/>Instruit à domicile hors CNED <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>999 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>FREQSCO : fréquentation scolaire en milieu scolaire ordinaire ou dans le cadre d'un établissement ou d'un service </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>6 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Scolarisé sans situation de décrochage ou d'exclusion <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>7 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Scolarisé mais en situation d'exclusion <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>8 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Scolarisé mais en situation de décrochage scolaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>c) Situation de handicap du mineur/majeur </p>
+<p>HANDICAP : le mineur/ majeur bénéficie d'une reconnaissance de handicap suite à une décision de la commission des droits et de l'autonomie des personnes handicapées (CDAPH) rendue au nom de la maison départementale des personnes handicapées (MDPH)</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ORIENTDEC : le mineur/majeur bénéficie d'une orientation vers un établissement ou un service suite à une décision de la commission des droits et de l'autonomie des personnes handicapées (CDAPH)</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ORIENTEFF : si le mineur/majeur bénéficie d'une orientation vers un établissement ou un service suite à une décision de la commission des droits et de l'autonomie des personnes handicapées (CDAPH), l'orientation est effective</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>3. Information initiale sur la situation de danger ou de risque de danger du mineur/majeur </p>
+<p>TRAITINFO : institution ou service ayant reçu et traité l'information initiale sur la situation de danger ou de risque de danger du mineur/majeur</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Cellule de recueil des informations préoccupantes (CRIP) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Service du conseil départemental (hors CRIP) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Parquet <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Juge des enfants <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATIP : date de réception de l'information initiale sur la situation de danger ou de risque de danger du mineur/majeur à la CRIP ou dans les services du conseil départemental </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de réception de l'information initiale sur la situation de danger ou de risque de danger du mineur/majeur <br/>
+<br/>
+<p>à la CRIP ou dans les services du conseil départemental </p>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATSIGN : date du signalement direct auprès du procureur de la République </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date du signalement direct auprès du procureur de la République <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATJE : date de la saisine du juge des enfants </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de la saisine du juge des enfants <br/>
+<br/>
+<p>99 si jour inconnu, 99 si mois inconnu, 9999 si année inconnue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ORIGIP : qualité de la personne ayant révélé l'information initiale sur la situation de danger ou de risque de danger du mineur/majeur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Le mineur lui-même <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>20 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Parents du mineur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>31 <br/>
+</td>
+<td align="center">
+<br/>Personnel social <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>32 <br/>
+</td>
+<td align="center">
+<br/>Personnel de santé <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>33 <br/>
+</td>
+<td align="center">
+<br/>Elu <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>34 <br/>
+</td>
+<td align="center">
+<br/>Autre intervenant institutionnel <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>40 <br/>
+</td>
+<td align="center">
+<br/>Autre particulier <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>TRANSIP : institution ou qualité de la personne ayant transmis l'information initiale sur la situation de danger ou de risque de danger du mineur/majeur</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>100 <br/>
+</td>
+<td align="center">
+<br/>Le mineur lui-même <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>200 <br/>
+</td>
+<td align="center">
+<br/>Parents du mineur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>300 <br/>
+</td>
+<td align="center">
+<br/>Autre membre de la famille <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>400 <br/>
+</td>
+<td align="center">
+<br/>Autre particulier <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>510 <br/>
+</td>
+<td align="center">
+<br/>Service national d'accueil téléphonique de l'enfance en danger <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>520 <br/>
+</td>
+<td align="center">
+<br/>Conseil départemental <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>530 <br/>
+</td>
+<td align="center">
+<br/>Service de milieu ouvert ou de placement <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>541 <br/>
+</td>
+<td align="center">
+<br/>Etablissement d'enseignement public <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>542 <br/>
+</td>
+<td align="center">
+<br/>Etablissement d'enseignement privé <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>543 <br/>
+</td>
+<td align="center">
+<br/>Education nationale, sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>550 <br/>
+</td>
+<td align="center">
+<br/>Hôpital <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>560 <br/>
+</td>
+<td align="center">
+<br/>Médecine libérale <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>570 <br/>
+</td>
+<td align="center">
+<br/>Autre institution sanitaire et sociale <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>580 <br/>
+</td>
+<td align="center">
+<br/>Accueil extrascolaire du mineur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>590 <br/>
+</td>
+<td align="center">
+<br/>Autre service social et association <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>600 <br/>
+</td>
+<td align="center">
+<br/>Police ou gendarmerie <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>611 <br/>
+</td>
+<td align="center">
+<br/>Procureur de la République <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>612 <br/>
+</td>
+<td align="center">
+<br/>Juge des enfants <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>613 <br/>
+</td>
+<td align="center">
+<br/>Justice sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>620 <br/>
+</td>
+<td align="center">
+<br/>Autre collectivité territoriale ou établissement public de coopération intercommunale <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>630 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>640 <br/>
+</td>
+<td align="center">
+<br/>Voie institutionnelle sans distinction supplémentaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>999 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>MOTIFSIG : en cas de signalement judiciaire après l'évaluation par un service du conseil départemental, motif du signalement judiciaire</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>L'action ou les actions mises en œuvre précédemment n'ont pas permis de remédier à la situation <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Refus explicite ou implicite de la famille d'accepter l'intervention proposée <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Impossibilité de collaboration avec la famille <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Impossibilité d'évaluer cette situation <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Danger grave et immédiat, notamment dans les situations de maltraitance <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ENQPENAL : le cas échéant, préciser s'il y a une enquête pénale</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>SAISJUR : le cas échéant, préciser s'il y a une saisine de la juridiction pénale</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>4. Informations concernant le cadre de vie social et familial du mineur/majeur </p>
+<p>a) Caractéristiques du ménage au sein de la résidence principale du mineur/majeur </p>
+<p>COMPOMENAG : composition du ménage au sein du lieu de résidence principale du mineur</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Mineur autonome <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Parents vivant ensemble <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Mineur vivant avec sa mère seule <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Mineur vivant avec son père seul <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Résidence alternée <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Mineur vivant avec sa mère dans une famille recomposée <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Mineur vivant avec son père dans une famille recomposée <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Mineur vivant chez un autre membre de la famille <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Mineur vivant chez un particulier <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>AUTREHEBER : autre hébergement régulier du mineur le cas échéant</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>NBFRAT : nombre total de frères et sœurs dans le lieu de résidence principale du mineur (inclus demi-frères et demi-sœurs, quasi-frères et quasi-sœurs) </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>n <br/>
+</td>
+<td align="center">
+<br/>Nombre total de frères et sœurs dans le lieu de résidence principale du mineur (inclus demi-frères et demi-sœurs, quasi-frères et quasi-sœurs) <br/>
+<br/>
+<p>99 si valeur non connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>MENAGEJM : Composition du ménage au sein du lieu de résidence principale du majeur</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Majeur vivant seul <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Majeur vivant avec un (e) conjoint (e)/ petit (e) ami (e) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Majeur vivant en colocation <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Majeur vivant avec un ou des membres de sa famille de naissance ou d'adoption <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>8 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Autre situation <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>NBENF : nombre total d'enfants du mineur/majeur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>n <br/>
+</td>
+<td align="center">
+<br/>Nombre total d'enfants du mineur/majeur <br/>
+<br/>
+<p>99 si valeur non connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>b) Exercice de l'autorité parentale (concerne uniquement les mineurs) </p>
+<p>TITAP : titulaire de l'autorité parentale du mineur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>11 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Exercice conjoint par les parents vivant ensemble ou séparément <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>30 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Exclusivement par le père <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>40 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Exclusivement par la mère <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>50 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Autre membre de la famille <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>60 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Autre particulier sans lien familial <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>70 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Président du conseil départemental <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>80 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Préfet <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>90 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Etablissement <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>99 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DECAP : décision relative à l'autorité parentale </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Décision du juge aux affaires familiales sur l'exercice de l'autorité parentale <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Délégation de l'autorité parentale <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Retrait <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Tutelle <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>5 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Déclaration judiciaire de délaissement parental <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>6 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Pas de décision relative à l'autorité parentale <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATDECAP : date de la décision relative à l'autorité parentale </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de la décision relative à l'autorité parentale <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>c) Situation sociodémographique des parents ou des adultes qui s'occupent principalement du mineur dans sa résidence principale (concerne uniquement les mineurs) </p>
+<p>LIENA1 : lien de l'adulte 1 avec le mineur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Père ou mère <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Conjoint du père ou de la mère <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Grand-père ou grand-mère <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Frère, demi-frère, sœur ou demi-sœur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Oncle ou tante <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Autre membre de la famille <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Autre particulier sans lien familial <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>LIENA2 : lien de l'adulte 2 avec le mineur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Père ou mère <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Conjoint du père ou de la mère <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Grand-père ou grand-mère <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Frère, demi-frère, sœur ou demi-sœur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Oncle ou tante <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Autre membre de la famille <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Autre particulier sans lien familial <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>SEXA1 : sexe de l'adulte 1 </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Homme <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Femme <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>SEXA2 : sexe de l'adulte 2 </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Homme <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Femme <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ANSA1 : année de naissance de l'adulte 1 </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>Année de naissance de l'adulte 1 <br/>
+<br/>
+<p>9999 si la valeur n'est pas connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ANSA2 : année de naissance de l'adulte 2 </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>Année de naissance de l'adulte 2 <br/>
+<br/>
+<p>9999 si la valeur n'est pas connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>EMPLA1 : situation face à l'emploi de l'adulte 1 (selon la nomenclature INSEE)</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>En contrat d'apprentissage <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Placé par une agence d'intérim <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Emploi aidé <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Stagiaire rémunéré <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Emploi à durée limitée (CDD, contrat court, saisonnier, vacataire ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Emploi sans limite de durée (CDI, titulaire de la fonction publique ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Non salarié (indépendant, employeur, aidant un membre de sa famille) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Autre actif occupé sans précision <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>20 <br/>
+</td>
+<td align="center">
+<br/>Au chômage <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>30 <br/>
+</td>
+<td align="center">
+<br/>Elève, étudiant <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>50 <br/>
+</td>
+<td align="center">
+<br/>Inactif : retraité, préretraité, parent au foyer ... <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>EMPLA2 : situation face à l'emploi de l'adulte 2 (selon la nomenclature INSEE) </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>En contrat d'apprentissage <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Placé par une agence d'intérim <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Emploi aidé <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Stagiaire rémunéré <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Emploi à durée limitée (CDD, contrat court, saisonnier, vacataire ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Emploi sans limite de durée (CDI, titulaire de la fonction publique ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Non salarié (indépendant, employeur, aidant un membre de sa famille) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Autre actif occupé sans précision <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>20 <br/>
+</td>
+<td align="center">
+<br/>Au chômage <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>30 <br/>
+</td>
+<td align="center">
+<br/>Elève, étudiant <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>50 <br/>
+</td>
+<td align="center">
+<br/>Inactif : retraité, préretraité, parent au foyer ... <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>CSPA1 : catégorie socioprofessionnelle de l'adulte 1 (selon la nomenclature INSEE)</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Agriculteurs exploitants <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Artisans, commerçants et chefs d'entreprise <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Cadres et professions intellectuelles supérieures <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Professions Intermédiaires <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Employés <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Ouvriers <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Retraités <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Autres personnes sans activité professionnelle <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>CSPA2 : catégorie socioprofessionnelle de l'adulte 2 (selon la nomenclature INSEE) </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Agriculteurs exploitants <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Artisans, commerçants et chefs d'entreprise <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Cadres et professions intellectuelles supérieures <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Professions Intermédiaires <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Employés <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Ouvriers <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Retraités <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Autres personnes sans activité professionnelle <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>d) Situation du majeur (concerne uniquement les majeurs) </p>
+<p>EMPLJM : situation face à l'emploi du majeur (selon la nomenclature INSEE)</p>
+<p align="center">
+<br/>
+</p>
+
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>En contrat d'apprentissage <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Placé par une agence d'intérim <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Emploi aidé <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Stagiaire rémunéré <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>5 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Emploi à durée limitée (CDD, contrat court, saisonnier, vacataire ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>6 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Emploi sans limite de durée (CDI, titulaire de la fonction publique ...) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>7 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Non salarié (indépendant, employeur, aidant un membre de sa famille) <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>8 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Autre actif occupé sans précision <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>20 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Au chômage <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>30 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Elève, étudiant <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>50 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Inactif : retraité, préretraité, parent au foyer ... <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>99 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>CSPJM : catégorie socioprofessionnelle du majeur (selon la nomenclature INSEE) </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Agriculteurs exploitants <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Artisans, commerçants et chefs d'entreprise <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Cadres et professions intellectuelles supérieures <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Professions Intermédiaires <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Employés <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Ouvriers <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Retraités <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Autres personnes sans activité professionnelle <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>e) Ressources du ménage au sein de la résidence principale du mineur/majeur </p>
+<p>MINIMA : minima sociaux </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ALLOC : allocations ou pensions liées à une situation d'invalidité ou de handicap</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>f) Caractéristiques sociodémographiques du père et/ou de la mère si non cohabitant avec le mineur (concerne uniquement les mineurs) </p>
+<p>MEREINC : mère inconnue </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>PEREINC : père inconnu </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ANSMERE : année de naissance de la mère</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>Année de naissance de la mère <br/>
+<br/>
+<p>9999 si la valeur n'est pas connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ANSPERE : année de naissance du père </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa <br/>
+</td>
+<td align="center">
+<br/>Année de naissance du père <br/>
+<br/>
+<p>9999 si la valeur n'est pas connue <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DCMERE : mère décédée</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DCPERE : père décédé</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATDCMERE : si décès de la mère, année et mois du décès </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm <br/>
+</td>
+<td align="center">
+<br/>Si décès de la mère, mois et année du décès <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATDCPERE : si décès du père, année et mois du décès</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm <br/>
+</td>
+<td align="center">
+<br/>Si décès du père, mois et année du décès <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>5. Informations recueillies au titre de l'évaluation de la situation du mineur/majeur </p>
+<p>a) Evaluation </p>
+<p>NOTIFEVAL : date de notification de la demande d'évaluation </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de notification de la demande d'évaluation <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>FINEVAL : date de fin de l'évaluation </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de fin de l'évaluation <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>MESANT : Existence d'une prestation ou mesure de protection de l'enfance en cours ou antérieure pour le mineur/majeur ou pour un autre enfant du ménage </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>ACCFAM : accompagnement social ou médico-social en cours d'au moins un membre du ménage</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">b) Problématiques familiales observées ou prises en compte dans le cadre de l'évaluation de la situation du mineur/majeur </p>
+<p>CONDADD : conduite addictive (alcool ou drogue) d'un ou des adultes ayant en charge le mineur dans le lieu de résidence principale </p>
+<p align="center"> </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui, avec prise en charge spécialisée connue <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Oui, sans prise en charge connue <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DEFINTEL : situation de handicap psychique ou mental reconnue par la MDPH d'un ou des adultes ayant en charge le mineur dans le lieu de résidence principale </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>CONFL : exposition du mineur à un conflit de couple </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>VIOLFAM : exposition du mineur à un climat de violence au sein du ménage</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>SOUTSOC : manque de soutien social et/ou familial, isolement du mineur/majeur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>6. Informations sur la nature du danger ou du risque de danger justifiant une prise en charge du mineur en protection de l'enfance (concerne uniquement les mineurs) </p>
+<p>a) Nature du danger ou du risque de danger (concerne uniquement les mineurs) </p>
+<p>SANTE : santé du mineur en danger ou en risque de danger</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>SECURITE : sécurité du mineur en danger ou en risque de danger</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>MORALITE : moralité du mineur en danger ou en risque de danger </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>CONDEDUC : conditions d'éducation gravement compromises ou en risque de l'être </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>CONDEDEV : conditions de développement physique, intellectuel, affectif ou social gravement compromises ou en risque de l'être</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>b) Situation du mineur qui a permis de considérer que, dans un cadre intrafamilial, il est en danger ou en risque de danger (concerne uniquement les mineurs) </p>
+<p>VIOLSEX : violences sexuelles envers le mineur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>VIOLPHYS : violences physiques envers le mineur</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>NEGLIG : négligences envers le mineur </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>VIOLPSY : violences psychologiques envers le mineur</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>VIOLCONJ : situation de violence conjugale dans le ménage au sein de la résidence principale du mineur</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DANGER : mise en danger du mineur par lui-même </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>MINA : mineur privé temporairement ou définitivement de la protection de sa famille</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>7. Informations sur les décisions, mesures et interventions en protection de l'enfance </p>
+<p>DATDECPE : date de la décision de protection de l'enfance</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de la décision de protection de l'enfance <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>INTERANT : existence d'une intervention antérieure en protection de l'enfance ou en assistance éducative </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>PROJET : existence d'un projet pour l'enfant (concerne uniquement les mineurs)</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATPPE : s'il existe un PPE, date d'établissement du PPE</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date d'établissement du PPE <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DECISION : nature de la décision de protection de l'enfance</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Décision administrative en protection de l'enfance <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Décision judiciaire en protection de l'enfance <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>DATDEB : date de début effective de la prestation ou de la mesure de protection de l'enfance </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de début effective de la prestation ou de la mesure en protection de l'enfance <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>NATPDECADM : si décision administrative de protection de l'enfance, préciser la nature de la décision</p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Aide à domicile mineur , hors aides financières <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>11 <br/>
+</td>
+<td align="center">
+<br/>Accueil de jour <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>12 <br/>
+</td>
+<td align="center">
+<br/>Accueil 72 heures <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>13 <br/>
+</td>
+<td align="center">
+<br/>Accueil 5 jours <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>14 <br/>
+</td>
+<td align="center">
+<br/>Accueil provisoire du mineur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>15 <br/>
+</td>
+<td align="center">
+<br/>Pupille de l'Etat <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>16 <br/>
+</td>
+<td align="center">
+<br/>Accueil parent-enfant (moins de 3 ans) <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>18 <br/>
+</td>
+<td align="center">
+<br/>Autre décision administrative, à préciser <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>19 <br/>
+</td>
+<td align="center">
+<br/>Accueil durable et bénévole chez un tiers <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>20 <br/>
+</td>
+<td align="center">
+<br/>Aide éducative jeune majeur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>21 <br/>
+</td>
+<td align="center">
+<br/>Accueil provisoire du jeune majeur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>AUTREDA : si autre décision administrative de protection de l'enfance, préciser la décision (champ ouvert) </p>
+<p>NATDECASSED : si décision judiciaire de protection de l'enfance, préciser la nature de la décision </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>11 <br/>
+</td>
+<td align="center">
+<br/>Mesure d'expertise <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>14 <br/>
+</td>
+<td align="center">
+<br/>Mesure judiciaire d'investigation éducative ou investigation d'orientation éducative ou enquête sociale <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>15 <br/>
+</td>
+<td align="center">
+<br/>Assistance éducative en milieu ouvert <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>16 <br/>
+</td>
+<td align="center">
+<br/>Assistance éducative en milieu ouvert avec hébergement <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>17 <br/>
+</td>
+<td align="center">
+<br/>Décision judiciaire de placement à l'aide sociale à l'enfance <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>18 <br/>
+</td>
+<td align="center">
+<br/>Placement direct <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>19 <br/>
+</td>
+<td align="center">
+<br/>Mesure judiciaire d'aide à la gestion du budget familial <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>21 <br/>
+</td>
+<td align="center">
+<br/>Autre mesure judiciaire, à préciser <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>22 <br/>
+</td>
+<td align="center">
+<br/>Délégation d'autorité parentale à l'aide sociale à l'enfance <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>23 <br/>
+</td>
+<td align="center">
+<br/>Tutelle déférée à l'aide sociale à l'enfance <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>24 <br/>
+</td>
+<td align="center">
+<br/>Protection jeune majeur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>AUTREDJ : si autre décision judiciaire de protection de l'enfance, préciser la décision : (champ ouvert) </p>
+<p>NATDECPLAC : si décision judiciaire de placement, nature de la décision </p>
+<p align="center"> </p>
+<p align="center">
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ordonnance de placement provisoire du juge des enfants <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Jugement du juge des enfants <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ordonnance de placement provisoire du parquet <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>INSTITPLAC : si décision judiciaire de placement, personne ou institution à qui le mineur est confié </p>
+<p align="center"> </p>
+<p align="center"> </p>
+
+
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>1 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>A l'autre parent <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>2 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>A un autre membre de la famille ou à un tiers digne de confiance <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>A un service départemental d'aide sociale à l'enfance <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>4 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>A un service ou à un établissement habilité pour l'accueil de mineurs à la journée ou suivant toute autre modalité de prise en charge <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>5 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>A un service ou à un établissement sanitaire ou d'éducation, ordinaire ou spécialisé <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>6 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Auprès d'un établissement recevant des personnes hospitalisées en raison de troubles mentaux <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>9 <br/>
+</td>
+<td align="center" valign="middle">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>Si intervention administrative d'aide à domicile mise en œuvre </p>
+<p>TYPINTERDOM : type d'intervention mise en œuvre au titre de la décision administrative d'aide à domicile </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Action d'un technicien de l'intervention sociale et familiale ou d'une aide ménagère <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Action éducative à domicile <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Action éducative à domicile intensive ou renforcée <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Action éducative à domicile avec hébergement périodique <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Action éducative à domicile avec hébergement exceptionnel <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Accompagnement en économie sociale et familiale <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Aide éducative jeune majeur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>Si décision administrative d'accueil provisoire </p>
+<p>LIEUACC : principal lieu d'accueil du mineur/majeur dans le cadre de la décision administrative d'accueil provisoire</p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Assistant familial <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Etablissement <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Pouponnière <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Accueil mère-enfant <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Chez un particulier <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Hébergement autonome <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Parrainage <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Village d'enfants <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Lieu de vie et d'accueil <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Etablissement médico-social <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>11 <br/>
+</td>
+<td align="center">
+<br/>Accueil de jour <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>12 <br/>
+</td>
+<td align="center">
+<br/>Accueil avec hébergement chez les parents <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>13 <br/>
+</td>
+<td align="center">
+<br/>Accueil en internat ordinaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>14 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>16 <br/>
+</td>
+<td align="center">
+<br/>Centre parental <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>ACCMOD : caractère modulable de l'accueil </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>AUTRLIEUACC : existence d'un autre lieu d'accueil régulier du mineur/majeur</p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>Si décision judiciaire d'action éducative en milieu ouvert ou d'investigation </p>
+<p>TYPDECJUD : type d'intervention mise en œuvre au titre de la décision judiciaire d'action éducative en milieu ouvert, ou d'investigation </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Mesure judiciaire d'investigation éducative ou investigation d'orientation éducative ou enquête sociale <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Expertise <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Assistance éducative en milieu ouvert <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Assistance éducative en milieu ouvert intensive ou renforcée <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7 <br/>
+</td>
+<td align="center">
+<br/>Assistance éducative en milieu ouvert avec hébergement périodique <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Assistance éducative en milieu ouvert avec hébergement exceptionnel <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Mesure judiciaire d'aide à la gestion du budget familial <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>Si décision judiciaire de placement ou décision relative à l'autorité parentale </p>
+<p>LIEUPLAC : principal lieu d'accueil du mineur/majeur </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Assistant familial <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Etablissement <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Pouponnière <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Accueil mère-enfant <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Chez un particulier <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>6 <br/>
+</td>
+<td align="center">
+<br/>Hébergement autonome <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>8 <br/>
+</td>
+<td align="center">
+<br/>Village d'enfants <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Lieu de vie et d'accueil <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Etablissement médico-social <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>11 <br/>
+</td>
+<td align="center">
+<br/>Accueil de jour <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>12 <br/>
+</td>
+<td align="center">
+<br/>Accueil avec hébergement chez les parents <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>13 <br/>
+</td>
+<td align="center">
+<br/>Accueil en internat ordinaire <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>19 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>21 <br/>
+</td>
+<td align="center">
+<br/>Centre parental <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>PLACMOD : caractère modulable de l'accueil </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>AUTRLIEUAR : existence d'un autre lieu d'accueil régulier du mineur/majeur </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>8. Informations relatives au renouvellement de la mesure/prestation de protection de l'enfance </p>
+<p>CHGLIEU : en cas de renouvellement d'une mesure de placement ou d'une prestation d'accueil du mineur, préciser si le mineur a changé de lieu principal d'accueil/placement lors de ce renouvellement (concerne uniquement les mineurs) </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Non <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Oui <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>9. Informations relatives à la fin de la mesure/prestation de protection de l'enfance ou à la fin du renouvellement de la mesure/prestation de protection de l'enfance </p>
+<p>DATFIN : date de fin effective de la prestation ou de la mesure de protection de l'enfance </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm-jj <br/>
+</td>
+<td align="center">
+<br/>Date de début effective de la prestation ou de la mesure en protection de l'enfance <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu, 99 si jour inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>MOTFININT : en cas de fin de la mesure ou prestation de protection de l'enfance, préciser le motif </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Mesure ou prestation arrivée à échéance <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Mainlevée ou fin anticipée <br/>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>Transfert du dossier dans un autre département avec maintien de la mesure/ prestation <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Motif non connu <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>MOTIFML : si mainlevée ou fin anticipée, motif </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>10 <br/>
+</td>
+<td align="center">
+<br/>Absence de motif de protection de l'enfance justifiant la mesure, ou absence de danger ou risque de danger <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>11 <br/>
+</td>
+<td align="center">
+<br/>Impossibilité d'exercer la mesure <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>12 <br/>
+</td>
+<td align="center">
+<br/>Déménagement annoncé de la famille dans un autre département avec arrêt de la mesure <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>13 <br/>
+</td>
+<td align="center">
+<br/>Déménagement sans laisser d'adresse <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>14 <br/>
+</td>
+<td align="center">
+<br/>Adoption <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>15 <br/>
+</td>
+<td align="center">
+<br/>Majorité <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>16 <br/>
+</td>
+<td align="center">
+<br/>Emancipation <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>18 <br/>
+</td>
+<td align="center">
+<br/>Décès du mineur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>19 <br/>
+</td>
+<td align="center">
+<br/>Autre <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>99 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>DATDECMIN : si décès du mineur/majeur, année et mois du décès</p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>aaaa-mm <br/>
+</td>
+<td align="center">
+<br/>si décès du mineur/majeur, mois et année du décès <br/>
+<br/>
+<p>9999 si année inconnue, 99 si mois inconnu <br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p>DIPLOME : à la fin de la mesure ou prestation de protection de l'enfance, dernier diplôme obtenu par le mineur/majeur </p>
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>1 <br/>
+</td>
+<td align="center">
+<br/>Aucun diplôme <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>2 <br/>
+</td>
+<td align="center">
+<br/>Brevet <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>3 <br/>
+</td>
+<td align="center">
+<br/>CAP, BEP ou équivalent <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>4 <br/>
+</td>
+<td align="center">
+<br/>Baccalauréat ou équivalent <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>5 <br/>
+</td>
+<td align="center">
+<br/>Diplôme du supérieur <br/>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>9 <br/>
+</td>
+<td align="center">
+<br/>Ne sait pas <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+<p align="center">
+<br/>NBCHGLIEU : à la fin de la mesure de placement ou de la prestation d'accueil, préciser le nombre de changements de lieu principal d'accueil/placement du mineur au cours de la mesure/prestation (concerne uniquement les mineurs)</p>
+<p align="center"> </p>
+<p align="center"> </p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>CODE <br/>
+</th>
+<th>
+<br/>LIBELLÉ <br/>
+</th>
+</tr>
+<tr>
+<td align="center">
+<br/>n <br/>
+</td>
+<td align="center">
+<br/>A la fin de la mesure de placement ou de la prestation d'accueil, préciser le nombre de changements de lieu principal d'accueil/placement du mineur au cours de la mesure/prestation <br/>
+<br/>
+<p>99 si valeur non connue<br/>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024434373" datesignatexte="2011-08-01" id="LEGITEXT000024436283" naturetexte="DECRET" nortexte="SCSA1109087D" num="" numtexte="2011-937" sens="cible" typelien="CITATION">Décret n°2011-937
+ du 1er août 2011 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024434373" datesignatexte="2011-08-01" id="LEGIARTI000024436292" naturetexte="DECRET" nortexte="SCSA1109087D" num="1" numtexte="2011-937" sens="cible" typelien="CITATION">Décret n°2011-937 du 1er août 2011 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033736636" datesignatexte="2016-12-28" id="LEGIARTI000033822421" naturetexte="DECRET" nortexte="FDFA1620936D" num="" numtexte="2016-1966" sens="cible" typelien="MODIFIE">Décret n°2016-1966 du 28 décembre 2016 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000043791721" naturetexte="CODE" nortexte="" num="D226-3-5" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. D226-3-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000043791939" naturetexte="CODE" nortexte="" num="D226-3-7" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. D226-3-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000047971882" naturetexte="CODE" nortexte="" num="R542-2" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. R542-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

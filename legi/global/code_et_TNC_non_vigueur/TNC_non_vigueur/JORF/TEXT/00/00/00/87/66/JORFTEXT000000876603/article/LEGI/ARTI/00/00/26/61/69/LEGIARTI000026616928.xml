@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026616928</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/61/69/LEGIARTI000026616928.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2013-03-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000876603" date_publi="1969-06-05" date_signature="1969-05-21" ministere="" nature="DECRET" nor="" num="69-535" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°69-535 du 21 mai 1969" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000876603">Décret n°69-535 du 21 mai 1969 portant application de la loi n° 68-917 du 24 octobre 1968 relative au port autonome de Paris</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°69-535 du 21 mai 1969" debut="1969-06-05" fin="2013-03-28" id_txt="LEGITEXT000006061649">Décret n°69-535 du 21 mai 1969 portant application de la loi n° 68-917 du 24 octobre 1968 relative au port autonome de Paris</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1969-06-05" fin="2013-03-28" id="LEGISCTA000006109749">Titre II : LE CONSEIL D'ADMINISTRATION -  ORGANISATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1969-06-05" fin="2013-03-28" id="LEGISCTA000006109750">Chapitre II : FONCTIONNEMENT</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1969-06-05" etat="MODIFIE" fin="2005-05-10" id="LEGIARTI000006857892" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-05-10" etat="MODIFIE" fin="2012-05-07" id="LEGIARTI000006857893" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-07" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000025828612" num="16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2013-03-28" id="LEGIARTI000026616928" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les délibérations du conseil d'administration sont transmises au ministre chargé des transports, au ministre chargé de l'économie et au ministre chargé du budget. Elles sont communiquées en même temps, par les soins du président, au commissaire du Gouvernement, à l'autorité chargée du contrôle économique et financier et au préfet de la région Ile-de-France. </p>
+<p>Les délibérations relatives aux objets sur lesquels le conseil statue définitivement deviennent de plein droit exécutoires si le commissaire du Gouvernement n'y fait pas opposition dans les huit jours qui suivent la réunion du conseil d'administration. </p>
+<p>Les délibérations portant sur le budget et le compte financier sont exécutoires dans les conditions prévues par le titre III du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. </p>
+<p>Sauf confirmation par le ministre chargé des transports dans un délai d'un mois à partir de l'opposition du commissaire du Gouvernement, celle-ci est levée de plein droit.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000876603" datesignatexte="1969-05-21" id="LEGIARTI000006857906" naturetexte="DECRET" nortexte="" num="25" numtexte="69-535" sens="cible" typelien="CITATION">Décret n°69-535 du 21 mai 1969 - art. 25 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000026597385" datesignatexte="2012-11-07" id="LEGIARTI000026602749" naturetexte="DECRET" nortexte="EFIX1207333D" num="82" numtexte="2012-1247" sens="cible" typelien="MODIFIE">Décret n°2012-1247
+ du 7 novembre 2012 - art. 82</LIEN>
+<LIEN cidtexte="JORFTEXT000026597003" datesignatexte="2012-11-07" id="JORFTEXT000026597003" naturetexte="DECRET" nortexte="EFIX1205948D" num="" numtexte="2012-1246" sens="source" typelien="CITATION">Décret n° 2012-1246 du 7 novembre 2012</LIEN>
+<LIEN cidtexte="JORFTEXT000027226799" datesignatexte="2013-03-25" id="LEGIARTI000027228640" naturetexte="DECRET" nortexte="TRAK1221354D" num="4" numtexte="2013-253" sens="cible" typelien="ABROGE">Décret n°2013-253
+ du 25 mars 2013 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000027233561" naturetexte="CODE" nortexte="" num="R4322-36" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R4322-36 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

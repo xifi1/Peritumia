@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006646594</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X154L01AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/65/LEGIARTI000006646594.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L154-1</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>1973-11-23</DATE_DEBUT>
+<DATE_FIN>1983-07-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006123870">Livre Ier : Conventions relatives au travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006139780">Titre V : Pénalités</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1983-07-14" id="LEGISCTA000006154036">Chapitre IV : SALAIRES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1983-07-14" id="LEGISCTA000006170034">SECTION 1 : RETENUES SUR LE SALAIRE.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1973-11-23" etat="TRANSFERE" fin="1983-07-14" id="LEGIARTI000006646594" num="L154-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1983-07-14" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006646595" num="L154-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En cas de contravention aux dispositions de l'article L. 144-3, le tribunal peut ordonner l'insertion du jugement dans un journal de la localité aux frais du condamné si, dans les douze mois qui ont précédé la contravention, le contrevenant a encouru une condamnation pour infraction aux dispositions de l'article L. 144-3.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504474" datesignatexte="1983-07-13" id="LEGIARTI000006656171" naturetexte="LOI" nortexte="" num="8" numtexte="83-635" sens="source" typelien="TRANSFERT">Loi n°83-635 du 13 juillet 1983 - art. 8 () JORF 14 JUILLET 1983</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646517" naturetexte="CODE" nortexte="" num="L144-3" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L144-3 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646558" naturetexte="CODE" nortexte="" num="L152-1-1" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. L152-1-1 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646597" naturetexte="CODE" nortexte="" num="L154-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. L154-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646596" naturetexte="CODE" nortexte="" num="L154-2" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L154-2 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902828" naturetexte="CODE" nortexte="" num="L3222-1" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L3222-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902829" naturetexte="CODE" nortexte="" num="L3222-2" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L3222-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail 1101</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1046 1973-11-15</LIEN>
+</LIENS>
+</ARTICLE>

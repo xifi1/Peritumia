@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029783724</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/78/37/LEGIARTI000029783724.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1881-07-29</DATE_DEBUT>
+<DATE_FIN>1925-05-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000877119" date_publi="1881-07-30" date_signature="1881-07-29" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000877119">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 29 juillet 1881" debut="1881-07-29" fin="2999-01-01" id_txt="LEGITEXT000006070722">Loi du 29 juillet 1881 sur la liberté de la presse</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1881-07-29" fin="2999-01-01" id="LEGISCTA000006089699">CHAPITRE Ier : DE L'IMPRIMERIE ET DE LA LIBRAIRIE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1881-07-29" etat="ABROGE" fin="1925-05-27" id="LEGIARTI000029783724" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-01-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021662494" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Au moment de la publication de tout imprimé, il en sera fait, par l'imprimeur, sous peine d'une amende de 16 francs à 300 francs, un dépôt de deux exemplaires, destinés aux collections nationales.</p>
+<p>Ce dépôt sera fait au ministère de l'intérieur pour Paris ; à la préfecture, pour les chefs-lieux de département ; à la sous-préfecture, pour les chefs-lieux d'arrondissement, et pour les autres villes, à la mairie.</p>
+<p>L'acte de dépôt mentionnera le titre de l'imprimé et le chiffre du tirage.</p>
+<p>Sont exceptés de cette disposition les bulletins de vote, les circulaires commerciales ou industrielles et les ouvrages dit de ville ou bilboquets.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000877119" datesignatexte="1881-07-29" id="LEGIARTI000006419660" naturetexte="LOI" nortexte="" num="2" numtexte="" sens="cible" typelien="CONCORDE">Loi du 29 juillet 1881 - art. 2 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000866792" datesignatexte="1925-05-19" id="JORFTEXT000000866792" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Loi du 19 mai 1925, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

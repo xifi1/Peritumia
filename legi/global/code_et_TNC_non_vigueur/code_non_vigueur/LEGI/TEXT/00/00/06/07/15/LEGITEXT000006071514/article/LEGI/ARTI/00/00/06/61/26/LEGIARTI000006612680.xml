@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006612680</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X311R06AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/26/LEGIARTI000006612680.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*311-6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1997-12-21</DATE_DEBUT>
+<DATE_FIN>2003-01-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121952">Livre III : Conservation et police des bois et forêts en général.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138725">Titre Ier : Défrichements.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2003-01-05" id="LEGISCTA000006152928">Chapitre Ier : Bois des particuliers.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-02-07" etat="MODIFIE" fin="1985-10-01" id="LEGIARTI000006612678" num="R*311-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-10-01" etat="MODIFIE" fin="1997-12-21" id="LEGIARTI000006612679" num="R*311-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1997-12-21" etat="ABROGE" fin="2003-01-05" id="LEGIARTI000006612680" num="R*311-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En cas de défaut par l'administration de la notification prévue à l'article R. 311-3 du procès-verbal de reconnaissance dans le délai de quatre mois prescrit à cet article, le propriétaire peut, conformément au dernier alinéa de l'article L. 311-1, effectuer le défrichement.<br/>
+<br/>   Il en est de même si, dans les six mois de cette notification, le ministre ou le préfet n'a pas rendu de décision.<br/>
+<br/>   Toutefois, lorsque le défrichement est soumis à enquête publique, le propriétaire ne peut effectuer le défrichement qu'après en avoir reçu l'autorisation expresse.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret 79-114 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000753308" datesignatexte="1997-12-17" id="LEGIARTI000006614045" naturetexte="DECRET" nortexte="AGRR9600386D" num="9" numtexte="97-1163" sens="source" typelien="MODIFICATION">Décret n°97-1163 du 17 décembre 1997 - art. 9 () JORF 21 décembre 1997</LIEN>
+<LIEN cidtexte="JORFTEXT000000594255" datesignatexte="2003-01-02" id="LEGIARTI000006216527" naturetexte="DECRET" nortexte="AGRR0200056D" num="1" numtexte="2003-16" sens="source" typelien="ABROGATION">Décret n°2003-16 du 2 janvier 2003 - art. 1 () JORF 5 janvier 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610734" naturetexte="CODE" nortexte="" num="L311-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L311-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGITEXT000006071514" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code forestier 157 al. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGITEXT000006071514" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code forestier R311-3, L311-1</LIEN>
+</LIENS>
+</ARTICLE>

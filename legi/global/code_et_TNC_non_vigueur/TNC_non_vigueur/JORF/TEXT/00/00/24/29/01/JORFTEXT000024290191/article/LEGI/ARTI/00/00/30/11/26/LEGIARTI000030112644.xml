@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030112644</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/11/26/LEGIARTI000030112644.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-12-29</DATE_DEBUT>
+<DATE_FIN>2017-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024290191" date_publi="2011-07-03" date_signature="2011-06-30" ministere="Ministère du travail, de l'emploi et de la santé" nature="ARRETE" nor="ETSH1032982A" num="" num_parution_jo="0153">
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024290191">Arrêté du 30 juin 2011 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2011" debut="2014-12-29" fin="2017-03-01" id_txt="LEGITEXT000030112626">Arrêté du 30 juin 2011 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2011" debut="2011-07-04" fin="2014-12-29" id_txt="LEGITEXT000024291095">Arrêté du 30 juin 2011 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-07-04" etat="MODIFIE" fin="2012-07-01" id="LEGIARTI000024291111" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-07-01" etat="MODIFIE" fin="2013-04-28" id="LEGIARTI000025129211" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-04-28" etat="MODIFIE" fin="2014-12-29" id="LEGIARTI000027378293" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-12-29" etat="ABROGE" fin="2017-03-01" id="LEGIARTI000030112644" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024290202" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>I. - Plusieurs RHS peuvent être produits successivement au cours d'un séjour. Ces résumés comportent alors le même numéro de séjour SSR. Les RHS font l'objet d'un classement dans une catégorie majeure (CM) et dans un groupe médico-économique (GME), tel que décrit par le manuel de groupage du PMSI SSR, produit en annexe I du présent arrêté. </p>
+<br/>
+<p>Le guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en soins de suite et de réadaptation produit en annexe II du présent arrêté précise les modalités de production et de codage des RHS. </p>
+<br/>
+<br/>
+<br/>
+<p>II. - Les variables de morbidité sont les suivantes : finalité principale de prise en charge, manifestation morbide principale, affection étiologique et diagnostics associés significatifs. Ces variables sont codées selon la plus récente mise à jour de la classification diagnostique figurant en annexe V du présent arrêté, dans le respect des modalités de codage figurant en annexe II du présent arrêté. Les actes de rééducation-réadaptation mentionnés au n de l'article 2 sont recueillis selon le catalogue spécifique des actes de rééducation et réadaptation produit en annexe III du présent arrêté. Les variables de dépendance sont cotées selon une grille de dépendance élaborée spécifiquement pour le recueil des RHS, présentée dans le guide méthodologique de production des RHS susmentionné. Les actes médicaux sont recueillis et codés selon la plus récente mise à jour de la classification d'actes figurant à l'annexe IV du présent arrêté.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029958727" datesignatexte="2014-12-16" id="LEGIARTI000030064711" naturetexte="ARRETE" nortexte="AFSH1430090A" num="2" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 16 décembre 2014 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000033793709" datesignatexte="2016-12-23" id="LEGIARTI000033838293" naturetexte="ARRETE" nortexte="AFSH1638457A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 décembre 2016 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

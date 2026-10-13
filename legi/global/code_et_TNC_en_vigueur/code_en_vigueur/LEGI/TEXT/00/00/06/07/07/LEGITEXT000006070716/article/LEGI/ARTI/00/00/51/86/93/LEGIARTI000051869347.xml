@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051869347</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/86/93/LEGIARTI000051869347.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>861-3</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2025-09-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006117253">Titre III : Dispositions particulières au tribunal de commerce.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006135922">Chapitre Ier : La procédure devant le tribunal de commerce.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006149708">Section II : L'instance.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2010-12-01" id="LEGISCTA000006165219">Sous-section I : Le juge rapporteur.</TITRE_TM>
+<TITRE_TM debut="2010-12-01" fin="2013-02-01" id="LEGISCTA000022890102">Sous-section II : Le juge rapporteur.</TITRE_TM>
+<TITRE_TM debut="2013-02-01" fin="2999-01-01" id="LEGISCTA000026839611">Sous-section II : Le juge chargé d'instruire l'affaire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-12-01" etat="MODIFIE" fin="2013-02-01" id="LEGIARTI000022890128" num="861-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2013-02-01" etat="ABROGE_DIFF" fin="2025-09-01" id="LEGIARTI000026839607" num="861-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2025-09-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000051869347" num="861-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à la première phrase du I de l'article 14 du décret n° 2025-619 du 8 juillet 2025, sous réserve des dispositions d'entrée en vigueur prévues par la loi du 13 juin 2024 suvisée pour l'article 10, ces dispositions entrent en vigueur le 1<sup>er</sup> septembre 2025 et sont applicables aux instances en cours à cette date.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le juge chargé d'instruire l'affaire organise le cas échéant les échanges entre les parties comparantes dans les conditions et sous les sanctions prévues aux articles 446-2,446-2-1 et 446-2-2. </p>
+<p>Il peut dispenser une partie de se présenter à une audience ultérieure dans les conditions prévues à l'article 861-1.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051861897" datesignatexte="2025-07-08" id="LEGIARTI000051863452" naturetexte="DECRET" nortexte="JUSC2512289D" num="5" numtexte="2025-619" sens="cible" typelien="MODIFIE">Décret n°2025-619 du 8 juillet 2025 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000022878527" naturetexte="CODE" nortexte="" num="446-2" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 446-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000051863633" naturetexte="CODE" nortexte="" num="446-2-1" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 446-2-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000051863635" naturetexte="CODE" nortexte="" num="446-2-2" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 446-2-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000022886108" naturetexte="CODE" nortexte="" num="861-1" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 861-1</LIEN>
+</LIENS>
+</ARTICLE>

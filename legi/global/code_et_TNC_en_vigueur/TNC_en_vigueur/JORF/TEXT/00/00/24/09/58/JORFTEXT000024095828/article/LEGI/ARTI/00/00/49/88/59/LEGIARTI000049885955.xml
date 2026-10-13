@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049885955</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/88/59/LEGIARTI000049885955.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>18</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-06-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024095828" date_publi="2011-05-31" date_signature="2011-03-31" ministere="Ministère de l'enseignement supérieur et de la recherche" nature="ARRETE" nor="ESRR1103737A" num="" num_parution_jo="0126">
+<TITRE_TXT c_titre_court="Arrêté du 31 mars 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024095828">Arrêté du 31 mars 2011 relatif à la réglementation technique en application du décret n° 2009-643 du 9 juin 2009 relatif aux autorisations délivrées en application de la loi n° 2008-518 du 3 juin 2008 relative aux opérations spatiales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 mars 2011" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000024098339">Arrêté du 31 mars 2011 relatif à la réglementation technique en application du décret n° 2009-643 du 9 juin 2009 relatif aux autorisations délivrées en application de la loi n° 2008-518 du 3 juin 2008 relative aux opérations spatiales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-06-01" fin="2024-06-30" id="LEGISCTA000024098365">DEUXIEME PARTIE : LANCEMENT D'UN OBJET SPATIAL</TITRE_TM>
+<TITRE_TM debut="2024-06-30" fin="2999-01-01" id="LEGISCTA000049885938">DEUXIÈME PARTIE : LANCEMENT D'UN OBJET SPATIAL ET RETOUR SUR TERRE DES ÉLÉMENTS DE LANCEUR</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-01" fin="2999-01-01" id="LEGISCTA000024098344">TITRE II : DOSSIER TECHNIQUE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-01" fin="2999-01-01" id="LEGISCTA000024098353">CHAPITRE III : EXIGENCES TECHNIQUES SPECIFIQUES  POUR LES OPERATIONS DE LANCEMENT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-06-01" fin="2999-01-01" id="LEGISCTA000024098359">SECTION 1 : EXIGENCES TECHNIQUES GENERALES LIEES  A L'OPERATION DE LANCEMENT</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-01" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000024098449" num="18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-01-01" etat="MODIFIE" fin="2024-06-30" id="LEGIARTI000045268558" num="18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-06-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049885955" num="18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024095937" num="18" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Moyens bord embarqués de neutralisation.</p>
+<div>
+<p>Pour la phase de lancement :</p>
+</div>
+<div>
+<p>L'opérateur de lancement doit identifier les cas de pannes à l'origine des situations anormales conduisant le véhicule de lancement à devenir dangereux, notamment dans les cas suivants :</p>
+</div>
+<br/>
+<p>- sortie du couloir de vol prédéfini ;</p>
+<div>
+<p>- retombée et phase de récupération dangereuses des éléments prévus de se détacher ;</p>
+</div>
+<div>
+<p>- comportement non nominal du contrôle de vol ;</p>
+</div>
+<div>
+<p>- non-placement en orbite du composite supérieur.</p>
+</div>
+<div>
+<p>L'opérateur doit en déduire de manière quantitative et qualitative de la nécessité ou non de moyens bord permettant de neutraliser le véhicule de lancement avant l'instant où la tâche d'impact se situe, en tout ou partie, dans un territoire placé sous la souveraineté de tout Etat rencontré le long de sa trajectoire nominale, y compris sa mer territoriale. Dans le cas où de tels moyens sont nécessaires, l'opérateur doit disposer de leur définition et de leur réglage tel que demandés au titre de l'article 17-14 du présent arrêté.</p>
+</div>
+<br/>
+<p>La neutralisation du véhicule de lancement peut être déclenchée par un envoi d'ordre télécommandé ou de façon automatique par un système de sauvegarde autonome. Dans ce second cas, les éléments de définition et les résultats d'essais de validation, incluant la démonstration du bon fonctionnement du système de sauvegarde autonome dans tous les cas de vol non nominaux, devront être communiqués au Centre national d'études spatiales.</p>
+<br/>
+<p>Dans le cas d'emport d'un système de neutralisation autonome, un dossier de conformité préliminaire tel que prévu au 1 de l'article 11 du décret du 9 juin 2009 susvisé et dans la quatrième partie du présent arrêté devra être soumis au Centre national d'études spatiales.</p>
+<div>
+<p>Pour la rentrée contrôlée :</p>
+</div>
+<div>
+<p>L'opérateur de lancement doit identifier cas de pannes à l'origine des situations anormales conduisant l'élément propulsif du lanceur mis en orbite à devenir dangereux, notamment dans le cas de non-maîtrise du niveau ou de la direction de la poussée.</p>
+</div>
+<div>
+<p>L'opérateur doit définir les moyens automatiques embarqués et les critères associés permettant d'effectuer la rentrée contrôlée de l'élément propulsif mis en orbite, en respectant les objectifs des articles 20 a 23 du présent arrêté.</p>
+</div>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049831852" datesignatexte="2024-06-28" id="LEGIARTI000049855371" naturetexte="ARRETE" nortexte="ECOI2413938A" num="11" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 juin 2024 - art. 11</LIEN>
+</LIENS>
+</ARTICLE>

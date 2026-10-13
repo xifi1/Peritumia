@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006218665</ID>
+<ANCIEN_ID>RIIGZXXXXXX007AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/21/86/LEGIARTI000006218665.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-12-16</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000602843" date_publi="2003-04-19" date_signature="2003-03-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301278A" num="" num_parution_jo="0093">
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000602843">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de distribution d'une installation de consommation d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mars 2003" debut="2003-05-19" fin="2020-06-26" id_txt="LEGITEXT000005634283">Arrêté du 17 mars 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de distribution d'une installation de consommation d'énergie électrique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-05-19" etat="MODIFIE" fin="2006-12-16" id="LEGIARTI000006218664" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-12-16" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000006218665" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002048480" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Conformément aux dispositions de l'article 3, paragraphe A, du décret n° 92-587 du 26 juin 1992 modifié relatif à la compatibilité électromagnétique des appareils électriques et électroniques, les utilisateurs des réseaux publics de distribution dont les installations de consommation d'énergie électrique excèdent une puissance de raccordement de 36 kVA prennent les mesures appropriées pour que leurs installations respectent les règles de compatibilité électromagnétique, pour qu'elles ne perturbent pas le fonctionnement du réseau public de distribution auquel elles sont raccordées et celui des autres installations qui y sont raccordées. Les obligations qui en résultent sont réputées satisfaites pour ce qui concerne le raccordement de ces installations aux réseaux publics de distribution, lorsque les perturbations produites par celles-ci, mesurées au point de connexion aux réseaux publics de distribution, n'excèdent pas les valeurs limites données dans le présent article.<br/>
+<br/>   Raccordement en basse tension.<br/>
+<br/>   Harmoniques : Le niveau de contribution de l'installation à la distorsion de la tension doit être limité à des valeurs permettant au gestionnaire de réseau de respecter les limites admissibles en matière de qualité de l'électricité livrée aux autres utilisateurs.<br/>
+<br/>   Les appareils des installations doivent être conformes aux textes réglementaires et normatifs pertinents.<br/>
+<br/>   Déséquilibre : A l'exception des installations de consommation raccordées en BT monophasé, le niveau de contribution de l'installation au déséquilibre doit être limité à une valeur permettant au gestionnaire de réseau de respecter le taux moyen limite de composante inverse de tension de 2 % de la composante directe.<br/>
+<br/>   Fluctuation de tension : Le niveau de contribution de l'installation au papillotement doit être limité à une valeur permettant au gestionnaire de réseau de respecter la limite admissible de Plt inférieur ou égal à 1. Les appareils des installations doivent être conformes aux textes réglementaires et normatifs pertinents.<br/>
+<br/>   Les valeurs limites indiquées par le gestionnaire de réseau sont fixées dans des conditions transparentes et non discriminatoires.<br/>
+<br/>   Raccordement en HTA.<br/>
+<br/>   Les limites définies de perturbations produites par le consommateur sont établies sur la base d'une puissance de court-circuit minimale de référence de 40 MVA au point de livraison HTA. Si, en pratique, le gestionnaire du réseau public de distribution met à disposition une puissance de court-circuit inférieure, les limites aux perturbations de tension effectivement produites par le consommateur sont multipliées par le rapport entre la puissance de court-circuit de référence et la puissance de court-circuit effectivement fournie.<br/>
+<br/>   A-coups de tension. - Les à-coups de tension au point de livraison, consécutifs par exemple à la mise sous tension de l'installation, notamment des transformateurs, ne doivent pas dépasser 5 %.<br/>
+<br/>   Harmoniques : Le gestionnaire d'une installation de consommation de puissance souscrite supérieure à 100 kVA doit limiter les courants harmoniques injectés sur ce réseau. Les limites sont déterminées au prorata de la puissance souscrite P ref. A chaque harmonique de rang n est associé un coefficient de limitation kn. Le gestionnaire de l'installation doit limiter ses courants harmoniques à la valeur :<br/>
+ I hn = Kn du quotient P ref / racine carrée de 3Uc<br/>
+<br/>   où U c est la valeur de la tension contractuelle,<br/>
+<br/>   P ref la puissance souscrite de l'installation de production.<br/>
+<br/>   Le tableau ci-dessous donne la valeur de kn en fonction du rang n de l'harmonique :<br/>
+<br/>   Rangs impairs, Kn, rangs pairs, Kn (%) :<br/>
+<br/>   3, 4,0 %, 2, 2,0 %.<br/>
+<br/>   5 et 7, 5,0 %, 4, 1,0 %.<br/>
+<br/>   9, 2,0 %, &gt; 4, 0,5 %.<br/>
+<br/>   11 et 13, 3,0 %.<br/>
+<br/>   &gt; 13, 2,0 %.<br/>
+<br/>   Déséquilibre : Toutes dispositions seront prises pour que la contribution au taux de déséquilibre en tension au point de livraison des installations dont la charge monophasée équivalente est supérieure à 500 kVA soit inférieure ou égale à 1 %.<br/>
+<br/>   Fluctuation de tension : Le niveau de contribution de l'installation au papillotement doit être limité à une valeur permettant au gestionnaire de réseau de respecter la limite admissible de Plt inférieur ou égal à 1.<br/>
+<br/>   Les niveaux d'émission de base sont de 0,35 en Pst et 0,25 en Plt.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 2006-10-06 art. 2 JORF 16 novembre 2006 en vigueur le 16 décembre 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000358306" datesignatexte="1992-06-26" id="JORFTEXT000000358306" naturetexte="DECRET" nortexte="INDD9200429D" num="" numtexte="92-587" sens="source" typelien="CITATION">Décret n°92-587 du 26 juin 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029615499</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/61/54/LEGIARTI000029615499.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-10-22</DATE_DEBUT>
+<DATE_FIN>2015-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027800687" date_publi="2013-08-04" date_signature="2013-08-02" ministere="Ministère de l'éducation nationale" nature="DECRET" nor="MENF1315911D" num="2013-705" num_parution_jo="0180">
+<TITRE_TXT c_titre_court="Décret n°2013-705 du 2 août 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027800687">Décret n° 2013-705 du 2 août 2013 portant application de l'article 67 de la loi n° 2013-595 du 8 juillet 2013 d'orientation et de programmation pour la refondation de l'école de la République</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2013-705 du 2 août 2013" debut="2013-08-05" fin="2015-09-01" id_txt="LEGITEXT000027803681">Décret n° 2013-705 du 2 août 2013 portant application de l'article 67 de la loi n° 2013-595 du 8 juillet 2013 d'orientation et de programmation pour la refondation de l'école de la République</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-08-05" etat="MODIFIE" fin="2014-10-22" id="LEGIARTI000027803688" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-10-22" etat="ABROGE" fin="2015-09-01" id="LEGIARTI000029615499" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000027800693" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le fonds institué           par l'article 67 de la loi du 8 juillet 2013 susvisée est dénommé « fonds d'amorçage pour la réforme des rythmes scolaires dans le premier degré ».</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027677984" datesignatexte="2013-07-08" id="JORFARTI000027678060" naturetexte="LOI" nortexte="MENX1241105L" num="67" numtexte="2013-595" sens="source" typelien="CITATION">LOI n° 2013-595 du 8 juillet 2013 - art. 67</LIEN>
+<LIEN cidtexte="JORFTEXT000029613586" datesignatexte="2014-10-20" id="LEGIARTI000029614125" naturetexte="DECRET" nortexte="MENF1420241D" num="2" numtexte="2014-1205" sens="cible" typelien="MODIFIE">DÉCRET n°2014-1205 du 20 octobre 2014 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000031047179" datesignatexte="2015-08-17" id="LEGIARTI000031083217" naturetexte="DECRET" nortexte="MENF1512126D" num="9" numtexte="2015-996" sens="cible" typelien="ABROGE">DÉCRET n°2015-996 du 17 août 2015 - art. 9</LIEN>
+</LIENS>
+</ARTICLE>

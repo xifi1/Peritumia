@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006298988</ID>
+<ANCIEN_ID>AAEBWXXXXXX006ACXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/29/89/LEGIARTI000006298988.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-07</DATE_DEBUT>
+<DATE_FIN>2012-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000320194" date_publi="1983-07-13" date_signature="1983-07-12" ministere="" nature="LOI" nor="" num="83-629" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°83-629 du 12 juillet 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000320194">Loi n°83-629 du 12 juillet 1983 règlementant les activités privées de surveillance, de gardiennage et de transport de fonds</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 83-629 du 12 juillet 1983" debut="2003-03-19" fin="2999-01-01" id_txt="LEGITEXT000006068808">Loi n° 83-629 du 12 juillet 1983 réglementant les activités privées de sécurité (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°83-629 du 12 juillet 1983" debut="1983-07-13" fin="2003-03-19" id_txt="LEGITEXT000006068807">Loi n°83-629 du 12 juillet 1983 réglementant les activités privées de sécurité (1)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-07-13" fin="2999-01-01" id="LEGISCTA000006084193">Titre Ier : Des activités privées de surveillance et de gardiennage, de transport de fonds et de protection physique des personnes.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-03-19" etat="MODIFIE" fin="2009-03-07" id="LEGIARTI000006298987" num="6-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-07" etat="ABROGE" fin="2012-05-01" id="LEGIARTI000006298988" num="6-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sous réserve des dispositions transitoires fixées par le décret en Conseil d'Etat prévu au 4° de l'article 6, le contrat de travail du salarié qui cesse de remplir les conditions posées aux 1° à 3° de cet article est rompu de plein droit.<br/>
+<br/>   Cette rupture ouvre droit au versement, par l'employeur, de l'indemnité légale de licenciement dans les conditions prévues à l'article L. 122-9 du code du travail, sauf dispositions conventionnelles plus favorables.<br/>
+<br/>   Le salarié a également droit au revenu de remplacement dans les conditions prévues à l'article L. 351-1 de ce code.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320194" datesignatexte="1983-07-12" id="LEGIARTI000006299272" naturetexte="LOI" nortexte="" num="34" numtexte="83-629" sens="cible" typelien="CITATION">Loi n° 83-629 du 12 juillet 1983 - art. 34 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000320194" datesignatexte="1983-07-12" id="LEGIARTI000006298733" naturetexte="LOI" nortexte="" num="6" numtexte="83-629" sens="source" typelien="CITATION">Loi n°83-629 du 12 juillet 1983 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000000615568" datesignatexte="2007-03-05" id="LEGIARTI000006494179" naturetexte="LOI" nortexte="INTX0600091L" num="75" numtexte="2007-297" sens="cible" typelien="MODIFIE">Loi n°2007-297 du 5 mars 2007 - art. 75 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025498645" datesignatexte="2012-03-12" id="LEGIARTI000025501190" naturetexte="ORDONNANCE" nortexte="IOCD1129997R" num="19" numtexte="2012-351" sens="cible" typelien="ABROGE">Ordonnance n°2012-351
+ du 12 mars 2012 - art. 19 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000025506247" naturetexte="CODE" nortexte="" num="L612-21" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la sécurité intérieure - art. L612-21 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646862" naturetexte="CODE" nortexte="" num="L122-9" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L122-9</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648843" naturetexte="CODE" nortexte="" num="L351-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-1</LIEN>
+</LIENS>
+</ARTICLE>

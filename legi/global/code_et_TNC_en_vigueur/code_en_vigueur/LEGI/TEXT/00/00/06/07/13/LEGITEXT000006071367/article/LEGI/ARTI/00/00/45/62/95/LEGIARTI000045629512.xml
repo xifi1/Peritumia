@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045629512</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/62/95/LEGIARTI000045629512.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L513-4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-04-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-12-01" fin="2999-01-01" id="LEGISCTA000006098262">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-01-04" fin="2999-01-01" id="LEGISCTA000006121423">Livre V : Organismes professionnels agricoles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-10-03" fin="2999-01-01" id="LEGISCTA000006138343">Titre Ier : Du réseau des chambres d'agriculture</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-10-03" fin="2022-04-22" id="LEGISCTA000006152425">Chapitre III : Assemblée permanente des chambres d'agriculture</TITRE_TM>
+<TITRE_TM debut="2022-04-22" fin="2999-01-01" id="LEGISCTA000045755534">Chapitre III :  Chambres d'agriculture France</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-10-03" fin="2999-01-01" id="LEGISCTA000006168015">Section 1 : Organisation et fonctionnement.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1992-02-08" etat="ABROGE" fin="1995-02-02" id="LEGIARTI000006584199" num="L513-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-10-03" etat="MODIFIE" fin="2022-04-22" id="LEGIARTI000006584200" num="L513-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045629512" num="L513-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les articles L. 511-10, L. 511-11, L. 514-2 et L. 514-3, sont applicables à Chambres d'agriculture France.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code rural L513-3</LIEN>
+<LIEN cidtexte="JORFTEXT000000526953" datesignatexte="1991-04-15" id="JORFTEXT000000526953" naturetexte="LOI" nortexte="AGRX9000116L" num="" numtexte="91-363" sens="source" typelien="CODIFICATION">Loi n°91-363 du 15 avril 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000045614880" datesignatexte="2022-04-20" id="LEGIARTI000045615306" naturetexte="ORDONNANCE" nortexte="AGRT2208711R" num="1" numtexte="2022-583" sens="cible" typelien="MODIFIE">Ordonnance n°2022-583 du 20 avril 2022 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000045614880" datesignatexte="2022-04-20" id="LEGIARTI000045615314" naturetexte="ORDONNANCE" nortexte="AGRT2208711R" num="5" numtexte="2022-583" sens="cible" typelien="MODIFIE">Ordonnance n°2022-583 du 20 avril 2022 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006584178" naturetexte="CODE" nortexte="" num="L511-10" numtexte="" sens="source" typelien="CITATION">Code rural - art. L511-10</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006584211" naturetexte="CODE" nortexte="" num="L514-2" numtexte="" sens="source" typelien="CITATION">Code rural - art. L514-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006584213" naturetexte="CODE" nortexte="" num="L514-3" numtexte="" sens="source" typelien="CITATION">Code rural - art. L514-3</LIEN>
+</LIENS>
+</ARTICLE>

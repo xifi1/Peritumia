@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000033632073</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/33/63/20/LEGITEXT000033632073.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000033624666</CID>
+<NUM/>
+<NUM_PARUTION>0294</NUM_PARUTION>
+<NUM_SEQUENCE>7</NUM_SEQUENCE>
+<NOR>MENI1633043A</NOR>
+<DATE_PUBLI>2016-12-18</DATE_PUBLI>
+<DATE_TEXTE>2016-11-22</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-12-19</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0294 du 18 décembre 2016</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000033624666" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-12-19" fin="2999-01-01" id="LEGITEXT000033632073" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000033624669" debut="2016-12-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000033632077" niv="1" url="/LEGI/SCTA/00/00/33/63/20/LEGISCTA000033632077.xml">Chapitre Ier : Dispositions relatives au fonctionnement du comité de sélection pour les nominations prononcées au titre du 2° du I de l'article 5 et au titre de l'article 6 du décret du 13 octobre 1999 susvisé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000033624670" debut="2016-12-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000033632078" niv="1" url="/LEGI/SCTA/00/00/33/63/20/LEGISCTA000033632078.xml">Chapitre II : Dispositions relatives au fonctionnement du comité de sélection pour le recrutement des chefs de mission de l'inspection générale de l'administration de l'éducation nationale et de la recherche</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000033624671" debut="2016-12-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000033632079" niv="1" url="/LEGI/SCTA/00/00/33/63/20/LEGISCTA000033632079.xml">Chapitre III : Dispositions communes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

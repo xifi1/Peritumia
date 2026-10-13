@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036549091</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/54/90/LEGIARTI000036549091.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023662312" date_publi="2011-03-06" date_signature="2011-03-02" ministere="Ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat" nature="ARRETE" nor="BCRE1030478A" num="" num_parution_jo="0055">
+<TITRE_TXT c_titre_court="Arrêté du 2 mars 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023662312">Arrêté du 2 mars 2011 fixant les règles d'organisation générale, la nature et le programme des épreuves des concours spéciaux pour le recrutement d'inspecteurs des finances publiques affectés au traitement de l'information en qualité d'analyste</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 mars 2011" debut="2011-03-07" fin="2999-01-01" id_txt="LEGITEXT000023664074">Arrêté du 2 mars 2011 fixant les règles d'organisation générale, la nature et le programme des épreuves des concours spéciaux pour le recrutement d'inspecteurs des finances publiques affectés au traitement de l'information en qualité d'analyste</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-03-07" fin="2999-01-01" id="LEGISCTA000023664080">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-07" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000023664100" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036549091" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023662327" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">PROGRAMME DES ÉPREUVES D'ADMISSIBILITÉ N° 2 ET D'ADMISSION N° 2 DES CONCOURS EXTERNE ET INTERNE</p>
+<p>
+<br/>
+1. Techniques de développement :<br/>
+<br/>
+Les différents types de langages.<br/>
+<br/>
+Algorithmes.<br/>
+<br/>
+Structure de contrôles.<br/>
+<br/>
+Fonctions, procédures.<br/>
+<br/>
+Concepts objets.<br/>
+<br/>
+Patterns de réalisation.<br/>
+<br/>
+Frameworks.<br/>
+<br/>
+Interrogation des bases de données.<br/>
+<br/>
+Gestion de version.<br/>
+<br/>
+2. Techniques de l'analyse :<br/>
+<br/>
+Le système d'information :</p>
+<p>
+<br/>
+-les processus métiers ;<br/>
+<br/>
+-la structuration des données métiers ;<br/>
+<br/>
+-la décomposition des processus en tâches et activités ;<br/>
+<br/>
+-les méthodes de langage de modélisation.</p>
+<p>
+<br/>
+Evolution du système d'information :</p>
+<p>
+<br/>
+-expression de besoin ;<br/>
+<br/>
+-études d'opportunité et de faisabilité ;<br/>
+<br/>
+-conception fonctionnelle ;<br/>
+<br/>
+-conception applicative et technique.</p>
+<p>
+<br/>
+Architectures :</p>
+<p>
+<br/>
+-architecture n-tiers :<br/>
+<br/>
+-architecture orientée service :<br/>
+<br/>
+-architecture mainframe.</p>
+<p>
+<br/>
+Tests et recette :</p>
+<p>
+<br/>
+-typologie des tests ;<br/>
+<br/>
+-organisation des tests ;<br/>
+<br/>
+-plan de tests ;<br/>
+<br/>
+-jeux d'essais ;<br/>
+<br/>
+-outils de tests.</p>
+<p>
+<br/>
+Sécurité des données et des traitements :</p>
+<p>
+<br/>
+-politique de sauvegarde ;<br/>
+<br/>
+-intégrité des données ;<br/>
+<br/>
+-architectures techniques de confiance ;<br/>
+<br/>
+-supervision ;<br/>
+<br/>
+-plan de reprise d'activité.</p>
+<p>
+<br/>
+Maintenance :</p>
+<p>
+<br/>
+-maintenance corrective, évolutive ;<br/>
+<br/>
+-contrat de maintenance ;<br/>
+<br/>
+-tierce maintenance applicative.</p>
+<p>
+<br/>
+3. Logiciel :<br/>
+<br/>
+Les différents types de logiciel :</p>
+<p>
+<br/>
+-système d'exploitation ;<br/>
+<br/>
+-programmes utilitaires ;<br/>
+<br/>
+-progiciels ;<br/>
+<br/>
+-applications métier ;<br/>
+<br/>
+-middlewares ;<br/>
+<br/>
+-systèmes de gestion de base de données.</p>
+<p>
+<br/>
+Notions générales sur les systèmes :</p>
+<p>
+<br/>
+-système temps réel ;<br/>
+<br/>
+-temps partagé ;<br/>
+<br/>
+-transfert de données ;<br/>
+<br/>
+-parallélisation des traitements ;<br/>
+<br/>
+-modèle OSI.</p>
+<p>
+<br/>
+4. Matériel :<br/>
+<br/>
+Les composants physiques.<br/>
+<br/>
+Les mémoires :</p>
+<p>
+<br/>
+-les principes de fonctionnement.</p>
+<p>
+<br/>
+Les unités périphériques :</p>
+<p>
+<br/>
+-les canaux ;<br/>
+<br/>
+-les unités d'entrée et de sortie ;<br/>
+<br/>
+-les unités de stockage d'information.</p>
+<p>
+<br/>
+Les différents types de machines.<br/>
+<br/>
+Les matériels réseau.<br/>
+<br/>
+5. L'environnement du SI :<br/>
+<br/>
+Planification et budget :</p>
+<p>
+<br/>
+-plan d'activité annuel ;<br/>
+<br/>
+-budget informatique et analyse des coûts informatiques.</p>
+<p>
+<br/>
+Suivi des évolutions du SI :</p>
+<p>
+<br/>
+-Cartographie ;<br/>
+<br/>
+-Urbanisation.</p>
+<p>
+<br/>
+Organisation des projets informatiques :</p>
+<p>
+<br/>
+-les différents cycles de vie ;<br/>
+<br/>
+-les méthodes d'évaluation d'un projet ;<br/>
+<br/>
+-documentation à produire ;<br/>
+<br/>
+-planification et suivi.</p>
+<p>
+<br/>
+Modernisation, ergonomie, accessibilité.<br/>
+<br/>
+La sécurité du SI (locaux, matériels, plans de secours).<br/>
+<br/>
+Droit de l'informatique.</p>
+<p align="center"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036544046" datesignatexte="2018-01-15" id="LEGIARTI000036546756" naturetexte="ARRETE" nortexte="CPAE1724347A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 15 janvier 2018 - art.</LIEN>
+</LIENS>
+</ARTICLE>

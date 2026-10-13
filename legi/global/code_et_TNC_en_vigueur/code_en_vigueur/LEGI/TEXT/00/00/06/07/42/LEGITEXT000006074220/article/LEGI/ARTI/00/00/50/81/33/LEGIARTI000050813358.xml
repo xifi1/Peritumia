@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050813358</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/81/33/LEGIARTI000050813358.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe à la section 1 du chapitre III du titre IX du livre V</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006108640">ANNEXES</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-04-01" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000038241476" num="Annexe à la section 1 du chapitre III du titre IX du livre V" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050813358" num="Annexe à la section 1 du chapitre III du titre IX du livre V" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 9 du décret n° 2024-1194 du 19 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>A.-Définitions</p>
+<p>Pour l'application de la section 1 du chapitre III du titre IX du livre V :</p>
+<p>1° Les termes “ substances radioactives ”, “ déchets radioactifs ”, “ entreposage ” et “ stockage de déchets radioactifs ” sont définis à l'article L. 542-1-1.</p>
+<p>Les termes “ accélérateur ”, “ activité ”, “ nucléide ”, “ radioactivité ”, “ radionucléide ” et “ source radioactive scellée ” sont définis à l'annexe 13-7 à la première partie du code de la santé publique ;</p>
+<p>2° Les opérations de préparation, d'enrichissement, de fabrication, de traitement ou d'entreposage de combustibles nucléaires comprennent l'ensemble des opérations pratiquées en vue :</p>
+<p>a) De produire du combustible nucléaire utilisable en réacteur nucléaire, à l'exclusion de l'extraction minière soumise au code minier ;</p>
+<p>b) D'extraire des matières valorisables du combustible nucléaire ou d'entreposer ces matières ;</p>
+<p>3° Les produits de traitement du minerai d'uranium naturel sont l'ensemble des produits non enrichis en isotope 235 de l'uranium obtenus à partir de ce minerai en vue de leur utilisation ;</p>
+<p>4° La puissance d'un faisceau de particules est le produit de l'énergie communiquée à chaque particule et du nombre maximal de particules pouvant arriver par unité de temps sur une cible virtuelle interceptant la totalité du faisceau.</p>
+<p>B.-Méthode de prise en compte des radionucléides présents dans l'installation</p>
+<p>1° Valeurs de référence :</p>
+<p>A chaque radionucléide est associée une valeur de référence en becquerels.</p>
+<p>Pour les radionucléides figurant au tableau 2 de l'annexe 13-8 à la première partie du code de la santé publique ou dans un arrêté pris en application de l'article R. 1333-106 de ce code, la valeur de référence est égale au seuil d'exemption en quantité fixé par cette annexe ou cet arrêté.</p>
+<p>Toutefois, pour le tritium, la valeur de référence est fixée à 107 Bq.</p>
+<p>La valeur de référence des autres radionucléides peut être fixée par décision de l'Autorité de sûreté nucléaire et de radioprotection en fonction des impératifs de radioprotection. A défaut, la valeur de référence est fixée à 1 000 Bq.</p>
+<p>2° Quantification de l'activité des radionucléides présents dans une installation :</p>
+<p>Dans une installation où sont présents un ou plusieurs radionucléides, le coefficient Q mentionné à l'article R. 593-2 est calculé selon la formule :</p>
+<p>“ Q = Σ i (Ai/ Aref i) ”</p>
+<p>dans laquelle Ai représente l'activité (en Bq) du radionucléide i et Aref i représente la valeur de référence du radionucléide “ i ”.</p>
+<p>Pour les radionucléides de filiation en équilibre avec leur radionucléide père, la valeur de référence Aref i du radionucléide père prend en compte la radiotoxicité des radionucléides de filiation. L'activité de ces derniers ne doit donc pas être prise en compte pour le calcul du coefficient “ Q ”. Pour le radionucléide père, la valeur de référence est notée Aref i (+) ou Aref i (sec) selon les conventions de notation définies par les textes réglementaires mentionnés au 1° du B.</p>
+<p>3° Exclusions :</p>
+<p>La présence de sources radioactives dans les installations mentionnées au IV de l'article R. 593-2, lorsque ces sources sont exclusivement utilisées pour l'étalonnage, les tests, la détection et les mesures, ne fait pas obstacle à ce que ces installations soient exclues du champ d'application des installations nucléaires de base. Mais ces sources sont prises en compte pour la détermination du coefficient “ Q ”.</p>
+<p>Les radionucléides contenus dans des substances radioactives dont l'activité massique totale est inférieure à 100 kBq par kilogramme ne sont pris en compte ni dans le calcul du coefficient “ Q ”, ni pour l'application des seuils énoncés au 2° du III de l'article R. 593-2.</p>
+<p>Il en est de même des radionucléides naturels contenus dans des substances radioactives qui ne sont pas ou n'ont jamais été utilisées pour leurs propriétés radioactives, fissiles ou fertiles.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000050806296" datesignatexte="2024-12-19" id="LEGIARTI000050807783" naturetexte="DECRET" nortexte="TECP2427158D" num="1" numtexte="2024-1194" sens="cible" typelien="MODIFIE">Décret n°2024-1194 du 19 décembre 2024 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006071785" datesignatexte="2999-01-01" id="LEGITEXT000006071785" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code minier</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGITEXT000006072665" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la santé publique</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006910528" naturetexte="CODE" nortexte="" num="R1333-106" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1333-106</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834544" naturetexte="CODE" nortexte="" num="L542-1-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L542-1-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000038238975" naturetexte="CODE" nortexte="" num="R593-2" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R593-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000050813172" naturetexte="CODE" nortexte="" num="R593-4" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R593-4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

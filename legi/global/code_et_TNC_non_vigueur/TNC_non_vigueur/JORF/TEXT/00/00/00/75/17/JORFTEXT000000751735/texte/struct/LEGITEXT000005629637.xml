@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005629637</ID>
+<ANCIEN_ID>ACEDG</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/62/96/LEGITEXT000005629637.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000751735</CID>
+<NUM>2000-642</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>JUSX9800056L</NOR>
+<DATE_PUBLI>2000-07-11</DATE_PUBLI>
+<DATE_TEXTE>2000-07-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2022-07-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000751735" num="2000-642"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2000-07-11" fin="2022-07-01" id="LEGITEXT000005629637" num="2000-642"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006093154" debut="2000-07-11" etat="ABROGE" fin="2000-09-21" id="LEGISCTA000006093154" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093154.xml">Chapitre Ier : Les ventes volontaires de meubles aux enchères publiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093170" debut="2000-07-11" etat="ABROGE" fin="2000-09-21" id="LEGISCTA000006093170" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093170.xml">Chapitre II : Libre prestation de services de l'activité de ventes volontaires de meubles aux enchères publiques par les ressortissants des Etats membres de la Communauté européenne et des Etats parties à l'accord sur l'Espace économique européen.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093175" debut="2000-07-11" etat="ABROGE" fin="2022-07-01" id="LEGISCTA000006093175" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093175.xml">Chapitre III : Les prisées et ventes judiciaires de meubles aux enchères publiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093177" debut="2000-07-11" etat="ABROGE" fin="2000-09-21" id="LEGISCTA000006093177" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093177.xml">Chapitre IV : Dispositions communes aux ventes volontaires et aux ventes judiciaires de meubles aux enchères publiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093178" debut="2000-07-11" etat="ABROGE" fin="2000-09-21" id="LEGISCTA000006093178" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093178.xml">Chapitre V : Des experts agréés par le Conseil des ventes volontaires de meubles aux enchères publiques.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093180" debut="2000-07-11" etat="ABROGE" fin="2011-09-01" id="LEGISCTA000006093180" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093180.xml">Chapitre VI : L'indemnisation.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093182" debut="2000-07-11" etat="ABROGE" fin="2022-07-01" id="LEGISCTA000006093182" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093182.xml">Chapitre VII : Dispositions fiscales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093183" debut="2000-07-11" etat="ABROGE" fin="2022-07-01" id="LEGISCTA000006093183" niv="1" url="/LEGI/SCTA/00/00/06/09/31/LEGISCTA000006093183.xml">Chapitre VIII : Dispositions diverses et transitoires.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

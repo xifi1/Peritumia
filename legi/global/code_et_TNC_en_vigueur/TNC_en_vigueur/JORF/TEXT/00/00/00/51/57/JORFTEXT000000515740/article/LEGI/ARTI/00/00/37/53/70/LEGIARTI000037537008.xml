@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037537008</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/53/70/LEGIARTI000037537008.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>21</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-01-01</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000515740" date_publi="1979-03-01" date_signature="1979-02-28" ministere="" nature="DECRET" nor="" num="79-160" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 79-160 du 28 février 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000515740">Décret n° 79-160 du 28 février 1979 portant application de la loi n° 77-729 du 7 juillet 1977 relative à l'élection des représentants au Parlement européen</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°79-160 du 28 février 1979" debut="1979-03-01" fin="2999-01-01" id_txt="LEGITEXT000006062990">Décret n°79-160 du 28 février 1979 portant application de la loi n° 77-729 du 7 juillet 1977 relative à l'élection des représentants au Parlement européen.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1999-05-30" fin="2999-01-01" id="LEGISCTA000006085856">Chapitre V : Dispositions relatives à l'outre-mer.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-05-30" etat="MODIFIE" fin="2002-01-26" id="LEGIARTI000006356120" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-26" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000006356121" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-01-01" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000037537008" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044620167" num="21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application des dispositions mentionnées à l'article 19 en Nouvelle-Calédonie, il y a lieu de faire application des articles R. 201, R. 205 et R. 213 du code électoral.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000515740" datesignatexte="1979-02-28" id="LEGITEXT000006062990" naturetexte="DECRET" nortexte="" num="" numtexte="79-160" sens="cible" typelien="CONCORDANCE">Décret n°79-160 du 28 février 1979</LIEN>
+<LIEN cidtexte="JORFTEXT000037533141" datesignatexte="2018-10-26" id="LEGIARTI000037534678" naturetexte="DECRET" nortexte="INTA1821521D" num="6" numtexte="2018-918" sens="cible" typelien="MODIFIE">Décret n°2018-918 du 26 octobre 2018 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006355004" naturetexte="CODE" nortexte="" num="R201" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R201</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006355016" naturetexte="CODE" nortexte="" num="R205" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R205</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006355024" naturetexte="CODE" nortexte="" num="R213" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R213</LIEN>
+</LIENS>
+</ARTICLE>

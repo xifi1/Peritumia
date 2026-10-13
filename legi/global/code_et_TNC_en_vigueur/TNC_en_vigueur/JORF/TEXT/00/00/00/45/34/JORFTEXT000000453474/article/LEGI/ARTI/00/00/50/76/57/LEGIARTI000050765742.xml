@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050765742</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/76/57/LEGIARTI000050765742.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-12-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000453474" date_publi="1973-10-28" date_signature="1973-10-17" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 17 octobre 1973" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000453474">Arrêté du 17 octobre 1973 portant application du décret n° 72-1120 du 14 décembre 1972 relatif au contrôle et à l'attestation de la conformité des installations électriques intérieures aux règlements et normes de sécurité en vigueur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 octobre 1973" debut="1973-10-28" fin="2999-01-01" id_txt="LEGITEXT000050765176">Arrêté du 17 octobre 1973 portant application du décret n° 72-1120 du 14 décembre 1972 relatif au contrôle et à l'attestation de la conformité des installations électriques intérieures aux règlements et normes de sécurité en vigueur</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-10-28" etat="MODIFIE" fin="2024-12-12" id="LEGIARTI000050765191" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-12-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050765742" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les attestations de conformité concernant les installations électriques des établissements faisant l’objet d’une vérification prescrite par une réglementation spécifique doivent, conformément à l’article D. 342-21 du code de l'énergie, être accompagnées du ou des rapports établis à la suite de cette vérification.</p>
+<p>Ces rapports doivent donner toutes précisions utiles sur la conformité des installations électriques à ladite réglementation et aux normes de sécurité dont le respect est rendu obligatoire par celle-ci.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000050763913" datesignatexte="2024-12-04" id="LEGIARTI000050765011" naturetexte="ARRETE" nortexte="TECR2430376A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 4 décembre 2024 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749133" naturetexte="CODE" nortexte="" num="D342-21" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D342-21</LIEN>
+</LIENS>
+</ARTICLE>

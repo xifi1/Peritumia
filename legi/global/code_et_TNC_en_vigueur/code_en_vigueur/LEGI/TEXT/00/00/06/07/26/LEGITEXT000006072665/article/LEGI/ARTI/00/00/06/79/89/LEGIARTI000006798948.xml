@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006798948</ID>
+<ANCIEN_ID>SXXXXXXXXXX2034R0000XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/89/LEGIARTI000006798948.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R2034</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1997-10-02</DATE_DEBUT>
+<DATE_FIN>1999-03-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1990-09-29" fin="2003-05-27" id="LEGISCTA000006128468">Livre 2 bis : Protection des personnes qui se prêtent à des recherches biomédicales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1997-10-02" fin="1999-03-05" id="LEGISCTA000006142962">Titre 4 : Informations communiquées par le promoteur au ministre chargé de la santé ou au directeur général de l'agence du médicament.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-09-29" etat="MODIFIE" fin="1997-10-02" id="LEGIARTI000006798947" num="R2034" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-10-02" etat="MODIFIE" fin="1999-03-05" id="LEGIARTI000006798948" num="R2034" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-03-05" etat="ABROGE" fin="2003-05-27" id="LEGIARTI000006798949" num="R2034" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Si la recherche porte sur un matériel ou un objet autre que contraceptif, le promoteur communique, outre les informations prévues à l'article R. 2032 :<br/>
+<br/>   1. Les résultats des essais réalisés in vitro et chez l'animal ainsi que la synthèse des essais préalables qui auraient pu être effectués chez l'homme ;<br/>
+<br/>   2. Un résumé du protocole de la recherche ;<br/>
+<br/>   3. Les documents attestant la conformité du matériel ou de l'objet aux exigences essentielles de sécurité et de santé et, selon le cas, aux normes françaises, aux normes des communautés européennes, aux normes internationales ou, à défaut, à toute norme étrangère ;<br/>
+<br/>   4. Toutes autres informations utiles relatives au matériel ou à l'objet, à son fonctionnement et à son utilisation.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (DECRET DE CODIFICATION)</LIEN>
+<LIEN cidtexte="JORFTEXT000000201572" datesignatexte="1997-10-01" id="JORFTEXT000000201572" naturetexte="DECRET" nortexte="MESP9722540D" num="" numtexte="97-888" sens="source" typelien="MODIFICATION">Décret 97-888 1997-10-01 art. 4 1° JORF 2 octobre 1997</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006908401" naturetexte="CODE" nortexte="" num="R1123-30" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R1123-30 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006908402" naturetexte="CODE" nortexte="" num="R1123-30" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R1123-30 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006798941" naturetexte="CODE" nortexte="" num="R2032" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R2032 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">LOI 58-356 1958-04-03 (LOI DE VALIDATION)</LIEN>
+</LIENS>
+</ARTICLE>

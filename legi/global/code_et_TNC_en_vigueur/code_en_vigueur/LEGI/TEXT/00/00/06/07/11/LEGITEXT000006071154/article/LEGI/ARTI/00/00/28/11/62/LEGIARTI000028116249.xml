@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028116249</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/11/62/LEGIARTI000028116249.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D592</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2013-10-28</DATE_DEBUT>
+<DATE_FIN>2021-05-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-11-17" fin="2999-01-01" id="LEGISCTA000006137387">Titre XII : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-10-28" fin="2019-05-26" id="LEGISCTA000028115575">Chapitre Ier : Des transmissions de demandes ou des notifications par un moyen de télécommunication électronique</TITRE_TM>
+<TITRE_TM debut="2019-05-26" fin="2023-05-06" id="LEGISCTA000038581954">Chapitre II : Des transmissions de demandes ou des notifications par un moyen de télécommunication électronique</TITRE_TM>
+<TITRE_TM debut="2023-05-06" fin="2999-01-01" id="LEGISCTA000047522676">Chapitre II : Des transmissions de demandes, notifications ou significations par un moyen de télécommunication électronique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-06-01" etat="MODIFIE" fin="1998-12-09" id="LEGIARTI000006516789" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-12-09" etat="ABROGE" fin="1999-04-14" id="LEGIARTI000006516790" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-11-17" etat="MODIFIE" fin="2013-10-28" id="LEGIARTI000006516791" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-10-28" etat="MODIFIE" fin="2021-05-12" id="LEGIARTI000028116249" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-05-12" etat="MODIFIE" fin="2021-09-01" id="LEGIARTI000042983258" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043999585" num="D592" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Les dispositions de l'article D. 591 sont également applicables aux dépôts des mémoires devant la chambre de l'instruction, prévus par le deuxième alinéa de l'article 198, lorsqu'un protocole a été passé à cette fin entre les chefs de la cour d'appel et le barreau.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret n° 59-322 du 23 février 1959</LIEN>
+<LIEN cidtexte="JORFTEXT000028115175" datesignatexte="2013-10-25" id="LEGIARTI000028115461" naturetexte="DECRET" nortexte="JUSD1326325D" num="1" numtexte="2013-958" sens="cible" typelien="DEPLACE">Décret n°2013-958
+ du 25 octobre 2013 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043482622" datesignatexte="2021-05-05" id="LEGIARTI000043483780" naturetexte="ARRETE" nortexte="JUST2113874A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 5 mai 2021 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575882" naturetexte="CODE" nortexte="" num="198" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 198</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006516787" naturetexte="CODE" nortexte="" num="D591" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. D591</LIEN>
+</LIENS>
+</ARTICLE>

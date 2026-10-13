@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006849763</ID>
+<ANCIEN_ID>UPH1YXXXXXX019AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/84/97/LEGIARTI000006849763.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-10-01</DATE_DEBUT>
+<DATE_FIN>2007-03-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000739355" date_publi="1997-12-10" date_signature="1997-12-08" ministere="MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DE L'ENVIRONNEMENT" nature="DECRET" nor="ATEE9750078D" num="97-1133" num_parution_jo="0286">
+<TITRE_TXT c_titre_court="Décret n°97-1133 du 8 décembre 1997" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000739355">Décret no 97-1133 du 8 décembre 1997 relatif à l'épandage des boues issues du traitement des eaux usées</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°97-1133 du 8 décembre 1997" debut="1997-12-10" fin="2007-03-23" id_txt="LEGITEXT000005624736">Décret n°97-1133 du 8 décembre 1997 relatif à l'épandage des boues issues du traitement des eaux usées</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1997-12-10" fin="2007-03-23" id="LEGISCTA000006109000">Chapitre IV : Application de la loi sur l'eau.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-12-10" etat="MODIFIE" fin="2006-10-01" id="LEGIARTI000006849762" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-10-01" etat="ABROGE" fin="2007-03-23" id="LEGIARTI000006849763" num="19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour les opérations relevant de la rubrique 2.1.3.0 de la nomenclature annexée au décret n° 93-743 du 29 mars 1993 susvisé, le document mentionné aux articles 2 et 29 du décret n° 93-742 du 29 mars 1993 susvisé comprend, outre les éléments énumérés dans ce décret :<br/>
+<br/>   - une présentation de l'état du système d'assainissement et de son niveau de performances ; la nature et le volume des effluents traités en tenant compte des variations saisonnières et éventuellement journalières ;<br/>
+<br/>   - la composition et le débit des principaux effluents raccordés au réseau public ainsi que leur traitabilité et les dispositions prises par la collectivité à laquelle appartiennent les ouvrages pour prévenir la contamination des boues par les effluents non domestiques ;<br/>
+<br/>   - les dispositions envisagées pour minimiser l'émission d'odeurs gênantes ;<br/>
+<br/>   - l'étude préalable mentionnée à l'article 8 du présent décret et l'accord écrit des utilisateurs de boues ;<br/>
+<br/>   - les modalités de réalisation et de mise à jour des documents mentionnés à l'article 14.<br/>
+<br/>   Ce document est établi et présenté par le producteur de boues.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000544951" datesignatexte="1993-03-29" id="JORFTEXT000000544951" naturetexte="DECRET" nortexte="ENVE9310042D" num="" numtexte="93-743" sens="source" typelien="CITATION">Décret 93-743 1993-03-29 annexe</LIEN>
+<LIEN cidtexte="JORFTEXT000000727760" datesignatexte="1993-03-29" id="JORFTEXT000000727760" naturetexte="DECRET" nortexte="ENVE9310043D" num="" numtexte="93-742" sens="source" typelien="CITATION">Décret 93-742 1993-03-29 art. 2, art. 29</LIEN>
+<LIEN cidtexte="JORFTEXT000000544951" datesignatexte="1993-03-29" id="LEGIARTI000006850217" naturetexte="DECRET" nortexte="ENVE9310042D" num="ANNEXE" numtexte="93-743" sens="cible" typelien="SPEC_APPLI">Décret n°93-743 du 29 mars 1993 - art. ANNEXE (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000739355" datesignatexte="1997-12-08" id="LEGIARTI000006849757" naturetexte="DECRET" nortexte="ATEE9750078D" num="14" numtexte="97-1133" sens="source" typelien="CITATION">Décret n°97-1133 du 8 décembre 1997 - art. 14 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000739355" datesignatexte="1997-12-08" id="LEGIARTI000006849765" naturetexte="DECRET" nortexte="ATEE9750078D" num="20" numtexte="97-1133" sens="cible" typelien="CITATION">Décret n°97-1133 du 8 décembre 1997 - art. 20 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000739355" datesignatexte="1997-12-08" id="LEGIARTI000006849749" naturetexte="DECRET" nortexte="ATEE9750078D" num="8" numtexte="97-1133" sens="source" typelien="CITATION">Décret n°97-1133 du 8 décembre 1997 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000790604" datesignatexte="2006-07-17" id="JORFTEXT000000790604" naturetexte="DECRET" nortexte="DEVO0640035D" num="" numtexte="2006-881" sens="source" typelien="MODIFICATION">Décret 2006-881 2006-07-17 art. 3 2° JORF 18 juillet 2006 en vigueur le 1er octobre 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000248208" datesignatexte="2007-03-22" id="LEGIARTI000006868687" naturetexte="DECRET" nortexte="DEVG0710017D" num="4" numtexte="2007-397" sens="source" typelien="ABROGATION">Décret n°2007-397 du 22 mars 2007 - art. 4 (V) JORF 23 mars 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006836738" naturetexte="CODE" nortexte="" num="R211-46" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'environnement - art. R211-46 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006836738" naturetexte="CODE" nortexte="" num="R211-46" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement - art. R211-46 (V)</LIEN>
+</LIENS>
+</ARTICLE>

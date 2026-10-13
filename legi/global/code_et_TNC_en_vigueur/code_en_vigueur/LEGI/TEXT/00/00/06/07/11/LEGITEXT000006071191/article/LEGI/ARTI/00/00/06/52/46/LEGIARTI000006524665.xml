@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006524665</ID>
+<ANCIEN_ID>PPAXXXXXXXX1X234L03AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/52/46/LEGIARTI000006524665.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L234-3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2000-06-22</DATE_DEBUT>
+<DATE_FIN>2005-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071191" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'éducation" debut="2000-06-22" fin="2999-01-01" id_txt="LEGITEXT000006071191">Code de l'éducation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006095794">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006120383">Première partie : Dispositions générales et communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006137618">Livre II : L'administration de l'éducation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006151335">Titre III : Les organismes collégiaux nationaux et locaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-06-22" fin="2999-01-01" id="LEGISCTA000006166584">Chapitre IV : Les conseils académiques de l'éducation nationale.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-06-22" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006524665" num="L234-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-01-01" etat="ABROGE" fin="2015-09-01" id="LEGIARTI000006524666" num="L234-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le conseil institué dans chaque académie, siégeant dans la formation prévue à l'article L. 234-2, est compétent pour se prononcer sur :<br/>
+<br/>   1° L'interdiction de diriger ou d'enseigner à titre temporaire ou définitif prévue par l'article L. 914-6 ;<br/>
+<br/>   2° Les sanctions prévues par décret pour les manquements aux dispositions relatives au contrôle de la fréquentation et de l'assiduité scolaire ;<br/>
+<br/>   3° L'interdiction, pour une durée d'un an au plus, de diriger ou d'enseigner prononcée à l'encontre d'un membre de l'enseignement privé à distance, ainsi que la fermeture de l'établissement pour la même durée maximale, prévues par l'article L. 444-9 ;<br/>
+<br/>   4° L'opposition à l'ouverture des établissements d'enseignement privés prévue par les articles L. 441-3 et L. 441-7.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000693432" datesignatexte="1985-12-31" id="JORFTEXT000000693432" naturetexte="LOI" nortexte="" num="" numtexte="85-1469" sens="source" typelien="CONCORDANCE">Loi 85-1469 1985-12-31 art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000000204317" datesignatexte="2999-01-01" id="JORFTEXT000000204317" naturetexte="RAPPORT" nortexte="MENX0000033P" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance 2000-549 2000-06-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000238536" datesignatexte="2003-04-14" id="JORFTEXT000000238536" naturetexte="LOI" nortexte="MENX0000116L" num="" numtexte="2003-339" sens="source" typelien="CODIFICATION">Loi 2003-339 2003-04-14 art. 1 (loi de ratification)</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524663" naturetexte="CODE" nortexte="" num="L234-2" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. L234-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524668" naturetexte="CODE" nortexte="" num="L234-5" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. L234-5 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524983" naturetexte="CODE" nortexte="" num="L441-3" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L441-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524989" naturetexte="CODE" nortexte="" num="L441-7" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L441-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006525051" naturetexte="CODE" nortexte="" num="L444-9" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L444-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006525583" naturetexte="CODE" nortexte="" num="L914-6" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L914-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526144" naturetexte="CODE" nortexte="" num="R234-37" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. R234-37 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526146" naturetexte="CODE" nortexte="" num="R234-38" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. R234-38 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526150" naturetexte="CODE" nortexte="" num="R234-42" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. R234-42 (V)</LIEN>
+</LIENS>
+</ARTICLE>

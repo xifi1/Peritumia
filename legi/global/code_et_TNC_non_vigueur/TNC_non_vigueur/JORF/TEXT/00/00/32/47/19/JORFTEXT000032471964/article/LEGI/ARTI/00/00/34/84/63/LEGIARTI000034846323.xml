@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034846323</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/84/63/LEGIARTI000034846323.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-04-30</DATE_DEBUT>
+<DATE_FIN>2024-05-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032471964" date_publi="2016-04-30" date_signature="2016-04-27" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTS1611203A" num="" num_parution_jo="0102">
+<TITRE_TXT c_titre_court="Arrêté du 27 avril 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032471964">Arrêté du 27 avril 2016 fixant le cahier des charges prévu à l'article L. 221-7 du code de la route</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 avril 2016" debut="2016-05-01" fin="2024-05-05" id_txt="LEGITEXT000032497280">Arrêté du 27 avril 2016 fixant le cahier des charges prévu à l'article L. 221-7 du code de la route</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-05-01" fin="2024-05-05" id="LEGISCTA000032497282">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-05-01" etat="MODIFIE" fin="2017-04-30" id="LEGIARTI000032497288" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-04-30" etat="ABROGE" fin="2024-05-05" id="LEGIARTI000034846323" num="Annexe" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032471972" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>MINISTÈRE DE L'INTÉRIEUR<br/>
+DÉLÉGATION À LA SÉCURITÉ ROUTIÈRE<br/>
+SOUS-DIRECTION DE L'ÉDUCATION ROUTIÈRE ET DU PERMIS DE CONDUIRE<br/>
+CAHIER DES CHARGES RELATIF À L'ORGANISATION DE L'ÉPREUVE THÉORIQUE GÉNÉRALE ASSURÉE PAR DES ORGANISMES AGRÉÉS<br/>
+Sommaire</p>
+<p>1. Contexte et objet de l'agrément<br/>
+1.1. La réforme du permis de conduire<br/>
+1.2. Réferences légales et réglementaires<br/>
+1.3. Objet de l'agrément<br/>
+2. Références<br/>
+2.1. Principaux sigles et abréviations<br/>
+2.2. Glossaire<br/>
+2.3. Conventions<br/>
+2.3.1. Convention de rédaction<br/>
+2.3.2. Convention sur les délais<br/>
+3. Dossier de demande d'agrément<br/>
+3.1. Transmission du dossier<br/>
+3.2. Contenu du dossier<br/>
+3.3. Délivrance de l'agrément<br/>
+4. Caractéristiques des mesures de sécurisation du SI OA en support du service de gestion de l'épreuve théorique générale du permis de conduire<br/>
+4.1. Les échanges avec le service WEB unifié de gestion des épreuves théoriques générales du permis de conduire<br/>
+4.2. Sécurité des études &amp; développements<br/>
+4.3. Controle des accès logiques<br/>
+4.4. Cloisonnement du réseau support du SI OA<br/>
+4.5. Sécurité des serveurs<br/>
+4.6. Sécurité des postes candidats<br/>
+4.7. Sécurité de l'exploitation<br/>
+4.8. Recyclage/mise au rebut de supports d'informations sensibles<br/>
+4.9. Protection des horodatages<br/>
+5. Exigences relatives aux organismes agrées pour l'organisation de l'epreuve théorique générale du permis de conduire<br/>
+5.1. Les postes candidats<br/>
+5.2. Règles générales relatives au déroulement des épreuves<br/>
+5.3. Les examinateurs de l'OA<br/>
+5.4. Les autres personnels de l'OA<br/>
+5.5. Inscription à l'examen et communication des résultats<br/>
+5.6. Protection des données à caractere personnel<br/>
+Annexe 1 : Service web unifié de gestion des épreuves théoriques générales<br/>
+Annexe 2 : Règlement de l'examen théorique général (ETG) du permis de conduire</p>
+<p>1. Contexte et objet de l'agrément<br/>
+1.1. La réforme du permis de conduire</p>
+<p>Le permis de conduire est un élément essentiel de l'insertion sociale et professionnelle, en particulier pour les jeunes. Pour beaucoup d'entre eux, un permis de conduire est aussi un passeport indispensable pour l'emploi. Pourtant, le système français du permis de conduire s'est longtemps caractérisé par des délais trop longs pour obtenir une place, délais qui entraînaient des surcoûts et des inégalités territoriales qui ne sont pas acceptables : le délai d'attente moyen entre deux présentations à l'examen a culminé à près de 100 jours en 2013 en moyenne nationale, et plus de quatre mois en région parisienne et Rhône-Alpes.<br/>
+Ainsi, après plusieurs mois de concertation, le ministre de l'intérieur a présenté le 13 juin 2014 une réforme du permis de conduire. Elle prévoit un ensemble de mesures simples et efficaces qui bénéficient aux 800 000 nouveaux candidats qui se présentent à l'examen du permis B chaque année en France.<br/>
+Pour atteindre l'objectif fixé par la loi à 45 jours (moyenne européenne constatée), il a été décidé de confier la surveillance de l'examen du code à des prestataires agréés par l'Etat pour décharger les inspecteurs du permis de conduire et de la sécurité routière de la surveillance de l'épreuve théorique qui ne nécessite pas leur niveau de qualification.</p>
+<p>1.2. Références légales et réglementaires</p>
+<p>Article L. 221-4 du code de la route.<br/>
+Article L. 221-6 du code de la route.<br/>
+Article L. 221-7 du code de la route.<br/>
+Article L. 221-8 du code de la route.<br/>
+Article L. 221-9 du code de la route.<br/>
+Article L. 221-10 du code de la route.<br/>
+Articles R. 221-3-4 à R. 221-3-17 du code de la route.<br/>
+Arrêté du 20 avril 2012 fixant les conditions d'établissement, de délivrance et de validité du permis de conduire.<br/>
+Arrêté du 19 janvier 2012 fixant la liste des titres permettant aux candidats aux examens du permis de conduire de justifier de leur identité.<br/>
+Arrêté pris pour l'application des articles D. 221-3-4 et R. 221-3-5 du code de la route.</p>
+<p>1.3. Objet de l'agrément</p>
+<p>L'objet du présent agrément est l'organisation et la surveillance de l'épreuve théorique générale du permis de conduire pour une durée de dix ans renouvelable.</p>
+<p>2. Références<br/>
+2.1. Principaux sigles et abréviations</p>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="center">MI</td>
+<td>Ministère de l'intérieur</td>
+</tr>
+<tr>
+<td align="center">DSCR</td>
+<td>Délégation à la sécurité et à l'éducation routières</td>
+</tr>
+<tr>
+<td align="center">DSIC</td>
+<td>Direction des systèmes d'information et de communication</td>
+</tr>
+<tr>
+<td align="center">ANSSI</td>
+<td>Agence nationale de la sécurité des systèmes d'information</td>
+</tr>
+<tr>
+<td align="center">SNPC</td>
+<td>Système national du permis de conduire</td>
+</tr>
+<tr>
+<td align="center">OA</td>
+<td>Organisme agréé</td>
+</tr>
+<tr>
+<td align="center">EECSR</td>
+<td>Etablissement d'enseignement de la conduite et de la sécurité routière</td>
+</tr>
+<tr>
+<td align="center">ETG</td>
+<td>Epreuve théorique générale</td>
+</tr>
+<tr>
+<td align="center">RGS</td>
+<td>Référentiel général de sécurité<br/>
+			Disponible par voie électronique sur le site internet de l'Agence nationale de la sécurité des systèmes d'information ( www.ssi.gouv.fr/rgs) et sur le site internet du secrétariat général à la modernisation de l'action publique (www.references.modernisation.gouv.fr)</td>
+</tr>
+<tr>
+<td align="center">NEPH</td>
+<td>Numéro d'enregistrement préfectoral harmonisé</td>
+</tr>
+<tr>
+<td align="center">WS-ETG</td>
+<td>Web Service ETG : service web unifié de gestion des épreuves théoriques générales du permis de conduire</td>
+</tr>
+<tr>
+<td align="center">CC</td>
+<td>Cahier des charges</td>
+</tr>
+<tr>
+<td align="center">SSI</td>
+<td>Sécurité des systèmes d'information</td>
+</tr>
+<tr>
+<td align="center">SI OA</td>
+<td>Systèmes d'information de l'organisme agréé</td>
+</tr>
+<tr>
+<td align="center">LAN</td>
+<td>Local Area Network (réseau informatique local)</td>
+</tr>
+<tr>
+<td align="center">RSSI</td>
+<td>Responsable sécurité des systèmes et réseaux d'information et de communication</td>
+</tr>
+<tr>
+<td align="center">MCO</td>
+<td>Maintien en condition opérationnelle</td>
+</tr>
+</tbody>
+</table>
+
+<p>2.2. Glossaire</p>
+<p>Ce glossaire est contractuel, ce qui signifie qu'en cas de doute ou d'ambiguïté sur l'emploi d'un mot ou d'une expression, c'est la définition donnée ci-dessous qui prévaut, même si elle n'est pas conforme aux acceptions usuelles.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>MOT OU EXPRESSION</th>
+<th>DÉFINITION</th>
+</tr>
+<tr>
+<td align="center">Examinateur</td>
+<td>Personne qui supervise l'ETG et présente les garanties mentionnées aux articles L. 221-8 et R. 221-3-10 du code de la route</td>
+</tr>
+<tr>
+<td align="center">Organisme agréé (OA)</td>
+<td>Personne agréée qui organise l'ETG au sens de l'article L. 221-4.</td>
+</tr>
+<tr>
+<td align="center">candidat</td>
+<td>Personne dont l'éligibilité au passage de l'ETG a été validée par le MI</td>
+</tr>
+<tr>
+<td align="center">Session</td>
+<td>Période fractionnée d'une journée pendant laquelle des examens ETG ont lieu</td>
+</tr>
+<tr>
+<td align="center">Site individuel</td>
+<td>Site d'examen conçu et prévu pour le passage d'un seul candidat par session</td>
+</tr>
+<tr>
+<td align="center">Site collectif</td>
+<td>Site d'examen conçu et prévu pour le passage de plusieurs candidats par session</td>
+</tr>
+<tr>
+<td align="center">Poste candidat</td>
+<td>Poste individuel d'examen du candidat (micro-ordinateurs, tablettes).</td>
+</tr>
+</tbody>
+</table>
+
+<p>2.3. Conventions<br/>
+2.3.1. Convention de rédaction</p>
+<p>Le présent CC est rédigé en respectant les règles de rédaction suivantes :</p>
+<p>- une exigence peut être :<br/>
+- d'ordre technique : ce qui est attendu du système ;<br/>
+- d'ordre managérial : ce qui est attendu du titulaire de l'agrément ;<br/>
+- toute exigence possède une référence ;<br/>
+- la référence a le format suivant :<br/>
+- un crochet ouvrant [ pour délimiter le début de la référence ;<br/>
+- une lettre pour indiquer la nature de l'exigence : T pour Technique, M pour Management,<br/>
+- un tiret - ;<br/>
+- un numéro ;<br/>
+- un crochet fermant ] pour délimiter la fin de la référence.</p>
+<p>2.3.2. Convention sur les délais</p>
+<p>Les délais exprimés en jours dans le CC s'entendent sauf indication contraire en jours ouvrés.</p>
+<p>3. Dossier de demande d'agrément<br/>
+3.1. Transmission du dossier</p>
+<p>L'organisme demandeur transmet par voie électronique un dossier de demande d'agrément au ministre de l'intérieur aux adresses suivantes :</p>
+<p>- sous-direction de l'éducation routière et du permis de conduire de la DSCR : erpc-dscr@interieur.gouv.fr ;<br/>
+- la DSIC : secretariat-dire.dsic@interieur.gouv.fr ;<br/>
+- pôle SSI de la DSIC : dsic-polessi@interieur.gouv.fr.</p>
+<p>Le ministre de l'intérieur (erpc-dscr@interieur.gouv.fr) accuse réception du dossier de demande d'agrément auprès de l'organisme demandeur, sans que cet accusé de réception ne sanctionne la complétude du dossier ou le résultat de l'examen de celui-ci. Les résultats de l'examen du dossier sont communiqués par le ministre de l'intérieur à l'organisme demandeur dans un délai de quatre mois à compter de la date de réception du dossier, faute de quoi, la demande est réputée acceptée.</p>
+<p>3.2. Contenu du dossier</p>
+<p>Le dossier de demande d'agrément est constitué des éléments suivants :</p>
+<p>- une demande d'agrément sur document à en-tête ;<br/>
+- un justificatif d'existence légale de moins de trois mois s'il s'agit d'une personne morale ou la copie d'une pièce d'identité s'il s'agit d'une personne physique ;<br/>
+- le statut juridique ;<br/>
+- un document décrivant la réponse apportée à chacune des mesures décrites dans la suite du présent CC ;<br/>
+- un document indiquant les procédures d'audit et de contrôle internes des sites d'examens, des techniciens et des développeurs du SI OA, et des examinateurs sous contrat avec l'OA ;<br/>
+- une attestation d'engagement du demandeur à :<br/>
+- respecter le CC ainsi que ses modifications ultérieures ;<br/>
+- garantir son indépendance au sens du II de l'article 19 de l'ordonnance n° 2015-899 du 23 juillet 2015 relative aux marchés publics vis-à-vis des établissements d'enseignement de la conduite et de la sécurité routière et des entreprises commercialisant des produits pédagogiques dans le domaine de l'enseignement de la conduite et de la sécurité routière ;<br/>
+- établir tout document, à la demande du MI, se rapportant à son activité dans le domaine de l'organisation de l'ETG ;<br/>
+- faciliter la mission des agents désignés par le ministre de l'intérieur pour effectuer la surveillance et le suivi de la réalisation des examens de l'ETG ;<br/>
+- réaliser à sa charge, à la demande du MI, un audit/contrôle SSI (sur site) par un prestataire d'audit de la sécurité des systèmes d'information qualifié par l'ANSSI, intégrant notamment la vérification des mesures de protection des données à caractère personnel et de l'architecture d'horodatage ;<br/>
+- informer le MI dans les plus brefs délais en cas d'incident SSI sur ses infrastructures et à coopérer à la gestion de l'incident.</p>
+<p>3.3. Délivrance de l'agrément</p>
+<p>La décision d'agrément est notifiée à l'organisme demandeur par le ministre de l'intérieur. Elle précise la date de début de validité pour une durée de dix ans renouvelable.</p>
+<p>4. Caractéristiques des mesures de sécurisation du SI OA en support du service de gestion de l'épreuve théorique générale du permis de conduire<br/>
+4.1. Les échanges avec le service web unifié de gestion des épreuves théoriques générales du permis de conduire</p>
+<p>[T-1] L'acquisition d'un certificat client SSL, conforme à l'annexe A4 du RGS, est à la charge de l'OA pour accéder au WS-ETG (Le contrat d'interface du WS-ETG est délivré au candidat à l'agrément lors du dépôt de la demande).<br/>
+[T-2] Le SI OA doit prendre en compte et respecter les spécifications détaillées du WS-ETG présentées en annexe 1 du présent document.</p>
+<p>4.2. Sécurité des études &amp; développements</p>
+<p>[T-3] Les objectifs Méthode de conduite de projet formelle.<br/>
+[T-4] Séparation effective des rôles relatifs au développement, à la recette, à la livraison.<br/>
+[T-5] Organisation/Environnement de développement à l'état de l'art , notamment :</p>
+<p>- gestion des versions ;<br/>
+- grocédures formelles de développement, dans le respect des meilleures pratiques de qualité - Recours à un outillage de contrôle qualité ;<br/>
+- grocédures formelles de codage sécurisé, dans le respect des meilleures pratiques.</p>
+<p>[T-6] Procédure formelle de recette technique et fonctionnelle des composants logiciels entrant dans le périmètre du SI OA.<br/>
+[T-7] Mise en œuvre d'une revue de code finale en phase de recette, intégrant les problématiques de sécurité informatique.<br/>
+[T-8] Procédure formelle de livraison des composants logiciels entrant dans le périmètre du SI OA incluant un contrôle de conformité/intégrité avant déploiement.</p>
+<p>4.3. Contrôle des accès logiques</p>
+<p>[T-9] Accès aux comptes d'administration du SI OA par authentification forte ; à défaut :</p>
+<p>- sensibilisation du personnel OA à la protection des mots de passe ;<br/>
+- politique de mots de passe relative aux comptes à privilège (robustesse, renouvellement, time out , etc.) à l'état de l'art ;<br/>
+- procédures formelles de gestion (création/renouvellement/communication) des mots de passe, notamment ceux associés à des privilèges élevés, en garantissant la confidentialité et l'intégrité ;<br/>
+- pestriction des accès réseaux aux uniques administrateurs (filtrage).</p>
+<p>[T-10] Traçabilité de l'ensemble des accès/actions d'administration des ressources logicielles et matérielles permettant de délivrer les services OA.<br/>
+[T-11] Rapatriement temps réel des traces d'administration des ressources logicielles et matérielles permettant de délivrer les services OA sur un dispositif centralisé administré de manière spécifique.<br/>
+[T-12] Procédure formelle (a minima hebdomadaire) d'exploitation des traces d'administration des ressources logicielles et matérielles permettant de délivrer les services OA (main courante attestant de la mise en œuvre de la procédure tenue à disposition du ministère de l'intérieur).</p>
+<p>4.4. Cloisonnement du réseau support du SI OA</p>
+<p>[T-13] Existence d'une politique de sécurisation des réseaux de l'organisme agréé conforme aux meilleures pratiques et régulièrement réactualisée, notamment en matière :</p>
+<p>- de sécurisation des flux d'échange avec internet ;<br/>
+- de cloisonnement et de filtrage du LAN utilisateur ;<br/>
+- de cloisonnement et de filtrage des LANs serveurs afin de limiter l'exposition de services à des populations ou serveurs non souhaités ;<br/>
+- de cloisonnement et de filtrage des accès d'administration aux serveurs.</p>
+<p>[T-14] Mise en place d'une architecture de contrôle/filtrage des flux de communication entre le réseau interne de l'OA et celui support des services délivrés dans le cadre du projet WS ETG-OA, basée sur une analyse des risques potentiels.<br/>
+[T-15] Existence d'un processus de maintien en condition de sécurité des dispositifs entrant dans l'architecture de contrôle/filtrage des flux de communication faisant l'objet d'une évaluation régulière.<br/>
+[T-16] Contrôle périodique, via des audits techniques, du niveau de sécurité des dispositifs de contrôle/filtrage des flux de communication.</p>
+<p>4.5. Sécurité des serveurs</p>
+<p>[T-17] Existence d'une politique de sécurisation des systèmes d'exploitation conforme aux meilleures pratiques et régulièrement réactualisée, notamment en matière de réduction de la surface d'exposition.<br/>
+[T-18] Existence de guides de durcissement (ou guides de configuration sécurisée) formels et régulièrement actualisés.<br/>
+[T-19] Existence d'un processus de maintien en condition de sécurité des systèmes d'exploitation faisant l'objet d'une évaluation régulière.<br/>
+[T-20] Chiffrement intégral des disques stockant les fichiers de diapositives, utilisant des algorithmes conforme aux annexes B1, B2, B3 du RGS.</p>
+<p>4.6. Sécurité des postes candidats</p>
+<p>[T-21] Inventaire tenu à jour des équipements ayant stocké des diapositives (serveurs, micro-ordinateurs, tablettes, supports amovibles…).<br/>
+[T-22] Contrôle des accès aux locaux contenant des équipements (micro-ordinateurs, tablettes, supports amovibles…) stockant des fichiers de diapositives.<br/>
+[T-23] Stockage des équipements (micro-ordinateurs, tablettes, supports amovibles…) stockant des fichiers de diapositives dans des armoires fermant à clé.<br/>
+[T-24] Procédure formelle de gestion des clés des armoires entreposant des équipements (micro-ordinateurs, tablettes, supports amovibles…) stockant des fichiers de diapositives.<br/>
+[T-25] Durcissement des configurations des équipements (micro-ordinateurs, tablettes…) utilisés par les candidats, notamment :</p>
+<p>- désactivation des ports et services inutiles ;<br/>
+- interdiction de la prise de main à distance, sauf dans le cadre éventuel de l'administration du poste (dans ce cas, obligation de tracer les actions réalisées et de les sécuriser conformément aux règles énoncées pour la thématique contrôle des accès logiques ci-dessus) ;<br/>
+- création de comptes utilisateurs sans droit d'administration ni privilège pour les candidats ;<br/>
+- mots de passe au démarrage de l'équipement ;<br/>
+- chiffrement intégral du disque dur ;<br/>
+- désactivation des ports USB ou, à défaut, interdiction des clés USB ;<br/>
+- mise à jour automatique des socles (OS, logiciels et progiciels) ;<br/>
+- le bureau candidat est réduit au minimum, seule une icône donne accès au portail de l'examen ;<br/>
+- pas d'accès à internet : seule l'application d'examen doit être accessible.</p>
+<p>4.7. Sécurité de l'exploitation</p>
+<p>[T-26] Procédures formelles d'administration des ressources logicielles et matérielles permettant de délivrer les services OA.<br/>
+[T-27] Supervision/surveillance des ressources logicielles et matérielles permettant de délivrer les services OA.<br/>
+[T-28] Procédure formelle de réaction aux alertes générées par la supervision/surveillance des ressources logicielles et matérielles permettant de délivrer les services OA en cas de panne/dysfonctionnement d'un composant.</p>
+<p>4.8. Recyclage/mise au rebut de supports d'informations sensibles</p>
+<p>[T-29] Inventaire tenu à jour des équipements ayant stocké des diapositives (serveurs, micro-ordinateurs, tablettes, supports amovibles…).<br/>
+[T-30] Procédure formelle de recyclage/mise au rebut des équipements ayant stocké des diapositives (serveurs, micro-ordinateurs, tablettes, supports amovibles…).<br/>
+[T-31] Contrôle des accès aux locaux contenant des équipements (serveurs, micro-ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives en attente de recyclage/mise au rebut.<br/>
+[T-32] Stockage des équipements (serveurs, micro-ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives en attente de recyclage/mise au rebut dans des armoires fermant à clé.<br/>
+[T-33] Procédure formelle de gestion des clés des armoires entreposant des équipements (serveurs, micro-ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives en attente de recyclage/mise au rebut.<br/>
+[T-34] Procédure formelle d'effacement sécurisée des équipements (serveurs, micro-ordinateurs, tablettes, supports amovibles…) ayant stocké des fichiers de diapositives lors de leur recyclage/mise au rebut.<br/>
+[T-35] Procédure formelle de maintenance sécurisée des équipements (serveurs, micro-ordinateurs, tablettes…) stockant des fichiers de diapositives.</p>
+<p>4.9. Protection des horodatages</p>
+<p>[T-36] Mise en œuvre d'une source de temps fiable ainsi que d'un dispositif de génération des horodatages non manipulable.<br/>
+[T-37] Traçabilité de l'ensemble des accès au dispositif d'horodatage et des actions réalisées par les acteurs autorisés.<br/>
+[T-38] Rapatriement temps réel des traces d'administration du dispositif d'horodatage sur un dispositif centralisé administré de manière spécifique.<br/>
+[T-39] Procédure formelle (a minima hebdomadaire) d'exploitation des traces d'administration du dispositif d'horodatage (main courante attestant de la mise en œuvre de la procédure tenue à disposition du ministère de l'intérieur).<br/>
+[T-40] Notifier sans délai au ministère de l'intérieur tout incident touchant à la fonction d'horodatage ;<br/>
+[T-41] Garantir le maintien des ressources suffisantes permettant l'assurance d'une pérennité du service d'horodatage.</p>
+<p>5. Exigences relatives aux organismes agréés pour l'organisation de l'épreuve théorique générale du permis de conduire<br/>
+5.1. Les postes candidats</p>
+<p>[M-1] Taille minimale de l'écran du poste candidat de 9 pouces.<br/>
+[M-2] Résolution minimale de l'écran du poste candidat de 1 024 × 768 pixels.</p>
+<p>5.2. Règles générales relatives au déroulement des épreuves</p>
+<p>[M-3] Au début de chaque épreuve, les examinateurs vérifient l'identité de chaque candidat au moyen de la convocation et d'une pièce d'identité conforme aux instructions en vigueur.<br/>
+[M-4] A défaut de production d'une pièce d'identité conforme aux instructions en vigueur, l'examinateur n'autorise pas le candidat à passer l'examen.<br/>
+[M-5] La salle d'examen en site collectif est agencée de façon à installer les candidats en position espacée ou cloisonnée.<br/>
+[M-6] En site collectif chaque poste candidat est équipé d'un casque d'écoute avec volume réglable.<br/>
+[M-7] En site collectif le poste de travail de l'examinateur est situé de façon à assurer une surveillance aisée et permanente.<br/>
+[M-8] En site collectif, la présence de l'examinateur n'est pas obligatoire dans la salle d'examen si un système de vidéosurveillance lui permet d'assurer le contrôle de la salle d'examen de façon aisée et permanente.<br/>
+[M-9] En site individuel, la présence de l'examinateur n'est pas obligatoire dans la salle d'examen si les mesures de sécurité prises apportent la garantie que le candidat est seul et n'a aucun moyen de communication avec l'extérieur.<br/>
+[M-10] Au moment de l'examen, seuls le ou les candidat(s), l'examinateur et éventuellement l'autorité administrative sont présents dans la salle à l'exclusion de toute autre personne.<br/>
+[M-11] Les téléphones portables et autres appareils électroniques sont interdits dans les salles d'examen des sites individuels.<br/>
+[M-12] Les téléphones portables et autres appareils électroniques doivent être en mode Arrêt et rangés dans les affaires personnelles des candidats dans les salles d'examen des sites collectifs.<br/>
+[M-13] Pendant l'examen, le port d'oreillettes ou d'écouteurs, autres que ceux fournis par l'OA, à l'exception des appareils électroniques correcteurs de surdité, est interdit dans toutes les salles d'examen.<br/>
+[M-14] Il est strictement interdit aux candidats de communiquer entre eux sous quelque forme que ce soit et/ou d'utiliser des documents durant les épreuves.<br/>
+[M-15] Tout manquement d'un candidat aux consignes générales fixées au règlement de l'examen théorique général du permis de conduire établi à l'annexe 3 du présent document entraîne l'exclusion immédiate par l'examinateur.<br/>
+[M-16] Obligation de rappeler avant l'épreuve, soit par affichage, soit par tout autre moyen de communication, le règlement de l'examen théorique général du permis de conduire (modèle en annexe 3).</p>
+<p>5.3. Les examinateurs de l'OA</p>
+<p>[M-17] Veiller au recrutement (si nécessaire), à la formation, à l'habilitation, au maintien de l'habilitation et à l'évaluation des examinateurs.<br/>
+[M-18] Le titulaire de l'agrément assure des sessions de formation destinées aux examinateurs.<br/>
+[M-19] La formation permet :</p>
+<p>- une connaissance approfondie des conditions réglementaires de passage de l'ETG qui s'imposent aux candidats ;<br/>
+- l'utilisation autonome du système de réalisation des examens par les examinateurs, et notamment la capacité à gérer les incidents ;<br/>
+- la connaissance des règles déontologiques.</p>
+<p>[M-20] Le plan de formation (durée, programme et contenu) est livré en annexe du dossier de demande d'agrément. Les supports de formation seront fournis dans l'année qui suit l'obtention de l'agrément.<br/>
+[M-21] Le titulaire de l'agrément assure la mise à jour de la réglementation relative aux conditions de passage qui s'imposent aux candidats à l'ETG ainsi que sa diffusion auprès des examinateurs.</p>
+<p>5.4. Les autres personnels de l'OA</p>
+<p>[M-22] Référence à une charte administrateur annexée au dossier de demande d'agrément.<br/>
+[M-23] Niveau élevé de formation et de sensibilisation des personnels de développement.<br/>
+[M-24] Maîtrise élevée des environnements technologiques support du SI OA par les personnels d'administration/exploitation.</p>
+<p>5.5. Inscription à l'examen et communication des résultats</p>
+<p>[M-25] L'inscription à l'examen est assurée par l'OA de telle façon que l'accès aux épreuves qu'il organise est égal pour l'ensemble des candidats, indépendamment des conditions dans lesquelles ces derniers ont été formés et des établissements dans le cadre desquels cette formation a été délivrée.<br/>
+[M-26] L'inscription à l'examen est soit individuelle, soit multiple, notamment pour permettre aux EECSR de réserver les places pour leurs candidats.<br/>
+[M-27] Le résultat est communiqué au candidat par voie électronique ou, en cas d'impossibilité par cette voie, par voie postale, l'envoi devant intervenir dans les deux jours ouvrés qui suivent le jour de l'épreuve.<br/>
+[M-28] Le résultat d'un candidat référencé auprès d'un EECSR au moment de son inscription à l'examen doit pouvoir être également communiqué par voie électronique à son EECSR de référence.<br/>
+[M-29] Le résultat d'un candidat comprend obligatoirement les éléments suivants : NEPH, nom, date de naissance, résultat sous la forme Favorable ou Défavorable , le nombre de réponses justes sur quarante, les thèmes pédagogiques correspondant aux erreurs réalisées.<br/>
+[M-30] Les données suivantes relatives aux candidats inscrits par les EECSR sont communiquées à la DSCR : nombre de candidats examinés et nombre de candidats reçus mensuellement pour chaque EECSR.</p>
+<p>5.6. Protection des données à caractère personnel</p>
+<p>[M-31] Le titulaire de l'agrément se conforme aux législations et réglementations françaises et européennes relatives à la protection des données à caractère personnel.<br/>
+[M-32] Le titulaire de l'agrément respecte la législation et la réglementation françaises en cas de transfert de données à caractère personnel hors Union européenne.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000030920376" datesignatexte="2015-07-23" id="JORFARTI000030920885" naturetexte="ORDONNANCE" nortexte="EINM1506103R" num="19" numtexte="2015-899" sens="source" typelien="CITATION">Ordonnance n° 2015-899 du 23 juillet 2015 - art. 19</LIEN>
+<LIEN cidtexte="JORFTEXT000034513010" datesignatexte="2017-04-27" id="LEGIARTI000034526187" naturetexte="DECRET" nortexte="INTS1709015D" num="9" numtexte="2017-667" sens="cible" typelien="MODIFIE">Décret n°2017-667 du 27 avril 2017 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000049502288" datesignatexte="2024-04-29" id="LEGIARTI000049506518" naturetexte="ARRETE" nortexte="IOMS2411531A" num="13" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 avril 2024 - art. 13</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la route.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000030984689" naturetexte="CODE" nortexte="" num="L221-8" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. L221-8</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000032465108" naturetexte="CODE" nortexte="" num="R221-3-10" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. R221-3-10</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000032465096" naturetexte="CODE" nortexte="" num="R221-3-4" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. R221-3-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000032465098" naturetexte="CODE" nortexte="" num="R221-3-5" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. R221-3-5</LIEN>
+</LIENS>
+</ARTICLE>

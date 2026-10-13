@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006530162</ID>
+<ANCIEN_ID>PPFAOXXXXXX022AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/53/01/LEGIARTI000006530162.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-07-11</DATE_DEBUT>
+<DATE_FIN>2013-07-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000321887" date_publi="1959-02-10" date_signature="1959-02-04" ministere="" nature="ORDONNANCE" nor="" num="59-260" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n°59-260 du 4 février 1959" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000321887">Ordonnance n°59-260 du 4 février 1959 MODIFICATION DES TABLEAUX ANNEXES A L'ORDONNANCE 581098 DU 15 NOVEMBRE 1958</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 59-260 du 4 février 1959" debut="1959-02-10" fin="2013-07-24" id_txt="LEGITEXT000006069259">Ordonnance n° 59-260 du 4 février 1959 complétant l'ordonnance n° 58-1098 du 15 novembre 1958 relative à l'élection des sénateurs</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-05-19" fin="2013-07-24" id="LEGISCTA000006096054">TITRE II : Sénateurs représentant les Français établis hors de France</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-05-19" fin="2013-07-24" id="LEGISCTA000006120503">CHAPITRE IV : Opérations de vote.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-05-19" etat="MODIFIE" fin="2000-07-11" id="LEGIARTI000006530161" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-07-11" etat="ABROGE" fin="2013-07-24" id="LEGIARTI000006530162" num="22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dispositions des articles L. 63 à L. 67, L. 313 et L. 314 du code électoral sont applicables aux opérations de vote. Les dispositions de l'article L. 314-1 du même code sont également applicables, la liste d'émargement étant constituée par la liste des membres élus du conseil mentionné à l'article 13, certifiée par le ministre chargé des affaires étrangères.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000321887" datesignatexte="1959-02-04" id="LEGIARTI000006530148" naturetexte="ORDONNANCE" nortexte="" num="13" numtexte="59-260" sens="source" typelien="CITATION">Ordonnance n°59-260 du 4 février 1959 - art. 13</LIEN>
+<LIEN cidtexte="JORFTEXT000000751734" datesignatexte="2000-07-10" id="LEGIARTI000006355805" naturetexte="LOI" nortexte="INTX9900019L" num="22" numtexte="2000-641" sens="source" typelien="MODIFICATION">Loi n°2000-641 du 10 juillet 2000 - art. 22 () JORF 11 juillet 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000027734839" datesignatexte="2013-07-22" id="LEGIARTI000027736455" naturetexte="LOI" nortexte="MAEX1301702L" num="60" numtexte="2013-659" sens="cible" typelien="ABROGE">LOI n°2013-659
+ du 22 juillet 2013 - art. 60 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGITEXT000006070239" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code électoral</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353747" naturetexte="CODE" nortexte="" num="L313" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L313</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353749" naturetexte="CODE" nortexte="" num="L314" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L314</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353751" naturetexte="CODE" nortexte="" num="L314-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L314-1</LIEN>
+</LIENS>
+</ARTICLE>

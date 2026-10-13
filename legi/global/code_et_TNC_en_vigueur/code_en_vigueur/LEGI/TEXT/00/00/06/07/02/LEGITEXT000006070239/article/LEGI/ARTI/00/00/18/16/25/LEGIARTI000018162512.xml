@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018162512</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/16/25/LEGIARTI000018162512.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R314</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-02-25</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-02-25" fin="2999-01-01" id="LEGISCTA000018162625">Livre VI : Dispositions particulières à Mayotte, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-02-25" fin="2999-01-01" id="LEGISCTA000018162554">Titre II : Dispositions particulières à Saint-Barthélemy</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-02-25" fin="2999-01-01" id="LEGISCTA000018162531">Chapitre III : Dispositions applicables à l'élection des conseillers territoriaux de Saint-Barthélemy</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-02-25" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000018162512" num="R314" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2020-11-20" id="LEGIARTI000039779663" num="R314" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-11-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042535717" num="R314" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation à l'article R. 66-2, n'entrent pas en compte dans le résultat du dépouillement et sont annexés au procès-verbal : </p>
+<p>1° Les bulletins établis au nom d'une liste qui n'a pas fait l'objet de la publication prévue à l'article R. 310 ; </p>
+<p>2° Les bulletins qui ne répondent pas aux dispositions des articles R. 30, R. 311 et R. 313 ; </p>
+<p>3° Les bulletins comportant adjonction ou suppression de nom ou modification de l'ordre de présentation des candidats ; </p>
+<p>4° Les bulletins d'un modèle différent de ceux qui ont été produits par les candidats, les bulletins manuscrits ou qui comportent une mention manuscrite ; </p>
+<p>5° Les circulaires utilisées comme bulletin.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018158777" datesignatexte="2008-02-22" id="LEGIARTI000018159576" naturetexte="DECRET" nortexte="IOCM0774840D" num="3" numtexte="2008-170" sens="cible" typelien="CREE">Décret n°2008-170
+ du 22 février 2008 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354476" naturetexte="CODE" nortexte="" num="R30" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R30</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000018161008" naturetexte="CODE" nortexte="" num="R310" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R310</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000018161023" naturetexte="CODE" nortexte="" num="R311" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R311</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000018161038" naturetexte="CODE" nortexte="" num="R313" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R313</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354575" naturetexte="CODE" nortexte="" num="R66-2" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R66-2</LIEN>
+</LIENS>
+</ARTICLE>

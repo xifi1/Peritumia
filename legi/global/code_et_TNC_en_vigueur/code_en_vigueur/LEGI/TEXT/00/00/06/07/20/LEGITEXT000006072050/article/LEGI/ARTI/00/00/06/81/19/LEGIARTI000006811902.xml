@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006811902</ID>
+<ANCIEN_ID>TXXXXXXXXXX0980R0070XX0C</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/19/LEGIARTI000006811902.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R980-7</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1990-07-05</DATE_DEBUT>
+<DATE_FIN>1996-03-24</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2008-05-01" id="LEGISCTA000018509081">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-12-01" fin="1999-12-28" id="LEGISCTA000006143098">Titre VIII : Modalités d'application des articles L. 980-1 à L. 980-5.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-04-01" etat="MODIFIE" fin="1983-05-31" id="LEGIARTI000006811900" num="R980-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1983-05-31" etat="TRANSFERE" fin="1984-12-01" id="LEGIARTI000006811901" num="R980-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-07-05" etat="MODIFIE" fin="1996-03-24" id="LEGIARTI000006811902" num="R980-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1996-03-24" etat="TRANSFERE" fin="1999-12-28" id="LEGIARTI000006811903" num="R980-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  <br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le dépôt du contrat de qualification prévu à l'article L. 981-1 intervient au plus tard dans le mois qui suit le début du contrat.<br/>
+<br/>   La direction départementale du travail et de l'emploi s'assure que le contrat est conforme à la décision d'habilitation et aux dispositions législatives, réglementaires ou conventionnelles qui le régissent.<br/>
+<br/>   Si l'administration n'a pas fait connaître ses observations dans le délai d'un mois à compter de la date du dépôt, le contrat est considéré comme conforme.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000166790" datesignatexte="1990-06-29" id="LEGIARTI000006665034" naturetexte="DECRET" nortexte="TEFE9003540D" num="1" numtexte="90-555" sens="source" typelien="MODIFICATION">Décret n°90-555 du 29 juin 1990 - art. 1 () JORF 5 juillet 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000166790" datesignatexte="1990-06-29" id="LEGIARTI000006665037" naturetexte="DECRET" nortexte="TEFE9003540D" num="4" numtexte="90-555" sens="source" typelien="MODIFICATION">Décret n°90-555 du 29 juin 1990 - art. 4 () JORF 5 juillet 1990</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651656" naturetexte="CODE" nortexte="" num="L981-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L981-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811532" naturetexte="CODE" nortexte="" num="R981-6" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R981-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811532" naturetexte="CODE" nortexte="" num="R981-6" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. R981-6 (Ab)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code du travail r990-7</LIEN>
+</LIENS>
+</ARTICLE>

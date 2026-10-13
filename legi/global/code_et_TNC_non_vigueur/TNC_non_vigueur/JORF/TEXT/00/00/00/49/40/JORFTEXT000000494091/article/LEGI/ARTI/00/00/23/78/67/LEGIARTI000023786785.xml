@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023786785</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/78/67/LEGIARTI000023786785.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>54</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-10-05</DATE_DEBUT>
+<DATE_FIN>2017-11-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000494091" date_publi="1985-09-18" date_signature="1985-09-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000494091">Arrêté du 13 septembre 1985 PORTANT REGLEMENT DU PARI MUTUEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2011-03-08" fin="2017-11-30" id_txt="LEGITEXT000023831675">Arrêté du 13 septembre 1985 portant règlement du pari mutuel urbain et sur les hippodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="1985-09-18" fin="2011-03-08" id_txt="LEGITEXT000023710733">Arrêté du 13 septembre 1985 portant règlement du pari mutuel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023711416">Titre II : Les paris</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-06-14" fin="2017-11-30" id="LEGISCTA000023733668">Chapitre V : Paris 2 sur 4</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-06-14" etat="MODIFIE" fin="2002-10-05" id="LEGIARTI000023733704" num="54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-10-05" etat="ABROGE" fin="2017-11-30" id="LEGIARTI000023786785" num="54" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Formules. - Les parieurs peuvent enregistrer leurs paris 2 sur 4 soit sous forme de combinaisons unitaires combinant deux des chevaux déclarés partants, soit sous forme de formules dites combinées et champ.</p>
+<p>a) Les formules combinées</p>
+<p>Elles englobent l'ensemble des paris 2 sur 4 combinant entre eux, deux à deux, un certain nombre de chevaux sélectionnés par le parieur.</p>
+<p>Si le parieur désigne K chevaux, sa formule englobe :<br/>
+<br/>K x (K - 1)</p>
+<p>_____________</p>
+<p>2<br/>paris 2 sur 4 ;</p>
+<p>b) Les formules champ d'un cheval :</p>
+<p>Les formules champ total d'un cheval englobent l'ensemble des paris 2 sur 4 combinant un cheval de base désigné par le parieur avec tous les autres chevaux officiellement déclarés partants.</p>
+<p>Si la course comporte N chevaux officiellement partants, le champ total englobe (N - I) paris 2 sur 4.</p>
+<p>Cependant, lorsque les paris sont engagés dans un poste d'enregistrement connecté au système central du Pari mutuel urbain fonctionnant en temps réel, les valeurs des formules "champ total sont déterminées pour chaque course en fonction du nombre de chevaux déclarés partants par le programme officiel de l'hippodrome ou la liste officielle du Pari mutuel urbain, compte tenu, le cas échéant, des chevaux déclarés non-partants au moment de l'enregistrement du pari.</p>
+<p>Les valeurs des formules champ total sont déterminées dès qu'est connu le nombre des chevaux figurant sur la liste officielle du pari mutuel urbain. Ces valeurs ne peuvent plus être modifiées même si, avant le départ de la course, certains chevaux sont retirés.</p>
+<p>Les formules champ partiel d'un cheval englobent l'ensemble des paris 2 sur 4 combinant un cheval de base avec une sélection des autres chevaux officiellement déclarés partants désignés par le parieur. Si cette sélection comporte P chevaux, le champ partiel englobe P paris 2 sur 4.</p>
+<p>c) Ceux des paris, englobés dans une formule, qui comportent des chevaux n'ayant pas participé à la course, sont traités selon les dispositions de l'article 52 ci-dessus.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000410247" datesignatexte="2002-07-31" id="JORFARTI000001243820" naturetexte="ARRETE" nortexte="AGRR0201847A" num="3" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 31 juillet 2002 - art. 3, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000036108931" datesignatexte="2017-11-22" id="LEGIARTI000036110212" naturetexte="ARRETE" nortexte="AGRT1729145A" num="3" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 22 novembre 2017 - art. 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

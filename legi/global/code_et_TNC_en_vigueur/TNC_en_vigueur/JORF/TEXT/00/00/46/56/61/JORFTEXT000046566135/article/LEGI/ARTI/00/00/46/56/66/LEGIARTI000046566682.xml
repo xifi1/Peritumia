@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046566682</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/56/66/LEGIARTI000046566682.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-11-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046566135" date_publi="2022-11-17" date_signature="2022-11-10" ministere="Ministère de la justice" nature="ARRETE" nor="JUST2231823A" num="" num_parution_jo="0266">
+<TITRE_TXT c_titre_court="Arrêté du 10 novembre 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046566135">Arrêté du 10 novembre 2022 portant création de traitements automatisés de données à caractère personnel dans le cadre du vote électronique par internet pour l'élection des instances de représentation des personnels relevant du ministère de la justice</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 novembre 2022" debut="2022-11-18" fin="2999-01-01" id_txt="LEGITEXT000046566669">Arrêté du 10 novembre 2022 portant création de traitements automatisés de données à caractère personnel dans le cadre du vote électronique par internet pour l'élection des instances de représentation des personnels relevant du ministère de la justice</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-11-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046566682" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046566148" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Au sein du système de vote électronique visé à l'article 1er, il est créé trois traitements automatisés distincts, dédiés et isolés, respectivement dénommés « fichier des électeurs », « fichier des candidats » et « urne électronique ».<br/>I. - Le traitement « fichier des électeurs » a pour finalité de constituer la liste électorale, d'identifier les électeurs devant prendre part au vote et de réaliser et d'éditer l'émargement pour l'ensemble des scrutins, enfin de délivrer à chaque électeur un code identifiant et un mot de passe nécessaires aux opérations de vote.<br/>II. - Le traitement « fichier des candidats » est destiné à constituer la liste des candidats et à générer les bulletins de vote électronique et le procès-verbal de proclamation des résultats.<br/>III. - Le traitement « urne électronique » est destiné, pour chaque scrutin, à recueillir les votes des électeurs. Les données contenues dans chaque fichier font l'objet d'un chiffrement. Ce traitement garantit la confidentialité et l'anonymat du vote, sans pouvoir le relier à une quelconque donnée identifiant l'électeur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

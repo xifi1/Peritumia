@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049441012</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/44/10/LEGIARTI000049441012.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-04-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000049439956" date_publi="2024-04-19" date_signature="2024-03-26" ministere="Ministère de l'intérieur et des outre-mer" nature="ARRETE" nor="IOME2335296A" num="" num_parution_jo="0092">
+<TITRE_TXT c_titre_court="Arrêté du 26 mars 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000049439956">Arrêté du 26 mars 2024 portant définition des références techniques relatives à la continuité des radiocommunications dans les tunnels pour les services publics qui concourent aux missions de sécurité civile</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 mars 2024" debut="2024-04-20" fin="2999-01-01" id_txt="LEGITEXT000049440951">Arrêté du 26 mars 2024 portant définition des références techniques relatives à la continuité des radiocommunications dans les tunnels pour les services publics qui concourent aux missions de sécurité civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-04-20" fin="2999-01-01" id="LEGISCTA000049440979">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-04-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049441012" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000049440023" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE<br/>Sommaire</p>
+<p>
+<br/>I. Introduction<br/>II. Généralités<br/>2.1. Caractéristiques techniques des réseaux existant et à venir<br/>2.2. Valeurs de référence<br/>2.2.1. Valeurs de référence pour un réseau mobile privé<br/>2.2.2. Valeurs de référence pour la continuité de couverture d'un opérateur mobile commercial<br/>III. Objectifs de disponibilité et de performances<br/>3.1. Objectifs de disponibilité du système radio<br/>3.2. Objectifs de résilience des réseaux<br/>3.3. Objectifs de performance spécifiques<br/>IV. Vérification de la couverture radio dans les ouvrages<br/>4.1. Conditions de vérification et de diagnostic<br/>4.2. Appréciation de la couverture des abords de l'ouvrage (article 6 de l'arrêté)<br/>4.3. Appréciation de la couverture dans l'ouvrage (article 7 de l'arrêté)<br/>V. Contraintes de continuité des communications et exigences environnementales des installations<br/>5.1. Contraintes de continuité des communications radio en situation dégradée<br/>5.2. Exigences environnementales des installations<br/>5.2.1. Report de supervision technique<br/>5.2.2. Entretien des installations techniques fixes<br/>VI. Réalisation de la continuité des communications au moyen d'une installation technique fixe dans les tunnels<br/>6.1. Solution de continuité de couverture d'un opérateur commercial<br/>6.1.1. Solution de type « relais opérateur »<br/>6.1.2. Système de prolongement du signal d'un ou des opérateur(s) dans un tunnel<br/>6.2. Solution de type Réseau Mobile Privé<br/>VII. Glossaire<br/>VIII. Appendice à l'annexe technique<br/>IX. Carte de deploiement du RRF</p>
+<p>
+<br/>I. Introduction</p>
+<p>
+<br/>La continuité des radiocommunications dans les tunnels pour les services publics qui concourent aux missions de sécurité civile est réalisée actuellement par des dispositifs qui véhiculent les réseaux radio bas débit de l'état.<br/>Ces réseaux radio bas débit équipant les services de sécurité et de secours ont été mis en œuvre progressivement depuis la fin des années 1980.<br/>Trois réseaux, bâtis sur la même technologie (TETRAPOL), sont en service en France :</p>
+<p>
+<br/>- l'Infrastructure nationale partageable des transmissions (INPT), utilisée par la police nationale, la sécurité civile, les sapeurs-pompiers (les SDIS) et les SAMU ;<br/>- RUBIS, utilisé par la gendarmerie nationale, disposant de sa propre infrastructure, distincte de l'INPT ;<br/>- QUARTZ, réseau des services de sécurité et de secours dans les Outremers (La Réunion, Mayotte, Antilles).</p>
+<p>
+<br/>Le Réseau radio du futur (RRF) répond au triple objectif d'assurer la sécurité de nos concitoyens, d'offrir un système commun à l'ensemble des forces et de moderniser les équipements radio en dotant les forces d'un unique équipement individuel de communication, multifonctions. Ce programme vise à doter l'ensemble des services chargés de la protection de nos concitoyens d'un système de communication mobile à très haut débit (4G puis 5G), multimédia, interopérable, prioritaire, résilient et sécurisé. Il constituera le continuum de sécurité et de secours.<br/>Le réseau radio du futur devra remplacer les réseaux radio bas débit (INPT et RUBIS) vieillissants n'offrant plus des fonctionnalités alignées avec les outils numériques actuels. A terme, le RRF prévoit d'équiper 300 000 abonnés chargés des missions de protection des populations et de gestion des crises et catastrophes issus de plus de trente entités utilisatrices différentes réparties entre plusieurs ministères et instances publiques et privées (opérateurs d'importance vitale [OIV] et associations agréées de sécurité civile).<br/>Le réseau radio du futur concerne notamment les acteurs de la sécurité et des secours suivants : les services préfectoraux, la police nationale, la gendarmerie nationale, les services d'aide médicale urgente, les services départementaux d'incendie et de secours, les services du ministère des armées concourant à la protection du territoire national, les services du ministère de la justice, les douanes, les polices municipales, certains opérateurs d'importance vitale des secteurs de l'énergie et du transport ainsi que les associations nationales de sécurité civile.<br/>L'objectif de cette annexe technique est de définir les dispositions techniques qui permettent d'assurer la continuité des radiocommunications dans les tunnels des services qui concourent aux missions de sécurité et de secours.<br/>A cet effet l'annexe technique fixe des objectifs destinés à permettre aux exploitants et Gestionnaires d'infrastructures (GI) de choisir la solution la plus adaptée en fonction de leurs propres contraintes d'exploitation.</p>
+<p>
+<br/>II. Généralités</p>
+<p>
+<br/>Un tunnel est un ouvrage défini par des zones linéaires et non linéaires qui sont détaillées dans le glossaire de cette annexe. L'extérieur immédiat du tunnel est composé d'un ou plusieurs ouvrages dénommés « abords » qui comportent tous les aménagements permettant aux services de sécurité et de secours ainsi qu'à leurs véhicules de commandement de se positionner sur les emplacements dédiés à leur intervention afin de communiquer avec les intervenants déployés dans le tunnel.</p>
+<p>
+<br/>2.1. Caractéristiques techniques des réseaux existant et à venir</p>
+<p>
+<br/>Existant :</p>
+<p>
+<br/>- système de prolongement du signal de l'INPT dans le tunnel ;<br/>- système de type RIF (relais indépendant fixe) ;<br/>- système d'antenne associé à coffret de raccordement ;</p>
+<p>
+<br/>Futur :</p>
+<p>
+<br/>- installation d'une baie opérateur dans un tunnel avec DAS ;<br/>- installation d'un réseau haut débit privé dans un ou des tunnel(s) ;<br/>- système de prolongement du signal d'un ou des opérateur(s) dans un tunnel ;<br/>- évolutions futures.</p>
+<p>
+<br/>Transitoire :</p>
+<p>
+<br/>- la solution de type « relais indépendant fixe » (RIF) qui consiste en l'installation à demeure, par l'exploitant, d'un système offrant aux services de secours un service de communication TETRAPOL monocanal relayé, indépendant de l'INPT peut être temporairement mise en œuvre. Pour les tunnels ferroviaires, son usage en sera déterminé au regard de l'analyse nationale ;<br/>- autres solutions transitoires.</p>
+<p>
+<br/>2.2. Valeurs de référence</p>
+<p>
+<br/>Les valeurs présentées ci-dessous constituent des valeurs minimales qu'il convient d'assurer au type de réseau radio déployé et aux caractéristiques de l'ouvrage concerné.</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<td align="left" valign="bottom">
+<br/>Puissance du signal exploitable (RSRP) en piéton</td>
+<td align="left" valign="bottom">
+<br/>&gt; - 89 dBm</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Qualité du signal (RSRQ)</td>
+<td align="left">
+<br/>&gt; - 12 dB</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Rapport signal sur interférence + bruit (SINR)</td>
+<td align="left">
+<br/>≥ 15 dB</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Débit Uplink minimal</td>
+<td align="left">
+<br/>1 Mbit/s</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Débit Downlink minimal</td>
+<td align="left">
+<br/>3 Mbit/s</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Les valeurs de référence sont celles retenue par l'ARCEP selon les Bandes de fréquence proposées dans le document suivant :  https://www.arcep.fr/la-regulation/grands-dossiers-reseaux-mobiles/la-couverture-mobile-en-metropole/le-patrimoine-de-frequences-des-operateurs-mobiles.html.</p>
+<p>
+<br/>III. Objectifs de disponibilite et de performances<br/>3.1. Objectifs de disponibilité du service radio</p>
+<p>
+<br/>Les communications des services de sécurité et de secours sont portées par une solution de type MCPTT. La solution déployée doit garantir la transmission de communications vocales via MCPTT et de données via MCData ou MCVideo en situation nominale.<br/>Pour permettre aux services de sécurité et de secours de communiquer, des mécanismes de priorité des flux doivent être mis en œuvre en respectant les dispositions suivantes :</p>
+<p>
+<br/>- dans le cas de la retransmission de fréquences d'un opérateur commercial de télécommunication, la gestion des priorités est prise en charge par le contrat établi entre l'ACMOSS et l'opérateur ;<br/>- dans le cas de la mise en œuvre d'un Réseau Mobile Privé ce réseau doit respecter les règles définies dans le livret technique de mise à disposition des fréquences fournies par le ministère de l'intérieur.</p>
+<p>
+<br/>3.2. Objectifs de résilience des réseaux</p>
+<p>
+<br/>Le système mis en œuvre doit être conçu dans l'objectif de limiter les risques de perte de lien radio. Pour ce faire, le Gestionnaire de l'infrastructure définit les moyens à mettre en œuvre en fonction de ses contraintes d'exploitation.</p>
+<p>
+<br/>- l'alimentation électrique doit être conçue pour garantir une continuité de service en cas de panne simple. Les solutions mises en œuvre reposent sur une alimentation électrique secourue. En cas d'usage de batteries, ces dernières doivent permettre le maintien du service pendant au moins une heure en cas de panne de l'alimentation électrique principale ;<br/>- le système installé dans l'ouvrage doit être conçu de manière à pouvoir supporter la perte d'un équipement actif sans que cela nuise aux fonctionnalités du réseau ;<br/>- l'exploitant doit disposer d'une solution de supervision de son système radiocommunication permettant de l'alerter en temps réel en cas de dysfonctionnement ou de panne.</p>
+<p>
+<br/>3.3. Objectifs de performance spécifiques</p>
+<p>
+<br/>La continuité d'un service de communication à l'intérieur d'un tunnel et de ces abords est considérée comme étant réalisée lorsque :</p>
+<p>
+<br/>- la conformité des liaisons (RSRP, RSRQ et débits) est vérifiée sur au moins 95 % des points de vérification ;<br/>- les longueurs des zones constituées par les points considérés comme étant non conformes ne dépassent pas 40 mètres continus.</p>
+<p>
+<br/>IV. Vérification de la continuité des radiocommunications<br/>4.1. Conditions de vérification et de diagnostic dans un tunnel</p>
+<p>
+<br/>Les vérifications de mise en service et les contrôles périodiques prévus à l'article 9 ainsi que les diagnostics peuvent être effectués ouvrage fermé ou ouvert à la circulation, en fonction des contraintes de l'exploitant.<br/>Pour réaliser ces vérifications, contrôles et diagnostics, les mesures prévues au 2.2 sont effectuées dans les conditions suivantes :</p>
+<p>
+<br/>- utilisation d'un terminal (smartphone) de mesure compatible avec les fréquences déployées dans le tunnel pour assurer la couverture RRF ;<br/>- en respectant la position de l'antenne de mesure selon qu'il s'agisse :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Types de tunnels</th>
+<th>
+<br/>Distance du sol (±10%)</th>
+<th>
+<br/>Distance entre les points de mesure (±10%)</th>
+</tr>
+<tr>
+<td align="left">
+<br/>Routier, TPGU, ferroviaires</td>
+<td align="center">
+<br/>1,5 mètre</td>
+<td align="center">
+<br/>10 mètres</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Distance mesurée dans l'axe médian de chacune des issues susvisées.<br/>Tableau.01</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Types de tunnels</th>
+<th>
+<br/>Distance de la surface de l'eau (±10%)</th>
+<th>
+<br/>Distance entre les points de mesure (±10%)</th>
+</tr>
+<tr>
+<td align="left">
+<br/>Fluviaux</td>
+<td align="center">
+<br/>1 mètre</td>
+<td align="center">
+<br/>10 mètres</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Distance mesurée dans l'axe médian de chacune des issues susvisées ou sur un quai du cours d'eau.<br/>Tableau.02</p>
+<p>
+<br/>4.2. Appréciation de la couverture</p>
+<p>
+<br/>Ce paragraphe permet d'apprécier la couverture radioélectrique aux abords et dans l'ouvrage soumis au présent arrêté. La couverture permet de garantir aux utilisateurs du RRF l'accès au réseau depuis les plateformes d'accès, aux ouvrages situés à l'extérieur soit nativement soit par le prolongement du signal intra tunnel.</p>
+<p>
+<br/>4.2.1. Aux abords de l'ouvrage</p>
+<p>
+<br/>Les abords de l'ouvrage sont considérés comme couverts lorsque chaque accès de l'ouvrage est couvert par au moins un réseau de radiocommunication permettant d'accéder au service du RRF.<br/>La couverture des abords de l'ouvrage doit permettre aux véhicules de commandement positionnés sur les emplacements dédiés à leur intervention de communiquer d'une part avec les intervenants déployés dans le tunnel et d'autre part avec la salle ou le centre de commandement opérationnel des services de sécurité et de secours engagés.<br/>Il est procédé à un point de vérification tous les 100 m2 sur le ou les emplacement(s) concerné(s).</p>
+<p>
+<br/>4.2.2. Dans l'ouvrage</p>
+<p>
+<br/>Pour réaliser cette vérification, les mesures prévues au § 2.2 sont réalisées dans les conditions suivantes :<br/>Dans les parties linéaires des ouvrages, il est procédé :</p>
+<p>
+<br/>- à un point de vérification tous les 10 m (± 10 %) pour les mesures qui peuvent être réalisées en cheminant de façon continue dans l'ouvrage aussi près que possible de l'axe longitudinal médian des parties linéaires considérées.</p>
+<p>
+<br/>Dans les parties non linéaires des ouvrages, il est procédé :</p>
+<p>
+<br/>- à un seul point de vérification par local ou zone lorsque sa surface est inférieure à 100 m2 ; au-delà il est procédé à un point de vérification par tranche de 100 m2 ;<br/>- pour les autres parties non définies des linéaires des ouvrages, il est procédé à un point de vérification par tranche de 100 m2 de surface.</p>
+<p>
+<br/>Toutefois les locaux dont le plancher haut par rapport au plancher bas est inférieure à 1.50 m et les parties non linéaires, non mentionnées dans le glossaire et dont la surface est inférieure à 100 m2, ne font pas l'objet de mesures.</p>
+<p>
+<br/>V. Contraintes de continuité des communications et exigences environnementales des installations<br/>5.1. Contraintes de continuité des communications en situation dégradée</p>
+<p>
+<br/>Il est recherché la mise en œuvre de solutions permettant de maximiser la disponibilité des communications du RRF dans l'ouvrage en cas de survenue d'un événement grave.<br/>De ce fait, les équipements actifs sont installés dans un environnement permettant de limiter l'exposition desdits équipements à des incidents pouvant survenir dans le tunnel.<br/>A titre d'exemple, ces équipements actifs peuvent être installés dans un volume technique protégé, dans un local isolé du tunnel ou encore dans un coffret résistant au feu.<br/>Les réseaux de transport de l'énergie et des signaux radioélectriques sont installés selon l'une des dispositions suivantes :</p>
+<p>
+<br/>- soit deux circuits cheminant de manière qu'ils ne puissent être affectés simultanément par les effets d'un même sinistre ;<br/>- soit par un circuit réalisé en câbles résistant au feu qui doit également être protégé contre les risques d'arrachement, physiquement ou par éloignement du gabarit des véhicules ou du matériel circulant ;<br/>- soit par un cheminement technique protégé.</p>
+<p>
+<br/>La notion d'espaces techniques et de cheminement technique protégés est illustrée en figure 01. Leur résistance au feu respecte les critères définis réglementairement pour chaque type de tunnel.</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Fig.01 - Espaces techniques protégés dans un tunnel routier</p>
+<p>
+<br/>De même, en cas de défaillance de leur source normale d'alimentation, les équipements actifs susvisés doivent pouvoir fonctionner en regard des critères définis réglementairement pour chaque type de tunnel.<br/>Enfin, l'installation technique fixe sera réalisée suivant le principe du cantonnement afin qu'un incident ou un incendie n'entraîne pas de perte de continuité des communications sur une longueur n'excédant pas 800 m pour tous tunnels.<br/>Le contrôle de la conformité à cette disposition est inclus dans la vérification pour la mise en service.</p>
+<p>
+<br/>5.2. Exigences environnementales des installations<br/>5.2.1. Report de supervision technique</p>
+<p>
+<br/>En application de l'article 12, les installations actives mises en œuvre dans l'ouvrage, à l'exception de celles mises en œuvre par un opérateur commercial de télécommunication, comportent un report des paramètres essentiels (alimentation, rapport d'ondes stationnaires, amplificateurs) de leur fonctionnement sous la responsabilité du Gestionnaire d'Infrastructure.</p>
+<p>
+<br/>5.2.2. Entretien des installations techniques fixes</p>
+<p>
+<br/>Toute installation technique fixe mise en œuvre sous la responsabilité du Gestionnaire d'Infrastructure doit faire l'objet d'un entretien régulier par un technicien compétent, permettant de garantir le maintien des performances de l'installation dans le temps. Cette opération doit inclure les vérifications périodiques du bon fonctionnement de l'installation susvisée. Les résultats de ces vérifications doivent être tenus à disposition lors des inspections et des contrôles.</p>
+<p>
+<br/>VI. Réalisation de la continuité des communications au moyen d'une installation technique fixe dans les tunnels</p>
+<p>
+<br/>Afin de réaliser la continuité radioélectrique des communications, les trois solutions techniques énoncées dans cette sixième partie ont été retenues, cette partie doit également permettre de recevoir les propositions concernant les futures évolutions des systèmes.<br/>Solution de continuité de couverture d'un opérateur commercial :</p>
+<p>
+<br/>- installation d'une infrastructure assurant la continuité de la couverture d'un réseau d'un ou plusieurs opérateurs commerciaux de télécommunication au sein de l'ouvrage via l'installation d'un relais opérateur interconnecté à un DAS ;<br/>- installation d'une infrastructure assurant la continuité de la couverture d'un réseau radio au sein de l'ouvrage via la captation du signal d'un ou plusieurs opérateurs commercial(aux) de télécommunication.</p>
+<p>
+<br/>Solution de couverture privée :</p>
+<p>
+<br/>- installation d'un Réseau Mobile Privé dans l'ouvrage ;</p>
+<p>
+<br/>6.1. Solution de continuité de couverture d'un opérateur commercial<br/>6.1.1. Solution de type « relais opérateur »</p>
+<p>
+<br/>La solution de type « relais opérateur » consiste en l'installation à demeure d'un relais opérateur et d'une infrastructure de retransmission et de diffusion des signaux (DAS).<br/>Cette solution est destinée à diffuser au minimum une bande de fréquence d'un opérateur commercial. Les équipements actifs du DAS doivent être supervisés par le gestionnaire de l'infrastructure afin de détecter en temps réel toute anomalie affectant le DAS.<br/>La supervision des relais de l'opérateur est assurée par l'opérateur commercial de télécommunication.<br/>Dans le cas de la mise en œuvre de cette solution, le Gestionnaire d'Infrastructure assurera la retransmission d'une source de signal provenant d'un relais installé par un ou plusieurs opérateurs commerciaux de télécommunication.</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Fig.02 - Solution de type « relais opérateur »</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Fig.03 - Installation de type relais opérateur dans un tunnel routier</p>
+<p>
+<br/>Les spécifications de raccordement entre les réseaux sont discutées entre l'ACMOSS et le Gestionnaire de l'infrastructure.</p>
+<p>
+<br/>6.1.2. Système de prolongement du signal hertzien d'un ou des opérateur(s) dans un tunnel</p>
+<p>
+<br/>L'objectif à atteindre est la retransmission des signaux du (des) réseau(x) des opérateurs commerciaux présents à l'entrée ou aux entrées de l'ouvrage.<br/>La solution mise en œuvre peut comprendre :</p>
+<p>
+<br/>- un dispositif de liaison vers un opérateur via un support radioélectrique ou câblé ;<br/>- un dispositif bidirectionnel de sélection et d'amplification des bandes de fréquences utilisées ;<br/>- un réseau de transport et de diffusion de l'énergie radioélectrique dans le tunnel et ses annexes ;<br/>- l'alimentation en énergie électrique des éléments actifs de la solution.</p>
+<p>
+<br/>La puissance émise est ajustée de manière à obtenir un signal avec les caractéristiques minimales pour un fonctionnement nominal, et à ne pas perturber le fonctionnement du (des) réseau(x) opérateurs à l'extérieur de l'ouvrage (mesure dans la zone couverte par l'extrémité de la plus longue branche de l'ouvrage et de diffusion de l'énergie radioélectrique).<br/>Les spécifications de raccordement entre les réseaux sont discutées entre l'ACMOSS et le Gestionnaire de l'Infrastructure.<br/>Dans tous les cas, une demande d'autorisation de mise en place doit être émise auprès du ou des opérateurs concernés.</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Fig.04 - Solution de type relais hertzien dans un tunnel routier</p>
+<p>
+<br/>6.2. Solution de type Réseau Mobile Privé</p>
+<p>
+<br/>La solution de type Réseau Mobile Privé consiste en l'installation à demeure d'une infrastructure propre à l'exploitant ou le gestionnaire d'infrastructure.<br/>La solution repose sur un réseau radio de type haut débit (tel que défini par le 3GPP) fonctionnant dans une technologie et dans une bande de fréquences compatibles avec les terminaux du RRF.<br/>Le réseau radio peut être déployé sur les bandes de fréquences PPDR ou sur d'autres bandes de fréquences, parmi lesquelles :</p>
+<p>
+<br/>- les bandes de fréquences attribuées par l'ARCEP pour ces usages<br/>- les bandes FRMCS</p>
+<p>
+<br/>Le réseau radio déployé doit disposer de son propre cœur de réseau et de son infrastructure de diffusion radio (RAN). L'interconnexion avec le RRF doit être mise en œuvre pour permettre une itinérance des utilisateurs du RRF entre les réseaux externes supportant le RRF et le réseau privé mis en œuvre dans l'ouvrage.<br/>Cette interconnexion peut reposer sur un lien entre le cœur de réseau privé et celui du RRF ou sur des liens entre les relais du réseau privé et le cœur de réseau du RRF. Les spécifications de raccordement entre les réseaux sont discutées entre l'ACMOSS et le Gestionnaire de l'infrastructure.</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>Fig.05 - Solution de type Réseau Mobile Privé dans un tunnel routier</p>
+<p>
+<br/>VII. Glossaire</p>
+<p>
+<br/>ACMOSS : Agence des communications mobiles opérationnelles de sécurité et de secours.<br/>DAS : Distributed Antenna System.<br/>dB : décibel, unité de mesure du ratio entre deux signaux.<br/>dBm : unité de mesure exprimant une puissance par rapport à une référence de 1mW.<br/>Diagnostic : toutes opérations permettant de s'assurer de la continuité des radiocommunications.<br/>Exploitant et gestionnaire d'infrastructure :</p>
+<p>
+<br/>• est considéré comme exploitant, la personne en charge de l'exploitation, de la maintenance des tunnels routiers et fluviaux ;<br/>• est considéré comme gestionnaire d'infrastructures, la personne en charge de l'exploitation, de la maintenance des tunnels ferroviaires et tunnels des systèmes de transports publics guidés.</p>
+<p>
+<br/>FRMCS : Future Railway Mobile Communication System.<br/>GI : Gestionnaire d'Infrastructure.<br/>INPT : Infrastructure Nationale Partageable des Télécommunications.<br/>MCPTT : Mission Critical Push To Talk.<br/>MCdata et MCvidéo : services MCx permettant de communiquer selon des modes différents (Voix, vidéos…).<br/>MCx : Mission critical « variable x ».<br/>Point de rupture : endroit où un sinistre impacte le dispositif de transport et de diffusion des signaux radioélectriques.<br/>PPDR : Public Protection and Disaster Relief (Services de protection publique et de secours).<br/>Radiocommunication : appelée aussi communication radioélectrique.<br/>Services de secours : Sapeurs-pompiers, service d'aide médicale urgente, association agréée de sécurité civile…<br/>Service de sécurité : Gendarmerie, Police, police municipale…<br/>SINR : Rapport entre le niveau du signal et le niveau de bruit. Cette valeur est mesurée en dB.<br/>Opérateur commercial de télécommunication : Entreprise qui fournit ou est autorisée à fournir un réseau de communications public ou une ressource associée.<br/>Partie linéaire : tunnels, les galeries de sécurité, les liaisons inter-tunnels et les aménagements pour l'évacuation des usagers.<br/>Partie non linéaire : locaux de service et refuge des usagers pour les accès et les locaux de déploiement des moyens de sécurité, de secours et de commandement.<br/>RAN : Radio Access Network.<br/>RIF : Relais Indépendant Fixe.<br/>RRF : Réseau Radio du Futur.<br/>RSRP : Puissance du signal en dBm.<br/>RSRQ : Qualité du signal en dB.<br/>Tunnel (infrastructure) : Comporte toutes les parties linéaires et non linéaires qui forment un ensemble d'infrastructures accessible aux services de sécurité et de secours.<br/>Tunnel (abords) : Comporte tous les aménagements permettant aux services de sécurité et de secours ainsi qu'à leurs véhicules de commandement de se positionner sur les emplacements dédiés à leur intervention afin de communiquer avec les intervenants déployés dans les tunnels.<br/>TPGU : Transports publics guidés urbains.</p>
+<p>
+<br/>VIII. Appendice à l'annexe technique<br/>Diagramme fonctionnel pour la mise en service</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+<p>
+<br/>IX. Echéances prévisionnelles de déploiement du RRF</p>
+<p class="cliche">
+<br/>
+<br/>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

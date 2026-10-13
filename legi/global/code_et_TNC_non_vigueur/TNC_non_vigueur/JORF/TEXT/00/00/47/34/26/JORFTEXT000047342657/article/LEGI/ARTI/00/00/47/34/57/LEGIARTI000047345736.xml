@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047345736</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/34/57/LEGIARTI000047345736.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2023-04-01</DATE_DEBUT>
+<DATE_FIN>2024-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047342657" date_publi="2023-03-26" date_signature="2023-03-15" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREA2307239A" num="" num_parution_jo="0073">
+<TITRE_TXT c_titre_court="Arrêté du 15 mars 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047342657">Arrêté du 15 mars 2023 fixant la liste des aérodromes et groupements d'aérodromes et le tarif de sûreté et de sécurité de la taxe sur le transport aérien de passagers applicable sur chacun d'entre eux, le taux de la minoration de ce tarif, ainsi que le tarif de péréquation aéroportuaire de cette même taxe</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 mars 2023" debut="2023-03-27" fin="2024-04-01" id_txt="LEGITEXT000047345728">Arrêté du 15 mars 2023 fixant la liste des aérodromes et groupements d'aérodromes et le tarif de sûreté et de sécurité de la taxe sur le transport aérien de passagers applicable sur chacun d'entre eux, le taux de la minoration de ce tarif, ainsi que le tarif de péréquation aéroportuaire de cette même taxe</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-04-01" etat="ABROGE" fin="2024-04-01" id="LEGIARTI000047345736" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047342665" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les aérodromes et groupements d'aérodromes relevant de la classe 1 mentionnée à l'article L. 6328-2 du code des transports et le tarif de sûreté et de sécurité de la taxe sur le transport aérien de passagers prévu à l'article L. 422-23 du code des impositions sur les biens et services, applicable sur chacun d'entre eux, sont les suivants :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>AÉRODROMES</th>
+<th>
+<br/>TARIF<br/>par passager</th>
+<th>
+<br/>TARIF<br/>par passager<br/>en correspondance</th>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>1 - AEROPORTS DE PARIS</td>
+<td align="center" valign="middle">
+<br/>11,80 €</td>
+<td align="center" valign="middle">
+<br/>4,13 €</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Au sens du présent article, Aéroports de Paris exploite les aérodromes mentionnés à l'article L. 6323-2 du code des transports susvisé ainsi que les aérodromes mentionnés à l'article D. 251 du code de l'aviation civile susvisé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000044595989" datesignatexte="2999-01-01" id="LEGIARTI000044599497" naturetexte="CODE" nortexte="" num="L422-23" numtexte="" sens="source" typelien="CITATION">Code des impositions sur les biens et services - art. L422-23</LIEN>
+<LIEN cidtexte="JORFTEXT000049346216" datesignatexte="2024-03-29" id="LEGIARTI000049354199" naturetexte="ARRETE" nortexte="TREA2406418A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 mars 2024 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGIARTI000006843856" naturetexte="CODE" nortexte="" num="D251" numtexte="" sens="source" typelien="CITATION">Code de l'aviation civile - art. D251</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023075663" naturetexte="CODE" nortexte="" num="L6323-2" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L6323-2</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000044825724" naturetexte="CODE" nortexte="" num="L6328-2" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L6328-2</LIEN>
+</LIENS>
+</ARTICLE>

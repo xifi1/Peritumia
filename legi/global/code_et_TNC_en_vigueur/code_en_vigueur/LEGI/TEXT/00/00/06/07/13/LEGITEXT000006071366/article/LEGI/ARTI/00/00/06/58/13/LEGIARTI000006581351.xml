@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006581351</ID>
+<ANCIEN_ID>RAA0XXXXXXX1242AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/13/LEGIARTI000006581351.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1242</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1966-12-27</DATE_DEBUT>
+<DATE_FIN>1994-02-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1966-12-27" fin="2000-06-22" id="LEGISCTA000006121395">Titre IV : Dispositions diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1966-12-27" fin="2000-06-22" id="LEGISCTA000006138287">Chapitre Ier : Dispositions communes aux organismes de mutualité agricole, inspection et contrôle.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1966-12-27" etat="MODIFIE" fin="1994-02-11" id="LEGIARTI000006581351" num="1242" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-02-11" etat="MODIFIE" fin="1999-07-10" id="LEGIARTI000006581352" num="1242" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-07-10" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006581353" num="1242" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les opérations des organismes de mutualité agricole sont soumises au contrôle du ministre de l'agriculture et du ministre des finances. Un décret en Conseil d'Etat détermine les modalités de ce contrôle et la compétence des agents qui en sont chargés.<br/>
+<br/>   Les assemblées générales de la mutualité sociale agricole et celles des unions départementales de mutualité agricole désignent un ou plusieurs commissaires aux comptes, agréés par les cours d'appel. L'un d'eux doit être agréé par l'union des caisses centrales de mutualité agricole.<br/>
+<br/>   Les commissaires aux comptes peuvent procéder à toute époque aux contrôles et investigations comptables relevant de leur mission. Ils rendent compte de leur mandat à l'assemblée générale appelée à statuer sur les comptes de chaque exercice.<br/>
+<br/>   Un exemplaire du rapport du ou des commissaires aux comptes et une copie du procès-verbal de chaque assemblée générale doivent être transmis dans le délai d'un mois au ministre de l'agriculture et au ministre des finances par l'intermédiaire de l'union des caisses centrales de mutualité agricole.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585338" naturetexte="CODE" nortexte="" num="L723-46" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-46 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585342" naturetexte="CODE" nortexte="" num="L724-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L724-1 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-46</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L724-1</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+</LIENS>
+</ARTICLE>

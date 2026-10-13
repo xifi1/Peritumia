@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000041525765</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/41/52/57/LEGITEXT000041525765.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000037699019</CID>
+<NUM>2018-1076</NUM>
+<NUM_PARUTION>0281</NUM_PARUTION>
+<NUM_SEQUENCE>24</NUM_SEQUENCE>
+<NOR>CPAB1821508D</NOR>
+<DATE_PUBLI>2018-12-05</DATE_PUBLI>
+<DATE_TEXTE>2018-12-03</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2020-02-02</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0281 du 5 décembre 2018</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000037699019" num="2018-1076"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2020-02-02" fin="2999-01-01" id="LEGITEXT000041525765" num="2018-1076"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2018-12-06" fin="2020-02-02" id="LEGITEXT000037715792" num="2018-1076"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000037699028" debut="2018-12-06" etat="MODIFIE" fin="2020-02-02" id="LEGISCTA000037715801" niv="1" url="/LEGI/SCTA/00/00/37/71/58/LEGISCTA000037715801.xml">Chapitre Ier : Modalités de liquidation et de recouvrement applicables aux opérateurs de jeux ou de paris en ligne agréés par l'Autorité de régulation des jeux en ligne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037699028" debut="2020-02-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041525763" niv="1" url="/LEGI/SCTA/00/00/41/52/57/LEGISCTA000041525763.xml">Chapitre Ier : Modalités de liquidation et de recouvrement applicables aux opérateurs de jeux ou de paris en ligne agréés par l'Autorité nationale des jeux</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037699029" debut="2018-12-06" etat="MODIFIE" fin="2020-02-02" id="LEGISCTA000037715802" niv="1" url="/LEGI/SCTA/00/00/37/71/58/LEGISCTA000037715802.xml">Chapitre II : Modalités de liquidation et de recouvrement applicables à la personne morale titulaire de droits exclusifs en matière d'offre publique de jeux en ligne sur le fondement de l'article 136 de la loi du 31 mai 1933 portant fixation du budget général de l'exercice 1933</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037699029" debut="2020-02-02" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041525792" niv="1" url="/LEGI/SCTA/00/00/41/52/57/LEGISCTA000041525792.xml">Chapitre II : Modalités de liquidation et de recouvrement applicables à La Française des jeux au titre des jeux de loterie en ligne et en réseau physique de distribution et au titre des paris sportifs en réseau physique de distribution, ainsi qu'au Pari mutuel urbain au titre des paris hippiques en réseau physique de distribution</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000037699030" debut="2018-12-06" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000037715803" niv="1" url="/LEGI/SCTA/00/00/37/71/58/LEGISCTA000037715803.xml">Chapitre III : Entrée en vigueur et dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

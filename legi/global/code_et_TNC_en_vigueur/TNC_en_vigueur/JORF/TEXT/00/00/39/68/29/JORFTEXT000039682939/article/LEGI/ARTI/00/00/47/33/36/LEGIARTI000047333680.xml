@@ -1,0 +1,5009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047333680</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/33/36/LEGIARTI000047333680.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-03-24</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000039682939" date_publi="2019-12-28" date_signature="2019-12-23" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="ECOI1931328A" num="" num_parution_jo="0301">
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000039682939">Arrêté du 23 décembre 2019 définissant la première liste des zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif d'extension de la couverture en « 4G fixe »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 décembre 2019" debut="2019-12-29" fin="2999-01-01" id_txt="LEGITEXT000044251117">Arrêté du 23 décembre 2019 définissant la première liste des zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif d'extension de la couverture en « 4G fixe »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-12-29" fin="2999-01-01" id="LEGISCTA000044251120">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-12-29" etat="MODIFIE" fin="2021-10-28" id="LEGIARTI000044251124" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-10-28" etat="MODIFIE" fin="2023-03-24" id="LEGIARTI000044251791" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-03-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047333680" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000039682946" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE<br/>
+zones à couvrir</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>NUMÉRO<br/>
+			DE ZONE</th>
+<th>RÉGION</th>
+<th>DÉPARTEMENT</th>
+<th>IDENTIFIANT<br/>
+			DE LA ZONE</th>
+<th>NOM<br/>
+			DE LA ZONE/<br/>
+			COMMUNES</th>
+<th>OPÉRATEURS</th>
+<th>POINTS<br/>
+			D'INTÉRÊT<br/>
+			À<br/>
+			COUVRIR</th>
+<th>X (RGF93/<br/>
+			Lambert-93 -<br/>
+			ESPG:2154)</th>
+<th>Y (RGF93/<br/>
+			Lambert-93 -<br/>
+			ESPG:2154)</th>
+<th>IDENTIFIANT<br/>
+			DU SITE</th>
+<th>NOMBRE<br/>
+			DE SITES</th>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Ain</td>
+<td align="center">4GFIXE_A1_01_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">849255.6</td>
+<td align="center">6584012.8</td>
+<td align="center">4GFIXE_A1_01_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Ain</td>
+<td align="center">4GFIXE_A1_01_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">879677.6</td>
+<td align="center">6563288,000000</td>
+<td align="center">4GFIXE_A1_01_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">755161.45</td>
+<td align="center">6972295.1</td>
+<td align="center">4GFIXE_A1_02_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">760812.7</td>
+<td align="center">6948602.05</td>
+<td align="center">4GFIXE_A1_02_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">722584.6865</td>
+<td align="center">6981069.215</td>
+<td align="center">4GFIXE_A1_02_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">770694.85</td>
+<td align="center">6929854.55</td>
+<td align="center">4GFIXE_A1_02_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">739886.25</td>
+<td align="center">6987402,000000</td>
+<td align="center">4GFIXE_A1_02_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">710928.35</td>
+<td align="center">6952976.2</td>
+<td align="center">4GFIXE_A1_02_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">735794.8827</td>
+<td align="center">6974462.9</td>
+<td align="center">4GFIXE_A1_02_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">761420.9379</td>
+<td align="center">6933350.878</td>
+<td align="center">4GFIXE_A1_02_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_11</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">763093.3604</td>
+<td align="center">6953003.789</td>
+<td align="center">4GFIXE_A1_02_O_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_12</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">715068.75</td>
+<td align="center">6990213.65</td>
+<td align="center">4GFIXE_A1_02_O_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_13</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">760875.24</td>
+<td align="center">6917801.05</td>
+<td align="center">4GFIXE_A1_02_O_13</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">17</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_14</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">731760.35</td>
+<td align="center">6950012.35</td>
+<td align="center">4GFIXE_A1_02_O_14</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">18</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_15</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">725762.9</td>
+<td align="center">6870630.75</td>
+<td align="center">4GFIXE_A1_02_O_15</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">19</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_16</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">743518.9</td>
+<td align="center">6968808.8</td>
+<td align="center">4GFIXE_A1_02_O_16</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_O_17</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">718138.9</td>
+<td align="center">6900718.5</td>
+<td align="center">4GFIXE_A1_02_O_17</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">21</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">711335,000000</td>
+<td align="center">6962097,000000</td>
+<td align="center">4GFIXE_A1_02_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">22</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">726969,000000</td>
+<td align="center">6924969,000000</td>
+<td align="center">4GFIXE_A1_02_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">23</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">739326,000000</td>
+<td align="center">6918714,000000</td>
+<td align="center">4GFIXE_A1_02_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">24</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">764831,000000</td>
+<td align="center">6959510,000000</td>
+<td align="center">4GFIXE_A1_02_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">25</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">712359,000000</td>
+<td align="center">6899273,000000</td>
+<td align="center">4GFIXE_A1_02_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">26</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">748744,000000</td>
+<td align="center">6972878,000000</td>
+<td align="center">4GFIXE_A1_02_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">27</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_09</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">711925,000000</td>
+<td align="center">6889038,000000</td>
+<td align="center">4GFIXE_A1_02_S_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">28</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_10</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">740019,000000</td>
+<td align="center">6880396,000000</td>
+<td align="center">4GFIXE_A1_02_S_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">29</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Aisne</td>
+<td align="center">4GFIXE_A1_02_S_11</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">757221,000000</td>
+<td align="center">6950796,000000</td>
+<td align="center">4GFIXE_A1_02_S_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">30</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">4GFIXE_A1_03_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">734670.5</td>
+<td align="center">6577293.4</td>
+<td align="center">4GFIXE_A1_03_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">31</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">4GFIXE_A1_03_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">719636.4048</td>
+<td align="center">6552964.116</td>
+<td align="center">4GFIXE_A1_03_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">32</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">4GFIXE_A1_03_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">717034.8</td>
+<td align="center">6575708.45</td>
+<td align="center">4GFIXE_A1_03_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">33</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">4GFIXE_A1_03_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">711848.78</td>
+<td align="center">6571819.52</td>
+<td align="center">4GFIXE_A1_03_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">34</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">4GFIXE_A1_03_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">715113,000000</td>
+<td align="center">6571284,000000</td>
+<td align="center">4GFIXE_A1_03_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">35</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">4GFIXE_A1_03_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">762735,000000</td>
+<td align="center">6592494,000000</td>
+<td align="center">4GFIXE_A1_03_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">36</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Allier</td>
+<td align="center">4GFIXE_A1_03_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">712348,000000</td>
+<td align="center">6565009,000000</td>
+<td align="center">4GFIXE_A1_03_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">37</td>
+<td align="center">Provence-Alpes-Côte d'Azur</td>
+<td align="center">Hautes-Alpes</td>
+<td align="center">4GFIXE_A1_05_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">947312,000000</td>
+<td align="center">6383400,000000</td>
+<td align="center">4GFIXE_A1_05_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">38</td>
+<td align="center">Provence-Alpes-Côte d'Azur</td>
+<td align="center">Hautes-Alpes</td>
+<td align="center">4GFIXE_A1_05_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">978821,000000</td>
+<td align="center">6389786,000000</td>
+<td align="center">4GFIXE_A1_05_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">39</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Ardèche</td>
+<td align="center">4GFIXE_A1_07_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">800001.7</td>
+<td align="center">6356400.6</td>
+<td align="center">4GFIXE_A1_07_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">40</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Ardèche</td>
+<td align="center">4GFIXE_A1_07_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">806898,000000</td>
+<td align="center">6399327,000000</td>
+<td align="center">4GFIXE_A1_07_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">41</td>
+<td align="center">Grand Est</td>
+<td align="center">Aube</td>
+<td align="center">4GFIXE_A1_10_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">794215,000000</td>
+<td align="center">6823318,000000</td>
+<td align="center">4GFIXE_A1_10_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">42</td>
+<td align="center">Occitanie</td>
+<td align="center">Aude</td>
+<td align="center">4GFIXE_A1_11_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">618617,000000</td>
+<td align="center">6226002,000000</td>
+<td align="center">4GFIXE_A1_11_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">43</td>
+<td align="center">Occitanie</td>
+<td align="center">Aude</td>
+<td align="center">4GFIXE_A1_11_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">621037,000000</td>
+<td align="center">6222468,000000</td>
+<td align="center">4GFIXE_A1_11_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">44</td>
+<td align="center">Occitanie</td>
+<td align="center">Aude</td>
+<td align="center">4GFIXE_A1_11_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">672640,000000</td>
+<td align="center">6220340,000000</td>
+<td align="center">4GFIXE_A1_11_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">45</td>
+<td align="center">Occitanie</td>
+<td align="center">Aude</td>
+<td align="center">4GFIXE_A1_11_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">625488,000000</td>
+<td align="center">6231527,000000</td>
+<td align="center">4GFIXE_A1_11_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">46</td>
+<td align="center">Occitanie</td>
+<td align="center">Aveyron</td>
+<td align="center">4GFIXE_A1_12_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">700138,000000</td>
+<td align="center">6356589,000000</td>
+<td align="center">4GFIXE_A1_12_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">47</td>
+<td align="center">Provence-Alpes-Côte d'Azur</td>
+<td align="center">Bouches-du-Rhône</td>
+<td align="center">4GFIXE_A1_13_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">843107,000000</td>
+<td align="center">6305330.35</td>
+<td align="center">4GFIXE_A1_13_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">48</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">447695.24</td>
+<td align="center">6888036.6</td>
+<td align="center">4GFIXE_A1_14_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">49</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">458616,000000</td>
+<td align="center">6883502.3</td>
+<td align="center">4GFIXE_A1_14_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">50</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_11</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">432383.25</td>
+<td align="center">6903437.2</td>
+<td align="center">4GFIXE_A1_14_O_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">51</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_15</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">426245.25</td>
+<td align="center">6877970.05</td>
+<td align="center">4GFIXE_A1_14_O_15</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">52</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_16</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">431089.85</td>
+<td align="center">6879057.4</td>
+<td align="center">4GFIXE_A1_14_O_16</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">53</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_17</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">430430.75</td>
+<td align="center">6883649.45</td>
+<td align="center">4GFIXE_A1_14_O_17</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">54</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_19</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">425739.05</td>
+<td align="center">6863415.2</td>
+<td align="center">4GFIXE_A1_14_O_19</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">55</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_20</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">411097.2</td>
+<td align="center">6877010.2</td>
+<td align="center">4GFIXE_A1_14_O_20</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">56</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_22</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">471614.45</td>
+<td align="center">6872831.05</td>
+<td align="center">4GFIXE_A1_14_O_22</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">57</td>
+<td align="center">Normandie</td>
+<td align="center">Calvados</td>
+<td align="center">4GFIXE_A1_14_O_23</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">473015.85</td>
+<td align="center">6887824.65</td>
+<td align="center">4GFIXE_A1_14_O_23</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">58</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Cantal</td>
+<td align="center">4GFIXE_A1_15_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">630579,000000</td>
+<td align="center">6424539,000000</td>
+<td align="center">4GFIXE_A1_15_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">59</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Cantal</td>
+<td align="center">4GFIXE_A1_15_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">679565,000000</td>
+<td align="center">6459898,000000</td>
+<td align="center">4GFIXE_A1_15_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">60</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Cantal</td>
+<td align="center">4GFIXE_A1_15_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">715945,000000</td>
+<td align="center">6441278,000000</td>
+<td align="center">4GFIXE_A1_15_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">61</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Cantal</td>
+<td align="center">4GFIXE_A1_15_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">650798,000000</td>
+<td align="center">6446718,000000</td>
+<td align="center">4GFIXE_A1_15_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">62</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">492987.55</td>
+<td align="center">6523010,000000</td>
+<td align="center">4GFIXE_A1_16_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">63</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">445032.8</td>
+<td align="center">6515016.45</td>
+<td align="center">4GFIXE_A1_16_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">64</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">453527.7937</td>
+<td align="center">6523341.077</td>
+<td align="center">4GFIXE_A1_16_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">65</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">485803.3</td>
+<td align="center">6537943.4</td>
+<td align="center">4GFIXE_A1_16_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">66</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">510196,000000</td>
+<td align="center">6512611.95</td>
+<td align="center">4GFIXE_A1_16_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">67</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">489495.95</td>
+<td align="center">6526861.95</td>
+<td align="center">4GFIXE_A1_16_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">68</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">500696.5308</td>
+<td align="center">6512731.688</td>
+<td align="center">4GFIXE_A1_16_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">69</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">469866.2</td>
+<td align="center">6517534.3</td>
+<td align="center">4GFIXE_A1_16_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">70</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">503885,000000</td>
+<td align="center">6543072,000000</td>
+<td align="center">4GFIXE_A1_16_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">71</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">477916,000000</td>
+<td align="center">6472589,000000</td>
+<td align="center">4GFIXE_A1_16_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">72</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">491400,000000</td>
+<td align="center">6498433,000000</td>
+<td align="center">4GFIXE_A1_16_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">74</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">496563,000000</td>
+<td align="center">6553322,000000</td>
+<td align="center">4GFIXE_A1_16_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">75</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente</td>
+<td align="center">4GFIXE_A1_16_S_09</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">513824,000000</td>
+<td align="center">6553532,000000</td>
+<td align="center">4GFIXE_A1_16_S_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">76</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">408255.2</td>
+<td align="center">6510811.05</td>
+<td align="center">4GFIXE_A1_17_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">77</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">407841.7</td>
+<td align="center">6506815.55</td>
+<td align="center">4GFIXE_A1_17_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">78</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">442954.59</td>
+<td align="center">6531212.48</td>
+<td align="center">4GFIXE_A1_17_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">80</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">427292.2908</td>
+<td align="center">6491299.853</td>
+<td align="center">4GFIXE_A1_17_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">81</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">382127.7</td>
+<td align="center">6516006.05</td>
+<td align="center">4GFIXE_A1_17_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">82</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">409821.6</td>
+<td align="center">6515403,000000</td>
+<td align="center">4GFIXE_A1_17_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">83</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">447278.8896</td>
+<td align="center">6534965.483</td>
+<td align="center">4GFIXE_A1_17_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">84</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">390814.15</td>
+<td align="center">6519601.2</td>
+<td align="center">4GFIXE_A1_17_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">85</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">435512.2</td>
+<td align="center">6505204.05</td>
+<td align="center">4GFIXE_A1_17_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">86</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_11</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">396703.8</td>
+<td align="center">6561402.85</td>
+<td align="center">4GFIXE_A1_17_O_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">87</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_12</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">427154.35</td>
+<td align="center">6527634.45</td>
+<td align="center">4GFIXE_A1_17_O_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">88</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_13</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">401283.8</td>
+<td align="center">6530028.1</td>
+<td align="center">4GFIXE_A1_17_O_13</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">89</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_14</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">427287.8</td>
+<td align="center">6511533.35</td>
+<td align="center">4GFIXE_A1_17_O_14</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">90</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_16</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">437575.2</td>
+<td align="center">6548804.65</td>
+<td align="center">4GFIXE_A1_17_O_16</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">91</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_17</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">424894.65</td>
+<td align="center">6478601.4</td>
+<td align="center">4GFIXE_A1_17_O_17</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">92</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_O_18</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">394836.798</td>
+<td align="center">6572094.15</td>
+<td align="center">4GFIXE_A1_17_O_18</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">93</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">440019,000000</td>
+<td align="center">6467599,000000</td>
+<td align="center">4GFIXE_A1_17_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">94</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">433068,000000</td>
+<td align="center">6550193,000000</td>
+<td align="center">4GFIXE_A1_17_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">95</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">416934,000000</td>
+<td align="center">6553729,000000</td>
+<td align="center">4GFIXE_A1_17_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">96</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">454944,000000</td>
+<td align="center">6462147,000000</td>
+<td align="center">4GFIXE_A1_17_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">97</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">452361,000000</td>
+<td align="center">6467836,000000</td>
+<td align="center">4GFIXE_A1_17_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">98</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">447475,000000</td>
+<td align="center">6460238,000000</td>
+<td align="center">4GFIXE_A1_17_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">99</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">424931,000000</td>
+<td align="center">6486991,000000</td>
+<td align="center">4GFIXE_A1_17_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">100</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">429433,000000</td>
+<td align="center">6485531,000000</td>
+<td align="center">4GFIXE_A1_17_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">101</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_10</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">431301,000000</td>
+<td align="center">6503397,000000</td>
+<td align="center">4GFIXE_A1_17_S_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">103</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Charente-Maritime</td>
+<td align="center">4GFIXE_A1_17_S_12</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">437146,000000</td>
+<td align="center">6478817,000000</td>
+<td align="center">4GFIXE_A1_17_S_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">104</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">222042.35</td>
+<td align="center">6866024.85</td>
+<td align="center">4GFIXE_A1_22_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">105</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">325114.4</td>
+<td align="center">6837752.8</td>
+<td align="center">4GFIXE_A1_22_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">106</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">267469.5171</td>
+<td align="center">6832171.331</td>
+<td align="center">4GFIXE_A1_22_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">107</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">262361.7788</td>
+<td align="center">6849800.098</td>
+<td align="center">4GFIXE_A1_22_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">108</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">294890.45</td>
+<td align="center">6843617.05</td>
+<td align="center">4GFIXE_A1_22_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">109</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">227873.4494</td>
+<td align="center">6861273.642</td>
+<td align="center">4GFIXE_A1_22_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">110</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">235791.45</td>
+<td align="center">6862521.95</td>
+<td align="center">4GFIXE_A1_22_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">111</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">330130.15</td>
+<td align="center">6825564.7</td>
+<td align="center">4GFIXE_A1_22_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">112</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">312048.85</td>
+<td align="center">6830203.35</td>
+<td align="center">4GFIXE_A1_22_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">113</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">251299.85</td>
+<td align="center">6843209.4</td>
+<td align="center">4GFIXE_A1_22_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">114</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_12</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">313821.7159</td>
+<td align="center">6817335.678</td>
+<td align="center">4GFIXE_A1_22_O_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">115</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_O_13</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">299990.3</td>
+<td align="center">6852037.75</td>
+<td align="center">4GFIXE_A1_22_O_13</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">116</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">242464,000000</td>
+<td align="center">6858229,000000</td>
+<td align="center">4GFIXE_A1_22_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">117</td>
+<td align="center">Bretagne</td>
+<td align="center">Côtes-d'Armor</td>
+<td align="center">4GFIXE_A1_22_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">227217,000000</td>
+<td align="center">6843197,000000</td>
+<td align="center">4GFIXE_A1_22_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">119</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Creuse</td>
+<td align="center">4GFIXE_A1_23_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">618972.65</td>
+<td align="center">6588602.3</td>
+<td align="center">4GFIXE_A1_23_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">120</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">492638,000000</td>
+<td align="center">6426580,000000</td>
+<td align="center">4GFIXE_A1_24_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">121</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">550005,000000</td>
+<td align="center">6422410,000000</td>
+<td align="center">4GFIXE_A1_24_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">122</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">495108,000000</td>
+<td align="center">6450996,000000</td>
+<td align="center">4GFIXE_A1_24_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">123</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">541529,000000</td>
+<td align="center">6403320,000000</td>
+<td align="center">4GFIXE_A1_24_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">124</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">516433,000000</td>
+<td align="center">6431248,000000</td>
+<td align="center">4GFIXE_A1_24_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">125</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">552884,000000</td>
+<td align="center">6460400,000000</td>
+<td align="center">4GFIXE_A1_24_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">126</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_09</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">562293,000000</td>
+<td align="center">6409937,000000</td>
+<td align="center">4GFIXE_A1_24_S_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">127</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_10</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">469321,000000</td>
+<td align="center">6431275,000000</td>
+<td align="center">4GFIXE_A1_24_S_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">128</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_11</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">527310,000000</td>
+<td align="center">6408729,000000</td>
+<td align="center">4GFIXE_A1_24_S_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">129</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Dordogne</td>
+<td align="center">4GFIXE_A1_24_S_12</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">565258,000000</td>
+<td align="center">6407490,000000</td>
+<td align="center">4GFIXE_A1_24_S_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">130</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Doubs</td>
+<td align="center">4GFIXE_A1_25_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">917553.75</td>
+<td align="center">6680605.85</td>
+<td align="center">4GFIXE_A1_25_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">131</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Doubs</td>
+<td align="center">4GFIXE_A1_25_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">929639,000000</td>
+<td align="center">6671135,000000</td>
+<td align="center">4GFIXE_A1_25_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">132</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Doubs</td>
+<td align="center">4GFIXE_A1_25_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">932461,000000</td>
+<td align="center">6676925,000000</td>
+<td align="center">4GFIXE_A1_25_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">133</td>
+<td align="center">Normandie</td>
+<td align="center">Eure</td>
+<td align="center">4GFIXE_A1_27_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">543935.95</td>
+<td align="center">6883494.25</td>
+<td align="center">4GFIXE_A1_27_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">134</td>
+<td align="center">Normandie</td>
+<td align="center">Eure</td>
+<td align="center">4GFIXE_A1_27_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">560450.35</td>
+<td align="center">6856634.85</td>
+<td align="center">4GFIXE_A1_27_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">135</td>
+<td align="center">Normandie</td>
+<td align="center">Eure</td>
+<td align="center">4GFIXE_A1_27_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">534742.35</td>
+<td align="center">6883601.7</td>
+<td align="center">4GFIXE_A1_27_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">136</td>
+<td align="center">Normandie</td>
+<td align="center">Eure</td>
+<td align="center">4GFIXE_A1_27_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">587425.35</td>
+<td align="center">6878804.5</td>
+<td align="center">4GFIXE_A1_27_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">137</td>
+<td align="center">Normandie</td>
+<td align="center">Eure</td>
+<td align="center">4GFIXE_A1_27_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">551104.23</td>
+<td align="center">6885600.1</td>
+<td align="center">4GFIXE_A1_27_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">139</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Eure-et-Loir</td>
+<td align="center">4GFIXE_A1_28_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">594442.3</td>
+<td align="center">6802802.2</td>
+<td align="center">4GFIXE_A1_28_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">140</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Eure-et-Loir</td>
+<td align="center">4GFIXE_A1_28_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">549091.0855</td>
+<td align="center">6829133.652</td>
+<td align="center">4GFIXE_A1_28_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">141</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">143743.3</td>
+<td align="center">6849758.05</td>
+<td align="center">4GFIXE_A1_29_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">142</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">189114.85</td>
+<td align="center">6775706.7</td>
+<td align="center">4GFIXE_A1_29_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">143</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">177723.3</td>
+<td align="center">6859884.05</td>
+<td align="center">4GFIXE_A1_29_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">144</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">141260.85</td>
+<td align="center">6847960.7</td>
+<td align="center">4GFIXE_A1_29_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">145</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">134307.17</td>
+<td align="center">6800235.35</td>
+<td align="center">4GFIXE_A1_29_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">146</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">174431.55</td>
+<td align="center">6856509.15</td>
+<td align="center">4GFIXE_A1_29_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">147</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">175026,000000</td>
+<td align="center">6863924.2</td>
+<td align="center">4GFIXE_A1_29_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">148</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">153679.45</td>
+<td align="center">6860393.7</td>
+<td align="center">4GFIXE_A1_29_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">149</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">164548.15</td>
+<td align="center">6857687.35</td>
+<td align="center">4GFIXE_A1_29_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">151</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">214439,000000</td>
+<td align="center">6775676,000000</td>
+<td align="center">4GFIXE_A1_29_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">152</td>
+<td align="center">Bretagne</td>
+<td align="center">Finistère</td>
+<td align="center">4GFIXE_A1_29_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">213352,000000</td>
+<td align="center">6775869,000000</td>
+<td align="center">4GFIXE_A1_29_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">153</td>
+<td align="center">Corse</td>
+<td align="center">Corse-du-sud</td>
+<td align="center">4GFIXE_A1_2A_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">1214590,000000</td>
+<td align="center">6089673,000000</td>
+<td align="center">4GFIXE_A1_2A_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">154</td>
+<td align="center">Corse</td>
+<td align="center">Corse-du-sud</td>
+<td align="center">4GFIXE_A1_2A_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">1182458,000000</td>
+<td align="center">6123187,000000</td>
+<td align="center">4GFIXE_A1_2A_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">155</td>
+<td align="center">Corse</td>
+<td align="center">Corse-du-sud</td>
+<td align="center">4GFIXE_A1_2A_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">1171148,000000</td>
+<td align="center">6150522,000000</td>
+<td align="center">4GFIXE_A1_2A_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">158</td>
+<td align="center">Corse</td>
+<td align="center">Haute-Corse</td>
+<td align="center">4GFIXE_A1_2B_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">1216367.12</td>
+<td align="center">6185000.71</td>
+<td align="center">4GFIXE_A1_2B_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">159</td>
+<td align="center">Corse</td>
+<td align="center">Haute-Corse</td>
+<td align="center">4GFIXE_A1_2B_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">1237631.246</td>
+<td align="center">6168513.87</td>
+<td align="center">4GFIXE_A1_2B_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">160</td>
+<td align="center">Corse</td>
+<td align="center">Haute-Corse</td>
+<td align="center">4GFIXE_A1_2B_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">1218503.05</td>
+<td align="center">6138005.7</td>
+<td align="center">4GFIXE_A1_2B_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">161</td>
+<td align="center">Corse</td>
+<td align="center">Haute-Corse</td>
+<td align="center">4GFIXE_A1_2B_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">1198445,000000</td>
+<td align="center">6158228,000000</td>
+<td align="center">4GFIXE_A1_2B_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">162</td>
+<td align="center">Corse</td>
+<td align="center">Haute-Corse</td>
+<td align="center">4GFIXE_A1_2B_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">1233645,000000</td>
+<td align="center">6167280,000000</td>
+<td align="center">4GFIXE_A1_2B_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">163</td>
+<td align="center">Corse</td>
+<td align="center">Haute-Corse</td>
+<td align="center">4GFIXE_A1_2B_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">1213974,000000</td>
+<td align="center">6187669,000000</td>
+<td align="center">4GFIXE_A1_2B_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">165</td>
+<td align="center">Corse</td>
+<td align="center">Haute-Corse</td>
+<td align="center">4GFIXE_A1_2B_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">1229736,000000</td>
+<td align="center">6147222,000000</td>
+<td align="center">4GFIXE_A1_2B_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">166</td>
+<td align="center">Occitanie</td>
+<td align="center">Gard</td>
+<td align="center">4GFIXE_A1_30_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">795624.03</td>
+<td align="center">6346602.59</td>
+<td align="center">4GFIXE_A1_30_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">167</td>
+<td align="center">Occitanie</td>
+<td align="center">Gard</td>
+<td align="center">4GFIXE_A1_30_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">780446.71</td>
+<td align="center">6345000.39</td>
+<td align="center">4GFIXE_A1_30_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">168</td>
+<td align="center">Occitanie</td>
+<td align="center">Gard</td>
+<td align="center">4GFIXE_A1_30_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">797266.7</td>
+<td align="center">6311231.05</td>
+<td align="center">4GFIXE_A1_30_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">169</td>
+<td align="center">Occitanie</td>
+<td align="center">Gard</td>
+<td align="center">4GFIXE_A1_30_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">783013.65</td>
+<td align="center">6305514.95</td>
+<td align="center">4GFIXE_A1_30_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">170</td>
+<td align="center">Occitanie</td>
+<td align="center">Gard</td>
+<td align="center">4GFIXE_A1_30_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">777717,000000</td>
+<td align="center">6330961,000000</td>
+<td align="center">4GFIXE_A1_30_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">171</td>
+<td align="center">Occitanie</td>
+<td align="center">Haute-Garonne</td>
+<td align="center">4GFIXE_A1_31_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">578312.6</td>
+<td align="center">6304865.8</td>
+<td align="center">4GFIXE_A1_31_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">172</td>
+<td align="center">Occitanie</td>
+<td align="center">Haute-Garonne</td>
+<td align="center">4GFIXE_A1_31_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">531271.6</td>
+<td align="center">6212007.25</td>
+<td align="center">4GFIXE_A1_31_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">178</td>
+<td align="center">Occitanie</td>
+<td align="center">Gers</td>
+<td align="center">4GFIXE_A1_32_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">470901,000000</td>
+<td align="center">6283814,000000</td>
+<td align="center">4GFIXE_A1_32_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">179</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">401661.4</td>
+<td align="center">6462047.7</td>
+<td align="center">4GFIXE_A1_33_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">180</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">392152.05</td>
+<td align="center">6482852.65</td>
+<td align="center">4GFIXE_A1_33_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">181</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">390745.25</td>
+<td align="center">6395604,000000</td>
+<td align="center">4GFIXE_A1_33_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">182</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">382473,000000</td>
+<td align="center">6458697,000000</td>
+<td align="center">4GFIXE_A1_33_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">183</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">398343,000000</td>
+<td align="center">6454517,000000</td>
+<td align="center">4GFIXE_A1_33_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">184</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">442668,000000</td>
+<td align="center">6452346,000000</td>
+<td align="center">4GFIXE_A1_33_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">185</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">453865,000000</td>
+<td align="center">6369778,000000</td>
+<td align="center">4GFIXE_A1_33_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">186</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">427453,000000</td>
+<td align="center">6472123,000000</td>
+<td align="center">4GFIXE_A1_33_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">187</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">425023,000000</td>
+<td align="center">6393990,000000</td>
+<td align="center">4GFIXE_A1_33_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">188</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">397474,000000</td>
+<td align="center">6459024,000000</td>
+<td align="center">4GFIXE_A1_33_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">189</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">462766,000000</td>
+<td align="center">6401461,000000</td>
+<td align="center">4GFIXE_A1_33_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">190</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_09</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">438296,000000</td>
+<td align="center">6382110,000000</td>
+<td align="center">4GFIXE_A1_33_S_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">191</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_10</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">412961,000000</td>
+<td align="center">6408517,000000</td>
+<td align="center">4GFIXE_A1_33_S_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">192</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_11</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">389366,000000</td>
+<td align="center">6473751,000000</td>
+<td align="center">4GFIXE_A1_33_S_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">193</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_13</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">374168,000000</td>
+<td align="center">6453318,000000</td>
+<td align="center">4GFIXE_A1_33_S_13</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">194</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Gironde</td>
+<td align="center">4GFIXE_A1_33_S_14</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">433323,000000</td>
+<td align="center">6388914,000000</td>
+<td align="center">4GFIXE_A1_33_S_14</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">195</td>
+<td align="center">Occitanie</td>
+<td align="center">Hérault</td>
+<td align="center">4GFIXE_A1_34_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">713643.4989</td>
+<td align="center">6266686.069</td>
+<td align="center">4GFIXE_A1_34_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">196</td>
+<td align="center">Occitanie</td>
+<td align="center">Hérault</td>
+<td align="center">4GFIXE_A1_34_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">719961.6</td>
+<td align="center">6266825.5</td>
+<td align="center">4GFIXE_A1_34_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">197</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">333958.0481</td>
+<td align="center">6746689.613</td>
+<td align="center">4GFIXE_A1_35_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">198</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">341215.05</td>
+<td align="center">6827217.05</td>
+<td align="center">4GFIXE_A1_35_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">199</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">356068.65</td>
+<td align="center">6813236.4</td>
+<td align="center">4GFIXE_A1_35_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">200</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">363404.276</td>
+<td align="center">6763784.063</td>
+<td align="center">4GFIXE_A1_35_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">201</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">332464.6</td>
+<td align="center">6773104.05</td>
+<td align="center">4GFIXE_A1_35_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">202</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">375172.55</td>
+<td align="center">6819054.45</td>
+<td align="center">4GFIXE_A1_35_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">203</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">369675.15</td>
+<td align="center">6761867.75</td>
+<td align="center">4GFIXE_A1_35_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">204</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">377888.25</td>
+<td align="center">6775809.2</td>
+<td align="center">4GFIXE_A1_35_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">205</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">321216.522</td>
+<td align="center">6767605.218</td>
+<td align="center">4GFIXE_A1_35_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">206</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">328615.3131</td>
+<td align="center">6788753.372</td>
+<td align="center">4GFIXE_A1_35_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">207</td>
+<td align="center">Bretagne</td>
+<td align="center">Ille-et-Vilaine</td>
+<td align="center">4GFIXE_A1_35_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">323147,000000</td>
+<td align="center">6751653,000000</td>
+<td align="center">4GFIXE_A1_35_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">208</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Indre</td>
+<td align="center">4GFIXE_A1_36_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">599720,000000</td>
+<td align="center">6656735,000000</td>
+<td align="center">4GFIXE_A1_36_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">209</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Indre</td>
+<td align="center">4GFIXE_A1_36_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">603517,000000</td>
+<td align="center">6668486,000000</td>
+<td align="center">4GFIXE_A1_36_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">210</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Indre-et-Loire</td>
+<td align="center">4GFIXE_A1_37_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">551255,000000</td>
+<td align="center">6698433,000000</td>
+<td align="center">4GFIXE_A1_37_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">211</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Indre-et-Loire</td>
+<td align="center">4GFIXE_A1_37_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">539338,000000</td>
+<td align="center">6632100,000000</td>
+<td align="center">4GFIXE_A1_37_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">213</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Indre-et-Loire</td>
+<td align="center">4GFIXE_A1_37_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">527140,000000</td>
+<td align="center">6645133,000000</td>
+<td align="center">4GFIXE_A1_37_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">214</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Isère</td>
+<td align="center">4GFIXE_A1_38_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">869106.85</td>
+<td align="center">6498823.3</td>
+<td align="center">4GFIXE_A1_38_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">215</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Isère</td>
+<td align="center">4GFIXE_A1_38_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">867491.35</td>
+<td align="center">6476006,000000</td>
+<td align="center">4GFIXE_A1_38_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">217</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Isère</td>
+<td align="center">4GFIXE_A1_38_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">888775,000000</td>
+<td align="center">6462778,000000</td>
+<td align="center">4GFIXE_A1_38_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">218</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Isère</td>
+<td align="center">4GFIXE_A1_38_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">912857,000000</td>
+<td align="center">6441259,000000</td>
+<td align="center">4GFIXE_A1_38_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">219</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Isère</td>
+<td align="center">4GFIXE_A1_38_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">882112,000000</td>
+<td align="center">6485129,000000</td>
+<td align="center">4GFIXE_A1_38_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">220</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Isère</td>
+<td align="center">4GFIXE_A1_38_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">898362,000000</td>
+<td align="center">6492073,000000</td>
+<td align="center">4GFIXE_A1_38_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">221</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Isère</td>
+<td align="center">4GFIXE_A1_38_S_10</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">893248,000000</td>
+<td align="center">6500074,000000</td>
+<td align="center">4GFIXE_A1_38_S_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">222</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Jura</td>
+<td align="center">4GFIXE_A1_39_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">876835.6228</td>
+<td align="center">6661813.627</td>
+<td align="center">4GFIXE_A1_39_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">223</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Jura</td>
+<td align="center">4GFIXE_A1_39_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">899933.8751</td>
+<td align="center">6664438.514</td>
+<td align="center">4GFIXE_A1_39_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">224</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Jura</td>
+<td align="center">4GFIXE_A1_39_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">905560.8</td>
+<td align="center">6591100.576</td>
+<td align="center">4GFIXE_A1_39_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">225</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Jura</td>
+<td align="center">4GFIXE_A1_39_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">925647,000000</td>
+<td align="center">6641559,000000</td>
+<td align="center">4GFIXE_A1_39_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">226</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Jura</td>
+<td align="center">4GFIXE_A1_39_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">878524,000000</td>
+<td align="center">6633714,000000</td>
+<td align="center">4GFIXE_A1_39_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">227</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">394651.55</td>
+<td align="center">6302446.2</td>
+<td align="center">4GFIXE_A1_40_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">228</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">431091.95</td>
+<td align="center">6306524.1</td>
+<td align="center">4GFIXE_A1_40_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">229</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">410851,000000</td>
+<td align="center">6365515,000000</td>
+<td align="center">4GFIXE_A1_40_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">230</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">464167,000000</td>
+<td align="center">6328119,000000</td>
+<td align="center">4GFIXE_A1_40_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">231</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">431711,000000</td>
+<td align="center">6334521,000000</td>
+<td align="center">4GFIXE_A1_40_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">232</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">379863,000000</td>
+<td align="center">6382662,000000</td>
+<td align="center">4GFIXE_A1_40_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">235</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">444898,000000</td>
+<td align="center">6332243,000000</td>
+<td align="center">4GFIXE_A1_40_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">236</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">427478,000000</td>
+<td align="center">6278047,000000</td>
+<td align="center">4GFIXE_A1_40_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">237</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Landes</td>
+<td align="center">4GFIXE_A1_40_S_09</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">406551,000000</td>
+<td align="center">6286326,000000</td>
+<td align="center">4GFIXE_A1_40_S_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">239</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">780194.8</td>
+<td align="center">6445838.2</td>
+<td align="center">4GFIXE_A1_43_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">240</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">719651,000000</td>
+<td align="center">6458387,000000</td>
+<td align="center">4GFIXE_A1_43_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">241</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">779098,000000</td>
+<td align="center">6432319,000000</td>
+<td align="center">4GFIXE_A1_43_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">242</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">715795,000000</td>
+<td align="center">6471088,000000</td>
+<td align="center">4GFIXE_A1_43_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">243</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">768519,000000</td>
+<td align="center">6412055,000000</td>
+<td align="center">4GFIXE_A1_43_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">244</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">797644,000000</td>
+<td align="center">6445959,000000</td>
+<td align="center">4GFIXE_A1_43_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">245</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">755255,000000</td>
+<td align="center">6450178,000000</td>
+<td align="center">4GFIXE_A1_43_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">246</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_09</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">780770,000000</td>
+<td align="center">6459685,000000</td>
+<td align="center">4GFIXE_A1_43_S_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">247</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_10</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">777337,000000</td>
+<td align="center">6452317,000000</td>
+<td align="center">4GFIXE_A1_43_S_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">248</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_11</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">769571,000000</td>
+<td align="center">6463190,000000</td>
+<td align="center">4GFIXE_A1_43_S_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">249</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Loire</td>
+<td align="center">4GFIXE_A1_43_S_12</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">790018,000000</td>
+<td align="center">6462759,000000</td>
+<td align="center">4GFIXE_A1_43_S_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">250</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Loire-Atlantique</td>
+<td align="center">4GFIXE_A1_44_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">366477.1</td>
+<td align="center">6722825.4</td>
+<td align="center">4GFIXE_A1_44_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">251</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Loire-Atlantique</td>
+<td align="center">4GFIXE_A1_44_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">345792.9</td>
+<td align="center">6657426.55</td>
+<td align="center">4GFIXE_A1_44_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">252</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Loiret</td>
+<td align="center">4GFIXE_A1_45_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">672670.9</td>
+<td align="center">6753210.3</td>
+<td align="center">4GFIXE_A1_45_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">253</td>
+<td align="center">Centre-Val de Loire</td>
+<td align="center">Loiret</td>
+<td align="center">4GFIXE_A1_45_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">669828.85</td>
+<td align="center">6754834.6</td>
+<td align="center">4GFIXE_A1_45_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">254</td>
+<td align="center">Occitanie</td>
+<td align="center">Lozère</td>
+<td align="center">4GFIXE_A1_48_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">727755,000000</td>
+<td align="center">6404716,000000</td>
+<td align="center">4GFIXE_A1_48_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">255</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Maine-et-Loire</td>
+<td align="center">4GFIXE_A1_49_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">470931.95</td>
+<td align="center">6677402.25</td>
+<td align="center">4GFIXE_A1_49_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">256</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Maine-et-Loire</td>
+<td align="center">4GFIXE_A1_49_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">471983.4</td>
+<td align="center">6698111.95</td>
+<td align="center">4GFIXE_A1_49_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">257</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Maine-et-Loire</td>
+<td align="center">4GFIXE_A1_49_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">400833.35</td>
+<td align="center">6689866.35</td>
+<td align="center">4GFIXE_A1_49_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">258</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Maine-et-Loire</td>
+<td align="center">4GFIXE_A1_49_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">443325,000000</td>
+<td align="center">6704753,000000</td>
+<td align="center">4GFIXE_A1_49_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">259</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">398636.55</td>
+<td align="center">6885623.95</td>
+<td align="center">4GFIXE_A1_50_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">260</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">377147.3</td>
+<td align="center">6895614.9</td>
+<td align="center">4GFIXE_A1_50_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">261</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">401219.8</td>
+<td align="center">6910009.7</td>
+<td align="center">4GFIXE_A1_50_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">262</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">372292.25</td>
+<td align="center">6894214.5</td>
+<td align="center">4GFIXE_A1_50_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">263</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">376767,000000</td>
+<td align="center">6954619.55</td>
+<td align="center">4GFIXE_A1_50_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">264</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">390990.5575</td>
+<td align="center">6909828.597</td>
+<td align="center">4GFIXE_A1_50_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">265</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">368283.15</td>
+<td align="center">6892474.95</td>
+<td align="center">4GFIXE_A1_50_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">266</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">377266.65</td>
+<td align="center">6933881.2</td>
+<td align="center">4GFIXE_A1_50_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">267</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">386029.4106</td>
+<td align="center">6900382.352</td>
+<td align="center">4GFIXE_A1_50_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">268</td>
+<td align="center">Normandie</td>
+<td align="center">Manche</td>
+<td align="center">4GFIXE_A1_50_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">389693,000000</td>
+<td align="center">6887795,000000</td>
+<td align="center">4GFIXE_A1_50_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">269</td>
+<td align="center">Grand Est</td>
+<td align="center">Haute-Marne</td>
+<td align="center">4GFIXE_A1_52_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">856712.65</td>
+<td align="center">6789403.65</td>
+<td align="center">4GFIXE_A1_52_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">270</td>
+<td align="center">Grand Est</td>
+<td align="center">Haute-Marne</td>
+<td align="center">4GFIXE_A1_52_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">895183.1</td>
+<td align="center">6799202.4</td>
+<td align="center">4GFIXE_A1_52_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">271</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Mayenne</td>
+<td align="center">4GFIXE_A1_53_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">424789,000000</td>
+<td align="center">6804798,000000</td>
+<td align="center">4GFIXE_A1_53_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">272</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Mayenne</td>
+<td align="center">4GFIXE_A1_53_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">434821,000000</td>
+<td align="center">6811500,000000</td>
+<td align="center">4GFIXE_A1_53_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">273</td>
+<td align="center">Grand Est</td>
+<td align="center">Meurthe-et-Moselle</td>
+<td align="center">4GFIXE_A1_54_O_15</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">938387.9497</td>
+<td align="center">6863080.349</td>
+<td align="center">4GFIXE_A1_54_O_15</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">274</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">857203.75</td>
+<td align="center">6835900.9</td>
+<td align="center">4GFIXE_A1_55_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">275</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">900605.25</td>
+<td align="center">6825409.95</td>
+<td align="center">4GFIXE_A1_55_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">276</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_O_11</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">898427.9</td>
+<td align="center">6861672.15</td>
+<td align="center">4GFIXE_A1_55_O_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">277</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">890022,000000</td>
+<td align="center">6915446,000000</td>
+<td align="center">4GFIXE_A1_55_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">278</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">879594,000000</td>
+<td align="center">6916620,000000</td>
+<td align="center">4GFIXE_A1_55_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">279</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">883018,000000</td>
+<td align="center">6864599,000000</td>
+<td align="center">4GFIXE_A1_55_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">280</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">856356,000000</td>
+<td align="center">6883817,000000</td>
+<td align="center">4GFIXE_A1_55_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">281</td>
+<td align="center">Grand Est</td>
+<td align="center">Meuse</td>
+<td align="center">4GFIXE_A1_55_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">864147,000000</td>
+<td align="center">6863511,000000</td>
+<td align="center">4GFIXE_A1_55_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">282</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">241903.7</td>
+<td align="center">6746602.8</td>
+<td align="center">4GFIXE_A1_56_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">283</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">286004.0235</td>
+<td align="center">6770157.96</td>
+<td align="center">4GFIXE_A1_56_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">284</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">295371.0835</td>
+<td align="center">6782375.803</td>
+<td align="center">4GFIXE_A1_56_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">285</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">290225,000000</td>
+<td align="center">6780211.2</td>
+<td align="center">4GFIXE_A1_56_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">286</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">240831.75</td>
+<td align="center">6748668.95</td>
+<td align="center">4GFIXE_A1_56_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">287</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">310121,000000</td>
+<td align="center">6740130,000000</td>
+<td align="center">4GFIXE_A1_56_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">288</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">246553.75</td>
+<td align="center">6774249.15</td>
+<td align="center">4GFIXE_A1_56_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">289</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">319097.15</td>
+<td align="center">6760401,000000</td>
+<td align="center">4GFIXE_A1_56_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">290</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">304696.65</td>
+<td align="center">6737628.65</td>
+<td align="center">4GFIXE_A1_56_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">291</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">254766.85</td>
+<td align="center">6748523.2</td>
+<td align="center">4GFIXE_A1_56_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">292</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_O_12</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">311962,000000</td>
+<td align="center">6743305,000000</td>
+<td align="center">4GFIXE_A1_56_O_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">293</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">304538,000000</td>
+<td align="center">6753767,000000</td>
+<td align="center">4GFIXE_A1_56_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">294</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">296810,000000</td>
+<td align="center">6748457,000000</td>
+<td align="center">4GFIXE_A1_56_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">295</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">243688,000000</td>
+<td align="center">6761672,000000</td>
+<td align="center">4GFIXE_A1_56_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">296</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">307470,000000</td>
+<td align="center">6749428,000000</td>
+<td align="center">4GFIXE_A1_56_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">297</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_S_08</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">315065,000000</td>
+<td align="center">6764301,000000</td>
+<td align="center">4GFIXE_A1_56_S_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">298</td>
+<td align="center">Bretagne</td>
+<td align="center">Morbihan</td>
+<td align="center">4GFIXE_A1_56_S_10</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">243693,000000</td>
+<td align="center">6783601,000000</td>
+<td align="center">4GFIXE_A1_56_S_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">299</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">922945.95</td>
+<td align="center">6906416.8</td>
+<td align="center">4GFIXE_A1_57_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">300</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">922144.93</td>
+<td align="center">6915213.22</td>
+<td align="center">4GFIXE_A1_57_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">301</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">914522.85</td>
+<td align="center">6924000.4</td>
+<td align="center">4GFIXE_A1_57_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">302</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">967369.7</td>
+<td align="center">6886604.05</td>
+<td align="center">4GFIXE_A1_57_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">303</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">960363.4046</td>
+<td align="center">6905741.353</td>
+<td align="center">4GFIXE_A1_57_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">304</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">977609.15</td>
+<td align="center">6853051.1</td>
+<td align="center">4GFIXE_A1_57_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">305</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">987679.65</td>
+<td align="center">6879400.35</td>
+<td align="center">4GFIXE_A1_57_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">306</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">1021852.61</td>
+<td align="center">6895492.42</td>
+<td align="center">4GFIXE_A1_57_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">307</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">986434,000000</td>
+<td align="center">6886452.1</td>
+<td align="center">4GFIXE_A1_57_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">308</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">973715.86</td>
+<td align="center">6858191.1</td>
+<td align="center">4GFIXE_A1_57_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">309</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_11</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">970456.78</td>
+<td align="center">6856477.2</td>
+<td align="center">4GFIXE_A1_57_O_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">310</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_12</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">953524.5223</td>
+<td align="center">6900387.191</td>
+<td align="center">4GFIXE_A1_57_O_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">311</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_O_13</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">945238.8343</td>
+<td align="center">6896184.937</td>
+<td align="center">4GFIXE_A1_57_O_13</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">312</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">946518,000000</td>
+<td align="center">6865265,000000</td>
+<td align="center">4GFIXE_A1_57_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">313</td>
+<td align="center">Grand Est</td>
+<td align="center">Moselle</td>
+<td align="center">4GFIXE_A1_57_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">946837,000000</td>
+<td align="center">6859977,000000</td>
+<td align="center">4GFIXE_A1_57_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">314</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">741882.6836</td>
+<td align="center">6634117.294</td>
+<td align="center">4GFIXE_A1_58_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">315</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">743279,000000</td>
+<td align="center">6640810,000000</td>
+<td align="center">4GFIXE_A1_58_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">316</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">776255.45</td>
+<td align="center">6638451.25</td>
+<td align="center">4GFIXE_A1_58_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">317</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">706807.3</td>
+<td align="center">6675210,000000</td>
+<td align="center">4GFIXE_A1_58_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">318</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">706423.75</td>
+<td align="center">6672717.1</td>
+<td align="center">4GFIXE_A1_58_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">319</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">704250,000000</td>
+<td align="center">6692807.5</td>
+<td align="center">4GFIXE_A1_58_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">320</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">708043.05</td>
+<td align="center">6670409.25</td>
+<td align="center">4GFIXE_A1_58_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">321</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Nièvre</td>
+<td align="center">4GFIXE_A1_58_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">739678,000000</td>
+<td align="center">6625356,000000</td>
+<td align="center">4GFIXE_A1_58_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">322</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Nord</td>
+<td align="center">4GFIXE_A1_59_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">704551.2</td>
+<td align="center">7007211.3</td>
+<td align="center">4GFIXE_A1_59_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">323</td>
+<td align="center">Normandie</td>
+<td align="center">Orne</td>
+<td align="center">4GFIXE_A1_61_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">484083.65</td>
+<td align="center">6835000.85</td>
+<td align="center">4GFIXE_A1_61_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">324</td>
+<td align="center">Normandie</td>
+<td align="center">Orne</td>
+<td align="center">4GFIXE_A1_61_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">538569,000000</td>
+<td align="center">6819148,000000</td>
+<td align="center">4GFIXE_A1_61_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">325</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Pas-de-Calais</td>
+<td align="center">4GFIXE_A1_62_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">635598.56</td>
+<td align="center">7070421.38</td>
+<td align="center">4GFIXE_A1_62_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">326</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Pas-de-Calais</td>
+<td align="center">4GFIXE_A1_62_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">663989.4728</td>
+<td align="center">7022924.757</td>
+<td align="center">4GFIXE_A1_62_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">328</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">717017.9</td>
+<td align="center">6537413.85</td>
+<td align="center">4GFIXE_A1_63_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">329</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">713151.95</td>
+<td align="center">6541833.7</td>
+<td align="center">4GFIXE_A1_63_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">330</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">720999.85</td>
+<td align="center">6508252.25</td>
+<td align="center">4GFIXE_A1_63_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">332</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">729549.2</td>
+<td align="center">6516160.15</td>
+<td align="center">4GFIXE_A1_63_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">333</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">726893.65</td>
+<td align="center">6539167.4</td>
+<td align="center">4GFIXE_A1_63_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">334</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">726445.75</td>
+<td align="center">6528734.8</td>
+<td align="center">4GFIXE_A1_63_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">335</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">751808,000000</td>
+<td align="center">6491209,000000</td>
+<td align="center">4GFIXE_A1_63_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">336</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Puy-de-Dôme</td>
+<td align="center">4GFIXE_A1_63_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">762303,000000</td>
+<td align="center">6492667,000000</td>
+<td align="center">4GFIXE_A1_63_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">337</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Pyrénées-Atlantiques</td>
+<td align="center">4GFIXE_A1_64_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">371493,000000</td>
+<td align="center">6266493,000000</td>
+<td align="center">4GFIXE_A1_64_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">338</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Pyrénées-Atlantiques</td>
+<td align="center">4GFIXE_A1_64_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">414203,000000</td>
+<td align="center">6274599,000000</td>
+<td align="center">4GFIXE_A1_64_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">340</td>
+<td align="center">Occitanie</td>
+<td align="center">Pyrénées-Orientales</td>
+<td align="center">4GFIXE_A1_66_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">690047.4401</td>
+<td align="center">6157805.183</td>
+<td align="center">4GFIXE_A1_66_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">341</td>
+<td align="center">Occitanie</td>
+<td align="center">Pyrénées-Orientales</td>
+<td align="center">4GFIXE_A1_66_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">678828.0663</td>
+<td align="center">6161151.52</td>
+<td align="center">4GFIXE_A1_66_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">342</td>
+<td align="center">Occitanie</td>
+<td align="center">Pyrénées-Orientales</td>
+<td align="center">4GFIXE_A1_66_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">681209.9725</td>
+<td align="center">6167639.823</td>
+<td align="center">4GFIXE_A1_66_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">343</td>
+<td align="center">Occitanie</td>
+<td align="center">Pyrénées-Orientales</td>
+<td align="center">4GFIXE_A1_66_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">664052,000000</td>
+<td align="center">6173260,000000</td>
+<td align="center">4GFIXE_A1_66_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">344</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Haute-Saône</td>
+<td align="center">4GFIXE_A1_70_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">975974.8</td>
+<td align="center">6733400.35</td>
+<td align="center">4GFIXE_A1_70_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">345</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Haute-Saône</td>
+<td align="center">4GFIXE_A1_70_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">909220,000000</td>
+<td align="center">6735650,000000</td>
+<td align="center">4GFIXE_A1_70_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">346</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Saône-et-Loire</td>
+<td align="center">4GFIXE_A1_71_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">881344.85</td>
+<td align="center">6624067.2</td>
+<td align="center">4GFIXE_A1_71_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">347</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Saône-et-Loire</td>
+<td align="center">4GFIXE_A1_71_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">850751.35</td>
+<td align="center">6616406.45</td>
+<td align="center">4GFIXE_A1_71_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">348</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Saône-et-Loire</td>
+<td align="center">4GFIXE_A1_71_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">875461.85</td>
+<td align="center">6645430.65</td>
+<td align="center">4GFIXE_A1_71_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">349</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Saône-et-Loire</td>
+<td align="center">4GFIXE_A1_71_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">861068.35</td>
+<td align="center">6604654.25</td>
+<td align="center">4GFIXE_A1_71_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">350</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Sarthe</td>
+<td align="center">4GFIXE_A1_72_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">451130,000000</td>
+<td align="center">6750493,000000</td>
+<td align="center">4GFIXE_A1_72_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">351</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Sarthe</td>
+<td align="center">4GFIXE_A1_72_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">472855,000000</td>
+<td align="center">6739139,000000</td>
+<td align="center">4GFIXE_A1_72_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">352</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Sarthe</td>
+<td align="center">4GFIXE_A1_72_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">475828,000000</td>
+<td align="center">6755199,000000</td>
+<td align="center">4GFIXE_A1_72_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">354</td>
+<td align="center">Auvergne-Rhône-Alpes</td>
+<td align="center">Haute-Savoie</td>
+<td align="center">4GFIXE_A1_74_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">928602.6</td>
+<td align="center">6544831.4</td>
+<td align="center">4GFIXE_A1_74_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">355</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">535266.7</td>
+<td align="center">6971658.05</td>
+<td align="center">4GFIXE_A1_76_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">356</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">550928.4</td>
+<td align="center">6974291.45</td>
+<td align="center">4GFIXE_A1_76_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">357</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_O_11</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">540946,000000</td>
+<td align="center">6972237,000000</td>
+<td align="center">4GFIXE_A1_76_O_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">358</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_O_12</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">558154,000000</td>
+<td align="center">6972004.6</td>
+<td align="center">4GFIXE_A1_76_O_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">360</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_O_19</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">555810.55</td>
+<td align="center">6973331,000000</td>
+<td align="center">4GFIXE_A1_76_O_19</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">361</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_O_20</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">571955.5</td>
+<td align="center">6980063.25</td>
+<td align="center">4GFIXE_A1_76_O_20</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">362</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">572995,000000</td>
+<td align="center">6971112,000000</td>
+<td align="center">4GFIXE_A1_76_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">363</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">580347,000000</td>
+<td align="center">6948864,000000</td>
+<td align="center">4GFIXE_A1_76_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">364</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">580504,000000</td>
+<td align="center">6980570,000000</td>
+<td align="center">4GFIXE_A1_76_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">365</td>
+<td align="center">Normandie</td>
+<td align="center">Seine-Maritime</td>
+<td align="center">4GFIXE_A1_76_S_07</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">583035,000000</td>
+<td align="center">6987887,000000</td>
+<td align="center">4GFIXE_A1_76_S_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">366</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">453765.25</td>
+<td align="center">6659794.95</td>
+<td align="center">4GFIXE_A1_79_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">367</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">464708.85</td>
+<td align="center">6641205,000000</td>
+<td align="center">4GFIXE_A1_79_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">368</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">457684.05</td>
+<td align="center">6641507.5</td>
+<td align="center">4GFIXE_A1_79_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">369</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">439109.3</td>
+<td align="center">6573601.4</td>
+<td align="center">4GFIXE_A1_79_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">370</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">435608.75</td>
+<td align="center">6604606.15</td>
+<td align="center">4GFIXE_A1_79_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">371</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">439157.6</td>
+<td align="center">6652400.75</td>
+<td align="center">4GFIXE_A1_79_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">372</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">455678.75</td>
+<td align="center">6669019.5</td>
+<td align="center">4GFIXE_A1_79_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">373</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">449374.1702</td>
+<td align="center">6559214.45</td>
+<td align="center">4GFIXE_A1_79_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">374</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_S_01</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">456883,000000</td>
+<td align="center">6563874,000000</td>
+<td align="center">4GFIXE_A1_79_S_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">375</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_S_03</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">447315,000000</td>
+<td align="center">6573358,000000</td>
+<td align="center">4GFIXE_A1_79_S_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">376</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">475072,000000</td>
+<td align="center">6571905,000000</td>
+<td align="center">4GFIXE_A1_79_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">377</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_S_05</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">471759,000000</td>
+<td align="center">6576144,000000</td>
+<td align="center">4GFIXE_A1_79_S_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">378</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Deux-Sèvres</td>
+<td align="center">4GFIXE_A1_79_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">468597,000000</td>
+<td align="center">6651182,000000</td>
+<td align="center">4GFIXE_A1_79_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">379</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">647233.4481</td>
+<td align="center">6963365.581</td>
+<td align="center">4GFIXE_A1_80_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">380</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">667606.45</td>
+<td align="center">6961007.15</td>
+<td align="center">4GFIXE_A1_80_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">381</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_05</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">705618.7</td>
+<td align="center">6991616.5</td>
+<td align="center">4GFIXE_A1_80_O_05</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">382</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_06</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">697326.8174</td>
+<td align="center">6987530.185</td>
+<td align="center">4GFIXE_A1_80_O_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">383</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">600037.75</td>
+<td align="center">6988409.8</td>
+<td align="center">4GFIXE_A1_80_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">384</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">611665.85</td>
+<td align="center">6980704.5</td>
+<td align="center">4GFIXE_A1_80_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">385</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_09</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">622873.5</td>
+<td align="center">6961325.85</td>
+<td align="center">4GFIXE_A1_80_O_09</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">386</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">630144.5</td>
+<td align="center">7018617.75</td>
+<td align="center">4GFIXE_A1_80_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">387</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_12</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">686711.1</td>
+<td align="center">6961633.6</td>
+<td align="center">4GFIXE_A1_80_O_12</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">388</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_14</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">609788.4</td>
+<td align="center">6981010.95</td>
+<td align="center">4GFIXE_A1_80_O_14</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">389</td>
+<td align="center">Hauts-de-France</td>
+<td align="center">Somme</td>
+<td align="center">4GFIXE_A1_80_O_15</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">638051.94</td>
+<td align="center">6968576.4</td>
+<td align="center">4GFIXE_A1_80_O_15</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">390</td>
+<td align="center">Occitanie</td>
+<td align="center">Tarn</td>
+<td align="center">4GFIXE_A1_81_S_04</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">649272,000000</td>
+<td align="center">6300509,000000</td>
+<td align="center">4GFIXE_A1_81_S_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">392</td>
+<td align="center">Occitanie</td>
+<td align="center">Tarn</td>
+<td align="center">4GFIXE_A1_81_S_11</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">638043,000000</td>
+<td align="center">6296856,000000</td>
+<td align="center">4GFIXE_A1_81_S_11</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">393</td>
+<td align="center">Occitanie</td>
+<td align="center">Tarn-et-Garonne</td>
+<td align="center">4GFIXE_A1_82_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">564582,000000</td>
+<td align="center">6337458,000000</td>
+<td align="center">4GFIXE_A1_82_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">394</td>
+<td align="center">Occitanie</td>
+<td align="center">Tarn-et-Garonne</td>
+<td align="center">4GFIXE_A1_82_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">550260,000000</td>
+<td align="center">6312975,000000</td>
+<td align="center">4GFIXE_A1_82_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">397</td>
+<td align="center">Provence-Alpes-Côte d'Azur</td>
+<td align="center">Var</td>
+<td align="center">4GFIXE_A1_83_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">933544,000000</td>
+<td align="center">6295110,000000</td>
+<td align="center">4GFIXE_A1_83_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">398</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Vendée</td>
+<td align="center">4GFIXE_A1_85_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">375740.9</td>
+<td align="center">6636831.15</td>
+<td align="center">4GFIXE_A1_85_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">399</td>
+<td align="center">Pays de la Loire</td>
+<td align="center">Vendée</td>
+<td align="center">4GFIXE_A1_85_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">340375.45</td>
+<td align="center">6612807.5</td>
+<td align="center">4GFIXE_A1_85_O_10</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">400</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Vienne</td>
+<td align="center">4GFIXE_A1_86_S_02</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">511225,000000</td>
+<td align="center">6590830,000000</td>
+<td align="center">4GFIXE_A1_86_S_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">401</td>
+<td align="center">Nouvelle-Aquitaine</td>
+<td align="center">Haute-Vienne</td>
+<td align="center">4GFIXE_A1_87_O_01</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">535776.3322</td>
+<td align="center">6520955.259</td>
+<td align="center">4GFIXE_A1_87_O_01</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">402</td>
+<td align="center">Grand Est</td>
+<td align="center">Vosges</td>
+<td align="center">4GFIXE_A1_88_S_06</td>
+<td align="left"/>
+<td align="center">SFR</td>
+<td align="left"/>
+<td align="center">908496,000000</td>
+<td align="center">6808053,000000</td>
+<td align="center">4GFIXE_A1_88_S_06</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">403</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Yonne</td>
+<td align="center">4GFIXE_A1_89_O_02</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">753943.03</td>
+<td align="center">6746806.1</td>
+<td align="center">4GFIXE_A1_89_O_02</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">404</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Yonne</td>
+<td align="center">4GFIXE_A1_89_O_03</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">743952.65</td>
+<td align="center">6713805.15</td>
+<td align="center">4GFIXE_A1_89_O_03</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">405</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Yonne</td>
+<td align="center">4GFIXE_A1_89_O_04</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">732686.3299</td>
+<td align="center">6757405.925</td>
+<td align="center">4GFIXE_A1_89_O_04</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">406</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Yonne</td>
+<td align="center">4GFIXE_A1_89_O_07</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">724943.75</td>
+<td align="center">6744218.8</td>
+<td align="center">4GFIXE_A1_89_O_07</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">407</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Yonne</td>
+<td align="center">4GFIXE_A1_89_O_08</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">762443.7</td>
+<td align="center">6721605.2</td>
+<td align="center">4GFIXE_A1_89_O_08</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">408</td>
+<td align="center">Bourgogne-Franche-Comté</td>
+<td align="center">Yonne</td>
+<td align="center">4GFIXE_A1_89_O_10</td>
+<td align="left"/>
+<td align="center">ORANGE</td>
+<td align="left"/>
+<td align="center">770459.72</td>
+<td align="center">6755001.35</td>
+<td align="center">4GFIXE_A1_89_O_10</td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000047332609" datesignatexte="2023-02-22" id="LEGIARTI000047333114" naturetexte="ARRETE" nortexte="ECOI2303141A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 février 2023 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006862380</ID>
+<ANCIEN_ID>UPIJTXXXXXX056AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/23/LEGIARTI000006862380.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>56</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1998-03-03</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000204891" date_publi="1998-03-03" date_signature="1998-02-02" ministere="MINISTERE DE L'AMENAGEMENT DU TERRITOIRE ET DE L'ENVIRONNEMENT" nature="ARRETE" nor="ATEP9870017A" num="" num_parution_jo="0052">
+<TITRE_TXT c_titre_court="Arrêté du 2 février 1998" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000204891">Arrêté du 2 février 1998 relatif aux prélèvements et à la consommation d'eau ainsi qu'aux émissions de toute nature des installations classées pour la protection de l'environnement soumises à autorisation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 février 1998" debut="1998-03-03" fin="2999-01-01" id_txt="LEGITEXT000005625281">Arrêté du 2 février 1998 relatif aux prélèvements et à la consommation d'eau ainsi qu'aux émissions de toute nature des installations classées pour la protection de l'environnement soumises à autorisation </TITRE_TXT>
+<TM>
+<TITRE_TM debut="1998-03-03" fin="2999-01-01" id="LEGISCTA000006110204">Chapitre VI : Conditions de rejet</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-03-03" fin="2999-01-01" id="LEGISCTA000006130228">Section 2 : Dispositions particulières aux rejets à l'atmosphère.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1998-03-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006862380" num="56" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   S'il y a dans le voisinage des obstacles naturels ou artificiels de nature à perturber la dispersion des gaz, la hauteur de la cheminée est corrigée comme suit :<br/>
+<br/>   - on calcule la valeur hp définie à l'article 54, en tenant compte des autres rejets lorsqu'il y en a, comme indiqué à l'article 55 ;<br/>
+<br/>   - on considère comme obstacles les structures et les immeubles, et notamment celui abritant l'installation étudiée, remplissant simultanément les conditions suivantes :<br/>
+<br/>      - ils sont situés à une distance horizontale (exprimée en mètres) inférieure à 10 hp + 50 de l'axe de la cheminée considérée ;<br/>
+<br/>      - ils ont une largeur supérieure à 2 mètres ;<br/>
+<br/>      - ils sont vus de la cheminée considérée sous un angle supérieur à 15° dans le plan horizontal ;<br/>
+<br/>   - soit hi l'altitude (exprimée en mètres et prise par rapport au niveau moyen du sol à l'endroit de la cheminée considérée) d'un point d'un obstacle situé à une distance horizontale di (exprimée en mètres) de l'axe de la cheminée considérée, et soit Hi défini comme suit :<br/>
+<br/>      - si di est inférieure ou égale à 2 hp + 10, Hi = hi + 5 ;<br/>
+<br/>      - si di est comprise entre 2 hp + 10 et 10 hp + 50,<br/>
+ Hi = 5/4 (hi + 5) (1 - di/[10 hp + 50])<br/>
+<br/>   - soit Hp la plus grande des valeurs Hi calculées pour tous les points de tous les obstacles définis ci-dessus ;<br/>
+<br/>   - la hauteur de la cheminée est supérieure ou égale à la plus grande des valeurs Hp et hp.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1998-02-02 art. 54, art. 55</LIEN>
+</LIENS>
+</ARTICLE>

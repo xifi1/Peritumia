@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006516210</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X365D00A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/62/LEGIARTI000006516210.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D365</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1998-12-09</DATE_DEBUT>
+<DATE_FIN>2007-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006137367">Titre II : De la détention</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-12-09" fin="2010-12-29" id="LEGISCTA000006150972">Chapitre VIII : De l'hygiène et de l'organisation sanitaire</TITRE_TM>
+<TITRE_TM debut="2010-12-29" fin="2999-01-01" id="LEGISCTA000023410873">Chapitre VIII : De la santé des personnes détenues</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-12-09" fin="2999-01-01" id="LEGISCTA000006166190">Section 3 : De l'organisation sanitaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1998-12-09" fin="2022-06-09" id="LEGISCTA000006182179">Paragraphe 1er : Dispositions générales</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-03-02" etat="MODIFIE" fin="1998-12-09" id="LEGIARTI000006516209" num="D365" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-12-09" etat="MODIFIE" fin="2007-06-01" id="LEGIARTI000006516210" num="D365" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-06-01" etat="ABROGE" fin="2022-06-09" id="LEGIARTI000006516211" num="D365" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Hormis les cas où ils se trouvent en dehors d'un établissement pénitentiaire en application des articles 723 et 723-3, les détenus ne peuvent être examinés ou soignés par un médecin de leur choix, à moins d'une décision du directeur régional des services pénitentiaires territorialement compétent. Ils doivent alors assumer les frais qui leur incombent du fait de cette prise en charge.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret 59-322 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="SPEC_APPLI">Décret 59-322 1959-02-23 art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000000574067" datesignatexte="1998-12-08" id="LEGIARTI000006499325" naturetexte="DECRET" nortexte="JUSE9840060D" num="90" numtexte="98-1099" sens="source" typelien="MODIFICATION">Décret n°98-1099 du 8 décembre 1998 - art. 90 () JORF 9 décembre 1998</LIEN>
+<LIEN cidtexte="JORFTEXT000029675719" datesignatexte="2014-10-23" id="LEGIARTI000029689161" naturetexte="DECRET" nortexte="JUST1419212D" num="" numtexte="2014-1279" sens="cible" typelien="CITATION">DÉCRET n°2014-1279 du 23 octobre 2014 - art. (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577985" naturetexte="CODE" nortexte="" num="723" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 723 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006577998" naturetexte="CODE" nortexte="" num="723-3" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 723-3 (M)</LIEN>
+</LIENS>
+</ARTICLE>

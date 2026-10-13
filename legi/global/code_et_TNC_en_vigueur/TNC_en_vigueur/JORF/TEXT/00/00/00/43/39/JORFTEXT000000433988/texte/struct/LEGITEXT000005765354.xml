@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005765354</ID>
+<ANCIEN_ID>AKEBV</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/76/53/LEGITEXT000005765354.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000433988</CID>
+<NUM>2004-130</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>JUSX0200190L</NOR>
+<DATE_PUBLI>2004-02-12</DATE_PUBLI>
+<DATE_TEXTE>2004-02-11</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2004-02-12</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000433988" num="2004-130"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2004-02-12" fin="2999-01-01" id="LEGITEXT000005765354" num="2004-130"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006112928" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112928" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112928.xml">Titre Ier : Dispositions relatives à l'exercice permanent en France de la profession d'avocat par les ressortissants des états membres de la communauté européenne ayant acquis leur qualification dans un autre état membre</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112929" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112929" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112929.xml">Titre II : Dispositions relatives à la formation professionnelle des avocats et aux attributions des conseils de l'ordre et du conseil national des barreaux</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112930" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112930" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112930.xml">Titre III : Dispositions relatives à la discipline des avocats</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112931" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112931" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112931.xml">Titre IV : Dispositions diverses relatives aux avocats</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112932" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112932" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112932.xml">Titre V : Dispositions diverses à la discipline des greffiers des tribunaux de commerce</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112933" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112933" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112933.xml">Titre VI : Dispositions diverses relatives aux notaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112934" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112934" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112934.xml">Titre VII : Dispositions relatives aux experts judiciaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112935" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112935" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112935.xml">Titre VIII : Dispositions diverses relatives aux experts en ventes aux enchères publiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112936" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112936" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112936.xml">Titre IX : Dispositions relatives à la profession d'huissier de justice et aux procédures civiles d'exécution</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112937" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112937" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112937.xml">Titre X : Dispositions relatives aux conditions d'exercice de la profession de conseil en propriété industrielle</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112938" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006112938" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112938.xml">Titre XI : Dispositions diverses</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112939" debut="2004-02-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112939" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112939.xml">Titre XII : Dispositions relatives à l'outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006112940" debut="2004-02-12" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006112940" niv="1" url="/LEGI/SCTA/00/00/06/11/29/LEGISCTA000006112940.xml">Titre XIII : Dispositions transitoires</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

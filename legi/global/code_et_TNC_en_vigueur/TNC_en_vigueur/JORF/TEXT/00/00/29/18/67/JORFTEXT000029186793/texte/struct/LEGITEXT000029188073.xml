@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000029188073</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/29/18/80/LEGITEXT000029188073.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000029186793</CID>
+<NUM/>
+<NUM_PARUTION>0153</NUM_PARUTION>
+<NUM_SEQUENCE>37</NUM_SEQUENCE>
+<NOR>DEFH1412533A</NOR>
+<DATE_PUBLI>2014-07-04</DATE_PUBLI>
+<DATE_TEXTE>2014-06-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2020-05-09</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0153 du 4 juillet 2014</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000029186793" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2014-07-05" fin="2999-01-01" id="LEGITEXT000029188073" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2014-07-05" etat="MODIFIE" fin="2017-05-13" id="LEGIARTI000029188086" num="1" origine="LEGI"/>
+<LIEN_ART debut="2017-05-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034827097" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000029188105" debut="2014-07-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029188105" niv="1" url="/LEGI/SCTA/00/00/29/18/81/LEGISCTA000029188105.xml">A. - Dispositions générales&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188135" debut="2014-07-05" etat="MODIFIE" fin="2017-05-13" id="LEGISCTA000029188135" niv="1" url="/LEGI/SCTA/00/00/29/18/81/LEGISCTA000029188135.xml">B. - Dispositions relatives au recrutement réservé sans concours dans le grade d'agent technique de 2e classe du ministère de la défense&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188135" debut="2017-05-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034827087" niv="1" url="/LEGI/SCTA/00/00/34/82/70/LEGISCTA000034827087.xml">B. - Dispositions relatives au recrutement réservé sans concours dans le grade d'agent technique du ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188139" debut="2014-07-05" etat="MODIFIE" fin="2017-05-13" id="LEGISCTA000029188139" niv="1" url="/LEGI/SCTA/00/00/29/18/81/LEGISCTA000029188139.xml">C. - Dispositions relatives aux examens professionnalisés réservés d'agents techniques de 1re classe et d'agents techniques principaux de 2e classe du ministère de la défense&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000029188139" debut="2017-05-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000034827081" niv="1" url="/LEGI/SCTA/00/00/34/82/70/LEGISCTA000034827081.xml">C. - Dispositions relatives à l'examen professionnalisé réservé d'agents techniques principaux de 2e classe du ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029186820" debut="2014-07-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029188082" niv="1" url="/LEGI/SCTA/00/00/29/18/80/LEGISCTA000029188082.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

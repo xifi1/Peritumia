@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042547405</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/54/74/LEGIARTI000042547405.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-11-22</DATE_DEBUT>
+<DATE_FIN>2021-05-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042544288" date_publi="2020-11-21" date_signature="2020-11-19" ministere="Ministère de la transition écologique Logement" nature="DECRET" nor="LOGL2015698D" num="2020-1423" num_parution_jo="0282">
+<TITRE_TXT c_titre_court="Décret n°2020-1423 du 19 novembre 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042544288">Décret n° 2020-1423 du 19 novembre 2020 relatif au dispositif exceptionnel de soutien aux victimes de l'épisode de sécheresse-réhydratation des sols survenu en 2018</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-1423 du 19 novembre 2020" debut="2020-11-22" fin="2999-01-01" id_txt="LEGITEXT000042547397">Décret n° 2020-1423 du 19 novembre 2020 relatif au dispositif exceptionnel de soutien aux victimes de l'épisode de sécheresse-réhydratation des sols survenu en 2018</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-11-22" etat="MODIFIE" fin="2021-05-23" id="LEGIARTI000042547405" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-05-23" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043528850" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042544296" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les bâtiments éligibles à ce dispositif doivent être situés cumulativement :</p>
+<p>
+<br/>- dans une zone d'exposition au phénomène de mouvement de terrain différentiel consécutif à la sécheresse et à la réhydratation des sols argileux moyenne ou forte au sens de l'article R. 112- 5 du code de la construction et de l'habitation. La carte d'exposition est consultable sur le site www.georisques.gouv.fr ;<br/>- dans une commune dans laquelle le maire a formulé, avant le 31 décembre 2019, une demande de reconnaissance de l'état de catastrophe naturelle prévue aux articles L. 125-1 et suivants du code des assurances au titre de la sécheresse survenue en 2018 et pour laquelle l'état de catastrophe naturelle n'a pas été reconnu dans les conditions prévues à l'article L. 125-1 du même code.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006792610" naturetexte="CODE" nortexte="" num="L125-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L125-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000038546754" naturetexte="CODE" nortexte="" num="R112-5" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R112-5 (V)</LIEN>
+</LIENS>
+</ARTICLE>

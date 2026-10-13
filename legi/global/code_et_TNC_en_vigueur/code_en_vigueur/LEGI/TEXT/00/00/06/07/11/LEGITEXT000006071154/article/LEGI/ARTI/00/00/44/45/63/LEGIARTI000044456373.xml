@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044456373</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/45/63/LEGIARTI000044456373.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R84</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-12-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006095548">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006120203">Livre V : Des procédures d'exécution.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006137427">Titre VIII : Du casier judiciaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-11-11" fin="2999-01-01" id="LEGISCTA000006151038">Chapitre VI : De la délivrance des bulletins n° 3 du casier judiciaire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-11-11" etat="MODIFIE" fin="1998-07-25" id="LEGIARTI000006517926" num="R84" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-07-25" etat="MODIFIE" fin="2014-12-01" id="LEGIARTI000006517927" num="R84" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-12-01" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000029826437" num="R84" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2021-12-10" id="LEGIARTI000031793500" num="R84" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044456373" num="R84" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'il n'existe pas au casier judiciaire de fiche ou lorsque les mentions que portent les fiches ne doivent pas être inscrites sur le bulletin n° 3, celui-ci est oblitéré par une barre transversale. Dans ce cas, la transmission peut être effectuée par voie électronique sécurisée.</p>
+<p>Lorsque l'examen des fiches révèle l'existence d'une des condamnations prévues à l'article 777, la teneur, avec indication de toutes les peines prononcées en est reproduite sur le bulletin n° 3, ainsi que les mentions prévues à l'article 769 qui s'y rapportent.</p>
+<p>Dans le cas prévu à l'alinéa précédent, la délivrance du bulletin est faite par lettre recommandée avec demande d'avis de réception.</p>
+<p>Si la demande du bulletin n° 3 émane de l'autorité centrale d'un Etat membre de l'Union européenne, la réponse lui est transmise dans un délai de vingt jours ouvrables à compter de la date de réception de la demande. Cette réponse peut être effectuée par voie électronique sécurisée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305974" datesignatexte="1959-02-23" id="JORFTEXT000000305974" naturetexte="DECRET" nortexte="" num="" numtexte="59-318" sens="source" typelien="CODIFICATION">Décret n° 59-318 du 23 février 1959</LIEN>
+
+<LIEN cidtexte="JORFTEXT000044454334" datesignatexte="2021-12-07" id="LEGIARTI000044455355" naturetexte="DECRET" nortexte="JUST2128251D" num="3" numtexte="2021-1593" sens="cible" typelien="MODIFIE">Décret n°2021-1593 du 7 décembre 2021 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578327" naturetexte="CODE" nortexte="" num="777" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 777</LIEN>
+</LIENS>
+</ARTICLE>

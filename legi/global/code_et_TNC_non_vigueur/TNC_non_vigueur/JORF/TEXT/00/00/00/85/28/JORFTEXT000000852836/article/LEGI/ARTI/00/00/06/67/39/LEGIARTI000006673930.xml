@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006673930</ID>
+<ANCIEN_ID>SHHBBXXXXXX035AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/39/LEGIARTI000006673930.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>35</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1963-06-05</DATE_DEBUT>
+<DATE_FIN>1989-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000852836" date_publi="1962-12-05" date_signature="1962-11-14" ministere="" nature="DECRET" nor="" num="62-1454" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°62-1454 du 14 novembre 1962" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000852836">Décret n°62-1454 du 14 novembre 1962 PORTANT RAP POUR L'EXECUTION DES DISPOSITIONS DU LIVRE II DU CODE DU TRAVAIL (TITRE 2: HYGIENE ET SECURITE DES TRAVAILLEURS) EN CE QUI CONCERNE LA PROTECTION DES TRAVAILLEURS DANS LES ETABLISSEMENTS QUI METTENT EN OEUVRE DES COURANTS ELECTRIQUES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°62-1454 du 14 novembre 1962" debut="1963-06-05" fin="1989-01-01" id_txt="LEGITEXT000006061075">Décret n°62-1454 du 14 novembre 1962 portant règlement d'administration publique pour l'exécution des dispositions du livre 2 du code du travail en ce qui concerne la protection des travailleurs dans les établissements qui mettent en oeuvre des courants électriques.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1963-06-05" fin="1989-01-01" id="LEGISCTA000006102459">SECTION 4 : PROTECTION DES TRAVAILLEURS CONTRE LES RISQUES DE CONTACT AVEC DES MASSES MISES ACCIDENTELLEMENT SOUS TENSION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1963-06-05" fin="1989-01-01" id="LEGISCTA000006124503">INSTALLATIONS A COURANT ALTERNATIF</TITRE_TM>
+<TM>
+<TITRE_TM debut="1963-06-05" fin="1989-01-01" id="LEGISCTA000006140257">DISPOSITIFS DE COUPURE AUTOMATIQUE OU D'AVERTISSEMENT SENSIBLES AU COURANT DE DEFAUT.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1963-06-05" etat="ABROGE" fin="1989-01-01" id="LEGIARTI000006673930" num="35" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  <br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Lorsqu'il est fait usage de dispositifs de coupure automatique ou d'avertissement sensibles au courant de défaut, les dispositifs de sécurité et les caractéristiques du circuit parcouru par le courant de défaut doivent répondre aux conditions suivantes :<br/>
+    a) Le dispositif de sécurité doit fonctionner dans un temps très court en cas de défaut franc entre un conducteur de phase et une masse quelconque ;<br/>
+   b) Si le défaut est tel que le courant de défaut n'atteint pas le seuil de fonctionnement du dispositif de sécurité, une masse quelconque ne doit pas être portée par rapport à une prise de terre indépendante de toute autre prise de terre à une tension supérieure en valeur efficace à :<br/>
+    24 volts si la masse est située dans un local ou sur un emplacement de travail très conducteur ;<br/>
+    50 volts dans les autres cas.<br/>
+<br/>   Cette condition est respectée si le produit de la résistance de la prise de terre de la masse par l'intensité limite de fonctionnement du dispositif de sécurité ne dépasse pas la valeur prescrite ci-dessus pour le cas considéré.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">ART. 37 : dérogation à l'alinéa b</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1981-02-18 : dérogation</LIEN>
+<LIEN cidtexte="JORFTEXT000000852836" datesignatexte="1962-11-14" id="JORFTEXT000000852836" naturetexte="DECRET" nortexte="" num="" numtexte="62-1454" sens="source" typelien="SPEC_APPLI">Décret 62-1454 1962-11-14 ART. 61 : diffère la date d'application de l'article 35 suivant le type d'installation</LIEN>
+<LIEN cidtexte="JORFTEXT000000852836" datesignatexte="1962-11-14" id="LEGIARTI000006673932" naturetexte="DECRET" nortexte="" num="37" numtexte="62-1454" sens="cible" typelien="CITATION">Décret n°62-1454 du 14 novembre 1962 - art. 37 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000688014" datesignatexte="1981-02-24" id="JORFTEXT000000688014" naturetexte="DECRET" nortexte="" num="" numtexte="81-181" sens="source" typelien="SPEC_APPLI">Décret 81-181 1981-02-24 : dispositions étendues aux établissements agricoles</LIEN>
+<LIEN cidtexte="JORFTEXT000000289839" datesignatexte="1981-02-18" id="LEGITEXT000006072490" naturetexte="ARRETE" nortexte="" num="" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 18 février 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000000289839" datesignatexte="1981-02-18" id="LEGIARTI000006677471" naturetexte="ARRETE" nortexte="" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 18 février 1981 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000289839" datesignatexte="1981-02-18" id="LEGIARTI000006677471" naturetexte="ARRETE" nortexte="" num="1" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 18 février 1981 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000289839" datesignatexte="1981-02-18" id="LEGIARTI000006677475" naturetexte="ARRETE" nortexte="" num="3" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 18 février 1981 - art. 3 (P)</LIEN>
+<LIEN cidtexte="JORFTEXT000000289839" datesignatexte="1981-02-18" id="LEGIARTI000006677476" naturetexte="ARRETE" nortexte="" num="4" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 18 février 1981 - art. 4 (P)</LIEN>
+<LIEN cidtexte="JORFTEXT000000289839" datesignatexte="1981-02-18" id="LEGIARTI000006677477" naturetexte="ARRETE" nortexte="" num="5" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 18 février 1981 - art. 5 (P)</LIEN>
+<LIEN cidtexte="JORFTEXT000000322460" datesignatexte="1981-04-07" id="LEGIARTI000006677626" naturetexte="ARRETE" nortexte="" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 7 avril 1981 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000880312" datesignatexte="1982-05-13" id="JORFTEXT000000880312" naturetexte="DECRET" nortexte="" num="" numtexte="82-407" sens="source" typelien="SPEC_APPLI">Décret 82-407 1982-05-13 : dispositions étendues à Saint-Pierre-et-Miquelon</LIEN>
+<LIEN cidtexte="JORFTEXT000000662548" datesignatexte="1987-05-14" id="LEGIARTI000006678542" naturetexte="ARRETE" nortexte="AGRS8700961A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 14 mai 1987 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="LEGIARTI000006675660" naturetexte="DECRET" nortexte="TEFT8804060D" num="59" numtexte="88-1056" sens="source" typelien="ABROGATION">Décret n°88-1056 du 14 novembre 1988 - art. 59 (V) JORF 24 novembre 1988 en vigueur le 1er janvier 1989</LIEN>
+</LIENS>
+</ARTICLE>

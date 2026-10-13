@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042946783</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/94/67/LEGIARTI000042946783.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R777-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-05-01</DATE_DEBUT>
+<DATE_FIN>2024-07-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006091522">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118224">Livre VII : Le jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006136498">Titre VII : Dispositions spéciales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-11-01" fin="2024-07-15" id="LEGISCTA000031395257">Chapitre VII ter : Le contentieux des décisions de transfert vers l'Etat responsable de l'examen de la demande d'asile</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-11-01" fin="2024-07-15" id="LEGISCTA000031395261">Section 1 : Dispositions communes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-11-01" etat="MODIFIE" fin="2016-11-01" id="LEGIARTI000031395270" num="R777-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-11-01" etat="MODIFIE" fin="2021-05-01" id="LEGIARTI000033327853" num="R777-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-05-01" etat="ABROGE" fin="2024-07-15" id="LEGIARTI000042946783" num="R777-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont présentés, instruits et jugés selon les dispositions des articles L. 572-5 à L. 572-7 du code de l'entrée et du séjour des étrangers et du droit d'asile et celles du présent code, sous réserve des dispositions du présent chapitre, les recours en annulation formés contre les décisions de transfert mentionnées à l'article L. 572-2 du code de l'entrée et du séjour des étrangers et du droit d'asile et, le cas échéant, contre les décisions d'assignation à résidence prises en application de l'article L. 751-2 de ce code.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042756398" datesignatexte="2020-12-16" id="LEGIARTI000042765457" naturetexte="DECRET" nortexte="INTV2029045D" num="7" numtexte="2020-1734" sens="cible" typelien="MODIFIE">Décret n°2020-1734 du 16 décembre 2020 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000049963955" datesignatexte="2024-07-02" id="LEGIARTI000049969824" naturetexte="DECRET" nortexte="IOMV2414219D" num="3" numtexte="2024-799" sens="cible" typelien="ABROGE">Décret n°2024-799 du 2 juillet 2024 - art. 3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070158" datesignatexte="2999-01-01" id="LEGIARTI000042772608" naturetexte="CODE" nortexte="" num="L572-2" numtexte="" sens="source" typelien="CITATION">Code de l'entrée et du séjour des étrangers et du droit d'asile. - art. L572-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070158" datesignatexte="2999-01-01" id="LEGIARTI000042772616" naturetexte="CODE" nortexte="" num="L572-5" numtexte="" sens="source" typelien="CITATION">Code de l'entrée et du séjour des étrangers et du droit d'asile. - art. L572-5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070158" datesignatexte="2999-01-01" id="LEGIARTI000042773430" naturetexte="CODE" nortexte="" num="L751-2" numtexte="" sens="source" typelien="CITATION">Code de l'entrée et du séjour des étrangers et du droit d'asile. - art. L751-2</LIEN>
+</LIENS>
+</ARTICLE>

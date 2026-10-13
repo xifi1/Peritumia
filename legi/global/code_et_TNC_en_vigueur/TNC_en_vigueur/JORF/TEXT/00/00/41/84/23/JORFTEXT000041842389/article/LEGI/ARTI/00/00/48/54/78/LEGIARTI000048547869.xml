@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048547869</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/54/78/LEGIARTI000048547869.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2023-12-11</DATE_DEBUT>
+<DATE_FIN>2024-03-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041842389" date_publi="2020-05-03" date_signature="2020-04-10" ministere="Ministère de la cohésion des territoires et des relations avec les collectivités territoriales Ville et logement" nature="ARRETE" nor="LOGL2005904A" num="" num_parution_jo="0108">
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041842389">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2022-04-25" fin="2999-01-01" id_txt="LEGITEXT000045682065">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2020-05-04" fin="2022-04-25" id_txt="LEGITEXT000041844095">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-05-04" fin="2999-01-01" id="LEGISCTA000041844103">Titre II : MODALITÉS D'APPLICATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-05-04" fin="2999-01-01" id="LEGISCTA000041844099">Chapitre 2 : Dispositions relatives aux conditions de modulation des objectifs</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-05-04" etat="MODIFIE" fin="2022-04-25" id="LEGIARTI000041844141" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-04-25" etat="MODIFIE" fin="2023-12-11" id="LEGIARTI000045682017" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-12-11" etat="MODIFIE" fin="2024-03-15" id="LEGIARTI000048547869" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-03-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049282046" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000041842435" num="10" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Conditions de modulation des objectifs en fonction du volume d'activité.</p>
+<p>I. - La modulation des objectifs en fonction du volume de l'activité, prévue au II de l'article R. 174-26 du code de la construction et de l'habitation, est effectuée automatiquement par la plateforme informatique de recueil et de suivi de la réduction de la consommation d'énergie finale mentionnée à l'article R. 174-27 du même code, dans les conditions suivantes :</p>
+<p>1° L'assujetti renseigne sur la plateforme de recueil et de suivi, les valeurs des indicateurs d'intensité d'usage relatifs aux activités hébergées dont leur validation par l'assujetti vaut engagement sur l'honneur et les documents justifiant ces valeurs sont mis à disposition des services de l'Etat sur simple demande ;</p>
+<p>2° La plateforme numérique modifie automatiquement la valeur étalon de la composante de consommation USE de chacune des activités hébergées à partir des formules de modulation propre à chacune de ces activités sur la base des indicateurs d'intensité d'usage renseignés par l'assujetti, et fixe le nouveau niveau de consommation Cabs modulé.</p>
+<p>3° La plateforme numérique procède ensuite automatiquement à la modulation du niveau de consommation d'énergie finale Crelat exprimé en valeur relative par rapport à la consommation énergétique de référence Créf, pour chacune des échéances décennales de la façon suivante :</p>
+<p>L'objectif exprimé en valeur relative est modulé sur la base du niveau de consommation de référence Créf, auquel est appliqué le rapport entre le niveau de consommation Cabs modulé et le niveau Cabs de référence déterminés chacun en fonction des valeurs des indicateurs d'intensité d'usages respectives.</p>
+<p>Ainsi,<br/>
+<br/>
+ Crelat modulé 2030 = (1-0,4) × Cref × [Cabs modulé/ Cabs référence]<br/>
+<br/>
+ Crelat modulé 2040 = (1-0,5) × Cref × [Cabs modulé/ Cabs référence]<br/>
+<br/>
+ Crelat modulé 2050 = (1-0,6) × Cref × [Cabs modulé/ Cabs référence]</p>
+<p>II. - Le renseignement des indicateurs d'intensité d'usage de la consommation de référence, sur la plateforme informatique de recueil et de suivi de la réduction de la consommation d'énergie finale, fait l'objet d'un test de cohérence comparatif avec la consommation de référence Créf, réalisé automatiquement par la plateforme informatique susvisée.</p>
+<p>Ce test de cohérence comparatif se fait à deux niveaux :</p>
+<p>1° Sur la base du ratio statistique des consommations de référence de la catégorie d'activité correspondante pour l'année de référence choisie et aux mailles géographiques nationale et départementale, ou à défaut régionale si les données départementales ne constituent pas un échantillon suffisant.</p>
+<p>Ce test de cohérence comparatif peut être réalisé plusieurs fois par le gestionnaire de la plateforme ou les services de l'Etat missionnés par le préfet compétent au regard de la localisation du bâtiment, de la partie de bâtiment ou de l'ensemble de bâtiment, au fur et à mesure que la base de données recueillies sur la plateforme s'enrichit.</p>
+<p>2° Sur la base d'une valeur approchée du niveau de consommation d'énergie finale Crelat, prenant en considération la part de la composante USE de l'objectif Cabs exprimé en valeur absolue pour les valeurs d'indicateurs d'intensité d'usage concernés.</p>
+<p>En cas d'écart notable de l'objectif modulé Crelat par rapport à ces deux valeurs comparatives, l'autorité administrative visée au R. 185-2 du code de la construction et de l'habitation pourra procéder à une vérification plus poussées des informations recueillies sur la plateforme.</p>
+<p>Le changement de la valeur des indicateurs d'intensité d'usage et les justificatifs associés sont historiés sur la plateforme de recueil et de suivi.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048543601" datesignatexte="2023-11-28" id="LEGIARTI000048546427" naturetexte="ARRETE" nortexte="TREL2307517A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 novembre 2023 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGITEXT000006074096" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000038818873" naturetexte="CODE" nortexte="" num="R131-40" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R131-40</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006847040</ID>
+<ANCIEN_ID>UPEBQXXXXXX011AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/84/70/LEGIARTI000006847040.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-03-24</DATE_DEBUT>
+<DATE_FIN>2011-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000498687" date_publi="1919-10-18" date_signature="1919-10-16" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI du 16 octobre 1919" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000498687">LOI du 16 octobre 1919 relative à l'utilisation de l'énergie hydraulique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 16 octobre 1919" debut="1919-10-18" fin="2999-01-01" id_txt="LEGITEXT000006074248">Loi du 16 octobre 1919 relative à l'utilisation de l'énergie hydraulique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1919-10-18" fin="2222-02-22" id="LEGISCTA000006108794">Titre II : Entreprises concédées</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1919-10-18" etat="MODIFIE" fin="1999-03-24" id="LEGIARTI000006847039" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-03-24" etat="ABROGE" fin="2011-06-01" id="LEGIARTI000006847040" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le concessionnaire peut être tenu de se substituer, dans un délai à fixer par le cahier des charges, une société anonyme.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000209835" datesignatexte="1999-03-22" id="LEGIARTI000006866691" naturetexte="DECRET" nortexte="ECOX9800106D" num="1" numtexte="99-225" sens="source" typelien="MODIFICATION">Décret n°99-225 du 22 mars 1999 - art. 1 () JORF 24 mars 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000209835" datesignatexte="1999-03-22" id="LEGIARTI000006866722" naturetexte="DECRET" nortexte="ECOX9800106D" num="30" numtexte="99-225" sens="source" typelien="SPEC_APPLI">Décret n°99-225 du 22 mars 1999 - art. 30 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000023974937" datesignatexte="2011-05-09" id="LEGIARTI000023977696" naturetexte="ORDONNANCE" nortexte="INDR1111324R" num="4" numtexte="2011-504" sens="cible" typelien="ABROGE">Ordonnance n°2011-504
+ du 9 mai 2011 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

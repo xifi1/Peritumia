@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030101213</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/10/12/LEGIARTI000030101213.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-01-11</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000864366" date_publi="1978-04-04" date_signature="1978-03-28" ministere="" nature="DECRET" nor="" num="78-498" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 78-498 du 28 mars 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000864366">Décret n° 78-498 du 28 mars 1978 relatif aux titres de recherche et d'exploitation de géothermie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°78-498 du 28 mars 1978" debut="1978-04-04" fin="2999-01-01" id_txt="LEGITEXT000006062883">Décret n°78-498 du 28 mars 1978 relatif aux titres de recherches et d'exploitation de géothermie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-04-04" fin="2016-06-27" id="LEGISCTA000006100129">Titre Ier : Gîtes à basse température.</TITRE_TM>
+<TITRE_TM debut="2016-06-27" fin="2020-01-01" id="LEGISCTA000032773799">Titre II : Gîtes à basse température</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000041422560">Titre II : LES TITRES D'EXPLORATION DE GÎTES GÉOTHERMIQUES</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1978-04-04" etat="TRANSFERE" fin="2015-01-11" id="LEGIARTI000006630408" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-01-11" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000030101213" num="17" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Aux termes de l'article 26 du décret n° 2015-15 du 8 janvier 2015, ces dispositions entrent en vigueur au 1er juillet 2015. </p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'autorisation de recherches ou le permis d'exploitation peut être retiré dans les cas et conditions prévus aux articles L. 173-5 et L. 173-6 du code minier. </p>
+<p>Le préfet qui a reçu la demande de titre adresse au titulaire une mise en demeure lui fixant un délai qui ne peut être inférieur à deux mois pour satisfaire à ses obligations ou présenter ses explications, et lui rappelant les sanctions encourues. </p>
+<p>Si à l'expiration du délai prévu ci-dessus, la mise en demeure est restée sans effet, le chef du service déconcentré chargé des mines transmet ses propositions au préfet, qui statue. La décision est notifiée, affichée et publiée dans les formes prévues pour l'institution du titre.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000864366" datesignatexte="1978-03-28" id="LEGIARTI000006630407" naturetexte="DECRET" nortexte="" num="16" numtexte="78-498" sens="cible" typelien="CONCORDE">Décret n°78-498 du 28 mars 1978 - art. 16 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000864366" datesignatexte="1978-03-28" id="LEGIARTI000030101218" naturetexte="DECRET" nortexte="" num="18" numtexte="78-498" sens="source" typelien="CONCORDE">Décret n°78-498 du 28 mars 1978 - art. 18 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000030073515" datesignatexte="2015-01-08" id="LEGIARTI000030076262" naturetexte="DECRET" nortexte="EINL1412373D" num="14" numtexte="2015-15" sens="cible" typelien="MODIFIE">DÉCRET n°2015-15 du 8 janvier 2015 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000039698393" datesignatexte="2019-12-30" id="LEGIARTI000041407511" naturetexte="DECRET" nortexte="TRER1930753D" num="5" numtexte="2019-1518" sens="cible" typelien="ABROGE">Décret n°2019-1518 du 30 décembre 2019 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023505052" naturetexte="CODE" nortexte="" num="L173-5" numtexte="" sens="source" typelien="CITATION">Code minier (nouveau) - art. L173-5</LIEN>
+</LIENS>
+</ARTICLE>

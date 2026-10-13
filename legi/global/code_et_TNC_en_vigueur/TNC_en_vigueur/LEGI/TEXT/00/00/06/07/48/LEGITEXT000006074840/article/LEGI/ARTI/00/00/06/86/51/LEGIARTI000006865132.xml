@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006865132</ID>
+<ANCIEN_ID>UPIYMXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/51/LEGIARTI000006865132.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1994-07-21</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074840" date_publi="2999-01-01" date_signature="1986-08-07" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 7 août 1986" debut="1994-07-21" fin="2999-01-01" id_txt="LEGITEXT000006074840">Arrêté du 7 août 1986 relatif à l'autorisation de rejet d'effluents radioactifs gazeux par le centre de production nucléaire de Chinon (tranches A 2, A 3, B 1 à B 4 et atelier des matériaux irradiés)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-08-28" fin="2999-01-01" id="LEGISCTA000006110403">   Conditions de rejet</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-08-28" etat="MODIFIE" fin="1994-07-21" id="LEGIARTI000006865131" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1994-07-21" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006865132" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les rejets radioactifs gazeux sont pratiqués exclusivement par les cheminées prévues à cet effet (cheminées existantes pour les tranches A 2, A 3 et l'atelier des matériaux irradiés et une cheminée par paire de tranches pour les tranches B 1 à B 4). Aucun rejet radioactif gazeux n'est autorisé par d'autres voies.<br/>
+<br/>   Tout effluent présentant une activité significative en halogènes subit une filtration sur adsorbant spécifique avant rejet.<br/>
+<br/>   Les dispositifs de mise en service des filtres à halogènes sont doublés par une commande manuelle. L'efficacité de l'ensemble des filtres et des dispositifs de mise en service est testée au moins une fois par an.<br/>
+<br/>   Il est procédé dans chaque cheminée de rejet à un contrôle avec enregistrement permanent de l'activité bêta totale de l'effluent ; cet enregistrement, qui doit fournir des indications significatives quel que soit le débit d'activité, est transmis à l'Office de protection contre les rayonnements ionisants en même temps que le registre des rejets. Ce dispositif de mesure est muni d'une alarme avec double sécurité dont le seuil de déclenchement est réglé à 2 mégabecquerels (50 microcuries) par mètre cube pour les tranches A 2, A 3 et l'atelier des matériaux irradiés, et à 4 mégabecquerels (100 microcuries) par mètre cube pour les tranches B 1 à B 4. Le dispositif de mesure et d'enregistrement avec alarme est doublé pour chaque cheminée des tranches B 1 à B 4.<br/>
+<br/>   Le débit minimal dans chacune des cheminées de rejet des tranches B 1 à B 4 doit être de 50 mètres cubes par seconde.<br/>
+<br/>   Pour chacune des périodes définies à l'article 5 ci-après ainsi que lors de tout dépassement du seuil d'avertissement et lors de toute vidange des réservoirs RS et de l'air des bâtiments des réacteurs des tranches B 1 à B 4, il est transmis à l'Office de protection contre les rayonnements ionisants un prélèvement d'halogènes et un prélèvement d'aérosols effectués dans chacune des cheminées de rejet des tranches B 1 à B 4 ou dans la seule cheminée concernée.<br/>
+<br/>   Le chef du centre de production nucléaire de Chinon prend les dispositions nécessaires afin qu'il soit impossible pour l'ensemble du site de rejeter les effluents de plus d'un réservoir à la fois ou de procéder simultanément à la vidange de l'air d'un bâtiment de réacteur B, cette opération ne pouvant avoir lieu que pour un réacteur à la fois.<br/>
+<br/>   Compte tenu des paramètres météorologiques, l'exploitant prend dans tous les cas les dispositions nécessaires pour étaler les rejets gazeux en vue de leur dilution la plus grande possible.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1986-08-07 art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000000306569" datesignatexte="1974-11-06" id="JORFTEXT000000306569" naturetexte="DECRET" nortexte="" num="" numtexte="74-945" sens="source" typelien="TXT_SOURCE">Décret 74-945 1974-11-06</LIEN>
+<LIEN cidtexte="JORFTEXT000000347730" datesignatexte="1994-07-19" id="LEGIARTI000006698918" naturetexte="DECRET" nortexte="SPSP9400782D" num="22" numtexte="94-604" sens="source" typelien="MODIFICATION">Décret n°94-604 du 19 juillet 1994 - art. 22 (Ab) JORF 21 juillet 1994</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045040593</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/04/05/LEGIARTI000045040593.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2021-04-16</DATE_DEBUT>
+<DATE_FIN>2024-06-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043370640" date_publi="2021-04-15" date_signature="2021-04-06" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAH2111000A" num="" num_parution_jo="0089">
+<TITRE_TXT c_titre_court="Arrêté du 6 avril 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043370640">Arrêté du 6 avril 2021 relatif aux modalités de financement mentionnées à l'article L. 162-22-8-2 du code de la sécurité sociale des structures des urgences et des structures mobiles d'urgence et de réanimation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 6 avril 2021" debut="2021-04-16" fin="2999-01-01" id_txt="LEGITEXT000045040535">Arrêté du 6 avril 2021 relatif aux modalités de financement mentionnées à l'article L. 162-22-8-2 du code de la sécurité sociale des structures des urgences et des structures mobiles d'urgence et de réanimation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-04-16" fin="2999-01-01" id="LEGISCTA000045040547">Annexe 1</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-04-16" etat="MODIFIE" fin="2024-06-28" id="LEGIARTI000045040593" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-06-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049793218" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043370664" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXES<br/>
+ANNEXE 1<br/>
+CRITÈRES D'ALLOCATION DES MONTANTS RÉGIONAUX DE DOTATION POPULATIONNELLE</p>
+<p>Afin de déterminer le montant de dotation populationnelle alloué à une région considérée une modélisation est réalisée pour chaque département de cette région. Ces modélisations sont ensuite agrégées au niveau régional.<br/>
+La modélisation au niveau de chaque département est réalisée sur la base des critères ci-dessous :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Variable modélisée</th>
+<th>Critère de modélisation</th>
+</tr>
+<tr>
+<td align="justify" rowspan="8">Nombre de passages dans une structure des urgences pour 1 000 habitants du département</td>
+<td align="justify">Nombre de passages dans une structure des urgences des non-résidents par 1 000 habitants du département (**)</td>
+</tr>
+<tr>
+<td align="justify">Taux de fuite des passages dans une structure des urgences par 1 000 habitants du département (**)</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage de la population en affection de longue durée (ALD) du département</td>
+</tr>
+<tr>
+<td align="justify">Taux de mortalité standardisé dans le département</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage de la population du département résidant dans une commune à moins de 10 minutes d'une structure des urgences (*)</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage de la population du département résidant dans une commune à plus de 30 minutes d'une structure des urgences (*)</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage de la population résidant dans le département dans une commune de classe 4 (***)</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage de la population résidant dans le département dans une commune de classe 1 ou 2 (***)</td>
+</tr>
+<tr>
+<td align="justify" rowspan="6">Financement SMUR par habitant</td>
+<td align="justify">Nombre de passages dans une structure des urgences des non-résidents par 1 000 habitants du département (**)</td>
+</tr>
+<tr>
+<td align="justify">Taux de mortalité standardisé dans le département</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage de la population résidant dans le département dans une commune de classe 4 (*) (***)</td>
+</tr>
+<tr>
+<td align="justify">Un indicateur du nombre d'entités géographiques SMUR du département pour 100 000 habitants</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage d'interventions secondaires</td>
+</tr>
+<tr>
+<td align="justify">Pourcentage de la population du département résidant dans une commune à plus de 30 minutes d'un SMUR (*)</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>(*) La valeur de certains de ces critères est fixée à la valeur moyenne observée des données utilisées dans la modélisation nationale afin de garantir une égalité de traitement entre les départements.<br/>
+(**) Dans ces cas les patients AME-SU sont considérés à 100 % comme des non-résidents.<br/>
+(***) La classification des communes est réalisée selon le tableau correspondant au sein de l'annexe 1 du présent arrêté.</p>
+<p>La classification des communes, retenue comme critère dans la modélisation utilisée afin de déterminer les montants régionaux de dotation populationnelle est fonction de l'offre de soins.<br/>
+<br/>
+Cette classification s'opère par la compilation des données d'Accessibilité potentielle localisée (APL) à l'offre de soins de médecine de ville (médecin généraliste, infirmière, masseur-kinésithérapeute) et de temps d'accès à différentes spécialités (cardiologue, gynécologue, ophtalmologue, pédiatre, laboratoire d'analyses) par commune :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Offre de soins</th>
+<th>
+<br/>
+			Classe 1</th>
+<th>
+<br/>
+			Classe 2</th>
+<th>
+<br/>
+			Classe 3</th>
+<th>
+<br/>
+			Classe 4</th>
+<th>
+<br/>
+			Classe 5</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			APL infirmier 2017</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			-</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			++</td>
+<td align="center">
+<br/>
+			+/-</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			APL médecine généraliste 2018</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			-</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			+/-</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			APL kinésithérapeute 2017</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			-</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			++</td>
+<td align="center">
+<br/>
+			+/-</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Tps d'accès cardiologue 2019</td>
+<td align="center">
+<br/>
+			--</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			-</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Tps d'accès gynécologue 2019</td>
+<td align="center">
+<br/>
+			--</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			-</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Tps d'accès biologie 2019</td>
+<td align="center">
+<br/>
+			--</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			-</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Tps d'accès ophtalmologue 2019</td>
+<td align="center">
+<br/>
+			--</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			-</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Tps d'accès pédiatre 2019</td>
+<td align="center">
+<br/>
+			--</td>
+<td align="center">
+<br/>
+			+/-</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			+</td>
+<td align="center">
+<br/>
+			-</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Résultats</th>
+<th>
+<br/>
+			Correspondance par rapport à la moyenne</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			--</td>
+<td align="justify">
+<br/>
+			Moyenne du groupe inférieure à (moyenne -1,5 écart type)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			-</td>
+<td align="justify">
+<br/>
+			Moyenne du groupe comprise entre (moyenne -0,5 écart type) et (moyenne -1,5 écart type)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			+/-</td>
+<td align="justify">
+<br/>
+			Moyenne du groupe comprise entre + ou -0,5 autour de la moyenne</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			+</td>
+<td align="justify">
+<br/>
+			Moyenne du groupe comprise entre (moyenne +0,5 écart type) et (moyenne +1,5 écart type)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			++</td>
+<td align="justify">
+<br/>
+			Moyenne du groupe supérieure à (moyenne +1,5 écart type)</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049398539</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/39/85/LEGIARTI000049398539.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L511-8</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-04-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074096" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la construction et de l'habitation." debut="1977-03-10" fin="2999-01-01" id_txt="LEGITEXT000006074096">Code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2999-01-01" id="LEGISCTA000006108136">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2014-03-27" id="LEGISCTA000006128692">Livre V : Bâtiments menaçant ruine ou insalubres.</TITRE_TM>
+<TITRE_TM debut="2014-03-27" fin="2021-01-01" id="LEGISCTA000028808088">Livre V : Habitat indigne.</TITRE_TM>
+<TITRE_TM debut="2021-01-01" fin="2999-01-01" id="LEGISCTA000042342704">Livre V : Lutte contre l'habitat indigne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-01-01" id="LEGISCTA000006143582">Titre Ier : Bâtiments menaçant ruine.</TITRE_TM>
+<TITRE_TM debut="2021-01-01" fin="2999-01-01" id="LEGISCTA000042342702">Titre Ier : Sécurité et salubrité des immeubles, locaux et installations</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2999-01-01" id="LEGISCTA000006159097">Chapitre unique.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2021-01-01" fin="2999-01-01" id="LEGISCTA000042338274">Section 2 :  Pouvoirs de l'autorité compétente et procédure </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-01-01" etat="MODIFIE" fin="2024-04-11" id="LEGIARTI000042337398" num="L511-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-04-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049398539" num="L511-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La situation d'insalubrité mentionnée au 4° de l'article L. 511-2 est constatée par un rapport du directeur général de l'agence régionale de santé ou, par application du troisième alinéa de l'article L. 1422-1 du code de la santé publique, du directeur du service communal d'hygiène et de santé, remis au représentant de l'Etat dans le département préalablement à l'adoption de l'arrêté de traitement d'insalubrité. </p>
+<p>Les autres situations mentionnées à l'article L. 511-2 sont constatées par un rapport des services municipaux ou intercommunaux compétents, ou de l'expert désigné en application de l'article L. 511-9. </p>
+<p>Les situations d'insécurité mentionnées au 2°, lorsqu'elles concernent le risque incendie, et au 3° de l'article L. 511-2 peuvent être constatées par un rapport des services départementaux d'incendie et de secours remis aux autorités compétentes mentionnées à l'article L. 511-4.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049392425" datesignatexte="2024-04-09" id="LEGIARTI000049394301" naturetexte="LOI" nortexte="TREL2329162L" num="47" numtexte="2024-322" sens="cible" typelien="CITATION">LOI n°2024-322 du 9 avril 2024 - art. 47</LIEN>
+<LIEN cidtexte="JORFTEXT000049392425" datesignatexte="2024-04-09" id="LEGIARTI000049394301" naturetexte="LOI" nortexte="TREL2329162L" num="47" numtexte="2024-322" sens="cible" typelien="MODIFIE">LOI n°2024-322 du 9 avril 2024 - art. 47</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006687058" naturetexte="CODE" nortexte="" num="L1422-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1422-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825803" naturetexte="CODE" nortexte="" num="L511-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L511-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825768" naturetexte="CODE" nortexte="" num="L511-4" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L511-4</LIEN>
+</LIENS>
+</ARTICLE>

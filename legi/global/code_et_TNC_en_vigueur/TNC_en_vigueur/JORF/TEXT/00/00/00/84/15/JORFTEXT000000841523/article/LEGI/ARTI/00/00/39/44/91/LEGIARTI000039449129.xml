@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039449129</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/44/91/LEGIARTI000039449129.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>219-14</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-04-01</DATE_DEBUT>
+<DATE_FIN>2021-09-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021118553">Division 219 : Radiocommunications pour le système mondial de détresse et de sécurité en mer.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021118572">Titre II : Prescriptions applicables aux navires.&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-02-28" etat="MODIFIE" fin="2019-11-17" id="LEGIARTI000021118580" num="219-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-11-17" etat="MODIFIE" fin="2020-04-01" id="LEGIARTI000039392970" num="219-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-04-01" etat="MODIFIE" fin="2021-09-09" id="LEGIARTI000039449129" num="219-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-09-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044028970" num="219-14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>(1) Le dispositif MOB doit :</p>
+<br/>
+<p>- être muni d'un dispositif interne de localisation électronique, d'un émetteur-récepteur fonctionnant sur la voie ASN 70 en ondes métriques et d'un émetteur d'un système d'identification automatique (AIS) fonctionnant conformément à la recommandation UIT-R M. 1371 (pour les dispositifs MOB) ;</p>
+<p>- être muni d'indicateurs visuels servant à signaler le fonctionnement du dispositif à la réception de messages d'accusés de réception ASN ;</p>
+<p>- pouvoir être mis en marche manuellement ou automatiquement et arrêté manuellement.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Matériel radioélectrique des navires de charge - Zone océanique A1.</p>
+<p align="left">Tout navire doit être pourvu :</p>
+<p align="left">1. De deux installations fixes radiotéléphoniques VHF dont une permettant d'émettre et de recevoir des alertes de détresse par ASN ;</p>
+<p align="left">2. D'une installation radioélectrique permettant de maintenir une veille permanente sur la voie 70 qui peut être distincte de celles prescrites ci-dessus ou y être associée ;</p>
+<p align="left">3. D'une radiobalise de pont qui peut être :</p>
+<p align="left">- soit une RLS par satellite COSPAS-SARSAT fonctionnant dans la bande des 406 MHz ;<br/>
+- soit une RLS pouvant émettre une alerte de détresse par ASN sur la voie 70 en VHF et permettre sa localisation par le moyen d'un répondeur radar fonctionnant dans la bande des 9 GHz.</p>
+<p align="left">4. Nonobstant les dispositions des paragraphes ci dessus :</p>
+<p align="left">- Les navires armés en 4e catégorie de longueur hors tout inférieure à 12 mètres et les navires armés en 5e catégorie, quelle que soit leur longueur, peuvent n'être équipés que d'une seule installation fixe radiotéléphonique VHF sans ASN.<br/>
+- Une antenne dédiée à l'installation prescrite au paragraphe 2 ci-dessus n'est pas exigée.<br/>
+- Les navires de jauge brute inférieure à 300 sont dispensés de l'emport de RLS s'ils naviguent exclusivement en zone océanique A1.<br/>
+- Pour les navires non pontés armés en 4e ou 5e catégorie, la VHF peut être portative.</p>
+<p>5. Dans le cas d'un navire reconnu apte par l'autorité compétente à l'exploitation par un marin seul, indépendamment de l'équipement ou non du navire en radiobalise de pont, afin de permettre au marin de signaler sa détresse en cas de chute à la mer, et de faciliter son repérage par les secours, un dispositif d'homme à la mer (MOB - Man Over Board), est porté en permanence.</p>
+<p>Le MOB est approuvé conformément à la Directive 2014/53/UE (dite Directive RED) du Parlement européen et du Conseil du 16 avril 2014 relative à l'harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d'équipements radioélectriques (marquage CE). Il possède les fonctions AIS et ASN (1). Il est codé avec un numéro d'identification porté sur la licence radioélectrique.</p>
+<p>Les navires de charge exploités uniquement en 5e catégorie peuvent être exemptés de l'emport de ce MOB.</p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000039446589" datesignatexte="2019-11-19" id="LEGIARTI000039447701" naturetexte="ARRETE" nortexte="TRET1932769A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 19 novembre 2019 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

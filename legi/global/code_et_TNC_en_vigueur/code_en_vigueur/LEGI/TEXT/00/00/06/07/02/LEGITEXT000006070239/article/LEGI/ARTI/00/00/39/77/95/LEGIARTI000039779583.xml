@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039779583</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/77/95/LEGIARTI000039779583.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R266</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006115486">Livre V : Dispositions applicables à la Nouvelle-Calédonie, à la Polynésie française et aux îles  Wallis et Futuna</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006134835">Titre VI : Dispositions applicables à l'élection des conseillers municipaux en Nouvelle-Calédonie et en Polynésie française</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006148630">Chapitre II : Dispositions particulières à la Nouvelle-Calédonie</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-26" etat="ABROGE" fin="2007-11-28" id="LEGIARTI000006355110" num="R266" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039779583" num="R266" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application des articles R. 128 et R. 128-1 à l'élection des conseillers municipaux en Nouvelle-Calédonie, les mots : “ ou générée par la télé-procédure mentionnée à l'article 5 du décret n° 2018-343 du 9 mai 2018 ” sont remplacés par les mots : “ ou, le cas échéant, générée par une télé-procédure permettant l'accès, par le candidat ou le remplaçant, aux données et informations relatives à sa situation électorale ”.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret n°64-1087 du 27 octobre 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000036896646" datesignatexte="2018-05-09" id="JORFARTI000036896684" naturetexte="DECRET" nortexte="INTA1801348D" num="5" numtexte="2018-343" sens="source" typelien="CITATION">Décret n°2018-343 du 9 mai 2018 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000039685468" datesignatexte="2019-12-27" id="LEGIARTI000039775357" naturetexte="DECRET" nortexte="INTA1928515D" num="7" numtexte="2019-1494" sens="cible" typelien="MODIFIE">Décret n°2019-1494 du 27 décembre 2019 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354743" naturetexte="CODE" nortexte="" num="R127-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R127-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354747" naturetexte="CODE" nortexte="" num="R128" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R128</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354745" naturetexte="CODE" nortexte="" num="R128-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R128-1</LIEN>
+</LIENS>
+</ARTICLE>

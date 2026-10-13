@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006610643</ID>
+<ANCIEN_ID>RBAXXXXXXXX1X223L05AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/06/LEGIARTI000006610643.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L223-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1985-12-05</DATE_DEBUT>
+<DATE_FIN>2001-07-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099185">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121941">Livre II : Bois et forêts des particuliers.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138681">Titre II : Organisation et gestion de la forêt privée.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006152805">Chapitre III : Obligations et sanctions.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-02-07" etat="MODIFIE" fin="1985-12-05" id="LEGIARTI000006610642" num="L223-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-12-05" etat="MODIFIE" fin="2001-07-11" id="LEGIARTI000006610643" num="L223-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-07-11" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006610644" num="L223-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour les infractions mentionnées aux articles L. 223-3 et L. 223-4, l'autorité administrative chargée des forêts a le droit, après accord du procureur de la République, de transiger selon les modalités fixées par décret en Conseil d'Etat.<br/>
+<br/>   Indépendamment des sanctions mentionnées à l'article L. 223-3, cette autorité peut prescrire l'exécution de mesures de reconstitution forestière, après avis du centre régional de la propriété forestière.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000509743" datesignatexte="1963-08-06" id="JORFTEXT000000509743" naturetexte="LOI" nortexte="" num="" numtexte="63-810" sens="source" typelien="CONCORDANCE">Loi 63-810 1963-08-06 art. 10 al. 4, al. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000000880699" datesignatexte="1979-01-25" id="JORFTEXT000000880699" naturetexte="DECRET" nortexte="" num="" numtexte="79-113" sens="source" typelien="CODIFICATION">Décret 79-113 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000320896" datesignatexte="1985-12-04" id="LEGIARTI000006613717" naturetexte="LOI" nortexte="" num="73" numtexte="85-1273" sens="source" typelien="MODIFICATION">Loi n°85-1273 du 4 décembre 1985 - art. 73 () JORF 5 décembre 1985</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610634" naturetexte="CODE" nortexte="" num="L223-3" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L223-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006610638" naturetexte="CODE" nortexte="" num="L223-4" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L223-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612452" naturetexte="CODE" nortexte="" num="R*223-4" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R*223-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612449" naturetexte="CODE" nortexte="" num="R223-2" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R223-2 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

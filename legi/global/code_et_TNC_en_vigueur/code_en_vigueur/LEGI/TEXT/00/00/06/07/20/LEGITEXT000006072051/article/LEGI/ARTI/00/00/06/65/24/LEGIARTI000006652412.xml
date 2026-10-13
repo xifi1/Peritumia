@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006652412</ID>
+<ANCIEN_ID>SBAXXXXXXXX5X02200AAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/24/LEGIARTI000006652412.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-07-14</DATE_DEBUT>
+<DATE_FIN>2010-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072051" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail maritime" debut="1926-02-15" fin="2999-01-01" id_txt="LEGITEXT000006072051">Code du travail maritime</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1926-12-15" fin="2999-01-01" id="LEGISCTA000006101378">Titre 3 : Des obligations du marin envers l'armateur et de la réglementation du travail à bord des navires</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-12-15" etat="MODIFIE" fin="2004-07-14" id="LEGIARTI000006652411" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-07-14" etat="ABROGE" fin="2010-12-01" id="LEGIARTI000006652412" num="22" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le capitaine peut exiger du marin les heures de travail nécessaires à la sécurité immédiate du navire, des personnes présentes à bord ou de la cargaison, ou en vue de porter secours à d'autres navires ou aux personnes en détresse en mer. Dans ces cas, le capitaine peut suspendre l'organisation habituelle des horaires de travail ou de repos et exiger d'un marin qu'il travaille pendant le temps nécessaire pour faire face à ces circonstances. Lorsque celles-ci ont cessé, le capitaine attribue au marin qui a accompli un tel travail, alors qu'il était en période de repos, un repos d'une durée équivalente. Les conditions dans lesquelles ce repos est pris tiennent compte des exigences de la sécurité et des nécessités de la navigation.<br/>
+<br/>   Le marin est tenu de travailler au sauvetage du navire, de ses débris, des effets naufragés et de la cargaison.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684474" datesignatexte="1926-12-13" id="JORFTEXT000000684474" naturetexte="LOI" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi du 13 décembre 1926, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000625753" datesignatexte="2004-07-12" id="LEGIARTI000006879606" naturetexte="ORDONNANCE" nortexte="EQUX0400106R" num="8" numtexte="2004-691" sens="source" typelien="MODIFICATION">Ordonnance n°2004-691 du 12 juillet 2004 - art. 8 () JORF 14 juillet 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000022990793" datesignatexte="2010-10-28" id="LEGIARTI000022993568" naturetexte="ORDONNANCE" nortexte="DEVX0915592R" num="7" numtexte="2010-1307" sens="source" typelien="ABROGATION">Ordonnance n° 2010-1307 du 28 octobre 2010 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023079722" naturetexte="CODE" nortexte="" num="L5542-35" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. L5542-35 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023079578" naturetexte="CODE" nortexte="" num="L5544-13" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. L5544-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072051" datesignatexte="2999-01-01" id="LEGIARTI000006652404" naturetexte="CODE" nortexte="" num="18" numtexte="" sens="cible" typelien="CITATION">Code du travail maritime - art. 18 (V)</LIEN>
+</LIENS>
+</ARTICLE>

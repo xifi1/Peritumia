@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006074913</ID>
+<ANCIEN_ID>AIIGM</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/49/LEGITEXT000006074913.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006074913</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE>1974-06-26</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1999-08-10</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1974-07-16" fin="1999-08-10" id="LEGITEXT000006074913" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1998-01-13" etat="ABROGE" fin="1999-08-10" id="LEGIARTI000006871682" num="1" origine="LEGI"/>
+<LIEN_ART debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGIARTI000006871696" num="2" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006111015" debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGISCTA000006111015" niv="1" url="/LEGI/SCTA/00/00/06/11/10/LEGISCTA000006111015.xml">Chapitre I : Dispositions relatives à l'aménagement et à l'équipement en matériel des cuisines et ateliers de fabrication de plats cuisinés à l'avance et à l'hygiène du personnel.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111033" debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGISCTA000006111033" niv="1" url="/LEGI/SCTA/00/00/06/11/10/LEGISCTA000006111033.xml">Chapitre II : Dispositions relatives à l'utilisation et à l'entretien des cuisines et ateliers de fabrication de plats cuisinés à l'avance et de leur matériel.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111038" debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGISCTA000006111038" niv="1" url="/LEGI/SCTA/00/00/06/11/10/LEGISCTA000006111038.xml">Chapitre III : Dispositions relatives à la préparation et à l'utilisation des plats cuisinés à l'avance conservés par la chaleur.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111040" debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGISCTA000006111040" niv="1" url="/LEGI/SCTA/00/00/06/11/10/LEGISCTA000006111040.xml">Chapitre IV : Dispositions relatives à la préparation et à l'utilisation des plats cuisinés à l'avance conservés par un procédé de réfrigération, de congélation ou de surgélation.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006111043" debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGISCTA000006111043" niv="1" url="/LEGI/SCTA/00/00/06/11/10/LEGISCTA000006111043.xml">Chapitre V : Conditions sanitaires.</LIEN_SECTION_TA>
+<LIEN_ART debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGIARTI000006871674" num="39" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006111012" debut="1974-07-16" etat="ABROGE" fin="1999-08-10" id="LEGISCTA000006111012" niv="1" url="/LEGI/SCTA/00/00/06/11/10/LEGISCTA000006111012.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

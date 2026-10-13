@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006801253</ID>
+<ANCIEN_ID>SXXXXXXXXXX5193R0000XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/12/LEGIARTI000006801253.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R5193</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1988-12-31</DATE_DEBUT>
+<DATE_FIN>2004-08-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006128471">Livre 5 : Pharmacie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2004-08-08" id="LEGISCTA000006142908">TITRE 3 : RESTRICTION AU COMMERCE DE CERTAINES SUBSTANCES ET DE CERTAINS OBJETS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-11-28" fin="2004-08-08" id="LEGISCTA000006157778">CHAPITRE 1 : SUBSTANCES VENENEUSES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-31" fin="2004-08-08" id="LEGISCTA000006174570">Section 3 : Médicaments, produits insecticides et acaricides destinés à être appliqués sur l'homme, produits destinés à l'entretien ou à l'application des lentilles oculaires de contact</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-31" fin="2004-08-08" id="LEGISCTA000006187207">1) Dispositions communes.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-11-28" etat="MODIFIE" fin="1988-12-31" id="LEGIARTI000006801252" num="R5193" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-12-31" etat="ABROGE" fin="2004-08-08" id="LEGIARTI000006801253" num="R5193" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les pharmaciens délivrent les médicaments ou produits mentionnés à la présente section sur prescription ou sur commande à usage professionnel :<br/>
+<br/>   1° D'un médecin;<br/>
+<br/>   2° D'un directeur de laboratoire d'analyse de biologie médicale dans les limites prévues à l'article L. 761 ;<br/>
+<br/>   3° D'un chirurgien-dentiste, pour l'usage de l'art dentaire ;<br/>
+<br/>   4° D'un docteur vétérinaire pour la médecine vétérinaire ;<br/>
+<br/>   5° D'une sage-femme dans les limites de la liste mentionnée à l'article L. 370.<br/>
+<br/>   Les opticiens-lunetiers délivrent sur prescription d'un médecin les produits destinés à l'entretien des lentilles oculaires de contact mentionnés à la présente section.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (décret de codification)</LIEN>
+<LIEN cidtexte="JORFTEXT000000512284" datesignatexte="1988-12-28" id="LEGIARTI000006705043" naturetexte="DECRET" nortexte="SPSM8801466D" num="1" numtexte="88-1232" sens="source" typelien="MODIFICATION">Décret n°88-1232 du 28 décembre 1988 - art. 1 () JORF 31 décembre 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000000787339" datesignatexte="2004-07-29" id="JORFTEXT000000787339" naturetexte="DECRET" nortexte="SANP0422530D" num="" numtexte="2004-802" sens="source" typelien="ABROGATION">Décret 2004-802 2004-07-29 art. 4 JORF 8 août 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006693230" naturetexte="CODE" nortexte="" num="L370" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L370 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006694478" naturetexte="CODE" nortexte="" num="L761" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L761 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799934" naturetexte="CODE" nortexte="" num="R5104-107" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R5104-107 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006915538" naturetexte="CODE" nortexte="" num="R5132-6" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R5132-6 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006915539" naturetexte="CODE" nortexte="" num="R5132-6" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R5132-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGITEXT000006072665" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Code de la santé publique R5190 : champ d'application de la présente section</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 58-356 1958-04-03 (loi de validation)</LIEN>
+</LIENS>
+</ARTICLE>

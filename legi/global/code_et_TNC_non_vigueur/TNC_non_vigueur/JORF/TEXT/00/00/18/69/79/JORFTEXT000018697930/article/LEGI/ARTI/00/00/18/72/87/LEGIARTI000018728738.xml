@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018728738</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/72/87/LEGIARTI000018728738.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-04-26</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018697930" date_publi="2008-04-25" date_signature="2008-04-23" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVE0808736A" num="" num_parution_jo="0098">
+<TITRE_TXT c_titre_court="Arrêté du 23 avril 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000018697930">Arrêté du 23 avril 2008 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'électricité d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 avril 2008" debut="2008-04-26" fin="2020-06-26" id_txt="LEGITEXT000018728709">Arrêté du 23 avril 2008 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'électricité d'une installation de production d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-04-26" fin="2020-06-26" id="LEGISCTA000018728719"> Chapitre II :  Etude de raccordement</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-04-26" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000018728738" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000018697955" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. ― L'étude de raccordement effectuée par le gestionnaire du réseau public de transport d'électricité prend en compte : <br/>― les caractéristiques des ouvrages existants ou décidés du réseau public de transport d'électricité ; <br/>― les caractéristiques de l'installation à raccorder qui sont communiquées par le producteur ; <br/>― les caractéristiques des installations déjà raccordées ; <br/>― les engagements de raccordement antérieurs qui s'imposent au gestionnaire du réseau public de transport d'électricité. <br/>L'étude examine les divers scenarii de fonctionnement du système électrique après raccordement de l'installation de production, en situation normale et en cas d'aléa, conformément à la documentation technique de référence du gestionnaire du réseau public de transport d'électricité. <br/>L'étude détermine également si l'installation de production doit faire partie du plan de reconstitution du réseau établi par le gestionnaire en application de l'article 33 du cahier des charges type annexé au décret du 23 décembre 2006 susvisé. <br/>II.-Le projet de raccordement est défini de telle sorte que l'insertion de la nouvelle installation soit compatible avec les prescriptions du présent arrêté, avec les autres obligations réglementaires auxquelles le gestionnaire du réseau public de transport d'électricité est lui-même soumis et avec les autres engagements contractuels auxquels ce dernier a souscrit, notamment en matière de qualité de l'électricité. A cette fin, l'étude identifie les éventuelles contraintes que le raccordement de l'installation de production est susceptible de faire peser, notamment sur : <br/>― le respect des intensités admissibles dans les ouvrages du réseau public de transport d'électricité, en régime permanent et lors des régimes de surcharge temporaire admissibles en cas d'indisponibilité d'éléments du réseau ; <br/>― le respect, en cas de défauts d'isolement, du pouvoir de coupure des disjoncteurs, de la tenue thermique et de la tenue aux efforts électrodynamiques des ouvrages du réseau public de transport d'électricité et des installations des utilisateurs déjà raccordés ; <br/>― la tenue de la tension sur le réseau public de transport d'électricité dans les plages normales lors de la mise en service ou du déclenchement de l'installation ainsi que lors de ses variations de charge. En régime exceptionnel du réseau, la tension ne doit pas dépasser les valeurs admissibles par les matériels ou descendre vers des valeurs qui risquent de provoquer un écroulement de tension ; <br/>― le respect des performances d'élimination des défauts d'isolement ; <br/>― la maîtrise des phénomènes dangereux pour la sûreté du système électrique tels que les déclenchements en cascade, les écroulements de tension et les ruptures de synchronisme ; <br/>― le maintien de la qualité de l'électricité à un niveau compatible avec les besoins des utilisateurs.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000820236" datesignatexte="2006-12-23" id="JORFTEXT000000820236" naturetexte="DECRET" nortexte="INDI0608909D" num="" numtexte="2006-1731" sens="source" typelien="CITATION">Décret n°2006-1731 du 23 décembre 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+</LIENS>
+</ARTICLE>

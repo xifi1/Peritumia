@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039066530</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/06/65/LEGIARTI000039066530.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>52</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006117223">Titre III : La compétence.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006135863">Chapitre III : Dispositions communes.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-05-14" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006410151" num="52" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039066530" num="52" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 36 du décret n° 2019-913 du 30 août 2019, ces dispositions entrent en vigueur le 1er janvier 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Les demandes relatives aux frais, émoluments et débours qui, afférents à une instance, ont été exposés devant une juridiction par les auxiliaires de justice et les officiers publics ou ministériels sont portées devant cette juridiction.</p>
+<p>Les demandes relatives aux frais, émoluments et débours qui n'ont pas été exposés devant une juridiction sont portées devant le tribunal judiciaire dans le ressort duquel l'officier public ou ministériel ou l'auxiliaire de justice exerce ses fonctions.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+
+<LIEN cidtexte="JORFTEXT000039002881" datesignatexte="2019-08-30" id="LEGIARTI000039012412" naturetexte="DECRET" nortexte="JUSB1917645D" num="19" numtexte="2019-913" sens="cible" typelien="MODIFIE">Décret n°2019-913 du 30 août 2019 - art. 19</LIEN>
+<LIEN cidtexte="JORFTEXT000039003187" datesignatexte="2019-08-30" id="LEGIARTI000039026332" naturetexte="DECRET" nortexte="JUSB1922996D" num="" numtexte="2019-914" sens="cible" typelien="CITATION">Décret n°2019-914 du 30 août 2019 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000048449197" datesignatexte="2023-11-20" id="LEGIARTI000048450281" naturetexte="DECRET" nortexte="JUSB2328807D" num="" numtexte="2023-1071" sens="cible" typelien="CITATION">Décret n°2023-1071 du 20 novembre 2023 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000006071164" datesignatexte="2999-01-01" id="LEGIARTI000038314123" naturetexte="CODE" nortexte="" num="L211-6" numtexte="" sens="cible" typelien="CITATION">Code de l'organisation judiciaire - art. L211-6 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071164" datesignatexte="2999-01-01" id="LEGIARTI000034565543" naturetexte="CODE" nortexte="" num="R221-11" numtexte="" sens="cible" typelien="CITATION">Code de l'organisation judiciaire - art. R221-11 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000034748015" naturetexte="CODE" nortexte="" num="704" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 704 (V)</LIEN>
+</LIENS>
+</ARTICLE>

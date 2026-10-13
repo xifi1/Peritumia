@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006053999</ID>
+<ANCIEN_ID>PBHNO</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/39/LEGITEXT000006053999.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000640322</CID>
+<NUM>2006-815</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ECOP0600335D</NOR>
+<DATE_PUBLI>2006-07-09</DATE_PUBLI>
+<DATE_TEXTE>2006-07-07</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2006-07-09</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000640322" num="2006-815"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2006-07-09" fin="2999-01-01" id="LEGITEXT000006053999" num="2006-815"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006089406" debut="2006-07-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089406" niv="1" url="/LEGI/SCTA/00/00/06/08/94/LEGISCTA000006089406.xml">Chapitre Ier : Dispositions modifiant le décret n° 95-866 du 2 août 1995 fixant le statut particulier des personnels de catégorie A des services déconcentrés de la direction générale des impôts.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089407" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006089407" niv="1" url="/LEGI/SCTA/00/00/06/08/94/LEGISCTA000006089407.xml">Chapitre II : Dispositions modifiant le décret n° 95-869 du 2 août 1995 fixant le statut particulier des personnels de la catégorie A du Trésor public.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089408" debut="2006-07-09" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089408" niv="1" url="/LEGI/SCTA/00/00/06/08/94/LEGISCTA000006089408.xml">Chapitre III : Dispositions modifiant le décret n° 95-871 du 2 août 1995 portant statut des agents de catégorie A des services déconcentrés de la direction générale des douanes et droits indirects.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029595830</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/59/58/LEGIARTI000029595830.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L122-6</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-10-15</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000025244092" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier (nouveau)" debut="2012-07-01" fin="2999-01-01" id_txt="LEGITEXT000025244092">Code forestier (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2999-01-01" id="LEGISCTA000026119072">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2999-01-01" id="LEGISCTA000025248765">LIVRE Ier : DISPOSITIONS COMMUNES  À TOUS LES BOIS ET FORÊTS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2999-01-01" id="LEGISCTA000025248735">TITRE II : POLITIQUE FORESTIÈRE  ET GESTION DURABLE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2999-01-01" id="LEGISCTA000025248724">Chapitre II : Instruments et mise en œuvre  de la politique forestière</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2999-01-01" id="LEGISCTA000025248722">Section 1 : Documents d'orientation et de gestion</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-07-01" etat="MODIFIE" fin="2014-10-15" id="LEGIARTI000025245792" num="L122-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-10-15" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000029595830" num="L122-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031971902" num="L122-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sans préjudice des dispositions de l'article L. 112-3 et de celles de l'article 4 de la loi n° 78-753 du 17 juillet 1978 portant diverses mesures d'amélioration des relations entre l'administration et le public et diverses dispositions d'ordre administratif, social et fiscal, les programmes régionaux de la forêt et du bois, les directives et schémas régionaux ainsi que les documents d'aménagement pour leur partie technique sont communicables à toute personne, à sa demande et à ses frais.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339241" datesignatexte="1978-07-17" id="LEGIARTI000006528221" naturetexte="LOI" nortexte="" num="4" numtexte="78-753" sens="source" typelien="CITATION">LOI n° 78-753 du 17 juillet 1978 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000025213462" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n°2012-92 du 26 janvier 2012 - art. (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000029573022" datesignatexte="2014-10-13" id="LEGIARTI000029575229" naturetexte="LOI" nortexte="AGRX1324417L" num="67" numtexte="2014-1170" sens="cible" typelien="MODIFIE">LOI n° 2014-1170 du 13 octobre 2014 - art. 67</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000022549546" naturetexte="CODE" nortexte="" num="L4" numtexte="" sens="source" typelien="CONCORDANCE">Code forestier - art. L4 (VT), al 9.</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000028078384" naturetexte="CODE" nortexte="" num="L414-8" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. L414-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000029595734" naturetexte="CODE" nortexte="" num="L425-12" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. L425-12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000030731848" naturetexte="CODE" nortexte="" num="D122-9" numtexte="" sens="cible" typelien="CITATION">Code forestier (nouveau) - art. D122-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000025245739" naturetexte="CODE" nortexte="" num="L112-3" numtexte="" sens="source" typelien="CITATION">Code forestier (nouveau) - art. L112-3</LIEN>
+</LIENS>
+</ARTICLE>

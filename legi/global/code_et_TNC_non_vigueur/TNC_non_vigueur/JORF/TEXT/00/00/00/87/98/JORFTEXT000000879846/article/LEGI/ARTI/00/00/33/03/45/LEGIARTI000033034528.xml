@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033034528</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/03/45/LEGIARTI000033034528.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-08-10</DATE_DEBUT>
+<DATE_FIN>2016-12-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000879846" date_publi="1976-07-18" date_signature="1976-07-16" ministere="" nature="LOI" nor="" num="76-655" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 76-655 du 16 juillet 1976" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000879846">Loi n° 76-655 du 16 juillet 1976 relative à la zone économique au large des côtes du territoire de la ‎République</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°76-655 du 16 juillet 1976" debut="2016-08-10" fin="2016-12-10" id_txt="LEGITEXT000033034540">Loi n° 76-655 du 16 juillet 1976 relative au plateau continental, à la zone économique exclusive et à la zone de protection écologique au large des côtes du territoire de la République</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 76-655 du 16 juillet 1976" debut="2003-04-16" fin="2016-08-10" id_txt="LEGITEXT000006068555">Loi n° 76-655 du 16 juillet 1976 relative à la zone économique et à la zone de protection écologique au large des côtes du territoire de la République</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-08-10" fin="2016-12-10" id="LEGISCTA000033028675">Section 1 : Principes généraux</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-18" etat="MODIFIE" fin="2003-04-16" id="LEGIARTI000006273042" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-16" etat="MODIFIE" fin="2011-03-01" id="LEGIARTI000006273043" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-01" etat="MODIFIE" fin="2016-08-10" id="LEGIARTI000023519658" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-08-10" etat="ABROGE" fin="2016-12-10" id="LEGIARTI000033034528" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001867744" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dispositions de la loi n° 68-1181 du 30 décembre 1968 relative à l'exploration du plateau continental et à l'exploitation de ses ressources naturelles, à l'exception des articles 1er, 2, 24 et 27 de cette loi, ainsi que celles des articles L. 124-1 et L. 134-1 du code minier sont applicables au fond de la mer et à son sous-sol dans la zone économique exclusive définie à l'article 1er ci-dessus, sous réserve des compétences dévolues aux collectivités d'outre-mer, à la Nouvelle-Calédonie et aux Terres australes et antarctiques françaises par les dispositions statutaires qui leur sont applicables.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000317510" datesignatexte="1968-12-30" id="JORFTEXT000000317510" naturetexte="LOI" nortexte="" num="" numtexte="68-1181" sens="source" typelien="CITATION">LOI n° 68-1181 du 30 décembre 1968</LIEN>
+<LIEN cidtexte="JORFTEXT000033016237" datesignatexte="2016-08-08" id="LEGIARTI000033018556" naturetexte="LOI" nortexte="DEVL1400720L" num="95" numtexte="2016-1087" sens="cible" typelien="MODIFIE">LOI n°2016-1087 du 8 août 2016 - art. 95</LIEN>
+<LIEN cidtexte="JORFTEXT000033553233" datesignatexte="2016-12-08" id="LEGIARTI000033553932" naturetexte="ORDONNANCE" nortexte="DEVT1624716R" num="57" numtexte="2016-1687" sens="cible" typelien="ABROGE">Ordonnance n°2016-1687 du 8 décembre 2016 - art. 57</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023504170" naturetexte="CODE" nortexte="" num="L124-1" numtexte="" sens="source" typelien="CITATION">Code minier (nouveau) - art. L124-1</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023504434" naturetexte="CODE" nortexte="" num="L134-1" numtexte="" sens="source" typelien="CITATION">Code minier (nouveau) - art. L134-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051203013</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/20/30/LEGIARTI000051203013.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>231 A</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-02-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-08-05" fin="2999-01-01" id="LEGISCTA000006133844">Titre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006147020">Chapitre III : Taxes diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006162539">Section II : Taxe sur les salaires</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-01-01" etat="ABROGE" fin="2019-01-01" id="LEGIARTI000033782396" num="231 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-02-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051203013" num="231 A" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au II de l'article 36 de la loi n° 2025-127 du 14 février 2025, le I de l'article précité s'applique à la taxe sur les salaires due au titre des rémunérations versées à compter du 1er janvier 2026.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les rémunérations versées par l'employeur membre d'un assujetti unique mentionné à l'article 256 C sont exonérées de la taxe sur les salaires mentionnée à l'article 231 lorsque l'ensemble des conditions suivantes sont remplies : </p>
+<p>1° Cet employeur ne serait pas assujetti à la taxe sur les salaires s'il n'était pas membre de cet assujetti unique ; </p>
+<p>2° Au titre de l'année civile précédant celle du paiement des rémunérations, le chiffre d'affaires des opérations réalisées par cet assujetti unique qui ouvrent droit à déduction en application de l'article 271 est au moins égal à 90 % du montant total de son chiffre d'affaires imposable à la taxe sur la valeur ajoutée. </p>
+<p>Pour l'application de l'exonération au titre des rémunérations versées au cours de l'année civile de constitution de l'assujetti unique, la condition mentionnée au 2° du présent article s'apprécie par référence au chiffre d'affaires de cette année civile.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000051168007" datesignatexte="2025-02-14" id="LEGIARTI000051173117" naturetexte="LOI" nortexte="ECOX2423405L" num="36" numtexte="2025-127" sens="cible" typelien="MODIFIE">LOI n°2025-127 du 14 février 2025 - art. 36 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000051215178" naturetexte="CODE" nortexte="" num="231" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 231 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000042860655" naturetexte="CODE" nortexte="" num="256 C" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 256 C</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006309451" naturetexte="CODE" nortexte="" num="271" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 271</LIEN>
+</LIENS>
+</ARTICLE>

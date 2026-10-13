@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018399292</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/39/92/LEGIARTI000018399292.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2008-03-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018392941" date_publi="2008-03-23" date_signature="2008-03-18" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVT0774366A" num="" num_parution_jo="0071">
+<TITRE_TXT c_titre_court="Arrêté du 18 mars 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000018392941">Arrêté du 18 mars 2008 pris en application de l'article 2 du décret n° 2008-168 du 22 février 2008 relatif aux services d'information fluviale (SIF) harmonisés sur les voies navigables communautaires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 18 mars 2008" debut="2008-03-24" fin="2999-01-01" id_txt="LEGITEXT000018393788">Arrêté du 18 mars 2008 pris en application de l'article 2 du décret n° 2008-168 du 22 février 2008 relatif aux services d'information fluviale (SIF) harmonisés sur les voies navigables communautaires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-03-24" fin="2999-01-01" id="LEGISCTA000018393794">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2008-03-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000018399292" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<b>PRINCIPES DES ORIENTATIONS ET SPÉCIFICATIONS TECHNIQUES DES SIF</b>
+</p>
+<p>1. Orientations SIF</p>
+<p>Les orientations SIF visées à l'article 3 respectent les principes suivants :<br/>a) Indication des exigences techniques concernant la planification, la mise en œuvre et l'exploitation opérationnelle des services et des systèmes connexes ;<br/>b) Architecture et organisation des SIF ;<br/>c) Recommandations incitant les bateaux à participer aux SIF, tant pour bénéficier des services individuels que pour le développement progressif des SIF.</p>
+<p>2. ECDIS intérieur</p>
+<p>Les spécifications techniques à établir, conformément à l'article 3, en ce qui concerne un système de visualisation des cartes électroniques et d'informations pour la navigation intérieure (ECDIS intérieur) respectent les principes suivants :<br/>a) Compatibilité avec l'ECDIS maritime afin de faciliter le trafic des bateaux de navigation intérieure dans les zones de trafic mixte que constituent les estuaires, ainsi que le trafic fluvio-maritime ;<br/>b) Définition des exigences minimales relatives à l'équipement ECDIS intérieur, ainsi que du contenu minimal des cartes électroniques de navigation en vue d'en assurer la sécurité, en particulier :<br/>- niveau élevé de fiabilité et de disponibilité de l'équipement ECDIS intérieur utilisé ;<br/>- solidité de l'équipement ECDIS intérieur lui permettant de résister aux conditions ambiantes à bord d'un bateau sans diminution de la qualité ni de la fiabilité ;<br/>- inclusion, dans la carte électronique de navigation, de tous les types de géo-objets (par exemple, limites du chenal, ouvrages à terre, balises) qui sont nécessaires à une navigation sûre ;<br/>- contrôle de la carte électronique à l'aide d'une image radar superposée pour l'utilisation aux fins de pilotage du bateau ;<br/>c) Intégration d'informations sur la profondeur du chenal dans la carte électronique de navigation et affichage d'un niveau d'eau prédéfini ou du niveau effectif ;<br/>d) Intégration d'autres informations (par exemple émanant de parties prenantes autres que les autorités compétentes) dans la carte électronique de navigation et affichage sur l'ECDIS intérieur sans interférence avec les informations qui sont nécessaires à une navigation sûre ;<br/>e) Mise à disposition des cartes électroniques de navigation aux utilisateurs des SIF ;<br/>f) Mise à disposition des données concernant les cartes électroniques de navigation à tous les fabricants d'applications, le cas échéant, pour un prix proportionné au coût.</p>
+<p>3. Notification électronique des transports</p>
+<p>Les spécifications techniques concernant la notification électronique des transports dans la navigation intérieure respectent les principes suivants :<br/>a) Facilitation de l'échange de données électroniques entre les autorités compétentes des Etats membres, entre les parties prenantes de la navigation intérieure ainsi que de la navigation maritime et du transport multimodal lorsque celui-ci fait intervenir la navigation intérieure ;<br/>b) Utilisation d'un message normalisé de notification de transport pour la communication bateau-autorité, autorité-bateau et autorité-autorité afin d'assurer la compatibilité avec la navigation maritime ;<br/>c) Utilisation de listes de codes et de classifications internationalement reconnues, éventuellement complétées pour répondre aux exigences supplémentaires de la navigation intérieure ;<br/>d) Utilisation d'un numéro européen unique d'identification des bateaux.</p>
+<p>4. Avis à la batellerie</p>
+<p>Les spécifications techniques concernant les avis à la batellerie, en particulier les informations sur les chenaux, les informations sur le trafic et la gestion du trafic ainsi que la planification du voyage, conformément à l'article 3, respectent les principes suivants :<br/>a) Structure normalisée des données reposant sur des modules de texte prédéfinis et autant que possible encodés afin de permettre une traduction automatique de l'essentiel du contenu dans d'autres langues, et de faciliter l'intégration des avis à la batellerie dans les systèmes de planification du voyage ;<br/>b) Compatibilité de la structure normalisée des données avec la structure des données de l'ECDIS intérieur afin de faciliter l'intégration des avis à la batellerie dans l'ECDIS intérieur.</p>
+<p>5. Systèmes de repérage et de suivi des bateaux</p>
+<p>Les spécifications techniques concernant les systèmes de repérage et de suivi des bateaux, conformément à l'article 3, respectent les principes suivants :<br/>a) Définition des exigences relatives aux systèmes et aux messages standard ainsi que des procédures permettant de les délivrer de façon automatisée ;<br/>b) Distinction entre systèmes qui répondent aux exigences concernant les informations tactiques sur le trafic et systèmes qui répondent aux exigences concernant les informations stratégiques sur le trafic en fonction tant de la précision du positionnement que de la fréquence de mise à jour requise ;<br/>c) Description des dispositifs techniques pertinents en matière de repérage et de suivi des bateaux, comme le SAI intérieur (système automatique d'identification intérieur) ;<br/>d) Compatibilité des formats de données avec le système SAI maritime.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

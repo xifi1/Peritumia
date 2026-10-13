@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006883997</ID>
+<ANCIEN_ID>AIIPJXXXXXXA06AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/39/LEGIARTI000006883997.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1988-01-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000863753" date_publi="1988-01-08" date_signature="1987-11-19" ministere="" nature="ARRETE" nor="ECOC8700128A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 19 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000863753">Arrêté du 19 novembre 1987 RELATIF AUX METHODES OFFICIELLES D'ANALYSES DES LAITS FERMENTES ET DES YAOURTS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 novembre 1987" debut="1988-01-08" fin="2999-01-01" id_txt="LEGITEXT000006057977">Arrêté du 19 novembre 1987 relatif aux méthodes officielles d'analyse des laits fermentés et des yaourts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-01-08" fin="2999-01-01" id="LEGISCTA000006111923">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-01-08" fin="2999-01-01" id="LEGISCTA000006131505">V. - Détermination de la teneur en lactose.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-01-08" fin="2999-01-01" id="LEGISCTA000006144924">Nota.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1988-01-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006883997" num="Annexe" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   1. Si les réactions ne sont pas terminées après 15 minutes, continuer à lire les absorbances de 5 en 5 minutes jusqu'à ce que l'augmentation de l'extinction en 5 minutes soit constante. Extrapoler les absorbances au temps de l'addition de la dernière suspension.<br/>
+<br/>   2. Si l'absorbance en A2 excède celle mesurée en A1 de plus de 0,5 , répéter la détermination 6.6 sur une dilution adéquate du filtrat (6.3.3).<br/>
+<br/>   La différence d'absorbance correspondant à la teneur en lactose de l'échantillon pour essai ou de la solution étalon, dans la cuve réactionnelle, est égale à :<br/>
+<br/>   delta A étalon = (AT2 - AT1) - (AB2 - AB1)<br/>
+<br/>   delta A échantillon = (AE2 - AE1) - (AB2 - AB1)<br/>
+<br/>   Il est nécessaire d'effectuer toutes les mesures en double et de prendre la moyenne arithmétique des différences d'absorbance si elles sont très peu différentes, sinon répéter les mesures.<br/>
+<br/>   7. Expression des résultats.<br/>
+<br/>   7.1. Mode de calcul et formule.<br/>
+<br/>   La teneur en lactose hydraté est donnée par la relation suivante :<br/>
+<br/>   Lactose hydraté % m/m = delta A échantillon / delta A étalon C / m<br/>
+<br/>   où<br/>
+<br/>   C est la concentration en lactose hydraté de la solution étalon égale à 4,5 (4.9) ;<br/>
+<br/>   m est la masse, en grammes, de la prise d'essai (6.2).<br/>
+<br/>   7.2. Répétabilité.<br/>
+<br/>   La différence entre les résultats de deux déterminations effectuées simultanément ou rapidement l'une après l'autre par le même analyste ne doit pas excéder 0,2.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000852358" datesignatexte="1963-07-10" id="JORFTEXT000000852358" naturetexte="DECRET" nortexte="" num="" numtexte="63-695" sens="source" typelien="TXT_SOURCE">Décret 63-695 1963-07-10</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 1905-08-01</LIEN>
+</LIENS>
+</ARTICLE>

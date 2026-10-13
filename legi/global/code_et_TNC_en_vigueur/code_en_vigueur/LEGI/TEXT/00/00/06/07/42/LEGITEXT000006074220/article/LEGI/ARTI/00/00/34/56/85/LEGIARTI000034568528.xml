@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034568528</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/56/85/LEGIARTI000034568528.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D131-27-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-05-01</DATE_DEBUT>
+<DATE_FIN>2017-11-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006129029">Livre Ier : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006143765">Titre III : Institutions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006159337">Chapitre Ier : Institutions intervenant dans le domaine de la protection de l'environnement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2017-01-01" id="LEGISCTA000006176689">Section 2 : Groupements d'intérêt public dans le domaine de l'environnement</TITRE_TM>
+<TITRE_TM debut="2017-01-01" fin="2020-01-01" id="LEGISCTA000033701487">Section 2 : Agence française pour la biodiversité</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000041463318">Section 2 : Office français de la biodiversité</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-01-01" fin="2020-01-01" id="LEGISCTA000033701551">Sous-section 1 : Dispositions générales </TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000041463316">Sous-section 1 : Administration de l'office</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-05-01" etat="MODIFIE" fin="2017-11-01" id="LEGIARTI000034568528" num="D131-27-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-11-01" etat="ABROGE" fin="2020-01-01" id="LEGIARTI000035923223" num="D131-27-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'Agence française pour la biodiversité exerce, avec l'appui du Muséum national d'histoire naturelle, les activités suivantes, pour la mise en œuvre des politiques de connaissance et de conservation de la biodiversité conduites par le ministère chargé de l'environnement, sans préjudice des missions confiées au Muséum national d'histoire naturelle, notamment par le décret du 3 octobre 2001 susvisé, les articles L. 411-1 A et D. 411-21-2 du code de l'environnement et pour l'application du règlement (CE) du 9 décembre 1996 susvisé : </p>
+<p>1° Mise en œuvre de programmes nationaux d'inventaire, de suivi, de cartographie et d'évaluation de la biodiversité, et animation des réseaux contribuant à ces programmes ; </p>
+<p>2° Production et administration de référentiels de données, standards, méthodes ou protocoles pour l'acquisition, la gestion et la diffusion des données ; </p>
+<p>3° Valorisation et diffusion des données de la biodiversité ; </p>
+<p>4° Préparation de rapports requis par les directives et règlements européens ; </p>
+<p>5° Expertise pour la mise en œuvre des réglementations pour la conservation ou la préservation des espaces naturels et des espèces sauvages ; </p>
+<p>6° Conception, développement et gestion de services numériques nécessaires à ces activités.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034566047" datesignatexte="2017-05-03" id="LEGIARTI000034568237" naturetexte="DECRET" nortexte="DEVL1708793D" num="1" numtexte="2017-695" sens="cible" typelien="CREE">Décret n°2017-695 du 3 mai 2017 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033502598" naturetexte="CODE" nortexte="" num="D411-21-2" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. D411-21-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033019166" naturetexte="CODE" nortexte="" num="L411-1 A" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L411-1 A</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006894580</ID>
+<ANCIEN_ID>UVIMBXXXXXX025AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/89/45/LEGIARTI000006894580.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>25</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2002-12-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000223655" date_publi="2001-06-12" date_signature="2001-05-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOI0100130A" num="" num_parution_jo="0134">
+<TITRE_TXT c_titre_court="Arrêté du 17 mai 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000223655">Arrêté du 17 mai 2001 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mai 2001" debut="2002-12-12" fin="2999-01-01" id_txt="LEGITEXT000005631045">Arrêté du 17 mai 2001 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2002-12-12" fin="2999-01-01" id="LEGISCTA000006112639">TITRE II : OUVRAGES DES RÉSEAUX ÉLECTRIQUES ET OUVRAGES D'ALIMENTATION DE LA TRACTION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-12-12" fin="2999-01-01" id="LEGISCTA000006132088">Chapitre II : Dispositions applicables aux ouvrages de toutes tensions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-12-12" fin="2999-01-01" id="LEGISCTA000006145242">Section I : Lignes électriques aériennes.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2002-12-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006894580" num="25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Voisinage des bâtiments.<br/>
+<br/>   § 1er. Les prescriptions du présent article doivent être appliquées au voisinage de tous les bâtiments, à l'exclusion de ceux qui constituent des locaux d'accès réservé aux électriciens.<br/>
+<br/>   Sont assimilées à des bâtiments toutes constructions au sol dépassant 3 mètres de hauteur normalement accessibles à des personnes, ou toutes parties saillantes de bâtiments normalement accessibles à des personnes.<br/>
+<br/>   § 2. La distance de base est, sauf indication contraire (§ 4 du présent article, art. 49, § 1er et § 2) :<br/>
+<br/>   b  0 pour les conducteurs isolés ;<br/>
+<br/>   b  3 mètres pour les conducteurs nus.<br/>
+<br/>   La distance de tension est :<br/>
+<br/>   t3 pour la position des conducteurs correspondant à la température maximale et à l'absence de vent ;<br/>
+<br/>   t2 pour toutes les positions des conducteurs correspondant à des pressions de vent inférieures ou égales à 240 pascals, et à une température des conducteurs de 15 °C.<br/>
+<br/>   Pour des portées de lignes électriques supérieures à 400 mètres, une vérification supplémentaire est à faire avec la distance de base :<br/>
+<br/>   b  0 pour les conducteurs isolés ;<br/>
+<br/>   b  1 mètre pour les conducteurs nus,<br/>
+ et la distance de tension t1 pour les positions de conducteurs correspondant à toutes les pressions de vent inférieures ou égales aux valeurs indiquées dans le tableau ci-après et pour une température des conducteurs de 15 °C.<br/>
+<br/>
+ ZONES : Zones urbanisées<br/>
+ ZONE A vent normal : 480 Pa<br/>
+ ZONE A vent fort : 640 Pa <br/>
+<br/>
+ ZONES : Zones non urbanisées<br/>
+ ZONE A vent normal : 800 Pa<br/>
+ ZONE A vent fort : 1 080 Pa <br/>
+<br/>
+<br/>   Les zones de vent sont celles définies à l'article 13.<br/>
+<br/>   § 3. Dans les zones d'activité économique, les lignes HTA en conducteurs nus doivent être balisées.<br/>
+<br/>   § 4. A l'entrée des lignes dans les bâtiments, les prescriptions de distance peuvent être impossibles à respecter. La mise hors de portée prescrite par l'article 11 doit alors être réalisée par interposition d'obstacles efficaces ou par isolation, en application des articles 15 ou 16.<br/>
+<br/>   Il en est de même pour les lignes électriques aériennes passant sous un ouvrage d'art accessible aux personnes.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2001-05-17 art. 13, art. 11, art. 15, art. 16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Directive 98-34 CE 1998-06-22</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047501000</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/50/10/LEGIARTI000047501000.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1961-02-25</DATE_DEBUT>
+<DATE_FIN>1967-09-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000300042" date_publi="1926-04-22" date_signature="1926-04-02" ministere="" nature="DECRET" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000300042">Décret du 2 avril 1926 portant règlement sur les appareils à pression de vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="1926-04-22" fin="2016-07-19" id_txt="LEGITEXT000006062479">Décret du 2 avril 1926 portant règlement sur les appareils à vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-04-22" etat="MODIFIE" fin="1929-09-06" id="LEGIARTI000047499684" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1929-09-06" etat="MODIFIE" fin="1961-02-25" id="LEGIARTI000047500154" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1961-02-25" etat="MODIFIE" fin="1967-09-17" id="LEGIARTI000047501000" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1967-09-17" etat="ABROGE" fin="2016-07-19" id="LEGIARTI000006271830" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le présent règlement s’applique aux générateurs, canalisations et récipients à liquide surchauffé ou à vapeur sous pression énumérés aux articles 1-1 à 1-4 ci-après, lorsqu’ils sont utilisés à terre. </p>
+<p>Est considéré comme générateur tout appareil dans lequel de l’énergie calorifique provenant d’une source de chaleur dont la température peut dépasser 350 “ C est apportée à un liquide pour le surchauffer ou le vaporiser en vue de la transformation et du transfert de cette énergie à un appareil utilisateur. </p>
+<p>Est considérée comme canalisation toute capacité dont l’objet principal est de permettre le mouvement d’un fluide d’un appareil à un autre ; des transformations physiques ou chimiques ne peuvent y avoir lieu qu’à titre accessoire. </p>
+<p>Est considérée comme récipient toute capacité qui n’appartient ni à un générateur ni à une canalisation, sauf l’exception visée à l’article 20 du présent règlement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000006271832" naturetexte="DECRET" nortexte="" num="1-1" numtexte="" sens="source" typelien="CITATION">Décret du 2 avril 1926 - art. 1-1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000006271882" naturetexte="DECRET" nortexte="" num="20" numtexte="" sens="source" typelien="CITATION">Décret du 2 avril 1926 - art. 20 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000507828" datesignatexte="1961-02-18" id="JORFTEXT000000507828" naturetexte="DECRET" nortexte="" num="" numtexte="61-199" sens="source" typelien="MODIFICATION">Décret n°61-199 du 18 février 1961, v. init. - Art. 1</LIEN>
+</LIENS>
+</ARTICLE>

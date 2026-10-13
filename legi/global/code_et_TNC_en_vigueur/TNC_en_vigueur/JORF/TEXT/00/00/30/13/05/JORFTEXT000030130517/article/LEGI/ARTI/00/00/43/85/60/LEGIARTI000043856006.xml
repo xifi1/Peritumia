@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043856006</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/85/60/LEGIARTI000043856006.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>FRA. APPENDICE 5 </NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-08-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030130517" date_publi="2015-01-21" date_signature="2014-12-11" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVA1428233A" num="" num_parution_jo="0017">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 11 décembre 2014" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030130517">Arrêté du 11 décembre 2014 relatif à la mise en œuvre du règlement d'exécution (UE) n° 923/2012</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 11 décembre 2014" debut="2015-01-22" fin="2999-01-01" id_txt="LEGITEXT000030130902">Arrêté du 11 décembre 2014 relatif à la mise en œuvre du règlement d'exécution (UE) n° 923/2012</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2015-01-22" fin="2999-01-01" id="LEGISCTA000030130921">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-08-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043856006" num="FRA. APPENDICE 5 " origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 6 de l'arrêté du 20 juillet 2021, ces dispositions entrent en vigueur le 12 août 2021.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>SPÉCIFICATIONS TECHNIQUES RELATIVES AUX OBSERVATIONS D'AÉRONEF ET AUX COMPTES RENDUS PAR COMMUNICATIONS RADIOTÉLÉPHONIQUES<br/>
+<br/>
+1. MODÈLE AIREP SPECIAL-Section 3-Élément 9 :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th> </th>
+<th>
+<br/>
+			ÉLÉMENT</th>
+<th>
+<br/>
+			PARAMÈTRE</th>
+<th>
+<br/>
+			TRANSMETTRE PAR TÉLÉPHONIE<br/>
+<br/>
+			s'il y a lieu</th>
+</tr>
+<tr>
+<td align="center" rowspan="7">
+<br/>
+			Section 3</td>
+<td align="center" rowspan="7">
+<br/>
+			9</td>
+<td align="left">
+<br/>
+			Efficacité du freinage sur la piste :</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-Bonne ;</td>
+<td align="left">
+<br/>
+			EFFICACITÉ DU FREINAGE BONNE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-Bonne à moyenne ;</td>
+<td align="left">
+<br/>
+			EFFICACITÉ DU FREINAGE BONNE À MOYENNE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-Moyenne ;</td>
+<td align="left">
+<br/>
+			EFFICACITÉ DU FREINAGE MOYENNE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-Moyenne à faible ;</td>
+<td align="left">
+<br/>
+			EFFICACITÉ DU FREINAGE MOYENNE À FAIBLE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-Faible ;</td>
+<td align="left">
+<br/>
+			EFFICACITÉ DU FREINAGE FAIBLE</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			-Inférieure à faible.</td>
+<td align="left">
+<br/>
+			EFFICACITÉ DU FREINAGE INFÉRIEURE À FAIBLE</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+2. INSTRUCTIONS DÉTAILLÉES RELATIVES AUX COMPTES RENDUS D'EFFICACITÉ DE FREINAGE-Section 3-Élément 9 :</p>
+<p>
+<br/>
+-Efficacité du freinage bonne : "EFFICACITÉ DU FREINAGE BONNE"<br/>
+<br/>
+-Efficacité du freinage bonne à moyenne : "EFFICACITÉ DU FREINAGE BONNE À MOYENNE"<br/>
+<br/>
+-Efficacité du freinage moyenne : "EFFICACITÉ DU FREINAGE MOYENNE"<br/>
+<br/>
+-Efficacité du freinage moyenne à faible : "EFFICACITÉ DU FREINAGE MOYENNE À FAIBLE"<br/>
+<br/>
+-Efficacité du freinage faible : "EFFICACITÉ DU FREINAGE FAIBLE"<br/>
+<br/>
+-Efficacité du freinage inférieure à faible : "EFFICACITÉ DU FREINAGE INFÉRIEURE À FAIBLE"</p>
+<p>
+<br/>
+Les spécifications suivantes s'appliquent :<br/>
+<br/>
+Bonne-La décélération au freinage est normale compte tenu de l'effort de freinage exercé sur les roues et la maîtrise en direction est normale.<br/>
+<br/>
+Bonne à moyenne-La décélération au freinage ou la maîtrise en direction se situe entre bonne et moyenne.<br/>
+<br/>
+Moyenne-La décélération au freinage est sensiblement réduite compte tenu de l'effort de freinage exercé sur les roues ou la maîtrise en direction est sensiblement réduite.<br/>
+<br/>
+Moyenne à faible-La décélération au freinage ou la maîtrise en direction se situe entre moyenne et faible.<br/>
+<br/>
+Faible-La décélération au freinage est significativement réduite compte tenu de l'effort de freinage exercé sur les roues ou la maîtrise en direction est sensiblement réduite.<br/>
+<br/>
+Inférieure à faible-La décélération au freinage est minimale à inexistante compte tenu de l'effort de freinage exercé sur les roues ou la maîtrise en direction est incertaine.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043852776" datesignatexte="2021-07-20" id="LEGIARTI000043854984" naturetexte="ARRETE" nortexte="TRAA2117988A" num="" numtexte="" sens="cible" typelien="CREE">Arrêté du 20 juillet 2021 - art.</LIEN>
+</LIENS>
+</ARTICLE>

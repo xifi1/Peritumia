@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006277066</ID>
+<ANCIEN_ID>ANICIXXXXXX011AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/70/LEGIARTI000006277066.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1990-08-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000326202" date_publi="1978-11-22" date_signature="1978-10-20" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 20 octobre 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000326202">Arrêté du 20 octobre 1978 APPLICATION DU DECRET 78-166 DU 31 JANVIER 1978 RELATIF AU CONTROLE METROLOGIQUE DE CERTAINS PREEMBALLAGES (PRESCRIPTIONS GENERALES, INSCRIPTIONS ET MARQUAGE, PRESCRIPTION POUR L'APPOSITION DU SIGNE CEE, MODALITES DE CONTROLE DE L'ADMINISTRATION)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 octobre 1978" debut="1978-11-22" fin="2999-01-01" id_txt="LEGITEXT000006069378">Arrêté du 20 octobre 1978 portant application du décret n° 78-166 du 31 janvier 1978 relatif au contrôle métrologique de certains préemballages</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-11-22" fin="2999-01-01" id="LEGISCTA000026944801">Titre III : Modalités du contrôle de l'administration</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1978-11-22" etat="MODIFIE" fin="1990-08-29" id="LEGIARTI000006277065" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1990-08-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006277066" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Contrôle du nombre de défectueux. </p>
+<br/>
+<br/>
+<p>11.1. Contrôle non destructif :</p>
+<br/>
+<br/>
+<p>11.1.1. Plans d'échantillonnage double (lot d'effectif supérieur ou égal à 100).</p>
+<br/>
+<br/>
+<p>Le premier nombre de préemballages contrôlés doit être égal à l'effectif du premier échantillon donné dans le plan résumé par le tableau ci-après :</p>
+<br/>
+<br/>
+<p>Si le nombre de défectueux trouvé dans le premier échantillon est inférieur ou égal au premier critère d'acceptation, le lot est accepté pour ce contrôle ;</p>
+<br/>
+<br/>
+<p>Si le nombre de défectueux trouvé dans le premier échantillon est égal ou supérieur au première critère de rejet, le lot est rejeté ; Si le nombre de défectueux trouvé dans le premier échantillon est compris entre le premier critère d'acceptation et le premier critère de rejet, on doit contrôler un second échantillon dont l'effectif est donné dans le plan.</p>
+<br/>
+<br/>
+<p>Le nombre de défectueux trouvés dans le premier et le second échantillon doivent être cumulés :</p>
+<br/>
+<br/>
+<p>Si le nombre cumulé de défectueux est inférieur ou égal au second critère d'acceptation, le lot est accepté pour ce contrôle ;</p>
+<br/>
+<br/>
+<p>Si le nombre cumulé de défectueux est supérieur ou égal au second critère de rejet, le lot est rejeté.</p>
+<table border="1">
+<tbody>
+<tr>
+<td align="center" rowspan="2">EFFECTIF DU LOT <br/>
+</td>
+<td align="center" colspan="3">ECHANTILLONS <br/>
+<br/>
+</td>
+<td align="center" colspan="2">NOMBRE DE DEFECTUEUX <br/>
+</td>
+</tr>
+<tr>
+<td align="center">Ordre <br/>
+</td>
+<td align="center">Effectif <br/>
+</td>
+<td align="center">Effectif cumulé <br/>
+</td>
+<td align="center">Critère d'acceptation <br/>
+</td>
+<td align="center">Critère de rejet <br/>
+</td>
+</tr>
+<tr>
+<td align="center" rowspan="2">100 à 500. <br/>
+</td>
+<td align="center">1er <br/>
+</td>
+<td align="center">30 <br/>
+</td>
+<td align="center"> 30</td>
+<td align="center">1 <br/>
+</td>
+<td align="center"> 3</td>
+</tr>
+<tr>
+<td align="center"> 2e</td>
+<td align="center">30 <br/>
+</td>
+<td align="center"> 60</td>
+<td align="center"> 4</td>
+<td align="center">5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" rowspan="2"> 501 à 3.200</td>
+<td align="center"> 1er</td>
+<td align="center"> 50</td>
+<td align="center">50 <br/>
+</td>
+<td align="center">2 <br/>
+</td>
+<td align="center">5 <br/>
+</td>
+</tr>
+<tr>
+<td align="center"> 2e</td>
+<td align="center">50 <br/>
+</td>
+<td align="center">100 <br/>
+</td>
+<td align="center">6 <br/>
+</td>
+<td align="center">7 <br/>
+</td>
+</tr>
+<tr>
+<td align="center" rowspan="2"> 3.201 et plus</td>
+<td align="center">1er <br/>
+</td>
+<td align="center"> 80</td>
+<td align="center"> 80</td>
+<td align="center"> 3</td>
+<td align="center"> 7</td>
+</tr>
+<tr>
+<td align="center"> 2e</td>
+<td align="center"> 80</td>
+<td align="center"> 160</td>
+<td align="center"> 8</td>
+<td align="center"> 9</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<br/>
+<br/>
+<br/>
+<p>11.2. Contrôle destructif :</p>
+<br/>
+<br/>
+<p>Le plan d'échantillonnage ci-dessous ne doit être utilisé que pour des lots d'effectif supérieur ou égal à 100.</p>
+<br/>
+<br/>
+<p>Le nombre de préemballages contrôlés est égal à 20 :</p>
+<br/>
+<br/>
+<p>Si le nombre de défectueux est au plus égal à 1, le lot est accepté pour ce contrôle ;</p>
+<br/>
+<br/>
+<p>Si le nombre de défectueux est supérieur à 1, le lot est rejeté.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1990-07-29 art. 4 JORF 29 août 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000519436" datesignatexte="1978-01-31" id="JORFTEXT000000519436" naturetexte="DECRET" nortexte="" num="" numtexte="78-166" sens="source" typelien="TXT_SOURCE">Décret 78-166 1978-01-31</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000026512229</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/26/51/22/LEGITEXT000026512229.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000026511376</CID>
+<NUM>2012-1168</NUM>
+<NUM_PARUTION>0245</NUM_PARUTION>
+<NUM_SEQUENCE>14</NUM_SEQUENCE>
+<NOR>AFSS1225231D</NOR>
+<DATE_PUBLI>2012-10-20</DATE_PUBLI>
+<DATE_TEXTE>2012-10-17</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-04-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0245 du 20 octobre 2012</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>16355</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>16364</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000026511376" num="2012-1168"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2012-10-21" fin="2999-01-01" id="LEGITEXT000026512229" num="2012-1168"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000026511399" debut="2012-10-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026512251" niv="1" url="/LEGI/SCTA/00/00/26/51/22/LEGISCTA000026512251.xml">Chapitre Ier : Modification du décret n° 2004-942 du 3 septembre 2004 portant application de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte (assurance maladie, maternité, invalidité et décès)</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000026511400" debut="2012-10-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026512252" niv="1" url="/LEGI/SCTA/00/00/26/51/22/LEGISCTA000026512252.xml">Chapitre II : Modification du décret n° 2003-589 du 1er juillet 2003 portant application des dispositions du titre II (Assurance vieillesse) et du chapitre Ier du titre VI (Allocation spéciale pour les personnes âgées) de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000026511401" debut="2012-10-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026512253" niv="1" url="/LEGI/SCTA/00/00/26/51/22/LEGISCTA000026512253.xml">Chapitre III : Caisse de sécurité sociale de Mayotte</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000026511402" debut="2012-10-21" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000026512254" niv="1" url="/LEGI/SCTA/00/00/26/51/22/LEGISCTA000026512254.xml">Chapitre IV : Dispositions diverses et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030517300</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/51/73/LEGIARTI000030517300.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2015-04-25</DATE_DEBUT>
+<DATE_FIN>2016-12-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000522756" date_publi="1987-10-10" date_signature="1987-10-06" ministere="" nature="DECRET" nor="MERF8700041D" num="87-830" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 87-830 du 6 octobre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000522756">Décret n° 87-830 du 6 octobre 1987 portant application de la loi n° 85-882 du 3 juillet 1985 relative aux mesures concernant dans les eaux territoriales et les eaux intérieures les navires et engins flottants abandonnés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-830 du 6 octobre 1987" debut="1987-10-10" fin="2016-12-30" id_txt="LEGITEXT000006066206">Décret n°87-830 du 6 octobre 1987 portant application de la loi n° 85-662 du 3 juillet 1985 relative aux mesures concernant dans les eaux territoriales et les eaux intérieures les navires et engins flottants abandonnés</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-10-10" etat="MODIFIE" fin="2015-04-25" id="LEGIARTI000006857529" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-04-25" etat="MODIFIE" fin="2016-12-07" id="LEGIARTI000030517300" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-12-07" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000033542654" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'autorité administrative de l'Etat compétente pour prononcer la déchéance des droits du propriétaire sur le navire, prévue à l'article L. 5141-3 du code des transports, est : </p>
+<br/>
+<p> 1° Le préfet maritime, si le navire se situe dans la limite de la zone maritime et à partir de la laisse de basse mer côté du large, sauf dans les ports à l'intérieur de leurs limites administratives et dans les estuaires en amont des limites transversales de la mer ; </p>
+<br/>
+<p> 2° Le commandant d'arrondissement maritime si le navire se trouve dans un port militaire ; </p>
+<br/>
+<p> 3° Le préfet dans tous les autres cas. </p>
+<br/>
+<p> La décision de déchéance des droits du propriétaire du navire est notifiée au propriétaire du navire ou publiée selon les modalités définies respectivement aux articles 4 et 5. Elle est portée à la connaissance de l'autorité à l'origine de la demande de déchéance. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000030515810" datesignatexte="2015-04-23" id="LEGIARTI000030516498" naturetexte="DECRET" nortexte="DEVT1427221D" num="7" numtexte="2015-458" sens="cible" typelien="MODIFIE">DÉCRET n°2015-458 du 23 avril 2015 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000033537509" datesignatexte="2016-12-05" id="LEGIARTI000033540202" naturetexte="DECRET" nortexte="DEVK1525393D" num="4" numtexte="2016-1660" sens="cible" typelien="CITATION">Décret n°2016-1660 du 5 décembre 2016 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000033744213" naturetexte="CODE" nortexte="" num="R5141-10" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R5141-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023072723" naturetexte="CODE" nortexte="" num="L5141-3" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L5141-3</LIEN>
+</LIENS>
+</ARTICLE>

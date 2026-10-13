@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029522234</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/52/22/LEGIARTI000029522234.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>88</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-09-28</DATE_DEBUT>
+<DATE_FIN>2017-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000687467" date_publi="1987-07-31" date_signature="1987-07-30" ministere="" nature="LOI" nor="ASEX8700089L" num="87-588" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n° 87-588 du 30 juillet 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000687467">Loi n° 87-588 du 30 juillet 1987 portant diverses mesures d'ordre social (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 87-588 du 30 juillet 1987" debut="1987-07-31" fin="2999-01-01" id_txt="LEGITEXT000006069017">Loi n° 87-588 du 30 juillet 1987 portant diverses mesures d'ordre social</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1987-07-31" fin="2999-01-01" id="LEGISCTA000006101445">TITRE VI : DISPOSITIONS DIVERSES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-07-31" etat="MODIFIE" fin="2005-02-12" id="LEGIARTI000006657056" num="88" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-02-12" etat="MODIFIE" fin="2014-09-28" id="LEGIARTI000006657057" num="88" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-09-28" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000029522234" num="88" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033220273" num="88" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'accès aux transports, aux lieux ouverts au public, ainsi qu'à ceux permettant une activité professionnelle, formatrice ou éducative est autorisé aux chiens guides d'aveugle ou d'assistance accompagnant les personnes titulaires de la carte d'invalidité prévue à l'article L. 241-3 du code de l'action sociale et des familles ou de la carte de priorité pour personne handicapée prévue à l'article L. 241-3-1 du même code ou la personne chargée de leur éducation pendant toute leur période de formation.</p>
+<br/>
+<p>La présence du chien guide d'aveugle ou d'assistance aux côtés de la personne handicapée ne doit pas entraîner de facturation supplémentaire dans l'accès aux services et prestations auxquels celle-ci peut prétendre.</p>
+<br/>
+<p>Le présent article est applicable à Mayotte.  </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000029217888" datesignatexte="2014-07-10" id="LEGIARTI000029222323" naturetexte="LOI" nortexte="AFSX1405233L" num="3" numtexte="2014-789" sens="cible" typelien="CITATION">LOI n°2014-789 du 10 juillet 2014 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000029503268" datesignatexte="2014-09-26" id="LEGIARTI000029505566" naturetexte="ORDONNANCE" nortexte="AFSX1415328R" num="10" numtexte="2014-1090" sens="cible" typelien="MODIFIE">ORDONNANCE n°2014-1090 du 26 septembre 2014 - art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000029503268" datesignatexte="2014-09-26" id="LEGIARTI000029505572" naturetexte="ORDONNANCE" nortexte="AFSX1415328R" num="13" numtexte="2014-1090" sens="cible" typelien="MODIFIE">ORDONNANCE n°2014-1090 du 26 septembre 2014 - art. 13</LIEN>
+
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023086416" naturetexte="CODE" nortexte="" num="L1112-9" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. L1112-9 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006797041" naturetexte="CODE" nortexte="" num="L241-3" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L241-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006797044" naturetexte="CODE" nortexte="" num="L241-3-1" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L241-3-1</LIEN>
+</LIENS>
+</ARTICLE>

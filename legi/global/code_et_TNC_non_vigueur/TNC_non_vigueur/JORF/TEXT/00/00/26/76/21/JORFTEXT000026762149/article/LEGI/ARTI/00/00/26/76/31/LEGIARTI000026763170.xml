@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026763170</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/76/31/LEGIARTI000026763170.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>33</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2019-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026762149" date_publi="2012-12-13" date_signature="2012-10-30" ministere="Ministère du travail, de l'emploi, de la formation professionnelle et du dialogue social" nature="ARRETE" nor="ETST1229420A" num="" num_parution_jo="0290">
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026762149">Arrêté du 30 octobre 2012 relatif aux travaux subaquatiques effectués en milieu hyperbare (mention A)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 2012" debut="2013-01-01" fin="2019-07-01" id_txt="LEGITEXT000026763123">Arrêté du 30 octobre 2012 relatif aux travaux subaquatiques effectués en milieu hyperbare (mention A)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-01-01" fin="2019-07-01" id="LEGISCTA000026763139">TITRE II : SPÉCIFICITÉS DES MÉTHODES D'INTERVENTION  EN MILIEU HYPERBARE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-01-01" fin="2019-07-01" id="LEGISCTA000026763134">Chapitre II : Plongée à partir de dispositifs immergés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-01-01" fin="2019-07-01" id="LEGISCTA000026763137">Section 2 : Méthode de plongée avec système hyperbare</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2019-07-01" id="LEGIARTI000026763170" num="33" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026762208" num="33" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour l'application des dispositions prévues à l'article R. 4213-7 définissant l'ambiance thermique dans les lieux de travail, l'employeur s'assure que dans les différents systèmes : <br/>― l'hygrométrie est maintenue entre 30 % et 80 % ; <br/>La température est maintenue à plus ou moins 2° C entre : <br/>22° C et 27° C pour un niveau vie voisin de 50 mètres ; <br/>25° C et 29° C pour un niveau vie voisin de 100 mètres ; <br/>27° C et 30° C pour un niveau vie voisin de 150 mètres ; <br/>28° C et 31° C pour un niveau vie voisin de 200 mètres. <br/>― la dimension des fixateurs de CO2 est adaptée au nombre d'opérateurs sur la base de 30 litres par heure et par opérateur ; <br/>― le volume d'oxygène de secours de la tourelle est adapté au nombre d'opérateurs sur la base de 30 litres par heure et par opérateur. <br/>Le contrôle de la saturation permettant la surveillance des paramètres de l'atmosphère lors de la pressurisation, le maintien au niveau vie lors de la décompression ainsi que les transferts sous pression, les sassages, la surveillance des différents compartiments et les communications avec les opérateurs maintenus en saturation, sont effectués en temps réel depuis le lieu de surveillance. Les dispositifs de mesure de ces paramètres sont équipés d'alarmes sonores et visuelles. <br/>Le confort ambiant est validé par les opérateurs concernés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038501680" datesignatexte="2019-05-14" id="LEGIARTI000038503729" naturetexte="ARRETE" nortexte="MTRT1901236A" num="35" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 14 mai 2019 - art. 35 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018488665" naturetexte="CODE" nortexte="" num="R4213-7" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R4213-7</LIEN>
+</LIENS>
+</ARTICLE>

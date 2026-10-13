@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000029593137</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/29/59/31/LEGITEXT000029593137.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000024358325</CID>
+<NUM/>
+<NUM_PARUTION>0161</NUM_PARUTION>
+<NUM_SEQUENCE>39</NUM_SEQUENCE>
+<NOR>AGRS1118615A</NOR>
+<DATE_PUBLI>2011-07-13</DATE_PUBLI>
+<DATE_TEXTE>2011-07-06</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2018-06-02</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0161 du 13 juillet 2011</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000024358325" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2011-07-14" fin="2999-01-01" id="LEGITEXT000029593137" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000024358336" debut="2011-07-14" etat="MODIFIE" fin="2014-10-17" id="LEGISCTA000029593148" niv="1" url="/LEGI/SCTA/00/00/29/59/31/LEGISCTA000029593148.xml">Chapitre Ier : Institution des commissions administratives paritaires des corps compétentes à l'égard des secrétaires administratifs du ministère chargé de l'agriculture et assistants de service social relevant du ministère chargé de l'agriculture et des techniciens supérieurs du ministère chargé de l'agriculture</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000024358336" debut="2014-10-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029602650" niv="1" url="/LEGI/SCTA/00/00/29/60/26/LEGISCTA000029602650.xml">Chapitre Ier : Institution des commissions administratives paritaires compétentes à l'égard des corps des secrétaires administratifs, des techniciens supérieurs, des attachés d'administration du ministère chargé de l'agriculture, et de la commission administrative paritaire compétente à l'égard des inspecteurs généraux adjoints de l'Etablissement national des produits de l'agriculture et de la mer et de l'Agence de services et de paiement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000024358337" debut="2011-07-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029593149" niv="1" url="/LEGI/SCTA/00/00/29/59/31/LEGISCTA000029593149.xml">Chapitre II : Modification de la composition des commissions administratives paritaires  de certains corps relevant du ministre chargé de l'agriculture</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

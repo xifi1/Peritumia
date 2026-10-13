@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047993730</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/99/37/LEGIARTI000047993730.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-08-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000223655" date_publi="2001-06-12" date_signature="2001-05-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOI0100130A" num="" num_parution_jo="0134">
+<TITRE_TXT c_titre_court="Arrêté du 17 mai 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000223655">Arrêté du 17 mai 2001 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 mai 2001" debut="2002-12-12" fin="2999-01-01" id_txt="LEGITEXT000005631045">Arrêté du 17 mai 2001 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2002-12-12" fin="2999-01-01" id="LEGISCTA000006112638">TITRE Ier : dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-12-12" fin="2999-01-01" id="LEGISCTA000006132082">Chapitre Ier : Généralités.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-12-12" etat="MODIFIE" fin="2023-08-25" id="LEGIARTI000006894555" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-08-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047993730" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Domaines de tension.</p>
+<p>Les ouvrages relèvent des trois domaines de tension suivants selon la valeur nominale de la tension (en valeur efficace pour le courant alternatif).</p>
+<p>Basse tension (BT) : ouvrages pour lesquels la valeur nominale de la tension excède 50 volts sans dépasser 1 000 volts en courant alternatif ou excède 120 volts sans dépasser 1 500 volts en courant continu lisse.</p>
+<p>Haute tension A (HTA) : ouvrages pour lesquels la valeur nominale de la tension dépasse les limites ci-dessus sans dépasser 50 000 volts en courant alternatif ou 75 000 volts en courant continu lisse.</p>
+<p>Haute tension B (HTB) : ouvrages pour lesquels la valeur nominale de la tension dépasse les limites ci-dessus.</p>
+<p>Les règles à appliquer pour la réalisation des circuits auxiliaires n'ayant pas d'influence sur le maintien de l'alimentation en énergie électrique sont celles du décret n° 88-1056 du 14 novembre 1988 (sections I à V).</p>
+<p>Les autorisations délivrées pour des ouvrages au niveau de tension nominale de 380 kV sur le fondement des arrêtés techniques en vigueur avant le 5 septembre 1970 et fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique sont équivalentes à celles délivrées au niveau de tension nominale de 400 kV.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000866441" datesignatexte="1988-11-14" id="JORFTEXT000000866441" naturetexte="DECRET" nortexte="TEFT8804060D" num="" numtexte="88-1056" sens="source" typelien="CITATION">Décret n° 88-1056 du 14 novembre 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000047989286" datesignatexte="2023-07-28" id="LEGIARTI000047991830" naturetexte="ARRETE" nortexte="ENER2312736A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 juillet 2023 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

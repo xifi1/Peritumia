@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037085</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/70/LEGIARTI000042037085.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>105</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359465">Titre III : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES INSTALLATIONS DE CONSOMMATION ET DES RACCORDEMENTS ENTRE RÉSEAUX PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359484">Chapitre Ier : Dispositions générales applicables à tous les utilisateurs de réseaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359495">Section 1 : Prescriptions techniques de conception et de fonctionnement pour le raccordement direct au réseau public de transport d'une installation de consommation d'énergie électrique</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359534">Sous-section 2 : Raccordement</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037085" num="105" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032344" num="105" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le domaine de tension de raccordement de référence d'une installation de consommation est déterminé conformément au tableau ci-dessous :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Domaine de tension 
+      <br/>
+    de raccordement de référence</th>
+<th colspan="2">
+<br/>Puissance de raccordement de l'installation Prac 
+      <br/>
+    inférieure à la plus petite des deux valeurs (en MW)</th>
+</tr>
+<tr>
+<td align="left">
+<br/>HTA</td>
+<td align="left">
+<br/>40</td>
+<td align="left">
+<br/>100/d</td>
+</tr>
+<tr>
+<td align="left">
+<br/>HTB1</td>
+<td align="left">
+<br/>100</td>
+<td align="left">
+<br/>1 000/d</td>
+</tr>
+<tr>
+<td align="left">
+<br/>HTB2</td>
+<td align="left">
+<br/>400</td>
+<td align="left">
+<br/>10 000/d</td>
+</tr>
+<tr>
+<td align="left" colspan="3">
+<br/>Où d est la distance en kilomètres comptée sur un parcours du réseau, réalisable techniquement et administrativement, entre le point de raccordement et le point de transformation vers la tension supérieure le plus proche du réseau public de transport.</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>Le raccordement de l'installation de consommation, à son domaine de tension de raccordement de référence, s'effectue normalement au poste le plus proche du réseau public de transport où ce domaine de tension est disponible et où, compte tenu de ses caractéristiques et de celles du réseau existant, son insertion est possible dans le respect des objectifs visés au titre IV du livre III de la partie réglementaire du code de l'énergie ; à défaut, il s'effectue au poste de transformation vers la tension supérieure le plus proche.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">titre IV du livre III de la partie réglementaire du code de l'énergie</LIEN>
+</LIENS>
+</ARTICLE>

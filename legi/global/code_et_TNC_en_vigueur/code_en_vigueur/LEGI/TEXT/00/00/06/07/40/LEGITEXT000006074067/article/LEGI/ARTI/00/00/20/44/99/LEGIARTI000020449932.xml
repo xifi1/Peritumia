@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020449932</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/44/99/LEGIARTI000020449932.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A212-24-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-03-29</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074067" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la mutualité" debut="1985-07-26" fin="2999-01-01" id_txt="LEGITEXT000006074067">Code de la mutualité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006107977">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2016-01-01" id="LEGISCTA000006128447">Livre II : Mutuelles et unions pratiquant des opérations d'assurance et de capitalisation.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031808132">Livre II : Mutuelles et unions pratiquant des opérations d'assurance, de réassurance et de capitalisation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006142808">Titre Ier : Règles de fonctionnement applicables aux mutuelles et unions pratiquant des opérations d'assurance et de capitalisation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006157505">Chapitre II : Fonctionnement.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-07-05" fin="2016-01-01" id="LEGISCTA000006174294">Section 5 : Réglementation des placements et autres éléments d'actifs.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-03-29" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000020449932" num="A212-24-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque la mutuelle ou l'union de mutuelles décide d'appliquer les dispositions de l'article R. 212-24, elle mouvemente un compte dont le solde ne peut à aucun moment être créditeur de la manière suivante : <br/>
+<br/>a) Ce compte est débité d'une somme égale au montant de la dotation à la provision pour risque d'exigibilité de l'exercice. <br/>
+<br/>b) Les reprises de provisions pour risque d'exigibilité font l'objet, pour un même montant, d'un crédit de ce compte ; <br/>
+<br/>c) A la fin de chaque exercice, ce compte est également crédité d'une fraction de la moins-value latente globale mentionnée à l'article R. 212-24. Cette fraction est égale à : <br/>
+<br/>1 / d, <br/>
+<br/>où d est la duration des passifs mentionnée à l'article A. 212-24. <br/>
+<br/>Lorsque la mutuelle ou l'union de mutuelles décide de ne plus appliquer les dispositions de l'article R. 212-24-1, ce compte est intégralement soldé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020445671" datesignatexte="2009-03-11" id="LEGIARTI000020448748" naturetexte="ARRETE" nortexte="SASS0906257A" num="1" numtexte="" sens="cible" typelien="CREE">Arrêté du 11 mars 2009 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000031740543" datesignatexte="2015-12-30" id="LEGIARTI000031791803" naturetexte="ARRETE" nortexte="FCPS1531571A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 30 décembre 2015 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000020449938" naturetexte="CODE" nortexte="" num="A212-24" numtexte="" sens="source" typelien="CITATION">Code de la mutualité - art. A212-24 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000020037200" naturetexte="CODE" nortexte="" num="R212-24-1" numtexte="" sens="source" typelien="CITATION">Code de la mutualité - art. R212-24-1</LIEN>
+</LIENS>
+</ARTICLE>

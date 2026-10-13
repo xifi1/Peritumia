@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006721822</ID>
+<ANCIEN_ID>SPIXSXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/72/18/LEGIARTI000006721822.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1985-10-16</DATE_DEBUT>
+<DATE_FIN>1988-09-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073148" date_publi="2999-01-01" date_signature="1985-10-03" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 octobre 1985" debut="1985-10-16" fin="1994-10-18" id_txt="LEGITEXT000006073148">Arrêté du 3 octobre 1985 autorisant l'informatisation des résumés de sortie standardisés dans les établissements d'hospitalisation publics et privés participant au service public hospitalier.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-10-16" etat="MODIFIE" fin="1988-09-03" id="LEGIARTI000006721822" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-09-03" etat="ABROGE" fin="1994-10-18" id="LEGIARTI000006721823" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Les catégories d'informations nominatives enregistrées sont les suivantes :<br/>
+    1) Informations relatives à l'identification des malades : nom, nom de naissance, prénom, date de naissance, n° d'hospitalisation.<br/>
+    2) Autres informations : sexe, n° de l'unité d'hospitalisation, date d'entrée dans l'unité, mode d'entrée dans l'unité, date de sortie de l'unité, mode de sortie de l'unité, nombre de séances, première hospitalisation, diagnostic principal, diagnostics associés (cinq maximum), actes x (cinq maximum).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000874228" datesignatexte="1970-12-31" id="JORFTEXT000000874228" naturetexte="LOI" nortexte="" num="" numtexte="70-1318" sens="source" typelien="TXT_SOURCE">Loi 70-1318 1970-12-31</LIEN>
+</LIENS>
+</ARTICLE>

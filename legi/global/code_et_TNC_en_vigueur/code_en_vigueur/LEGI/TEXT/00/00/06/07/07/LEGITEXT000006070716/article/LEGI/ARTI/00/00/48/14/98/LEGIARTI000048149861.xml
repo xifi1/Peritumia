@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048149861</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/14/98/LEGIARTI000048149861.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1190</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-10-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1981-09-19" fin="2999-01-01" id="LEGISCTA000006089132">Livre III : Dispositions particulières à certaines matières</TITRE_TM>
+<TITRE_TM debut="1976-01-01" fin="1981-09-19" id="LEGISCTA000048519014">Livre III : Dispositions particulières à certaines matières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006117260">Titre Ier : Les personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006135954">Chapitre IX : L'autorité parentale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006149753">Section II : L'assistance éducative</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-07-25" etat="MODIFIE" fin="2002-12-12" id="LEGIARTI000006412169" num="1190" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-12-12" etat="MODIFIE" fin="2013-05-29" id="LEGIARTI000006412170" num="1190" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-05-29" etat="MODIFIE" fin="2023-10-05" id="LEGIARTI000027469363" num="1190" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-10-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048149861" num="1190" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 5 du décret n° 2023-914 du 2 octobre 2023, ces dispositions s'appliquent aux instances en cours à la date d'entrée en vigueur dudit décret.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les décisions du juge sont notifiées dans les huit jours aux parents, au tuteur ou à la personne ou au service à qui l'enfant a été confié, au mineur capable de discernement et, le cas échéant, à son conseil, ou à l'administrateur ad hoc désigné en application de l'article 375-1 du code civil.</p>
+<br/>
+<p>Toutefois, la décision écartant certaines pièces de la consultation en application du quatrième alinéa de l'article 1187 est notifiée dans les huit jours à la seule partie qui a demandé celle-ci.</p>
+<p>Dans tous les cas, un avis de notification est donné au procureur de la République.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000048148040" datesignatexte="2023-10-02" id="LEGIARTI000048148811" naturetexte="DECRET" nortexte="JUSF2319473D" num="2" numtexte="2023-914" sens="cible" typelien="MODIFIE">Décret n°2023-914 du 2 octobre 2023 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000048149872" naturetexte="CODE" nortexte="" num="1187" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 1187 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006412176" naturetexte="CODE" nortexte="" num="1194" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1194 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000034018367" naturetexte="CODE" nortexte="" num="1209" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1209 (V)</LIEN>
+</LIENS>
+</ARTICLE>

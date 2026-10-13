@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028480803</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/48/08/LEGIARTI000028480803.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-03-01</DATE_DEBUT>
+<DATE_FIN>2015-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000628165" date_publi="2005-01-14" date_signature="2004-12-31" ministere="MINISTERE DES SOLIDARITES, DE LA SANTE ET DE LA FAMILLE" nature="ARRETE" nor="SANH0520003A" num="" num_parution_jo="0011">
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000628165">Arrêté du 31 décembre 2004 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité d'hospitalisation à domicile et à la transmission d'informations issues de ce traitement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2004" debut="2005-01-15" fin="2017-03-01" id_txt="LEGITEXT000021412135">Arrêté du 31 décembre 2004 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité d'hospitalisation à domicile et à la transmission d'informations issues de ce traitement</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-15" etat="MODIFIE" fin="2010-03-01" id="LEGIARTI000021412139" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-03-01" etat="MODIFIE" fin="2014-03-01" id="LEGIARTI000021414228" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-01" etat="MODIFIE" fin="2015-03-01" id="LEGIARTI000028480803" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-03-01" etat="MODIFIE" fin="2016-03-01" id="LEGIARTI000030118885" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-03-01" etat="ABROGE" fin="2017-03-01" id="LEGIARTI000031852898" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001675626" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">I. - Dans chaque établissement, les catégories d'information enregistrées dans le RPSS sont les suivantes :</p>
+<p align="left">
+<br/>1° Informations relatives à l'identification des malades :</p>
+<p align="left">
+<br/>- numéro d'identification permanent du patient (NIPP) ;</p>
+<p align="left">
+<br/>- date de naissance du patient ;</p>
+<p align="left">
+<br/>- sexe du patient ;</p>
+<p align="left">
+<br/>- code postal du lieu de résidence ou du lieu des soins du patient ;</p>
+<p align="left">
+<br/>2° Autres informations :</p>
+<p align="left">
+<br/>- identification de l'établissement de santé dans le fichier national des établissements sanitaires et sociaux (FINESS) :</p>
+<p align="left">
+<br/>- numéro FINESS de l'entité juridique ;</p>
+<p align="left">
+<br/>- numéro FINESS de l'établissement ;</p>
+<p align="left">
+<br/>- pour les établissements de santé mentionnés aux a, b et c de l'article L. 162-22-6 du code de la sécurité sociale, l'identification du séjour correspond au numéro du séjour en hospitalisation à domicile : identifiant unique pour l'ensemble du séjour d'hospitalisation à domicile ; <br/>
+<br/> - pour les établissements de santé mentionnés aux d et e l'article L. 162-22-6 du code de la sécurité sociale, l'identification du séjour correspond aux éléments suivants : <br/>
+<br/>- numéro d'entrée ; <br/>
+<br/>- numéro de facture ; <br/>
+<br/>- séjour facturable à l'assurance maladie ; <br/>
+<br/>- le cas échéant, motif de la non-facturation à l'assurance maladie ;</p>
+<p align="left"> </p>
+<p align="left">- type de lieu de domicile du patient, complété, le cas échéant, par le numéro d'identification dans le fichier national des établissements sanitaires et sociaux de l'établissement d'hébergement des personnes âgées avec lequel il a été passé convention ; </p>
+<p align="left">
+<br/>- date d'entrée du séjour ;</p>
+<p align="left">
+<br/>- mode d'entrée et provenance ;</p>
+<p align="left">
+<br/>- date de sortie du séjour ;</p>
+<p align="left">
+<br/>- mode de sortie et destination ;</p>
+<p align="left">
+<br/>- n° de la séquence dans le séjour complet ;</p>
+<p align="left">
+<br/>- date de début de la séquence de soins ;</p>
+<p align="left">
+<br/>- date de fin de la séquence de soins ;</p>
+<p align="left">
+<br/>- mode de prise en charge principal ;</p>
+<p align="left">
+<br/>- mode de prise en charge associé, le cas échéant ;</p>
+<p align="left"> </p>
+<p align="left">- modes de prise en charge associés documentaires, le cas échéant ; </p>
+<p align="left">
+<br/>- diagnostic principal ;</p>
+<p align="left">- diagnostic (s) correspondant au mode de prise en charge principal ; <br/>
+<br/>- nombre de diagnostic (s) correspondant au mode de prise en charge principal ; <br/>
+<br/>- diagnostic (s) correspondant au mode de prise en charge associé, le cas échéant ; <br/>
+<br/>- nombre de diagnostic (s) correspondant au mode de prise en charge associé ; </p>
+<p align="left">- diagnostics associés, le cas échéant ; </p>
+<p align="left">
+<br/>- indice de Karnofsky ;</p>
+<p align="left">
+<br/>- cotation de la dépendance aux activités de la vie quotidienne ;</p>
+<p align="left">
+<br/>- numéro de la sous-séquence au sein de chaque séquence de soins ;</p>
+<p align="left">
+<br/>- date de début de sous-séquence ;</p>
+<p align="left">
+<br/>- date de fin de sous-séquence ;</p>
+<p align="left">- dernière sous-séquence du séjour ; <br/>
+<br/>- numéro de version du format du RPSS ; <br/>
+<br/>- confirmation de codage ;</p>
+<p align="left"> </p>
+<p align="left">- les actes réalisés au cours du séjour et codés selon la version la plus récente de la liste établie dans les conditions fixées par l'article L. 162-1-7 du code de la sécurité sociale. </p>
+<p align="left">
+<br/>Ces informations doivent être conformes au contenu du dossier médical.</p>
+<p align="left">
+<br/>II. - Par exception au 1° du I du présent article, si la personne a été soignée sous le couvert de l'anonymat, les informations d'identité sont limitées à l'année de naissance, au sexe, et au numéro de séjour du patient.</p>
+<p align="left">
+<br/>
+</p>
+<p align="left">III. - Pour les établissements de santé mentionnés aux a, b et c de l'article L. 162-22-6 du code de la sécurité sociale :</p>
+<p>- les spécialités pharmaceutiques ainsi que les produits et prestations mentionnés à l'article L. 162-22-7 du code de la sécurité sociale sont codés dans un fichier dénommé "FICHCOMP" ;</p>
+<p>- un fichier dénommé "VID-HOSP" comporte les informations permettant de connaître la situation du patient au regard de l'assurance maladie. Ces informations sont décrites dans le guide figurant à l'annexe du présent arrêté.</p>
+<p>IV. - Pour les établissements de santé mentionnés aux d et e de l'article L. 162-22-6 du code de la sécurité sociale, les informations de facturation sont produites pour chacune des prestations réalisées au cours de chaque sous-séquence, sous forme d'un résumé standardisé de facturation (RSF) décrit dans le guide figurant à l'annexe du présent arrêté.</p>
+<p>V. - Un fichier relatif aux conventions mentionnées au onzième alinéa du 2° de l'article 2 encadrant l'intervention des établissements de santé d'hospitalisation à domicile dans les établissements sociaux ou médico-sociaux est produit. Les informations qui y sont renseignées sont les suivantes : <br/>
+<br/>- numéro FINESS de l'établissement social et médico-social ; <br/>
+<br/>- code forfait de soins ; <br/>
+<br/>- date de début de la convention ; <br/>
+<br/>- date de fin de la convention. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028478525" datesignatexte="2014-01-08" id="LEGIARTI000028479659" naturetexte="ARRETE" nortexte="AFSH1400608A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 janvier 2014 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740731" naturetexte="CODE" nortexte="" num="L162-1-7" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-1-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740658" naturetexte="CODE" nortexte="" num="L162-22-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-22-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741377" naturetexte="CODE" nortexte="" num="L162-22-7" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-22-7</LIEN>
+</LIENS>
+</ARTICLE>

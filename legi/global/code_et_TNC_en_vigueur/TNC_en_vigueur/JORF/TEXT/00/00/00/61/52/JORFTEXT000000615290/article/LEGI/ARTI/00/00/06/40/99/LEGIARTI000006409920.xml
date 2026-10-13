@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006409920</ID>
+<ANCIEN_ID>PAIGJXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/40/99/LEGIARTI000006409920.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2004-03-24</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000615290" date_publi="2004-03-24" date_signature="2004-03-11" ministere="MINISTERE DE L'EQUIPEMENT, DES TRANSPORTS, DU LOGEMENT, DU TOURISME ET DE LA MER" nature="ARRETE" nor="EQUA0400414A" num="" num_parution_jo="0071">
+<TITRE_TXT c_titre_court="Arrêté du 11 mars 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000615290">Arrêté du 11 mars 2004 fixant les règles du contrat de coordination et du partage de responsabilités entre les contrôleurs civils et les contrôleurs de la défense dans le cadre de la mise en oeuvre de la coordination tactique par systèmes automatisés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 mars 2004" debut="2004-03-24" fin="2999-01-01" id_txt="LEGITEXT000005765558">Arrêté du 11 mars 2004 fixant les règles du contrat de coordination et du partage de responsabilités entre les contrôleurs civils et les contrôleurs de la défense dans le cadre de la mise en oeuvre de la coordination tactique par systèmes automatisés.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-03-24" fin="2999-01-01" id="LEGISCTA000006089101">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2004-03-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006409920" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La coordination tactique par systèmes automatisés est fondée sur un dialogue informatique direct et quasi immédiat entre les positions de contrôle civiles et celles de la défense. Ce dispositif est complété par des moyens téléphoniques performants assurant une liaison directe de contrôleur à contrôleur.<br/>
+<br/>   En acceptant la demande de coordination, le contrôleur civil et le contrôleur de la défense se lient par un contrat de coordination par lequel ils s'engagent à respecter les procédures en vigueur.<br/>
+<br/>   Dans le cadre de ce contrat, la mise en oeuvre de la coordination fait appel à deux fonctions, S3 et S5.<br/>
+<br/>   La fonction S3 permet la réservation par le contrôleur de la défense d'un segment de trajectoire à l'intérieur d'un secteur de contrôle civil et d'effectuer ainsi la traversée du flux des aéronefs évoluant en circulation aérienne générale (CAG).<br/>
+<br/>   La fonction S5 permet la réservation par le contrôleur civil d'une portion de zone et d'effectuer ainsi la traversée d'un espace aérien temporairement réservé au profit d'un organisme du contrôle de la circulation aérienne militaire (CAM).<br/>
+<br/>   Les espaces de coordination sont définis dans le chapitre Cadre géographique des lettres d'accord, relatives à la coordination tactique par systèmes automatisés, entre centres civils (CRNA, centre en route de la navigation aérienne) et centres défense (CDC, centre de détection et de contrôle).<br/>
+<br/>   Les différentes normes afférentes sont définies dans le protocole opérationnel.<br/>
+ 1. La fonction S3<br/>
+<br/>      Une demande de traversée S3 constitue, une fois acceptée, un contrat de coordination entre le contrôleur civil et le contrôleur de la défense.<br/>
+<br/>   Le vol CAM coordonné est visualisé sur toute la longueur du segment de traversée.<br/>
+<br/>   Le contrat est valide tant que le vol CAM reste à l'intérieur d'un parallélépipède entourant le segment de traversée, qu'un message d'annulation de la traversée n'a pas été envoyé et que le délai de traversée n'est pas expiré.<br/>
+<br/>   Ce contrat induit :<br/>
+<br/>   - pour le contrôleur de la défense de s'assurer du respect du niveau ou bloc de niveaux de vol coordonné sur la totalité du segment de traversée, du suivi de celui-ci, et du respect de l'heure coordonnée au point d'entrée du segment de traversée ;<br/>
+<br/>   - pour le contrôleur civil de s'assurer de l'intégration du vol CAM coordonné dans sa stratégie de contrôle et du respect des espacements latéraux et verticaux en vigueur vis-à-vis du segment de traversée.<br/>
+ 2. La fonction S5<br/>
+<br/>      Une demande de traversée S5 constitue, une fois acceptée, un contrat de coordination entre le contrôleur civil et le contrôleur de la défense.<br/>
+<br/>   Le vol CAG coordonné est visualisé sur toute la longueur du segment de traversée.<br/>
+<br/>   Le contrat est valide tant que le contrôleur civil maintient le vol CAG dans les limites suivantes :<br/>
+<br/>   - plan horizontal : dans la zone située entre le segment reliant la position où la demande a été acceptée, la balise visée et la route initialement prévue ;<br/>
+<br/>   - plan vertical : entre le niveau de vol au moment de l'acceptation de la demande et le niveau de vol demandé à la balise visée.<br/>
+<br/>   Ce contrat induit :<br/>
+<br/>   - pour le contrôleur civil de s'assurer de la mise en route directe du vol concerné en respectant les éléments de vol coordonnés et du maintien de l'avion à l'intérieur des limites définies dans le protocole opérationnel ;<br/>
+<br/>   - pour le contrôleur de la défense d'intégrer le vol CAG coordonné dans sa stratégie de contrôle de façon à garantir les espacements en vigueur.<br/>
+<br/>   Les règles prévoyant les actions à entreprendre en cas de rupture du contrat, amenant à une éventuelle perte de séparation radar, sont décrites dans le protocole opérationnel.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

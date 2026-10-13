@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046862816</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/86/28/LEGIARTI000046862816.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046848160" date_publi="2022-12-31" date_signature="2022-12-27" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREL2236770A" num="" num_parution_jo="0303">
+<TITRE_TXT c_titre_court="Arrêté du 27 décembre 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046848160">Arrêté du 27 décembre 2022 relatif à la révision annuelle des valeurs forfaitaires par mètre carré de surface de construction constituant l'assiette de la taxe d'aménagement (article L. 331-11 du code de l'urbanisme dans sa version antérieure à la date résultant du B du VI de l'article 155 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 décembre 2022" debut="2023-01-01" fin="2999-01-01" id_txt="LEGITEXT000046862813">Arrêté du 27 décembre 2022 relatif à la révision annuelle des valeurs forfaitaires par mètre carré de surface de construction constituant l'assiette de la taxe d'aménagement (article L. 331-11 du code de l'urbanisme dans sa version antérieure à la date résultant du B du VI de l'article 155 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046862816" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046848163" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Conformément aux dispositions de l'article L. 331-11 du code de l'urbanisme dans sa version antérieure à la date résultant du B du VI de l'article 155 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, les valeurs forfaitaires par mètre carré de surface de construction, constituant l'assiette de la taxe d'aménagement, sont révisées au 1er janvier de chaque année en fonction du dernier indice du coût de la construction publié par l'Institut national de la statistique et des études économiques (INSEE), arrondies à l'euro inférieur.<br/>Le dernier indice connu s'établissant à 2037 (indice du TRIMINDICE_N1.. trimestre ANNEE_N1.. - Journal officiel de la République française n° 0293 du 18 décembre 2022), les valeurs forfaitaires par mètre carré de surface de construction pour la période du 1er janvier 2023 au 31 décembre 2023 sont les suivantes :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th/>
+<th>
+<br/>Hors Ile-de-France</th>
+<th>
+<br/>Ile-de-France</th>
+<th>
+<br/>Indices</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Rappel de la valeur 2011</td>
+<td align="center" valign="middle">
+<br/>660 €</td>
+<td align="center" valign="middle">
+<br/>748 €</td>
+<td align="center" valign="middle">
+<br/>1517</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Valeur 2023 (arrondie à l'euro inférieur)</td>
+<td align="center" valign="middle">
+<br/>886 €</td>
+<td align="center" valign="middle">
+<br/>1004 €</td>
+<td align="center" valign="middle">
+<br/>2037</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042753580" datesignatexte="2020-12-29" id="JORFARTI000042753751" naturetexte="LOI" nortexte="ECOX2023814L" num="155" numtexte="2020-1721" sens="source" typelien="CITATION">LOI n°2020-1721 du 29 décembre 2020 - art. 155 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000023368811" naturetexte="CODE" nortexte="" num="L331-11" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L331-11 (Ab)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="JORFCONT000046752627" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">JORF n°0293 du 18 décembre 2022</LIEN>
+</LIENS>
+</ARTICLE>

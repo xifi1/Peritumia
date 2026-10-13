@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033477923</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/47/79/LEGIARTI000033477923.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-11-18</DATE_DEBUT>
+<DATE_FIN>2020-12-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000021282916" date_publi="2009-11-18" date_signature="2009-10-30" ministere="Ministère de l'économie, de l'industrie et de l'emploi" nature="ARRETE" nor="ECEI0925481A" num="" num_parution_jo="0267">
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000021282916">Arrêté du 30 octobre 2009 relatif aux ensembles de mesurage de masse de gaz compressé pour véhicules</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 octobre 2009" debut="2009-11-19" fin="2999-01-01" id_txt="LEGITEXT000021285590">Arrêté du 30 octobre 2009 relatif aux ensembles de mesurage de masse de gaz compressé pour véhicules</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-11-19" fin="2999-01-01" id="LEGISCTA000021285596">TITRE IV : VERIFICATION PRIMITIVE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-11-19" etat="MODIFIE" fin="2016-11-18" id="LEGIARTI000021285614" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-11-18" etat="ABROGE" fin="2020-12-28" id="LEGIARTI000033477923" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000021282940" num="12" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque la procédure théorique de vérification primitive est mise en œuvre, au moins un essai d'exactitude est effectué sur l'ensemble de mesurage installé sur le site d'exploitation, conformément à la recommandation R 139-2 (4.6.5.2).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033393771" datesignatexte="2016-11-02" id="LEGIARTI000033404849" naturetexte="ARRETE" nortexte="ECFI1628264A" num="44" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 2 novembre 2016 - art. 44</LIEN>
+<LIEN cidtexte="JORFTEXT000042742117" datesignatexte="2020-12-18" id="LEGIARTI000042998975" naturetexte="ARRETE" nortexte="ECOI2030225A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 décembre 2020 - art. 6</LIEN>
+</LIENS>
+</ARTICLE>

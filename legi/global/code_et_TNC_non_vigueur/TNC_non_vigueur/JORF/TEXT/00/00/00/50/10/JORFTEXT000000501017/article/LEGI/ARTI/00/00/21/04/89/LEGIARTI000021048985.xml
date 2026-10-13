@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021048985</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/04/89/LEGIARTI000021048985.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20-9</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-09-19</DATE_DEBUT>
+<DATE_FIN>2011-05-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000501017" date_publi="1979-12-05" date_signature="1979-12-03" ministere="" nature="DECRET" nor="" num="79-1037" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°79-1037 du 3 décembre 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000501017">Décret n°79-1037 du 3 décembre 1979 RELATIF A LA COMPETENCE DES SERVICES D'ARCHIVES PUBLICS ET A LA COOPERATION ENTRE LES ADMINISTRATIONS POUR LA COLLECTE, LA CONSERVATION ET LA COMMUNICATION DES ARCHIVES PUBLIQUES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°79-1037 du 3 décembre 1979" debut="1979-12-05" fin="2011-05-27" id_txt="LEGITEXT000006062951">Décret n°79-1037 du 3 décembre 1979 relatif à la compétence des services d'archives publics et à la coopération entre les administrations pour la collecte, la conservation et la communication des archives publiques.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-09-19" fin="2011-05-27" id="LEGISCTA000021049003">TITRE IV : DÉPÔT D'ARCHIVES PUBLIQUES COURANTES ET INTERMÉDIAIRES AUPRÈS DE PERSONNES AGRÉÉES.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-09-19" etat="ABROGE" fin="2011-05-27" id="LEGIARTI000021048985" num="20-9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Lorsque l'agrément est demandé en vue de conserver des archives sur support numérique, le demandeur fournit en outre les éléments relatifs à :<br/>
+<br/> 1° La description des lieux dans lesquels sont réalisés les traitements : caractéristiques techniques, type d'alimentation électrique, groupe électrogène, onduleurs, protection contre le feu, l'eau, la poussière, l'électromagnétisme, environnement climatique, type de planchers et de faux-plafonds, charges au sol des planchers ;<br/>
+<br/> 2° La description de la typologie et de la topographie du réseau ainsi que le descriptif des équipements de connexion et de sécurité ;<br/>
+<br/> 3° La description des infrastructures logicielles et matérielles mises en œuvre et la documentation afférente à celles-ci ;<br/>
+<br/> 4° Les fonctionnalités assurées par le système ;<br/>
+<br/> 5° Les procédures visant à assurer, au moment du transfert des archives, la réception sécurisée et l'intégrité de celles-ci, leur prise en compte dans la plate-forme de stockage sécurisé et le suivi de cette prise en charge ;<br/>
+<br/> 6° Les conditions de mise en œuvre d'une alerte concernant les formats d'encodage des données, destinée à avertir le déposant en cas d'obsolescence de ce format, et, éventuellement, les procédures visant à réaliser, avec son autorisation et sous son contrôle, des migrations de formats des données, si ces derniers ne permettent plus d'assurer la lisibilité des informations, ainsi qu'à assurer la traçabilité de ces migrations ;<br/>
+<br/> 7° Les choix des supports de stockage et les moyens mis en œuvre pour assurer la surveillance des supports et leurs éventuelles migrations ;<br/>
+<br/> 8° Les dispositifs de redondance, de réplication sur des sites distants ainsi que de sauvegarde mis en œuvre ;<br/>
+<br/> 9° Les moyens mis en œuvre pour assurer l'intégrité des archives déposées (systèmes d'empreintes, systèmes d'horodatage) ;<br/>
+<br/> 10° Le volume des archives numériques qu'il conserve à la date de la demande ;<br/>
+<br/> 11° Les modalités techniques d'accès aux données, en particulier l'interfaçage avec le système d'information du déposant permettant à ce dernier de récupérer des données déposées après recherche documentaire dans son propre système d'information et les dispositifs garantissant l'étanchéité des deux systèmes.</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000021044993" datesignatexte="2009-09-17" id="LEGIARTI000021046070" naturetexte="DECRET" nortexte="MCCB0908726D" num="15" numtexte="2009-1124" sens="cible" typelien="CREE">Décret n°2009-1124
+ du 17 septembre 2009 - art. 15</LIEN>
+<LIEN cidtexte="JORFTEXT000024063807" datesignatexte="2011-05-24" id="LEGIARTI000024101087" naturetexte="DECRET" nortexte="MCCB1025505D" num="5" numtexte="2011-574" sens="cible" typelien="ABROGE">Décret n°2011-574
+ du 24 mai 2011 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000024240386" naturetexte="CODE" nortexte="" num="R212-27" numtexte="" sens="cible" typelien="CONCORDANCE">Code du patrimoine. - art. R212-27 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006837173</ID>
+<ANCIEN_ID>UDAXXXXXXXX2X224R044XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/83/71/LEGIARTI000006837173.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R224-44</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-03-23</DATE_DEBUT>
+<DATE_FIN>2011-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006129031">Livre II : Milieux physiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006143775">Titre II : Air et atmosphère</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006159384">Chapitre IV : Mesures techniques nationales de prévention de la pollution atmosphérique et d'utilisation rationnelle de l'énergie</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006176841">Section 2 : Biens mobiliers autres que les véhicules automobiles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2011-07-01" id="LEGISCTA000006188738">Sous-section 3 : Consommation énergétique des appareils de réfrigération</TITRE_TM>
+<TITRE_TM debut="2020-07-30" fin="2999-01-01" id="LEGISCTA000042167668">Sous-section 3 : Contrôle des systèmes thermodynamiques et des systèmes de ventilation combinés à un chauffage par effet joule</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-03-23" etat="ABROGE" fin="2011-07-01" id="LEGIARTI000006837173" num="R224-44" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-07-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042167652" num="R224-44" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="justify">La consommation énergétique d'un appareil de réfrigération exprimée en kilowatts-heures par 24 heures et mesurée conformément aux dispositions de la norme française NF EN 153 est inférieure ou égale à la valeur du tableau I annexé au présent article.</p>
+<p>L'appareil réfrigérateur-congélateur comportant plus de deux portes ainsi que l'appareil de réfrigération qui n'entre pas dans l'une des catégories mentionnées au premier alinéa du présent article doivent présenter une consommation énergétique exprimée en kilowatts-heures par 24 heures et mesurée conformément aux dispositions de la norme française NF EN 153 inférieure ou égale à celle fixée par le tableau II annexé au présent article en fonction des caractéristiques du compartiment le plus froid dont il est doté.</p>
+<p>Les termes "compartiment une étoile", "compartiment deux étoiles", "compartiment trois étoiles" et "compartiment de congélation quatre étoiles" s'entendent au sens de la norme française NF EN 153.</p>
+<p>Le coefficient "Vaj" (volume ajusté exprimé en litres) figurant dans les formules ci-dessus est calculé conformément aux dispositions du tableau III annexé au présent article.</p>
+<p align="center">Tableaux I de l'article R. 224-44</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="416">
+<p align="center">Catégorie d'appareils</p>
+</td>
+<td width="151">
+<p align="center">Seuil de consommation d'énergie</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Réfrigérateur non doté d'un compartiment permettant de disposer d'une température inférieure ou égale à - 6 °C.</p>
+</td>
+<td width="151">
+<p align="center">(0,207 × Vaj + 218)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Réfrigérateur avec compartiment une étoile.</p>
+</td>
+<td width="151">
+<p align="center">(0,557 × Vaj + 166)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Réfrigérateur avec compartiment deux étoiles.</p>
+</td>
+<td width="151">
+<p align="center">(0,402 × Vaj + 219)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Réfrigérateur avec compartiment trois étoiles.</p>
+</td>
+<td width="151">
+<p align="center">(0,573 × Vaj + 206)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Réfigérateur-congélateur avec compartiment de congélation quatre étoiles.</p>
+</td>
+<td width="151">
+<p align="center">(0,697 × Vaj + 272)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Congélateur armoire.</p>
+</td>
+<td width="151">
+<p align="center">(0,434 × Vaj + 262)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Congélateur coffre.</p>
+</td>
+<td width="151">
+<p align="center">(0,480 × Vaj + 195)/365</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">Tableaux II de l'article R. 224-44</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="416">
+<p align="center">Température du compartiment le plus froid</p>
+</td>
+<td width="151">
+<p align="center">Seuil de consommation d'énergie</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Supérieure à - 6 °C.</p>
+</td>
+<td width="151">
+<p align="center">(0,207 × Vaj + 218)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Inférieure ou égale à - 6 °C ou compartiment une étoile.</p>
+</td>
+<td width="151">
+<p align="center">(0,557 × Vaj + 166)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Inférieure ou égale à - 12 °C ou compartiment deux étoiles.</p>
+</td>
+<td width="151">
+<p align="center">(0,402 × Vaj + 219)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Inférieure ou égale à - 18 °C ou compartiment trois étoiles.</p>
+</td>
+<td width="151">
+<p align="center">(0,573 × Vaj + 206)/365.</p>
+</td>
+</tr>
+<tr>
+<td width="416">
+<p>Inférieure ou égale à - 18 °C ou compartiment quatre étoiles.</p>
+</td>
+<td width="151">
+<p align="center">(0,697 × Vaj + 272)/365</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">
+<br/>
+</p>
+<p align="center">
+<br/>Tableaux III de l'article R. 224-44</p>
+<p align="center">
+<br/>Volume ajusté</p>
+<p>1. Le coefficient volume ajusté (Vaj) exprimé en litres d'un appareil de réfrigération est calculé selon la formule suivante :</p>
+<p align="center">Vaj = ΣVc x Wc x Fc x Cc</p>
+<p>où :</p>
+<p>Wc = (25 x Tc)/20 ;</p>
+<p>Tc étant la température nominale de chaque compartiment (en °C ) ;</p>
+<p>Vc étant le volume utile exprimé en litres d'un compartiment et Fc étant un facteur valant 1,2 pour les compartiments à froid ventilé et 1 pour les autres compartiments ;</p>
+<p>Cc = 1 pour les appareils de réfrigération appartenant aux classes climatiques normales et subnormales ;</p>
+<p>Cc = Xc pour les appareils de réfrigération appartenant à la classe climatique subtropicale ;</p>
+<p>Cc = Yc pour les appareils de réfrigération appartenant à la classe climatique tropicale.</p>Les coefficients Xc et Yc pour les différents types de compartiments sont les suivants :<br/>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="605">
+<tbody>
+<tr>
+<td width="211">
+<p align="center"> </p>
+</td>
+<td width="197">
+<p align="center">Xc</p>
+</td>
+<td width="197">
+<p align="center">Yc</p>
+</td>
+</tr>
+<tr>
+<td width="211">
+<p>Compartiment à température modérée</p>
+</td>
+<td width="197">
+<p align="center">1,25</p>
+</td>
+<td width="197">
+<p align="center">1,35</p>
+</td>
+</tr>
+<tr>
+<td width="211">
+<p>Compartiment pour denrées fraîches</p>
+</td>
+<td width="197">
+<p align="center">1,20</p>
+</td>
+<td width="197">
+<p align="center">1,30</p>
+</td>
+</tr>
+<tr>
+<td width="211">
+<p>Compartiment basse température et 0 oC</p>
+</td>
+<td width="197">
+<p align="center">1,15</p>
+</td>
+<td width="197">
+<p align="center">1,25</p>
+</td>
+</tr>
+<tr>
+<td width="211">
+<p>Compartiment une étoile</p>
+</td>
+<td width="197">
+<p align="center">1,12</p>
+</td>
+<td width="197">
+<p align="center">1,20</p>
+</td>
+</tr>
+<tr>
+<td width="211">
+<p>Compartiment deux étoiles</p>
+</td>
+<td width="197">
+<p align="center">1,08</p>
+</td>
+<td width="197">
+<p align="center">1,15</p>
+</td>
+</tr>
+<tr>
+<td width="211">
+<p>Compartiments trois et quatre étoiles</p>
+</td>
+<td width="197">
+<p align="center">1,05</p>
+</td>
+<td width="197">
+<p align="center">1,10</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>2. Les termes : compartiment à température modérée et compartiment basse température , compartiment pour denrées fraîches , température nominale et volume utile ainsi que les classes climatiques normale, subnormale, subtropicale et tropicale s'entendent au sens de la norme française NF EN 153.</p>
+<p>On entend par compartiment 0 <sup>o</sup>C un compartiment dans lequel les températures sont maintenues entre - 2 <sup>o</sup>C et + 3 <sup>o</sup>C.<br/>
+</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000204393" datesignatexte="1998-03-31" id="LEGIARTI000006630187" naturetexte="DECRET" nortexte="ECOI9800142D" num="3" numtexte="98-257" sens="cible" typelien="CONCORDE">Décret n°98-257 du 31 mars 1998 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000248208" datesignatexte="2007-03-22" id="JORFTEXT000000248208" naturetexte="DECRET" nortexte="DEVG0710017D" num="" numtexte="2007-397" sens="source" typelien="CODIFICATION">Décret n°2007-397 du 22 mars 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000024277657" datesignatexte="2011-06-28" id="LEGIARTI000024279229" naturetexte="DECRET" nortexte="DEVR1107877D" num="3" numtexte="2011-764" sens="cible" typelien="ABROGE">Décret n°2011-764
+ du 28 juin 2011 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000046821120" datesignatexte="2022-12-27" id="LEGIARTI000047876317" naturetexte="ARRETE" nortexte="TREL2218698A" num="8" numtexte="" sens="cible" typelien="CITATION">Arrêté du 27 décembre 2022 - art. 8 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000042167657" naturetexte="CODE" nortexte="" num="R224-43" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R224-43 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837173" naturetexte="CODE" nortexte="" num="R224-44" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R224-44</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006837176" naturetexte="CODE" nortexte="" num="R224-47" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R224-47 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

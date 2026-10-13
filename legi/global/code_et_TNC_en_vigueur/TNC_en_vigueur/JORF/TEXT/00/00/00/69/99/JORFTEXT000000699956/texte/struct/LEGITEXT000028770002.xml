@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000028770002</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/28/77/00/LEGITEXT000028770002.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000699956</CID>
+<NUM>86-83</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1986-01-19</DATE_PUBLI>
+<DATE_TEXTE>1986-01-17</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-06-23</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000699956" num="86-83"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2022-04-27" fin="2999-01-01" id="LEGITEXT000045662291" num="86-83"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2020-02-29" fin="2022-04-27" id="LEGITEXT000041660542" num="86-83"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2014-03-24" fin="2020-02-29" id="LEGITEXT000028770002" num="86-83"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1986-01-19" fin="2014-03-24" id="LEGITEXT000006065701" num="86-83"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006093759" debut="1986-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093759" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093759.xml">Titre Ier : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000041655866" debut="2020-02-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000041655866" niv="1" url="/LEGI/SCTA/00/00/41/65/58/LEGISCTA000041655866.xml">Titre Ier bis : Dispositions propres au contrat de projet</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093760" debut="1986-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093760" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093760.xml">Titre II : Modalités de recrutement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093776" debut="2005-10-01" etat="MODIFIE" fin="2022-04-27" id="LEGISCTA000006093776" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093776.xml">Titre III : Congé annuel, congé pour formation syndicale, pour formation de cadres et d'animateurs pour la jeunesse, congé pour formation professionnelle et congé de représentation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093776" debut="2022-04-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000045662351" niv="1" url="/LEGI/SCTA/00/00/45/66/23/LEGISCTA000045662351.xml">Titre III : Congé annuel, congé pour formation syndicale, pour formation de cadres et d'animateurs pour la jeunesse, congés pour formation professionnelle et congé de représentation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093761" debut="1988-05-08" etat="ABROGE" fin="2005-10-01" id="LEGISCTA000006093761" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093761.xml">Titre III : Congé annuel, congé pour formation syndicale, pour formation de cadres et d'animateurs pour la jeunesse et pour formation professionnelle.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093762" debut="1986-01-19" etat="MODIFIE" fin="2021-07-31" id="LEGISCTA000006093762" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093762.xml">Titre IV : Congés pour raison de santé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093762" debut="2021-07-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000043873751" niv="1" url="/LEGI/SCTA/00/00/43/87/37/LEGISCTA000043873751.xml">Titre IV : Temps partiel pour raison thérapeutique et congés pour raison de santé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093763" debut="1986-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093763" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093763.xml">Titre V : Congés non rémunérés pour raisons familiales ou personnelles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093764" debut="1986-01-19" etat="ABROGE" fin="2003-03-04" id="LEGISCTA000006093764" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093764.xml">Titre VI : Absences résultant d'une obligation légale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093777" debut="2003-03-04" etat="MODIFIE" fin="2008-03-24" id="LEGISCTA000006093777" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093777.xml">Titre VI : Absences résultant d'une obligation légale et des activités dans la réserve opérationnelle.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093777" debut="2008-03-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000018401449" niv="1" url="/LEGI/SCTA/00/00/18/40/14/LEGISCTA000018401449.xml">Titre VI : Absences résultant d'une obligation légale et des activités dans une réserve</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093765" debut="1986-01-19" etat="MODIFIE" fin="2014-03-24" id="LEGISCTA000006093765" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093765.xml">Titre VII : Condition d'ouverture des droits à congé.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093765" debut="2014-03-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028769864" niv="1" url="/LEGI/SCTA/00/00/28/76/98/LEGISCTA000028769864.xml">Titre VII : Condition d'ouverture des droits soumis à condition d'ancienneté</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093766" debut="1986-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093766" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093766.xml">Titre VIII : Condition de réemploi</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093767" debut="2007-03-14" etat="MODIFIE" fin="2014-03-24" id="LEGISCTA000006093767" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093767.xml">Titre VIII bis : Mise à disposition et mobilité.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093767" debut="2014-03-24" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028769895" niv="1" url="/LEGI/SCTA/00/00/28/76/98/LEGISCTA000028769895.xml">Titre VIII bis : Mobilité</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093768" debut="1986-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093768" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093768.xml">Titre IX : Travail à temps partiel</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093769" debut="1995-02-22" etat="ABROGE" fin="2014-03-24" id="LEGISCTA000006093769" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093769.xml">Titre IX bis : Cessation progressive d'activité.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093770" debut="2003-12-30" etat="ABROGE" fin="2014-03-24" id="LEGISCTA000006093770" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093770.xml">Titre IX ter : Cessation totale d'activité.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093772" debut="2007-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093772" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093772.xml">Titre X : Suspension et discipline</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093771" debut="1986-01-19" etat="ABROGE" fin="2007-03-14" id="LEGISCTA000006093771" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093771.xml">Titre X : Discipline.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093773" debut="1986-01-19" etat="MODIFIE" fin="2022-04-27" id="LEGISCTA000006093773" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093773.xml">Titre XI : Fin du contrat - Licenciement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093773" debut="2022-04-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000045662475" niv="1" url="/LEGI/SCTA/00/00/45/66/24/LEGISCTA000045662475.xml">Titre XI : Fin du contrat - Licenciement - Mesures d'accompagnement des agents en contrat à durée indéterminée en cas de restructuration d'un service de l'Etat ou de l'un de ses établissements publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093774" debut="1986-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093774" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093774.xml">Titre XII : Indemnité de licenciement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093775" debut="2007-03-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006093775" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093775.xml">Titre XIII : Dispositions diverses</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

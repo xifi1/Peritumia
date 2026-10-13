@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046147602</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/14/76/LEGIARTI000046147602.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ANNULE</ETAT>
+
+<DATE_DEBUT>2022-08-06</DATE_DEBUT>
+<DATE_FIN>2023-09-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000046144276" date_publi="2022-08-05" date_signature="2022-08-03" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TRET2219789A" num="" num_parution_jo="0180">
+<TITRE_TXT c_titre_court="Arrêté du 3 août 2022" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000046144276">Arrêté du 3 août 2022 relatif aux services numériques d'assistance aux déplacements</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 août 2022" debut="2022-08-06" fin="2023-09-27" id_txt="LEGITEXT000046147592">Arrêté du 3 août 2022 relatif aux services numériques d'assistance aux déplacements</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ANNULE">
+<LIEN_ART debut="2022-08-06" etat="ANNULE" fin="2023-09-27" id="LEGIARTI000046147602" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000046144286" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>En application de l'article D. 1115-21 du code des transports, la mise en avant des propositions d'itinéraires en fonction des émissions de gaz à effet de serre est effectuée de manière raisonnable compte tenu des préférences d'usage de l'utilisateur, et de manière pertinente au regard des caractéristiques de l'itinéraire, notamment les temps de trajets.<br/>Pour le calcul des quantités de gaz à effet de serre, sauf à utiliser des valeurs d'émissions dont la détermination plus précise est justifiée, les services numériques d'assistance au déplacement s'appuieront a minima sur les données mises à disposition par l'ADEME et consultables gratuitement sur sa base de données accessible via https://www.bilans-ges.ademe.fr/. Pour les services de transport en commun, le calcul des quantités de gaz à effet de serre émis par passager tient compte a minima du taux de remplissage moyen national et journalier pour le mode considéré.<br/>Les méthodologies de calcul des quantités de polluants de l'air émis par le ou les modes de transport utilisés pour chaque suggestion d'itinéraire, en application de l'article D. 1115-21 du code des transports, sont les suivantes :</p>
+<p>
+<br/>- les émissions de polluants prises en compte sont les émissions d'oxydes d'azote et de particules PM10 liées à l'échappement et à l'abrasion, pendant la phase de fonctionnement des moyens de transport ;<br/>- sauf à utiliser des valeurs d'émissions dont la détermination plus précise est justifiée, les services numériques d'assistance au déplacement s'appuieront sur les méthodologies MEP/EEA (1) (dite méthodologie COPERT pour le routier) ou le guide PCIT (2). Les données de l'inventaire national français sont consultables gratuitement à l'adresse : https://www.citepa.org/fr/ceenu/ et une version européenne de la base de données est disponible (3).</p>
+<p>
+<br/>L'information sur les quantités de gaz à effet de serre est présentée dès le résultat de la recherche d'itinéraire, d'une manière aisément lisible, clairement distinguable sans action nécessaire de l'utilisateur. L'information sur les polluants atmosphériques est rendue accessible dès le résultat de la recherche d'itinéraire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">article D. 1115-21 du code des transports</LIEN>
+</LIENS>
+</ARTICLE>

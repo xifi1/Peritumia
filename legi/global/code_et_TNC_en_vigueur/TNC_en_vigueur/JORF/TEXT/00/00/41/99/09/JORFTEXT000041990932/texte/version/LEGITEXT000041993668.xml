@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTE_VERSION>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000041993668</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/version/LEGI/TEXT/00/00/41/99/36/LEGITEXT000041993668.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000041990932</CID>
+<NUM/>
+<NUM_PARUTION>0145</NUM_PARUTION>
+<NUM_SEQUENCE>2</NUM_SEQUENCE>
+<NOR>ARMD2013167A</NOR>
+<DATE_PUBLI>2020-06-14</DATE_PUBLI>
+<DATE_TEXTE>2020-05-19</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-11-25</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0145 du 14 juin 2020</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+<META_TEXTE_VERSION>
+
+
+<TITRE>Arrêté du 19 mai 2020</TITRE>
+<TITREFULL>Arrêté du 19 mai 2020 portant création d'un traitement automatisé de données à caractère personnel dénommé « CMA numérique - AXONE » relatif à la gestion des dossiers médicaux par le service de santé des armées et à la médecine de prévention pour les personnels civils et militaires</TITREFULL>
+
+<ETAT>VIGUEUR</ETAT>
+<DATE_DEBUT>2020-06-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<AUTORITE/>
+<MINISTERE/>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="JORFTEXT000000886460" naturetexte="LOI" nortexte="" num="" numtexte="78-17" sens="source" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000815067" datesignatexte="2005-11-22" id="JORFTEXT000000815067" naturetexte="DECRET" nortexte="DEFP0501442D" num="" numtexte="2005-1441" sens="source" typelien="CITATION">Décret n°2005-1441 du 22 novembre 2005 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000025592384" datesignatexte="2012-03-29" id="JORFTEXT000025592384" naturetexte="DECRET" nortexte="DEFH1203488D" num="" numtexte="2012-422" sens="source" typelien="CITATION">Décret n°2012-422  du 29 mars 2012 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000038396526" datesignatexte="2019-04-19" id="JORFTEXT000038396526" naturetexte="DECRET" nortexte="JUSC1835107D" num="" numtexte="2019-341" sens="source" typelien="CITATION">Décret n°2019-341 du 19 avril 2019 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000038528420" datesignatexte="2019-05-29" id="JORFTEXT000038528420" naturetexte="DECRET" nortexte="JUSC1911425D" num="" numtexte="2019-536" sens="source" typelien="CITATION">Décret n°2019-536 du 29 mai 2019 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGITEXT000006071307" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la défense. (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGITEXT000006072665" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la santé publique (V)</LIEN>
+</LIENS>
+
+
+</META_TEXTE_VERSION>
+</META_SPEC>
+</META>
+<VISAS>
+<CONTENU>
+<p align="left">
+<br/>La ministre des armées,<br/>Vu le règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE, notamment le c du 1 de l'article 6 et le 2 de l'article 9 ;<br/>Vu le code de la défense, notamment son article R. 3232-11 ;<br/>Vu le code de la santé publique, notamment ses articles L. 1111-8 et L. 1111-14 ;<br/>Vu la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés ;<br/>Vu le décret n° 2005-1441 du 22 novembre 2005 relatif aux soins du service de santé des armées ;<br/>Vu le décret n° 2012-422 du 29 mars 2012 relatif à la santé et à la sécurité au travail au ministère de la défense ;<br/>Vu le décret n° 2019-341 du 19 avril 2019 relatif à la mise en œuvre de traitements comportant l'usage du numéro d'inscription au répertoire national d'identification des personnes physiques ou nécessitant la consultation de ce répertoire ;<br/>Vu le décret n° 2019-536 du 29 mai 2019 pris pour l'application de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés relatif à la santé et à la sécurité au travail au ministère de la défense ;<br/>Vu l'arrêté du 23 janvier 2013 fixant les modalités de nomination des médecins de prévention ainsi que l'organisation et les conditions de fonctionnement du service de médecine de prévention organisé au profit de l'ensemble du personnel civil du ministère de la défense ;<br/>Vu l'arrêté du 30 avril 2013 fixant au ministère de la défense l'organisation et les conditions de fonctionnement de l'exercice de la médecine de prévention au profit du personnel militaire ;<br/>Vu l'arrêté du 13 juin 2018 modifié fixant la liste des responsables de traitement au sein des états-majors, directions et services et des organismes qui leur sont rattachés,<br/>Arrête :</p>
+</CONTENU>
+</VISAS>
+<SIGNATAIRES>
+<CONTENU>
+<div align="left">
+<p>Fait le 19 mai 2020.</p>
+</div>
+<div align="left">
+<p>Pour la ministre et par délégation :</p>
+<p>La directrice centrale du service de santé des armées,</p>
+<p>M. Gygax</p>
+</div>
+</CONTENU>
+</SIGNATAIRES>
+<TP>
+<CONTENU/>
+</TP>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<ABRO>
+<CONTENU/>
+</ABRO>
+<RECT>
+<CONTENU/>
+</RECT>
+
+
+</TEXTE_VERSION>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019375607</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/37/56/LEGIARTI000019375607.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-08-24</DATE_DEBUT>
+<DATE_FIN>2012-10-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000254218" date_publi="2004-11-28" date_signature="2004-11-18" ministere="MINISTERE DE L'EMPLOI, DU TRAVAIL ET DE LA COHESION SOCIALE LOGEMENT ET VILLE" nature="ARRETE" nor="LOGU0411015A" num="" num_parution_jo="0277">
+<TITRE_TXT c_titre_court="Arrêté du 18 novembre 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000254218">Arrêté du 18 novembre 2004 relatif aux contrôles techniques à réaliser dans les installations d'ascenseurs</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 18 novembre 2004" debut="2004-11-28" fin="2012-10-01" id_txt="LEGITEXT000005893898">Arrêté du 18 novembre 2004 relatif aux contrôles techniques à réaliser dans les installations d'ascenseurs.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-28" etat="MODIFIE" fin="2008-08-24" id="LEGIARTI000006236226" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-08-24" etat="ABROGE" fin="2012-10-01" id="LEGIARTI000019375607" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001282234" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Tout propriétaire d'ascenseurs est tenu de faire réaliser à ses frais un contrôle technique de son installation selon la fréquence prévue à l'article R. 125-2-4 du code de la construction et de l'habitation. 
+</p>
+<p>Le propriétaire de l'ascenseur met à la disposition du contrôleur technique les informations et documents nécessaires à la bonne exécution du contrôle, notamment :</p>
+<br/>
+<p>-le dossier technique comportant les caractéristiques principales de l'installation s'il existe ;</p>
+<br/>
+<p>-la dernière étude de sécurité prévue par le décret n° 95-826 du 30 juin 1995, en sa possession ;</p>
+<br/>
+<p>-le cas échéant, le rapport de vérification établi après toute transformation ou modification importante de l'installation ;</p>
+<br/>
+<p>-le carnet d'entretien prévu à l'article R. 125-2-1 du code de la construction et de l'habitation ;</p>
+<br/>
+<p>-le cas échéant, le rapport de la personne qui a effectué le précédent contrôle technique.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000736876" datesignatexte="1995-06-30" id="JORFTEXT000000736876" naturetexte="DECRET" nortexte="TEFT9500712D" num="" numtexte="95-826" sens="source" typelien="CITATION">Décret n°95-826 du 30 juin 1995</LIEN>
+<LIEN cidtexte="JORFTEXT000019354924" datesignatexte="2008-07-31" id="LEGIARTI000019374330" naturetexte="ARRETE" nortexte="MLVU0814876A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 31 juillet 2008 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000026286347" datesignatexte="2012-08-07" id="LEGIARTI000026288298" naturetexte="ARRETE" nortexte="ETLL1230731A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 7 août 2012 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896172" naturetexte="CODE" nortexte="" num="R125-2-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R125-2-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896175" naturetexte="CODE" nortexte="" num="R125-2-4" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R125-2-4</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043938771</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/93/87/LEGIARTI000043938771.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>32</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043936431" date_publi="2021-08-15" date_signature="2021-08-04" ministere="Ministère de la transition écologique Logement" nature="ARRETE" nor="LOGL2107359A" num="" num_parution_jo="0189">
+<TITRE_TXT c_titre_court="Arrêté du 4 août 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043936431">Arrêté du 4 août 2021 relatif aux exigences de performance énergétique et environnementale des constructions de bâtiments en France métropolitaine et portant approbation de la méthode de calcul prévue à l'article R. 172-6 du code de la construction et de l'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 août 2021" debut="2022-01-01" fin="2999-01-01" id_txt="LEGITEXT000043938654">Arrêté du 4 août 2021 relatif aux exigences de performance énergétique et environnementale des constructions de bâtiments en France métropolitaine et portant approbation de la méthode de calcul prévue à l'article R. 172-6 du code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000043938678">Titre III : CARACTÉRISTIQUES THERMIQUES ET EXIGENCES DE MOYENS (PAR ÉLÉMENT)</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000043938673">Chapitre XII : CHAUFFAGE ET REFROIDISSEMENT</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043938771" num="32" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000043936530" num="32" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Une installation de refroidissement comporte, par local desservi, un ou plusieurs dispositifs d'arrêt manuel et de réglage automatique de la fourniture de froid en fonction de la température intérieure.<br/>Toutefois :</p>
+<p>
+<br/>- lorsque le froid est fourni par un système à débit d'air variable, ce dispositif peut être commun à des locaux d'une surface totale maximale de 100 m2 sous réserve que la régulation du débit soufflé total se fasse sans augmentation de la perte de charge ;<br/>- lorsque le froid est fourni par un plancher rafraîchissant, ce dispositif peut être commun à des locaux d'une surface totale maximale de 100 m2 ;<br/>- pour les systèmes de « ventilo-convecteurs deux tubes froid seul », l'obligation du premier alinéa est considérée comme satisfaite lorsque chaque ventilateur est asservi à la température intérieure et que la production et la distribution d'eau froide sont munies d'un dispositif permettant leur programmation ;<br/>- pour les bâtiments ou parties de bâtiment à usage d'habitation rafraîchis par refroidissement de l'air neuf sans accroissement des débits traités au-delà du double des besoins d'hygiène, l'obligation du premier alinéa est considérée comme satisfaite si la fourniture de froid est, d'une part, régulée au moins en fonction de la température de reprise d'air et la température extérieure et, d'autre part, est interdite en période de chauffage.</p>
+<p>
+<br/>Le réglage automatique est programmé de manière à respecter les exigences de l'article R. 241-30 du code de l'énergie.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748177" naturetexte="CODE" nortexte="" num="R241-30" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R241-30</LIEN>
+</LIENS>
+</ARTICLE>

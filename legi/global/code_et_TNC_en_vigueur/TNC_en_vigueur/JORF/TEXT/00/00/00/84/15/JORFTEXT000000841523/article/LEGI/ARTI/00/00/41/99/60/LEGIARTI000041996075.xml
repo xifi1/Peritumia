@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041996075</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/99/60/LEGIARTI000041996075.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>175-01</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086624">Livre Ier : Moyens et procèdures</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086661">Division 175 : Enregistrment des balises 406MHz.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-15" fin="2999-01-01" id="LEGISCTA000041994789">Section 1 : Généralités </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-02-28" etat="MODIFIE" fin="2020-06-15" id="LEGIARTI000021087258" num="175-01" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041996075" num="175-01" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Définitions.</p>
+<p>Au sens de la présente division, on entend par :</p>
+<p>1. “COSPAS-SARSAT” : l'organisation mise en place par accord intergouvernemental du 1er juillet 1988, exploitant le système de satellites dans la bande 406 MHz à 406,1 MHz.</p>
+<p>2. “Balises 406 MHz” : les balises de localisation par satellite fonctionnant dans la bande 406 à 406,1 MHz et qui englobent :</p>
+<br/>
+<p>- les radiobalises de localisation des sinistres de pont ou de survie (EPIRB : “Emergency Position Indicating Radio Beacon” en langue anglaise) ;</p>
+<p>- les balises de localisation personnelle maritimes (PLB : “Personal Locator Beacon”en langue anglaise).</p>
+<br/>
+<p>3. “Balises de première génération” ou “First Generation Beacon” en langue anglaise : Balises 406 MHz certifiées selon le référentiel T.001 intitulé “Spécifications relatives aux balises de détresse Cospas-Sarsat à 406 MHz”, éventuellement compatible avec un service de lien retour tel que défini ci-après.</p>
+<p>4. “Balises de seconde génération” ou “Second Generation Beacon” en langue anglaise : Balises 406 MHz certifiées selon le référentiel T.018 intitulé “Spécifications relative aux balises de détresse Cospas-Sarsat de 2e génération à 406 MHz”.</p>
+<p>5. “PLB Maritime”: Une PLB maritime est une PLB avec les caractéristiques suivantes :</p>
+<p>1. Approuvée de type Cospas-Sarsat ;</p>
+<p>2. Conforme aux prescriptions de la Directive 2014/53/UE du Parlement européen et du Conseil du 16 avril 2014 relative à l'harmonisation des législations des Etats membres concernant la mise à disposition sur le marché d'équipements radioélectriques et abrogeant la directive 1999/5/CE ;</p>
+<p>3. Dont la conception doit assurer :</p>
+<p>a) son fonctionnement par tout type de conditions météorologiques à terre, sur le pont d'un navire, dans un engin de sauvetage, en contact avec l'eau de mer, les hydrocarbures, et l'exposition au rayonnement solaire ne doit pas affecter le fonctionnement de l'équipement. Les PLB maritimes utilisées en zone océanique A4 doivent en outre, être de classe 1 Cospas-Sarsat (utilisation de 40° C à + 55° C) ;</p>
+<p>b) une protection contre les déclenchements intempestifs et un déclenchement simple en cas d'urgence ;</p>
+<p>c) qu'elle puisse être activée uniquement manuellement ;</p>
+<p>d) qu'elle transmette une alerte au plus tôt 47s après activation et au plus tard 5 minutes après ;</p>
+<p>e) que la batterie principale et l'antenne sont solidaires de l'équipement, et qu'aucune pièce ne soit détachable sans l'aide d'outils ;</p>
+<p>f) que la portion permanente du message de détresse soit stockée d'une manière telle qu'il ne soit pas affecté par une déconnexion de la source d'alimentation ;</p>
+<p>g) aucune connexion extérieure ne doit prévenir l'activation de la PLB ;</p>
+<p>4. Présentant une flottabilité suffisante en eau douce avec une réserve de flottabilité de 5 pour cent ;</p>
+<p>5. Equipée d'un système de positionnement par satellites.</p>
+<p>Les PLB de catégorie 1 conformes à la norme NF EN 302 152 (2004) sont présumées satisfaire aux exigences des paragraphes 3 et 4.</p>
+<p>6. “MMSI” : identité du service mobile maritime composé de 9 chiffres (“Maritime Mobile Service Identity” en langue anglaise).</p>
+<p>7. “Code hexadécimal”: les 15 ou 23 caractères hexadécimaux identifiant de façon unique chaque balise 406 MHz, contenant un MID et le numéro d'identifiant de la balise 406 MHz (MMSI ou numéro de série).</p>
+<p>8. “MID” : code d'identification maritime (“Mobile Identification Digit” en langue anglaise) désignant la nationalité du navire sur lequel la balise est embarquée.</p>
+<p>9. “RLS” : “Service de lien retour” ou “Return Link Service” en langue anglaise : service assuré par la constellation Galileo permettant l'envoi d'un acquittement à la balise ayant émis le signal de détresse. Le service de lien retour avertit la personne ayant activé la balise que le signal émis par celle-ci a bien été détecté par le système COSPAS-SARSAT.</p>
+<p>10. “AIS” : système d'identification automatique ou “Automatic Identification System” en langue anglaise, utilisant la bande VHF du service mobile maritime permettant un échange efficace de données de navigation entre navires et entre navires et stations côtières.</p>
+<p>11. “Identifiant AIS” : code à 9 chiffres désignant l'identité du dispositif de radio-ralliement du système EPIRB ou PLB équipé de l'option AIS. Ce code diffère du MMSI du navire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041990983" datesignatexte="2020-06-03" id="LEGIARTI000041994488" naturetexte="ARRETE" nortexte="TRET1934133A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 juin 2020 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

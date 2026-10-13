@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041538615</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/53/86/LEGIARTI000041538615.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D121-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-02-07</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074096" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la construction et de l'habitation." debut="1977-03-10" fin="2999-01-01" id_txt="LEGITEXT000006074096">Code de la construction et de l'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-03-10" fin="2999-01-01" id="LEGISCTA000006112857">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006132252">Livre Ier : Dispositions générales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006145270">Titre II : Sécurité et protection contre l'incendie.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-06-08" fin="2021-07-01" id="LEGISCTA000006160485">Chapitre Ier : Protection contre l'incendie - Classification des matériaux.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-09-01" etat="MODIFIE" fin="2020-02-07" id="LEGIARTI000038967559" num="D121-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-02-07" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000041538615" num="D121-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 4 du décret n° 2020-89 du 5 février 2020, ces dispositions modifiées par le présent décret peuvent être modifiées par des actes pris dans les formes requises pour leur modification antérieurement à son entrée en vigueur.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Des arrêtés du ministre de l'intérieur fixent les différentes catégories de la classification, tant en ce qui concerne la réaction au feu, la résistance au feu que les conditions d'essais.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000203607" datesignatexte="1997-12-19" id="LEGIARTI000042683063" naturetexte="DECRET" nortexte="INTX9700137D" num="ANNEXE" numtexte="97-1191" sens="cible" typelien="CITATION">Décret n°97-1191 du 19 décembre 1997 - art. ANNEXE (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000041535730" datesignatexte="2020-02-05" id="LEGIARTI000041536953" naturetexte="DECRET" nortexte="INTA1937747D" num="1" numtexte="2020-89" sens="cible" typelien="MODIFIE">Décret n°2020-89 du 5 février 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043808633" datesignatexte="2021-06-30" id="LEGIARTI000043816014" naturetexte="DECRET" nortexte="LOGL2102494D" num="1" numtexte="2021-872" sens="cible" typelien="ABROGE">Décret n°2021-872 du 30 juin 2021 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000039047420" naturetexte="CODE" nortexte="" num="D121-7" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. D121-7 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000043818907" naturetexte="CODE" nortexte="" num="D141-6" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la construction et de l'habitation. - art. D141-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000041537109" naturetexte="CODE" nortexte="" num="R*121-4-1" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. R*121-4-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896035" naturetexte="CODE" nortexte="" num="R121-5" numtexte="" sens="cible" typelien="CONCORDE">Code de la construction et de l'habitation. - art. R121-5 (T)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006438584</ID>
+<ANCIEN_ID>PEHCVXXXXXX011AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/85/LEGIARTI000006438584.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>11</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-01-01</DATE_DEBUT>
+<DATE_FIN>2012-11-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000715637" date_publi="1990-05-02" date_signature="1990-04-30" ministere="MINISTERE DE L'EDUCATION NATIONALE" nature="DECRET" nor="MENT9000625D" num="90-370" num_parution_jo="0102">
+<TITRE_TXT c_titre_court="Décret n°90-370 du 30 avril 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000715637">Décret  no 90-370 du 30 avril 1990    relatif à l'Ecole nationale supérieure d'arts et métiers</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°90-370 du 30 avril 1990" debut="1994-01-01" fin="2999-01-01" id_txt="LEGITEXT000006075791">Décret n°90-370 du 30 avril 1990 relatif à l'Ecole nationale supérieure d'arts et métiers</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-05-02" fin="2012-11-05" id="LEGISCTA000006090845">TITRE II : Organisation administrative.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-05-02" etat="MODIFIE" fin="1994-01-01" id="LEGIARTI000006438583" num="11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-01-01" etat="ABROGE" fin="2012-11-05" id="LEGIARTI000006438584" num="11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En cas d'empêchement, les membres du conseil d'administration autres que les membres de droit sont remplacés par leur suppléant élu ou nommé dans les conditions prévues à l'article 14 ci-dessous.<br/>
+<br/>   En cas d'empêchement de leur suppléant, les membres du conseil d'administration autres que les membres de droit, temporairement empêchés, peuvent donner procuration à un membre du conseil appartenant à la même catégorie. De même, en cas d'empêchement, un suppléant appelé à remplacer définitivement un membre du conseil d'administration peut donner procuration à un membre du conseil appartenant à la même catégorie.<br/>
+<br/>   Aucun membre ne peut détenir plus d'une procuration.<br/>
+<br/>   Le conseil d'administration délibère valablement lorsque la moitié de ses membres en exercice sont présents ou représentés. Si le quorum n'est pas atteint, le conseil est à nouveau convoqué dans le délai de quinze jours et peut valablement délibérer sans condition de quorum.<br/>
+<br/>   Les délibérations sont prises à la majorité absolue des membres présents ou représentés, à l'exception des délibérations d'ordre budgétaire, qui sont prises dans les conditions prévues par le décret n° 94-39 du 14 janvier 1994 susvisé, et du règlement intérieur qui est adopté à la majorité absolue des membres en exercice du conseil.<br/>
+<br/>   En cas de partage des voix, la voix du président est prépondérante.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000692733" datesignatexte="1984-01-26" id="JORFTEXT000000692733" naturetexte="LOI" nortexte="" num="" numtexte="84-52" sens="source" typelien="TXT_SOURCE">Loi 84-52 1984-01-26</LIEN>
+<LIEN cidtexte="JORFTEXT000000715637" datesignatexte="1990-04-30" id="JORFTEXT000000715637" naturetexte="DECRET" nortexte="MENT9000625D" num="" numtexte="90-370" sens="source" typelien="CITATION">Décret n°90-370 du 30 avril 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000543840" datesignatexte="1994-01-14" id="JORFTEXT000000543840" naturetexte="DECRET" nortexte="RESK9301635D" num="" numtexte="94-39" sens="source" typelien="MODIFICATION">Décret 94-39 1994-01-14 art. 47 JORF 15 janvier 1994 en vigueur le 1er janvier 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000543840" datesignatexte="1994-01-14" id="JORFTEXT000000543840" naturetexte="DECRET" nortexte="RESK9301635D" num="" numtexte="94-39" sens="source" typelien="CITATION">Décret n° 94-39 du 14 janvier 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000026567894" datesignatexte="2012-11-02" id="LEGIARTI000026570542" naturetexte="DECRET" nortexte="ESRS1225744D" num="30" numtexte="2012-1223" sens="cible" typelien="ABROGE">Décret n°2012-1223 du 2 novembre 2012 - art. 30</LIEN>
+</LIENS>
+</ARTICLE>

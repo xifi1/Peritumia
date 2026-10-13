@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006827931</ID>
+<ANCIEN_ID>UCIAGXXXXXX006AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/79/LEGIARTI000006827931.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1976-03-19</DATE_DEBUT>
+<DATE_FIN>1988-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074105" date_publi="2999-01-01" date_signature="1976-03-12" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 12 mars 1976" debut="1976-03-19" fin="1988-04-15" id_txt="LEGITEXT000006074105">Arrêté du 12 mars 1976 relatif à l'isolation thermique des bâtiments autres que les bâtiments d'habitation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-03-19" etat="ABROGE" fin="1988-04-15" id="LEGIARTI000006827931" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsqu'un local de catégorie I2 est contigu à un local de catégorie I1, ou à un local destiné à l'habitation , il est fait application d'un coefficient de transmission thermique global de la paroi ou des parois les séparant, Ce coefficient, appelé "coefficient Kg", est défini comme suit :<br/>
+<br/>   Le coefficient Kg d'une paroi séparant deux locaux est égal à la quantité de chaleur qui passe de l'un de ces locaux à l'autre par transmission à travers cette paroi pour un degré d'écart de température entre les deux locaux, divisée par la surface de cette paroi. Il est exprimé en watts par mètre carré et par degré Celsius. Il est calculé à partir des caractéristiques thermiques moyennes des matériaux en oeuvre et en tenant compte des ponts thermiques et de la présence éventuelle d'éléments chauffants en paroi.<br/>
+<br/>   Le coefficient Kg d'une paroi opaque séparant un local de catégorie I2 d'un local de catégorie I1 ou d'un local destiné à l'habitation ne doit pas dépasser les valeurs suivantes :<br/>
+<br/>   Pour les parois horizontales ou faisant avec le plan horizontal un angle inférieur ou égal à 60 degrés : 0,8 en zones A et B et 1,0 en zone C ;<br/>
+<br/>   Pour les parois verticales ou faisant avec le plan horizontal un angle supérieur à 60 degrés : 1,4 en zones A et B et 1,7 en zone C.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1988-04-13 art. 43 JORF 15 avril 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000000505873" datesignatexte="1976-03-12" id="JORFTEXT000000505873" naturetexte="DECRET" nortexte="" num="" numtexte="76-246" sens="source" typelien="TXT_SOURCE">Décret 76-246 1976-03-12 ART. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896363" naturetexte="CODE" nortexte="" num="R*111-21" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation. - art. R*111-21 (M)</LIEN>
+</LIENS>
+</ARTICLE>

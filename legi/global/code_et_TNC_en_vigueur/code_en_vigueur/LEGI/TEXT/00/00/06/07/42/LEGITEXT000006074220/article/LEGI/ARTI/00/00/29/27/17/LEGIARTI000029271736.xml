@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029271736</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/27/17/LEGIARTI000029271736.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R553-8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-07-20</DATE_DEBUT>
+<DATE_FIN>2017-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006129034">Livre V : Prévention des pollutions, des risques et des nuisances</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006143788">Titre V : Dispositions particulières à certains ouvrages ou certaines installations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2017-03-01" id="LEGISCTA000019232983">Chapitre III : Eoliennes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-08-26" fin="2017-03-01" id="LEGISCTA000024498294">Section 2 : Remise en état du site par l'exploitant d'une installation déclarée, autorisée ou enregistrée</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-08-26" etat="MODIFIE" fin="2014-07-20" id="LEGIARTI000024498302" num="R553-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-07-20" etat="ABROGE" fin="2017-03-01" id="LEGIARTI000029271736" num="R553-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Lorsque les travaux, prévus à l'article R. 553-6 ou prescrits par le préfet, sont réalisés, l'exploitant en informe le préfet. <br/>
+<br/>L'inspecteur de l'environnement disposant des attributions mentionnées au 2° du II de l'article L. 172-1 constate par procès-verbal la réalisation des travaux. Il transmet le procès-verbal au préfet qui en adresse un exemplaire à l'exploitant ainsi qu'au maire ou au président de l'établissement public de coopération intercommunale compétent en matière d'urbanisme et au propriétaire du terrain.</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029260855" datesignatexte="2014-07-17" id="LEGIARTI000029265349" naturetexte="DECRET" nortexte="DEVK1320278D" num="5" numtexte="2014-813" sens="cible" typelien="MODIFIE">DÉCRET n°2014-813 du 17 juillet 2014 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000033926994" datesignatexte="2017-01-26" id="LEGIARTI000033928296" naturetexte="DECRET" nortexte="DEVP1621458D" num="6" numtexte="2017-81" sens="cible" typelien="ABROGE">Décret n°2017-81 du 26 janvier 2017 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000025136630" naturetexte="CODE" nortexte="" num="L172-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L172-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000024498298" naturetexte="CODE" nortexte="" num="R553-6" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R553-6</LIEN>
+</LIENS>
+</ARTICLE>

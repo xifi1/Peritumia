@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006076322</ID>
+<ANCIEN_ID>RLICF</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/63/LEGITEXT000006076322.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000166875</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRG9000882A</NOR>
+<DATE_PUBLI>1990-08-10</DATE_PUBLI>
+<DATE_TEXTE>1990-07-07</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1998-10-15</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000166875" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1990-07-01" fin="1998-10-15" id="LEGITEXT000006076322" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006100854" debut="1990-07-01" etat="ABROGE" fin="1998-10-15" id="LEGISCTA000006100854" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100854.xml">Chapitre Ier : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100860" debut="1992-05-31" etat="ABROGE" fin="1998-10-15" id="LEGISCTA000006100860" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100860.xml">Chapitre II : Tarifs de rémunération par l'Etat des vétérinaires sanitaires chargés des opérations de police sanitaire de la brucellose caprine et ovine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100855" debut="1990-07-01" etat="ABROGE" fin="1998-10-15" id="LEGISCTA000006100855" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100855.xml">Chapitre II : Participation de l'Etat aux honoraires perçus par les vétérinaires sanitaires au titre de la police sanitaire et de la prophylaxie collective de la brucellose caprine et ovine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100856" debut="1990-07-01" etat="ABROGE" fin="1998-10-15" id="LEGISCTA000006100856" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100856.xml">Chapitre III : Participation de l'Etat à l'exécution des épreuves de recherche de la brucellose caprine et ovine par les laboratoires agréés.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100857" debut="1990-07-01" etat="ABROGE" fin="1998-10-15" id="LEGISCTA000006100857" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100857.xml">Chapitre IV : Participation de l'Etat aux opérations de désinfection des locaux au terme de l'assainissement des exploitations infectées de brucellose caprine et ovine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100858" debut="1990-07-01" etat="ABROGE" fin="1998-10-15" id="LEGISCTA000006100858" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100858.xml">Chapitre V : Indemnisation de l'Etat pour l'abattage des ovins et caprins infectés ou contaminés par la brucellose.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006100859" debut="1990-07-01" etat="ABROGE" fin="1998-10-15" id="LEGISCTA000006100859" niv="1" url="/LEGI/SCTA/00/00/06/10/08/LEGISCTA000006100859.xml">Chapitre VI : Dispositions finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="1990-07-01" etat="ABROGE" fin="1998-10-15" id="LEGIARTI000006639685" num="16" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

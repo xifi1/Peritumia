@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006065049</ID>
+<ANCIEN_ID>PHHY1</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/50/LEGITEXT000006065049.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000310000</CID>
+<NUM>85-607</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1985-06-19</DATE_PUBLI>
+<DATE_TEXTE>1985-06-14</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2007-10-16</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000310000" num="85-607"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1985-06-19" fin="2007-10-16" id="LEGITEXT000006065049" num="85-607"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1996-12-18" etat="ABROGE" fin="2007-10-16" id="LEGIARTI000006485680" num="1" origine="LEGI"/>
+<LIEN_ART debut="1985-06-19" etat="ABROGE" fin="2007-10-16" id="LEGIARTI000006485681" num="2" origine="LEGI"/>
+<LIEN_ART debut="1985-06-19" etat="ABROGE" fin="2007-10-16" id="LEGIARTI000006485682" num="3" origine="LEGI"/>
+<LIEN_ART debut="1998-11-17" etat="ABROGE" fin="2007-10-16" id="LEGIARTI000006485683" num="3-1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006093702" debut="1985-06-19" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006093702" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093702.xml">Titre Ier : Actions de formation organisées par l'administration ou à son initiative en vue de la formation professionnelle des fonctionnaires de l'Etat.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093704" debut="1985-06-19" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006093704" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093704.xml">Titre II : Actions de formation organisées ou agréées par l'administration en vue de la préparation aux examens et concours administratifs.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093705" debut="1985-06-19" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006093705" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093705.xml">Titre III : Actions de formation choisies par les fonctionnaires en vue de leur formation personnelle.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093706" debut="1985-06-19" etat="ABROGE" fin="2007-10-16" id="LEGISCTA000006093706" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093706.xml">Titre IV : Organisation et coordination de la politique de formation professionnelle et personnelle des fonctionnaires de l'Etat.</LIEN_SECTION_TA>
+<LIEN_ART debut="1985-06-19" etat="ABROGE" fin="2007-10-16" id="LEGIARTI000006485679" num="31" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

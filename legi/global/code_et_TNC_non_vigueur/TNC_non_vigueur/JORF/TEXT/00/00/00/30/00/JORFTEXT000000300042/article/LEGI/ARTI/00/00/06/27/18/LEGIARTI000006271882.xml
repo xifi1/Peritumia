@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006271882</ID>
+<ANCIEN_ID>ANHBAXXXXXX020AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/18/LEGIARTI000006271882.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1967-09-17</DATE_DEBUT>
+<DATE_FIN>2016-07-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000300042" date_publi="1926-04-22" date_signature="1926-04-02" ministere="" nature="DECRET" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000300042">Décret du 2 avril 1926 portant règlement sur les appareils à pression de vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="1926-04-22" fin="2016-07-19" id_txt="LEGITEXT000006062479">Décret du 2 avril 1926 portant règlement sur les appareils à vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1926-04-22" fin="2016-07-19" id="LEGISCTA000006083322">Titre I : Mesures de sûreté relatives aux générateurs placés à demeure.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-04-22" etat="MODIFIE" fin="1961-02-25" id="LEGIARTI000047500942" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1961-02-25" etat="MODIFIE" fin="1967-09-17" id="LEGIARTI000047500957" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1967-09-17" etat="ABROGE" fin="2016-07-19" id="LEGIARTI000006271882" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Se reporter aux modalités d'application prévues à l'article 4 du décret n° 68-782 du 8 septembre 1967.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les enceintes fermées chauffées autrement que par un fluide produit par un générateur soumis aux dispositions du présent décret, en application des articles 1-1 ou 1-2, et dans lesquelles de l'eau est portée à une température supérieure à 110° C sans que le fluide fasse l'objet d'une utilisation extérieure, sont considérées comme générateurs pour l'application du présent règlement.<br/>
+<br/>   Toutefois, les appareils de sûreté obligatoires sur une chaudière de cette sorte sont seulement les suivants :<br/>
+<br/>   1° Deux soupapes de sûreté dans le cas où la capacité de la chaudière excède 100 litres, une seule dans le cas contraire, ces soupapes remplissant d'ailleurs les conditions stipulées à l'article 9 ;<br/>
+<br/>   2° Un manomètre et une bride de vérification remplissant les conditions prescrites à l'article 11 ;<br/>
+<br/>   3° Deux appareils indicateurs du niveau de l'eau, conformément à l'article 15, à moins que le mode d'emploi ne comporte nécessairement l'ouverture du vase entre les opérations successives auxquelles il sert. Dans ce cas, il peut n'y avoir qu'un seul appareil indicateur du niveau de l'eau et cet appareil peut être réduit à un robinet de jauge, placé de manière à indiquer si la condition de l'article 14 est remplie.<br/>
+<br/>   Les dispositions de l'article 34 sont applicables aux vases clos visés au présent article lorsqu'ils comportent un couvercle amovible.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Décret 1926-04-02 art. 1-1, art. 1-2, art. 9, art. 11, art. 15, art. 14, art. 34</LIEN>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000047501000" naturetexte="DECRET" nortexte="" num="1" numtexte="" sens="cible" typelien="CITATION">Décret du 2 avril 1926 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000513502" datesignatexte="1967-09-08" id="JORFTEXT000000513502" naturetexte="DECRET" nortexte="" num="" numtexte="67-782" sens="source" typelien="SPEC_APPLI">Décret 67-782 1967-09-08 art. 4 *modalités et date d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000513502" datesignatexte="1967-09-08" id="LEGIARTI000006271987" naturetexte="DECRET" nortexte="" num="2" numtexte="67-782" sens="source" typelien="MODIFICATION">Décret n°67-782 du 8 septembre 1967 - art. 2 () JORF 17 septembre 1967</LIEN>
+<LIEN cidtexte="JORFTEXT000030829769" datesignatexte="2015-07-01" id="LEGIARTI000030831128" naturetexte="DECRET" nortexte="DEVP1422804D" num="5" numtexte="2015-799" sens="source" typelien="ABROGATION">DÉCRET n°2015-799 du 1er juillet 2015 - art. 5</LIEN>
+</LIENS>
+</ARTICLE>

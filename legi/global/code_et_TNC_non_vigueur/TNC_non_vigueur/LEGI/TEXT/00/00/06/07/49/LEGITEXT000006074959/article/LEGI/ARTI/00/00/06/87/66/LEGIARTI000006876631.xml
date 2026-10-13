@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006876631</ID>
+<ANCIEN_ID>URIB9XXXXXX017AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/66/LEGIARTI000006876631.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1970-06-02</DATE_DEBUT>
+<DATE_FIN>2009-09-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074959" date_publi="2999-01-01" date_signature="1970-05-11" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 11 mai 1970" debut="1970-06-02" fin="2009-09-15" id_txt="LEGITEXT000006074959">Arrêté du 11 mai 1970 relatif au règlement de sécurité des ouvrages de transport de gaz combustible par canalisation.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1970-06-02" fin="2009-09-15" id="LEGISCTA000006111340">TITRE III : CONTROLE EN USINE.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1970-06-02" etat="ABROGE" fin="2009-09-15" id="LEGIARTI000006876631" num="17" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  Arrêté du 4 août 2006 art. 22, art. 23 : S'agissant des dispositions qui s'appuient sur un guide professionnel reconnu non encore disponible à cette date, les dispositions des textes mentionnés à l'article 23, ou à défaut les règles de l'art, restent en vigueur, en particulier les dispositions constructives qui sont plus exigeantes que celles des deux normes mentionnées à l'article 6, jusqu'à la date de publication de la décision de reconnaissance du guide professionnel concerné. Sauf pour les canalisations relevant du code minier, l'arrêté du 11 mai 1970 modifié portant règlement de sécurité des ouvrages de transport de gaz combustibles par canalisations est abrogé trois ans après la publication du présent arrêté.<br/>
+<br/>  La présente version de cet article est en vigueur jusqu'au 15 septembre 2009.<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pression maximale de service des éléments des ouvrages de transport.<br/>
+<br/>   1° Eléments tubulaires : la pression maximale de service Pms d'un élément tubulaire est définie à partir de la pression d'épreuve hydraulique Pu par la relation suivante :<br/>
+<br/>   Elément destiné à être posé en catégorie A : Pms = 0,83 Pu.<br/>
+<br/>   Elément destiné à être posé en catégorie B ou en catégorie C :<br/>
+ Pms = 0,67 Pu.<br/>
+<br/>   La valeur retenue ne peut toutefois dépasser la valeur de la pression limite de sécurité Pc de l'élément en cause, définie à l'article 6 du présent arrêté.<br/>
+<br/>   2° Pièces de forme et appareils accessoires :<br/>
+<br/>   a) Lorsqu'il est possible de calculer rigoureusement les contraintes majeures supportées par une pièce de forme ou un appareil accessoire, sa pression maximale de service est déterminée à partir de sa pression limite de sécurité Pc définie à l'article 7 du présent arrêté et, éventuellement, de sa pression d'épreuve hydraulique Pu, dans les mêmes conditions que, celles qui sont définies au 1° de cet article pour les éléments tubulaires.<br/>
+<br/>   b) Lorsqu'il n'est pas possible de calculer rigoureusement les contraintes majeures supportées par le métal, et si la pièce de forme ou l'appareil accessoire subit une épreuve hydraulique individuelle, dont la pression Pu est alors garantie par le constructeur dans les conditions définies au dernier alinéa de l'article 7 du présent arrêté, la pression maximale de service Pms est définie à partir de Pu par la relation suivante :<br/>
+<br/>   Elément destiné à être posé en catégorie A : Pms = 0,83 Pu.<br/>
+<br/>   Elément destiné à être posé en catégorie B ou en catégorie C :<br/>
+ Pms = 0,67 Pu.<br/>
+<br/>   Si la pièce de forme ou l'appareil accessoire ne subit pas d'épreuve hydraulique individuelle, sa pression maximale de service est déterminée à partir de sa pression d'épreuve de résistance sur le chantier dans les conditions définies au 2° de l'article 40 du présent arrêté.<br/>
+<br/>   3° Equipements accessoires préfabriqués : la pression maximale de service d'un équipement accessoire préfabriqué est déterminée à partir de la plus petite des pressions limites de sécurité de chacun des éléments qui le constituent, dans la mesure où elles peuvent être définies, et à partir de sa pression d'épreuve hydraulique, dans les mêmes conditions que celles qui sont définies au 1° de cet article pour les éléments tubulaires.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1970-05-11 art. 6, art. 7, art. 40</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2006-08-04 art. 23 JORF 15 septembre 2006 en vigueur le 15 septembre 2009</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 1941-02-15</LIEN>
+</LIENS>
+</ARTICLE>

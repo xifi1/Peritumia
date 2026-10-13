@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006549610</ID>
+<ANCIEN_ID>PRHGNXXXXXX003AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/54/96/LEGIARTI000006549610.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-10-15</DATE_DEBUT>
+<DATE_FIN>2011-10-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000589796" date_publi="2001-07-06" date_signature="2001-07-05" ministere="MINISTERE DE L'INTERIEUR" nature="DECRET" nor="INTD0100161D" num="2001-583" num_parution_jo="0155">
+<TITRE_TXT c_titre_court="Décret n°2001-583 du 5 juillet 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000589796">Décret no 2001-583 du 5 juillet 2001 pris pour l'application des dispositions du troisième alinéa de l'article 31 de la loi no 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés et portant création du système de traitement des infractions constatées</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2001-583 du 5 juillet 2001" debut="2001-07-06" fin="2015-12-31" id_txt="LEGITEXT000005631161">Décret n°2001-583 du 5 juillet 2001 pris pour l'application des dispositions du troisième alinéa de l'article 31 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés et portant création du système de traitement des infractions constatées</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-06" etat="MODIFIE" fin="2006-10-15" id="LEGIARTI000006549609" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-10-15" etat="MODIFIE" fin="2011-10-19" id="LEGIARTI000006549610" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-10-19" etat="ABROGE" fin="2015-12-31" id="LEGIARTI000024681629" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le traitement des données à caractère personnel est opéré sous le contrôle du procureur de la République territorialement compétent conformément aux dispositions du III de l'article 21 de la loi n° 2003-239 du 18 mars 2003 pour la sécurité intérieure.<br/>
+<br/>   Le responsable du traitement est tenu de modifier ou d'effacer les données enregistrées dès qu'il constate qu'elles sont inexactes, incomplètes ou périmées.<br/>
+<br/>   Toute personne mise en cause lors d'une enquête préliminaire, de flagrance ou sur commission rogatoire d'une juridiction d'instruction peut exiger que la qualification des faits finalement retenue par l'autorité judiciaire soit substituée à la qualification initialement enregistrée dans le fichier.<br/>
+<br/>   Toute personne ayant bénéficié d'une mesure de classement sans suite pour insuffisance de charges, d'une décision de non-lieu, de relaxe ou d'acquittement devenue définitive peut demander que le fichier soit mis à jour par le responsable du traitement dans les conditions prévues au III de l'article 21 de la loi du 18 mars 2003 susmentionnée compte tenu de ces suites judiciaires.<br/>
+<br/>   Ces demandes peuvent être adressées soit directement au procureur de la République territorialement compétent, soit, par l'intermédiaire de la Commission nationale de l'informatique et des libertés, au responsable du traitement qui les soumet au procureur de la République territorialement compétent.<br/>
+<br/>   Les personnes morales ne peuvent présenter leur demande que directement auprès du procureur de la République.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000589796" datesignatexte="2001-07-05" id="LEGIARTI000006549616" naturetexte="DECRET" nortexte="INTD0100161D" num="6" numtexte="2001-583" sens="cible" typelien="CITATION">Décret n°2001-583 du 5 juillet 2001 - art. 6 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000412199" datesignatexte="2003-03-18" id="JORFTEXT000000412199" naturetexte="LOI" nortexte="INTX0200145L" num="" numtexte="2003-239" sens="source" typelien="CITATION">Loi 2003-239 2003-03-18 art. 21</LIEN>
+<LIEN cidtexte="JORFTEXT000000269762" datesignatexte="2006-10-14" id="LEGIARTI000006255555" naturetexte="DECRET" nortexte="INTD0600214D" num="4" numtexte="2006-1258" sens="source" typelien="MODIFICATION">Décret n°2006-1258 du 14 octobre 2006 - art. 4 () JORF 15 octobre 2006</LIEN>
+</LIENS>
+</ARTICLE>

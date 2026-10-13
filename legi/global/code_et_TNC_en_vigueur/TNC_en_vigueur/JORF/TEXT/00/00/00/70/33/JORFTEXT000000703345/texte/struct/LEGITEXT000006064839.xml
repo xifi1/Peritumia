@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006064839</ID>
+<ANCIEN_ID>PKHTN</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/48/LEGITEXT000006064839.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000703345</CID>
+<NUM>85-1464</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1985-12-31</DATE_PUBLI>
+<DATE_TEXTE>1985-12-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-09-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000703345" num="85-1464"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1985-12-31" fin="2999-01-01" id="LEGITEXT000006064839" num="85-1464"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1985-12-31" etat="MODIFIE" fin="2006-01-07" id="LEGIARTI000006512168" num="1" origine="LEGI"/>
+<LIEN_ART debut="2006-01-07" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006512169" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006095427" debut="1985-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006095427" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095427.xml">Chapitre 1er : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095428" debut="1985-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006095428" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095428.xml">Chapitre II : Dispositions relatives aux corps de chercheurs.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095429" debut="1985-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006095429" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095429.xml">Chapitre III : Dispositions relatives aux ingénieurs et techniciens</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095430" debut="1985-12-31" etat="ABROGE" fin="2006-01-07" id="LEGISCTA000006095430" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095430.xml">Chapitre IV : Dispositions relatives aux corps d'administration de la recherche</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095431" debut="1985-12-31" etat="ABROGE" fin="2006-01-07" id="LEGISCTA000006095431" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095431.xml">Chapitre V : Dispositions communes aux corps d'ingénieurs, de personnels techniques et d'administration de la recherche.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095432" debut="2006-01-07" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006095432" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095432.xml">Chapitre V : Dispositions communes aux corps d'ingénieurs et de personnels techniques de la recherche.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095433" debut="1985-12-31" etat="ABROGE" fin="2006-01-07" id="LEGISCTA000006095433" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095433.xml">Chapitre VI : Dispositions relatives à la titularisation des personnels contractuels</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095434" debut="1985-12-31" etat="ABROGE" fin="2006-01-07" id="LEGISCTA000006095434" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095434.xml">Chapitre VII : Dispositions concernant l'intégration des fonctionnaires de l'institut scientifique et technique des pêches maritimes dans les corps de l'Ifremer régis par le présent décret.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006095435" debut="1985-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006095435" niv="1" url="/LEGI/SCTA/00/00/06/09/54/LEGISCTA000006095435.xml">Chapitre VIII : Dispositions diverses.</LIEN_SECTION_TA>
+<LIEN_ART debut="1985-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006512167" num="76" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022288879</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/28/88/LEGIARTI000022288879.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L513-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-05-08</DATE_DEBUT>
+<DATE_FIN>2012-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099185">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121946">Livre V : Inventaire et mise en valeur des ressources ligneuses - Reboisement.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138701">Titre Ier : Dispositions générales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-07-11" fin="2012-07-01" id="LEGISCTA000006152851">Chapitre III : Echanges et cessions d'immeubles forestiers.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-11" etat="MODIFIE" fin="2006-01-01" id="LEGIARTI000006611085" num="L513-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-01-01" etat="MODIFIE" fin="2010-05-08" id="LEGIARTI000006611086" num="L513-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-05-08" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000022288879" num="L513-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>   Les échanges et cessions amiables d'immeubles forestiers ont pour objet d'améliorer la structure des fonds forestiers par voie d'échanges et de cessions de parcelles et au moyen d'un regroupement des îlots de propriété, en vue de favoriser une meilleure gestion sylvicole. Ils sont régis, sous réserve des dispositions du présent chapitre, par les dispositions des articles L. 124-1 à L. 124-12 du code rural et de la pêche maritime.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022176680" datesignatexte="2010-05-06" id="LEGIARTI000022195080" naturetexte="ORDONNANCE" nortexte="AGRS1007353R" num="1" numtexte="2010-462" sens="source" typelien="MODIFICATION">Ordonnance n°2010-462 du 6 mai 2010 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000025213462" datesignatexte="2012-01-26" id="LEGIARTI000025243152" naturetexte="ORDONNANCE" nortexte="AGRX1121770R" num="5" numtexte="2012-92" sens="cible" typelien="ABROGE">Ordonnance n°2012-92
+ du 26 janvier 2012 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000025247301" naturetexte="CODE" nortexte="" num="L331-18" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier (nouveau) - art. L331-18 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006613242" naturetexte="CODE" nortexte="" num="R513-1" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R513-1 (T)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural L124-1 à L124-12</LIEN>
+</LIENS>
+</ARTICLE>

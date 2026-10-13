@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043839723</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/83/97/LEGIARTI000043839723.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>265 octies A</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2021-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071570" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des douanes" debut="1949-01-01" fin="2999-01-01" id_txt="LEGITEXT000006071570">Code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2020-01-01" id="LEGISCTA000006099256">Titre X : Taxes diverses perçues par la douane</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000037993351">Titre X : Impositions relevant des missions fiscales de la douane</TITRE_TM>
+<TM>
+<TITRE_TM debut="1966-12-15" fin="2999-01-01" id="LEGISCTA000006122062">Chapitre Ier : Taxes intérieures.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-07-01" etat="ABROGE" fin="2020-08-01" id="LEGIARTI000041406540" num="265 octies A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-07-01" etat="ABROGE" fin="2021-07-21" id="LEGIARTI000041512294" num="265 octies A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2023-01-01" etat="MODIFIE_MORT_NE" fin="2021-12-30" id="LEGIARTI000043839723" num="265 octies A" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au B du IV de l'article 7 de la loi n° 2021-953 du 19 juillet 2021, ces dispositions entrent en vigueur le 1er janver 2023. Se reporter aux conditions d'application mentionnées à l'article 7 précité.</p>
+<p>Conformément au 22° de l'article 36 de l'ordonnance n° 2021-1843 du 22 décembre 2021, ces dispositions sont abrogées.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Le tarif réduit de taxe intérieure de consommation applicable au gazole dont les caractéristiques physiques et chimiques sont fixées par arrêté du ministre chargé du budget et qui est utilisé dans les massifs mentionnés à l'article 5 de la loi n° 85-30 du 9 janvier 1985 relative au développement et à la protection de la montagne est fixé à 18,82 € par hectolitre pour les activités suivantes :</p>
+<p>1° Aménagement et préparation des parcours sur neige en extérieur réservés à la pratique des activités de glisse autorisées par des engins spécialement conçus à cet effet ;</p>
+<p>2° Déneigement des voies ouvertes à la circulation publique par des engins équipés d'outils spécifiques destinés à lutter contre le verglas et la neige.</p>
+<p>II. - Le tarif réduit prévu au I est appliqué par un remboursement d'une fraction de la taxe intérieure de consommation applicable au gazole, identifié à l'indice 22 et mentionné au tableau B du 1 de l'article 265, sollicité par la personne qui utilise le gazole pour les activités mentionnées au I du présent article.</p>
+<p>Ce remboursement est calculé en appliquant au volume de gazole éligible, acquis dans chaque région et dans la collectivité de Corse, la différence entre le tarif applicable conformément aux articles 265,265 A bis et 265 A ter et le tarif mentionné au I du présent article.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000317293" datesignatexte="1985-01-09" id="LEGIARTI000006847495" naturetexte="LOI" nortexte="" num="5" numtexte="85-30" sens="source" typelien="CITATION">LOI n° 85-30 du 9 janvier 1985 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000041737498" datesignatexte="2020-03-18" id="LEGIARTI000041737849" naturetexte="DECRET" nortexte="CPAP2002537D" num="1" numtexte="2020-278" sens="cible" typelien="CITATION">Décret n°2020-278 du 18 mars 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043523014" datesignatexte="2021-05-20" id="LEGIARTI000043526735" naturetexte="DECRET" nortexte="ECOP2031151D" num="1" numtexte="2021-630" sens="cible" typelien="CITATION">Décret n°2021-630 du 20 mai 2021 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043805899" datesignatexte="2021-07-19" id="LEGIARTI000043806445" naturetexte="LOI" nortexte="ECOX2116131L" num="7" numtexte="2021-953" sens="cible" typelien="MODIFIE">LOI n°2021-953 du 19 juillet 2021 - art. 7 (M)</LIEN>
+</LIENS>
+</ARTICLE>

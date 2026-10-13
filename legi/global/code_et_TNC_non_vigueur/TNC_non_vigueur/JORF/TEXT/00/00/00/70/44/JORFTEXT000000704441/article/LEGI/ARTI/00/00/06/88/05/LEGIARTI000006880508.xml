@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006880508</ID>
+<ANCIEN_ID>UTHBJXXXXXX004AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/88/05/LEGIARTI000006880508.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1988-03-31</DATE_DEBUT>
+<DATE_FIN>2001-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000704441" date_publi="1988-03-31" date_signature="1988-03-28" ministere="" nature="DECRET" nor="EQUS8800188D" num="88-294" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°88-294 du 28 mars 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000704441">Décret n°88-294 du 28 mars 1988 PRIS POUR L'APPLICATION DE L'ART. R123 DU CODE DE LA ROUTE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°88-294 du 28 mars 1988" debut="1988-03-31" fin="2001-06-01" id_txt="LEGITEXT000006066510">Décret n°88-294 du 28 mars 1988 pris pour l'application de l'article R. 123 du code de la route</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-03-31" etat="ABROGE" fin="2001-06-01" id="LEGIARTI000006880508" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le dernier alinéa de l'article R. 124-2 du code de la route est abrogé.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000578193" datesignatexte="2001-03-22" id="JORFTEXT000000578193" naturetexte="DECRET" nortexte="EQUS0100055D" num="" numtexte="2001-251" sens="source" typelien="ABROGATION">Décret 2001-251 2001-03-22 art. 5 10° JORF 25 mars 2001 en vigueur le 1er juin 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006074947" datesignatexte="2999-01-01" id="LEGIARTI000006875701" naturetexte="CODE" nortexte="" num="R124-2" numtexte="" sens="cible" typelien="MODIFICATION">Code de la route - art. R124-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la route R123</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGITEXT000006074228" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la route R123</LIEN>
+</LIENS>
+</ARTICLE>

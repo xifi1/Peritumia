@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020039462</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/03/94/LEGIARTI000020039462.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe A331-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-12-31</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128179">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006142569">Titre III : Régime financier.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031773014">Titre III : Régime prudentiel applicable aux entreprises ne relevant pas du régime dit "Solvabilité 2"</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006156999">Chapitre Ier : Les engagements réglementés.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-07-01" fin="2016-01-01" id="LEGISCTA000006173963">Section II : Provisions techniques des opérations d'assurance sur la vie, d'assurance nuptialité-natalité et de capitalisation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-12-31" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000020039462" num="Annexe A331-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le tableau suivant est utilisé pour justifier le calcul des taux par échéance mentionnés au b du 1° de l'article A. 331-2 :<br/>
+<br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<td/>
+<td/>
+<td align="center">EXERCICE N<br/>
+</td>
+<td align="center">N +1<br/>
+</td>
+<td align="center">k = N + i<br/>pour i = 2, 3, 4 et 5<br/>
+</td>
+<td align="center">k = N + i pour i &gt; 5<br/>
+</td>
+</tr>
+<tr>
+<td>Obligations<br/>
+</td>
+<td align="center">(A)<br/>
+</td>
+<td align="center">A(N)<br/>
+</td>
+<td align="center">A(N + 1)<br/>
+</td>
+<td align="center">A(k)<br/>
+</td>
+<td align="center">A(k)<br/>
+</td>
+</tr>
+<tr>
+<td>
+<p>Obligations arrivées à terme dans<br/>l'année<br/>
+</p>
+</td>
+<td align="center">(B)<br/>
+</td>
+<td align="center"/>
+<td align="center">A(N) - A(N + 1)<br/>
+</td>
+<td align="center">B(k) = A(k - 1) - A(k)<br/>
+</td>
+<td align="center">B(k) = A(k - 1) - A(k)<br/>
+</td>
+</tr>
+<tr>
+<td>Coupons de l'année<br/>
+</td>
+<td align="center">(C) = TME * (A)<br/>
+</td>
+<td align="center"/>
+<td align="center">A(N + 1) * TME<br/>
+</td>
+<td align="center">C(k) = A(k) * TME<br/>
+</td>
+<td align="center">C(k) = A(k) * TME<br/>
+</td>
+</tr>
+<tr>
+<td>Coupons et réinvestissements <br/>d'obligations capitalisés<br/>
+</td>
+<td align="center">(D)<br/>
+</td>
+<td align="center"/>
+<td align="center">B(N + 1)*(1 + 75 %*TME)<br/>
+</td>
+<td align="center">D(k) = <br/>[B(k) + C(k - 1) + D(k - 1)] *<br/>(1+75 %*TME)<br/>
+</td>
+<td align="center">D(k) = <br/>[B(k) + C(k - 1) + D(k - 1)] *<br/>(1 + 60 %*TME)<br/>
+</td>
+</tr>
+<tr>
+<td>Autres actifs<br/>
+</td>
+<td align="center">(E)<br/>
+</td>
+<td align="center">E(N)<br/>
+</td>
+<td align="center">E(N) * (1 + 75% * TME)<br/>
+</td>
+<td align="center">E(k) = E(k - 1) *<br/>(1 + 75% * TME)<br/>
+</td>
+<td align="center">E(k) = E(k - 1) *<br/>(1 + 60 % * TME)<br/>
+</td>
+</tr>
+<tr>
+<td>TOTAL ACTIF<br/>
+</td>
+<td align="center">(F) = (A) + (C)<br/>+ (D) + (E)<br/>
+</td>
+<td align="center">F(N)<br/>
+</td>
+<td align="center">F(k) F(N)<br/>
+</td>
+<td align="center">F(N + 1)<br/>
+</td>
+<td align="center">F(k)<br/>
+</td>
+</tr>
+<tr>
+<td>TAUX DE RENDEMENT<br/>
+</td>
+<td align="center">(G)<br/>
+</td>
+<td align="center"/>
+<td align="center">F(N + 1)/F(N) - 1<br/>
+</td>
+<td align="center">F(k)/F(k - 1) - 1<br/>
+</td>
+<td align="center">F(k)/F(k - 1) - 1 <br/>
+</td>
+</tr>
+<tr>
+<td colspan="6">(A) Montant des obligations et titres assimilés non échus, net des provisions pour dépréciation durable à la date d'inventaire, sans prise en <br/>compte des surcotes et décotes.<br/>(B) Obligations et titres assimilés arrivés à terme dans l'année considérée.<br/>(C) Coupons de l'année considérée, déterminés sur la base du taux moyen des emprunts d'Etat calculé sur base semestrielle appliqué au <br/>montant des obligations.<br/>(D) Coupons versés au cours des exercices précédents et obligations échues réinvestis, capitalisés à un taux égal à 75 % du taux moyen des <br/>emprunts de l'Etat français calculé sur base semestrielle si la date d'échéance de paiement considérée est inférieure à 5 ans, 60 % de ce <br/>même taux moyen sinon.<br/>(E) Pour les autres actifs, le montant retenu est celui des placements mentionnés dans les tableaux a, b, et d à h de l'état détaillé figurant <br/>au point 3.II.1.4.A1 de l'annexe à l'article A. 344-3, autres que ceux mentionnés aux 1°, 2°, 2° bis et 2° ter de l'article R. 332-2, capitalisé à un<br/>taux égal à 75 % du taux moyen des emprunts de l'Etat français calculé sur base semestrielle si la date d'échéance de paiement considérée <br/>est inférieure à 5 ans, 60 % de ce même taux moyen sinon.<br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>Les entreprises devront également préciser l'unité des montants renseignés dans le tableau, qui pourront être exprimés en euros, en milliers d'euros, ou en millions d'euros. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020009363" datesignatexte="2008-12-23" id="LEGIARTI000020037275" naturetexte="ARRETE" nortexte="ECET0830389A" num="2" numtexte="" sens="cible" typelien="CREE">Arrêté du 23 décembre 2008 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

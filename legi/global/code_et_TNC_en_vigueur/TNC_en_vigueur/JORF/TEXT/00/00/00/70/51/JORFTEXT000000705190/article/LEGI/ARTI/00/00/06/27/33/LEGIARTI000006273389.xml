@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006273389</ID>
+<ANCIEN_ID>AAEAEXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/33/LEGIARTI000006273389.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1995-02-05</DATE_DEBUT>
+<DATE_FIN>1999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000705190" date_publi="1980-01-05" date_signature="1980-01-04" ministere="" nature="LOI" nor="" num="80-3" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°80-3 du 4 janvier 1980" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000705190">Loi n°80-3 du 4 janvier 1980 RELATIVE A LA CNR, COMPAGNIE NATIONALE DU RHONE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 80-3 du 4 janvier 1980" debut="1980-01-05" fin="2999-01-01" id_txt="LEGITEXT000006068685">Loi n° 80-3 du 4 janvier 1980 relative à la Compagnie nationale du Rhône</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-01-05" etat="MODIFIE" fin="1995-02-05" id="LEGIARTI000006273388" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-02-05" etat="ABROGE" fin="1999-01-01" id="LEGIARTI000006273389" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-03-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045277426" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001115518" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le montant et les modalités des emprunts qui peuvent être contractés pour le financement des travaux de construction prévus à l'article 1er par la société créée en application de l'article 2 sont fixés par une convention passée avec l'Etat.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000705190" datesignatexte="1980-01-04" id="JORFARTI000001310550" naturetexte="LOI" nortexte="" num="1" numtexte="80-3" sens="source" typelien="CITATION">Loi n°80-3 du 4 janvier 1980 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000705190" datesignatexte="1980-01-04" id="LEGIARTI000006288001" naturetexte="LOI" nortexte="" num="2" numtexte="80-3" sens="source" typelien="CITATION">Loi n°80-3 du 4 janvier 1980 - art. 2 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000531809" datesignatexte="1995-02-04" id="LEGIARTI000006340029" naturetexte="LOI" nortexte="INTX9400057L" num="36" numtexte="95-115" sens="source" typelien="MODIFICATION">Loi n°95-115 du 4 février 1995 - art. 36 () JORF 5 février 1995</LIEN>
+<LIEN cidtexte="JORFTEXT000000760911" datesignatexte="1999-06-25" id="LEGIARTI000006340493" naturetexte="LOI" nortexte="ATEX9800094L" num="51" numtexte="99-533" sens="source" typelien="ABROGATION">Loi n°99-533 du 25 juin 1999 - art. 51 () JORF 29 juin 1999 en vigueur le 1er janvier 1999</LIEN>
+</LIENS>
+</ARTICLE>

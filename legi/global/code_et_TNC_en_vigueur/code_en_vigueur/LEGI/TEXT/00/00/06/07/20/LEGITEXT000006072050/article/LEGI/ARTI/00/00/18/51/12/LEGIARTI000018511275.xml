@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018511275</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/51/12/LEGIARTI000018511275.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R233-142</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-01-15</DATE_DEBUT>
+<DATE_FIN>2008-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128493">Livre II : Réglementation du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006143010">Titre III : Hygiène et sécurité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006158028">Chapitre III : Sécurité</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-01-15" fin="2008-05-01" id="LEGISCTA000018511283">Section 9 : Règles techniques de conception et de construction applicables à certains types ou catégories de matériels</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-01-15" fin="2008-05-01" id="LEGISCTA000018511281">Sous-section 1 : Cabines de projection par pulvérisation, cabines et enceintes de séchage de peintures liquides, de vernis, de poudres ou de fibres sèches et cabines mixtes</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-01-14" etat="MODIFIE" fin="1993-01-15" id="LEGIARTI000006807397" num="R233-142" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-01-15" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018511275" num="R233-142" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Lorsque la cabine est destinée à des applications effectuées en présence d'un opérateur, elle doit être conçue de telle sorte que l'opérateur à son poste de travail, pendant une application, soit placé dans un flux d'air homogène non pollué par la projection de peinture liquide, de vernis, de poudre ou de fibres sèches.<br/>
+<br/>   Dans les cabines destinées à l'emploi de peintures liquides ou de vernis où l'utilisation prévue implique que l'opérateur soit susceptible de tourner autour d'un objet à peindre installé de manière fixe pendant l'application, le flux d'air de ventilation doit être vertical.<br/>
+<br/>   Dans les autres cabines, le flux d'air peut être horizontal ou oblique, sous réserve que la prescription contenue dans le premier alinéa du présent article soit toujours observée.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000707189" datesignatexte="1990-01-12" id="JORFTEXT000000707189" naturetexte="DECRET" nortexte="TEFT9003006D" num="" numtexte="90-53" sens="source" typelien="SPEC_APPLI">Décret 90-53 1990-01-12 art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000707189" datesignatexte="1990-01-12" id="LEGIARTI000006675705" naturetexte="DECRET" nortexte="TEFT9003006D" num="5" numtexte="90-53" sens="cible" typelien="CITATION">Décret n°90-53 du 12 janvier 1990 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000159355" datesignatexte="1990-05-03" id="LEGITEXT000006075907" naturetexte="ARRETE" nortexte="TEFT9003478A" num="" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Arrêté du 3 mai 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000159355" datesignatexte="1990-05-03" id="LEGIARTI000006721926" naturetexte="ARRETE" nortexte="TEFT9003478A" num="1" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Arrêté du 3 mai 1990 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000159355" datesignatexte="1990-05-03" id="LEGIARTI000006721926" naturetexte="ARRETE" nortexte="TEFT9003478A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 3 mai 1990 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000159355" datesignatexte="1990-05-03" id="LEGIARTI000006721927" naturetexte="ARRETE" nortexte="TEFT9003478A" num="2" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Arrêté du 3 mai 1990 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000159355" datesignatexte="1990-05-03" id="LEGIARTI000006721929" naturetexte="ARRETE" nortexte="TEFT9003478A" num="3" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Arrêté du 3 mai 1990 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000159355" datesignatexte="1990-05-03" id="LEGIARTI000006721930" naturetexte="ARRETE" nortexte="TEFT9003478A" num="4" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Arrêté du 3 mai 1990 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000159355" datesignatexte="1990-05-03" id="LEGIARTI000006721931" naturetexte="ARRETE" nortexte="TEFT9003478A" num="5" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Arrêté du 3 mai 1990 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000881563" datesignatexte="1993-01-11" id="JORFTEXT000000881563" naturetexte="DECRET" nortexte="TEFT9205574D" num="" numtexte="93-40" sens="source" typelien="MODIFICATION">Décret 93-40 1993-01-11 art. 4 III JORF 13 janvier 1993 en vigueur le 15 janvier 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000018254394" datesignatexte="2008-03-07" id="LEGIARTI000018255681" naturetexte="DECRET" nortexte="MTST0804938D" num="9" numtexte="2008-244" sens="cible" typelien="ABROGE">Décret n°2008-244
+ du 7 mars 2008 - art. 9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018531846" naturetexte="CODE" nortexte="" num="R4312-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R4312-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

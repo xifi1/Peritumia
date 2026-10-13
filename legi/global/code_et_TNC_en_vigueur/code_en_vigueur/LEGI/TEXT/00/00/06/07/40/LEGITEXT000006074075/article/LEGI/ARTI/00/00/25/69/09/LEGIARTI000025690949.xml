@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025690949</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/69/09/LEGIARTI000025690949.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*720-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-04-16</DATE_DEBUT>
+<DATE_FIN>2013-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-10-09" fin="2013-01-01" id="LEGISCTA000022899613">Livre VII : Dispositions applicables à Mayotte</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-10-09" fin="2013-01-01" id="LEGISCTA000022899549">Titre II : Préemption et réserves foncières</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-10-09" etat="MODIFIE" fin="2012-04-16" id="LEGIARTI000022899544" num="R*720-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-04-16" etat="ABROGE" fin="2013-01-01" id="LEGIARTI000025690949" num="R*720-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les articles R. * 211-1 à R. * 211-8, R. * 212-1 à R. 212-6, R. * 213-1 à R. * 213-26-1 sont applicables à Mayotte.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025688863" datesignatexte="2012-04-13" id="LEGIARTI000025689508" naturetexte="DECRET" nortexte="LOGL1206419D" num="4" numtexte="2012-489" sens="cible" typelien="MODIFIE">Décret n°2012-489
+ du 13 avril 2012 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000026863515" datesignatexte="2012-12-28" id="LEGIARTI000026888477" naturetexte="DECRET" nortexte="ETLL1234004D" num="12" numtexte="2012-1529" sens="cible" typelien="ABROGE">Décret n°2012-1529
+ du 28 décembre 2012 - art. 12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006817650" naturetexte="CODE" nortexte="" num="R*212-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R*212-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006817685" naturetexte="CODE" nortexte="" num="R*213-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R*213-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006817576" naturetexte="CODE" nortexte="" num="R211-1" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R211-1</LIEN>
+</LIENS>
+</ARTICLE>

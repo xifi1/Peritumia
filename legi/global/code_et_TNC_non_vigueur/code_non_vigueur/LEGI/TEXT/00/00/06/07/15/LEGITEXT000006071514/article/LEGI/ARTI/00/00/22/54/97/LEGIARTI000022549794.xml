@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022549794</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/54/97/LEGIARTI000022549794.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L141-4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-07-29</DATE_DEBUT>
+<DATE_FIN>2012-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099185">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121939">Livre Ier : Régime forestier.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-07-11" fin="2012-07-01" id="LEGISCTA000006138672">Titre IV : Forêts et terrains à boiser non domaniaux relevant du régime forestier.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-07-11" fin="2012-07-01" id="LEGISCTA000006152792">Chapitre Ier : Dispositions générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-11" etat="MODIFIE" fin="2010-07-29" id="LEGIARTI000006610485" num="L141-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-07-29" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000022549794" num="L141-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Pour financer les actions des communes forestières figurant dans la liste mentionnée à l'article L. 221-11, ainsi que les actions de formation destinées aux élus de celles-ci, les chambres d'agriculture sont tenues de verser une cotisation aux organisations représentatives de communes forestières par l'intermédiaire du Fonds national de péréquation et d'action professionnelle des chambres d'agriculture. Cette cotisation est fixée annuellement par arrêté ministériel sur avis de l'assemblée permanente des chambres d'agriculture à 5 % maximum du montant des taxes perçues par l'ensemble des chambres d'agriculture sur tous les immeubles classés au cadastre en nature de bois. Elle est mise en oeuvre progressivement sur trois ans. Un décret fixe les conditions de versement par les chambres d'agriculture et de répartition entre les organisations représentatives de communes forestières des sommes mentionnées ci-dessus.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000022521587" datesignatexte="2010-07-27" id="LEGIARTI000022522845" naturetexte="LOI" nortexte="AGRS0928330L" num="64" numtexte="2010-874" sens="source" typelien="MODIFICATION">LOI n°2010-874&#13;
+ du 27 juillet 2010 - art. 64</LIEN>
+
+<LIEN cidtexte="JORFTEXT000025213462" datesignatexte="2012-01-26" id="LEGIARTI000025243152" naturetexte="ORDONNANCE" nortexte="AGRX1121770R" num="5" numtexte="2012-92" sens="cible" typelien="ABROGE">Ordonnance n°2012-92
+ du 26 janvier 2012 - art. 5</LIEN>
+
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000025246902" naturetexte="CODE" nortexte="" num="L251-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier (nouveau) - art. L251-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000025246904" naturetexte="CODE" nortexte="" num="L251-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier (nouveau) - art. L251-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006611941" naturetexte="CODE" nortexte="" num="D141-9" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. D141-9 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000022549769" naturetexte="CODE" nortexte="" num="L221-11" numtexte="" sens="source" typelien="CITATION">Code forestier - art. L221-11</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000022549719" naturetexte="CODE" nortexte="" num="L221-9" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. L221-9 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006611757" naturetexte="CODE" nortexte="" num="R141-9" numtexte="" sens="cible" typelien="CITATION">Code forestier - art. R141-9 (T)</LIEN>
+</LIENS>
+</ARTICLE>

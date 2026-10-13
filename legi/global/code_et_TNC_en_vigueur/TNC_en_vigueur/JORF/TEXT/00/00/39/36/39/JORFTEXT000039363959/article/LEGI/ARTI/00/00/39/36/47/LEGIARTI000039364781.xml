@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039364781</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/36/47/LEGIARTI000039364781.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000039363959" date_publi="2019-11-13" date_signature="2019-10-29" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAP1932161A" num="" num_parution_jo="0263">
+<TITRE_TXT c_titre_court="Arrêté du 29 octobre 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000039363959">Arrêté du 29 octobre 2019 relatif au fonctionnement de la base de données nationale des défibrillateurs automatisés externes (DAE)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 octobre 2019" debut="2020-01-01" fin="2999-01-01" id_txt="LEGITEXT000039364757">Arrêté du 29 octobre 2019 relatif au fonctionnement de la base de données nationale des défibrillateurs automatisés externes (DAE)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000039364763">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039364781" num="Annexe 1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000039363984" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE 1<br/>LISTE DES DONNÉES OBLIGATOIREMENT TRANSMISES PAR L'EXPLOITANT DU DÉFIBRILLATEUR</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th colspan="7">
+<br/>LISTE DES DONNÉES OBLIGATOIRES</th>
+</tr>
+<tr>
+<td align="center" colspan="7" valign="middle">
+<br/>DONNÉES RELATIVES À L'IDENTIFICATION ET À LA LOCALISATION DU DAE</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="left" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>etat_valid</td>
+<td align="center" valign="middle">
+<br/>Validation par l'exploitant des données</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères<br/>Enumération</td>
+<td align="left" valign="middle">
+<br/>Un seul choix parmi les possibilités suivantes : validées, en attente de validation, mises en doute</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Technique</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>nom</td>
+<td align="center" valign="middle">
+<br/>Nom donné au DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Nom du défibrillateur déterminé librement</td>
+<td align="center" valign="middle">
+<br/>DAE-MinSanté-Duquesne DAE-Boulangerie-avenue-Kléber</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>lat_coor1</td>
+<td align="center" valign="middle">
+<br/>Coordonnée de latitude</td>
+<td align="center" valign="middle">
+<br/>Nombre réel</td>
+<td align="left" valign="middle">
+<br/>Les coordonnées sont exprimées conformément à la projection légale. Le signe de séparation entre les parties entière et décimale du nombre est le point.</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>long_coor1</td>
+<td align="center" valign="middle">
+<br/>Coordonnée de longitude</td>
+<td align="center" valign="middle">
+<br/>Nombre réel</td>
+<td align="left" valign="middle">
+<br/>Les coordonnées sont exprimées conformément à la projection légale. Le signe de séparation entre les parties entière et décimale du nombre est le point.</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" colspan="7">
+<br/>DONNÉES RELATIVES AUX MODALITÉS D'ACCÈS DU DAE</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="center" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>acc</td>
+<td align="center" valign="middle">
+<br/>Environnement d'accès du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères<br/>Enumération</td>
+<td align="left" valign="middle">
+<br/>Un seul choix possible parmi les 2 possibilités suivantes : intérieur ou extérieur</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>acc_lib</td>
+<td align="center" valign="middle">
+<br/>Accès libre du DAE</td>
+<td align="center" valign="middle">
+<br/>Booléen</td>
+<td align="left" valign="middle">
+<br/>Présence d'un DAE en accès libre, avec la possibilité de l'utiliser sans l'intervention d'une personne habilitée (par exemple dans le cas où le DAE serait dans un coffre fermé à clé). Un seul choix parmi les deux possibilités suivantes : OUI/NON</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="center" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>disp_j</td>
+<td align="center" valign="middle">
+<br/>Jours d'accessibilité de l'appareil</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères Enumération</td>
+<td align="left" valign="middle">
+<br/>Jours lors desquels le DAE est accessible. Plusieurs choix possibles parmi les propositions suivantes : 7j/7, lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche, jours fériés, événements</td>
+<td align="center" valign="middle">
+<br/>Lundi, mercredi, vendredi</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>disp_h</td>
+<td align="center" valign="middle">
+<br/>Heures d'accessibilité de l'appareil</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères Enumération</td>
+<td align="left" valign="middle">
+<br/>Heures lors desquelles le DAE est accessible. Plusieurs choix possibles parmi les propositions suivantes : 24h/24, heures ouvrables, heures de nuit</td>
+<td align="center" valign="middle">
+<br/>Heures ouvrables</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>tel1</td>
+<td align="center" valign="middle">
+<br/>Numéro de téléphone 1 sur le site d'implantation du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Numéro de téléphone de la personne à contacter sur le site d'implantation du DAE, effectivement joignable. Conformité au standard norme ITU E123 et E164. Aucun séparateur entre les chiffres ne doit être utilisé</td>
+<td align="center" valign="middle">
+<br/>+33601020304</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" colspan="7">
+<br/>DONNÉES RELATIVES AUX CARACTÉRISTIQUES TECHNIQUES DU DAE</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="left" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>etat_fonct</td>
+<td align="center" valign="middle">
+<br/>Etat de fonctionnement du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères Enumération</td>
+<td align="justify" valign="middle">
+<br/>Un seul choix parmi les possibilités suivantes : En fonctionnement / Hors service / Supprimé définitivement / Absent momentanément / Inconnu</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>fab_rais</td>
+<td align="center" valign="middle">
+<br/>Raison sociale du fabricant du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="justify" valign="middle">
+<br/>Telle qu'elle est indiquée sur le registre du commerce, en dehors de tout nom commercial</td>
+<td align="center" valign="middle">
+<br/>CardiacScience, Philips, PhysioControl, Shiller, Zoll</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>modele</td>
+<td align="center" valign="middle">
+<br/>Nom du modèle de DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="justify" valign="middle">
+<br/>Nom tel qu'il est inscrit sur le DAE et/ou sa notice</td>
+<td align="center" valign="middle">
+<br/>G3, HS1, CR+, Fredeasy, AED PLUS</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>num_serie</td>
+<td align="center" valign="middle">
+<br/>Numéro de série du DAE</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="justify" valign="middle">
+<br/>Numéro tel qu'il est inscrit sur le DAE</td>
+<td align="center" valign="middle">
+<br/>X09E409930</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>dermnt</td>
+<td align="center" valign="middle">
+<br/>Date de la dernière maintenance du DAE</td>
+<td align="center" valign="middle">
+<br/>Date</td>
+<td align="left" valign="middle">
+<br/>Les dates sont exprimées au format ISO 8601. La déclaration se fera selon le format suivant : AAAA-MM-JJ</td>
+<td align="center" valign="middle">
+<br/>2020-02-01</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" colspan="7">
+<br/>DONNÉES RELATIVES À L'EXPLOITANT</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>Champ</td>
+<td align="center" valign="middle">
+<br/>Libellé</td>
+<td align="center" valign="middle">
+<br/>Type</td>
+<td align="center" valign="middle">
+<br/>Description</td>
+<td align="center" valign="middle">
+<br/>Exemple</td>
+<td align="center" valign="middle">
+<br/>Valeur</td>
+<td align="left" valign="middle">
+<br/>Diffusion</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>expt_siren</td>
+<td align="center" valign="middle">
+<br/>Numéro SIREN de l'exploitant</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Chaîne de 9 chiffres telle qu'elle est délivrée par l'INSEE</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>expt_rais</td>
+<td align="center" valign="middle">
+<br/>Raison sociale de l'exploitant, personne morale</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Telle qu'elle est indiquée sur le registre du commerce, en dehors de tout nom commercial. L'exploitant est le propriétaire du DAE, seul responsable de la déclaration sur la base</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Publique</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>expt_tel1</td>
+<td align="center" valign="middle">
+<br/>Numéro de téléphone 1 de l'exploitant</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Conformité au standard norme ITU E123 et E164. Aucun séparateur entre les chiffres ne doit être utilisé</td>
+<td align="center" valign="middle">
+<br/>+33601020304</td>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>expt_email</td>
+<td align="center" valign="middle">
+<br/>Adresse électronique de l'exploitant</td>
+<td align="center" valign="middle">
+<br/>Chaîne de caractères</td>
+<td align="left" valign="middle">
+<br/>Conformité au standard</td>
+<td align="left" valign="middle"/>
+<td align="center" valign="middle">
+<br/>Obligatoire</td>
+<td align="center" valign="middle">
+<br/>Limitée</td>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049475591</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/47/55/LEGIARTI000049475591.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-04-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000049474255" date_publi="2024-04-26" date_signature="2024-04-22" ministere="Ministère du travail, de la santé et des solidarités" nature="ARRETE" nor="TSST2411253A" num="" num_parution_jo="0098">
+<TITRE_TXT c_titre_court="Arrêté du 22 avril 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000049474255">Arrêté du 22 avril 2024 relatif aux travaux hyperbares effectués sans immersion (mention D)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 avril 2024" debut="2024-04-27" fin="2999-01-01" id_txt="LEGITEXT000049475555">Arrêté du 22 avril 2024 relatif aux travaux hyperbares effectués sans immersion (mention D)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-04-27" fin="2999-01-01" id="LEGISCTA000049475566">Titre Ier : DISPOSITIONS COMMUNES AUX DIFFERENTES MÉTHODES DE TRAVAIL EN MILIEU HYPERBARE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2024-04-27" fin="2999-01-01" id="LEGISCTA000049475561">Chapitre III : Procédures et moyens de décompression</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-04-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049475591" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000049474291" num="10" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Le délai à observer, à l'issue d'une intervention hyperbare, avant d'être soumis à une pression absolue significativement plus basse que la pression absolue du lieu d'opération, est donné en fonction des différentes modalités de travail et des variations possibles de la pression ou de l'altitude, par le tableau suivant :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th colspan="2" rowspan="2"/>
+<th colspan="4">
+<br/>MODALITÉS D'INTERVENTION</th>
+</tr>
+<tr>
+<th>
+<br/>Air comprimé<br/>sans palier</th>
+<th>
+<br/>Air comprimé<br/>ou héliox avec paliers</th>
+<th>
+<br/>Saturation<br/>héliox</th>
+<th>
+<br/>Recompression<br/>d'urgence</th>
+</tr>
+<tr>
+<td align="center" rowspan="2" valign="middle">
+<br/>Variation de l'altitude ou de la pression</td>
+<td align="center">
+<br/>Supérieure à 500 mètres (50 hectopascals)</td>
+<td align="center">
+<br/>2 heures</td>
+<td align="center">
+<br/>12 heures</td>
+<td align="center">
+<br/>12 heures</td>
+<td align="center">
+<br/>24 heures</td>
+</tr>
+<tr>
+<td align="center">
+<br/>Supérieure à 2 600 mètres ou vol en avion commercial
+      <br/>
+     (250 hectopascals)</td>
+<td align="center">
+<br/>4 heures</td>
+<td align="center">
+<br/>12 heures</td>
+<td align="center">
+<br/>12 heures<br/>(48 heures
+      <br/>
+     en offshore)</td>
+<td align="center">
+<br/>48 heures</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>A l'issue d'un travail effectué en milieu hyperbare avec respiration d'un mélange gazeux, les vols en aéronefs, le séjour en altitude à une pression absolue significativement plus basse que la pression absolue du lieu d'opération, la pratique de la plongée en apnée ou en bouteille ainsi que toute activité physique intense sont interdites :</p>
+<p>
+<br/>- soit pendant un délai de douze heures si les tables de décompression de référence annexées au présent arrêté ou tout autre table définie à l'article 9 sont utilisées par l'employeur ;<br/>- soit pendant le délai imposé par un système informatisé mettant en œuvre des algorithmes de décompression conformes à ces tables.</p>
+<p>
+<br/>Cette restriction est mentionnée dans le manuel de sécurité hyperbare et dans la notice de poste prévue à l'article R. 4461-10 du code du travail remise au travailleur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000023414530" naturetexte="CODE" nortexte="" num="R4461-10" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R4461-10</LIEN>
+</LIENS>
+</ARTICLE>

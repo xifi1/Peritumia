@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006820660</ID>
+<ANCIEN_ID>AHAXXXXXXXX2X420R054XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/06/LEGIARTI000006820660.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*420-54</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1976-07-21</DATE_DEBUT>
+<DATE_FIN>1981-01-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006128613">Livre IV : Organisations et régimes particuliers d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2004-02-24" id="LEGISCTA000006143460">Titre II : Le fonds de garantie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-01-18" fin="1988-03-20" id="LEGISCTA000006158933">Chapitre unique</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1986-03-16" id="LEGISCTA000006158950">Section V : Rôle du fonds de garantie en cas de retrait d'agrément administratif d'une entreprise d'assurance automobile.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1981-01-18" id="LEGIARTI000006820660" num="R*420-54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-01-18" etat="MODIFIE" fin="1986-03-16" id="LEGIARTI000006820661" num="R*420-54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1986-03-16" etat="TRANSFERE" fin="1988-03-20" id="LEGIARTI000006820662" num="R*420-54" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Dans le cas où, par suite de l'insuffisance du montant de la garantie stipulée au contrat, une part de l'indemnité reste à la charge de l'auteur responsable des dommages, le liquidateur envoie à ce dernier la sommation prévue à l'article R. 420-11.<br/>
+<br/>   Si cette sommation n'a pas été suivie d'effet à l'expiration d'un délai d'un mois, le liquidateur en avise le fonds de garantie, qui met à la disposition du liquidateur le complément d'indemnité dû et exerce contre le responsable l'action récursoire prévue à l'article R. 420-23.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000338206" datesignatexte="1967-06-23" id="JORFTEXT000000338206" naturetexte="DECRET" nortexte="" num="" numtexte="67-498" sens="source" typelien="CONCORDANCE">Décret 67-498 1967-06-23 art. 19</LIEN>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret 76-666 1976-07-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006801238" naturetexte="CODE" nortexte="" num="L420-6" numtexte="" sens="source" typelien="TXT_SOURCE">Code des assurances - art. L420-6 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006821153" naturetexte="CODE" nortexte="" num="R421-54" numtexte="" sens="source" typelien="CONCORDE">Code des assurances - art. R421-54 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGITEXT000006073984" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Code des assurances R324-6, R325-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGITEXT000006073984" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des assurances R420-11, R420-23</LIEN>
+</LIENS>
+</ARTICLE>

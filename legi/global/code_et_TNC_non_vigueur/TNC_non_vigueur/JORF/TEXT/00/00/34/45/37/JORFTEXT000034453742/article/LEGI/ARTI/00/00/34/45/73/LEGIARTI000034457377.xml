@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034457377</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/45/73/LEGIARTI000034457377.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 7</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-04-23</DATE_DEBUT>
+<DATE_FIN>2019-07-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000034453742" date_publi="2017-04-22" date_signature="2017-04-19" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVR1710772A" num="" num_parution_jo="0095">
+<TITRE_TXT c_titre_court="Arrêté du 19 avril 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000034453742">Arrêté du 19 avril 2017 relatif au dispositif national de surveillance de la qualité de l'air ambiant</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 avril 2017" debut="2017-04-23" fin="2021-04-19" id_txt="LEGITEXT000034457313">Arrêté du 19 avril 2017 relatif au dispositif national de surveillance de la qualité de l'air ambiant</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-04-23" fin="2021-04-19" id="LEGISCTA000034457333">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-04-23" etat="MODIFIE" fin="2019-07-28" id="LEGIARTI000034457377" num="Annexe 7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-07-28" etat="ABROGE" fin="2021-04-19" id="LEGIARTI000038905980" num="Annexe 7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000034453807" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>
+VALIDATION ET AGRÉGATION DES DONNÉES POUR LE CALCUL DES STATISTIQUES RÉGLEMENTAIRES</p>
+<p>Les données de mesure fixe et indicative sont validées par l'AASQA à fréquence régulière selon le processus décrit dans le référentiel technique national.<br/>
+Toutes les données communiquées par les AASQA dans GEOd'Air au titre de l'article 20 sont réputées validées, à l'exception de celles signalées par les AASQA comme étant provisoires.<br/>
+Le calcul des statistiques réglementaires est décrit dans le référentiel technique national qui précise :</p>
+<p>- la procédure de construction des données primaires, qui sont les données d'entrée de tout calcul statistique ;<br/>
+- la façon de contrôler le respect des objectifs de qualité des données figurant à l'annexe 5 en matière de période minimale et de saisie minimale de données ;<br/>
+- le mode de calcul de l'ensemble des statistiques réglementaires requises y compris l'IEM ;<br/>
+- les critères de validité associés à chaque statistique.</p>
+<p>Sont notamment présentées dans ce guide les méthodes de calcul des statistiques réglementaires suivantes :</p>
+<p>- moyenne horaire ;<br/>
+- maximum journalier des moyennes glissantes sur huit heures ;<br/>
+- moyenne journalière ;<br/>
+- moyenne hivernale ;<br/>
+- moyenne annuelle ;<br/>
+- nombre de dépassements d'un seuil horaire ou journalier ;<br/>
+- AOT 40 (cumul des concentrations observées au-dessus du seuil de 80 μg.m-3 (40ppb) ) ;<br/>
+- IEM.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

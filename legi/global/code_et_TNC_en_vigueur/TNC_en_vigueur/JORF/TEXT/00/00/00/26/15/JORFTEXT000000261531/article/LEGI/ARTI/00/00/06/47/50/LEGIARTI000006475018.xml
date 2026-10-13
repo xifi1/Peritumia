@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006475018</ID>
+<ANCIEN_ID>PGIJOXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/47/50/LEGIARTI000006475018.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2005-09-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000261531" date_publi="2005-09-02" date_signature="2005-08-18" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nor="DEFP0501167A" num="" num_parution_jo="0204">
+<TITRE_TXT c_titre_court="Arrêté du 18 août 2005" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000261531">Arrêté du 18 août 2005 fixant le programme et la nature des épreuves des examens professionnels portant sur le traitement de l'information organisés par le ministère de la défense</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 18 août 2005" debut="2005-09-02" fin="2999-01-01" id_txt="LEGITEXT000006052335">Arrêté du 18 août 2005 fixant le programme et la nature des épreuves des examens professionnels portant sur le traitement de l'information organisés par le ministère de la défense.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-09-02" fin="2999-01-01" id="LEGISCTA000006093012">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-09-02" fin="2999-01-01" id="LEGISCTA000006118902">PROGRAMME DE CONNAISSANCES PAR FONCTION.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2005-09-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006475018" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>I. - Fonction de chef de projet<br/>
+ L'organisation au sein du ministère de la défense<br/>
+<br/>      Politique des SIC du ministère de la défense et interministérialité.<br/>
+<br/>   Rôle des commissions informatiques.<br/>
+<br/>   Schéma directeur informatique.<br/>
+<br/>   Urbanisation des systèmes d'information.<br/>
+ Approche des systèmes d'information dans la conduite d'un projet<br/>
+<br/>      Méthodes de conduite de projet (SDMS/S, RUP.).<br/>
+<br/>   Outils pour la maîtrise d'ouvrage (modélisation, documentation, pilotage, tests).<br/>
+<br/>   Phases d'un projet (étude préalable, conception détaillée, réalisation, mise en oeuvre, évaluation).<br/>
+<br/>   Implication des acteurs dans les phases du projet (maîtrise d'ouvrage, maîtrise d'oeuvre).<br/>
+<br/>   Méthodologie de conception de système d'information (MERISE, langage UML).<br/>
+<br/>   Recette, conduite du changement.<br/>
+<br/>   Maintenance des projets informatiques, moyens d'évaluation des performances.<br/>
+ La planification du projet informatique<br/>
+<br/>      Estimation, planification, pilotage des charges et des délais.<br/>
+<br/>   Evaluer les risques des projets.<br/>
+ Le financement du projet<br/>
+<br/>      Les principaux postes de la dépense informatique.<br/>
+<br/>   Estimation des coûts d'un projet, calcul du retour sur investissement.<br/>
+<br/>   Avantages et inconvénients des différentes possibilités d'acquisition (location, achat, crédit-bail).<br/>
+<br/>   Conditions de choix ERP/progiciel.<br/>
+ Sécurité des systèmes d'information<br/>
+<br/>      Droit et informatique (législation sur le droit des réseaux numériques, loi appliquée au traitement des données personnelles, la Commission nationale de l'informatique et des libertés).<br/>
+<br/>   Les problèmes et la gestion de la sécurité (matériel, logiciel, confidentialité des informations).<br/>
+ La démarche qualité dans les projets informatiques<br/>
+ Commande publique<br/>
+<br/>      Passation des marchés, dématérialisation des marchés publics.<br/>
+<br/>   Cahier des clauses administratives générales, cahier des clauses techniques particulières.<br/>
+<br/>   Commission des marchés de l'Etat.<br/>
+ Les technologies de l'information et de la communication<br/>
+<br/>      Internet, intranet, messagerie.<br/>
+<br/>   Aperçu sur les nouvelles techniques du traitement de l'information (le web et les multimédias, workflow, GED, dataware house et système décisionnel, télématique, enseignement assisté par ordinateur).<br/>
+<br/>   Les composants principaux d'une solution EAI (intégration d'applications d'entreprise).<br/>
+ Les architectures du SI<br/>
+<br/>      Systèmes et réseaux.<br/>
+<br/>   Architectures distribuées (trois tiers, client-serveur, rôle des serveurs).<br/>
+<br/>   Caractéristiques d'un portail.<br/>
+<br/>   Bases de données, langages, intégration des données (accès aux données).<br/>
+ Les techniques de management<br/>
+<br/>      Les personnels affectés au traitement de l'information.<br/>
+<br/>   Organisation et travail en groupe.<br/>
+<br/>   Manager dans le monde de l'informatique et des NTIC.<br/>
+<br/>   En outre, les candidats pourront être interrogés sur le programme, supposé connu, de l'examen professionnel de vérification d'aptitude aux fonctions d'analyste.<br/>
+ II. - Fonction d'analyste<br/>
+ Méthode et organisation<br/>
+<br/>      Méthodologie des systèmes d'information (MERISE, langage UML).<br/>
+<br/>   Organisation du projet informatique (les étapes d'analyse du besoin).<br/>
+<br/>   Le cahier des charges : rôle et responsabilité des acteurs (maîtrise d'ouvrage, maîtrise d'oeuvre, utilisateurs, experts).<br/>
+<br/>   La fiche d'expression rationnelle des objectifs de sécurité (FEROS) pour les projets traitant d'informations sensibles ou classifiées défense.<br/>
+<br/>   Introduction aux problèmes et à la gestion de la sécurité (matériel, logiciel, confidentialité des informations).<br/>
+<br/>   Introduction à la commande publique (cahier des clauses techniques particulières).<br/>
+<br/>   Introduction au droit de l'informatique (droit des réseaux numériques, traitements des données personnelles, la Commission nationale de l'informatique et des libertés).<br/>
+<br/>   Qualité du logiciel.<br/>
+ Analyse<br/>
+Organisation du système d'information<br/>
+<br/>      Définition de l'organisation générale du service.<br/>
+<br/>   Le système d'information dans l'organisme.<br/>
+<br/>   Architecture et conception d'un système d'information.<br/>
+ Connaissance de la méthode MERISE et/ou UML<br/>
+ Analyse selon la méthode MERISE<br/>
+<br/>      L'étude de l'existant.<br/>
+<br/>   Le modèle conceptuel de communication.<br/>
+<br/>   Modélisation des données (modèle conceptuel, logique, physique des données).<br/>
+<br/>   Modélisation des traitements.<br/>
+<br/>   Validation des données et des traitements.<br/>
+<br/>   Fonctions attendues du nouveau système informatique (écrans, états, contrôles, tables).<br/>
+ Analyse selon le langage UML<br/>
+<br/>      Périmètre du projet : diagramme de collaboration.<br/>
+<br/>   Expression du besoin fonctionnel.<br/>
+<br/>   Expression du besoin IHM.<br/>
+<br/>   Description des processus métiers : cas d'utilisation, diagrammes (d'activité, d'état transition, de séquence).<br/>
+<br/>   Description des informations : diagramme de classe-entité, diagramme d'état transition.<br/>
+<br/>   Diagnostic et reconfiguration.<br/>
+<br/>   Autres modèles : modèle de composant, modèle de déploiement.<br/>
+ Logiciel et matériel<br/>
+<br/>      Eléments de systèmes d'exploitation et de réseaux.<br/>
+<br/>   Eléments d'architecture technique des systèmes d'information (trois tiers, client-serveur, rôle des serveurs).<br/>
+<br/>   Internet/intranet/messagerie.<br/>
+<br/>   Distribution, services techniques et middleware, composants, programmation métier.<br/>
+<br/>   Système d'information décisionnelle.<br/>
+<br/>   Les concepts de base de l'approche objet.<br/>
+<br/>   Architecture d'une base de données : structure de données et utilisation.<br/>
+<br/>   Langages SQL, éditeurs de requête, langages de programmation, interfaces graphiques.<br/>
+<br/>   Langages de développement.<br/>
+ III. - Fonction de chef d'exploitation<br/>
+ 1. Gestion d'un centre d'exploitation<br/>
+<br/>      Organisation générale d'un centre de traitement de l'information :<br/>
+<br/>   - objectifs et structure d'un centre ;<br/>
+<br/>   - relations entre le centre, les utilisateurs et les constructeurs ;<br/>
+<br/>   - rôle et attributions des différents organes d'un centre.<br/>
+ Moyens<br/>
+<br/>      Les personnels :<br/>
+<br/>   - tâches et qualification ;<br/>
+<br/>   - normes de travail et répartition des tâches.<br/>
+<br/>   Le matériel :<br/>
+<br/>   - l'ordinateur ;<br/>
+<br/>   - le matériel annexe ;<br/>
+<br/>   - l'environnement technique ;<br/>
+<br/>   - le matériel de servitude, énergie de secours, climatisation ;<br/>
+<br/>   - évaluation de la fiabilité du matériel.<br/>
+<br/>   La sécurité du matériel et des données, l'hygiène et la sécurité du travail.<br/>
+<br/>   Organisation des locaux.<br/>
+ Gestion des fournitures<br/>
+<br/>      Planification du travail :<br/>
+<br/>   - mise au point du calendrier ;<br/>
+<br/>   - dossier d'exploitation ;<br/>
+<br/>   - préparation, lancement et enchaînement des travaux ;<br/>
+<br/>   - suivi de l'exploitation, évaluations des performances.<br/>
+ Gestion de la sécurité des systèmes d'information<br/>
+<br/>      L'organisation et la gestion de la sécurité.<br/>
+<br/>   La gestion de configuration : suivi des versions (documentation, sources, logiciels).<br/>
+<br/>   La gestion des incidents.<br/>
+<br/>   Les procédures de sauvegarde et d'urgence.<br/>
+ 2. Technologie (matériel et logiciel)<br/>
+<br/>      Architecture des ordinateurs :<br/>
+<br/>   - unités centrales ;<br/>
+<br/>   - mémoires internes ;<br/>
+<br/>   - mémoires externes ;<br/>
+<br/>   - unités d'entrée ou de sortie (caractéristiques détaillées) ;<br/>
+<br/>   - les bus ;<br/>
+<br/>   - les canaux.<br/>
+<br/>   Différents types de machines :<br/>
+<br/>   - multiprocesseurs ;<br/>
+<br/>   - monoprocesseurs ;<br/>
+<br/>   - réseaux de clusters.<br/>
+<br/>   Notions générales sur les systèmes :<br/>
+<br/>   - monoprogrammation ;<br/>
+<br/>   - multiprogrammation ;<br/>
+<br/>   - système temps réel ;<br/>
+<br/>   - temps partagé ;<br/>
+<br/>   - transmission de données.<br/>
+<br/>   Réseaux de transmission de données :<br/>
+<br/>   - protocoles ;<br/>
+<br/>   - différents types d'architecture de réseaux.<br/>
+ Sécurité des systèmes d'information<br/>
+<br/>      La vulnérabilité et les moyens de sécurité matériels et logiciels.<br/>
+ 3. Techniques informatiques<br/>
+ L'organisation des traitements : les principales fonctions<br/>
+<br/>      L'organisation des données :<br/>
+<br/>   - les fichiers ;<br/>
+<br/>   - les bases de données.<br/>
+<br/>   Conception du système d'information :<br/>
+<br/>   - objectifs ;<br/>
+<br/>   - plan informatique.<br/>
+ 4. Le droit de l'informatique<br/>
+<br/>      La loi pour la confiance dans l'économie numérique.<br/>
+IV. - Fonction de programmeur de système d'exploitation<br/>
+<br/>   1. Connaissances de base en informatique<br/>
+<br/>      La représentation de l'information (codage binaire, hexa, fonctions arithmétiques).<br/>
+<br/>   Les supports de l'information (disquette, CD, clé USB).<br/>
+<br/>   Architecture d'un ordinateur.<br/>
+<br/>   Les SGBD.<br/>
+<br/>   Les langages de programmation.<br/>
+<br/>   Les projets informatiques.<br/>
+ 2. Réseau<br/>
+<br/>      Les couches ISO.<br/>
+<br/>   Le protocole TCP/IP (adressage IP, TCP/UDP) TCP/IP.<br/>
+<br/>   Les protocoles.<br/>
+<br/>   Les VLAN, VPN.<br/>
+<br/>   Les services réseaux (DNS, DHCP).<br/>
+<br/>   Architecture client-serveur.<br/>
+<br/>   Les annuaires.<br/>
+ 3. Systèmes d'exploitation<br/>
+ Connaissance approfondie d'un système d'exploitation<br/>
+<br/>      La gestion des processus.<br/>
+<br/>   La gestion de la mémoire.<br/>
+<br/>   Le système de gestion de fichier.<br/>
+<br/>   L'interconnexion de systèmes.<br/>
+ 4. Sécurité<br/>
+<br/>      Les différents types d'attaque.<br/>
+<br/>   Sécurité des systèmes d'information : les infrastructures de gestion clés (IGC ou PKI).<br/>
+<br/>   La protection logicielle et matérielle d'un système.<br/>
+<br/>   Les sauvegardes et restaurations.<br/>
+ 5. Droit de l'informatique<br/>
+<br/>      Notions de base sur le droit relatif à l'informatique.<br/>
+<br/>   La loi pour la confiance dans l'économie numérique.<br/>
+ V. - Fonction de chef programmeur<br/>
+ 1. Connaissances de base en informatique<br/>
+<br/>      La représentation de l'information (codage binaire, hexa, fonctions arithmétiques).<br/>
+<br/>   Les supports de l'information (disquette, CD, clé USB...).<br/>
+<br/>   Architecture d'un ordinateur.<br/>
+<br/>   Les SGBD.<br/>
+<br/>   Les systèmes d'exploitation.<br/>
+<br/>   Les réseaux.<br/>
+<br/>   Architecture client-serveur.<br/>
+<br/>   Sécurité.<br/>
+<br/>   Les projets informatiques.<br/>
+ 2. Programmation<br/>
+ Connaissance approfondie d'un langage évolué<br/>
+<br/>      Organisation des travaux :<br/>
+<br/>   - méthodes, programmation structurée/interactive ;<br/>
+<br/>   - algorithmes, modes de représentations ;<br/>
+<br/>   - compilation, éditions de liens ;<br/>
+<br/>   - tests unitaires/non-régression ;<br/>
+<br/>   - déploiement ;<br/>
+<br/>   - maintenance.<br/>
+<br/>   Structure de données et leurs utilisations :<br/>
+<br/>   - fichiers (séquentiel/séquentiel indexé) ;<br/>
+<br/>   - recherche (séquentielle, indexée).<br/>
+ Interface avec les BDD<br/>
+<br/>      Les principaux traitements :<br/>
+<br/>   - mise à jour ;<br/>
+<br/>   - contrôles ;<br/>
+<br/>   - tris.<br/>
+<br/>   Les dossiers :<br/>
+<br/>   - de programmation (dossier technique) ;<br/>
+<br/>   - de test ;<br/>
+<br/>   - de l'utilisateur ;<br/>
+<br/>   - de maintenance.<br/>
+ 3. Droit de l'informatique<br/>
+<br/>      Notions générales sur le droit de l'informatique (la Commission nationale de l'informatique et des libertés) et les réseaux numériques.<br/>
+<br/>   La loi pour la confiance dans l'économie numérique.<br/>
+ 4. Encadrement et animation d'une équipe<br/>
+<br/>      Les personnels affectés au traitement de l'information.<br/>
+<br/>   Organisation et travail en groupe.<br/>
+VI. - Fonction de programmeur<br/>
+ 1. Connaissances de base en informatique<br/>
+<br/>      La représentation de l'information (codage binaire, hexa, fonctions arithmétiques).<br/>
+<br/>   Les supports de l'information (disquette, CD, clé USB).<br/>
+<br/>   Architecture d'un ordinateur.<br/>
+<br/>   Les SGBD.<br/>
+<br/>   Les systèmes d'exploitation.<br/>
+<br/>   Les réseaux.<br/>
+<br/>   Architecture client-serveur.<br/>
+<br/>   Sécurité.<br/>
+<br/>   Les projets informatiques.<br/>
+ 2. Programmation<br/>
+ Connaissance approfondie d'un langage évolué<br/>
+<br/>      Organisation des travaux :<br/>
+<br/>   - méthodes, programmation structurée/interactive ;<br/>
+<br/>   - algorithmes, modes de représentations ;<br/>
+<br/>   - compilation, éditions de liens ;<br/>
+<br/>   - tests unitaires/non-régression ;<br/>
+<br/>   - déploiement ;<br/>
+<br/>   - maintenance.<br/>
+<br/>   Structure de données et leurs utilisations :<br/>
+<br/>   - fichiers (séquentiel/séquentiel indexé) ;<br/>
+<br/>   - recherche (séquentielle, indexée).<br/>
+ Interface avec les BDD<br/>
+<br/>      Les principaux traitements :<br/>
+<br/>   - mise à jour ;<br/>
+<br/>   - contrôles ;<br/>
+<br/>   - tris.<br/>
+<br/>   Les dossiers :<br/>
+<br/>   - de programmation (dossier technique) ;<br/>
+<br/>   - de test ;<br/>
+<br/>   - de l'utilisateur ;<br/>
+<br/>   - de maintenance.<br/>
+<br/>   3. Droit de l'informatique<br/>
+<br/>      Notions générales sur le droit de l'informatique (la Commission nationale de l'informatique et des libertés) et les réseaux numériques.<br/>
+<br/>   La loi pour la confiance dans l'économie numérique.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2005-08-18 annexe</LIEN>
+</LIENS>
+</ARTICLE>

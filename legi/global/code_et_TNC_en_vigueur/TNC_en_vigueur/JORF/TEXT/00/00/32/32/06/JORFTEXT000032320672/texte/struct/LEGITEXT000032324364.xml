@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000032324364</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/32/32/43/LEGITEXT000032324364.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000032320672</CID>
+<NUM>2016-386</NUM>
+<NUM_PARUTION>0076</NUM_PARUTION>
+<NUM_SEQUENCE>109</NUM_SEQUENCE>
+<NOR>RDFB1529412D</NOR>
+<DATE_PUBLI>2016-03-31</DATE_PUBLI>
+<DATE_TEXTE>2016-03-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-04-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0076 du 31 mars 2016</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000032320672" num="2016-386"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-04-01" fin="2999-01-01" id="LEGITEXT000032324364" num="2016-386"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032324388" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000032320688" debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032324376" niv="1" url="/LEGI/SCTA/00/00/32/32/43/LEGISCTA000032324376.xml">Chapitre Ier : Dispositions applicables aux fonctionnaires des administrations parisiennes ayant opté pour une intégration dans un cadre d'emplois de la fonction publique territoriale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032320689" debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032324377" niv="1" url="/LEGI/SCTA/00/00/32/32/43/LEGISCTA000032324377.xml">Chapitre II : Dispositions applicables aux fonctionnaires des administrations parisiennes ayant opté pour un détachement sans limitation de durée dans un cadre d'emplois de la fonction publique territoriale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032320690" debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032324378" niv="1" url="/LEGI/SCTA/00/00/32/32/43/LEGISCTA000032324378.xml">Chapitre III : Dispositions applicables aux fonctionnaires des administrations parisiennes mis à disposition sans limitation de durée</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

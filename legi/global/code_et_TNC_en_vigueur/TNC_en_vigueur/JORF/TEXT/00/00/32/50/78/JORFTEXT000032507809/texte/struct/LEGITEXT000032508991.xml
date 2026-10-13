@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000032508991</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/32/50/89/LEGITEXT000032508991.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000032507809</CID>
+<NUM/>
+<NUM_PARUTION>0108</NUM_PARUTION>
+<NUM_SEQUENCE>26</NUM_SEQUENCE>
+<NOR>MCCB1608910A</NOR>
+<DATE_PUBLI>2016-05-10</DATE_PUBLI>
+<DATE_TEXTE>2016-05-03</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-01-02</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0108 du 10 mai 2016</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000032507809" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-05-11" fin="2999-01-01" id="LEGITEXT000032508991" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000032507812" debut="2016-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032508994" niv="1" url="/LEGI/SCTA/00/00/32/50/89/LEGISCTA000032508994.xml">Chapitre Ier : Conditions relatives aux diplômes français ne conférant pas le grade de master</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032507813" debut="2016-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032508995" niv="1" url="/LEGI/SCTA/00/00/32/50/89/LEGISCTA000032508995.xml">Chapitre II : Dispositions relatives aux demandes de reconnaissance de qualifications professionnelles applicables aux ressortissants d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'Espace économique européen</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032507814" debut="2016-05-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032508996" niv="1" url="/LEGI/SCTA/00/00/32/50/89/LEGISCTA000032508996.xml">Chapitre III : Conditions relatives à la déclaration visant à exercer l'activité de restauration d'un bien faisant partie des collections des musées de France à titre temporaire et occasionnel</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

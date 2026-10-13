@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024812326</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/81/23/LEGIARTI000024812326.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>PS 20</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-07-09</DATE_DEBUT>
+<DATE_FIN>2010-01-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000290033" date_publi="1980-08-14" date_signature="1980-06-25" ministere="" nature="ARRETE" nor="LGFX0290033A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 25 juin 1980" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000290033">Arrêté du 25 juin 1980 portant approbation des dispositions générales du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP).</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 25 juin 1980" debut="1980-08-15" fin="2999-01-01" id_txt="LEGITEXT000020303557">Arrêté du 25 juin 1980 portant approbation des dispositions générales du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP).</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1980-08-15" fin="2999-01-01" id="LEGISCTA000020303815">Règlement&#13;
+de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP) approuvé par arrêté du 25 juin 1980.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-03-04" fin="2999-01-01" id="LEGISCTA000020342842">Livre IV : Dispositions applicables aux établissements spéciaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-07-09" fin="2999-01-01" id="LEGISCTA000020370857">Chapitre VI : Etablissements de type PS - Parcs de stationnement couverts</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-07-09" fin="2999-01-01" id="LEGISCTA000024812302">Section 4 : Installations techniques et électriques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-07-09" etat="MODIFIE" fin="2010-01-23" id="LEGIARTI000024812326" num="PS 20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-01-23" etat="MODIFIE" fin="2024-07-04" id="LEGIARTI000024812348" num="PS 20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049865166" num="PS 20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">Alimentation électrique des installations de sécurité</p>
+<p>§ 1. Les installations suivantes bénéficient d'une alimentation électrique de sécurité :</p>
+<p>- les installations de détection automatique incendie non autonomes et les équipements qui y sont asservis ;</p>
+<p>- les monte-voitures ;</p>
+<p>- les ascenseurs utilisables par les personnes handicapées en cas d'incendie et ceux définis à l'article PS 5 ;</p>
+<p>- les moyens de secours en eau ;</p>
+<p>- les moyens de communication destinés à donner l'alerte ;</p>
+<p>- les moteurs des ventilateurs de l'installation de désenfumage mécanique.</p>
+<p>§ 2. L'alimentation électrique des installations de sécurité est réalisée en câbles de catégorie CR 1.</p>
+<p>Les câbles d'alimentation des installations de désenfumage propres à un compartiment ne sont pas disposés au-dessus des emplacements de stationnement de celui-ci sauf s'ils remplissent une des deux conditions suivantes :</p>
+<p>- ils sont placés dans des gaines coupe-feu de degré 1 heure ou EI 60 (ve ou ho) (o→i) ;</p>
+<p>- le compartiment est protégé par un système d'extinction automatique du type sprinkleur.</p>
+<p>§ 3. Si la capacité d'accueil du parc est supérieure à 500 véhicules, l'alimentation électrique des installations de sécurité est réalisée au moyen d'une alimentation électrique de sécurité conforme à la NF S 61-940. Dans ce cas, il est admis que pour son dimensionnement soit seule prise en compte la puissance électrique totale des moteurs des ventilateurs de désenfumage mécanique des deux compartiments les plus contraignants en capacité d'accueil des véhicules.</p>
+<p>Lorsque l'alimentation électrique de sécurité est assurée par un groupe électrogène, le temps de commutation ne peut être supérieur à 15 secondes conformément aux dispositions de la norme NF EN 37-312.</p>
+<p>En l'absence de détection incendie dans le parc, il est admis de ne pas réaliser automatiquement la neutralisation des sécurités liées au fonctionnement du groupe Cette neutralisation est commandée localement ou à distance par une action manuelle en cas d'incendie et d'une absence simultanée d'alimentation électrique normale.</p>
+<p>§ 4. Si la capacité d'accueil du parc est inférieure ou égale à 500 véhicules, l'alimentation électrique des installations de sécurité est réalisée à partir d'une dérivation issue directement du tableau principal du bâtiment ou de l'établissement.</p>
+<p>§ 5. Le tableau de sécurité de l'établissement est installé dans un local de service électrique isolé par des parois et un plancher haut coupe-feu de degré 1 heure, EI 60, ou REI 60 en cas de fonction porteuse, la ou les portes étant coupe-feu de degré une 1/2 heure ou EI 30</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000813938" datesignatexte="2006-05-09" id="JORFTEXT000000813938" naturetexte="ARRETE" nortexte="INTE0600458A" num="" numtexte="" sens="source" typelien="CREATION">Arrêté du 9 mai 2006 (V)</LIEN>
+</LIENS>
+</ARTICLE>

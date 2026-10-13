@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006657875</ID>
+<ANCIEN_ID>SEED2XXXXXX007AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/78/LEGIARTI000006657875.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2005-07-21</DATE_DEBUT>
+<DATE_FIN>2009-12-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000558109" date_publi="1998-06-14" date_signature="1998-06-13" ministere="" nature="LOI" nor="MESX9700154L" num="98-461" num_parution_jo="0136">
+<TITRE_TXT c_titre_court="Loi n°98-461 du 13 juin 1998" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000558109">LOI no 98-461 du 13 juin 1998 d'orientation et d'incitation relative à la réduction du temps de travail (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 98-461 du 13 juin 1998" debut="1998-06-14" fin="2999-01-01" id_txt="LEGITEXT000005625952">Loi n° 98-461 du 13 juin 1998 d'orientation et d'incitation relative à la réduction du temps de travail (dite loi Aubry)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-06-14" etat="MODIFIE" fin="2004-11-14" id="LEGIARTI000006657873" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-11-14" etat="MODIFIE" fin="2005-07-21" id="LEGIARTI000006657874" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2005-07-21" etat="ABROGE" fin="2009-12-10" id="LEGIARTI000006657875" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dispositions des articles L. 220-1 et L. 220-2 du code du travail ne s'appliquent pas aux personnels navigants de l'aviation civile.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000813099" datesignatexte="2005-07-20" id="LEGIARTI000006658667" naturetexte="LOI" nortexte="EQUX0400260L" num="1" numtexte="2005-810" sens="source" typelien="MODIFICATION">Loi n°2005-810 du 20 juillet 2005 - art. 1 (V) JORF 21 juillet 2005</LIEN>
+<LIEN cidtexte="JORFTEXT000021451610" datesignatexte="2009-12-08" id="LEGIARTI000021468531" naturetexte="LOI" nortexte="DEVX0816035L" num="47" numtexte="2009-1503" sens="cible" typelien="ABROGE">LOI n°2009-1503
+ du 8 décembre 2009 - art. 47</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647367" naturetexte="CODE" nortexte="" num="L220-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L220-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647369" naturetexte="CODE" nortexte="" num="L220-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L220-2</LIEN>
+</LIENS>
+</ARTICLE>

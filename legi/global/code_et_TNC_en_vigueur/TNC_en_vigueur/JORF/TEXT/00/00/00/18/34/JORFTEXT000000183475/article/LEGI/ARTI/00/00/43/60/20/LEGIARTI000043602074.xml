@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000043602074</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/43/60/20/LEGIARTI000043602074.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-06-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000183475" date_publi="1994-07-09" date_signature="1994-06-29" ministere="MINISTERE DES AFFAIRES SOCIALES, DE LA SANTE ET DE LA VILLE" nature="ARRETE" nor="SPSS9401959A" num="" num_parution_jo="0158">
+<TITRE_TXT c_titre_court="Arrêté du 29 juin 1994" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000183475">Arrêté du 29 juin 1994 fixant les dates de versement des prestations    familiales par les caisses d'allocations familiales</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 juin 1994" debut="1994-07-09" fin="2999-01-01" id_txt="LEGITEXT000005616158">Arrêté du 29 juin 1994 fixant les dates de versement des prestations familiales par les caisses d'allocations familiales</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-07-09" etat="MODIFIE" fin="2019-11-08" id="LEGIARTI000006789534" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-11-08" etat="MODIFIE" fin="2021-06-04" id="LEGIARTI000039342169" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-06-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043602074" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En application du deuxième alinéa de l'article R. 553-1 du code de la sécurité sociale, le paiement des prestations familiales versées mensuellement est effectué le cinquième jour du mois suivant celui pour lequel les prestations sont dues ou le jour ouvré le plus proche si le cinquième jour n'est pas un jour ouvré.<br/>
+<br/>
+En application du troisième alinéa du même article, le montant du complément de libre choix du mode de garde restant dû mentionné au troisième alinéa de l'article L. 531-8 du même code est versé dans un délai ne pouvant dépasser le septième jour suivant la déclaration prévue à l'article D. 133-13-2 du même code ou le jour ouvré suivant le plus proche si le septième jour n'est pas un jour ouvré.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043590575" datesignatexte="2021-06-02" id="LEGIARTI000043594400" naturetexte="ARRETE" nortexte="SSAS2116069A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 2 juin 2021 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000018321127" naturetexte="CODE" nortexte="" num="D133-13-2" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. D133-13-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006743320" naturetexte="CODE" nortexte="" num="L531-8" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L531-8</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006750924" naturetexte="CODE" nortexte="" num="R553-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. R553-1</LIEN>
+</LIENS>
+</ARTICLE>

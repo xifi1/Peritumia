@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006804755</ID>
+<ANCIEN_ID>TXXXXXXXXXX0516R0310XX0D</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/47/LEGIARTI000006804755.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R516-31</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1987-06-30</DATE_DEBUT>
+<DATE_FIN>1988-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2008-05-01" id="LEGISCTA000018507991">Livre V : Conflits du travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-15" fin="2008-05-01" id="LEGISCTA000018507989">Titre Ier : Conflits individuels - Conseils de prud'hommes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-09-15" fin="2008-05-01" id="LEGISCTA000018507444">Chapitre VI : Procédure devant les conseils de prud'hommes.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1980-05-01" fin="2008-05-01" id="LEGISCTA000018507322">Section 7 : Le référé prud'homal.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1974-10-01" etat="MODIFIE" fin="1976-01-01" id="LEGIARTI000006804752" num="R516-31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="1980-05-01" id="LEGIARTI000006804753" num="R516-31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-05-01" etat="MODIFIE" fin="1987-06-30" id="LEGIARTI000006804754" num="R516-31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-06-30" etat="MODIFIE" fin="1988-06-22" id="LEGIARTI000006804755" num="R516-31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-06-22" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018507318" num="R516-31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La formation de référé peut toujours prescrire les mesures conservatoires ou de remise en état qui s'imposent, soit pour prévenir un dommage imminent, soit pour faire cesser un trouble manifestement illicite.<br/>
+<br/>   Dans le cas où l'existence de l'obligation n'est pas sérieusement contestable, elle peut accorder une provision au créancier ou ordonner l'exécution de l'obligation même s'il s'agit d'une obligation de faire.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000856329" datesignatexte="1979-11-23" id="LEGIARTI000006664412" naturetexte="DECRET" nortexte="" num="24" numtexte="79-1022" sens="cible" typelien="CITATION">Décret n°79-1022 du 23 novembre 1979 - art. 24 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000518021" datesignatexte="1987-06-29" id="LEGIARTI000006663642" naturetexte="DECRET" nortexte="ASET8703458D" num="3" numtexte="87-452" sens="source" typelien="MODIFICATION">Décret n°87-452 du 29 juin 1987 - art. 3 () JORF 30 juin 1987</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006804543" naturetexte="CODE" nortexte="" num="R51-11-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R51-11-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code du travail R516-33 (1979)</LIEN>
+</LIENS>
+</ARTICLE>

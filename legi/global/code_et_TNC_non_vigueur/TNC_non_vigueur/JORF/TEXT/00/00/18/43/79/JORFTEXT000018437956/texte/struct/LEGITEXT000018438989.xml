@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000018438989</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/18/43/89/LEGITEXT000018438989.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000018437956</CID>
+<NUM>2008-286</NUM>
+<NUM_PARUTION>0073</NUM_PARUTION>
+<NUM_SEQUENCE>25</NUM_SEQUENCE>
+<NOR>DEFD0763760D</NOR>
+<DATE_PUBLI>2008-03-28</DATE_PUBLI>
+<DATE_TEXTE>2008-03-25</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2008-11-28</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0073 du 27 mars 2008</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000018437956" num="2008-286"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2008-03-28" fin="2008-11-28" id="LEGITEXT000018438989" num="2008-286"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000018437965" debut="2008-03-28" etat="ABROGE" fin="2008-11-28" id="LEGISCTA000018438998" niv="1" url="/LEGI/SCTA/00/00/18/43/89/LEGISCTA000018438998.xml"> Chapitre Ier  Dispositions communes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000018437966" debut="2008-03-28" etat="ABROGE" fin="2008-11-28" id="LEGISCTA000018438999" niv="1" url="/LEGI/SCTA/00/00/18/43/89/LEGISCTA000018438999.xml"> Chapitre II  Dispositions relatives au bureau enquêtes accidents défense mer et aux enquêtes techniques  sur les événements de mer affectant les bâtiments des forces armées</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000018437967" debut="2008-03-28" etat="ABROGE" fin="2008-11-28" id="LEGISCTA000018439000" niv="1" url="/LEGI/SCTA/00/00/18/43/90/LEGISCTA000018439000.xml"> Chapitre III  Dispositions relatives au bureau enquêtes accidents défense transport terrestre et aux enquêtes techniques après accident ou incident de transport terrestre mettant en cause les véhicules spécifiques du ministère de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000018437968" debut="2008-03-28" etat="ABROGE" fin="2008-11-28" id="LEGISCTA000018439001" niv="1" url="/LEGI/SCTA/00/00/18/43/90/LEGISCTA000018439001.xml"> Chapitre IV  Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

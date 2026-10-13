@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000036410236</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/36/41/02/LEGITEXT000036410236.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036334190</CID>
+<NUM>2017-1793</NUM>
+<NUM_PARUTION>0304</NUM_PARUTION>
+<NUM_SEQUENCE>6</NUM_SEQUENCE>
+<NOR>INTE1718219D</NOR>
+<DATE_PUBLI>2017-12-30</DATE_PUBLI>
+<DATE_TEXTE>2017-12-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-12-31</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0304 du 30 décembre 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036334190" num="2017-1793"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2017-12-31" fin="2999-01-01" id="LEGITEXT000036410236" num="2017-1793"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000036334202" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036410247" niv="1" url="/LEGI/SCTA/00/00/36/41/02/LEGISCTA000036410247.xml">Chapitre Ier : Dispositions modifiant le décret n° 2016-1177 du 30 août 2016 portant statut particulier du cadre d'emplois des cadres de santé de sapeurs-pompiers professionnels</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334203" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036410248" niv="1" url="/LEGI/SCTA/00/00/36/41/02/LEGISCTA000036410248.xml">Chapitre II : Dispositions modifiant le décret n° 2016-1236 du 20 septembre 2016 portant statut particulier du cadre d'emplois des médecins et des pharmaciens de sapeurs-pompiers professionnels</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334204" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036410249" niv="1" url="/LEGI/SCTA/00/00/36/41/02/LEGISCTA000036410249.xml">Chapitre III : Dispositions modifiant le décret n° 2016-2008 du 30 décembre 2016 portant statut particulier du cadre d'emplois des capitaines, commandants et lieutenants-colonels de sapeurs-pompiers professionnels</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334205" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036410250" niv="1" url="/LEGI/SCTA/00/00/36/41/02/LEGISCTA000036410250.xml">Chapitre IV : Dispositions modifiant le code général des collectivités territoriales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334206" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036410251" niv="1" url="/LEGI/SCTA/00/00/36/41/02/LEGISCTA000036410251.xml">Chapitre V : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

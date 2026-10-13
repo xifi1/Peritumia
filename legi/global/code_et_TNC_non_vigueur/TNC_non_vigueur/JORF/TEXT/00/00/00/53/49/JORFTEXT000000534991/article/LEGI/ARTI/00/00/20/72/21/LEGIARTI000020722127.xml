@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020722127</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/72/21/LEGIARTI000020722127.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-06-11</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000534991" date_publi="1990-10-12" date_signature="1990-09-27" ministere="MINISTERE DE LA RECHERCHE ET DE LA TECHNOLOGIE" nature="ARRETE" nor="RESY9000221A" num="" num_parution_jo="0237">
+<TITRE_TXT c_titre_court="Arrêté du 27 septembre 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000534991">Arrêté du 27 septembre 1990 instituant les commissions administratives    paritaires compétentes à l'égard des corps de fonctionnaires de l'Institut    national d'études démographiques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 septembre 1990" debut="1990-10-13" fin="2023-01-01" id_txt="LEGITEXT000019769478">Arrêté du 27 septembre 1990 instituant les commissions administratives    paritaires compétentes à l'égard des corps de fonctionnaires de l'Institut    national d'études démographiques</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-10-13" etat="MODIFIE" fin="2009-06-11" id="LEGIARTI000019769481" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-06-11" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000020722127" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001369901" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En application de l'article 2 du décret 2 du décret du 28 mai 1982 susvisé, les commissions administratives paritaires suivantes sont instituées auprès du directeur de l'Institut national d'études démographiques : </p>
+<p>Commission n° 1 : directeurs de recherche ; </p>
+<p>Commission n° 2 : chargés de recherche et ingénieurs de recherche ; </p>
+<p>Commission n° 3 : ingénieurs d'études ; </p>
+<p>Commission n° 4 : assistants ingénieurs ; </p>
+<p>Commission n° 5 : techniciens et secrétaires d'administration de la recherche ;</p>
+<p>               Commission n° 6 : adjoints techniques de la recherche.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000879673" datesignatexte="1982-05-28" id="LEGIARTI000006454708" naturetexte="DECRET" nortexte="" num="2" numtexte="82-451" sens="source" typelien="CITATION">Décret n° 82-451 du 28 mai 1982 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000020719611" datesignatexte="2009-05-15" id="LEGIARTI000020720649" naturetexte="ARRETE" nortexte="ESRH0907893A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 15 mai 2009 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000045803566" datesignatexte="2022-05-12" id="LEGIARTI000045805522" naturetexte="ARRETE" nortexte="ESRH2208493A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 12 mai 2022 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

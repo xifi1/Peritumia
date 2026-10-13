@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035842975</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/84/29/LEGIARTI000035842975.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-04-01</DATE_DEBUT>
+<DATE_FIN>2022-01-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030419389" date_publi="2015-03-31" date_signature="2015-03-23" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVA1505956A" num="" num_parution_jo="0076">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 mars 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030419389">Arrêté du 23 mars 2015 portant organisation de l'information aéronautique</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 23 mars 2015" debut="2015-04-01" fin="2022-01-27" id_txt="LEGITEXT000030420994">Arrêté du 23 mars 2015 portant organisation de l'information aéronautique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-04-01" etat="MODIFIE" fin="2018-04-01" id="LEGIARTI000030421023" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-04-01" etat="ABROGE" fin="2022-01-27" id="LEGIARTI000035842975" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030419397" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Un fournisseur de données aéronautiques recueille des données aéronautiques auprès d'un créateur de données ou les crée lui-même.</p>
+<p>2. Un fournisseur de données aéronautiques établit un accord écrit avec le fournisseur de services d'information aéronautique. Ce document définit au minimum les éléments mentionnés à l'annexe 1 au présent arrêté.</p>
+<p>L'accord écrit tient lieu d'arrangement formel au titre de l'article 6.3 du règlement (UE) n° 73/2010 pour les fournisseurs de données entrant dans le champ d'application de ce même règlement dans la mesure où l'accord est conforme à son annexe IV, partie C.</p>
+<p>3. Un fournisseur de données aéronautiques vérifie et valide les données aéronautiques recueillies puis les transmet au fournisseur de services d'information aéronautique conformément à l'accord écrit établi avec celui-ci. Il effectue le suivi et la mise à jour de ces données aéronautiques.</p>
+<p>4. Lorsqu'il recueille des données aéronautiques auprès de tiers, un fournisseur de données aéronautiques qui entre dans le champ d'application du règlement (UE) n° 73/2010 établit avec ces tiers les accords écrits nécessaires à ce recueil. Ces accords écrits sont conformes aux prescriptions établies le cas échéant par le fournisseur de services d'information aéronautique, notamment pour assurer le respect des dispositions du règlement (UE) n° 73/2010. Ils définissent au minimum les éléments mentionnés à l'annexe 1 au présent arrêté.</p>
+<p>Les accords écrits établis avec des créateurs de données entrant dans le champ d'application du règlement (UE) n° 73/2010 tiennent lieu d'arrangement formel au titre de l'article 6.3 de ce même règlement dans la mesure où les accords sont conformes à son annexe IV, partie C.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000035840681" datesignatexte="2017-10-03" id="LEGIARTI000035842194" naturetexte="ARRETE" nortexte="TRAA1722986A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 3 octobre 2017 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000045080851" datesignatexte="2022-01-24" id="LEGIARTI000045081950" naturetexte="ARRETE" nortexte="TRAA2138591A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 24 janvier 2022 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

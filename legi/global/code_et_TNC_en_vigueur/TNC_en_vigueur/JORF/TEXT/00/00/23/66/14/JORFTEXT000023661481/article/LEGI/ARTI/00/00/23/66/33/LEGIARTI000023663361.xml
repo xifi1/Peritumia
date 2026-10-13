@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023663361</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/66/33/LEGIARTI000023663361.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-03-06</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023661481" date_publi="2011-03-05" date_signature="2011-02-22" ministere="Ministère de la justice et des libertés" nature="ARRETE" nor="JUSD1105487A" num="" num_parution_jo="0054">
+<TITRE_TXT c_titre_court="Arrêté du 22 février 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023661481">Arrêté du 22 février 2011 relatif à un traitement automatisé de données à caractère personnel aux fins de gestion des accès au casier judiciaire national</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 février 2011" debut="2011-03-06" fin="2999-01-01" id_txt="LEGITEXT000023663343">Arrêté du 22 février 2011 relatif à un traitement automatisé de données à caractère personnel aux fins de gestion des accès au casier judiciaire national</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-03-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023663361" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023661489" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les données enregistrées dans le système de gestion sont les suivantes :<br/> 1. Nom d'usage, prénoms, photographie, numéro de matricule interne, service et identification de l'administration ou de la société s'il s'agit d'une personne étrangère au service ;<br/> 2. Plages horaires et zones d'accès autorisées ;<br/> 3. Numéro du badge, dates de validité du badge, autorisations d'accès d'un badge pour les zones contrôlées et état du badge (valide, bloqué, volé ou perdu) ;<br/> 4. Identification du site et des accès contrôlés et définition des niveaux d'accès ;<br/> 5. Dates et heures d'entrée et de sortie et identification de l'accès utilisé.<br/> Ces données sont supprimées dès que l'agent du service, le visiteur ou le prestataire extérieur n'est plus autorisé à pénétrer sur le site du casier judiciaire national.<br/> Le traitement ne contient pas de dispositif de reconnaissance faciale à partir de la photographie numérisée.<br/> Lors de la perte d'un badge, celui-ci est invalidé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

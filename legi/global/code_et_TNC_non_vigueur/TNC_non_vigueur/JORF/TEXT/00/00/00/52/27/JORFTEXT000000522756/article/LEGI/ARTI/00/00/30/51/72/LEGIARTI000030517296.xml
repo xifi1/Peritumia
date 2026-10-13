@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030517296</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/51/72/LEGIARTI000030517296.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-04-25</DATE_DEBUT>
+<DATE_FIN>2016-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000522756" date_publi="1987-10-10" date_signature="1987-10-06" ministere="" nature="DECRET" nor="MERF8700041D" num="87-830" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 87-830 du 6 octobre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000522756">Décret n° 87-830 du 6 octobre 1987 portant application de la loi n° 85-882 du 3 juillet 1985 relative aux mesures concernant dans les eaux territoriales et les eaux intérieures les navires et engins flottants abandonnés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-830 du 6 octobre 1987" debut="1987-10-10" fin="2016-12-30" id_txt="LEGITEXT000006066206">Décret n°87-830 du 6 octobre 1987 portant application de la loi n° 85-662 du 3 juillet 1985 relative aux mesures concernant dans les eaux territoriales et les eaux intérieures les navires et engins flottants abandonnés</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-03-02" etat="MODIFIE" fin="2015-03-22" id="LEGIARTI000006857527" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-03-22" etat="MODIFIE" fin="2015-04-25" id="LEGIARTI000028252897" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-04-25" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000030517296" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les limites territoriales de leur compétence définies à l'article 3, le préfet maritime, le commandant de l'arrondissement maritime ou le préfet, celui-ci agissant, le cas échéant, à la demande de l'autorité portuaire mentionnée à l'article L. 5331-5 du code des transports, exerce le pouvoir de réquisition des personnes et des biens prévu à l'article 2 de la loi du 3 juillet 1985 susvisée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000511708" datesignatexte="1985-07-03" id="LEGIARTI000006847623" naturetexte="LOI" nortexte="" num="2" numtexte="85-662" sens="source" typelien="CITATION">Loi n° 85-662 du 3 juillet 1985 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000000522756" datesignatexte="1987-10-06" id="LEGIARTI000006857536" naturetexte="DECRET" nortexte="MERF8700041D" num="15" numtexte="87-830" sens="cible" typelien="CITATION">Décret n°87-830 du 6 octobre 1987 - art. 15 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000030515810" datesignatexte="2015-04-23" id="LEGIARTI000030516496" naturetexte="DECRET" nortexte="DEVT1427221D" num="6" numtexte="2015-458" sens="cible" typelien="MODIFIE">DÉCRET n°2015-458 du 23 avril 2015 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000033740739" datesignatexte="2016-12-28" id="LEGIARTI000033742104" naturetexte="DECRET" nortexte="DEVK1525391D" num="4" numtexte="2016-1893" sens="cible" typelien="ABROGE">Décret n°2016-1893 du 28 décembre 2016 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000033744207" naturetexte="CODE" nortexte="" num="R5141-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R5141-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023073289" naturetexte="CODE" nortexte="" num="L5331-5" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L5331-5</LIEN>
+</LIENS>
+</ARTICLE>

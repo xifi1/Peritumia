@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000028134780</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/28/13/47/LEGITEXT000028134780.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000028133955</CID>
+<NUM/>
+<NUM_PARUTION>0253</NUM_PARUTION>
+<NUM_SEQUENCE>20</NUM_SEQUENCE>
+<NOR>DEFD1320140A</NOR>
+<DATE_PUBLI>2013-10-30</DATE_PUBLI>
+<DATE_TEXTE>2013-10-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2013-10-31</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0253 du 30 octobre 2013</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>17665</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>17667</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000028133955" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2013-10-31" fin="2999-01-01" id="LEGITEXT000028134780" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2013-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028134811" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000028133962" debut="2013-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028134785" niv="1" url="/LEGI/SCTA/00/00/28/13/47/LEGISCTA000028134785.xml">Chapitre Ier : Autorités techniques chargées de l'inspection et de l'instruction des dossiers des établissements relevant du ministre de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000028133963" debut="2013-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028134786" niv="1" url="/LEGI/SCTA/00/00/28/13/47/LEGISCTA000028134786.xml">Chapitre II : Agrément des établissements utilisateurs, éleveurs  ou fournisseurs d'animaux relevant du ministre de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000028133964" debut="2013-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028134787" niv="1" url="/LEGI/SCTA/00/00/28/13/47/LEGISCTA000028134787.xml">Chapitre III : Comités d'éthique en expérimentation animale créés à l'initiative des établissements utilisateurs d'animaux relevant du ministre de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000028133965" debut="2013-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028134788" niv="1" url="/LEGI/SCTA/00/00/28/13/47/LEGISCTA000028134788.xml">Chapitre IV : Autorisations de projet des établissements utilisateurs  d'animaux relevant du ministre de la défense</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000028133966" debut="2013-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028134789" niv="1" url="/LEGI/SCTA/00/00/28/13/47/LEGISCTA000028134789.xml">Chapitre V : Dispositions transitoires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000028133967" debut="2013-10-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028134790" niv="1" url="/LEGI/SCTA/00/00/28/13/47/LEGISCTA000028134790.xml">Chapitre VI : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

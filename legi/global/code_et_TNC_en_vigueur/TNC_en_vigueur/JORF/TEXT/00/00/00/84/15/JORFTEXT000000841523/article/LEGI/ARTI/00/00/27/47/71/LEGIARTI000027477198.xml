@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027477198</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/47/71/LEGIARTI000027477198.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>222-8.19</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-07-01</DATE_DEBUT>
+<DATE_FIN>2018-01-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021311729">Division 222 : Navires de charge de jauge brute inférieure à 500  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-07-01" fin="2018-01-05" id="LEGISCTA000027480789">Chapitre 222-8 : Dispositions relatives aux installations de propulsion et/ou de production d'énergie fonctionnant au gaz naturel</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-07-01" etat="ABROGE" fin="2018-01-05" id="LEGIARTI000027477198" num="222-8.19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Détection de gaz </p>
+<p align="left"> </p>
+<p align="left"> 1. Des détecteurs de gaz permanent doivent être installés dans les zones à risque 0 et 1. </p>
+<p align="left"> 2. Lorsque la configuration choisie est celle définie dans le paragraphe 2 de l'article 222-8.06, deux systèmes indépendants de détecteurs de gaz doivent être installés. </p>
+<p align="left"> 3. L'équipement de détection de gaz doit être situé là où le gaz peut s'accumuler et dans les bouches de ventilation. L'analyse de dispersion de gaz ou un test de fumée physique peuvent être utilisés pour trouver le meilleur emplacement. </p>
+<p align="left"> 4. En cas de dysfonctionnement du dispositif de détection de gaz ou d'alarme de détection de gaz active, il doit être impossible de remettre en service l'installation. Seule la ventilation d'air vicié et d'air frais du local ainsi que les équipements de sécurité éventuellement installés doivent pouvoir être mis en service durant cette période par commande manuelle déportée. </p>
+<p align="left"> 5. Lorsque la configuration choisie est celle définie dans le paragraphe 2 de l'article 222-8.06, le seuil de déclenchement d'une alarme sonore et visuelle dans le local machine, en passerelle, en salle de contrôle et au poste de sécurité central est fixé à 20 % de la limite inférieure d'explosivité. </p>
+<p align="left"> 6. Lorsque la configuration choisie est celle définie dans le paragraphe 1 de l'article 222-8.06, le seuil de déclenchement d'une alarme sonore et visuelle dans le local machine, en passerelle, en salle de contrôle et au poste de sécurité central est fixé à 40 % de la limite inférieure d'explosivité. </p>
+<p align="left"> 7. Il doit y avoir à bord au moins un ensemble complet de matériel portatif de détection de gaz. </p>
+<p align="left"> 8. Le système de surveillance doit intégrer une fonction d'autocontrôle et permettre la détection de tout dysfonctionnement des capteurs. Si un écart de mesure significatif (valeur paramétrable) est observé, une alarme doit être générée. </p>
+<p align="left"> 9. Des détecteurs de gaz doivent être installés en permanence dans le local de stockage du combustible gazeux, dans tous les conduits autour des tuyaux de gaz, dans les locaux de machines et dans tous les locaux fermés contenant des tuyaux de gaz ou des équipements fonctionnant au gaz. Deux systèmes indépendants de détecteurs de gaz doivent être installés dans tous les locaux de machines protégés par ESD. </p>
+<p align="left"> 10. La détection de gaz pour les passages de tuyaux de gaz et les espaces machines contenant des moteurs fonctionnant au gaz doit être continue et sans temporisation. </p>
+<p align="left"> 11. Le matériel de détection doit être placé aux endroits où le gaz risque de s'accumuler et aux extrémités aval des gaines d'extraction de la ventilation. </p>
+<p align="left"> 12. Les alarmes sonores et visuelles déclenchées par le matériel de détection de gaz doivent être renvoyées à la passerelle, aux postes de sécurité et dans les locaux machine concernés. </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000027474671" datesignatexte="2013-04-22" id="LEGIARTI000027476581" naturetexte="ARRETE" nortexte="TRAT1309794A" num="3" numtexte="" sens="cible" typelien="CREE">Arrêté du 22 avril 2013 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000036375839" datesignatexte="2017-12-18" id="LEGIARTI000036500864" naturetexte="ARRETE" nortexte="TRAT1732754A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 décembre 2017 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

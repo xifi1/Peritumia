@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006277024</ID>
+<ANCIEN_ID>ANICGXXXXXX034AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/70/LEGIARTI000006277024.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>34</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1972-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000450132" date_publi="1972-05-02" date_signature="1972-03-24" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 24 mars 1972" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000450132">Arrêté du 24 mars 1972 CONSTRUCTION ET VERIFICATION ET UTILISATION DES INSTRUMENTS DE PESAGE A FONCTIONNEMENT NON AUTOMATIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 mars 1972" debut="1972-07-01" fin="2999-01-01" id_txt="LEGITEXT000006069377">Arrêté du 24 mars 1972 relatif à la construction, la vérification et l'utilisation des instruments de pesage à fonctionnement non automatique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-07-01" fin="2999-01-01" id="LEGISCTA000006083472">Titre V : Approbation des modèles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-07-01" fin="2999-01-01" id="LEGISCTA000006113907">Demande d'approbation.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1972-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006277024" num="34" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   34.1. Présentation :<br/>
+<br/>   Les demandes d'approbation des modèles d'instruments de pesage sont faites conformément à l'article 2 de l'arrêté du 30 octobre 1945.<br/>
+<br/>   Le service des instruments de mesure peut exiger des renseignements particuliers relatifs aux caractéristiques métrologiques et les documents descriptifs énumérés ci-après.<br/>
+<br/>   34.2. Caractéristiques métrologiques :<br/>
+<br/>   Les indications signalétiques définies à l'article 24 seront complétées par les caractéristiques suivantes :<br/>
+<br/>   Pour les instruments mécaniques :<br/>
+<br/>   Valeur de la force directe d'équilibrage à charge nulle et à la valeur maximale de la graduation ;<br/>
+<br/>   Le cas échéant, rapport des leviers ;<br/>
+<br/>   Valeur du déplacement du point d'application de la force au dispositif mesureur de charge des instruments à positions multiples d'équilibre, correspondant à la course complète de ce dispositif ;    S'il y a lieu, caractéristiques du dispositif auxiliaire de vérification.<br/>
+<br/>   Pour les instruments électromécaniques, les caractéristiques électriques des éléments de mesure, à savoir :<br/>
+<br/>   Valeur de la fréquence ;<br/>
+<br/>   Nature et valeur de la tension d'alimentation ainsi que la variation admissible ;<br/>
+<br/>   Principe et caractéristiques électriques et métrologiques des éléments de la chaîne de mesure ;<br/>
+<br/>   Valeur de la plus petite tension ou de la plus petite fréquence mesurable ;<br/>
+<br/>   Charge admissible par élément ;<br/>
+<br/>   Rapport entre charge morte et charge utile.<br/>
+<br/>   34.3. Documents d'exécution :<br/>
+<br/>   Plan de montage de l'ensemble.<br/>
+<br/>   Le cas échéant, plans d'exécution, croquis, photographies ou maquettes des détails présentant un intérêt métrologique (leviers, articulations, système pendulaire, ressort équilibreur, règles et cadrans gradués, curseurs, masses d'équilibrage ...).<br/>
+<br/>   34.4. Schéma de principe et photographies :<br/>
+<br/>   Le schéma de principe d'un instrument doit permettre d'en comprendre aisément le fonctionnement.<br/>
+<br/>   Le schéma de principe d'un instrument électromécanique peut se limiter à un schéma synoptique et fonctionnel des circuits principaux.<br/>
+<br/>   Les photographies représentent l'instrument monté avec et sans carter.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1945-10-30 art. 2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1972-03-24 art. 24</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Décret 1944-11-30</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028746860</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/74/68/LEGIARTI000028746860.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2014-03-19</DATE_DEBUT>
+<DATE_FIN>2014-05-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000272018" date_publi="2006-04-26" date_signature="2006-04-24" ministere="MINISTERE DE LA SANTE ET DES SOLIDARITES" nature="ARRETE" nor="SANP0621552A" num="" num_parution_jo="0098">
+<TITRE_TXT c_titre_court="Arrêté du 24 avril 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000272018">Arrêté du 24 avril 2006 fixant la liste des départements mentionnés à l'article D. 3113-6 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 avril 2006" debut="2006-04-27" fin="2016-06-06" id_txt="LEGITEXT000028745228">Arrêté du 24 avril 2006 fixant la liste des départements mentionnés à l'article D. 3113-6 du code de la santé publique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-04-27" etat="MODIFIE" fin="2014-03-19" id="LEGIARTI000028745229" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-19" etat="MODIFIE" fin="2014-05-21" id="LEGIARTI000028746860" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-05-21" etat="MODIFIE" fin="2015-05-20" id="LEGIARTI000028959712" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-05-20" etat="ABROGE" fin="2016-06-06" id="LEGIARTI000030612884" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001492405" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Les départements et collectivités mentionnés au c (1) du 1° de l'article D. 3113-6 du code de la santé publique sont l'ensemble des départements à l'exception du département de la Martinique et des collectivités de Saint-Martin et Saint-Barthélemy.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028739500" datesignatexte="2014-03-17" id="LEGIARTI000028745221" naturetexte="ARRETE" nortexte="AFSP1404214A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 17 mars 2014 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006911759" naturetexte="CODE" nortexte="" num="D3113-6" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. D3113-6</LIEN>
+</LIENS>
+</ARTICLE>

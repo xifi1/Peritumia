@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038018419</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/01/84/LEGIARTI000038018419.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-01-02</DATE_DEBUT>
+<DATE_FIN>2020-09-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000037909942" date_publi="2019-01-01" date_signature="2018-12-21" ministere="Ministère de la transition écologique et solidaire Transports" nature="ARRETE" nor="TRAA1831343A" num="" num_parution_jo="0001">
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000037909942">Arrêté du 21 décembre 2018 relatif au codage et à l'enregistrement, aux fins de recherche et sauvetage des aéronefs, des balises de détresse fonctionnant sur 406 MHz</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 décembre 2018" debut="2019-01-02" fin="2999-01-01" id_txt="LEGITEXT000038018374">Arrêté du 21 décembre 2018 relatif au codage et à l'enregistrement, aux fins de recherche et sauvetage des aéronefs, des balises de détresse fonctionnant sur 406 MHz</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-01-02" fin="2999-01-01" id="LEGISCTA000038018385">Annexe</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-01-02" fin="2999-01-01" id="LEGISCTA000038018384">Chapitre 3 : BALISES DE DÉTRESSE AVEC DONNÉES DE NAVIGATION</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-01-02" etat="MODIFIE" fin="2020-09-06" id="LEGIARTI000038018419" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-09-06" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042312155" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000037909972" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La valeur par défaut pour les bits de 75 à 85 est : 0 1111111111.<br/>b) Codage avec le numéro de série de la balise</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Bits</th>
+<th/>
+<th/>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>25</td>
+<td align="center" valign="middle">
+<br/>1</td>
+<td align="left">
+<br/>pour message long.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>26</td>
+<td align="center" valign="middle">
+<br/>0</td>
+<td align="left">
+<br/>pour protocole de localisation</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>27 à 36</td>
+<td align="center" valign="middle">
+<br/>Code pays</td>
+<td align="left">
+<br/>226 pour les appareils de la défense ;<br/>227 pour la France métropolitaine ;<br/>329 pour la Guadeloupe ;<br/>347 pour la Martinique ;<br/>540 pour la Nouvelle-Calédonie ;<br/>546 pour la Polynésie française ;<br/>578 pour Wallis et Futuna ;<br/>660 pour La Réunion et Mayotte ;<br/>745 pour la Guyane française</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>37 à 40</td>
+<td align="center" valign="middle">
+<br/>Type de balise</td>
+<td align="left">
+<br/>0100 indique qu'il s'agit d'un ELT ;<br/>0111 indique qu'il s'agit d'une PLB.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>41 à 50</td>
+<td align="center" valign="middle">
+<br/>TAC</td>
+<td align="left">
+<br/>numéro du certificat d'approbation de type COSPAS/SARSAT de la balise de détresse</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>51 à 64</td>
+<td align="center" valign="middle">
+<br/>Numéro de série</td>
+<td align="left">
+<br/>numéro de série de la balise de détresse</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>65</td>
+<td align="center" valign="middle">
+<br/>Pos lat.</td>
+<td align="left">
+<br/>0 indique qu'il s'agit d'une latitude Nord ;<br/>1 indique qu'il s'agit d'une latitude Sud.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>66 à 74</td>
+<td align="center" valign="middle">
+<br/>Lat.</td>
+<td align="left">
+<br/>valeur en degrés de la latitude (de 0 à 90 par incrémentation de 1/4 de degré).</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>75</td>
+<td align="center" valign="middle">
+<br/>Pos long.</td>
+<td align="left">
+<br/>0 indique qu'il s'agit d'une longitude Est<br/>1 indique qu'il s'agit d'une longitude Ouest.</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<br/>76 à 85</td>
+<td align="center" valign="middle">
+<br/>Long</td>
+<td align="left">
+<br/>valeur en degrés de la longitude (de 0 à 180 par incrémentation de 1/4 de degré).</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p class="note">
+<br/>Nota. - La valeur par défaut pour les bits de 65 à 74 est : 0 111111111.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

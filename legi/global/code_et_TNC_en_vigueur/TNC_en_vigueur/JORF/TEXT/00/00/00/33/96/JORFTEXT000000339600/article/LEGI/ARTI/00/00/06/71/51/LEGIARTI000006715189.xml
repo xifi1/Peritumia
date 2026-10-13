@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006715189</ID>
+<ANCIEN_ID>AFFABXXXXXX003AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/71/51/LEGIARTI000006715189.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-07-01</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000339600" date_publi="1959-01-08" date_signature="1959-01-07" ministere="" nature="ORDONNANCE" nor="" num="59-74" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n°59-74 du 7 janvier 1959" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000339600">Ordonnance n°59-74 du 7 janvier 1959 GUADELOUPE,REUNION,MARTINIQUE,GUYANE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 59-74 du 7 janvier 1959" debut="2000-07-01" fin="2999-01-01" id_txt="LEGITEXT000006069272">Ordonnance n° 59-74 du 7 janvier 1959 portant réforme de régime de l'émission dans les départements de la Guadeloupe, la Guyane, la Martinique, la Réunion et dans les collectivités territoriales de Mayotte et de Saint-Pierre-et-Miquelon</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-01-08" etat="MODIFIE" fin="2000-07-01" id="LEGIARTI000006715188" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-07-01" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006715189" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   I. - Pour l'exercice des missions mentionnées au I de l'article 2, les établissements de crédit établis sous la forme d'une succursale ou ayant leur siège dans les départements d'outre-mer et les collectivités territoriales de Mayotte et de Saint-Pierre-et-Miquelon ouvrent des comptes à la Banque de France. Ces comptes sont tenus par l'Institut d'émission des départements d'outre-mer agissant au nom et pour le compte de la Banque de France.<br/>
+<br/>   II. - Pour l'exercice des autres missions de l'institut, le Trésor public, La Poste et les établissements de crédit mentionnés à l'article 1er de la loi n° 84-46 du 24 janvier 1984 relative à l'activité et au contrôle des établissements de crédit peuvent y être titulaires de comptes. L'institut peut exécuter les transferts de fonds entre la métropole et sa zone d'intervention.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339600" datesignatexte="1959-01-07" id="LEGIARTI000006715183" naturetexte="ORDONNANCE" nortexte="" num="2" numtexte="59-74" sens="source" typelien="CITATION">Ordonnance n°59-74 du 7 janvier 1959 - art. 2 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000504724" datesignatexte="1984-01-24" id="JORFTEXT000000504724" naturetexte="LOI" nortexte="" num="" numtexte="84-46" sens="source" typelien="CITATION">Loi 84-46 1984-01-24 art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000582672" datesignatexte="2000-04-19" id="JORFTEXT000000582672" naturetexte="ORDONNANCE" nortexte="ECOX0000044R" num="" numtexte="2000-347" sens="source" typelien="SPEC_APPLI">Ordonnance 2000-347 2000-04-19 art. 2 *date d'effet du paragraphe I :</LIEN>
+<LIEN cidtexte="JORFTEXT000000582672" datesignatexte="2000-04-19" id="LEGIARTI000006716343" naturetexte="ORDONNANCE" nortexte="ECOX0000044R" num="1" numtexte="2000-347" sens="source" typelien="MODIFICATION">Ordonnance n°2000-347 du 19 avril 2000 - art. 1 () JORF 22 avril 2000 en vigueur le 1er juillet 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="ABROGATION">Ordonnance 2000-1223 2000-12-14 art. 4 JORF 16 décembre 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006661925" naturetexte="CODE" nortexte="" num="L711-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code monétaire et financier - art. L711-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006661924" naturetexte="CODE" nortexte="" num="L711-5" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L711-5 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">du présent article : 1er janvier 2001*</LIEN>
+</LIENS>
+</ARTICLE>

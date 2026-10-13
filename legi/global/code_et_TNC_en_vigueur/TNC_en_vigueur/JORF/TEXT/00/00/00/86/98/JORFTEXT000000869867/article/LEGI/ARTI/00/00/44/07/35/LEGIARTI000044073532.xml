@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044073532</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/07/35/LEGIARTI000044073532.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>214</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000869867" date_publi="1924-06-03" date_signature="1924-06-01" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 1 juin 1924" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000869867">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 1er juin 1924" debut="1924-06-03" fin="2999-01-01" id_txt="LEGITEXT000006069443">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1924-06-03" fin="2999-01-01" id="LEGISCTA000006083861">Titre V : Exécution forcée sur les biens immeubles, procédure en matière de purge des hypothèques et procédure d'ordre</TITRE_TM>
+<TM>
+<TITRE_TM debut="1924-06-03" fin="2999-01-01" id="LEGISCTA000006114128">Chapitre IV : De la procédure de distribution.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1924-06-03" etat="MODIFIE" fin="2006-03-24" id="LEGIARTI000006284234" num="214" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-24" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006284235" num="214" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000041612187" num="214" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044073532" num="214" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 37 de l'ordonnance n° 2021-1192 du 15 septembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En cas d'aliénation volontaire d'un immeuble non suivie de surenchère, l'ouverture de la procédure de distribution peut être demandée par chaque créancier hypothécaire ou gagiste, par l'acquéreur, et en tant que le prix de vente est exigible, par le vendeur.</p>
+<p>La demande doit être présentée au tribunal judiciaire compétent, soit par écrit, soit par déclaration prise en procès-verbal du greffier.</p>
+<p>Le tribunal désigne un notaire qui procède conformément aux articles 196 et 213.</p>
+<p>Les dispositions de l'article 161, alinéas 2 et 3, et de l'article 213 sont applicables à l'acquéreur après l'ouverture de la procédure de distribution. Il est fait distraction en sa faveur, sur le montant du prix, des frais de la procédure prescrite par l'article 2464 du code civil, en tant que l'état en a été produit au plus tard au jour fixé pour la discussion de l'état de collocation.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006450442" naturetexte="CODE" nortexte="" num="2478" numtexte="" sens="source" typelien="CITATION">Code civil - art. 2478</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006450453" naturetexte="CODE" nortexte="" num="2479" numtexte="" sens="source" typelien="CITATION">Code civil - art. 2479</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 1924-06-01 art. 161, art. 196, art. 213</LIEN>
+<LIEN cidtexte="JORFTEXT000044044441" datesignatexte="2021-09-15" id="LEGIARTI000044045496" naturetexte="ORDONNANCE" nortexte="JUSC2113814R" num="35" numtexte="2021-1192" sens="cible" typelien="MODIFIE">Ordonnance n°2021-1192 du 15 septembre 2021 - art. 35</LIEN>
+</LIENS>
+</ARTICLE>

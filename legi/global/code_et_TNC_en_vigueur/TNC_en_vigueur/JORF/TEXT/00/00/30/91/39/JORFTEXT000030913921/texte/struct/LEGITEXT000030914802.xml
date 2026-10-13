@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000030914802</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/30/91/48/LEGITEXT000030914802.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000030913921</CID>
+<NUM>2015-884</NUM>
+<NUM_PARUTION>0167</NUM_PARUTION>
+<NUM_SEQUENCE>15</NUM_SEQUENCE>
+<NOR>MENH1508837D</NOR>
+<DATE_PUBLI>2015-07-22</DATE_PUBLI>
+<DATE_TEXTE>2015-07-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2015-09-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0167 du 22 juillet 2015</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000030913921" num="2015-884"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2015-09-01" fin="2999-01-01" id="LEGITEXT000030914802" num="2015-884"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000030913929" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030914810" niv="1" url="/LEGI/SCTA/00/00/30/91/48/LEGISCTA000030914810.xml">Chapitre Ier : Modification du décret n° 2014-940 du 20 août 2014 relatif aux obligations de services et aux missions des personnels enseignants exerçant dans un établissement public d'enseignement du second degré</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030913930" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030914811" niv="1" url="/LEGI/SCTA/00/00/30/91/48/LEGISCTA000030914811.xml">Chapitre II : Modification du décret n° 70-738 du 12 août 1970 relatif au statut particulier des conseillers principaux d'éducation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030913931" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030914812" niv="1" url="/LEGI/SCTA/00/00/30/91/48/LEGISCTA000030914812.xml">Chapitre III : Modification du décret n° 86-492 du 14 mars 1986 relatif au statut particulier des professeurs d'enseignement général de collège</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030913932" debut="2015-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030914813" niv="1" url="/LEGI/SCTA/00/00/30/91/48/LEGISCTA000030914813.xml">Chapitre IV : Modification du décret n° 68-503 du 30 mai 1968 portant statut particulier des professeurs de chaires supérieures des établissements classiques, modernes et techniques</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

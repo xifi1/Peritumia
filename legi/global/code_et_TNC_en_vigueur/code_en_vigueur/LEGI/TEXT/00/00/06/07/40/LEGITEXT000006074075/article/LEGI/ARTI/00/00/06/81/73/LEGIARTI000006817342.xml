@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006817342</ID>
+<ANCIEN_ID>UBAXXXXXXXX2X130R12AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/73/LEGIARTI000006817342.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*130-12</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1974-10-27</DATE_DEBUT>
+<DATE_FIN>1984-04-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1988-04-30" id="LEGISCTA000006128575">Règles générales d'aménagement et d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1988-04-30" id="LEGISCTA000006143359">Espaces boisés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-10-27" fin="1984-04-01" id="LEGISCTA000006158722">Dispositions diverses.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-13" etat="MODIFIE" fin="1974-10-27" id="LEGIARTI000006817341" num="R130-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1974-10-27" etat="MODIFIE" fin="1984-04-01" id="LEGIARTI000006817342" num="R*130-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-04-01" etat="MODIFIE" fin="2001-03-28" id="LEGIARTI000006817343" num="R*130-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-03-28" etat="ABROGE" fin="2007-10-01" id="LEGIARTI000006817344" num="R*130-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>        En ce qui concerne les bois, forêts et terrains soumis au régime forestier, en application de l'article 82 du code forestier, les dispositions de l'article 85 dudit code demeurent applicables, à l'exclusion de celles des sections I et II du présent titre.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000673728" datesignatexte="1959-09-07" id="JORFTEXT000000673728" naturetexte="DECRET" nortexte="" num="" numtexte="59-1059" sens="source" typelien="CONCORDANCE">Décret 59-1059 1959-09-07 ART. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGITEXT000006071514" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code forestier 85</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006816655" naturetexte="CODE" nortexte="" num="R*130-21" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'urbanisme - art. R*130-21 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGITEXT000006074075" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code de l'urbanisme R130-21</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1023 1973-11-08</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018867850</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/86/78/LEGIARTI000018867850.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>748-3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-05-24</DATE_DEBUT>
+<DATE_FIN>2019-05-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-07-01" fin="2999-01-01" id="LEGISCTA000006117246">Titre XXI : La communication par voie électronique.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2008-07-01" etat="MODIFIE_MORT_NE" fin="2008-07-01" id="LEGIARTI000006411186" num="748-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-05-24" etat="MODIFIE" fin="2019-05-05" id="LEGIARTI000018867850" num="748-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2019-05-05" etat="ABROGE_DIFF" fin="2025-09-01" id="LEGIARTI000038439735" num="748-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2025-09-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000051869312" num="748-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Décret n° 2005-1678 du 28 décembre 2005 article 88 : Par dérogation aux dispositions de l'article 87, l'article 73 du présent décret entre en vigueur le 1er janvier 2009.<br clear="none"/>Toutefois, un arrêté du garde des sceaux, ministre de la justice, peut prévoir une application anticipée de l'article 73 dans le ressort des juridictions et pour les actes de procédure qu'il désigne, après approbation de conventions passées entre le président de la juridiction et une ou plusieurs catégories d'auxiliaires de justice et organisant le recours à la communication électronique dans les conditions prévues par cet article. L'arrêté du 17 juin 2008 publié au Journal officiel du 26 juin 2008 fixe l'application de l'article 73 du décret n° 2005-1678 du 28 décembre 2005 (Titre XXI du livre Ier du code de procédure civile) au 1er juillet 2008. </p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les envois, remises et notifications mentionnés à l'article 748-1 font l'objet d'un avis électronique de réception adressé par le destinataire, qui indique la date et, le cas échéant, l'heure de celle-ci. </p>
+<p>Cet avis tient lieu de visa, cachet et signature ou autre mention de réception qui sont apposés sur l'acte ou sa copie lorsque ces formalités sont prévues par le présent code. </p>
+<p>En cas de transmission par voie électronique, il n'est pas fait application des dispositions du présent code prévoyant la transmission en plusieurs exemplaires et la restitution matérielle des actes et pièces remis ou notifiés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000018837937" datesignatexte="2008-05-22" id="LEGIARTI000018839459" naturetexte="DECRET" nortexte="JUSC0802578D" num="17" numtexte="2008-484" sens="source" typelien="MODIFICATION">Décret n°2008-484 du 22 mai 2008 - art. 17</LIEN>
+<LIEN cidtexte="JORFTEXT000027607778" datesignatexte="2013-06-21" id="LEGIARTI000027611603" naturetexte="ARRETE" nortexte="JUST1316018A" num="13" numtexte="" sens="cible" typelien="CITATION">Arrêté du 21 juin 2013 - art. 13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006411184" naturetexte="CODE" nortexte="" num="748-1" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 748-1 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

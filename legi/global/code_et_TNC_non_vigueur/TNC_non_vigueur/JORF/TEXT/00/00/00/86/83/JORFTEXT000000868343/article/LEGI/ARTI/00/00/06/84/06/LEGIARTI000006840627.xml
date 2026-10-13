@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006840627</ID>
+<ANCIEN_ID>UEHAGXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/84/06/LEGIARTI000006840627.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1981-03-11</DATE_DEBUT>
+<DATE_FIN>1992-12-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000868343" date_publi="1968-05-02" date_signature="1968-04-26" ministere="" nature="DECRET" nor="" num="68-386" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°68-386 du 26 avril 1968" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000868343">Décret n°68-386 du 26 avril 1968 PORTANT APPLICATION DE L'ART. 10 DE LA LOI 62933 DU 08-08-1962</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°68-386 du 26 avril 1968" debut="1968-05-02" fin="1992-12-12" id_txt="LEGITEXT000006061548">Décret n°68-386 du 26 avril 1968 portant application de l'article 10 de la loi n° 62-933 du 8 août 1962 complémentaire à la loi d'orientation agricole en ce qui concerne l'exécution de travaux de remembrement autres que ceux nécessités par la création d'autoroutes</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1968-05-02" etat="MODIFIE" fin="1981-03-11" id="LEGIARTI000006840626" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1981-03-11" etat="ABROGE" fin="1992-12-12" id="LEGIARTI000006840627" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'emprise des ouvrages ou la superficie des terrains à exproprier sont exclues du périmètre de remembrement.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000313972" datesignatexte="1962-08-08" id="JORFTEXT000000313972" naturetexte="LOI" nortexte="" num="" numtexte="62-933" sens="source" typelien="TXT_SOURCE">LOI 62-933 1962-08-08 ART. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000000868343" datesignatexte="1968-04-26" id="LEGIARTI000006840624" naturetexte="DECRET" nortexte="" num="1" numtexte="68-386" sens="cible" typelien="CITATION">Décret n°68-386 du 26 avril 1968 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000862692" datesignatexte="1981-03-10" id="JORFTEXT000000862692" naturetexte="DECRET" nortexte="" num="" numtexte="81-220" sens="source" typelien="MODIFICATION">Décret 81-220 1981-03-10 ART. 2 JORF 11 MARS 1981</LIEN>
+<LIEN cidtexte="JORFTEXT000000726025" datesignatexte="1992-12-11" id="LEGIARTI000006604851" naturetexte="DECRET" nortexte="AGRD9202321D" num="4" numtexte="92-1290" sens="source" typelien="ABROGATION">Décret n°92-1290 du 11 décembre 1992 - art. 4 (V) JORF 12 décembre 1992</LIEN>
+<LIEN cidtexte="LEGITEXT000006074224" datesignatexte="2999-01-01" id="LEGIARTI000006840498" naturetexte="CODE" nortexte="" num="R24-1" numtexte="" sens="cible" typelien="CITATION">CODE DE L'EXPROPRIATION POUR CAUSE D'UTILITE PUBLI - art. R24-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006587111" naturetexte="CODE" nortexte="" num="R*123-40" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. R*123-40 (M)</LIEN>
+</LIENS>
+</ARTICLE>

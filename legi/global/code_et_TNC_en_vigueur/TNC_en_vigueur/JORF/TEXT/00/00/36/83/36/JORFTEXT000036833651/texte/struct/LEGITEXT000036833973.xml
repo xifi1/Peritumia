@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000036833973</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/36/83/39/LEGITEXT000036833973.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036833651</CID>
+<NUM>2018-295</NUM>
+<NUM_PARUTION>0096</NUM_PARUTION>
+<NUM_SEQUENCE>35</NUM_SEQUENCE>
+<NOR>MOMO1807851D</NOR>
+<DATE_PUBLI>2018-04-25</DATE_PUBLI>
+<DATE_TEXTE>2018-04-24</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2018-04-26</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0096 du 25 avril 2018</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036833651" num="2018-295"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2018-04-26" fin="2999-01-01" id="LEGITEXT000036833973" num="2018-295"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000036833666" debut="2018-04-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036833987" niv="1" url="/LEGI/SCTA/00/00/36/83/39/LEGISCTA000036833987.xml">Chapitre Ier : Création du traitement relatif à l'identification des personnes remplissant les conditions d'une inscription d'office sur les listes électorales générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036833667" debut="2018-04-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036833988" niv="1" url="/LEGI/SCTA/00/00/36/83/39/LEGISCTA000036833988.xml">Chapitre II : Création du traitement relatif à l'identification des personnes remplissant la condition prévue à l'article 218-3 de la loi organique n° 99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie pour une inscription d'office sur la liste électorale spéciale à la consultation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036833668" debut="2018-04-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036833989" niv="1" url="/LEGI/SCTA/00/00/36/83/39/LEGISCTA000036833989.xml">Chapitre III : Dispositions relatives aux cas d'inscription d'office</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036833669" debut="2018-04-26" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036833990" niv="1" url="/LEGI/SCTA/00/00/36/83/39/LEGISCTA000036833990.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

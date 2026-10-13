@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042984252</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/98/42/LEGIARTI000042984252.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2021-01-01</DATE_DEBUT>
+<DATE_FIN>2021-03-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042895619" date_publi="2021-01-09" date_signature="2021-01-08" ministere="Ministère des solidarités et de la santé" nature="DECRET" nor="SSAS2036847D" num="2021-13" num_parution_jo="0008">
+<TITRE_TXT c_titre_court="Décret n°2021-13 du 8 janvier 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042895619">Décret n° 2021-13 du 8 janvier 2021 prévoyant l'application de dérogations relatives au bénéfice des indemnités journalières et de l'indemnité complémentaire prévue à l'article L. 1226-1 du code du travail ainsi qu'aux conditions de prise en charge par l'assurance maladie de certains frais de santé afin de lutter contre l'épidémie de Covid-19</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2021-13 du 8 janvier 2021" debut="2021-01-01" fin="2999-01-01" id_txt="LEGITEXT000042984220">Décret n° 2021-13 du 8 janvier 2021 prévoyant l'application de dérogations relatives au bénéfice des indemnités journalières et de l'indemnité complémentaire prévue à l'article L. 1226-1 du code du travail ainsi qu'aux conditions de prise en charge par l'assurance maladie de certains frais de santé afin de lutter contre l'épidémie de Covid-19</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-01-01" etat="MODIFIE" fin="2021-03-13" id="LEGIARTI000042984252" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043243248" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042895668" num="8" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Une consultation dite de prévention de la contamination au SARS-CoV-2 réalisée par le médecin traitant, ou tout autre médecin impliqué dans la prise en charge du patient en l'absence de médecin traitant désigné, valorisée comme une consultation de référence, en présentiel ou à distance, pour les médecins généralistes et affectée par l'application d'un coefficient multiplicateur de 1,74, peut faire l'objet d'un remboursement par l'assurance maladie, par dérogation aux dispositions conventionnelles prises en application de l'article L. 162-1-7 du code de la sécurité sociale, pour les assurés à risque de développer une forme grave d'infection à la Covid-19 au sens du deuxième alinéa du I de l'article 20 de la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020, les assurés reconnus atteints d'une affectation de longue durée, les bénéficiaires de la protection complémentaire en matière de santé mentionnée à l'article L. 861-1 du code de la sécurité sociale et les bénéficiaires de l'aide médicale de l'Etat.<br/>Cette consultation peut être réalisée en présence du patient ou en téléconsultation avec vidéotransmission.<br/>Cette consultation ne peut être cotée qu'une fois par patient.<br/>La participation de l'assuré mentionnée au I de l'article L. 160-13 du même code est supprimée pour cette consultation dont le tarif ne peut donner lieu à dépassement et pour laquelle le patient bénéficie d'une dispense d'avance de frais.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041820860" datesignatexte="2020-04-25" id="JORFARTI000041820889" naturetexte="LOI" nortexte="CPAX2009624L" num="20" numtexte="2020-473" sens="source" typelien="CITATION">LOI n°2020-473 du 25 avril 2020 - art. 20</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740731" naturetexte="CODE" nortexte="" num="L162-1-7" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-1-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006745374" naturetexte="CODE" nortexte="" num="L861-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L861-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037038371</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/03/83/LEGIARTI000037038371.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-06-07</DATE_DEBUT>
+<DATE_FIN>2024-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000035274717" date_publi="2017-07-26" date_signature="2017-07-17" ministere="Ministère de l'éducation nationale" nature="ARRETE" nor="MENE1719988A" num="" num_parution_jo="0173">
+<TITRE_TXT c_titre_court="Arrêté du 17 juillet 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000035274717">Arrêté du 17 juillet 2017 portant création par le ministère de l'éducation nationale d'un traitement automatisé de données à caractère personnel dénommé « Affelnet lycée »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 17 juillet 2017" debut="2017-07-27" fin="2024-01-01" id_txt="LEGITEXT000035277191">Arrêté du 17 juillet 2017 portant création par le ministère de l'éducation nationale d'un traitement automatisé de données à caractère personnel dénommé « Affelnet lycée »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-07-27" etat="MODIFIE" fin="2018-06-07" id="LEGIARTI000035277196" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-06-07" etat="ABROGE" fin="2024-01-01" id="LEGIARTI000037038371" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000035274723" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ce traitement peut être mis en œuvre dans les établissements publics locaux d'enseignement, les établissements d'enseignement privés sous contrat, les établissements d'enseignement et de formation professionnelle agricoles publics et privés sous contrat et les centres de formation d'apprentis (CFA).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037002918" datesignatexte="2018-05-24" id="LEGIARTI000037023566" naturetexte="ARRETE" nortexte="MENE1814320A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 24 mai 2018 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000048736103" datesignatexte="2023-11-24" id="LEGIARTI000048921047" naturetexte="ARRETE" nortexte="MENE2327997A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 24 novembre 2023 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

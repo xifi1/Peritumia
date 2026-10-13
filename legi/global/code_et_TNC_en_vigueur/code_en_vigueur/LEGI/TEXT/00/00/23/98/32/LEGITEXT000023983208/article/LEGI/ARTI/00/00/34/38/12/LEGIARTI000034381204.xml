@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034381204</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/38/12/LEGIARTI000034381204.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D111-59</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-04-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747287">LIVRE IER : L'ORGANISATION GÉNÉRALE DU SECTEUR DE L'ÉNERGIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747289">TITRE IER : LES PRINCIPES RÉGISSANT LE SECTEUR DE L'ÉNERGIE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747291">Chapitre Ier : Les secteurs de l'électricité et du gaz</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-04-08" fin="2999-01-01" id="LEGISCTA000034381202">Section 8 : Mise à disposition du public de courbes de mesure relatives au transport et à la distribution d'électricité et de gaz naturel</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-04-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034381204" num="D111-59" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Au sens et pour l'application de la présente section : <br/>
+<br/>1° Le “ point d'injection ” et le “ point de soutirage ” désignent respectivement une installation de production et une installation de consommation d'électricité ou de gaz naturel raccordé à un réseau de distribution ou de transport, dont les données de comptage ne sont pas nulles sur la totalité de la période annuelle considérée ; <br/>
+<br/>2° La “ courbe de mesure ” désigne : <br/>
+<br/>a) Pour l'électricité, une série de valeurs de puissances électriques actives en watts (W) ou en puissance apparente en volt ampères (VA) mesurées sur un intervalle de temps défini, chacune correspondant à la valeur moyenne de la puissance injectée ou soutirée calculée sur cet intervalle ; <br/>
+<br/>b) Pour le gaz naturel, une série de quantités d'énergie mesurées sur un intervalle de temps défini ; <br/>
+<br/>3° Les quantités d'énergie soutirées par des consommateurs ou injectées par des producteurs mesurées sur un intervalle de temps sont exprimées en wattheures (Wh) et s'entendent au pouvoir calorifique supérieur (PCS) pour le gaz naturel ; <br/>
+<br/>4° Le “ profil type ” correspond à une évaluation statistique de la moyenne de consommation ou de production d'un groupe donné de points d'injection ou de soutirage, qui est utilisée pour reconstituer les flux d'énergie, en application des articles L. 321-14 et L. 431-4, à conditions météorologiques réalisées ; <br/>
+<br/>5° La “ courbe de mesure reconstituée ” désigne une courbe de mesure qui résulte de l'agrégation de données de comptage de points d'injection et de soutirage qui peuvent être considérées comme similaires au regard d'une analyse statistique réalisée dans les conditions fixées par l'arrêté prévu à l'article D. 111-66 et homologuée par les ministres chargés de l'énergie et de l'économie ; <br/>
+<br/>6° “ L'intervalle de temps de mesure ” désigne le délai qui sépare deux comptages successifs réalisés pour un point ou ensemble de points à partir desquels est réalisé le comptage ; <br/>
+<br/>7° La “ période de mesure ” désigne le délai qui sépare le premier comptage du dernier comptage pris en compte pour un point ou ensemble de points à partir desquels est réalisé le comptage.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034379228" datesignatexte="2017-04-05" id="LEGIARTI000034380288" naturetexte="DECRET" nortexte="ECFC1631045D" num="1" numtexte="2017-486" sens="cible" typelien="CREE">Décret n°2017-486 du 5 avril 2017 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000034381218" naturetexte="CODE" nortexte="" num="D111-66" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D111-66 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986475" naturetexte="CODE" nortexte="" num="L321-14" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L321-14</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986872" naturetexte="CODE" nortexte="" num="L431-4" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L431-4</LIEN>
+</LIENS>
+</ARTICLE>

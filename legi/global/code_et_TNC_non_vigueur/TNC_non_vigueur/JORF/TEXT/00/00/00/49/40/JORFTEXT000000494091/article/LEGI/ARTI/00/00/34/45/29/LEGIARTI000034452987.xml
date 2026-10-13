@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034452987</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/45/29/LEGIARTI000034452987.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>72</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-04-27</DATE_DEBUT>
+<DATE_FIN>2017-11-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000494091" date_publi="1985-09-18" date_signature="1985-09-13" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000494091">Arrêté du 13 septembre 1985 PORTANT REGLEMENT DU PARI MUTUEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="2011-03-08" fin="2017-11-30" id_txt="LEGITEXT000023831675">Arrêté du 13 septembre 1985 portant règlement du pari mutuel urbain et sur les hippodromes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 septembre 1985" debut="1985-09-18" fin="2011-03-08" id_txt="LEGITEXT000023710733">Arrêté du 13 septembre 1985 portant règlement du pari mutuel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023711416">Titre II : Les paris</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-09-18" fin="2017-11-30" id="LEGISCTA000023725433">Chapitre IX : Pari trio</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-09-18" etat="MODIFIE" fin="2005-06-27" id="LEGIARTI000023725437" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-06-27" etat="MODIFIE" fin="2007-01-01" id="LEGIARTI000023816150" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-01-01" etat="MODIFIE" fin="2011-03-19" id="LEGIARTI000023818744" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-19" etat="MODIFIE" fin="2011-06-29" id="LEGIARTI000023829507" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-29" etat="MODIFIE" fin="2012-06-17" id="LEGIARTI000024289514" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-06-17" etat="MODIFIE" fin="2017-04-27" id="LEGIARTI000026039637" num="72" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-04-27" etat="ABROGE" fin="2017-11-30" id="LEGIARTI000034452987" num="72" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Calcul des rapports. </p>
+<p>Le montant de la déduction proportionnelle sur enjeux et des paris remboursés est défalqué du total des enjeux. </p>
+<p>Après déduction du montant des paiements effectués sur les paris traités en paris   “Simple Gagnant”  ou “Simple Gagnant International” selon le cas,  et en paris " Couplé gagnant " en application des articles 62 et 65, on obtient la masse à partager. </p>
+<p>Le calcul des rapports bruts s'effectue comme suit : </p>
+<p>1. Cas d'arrivée normale : </p>
+<p>La masse à partager est répartie au prorata du nombre de mises sur la combinaison payable. </p>
+<p>2. Cas d'arrivée " dead heat " : </p>
+<p>Dans le cas de plusieurs combinaisons payables, le total des mises sur ces diverses combinaisons est retiré de la masse à partager. Le bénéfice à répartir ainsi obtenu est divisé en autant de parties égales qu'il y a de combinaisons payables différentes par les chevaux qui les composent. Chacune de ces parties est ensuite répartie au prorata du nombre de mises sur chaque combinaison payable. Les quotients ainsi obtenus, augmentés de l'unité de mise, constituent les rapports bruts pour chacune des combinaisons payables.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034450181" datesignatexte="2017-04-18" id="LEGIARTI000034450843" naturetexte="ARRETE" nortexte="AGRT1706789A" num="8" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 avril 2017 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000036108931" datesignatexte="2017-11-22" id="LEGIARTI000036110212" naturetexte="ARRETE" nortexte="AGRT1729145A" num="3" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 22 novembre 2017 - art. 3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

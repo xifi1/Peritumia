@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049913721</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/91/37/LEGIARTI000049913721.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R125-43</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-07-08</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006129029">Livre Ier : Dispositions communes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006143764">Titre II : Information et participation des citoyens</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-08-05" fin="2999-01-01" id="LEGISCTA000006159335">Chapitre V : Autres modes d'information</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-10-29" fin="2999-01-01" id="LEGISCTA000031389448">Section 9 : Secteurs d'information sur les sols</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-10-29" etat="MODIFIE" fin="2018-07-01" id="LEGIARTI000031389587" num="R125-43" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-07-01" etat="MODIFIE" fin="2021-08-22" id="LEGIARTI000037017682" num="R125-43" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-08-22" etat="MODIFIE" fin="2022-12-01" id="LEGIARTI000043955912" num="R125-43" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-12-01" etat="MODIFIE" fin="2024-07-08" id="LEGIARTI000046661957" num="R125-43" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049913721" num="R125-43" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont exclus des secteurs d'information sur les sols définis à l'article L. 125-6 : </p>
+<p>1° Sous réserve du dernier alinéa de l'article R. 125-47, les terrains d'emprise des installations classées pour la protection de l'environnement en exploitation, y compris en cours de cessation d'activité, au titre du titre Ier du livre V du code de l'environnement. Ils ne sont pas exclus lorsque l'exploitant de l'installation classée a disparu ou est insolvable ; </p>
+<p>2° Les terrains d'emprise sur lesquels sont exercées des activités nucléaires mentionnées à l'article L. 1333-1 du code de la santé publique ; </p>
+<p>3° Les mines en exploitation, y compris en cours d'arrêt de travaux. </p>
+<p>Les pollutions pyrotechniques mentionnées au chapitre III du titre III du livre VII du code de la sécurité intérieure ne sont pas mentionnées comme des pollutions des sols au sens des secteurs d'information sur les sols.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000049893436" datesignatexte="2024-07-06" id="LEGIARTI000049902247" naturetexte="DECRET" nortexte="TREP2405367D" num="33" numtexte="2024-742" sens="cible" typelien="MODIFIE">Décret n°2024-742 du 6 juillet 2024 - art. 33</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006686646" naturetexte="CODE" nortexte="" num="L1333-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1333-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGITEXT000006074220" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'environnement</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGISCTA000025506852" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité intérieure</LIEN>
+</LIENS>
+</ARTICLE>

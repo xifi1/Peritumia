@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037105</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/71/LEGIARTI000042037105.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>123</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359465">Titre III : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES INSTALLATIONS DE CONSOMMATION ET DES RACCORDEMENTS ENTRE RÉSEAUX PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359484">Chapitre Ier : Dispositions générales applicables à tous les utilisateurs de réseaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359636">Section 2 : Prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de distribution d'une installation de consommation d'énergie électrique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037105" num="123" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032363" num="123" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Conformément aux dispositions du décret n° 2015-1084 du 27 août 2015 susvisé relatif à la compatibilité électromagnétique des appareils électriques et électroniques, les utilisateurs des réseaux publics de distribution dont les installations de consommation d'énergie électrique excèdent une puissance de raccordement de 36 kVA prennent les mesures appropriées pour que leurs installations respectent les règles de compatibilité électromagnétique, pour qu'elles ne perturbent pas le fonctionnement du réseau public de distribution auquel elles sont raccordées et celui des autres installations qui y sont raccordées. Les obligations qui en résultent sont réputées satisfaites pour ce qui concerne le raccordement de ces installations aux réseaux publics de distribution, lorsque les perturbations produites par celles-ci, mesurées au point de connexion aux réseaux publics de distribution, n'excèdent pas les valeurs limites données dans le présent article.</p>
+<p>
+<br/>
+Raccordement en basse tension.</p>
+<p>
+<br/>
+Harmoniques : Le niveau de contribution de l'installation à la distorsion de la tension doit être limité à des valeurs permettant au gestionnaire de réseau de respecter les limites admissibles en matière de qualité de l'électricité livrée aux autres utilisateurs.<br/>
+<br/>
+Les appareils des installations doivent être conformes aux textes réglementaires et normatifs pertinents.<br/>
+<br/>
+Déséquilibre : A l'exception des installations de consommation raccordées en BT monophasé, le niveau de contribution de l'installation au déséquilibre doit être limité à une valeur permettant au gestionnaire de réseau de respecter le taux moyen limite de composante inverse de tension de 2 % de la composante directe.<br/>
+<br/>
+Fluctuation de tension : Le niveau de contribution de l'installation au papillotement doit être limité à une valeur permettant au gestionnaire de réseau de respecter la limite admissible de Plt inférieur ou égal à 1. Les appareils des installations doivent être conformes aux textes réglementaires et normatifs pertinents.<br/>
+<br/>
+Les valeurs limites indiquées par le gestionnaire de réseau sont fixées dans des conditions transparentes et non discriminatoires.</p>
+<p>
+<br/>
+Raccordement en HTA.</p>
+<p>
+<br/>
+Les limites définies de perturbations produites par le consommateur sont établies sur la base d'une puissance de court-circuit minimale de référence de 40 MVA au point de raccordement HTA. Si, en pratique, le gestionnaire du réseau public de distribution met à disposition une puissance de court-circuit inférieure, les limites aux perturbations de tension effectivement produites par le consommateur sont multipliées par le rapport entre la puissance de court-circuit de référence et la puissance de court-circuit effectivement fournie.<br/>
+<br/>
+A-coups de tension. - Les à-coups de tension au point de raccordement, consécutifs par exemple à la mise sous tension de l'installation, notamment des transformateurs, ne doivent pas dépasser 5 %.<br/>
+<br/>
+Harmoniques : Le gestionnaire d'une installation de consommation de puissance souscrite supérieure à 100 kVA doit limiter les courants harmoniques injectés sur ce réseau. Les limites sont déterminées au prorata de la puissance souscrite P ref. A chaque harmonique de rang n est associé un coefficient de limitation kn. Le gestionnaire de l'installation doit limiter ses courants harmoniques à la valeur :</p>
+<p>
+<br/>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<p>
+<br/>
+où Uc est la valeur de la tension contractuelle,<br/>
+<br/>
+P ref la puissance souscrite de l'installation de production.<br/>
+<br/>
+Le tableau ci-dessous donne la valeur de kn en fonction du rang n de l'harmonique :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Rangs impairs</th>
+<th>
+<br/>
+			kn</th>
+<th>
+<br/>
+			Rangs pairs</th>
+<th>
+<br/>
+			kn</th>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			3</td>
+<td align="left">
+<br/>
+			4,00%</td>
+<td align="left">
+<br/>
+			2</td>
+<td align="left">
+<br/>
+			2,00%</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			5 et 7</td>
+<td align="left">
+<br/>
+			5,00%</td>
+<td align="left">
+<br/>
+			4</td>
+<td align="left">
+<br/>
+			1,00%</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			9</td>
+<td align="left">
+<br/>
+			2 %</td>
+<td align="left">
+<br/>
+			&gt; 4</td>
+<td align="left">
+<br/>
+			0,50%</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			11 et 13</td>
+<td align="left">
+<br/>
+			3 %</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			&gt; 13</td>
+<td align="left">
+<br/>
+			2,00%</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+Déséquilibre : Toutes dispositions seront prises pour que la contribution au taux de déséquilibre en tension au point de raccordement des installations dont la charge monophasée équivalente est supérieure à 500 kVA soit inférieure ou égale à 1 %.<br/>
+<br/>
+Fluctuation de tension : Le niveau de contribution de l'installation au papillotement doit être limité à une valeur permettant au gestionnaire de réseau de respecter la limite admissible de Plt inférieur ou égal à 1.<br/>
+<br/>
+Les niveaux d'émission de base sont de 0,35 en Pst et 0,25 en Plt.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031112671" datesignatexte="2015-08-27" id="JORFTEXT000031112671" naturetexte="DECRET" nortexte="EINI1426176D" num="" numtexte="2015-1084" sens="source" typelien="CITATION">DÉCRET n°2015-1084 du 27 août 2015</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000042647599</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/42/64/75/LEGITEXT000042647599.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000042636412</CID>
+<NUM>2020-1545</NUM>
+<NUM_PARUTION>0298</NUM_PARUTION>
+<NUM_SEQUENCE>22</NUM_SEQUENCE>
+<NOR>INTA2029485D</NOR>
+<DATE_PUBLI>2020-12-10</DATE_PUBLI>
+<DATE_TEXTE>2020-12-09</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-06-19</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000042636412" num="2020-1545"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2021-04-01" fin="2999-01-01" id="LEGITEXT000042647599" num="2020-1545"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000042636439" debut="2021-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042647626" niv="1" url="/LEGI/SCTA/00/00/42/64/76/LEGISCTA000042647626.xml">Chapitre Ier : Organisation et missions des directions régionales de l'économie, de l'emploi, du travail et des solidarités</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000042636440" debut="2021-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042647627" niv="1" url="/LEGI/SCTA/00/00/42/64/76/LEGISCTA000042647627.xml">Chapitre II : Organisation et missions de la direction régionale et interdépartementale de l'économie, de l'emploi, du travail et des solidarités en Île-de-France, de la direction régionale de l'économie, de l'emploi, du travail et des solidarités en Corse et des directions de l'économie, de l'emploi, du travail et des solidarités en outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000042636441" debut="2021-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042647628" niv="1" url="/LEGI/SCTA/00/00/42/64/76/LEGISCTA000042647628.xml">Chapitre III : Organisation et missions des directions départementales de l'emploi, du travail et des solidarités et des directions départementales de l'emploi, du travail, des solidarités et de la protection des populations</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000042636442" debut="2021-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000042647629" niv="1" url="/LEGI/SCTA/00/00/42/64/76/LEGISCTA000042647629.xml">Chapitre IV : Dispositions diverses, transitoires et finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

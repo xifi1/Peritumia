@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031391884</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/39/18/LEGIARTI000031391884.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R556-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2015-10-29</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006129034">Livre V : Prévention des pollutions, des risques et des nuisances</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006143788">Titre V : Dispositions particulières à certains ouvrages ou certaines installations</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-01-05" fin="2999-01-01" id="LEGISCTA000026909500">Chapitre VI : Sites et sols pollués</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-01-05" etat="MODIFIE" fin="2015-10-29" id="LEGIARTI000026909507" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-10-29" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000031391884" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-01-01" etat="MODIFIE" fin="2024-07-08" id="LEGIARTI000046762515" num="R556-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-07-08" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049913967" num="R556-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'un maître d'ouvrage est à l'origine d'un changement d'usage dans les conditions définies par l'article L. 556-1, il définit, le cas échéant sur la base d'une étude de sols comprenant les éléments mentionnés à l'article R. 556-2, les éventuelles mesures de gestion de la pollution des sols, y compris les eaux souterraines, qui permettent d'assurer la compatibilité entre l'état des sols et la protection des intérêts mentionnés au premier alinéa de l'article L. 556-1, au regard du nouvel usage projeté.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031388551" datesignatexte="2015-10-26" id="LEGIARTI000031389302" naturetexte="DECRET" nortexte="DEVP1510072D" num="3" numtexte="2015-1353" sens="cible" typelien="MODIFIE">DÉCRET n°2015-1353 du 26 octobre 2015 - art. 3</LIEN>
+
+
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000023687440" naturetexte="CODE" nortexte="" num="L556-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L556-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000031389726" naturetexte="CODE" nortexte="" num="R556-2" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R556-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000050932641" naturetexte="CODE" nortexte="" num="R1333-95" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R1333-95 (V)</LIEN>
+</LIENS>
+</ARTICLE>

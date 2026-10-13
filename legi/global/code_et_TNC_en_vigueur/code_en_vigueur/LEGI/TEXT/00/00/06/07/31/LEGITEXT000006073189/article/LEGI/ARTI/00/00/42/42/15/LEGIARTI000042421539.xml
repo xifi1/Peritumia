@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042421539</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/42/15/LEGIARTI000042421539.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D815-19</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-04-01</DATE_DEBUT>
+<DATE_FIN>2021-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106031">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-12-02" fin="2019-09-01" id="LEGISCTA000006126874">Livre 8 : Allocations aux personnes âgées - Allocation aux adultes handicapés - Allocation de logement sociale - Aides à l'emploi pour la garde des jeunes enfants - Protection complémentaire en matière de santé</TITRE_TM>
+<TITRE_TM debut="2019-09-01" fin="2999-01-01" id="LEGISCTA000038929138">Livre VIII : Allocations aux personnes âgées - Allocation aux adultes handicapés - Aides à l'emploi pour la garde des jeunes enfants - Protection complémentaire en matière de santé</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-12-02" fin="2999-01-01" id="LEGISCTA000006141592">Titre I : Allocations aux personnes âgées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-01-13" fin="2999-01-01" id="LEGISCTA000006155961">Chapitre 5 bis : Allocation supplémentaire d'invalidité</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-01-13" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000006739872" num="D815-19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2020-04-01" id="LEGIARTI000020090008" num="D815-19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-04-01" etat="MODIFIE" fin="2021-01-01" id="LEGIARTI000042421539" num="D815-19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042956446" num="D815-19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 2 du décret n° 2020-1250 du 13 octobre 2020, ces dispositions s'appliquent à compter du 1er avril 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les plafonds mentionnés à l'article L. 815-24-1 sont fixés, à compter du 1er avril 2020, à : <br/>
+<br/>1° 750 euros par mois pour une personne seule ; <br/>
+<br/>2° 1 312,50 euros par mois pour une personne en couple lorsque : <br/>
+<br/>a) Le conjoint, concubin ou partenaire lié par un pacte civil de solidarité du demandeur bénéficie de l'allocation supplémentaire d'invalidité. Dans ce cas, le montant est servi par moitié à chacun des deux allocataires concernés ; <br/>
+<br/>b) Le conjoint, concubin ou partenaire lié par un pacte civil de solidarité du demandeur n'est pas bénéficiaire de l'allocation supplémentaire d'invalidité. Dans ce cas, le montant de l'allocation servie ne peut excéder le montant du plafond mentionné au 1° auquel est soustrait le montant minimum de la pension d'invalidité mentionné à l'article L. 341-5 ; <br/>
+<br/>c) Le conjoint, concubin ou partenaire lié par un pacte civil de solidarité du demandeur bénéficie de l'allocation de solidarité aux personnes âgées visée à l'article L. 815-1. Dans ce cas, le montant de l'allocation servie est égal à la différence entre la moitié du plafond mentionné au 2° et la moitié des ressources du couple.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042421132" datesignatexte="2020-10-13" id="LEGIARTI000042421412" naturetexte="DECRET" nortexte="SSAS2024521D" num="1" numtexte="2020-1251" sens="cible" typelien="MODIFIE">Décret n°2020-1251 du 13 octobre 2020 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006742598" naturetexte="CODE" nortexte="" num="L341-5" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L341-5</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000019949533" naturetexte="CODE" nortexte="" num="L815-24-1" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L815-24-1</LIEN>
+</LIENS>
+</ARTICLE>

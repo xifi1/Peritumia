@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045405665</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/40/56/LEGIARTI000045405665.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L227-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-03-25</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071367" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural et de la pêche maritime" debut="2010-05-08" fin="2999-01-01" id_txt="LEGITEXT000022197698">Code rural et de la pêche maritime</TITRE_TXT>
+<TITRE_TXT c_titre_court="Code rural" debut="1979-12-01" fin="2010-05-08" id_txt="LEGITEXT000006071367">Code rural (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-12-01" fin="2999-01-01" id="LEGISCTA000006098262">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2010-07-29" id="LEGISCTA000006121418">Livre II : Santé publique vétérinaire et protection des végétaux</TITRE_TM>
+<TITRE_TM debut="2010-07-29" fin="2999-01-01" id="LEGISCTA000022657339">Livre II : Alimentation, santé publique vétérinaire et protection des végétaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2011-07-24" id="LEGISCTA000006138322">Titre II : La lutte contre les maladies des animaux</TITRE_TM>
+<TITRE_TM debut="2011-07-24" fin="2999-01-01" id="LEGISCTA000024396682">Titre II : Mesures de prévention, surveillance et lutte contre les dangers zoosanitaires</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-02-24" fin="2999-01-01" id="LEGISCTA000006152405">Chapitre VII : Pharmacie vétérinaire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-11-04" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006582509" num="L227-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-02-24" etat="MODIFIE" fin="2022-03-25" id="LEGIARTI000006582510" num="L227-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-03-25" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045405665" num="L227-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les mesures concernant l'importation, la fabrication, la détention, la vente ou la cession à titre gratuit des médicaments vétérinaires destinés au diagnostic, à la prévention et au traitement des maladies des animaux, tels que définis à l'article L. 5141-2 du code de la santé publique, sont régies par les dispositions du titre IV du livre Ier de la partie V du même code et par les dispositions du règlement (UE) 2019/6 du Parlement européen et du Conseil du 11 décembre 2018 relatif aux médicaments vétérinaires.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000875168" datesignatexte="1971-07-09" id="LEGIARTI000006846899" naturetexte="LOI" nortexte="" num="1" numtexte="71-552" sens="source" typelien="CONCORDANCE">Loi n°71-552 du 9 juillet 1971 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">LOI n° 2003-591 du 2 juillet 2003</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance 2000-550 2000-06-22</LIEN>
+<LIEN cidtexte="JORFTEXT000045398547" datesignatexte="2022-03-23" id="LEGIARTI000045398893" naturetexte="ORDONNANCE" nortexte="AGRG2202804R" num="12" numtexte="2022-414" sens="cible" typelien="MODIFIE">Ordonnance n°2022-414 du 23 mars 2022 - art. 12</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006690187" naturetexte="CODE" nortexte="" num="L5141-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L5141-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006833965" naturetexte="CODE" nortexte="" num="L427-1" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement - art. L427-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

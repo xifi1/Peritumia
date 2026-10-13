@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005635005</ID>
+<ANCIEN_ID>PGIC8</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/63/50/LEGITEXT000005635005.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000231589</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>EQUH0301076A</NOR>
+<DATE_PUBLI>2003-08-10</DATE_PUBLI>
+<DATE_TEXTE>2003-07-08</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2018-06-22</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000231589" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2003-08-10" fin="2018-06-22" id="LEGITEXT000005635005" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006092907" debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGISCTA000006092907" niv="1" url="/LEGI/SCTA/00/00/06/09/29/LEGISCTA000006092907.xml">Chapitre Ier : Formation des inspecteurs stagiaires des affaires maritimes (option technique) recrutés au titre des articles 6 (1°) et 7 du décret n° 97-1028 du 5 novembre 1997.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092908" debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGISCTA000006092908" niv="1" url="/LEGI/SCTA/00/00/06/09/29/LEGISCTA000006092908.xml">Chapitre II : Formation d'adaptation au premier emploi des inspecteurs des affaires maritimes (option technique) recrutés au titre des articles 6 (1°) et 7 du décret du 5 novembre 1997 susvisé.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092909" debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGISCTA000006092909" niv="1" url="/LEGI/SCTA/00/00/06/09/29/LEGISCTA000006092909.xml">Chapitre III : Délivrance du diplôme aux inspecteurs des affaires maritimes (option technique) recrutés au titre des articles 6 (1°) et 7 du décret du 5 novembre 1997 susvisé.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092910" debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGISCTA000006092910" niv="1" url="/LEGI/SCTA/00/00/06/09/29/LEGISCTA000006092910.xml">Chapitre IV : Formation des inspecteurs stagiaires des affaires maritimes (option technique) recrutés au titre de l'article 6 (2°) du décret du 5 novembre 1997 susvisé.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092911" debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGISCTA000006092911" niv="1" url="/LEGI/SCTA/00/00/06/09/29/LEGISCTA000006092911.xml">Chapitre V : Délivrance du diplôme aux inspecteurs des affaires maritimes (option technique) recrutés au titre de l'article 6 (2°) du décret du 5 novembre 1997 susvisé    .</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006092912" debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGISCTA000006092912" niv="1" url="/LEGI/SCTA/00/00/06/09/29/LEGISCTA000006092912.xml">Chapitre VI : Dispositions diverses.</LIEN_SECTION_TA>
+<LIEN_ART debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGIARTI000006474015" num="30" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006092906" debut="2003-08-10" etat="ABROGE" fin="2018-06-22" id="LEGISCTA000006092906" niv="1" url="/LEGI/SCTA/00/00/06/09/29/LEGISCTA000006092906.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

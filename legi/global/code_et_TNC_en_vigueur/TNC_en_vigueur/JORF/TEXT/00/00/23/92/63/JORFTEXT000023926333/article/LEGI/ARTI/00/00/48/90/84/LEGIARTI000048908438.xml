@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048908438</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/90/84/LEGIARTI000048908438.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-12-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023926333" date_publi="2011-04-29" date_signature="2011-04-28" ministere="Ministère de l'économie, des finances et de l'industrie Industrie, énergie et économie numérique" nature="ARRETE" nor="INDR1111486A" num="" num_parution_jo="0100">
+<TITRE_TXT c_titre_court="Arrêté du 28 avril 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023926333">Arrêté du 28 avril 2011 pris en application du II de l'article 4-1 de la loi n° 2000-108 relative à la modernisation et au développement du service public de l'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 avril 2011" debut="2011-04-30" fin="2999-01-01" id_txt="LEGITEXT000023927347">Arrêté du 28 avril 2011 pris en application du II de l'article 4-1 de la loi n° 2000-108 relative à la modernisation et au développement du service public de l'électricité</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-11-16" etat="MODIFIE" fin="2023-12-29" id="LEGIARTI000033387801" num="7-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048908438" num="7-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La CRE notifie au bénéficiaire de l'accès régulé à l'électricité nucléaire historique, dans un délai de quinze jours à compter de sa connaissance de la décision de suspendre ou de résilier l'accord cadre ou d'interruption totale ou partielle des livraisons d'électricité nucléaire historique, la quantité de garanties de capacité qu'il doit rétrocéder sur la période de cessation de livraison. La CRE informe simultanément EDF et RTE.</p>
+<p>En cas de cessation des livraisons, la quantité de garanties de capacité à rétrocéder est calculée comme la quantité initialement cédée au fournisseur au titre de ses livraisons ARENH pour la période de livraison en cours, multipliée par le ratio entre le nombre de journées PP1 tirées par RTE au cours de la période de cessation au titre du mécanisme de capacité pour l'année en cours, et le nombre de journées PP1 pouvant être tirées par RTE au cours d'une année au titre du mécanisme de capacité, multipliée par le ratio entre la quantité de produit ARENH faisant l'objet de la cessation et la quantité de produit ARENH avant cessation.</p>
+<p>En cas de cessation définitive, la rétrocession s'effectue en une fois au début de la période de cessation ;</p>
+<p>En cas de cessation temporaire, la rétrocession s'effectue en une fois dès que le nombre de journées PP1 tirées par RTE au cours de la période de cessation au titre de l'année de livraison en cours est connu.</p>
+<p>Si, à l'issue des dix jours ouvrés, le bénéficiaire de l'accès régulé à l'électricité nucléaire historique ne dispose pas du montant de garanties de capacité nécessaires à ce transfert, RTE en informe la CRE. Au plus tard cinq jours ouvrés à l'issue de ces dix jours ouvrés, le bénéficiaire de l'accès régulé à l'électricité nucléaire historique paie alors à la Caisse des dépôts et consignations, pour chaque garantie de capacité non transférée, le prix administré utilisé pour le règlement financier relatif au rééquilibrage en capacité des exploitants de capacité tel que fixé dans les règles du mécanisme d'obligation de capacité visées à l'article R. 335-2 du code de l'énergie. Ce montant est reversé à EDF.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048680035" datesignatexte="2023-12-19" id="LEGIARTI000048900529" naturetexte="ARRETE" nortexte="ENER2334220A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 19 décembre 2023 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748729" naturetexte="CODE" nortexte="" num="R335-2" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R335-2</LIEN>
+</LIENS>
+</ARTICLE>

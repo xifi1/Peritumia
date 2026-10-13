@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006055849</ID>
+<ANCIEN_ID>RLIRM</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/58/LEGITEXT000006055849.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000273796</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRG0700654A</NOR>
+<DATE_PUBLI>2007-04-04</DATE_PUBLI>
+<DATE_TEXTE>2007-03-15</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2008-03-06</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000273796" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2007-04-04" fin="2008-03-06" id="LEGITEXT000006055849" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006101332" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101332" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101332.xml">Chapitre Ier : Généralités.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101333" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101333" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101333.xml">Chapitre II : Dépistage obligatoire des infections à Salmonella.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101334" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101334" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101334.xml">Chapitre III : Mesures à prendre en cas de suspicion ou de confirmation d'infection dans les troupeaux de volailles de reproduction.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101335" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101335" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101335.xml">Chapitre IV : Mesures à prendre en cas de suspicion ou de confirmation d'infection dans les troupeaux de volailles de rente.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101337" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101337" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101337.xml">Chapitre V : Décontamination et vaccination.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101338" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101338" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101338.xml">Chapitre VI : Alimentation des animaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101339" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101339" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101339.xml">Chapitre VII : Modalités de déclaration des salmonelloses aviaires dans les troupeaux de l'espèce Gallus gallus de la filière ponte d'oeufs de consommation, visées à l'article D. 223-1 du code rural.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101340" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101340" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101340.xml">Chapitre VIII : Dispositions à prendre en cas de confirmation d'infection dans les troupeaux de volailles de reproduction et de rente en ce qui concerne les produits de volailles.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101341" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101341" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101341.xml">Chapitre IX : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_ART debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGIARTI000006643829" num="32" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006101342" debut="2007-04-04" etat="ABROGE" fin="2008-03-06" id="LEGISCTA000006101342" niv="1" url="/LEGI/SCTA/00/00/06/10/13/LEGISCTA000006101342.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

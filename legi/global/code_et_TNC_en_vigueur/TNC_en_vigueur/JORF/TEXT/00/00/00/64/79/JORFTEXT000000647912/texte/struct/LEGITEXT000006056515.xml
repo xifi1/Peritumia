@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006056515</ID>
+<ANCIEN_ID>MVHS2</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/65/LEGITEXT000006056515.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000647912</CID>
+<NUM>2007-1012</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>IOCE0753353D</NOR>
+<DATE_PUBLI>2007-06-14</DATE_PUBLI>
+<DATE_TEXTE>2007-06-13</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2007-06-15</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000647912" num="2007-1012"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2007-06-15" fin="2999-01-01" id="LEGITEXT000006056515" num="2007-1012"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006088536" debut="2007-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006088536" niv="1" url="/LEGI/SCTA/00/00/06/08/85/LEGISCTA000006088536.xml">Chapitre Ier : Dispositions modifiant le décret n° 90-851 du 25 septembre 1990 portant statut particulier du cadre d'emplois des sapeurs-pompiers professionnels non officiers.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006088537" debut="2007-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006088537" niv="1" url="/LEGI/SCTA/00/00/06/08/85/LEGISCTA000006088537.xml">Chapitre II : Dispositions modifiant le décret n° 2001-681 du 30 juillet 2001 portant statut particulier du cadre d'emplois des majors et lieutenants de sapeurs-pompiers professionnels.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006088538" debut="2007-06-15" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006088538" niv="1" url="/LEGI/SCTA/00/00/06/08/85/LEGISCTA000006088538.xml">Chapitre III : Dispositions modifiant le décret n° 2001-682 du 30 juillet 2001 portant statut particulier du cadre d'emplois des capitaines, commandants, lieutenants-colonels et colonels de sapeurs-pompiers professionnels.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

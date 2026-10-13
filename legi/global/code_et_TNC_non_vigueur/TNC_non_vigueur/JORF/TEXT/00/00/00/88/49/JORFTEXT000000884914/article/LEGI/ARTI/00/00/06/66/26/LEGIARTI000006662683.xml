@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006662683</ID>
+<ANCIEN_ID>SEHDDXXXXXX005AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/66/26/LEGIARTI000006662683.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-01-05</DATE_DEBUT>
+<DATE_FIN>2013-03-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000884914" date_publi="1983-12-22" date_signature="1983-12-19" ministere="" nature="DECRET" nor="" num="83-1111" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°83-1111 du 19 décembre 1983" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000884914">Décret n°83-1111 du 19 décembre 1983 déterminant les modalités d'application des dispositions du code du travail dans les entreprises de transport par voie de navigation intérieure et au personnel navigant de la batellerie fluviale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°83-1111 du 19 décembre 1983" debut="1984-03-01" fin="2013-03-28" id_txt="LEGITEXT000006063999">Décret n°83-1111 du 19 décembre 1983 déterminant les modalités d'application des dispositions du code du travail dans les entreprises de transport par voie de navigation intérieure et au personnel navigant de la batellerie fluviale.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1984-03-01" fin="2013-03-28" id="LEGISCTA000006101736">Travaux intermittents</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-03-01" etat="MODIFIE" fin="2007-01-05" id="LEGIARTI000006662682" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-01-05" etat="ABROGE" fin="2013-03-28" id="LEGIARTI000006662683" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sans préjudice de dispositions législatives ou réglementaires plus favorables, pour tenir compte de l'intermittence du travail, la durée hebdomadaire de travail effectif prévu à l'article L. 212-1 du code du travail peut être prolongée, pour les personnels désignés ci-après, du temps de présence suivant correspondant aux périodes d'inactivité :<br/>
+<br/>   personnel sédentaire occupé à des opérations de gardiennage et de surveillance : neuf,<br/>
+<br/>   personnel non navigant des services d'incendie : six.<br/>
+<br/>   La durée de présence de ces personnels peut être déterminée sur la base d'une moyenne calculée sur un cycle maximum de trois semaines consécutives, le temps de présence journalier déterminé dans les limites fixées par l'article L. 212-1 du code du travail et compte tenu des dispositions susvisées ne devant pas excéder douze heures.<br/>
+<br/>   En outre, la durée maximale hebdomadaire moyenne de présence de ces personnels ne peut être supérieure à quarante-huit heures sur une période de référence de six mois.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000319738" datesignatexte="1982-12-30" id="JORFTEXT000000319738" naturetexte="LOI" nortexte="" num="" numtexte="82-1153" sens="source" typelien="TXT_SOURCE">Loi 82-1153 1982-12-30</LIEN>
+<LIEN cidtexte="JORFTEXT000000884914" datesignatexte="1983-12-19" id="LEGIARTI000006662691" naturetexte="DECRET" nortexte="" num="8" numtexte="83-1111" sens="cible" typelien="CITATION">Décret n°83-1111 du 19 décembre 1983 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000641794" datesignatexte="2007-01-04" id="LEGIARTI000006259092" naturetexte="DECRET" nortexte="EQUX0600185D" num="5" numtexte="2007-14" sens="source" typelien="MODIFICATION">Décret n°2007-14 du 4 janvier 2007 - art. 5 () JORF 5 janvier 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000027222002" datesignatexte="2013-03-25" id="LEGIARTI000027234274" naturetexte="DECRET" nortexte="DEVK1221262D" num="4" numtexte="2013-251" sens="cible" typelien="ABROGE">Décret n°2013-251 du 25 mars 2013 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000027234149" naturetexte="CODE" nortexte="" num="D4511-24" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. D4511-24 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647750" naturetexte="CODE" nortexte="" num="L212-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L212-1</LIEN>
+</LIENS>
+</ARTICLE>

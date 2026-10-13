@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026117300</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/11/73/LEGIARTI000026117300.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-07-01</DATE_DEBUT>
+<DATE_FIN>2016-11-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026087744" date_publi="2012-06-30" date_signature="2012-06-26" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="EFIK1200054A" num="" num_parution_jo="0151">
+<TITRE_TXT c_titre_court="Arrêté du 26 juin 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026087744">Arrêté du 26 juin 2012 relatif aux taux d'intérêt des sommes versées par les greffiers des tribunaux de commerce sur leurs comptes de dépôt obligatoire ouverts à la Caisse des dépôts et consignations</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 juin 2012" debut="2012-07-01" fin="2016-11-23" id_txt="LEGITEXT000026117296">Arrêté du 26 juin 2012 relatif aux taux d'intérêt des sommes versées par les greffiers des tribunaux de commerce sur leurs comptes de dépôt obligatoire ouverts à la Caisse des dépôts et consignations</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-07-01" etat="ABROGE" fin="2016-11-23" id="LEGIARTI000026117300" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000026087748" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>A l'exception des fonds ou des instruments financiers reçus par le greffier des tribunaux de commerce au titre de l'article L. 3253-15 du code du travail, les dépôts enregistrés sur chaque compte de dépôt obligatoire ouvert à la Caisse des dépôts et consignations, en application des dispositions de l'article R. 743-178 du code de commerce, sont rémunérées. <br/>Les sommes déposées par le greffier des tribunaux de commerce sur ses comptes de dépôt obligatoire portent intérêt au taux unique et forfaitaire de 1 %, versé chaque trimestre. <br/>Les intérêts dus : <br/>― au titre des provisions pour expertise judiciaire sont versés au profit du greffier des tribunaux de commerce directement sur le compte fonds propres du greffe ; <br/>― au titre des missions de séquestre transitent par le compte de dépôt spécialement affecté avant d'être restitués au bénéficiaire du séquestre par le greffier des tribunaux de commerce.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000033441266" datesignatexte="2016-10-13" id="LEGIARTI000036665722" naturetexte="ARRETE" nortexte="CDCJ1633139A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 13 octobre 2016 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000020784751" naturetexte="CODE" nortexte="" num="R743-178" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. R743-178 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006902914" naturetexte="CODE" nortexte="" num="L3253-15" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L3253-15 (V)</LIEN>
+</LIENS>
+</ARTICLE>

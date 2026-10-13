@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006823185</ID>
+<ANCIEN_ID>AHAXXXXXXXX2X433R009XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/31/LEGIARTI000006823185.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R433-9</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>1976-07-21</DATE_DEBUT>
+<DATE_FIN>1987-10-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006128613">Livre IV : Organisations et régimes particuliers d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006143482">Titre III : Organismes particuliers d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1993-07-01" id="LEGISCTA000006158971">Chapitre III : La caisse nationale de prévoyance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1987-10-13" id="LEGISCTA000006176208">Section IV : Dispositions particulières.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1976-07-21" etat="TRANSFERE" fin="1987-10-13" id="LEGIARTI000006823185" num="R433-9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-10-13" etat="ABROGE" fin="1993-07-01" id="LEGIARTI000006823186" num="R433-9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Pour les rentes viagères mentionnées au second alinéa de l'article L. 433-7, le montant minimal incessible et insaisissable est fixé à vingt-quatre francs.<br/>
+<br/>   Pour le surplus, les mêmes rentes ne sont cessibles et saisissables que dans les limites prévues par l'article L. 145-1 du code du travail pour les salaires et traitements.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret 76-666 1976-07-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646518" naturetexte="CODE" nortexte="" num="L145-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L145-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006802924" naturetexte="CODE" nortexte="" num="L433-7" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code des assurances - art. L433-7 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006802924" naturetexte="CODE" nortexte="" num="L433-7" numtexte="" sens="source" typelien="TXT_SOURCE">Code des assurances - art. L433-7 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006802924" naturetexte="CODE" nortexte="" num="L433-7" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L433-7 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGITEXT000006073984" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code des assurances R433-1</LIEN>
+</LIENS>
+</ARTICLE>

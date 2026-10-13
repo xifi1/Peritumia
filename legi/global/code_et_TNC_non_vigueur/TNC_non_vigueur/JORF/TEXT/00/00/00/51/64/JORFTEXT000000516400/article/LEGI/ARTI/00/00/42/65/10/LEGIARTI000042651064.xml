@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042651064</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/65/10/LEGIARTI000042651064.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>21</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-12-10</DATE_DEBUT>
+<DATE_FIN>2025-02-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000516400" date_publi="1985-04-04" date_signature="1985-04-03" ministere="" nature="DECRET" nor="LGFX0516400D" num="85-397" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 85-397 du 3 avril 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000516400">Décret n° 85-397 du 3 avril 1985 relatif à l'exercice du droit syndical dans la fonction publique territoriale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-397 du 3 avril 1985" debut="1985-04-04" fin="2025-02-01" id_txt="LEGITEXT000006064981">Décret n°85-397 du 3 avril 1985 relatif à l'exercice du droit syndical dans la fonction publique territoriale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-04-04" fin="2025-02-01" id="LEGISCTA000006086407">Chapitre II : Situation des représentants syndicaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-12-28" fin="2025-02-01" id="LEGISCTA000029969661">Section IV : Mise à disposition des représentants syndicaux</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-04-04" etat="MODIFIE" fin="2011-11-01" id="LEGIARTI000006368667" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-11-01" etat="MODIFIE" fin="2014-12-28" id="LEGIARTI000023953761" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-12-28" etat="MODIFIE" fin="2020-12-10" id="LEGIARTI000029983196" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-12-10" etat="ABROGE" fin="2025-02-01" id="LEGIARTI000042651064" num="21" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La mise à disposition auprès d'une organisation syndicale en application de l'article 100 de la loi du 26 janvier 1984 susvisée est décidée, compte tenu du nombre d'agents fixé par l'article R. 1613-2 du code général des collectivités territoriales et le décret n° 2012-148 du 30 janvier 2012 relatif au Conseil commun de la fonction publique et sous réserve des nécessités du service, avec l'accord du fonctionnaire et de l'organisation syndicale d'accueil, par arrêté de l'autorité territoriale.</p>
+<p>L'autorité territoriale transmet une copie de cet arrêté au préfet et au ministre chargé des collectivités territoriales.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366716" naturetexte="LOI" nortexte="" num="32" numtexte="84-53" sens="source" typelien="CITATION">LOI n° 84-53 du 26 janvier 1984 - art. 32</LIEN>
+<LIEN cidtexte="JORFTEXT000042625248" datesignatexte="2020-12-08" id="LEGIARTI000042632443" naturetexte="DECRET" nortexte="TERB2023195D" num="30" numtexte="2020-1533" sens="cible" typelien="MODIFIE">Décret n°2020-1533 du 8 décembre 2020 - art. 30</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000050548255" naturetexte="CODE" nortexte="" num="R213-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. R213-3 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000050510977" datesignatexte="2024-11-06" id="LEGIARTI000050525114" naturetexte="DECRET" nortexte="TFPF2409103D" num="29" numtexte="2024-1038" sens="cible" typelien="ABROGE">Décret n°2024-1038 du 6 novembre 2024 - art. 29</LIEN>
+
+</LIENS>
+</ARTICLE>

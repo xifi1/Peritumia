@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006538345</ID>
+<ANCIEN_ID>PPIRRXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/53/83/LEGIARTI000006538345.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1992-06-06</DATE_DEBUT>
+<DATE_FIN>2019-10-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000167218" date_publi="1990-04-24" date_signature="1990-04-11" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nor="DEFT9001357A" num="" num_parution_jo="0096">
+<TITRE_TXT c_titre_court="Arrêté du 11 avril 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000167218">Arrêté du 11 avril 1990 relatif au traitement automatisé    d'informations nominatives Réserves</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 avril 1990" debut="1990-04-24" fin="2019-10-27" id_txt="LEGITEXT000006075766">Arrêté du 11 avril 1990 relatif au traitement automatisé d'informations nominatives Réserves</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-04-24" etat="MODIFIE" fin="1992-06-06" id="LEGIARTI000006538344" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1992-06-06" etat="ABROGE" fin="2019-10-27" id="LEGIARTI000006538345" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les informations nominatives qui font l'objet de ce traitement automatisé portent sur :<br/>
+<br/>   - l'état civil, la situation familiale et professionnelle et la résidence déclarés par les intéressés en application des articles L. 15 et L. 21 du code du service national ;<br/>
+<br/>   - le numéro d'immatriculation au service national, autre matricule (mer, air) ;<br/>
+<br/>   - les autres nationalités éventuellement détenues par l'intéressé et celles de ses ascendants directs en application des articles L. 16 et R. 29 du code du service national ;<br/>
+<br/>   - les modalités de convocation pour une période d'exercice, de rappel en cas de mobilisation ou de mise en oeuvre du service de défense ;<br/>
+<br/>   - l'aptitude médicale ;<br/>
+<br/>   - les possibilités ou restrictions d'emploi au titre d'une affectation de mobilisation militaire ou de défense ;<br/>
+<br/>   - Les services effectués, la durée totale le des interruptions des services, la notation (SOR), les récompenses, les décorations, les sanctions (punitions), la situation vis-à-vis des obligations de réserve ;.<br/>
+<br/>   - la présence ou l'absence de suite pénale visée aux articles 772 et R. 74 du code de procédure pénale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1990-04-11 art. 772</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1992-05-19 art. 1 JORF 6 juin 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000039281082" datesignatexte="2019-10-23" id="LEGIARTI000042968308" naturetexte="ARRETE" nortexte="ARMD1930663A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 23 octobre 2019 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGITEXT000006071335" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du service national</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000006555630" naturetexte="CODE" nortexte="" num="L15" numtexte="" sens="source" typelien="CITATION">Code du service national - art. L15</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000006555634" naturetexte="CODE" nortexte="" num="L16" numtexte="" sens="source" typelien="CITATION">Code du service national - art. L16</LIEN>
+<LIEN cidtexte="LEGITEXT000006071335" datesignatexte="2999-01-01" id="LEGIARTI000006555647" naturetexte="CODE" nortexte="" num="L21" numtexte="" sens="source" typelien="CITATION">Code du service national - art. L21</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006412131</ID>
+<ANCIEN_ID>PBAXXXXXXXX5X1179AAAXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/21/LEGIARTI000006412131.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1179</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2002-12-12</DATE_DEBUT>
+<DATE_FIN>2005-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1981-09-19" fin="2999-01-01" id="LEGISCTA000006089132">Livre III : Dispositions particulières à certaines matières</TITRE_TM>
+<TITRE_TM debut="1976-01-01" fin="1981-09-19" id="LEGISCTA000048519014">Livre III : Dispositions particulières à certaines matières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006117260">Titre Ier : Les personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2999-01-01" id="LEGISCTA000006135954">Chapitre IX : L'autorité parentale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-01-01" fin="2016-02-26" id="LEGISCTA000006149752">Section I : L'exercice de l'autorité parentale</TITRE_TM>
+<TITRE_TM debut="2016-02-26" fin="2999-01-01" id="LEGISCTA000032105720">Section I : L'exercice de l'autorité parentale relativement à la personne de l'enfant</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="1994-02-01" id="LEGIARTI000006412129" num="1179" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-02-01" etat="MODIFIE" fin="2002-12-12" id="LEGIARTI000006412130" num="1179" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-12-12" etat="MODIFIE" fin="2005-01-01" id="LEGIARTI000006412131" num="1179" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2005-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006412132" num="1179" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les demandes relatives à l'application de des articles 372 à 374-2 du code civil, sous réserve des règles édictées à la présente section, sont formées, instruites et jugées en chambre du conseil, selon les règles édictées aux articles 1084 à 1087.<br/>
+<br/>   Ainsi qu'il est dit à l'article 52 de la loi n° 93-22 du 8 janvier 1993 modifiant le code civil relative à l'état civil, à la famille et aux droits de l'enfant et instituant le juge aux affaires familiales, les parties ont la faculté de se faire assister ou représenter selon les règles applicables devant le tribunal d'instance.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret 75-1123 1975-12-05 JORF 9 décembre 1975 rectificatif JORF 27 janvier 1976</LIEN>
+<LIEN cidtexte="JORFTEXT000000361918" datesignatexte="1993-01-08" id="JORFTEXT000000361918" naturetexte="LOI" nortexte="JUSX9100195L" num="" numtexte="93-22" sens="source" typelien="CITATION">Loi 93-22 1993-01-08 art. 52</LIEN>
+<LIEN cidtexte="JORFTEXT000000416581" datesignatexte="2002-12-03" id="LEGIARTI000006500174" naturetexte="DECRET" nortexte="JUSC0220574D" num="14" numtexte="2002-1436" sens="source" typelien="MODIFICATION">Décret n°2002-1436 du 3 décembre 2002 - art. 14 () JORF 12 décembre 2002</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000050985238" naturetexte="CODE" nortexte="" num="1136-15" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1136-15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGITEXT000006070721" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code civil 372 à 374-2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Nouveau code de procédure civile 1084 à 1087</LIEN>
+</LIENS>
+</ARTICLE>

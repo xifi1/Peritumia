@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000025410329</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/25/41/03/LEGITEXT000025410329.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000170113</CID>
+<NUM/>
+<NUM_PARUTION>0057</NUM_PARUTION>
+<NUM_SEQUENCE/>
+<NOR>INTA9120045A</NOR>
+<DATE_PUBLI>1991-03-07</DATE_PUBLI>
+<DATE_TEXTE>1991-01-29</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2014-08-03</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°57 du 7 mars 1991</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>3271</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000170113" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2012-02-26" fin="2014-08-03" id="LEGITEXT000025411321" num=""/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="1991-03-08" fin="2012-02-26" id="LEGITEXT000025410329" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1991-03-08" etat="MODIFIE" fin="2012-02-26" id="LEGIARTI000025410343" num="1" origine="LEGI"/>
+<LIEN_ART debut="2012-02-26" etat="ABROGE" fin="2014-08-03" id="LEGIARTI000025411323" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000025410430" debut="1991-03-08" etat="MODIFIE" fin="2012-02-26" id="LEGISCTA000025410430" niv="1" url="/LEGI/SCTA/00/00/25/41/04/LEGISCTA000025410430.xml">Titre Ier : Dispositions relatives aux comités techniques paritaires locaux&#13;
+&#13;
+&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025410430" debut="2012-02-26" etat="ABROGE" fin="2014-08-03" id="LEGISCTA000025411325" niv="1" url="/LEGI/SCTA/00/00/25/41/13/LEGISCTA000025411325.xml">Titre Ier : Dispositions relatives aux comités techniques locaux</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025410449" debut="1991-03-08" etat="MODIFIE" fin="2012-02-26" id="LEGISCTA000025410449" niv="1" url="/LEGI/SCTA/00/00/25/41/04/LEGISCTA000025410449.xml">Titre II :Dispositions relatives au comité technique paritaire spécial des moyens aériens de la sécurité civile &#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025410449" debut="2012-02-26" etat="ABROGE" fin="2014-08-03" id="LEGISCTA000025411331" niv="1" url="/LEGI/SCTA/00/00/25/41/13/LEGISCTA000025411331.xml">Titre II :Dispositions relatives au comité technique spécial des moyens aériens de la sécurité civile</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025410468" debut="1991-03-08" etat="MODIFIE" fin="2012-02-26" id="LEGISCTA000025410468" niv="1" url="/LEGI/SCTA/00/00/25/41/04/LEGISCTA000025410468.xml">Titre III : Dispositions relatives à la répartition des compétences entre le comité technique paritaire spécial et les comités techniques paritaires locaux &#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025410468" debut="2012-02-26" etat="ABROGE" fin="2014-08-03" id="LEGISCTA000025411335" niv="1" url="/LEGI/SCTA/00/00/25/41/13/LEGISCTA000025411335.xml">Titre III : Dispositions relatives à la répartition des compétences entre le comité technique spécial et les comités techniques locaux</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025410711" debut="2012-02-26" etat="ABROGE" fin="2014-08-03" id="LEGISCTA000025410714" niv="1" url="/LEGI/SCTA/00/00/25/41/07/LEGISCTA000025410714.xml">Titre III Bis : Dispositions communes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000025410483" debut="1991-03-08" etat="ABROGE" fin="2014-08-03" id="LEGISCTA000025410483" niv="1" url="/LEGI/SCTA/00/00/25/41/04/LEGISCTA000025410483.xml">Titre IV: Dispositions transitoires&#13;
+&#13;
+</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

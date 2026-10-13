@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020301244</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/30/12/LEGIARTI000020301244.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-02-22</DATE_DEBUT>
+<DATE_FIN>2013-08-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000317006" date_publi="1985-10-20" date_signature="1985-10-18" ministere="" nature="DECRET" nor="" num="85-1118" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°85-1118 du 18 octobre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000317006">Décret n° 85-1118 du 18 octobre 1985 relatif aux activités de formation continue dans les établissements publics d'enseignement supérieur relevant du ministre de l’éducation nationale</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-1118 du 18 octobre 1985" debut="1985-10-20" fin="2013-08-21" id_txt="LEGITEXT000006064724">Décret n°85-1118 du 18 octobre 1985 relatif aux activités de formation continue dans les établissements publics d'enseignement supérieur relevant du ministre de l'éducation nationale.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-10-20" fin="2013-08-21" id="LEGISCTA000006091184">CHAPITRE IER : Dispositions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-10-20" etat="MODIFIE" fin="2009-02-22" id="LEGIARTI000006444233" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-02-22" etat="ABROGE" fin="2013-08-21" id="LEGIARTI000020301244" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les enseignants-chercheurs sont, pour ce qui concerne les activités qu'ils effectuent en formation continue, soumis aux dispositions du décret du 6 juin 1984 susvisé, notamment aux articles 3, 7 et 9. </p>
+<br/>
+<p>Les heures d'enseignement de formation continue effectuées au titre de l'obligation réglementaire de service des personnels d'Etat, à l'exception de celles correspondant aux moyens attribués par l'Etat à la formation continue, donnent lieu à un versement compensatoire au profit de l'établissement, imputé sur les ressources de la formation continue. </p>
+<br/>
+<p>Cette compensation s'effectue dans le respect des dispositions de l'article L. 713-9 du code de l'éducation. </p>
+<br/>
+<p>Les personnels qui participent, au-delà de leurs obligations statutaires de service, à la conclusion et à la réalisation des contrats de formation professionnelle avec d'autres personnes morales peuvent percevoir une rémunération dans une limite arrêtée conjointement par le ministre chargé du budget et le ministre de l'éducation nationale. Ces rémunérations sont réparties par l'ordonnateur sur proposition des responsables des formations. Leur coût est imputé sur le produit des contrats correspondants. Ces rémunérations sont exclusives de l'attribution d'indemnités pour des enseignements complèmentaires correspondant à l'exécution des mêmes contrats.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000520453" datesignatexte="1984-06-06" id="JORFTEXT000000520453" naturetexte="DECRET" nortexte="" num="" numtexte="84-431" sens="source" typelien="CITATION">Décret n° 84-431 du 6 juin 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000020287555" datesignatexte="2009-02-19" id="LEGIARTI000020289688" naturetexte="DECRET" nortexte="ESRS0901572D" num="4" numtexte="2009-207" sens="cible" typelien="MODIFIE">Décret n°2009-207 du 19 février 2009 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000027854364" datesignatexte="2013-08-19" id="LEGIARTI000027857616" naturetexte="DECRET" nortexte="ESRJ1235816D" num="4" numtexte="2013-756" sens="cible" typelien="ABROGE">Décret n°2013-756
+ du 19 août 2013 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000027866352" naturetexte="CODE" nortexte="" num="D714-60" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'éducation - art. D714-60 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006525373" naturetexte="CODE" nortexte="" num="L713-9" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L713-9</LIEN>
+</LIENS>
+</ARTICLE>

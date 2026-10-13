@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006283212</ID>
+<ANCIEN_ID>ARAXXXXXXXX5X00015AAXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/32/LEGIARTI000006283212.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-02-13</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069441" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="1807-09-20" fin="2000-09-21" id_txt="LEGITEXT000006069441">Code de commerce (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1807-09-20" fin="2000-09-21" id="LEGISCTA000006083845">Livre I : Du commerce en général</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-05-03" fin="2000-09-21" id="LEGISCTA000006114095">Titre II : De la comptabilité des commerçants</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-02-13" fin="2000-09-21" id="LEGISCTA000006133400">Section I : Des obligations comptables applicables à tous les commerçants.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1807-09-20" etat="MODIFIE" fin="1983-05-03" id="LEGIARTI000006283210" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-05-03" etat="MODIFIE" fin="1985-01-04" id="LEGIARTI000006283211" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-02-13" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006283212" num="15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Seuls les bénéfices réalisés à la date de clôture d'un exercice peuvent  être inscrits dans les comptes annuels. Peut être inscrit, après inventaire, le bénéfice réalisé sur une opération partiellement exécutée et acceptée par le cocontractant lorsque sa réalisation est certaine et qu'il est possible, au moyen de documents comptables prévisionnels, d'évaluer avec une sécurité suffisante le bénéfice global de l'opération.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504454" datesignatexte="1983-04-30" id="JORFTEXT000000504454" naturetexte="LOI" nortexte="" num="" numtexte="83-353" sens="source" typelien="SPEC_APPLI">Loi 83-353 1983-04-30 *mise en harmonie des obligations comptables des commerçants et de certaines sociétés avec la IVe directive adoptée par le conseil des communautés européennes le 25 juillet 1978*, art. 18 *date d'application - délai*</LIEN>
+<LIEN cidtexte="JORFTEXT000000501119" datesignatexte="1985-01-03" id="JORFTEXT000000501119" naturetexte="LOI" nortexte="" num="" numtexte="85-11" sens="source" typelien="SPEC_APPLI">Loi 85-11 1985-01-03 art. 15 *modalités d'application - date d'effet*, art. 16 *dispositions transitoires*</LIEN>
+<LIEN cidtexte="JORFTEXT000000501119" datesignatexte="1985-01-03" id="LEGIARTI000006274440" naturetexte="LOI" nortexte="" num="17" numtexte="85-11" sens="source" typelien="MODIFICATION">Loi n°85-11 du 3 janvier 1985 - art. 17 () JORF 4 janvier 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000165840" datesignatexte="1994-02-11" id="LEGIARTI000006314579" naturetexte="LOI" nortexte="COMX9300154L" num="20" numtexte="94-126" sens="source" typelien="MODIFICATION">Loi n°94-126 du 11 février 1994 - art. 20 () JORF 13 février 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006219313" naturetexte="CODE" nortexte="" num="L123-21" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L123-21 (V)</LIEN>
+</LIENS>
+</ARTICLE>

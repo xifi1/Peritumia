@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006605910</ID>
+<ANCIEN_ID>ADIBLXXXXXXB00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/60/59/LEGIARTI000006605910.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>1972-12-12</DATE_DEBUT>
+<DATE_FIN>2001-11-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071397" date_publi="2999-01-01" date_signature="1972-11-08" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 8 novembre 1972" debut="1972-12-12" fin="2001-11-23" id_txt="LEGITEXT000006071397">Arrêté du 8 novembre 1972 relatif au commerce des pommes de terre irradiées</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-12-12" fin="2001-11-23" id="LEGISCTA000006098723">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1972-12-12" fin="2001-11-23" id="LEGISCTA000006121687">Méthode pratique pour le contrôle de la dose reçue par les pommes de terre irradiées.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1972-12-12" etat="PERIME" fin="2001-11-23" id="LEGIARTI000006605910" num="Annexe II" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le but de ce contrôle est de relier la durée du traitement à la dose reçue. Il sera obligatoirement effectué au début de chaque campagne de traitement. Des contrôles statistiques pourront être effectués. En marche normale la durée du traitement sera le garant de la dose reçue.<br/>
+<br/>   1° La solution dosimétrique sera préparée à partir des réactifs suivants :<br/>
+<br/>   a) Sulfate ferreux ammoniacal (sel de Mohr) :<br/>
+<br/>   Fe SO4 (NH4 puissance 2) SO4, 6 (H2O) R.P. pour analyses ;<br/>
+<br/>   b) Solution 0,8 N environ d'acide sulfurique (22,5 ml d'acide sulfurique concentré pur pour analyses amenés à 1 litre avec de l'eau désionisée ne devant contenir ni trace de cuivre ni matières organiques) ;<br/>
+<br/>   c) Solution 1,0 M environ de chlorure de sodium (58,46 g de NaCI R.P. pour analyses dans 1 litre d'eau désionisée).<br/>
+<br/>   2° Pour la préparation de la solution dosimétrique on opérera comme suit :<br/>
+<br/>   a) Peser 400 mg de sel de Mohr et les mettre dans un ballon jaugé de 1 litre ;<br/>
+<br/>   b) Ajouter environ 500 ml d'acide sulfurique 0,8 N environ ;<br/>
+<br/>   c) Ajouter 1 ml de la solution 1,0 M de chlorure de sodium ;<br/>
+<br/>   d) Agiter le ballon pour aérer la solution ;<br/>
+<br/>   e) Compléter à 1 litre avec de l'acide sulfurique 0,8 N ;<br/>
+<br/>   f) Bien aérer la solution par agitation ; éventuellement en la transvasant plusieurs fois de la fiole dans un becher et vice versa.<br/>
+<br/>   3° Les ampoules scellées contenant 5 ml de la solution dosimétrique convenablement aérée auront une géométrie conforme à celle prévue à l'annexe I (verre borosilicaté et diamètre supérieur à 8 mm ; volume 10 ml).<br/>
+<br/>   4° Elles seront placées à l'intérieur des pommes de terre prélevées au hasard et de dimensions suffisantes pour recevoir ces ampoules.<br/>
+<br/>   5° Un trou cylindrique traversant le tubercule sera percé au travers des pommes de terre choisies. L'ampoule sera insérée dans le trou.<br/>
+<br/>   Les espaces restant entre l'ampoule et la surface de la pomme de terre seront remplis avec des morceaux provenant du percement de la pomme de terre. Un ruban adhésif assurera la fixation de l'ensemble.<br/>
+<br/>   6° Un nombre suffisant de pommes de terre, préparées pour la dosimétrie, sera utilisé de manière à vérifier que la dispersion des doses reçues par les tubercules reste dans l'intervalle voulu.<br/>
+<br/>   7° Mesurer au spectrophotomètre U.V. (lampe à hydrogène, cuves en silice de 1 cm, largeur de fente de 0,5 nm) la densité optique entre 315 et 295 nm (afin de pallier toute défectuosité mécanique de l'appareil).<br/>
+<br/>   La densité optique la plus grande lue entre 315 et 295 nm sera celle utilisée pour le calcul de la dose reçue. Cette densité optique sera lue le plus tôt possible après irradiation en prenant comme blanc la solution non irradiée. Cela donne la variation D de la densité optique.<br/>
+<br/>   8° La dose reçue sera calculée à l'aide de la relation ;<br/>
+<br/>   Dose en rads = (2,88.10 puissance 4) D à 20 degrés C.<br/>
+<br/>   9° Le débit de dose absorbée sera donné par la relation :<br/>
+ d = ((2,88.10 puissance 4) D x 3.600/t) rads x h puissance - 1.<br/>
+<br/>   avec t : temps d'irradiation en secondes.<br/>
+<br/>   Il faut 60,6 rads pour transformer 1 micromole par litre, soit 60,6.10 puissance 6 rads pour transformer 1 mole par litre.<br/>
+<br/>   D'autre part la densité optique pour 1 mole de Fe+++ par litre est de 2100 à 20 degrés C.<br/>
+<br/>   La dose en rads est donc donnée par :<br/>
+<br/>   (60,6.10 puissance 6) D/2100 = (2,88.10 puissance 4) D.<br/>
+<br/>   Si X est la densité optique pour 1 mole de Fe+++ à x degrés C, la dose sera donnée par :<br/>
+<br/>   (60,6.10 puissance 6) D/X.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000304045" datesignatexte="1970-05-08" id="JORFTEXT000000304045" naturetexte="DECRET" nortexte="" num="" numtexte="70-392" sens="source" typelien="TXT_SOURCE">Décret 70-392 1970-05-08</LIEN>
+<LIEN cidtexte="JORFTEXT000000580693" datesignatexte="2001-11-16" id="LEGITEXT000005631706" naturetexte="DECRET" nortexte="ECOC0100071D" num="" numtexte="2001-1097" sens="source" typelien="PEREMPTION">Décret n°2001-1097 du 16 novembre 2001 (V)</LIEN>
+</LIENS>
+</ARTICLE>

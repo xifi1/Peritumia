@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006397460</ID>
+<ANCIEN_ID>AAIJXXXXXXX027AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/39/74/LEGIARTI000006397460.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>27</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2003-08-31</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000244083" date_publi="2003-08-31" date_signature="2003-07-04" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0301719A" num="" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2003" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000244083">Arrêté du 4 juillet 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 juillet 2003" debut="2003-08-31" fin="2999-01-01" id_txt="LEGITEXT000005644870">Arrêté du 4 juillet 2003 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'une installation de production d'énergie électrique.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-31" fin="2999-01-01" id="LEGISCTA000006088028">Chapitre III : Capacités constructives des installations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2003-08-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006397460" num="27" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Arrêté du 23 avril 2008 JORF 25 avril 2008 art. 34 : L'arrêté du 23 avril 2008 annule et remplace l'arrêté du 4 juillet 2003 qui est abrogé, sauf en tant qu'il concerne:<br/>a) Des demandes de raccordement en haute tension (HTB) à un réseau public d'électricité autre que le réseau public de transport d'électricité ;<br/>b) Des modifications substantielles apportées à des installations de production déjà raccordées en haute tension (HTB) à un réseau public d'électricité autre que le réseau public de transport d'électricité ;<br/>c) Des demandes de raccordement sur le réseau public de transport d'électricité et des modifications substantielles apportées à des installations de production déjà raccordées à ce réseau, pour lesquelles le pétitionnaire dispose d'une proposition technique et financière du gestionnaire du réseau public de transport d'électricité en cours de validité au 25 avril 2008.<br/>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les installations de puissance supérieure à 120 MW doivent être équipées pour pouvoir communiquer en permanence au centre de conduite du réseau les mesures, signalisations (arrêt, démarrage, changement de position des organes de coupure, fonctionnement d'automates de protections, mise en oeuvre de limitations et butées) qui sont nécessaires à la conduite du réseau et au fonctionnement des réglages centralisés fréquence/puissance active et tension/puissance réactive. Ces informations doivent être acheminées jusqu'aux interfaces de téléréglage et de téléconduite correspondantes en un temps maximal garanti inférieur à dix secondes.<br/>
+<br/>   Ces installations doivent également pouvoir communiquer en permanence au gestionnaire du réseau une image des réserves de puissance active primaire et secondaire de chaque groupe participant aux réglages primaire et secondaire, ces informations étant nécessaires au gestionnaire du réseau pour s'assurer de la sûreté du réseau. Ces évaluations doivent pouvoir être établies et acheminées vers le gestionnaire du réseau de façon à ce que celui-ci puisse disposer au niveau de ses centres de conduite de l'information réactualisée nécessaire à un horizon de 10 minutes. Ces images n'ont pas de valeur contractuelle et ne doivent pas être utilisées dans le processus de contrôle des performances relatif aux services auxiliaires.<br/>
+<br/>   Le producteur doit aussi pouvoir communiquer au centre de conduite du gestionnaire du réseau les limitations de performance en puissance active et réactive ainsi que les indisponibilités susceptibles d'affecter la production, les services auxiliaires ou le programme de marche dans les heures à venir.<br/>
+<br/>   Le gestionnaire du réseau doit notamment pouvoir communiquer à ces installations les ajustements éventuels du programme de marche de la journée en cours et leur envoyer les consignes de réglage centralisé. En cas d'aléa, il doit pouvoir leur demander les actions à effet immédiat que sont les consignes de puissance et de tension et les ordres de sauvegarde.<br/>
+<br/>   Sauf lorsque des téléinformations captées sur le réseau suffisent à satisfaire le besoin d'observation-diagnostic, les installations de puissance inférieure ou égale à 120 MW doivent pouvoir communiquer au gestionnaire du réseau des télémesures et des télésignalisations concernant des grandeurs telles que les puissances active et réactive, la tension au point de livraison, la position des disjoncteurs et sectionneurs, voire l'état de certains automates et protections.<br/>
+<br/>   Le besoin de rapidité d'exécution de certaines commandes peut également rendre nécessaire l'envoi de commandes ou valeurs de consigne ou consignes de téléréglage.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

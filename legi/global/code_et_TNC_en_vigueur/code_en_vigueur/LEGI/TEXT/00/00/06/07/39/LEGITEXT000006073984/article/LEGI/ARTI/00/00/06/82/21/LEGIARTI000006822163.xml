@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006822163</ID>
+<ANCIEN_ID>AHAXXXXXXXX2X431R018XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/21/LEGIARTI000006822163.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*431-18</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-08-15</DATE_DEBUT>
+<DATE_FIN>1993-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006128613">Livre IV : Organisations et régimes particuliers d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006143482">Titre III : Organismes particuliers d'assurance</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006158964">Chapitre Ier : La caisse centrale de réassurance.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-08-15" fin="2999-01-01" id="LEGISCTA000006176189">Section II : Opérations effectuées avec la garantie de l'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-08-15" fin="2999-01-01" id="LEGISCTA000006188355">Paragraphe 2 : Risques exceptionnels et nucléaires.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1985-08-15" id="LEGIARTI000006822162" num="R*431-18" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-08-15" etat="ABROGE" fin="1993-01-01" id="LEGIARTI000006822163" num="R*431-18" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La caisse centrale de réassurance, agissant avec la garantie de l'Etat, peut réassurer les risques mentionnés à l'article L. 431-4 lorsque les biens ou intérêts concernés donnent lieu à une garantie pour la souscription de laquelle intervient une entreprise agréée en France pour pratiquer les risques correspondants.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000502704" datesignatexte="1976-03-19" id="JORFTEXT000000502704" naturetexte="DECRET" nortexte="" num="" numtexte="76-271" sens="source" typelien="CONCORDANCE">Décret 76-271 1976-03-19 art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000000305911" datesignatexte="1976-07-16" id="JORFTEXT000000305911" naturetexte="DECRET" nortexte="" num="" numtexte="76-666" sens="source" typelien="CODIFICATION">Décret 76-666 1976-07-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000323151" datesignatexte="1985-08-02" id="JORFTEXT000000323151" naturetexte="DECRET" nortexte="" num="" numtexte="85-864" sens="source" typelien="MODIFICATION">Décret 85-864 1985-08-02 art. 5 JORF 15 août 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000541779" datesignatexte="1993-02-05" id="LEGIARTI000006926609" naturetexte="DECRET" nortexte="ECOT9294147D" num="3" numtexte="93-176" sens="source" typelien="ABROGATION">Décret n°93-176 du 5 février 1993 - art. 3 () JORF 7 février 1993 en vigueur le 1er janvier 1993</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006802385" naturetexte="CODE" nortexte="" num="L431-4" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L431-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006802473" naturetexte="CODE" nortexte="" num="L431-9" numtexte="" sens="source" typelien="TXT_SOURCE">Code des assurances - art. L431-9 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006820516" naturetexte="CODE" nortexte="" num="R*411-2" numtexte="" sens="source" typelien="TXT_ASSOCIE">Code des assurances - art. R*411-2 (M)</LIEN>
+</LIENS>
+</ARTICLE>

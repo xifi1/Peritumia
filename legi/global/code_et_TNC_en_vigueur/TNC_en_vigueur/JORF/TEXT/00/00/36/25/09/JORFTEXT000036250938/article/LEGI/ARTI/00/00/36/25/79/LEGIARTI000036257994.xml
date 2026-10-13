@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036257994</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/25/79/LEGIARTI000036257994.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-12-24</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036250938" date_publi="2017-12-23" date_signature="2017-12-11" ministere="Ministère de l'action et des comptes publics" nature="ARRETE" nor="CPAE1735703A" num="" num_parution_jo="0299">
+<TITRE_TXT c_titre_court="Arrêté du 11 décembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036250938">Arrêté du 11 décembre 2017 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel de gestion des déclarations relatives aux impôts des particuliers dénommé Gestpart</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 décembre 2017" debut="2017-12-24" fin="2999-01-01" id_txt="LEGITEXT000036257988">Arrêté du 11 décembre 2017 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel de gestion des déclarations relatives aux impôts des particuliers dénommé Gestpart</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-12-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036257994" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036250944" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. - Les catégories de données à caractère personnel et informations traitées sont les suivantes :<br/>1° Dans le cadre de la déclaration des revenus :</p>
+<p>
+<br/>- données d'identification : nom, prénom, numéro d'identification du contribuable, date et lieu de naissance, adresse fiscale de taxation, adresses ;<br/>- situation familiale : situation familiale du foyer, situation pouvant donner droit à une demi-part supplémentaire, parent isolé, personnes à charge, enfants majeurs ou mariés rattachés ;<br/>- ensemble des revenus et charges du foyer fiscal portés sur les déclarations d'ensemble des revenus et sur les déclarations annexes ;<br/>- coordonnées bancaires ;<br/>- traitement de la déclaration : date d'inscription de la déclaration, canal d'acquisition, motif du traitement, nature du traitement effectué, caractère sécurisé du dossier ;</p>
+<p>
+<br/>2° Dans le cadre de la déclaration des organismes mentionnés aux articles L. 411-2 et L. 481-1 du code de la construction et de l'habitation :</p>
+<p>
+<br/>- données relatives à l'identification des bailleurs : nom, numéro SIRET, adresse de messagerie électronique ;<br/>- données relatives à l'identité du locataire : titre, nom de famille, nom d'usage, prénom, date de naissance, numéro d'identification fiscal, date de départ du local, nouvelle adresse, code de gestion de la vacance du local ;<br/>- indicateur de changement de locataire ;<br/>- indicateur de fichier correctif ;<br/>- données relatives au local : numéro d'identifiant interne de localisation, numéro du répertoire des logements locatifs des bailleurs sociaux, numéro invariant, code postal, département, commune, voie, numéro d'immeuble et indice de répétition, bâtiment, escalier, numéro de boîte aux lettres, porte, étage, nature du local, type de logement, surface, code de changement, code de gestion de la vacance du local, code du service des impôts des particuliers gestionnaire.</p>
+<p>
+<br/>II. - Les opérations effectuées par les agents habilités de la direction générale des finances publiques font l'objet d'une journalisation qui se traduit par la conservation, pour chaque connexion, des éléments d'identification de l'auteur, des références des données consultées, de la nature de l'opération ainsi que de la date et de l'heure de la connexion.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825181" naturetexte="CODE" nortexte="" num="L411-2" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L411-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006825754" naturetexte="CODE" nortexte="" num="L481-1" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. L481-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,1430 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045682103</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/68/21/LEGIARTI000045682103.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-04-25</DATE_DEBUT>
+<DATE_FIN>2023-12-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041842389" date_publi="2020-05-03" date_signature="2020-04-10" ministere="Ministère de la cohésion des territoires et des relations avec les collectivités territoriales Ville et logement" nature="ARRETE" nor="LOGL2005904A" num="" num_parution_jo="0108">
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041842389">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2022-04-25" fin="2999-01-01" id_txt="LEGITEXT000045682065">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 avril 2020" debut="2020-05-04" fin="2022-04-25" id_txt="LEGITEXT000041844095">Arrêté du 10 avril 2020 relatif aux obligations d'actions de réduction des consommations d'énergie finale dans des bâtiments à usage tertiaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-05-04" fin="2999-01-01" id="LEGISCTA000041844104">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-01-18" etat="MODIFIE" fin="2022-04-25" id="LEGIARTI000043055782" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-04-25" etat="MODIFIE" fin="2023-12-11" id="LEGIARTI000045682103" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-12-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048547891" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>MODALITÉS DE TRANSMISSION À LA BASE DE DONNÉES<br/>
+<br/>
+Modèle de fichier d'échange de données standardisées</p>
+<p>Les données sont organisées suivant 5 tables :<br/>
+<br/>
+Table 1 : Données administratives sur l'assujetti-Gestion des comptes utilisateurs : Identifiant société-Identification du référent-Identification des délégués et mandataires)<br/>
+<br/>
+Table 2 : Données administratives bâtimentaires : Identification du bâtiment, partie de bâtiment ou ensemble de bâtiments (Adresse, références foncières)<br/>
+<br/>
+Table 3 : Données sur la situation de référence : Identification de l'année de référence-Consommations énergétiques de l'année de référence-Catégories d'activités concernés et indicateurs d'intensité d'usages<br/>
+<br/>
+Table 4 : Données de consommations énergétiques annuelles par type d'énergie et des indicateurs d'intensité d'usage correspondants<br/>
+<br/>
+Table 5 : Données sur les caractéristiques bâtimentaires : Système constructif-Caractéristiques de l'enveloppe du bâtiment.<br/>
+<br/>
+Table 6 : Données sur les systèmes techniques bâtimentaire (types d'énergie, de générateur, d'émetteur, de ventilation, eau chaude sanitaire, éclairage, autres équipements immobiliers).<br/>
+<br/>
+Les tables 5 et 6 sont relatives à des données qui peuvent être renseignées de façon facultative sur OPERAT. Le renseignement de ces données permet aux assujettis de capitaliser leurs données patrimoniales et de procéder, le cas échéant, à des requêtes qui leur permettront d'établir des échantillons dans la perspective d'élaboration d'études diagnostiques ou de dossiers techniques de modulation des objectifs.<br/>
+<br/>
+Une grande majorité des données sont recueillies par sélection dans le cadre de menues déroulants.<br/>
+<br/>
+Les données attributaires de ces tables sont les suivantes :</p>
+<p>Table 1.-Données administratives sur l'assujetti-Gestion des comptes utilisateurs</p>
+<p>Cette table concerne la création de compte et d'accès sur OPERAT. Certaines données peuvent être récupérée par l'intermédiaire de l'application SIRENE (Cf. Guide utilisateur OPERAT)</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Désignation de la donnée attributaire</th>
+<th colspan="2">
+<br/>
+			Modalité de renseignement de la donnée</th>
+</tr>
+<tr>
+<td align="center" colspan="4">
+<br/>
+			Table 1A-Données administratives relative à la structure assujettie</td>
+</tr>
+<tr>
+<td align="justify" colspan="2">
+<br/>
+			Nature de la structure<br/>
+<br/>
+			(Etat-Collectivités territoriales-Privé)</td>
+<td align="left" colspan="2">
+<br/>
+			Sélection par menu déroulant (2 à 3 niveaux)<br/>
+<br/>
+			-Etat et ses opérateurs<br/>
+<br/>
+			-Ministère et services centraux de ministère<br/>
+<br/>
+			-Services déconcentrés de l'Etat<br/>
+<br/>
+			-Opérateur de l'Etat<br/>
+<br/>
+			-Collectivités territoriales et leurs opérateurs<br/>
+<br/>
+			-Région<br/>
+<br/>
+			-Département<br/>
+<br/>
+			-Etablissement Public de Coopération Intercommunale<br/>
+<br/>
+			-Métropole<br/>
+<br/>
+			-Communauté urbaine<br/>
+<br/>
+			-Communauté d'agglomération<br/>
+<br/>
+			-Communauté de communes<br/>
+<br/>
+			-Syndicat Intercommunal (vocation unique ou multiple)<br/>
+<br/>
+			-Commune<br/>
+<br/>
+			-Opérateur de Collectivité Territoriale<br/>
+<br/>
+			-Entreprises tertiaires des secteurs public et privé (quel que soit le secteur d'activité)<br/>
+<br/>
+			-Entreprise (plusieurs salariés)<br/>
+<br/>
+			-Association<br/>
+<br/>
+			-Profession libérale individuelle<br/>
+<br/>
+			-Propriétaires immobiliers<br/>
+<br/>
+			-Société civile immobilière et/ ou Foncière<br/>
+<br/>
+			-Particulier.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Nom de la structure</td>
+<td align="justify" colspan="2">
+<br/>
+			Données alphanumérique (Recueil via API SIRENE)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Identifiant national de la structure<br/>
+<br/>
+			Numéro SIREN</td>
+<td align="justify" colspan="2">
+<br/>
+			9 chiffres (Recueil via API SIRENE)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Branche d'activité de la structure<br/>
+<br/>
+			Code APE (Activité principale exercée)</td>
+<td align="justify" colspan="2">
+<br/>
+			Code APE (ou code NAF) : 5 caractères (4 chiffres et une lettre)<br/>
+<br/>
+			(Recueil via API SIRENE)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Adresse du siège de la structure</td>
+<td align="justify" colspan="2">
+<br/>
+			Adresse correspondant au Siren (format adresse : n°-Voie-Code postale-Ville)<br/>
+<br/>
+			(Recueil via API SIRENE)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Identifiant de la sous-structure (établissement au niveau local)<br/>
+<br/>
+			Numéro SIRET (le cas échéant)</td>
+<td align="justify" colspan="2">
+<br/>
+			SIRET : Siren (9 chiffres) + le numéro NIC (5 chiffres)<br/>
+<br/>
+			(Recueil via API SIRENE)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Adresse de la sous-structure (établissement au niveau local)</td>
+<td align="justify" colspan="2">
+<br/>
+			Adresse correspondant au Siret (format adresse : n°-Voie-Code postale-Ville)<br/>
+<br/>
+			(Recueil via API SIRENE)</td>
+</tr>
+<tr>
+<td align="center" colspan="3">
+<br/>
+			Table 1B-Données administratives de Groupe de Structures assujetties<br/>
+<br/>
+			Le cas échéant-Mutualisation des résultats à l'échelle de tout ou partie d'un patrimoine d'entités fonctionnelles</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Dénomination officielle du groupe de structures</td>
+<td align="justify" colspan="2">
+<br/>
+			Données alphanumérique (déclaratif sur OPERAT)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Adresse du groupe de structures</td>
+<td align="justify" colspan="2">
+<br/>
+			Adresse correspondant au Siren (format adresse : n°-Voie-Code postale-Ville)<br/>
+<br/>
+			(Recueil via API SIRENE)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Dénomination de la structure référente du groupe de structures (si différente du groupe de structures)</td>
+<td align="justify" colspan="2">
+<br/>
+			Données alphanumérique (déclaratif sur OPERAT)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Identifiant national de la structure référente du groupe de structures Numéro SIREN</td>
+<td align="justify" colspan="2">
+<br/>
+			9 chiffres (Récupération de la donnée déjà renseignée)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Structures intégrées dans le groupe de structures-Identification Numéro SIRET concerné</td>
+<td align="justify" colspan="2">
+<br/>
+			SIRET 1 : Siren (9 chiffres) + le numéro NIC (5 chiffres)<br/>
+<br/>
+			SIRET 2 : Siren (9 chiffres) + le numéro NIC (5 chiffres)<br/>
+<br/>
+			SIRET x : Siren (9 chiffres) + le numéro NIC (5 chiffres)<br/>
+<br/>
+			Récupération de la donnée déjà renseignée</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Représentant légal de la structure référente du groupe de structures</td>
+<td align="justify" colspan="2">
+<br/>
+			Nom-Prénom-Profil représentant légal</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Adresse mail du représentant légal du groupe de structures</td>
+<td align="justify" colspan="2">
+<br/>
+			Adresse mail valide (nominative ou structure)</td>
+</tr>
+<tr>
+<td align="center" colspan="3">
+<br/>
+			Table 1C-Création de comptes utilisateurs de la structure et sous structures assujetties</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Représentant légal de la structure correspondant au SIREN<br/>
+<br/>
+			Tout pouvoir sur les données OPERAT renseignées pour la structure</td>
+<td align="justify" colspan="2">
+<br/>
+			Nom-Prénom-Profil représentant légal</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Courriel du représentant légal de la structure (droit d'accès par mot de passe)</td>
+<td align="justify" colspan="2">
+<br/>
+			Adresse mail valide (nominative ou structure)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Référent de la structure ou Référent d'une sous-structure<br/>
+<br/>
+			Tout pouvoir sur les données OPERAT renseignées pour la structure ou la sous-structure mais sans responsabilité légale</td>
+<td align="justify" colspan="2">
+<br/>
+			Nom-Prénom-Profil du référent</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Courriel du référent de la structure ou de la sous-structure (établissement au niveau local)-Facultatif</td>
+<td align="justify" colspan="2">
+<br/>
+			Adresse mail valide (nominative ou établissement)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Correspondant<br/>
+<br/>
+			Tout pouvoir sur les données OPERAT renseignées sur un périmètre déterminé, mais sans responsabilité légale</td>
+<td align="justify" colspan="2">
+<br/>
+			Nom-Prénom-Profil correspondant</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Courriel du correspondant</td>
+<td align="justify" colspan="2">
+<br/>
+			Adresse mail valide (nominative ou établissement)</td>
+</tr>
+<tr>
+<td align="center" colspan="4">
+<br/>
+			Table 1D-Création de comptes mandataires d'une structure ou sous-structure</td>
+</tr>
+<tr>
+<td align="justify" colspan="2">
+<br/>
+			Identification Mandataire x</td>
+<td align="justify" colspan="2">
+<br/>
+			Données alphanumérique</td>
+</tr>
+<tr>
+<td align="justify" colspan="2">
+<br/>
+			Identité du mandataire</td>
+<td align="justify" colspan="2">
+<br/>
+			Nom-Prénom-Profil mandataire</td>
+</tr>
+<tr>
+<td align="justify" colspan="2">
+<br/>
+			Rôle du mandataire (facultatif)<br/>
+<br/>
+			Habilité à renseigner des données techniques, des données d'occupation, de plans d'actions ou de données de consommations sur le périmètre bâtimentaire qui lui est affecté</td>
+<td align="justify" colspan="2">
+<br/>
+			Sélection par menu déroulant (choix)<br/>
+<br/>
+			-Gestionnaire Immobilier de la Structure (interne à la structure ou au groupe)-Asset manager et Property manager<br/>
+<br/>
+			-Gestionnaire technique (interne à la structure ou au groupe)-Energy manager ou Exploitant d'une entité fonctionnelle<br/>
+<br/>
+			-Syndic de copropriété ou Gestionnaires immobilier externe à la structure-Propriétaire d'un preneur à bail<br/>
+<br/>
+			-Bureau d'études et conseils en performance énergétique, gestionnaire exploitant (externe à la structure ou au groupe de structure)<br/>
+<br/>
+			-Autres (à préciser)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			Périmètre d'intervention du profil utilisateur<br/>
+<br/>
+			(facultatif)</td>
+<td align="justify" colspan="2">
+<br/>
+			Sélection par menu déroulant (choix)<br/>
+<br/>
+			-Périmètre bâtimentaire (groupe de bâtiments) : définition d'un périmètre spécifique<br/>
+<br/>
+			-Nationale pour la structure ou le groupe de structure<br/>
+<br/>
+			Autre périmètre géographique<br/>
+<br/>
+			-Régional<br/>
+<br/>
+			-Départemental<br/>
+<br/>
+			-Supra-communal<br/>
+<br/>
+			-Communal<br/>
+<br/>
+			-Ponctuelle-lié à l'établissement assujetti</td>
+</tr>
+</tbody>
+</table>
+
+<p>Table 2.-Données bâtimentaires</p>
+<p>Cette table concerne les données bâtimentaires qui permettent des modifications du périmètre de remontées de données de consommation notamment en cas de transaction immobilière (vente, nouveau contrat de bail) ou de mise en place de sous comptage au niveau de plusieurs bâtiments assujettis situés sur un même site. Une exploitation de Géoportail peut permettre d'accéder aux informations utiles au renseignement de cette table de données.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Désignation de la donnée attributaire</th>
+<th>
+<br/>
+			Modalité de renseignement de la donnée</th>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			Table 2-Données bâtimentaires<br/>
+<br/>
+			Bâtiment, parties de bâtiments ou ensemble de bâtiments</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Qualité de l'assujetti au niveau de l'entité fonctionnelle assujettie (bâtiment, partie de bâtiment ou ensemble de bâtiments)</td>
+<td align="justify">
+<br/>
+			Sélection par menu déroulant<br/>
+<br/>
+			-Propriétaire occupant<br/>
+<br/>
+			-Propriétaire bailleur<br/>
+<br/>
+			-Preneur à bail ou occupant</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Cas d'assujettissement<br/>
+<br/>
+			(Cf. article II de l'article R 131-38 du code de la construction ou de l'habitation)<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix)<br/>
+<br/>
+			- Cas 1a-Bâtiment hébergeant exclusivement des activités tertiaires (avec ou sans activités non tertiaires accessoires) sur une seule entité fonctionnelle (propriétaire occupant unique ou mono locataire)<br/>
+<br/>
+			- Cas 1b-Bâtiment hébergeant exclusivement des activités tertiaires (avec ou sans activités non tertiaires) en multi-occupation-Lot (s)<br/>
+<br/>
+			- Cas 2-Partie (s) de bâtiment hébergeant des activités tertiaires-Lot (s)<br/>
+<br/>
+			- Cas 3-Ensemble de bâtiments situés sur une même unité foncière ou sur un même site hébergeant des activités tertiaires-Site</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			Création d'un Identifiant unique bâtimentaire</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Référence cadastrale (Cas 1 à 3)<br/>
+<br/>
+			Références INSEE et cadastrales<br/>
+<br/>
+			Importation via API possible</td>
+<td align="justify">
+<br/>
+			-Code commune INSEE-Dénomination commune<br/>
+<br/>
+			-Référence cadastrale de la parcelle ou des parcelles :<br/>
+<br/>
+			Préfixe-Section-N° Parcelle
+			<p>
+ https://www.geoportail.gouv.fr/donnees/parcelles-cadastrales
+</p>
+<p>
+ https://www.cadastre.gouv.fr/scpc/rechercherParReferenceCadastrale.do
+</p>
+</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Identifiant bâtiment unique (Cas 1 et 2)<br/>
+<br/>
+			Identifiant des bâtiments hébergeant des activités tertiaires situés sur une même unité foncière ou sur un même site (Cas 3) Importation via API possible</td>
+<td align="justify">
+<br/>
+			-Dénomination bâtiment 1 : Identifiant alphanumérique<br/>
+<br/>
+			-Dénomination bâtiment 2 : Identifiant alphanumérique<br/>
+<br/>
+			-Dénomination bâtiment 3 : Identifiant alphanumérique<br/>
+<br/>
+			-Dénomination bâtiment 4 à x : Identifiant alphanumérique</td>
+</tr>
+<tr>
+<td align="justify">
+<p>Identification de ou des parties de bâtiments (Cas 1 à 3)-Numéro (s) de Lot (s)</p>
+<p>Importation via API possible</p>
+</td>
+<td align="justify">
+<br/>
+			-Numéro (s) de (s) Lot (s) concerné (s) pour la structure assujettie</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Référentiel patrimonial spécifique de l'assujetti Importation via API possible</td>
+<td align="justify">
+<br/>
+			-Code identifiant du référentiel assujetti (alphanumérique 10-12 caractères)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Référence des points de livraisons de Gestionnaire de Réseau de Distribution<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) et renseignement des références<br/>
+<br/>
+			- Réseau électrique (Enedis, RTE, etc.) : Identifiant (s) de Point de livraison (PDL) ou Référence Acheminement Electricité à renseigner<br/>
+<br/>
+			- Réseau gaz (GRDF) Identifiant (s) de PDL à renseigner<br/>
+<br/>
+			- Réseau de chaleur :<br/>
+<br/>
+			-Identifiant du Réseau de chaleur (liste)<br/>
+<br/>
+			-Identifiant (s) de la sous-station<br/>
+<br/>
+			- Point de livraison spécifique IRVE (Installation de recharge des véhicules électriques ou hybrides rechargeables)<br/>
+<br/>
+			- Aucun point de livraison</td>
+</tr>
+</tbody>
+</table>
+
+<p>Table 3.-Données sur la situation de référence</p>
+<p>Cette table concerne les données sur la situation de référence : Identification de l'année de référence-Consommations énergétiques de l'année de référence-Catégories d'activités concernés et indicateurs d'intensité d'usages.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Désignation de la donnée attributaire</th>
+<th>
+<br/>
+			Modalité de renseignement de la donnée</th>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			Table 3-Données Situation de référence de l'entité fonctionnelle assujettie</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Identifiant de l'établissement au niveau local<br/>
+<br/>
+			Numéro SIRET (le cas échéant)</td>
+<td align="left">
+<br/>
+			SIRET : Siren (9 chiffres) + le numéro NIC (5 chiffres)<br/>
+<br/>
+			(Recueil via API SIRENE)<br/>
+<br/>
+			-Numéro de Département : à renseigner<br/>
+<br/>
+			-Affectation automatique de la zone géographique (sélection des tables correspondantes pour la valeur CVC)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Station météorologique de référence</td>
+<td align="left">
+<br/>
+			-Identification de la station météorologique de référence du département par défaut<br/>
+<br/>
+			-Choix d'une autre station météorologique de départements limitrophes (adaptation au contexte local) Sélection par menu déroulant</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Année de référence<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			-Année antérieure à 2020 (comprise entre 2010 et 2019) : Identification de l'année<br/>
+<br/>
+			-Première année pleine d'exploitation remontée sur OPERAT<br/>
+<br/>
+			-Mois de début de la plage de 12 mois consécutif (liste)<br/>
+<br/>
+			→ Détermination de la plage annuelle de consommation</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Consommation de référence<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) des types d'énergies utilisées et renseignement des données de consommations de l'année de référence<br/>
+<br/>
+			-Electricité (kWh) : consommation année de référence<br/>
+<br/>
+			-Gaz naturel-réseaux (kWh) : consommation année de référence<br/>
+<br/>
+			-Gaz naturel liquéfié (kg) : consommation année de référence<br/>
+<br/>
+			-Gaz propane (m3) : consommation année de référence<br/>
+<br/>
+			-Gaz propane (kg) : consommation année de référence<br/>
+<br/>
+			-Gaz butane (m3) : consommation année de référence<br/>
+<br/>
+			-Gaz butane (kg) : consommation année de référence<br/>
+<br/>
+			-Fioul domestique (l) : consommation année de référence<br/>
+<br/>
+			-Charbon-agglomérés et briquettes (kg) : consommation année de référence<br/>
+<br/>
+			-Houille (kg) : consommation année de référence<br/>
+<br/>
+			-Bois-Plaquettes d'industrie (kg) : consommation année de référence<br/>
+<br/>
+			-Bois-Plaquettes forestières (kg) : consommation année de référence<br/>
+<br/>
+			-Bois-Granulés (pellets) ou briquettes (kg) : consommation année de référence<br/>
+<br/>
+			-Bois-Bûches (Stère) : consommation année de référence<br/>
+<br/>
+			-Réseau de chaleur (kWh) : consommation année de référence<br/>
+<br/>
+			-Réseau de froid (kWh électrique) : consommation année de référence</td>
+</tr>
+<tr>
+<td align="justify">Consommation énergétique relative à la recharge des véhicules électriques ou hybrides rechargeables (IRVE)-Année de référence</td>
+<td align="left">-Recharge des véhicules électriques ou hybrides rechargeables (IRVE)-consommation année de référence</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Catégories d'activités et sous-catégories d'activités<br/>
+<br/>
+			Obligatoire permet de déterminer l'objectif exprimé en valeur absolue mais également l'objectif en valeur relative en prenant en considération la surface assujettie</td>
+<td align="left">
+<br/>
+			-Sélection des activités et des sous catégories éventuelles concernées Sélection par menu déroulant<br/>
+<br/>
+			-Renseignement des données surfaciques correspondantes pour chaque catégories et sous-catégories sélectionnées<br/>
+<br/>
+			Le détail en sous catégories n'est pas obligatoire si les données surfaciques correspondantes relatives à l'année de référence ne sont pas connues. Néanmoins, la détermination d'une surface totale est obligatoire ou par défaut elle correspondra à l'information recueillie pour la première remontée de consommation annuelle.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Indicateurs d'intensité d'usage<br/>
+<br/>
+			Si disponibles, sinon ils correspondront par défaut à ceux des valeurs étalons mentionnées dans les tables de valeurs absolues de l'Annexe II (Corrélation avec les consommations).<br/>
+<br/>
+			Importation via API possible (nécessite des tables renseignées avec toutes les catégories ou les catégories concernées au même format.</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix)<br/>
+<br/>
+			-Indicateurs d'intensité d'usages de l'année de référence connus :<br/>
+<br/>
+			-Renseignement des indicateurs d'intensité d'usage temporels et surfaciques.<br/>
+<br/>
+			-Indicateurs d'intensité d'usage étalons par défaut</td>
+</tr>
+</tbody>
+</table>
+
+<p>Table 4.-Données de consommations énergétiques annuelles et des indicateurs d'intensité d'usage correspondants</p>
+<p>Cette table concerne les données de consommations énergétiques annuelles par type d'énergie. Elle est accessoirement complétée par le renseignement des indicateurs d'intensité d'usage s'ils ont évolués qui permettent de procéder à la modulation des objectifs en fonction du volume d'activité (Cf. article 10 du présent arrêté).</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Désignation de la donnée attributaire</th>
+<th>
+<br/>
+			Modalité de renseignement de la donnée</th>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			Table 4 a-Données de consommations énergétiques annuelles</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Référence de l'année et de la plage de consommation annuelle<br/>
+<br/>
+			Donnée à rendre la plus pérenne possible<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			-Identification de l'année<br/>
+<br/>
+			-Mois de début de la plage de 12 mois consécutif (liste)<br/>
+<br/>
+			→ Détermination de la plage annuelle de consommation<br/>
+<br/>
+			Proposition automatique de l'information issue de la Table 3, mais qui peut être modifiée.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Périmètre des consommations</td>
+<td align="justify">
+<br/>
+			-Consommations individuelles de l'entité fonctionnelle<br/>
+<br/>
+			-Consommations réparties bénéficiant à l'entité fonctionnelle<br/>
+<br/>
+			-Consommations des espaces communs affectées à l'entité fonctionnelle</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Consommations énergétiques annuelles<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) des types d'énergies utilisées et renseignement des données de consommations de l'année écoulée.<br/>
+<br/>
+			-Electricité (kWh) : consommation année n-1<br/>
+<br/>
+			-Gaz naturel-réseaux (kWh) : consommation année n-1<br/>
+<br/>
+			-Gaz propane (m3) : consommation année n-1<br/>
+<br/>
+			-Gaz propane (kg) : consommation année n-1<br/>
+<br/>
+			-Gaz butane (m3) : consommation année n-1<br/>
+<br/>
+			-Gaz butane (kg) : consommation année n-1<br/>
+<br/>
+			-Charbon-agglomérés et briquettes (kg) : consommation année n-1<br/>
+<br/>
+			-Houille (kg) : consommation année n-1<br/>
+<br/>
+			-Bois-Plaquettes d'industrie (kg) : consommation année n-1<br/>
+<br/>
+			-Bois-Plaquettes forestières (kg) : consommation année n-1<br/>
+<br/>
+			-Bois-Granulés (pellets) ou briquettes (kg) : consommation année n-1<br/>
+<br/>
+			-Bois-Bûches (Stère) : consommation année n-1<br/>
+<br/>
+			-Réseau de chaleur (kWh) : consommation année n-1<br/>
+<br/>
+			-Réseau de froid (kWh électrique) : consommation année n-1</td>
+</tr>
+<tr>
+<td align="justify">Consommation énergétique relative à la recharge des véhicules électriques ou hybrides rechargeables (IRVE)-Consommation annuelle</td>
+<td align="left">-Recharge des véhicules électriques ou hybrides rechargeables (IRVE)-consommation annuelle</td>
+</tr>
+<tr>
+<td align="justify">
+<p>Remontée de données de consommations par les gestionnaires de réseaux de distribution (GRD)</p>
+<p>Choix de l'option de collecte de données lorsqu'il existe une convention entre l'ADEME et les GRD</p>
+</td>
+<td align="justify">
+<br/>
+			- Electricité (Convention Enedis, RTE, etc)<br/>
+<br/>
+			- Gaz (Convention GRDF)<br/>
+<br/>
+			- Réseau de chaleur (liste de Réseau de chaleur urbain ayant passé une convention avec l'ADEME)<br/>
+<br/>
+			- Réseau de froid (liste de Réseau de froid urbain ayant passé une convention avec l'ADEME)</td>
+</tr>
+</tbody>
+</table>
+
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">
+<br/>
+			Table 4 b-Evolution des indicateurs d'intensité d'usage</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Evolution des indicateurs d'intensité d'usage<br/>
+<br/>
+			Affichage par défaut des indicateurs de l'année précédente ou de l'année de référence (Corrélation avec les consommations).<br/>
+<br/>
+			Importation via API possible (nécessite des tables renseignées avec toutes les catégories ou les catégories concernées au même format.</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix)<br/>
+<br/>
+			-Valeurs étalons des indicateurs d'intensité d'usage par défaut<br/>
+<br/>
+			-Indicateurs d'intensité d'usages de l'année écoulée :<br/>
+<br/>
+			-Sélection des activités et des sous catégories éventuelles concernées par une évolution ;<br/>
+<br/>
+			-Renseignement éventuelle des données surfaciques correspondantes pour les catégories et sous-catégories sélectionnées (liées à l'évolution) ;<br/>
+<br/>
+			-Renseignement des indicateurs d'intensité d'usage temporel et surfaciques qui ont évolués.</td>
+</tr>
+</tbody>
+</table>
+
+<p>Table 5.-Données sur les caractéristiques bâtimentaires (Facultative)</p>
+<p>Cette table concerne les données sur les caractéristiques bâtimentaires : Système constructif-Caractéristiques de l'enveloppe du bâtiment.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Désignation de la donnée attributaire</th>
+<th>
+<br/>
+			Modalité de renseignement de la donnée</th>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			Table 5a-Données sur les caractéristiques générales bâtimentaires</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Epoque de construction<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<p>Sélection par menu déroulant (choix) de l'époque de construction.</p>
+<p>- Avant 1400-Moyen âge et antiquité</p>
+<p>- 1400 à 1700-Renaissance</p>
+<p>- 1700 à 1800-Baroque</p>
+<p>- 1800 à 1899-Néoclassique, Haussmannien</p>
+<p>- 1900 à 1947-Moderne (Pré-rationalisme, Bauhaus, Style international)</p>
+<p>- 1948 à 1979-Post Moderne (Béton, charpentes métalliques, etc.)</p>
+<p>- 1980 à 2000-RT 1978 non contraignante</p>
+<p>- 2001-2012-RT 2000 et 2005 ou référence équivalente (non assujetti RT)</p>
+<p>- 2013-2021-RT 2012 ou référence équivalente (non assujetti RT)</p>
+<p>- A partir de 2021-RE2020 ou référence équivalente (non assujetti RE)</p>
+</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Type de patrimoine<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">Sélection par menu déroulant (choix) de la typologie de patrimoine.<br/>
+<br/>
+			-Bâtiment classé au titre des monuments historiques<br/>
+<br/>
+			-Bâtiment inscrit au titre des monuments historiques<br/>
+<br/>
+			-Bâtiment situés dans les abords de monuments historiques (à moins de 500 m et en covisibilité, ou périmètre délimité des abords)<br/>
+<br/>
+			-Bâtiment situé en site patrimonial remarquable<br/>
+<br/>
+			-Bâtiment bénéficiant du label Architecture contemporaine remarquable<br/>
+<br/>
+			-Bâtiment protégé ou soumis à prescription par le règlement du PLU (articles L151-18 et L151-19 du code de l'urbanisme)<br/>
+<br/>
+			-Bâtiment situé dans un site classé ou inscrit au titre du code de l'environnement<br/>
+<br/>
+			-Construction courante<br/>
+<br/>
+			-Construction atypique<br/>
+<br/>
+			-Modèle industriel</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Forme du bâtiment et mitoyenneté</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la forme du bâtiment.<br/>
+<br/>
+			Forme (emprise au sol)<br/>
+<br/>
+			-Rectangulaire ou carré<br/>
+<br/>
+			-Rectangulaire avec décrochés<br/>
+<br/>
+			-L ou U<br/>
+<br/>
+			-Forme complexe<br/>
+<br/>
+			Hauteur moyenne des niveaux<br/>
+<br/>
+			-Moins de 2,50 m<br/>
+<br/>
+			-Entre 2,50 et 3,00 m<br/>
+<br/>
+			-Entre 3,00 et 4,00 m<br/>
+<br/>
+			-Plus de 4,00 m<br/>
+<br/>
+			Mitoyenneté<br/>
+<br/>
+			-Absence de paroi mitoyenne<br/>
+<br/>
+			-Mitoyenneté limitée à un pignon<br/>
+<br/>
+			-Mitoyenneté limitée à deux pignons<br/>
+<br/>
+			Co-activité non tertiaire dans le bâtiment<br/>
+<br/>
+			-Présence de co-activité non tertiaire</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Référence de la Base Permanente des équipements</td>
+<td align="justify">
+<br/>
+			Sélection par menu déroulant (choix)</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			Table 5b-Données sur les caractéristiques de l'enveloppe bâtimentaire</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Façade (Typologie)<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la typologie de façade.<br/>
+<br/>
+			-Mur porteur maçonné pierre<br/>
+<br/>
+			-Mur porteur maçonné brique<br/>
+<br/>
+			-Briques pleines autoporteuses (monomur)<br/>
+<br/>
+			-Mur bloc alvéolé béton<br/>
+<br/>
+			-Structure poteau BA et remplissage brique creuse<br/>
+<br/>
+			-Structure poteau BA et remplissage brique pleine<br/>
+<br/>
+			-Structure poteau BA et remplissage bloc alvéolé béton<br/>
+<br/>
+			-Structure poteau BA et remplissage maçonné autre<br/>
+<br/>
+			-Mur voile porteur Béton Armé<br/>
+<br/>
+			-Panneaux béton préfabriqués<br/>
+<br/>
+			-Structure bois porteuse et remplissage (Colombage)<br/>
+<br/>
+			-Panneaux ossatures bois<br/>
+<br/>
+			-Panneaux léger simple peau (structure métallique, BA, bois lamellé collé ou lamellé croisé)<br/>
+<br/>
+			-Panneaux léger double peau (structure métallique, BA, bois lamellé collé ou lamellé croisé)<br/>
+<br/>
+			-Façade rideau vitrée simple peau<br/>
+<br/>
+			-Façade rideau vitrée double peau<br/>
+<br/>
+			Contraintes sur façade<br/>
+<br/>
+			-Façade classé<br/>
+<br/>
+			-Décor à valeur patrimoniale (modénature)</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Isolation thermique des façades<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la présence d'isolation en façade.<br/>
+<br/>
+			-Absence d'isolation<br/>
+<br/>
+			-Isolation partielle<br/>
+<br/>
+			-Isolation complète</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Isolation thermique des pignons<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la présence d'isolation en pignon.<br/>
+<br/>
+			-Absence d'isolation<br/>
+<br/>
+			-Isolation partielle<br/>
+<br/>
+			-Isolation complète</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Mode d'isolation thermique principal<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la typologie d'isolation.<br/>
+<br/>
+			-Contre cloison avec vide<br/>
+<br/>
+			-Isolation par l'intérieur-épaisseur inférieure ou égale à 5 cm<br/>
+<br/>
+			-Isolation par l'intérieur-épaisseur supérieure à 6 cm<br/>
+<br/>
+			-Isolation par l'extérieure<br/>
+<br/>
+			-Isolation intégrée dans la paroi</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Traitement thermique des menuiseries<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la typologie de vitrage<br/>
+<br/>
+			-Simple vitrage<br/>
+<br/>
+			-Double vitrage avant 1995<br/>
+<br/>
+			-Double vitrage après 1995<br/>
+<br/>
+			-Triple vitrage</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Toiture (Typologie)<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la typologie de toiture.<br/>
+<br/>
+			-Local non contigu à la toiture (dernier niveau non tertiaire)<br/>
+<br/>
+			-Plancher sous combles perdus<br/>
+<br/>
+			-Toiture terrasse sur plancher haut lourd<br/>
+<br/>
+			-Toiture bac acier-éléments métalliques<br/>
+<br/>
+			-Toiture faible pente &lt; 30°<br/>
+<br/>
+			-Toiture faible pente 45° ou proche</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Traitement thermique de la toiture<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) du traitement thermique en toiture.<br/>
+<br/>
+			-Absence d'isolation<br/>
+<br/>
+			-Isolation-épaisseur &lt; 5 cm<br/>
+<br/>
+			-Isolation-épaisseur comprise entre 5 et 10 cm<br/>
+<br/>
+			-Isolation-épaisseur comprise entre 10 et 20 cm<br/>
+<br/>
+			-Isolation-épaisseur supérieure à 20 cm</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Plancher bas (Typologie)<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de l'époque de construction.<br/>
+<br/>
+			-Local non contigu au plancher bas (niveau inférieur non tertiaire)<br/>
+<br/>
+			-Dalle sur terre-plein<br/>
+<br/>
+			-Vide sanitaire<br/>
+<br/>
+			-Sous-Sol</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Isolation thermique du plancher bas<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la typologie de patrimoine.<br/>
+<br/>
+			-Absence d'isolation<br/>
+<br/>
+			-Isolation-épaisseur &lt; 5 cm<br/>
+<br/>
+			-Isolation-épaisseur comprise entre 5 et 10 cm<br/>
+<br/>
+			-Isolation-épaisseur comprise entre 10 et 20 cm<br/>
+<br/>
+			-Isolation-épaisseur supérieure à 20 cm</td>
+</tr>
+</tbody>
+</table>
+
+<p>Table 6.-Données sur les systèmes techniques bâtimentaires (Facultative)</p>
+<p>Cette table concerne les données sur les systèmes techniques bâtimentaire (types d'énergie, de générateur, d'émetteur, de ventilation, eau chaude sanitaire, éclairage, autres équipements immobiliers).</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Désignation de la donnée attributaire</th>
+<th>
+<br/>
+			Modalité de renseignement de la donnée</th>
+</tr>
+<tr>
+<td align="center" colspan="2">
+<br/>
+			Table 6-Données sur les systèmes techniques bâtimentaires</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Générateur principal de chauffage<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de l'époque de construction.<br/>
+<br/>
+			-Absence de chauffage du local<br/>
+<br/>
+			-Chaudière Gaz individuelle<br/>
+<br/>
+			-Chaudière Gaz collective<br/>
+<br/>
+			-Chaudière fioul domestique<br/>
+<br/>
+			-Chaudière Biomasse individuelle<br/>
+<br/>
+			-Chaudière Biomasse collective<br/>
+<br/>
+			-PAC collective<br/>
+<br/>
+			-PAC individuelle<br/>
+<br/>
+			-PAC individuelle-Climatiseur réversible<br/>
+<br/>
+			-Réseau de chaleur (sous-station)<br/>
+<br/>
+			-Cogénération</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Type principal d'émetteur de chauffage<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de la typologie de patrimoine.<br/>
+<br/>
+			-Absence d'émetteur<br/>
+<br/>
+			-Radiateur à eau<br/>
+<br/>
+			-Convecteur-casette<br/>
+<br/>
+			-Radiateur à panneaux rayonnants<br/>
+<br/>
+			-Radiateur à énergie maîtrisée sec (céramique-fonte)<br/>
+<br/>
+			-Radiateur à énergie maîtrisée fluide (liquide caloporteur)<br/>
+<br/>
+			-Plancher chauffant électrique<br/>
+<br/>
+			-Plafond rayonnant électrique<br/>
+<br/>
+			-Plancher chauffant boucle d'eau chaude<br/>
+<br/>
+			-Centrale de traitement de l'air<br/>
+<br/>
+			-Mur chauffant hydraulique<br/>
+<br/>
+			-Vitrage chauffant<br/>
+<br/>
+			-Autres : Compléter</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Générateur principal de rafraîchissement<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de l'époque de construction.<br/>
+<br/>
+			-Absence de rafraichissement<br/>
+<br/>
+			-Climatiseur<br/>
+<br/>
+			-PAC réversible sur air<br/>
+<br/>
+			-Groupe eau glacée<br/>
+<br/>
+			-Tour aéroréfrigérante<br/>
+<br/>
+			-Free Cooling (Surventilation nocturne)<br/>
+<br/>
+			-Geo Cooling-Puits Canadiens<br/>
+<br/>
+			-Chaudière Biomasse collective<br/>
+<br/>
+			-Réseau de froid (sous-station)<br/>
+<br/>
+			-Brassage de l'air</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Type principal de ventilation<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de l'époque de construction.<br/>
+<br/>
+			-Absence de dispositif de ventilation<br/>
+<br/>
+			-Ventilation naturelle par conduits d'aération<br/>
+<br/>
+			-Ventilation mécanique simple flux dans les pièces humides<br/>
+<br/>
+			-Ventilation mécanique double flux<br/>
+<br/>
+			-Centrale de traitement de l'air<br/>
+<br/>
+			-Autres : Compléter</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Type de production d'eau chaude sanitaire<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de l'époque de construction.<br/>
+<br/>
+			-Absence de production d'eau chaude sanitaire<br/>
+<br/>
+			-Chaudière Gaz individuelle<br/>
+<br/>
+			-Chaudière Gaz collective<br/>
+<br/>
+			-Chaudière fioul domestique<br/>
+<br/>
+			-Chaudière Biomasse individuelle<br/>
+<br/>
+			-Chaudière Biomasse collective<br/>
+<br/>
+			-Ballon électrique<br/>
+<br/>
+			-Chauffe-eau thermodynamique<br/>
+<br/>
+			-PAC collective<br/>
+<br/>
+			-Solaire thermique<br/>
+<br/>
+			-Réseau de chaleur (sous-station)<br/>
+<br/>
+			-Cogénération</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Type d'éclairage<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de l'époque de construction.<br/>
+<br/>
+			Eclairage naturel des locaux<br/>
+<br/>
+			-Absence d'éclairage naturel<br/>
+<br/>
+			-Eclairage zénithal :<br/>
+<br/>
+			-Verrière<br/>
+<br/>
+			-Lanterneau<br/>
+<br/>
+			-Shed orienté Nord<br/>
+<br/>
+			Eclairage naturel des circulations<br/>
+<br/>
+			-Non concerné<br/>
+<br/>
+			-Absence d'éclairage naturel des circulations<br/>
+<br/>
+			-Présence de second jour<br/>
+<br/>
+			-Eclairage zénithal :<br/>
+<br/>
+			-Verrière<br/>
+<br/>
+			-Lanterneau<br/>
+<br/>
+			-Shed orienté Nord<br/>
+<br/>
+			Eclairage artificiel des locaux<br/>
+<br/>
+			-Lampes<br/>
+<br/>
+			-Tubes<br/>
+<br/>
+			-LED<br/>
+<br/>
+			-OLED</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Autres équipements immobiliers<br/>
+<br/>
+			Importation via API possible</td>
+<td align="left">
+<br/>
+			Sélection par menu déroulant (choix) de l'époque de construction.<br/>
+<br/>
+			-Ascenseurs :<br/>
+<br/>
+			-Nombre de niveau desservis : à renseigner<br/>
+<br/>
+			-Nombre : à renseigner<br/>
+<br/>
+			-Capacité individuelle : à renseigner personnes<br/>
+<br/>
+			-Escalier mécanique :<br/>
+<br/>
+			-Fonctionnement continu-Nombre : à renseigner<br/>
+<br/>
+			-Asservi à la détection-Nombre : à renseigner<br/>
+<br/>
+			-Trottoir mécanique :<br/>
+<br/>
+			-Fonctionnement continu-Nombre : à renseigner<br/>
+<br/>
+			-Asservi à la détection-Nombre : à renseigner</td>
+</tr>
+<tr>
+<td align="justify">Système d'automatisation et de contrôle des systèmes techniques (BACS-Building Automation Control System)<br/>
+<br/>
+			Classification selon la norme NF EN15232-1</td>
+<td align="left">Sélection par menu déroulant (choix).<br/>
+<br/>
+			- Niveau de régulation A (très évolué)<br/>
+<br/>
+			- Niveau de régulation B (évolué)<br/>
+<br/>
+			- Niveau de régulation C (standard)<br/>
+<br/>
+			- Niveau de régulation D (absence de régulation)</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045641335" datesignatexte="2022-04-13" id="LEGIARTI000045649881" naturetexte="ARRETE" nortexte="LOGL2128787A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 13 avril 2022 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000031211199" naturetexte="CODE" nortexte="" num="L151-18" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L151-18</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000031211201" naturetexte="CODE" nortexte="" num="L151-19" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L151-19</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000038818861" naturetexte="CODE" nortexte="" num="R131-38" numtexte="" sens="source" typelien="CITATION">Code de la construction et de l'habitation. - art. R131-38</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGITEXT000006074220" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'environnement</LIEN>
+</LIENS>
+</ARTICLE>

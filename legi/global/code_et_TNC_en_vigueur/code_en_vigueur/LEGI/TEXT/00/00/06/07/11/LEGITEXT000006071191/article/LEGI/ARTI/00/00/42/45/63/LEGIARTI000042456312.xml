@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042456312</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/45/63/LEGIARTI000042456312.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D337-40</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-01-01</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071191" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'éducation" debut="2000-06-22" fin="2999-01-01" id_txt="LEGITEXT000006071191">Code de l'éducation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-07-17" fin="2999-01-01" id="LEGISCTA000006095806">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006120399">Livre III : L'organisation des enseignements scolaires.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006137643">Titre III : Les enseignements du second degré.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006151435">Chapitre VII : Dispositions propres aux formations professionnelles.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2999-01-01" id="LEGISCTA000006166835">Section 2 : Le brevet d'études professionnelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-05-24" fin="2009-09-01" id="LEGISCTA000006182534">Sous-section 4 : Unités capitalisables.</TITRE_TM>
+<TITRE_TM debut="2009-09-01" fin="2999-01-01" id="LEGISCTA000020242756">Sous-section 4 : Evaluation.    </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-05-24" etat="MODIFIE" fin="2009-09-01" id="LEGIARTI000006526815" num="D337-40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-09-01" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000020242747" num="D337-40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-01-01" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000042456312" num="D337-40" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 15 du décret n° 2020-1277 du 20 octobre 2020, ces dispositions entrent en vigueur le 1er janvier 2021.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour les candidats autres que ceux relevant de l'article D. 337-39, l'examen a lieu en totalité sous forme d'épreuves ponctuelles terminales.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000522763" datesignatexte="1987-10-19" id="LEGIARTI000006503607" naturetexte="DECRET" nortexte="MENL8700629D" num="14" numtexte="87-851" sens="source" typelien="CONCORDANCE">Décret n°87-851 du 19 octobre 1987 - art. 14 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000522763" datesignatexte="1987-10-19" id="LEGIARTI000006503607" naturetexte="DECRET" nortexte="MENL8700629D" num="14" numtexte="87-851" sens="cible" typelien="CONCORDE">Décret n°87-851 du 19 octobre 1987 - art. 14 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000042452152" datesignatexte="2020-10-20" id="LEGIARTI000042453839" naturetexte="DECRET" nortexte="MENE2018661D" num="14" numtexte="2020-1277" sens="cible" typelien="ABROGE">Décret n°2020-1277 du 20 octobre 2020 - art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000042452152" datesignatexte="2020-10-20" id="LEGIARTI000042453825" naturetexte="DECRET" nortexte="MENE2018661D" num="7" numtexte="2020-1277" sens="cible" typelien="MODIFIE">Décret n°2020-1277 du 20 octobre 2020 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526813" naturetexte="CODE" nortexte="" num="D337-38" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. D337-38</LIEN>
+</LIENS>
+</ARTICLE>

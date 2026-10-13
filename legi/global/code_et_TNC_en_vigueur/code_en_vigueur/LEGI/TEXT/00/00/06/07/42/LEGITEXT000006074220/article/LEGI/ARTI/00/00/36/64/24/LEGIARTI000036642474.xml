@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036642474</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/64/24/LEGIARTI000036642474.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R224-59-5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-07-01</DATE_DEBUT>
+<DATE_FIN>2020-07-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006129031">Livre II : Milieux physiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006143775">Titre II : Air et atmosphère</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006159384">Chapitre IV : Mesures techniques nationales de prévention de la pollution atmosphérique et d'utilisation rationnelle de l'énergie</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-03-23" fin="2999-01-01" id="LEGISCTA000006176841">Section 2 : Biens mobiliers autres que les véhicules automobiles</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-04-03" fin="2020-07-30" id="LEGISCTA000022053926">Sous-section 5 : Inspection des systèmes de climatisation et des pompes à chaleur réversibles d'une puissance frigorifique nominale supérieure à 12 kilowatts</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-04-03" etat="MODIFIE" fin="2018-07-01" id="LEGIARTI000022053916" num="R224-59-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-07-01" etat="ABROGE" fin="2020-07-30" id="LEGIARTI000036642474" num="R224-59-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'inspection comporte un examen du livret de climatisation, une évaluation du rendement du système de climatisation, une évaluation de son dimensionnement par rapport aux besoins de régulation du climat intérieur, ainsi que la fourniture des recommandations nécessaires portant sur le bon usage du système en place, les améliorations possibles de l'ensemble de l'installation, l'intérêt éventuel du remplacement de celui-ci et les autres solutions envisageables. </p>
+<p>Elle donne lieu à la remise, par la personne ayant effectué l'inspection, d'un rapport dans un délai maximum d'un mois suivant sa visite au commanditaire de l'inspection mentionné à l'article R. 224-59-3 qui l'intègre au livret de climatisation, qui le conserve et doit le tenir à la disposition des agents énumérés à l'article L. 226-2 pendant une durée de dix ans. </p>
+<p>Les spécifications techniques et les modalités de l'inspection, notamment le contenu du rapport, sont fixées par arrêté des ministres chargés, respectivement, de l'énergie, de l'environnement, de la construction, de la santé et de l'industrie.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036639375" datesignatexte="2018-02-22" id="LEGIARTI000036641194" naturetexte="DECRET" nortexte="TRER1700896D" num="3" numtexte="2018-126" sens="cible" typelien="MODIFIE">Décret n°2018-126 du 22 février 2018 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000042164734" datesignatexte="2020-07-28" id="LEGIARTI000042165776" naturetexte="DECRET" nortexte="TRER2014563D" num="6" numtexte="2020-912" sens="cible" typelien="ABROGE">Décret n°2020-912 du 28 juillet 2020 - art. 6</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006833416" naturetexte="CODE" nortexte="" num="L226-2" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L226-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000022053920" naturetexte="CODE" nortexte="" num="R224-59-3" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R224-59-3 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

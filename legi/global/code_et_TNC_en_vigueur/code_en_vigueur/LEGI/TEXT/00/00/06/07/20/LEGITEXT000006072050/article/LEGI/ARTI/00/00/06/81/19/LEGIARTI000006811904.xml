@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006811904</ID>
+<ANCIEN_ID>TXXXXXXXXXX0980R0080XX0A</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/19/LEGIARTI000006811904.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R980-8</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>1979-04-01</DATE_DEBUT>
+<DATE_FIN>1984-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="1985-05-18" id="LEGISCTA000006128513">FORMATION PROFESSIONNELLE CONTINUE DANS LE CADRE DE L'EDUCATION  PERMANENTE</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-04-01" fin="1984-12-01" id="LEGISCTA000006143111">MODALITES D'APPLICATION DANS LES DEPARTEMENTS D'OUTRE-MER *DOM* DES DISPOSITIONS DES ARTICLES L. 930-1, L. 950-1 A L. 950-10</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-04-01" fin="1984-12-01" id="LEGISCTA000006158228">REMBOURSEMENT DES FRAIS DE TRANSPORT EXPOSES PAR LES STAGIAIRES.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1979-04-01" etat="TRANSFERE" fin="1984-12-01" id="LEGIARTI000006811904" num="R980-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1990-07-05" etat="TRANSFERE" fin="1999-12-28" id="LEGIARTI000006811905" num="R980-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le remboursement des frais de transport est effectué dans les conditions prévues aux articles R. 960-9 à R. 960-13.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000699370" datesignatexte="1984-11-30" id="JORFTEXT000000699370" naturetexte="DECRET" nortexte="" num="" numtexte="84-1058" sens="source" typelien="TRANSFERT">Décret 84-1058 1984-11-30 art. 1 jorf 1er décembre 1984</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651151" naturetexte="CODE" nortexte="" num="L930-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L930-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811533" naturetexte="CODE" nortexte="" num="R981-7" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R981-7 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811533" naturetexte="CODE" nortexte="" num="R981-7" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. R981-7 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811549" naturetexte="CODE" nortexte="" num="R990-8" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. R990-8 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006811549" naturetexte="CODE" nortexte="" num="R990-8" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. R990-8 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail R960-9 A R960-13</LIEN>
+</LIENS>
+</ARTICLE>

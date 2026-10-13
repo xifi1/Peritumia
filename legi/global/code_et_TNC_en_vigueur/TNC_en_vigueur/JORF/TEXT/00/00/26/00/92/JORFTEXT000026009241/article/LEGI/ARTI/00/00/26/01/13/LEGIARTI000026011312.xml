@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026011312</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/01/13/LEGIARTI000026011312.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2012-06-13</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000026009241" date_publi="2012-06-12" date_signature="2012-05-29" ministere="Ministère de l'intérieur" nature="ARRETE" nor="INTA1223551A" num="" num_parution_jo="0135">
+<TITRE_TXT c_titre_court="Arrêté du 29 mai 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000026009241">Arrêté du 29 mai 2012 fixant les modalités d'organisation, la nature et le programme des épreuves des concours pour le recrutement des techniciens de classe supérieure des systèmes d'information et de communication du ministère de l'intérieur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 mai 2012" debut="2012-06-13" fin="2999-01-01" id_txt="LEGITEXT000026011190">Arrêté du 29 mai 2012 fixant les modalités d'organisation, la nature et le programme des épreuves des concours pour le recrutement des techniciens de classe supérieure des systèmes d'information et de communication du ministère de l'intérieur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-06-13" fin="2999-01-01" id="LEGISCTA000026011196">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2012-06-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026011312" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>PROGRAMME DU CONCOURS DE TECHNICIEN DE CLASSE SUPÉRIEURE DES SYSTÈMES D'INFORMATION ET DE COMMUNICATION DU MINISTÈRE DE L'INTÉRIEUR</p>
+<p>
+<br/>1. Réseaux de télécommunications et équipements associés :<br/>
+<br/>1.1. Matériels :<br/>
+<br/>- micro-ordinateurs : architecture, constituants ;<br/>- périphériques : modems, imprimantes, scanners, moniteurs ;<br/>- éléments de liaison (câblages, réseaux sans fil...).<br/>
+<br/>1.2. Logiciels :<br/>
+<br/>- systèmes d'exploitation station, serveur, multisystèmes ;<br/>- logiciel d'application (notamment messagerie, annuaire...).<br/>
+<br/>1.3. Sécurisation des données :<br/>
+<br/>- onduleur ;<br/>- sauvegarde ;<br/>- antivirus ;<br/>- redondance disque ;<br/>- sécurité d'accès : ports, encryptage, pare-feu.<br/>
+<br/>1.4. Transmission du signal :<br/>
+<br/>- caractérisation du signal dans les domaines fréquentiels et temporels ;<br/>- transmission du signal sur support cuivre, fibre optique, hertzien, radio ;<br/>- techniques utilisées : modulation, codage bande de base, multiplexage, modulation par impulsions codées.<br/>
+<br/>1.5. Précâblage, câblage, normalisation :<br/>
+<br/>- supports physiques :<br/>- paires torsadées : caractérisation et classification (cat 5, 5e, 6...) ;<br/>- coaxial ;<br/>- fibres optiques ;<br/>- règles de câblage : perturbations, équipotentialité, brassage ;<br/>- recette de câblage, outils de test et de mesure ;<br/>- logiciel de gestion de câblage ;<br/>- sécurité électrique (connaissances des normes).<br/>
+<br/>1.6. Généralités sur les réseaux :<br/>
+<br/>- architecture OSI, TCP/IP ;<br/>- topologies, méthodes d'accès ;<br/>- commutation, routage, encapsulation, multiplexage.<br/>
+<br/>1.7. Typologie de réseaux et protocoles :<br/>
+<br/>- commutation de circuits, trames, paquets ;<br/>- réseaux cellulaires, réseaux sans fils.<br/>
+<br/>1.8. Interconnexions de réseaux :<br/>
+<br/>- routage, liaisons spécialisées, internet.<br/>
+<br/>1.9. Equipements d'interconnexions de réseaux :<br/>
+<br/>- matériels : répéteurs, concentrateurs, commutateurs, routeurs ;<br/>- logiciels : systèmes d'exploitation routeurs, configurations d'équipements via une interface web et en mode console.<br/>
+<br/>1.10. Administration du réseau :<br/>
+<br/>- définition d'un plan d'adressage IP ;<br/>- configurations de serveurs DHCP et DNS ;<br/>- partage des ressources ;<br/>- gestion des utilisateurs ;<br/>- scripts.<br/>
+<br/>1.11. Voix et image sur IP :<br/>
+<br/>- constituants d'une architecture de téléphonie sur IP (call server, media gateway...) ;<br/>- codage de la voix et de la vidéo ;<br/>- gestion de la qualité de service ;<br/>- protocoles de signalisation : SIP...<br/>
+<br/>1.12. Supervision du réseau :<br/>
+<br/>- SNMP (Simple Network Management Protocol ou protocole simple de gestion de réseau en français) ;<br/>- analyse de logs (fichier ou base de données de tous les événements affectant un processus particulier d'exploitation du réseau).<br/>
+<br/>1.13. Méthodologie de maintenance :<br/>
+<br/>- techniques de recherche de pannes ;<br/>- utilisation des ressources constructeur en ligne ;<br/>- exploitation de documentations, lecture de plans architecturaux ;<br/>- utilisation d'une application de schéma de câblage et réseaux ;<br/>- planification des tâches ;<br/>- réalisation d'un compte rendu.<br/>
+<br/>1.14. Phénomènes physiques associés-théorie :<br/>
+<br/>- phénomènes de propagation (interférences, ondes stationnaires) ;<br/>- traitement du signal (filtrage, représentation spectrale, transcodage, utilisation des résultats de transformation de Fourier, codage numérique du son et de l'image ;<br/>- optique géométrique (application de la loi de Descartes aux supports) et optique physique appliquée à la production d'image.<br/>
+<br/>1.15. Méthodologie de maintenance :<br/>
+<br/>- techniques de recherche de pannes ;<br/>- algorithmique ;<br/>- utilisation des ressources constructeur en ligne ;<br/>- exploitation de documentations, lecture de plans architecturaux ;<br/>- utilisation d'une application de schéma de câblage et réseaux ;<br/>- planification des tâches ;<br/>- réalisation d'un compte rendu.<br/>
+<br/>2. Gestion du système d'information :<br/>
+<br/>2.1. Matériels et systèmes d'exploitation :<br/>
+<br/>- principes généraux d'architecture des serveurs ;<br/>- systèmes d'exploitation (rôle, organisation générale, composition et principaux systèmes du marché) ;<br/>- sous-systèmes périphériques (principes généraux des réseaux de stockage).<br/>
+<br/>2.2. L'accès aux données :<br/>
+<br/>- définition des données (objets de la base de données, tables, contraintes d'intégrité, vues), requêtes SQL de définition des données ;<br/>- interrogation et mise à jour des données (médiateur d'accès, requêtes SQL d'interrogation et de mise à jour) ;<br/>- contrôle d'accès aux données (compte utilisateur, rôle et privilège).<br/>
+<br/>2.3. L'échange d'informations :<br/>
+<br/>- services et protocoles réseau (normalisation ISO, TCP/IP) ;<br/>- formats d'échange (documents électroniques, formats de fichiers, HTML, XML).<br/>
+<br/>2.4. Sécurisation des accès et des échanges :<br/>
+<br/>- types de faiblesses, attaques et risques associés ;<br/>- fonctions de sécurisation : authentification, fiabilité, intégrité, confidentialité, imputabilité ;<br/>- moyens de sécurisation : protocole de sécurité (HTTPS, SSL, SSH notamment), pare-feu, infrastructures à clé publique, signature électronique, certificat, tiers de confiance.<br/>
+<br/>2.5. Intégration d'applications :<br/>
+<br/>- applications clientes : environnement d'exécution (système d'exploitation, navigateur, machine virtuelle), outils bureautiques, collaboratifs, messagerie ;<br/>- applications client-serveur : modèle, schéma de principe de l'architecture technique ;<br/>- progiciel de gestion intégré (PGI) : rôle, modules et intégration fonctionnelle, paramétrage, limites et contraintes.<br/>
+<br/>2.6. Démarche de développement :<br/>
+<br/>- cadre du développement : cycle de vie d'une application, charte graphique, contraintes juridiques (CNIL notamment) ;<br/>- formalisation des besoins : processus (métier, support, pilotage), cas d'utilisation (diagramme de cas, acteur, système, interaction, scénario), jeu d'essai ;<br/>- conduite du développement : définition projet technique, cycles de développement, tâches, planification ordonnancement, suivi.<br/>
+<br/>2.7. Adaptation de l'application :<br/>
+<br/>- prise en charge du dialogue homme-machine (interface, maquette, ergonomie, contrôle graphique, événement) ;<br/>- exploitation des données : structure des données, tableau, indice, jeu d'enregistrement, accès aux données à partir d'un langage de programmation ;<br/>- programmation des traitements : maîtrise des modèles et principaux traitements utilisant les enregistrements (2) (algorithme, programme, module, organigramme, bibliothèque, objet, méthode, attribut, procédure, fonction, paramètre, structure de contrôle)<br/>
+<br/>2.8. Intégration à l'organisation :<br/>
+<br/>- déploiement de la solution : exportation, importation, conversion de données, procédure d'installation, gestion des droits des utilisateurs ;<br/>- accompagnement des utilisateurs : formation, documentation, assistance, aide électronique ;<br/>- exploitation des applications : procédures d'exploitation (sauvegarde, archivage, épuration, critères d'organisation de l'épuration et de l'archivage).<br/>
+<br/>Théorie mathématique associée :<br/>
+<br/>- représentation interne des données dans les systèmes numériques. Détection et correction d'erreurs ;<br/>- algèbre de Boole. Portes logiques. Représentation et réalisation de fonctions logiques combinatoires.<br/>
+<br/>2.9. Logique mixte. Simplification par tables de Karnaugh. Réseaux itératifs :<br/>
+<br/>- machines à états finis. Systèmes simples à mémoire : bascules et bistables ;<br/>- méthodes d'analyse et de synthèse de systèmes séquentiels synchrones et asynchrones.<br/>
+<br/>3. Connaissances de l'administration et des systèmes d'information et de communication :<br/>
+<br/>- missions et organisation du ministère de l'intérieur ;<br/>- notions de base concernant la réglementation générale du code des marchés publics ;<br/>- principes de la LOLF ;<br/>- principaux projets des systèmes d'information et de communication du ministère de l'intérieur ;<br/>- normes et directives des systèmes d'information et de communication internes au ministère de l'intérieur : grandes lignes.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

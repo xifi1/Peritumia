@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000027297813</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/27/29/78/LEGITEXT000027297813.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000283772</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE/>
+<NOR/>
+<DATE_PUBLI>1955-08-28</DATE_PUBLI>
+<DATE_TEXTE>1955-08-18</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2015-05-21</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>8614</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000283772" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1955-08-29" fin="2999-01-01" id="LEGITEXT000027297813" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000027298565" debut="1955-08-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027298565" niv="1" url="/LEGI/SCTA/00/00/27/29/85/LEGISCTA000027298565.xml">Titre Ier : Dispositions applicables aux véhicules automobiles (y compris les trolleybus), remorques, semi-remorques, véhicules articulés et ensembles de véhicules</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000027298841" debut="1955-08-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027298841" niv="1" url="/LEGI/SCTA/00/00/27/29/88/LEGISCTA000027298841.xml">Titre II : Dispositions applicables aux véhicules automoteurs à usage agricole et de travaux publics, aux remorques, semi-remorques et appareils attelés à ces véhicules</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000027298853" debut="1955-08-29" etat="ABROGE" fin="1996-01-01" id="LEGISCTA000027298853" niv="1" url="/LEGI/SCTA/00/00/27/29/88/LEGISCTA000027298853.xml">Titre III : Dispositions spéciales applicables aux motocyclettes, vélomoteurs, tricycles et quadricycles à moteur et à leurs remorques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000027298853" debut="2006-02-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028771474" niv="1" url="/LEGI/SCTA/00/00/28/77/14/LEGISCTA000028771474.xml">Titre III : Dispositions applicables aux machines agricoles automotrices réceptionnées pour une vitesse maximale de 40 km/h</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000028771482" debut="2006-02-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028771482" niv="1" url="/LEGI/SCTA/00/00/28/77/14/LEGISCTA000028771482.xml">Titre III bis : Dispositions applicables aux véhicules agricoles remorqués réceptionnés pour une vitesse maximale de 40 km/h.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000027298862" debut="1955-08-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000027298862" niv="1" url="/LEGI/SCTA/00/00/27/29/88/LEGISCTA000027298862.xml">Titre IV : Dispositions transitoires et diverses. – Délais d’application</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000028842258" debut="1980-12-14" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000028842258" niv="1" url="/LEGI/SCTA/00/00/28/84/22/LEGISCTA000028842258.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

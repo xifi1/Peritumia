@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046537280</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/53/72/LEGIARTI000046537280.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2023-01-01</DATE_DEBUT>
+<DATE_FIN>2026-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038900396" date_publi="2019-08-09" date_signature="2019-07-22" ministere="Ministère des sports" nature="ARRETE" nor="SPOV1921692A" num="" num_parution_jo="0184">
+<TITRE_TXT c_titre_court="Arrêté du 22 juillet 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038900396">Arrêté du 22 juillet 2019 portant création de la mention « sports de glace » du brevet professionnel de la jeunesse, de l'éducation populaire et du sport spécialité « éducateur sportif »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 juillet 2019" debut="2019-09-01" fin="2026-09-01" id_txt="LEGITEXT000038901039">Arrêté du 22 juillet 2019 portant création de la mention « sports de glace » du brevet professionnel de la jeunesse, de l'éducation populaire et du sport spécialité « éducateur sportif »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-09-01" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000038901061" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2023-01-01" etat="ABROGE_DIFF" fin="2026-09-01" id="LEGIARTI000046537280" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000038900408" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 9 de l’arrêté du 14 octobre 2022 (NOR : SPOV2229801A), les dispositions suivantes s'appliquent aux sessions de formations ouvertes à compter du 1er janvier 2023.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>
+<br/>
+Les épreuves certificatives sont évaluées dans les conditions prévues à l'article A. 212-26 du code du sport.<br/>
+<br/>
+ Les modalités de la situation d'évaluation certificative de l'unité capitalisable 1 (UC1) “ encadrer tout public dans tout lieu et toute structure ” et de l'unité capitalisable 2 (UC2) “ mettre en œuvre un projet d'animation s'inscrivant dans le projet de la structure ” figurent à l'article A. 212-47-3 du code du sport.<br/>
+<br/>
+ Les modalités de la situation d'évaluation certificative de l'unité capitalisable 3 (UC3) “ conduire une séance, un cycle d'animation ou d'apprentissage dans le champ des sports de glace ” et de l'unité capitalisable 4A (UC4A) “ mobiliser les techniques de l'option disciplines d'expression sur glace pour mettre en œuvre une séance, un cycle d'animation ou d'apprentissage ”, de l'unité capitalisable 4B (UC4B) “ mobiliser les techniques de l'option disciplines de vitesse sur glace pour mettre en œuvre une séance, un cycle d'animation ou d'apprentissage ”, de l'unité capitalisable 4C (UC4C) “ mobiliser les techniques de l'option disciplines de descente sur glace pour mettre en œuvre une séance, un cycle d'animation ou d'apprentissage ” et de l'unité capitalisable 4D (UC4D) “ mobiliser les techniques de l'option disciplines d'adresse sur glace pour mettre en œuvre une séance, un cycle d'animation ou d'apprentissage ” figurent en annexe II au présent arrêté.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046534341" datesignatexte="2022-10-14" id="LEGIARTI000046535446" naturetexte="ARRETE" nortexte="SPOV2229801A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 14 octobre 2022 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000050999640" datesignatexte="2024-12-18" id="LEGIARTI000051001843" naturetexte="ARRETE" nortexte="SPOV2434598A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 décembre 2024 - art. 10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071318" datesignatexte="2999-01-01" id="LEGIARTI000031530109" naturetexte="CODE" nortexte="" num="R212-10-9" numtexte="" sens="source" typelien="CITATION">Code du sport. - art. R212-10-9</LIEN>
+</LIENS>
+</ARTICLE>

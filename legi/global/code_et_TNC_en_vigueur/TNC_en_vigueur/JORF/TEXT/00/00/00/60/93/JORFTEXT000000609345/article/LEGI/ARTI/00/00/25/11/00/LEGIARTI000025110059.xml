@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025110059</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/11/00/LEGIARTI000025110059.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-01-01</DATE_DEBUT>
+<DATE_FIN>2012-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000609345" date_publi="2006-06-03" date_signature="2006-06-02" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="DECRET" nor="INDI0607508D" num="2006-649" num_parution_jo="0128">
+<TITRE_TXT c_titre_court="Décret n° 2006-649 du 2 juin 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000609345">Décret n° 2006-649 du 2 juin 2006 relatif aux travaux miniers, aux travaux de stockage souterrain et à la police des mines et des stockages souterrains</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2006-649 du 2 juin 2006" debut="2006-06-03" fin="2999-01-01" id_txt="LEGITEXT000006053806">Décret n°2006-649 du 2 juin 2006 relatif aux travaux miniers, aux travaux de stockage souterrain et à la police des mines et des stockages souterrains.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2006-06-03" fin="2999-01-01" id="LEGISCTA000006100324">TITRE II : OUVERTURE DES TRAVAUX MINIERS ET DES TRAVAUX DE STOCKAGE SOUTERRAIN</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-06-03" fin="2999-01-01" id="LEGISCTA000006123155">Chapitre II : Constitution des dossiers.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-06-03" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000006633754" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-01" etat="MODIFIE" fin="2012-06-01" id="LEGIARTI000025110059" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-06-01" etat="MODIFIE" fin="2023-07-01" id="LEGIARTI000025087675" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046975311" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les déclarations faites au titre de l'article 4 sont assorties d'un dossier comportant les pièces ou documents indiqués aux 1°, 2°, 5° et 7° du I de l'article 6 ainsi que la notice d'impact définie à l'article R. 122-9 du code de l'environnement. En outre, lorsqu'il s'agit de travaux de recherches de mines, le dossier comprend l'étude de dangers définie à l'article L. 512-1 du code de l'environnement. </p>
+<p>En Guyane, lorsque la déclaration est faite au titre du 1° de l'article 4, le dossier comporte en outre les pièces mentionnées aux d et e de l'article 6.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000609345" datesignatexte="2006-06-02" id="JORFTEXT000000609345" naturetexte="DECRET" nortexte="INDI0607508D" num="" numtexte="2006-649" sens="source" typelien="CITATION">Décret n° 2006-649 du 2 juin 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000025061658" datesignatexte="2011-12-30" id="LEGIARTI000025096988" naturetexte="DECRET" nortexte="INDL1124231D" num="4" numtexte="2011-2106" sens="cible" typelien="MODIFIE">Décret n°2011-2106 du 30 décembre 2011 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834230" naturetexte="CODE" nortexte="" num="L512-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L512-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006834962" naturetexte="CODE" nortexte="" num="R122-9" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R122-9</LIEN>
+</LIENS>
+</ARTICLE>

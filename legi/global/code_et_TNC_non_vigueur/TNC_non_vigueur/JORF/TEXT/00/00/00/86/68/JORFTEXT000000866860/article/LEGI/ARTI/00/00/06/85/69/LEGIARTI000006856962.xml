@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006856962</ID>
+<ANCIEN_ID>UPHPNXXXXXX031AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/69/LEGIARTI000006856962.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>31</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1987-01-01</DATE_DEBUT>
+<DATE_FIN>1989-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000866860" date_publi="1985-12-28" date_signature="1985-12-23" ministere="" nature="DECRET" nor="" num="85-1385" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°85-1385 du 23 décembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000866860">Décret n°85-1385 du 23 décembre 1985 PRIS POUR L'APPLICATION DE L'ART. 437 DU CODE RURAL ET REGLEMENTANT LA PECHE EN EAU DOUCE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-1385 du 23 décembre 1985" debut="1986-01-01" fin="1989-11-04" id_txt="LEGITEXT000006064818">Décret n°85-1385 du 23 décembre 1985 pris pour l'application de l'article 437 du code rural et réglementant la pêche en eau douce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-01" fin="1989-11-04" id="LEGISCTA000006109666">Section IV : Procédés et modes de pêche autorisés</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-01" etat="MODIFIE" fin="1987-01-01" id="LEGIARTI000006856961" num="31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-01-01" etat="ABROGE" fin="1989-11-04" id="LEGIARTI000006856962" num="31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sont seuls autorisés les filets, nasses, bosselles à anguilles et autres engins utilisés pour la pêche des poissons et des écrevisses, dont les mailles ou espacements des verges sont carrés, rectangulaires, losangiques ou hexagonaux.<br/>
+<br/>
+   Les dimensions des mailles et l'espacement minimum des verges sont fixés ainsi qu'il suit :<br/>
+    Côté des mailles carrées ou losangiques, petit côté des mailles rectangulaires, quart du périmètre des mailles hexagonales, espacement des verges :<br/>
+    a) Pour le saumon, la truite de mer et l'esturgeon : 40 millimètres ;<br/>
+    b) Pour les espèces autres que celles désignées au a et au c : 27 millimètres ;<br/>
+    c) Pour l'anguille, le goujon, la loche, le vairon, la vandoise, l'ablette, les lamproies ainsi que pour les espèces susceptibles de provoquer des déséquilibres biologiques : 10 millimètres.<br/>
+<br/>   Pour la pêche de la civelle, la dimension de la maille des tamis peut être inférieure à 10 millimètres.<br/>
+<br/>
+<br/>   Les balances à écrevisses ou à crevettes peuvent être indifféremment rondes, carrées ou losangiques ; leur diamètre ou leur diagonale ne doit pas dépasser 0,30 mètre.<br/>
+<br/>
+<br/>   Le diamètre de l'orifice d'entrée des bosselles à anguilles ne doit pas excéder 40 millimètres.<br/>
+<br/>
+<br/>   Les nasses à écrevisses américaines ne doivent pas avoir plus de 0,30 mètre de diamètre et de 0,50 mètre de longueur.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006590274" naturetexte="CODE" nortexte="" num="R*236-36" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. R*236-36 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code rural 437</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural R236-36</LIEN>
+<LIEN cidtexte="JORFTEXT000000866860" datesignatexte="1985-12-23" id="LEGIARTI000006856965" naturetexte="DECRET" nortexte="" num="32" numtexte="85-1385" sens="cible" typelien="CITATION">Décret n°85-1385 du 23 décembre 1985 - art. 32 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000332531" datesignatexte="1986-12-30" id="JORFTEXT000000332531" naturetexte="DECRET" nortexte="" num="" numtexte="86-1372" sens="source" typelien="MODIFICATION">Décret 86-1372 1986-12-30 art. 11 JORF du 1er janvier 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000336191" datesignatexte="1989-10-27" id="LEGIARTI000006605371" naturetexte="DECRET" nortexte="PRME8961350D" num="2" numtexte="89-805" sens="source" typelien="ABROGATION">Décret n°89-805 du 27 octobre 1989 - art. 2 (V) JORF 4 novembre 1989</LIEN>
+</LIENS>
+</ARTICLE>

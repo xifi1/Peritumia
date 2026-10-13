@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035089043</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/08/90/LEGIARTI000035089043.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A431-10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-07-01</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-01-03" fin="2999-01-01" id="LEGISCTA000006107991">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-01" fin="2999-01-01" id="LEGISCTA000006128549">Livre  IV : Régime applicable aux constructions, aménagements et démolitions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-01" fin="2999-01-01" id="LEGISCTA000006143258">Titre  III : Dispositions propres aux constructions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-01" fin="2999-01-01" id="LEGISCTA000006158511"> Chapitre Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-01" fin="2025-01-01" id="LEGISCTA000006175627"> Section 4 : Dispositions applicables aux constructions soumises à des règles parasismiques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-10-01" etat="MODIFIE" fin="2017-07-01" id="LEGIARTI000006814131" num="A431-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-07-01" etat="ABROGE" fin="2025-01-01" id="LEGIARTI000035089043" num="A431-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Le document prévu par le e de l'article R. 431-16 atteste que le contrôleur technique qui l'a établi a fait connaître au maître d'ouvrage, dans le cadre de la mission de contrôle technique qui lui a été confiée, son avis sur la prise en compte dans le projet établi en phase de dépôt du permis de construire, des règles parasismiques prévues par le décret n° 91-461 du 14 mai 1991 modifié susvisé et ses arrêtés d'application.</p>
+<p>Cette attestation est établie conformément au modèle annexé du présent article.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000515331" datesignatexte="1977-01-03" id="JORFTEXT000000515331" naturetexte="DECRET" nortexte="" num="" numtexte="77-38" sens="source" typelien="CODIFICATION">Décret n°77-38 du 3 janvier 1977</LIEN>
+<LIEN cidtexte="JORFTEXT000000504342" datesignatexte="1991-05-14" id="JORFTEXT000000504342" naturetexte="DECRET" nortexte="ENVP9161913D" num="" numtexte="91-461" sens="source" typelien="CITATION">Décret n°91-461 du 14 mai 1991</LIEN>
+<LIEN cidtexte="JORFTEXT000034413948" datesignatexte="2017-03-30" id="LEGIARTI000035088802" naturetexte="ARRETE" nortexte="LHAL1704172A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 mars 2017 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043808633" datesignatexte="2021-06-30" id="LEGIARTI000043816026" naturetexte="DECRET" nortexte="LOGL2102494D" num="7" numtexte="2021-872" sens="cible" typelien="CITATION">Décret n°2021-872 du 30 juin 2021 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000050374073" datesignatexte="2024-10-18" id="LEGIARTI000050377104" naturetexte="ARRETE" nortexte="LRUL2418037A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 octobre 2024 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006814132" naturetexte="CODE" nortexte="" num="A431-11" numtexte="" sens="cible" typelien="CITATION">Code de l'urbanisme - art. A431-11 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006814160" naturetexte="CODE" nortexte="" num="A462-3" numtexte="" sens="cible" typelien="CITATION">Code de l'urbanisme - art. A462-3 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006820093" naturetexte="CODE" nortexte="" num="R*431-16" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R*431-16</LIEN>
+</LIENS>
+</ARTICLE>

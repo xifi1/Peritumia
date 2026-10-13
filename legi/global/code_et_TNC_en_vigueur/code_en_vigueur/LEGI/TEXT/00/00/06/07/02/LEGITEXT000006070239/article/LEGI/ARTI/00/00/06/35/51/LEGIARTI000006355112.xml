@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006355112</ID>
+<ANCIEN_ID>MEAXXXXXXXX2X268R00AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/35/51/LEGIARTI000006355112.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R268</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-01-26</DATE_DEBUT>
+<DATE_FIN>2007-11-28</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085759">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006115486">Livre V : Dispositions applicables à la Nouvelle-Calédonie, à la Polynésie française et aux îles  Wallis et Futuna</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2999-01-01" id="LEGISCTA000006134835">Titre VI : Dispositions applicables à l'élection des conseillers municipaux en Nouvelle-Calédonie et en Polynésie française</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-26" fin="2020-01-01" id="LEGISCTA000006148631">Chapitre III : Dispositions particulières à la Polynésie française</TITRE_TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="LEGISCTA000041404812">Chapitre III : Dispositions particulières à la Polynésie française</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-26" etat="ABROGE" fin="2007-11-28" id="LEGIARTI000006355112" num="R268" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2014-03-23" etat="MODIFIE_MORT_NE" fin="2014-03-10" id="LEGIARTI000028104369" num="R268" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-10" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000028702189" num="R268" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041404781" num="R268" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dispositions des articles R. 127-1, R. 128 et R. 128-1 sont applicables à l'élection des conseillers municipaux des communes de 2 500 habitants et plus.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000493672" datesignatexte="1964-10-27" id="JORFTEXT000000493672" naturetexte="DECRET" nortexte="" num="" numtexte="64-1087" sens="source" typelien="CODIFICATION">Décret 64-1087 1964-10-27 JORF 28 OCTOBRE 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000000410094" datesignatexte="2002-01-25" id="LEGIARTI000006356989" naturetexte="DECRET" nortexte="INTM0200001D" num="2" numtexte="2002-105" sens="source" typelien="CREATION">Décret n°2002-105 du 25 janvier 2002 - art. 2 () JORF 26 janvier 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000706809" datesignatexte="2007-11-26" id="LEGIARTI000006403356" naturetexte="DECRET" nortexte="IOCA0762473D" num="9" numtexte="2007-1670" sens="source" typelien="ABROGATION">Décret n°2007-1670 du 26 novembre 2007 - art. 9 () JORF 28 novembre 2007</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354743" naturetexte="CODE" nortexte="" num="R127-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R127-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354747" naturetexte="CODE" nortexte="" num="R128" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R128 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354745" naturetexte="CODE" nortexte="" num="R128-1" numtexte="" sens="source" typelien="CITATION">Code électoral - art. R128-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

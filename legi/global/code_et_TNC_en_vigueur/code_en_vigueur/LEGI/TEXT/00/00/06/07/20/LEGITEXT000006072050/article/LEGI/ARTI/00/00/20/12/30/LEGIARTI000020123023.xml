@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020123023</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/12/30/LEGIARTI000020123023.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R742-8-13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-01-01</DATE_DEBUT>
+<DATE_FIN>2016-03-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006128507">Livre VII : Dispositions particulières à certaines professions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006143067">Titre IV : Transports et télécommunications.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006158137">Chapitre II : Marins.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-11-30" fin="2999-01-01" id="LEGISCTA000006175210">Section 2 : Comités d'hygiène, de sécurité et des conditions de travail des entreprises d'armement maritime</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-11-30" fin="2999-01-01" id="LEGISCTA000006187781">Sous-section 3 : Dispositions diverses.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-11-30" etat="MODIFIE" fin="2008-03-13" id="LEGIARTI000006810564" num="R742-8-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-03-13" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000018519025" num="R742-8-13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-01-01" etat="ABROGE" fin="2016-03-18" id="LEGIARTI000020123023" num="R742-8-13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas où il est fait application des dispositions de l'article R. 742-8-12, le directeur départemental ou interdépartemental des affaires maritimes dans la circonscription duquel se trouve le navire peut, à tout moment et à titre conservatoire, prescrire toutes mesures visant à assurer l'application des dispositions de la loi n° 83-581 du 5 juillet 1983 sur la sauvegarde de la vie humaine en mer, l'habitabilité à bord des navires et la prévention de la pollution. </p>
+<p>Il en informe le chef du centre de sécurité compétent pour le navire concerné. Le chef de centre fait procéder à une visite de contrôle dans les meilleurs délais. Il invite l'inspecteur du travail à participer à cette visite.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504700" datesignatexte="1983-07-05" id="JORFTEXT000000504700" naturetexte="LOI" nortexte="" num="" numtexte="83-580" sens="source" typelien="CITATION">Loi n°83-580 du 5 juillet 1983</LIEN>
+<LIEN cidtexte="JORFTEXT000000692260" datesignatexte="1983-07-05" id="JORFTEXT000000692260" naturetexte="LOI" nortexte="" num="" numtexte="83-581" sens="source" typelien="CITATION">Loi n° 83-581 du 5 juillet 1983</LIEN>
+<LIEN cidtexte="JORFTEXT000020017841" datesignatexte="2008-12-30" id="LEGIARTI000020053953" naturetexte="DECRET" nortexte="MTST0829782D" num="3" numtexte="2008-1503" sens="cible" typelien="MODIFIE">Décret n°2008-1503
+ du 30 décembre 2008 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000032233376" datesignatexte="2016-03-15" id="LEGIARTI000032234318" naturetexte="DECRET" nortexte="DEVT1509290D" num="6" numtexte="2016-303" sens="cible" typelien="ABROGE">Décret n°2016-303 du 15 mars 2016 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650908" naturetexte="CODE" nortexte="" num="L742-5" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L742-5</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000020123030" naturetexte="CODE" nortexte="" num="R742-8-12" numtexte="" sens="source" typelien="CITATION">Code du travail - art. R742-8-12 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

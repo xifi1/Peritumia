@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006070411</ID>
+<ANCIEN_ID>MSICV</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/04/LEGITEXT000006070411.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000679804</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1980-07-20</DATE_PUBLI>
+<DATE_TEXTE>1980-06-09</DATE_TEXTE>
+<DERNIERE_MODIFICATION>1983-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000679804" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1980-07-20" fin="2999-01-01" id="LEGITEXT000006070411" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006381062" num="1" origine="LEGI"/>
+<LIEN_ART debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006381063" num="2" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006087472" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087472" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087472.xml">Prime spéciale d'installation.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087473" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087473" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087473.xml">Prime de technicité à divers personnels travaillant régulièrement sur certaines machines comptables.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087474" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087474" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087474.xml">Indemnité forfaitaire de sujétions spéciales des assistantes sociales chefs, assistantes sociales et auxiliaires de service social.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087475" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087475" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087475.xml">Indemnité de responsabilité des régisseurs d'avances et des régisseurs de recettes des communes et de leurs établissements publics et montant du cautionnement imposé à ces agents.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087476" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087476" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087476.xml">Rémunération des fonctionnaires ou agents de l'Etat et des collectivités locales ainsi que des personnes extérieures à l'administration qui assurent soit une tâche d'enseignement soit le fonctionnement des jurys d'examens ou de concours.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087477" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087477" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087477.xml">Indemnité horaire spéciale des agents affectés au traitement de l'information.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087478" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087478" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087478.xml">Indemnité forfaitaire pour travaux supplémentaires et sujétions particulières des agents préposés au service des parcs et jardins municipaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087480" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087480" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087480.xml">Indemnité pour travail dominical permanent aux personnels de surveillance et de gardiennage des musées contrôlés ou classés.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087481" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087481" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087481.xml">Indemnité spéciale de risques aux agents des parcs zoologiques municipaux chargés de donner leurs soins aux animaux sauvages.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087482" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087482" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087482.xml">Indemnité d'astreinte pour les agents de maîtrise ouvrière et d'exécution des services techniques communaux.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087483" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087483" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087483.xml">Indemnité horaire de nuit.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087484" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087484" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087484.xml">Indemnité pour travaux dangereux, incommodes, insalubres ou salissants.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087485" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087485" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087485.xml">Indemnité de panier.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087486" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087486" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087486.xml">Indemnité de technicité pour conduite de certains véhicules automobiles et de pontons-grues.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087487" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087487" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087487.xml">Indemnité de chaussures et de vêtements de travail.</LIEN_SECTION_TA>
+<LIEN_ART debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006381064" num="18" origine="LEGI"/>
+<LIEN_ART debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006381065" num="19" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006087488" debut="1980-07-20" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006087488" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087488.xml">Annexes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

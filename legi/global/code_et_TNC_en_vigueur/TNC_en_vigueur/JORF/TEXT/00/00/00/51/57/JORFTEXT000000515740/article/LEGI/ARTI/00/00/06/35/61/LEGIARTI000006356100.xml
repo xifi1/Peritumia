@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006356100</ID>
+<ANCIEN_ID>MEHAYXXXXXX012AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/35/61/LEGIARTI000006356100.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-01-16</DATE_DEBUT>
+<DATE_FIN>2006-10-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000515740" date_publi="1979-03-01" date_signature="1979-02-28" ministere="" nature="DECRET" nor="" num="79-160" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 79-160 du 28 février 1979" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000515740">Décret n° 79-160 du 28 février 1979 portant application de la loi n° 77-729 du 7 juillet 1977 relative à l'élection des représentants au Parlement européen</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°79-160 du 28 février 1979" debut="1979-03-01" fin="2999-01-01" id_txt="LEGITEXT000006062990">Décret n°79-160 du 28 février 1979 portant application de la loi n° 77-729 du 7 juillet 1977 relative à l'élection des représentants au Parlement européen.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-03-01" fin="2999-01-01" id="LEGISCTA000006085853">Chapitre IV : Opérations électorales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-03-01" etat="MODIFIE" fin="1990-01-16" id="LEGIARTI000006356099" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-01-16" etat="ABROGE" fin="2006-10-13" id="LEGIARTI000006356100" num="12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048864894" num="12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   N'entrent pas en compte dans le résultat du dépouillement :<br/>
+<br/>   Les bulletins ne répondant pas aux conditions mentionnées à l'article 7 ;<br/>
+<br/>   Les bulletins autres que ceux qui sont remis par les mandataires des listes ;<br/>
+<br/>   Les bulletins établis au nom d'une liste qui n'a pas fait l'objet de la publication prévue à l'article 5 ;<br/>
+<br/>   Les bulletins comportant adjonction ou suppression de nom ou modification de l'ordre de présentation des candidats.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000338793" datesignatexte="1977-07-07" id="JORFTEXT000000338793" naturetexte="LOI" nortexte="" num="" numtexte="77-729" sens="source" typelien="TXT_SOURCE">Loi 77-729 1977-07-07</LIEN>
+<LIEN cidtexte="JORFTEXT000000515740" datesignatexte="1979-02-28" id="LEGIARTI000006356109" naturetexte="DECRET" nortexte="" num="18" numtexte="79-160" sens="cible" typelien="CITATION">Décret n°79-160 du 28 février 1979 - art. 18 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000515740" datesignatexte="1979-02-28" id="LEGIARTI000006356080" naturetexte="DECRET" nortexte="" num="5" numtexte="79-160" sens="source" typelien="CITATION">Décret n°79-160 du 28 février 1979 - art. 5 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000515740" datesignatexte="1979-02-28" id="LEGIARTI000006356088" naturetexte="DECRET" nortexte="" num="7" numtexte="79-160" sens="source" typelien="CITATION">Décret n°79-160 du 28 février 1979 - art. 7 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000341734" datesignatexte="1990-01-15" id="LEGIARTI000006355359" naturetexte="LOI" nortexte="INTX8900076L" num="17" numtexte="90-55" sens="source" typelien="MODIFICATION">Loi n°90-55 du 15 janvier 1990 - art. 17 (V) JORF 16 janvier 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000615148" datesignatexte="2006-10-11" id="LEGIARTI000006402521" naturetexte="DECRET" nortexte="INTA0600221D" num="14" numtexte="2006-1244" sens="source" typelien="ABROGATION">Décret n°2006-1244 du 11 octobre 2006 - art. 14 () JORF 13 octobre 2006</LIEN>
+
+</LIENS>
+</ARTICLE>

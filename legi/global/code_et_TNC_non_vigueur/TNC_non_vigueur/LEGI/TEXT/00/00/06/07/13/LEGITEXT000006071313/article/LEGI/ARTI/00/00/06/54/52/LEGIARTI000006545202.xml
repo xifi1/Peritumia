@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006545202</ID>
+<ANCIEN_ID>ADHCKXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/54/52/LEGIARTI000006545202.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1982-01-01</DATE_DEBUT>
+<DATE_FIN>1994-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071313" date_publi="2999-01-01" date_signature="1943-06-21" ministere="" nature="DECRET" nor="" num="43-1720" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°43-1720 du 21 juin 1943" debut="1943-07-01" fin="1994-01-01" id_txt="LEGITEXT000006071313">Décret n°43-1720 du 21 juin 1943 pris en application de la loi du 21 juin 1943 modifiant le régime du dépôt légal</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1943-07-01" fin="1994-01-01" id="LEGISCTA000006096613">Mentions et déclarations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1943-07-01" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006545201" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-01-01" etat="ABROGE" fin="1994-01-01" id="LEGIARTI000006545202" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sur tous les exemplaires d'une même oeuvre soumise au dépôt légal doivent figurer les mentions suivantes :<br/>
+<br/>   1° Le nom et le domicile de l'imprimeur ou du producteur ;<br/>
+<br/>   2° Le pays de production en cas d'impression à l'étranger ;<br/>
+<br/>   3° Le mois et l'année de création ou d'édition ;<br/>
+<br/>   4° Les mots "dépôt légal" suivis de l'indication de l'année et du mois de l'exécution du dépôt ;<br/>
+<br/>   5° Le numéro international normalisé du livre et celui des publications en série ainsi que le numéro d'ordre dans la série des travaux de l'imprimeur.<br/>
+<br/>   Les nouveaux tirages doivent porter l'indication de l'année où ils sont effectués. Ils sont revêtus des mentions prévues ci-dessus ainsi que de la date du dépôt initial.<br/>
+<br/>   Sauf en cas de convention contraire, telle que prévue par l'article 56 de la loi n° 57-298 du 11 mars 1957 sur la propriété littéraire et artistique, les livres doivent porter les nom et prénoms des auteurs tels qu'ils sont définis par cette même loi, ou leur pseudonyme.<br/>
+<br/>   Les photographies de toute nature mises en vente, en distribution, en location ou cédées pour la reproduction doivent porter le nom ou la marque de l'auteur et du cessionnaire du droit de reproduction ainsi que la mention de l'année de création.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000315384" datesignatexte="1957-03-11" id="LEGIARTI000006466658" naturetexte="LOI" nortexte="" num="56" numtexte="57-298" sens="source" typelien="CITATION">Loi n°57-298 du 11 mars 1957 - art. 56 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000859447" datesignatexte="1981-12-03" id="LEGIARTI000006272052" naturetexte="DECRET" nortexte="" num="7" numtexte="81-1068" sens="source" typelien="MODIFICATION">Décret n°81-1068 du 3 décembre 1981 - art. 7 () JORF 4 décembre 1981 en vigueur le 1er janvier 1982</LIEN>
+<LIEN cidtexte="JORFTEXT000000545429" datesignatexte="1993-12-31" id="LEGIARTI000006579141" naturetexte="DECRET" nortexte="MCCB9300385D" num="47" numtexte="93-1429" sens="source" typelien="ABROGATION">Décret n°93-1429 du 31 décembre 1993 - art. 47 (Ab) JORF 1er janvier 1994</LIEN>
+<LIEN cidtexte="LEGITEXT000006071152" datesignatexte="1943-06-21" id="LEGITEXT000006071152" naturetexte="LOI" nortexte="" num="" numtexte="43-341" sens="source" typelien="TXT_SOURCE">Loi 43-341 1943-06-21</LIEN>
+<LIEN cidtexte="LEGITEXT000006071313" datesignatexte="1943-06-21" id="LEGIARTI000006545240" naturetexte="DECRET" nortexte="" num="4" numtexte="43-1720" sens="cible" typelien="CITATION">Décret n°43-1720 du 21 juin 1943 - art. 4 (M)</LIEN>
+</LIENS>
+</ARTICLE>

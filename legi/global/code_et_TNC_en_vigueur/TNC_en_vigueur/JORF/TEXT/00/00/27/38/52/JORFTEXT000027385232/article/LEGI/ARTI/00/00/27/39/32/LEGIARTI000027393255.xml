@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027393255</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/39/32/LEGIARTI000027393255.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>35</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-05-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000027385232" date_publi="2013-05-04" date_signature="2013-05-02" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="EFIT1304202A" num="" num_parution_jo="0104">
+<TITRE_TXT c_titre_court="Arrêté du 2 mai 2013" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000027385232">Arrêté du 2 mai 2013 portant sur la réglementation prudentielle des établissements de monnaie électronique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 mai 2013" debut="2013-05-05" fin="2999-01-01" id_txt="LEGITEXT000027393111">Arrêté du 2 mai 2013 portant sur la réglementation prudentielle des établissements de monnaie électronique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2013-05-05" fin="2999-01-01" id="LEGISCTA000027393147">TITRE II : RÈGLES DE GESTION ET D'ORGANISATION APPLICABLES  AUX ÉTABLISSEMENTS DE MONNAIE ÉLECTRONIQUE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-05-05" fin="2999-01-01" id="LEGISCTA000027393128">Chapitre Ier : Fonds propres</TITRE_TM>
+<TM>
+<TITRE_TM debut="2013-05-05" fin="2999-01-01" id="LEGISCTA000027393143">Section 1 : Exigence de fonds propres relatifs à l'émission  et à la gestion de monnaie électronique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-05-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000027393255" num="35" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000027385456" num="35" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour l'application de l'article L. 526-27 du code monétaire et financier, l'établissement assujetti calcule le montant des fonds propres qu'il doit détenir au titre de l'émission et de la gestion de monnaie électronique selon la méthode D définie ci-après.<br/> Le montant des fonds propres est, à tout moment, supérieur ou égal à 2 % de la moyenne de la monnaie électronique en circulation.<br/> La moyenne de la monnaie électronique en circulation est la moyenne calculée le premier jour calendaire du mois et appliquée pour le mois concerné. Cette moyenne correspond à la moyenne du montant total des engagements financiers liés à la monnaie électronique émise à la fin de chaque jour calendaire pour les six mois précédents.<br/> La moyenne de monnaie électronique en circulation au sens du présent chapitre répond à la formule suivante :<br/>
+</p>
+<p>
+<br/> (Total EFME(*) au 01/M(**)-6 + Total EFME au 02/M-6 + ....... + Total EFME au 31/M-1) <br/>(Total EFME(*) au 01/M(**)-6 + Total EFME au 02/M-6 + ....... + Total EFME au 31/M-1)<br/>(nombre de jours compris entre le 1er mois M-6 et le dernier jour du mois M-1)</p>
+<font color="808080">
+<em> (*) Total des engagements financiers liés à la monnaie électronique (ou « correspondant aux dettes représentatives de la monnaie électronique ».
+ (**) Mois.
+</em>
+</font>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000027006690" naturetexte="CODE" nortexte="" num="L526-27" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L526-27</LIEN>
+</LIENS>
+</ARTICLE>

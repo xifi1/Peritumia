@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006052368</ID>
+<ANCIEN_ID>AAHYR</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/05/23/LEGITEXT000006052368.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000239338</CID>
+<NUM>2005-1123</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>INTD0500244D</NOR>
+<DATE_PUBLI>2005-09-09</DATE_PUBLI>
+<DATE_TEXTE>2005-09-06</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2014-12-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000239338" num="2005-1123"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2005-09-09" fin="2014-12-01" id="LEGITEXT000006052368" num="2005-1123"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006087498" debut="2005-09-09" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000006087498" niv="1" url="/LEGI/SCTA/00/00/06/08/74/LEGISCTA000006087498.xml">Chapitre Ier : Dispositions communes relatives à la qualification professionnelle des dirigeants et à l'aptitude professionnelle des salariés des agences de recherches privées.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087503" debut="2005-09-09" etat="MODIFIE" fin="2009-02-26" id="LEGISCTA000006087503" niv="1" url="/LEGI/SCTA/00/00/06/08/75/LEGISCTA000006087503.xml">Chapitre II : Dispositions spécifiques relatives à la qualification professionnelle des dirigeants d'agences de recherches privées.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087503" debut="2009-02-26" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000020312341" niv="1" url="/LEGI/SCTA/00/00/20/31/23/LEGISCTA000020312341.xml">Chapitre II : Dispositions spécifiques à la qualification professionnelle et à l'agrément des dirigeants d'agences de recherches privées.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087506" debut="2005-09-09" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000006087506" niv="1" url="/LEGI/SCTA/00/00/06/08/75/LEGISCTA000006087506.xml">Chapitre III : Dispositions spécifiques relatives à l'aptitude professionnelle des salariés des agences de recherches privées.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006087507" debut="2005-09-09" etat="ABROGE" fin="2014-12-01" id="LEGISCTA000006087507" niv="1" url="/LEGI/SCTA/00/00/06/08/75/LEGISCTA000006087507.xml">Chapitre IV : Dispositions diverses et transitoires.</LIEN_SECTION_TA>
+<LIEN_ART debut="2005-09-09" etat="ABROGE" fin="2014-12-01" id="LEGIARTI000006381337" num="15" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

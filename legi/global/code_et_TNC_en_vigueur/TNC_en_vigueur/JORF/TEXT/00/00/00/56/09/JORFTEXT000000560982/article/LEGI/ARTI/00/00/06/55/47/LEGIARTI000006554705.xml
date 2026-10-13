@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006554705</ID>
+<ANCIEN_ID>PRITIXXXXXX014AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/55/47/LEGIARTI000006554705.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>14</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1996-06-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000560982" date_publi="1996-06-22" date_signature="1996-04-19" ministere="MINISTERE DE L'ECONOMIE ET DES FINANCES" nature="ARRETE" nor="ECOS9670003A" num="" num_parution_jo="0144">
+<TITRE_TXT c_titre_court="Arrêté du 19 avril 1996" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000560982">Arrêté du 19 avril 1996 relatif aux conditions de tarification s'appliquant à    l'accès au service public d'information sur les entreprises, organismes    publics et leurs établissements</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 avril 1996" debut="1996-06-22" fin="2999-01-01" id_txt="LEGITEXT000005621210">Arrêté du 19 avril 1996 relatif aux conditions de tarification s'appliquant à l'accès au service public d'information sur les entreprises, organismes publics et leurs établissements</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1996-06-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006554705" num="14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le tarif des prestations autres que celles figurant à l'article 4 et autorisées par l'article 1er du décret du 17 février 1995 susvisé comprend :<br/>
+<br/>   - un droit d'accès déterminé selon les tarifs figurant dans le tableau de l'article 8 ;<br/>
+<br/>   - des frais de mises à disposition ainsi calculés :<br/>
+<br/>   - coût correspondant au temps personne : gratuit si la durée de la prestation est inférieure à une heure, sinon 540 F la première demi-journée, 540 F la deuxième demi-journée, 1 080 F par demi-journée supplémentaire, toute demi-journée commencée étant facturée ;<br/>
+<br/>   - coût correspondant au temps machine : fonction du nombre de données figurant dans le fichier traité en entrée et la nature des opérations réalisées, selon le tableau ci-dessous :<br/>
+<br/>
+ OPÉRATION informatique<br/>
+ COÛT par million de données figurant dans le fichier traité en entrée (en francs)<br/>
+<br/>
+<br/>
+ Lecture<br/>
+<br/> 4 <br/>
+ Extraction/tri du fichier<br/>
+<br/> 1 <br/>
+ Recodification<br/>
+ 10 <br/>
+ Tabulation<br/>
+<br/> 1 <br/>
+<br/>
+<br/>   L'extraction est l'opération consistant à sélectionner dans un fichier détail ou dans un fichier tabulé un sous-ensemble de données préexistantes et constituant ce fichier.<br/>
+<br/>   La recodification est l'opération consistant à créer de nouvelles variables à partir de variables existant dans un fichier donné.<br/>
+<br/>   La tabulation est l'opération consistant à agréer des données ou à produire des tableaux à partir d'un fichier détail, ou encore à opérer des calculs sur des tableaux déjà produits :<br/>
+<br/>   - frais de support, selon le tableau ci-dessous :<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+ Papier.<br/>
+ 2 F par page ou 2 F par tranche de 500 données tabulées (ou cases de tableau). <br/>
+ Disquette.<br/>
+ 200 F par tranche indivisible de 100 000 données tabulées (ou case de tableau) ou 500 000 données détail. <br/>
+ Bande ou cartouche.<br/>
+ 500 F, quel que soit le nombre de bandes ou cartouches. <br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1996-04-19 art. 4, art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000000735289" datesignatexte="1995-02-17" id="LEGIARTI000006541367" naturetexte="DECRET" nortexte="ECOS9540007D" num="1" numtexte="95-171" sens="source" typelien="CITATION">Décret n°95-171 du 17 février 1995 - art. 1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

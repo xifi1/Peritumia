@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000046328502</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/46/32/85/LEGIARTI000046328502.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2022-12-01</DATE_DEBUT>
+<DATE_FIN>2027-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036775399" date_publi="2018-04-07" date_signature="2018-04-04" ministere="Ministère des sports" nature="ARRETE" nor="SPOF1809340A" num="" num_parution_jo="0081">
+<TITRE_TXT c_titre_court="Arrêté du 4 avril 2018" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036775399">Arrêté du 4 avril 2018 portant création de la mention « aviron et disciplines associées » du brevet professionnel de la jeunesse, de l'éducation populaire et du sport spécialité « éducateur sportif »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 avril 2018" debut="2018-04-08" fin="2027-09-01" id_txt="LEGITEXT000036782579">Arrêté du 4 avril 2018 portant création de la mention « aviron et disciplines associées » du brevet professionnel de la jeunesse, de l'éducation populaire et du sport spécialité « éducateur sportif »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-04-08" etat="MODIFIE" fin="2022-12-01" id="LEGIARTI000036782595" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2022-12-01" etat="ABROGE_DIFF" fin="2027-09-01" id="LEGIARTI000046328502" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036775404" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 9 de l’arrêté du 8 août 2022 (NOR : SPOV2225594A), ces dispositions s'appliquent aux sessions de formation ouvertes à compter du 1er décembre 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les référentiels professionnel et de certification des unités capitalisables constitutives du diplôme définis à l'article D. 212-23 du code du sport figurent en annexe I au présent arrêté.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000046325883" datesignatexte="2022-08-08" id="LEGIARTI000046327768" naturetexte="ARRETE" nortexte="SPOV2225594A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 août 2022 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000051393581" datesignatexte="2025-03-04" id="LEGIARTI000051397919" naturetexte="ARRETE" nortexte="SPOV2504211A" num="10" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 4 mars 2025 - art. 10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071318" datesignatexte="2999-01-01" id="LEGIARTI000006547396" naturetexte="CODE" nortexte="" num="D212-23" numtexte="" sens="source" typelien="CITATION">Code du sport. - art. D212-23</LIEN>
+</LIENS>
+</ARTICLE>

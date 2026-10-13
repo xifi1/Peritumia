@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006346380</ID>
+<ANCIEN_ID>MCXXXXXXXXX1X264L12AAXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/34/63/LEGIARTI000006346380.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L264-12</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1977-03-20</DATE_DEBUT>
+<DATE_FIN>1982-03-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070162" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des communes" debut="1977-03-20" fin="2999-01-01" id_txt="LEGITEXT000006070162">Code des communes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="2999-01-01" id="LEGISCTA000006085621">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1996-02-24" id="LEGISCTA000006115371">FINANCES COMMUNALES</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1996-02-24" id="LEGISCTA000006134616">Dispositions particulières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1983-03-13" id="LEGISCTA000006148062">Dispositions applicables à la ville de Paris.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-03-20" fin="1982-03-03" id="LEGISCTA000006163501">Dispositions applicables au budget communal et au budget spécial de la préfecture de police</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1977-03-20" etat="ABROGE" fin="1982-03-03" id="LEGIARTI000006346380" num="L264-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Le refus d'approbation du budget de fonctionnement de la ville de Paris ou du budget spécial de la préfecture de police dûment motivé est notifié selon le cas au maire de Paris ou au préfet de police. <br/>
+    La consultation du conseil de Paris, prévue au troisième alinéa de l'article L. 264-14, intervient dans les vingt jours.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000510926" datesignatexte="1970-11-30" id="JORFTEXT000000510926" naturetexte="DECRET" nortexte="" num="" numtexte="70-1089" sens="source" typelien="CONCORDANCE">Décret 70-1089 1970-11-30 art. 3 al. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000699208" datesignatexte="1975-12-31" id="JORFTEXT000000699208" naturetexte="LOI" nortexte="" num="" numtexte="75-1331" sens="source" typelien="CONCORDANCE">LOI 75-1331 1975-12-31 art. 20 (partie)</LIEN>
+<LIEN cidtexte="JORFTEXT000000699208" datesignatexte="1975-12-31" id="LEGIARTI000006363112" naturetexte="LOI" nortexte="" num="20" numtexte="75-1331" sens="cible" typelien="CONCORDE">Loi n°75-1331 du 31 décembre 1975 - art. 20 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000701049" datesignatexte="1977-01-27" id="JORFTEXT000000701049" naturetexte="DECRET" nortexte="" num="" numtexte="77-90" sens="source" typelien="CODIFICATION">Décret 77-90 1977-01-27</LIEN>
+<LIEN cidtexte="JORFTEXT000000701049" datesignatexte="1977-01-27" id="JORFTEXT000000701049" naturetexte="DECRET" nortexte="" num="" numtexte="77-90" sens="source" typelien="CREATION">Décret 77-90 1977-01-27 JORF et JONC 3 février 1977 date d'entrée en vigueur 20 mars 1977</LIEN>
+<LIEN cidtexte="JORFTEXT000000880039" datesignatexte="1982-03-02" id="JORFTEXT000000880039" naturetexte="LOI" nortexte="" num="" numtexte="82-213" sens="source" typelien="ABROGATION">LOI 82-213 1982-03-02 ART. 104 JORF 3 mars 1982</LIEN>
+<LIEN cidtexte="JORFTEXT000000880039" datesignatexte="1982-03-02" id="LEGIARTI000006338551" naturetexte="LOI" nortexte="" num="104" numtexte="82-213" sens="cible" typelien="CITATION">Loi n°82-213 du 2 mars 1982 - art. 104 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070162" datesignatexte="2999-01-01" id="LEGITEXT000006070162" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des communes L264-14 al. 3</LIEN>
+</LIENS>
+</ARTICLE>

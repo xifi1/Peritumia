@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006763742</ID>
+<ANCIEN_ID>SSHAH6XXXXX042AXXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/76/37/LEGIARTI000006763742.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>42</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1986-03-10</DATE_DEBUT>
+<DATE_FIN>2005-04-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000327336" date_publi="1952-10-19" date_signature="1952-10-18" ministere="" nature="DECRET" nor="" num="52-1166" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°52-1166 du 18 octobre 1952" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000327336">Décret n°52-1166 du 18 octobre 1952 FIXANT LES CONDITIONS D'APPLICATION DE LA LOI 52799 RELATIVE A L'ALLOCATION VIEILLESSE AGRICOLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°52-1166 du 18 octobre 1952" debut="1952-10-19" fin="2999-01-01" id_txt="LEGITEXT000006060625">Décret n° 52-1166 du 18 octobre 1952  fixant les conditions d'application de la loi n° 52-799 du 10 juillet 1952 relative à l'allocation de vieillesse agricole. </TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-10-19" fin="2999-01-01" id="LEGISCTA000006106697">Titre III : Allocations.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-10-17" etat="MODIFIE" fin="1986-03-14" id="LEGIARTI000006763741" num="42" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-03-10" etat="ABROGE" fin="2005-04-22" id="LEGIARTI000006763742" num="42" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas de trop-perçu, les dispositions de l'article L. 355-3 du code de la sécurité sociale sont applicables aux prestations de l'assurance vieillesse des non-salariés agricoles. Les sommes non récupérées en application des second et troisième alinéas dudit article sont assimilées à des prestations légales.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural D732-149</LIEN>
+<LIEN cidtexte="JORFTEXT000000327336" datesignatexte="1952-10-18" id="LEGIARTI000006763740" naturetexte="DECRET" nortexte="" num="41" numtexte="52-1166" sens="cible" typelien="CITATION">Décret n°52-1166 du 18 octobre 1952 - art. 41 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000333856" datesignatexte="1986-03-13" id="JORFTEXT000000333856" naturetexte="DECRET" nortexte="" num="" numtexte="86-374" sens="source" typelien="MODIFICATION">Décret 86-374 1986-03-13 art. 3 JORF 14 mars 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000257037" datesignatexte="2005-04-19" id="JORFTEXT000000257037" naturetexte="DECRET" nortexte="AGRD0500695D" num="" numtexte="2005-368" sens="source" typelien="ABROGATION">Décret 2005-368 2005-04-19 art. 3 JORF 22 avril 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006597584" naturetexte="CODE" nortexte="" num="D732-149" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. D732-149 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006742927" naturetexte="CODE" nortexte="" num="L355-3" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L355-3 (M)</LIEN>
+</LIENS>
+</ARTICLE>

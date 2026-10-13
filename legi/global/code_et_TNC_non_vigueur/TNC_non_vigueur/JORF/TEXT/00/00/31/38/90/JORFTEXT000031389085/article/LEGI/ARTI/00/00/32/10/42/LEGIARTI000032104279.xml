@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032104279</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/10/42/LEGIARTI000032104279.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-02-26</DATE_DEBUT>
+<DATE_FIN>2023-11-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031389085" date_publi="2015-10-28" date_signature="2015-10-26" ministere="Ministère de l'agriculture, de l'agroalimentaire et de la forêt" nature="ARRETE" nor="AGRT1520539A" num="" num_parution_jo="0250">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 26 octobre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031389085">Arrêté du 26 octobre 2015 relatif aux subventions de l'Etat accordées en matière d'investissement forestier en faveur des actions de prévention pour la défense des forêts contre les incendies, la restauration des terrains de montagne et la fixation des dunes côtières</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 26 octobre 2015" debut="2015-10-29" fin="2023-11-29" id_txt="LEGITEXT000032102863">Arrêté du 26 octobre 2015 relatif aux subventions de l'Etat accordées en matière d'investissement forestier en faveur des actions de prévention pour la défense des forêts contre les incendies, la restauration des terrains de montagne et la fixation des dunes côtières</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-10-29" etat="MODIFIE" fin="2016-02-26" id="LEGIARTI000032102879" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-02-26" etat="ABROGE" fin="2023-11-29" id="LEGIARTI000032104279" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031389101" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour les investissements mentionnés au 4° de l'article D. 156-7 du code forestier, la subvention de l'Etat est calculée de telle façon que la part Etat s'élève au maximum à : <br/>40 % dans le cas de dossiers faisant intervenir un cofinancement du FEADER, à l'exception des dossiers relevant du décret n° 2014-1456, pour lesquels la part de l'Etat est au maximum de 50 % ; <br/>80 % dans le cas de dossiers sans intervention du FEADER.</p>
+<br/>
+<p>Lorsque la subvention est considérée comme une aide d'Etat au sens de l'article 107 du traité sur le fonctionnement de l'Union européenne, celle-ci doit être attribuée conformément :</p>
+<br/>
+<p>- soit à un régime d'aide d'Etat notifié ou exempté : dans ce cas, le taux de la subvention publique totale est limité au taux maximal inscrit dans ledit régime d'aide ;</p>
+<p>- soit à un règlement de minimis. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029851959" datesignatexte="2014-12-05" id="JORFTEXT000029851959" naturetexte="DECRET" nortexte="AGRT1422301D" num="" numtexte="2014-1456" sens="source" typelien="CITATION">Décret n° 2014-1456 du 5 décembre 2014</LIEN>
+<LIEN cidtexte="JORFTEXT000032101821" datesignatexte="2016-02-15" id="LEGIARTI000032102346" naturetexte="ARRETE" nortexte="AGRT1601539A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 15 février 2016 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000048465935" datesignatexte="2023-11-20" id="LEGIARTI000048470305" naturetexte="ARRETE" nortexte="AGRT2325924A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 20 novembre 2023 - art. 5</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000026127920" naturetexte="CODE" nortexte="" num="D156-7" numtexte="" sens="source" typelien="CITATION">Code forestier (nouveau) - art. D156-7</LIEN>
+</LIENS>
+</ARTICLE>

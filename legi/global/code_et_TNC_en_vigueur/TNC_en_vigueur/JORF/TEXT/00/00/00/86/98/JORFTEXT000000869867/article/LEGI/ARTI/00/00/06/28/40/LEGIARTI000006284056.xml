@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006284056</ID>
+<ANCIEN_ID>AREBCXXXXXX040AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/40/LEGIARTI000006284056.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>40</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1991-01-03</DATE_DEBUT>
+<DATE_FIN>2002-03-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000869867" date_publi="1924-06-03" date_signature="1924-06-01" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 1 juin 1924" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000869867">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 1er juin 1924" debut="1924-06-03" fin="2999-01-01" id_txt="LEGITEXT000006069443">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1924-06-03" fin="2999-01-01" id="LEGISCTA000006083858">Titre II : Dispositions spéciales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1924-06-03" fin="2999-01-01" id="LEGISCTA000006114122">Chapitre III : Droits sur les immeubles ; livre foncier.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1924-06-03" etat="MODIFIE" fin="1991-01-03" id="LEGIARTI000006284055" num="40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-01-03" etat="MODIFIE" fin="2002-03-05" id="LEGIARTI000006284056" num="40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-05" etat="MODIFIE" fin="2009-03-28" id="LEGIARTI000006284057" num="40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-03-28" etat="MODIFIE" fin="2016-10-01" id="LEGIARTI000020466290" num="40" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-10-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032043056" num="40" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Jusqu'à leur inscription définitive ou provisoire (art. 39), les droits et restrictions visés à l'article 38 ne peuvent être opposés aux tiers qui ont des droits sur l'immeuble et qui les ont fait inscrire en se conformant aux lois. L'inscription prend rang à compter du dépôt de la requête.<br/>
+<br/>   Toutefois, le défaut d'inscription dans le cas des articles 941 du code civil (donations) et 1070 du même code (substitutions) demeure réglé par ces articles.<br/>
+<br/>   Les baux qui n'ont point été inscrits ne peuvent être opposés aux tiers pour une durée de plus de douze années. Les quittances ou cessions anticipées de loyers ou fermages ne peuvent être opposées que pour une somme inférieure à trois années.<br/>
+<br/>   Les privilèges et hypothèques prennent rang conformément aux dispositions spéciales ci-dessous.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000170394" datesignatexte="1990-12-29" id="LEGIARTI000006284306" naturetexte="LOI" nortexte="JUSX9010414L" num="15" numtexte="90-1248" sens="source" typelien="MODIFICATION">Loi n°90-1248 du 29 décembre 1990 - art. 15 () JORF 3 janvier 1991</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006435088" naturetexte="CODE" nortexte="" num="1070" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1070 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006433819" naturetexte="CODE" nortexte="" num="941" numtexte="" sens="source" typelien="CITATION">Code civil - art. 941 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 1924-06-01 art. 38, art. 39</LIEN>
+</LIENS>
+</ARTICLE>

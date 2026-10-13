@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041926255</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/92/62/LEGIARTI000041926255.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2 quinquies</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-05-29</DATE_DEBUT>
+<DATE_FIN>2021-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000041513432" date_publi="2020-02-01" date_signature="2020-01-31" ministere="Ministère des solidarités et de la santé" nature="DECRET" nor="SSAS2002571D" num="2020-73" num_parution_jo="0027">
+<TITRE_TXT c_titre_court="Décret n°2020-73 du 31 janvier 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000041513432">Décret n° 2020-73 du 31 janvier 2020 portant adoption de conditions adaptées pour le bénéfice des prestations en espèces pour les personnes exposées au coronavirus</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2020-73 du 31 janvier 2020" debut="2020-02-02" fin="2021-01-01" id_txt="LEGITEXT000041521853">Décret n° 2020-73 du 31 janvier 2020 portant adoption de conditions adaptées pour le bénéfice des prestations en espèces pour les personnes exposées au coronavirus</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-04-23" etat="MODIFIE" fin="2020-05-06" id="LEGIARTI000041815181" num="2 quinquies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-05-06" etat="MODIFIE" fin="2020-05-29" id="LEGIARTI000041852052" num="2 quinquies" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-05-29" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000041926255" num="2 quinquies" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>La participation mentionnée au I de l'article L. 160-13 du code de la sécurité sociale est supprimée :</p>
+<p>
+<br/>
+-pour les actes et prestations dispensés aux assurés dans les centres ambulatoires dédiés au covid-19 ;<br/>
+<br/>
+-pour l'examen de détection du génome du SARS-CoV-2 par amplification génique inscrit à la nomenclature des actes de biologie médicale ;<br/>
+<br/>
+-pour la réalisation d'un test sérologique pour la recherche des anticorps dirigés contre le SARS-CoV-2 inscrit à la nomenclature des actes de biologie médicale ;<br/>
+<br/>
+-pour la consultation initiale d'information du patient et de mise en place d'une stratégie thérapeutique réalisée à la suite d'un dépistage positif au covid-19 ;<br/>
+<br/>
+-pour la consultation réalisée par le médecin permettant de recenser et de contacter les personnes ayant été en contact avec un malade en dehors des personnes vivant à son domicile.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000041923360" datesignatexte="2020-05-27" id="LEGIARTI000041924462" naturetexte="DECRET" nortexte="SSAS2012610D" num="1" numtexte="2020-637" sens="cible" typelien="MODIFIE">Décret n°2020-637 du 27 mai 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042895619" datesignatexte="2021-01-08" id="LEGIARTI000042984242" naturetexte="DECRET" nortexte="SSAS2036847D" num="11" numtexte="2021-13" sens="cible" typelien="ABROGE">Décret n°2021-13 du 8 janvier 2021 - art. 11</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000031670012" naturetexte="CODE" nortexte="" num="L160-13" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L160-13</LIEN>
+</LIENS>
+</ARTICLE>

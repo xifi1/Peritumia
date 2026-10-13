@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027918243</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/91/82/LEGIARTI000027918243.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-09-06</DATE_DEBUT>
+<DATE_FIN>2014-09-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000566781" date_publi="1997-05-14" date_signature="1997-05-05" ministere="MINISTERE DE L'AGRICULTURE, DE LA PECHE ET DE L'ALIMENTATION" nature="ARRETE" nor="AGRA9700866A" num="" num_parution_jo="0111">
+<TITRE_TXT c_titre_court="Arrêté du 5 mai 1997" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000566781">Arrêté du 5 mai 1997 portant autorisation de port d'armes pour les personnels    en service à l'Office national des forêts</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 mai 1997" debut="1997-05-14" fin="2014-09-12" id_txt="LEGITEXT000005623475">Arrêté du 5 mai 1997 portant autorisation de port d'armes pour les personnels en service à l'Office national des forêts</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-05-14" etat="MODIFIE" fin="2009-10-01" id="LEGIARTI000006614331" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-10-01" etat="MODIFIE" fin="2013-09-06" id="LEGIARTI000021038663" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-09-06" etat="ABROGE" fin="2014-09-12" id="LEGIARTI000027918243" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Les agents mentionnés aux articles R. 161-1 et R. 161-2 du code forestier sont autorisés, en application du III de l'article 25 du décret n° 2013-700 du 30 juillet 2013 modifié portant application de la loi n° 2012-304 du 6 mars 2012 relative à l'établissement d'un contrôle des armes moderne, simplifié et préventif, à acquérir, à détenir et à porter, dans l'exercice de leurs fonctions, des armes, éléments d'armes et munitions de la catégorie B, à l'exception de celles classées aux 3°, 6° et 7°.</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025445727" datesignatexte="2012-03-06" id="JORFTEXT000025445727" naturetexte="LOI" nortexte="IOCX1104583L" num="" numtexte="2012-304" sens="source" typelien="CITATION">LOI n° 2012-304 du 6 mars 2012</LIEN>
+<LIEN cidtexte="JORFTEXT000027792819" datesignatexte="2013-07-30" id="JORFARTI000027793098" naturetexte="DECRET" nortexte="INTD1310029D" num="25" numtexte="2013-700" sens="source" typelien="CITATION">Décret n° 2013-700 du 30 juillet 2013 - art. 25</LIEN>
+<LIEN cidtexte="JORFTEXT000027915516" datesignatexte="2013-08-30" id="LEGIARTI000027916092" naturetexte="ARRETE" nortexte="INTD1321555A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 août 2013 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000029437821" datesignatexte="2014-09-05" id="LEGIARTI000029438281" naturetexte="ARRETE" nortexte="AGRS1418925A" num="7" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 5 septembre 2014 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612032" naturetexte="CODE" nortexte="" num="R*161-1" numtexte="" sens="source" typelien="CITATION">Code forestier - art. R*161-1</LIEN>
+</LIENS>
+</ARTICLE>

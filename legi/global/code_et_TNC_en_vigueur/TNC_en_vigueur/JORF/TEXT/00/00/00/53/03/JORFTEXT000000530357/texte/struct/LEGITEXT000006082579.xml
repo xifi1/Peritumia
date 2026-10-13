@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006082579</ID>
+<ANCIEN_ID>SEEC4</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/08/25/LEGITEXT000006082579.xml</URL>
+<NATURE>LOI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000530357</CID>
+<NUM>93-1027</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>INTX9300081L</NOR>
+<DATE_PUBLI>1993-08-29</DATE_PUBLI>
+<DATE_TEXTE>1993-08-24</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-05-14</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000530357" num="93-1027"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="1993-08-29" fin="2999-01-01" id="LEGITEXT000006082579" num="93-1027"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006101462" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101462" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101462.xml">Titre Ier : Dispositions modifiant l'ordonnance n° 45 2658 du 2 novembre 1945 relative aux conditions d'entrée et de séjour des étrangers en France.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101463" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101463" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101463.xml">Titre II : Dispositions modifiant le code civil.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101464" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101464" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101464.xml">Titre III : Dispositions modifiant le code pénal et le code de procédure pénale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101465" debut="1993-08-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101465" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101465.xml">Titre IV : Dispositions modifiant le code de la santé publique, le code de la sécurité sociale, le code rural, le code de la construction et de l'habitation et le code de la famille et de l'aide sociale.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101466" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101466" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101466.xml">Titre V : Dispositions modifiant le code du travail et la loi n° 73-548 du 27 juin 1973 relative à l'hébergement collectif.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101467" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006101467" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101467.xml">Titre VI : Dispositions modifiant la loi n° 52-893 du 25 juillet 1952 portant création d'un office français de protection des réfugiés et apatrides.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101468" debut="1993-08-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101468" niv="1" url="/LEGI/SCTA/00/00/06/10/14/LEGISCTA000006101468.xml">Titre VII : Dispositions diverses.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

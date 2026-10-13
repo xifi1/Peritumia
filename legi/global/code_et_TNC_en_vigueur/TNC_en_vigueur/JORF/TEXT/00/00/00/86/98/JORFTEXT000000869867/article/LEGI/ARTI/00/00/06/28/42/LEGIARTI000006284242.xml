@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006284242</ID>
+<ANCIEN_ID>AREBCXXXXXX221AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/28/42/LEGIARTI000006284242.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>221</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1924-06-03</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000869867" date_publi="1924-06-03" date_signature="1924-06-01" ministere="" nature="LOI" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi du 1 juin 1924" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000869867">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi du 1er juin 1924" debut="1924-06-03" fin="2999-01-01" id_txt="LEGITEXT000006069443">Loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1924-06-03" fin="2999-01-01" id="LEGISCTA000006083862">Titre VI : Procédure de partage et vente judiciaire d'immeubles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1924-06-03" fin="2999-01-01" id="LEGISCTA000006114130">Chapitre I : De la procédure de partage.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1924-06-03" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006284242" num="221" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041612270" num="221" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La procédure de partage est de la compétence des tribunaux d'instance.<br/>
+<br/>   Chaque partie intéressée est en droit de demander l'ouverture de la procédure. Les prescriptions des articles 465 et 817 du code civil s'appliquent au cas où des mineurs, majeurs en tutelle ou absents sont intéressés, sous réserve de l'application de l'article 1822 du code civil local aux mineurs dont la tutelle demeure soumise à ce code. Les mineurs étrangers sont tenus de justifier de l'autorité exigée par les lois de leur pays.<br/>
+<br/>   La demande doit indiquer clairement les parties intéressées et la masse à partager et contenir les propositions éventuelles sur le choix du notaire.<br/>
+<br/>   Si plusieurs tribunaux d'instance sont compétents, le demandeur a le droit de choisir entre eux. Si la demande en partage a été formée par plusieurs intéressés, celle qui est la première en date fixe la compétence du tribunal.<br/>
+<br/>   Le tribunal compétent pour le partage d'une succession est également compétent pour le partage des communautés de biens, successions et autres masses qui en dépendent. Sur la demande de l'une des parties intéressées, le juge peut néanmoins, s'il le trouve utile, prononcer la distraction de la procédure de l'une de ces masses.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000041684752" naturetexte="CODE" nortexte="" num="A444-179" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. A444-179 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006427783" naturetexte="CODE" nortexte="" num="465" numtexte="" sens="source" typelien="CITATION">Code civil - art. 465 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006432529" naturetexte="CODE" nortexte="" num="817" numtexte="" sens="source" typelien="CITATION">Code civil - art. 817 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code civil local 1822</LIEN>
+</LIENS>
+</ARTICLE>

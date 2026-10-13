@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000024751202</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/24/75/12/LEGITEXT000024751202.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000426775</CID>
+<NUM>2007-393</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>EQUP0700179D</NOR>
+<DATE_PUBLI>2007-03-23</DATE_PUBLI>
+<DATE_TEXTE>2007-03-21</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2022-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000426775" num="2007-393"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2012-01-01" fin="2999-01-01" id="LEGITEXT000024751202" num="2007-393"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2007-03-23" fin="2012-01-01" id="LEGITEXT000006055706" num="2007-393"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2007-03-23" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000006261553" num="1" origine="LEGI"/>
+<LIEN_ART debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024751316" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006089537" debut="2007-03-23" etat="MODIFIE" fin="2012-01-01" id="LEGISCTA000006089537" niv="1" url="/LEGI/SCTA/00/00/06/08/95/LEGISCTA000006089537.xml">Chapitre Ier : Dispositions applicables à l'emploi de directeur général adjoint de l'Institut géographique national.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089537" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000024751289" niv="1" url="/LEGI/SCTA/00/00/24/75/12/LEGISCTA000024751289.xml">Chapitre Ier : Dispositions applicables à l'emploi de directeur général adjoint de l'  Institut national de l'information géographique et forestière.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089538" debut="2007-03-23" etat="MODIFIE" fin="2012-01-01" id="LEGISCTA000006089538" niv="1" url="/LEGI/SCTA/00/00/06/08/95/LEGISCTA000006089538.xml">Chapitre II : Dispositions applicables à l'emploi de secrétaire général de l'Institut géographique national.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089538" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000024751287" niv="1" url="/LEGI/SCTA/00/00/24/75/12/LEGISCTA000024751287.xml">Chapitre II : Dispositions applicables à l'emploi de secrétaire général de l'  Institut national de l'information géographique et forestière.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089539" debut="2007-03-23" etat="MODIFIE" fin="2012-01-01" id="LEGISCTA000006089539" niv="1" url="/LEGI/SCTA/00/00/06/08/95/LEGISCTA000006089539.xml">Chapitre III : Dispositions applicables aux emplois de directeur de l'Institut géographique national.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089539" debut="2012-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000024751285" niv="1" url="/LEGI/SCTA/00/00/24/75/12/LEGISCTA000024751285.xml">Chapitre III : Dispositions applicables aux emplois de directeur de l'  Institut national de l'information géographique et forestière.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089540" debut="2007-03-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089540" niv="1" url="/LEGI/SCTA/00/00/06/08/95/LEGISCTA000006089540.xml">Chapitre IV : Dispositions communes.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006089541" debut="2007-03-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006089541" niv="1" url="/LEGI/SCTA/00/00/06/08/95/LEGISCTA000006089541.xml">Chapitre V : Dispositions transitoires et finales.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

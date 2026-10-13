@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032442838</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/44/28/LEGIARTI000032442838.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L211-2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-04-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-31" fin="2999-01-01" id="LEGISCTA000006091521">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118210">Livre II : Les tribunaux administratifs et les cours administratives d'appel</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006136448">Titre Ier : Attributions</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006150379">Chapitre Ier : Attributions contentieuses</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2016-04-22" id="LEGIARTI000006449212" num="L211-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-04-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032442838" num="L211-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les cours administratives d'appel connaissent des jugements rendus en premier ressort par les tribunaux administratifs, sous réserve des compétences attribuées au Conseil d'Etat en qualité de juge d'appel et de celles définies aux articles L. 552-1 et L. 552-2.
+</p>
+<p>Elles connaissent en premier et dernier ressort des litiges dont la compétence leur est attribuée par décret en Conseil d'Etat à raison de leur objet ou de l'intérêt d'une bonne administration. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000874489" datesignatexte="1987-12-31" id="JORFTEXT000000874489" naturetexte="LOI" nortexte="JUST8700055L" num="" numtexte="87-1127" sens="source" typelien="CONCORDANCE">Loi 87-1127 1987-12-31 art. 1er</LIEN>
+<LIEN cidtexte="JORFTEXT000000874489" datesignatexte="1987-12-31" id="LEGIARTI000006528467" naturetexte="LOI" nortexte="JUST8700055L" num="1" numtexte="87-1127" sens="cible" typelien="CONCORDE">Loi n°87-1127 du 31 décembre 1987 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000217071" datesignatexte="2999-01-01" id="JORFTEXT000000217071" naturetexte="RAPPORT" nortexte="JUSX0000016P" num="" numtexte="" sens="source" typelien="CODIFICATION">Rapport relatif à la partie Législative du code de justice administrative</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">LOI n° 2003-591 du 2 juillet 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000032433852" datesignatexte="2016-04-20" id="LEGIARTI000032435400" naturetexte="LOI" nortexte="RDFX1314513L" num="62" numtexte="2016-483" sens="cible" typelien="MODIFIE">LOI n°2016-483 du 20 avril 2016 - art. 62</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006449342" naturetexte="CODE" nortexte="" num="L552-1" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. L552-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006449343" naturetexte="CODE" nortexte="" num="L552-2" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. L552-2</LIEN>
+</LIENS>
+</ARTICLE>

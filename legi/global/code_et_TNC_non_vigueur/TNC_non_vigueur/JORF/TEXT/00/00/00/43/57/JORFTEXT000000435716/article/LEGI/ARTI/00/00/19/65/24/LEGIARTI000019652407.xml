@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019652407</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/65/24/LEGIARTI000019652407.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2004-03-11</DATE_DEBUT>
+<DATE_FIN>2018-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000435716" date_publi="2004-03-10" date_signature="2004-02-10" ministere="MINISTERE DES AFFAIRES ETRANGERES" nature="ARRETE" nor="MAEA0320568A" num="" num_parution_jo="0059">
+<TITRE_TXT c_titre_court="Arrêté du 10 février 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000435716">Arrêté du 10 février 2004 fixant l'organisation, la nature et le programme des épreuves des concours externe et interne pour l'accès au corps des attachés des systèmes d'information et de communication</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 février 2004" debut="2004-03-11" fin="2018-09-01" id_txt="LEGITEXT000019652392">Arrêté du 10 février 2004 fixant l'organisation, la nature et le programme des épreuves des concours externe et interne pour l'accès au corps des attachés des systèmes d'information et de communication</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-03-11" fin="2018-09-01" id="LEGISCTA000019652409">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-03-11" etat="ABROGE" fin="2018-09-01" id="LEGIARTI000019652407" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002055948" num="Annexe" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">
+<br/>A. - OPTION RÉSEAUX ET TÉLÉCOMMUNICATIONS<br/>Tronc commun pour tous les candidats<br/>Architectures et protocoles</p>
+<p align="left">Topologies de réseaux.<br/>Réseaux étendus, réseaux métropolitains, réseaux locaux.<br/>Adressage.<br/>Types de transmission.<br/>Méthodes d'accès, interconnexions, commutation, pontage, routage.<br/>Architecture en couches normalisées, architecture en couches propriétaires.<br/>Modèle OSI.<br/>Architecture TCP/IP, Ipv4/IPv6.<br/>Ethernet.<br/>Matériels.<br/>Techniques de numérisation et de compression.<br/>Fonctionnalités d'un NOS.<br/>Administration de réseaux (performances, administration et gestion, MIB, SNMP, RPC, approches des constructeurs...).</p>
+<p align="center">Internet - intranet - extranet</p>
+<p align="left">Principes de fonctionnement et d'utilisation, protocoles.<br/>Approche des techniques : HTTP, HTML, XML, URL, DNS, serveurs Web, pare-feu, proxy, FTP.<br/>Réseaux et sous-réseaux, plan d'adressage.<br/>Types d'accès.<br/>Identifiant de session.<br/>Sécurité internet et intranet : filtres, firewalls, proxies, DMZ, translation d'adresse, IPSec, SSH, SSL, SHTTP.<br/>Gestion de la mobilité et du nomadisme, accès distants.</p>
+<p align="center">Messagerie et annuaire</p>
+<p align="left">Principes de fonctionnement et d'utilisation, protocoles (X400, SMTP, POP, IMAP, X500, LDAP, MIME...).<br/>Offres du marché.</p>
+<p align="center">Programme spécifique<br/>Principes généraux</p>
+<p align="left">Concepts fondamentaux.<br/>Besoins des organisations en communication interne et externe.<br/>Organisation des instances internationales, européennes et nationales de télécommunications.<br/>Opérateurs nationaux et internationaux.</p>
+<p align="center">Réseaux d'opérateurs</p>
+<p align="left">Réseau téléphonique commuté.<br/>Réseau numérique.<br/>Liaisons spécialisées.<br/>Réseaux grandes distances : X.25, relais de trame, ATM, réseaux optiques, MPLS.<br/>Technologies hauts débits : ADSL, Ethernet 100 Mbps, Gigabit Ethernet, SDH.<br/>Réseaux sans fil, réseaux de mobiles : BLR, Wi-Fi, GSM, GPRS, UMTS.<br/>Réseaux satellites.<br/>Réseaux privés virtuels.<br/>Services réseaux à valeur ajoutée.</p>
+<p align="center">Equipements</p>
+<p align="left">Caractéristiques des supports physiques.<br/>Infrastructures de câblage, considérations architecturales (locaux, implantation, sécurité, accessoires, installation, tests et certification).<br/>Caractéristiques des équipements d'interconnexion de réseaux LAN/WAN.</p>
+<p align="center">Téléphonie</p>
+<p align="left">Principes fondamentaux de la communication vocale, concepts de la téléphonie.<br/>Architecture, services de base et gestion des autocommutateurs.<br/>Modes de raccordement, terminaux classiques ou numériques, règles de dimensionnement.<br/>Voix sur IP.<br/>Intégration téléphonie, vidéo, informatique.</p>
+<p align="center">Antennes</p>
+<p align="left">Principes généraux et types d'antennes.</p>
+<p align="center">Sécurité des réseaux</p>
+<p align="left">Services d'identification sur réseau.<br/>Contrôle des accès (entrants et sortants).<br/>Dissimulation du réseau interne.<br/>Filtrage de paquets.<br/>Sécurité des infrastructures de câblage, des équipements de réseaux locaux et des autocommutateurs.</p>
+<p align="center">Administration réseau</p>
+<p align="left">Techniques et approches de l'administration de réseaux (gestion des incidents, des performances, de la qualité de service, des configurations, de l'état et de la consommation des ressources, de la sécurité, de la maintenance).<br/>Approches constructeurs et offres du marché.</p>
+<p align="center">B. - OPTION INFORMATIQUE<br/>Tronc commun pour tous les candidats<br/>Concepts généraux de la sécurité des systèmes d'information</p>
+<p align="left">Identification des risques physiques et logiques.<br/>Fraudes et piratages informatiques.<br/>Menaces, vulnérabilités et parades.<br/>Mesures opérationnelles de sécurité non technique.<br/>Techniques de protection.<br/>Gestion de la sécurité, approches méthodologiques.</p>
+<p align="center">Sécurité des données et du matériel</p>
+<p align="left">Mesures logiques : contrôle d'accès, authentification, intégrité, chiffrement, signature électronique.<br/>Mesures physiques : sauvegardes, journaux, redondance matérielle, réplication, clé physique.<br/>Niveaux de protection.</p>
+<p align="center">Cryptographie</p>
+<p align="left">Terminologie.<br/>Chiffrement à clés publiques, à clé secrète.<br/>Algorithmes de chiffrement (DES, 3-DESS, IDEA, AES, RSA, ECC...).<br/>Infrastructures de gestion de clés.<br/>Certificats.<br/>Certification croisée.</p>
+<p align="center">Programme spécifique<br/>Conception et réalisation du système d'information</p>
+<p align="left">Bases méthodologiques nécessaires à la conception et à la réalisation des systèmes d'information.<br/>Indépendance structures de données et programmes.<br/>Modèle conceptuel des données (MCD).<br/>Graphe des flux.<br/>Modèle organisationnel des données (MOD).<br/>Modèle logique des données (MLD).</p>
+<p align="center">Méthodologie des systèmes d'information</p>
+<p align="left">Urbanisme du système d'information.<br/>Schéma directeur.<br/>Phases du cycle de vie d'un projet : recensement des besoins, phase de conception, prototypage, programmation, tests, intégration, qualification, installation, exploitation et maintenance.<br/>Conduite de projet : prévision et suivi de réalisation, documents, étapes, instances de validation.<br/>Approche analytique et approche systémique.<br/>Connaissance d'une méthode d'analyse : au choix du candidat (Merise, Merise Objet, OMT, UML...).</p>
+<p align="center">Spécification du système d'information</p>
+<p align="left">Objectifs et contraintes.<br/>Bases de données et SGBD : organisation des données, fonctions et utilisation d'un SGBD, optimisation, schéma conceptuel, modèle relationnel, langage SQL.<br/>Evaluation des volumes, périodicités, temps de réponse.<br/>Choix de la structure adaptée et offres du marché.</p>
+<p align="center">Organisation des traitements</p>
+<p align="left">Méthodes d'organisation des traitements.<br/>Arbres programmatiques (les structures séquentielles, alternatives, répétitives).<br/>Récursivité et réentrance.<br/>Systèmes centraux, départementaux et répartis : historique et évolutions, répartition des données, des programmes entre stations et serveurs, et entre serveurs.<br/>Architectures multiniveaux.<br/>Couches de connexion entre les clients et les serveurs (sockets, drivers ODBC...).</p>
+<p align="center">Réalisation</p>
+<p align="left">Connaissance d'un langage de programmation, au choix du candidat (C/C++, Basic/Visual Basic, Cobol, Java, Powerbuilder).<br/>Outils d'aide à la conception, la réalisation et la validation des applications informatiques (atelier de génie logiciel, outils de test...).<br/>Concepts des langages orientés objet et applets.</p>
+<p align="center">C. - OPTION ARCHITECTURE ET SYSTÈME<br/>Tronc commun pour tous les candidats<br/>Connaissance de base</p>
+<p align="left">Représentation élémentaire de l'information.<br/>Quantité d'information.<br/>Saisie et contrôle de l'information.</p>
+<p align="center">Structures de données</p>
+<p align="left">Tables, piles, files.<br/>Fichiers : organisation et utilisation.<br/>Base de données et SGBD : organisation, fonctions et utilisation, notions sur l'optimisation, modèle relationnel.<br/>Permanence des données, droits, partage, contrôle d'accès.<br/>Fiabilité, sauvegarde.</p>
+<p align="center">Architecture et matériels</p>
+<p align="left">Processeur : chemin des données, instruction, adressage, séquencement.<br/>Gestion des entrées-sorties.<br/>Contrôleurs de périphériques.<br/>Systèmes d'interruption.<br/>Mémoires : types, fonctionnement, classification.<br/>Principaux périphériques.<br/>Unités de stockage d'information.<br/>Types de machines : ordinateurs de grande puissance, mini-ordinateurs, stations de travail, micro-ordinateurs.<br/>Serveurs dédiés (appliance), serveurs multiprocesseurs, fermes, clusters.<br/>Réseaux de stockage : NAS, SAN.</p>
+<p align="center">Types de logiciels</p>
+<p align="left">Système d'exploitation.<br/>Programmes utilitaires.<br/>Programmes d'application.<br/>Progiciels.<br/>Offres éditeurs, logiciels libres.</p>
+<p align="center">Systèmes d'exploitation</p>
+<p align="left">Connaissance des caractéristiques de base d'un système d'exploitation, au choix du candidat : Unix, Linux, Microsoft Windows (NT et versions ultérieures), GCOS 7.<br/>Gestion de processus.<br/>Gestionnaire de tâches, gestionnaire d'interruptions,  Scheduler .<br/>Ordonnancement de l'unité centrale.<br/>Architectures multiprocesseurs.<br/>Gestion de mémoire interne.</p>
+<p align="center">Organisation du système d'information<br/>et des travaux de programmation</p>
+<p align="left">Méthodes d'analyse, de conduite de projet et de programmation.<br/>Algorithmes-modes de représentation.<br/>Compilation.<br/>Jeux d'essais et mise au point.<br/>Maintenance des programmes.<br/>Bibliothèques de programmes.<br/>Méthodes de sauvegardes et de reprises.<br/>Documentation de synthèse : dossier d'analyse, dossier de programmation, dossier d'exploitation.</p>
+<p align="center">Centre de traitement de l'information</p>
+<p align="left">Objectifs et structure d'un centre de traitement de l'information.<br/>Organisation du travail, tâches et qualification.<br/>Contrôle.</p>
+<p align="center">Programme spécifique<br/>Architecture des processeurs</p>
+<p align="left">Organes de traitement : chemin des données, instruction, adressage, séquencement.<br/>Architectures : Cisc, Risc, multicoeur, multithreading.<br/>Types d'architectures :<br/>- systèmes d'entrée sortie ;<br/>- contrôleurs de périphériques ;<br/>- systèmes d'interruption ;<br/>- offres du marché.</p>
+<p align="center">Production de programmes</p>
+<p align="left">Gestion de processus et des ressources : concepts, ordonnancements, opérations sur les processus, processus coopératifs, communications inter-processus, partage des ressources...<br/>Synchronisation de processus : section critique, sémaphore.<br/>Interblocage : prévention, détection, correction.<br/>Gestion de la ressource mémoire.<br/>Mémoire virtuelle.<br/>Génération de système.<br/>Traitement de l'information : langage d'assemblage, macroassembleur, langage machine, langage évolué.</p>
+<p align="center">Environnement programmation système</p>
+<p align="left">Langage de commande, enchaînement des phases et des travaux, réservation des ressources, machine virtuelle, assistance à l'exploitation et à la mise au point, comptabilité.<br/>Systèmes intéractifs-éditeurs.<br/>Programmes utilitaires.<br/>Les systèmes : monoprogrammation, multiprogrammation, système temps réel, temps partagé.<br/>Chargement initial d'un système.</p>
+<p align="center">A N N E X E I I<br/>ÉPREUVE FACULTATIVE JURIDIQUE<br/>Informatique et libertés (loi du 6 janvier 1978)<br/>La CNIL</p>
+<p align="left">Composition et statut de ses membres.<br/>Fonctionnement et moyens.<br/>Les pouvoirs et les missions de la CNIL.</p>
+<p align="center">La réglementation des fichiers nominatifs</p>
+<p align="left">Le champ d'application de la loi.<br/>Son application : secteur public, secteur privé.<br/>Le système de déclarations préalables.<br/>Les normes simplifiées.</p>
+<p align="center">Les catégories particulières d'information<br/>Le droit d'accès et de rectification</p>
+<p align="left">Conditions d'exercice et contenu du droit d'accès.<br/>Le droit d'accès indirect.<br/>Le droit de rectification.</p>
+<p align="center">Protection des logiciels<br/>Le champ de la protection<br/>Les différentes possibilités de protection</p>
+<p align="left">Protection par les droits d'auteur.<br/>Protection par le droit des brevets, des dessins et modèles de la marque.<br/>Les modes de protection non privatifs : le secret, la protection par le contrat.<br/>Les autres moyens de protection : les formules de dépôt, les protections techniques.</p>
+<p align="center">Loi n° 88-19 du 5 janvier 1988 relative<br/>à la fraude informatique, droit attaché aux communications</p>
+<p align="left">La réglementation du chiffrement en France (lois n° 90-1170 du 29 décembre 1990 et n° 96-659 du 26 juillet 1996).<br/>La réglementation des vecteurs de communication : domaine privé, domaine public, les opérateurs.<br/>Les problèmes juridiques posés par l'ouverture des moyens de communication (internet, déréglementation...).</p>
+<p align="center">Droit administratif</p>
+<p align="left">Approche du code des marchés publics.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032003896" datesignatexte="2016-01-29" id="LEGIARTI000032035541" naturetexte="ARRETE" nortexte="MAEA1602037A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 29 janvier 2016 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

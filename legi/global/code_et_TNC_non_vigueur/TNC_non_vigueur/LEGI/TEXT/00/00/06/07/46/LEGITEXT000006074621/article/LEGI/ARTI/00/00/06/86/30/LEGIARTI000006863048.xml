@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006863048</ID>
+<ANCIEN_ID>UPINBXXXXXX019AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/30/LEGIARTI000006863048.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1983-10-16</DATE_DEBUT>
+<DATE_FIN>1996-06-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074621" date_publi="2999-01-01" date_signature="1982-03-03" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 3 mars 1982" debut="1982-04-09" fin="1996-06-08" id_txt="LEGITEXT000006074621">Arrêté du 3 mars 1982 relatif aux règles de construction et d'installation des fosses septiques et appareils utilisés en matière d'assainissement autonome des bâtiments d'habitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-04-09" fin="1996-06-08" id="LEGISCTA000006110254">Maisons d'habitation individuelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-04-09" fin="1996-06-08" id="LEGISCTA000006130264">Caractéristiques des dispositifs mis en oeuvre dans les filières d'assainissement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1982-04-09" fin="1996-06-08" id="LEGISCTA000006144615">Dispositifs n'assurant que l'épuration des effluents</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-04-09" etat="MODIFIE" fin="1983-10-16" id="LEGIARTI000006863047" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1983-10-16" etat="ABROGE" fin="1996-06-08" id="LEGIARTI000006863048" num="19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>      1) Lit filtrant drainé à flux vertical.<br/>
+<br/>   Il comporte un épandage dans un massif de sable rapporté formant un sol reconstitué tel que decrit à l'article 17.<br/>
+<br/>   A la base du lit filtrant, un drainage doit permettre d'effectuer la reprise des effluents filtrés pour les diriger vers le milieu hydraulique superficiel ou vers un puits d'infiltration ; Les drains doivent être, en plan, placés de manière alternée avec les tuyaux distributeurs et disposés en élévation à 1 mètre au moins en dessous du système répartiteur.<br/>
+<br/>   La surface des lits filtrants drainés à flux vertical doit être au moins égale à 5 mètres carrés par pièce principale.<br/>
+<br/>      2) lit filtrant drainé à flux horizontal.<br/>
+<br/>   Dans le cas où le terrain en place ne peut assurer l'infiltration des effluents et si les caractéristiques du site ne permettent pas l'implantation du lit filtrant drainé à flux vertical, un lit filtrant drainé à flux horizontal peut être réalisé.<br/>
+<br/>   Ce dispositif est établi dans une fouille à fond horizontal creusée d'au moins 0,35 mètre sous le niveau d'arrivée des effluents.<br/>
+<br/>   La répartition des effluents sur toute la largeur de la fouille est assurée, en tête, par une canalisation enrobée de graviers 20/40 ou approchant dont le fil d'eau est situé à au moins 0,35 mètre du fond de la fouille.<br/>
+<br/>   Le dispositif comporte successivement dans le sens d'écoulement des effluents des bandes de matériaux disposés perpendiculairement à ce sens, sur une hauteur de 0,35 mètre au moins :<br/>
+<br/>   Une bande de 2 mètres de graviers fins, 6/10 ou approchant ;<br/>
+<br/>   Une bande de 3 mètres de sable propre ;<br/>
+<br/>   Une bande de 0,50 mètre de graviers fins à la base desquels est noyée une canalisation de reprise des effluents.<br/>
+<br/>   L'ensemble est recouvert d'un feutre imputrescible et de terre arable.<br/>
+<br/>   La largeur du front de répartition est de 6 mètres pour 4 pièces principales et de 8 mètres pour 5 pièces principales ; Il est ajouté 1 mètre supplémentaire par pièce principale pour les habitations plus importantes       3) Filtre bactérien percolateur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1982-03-03 ART. 17</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1983-09-14 ART. 2 JONC 16 OCTOBRE 1983</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-05-06 art. 17 JORF 8 juin 1996</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGITEXT000006074096" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation R111-3</LIEN>
+</LIENS>
+</ARTICLE>

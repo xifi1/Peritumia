@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006310908</ID>
+<ANCIEN_ID>FAAACGIXXXX0885AJXXXXXAD</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/09/LEGIARTI000006310908.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>885 I</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2000-03-31</DATE_DEBUT>
+<DATE_FIN>2018-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2018-01-01" id="LEGISCTA000006133850">Titre IV : Enregistrement, publicité foncière. Impôt de solidarité sur la fortune, timbre</TITRE_TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000036611615">Titre IV : Enregistrement, publicité foncière, timbre, impôt sur la fortune, immobilière</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-28" fin="2018-01-01" id="LEGISCTA000006147067">Chapitre I bis : Impôt de solidarité sur la fortune</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-12-28" fin="2018-01-01" id="LEGISCTA000006162633">Section III : Biens exonérés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1982-06-29" etat="ABROGE" fin="1987-01-01" id="LEGIARTI000006310905" num="885 I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-12-28" etat="MODIFIE" fin="1996-05-12" id="LEGIARTI000006310906" num="885 I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1996-05-12" etat="MODIFIE" fin="2000-03-31" id="LEGIARTI000006310907" num="885 I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-03-31" etat="ABROGE" fin="2018-01-01" id="LEGIARTI000006310908" num="885 I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les objets d'antiquité, d'art ou de collection ne sont pas compris dans les bases d'imposition à l'impôt de solidarité sur la fortune. </p>
+<p>Cette exonération s'applique également aux parts de sociétés civiles mentionnées au troisième alinéa de l'article 795 A à concurrence de la fraction de la valeur des parts représentatives des objets d'antiquité, d'art ou de collection. </p>
+<p>Les droits de la propriété industrielle ne sont pas compris dans la base d'imposition à l'impôt de solidarité sur la fortune de leur inventeur.</p>
+<p>Les droits de la propriété littéraire et artistique ne sont pas compris dans la base d'imposition à l'impôt de solidarité sur la fortune de leur auteur. Cette exonération s'applique également aux droits des artistes-interprètes, des producteurs de phonogrammes et des producteurs de vidéogrammes.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000762233" datesignatexte="1999-12-30" id="LEGIARTI000006320556" naturetexte="LOI" nortexte="ECOX9900112L" num="29" numtexte="99-1172" sens="source" typelien="MODIFICATION">Loi - art. 29 () JORF 31 décembre 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000036339197" datesignatexte="2017-12-30" id="LEGIARTI000036377428" naturetexte="LOI" nortexte="CPAX1723900L" num="31" numtexte="2017-1837" sens="cible" typelien="ABROGE">LOI n°2017-1837 du 30 décembre 2017 - art. 31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074236" datesignatexte="2999-01-01" id="LEGIARTI000006845509" naturetexte="CODE" nortexte="" num="L122-10" numtexte="" sens="cible" typelien="CITATION">Code du patrimoine - art. L122-10 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006305475" naturetexte="CODE" nortexte="" num="795 A" numtexte="" sens="source" typelien="CITATION">Code général des impôts, CGI. - art. 795 A</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Instruction 2000-05-22 7S-5-00</LIEN>
+</LIENS>
+</ARTICLE>

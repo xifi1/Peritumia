@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006820075</ID>
+<ANCIEN_ID>AHAXXXXXXXX2X343R003XXBB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/00/LEGIARTI000006820075.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R343-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1985-04-30</DATE_DEBUT>
+<DATE_FIN>1994-06-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-11" fin="2999-01-01" id="LEGISCTA000006107986">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128519">Livre III : Les entreprises</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006143406">Titre IV : Dispositions comptables et statistiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="1994-06-11" id="LEGISCTA000006158838">Chapitre III : Plan comptable particulier à l'assurance et à la capitalisation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1994-06-11" id="LEGISCTA000006175985">Section III : Modèles de comptes de résultats et de bilan</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="1994-06-11" id="LEGISCTA000006188189">Compte 80.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1985-04-30" id="LEGIARTI000006820072" num="R343-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-07-21" etat="MODIFIE" fin="1985-04-30" id="LEGIARTI000006820073" num="R343-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-04-30" etat="ABROGE" fin="1994-06-11" id="LEGIARTI000006820074" num="R343-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1985-04-30" etat="ABROGE" fin="1994-06-11" id="LEGIARTI000006820075" num="R343-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU/>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000500079" datesignatexte="1969-08-29" id="JORFTEXT000000500079" naturetexte="DECRET" nortexte="" num="" numtexte="69-836" sens="source" typelien="CONCORDANCE">Décret 69-836 1969-08-29 annexe</LIEN>
+<LIEN cidtexte="JORFTEXT000000507291" datesignatexte="1976-07-16" id="JORFTEXT000000507291" naturetexte="DECRET" nortexte="" num="" numtexte="76-667" sens="source" typelien="CODIFICATION">Décret 76-667 1976-07-16</LIEN>
+<LIEN cidtexte="JORFTEXT000000333152" datesignatexte="1985-04-25" id="JORFTEXT000000333152" naturetexte="DECRET" nortexte="" num="" numtexte="85-460" sens="source" typelien="MODIFICATION">Décret 85-460 1985-04-25 art. 9 à art. 11 JORF 30 avril 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000547643" datesignatexte="1994-06-08" id="JORFTEXT000000547643" naturetexte="DECRET" nortexte="ECOT9494248D" num="" numtexte="94-482" sens="source" typelien="SPEC_APPLI">Décret 94-482 1994-06-08 art. 2 *date d'effet*</LIEN>
+<LIEN cidtexte="JORFTEXT000000547643" datesignatexte="1994-06-08" id="LEGIARTI000006849970" naturetexte="DECRET" nortexte="ECOT9494248D" num="1" numtexte="94-482" sens="source" typelien="ABROGATION">Décret n°94-482 du 8 juin 1994 - art. 1 (V) JORF 11 juin 1994</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006796289" naturetexte="CODE" nortexte="" num="L310-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L310-1 (M)</LIEN>
+</LIENS>
+</ARTICLE>

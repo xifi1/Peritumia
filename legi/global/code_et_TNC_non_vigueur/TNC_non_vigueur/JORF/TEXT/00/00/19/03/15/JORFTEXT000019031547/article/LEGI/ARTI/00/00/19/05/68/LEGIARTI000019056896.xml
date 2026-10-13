@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019056896</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/05/68/LEGIARTI000019056896.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-06-23</DATE_DEBUT>
+<DATE_FIN>2013-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000019031547" date_publi="2008-06-22" date_signature="2008-03-31" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVP0774041A" num="" num_parution_jo="0145">
+<TITRE_TXT c_titre_court="Arrêté du 31 mars 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000019031547">Arrêté du 31 mars 2008 relatif à la vérification et à la quantification des émissions déclarées dans le cadre du système d'échange de quotas d'émission de gaz à effet de serre pour la période 2008-2012</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 mars 2008" debut="2008-06-23" fin="2013-04-15" id_txt="LEGITEXT000019033143">Arrêté du 31 mars 2008 relatif à la vérification et à la quantification des émissions déclarées dans le cadre du système d'échange de quotas d'émission de gaz à effet de serre pour la période 2008-2012</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-06-23" fin="2013-04-15" id="LEGISCTA000019033159">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-06-23" etat="ABROGE" fin="2013-04-15" id="LEGIARTI000019056896" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">LIGNES DIRECTRICES SPÉCIFIQUES</p>
+<p align="center">RAFFINERIES DE PÉTROLE </p>
+<p>Cette annexe définit les modalités spécifiques pour la déclaration des émissions de CO2 des raffineries de pétrole, mentionnées à l'article R. 229-5 du code de l'environnement.</p>
+<p align="center">I. - Identification des sources et flux</p>
+<p>La surveillance des émissions d'une installation englobe toutes les émissions dues aux installations de combustion et de procédés mises en œuvre dans les raffineries et couvertes par l'arrêté préfectoral d'exploitation. </p>
+<p align="center">II. - Calcul des émissions de combustion</p>
+<p>Les émissions de combustion seront calculées conformément à l'annexe III. </p>
+<p align="center">III. - Calcul des émissions de procédé</p>
+<p>III-1. Régénération des catalyseurs de craquage catalytique, régénération dans les autres procédés de catalyse et unités de cokéfaction fluide avec gazéification</p>
+<p>Le coke déposé sur le catalyseur à la suite du procédé de craquage est brûlé dans le régénérateur afin de réactiver le catalyseur. D'autres procédés de raffinage, comme le reformage catalytique, nécessitent un catalyseur qui doit être régénéré.</p>
+<p>Les émissions sont calculées au moyen d'un bilan matières, avec prise en compte de l'état de l'air entrant et des effluents gazeux. L'ensemble du CO présent dans les effluents gazeux doit être comptabilisé comme CO2, en appliquant la relation massique : t CO2 = t CO × 1,571.</p>
+<p>L'analyse de l'air entrant et des effluents gazeux et le choix du niveau sont effectués conformément aux dispositions du III de l'annexe I.L'approche par calcul employée doit être approuvée par l'inspection des installations classées dans le cadre de l'évaluation du plan et de la méthode de surveillance.</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="680">
+<tbody>
+<tr>
+<td colspan="2" width="680">
+<p align="center">NIVEAUX DE MÉTHODES APPLICABLES</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p>Incertitude totale maximale associée aux émissions globales pendant la période de déclaration.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 1</p>
+</td>
+<td valign="top" width="454">
+<p align="center">± 10,0 %</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 2</p>
+</td>
+<td valign="top" width="454">
+<p align="center">± 7,5 %</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 3</p>
+</td>
+<td valign="top" width="454">
+<p align="center">± 5,0 %</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 4</p>
+</td>
+<td valign="top" width="454">
+<p align="center">± 2,5 %</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">III-2. Production d'hydrogène</p>
+<p>Le CO2 émis provient du carbone contenu dans le gaz d'alimentation. Il convient donc de calculer les émissions de CO2 en fonction de l'intrant selon la formule suivante : </p>
+<p>Emissions de CO2 (tCO2) = Données _ d'activitéint rants × FE </p>
+<p>La donnée d'activité correspond à la quantité d'hydrocarbures traitée.</p>
+<p align="center">III-2.a. Données d'activité</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="680">
+<tbody>
+<tr>
+<td colspan="2" width="680">
+<p align="center">NIVEAUX DE MÉTHODES APPLICABLES</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="680">
+<p>Incertitude maximale pour la détermination de la quantité d'hydrocarbures traitée pendant la période de déclaration.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 1</p>
+</td>
+<td valign="top" width="454">
+<p align="center">± 7,5 %</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 2</p>
+</td>
+<td valign="top" width="454">
+<p align="center">± 2,5 %</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">III-2.b. Facteur d'émission</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="680">
+<tbody>
+<tr>
+<td colspan="2" width="680">
+<p align="center">NIVEAUX DE MÉTHODES APPLICABLES</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 1</p>
+</td>
+<td valign="top" width="454">
+<p>Application d'une valeur de référence de 2,9 t de CO2 par tonne de charge traitée.</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="227">
+<p align="center">Niveau 2</p>
+</td>
+<td valign="top" width="454">
+<p>Application d'un facteur d'émission spécifique [t CO2/t charge] calculé à partir de la teneur en carbone du gaz d'alimentation, déterminée conformément aux dispositions du III de l'annexe I.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p align="center">IV.-Mesure des émissions de combustion</p>
+<p>Il convient d'appliquer les dispositions de l'annexe XI.</p>
+<p align="center">V.-Calcul des émissions par défaut</p>
+<p align="center"> </p>
+<p>La formule retenue pour le calcul par défaut des émissions des raffineries est :</p>
+<p>Emissions (tCO2/an) = Capacité de traitement de la raffinerie<br/>(t brut /an) × 0,23</p>
+<p>La capacité de traitement est celle fixée par l'arrêté préfectoral d'autorisation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022097803" datesignatexte="2010-04-01" id="LEGIARTI000022099733" naturetexte="ARRETE" nortexte="DEVE1009738A" num="Annexe VII" numtexte="" sens="cible" typelien="CITATION">Arrêté du 1er avril 2010 - art. Annexe VII (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000026702697" datesignatexte="2012-10-31" id="LEGIARTI000026703658" naturetexte="ARRETE" nortexte="DEVR1237416A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 octobre 2012 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006836015" naturetexte="CODE" nortexte="" num="R*229-5" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R*229-5</LIEN>
+</LIENS>
+</ARTICLE>

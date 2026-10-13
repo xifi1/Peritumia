@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025628482</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/62/84/LEGIARTI000025628482.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D131-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-04-05</DATE_DEBUT>
+<DATE_FIN>2015-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073189" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité sociale." debut="1958-10-16" fin="2999-01-01" id_txt="LEGITEXT000006073189">Code de la sécurité sociale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006106031">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006126846">Livre I : Généralités - Dispositions communes à tout ou partie des régimes de base</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006141505">Titre III : Dispositions communes relatives au financement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-12-21" fin="2999-01-01" id="LEGISCTA000006155763">Chapitre 1 : Assiette et régime fiscal des cotisations</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-04-05" etat="MODIFIE" fin="2015-01-01" id="LEGIARTI000025628482" num="D131-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-01-01" etat="ABROGE" fin="2019-07-08" id="LEGIARTI000036475093" num="D131-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-01-01" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000030034471" num="D131-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour le calcul des cotisations provisionnelles dues par les travailleurs indépendants en application du deuxième alinéa de l'article L. 131-6-2, à l'exclusion de celles dues au titre des deux premières années d'activité, le revenu d'activité de l'avant-dernière année sur lequel sont assises ces cotisations est : <br/>
+<br/>1° Rapporté à l'année entière, en cas de période d'affiliation incomplète au cours de l'avant-dernière année ; <br/>
+<br/>2° Réduit au prorata de la durée d'affiliation, en cas de période d'affiliation incomplète au cours de l'année au titre de laquelle ces cotisations sont dues. Le présent alinéa n'est pas applicable au calcul des cotisations provisionnelles correspondant à la cotisation supplémentaire mentionnée à l'article D. 612-9.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025626696" datesignatexte="2012-04-03" id="LEGIARTI000025628386" naturetexte="DECRET" nortexte="BCRS1208268D" num="1" numtexte="2012-443" sens="cible" typelien="CREE">Décret n°2012-443
+ du 3 avril 2012 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006737534" naturetexte="CODE" nortexte="" num="D612-9" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. D612-9</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006741071" naturetexte="CODE" nortexte="" num="L131-6-2" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L131-6-2</LIEN>
+</LIENS>
+</ARTICLE>

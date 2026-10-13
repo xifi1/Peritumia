@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006646210</ID>
+<ANCIEN_ID>AELXXXXXXXX163L007AXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/62/LEGIARTI000006646210.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L163-7</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-01-01</DATE_DEBUT>
+<DATE_FIN>2002-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006101336">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006123830">Livre Ier : La monnaie</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006139775">Titre VI : Dispositions pénales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2009-11-01" id="LEGISCTA000006154001">Chapitre III : Infractions relatives aux chèques et aux cartes de paiement.</TITRE_TM>
+<TITRE_TM debut="2009-11-01" fin="2999-01-01" id="LEGISCTA000020861878">Chapitre III : Infractions relatives aux chèques et aux autres instruments de la monnaie scripturale</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006646210" num="L163-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2002-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006646211" num="L163-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Est puni d'un emprisonnement de cinq ans et d'une amende de deux millions cinq cent mille francs le fait, pour toute personne, d'émettre un ou plusieurs chèques en violation de l'interdiction prononcée en application de l'article L. 163-6.<br/>
+<br/>   Est puni des mêmes peines le fait, pour un mandataire, d'émettre, en connaissance de cause, un ou plusieurs chèques dont l'émission était interdite à son mandant en application de l'article L. 163-6.<br/>
+<br/>   Pour la recherche, la poursuite, l'instruction et le jugement des infractions mentionnées aux alinéas précédents, le tribunal du lieu où le chèque est payable est compétent, sans préjudice de l'application des articles 43, 52 et 382 du code de procédure pénale.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret-loi 1935-10-30 art. 69 et art. 75</LIEN>
+<LIEN cidtexte="JORFTEXT000000295221" datesignatexte="1935-10-30" id="LEGIARTI000006720011" naturetexte="DECRET_LOI" nortexte="" num="69" numtexte="" sens="cible" typelien="CONCORDE">Décret-loi du 30 octobre 1935 - art. 69 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000295221" datesignatexte="1935-10-30" id="LEGIARTI000006720129" naturetexte="DECRET_LOI" nortexte="" num="75" numtexte="" sens="cible" typelien="CONCORDE">Décret-loi du 30 octobre 1935 - art. 75 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000574489" datesignatexte="2000-12-14" id="LEGITEXT000005630278" naturetexte="ORDONNANCE" nortexte="ECOX0000098R" num="" numtexte="2000-1223" sens="source" typelien="CODIFICATION">Ordonnance n° 2000-1223 du 14 décembre 2000 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31 I JORF 3 juillet 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006576386" naturetexte="CODE" nortexte="" num="382" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 382 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006574978" naturetexte="CODE" nortexte="" num="43" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 43 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575006" naturetexte="CODE" nortexte="" num="52" numtexte="" sens="source" typelien="CITATION">CODE DE PROCEDURE PENALE - art. 52 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000051877489" naturetexte="CODE" nortexte="" num="398-1" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 398-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000044078832" naturetexte="CODE" nortexte="" num="L131-85" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L131-85 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006646253" naturetexte="CODE" nortexte="" num="L163-10" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L163-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020631764" naturetexte="CODE" nortexte="" num="L163-10-1" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L163-10-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006646194" naturetexte="CODE" nortexte="" num="L163-6" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L163-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020861854" naturetexte="CODE" nortexte="" num="L163-8" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L163-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000045235453" naturetexte="CODE" nortexte="" num="L732-7" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L732-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000045235493" naturetexte="CODE" nortexte="" num="L733-7" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L733-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000045235533" naturetexte="CODE" nortexte="" num="L734-7" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L734-7 (V)</LIEN>
+</LIENS>
+</ARTICLE>

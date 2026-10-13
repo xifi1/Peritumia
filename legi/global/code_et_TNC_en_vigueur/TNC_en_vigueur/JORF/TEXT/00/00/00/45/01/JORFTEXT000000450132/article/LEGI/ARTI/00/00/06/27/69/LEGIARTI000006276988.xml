@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006276988</ID>
+<ANCIEN_ID>ANICGXXXXXX009AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/69/LEGIARTI000006276988.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1977-07-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000450132" date_publi="1972-05-02" date_signature="1972-03-24" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 24 mars 1972" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000450132">Arrêté du 24 mars 1972 CONSTRUCTION ET VERIFICATION ET UTILISATION DES INSTRUMENTS DE PESAGE A FONCTIONNEMENT NON AUTOMATIQUE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 mars 1972" debut="1972-07-01" fin="2999-01-01" id_txt="LEGITEXT000006069377">Arrêté du 24 mars 1972 relatif à la construction, la vérification et l'utilisation des instruments de pesage à fonctionnement non automatique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-07-01" fin="2999-01-01" id="LEGISCTA000006083470">Titre II : Conditions de fonctionnement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-07-01" fin="2999-01-01" id="LEGISCTA000006113882">Ecarts tolérés entre les résultats.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1977-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006276988" num="9" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   9.1. Ecart entre indications de plusieurs dispositifs indicateurs d'un même instrument :<br/>
+<br/>   Pour une même charge, l'écart entre les indications fournies par les différents dispositifs indicateurs, pris deux par deux, d'un même instrument, doit être au plus égal à la valeur absolue de l'erreur maximale tolérée pour cette charge en fonction de l'échelon de vérification le plus élevé des dispositifs comparés. Avant d'être comparées, les indications discontinues doivent être corrigées de l'erreur d'arrondissage.<br/>
+<br/>   Pour les instruments comportant un dispositif de tare à échelle chiffrée, les dispositions précédentes s'appliquent aux écarts entre les résultats fournis séparément pour une même charge par le dispositif de tare et chacun des dispositifs indicateurs de l'instrument.<br/>
+<br/>   9.2. Ecart entre deux résultats obtenus pour une même charge en modifiant le mode d'équilibrage :<br/>
+<br/>   L'écart entre deux résultats obtenus pour une même charge, en modifiant le mode d'équilibrage lors de deux essais consécutifs, ne peut excéder la valeur absolue de l'erreur maximale tolérée à la charge considérée.<br/>
+<br/>   9.3. Ecart entre deux résultats obtenus en modifiant le point d'application d'une même charge :<br/>
+<br/>   L'écart entre deux résultats obtenus pour une même charge en modifiant son point d'application ne peut excéder la valeur absolue de l'erreur maximale tolérée à la charge considérée.<br/>
+<br/>   9.4. Ecart entre deux résultats pour une charge maintenue sur un instrument :<br/>
+<br/>   Lorsqu'une même charge est maintenue sur un instrument dans des conditions d'essais sensiblement stables, la température étant pratiquement celle d'emploi usuel, l'écart entre l'indication obtenue au moment du dépôt de la charge et l'indication constatée huit heures plus tard, ne peut excéder la valeur absolue de l'erreur maximale tolérée à la charge considérée.<br/>
+<br/>   Cette disposition ne s'applique pas aux instruments de la classe de précision spéciale.<br/>
+<br/>   9.5. Ecart de retour à zéro :<br/>
+<br/>   L'écart de retour à zéro immédiatement après l'enlèvement d'une charge ayant été maintenue une demi-heure sur un instrument ne peut excéder un demi-échelon de vérification.<br/>
+<br/>   L'essai doit être effectué dans des conditions pratiquement stables.<br/>
+<br/>   9.6. Ecart sur l'indication des prix à payer :<br/>
+<br/>   L'écart entre le prix à payer indiqué et le produit du prix unitaire par le poids indiqué doit être au plus égal à la valeur absolue de l'erreur maximale tolérée sur le prix à payer.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1977-01-06 art. 1 JORF 1er avril 1977 en vigueur le 1er juillet 1977</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1977-01-06 art. 2 *date d'effet*</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Décret 1944-11-30</LIEN>
+</LIENS>
+</ARTICLE>

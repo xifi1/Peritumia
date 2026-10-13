@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000030110584</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/30/11/05/LEGITEXT000030110584.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000030110402</CID>
+<NUM/>
+<NUM_PARUTION>0015</NUM_PARUTION>
+<NUM_SEQUENCE>18</NUM_SEQUENCE>
+<NOR>AFSR1430760A</NOR>
+<DATE_PUBLI>2015-01-18</DATE_PUBLI>
+<DATE_TEXTE>2014-12-23</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2015-01-19</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0015 du 18 janvier 2015</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000030110402" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2015-01-19" fin="2999-01-01" id="LEGITEXT000030110584" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000030110409" debut="2015-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030110591" niv="1" url="/LEGI/SCTA/00/00/30/11/05/LEGISCTA000030110591.xml">Chapitre Ier : Formation initiale des techniciens sanitaires et de sécurité sanitaire et techniciens principaux stagiaires recrutés par la voie du concours externe et/ou du concours interne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030110410" debut="2015-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030110592" niv="1" url="/LEGI/SCTA/00/00/30/11/05/LEGISCTA000030110592.xml">Chapitre II : Formation d'adaptation à l'emploi des techniciens sanitaires et de sécurité sanitaire et techniciens principaux nommés au choix ou après examen professionnel, et des fonctionnaires intégrés directement ou affectés par voie de détachement</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030110411" debut="2015-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030110593" niv="1" url="/LEGI/SCTA/00/00/30/11/05/LEGISCTA000030110593.xml">Chapitre III : Formation continue</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030110412" debut="2015-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000030110594" niv="1" url="/LEGI/SCTA/00/00/30/11/05/LEGISCTA000030110594.xml">Chapitre IV : Formation commune aux deux domaines d'activités</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

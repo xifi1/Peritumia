@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006830384</ID>
+<ANCIEN_ID>UCIIBXXXXXX030AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/83/03/LEGIARTI000006830384.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>30</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1991-11-19</DATE_DEBUT>
+<DATE_FIN>2002-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074201" date_publi="2999-01-01" date_signature="1983-06-30" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 1983" debut="1983-12-01" fin="2002-12-31" id_txt="LEGITEXT000006074201">Arrêté du 30 juin 1983 portant classification des matériaux de construction et d'aménagement selon leur réaction au feu et définition des méthodes d'essais.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1983-12-01" fin="2002-12-31" id="LEGISCTA000006108423">CHAPITRE II : DESCRIPTION DES ESSAIS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-12-01" fin="2002-12-31" id="LEGISCTA000006128912">SECTION II : Essai par rayonnement (Matériaux rigides de toute épaisseur et matériaux souples d'épaisseur supérieure à 5 mm).</TITRE_TM>
+<TM>
+<TITRE_TM debut="1983-12-01" fin="2002-12-31" id="LEGISCTA000006143707">A. - Appareillage.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-12-01" etat="MODIFIE" fin="1991-11-19" id="LEGIARTI000006830383" num="30" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1991-11-19" etat="ABROGE" fin="2002-12-31" id="LEGIARTI000006830384" num="30" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le récepteur destiné à l'étalonnage du rayonnement est constitué d'un disque de cuivre de 100 mm de diamètre, de 10 mm d'épaisseur, encastré dans un bloc en matériau incombustible isolant de caractéristiques suivantes :<br/>
+<br/>  <br/>
+<br/>   " Un thermocouple soudé au disque de cuivre est relié à un enregistreur potentiométrique. La surface du disque de cuivre est enduite d'une couche de peinture spéciale à base de graphite colloïdal [coefficient d'émissivité : e = (0,96 + ou - 0,02)].<br/>
+<br/>   " Pour effectuer l'étalonnage, le radiateur étalon étant en régime à sa puissance de référence, sa face rayonnante tournée vers le bas, amener au-dessous de lui le disque de cuivre parallèlement à la surface radiante à une distance de 30 mm de celle-ci et de façon que leurs axes coïncident. Au moment de la mesure, le récepteur de rayonnement doit être à une température de (20 + ou - 3) °C.<br/>
+<br/>   " Enregistrer la courbe de variation de température du récepteur pendant une minute environ.<br/>
+<br/>   " Après refroidissement à (20 + ou - 3) °C, recommencer l'opération avec le radiateur à étalonner.<br/>
+<br/>   " L'étalonnage consiste à chercher, par la comparaison des courbes ainsi obtenues, la puissance électrique nécessaire au radiateur, pour que la vitesse d'échauffement du disque soit identique à celle obtenue avec le radiateur étalon (0,64 à 0,67 °C/s). "<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1991-08-28 art. 18 JORF 19 novembre 1991</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2002-11-21 art. 10 JORF 31 décembre 2002</LIEN>
+</LIENS>
+</ARTICLE>

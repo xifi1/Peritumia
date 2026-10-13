@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006331688</ID>
+<ANCIEN_ID>FBIASXXXXXX004AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/16/LEGIARTI000006331688.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2005-04-16</DATE_DEBUT>
+<DATE_FIN>2010-11-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000707223" date_publi="1990-02-03" date_signature="1990-01-05" ministere="MINISTERE DE L'ECONOMIE, FINANCES ET BUDGET" nature="ARRETE" nor="BUDL9000011A" num="" num_parution_jo="0029">
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000707223">Arrêté du 5 janvier 1990 modifiant l'arrêté relatif à la création d'un    système automatisé de gestion de l'identité et des adresses des contribuables    à l'impôt sur le revenu et à la taxe d'habitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 janvier 1990" debut="1990-02-03" fin="2999-01-01" id_txt="LEGITEXT000006075356">Arrêté du 5 janvier 1990 relatif à la création d'un système automatisé de gestion de l'identité et des adresses des contribuables à l'impôt sur le revenu, à la taxe d'habitation, à la taxe annuelle sur les logements vacants et à l'impôt de solidarité sur la fortune.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-02-03" etat="MODIFIE" fin="2000-03-04" id="LEGIARTI000006331686" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-03-04" etat="MODIFIE" fin="2005-04-16" id="LEGIARTI000006331687" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-04-16" etat="MODIFIE" fin="2010-11-04" id="LEGIARTI000006331688" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-11-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000023007290" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les informations collectées servent aux traitements impôts sur le revenu, télédéclaration IR, taxe d'habitation, taxe annuelle sur les logements vacants, modèle lourd de statistiques fiscales, impôt de solidarité sur la fortune, Perceval, SIR et SIRIUS-FP.</p>
+<p>Elles sont également transmises au répertoire informatique géré au plan national par SPI et aux traitements "transfert de données fiscales" et Adonis, en vue de la constitution d'une table de correspondance nationale SPI/FIP. </p>
+<p>Cette table de correspondance SPI/FIP sert également à affecter les informations reçues des tiers déclarants en vue de permettre la préimpression des principaux revenus perçus par les contribuables sur leur déclaration de revenus. </p>
+<p>FIP peut consulter le système SPI.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000215661" datesignatexte="2000-02-25" id="LEGIARTI000006334512" naturetexte="ARRETE" nortexte="ECOL0000032A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 25 février 2000 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000000767229" datesignatexte="2000-11-21" id="JORFARTI000001062972" naturetexte="ARRETE" nortexte="ECOL0000158A" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 21 novembre 2000 - art., v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000409648" datesignatexte="2001-12-28" id="JORFARTI000001459677" naturetexte="ARRETE" nortexte="ECOL0100212A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 28 décembre 2001 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000407900" datesignatexte="2002-04-10" id="JORFARTI000001708996" naturetexte="ARRETE" nortexte="ECOL0200033A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 10 avril 2002 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000259589" datesignatexte="2005-03-22" id="JORFARTI000002462165" naturetexte="ARRETE" nortexte="BUDL0500034A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 22 mars 2005 - art. 1, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000813792" datesignatexte="2006-06-07" id="JORFARTI000001880963" naturetexte="ARRETE" nortexte="BUDL0600088A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 7 juin 2006 - art. 1, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

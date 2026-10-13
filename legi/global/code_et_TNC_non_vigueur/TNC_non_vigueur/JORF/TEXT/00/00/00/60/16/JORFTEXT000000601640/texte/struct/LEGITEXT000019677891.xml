@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000019677891</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/19/67/78/LEGITEXT000019677891.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000601640</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>30</NUM_SEQUENCE>
+<NOR>AGRA0300094A</NOR>
+<DATE_PUBLI>2003-01-30</DATE_PUBLI>
+<DATE_TEXTE>2003-01-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2009-12-11</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF du 29 janvier 2003</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>1800</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>1801</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000601640" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2003-01-30" fin="2009-12-11" id="LEGITEXT000019677891" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000000891773" debut="2003-01-30" etat="ABROGE" fin="2009-12-11" id="LEGISCTA000019677895" niv="1" url="/LEGI/SCTA/00/00/19/67/78/LEGISCTA000019677895.xml">Section 1 :   Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000891774" debut="2003-01-30" etat="ABROGE" fin="2009-12-11" id="LEGISCTA000019677896" niv="1" url="/LEGI/SCTA/00/00/19/67/78/LEGISCTA000019677896.xml">Section 2 :     Dispositions spécifiques aux concours ouverts respectivement aux élèves des sections scientifiques des écoles normales supérieures, aux élèves de l'Institut national agronomique Paris-Grignon et aux élèves des écoles supérieures agronomiques, de l'Ecole nationale supérieure des industries agricoles et alimentaires, de l'Ecole nationale supérieure de l'horticulture et de l'aménagement du paysage et des écoles nationales vétérinaires</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000891775" debut="2003-01-30" etat="ABROGE" fin="2009-12-11" id="LEGISCTA000019677897" niv="1" url="/LEGI/SCTA/00/00/19/67/78/LEGISCTA000019677897.xml">Section 3 :     Dispositions spécifiques au concours ouvert à des fonctionnaires des corps d'ingénieurs des travaux des eaux et forêts, d'ingénieurs des travaux ruraux, d'ingénieurs des travaux agricoles, d'ingénieurs de recherche du ministère de l'agriculture et de la pêche, d'ingénieurs de recherche du Centre national du machinisme agricole, du génie rural, des eaux et des forêts ainsi qu'à des fonctionnaires du corps des professeurs agrégés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000000891776" debut="2003-01-30" etat="ABROGE" fin="2009-12-11" id="LEGISCTA000019677898" niv="1" url="/LEGI/SCTA/00/00/19/67/78/LEGISCTA000019677898.xml">Section 4 :   Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

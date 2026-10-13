@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025985580</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/98/55/LEGIARTI000025985580.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L011-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-07-01</DATE_DEBUT>
+<DATE_FIN>2013-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072052" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail applicable à Mayotte." debut="1991-03-06" fin="2020-01-01" id_txt="LEGITEXT000006072052">Code du travail applicable à Mayotte</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1991-03-06" fin="2020-01-01" id="LEGISCTA000006101392">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-03-06" fin="2018-01-01" id="LEGISCTA000006123935">LIVRE PRÉLIMINAIRE : DISPOSITIONS GÉNÉRALES.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2018-01-01" id="LEGISCTA000025989429">TITRE Ier : CHAMP D'APPLICATION ET CALCUL DES SEUILS D'EFFECTIFS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2012-07-01" fin="2018-01-01" id="LEGISCTA000025989427">Chapitre unique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-07-01" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000025985580" num="L011-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2018-01-01" id="LEGIARTI000026556705" num="L011-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ne sont pas pris en compte dans le calcul des effectifs de l'entreprise : </p>
+<p>1° Les apprentis ; </p>
+<p>2° Les titulaires d'un contrat initiative-emploi, pendant la durée de la convention prévue à l'article L. 322-28 ; </p>
+<p>3° Les titulaires d'un contrat d'accompagnement dans l'emploi pendant la durée de la convention mentionnée à l'article L. 322-7 ; </p>
+<p>4° Les titulaires d'un contrat de formation en alternance jusqu'au terme prévu par le contrat lorsque celui-ci est à durée déterminée ou jusqu'à la fin de l'action de professionnalisation lorsque le contrat est à durée indéterminée. </p>
+<p>Toutefois, ces salariés sont pris en compte pour l'application des dispositions légales relatives à la tarification des risques d'accidents du travail et de maladies professionnelles.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000571009" datesignatexte="1998-04-02" id="LEGIARTI000046074525" naturetexte="DECRET" nortexte="ECOA9720014D" num="29" numtexte="98-247" sens="cible" typelien="CITATION">Décret n°98-247 du 2 avril 1998 - art. 29 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000025984173" datesignatexte="2012-06-07" id="LEGIARTI000025984847" naturetexte="ORDONNANCE" nortexte="ETST1207536R" num="1" numtexte="2012-792" sens="cible" typelien="CREE">Ordonnance n°2012-792
+ du 7 juin 2012 - art. 1</LIEN>
+
+<LIEN cidtexte="JORFTEXT000033027898" datesignatexte="2016-08-11" id="LEGIARTI000033967606" naturetexte="DECRET" nortexte="ETSD1614922D" num="1" numtexte="2016-1122" sens="cible" typelien="CITATION">Décret n°2016-1122 du 11 août 2016 - art. 1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072052" datesignatexte="2999-01-01" id="LEGIARTI000024848138" naturetexte="CODE" nortexte="" num="L322-28" numtexte="" sens="source" typelien="CITATION">Code du travail applicable à Mayotte. - art. L322-28</LIEN>
+<LIEN cidtexte="LEGITEXT000006072052" datesignatexte="2999-01-01" id="LEGIARTI000006653814" naturetexte="CODE" nortexte="" num="L322-7" numtexte="" sens="source" typelien="CITATION">Code du travail applicable à Mayotte. - art. L322-7</LIEN>
+</LIENS>
+</ARTICLE>

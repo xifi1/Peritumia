@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026626557</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/62/65/LEGIARTI000026626557.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-01-01</DATE_DEBUT>
+<DATE_FIN>2020-03-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000545891" date_publi="1994-01-04" date_signature="1994-01-03" ministere="MINISTERE DE LA CULTURE ET DE LA FRANCOPHONIE" nature="DECRET" nor="MCCX9300196D" num="94-3" num_parution_jo="0002">
+<TITRE_TXT c_titre_court="Décret n° 94-3 du 3 janvier 1994" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000545891">Décret no 94-3 du 3 janvier 1994 portant création de la Bibliothèque nationale de France</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°94-3 du 3 janvier 1994" debut="1994-01-01" fin="2020-03-06" id_txt="LEGITEXT000006082797">Décret n°94-3 du 3 janvier 1994 portant création de la Bibliothèque nationale de France</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1994-01-01" fin="2020-03-06" id="LEGISCTA000006096420">TITRE III : RÉGIME FINANCIER.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-01-01" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000006540644" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-01-01" etat="ABROGE" fin="2020-03-06" id="LEGIARTI000026626557" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>   Des régies d'avances et de recettes peuvent être créées auprès de l'établissement dans les conditions prévues par le décret n° 92-681 du 20 juillet 1992 relatif aux régies de recettes et aux régies d'avances des organismes publics.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000359431" datesignatexte="1992-07-20" id="JORFTEXT000000359431" naturetexte="DECRET" nortexte="BUDR9204097D" num="" numtexte="92-681" sens="source" typelien="CITATION">Décret n° 92-681 du 20 juillet 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000026597385" datesignatexte="2012-11-07" id="LEGIARTI000026603018" naturetexte="DECRET" nortexte="EFIX1207333D" num="142" numtexte="2012-1247" sens="cible" typelien="MODIFIE">Décret n°2012-1247
+ du 7 novembre 2012 - art. 142</LIEN>
+<LIEN cidtexte="JORFTEXT000041686954" datesignatexte="2020-03-04" id="LEGIARTI000041687509" naturetexte="DECRET" nortexte="MICB1928758D" num="6" numtexte="2020-195" sens="cible" typelien="ABROGE">Décret n°2020-195 du 4 mars 2020 - art. 6</LIEN>
+</LIENS>
+</ARTICLE>

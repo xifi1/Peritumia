@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030197640</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/19/76/LEGIARTI000030197640.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-02-07</DATE_DEBUT>
+<DATE_FIN>2017-04-08</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000030194035" date_publi="2015-02-06" date_signature="2015-01-28" ministere="Ministère de l'écologie, du développement durable et de l'énergie" nature="ARRETE" nor="DEVT1500043A" num="" num_parution_jo="0031">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 28 janvier 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000030194035">Arrêté du 28 janvier 2015 relatif à la signalétique des voitures de transport avec chauffeur</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 28 janvier 2015" debut="2015-02-07" fin="2017-04-08" id_txt="LEGITEXT000030197635">Arrêté du 28 janvier 2015 relatif à la signalétique des voitures de transport avec chauffeur</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-02-07" etat="ABROGE" fin="2017-04-08" id="LEGIARTI000030197640" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2017-07-01" etat="MODIFIE_MORT_NE" fin="2017-04-08" id="LEGIARTI000033518891" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000030194038" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La signalétique prévue à l'article R. 3122-8 du code des transports est constituée d'une vignette autocollante conforme au modèle figurant en annexe du présent arrêté.<br/>Elle doit comporter le numéro d'inscription de l'entreprise auprès du gestionnaire du registre mentionné à l'article L. 3122-3 du code des transports ainsi que le numéro d'immatriculation du véhicule affecté à l'exécution du service.<br/>Elle doit être apposée dans l'angle du pare-brise avant situé en bas à gauche de la place du chauffeur ainsi que dans l'angle du pare-brise arrière situé en bas à droite, à l'opposé de la place du chauffeur dans toute voiture de transport avec chauffeur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000034379025" datesignatexte="2017-04-06" id="LEGIARTI000034384889" naturetexte="ARRETE" nortexte="DEVT1710353A" num="6" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 6 avril 2017 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000023071090" naturetexte="CODE" nortexte="" num="L3122-3" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L3122-3</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000030048499" naturetexte="CODE" nortexte="" num="R3122-8" numtexte="" sens="source" typelien="CITATION">Code des transports - art. R3122-8</LIEN>
+</LIENS>
+</ARTICLE>

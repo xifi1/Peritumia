@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044460866</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/46/08/LEGIARTI000044460866.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-12-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020414023" date_publi="2009-03-20" date_signature="2009-03-02" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVS0904864A" num="" num_parution_jo="0067">
+<TITRE_TXT c_titre_court="Arrêté du 2 mars 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020414023">Arrêté du 2 mars 2009 relatif aux performances et aux règles de mise en service des dispositifs de retenue routiers soumis à l'obligation de marquage CE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 mars 2009" debut="2014-09-07" fin="2999-01-01" id_txt="LEGITEXT000029439110">Arrêté du 2 mars 2009 relatif aux performances et aux règles de mise en service des dispositifs de retenue routiers</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 mars 2009" debut="2009-03-21" fin="2014-09-07" id_txt="LEGITEXT000020416225">Arrêté du 2 mars 2009 relatif aux performances et aux règles de mise en service des dispositifs de retenue routiers soumis à l'obligation de marquage CE</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-09-07" fin="2999-01-01" id="LEGISCTA000038770453">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-07-15" etat="MODIFIE" fin="2021-12-10" id="LEGIARTI000038770535" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-12-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044460866" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">LES INTERRUPTIONS DE FILE</p>
+<p>
+<br/>
+Les différents types de vérifications ou d'essais à effectuer sur les interruptions de file entre deux dispositifs de retenue identiques sont :</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="left">
+<br/>
+			Longueur L de l'interruption</td>
+<td align="left">
+<br/>
+			Types de vérifications ou d'essais exigés</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			0 &lt; L ≤ 4 m</td>
+<td align="left">
+<br/>
+			Simulations numériques (1)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			4 m &lt; L ≤ 15 m</td>
+<td align="left">
+<br/>
+			Essai de choc physique (2)</td>
+</tr>
+<tr>
+<td align="left">
+<br/>
+			L &gt; 15 m</td>
+<td align="left">
+<br/>
+			Essai de choc physique (2) et (3)</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+(1) Essais de chocs virtuels par simulation numérique selon TR 16303-1 à 16303-4 : 2013 pendant une période de deux ans à compter de la date de publication du présent arrêté, ou selon NF EN 16303 : 2020.<br/>
+<br/>
+(2) Essais de chocs physiques correspondants au véhicule le plus lourd du niveau de retenue considéré selon la norme NF EN 1317-2 : 2010.<br/>
+<br/>
+(3) Les interruptions de file d'une longueur supérieure à 15 mètres doivent être Certifiées CE (raccordements NF 058 de part et d'autre).<br/>
+<br/>
+Note.-des interruptions de file entre deux dispositifs de retenue présentant des sections ou des rigidités latérales différents sont assimilées à des raccordements et sont évaluées conformément aux dispositions prévues dans l'annexe 1 jointe au présent arrêté.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044454462" datesignatexte="2021-11-18" id="LEGIARTI000044455812" naturetexte="ARRETE" nortexte="TRAT2134572A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 18 novembre 2021 - art.</LIEN>
+</LIENS>
+</ARTICLE>

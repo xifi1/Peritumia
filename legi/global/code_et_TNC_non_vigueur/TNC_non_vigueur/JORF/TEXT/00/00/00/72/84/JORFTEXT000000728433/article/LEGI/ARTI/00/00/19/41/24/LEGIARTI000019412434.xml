@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019412434</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/41/24/LEGIARTI000019412434.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2003-08-31</DATE_DEBUT>
+<DATE_FIN>2013-03-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000728433" date_publi="1993-09-14" date_signature="1993-07-29" ministere="" nature="ARRETE" nor="INTF9300473A" num="" num_parution_jo="213">
+<TITRE_TXT c_titre_court="Arrêté du 29 juillet 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000728433">Arrêté du 29 juillet 1993 habilitant les préfets à instituer ou à modifier des régies d'avances et de recettes de l'Etat auprès des services régionaux ou départementaux relevant du ministère de l'intérieur et de l'aménagement du territoire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 juillet 1993" debut="1993-09-14" fin="2013-03-07" id_txt="LEGITEXT000006082654">Arrêté du 29 juillet 1993 habilitant les préfets à instituer ou à modifier des régies d'avances et de recettes de l'Etat auprès des services régionaux ou départementaux relevant du ministère de l'intérieur et de l'aménagement du territoire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-31" fin="2013-03-07" id="LEGISCTA000019383231">TITRE V : REGIES DE RECETTES AUPRÈS DES COMMUNES ET GROUPEMENTS DE COMMUNES QUI EMPLOIENT DES AGENTS DE POLICE MUNICIPALE, DES GARDES CHAMPÊTRES OU DES AGENTS CHARGÉS DE LA SURVEILLANCE DE LA VOIE PUBLIQUE</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1993-09-14" etat="TRANSFERE" fin="2002-05-06" id="LEGIARTI000006360886" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-05-06" etat="MODIFIE" fin="2003-08-31" id="LEGIARTI000019383343" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2003-08-31" etat="ABROGE" fin="2013-03-07" id="LEGIARTI000019412434" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Des régies de recettes peuvent être créées auprès des communes et groupements de communes qui emploient des agents de police municipale, des gardes champêtres ou des agents chargés de la surveillance de la voie publique pour percevoir : </p>
+<p>1. Le produit des contraventions au code de la route dressées par ces agents en application des articles L. 2212-5 et L. 2213-18 du code général des collectivités territoriales et de l'article L. 130-4 du code de la route ; </p>
+<p>
+<br/>2. Le produit des consignations prévues par l'article L. 121-4 du code de la route.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000728433" datesignatexte="1993-07-29" id="LEGIARTI000019383391" naturetexte="ARRETE" nortexte="INTF9300473A" num="21" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 29 juillet 1993 - art. 21 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000243561" datesignatexte="2003-07-22" id="JORFTEXT000000243561" naturetexte="ARRETE" nortexte="INTF0300512A" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 22 juillet 2003, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000027140651" datesignatexte="2013-02-13" id="LEGIARTI000027141273" naturetexte="ARRETE" nortexte="INTF1305429A" num="25" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 13 février 2013 - art. 25</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390156" naturetexte="CODE" nortexte="" num="L2212-5" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L2212-5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006390199" naturetexte="CODE" nortexte="" num="L2213-18" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L2213-18</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006840875" naturetexte="CODE" nortexte="" num="L121-4" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. L121-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074228" datesignatexte="2999-01-01" id="LEGIARTI000006840884" naturetexte="CODE" nortexte="" num="L130-4" numtexte="" sens="source" typelien="CITATION">Code de la route. - art. L130-4</LIEN>
+</LIENS>
+</ARTICLE>

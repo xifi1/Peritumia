@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035603030</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/60/30/LEGIARTI000035603030.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>25</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-09-23</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000689008" date_publi="1985-07-16" date_signature="1985-07-10" ministere="" nature="DECRET" nor="" num="85-715" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 85-715 du 10 juillet 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000689008">Décret n° 85-715 du 10 juillet 1985 relatif à l'Observatoire de Paris</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-715 du 10 juillet 1985" debut="1985-07-17" fin="2999-01-01" id_txt="LEGITEXT000022662044">Décret n° 85-715 du 10 juillet 1985 relatif à l'Observatoire de Paris</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-07-17" fin="1998-06-10" id="LEGISCTA000022662134">Titre IV : Départements, services scientifiques et services communs</TITRE_TM>
+<TITRE_TM debut="1998-06-10" fin="2025-01-01" id="LEGISCTA000022663822">Titre IV : Départements, services scientifiques, institut de mécanique céleste et de calcul des éphémérides et services communs</TITRE_TM>
+<TITRE_TM debut="2025-01-01" fin="2999-01-01" id="LEGISCTA000050312499">Titre IV : Départements et services scientifiques</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-07-17" etat="MODIFIE" fin="1990-06-01" id="LEGIARTI000022662137" num="25" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-06-01" etat="MODIFIE" fin="2017-09-23" id="LEGIARTI000022663640" num="25" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-09-23" etat="ABROGE" fin="2025-01-01" id="LEGIARTI000035603030" num="25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les services communs élisent, pour une durée de 5 ans, un ou plusieurs conseils dont la composition et les attributions sont fixées par le règlement intérieur de l'établissement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000035600880" datesignatexte="2017-09-21" id="LEGIARTI000035601226" naturetexte="DECRET" nortexte="ESRS1709160D" num="22" numtexte="2017-1382" sens="cible" typelien="MODIFIE">Décret n°2017-1382 du 21 septembre 2017 - art. 22</LIEN>
+<LIEN cidtexte="JORFTEXT000050310661" datesignatexte="2024-10-04" id="LEGIARTI000050311160" naturetexte="DECRET" nortexte="ESRS2402613D" num="17" numtexte="2024-900" sens="cible" typelien="CITATION">Décret n°2024-900 du 4 octobre 2024 - art. 17</LIEN>
+<LIEN cidtexte="JORFTEXT000050310661" datesignatexte="2024-10-04" id="LEGIARTI000050311160" naturetexte="DECRET" nortexte="ESRS2402613D" num="17" numtexte="2024-900" sens="cible" typelien="ABROGE">Décret n°2024-900 du 4 octobre 2024 - art. 17</LIEN>
+</LIENS>
+</ARTICLE>

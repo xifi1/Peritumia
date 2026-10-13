@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024286876</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/28/68/LEGIARTI000024286876.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-07-01</DATE_DEBUT>
+<DATE_FIN>2012-08-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020934448" date_publi="2009-08-01" date_signature="2009-07-29" ministere="Ministère de la défense" nature="ARRETE" nor="DEFD0918051A" num="" num_parution_jo="0176">
+<TITRE_TXT c_titre_court="Arrêté du 29 juillet 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020934448">Arrêté du 29 juillet 2009 portant organisation de la direction du service national</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 juillet 2009" debut="2009-08-01" fin="2012-08-01" id_txt="LEGITEXT000020939682">Arrêté du 29 juillet 2009 portant organisation de la direction du service national</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-08-01" etat="MODIFIE" fin="2010-09-04" id="LEGIARTI000020939689" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-09-04" etat="MODIFIE" fin="2011-07-01" id="LEGIARTI000022791370" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-07-01" etat="ABROGE" fin="2012-08-01" id="LEGIARTI000024286876" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020934456" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La sous-direction de la réglementation et de la gestion du service national conduit l'action de la direction du service national pour l'application des dispositions relatives au service national et centralise les données statistiques afférentes.<br/>
+<br/>Elle organise le suivi des journées défense et citoyenneté en tenant compte des propositions formulées par le comité directeur de la journée défense et citoyenneté.<br/>
+<br/>Elle participe à l'élaboration des textes législatifs et réglementaires en ces domaines et établit les textes d'application correspondants.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024277216" datesignatexte="2011-06-28" id="LEGIARTI000024283056" naturetexte="ARRETE" nortexte="DEFD1117770A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 28 juin 2011 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000025835270" datesignatexte="2012-05-04" id="LEGIARTI000025852638" naturetexte="ARRETE" nortexte="DEFD1222769A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 4 mai 2012 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

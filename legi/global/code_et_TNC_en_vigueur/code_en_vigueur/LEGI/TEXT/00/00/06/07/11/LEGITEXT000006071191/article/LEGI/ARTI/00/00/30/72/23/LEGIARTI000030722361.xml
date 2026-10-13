@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030722361</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/72/23/LEGIARTI000030722361.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D852-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2015-06-14</DATE_DEBUT>
+<DATE_FIN>2018-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071191" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'éducation" debut="2000-06-22" fin="2999-01-01" id_txt="LEGITEXT000006071191">Code de l'éducation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-07-17" fin="2999-01-01" id="LEGISCTA000006095806">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-06-14" fin="2999-01-01" id="LEGISCTA000030722167">Livre VIII : La vie universitaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-06-14" fin="2022-01-01" id="LEGISCTA000030722339">Titre V : Dispositions applicables dans les îles Wallis et Futuna, à Mayotte, en Polynésie française et en Nouvelle-Calédonie</TITRE_TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000045006649">Titre V : Dispositions relatives à l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2015-06-14" fin="2022-01-01" id="LEGISCTA000030722359">Chapitre II : Dispositions applicables à Mayotte</TITRE_TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000045006631">Chapitre II : Saint-Barthélemy</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-06-14" etat="MODIFIE" fin="2018-12-31" id="LEGIARTI000030722361" num="D852-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-12-31" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000038025081" num="D852-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000041420454" num="D852-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour l'application du présent livre à Mayotte, les mots : " recteur d'académie " sont remplacés par le mot : " vice-recteur ". <br/>Les bourses de service public prévues aux articles D. 821-6 à D. 821-9 du présent code sont attribuées par le vice-recteur pour la durée du contrat de travail associé à l'emploi d'avenir professeur, prévue au II de l'article L. 322-60 du code du travail applicable à Mayotte. <br/>Lorsque l'étudiant bénéficiaire d'un emploi d'avenir professeur est affecté dans un établissement relevant de l'enseignement agricole, la bourse de service public est attribuée par le directeur de l'agriculture, de l'alimentation et de la forêt.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026945013" datesignatexte="2013-01-15" id="LEGIARTI000026946040" naturetexte="DECRET" nortexte="MENF1243496D" num="2" numtexte="2013-51" sens="source" typelien="CONCORDANCE">Décret n°2013-51 du 15 janvier 2013 - art. 2, ecqc Mayotte (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000030715134" datesignatexte="2015-06-10" id="LEGIARTI000030720778" naturetexte="DECRET" nortexte="MENJ1505524D" num="" numtexte="2015-652" sens="source" typelien="CODIFICATION">DÉCRET n°2015-652 du 10 juin 2015 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000030715134" datesignatexte="2015-06-10" id="LEGIARTI000030720778" naturetexte="DECRET" nortexte="MENJ1505524D" num="" numtexte="2015-652" sens="cible" typelien="CREE">DÉCRET n°2015-652 du 10 juin 2015 - art.</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000030722225" naturetexte="CODE" nortexte="" num="D821-6" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. D821-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072052" datesignatexte="2999-01-01" id="LEGIARTI000026549592" naturetexte="CODE" nortexte="" num="L322-60" numtexte="" sens="source" typelien="CITATION">Code du travail applicable à Mayotte. - art. L322-60 (V)</LIEN>
+</LIENS>
+</ARTICLE>

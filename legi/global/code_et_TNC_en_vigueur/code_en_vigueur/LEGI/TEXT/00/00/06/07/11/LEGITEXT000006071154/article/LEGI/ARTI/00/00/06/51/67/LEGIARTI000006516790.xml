@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006516790</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X592D00A0XAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/67/LEGIARTI000006516790.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D592</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1998-12-09</DATE_DEBUT>
+<DATE_FIN>1999-04-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-02-25" fin="2999-01-01" id="LEGISCTA000006120181">Livre V : Des procédures d'exécution</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-01-18" fin="1999-04-14" id="LEGISCTA000006137378">Titre XI : Le comité de probation et d'assistance aux libérés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-06-01" fin="1999-04-14" id="LEGISCTA000006150989">Chapitre III : Le fonctionnement du comité de probation et d'assistance aux libérés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-06-01" etat="MODIFIE" fin="1998-12-09" id="LEGIARTI000006516789" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-12-09" etat="ABROGE" fin="1999-04-14" id="LEGIARTI000006516790" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-11-17" etat="MODIFIE" fin="2013-10-28" id="LEGIARTI000006516791" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-10-28" etat="MODIFIE" fin="2021-05-12" id="LEGIARTI000028116249" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-05-12" etat="MODIFIE" fin="2021-09-01" id="LEGIARTI000042983258" num="D592" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-09-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043999585" num="D592" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les dépenses de matériel, d'entretien et de documentation font partie des dépenses du tribunal de grande instance.<br/>
+<br/>   Les règles régissant les personnels des services déconcentrés du ministère de la justice sont applicables aux dépenses entraînées par les missions, tournées et transports des agents de probation pour les besoins de leur service.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000491843" datesignatexte="1959-02-23" id="JORFTEXT000000491843" naturetexte="DECRET" nortexte="" num="" numtexte="59-322" sens="source" typelien="CODIFICATION">Décret 59-322 1959-02-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000574067" datesignatexte="1998-12-08" id="LEGIARTI000006499426" naturetexte="DECRET" nortexte="JUSE9840060D" num="186" numtexte="98-1099" sens="source" typelien="MODIFICATION">Décret n°98-1099 du 8 décembre 1998 - art. 186 () JORF 9 décembre 1998</LIEN>
+<LIEN cidtexte="JORFTEXT000000211204" datesignatexte="1999-04-13" id="LEGIARTI000006499524" naturetexte="DECRET" nortexte="JUSE9940058D" num="36" numtexte="99-276" sens="source" typelien="ABROGATION">Décret n°99-276 du 13 avril 1999 - art. 36 (V) JORF 14 avril 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000043482622" datesignatexte="2021-05-05" id="LEGIARTI000043483780" naturetexte="ARRETE" nortexte="JUST2113874A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 5 mai 2021 - art. 1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

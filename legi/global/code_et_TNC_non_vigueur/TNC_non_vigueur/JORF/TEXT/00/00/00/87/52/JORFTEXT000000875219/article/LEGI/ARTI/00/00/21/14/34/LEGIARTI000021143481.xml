@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021143481</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/14/34/LEGIARTI000021143481.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-10-11</DATE_DEBUT>
+<DATE_FIN>2013-12-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000875219" date_publi="1970-09-20" date_signature="1970-09-03" ministere="" nature="DECRET" nor="" num="70-832" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°70-832 du 3 septembre 1970" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000875219">Décret n° 70-832 du 3 septembre 1970 relatif au statut particulier du corps des officiers de port adjoints</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n° 70-832 du 3 septembre 1970" debut="1970-01-01" fin="2013-12-14" id_txt="LEGITEXT000006061772">Décret n° 70-832 du 3 septembre 1970 relatif au statut particulier du corps des officiers de port adjoints</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1970-01-01" fin="2013-12-14" id="LEGISCTA000006095232">Titre Ier : Dispositions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1970-01-01" etat="MODIFIE" fin="1989-04-08" id="LEGIARTI000021156703" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-04-08" etat="MODIFIE" fin="2009-10-11" id="LEGIARTI000006509577" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-10-11" etat="ABROGE" fin="2013-12-14" id="LEGIARTI000021143481" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les officiers de port adjoints forment un corps classé dans la catégorie B prévue à l'article 29 de la loi du 11 janvier 1984 modifiée portant dispositions statutaires relatives à la fonction publique de l'Etat, soumis aux dispositions du décret n° 94-1016 du 18 novembre 1994 fixant les dispositions statutaires communes applicables à divers corps de fonctionnaires de la catégorie B et à celles du présent décret. </p>
+<p>Les officiers de port adjoints secondent les officiers de port dans l'exercice de leurs fonctions et, s'il est nécessaire, les suppléent. </p>
+<p>Ils exercent, concurremment avec les officiers de port, les attributions conférées à ces derniers, notamment par le code des ports maritimes. </p>
+<p>Ils peuvent, en outre, être chargés d'attributions analogues dans les ports fluviaux. </p>
+<p>Ils peuvent également, dans les ports autres que les ports autonomes et les grands ports maritimes, assumer la mission de commandant de port.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000501099" datesignatexte="1984-01-11" id="LEGIARTI000006450564" naturetexte="LOI" nortexte="" num="29" numtexte="84-16" sens="source" typelien="CITATION">LOI n° 84-16 du 11 janvier 1984 - art. 29</LIEN>
+<LIEN cidtexte="JORFTEXT000000166051" datesignatexte="1994-11-18" id="JORFTEXT000000166051" naturetexte="DECRET" nortexte="PRMG9470363D" num="" numtexte="94-1016" sens="source" typelien="CITATION">Décret n°94-1016 du 18 novembre 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000021135635" datesignatexte="2009-10-08" id="LEGIARTI000021136873" naturetexte="DECRET" nortexte="DEVK0905637D" num="1" numtexte="2009-1198" sens="cible" typelien="MODIFIE">Décret n°2009-1198
+ du 8 octobre 2009 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000028320224" datesignatexte="2013-12-12" id="LEGIARTI000028321279" naturetexte="DECRET" nortexte="TRAK1321942D" num="20" numtexte="2013-1146" sens="cible" typelien="ABROGE">Décret n°2013-1146
+ du 12 décembre 2013 - art. 20</LIEN>
+<LIEN cidtexte="LEGITEXT000006074233" datesignatexte="2999-01-01" id="LEGIARTI000006843125" naturetexte="CODE" nortexte="" num="R*311-20" numtexte="" sens="cible" typelien="CITATION">Code des ports maritimes - art. R*311-20 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074233" datesignatexte="2999-01-01" id="LEGIARTI000006843125" naturetexte="CODE" nortexte="" num="R*311-20" numtexte="" sens="cible" typelien="CONCORDANCE">Code des ports maritimes - art. R*311-20 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006827929</ID>
+<ANCIEN_ID>UCIAGXXXXXX005AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/79/LEGIARTI000006827929.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1976-03-19</DATE_DEBUT>
+<DATE_FIN>1988-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074105" date_publi="2999-01-01" date_signature="1976-03-12" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 12 mars 1976" debut="1976-03-19" fin="1988-04-15" id_txt="LEGITEXT000006074105">Arrêté du 12 mars 1976 relatif à l'isolation thermique des bâtiments autres que les bâtiments d'habitation</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-03-19" etat="ABROGE" fin="1988-04-15" id="LEGIARTI000006827929" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>       Le coefficient G1 d'un bâtiment ou d'une partie de bâtiment chauffé, auquel s'applique le présent arrêté, ne doit pas dépasser la valeur donnée par la formule :<br/>
+<br/>       a(S1/V) + b(S2/V) + c(P/V) + d(S3/V) + e            dans laquelle S1 et S2 sont les surfaces des parois opaques en contact avec l'extérieur ou les locaux non chauffés, y compris celles sous combles et sur vide sanitaire mais non compris celles sur terre-plein et enterrées. S1 correspond aux parois verticales ou faisant avec le plan horizontal un angle supérieur à 60 degrés. S2 correspond aux parois horizontales ou faisant partie avec le plan horizontal un angle inférieur ou égal à 60 degrés ; P est le pourtour extérieur des locaux chauffés sur terre-plein ou enterrés ; S3 est la surface des parois transparentes ou translucides en contact avec l'extérieur ou les locaux non chauffés ; V est le volume intérieur ; a, b, c, d et e sont les coefficients dont les valeurs sont données dans le tableau ci-après en fonction de la catégorie du bâtiment ou de la partie de bâtiment considéré et de la zone climatique où ce bâtiment est construit :<br/>
+<br/>                    CATEGORIES DE BATIMENT                   I1                     I2              (bâtiments hospitaliers)  (autres bâtiments) Zone climatique    A      B     C       A     B    C Valeur de a ...    1,05   1,15  1,35   1,15  1,35  1,55 Valeur de b ...    0,50   0,60  0,80   0,60  0,80  1,00 Valeur de c ...    1,50   1,50  1,75   1,50  1,75  1,75 Valeur de d ...    1,60   2,30  3,00   3,10  3,90  4,70 Valeur de e ...    0,12   0,12  0,12   0,15  0,15  0,15        Une paroi est dite transparente ou translucide si son facteur de transmission lumineuse est égal ou supérieur à 0,2. Dans le cas contraire, elle est dite opaque.<br/>
+<br/>       S1, S2 et P sont comptés de l'intérieur des locaux. S3 est compté "en tableau", c'est-à-dire menuiserie comprise. P est exprimé en mètres. S1, S2 et S3 en mètres carrés et V en mètres cubes.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1988-04-13 art. 43 JORF 15 avril 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000000505873" datesignatexte="1976-03-12" id="JORFTEXT000000505873" naturetexte="DECRET" nortexte="" num="" numtexte="76-246" sens="source" typelien="TXT_SOURCE">Décret 76-246 1976-03-12 art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000006896363" naturetexte="CODE" nortexte="" num="R*111-21" numtexte="" sens="source" typelien="TXT_SOURCE">Code de la construction et de l'habitation. - art. R*111-21 (M)</LIEN>
+</LIENS>
+</ARTICLE>

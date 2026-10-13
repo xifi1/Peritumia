@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050766189</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/76/61/LEGIARTI000050766189.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE IV</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038529532" date_publi="2019-05-30" date_signature="2019-04-29" ministere="Ministère de l'enseignement supérieur, de la recherche et de l'innovation" nature="ARRETE" nor="ESRS1912008A" num="" num_parution_jo="0125">
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038529532">Arrêté du 29 avril 2019 portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « services informatiques aux organisations », option A : « solutions d'infrastructure, systèmes et réseaux », option B : « solutions logicielles et applications métiers »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 29 avril 2019" debut="2019-05-31" fin="2999-01-01" id_txt="LEGITEXT000038608526">Arrêté du 29 avril 2019 portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « services informatiques aux organisations », option A : « solutions d'infrastructure, systèmes et réseaux », option B : « solutions logicielles et applications métiers »</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2019-05-31" fin="2999-01-01" id="LEGISCTA000038608528">ANNEXES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-05-31" fin="2999-01-01" id="LEGISCTA000050765365">ANNEXE IV - TABLEAU DE CORRESPONDANCE ENTRE ÉPREUVES</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-05-31" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000050765432" num="ANNEXE IV" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050766189" num="ANNEXE IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 8 de l'arrêté du 8 juillet 2024 (NOR : ESRS2414616A), ces dispositions s'appliquent à compter de la session d'examen 2025.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">TABLEAU DE CORRESPONDANCE ENTRE ÉPREUVES</p>
+<p>I. - Correspondance entre les épreuves du BTS Services informatiques aux organisations définies par l'arrêté du 26 avril 2011 modifié et celles définies par le présent arrêté</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">Brevet de technicien supérieur<br/>
+<br/>
+			Services informatiques aux organisations<br/>
+<br/>
+			(arrêté du 26 avril 2011 modifié)</th>
+<th colspan="2">Brevet de technicien supérieur<br/>
+<br/>
+			Services informatiques aux organisations<br/>
+<br/>
+			Modifiées par le présent arrêté</th>
+</tr>
+<tr>
+<td align="left">E11-Culture générale et expression</td>
+<td align="center">U11</td>
+<td align="left">E1-Culture générale et expression</td>
+<td align="center">U1</td>
+</tr>
+<tr>
+<td align="left">E12-Expression et communication en langue anglaise</td>
+<td align="center">U12</td>
+<td align="left">E2-Expression et communication en langue anglaise</td>
+<td align="center">U2</td>
+</tr>
+<tr>
+<td align="left">E2-Mathématiques pour l'informatique<br/>
+<br/>
+			Sous-épreuve : mathématiques<br/>
+<br/>
+			Sous-épreuve : algorithmique appliquée</td>
+<td align="center">U21<br/>
+<br/>
+			U22</td>
+<td align="left">E3-Mathématiques pour l'informatique</td>
+<td align="center">U3</td>
+</tr>
+<tr>
+<td align="left">E3-Analyse économique, managériale et juridique des services informatiques</td>
+<td align="center">U3</td>
+<td align="left">E4-Culture économique, juridique et managériale pour l'informatique</td>
+<td align="center">U4</td>
+</tr>
+<tr>
+<td align="left">E4-Conception et maintenance de solutions informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center" rowspan="2">U4</td>
+<td align="left">E6-Administration des systèmes et des réseaux<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center">U6</td>
+</tr>
+<tr>
+<td align="left">E4-Conception et maintenance de solutions informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+<td align="left">E6-Conception et développement d'applications<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+<td align="center">U6</td>
+</tr>
+<tr>
+<td align="left">E5-Production et fourniture de services informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center" rowspan="2">U5</td>
+<td align="left">E6-Administration des systèmes et des réseaux<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center" rowspan="2">U6</td>
+</tr>
+<tr>
+<td align="left">E5-Production et fourniture de services informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+<td align="left">
+<br/>
+			E6-Conception et développement d'applications<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+</tr>
+<tr>
+<td align="left">E6-Parcours de professionnalisation</td>
+<td align="center">U6</td>
+<td align="left">E5-Support et mise à disposition de services informatiques</td>
+<td align="center">U5</td>
+</tr>
+<tr>
+<td align="left">EF 1 Langue vivante 2</td>
+<td align="center">UF1</td>
+<td align="left">EF 1 Langue vivante 2</td>
+<td align="center">UF1</td>
+</tr>
+<tr>
+<td align="left">EF 2 Mathématiques approfondies</td>
+<td align="center">UF2</td>
+<td align="left">EF 2 Mathématiques approfondies</td>
+<td align="center">UF2</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>II. - Correspondance entre les épreuves définies par l'arrêté du 29 avril 2019 modifié et celles définies par le présent arrêté</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th colspan="2">Brevet de technicien supérieur<br/>
+<br/>
+			Services informatiques aux organisations<br/>
+<br/>
+			(arrêté du 29 avril 2019 modifié)</th>
+<th colspan="2">Brevet de technicien supérieur<br/>
+<br/>
+			Services informatiques aux organisations<br/>
+<br/>
+			Modifiées par le présent arrêté</th>
+</tr>
+<tr>
+<td align="left">E11-Culture générale et expression</td>
+<td align="center">U11</td>
+<td align="left">E1-Culture générale et expression</td>
+<td align="center">U1</td>
+</tr>
+<tr>
+<td align="left">E12-Expression et communication en langue anglaise</td>
+<td align="center">U12</td>
+<td align="left">E2-Expression et communication en langue anglaise</td>
+<td align="center">U2</td>
+</tr>
+<tr>
+<td align="left">E2-Mathématiques pour l'informatique</td>
+<td align="center">U2</td>
+<td align="left">E3-Mathématiques pour l'informatique</td>
+<td align="center">U3</td>
+</tr>
+<tr>
+<td align="left">E3-Culture économique, juridique et managériale pour l'informatique</td>
+<td align="center">U3</td>
+<td align="left">E4-Culture économique, juridique et managériale pour l'informatique</td>
+<td align="center">U4</td>
+</tr>
+<tr>
+<td align="left">E4-Support et mise à disposition de services informatiques</td>
+<td align="center">U4</td>
+<td align="left">E5-Support et mise à disposition de services informatiques</td>
+<td align="center">U5</td>
+</tr>
+<tr>
+<td align="left">E5-Administration des systèmes et des réseaux<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center" rowspan="2">U5</td>
+<td align="left">E6-Administration des systèmes et des réseaux<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center" rowspan="2">U6</td>
+</tr>
+<tr>
+<td align="left">E5-Conception et développement d'applications<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+<td align="left">E6-Conception et développement d'applications<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+</tr>
+<tr>
+<td align="left">E6-Cybersécurité des services informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center" rowspan="2">U6</td>
+<td align="left">E7-Cybersécurité des services informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions d'infrastructure, systèmes et réseaux &amp;raquo;</td>
+<td align="center" rowspan="2">U7</td>
+</tr>
+<tr>
+<td align="left">E6-Cybersécurité des services informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+<td align="left">E7-Cybersécurité des services informatiques<br/>
+<br/>
+			Option &amp;laquo; solutions logicielles et applications métiers &amp;raquo;</td>
+</tr>
+<tr>
+<td align="left">EF 1 Langue vivante 2</td>
+<td align="center">UF1</td>
+<td align="left">EF 1 Langue vivante 2</td>
+<td align="center">UF1</td>
+</tr>
+<tr>
+<td align="left">EF 2 Mathématiques approfondies</td>
+<td align="center">UF2</td>
+<td align="left">EF 2 Mathématiques approfondies</td>
+<td align="center">UF2</td>
+</tr>
+<tr>
+<td align="left">EF 3 Parcours de certification complémentaire</td>
+<td align="center">UF3</td>
+<td align="left">EF 3 Parcours de certification complémentaire</td>
+<td align="center">UF3</td>
+</tr>
+<tr>
+<td align="left">EF 4 Engagement étudiant</td>
+<td align="center">UF4</td>
+<td align="left">EF 4 Engagement étudiant</td>
+<td align="center">UF4</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049926463" datesignatexte="2024-07-08" id="LEGIARTI000049951802" naturetexte="ARRETE" nortexte="ESRS2414616A" num="ANNEXE IV" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 juillet 2024 - art. ANNEXE IV</LIEN>
+</LIENS>
+</ARTICLE>

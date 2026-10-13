@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006787953</ID>
+<ANCIEN_ID>AHAXXXXXXXX4X331A08AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/78/79/LEGIARTI000006787953.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A331-8</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1978-07-19</DATE_DEBUT>
+<DATE_FIN>1993-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006107827">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006128179">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006142569">Titre III : Régime financier.</TITRE_TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031773014">Titre III : Régime prudentiel applicable aux entreprises ne relevant pas du régime dit "Solvabilité 2"</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2016-01-01" id="LEGISCTA000006156999">Chapitre Ier : Les engagements réglementés.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2007-01-01" id="LEGISCTA000006173853">Section II : Provisions techniques des opérations d'assurance sur la vie, d'assurance nuptialité-natalité et de capitalisation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1978-07-19" etat="ABROGE" fin="1993-07-01" id="LEGIARTI000006787953" num="A331-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-08-08" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006787954" num="A331-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les provisions mathématiques afférentes aux contrats de capitalisation mentionnés à l'article A. 335-8 doivent être calculées d'après un taux au plus égal au plus faible des taux d'intérêts suivants :<br/>
+<br/>   Soit le taux du tarif ;<br/>
+<br/>   Soit le taux de rendement réel, diminué d'un point, de l'actif représentatif des engagements correspondants.<br/>
+<br/>   Ces provisions mathématiques doivent comprendre en outre une provision de gestion, dans les conditions prévues au second alinéa de l'article A. 331-6.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Arrêté 1976-07-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1993-03-19 art. 15 JORF 20 mars 1993 en vigueur le 1er juillet 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000233096" datesignatexte="2004-04-22" id="LEGIARTI000006230262" naturetexte="ARRETE" nortexte="ECOT0491206A" num="11" numtexte="" sens="cible" typelien="CITATION">Arrêté du 22 avril 2004 - art. 11 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006786203" naturetexte="CODE" nortexte="" num="A132-6" numtexte="" sens="cible" typelien="CONCORDE">Code des assurances - art. A132-6 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000029451505" naturetexte="CODE" nortexte="" num="A331-4" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. A331-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006787946" naturetexte="CODE" nortexte="" num="A331-6" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. A331-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006788710" naturetexte="CODE" nortexte="" num="A335-8" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. A335-8 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006816242" naturetexte="CODE" nortexte="" num="R*331-4" numtexte="" sens="source" typelien="TXT_SOURCE">Code des assurances - art. R*331-4 (M)</LIEN>
+</LIENS>
+</ARTICLE>

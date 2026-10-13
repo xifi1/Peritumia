@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033833982</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/83/39/LEGIARTI000033833982.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>65-2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-01-07</DATE_DEBUT>
+<DATE_FIN>2021-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000512459" date_publi="1986-01-11" date_signature="1986-01-09" ministere="" nature="LOI" nor="" num="86-33" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 86-33 du 9 janvier 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000512459">LOI n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 86-33 du 9 janvier 1986" debut="1986-01-11" fin="2999-01-01" id_txt="LEGITEXT000006068965">Loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-11" fin="2021-01-01" id="LEGISCTA000006103458">Chapitre 5 : Notation, avancement, reclassement</TITRE_TM>
+<TITRE_TM debut="2021-01-01" fin="2999-01-01" id="LEGISCTA000038922778">Chapitre 5 : Evaluation de la valeur professionnelle, avancement, reclassement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-11" fin="2021-01-01" id="LEGISCTA000006125424">Section 1 : Notation</TITRE_TM>
+<TITRE_TM debut="2021-01-01" fin="2022-03-01" id="LEGISCTA000038922776">Section 1 : Evaluation de la valeur professionnelle</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-07-23" etat="MODIFIE" fin="2010-07-07" id="LEGIARTI000020886642" num="65-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-07-07" etat="MODIFIE" fin="2017-01-07" id="LEGIARTI000022450773" num="65-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-01-07" etat="ABROGE" fin="2021-01-01" id="LEGIARTI000033833982" num="65-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au VII de l'article 94 de la loi n° 2019-828 du 6 août 2019, ces dispositions sont abrogées le 1er janvier 2021.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Par dérogation aux dispositions de l'article 65, l'évaluation des personnels de direction et des directeurs des soins des établissements mentionnés à l'article 2 et la détermination de la part variable de leur rémunération sont assurées :</p>
+<p>-par le directeur général de l'agence régionale de santé pour les directeurs d'établissements mentionnés aux 1°, 3° et 5° de l'article 2, après avis du président de l'assemblée délibérante ;</p>
+<p>-par le représentant de l'Etat dans le département pour les directeurs des établissements mentionnés aux 4° et 6° de l'article 2, après avis du président de l'assemblée délibérante ;</p>
+<p>-par le directeur d'établissement pour les directeurs adjoints et les directeurs des soins.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="LEGIARTI000038923474" naturetexte="LOI" nortexte="" num="2" numtexte="86-33" sens="source" typelien="CITATION">Loi n° 86-33 du 9 janvier 1986 - art. 2 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000571988" datesignatexte="1991-08-14" id="LEGIARTI000024076434" naturetexte="DECRET" nortexte="SANH9101466D" num="27" numtexte="91-790" sens="cible" typelien="CITATION">Décret n°91-790 du 14 août 1991 - art. 27 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000033825600" datesignatexte="2017-01-05" id="LEGIARTI000033826326" naturetexte="ORDONNANCE" nortexte="AFSH1632739R" num="1" numtexte="2017-10" sens="cible" typelien="MODIFIE">Ordonnance n°2017-10 du 5 janvier 2017 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000035676572" datesignatexte="2017-09-28" id="LEGIARTI000035678192" naturetexte="DECRET" nortexte="CPAF1701248D" num="11" numtexte="2017-1419" sens="cible" typelien="CITATION">Décret n°2017-1419 du 28 septembre 2017 - art. 11 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000038889182" datesignatexte="2019-08-06" id="LEGIARTI000038890402" naturetexte="LOI" nortexte="CPAF1832065L" num="27" numtexte="2019-828" sens="cible" typelien="ABROGE">LOI n°2019-828 du 6 août 2019 - art. 27</LIEN>
+</LIENS>
+</ARTICLE>

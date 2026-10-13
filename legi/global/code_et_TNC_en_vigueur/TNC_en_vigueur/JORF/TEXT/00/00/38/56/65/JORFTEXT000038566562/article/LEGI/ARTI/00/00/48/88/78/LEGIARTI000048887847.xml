@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048887847</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/88/78/LEGIARTI000048887847.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15-16</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2024-01-01</DATE_DEBUT>
+<DATE_FIN>2025-03-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000038566562" date_publi="2019-06-09" date_signature="2019-06-07" ministere="Ministère de l'action et des comptes publics" nature="DECRET" nor="CPAD1905202D" num="2019-570" num_parution_jo="0133">
+<TITRE_TXT c_titre_court="Décret n°2019-570 du 7 juin 2019" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000038566562">Décret n° 2019-570 du 7 juin 2019 portant sur la taxe incitative relative à l'incorporation des biocarburants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2019-570 du 7 juin 2019" debut="2022-10-19" fin="2999-01-01" id_txt="LEGITEXT000046441596">Décret n° 2019-570 du 7 juin 2019 portant sur la taxe incitative relative à l'utilisation d'énergie renouvelable dans les transports</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2019-570 du 7 juin 2019" debut="2019-06-10" fin="2022-10-19" id_txt="LEGITEXT000038601524">Décret n° 2019-570 du 7 juin 2019 portant sur la taxe incitative relative à l'incorporation des biocarburants</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-10-19" fin="2999-01-01" id="LEGISCTA000046438713">Titre III bis : CONDITIONS DE TRAÇABILITÉ PROPRES À L'ÉLECTRICITÉ RENOUVELABLE </TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-10-19" fin="2999-01-01" id="LEGISCTA000046438719">Chapitre I : Obligations des exploitants des points de recharge</TITRE_TM>
+<TM>
+<TITRE_TM debut="2022-10-19" fin="2999-01-01" id="LEGISCTA000046438756">Section 3 :  Valorisation de l'électricité issue d'une connexion directe à une installation produisant de l'électricité renouvelable </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-10-19" etat="MODIFIE" fin="2024-01-01" id="LEGIARTI000046438875" num="15-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-01-01" etat="MODIFIE" fin="2025-03-13" id="LEGIARTI000048887847" num="15-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051315873" num="15-16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La valorisation de l'électricité issue d'une connexion directe à une installation produisant de l'électricité renouvelable requiert la transmission par l'exploitant de points de recharge concernés sur une base semestrielle :<br/>
+<br/>
+1° De la quantité d'énergie renouvelable produite par l'installation ;<br/>
+<br/>
+2° De la quantité d'électricité injectée sur le réseau public de distribution à partir de l'installation ;<br/>
+<br/>
+3° De la quantité d'électricité relevant du fournisseur de l'exploitant de points de recharge au titre du complément de fourniture mentionné à l'article D. 315-7 du code de l'énergie.<br/>
+<br/>
+L'exploitant de points de recharge peut s'appuyer sur l'indication du ou des points référence mesure du gestionnaire du réseau public de distribution pour établir sa déclaration. Pour les stations permettant une recharge en courant continu, il s'appuie sur le relevé d'un compteur conforme aux dispositions du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure certifié installé à l'aval du point de livraison et mesurant exclusivement les quantités consommées par les installations dédiées à la recharge.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000579193" datesignatexte="2001-05-03" id="JORFTEXT000000579193" naturetexte="DECRET" nortexte="ECOI0100116D" num="" numtexte="2001-387" sens="source" typelien="CITATION">Décret n°2001-387 du 3 mai 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000048737129" datesignatexte="2023-12-29" id="LEGIARTI000048867858" naturetexte="DECRET" nortexte="ENER2331486D" num="1" numtexte="2023-1420" sens="cible" typelien="MODIFIE">Décret n°2023-1420 du 29 décembre 2023 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000034527848" naturetexte="CODE" nortexte="" num="D315-7" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. D315-7</LIEN>
+</LIENS>
+</ARTICLE>

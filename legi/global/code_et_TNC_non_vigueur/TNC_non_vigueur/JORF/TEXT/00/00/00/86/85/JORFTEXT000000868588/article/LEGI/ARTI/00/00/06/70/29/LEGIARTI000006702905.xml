@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006702905</ID>
+<ANCIEN_ID>SPHCPXXXXXX061AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/70/29/LEGIARTI000006702905.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>61</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-07-08</DATE_DEBUT>
+<DATE_FIN>2005-07-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000868588" date_publi="1984-02-25" date_signature="1984-02-24" ministere="" nature="DECRET" nor="" num="84-131" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°84-131 du 24 février 1984" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000868588">Décret n°84-131 du 24 février 1984 PORTANT STATUT DES PRATICIENS HOSPITALIERS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°84-131 du 24 février 1984" debut="1985-01-01" fin="2005-07-26" id_txt="LEGITEXT000006064372">Décret n°84-131 du 24 février 1984 portant statut des praticiens hospitaliers</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-01-01" fin="2005-07-26" id="LEGISCTA000006103935">Titre VIII : Exercice de fonctions - Positions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1985-01-01" fin="2005-07-26" id="LEGISCTA000006125649">Chapitre III : Disponibilité.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-01-01" etat="MODIFIE" fin="1999-07-08" id="LEGIARTI000006702904" num="61" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-07-08" etat="ABROGE" fin="2005-07-26" id="LEGIARTI000006702905" num="61" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le poste libéré par un praticien placé en disponibilité est déclaré vacant lorsque la disponibilité excède un an. Lorsque l'intéressé désire être réintégré avant l'achèvement d'une période de disponibilité, il doit en faire la demande au moins deux mois à l'avance.<br/>
+<br/>   A l'issue de sa mise en disponibilité le praticien est réintégré dans les conditions fixées à l'article 54.<br/>
+<br/>   S'il n'a pu être réintégré, il est placé en disponibilité d'office dans les conditions fixées à l'article 56.<br/>
+<br/>   Au cas où à l'expiration d'une période de disponibilité un praticien n'a ni repris ses fonctions, ni obtenu une prolongation de sa disponibilité, il est rayé des cadres.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000868588" datesignatexte="1984-02-24" id="LEGIARTI000006702891" naturetexte="DECRET" nortexte="" num="54" numtexte="84-131" sens="source" typelien="CITATION">Décret n°84-131 du 24 février 1984 - art. 54 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000868588" datesignatexte="1984-02-24" id="LEGIARTI000006702895" naturetexte="DECRET" nortexte="" num="55" numtexte="84-131" sens="cible" typelien="CITATION">Décret n°84-131 du 24 février 1984 - art. 55 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000868588" datesignatexte="1984-02-24" id="LEGIARTI000006702897" naturetexte="DECRET" nortexte="" num="56" numtexte="84-131" sens="source" typelien="CITATION">Décret n°84-131 du 24 février 1984 - art. 56 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000211690" datesignatexte="1999-07-06" id="LEGIARTI000006723782" naturetexte="DECRET" nortexte="MESH9921845D" num="17" numtexte="99-563" sens="source" typelien="MODIFICATION">Décret n°99-563 du 6 juillet 1999 - art. 17 () JORF 8 juillet 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000814956" datesignatexte="2005-07-20" id="LEGIARTI000006243154" naturetexte="DECRET" nortexte="SANP0522707D" num="5" numtexte="2005-840" sens="source" typelien="ABROGATION">Décret n°2005-840 du 20 juillet 2005 - art. 5 (V) JORF 26 juillet 2005</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006918302" naturetexte="CODE" nortexte="" num="R6152-68" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R6152-68 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006918300" naturetexte="CODE" nortexte="" num="R6152-68" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R6152-68 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000032189968</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/32/18/99/LEGITEXT000032189968.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000032187830</CID>
+<NUM>2016-288</NUM>
+<NUM_PARUTION>0061</NUM_PARUTION>
+<NUM_SEQUENCE>4</NUM_SEQUENCE>
+<NOR>DEVP1516674D</NOR>
+<DATE_PUBLI>2016-03-12</DATE_PUBLI>
+<DATE_TEXTE>2016-03-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2016-03-13</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0061 du 12 mars 2016</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000032187830" num="2016-288"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2016-03-13" fin="2999-01-01" id="LEGITEXT000032189968" num="2016-288"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000032187848" debut="2016-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032189984" niv="1" url="/LEGI/SCTA/00/00/32/18/99/LEGISCTA000032189984.xml">Section 1 : Mesures relatives à la collecte des déchets par le service public de gestion des déchets</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032187849" debut="2016-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032189985" niv="1" url="/LEGI/SCTA/00/00/32/18/99/LEGISCTA000032189985.xml">Section 2 : Mesures relatives aux déchets d'équipements électriques et électroniques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032187850" debut="2016-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032189986" niv="1" url="/LEGI/SCTA/00/00/32/18/99/LEGISCTA000032189986.xml">Section 3 : Mesures relatives au tri à la source et à la collecte séparée de leurs déchets par les producteurs ou détenteurs des déchets de papier, de métal, de plastique, de verre et de bois et de papiers de bureaux, ainsi qu'au tri et à la collecte séparée de leurs déchets par les producteurs ou détenteurs de biodéchets</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032187851" debut="2016-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032189987" niv="1" url="/LEGI/SCTA/00/00/32/18/99/LEGISCTA000032189987.xml">Section 4 : Mesures relatives à la reprise par les distributeurs de matériaux, produits et équipements de construction à destination des professionnels des déchets issus des mêmes types de matériaux, produits ou équipements que ceux qu'ils vendent</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032187852" debut="2016-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032189988" niv="1" url="/LEGI/SCTA/00/00/32/18/99/LEGISCTA000032189988.xml">Section 5 : Mesures de simplification et d'adaptation de la réglementation relative aux déchets</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032187853" debut="2016-03-13" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032189989" niv="1" url="/LEGI/SCTA/00/00/32/18/99/LEGISCTA000032189989.xml">Section 6 : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

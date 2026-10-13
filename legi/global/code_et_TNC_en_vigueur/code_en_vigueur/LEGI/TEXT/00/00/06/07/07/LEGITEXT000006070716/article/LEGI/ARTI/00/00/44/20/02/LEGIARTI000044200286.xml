@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044200286</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/20/02/LEGIARTI000044200286.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>885</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-11-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006117255">Titre V : Dispositions particulières au tribunal paritaire de baux ruraux.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006135925">Chapitre Ier : La procédure ordinaire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="2005-05-14" id="LEGIARTI000006411485" num="885" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-05-14" etat="MODIFIE" fin="2006-03-01" id="LEGIARTI000006411486" num="885" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-01" etat="MODIFIE" fin="2010-12-01" id="LEGIARTI000006411487" num="885" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-12-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000022890141" num="885" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2021-11-01" id="LEGIARTI000039624022" num="885" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-11-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044200286" num="885" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 8 du décret n° 2021-1322 du 11 octobre 2021, ces dispositions entrent en vigueur le 1er novembre 2021 et sont applicables aux instances en cours à cette date.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La demande est formée et le tribunal saisi par requête remise ou adressée au greffe du tribunal ou par acte d'huissier de justice adressé à ce greffe conformément aux dispositions des articles 54, 56 à l'exception de ses deuxième et cinquième alinéas, et 57.</p>
+<p>Dans tous les cas, la demande doit indiquer, même de façon sommaire, les motifs sur lesquels elle repose.</p>
+<p>Les demandes soumises à publication au fichier immobilier sont faites par acte d'huissier de justice.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044194093" datesignatexte="2021-10-11" id="LEGIARTI000044194711" naturetexte="DECRET" nortexte="JUSC2119695D" num="2" numtexte="2021-1322" sens="cible" typelien="MODIFIE">Décret n°2021-1322 du 11 octobre 2021 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006410153" naturetexte="CODE" nortexte="" num="54" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 54</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006410156" naturetexte="CODE" nortexte="" num="56" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 56</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006410158" naturetexte="CODE" nortexte="" num="57" numtexte="" sens="source" typelien="CITATION">Code de procédure civile - art. 57</LIEN>
+</LIENS>
+</ARTICLE>

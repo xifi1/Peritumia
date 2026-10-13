@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037672958</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/67/29/LEGIARTI000037672958.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R335-6</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-11-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748265">LIVRE III : LES DISPOSITIONS RELATIVES À L'ÉLECTRICITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031748669">TITRE III : LA COMMERCIALISATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2018-11-18" id="LEGISCTA000031748723">Chapitre V : La contribution des fournisseurs à la sécurité d'approvisionnement en électricité</TITRE_TM>
+<TITRE_TM debut="2018-11-18" fin="2999-01-01" id="LEGISCTA000037672511">Chapitre V : La contribution des acteurs obligés à la sécurité d'approvisionnement en électricité</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2018-11-18" id="LEGISCTA000031748731">Section 2 : Obligations de capacité des fournisseurs d'électricité</TITRE_TM>
+<TITRE_TM debut="2018-11-18" fin="2999-01-01" id="LEGISCTA000037672505">Section 2 : Obligations de capacité des acteurs obligés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2018-11-18" id="LEGIARTI000031748741" num="R335-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-11-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037672958" num="R335-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les règles du mécanisme de capacité mentionnées à l'article R. 335-1 fixent la méthode de calcul de la consommation constatée mentionnée à l'article R. 335-4, en distinguant la méthode applicable aux consommateurs finals et celle applicable aux acheteurs pour leur pertes, au sens de l'article R. 336-5-1. </p>
+<p>Dans le cas d'un acheteur pour les pertes s'approvisionnant pour tout ou partie de sa consommation auprès d'un fournisseur, ce calcul est réalisé à partir du volume d'énergie vendu par le fournisseur aux gestionnaires de réseaux de transport et de distribution d'électricité pour leurs pertes dans le cadre des contrats spécifiques ouvrant droit à l'accès régulé à l'électricité nucléaire historique (ARENH), mentionnés à l'article R. 336-30 et des contrats distincts des contrats spécifiques ouvrant droit à l'ARENH.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n°2015-1823 du 30 décembre 2015 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000037617895" datesignatexte="2018-11-15" id="LEGIARTI000037619962" naturetexte="DECRET" nortexte="TRER1816935D" num="1" numtexte="2018-997" sens="cible" typelien="DEPLACE">Décret n°2018-997 du 15 novembre 2018 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000037617895" datesignatexte="2018-11-15" id="LEGIARTI000037619974" naturetexte="DECRET" nortexte="TRER1816935D" num="7" numtexte="2018-997" sens="cible" typelien="MODIFIE">Décret n°2018-997 du 15 novembre 2018 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031748941" naturetexte="CODE" nortexte="" num="R336-30" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. R336-30</LIEN>
+</LIENS>
+</ARTICLE>

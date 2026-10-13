@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031564903</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/56/49/LEGIARTI000031564903.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-12-05</DATE_DEBUT>
+<DATE_FIN>2024-04-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000517568" date_publi="1987-04-09" date_signature="1987-04-08" ministere="" nature="DECRET" nor="INTD8700094D" num="87-249" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 87-249 du 8 avril 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000517568">Décret n° 87-249 du 8 avril 1987 relatif au fichier automatisé des empreintes digitales géré par le ‎ministère de l'intérieur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°87-249 du 8 avril 1987" debut="1987-04-09" fin="2024-04-26" id_txt="LEGITEXT000006065909">Décret n°87-249 du 8 avril 1987 relatif au fichier automatisé des empreintes digitales géré par le ministère de l'intérieur</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-04-09" etat="MODIFIE" fin="2005-05-29" id="LEGIARTI000006531502" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-05-29" etat="MODIFIE" fin="2015-12-05" id="LEGIARTI000006531503" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-12-05" etat="ABROGE" fin="2024-04-26" id="LEGIARTI000031564903" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les empreintes digitales et palmaires enregistrées sont accompagnées des informations suivantes :</p>
+<br/>
+<p>1° Le sexe de la personne et, lorsqu'ils sont connus, ses nom, prénoms, date et lieu de naissance et éléments de filiation ;</p>
+<br/>
+<p>2° Le service ayant procédé à la signalisation ;</p>
+<br/>
+<p>3° La date et le lieu d'établissement de la fiche signalétique ;</p>
+<br/>
+<p>4° La nature de l'affaire et la référence de la procédure.</p>
+<br/>
+<p>5° Les clichés anthropométriques ;</p>
+<br/>
+<p>6° Pour les empreintes transmises dans le cas prévu au 5° de l'article 3, l'origine de l'information et la date de son enregistrement dans le traitement.</p>
+<br/>
+<p>Les traces d'empreintes enregistrées sont accompagnées des informations suivantes :</p>
+<br/>
+<p>1° Le lieu sur lequel elles ont été relevées, ainsi que la date du relevé ;</p>
+<br/>
+<p>2° Le service ayant procédé au relevé des traces ;</p>
+<br/>
+<p>3° La date et le lieu d'établissement de la fiche supportant la reproduction des traces papillaires ;</p>
+<br/>
+<p>4° La nature de l'affaire et la référence de la procédure ;</p>
+<br/>
+<p>5° L'origine de l'information et la date de son enregistrement dans le traitement.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000517568" datesignatexte="1987-04-08" id="LEGIARTI000006531500" naturetexte="DECRET" nortexte="INTD8700094D" num="3" numtexte="87-249" sens="source" typelien="CITATION">Décret n° 87-249 du 8 avril 1987 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000031560966" datesignatexte="2015-12-02" id="LEGIARTI000031561692" naturetexte="DECRET" nortexte="INTD1514591D" num="4" numtexte="2015-1580" sens="cible" typelien="MODIFIE">DÉCRET n°2015-1580 du 2 décembre 2015 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000049467675" datesignatexte="2024-04-23" id="LEGIARTI000049468448" naturetexte="DECRET" nortexte="IOMD2400952D" num="5" numtexte="2024-374" sens="cible" typelien="ABROGE">Décret n°2024-374 du 23 avril 2024 - art. 5 (V)</LIEN>
+</LIENS>
+</ARTICLE>

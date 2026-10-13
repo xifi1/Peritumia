@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006796232</ID>
+<ANCIEN_ID>SWAXXXXXXXX2X222R035XXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/62/LEGIARTI000006796232.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R222-35</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2007-09-30</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074067" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la mutualité" debut="1985-07-26" fin="2999-01-01" id_txt="LEGITEXT000006074067">Code de la mutualité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006107979">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006128453">Livre II : Mutuelles et unions pratiquant des opérations d'assurance et de capitalisation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-03-12" fin="2999-01-01" id="LEGISCTA000006142822">Titre II : Opération des mutuelles et des unions.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-06-29" fin="2016-01-01" id="LEGISCTA000006157534">Chapitre II ter : Dispositions relatives aux comptabilités auxiliaires d'affectation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-06-29" etat="MODIFIE" fin="2007-09-30" id="LEGIARTI000006796231" num="R222-35" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-09-30" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006796232" num="R222-35" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le présent chapitre s'applique aux contrats pour lesquels il est tenu une comptabilité auxiliaire d'affectation ne relevant pas de l'article L. 222-1 ou de l'article L. 144-2 du code des assurances. Il est établi, pour chaque comptabilité auxiliaire :<br/>
+<br/>   a) Un compte de résultat d'affectation ;<br/>
+<br/>   b) Un compte de bilan d'affectation, où sont inscrits les actifs du ou des contrats et ses provisions techniques ;<br/>
+<br/>   c) Une annexe comportant un inventaire des actifs du ou des contrats et un état récapitulatif des opérations mentionnées aux articles R. 222-37 et R. 222-38 ;<br/>
+<br/>   d) Un tableau des engagements reçus et donnés.<br/>
+<br/>   Ces documents sont établis et arrêtés par la mutuelle ou l'union à chaque fin d'exercice dans les mêmes conditions que ses comptes individuels.<br/>
+<br/>   Lorsque le contrat prévoit l'acquisition de droits individuels relatifs à des engagements exprimés en unités de compte, ces droits font l'objet d'un enregistrement comptable distinct de celui mentionné au présent article, comme il est dit à l'article R. 212-37.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la mutualité (nouveau) L222-1, annexe, R222-37, R222-38, R212-37</LIEN>
+<LIEN cidtexte="JORFTEXT000000580325" datesignatexte="2001-04-19" id="JORFTEXT000000580325" naturetexte="ORDONNANCE" nortexte="MESX0100030R" num="" numtexte="2001-350" sens="source" typelien="CODIFICATION">Ordonnance 2001-350 2001-04-19</LIEN>
+<LIEN cidtexte="JORFTEXT000000458333" datesignatexte="2006-12-30" id="LEGIARTI000006659275" naturetexte="LOI" nortexte="SOCX0600085L" num="65" numtexte="2006-1770" sens="source" typelien="MODIFICATION">Loi n°2006-1770 du 30 décembre 2006 - art. 65 (V) JORF 31 décembre 2006 en vigueur le 30 septembre 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000030559751" datesignatexte="2015-05-07" id="LEGIARTI000030561283" naturetexte="DECRET" nortexte="FCPT1502022D" num="13" numtexte="2015-513" sens="source" typelien="ABROGATION">DÉCRET n°2015-513 du 7 mai 2015 - art. 13</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006793783" naturetexte="CODE" nortexte="" num="L144-2" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L144-2 (V)</LIEN>
+</LIENS>
+</ARTICLE>

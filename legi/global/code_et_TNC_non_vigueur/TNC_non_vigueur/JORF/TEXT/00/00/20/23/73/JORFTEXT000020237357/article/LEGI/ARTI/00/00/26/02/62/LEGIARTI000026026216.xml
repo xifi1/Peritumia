@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026026216</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/02/62/LEGIARTI000026026216.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-06-17</DATE_DEBUT>
+<DATE_FIN>2014-12-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020237357" date_publi="2009-02-11" date_signature="2009-02-09" ministere="Ministère de l'intérieur, de l'outre-mer et des collectivités territoriales" nature="ARRETE" nor="IOCA0901682A" num="" num_parution_jo="0035">
+<TITRE_TXT c_titre_court="Arrêté du 9 février 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020237357">Arrêté du 9 février 2009 autorisant la création d'un traitement automatisé de données à caractère personnel dénommé « Téléc@rtepro »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 février 2009" debut="2009-02-12" fin="2014-12-18" id_txt="LEGITEXT000020246063">Arrêté du 9 février 2009 autorisant la création d'un traitement automatisé de données à caractère personnel dénommé « Téléc@rtepro »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-02-12" etat="MODIFIE" fin="2012-06-17" id="LEGIARTI000020246069" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-06-17" etat="ABROGE" fin="2014-12-18" id="LEGIARTI000026026216" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000020237364" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont destinataires des données à caractère personnel et des informations accessibles dans Téléc@rtepro :<br/>- les employeurs des sociétés de sécurité privée et ceux des agences de recherches privées et les personnes susceptibles d'être employées par elles ;</p>
+<p>- les personnes susceptibles d'être employées par les sociétés et agences mentionnées à l'alinéa précédent ; </p>
+<p>- les clients des sociétés prestataires ;</p>
+<p>- les organismes de formation aux métiers de la sécurité privée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026025099" datesignatexte="2012-06-08" id="LEGIARTI000026025914" naturetexte="ARRETE" nortexte="INTD1206901A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 juin 2012 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000029914093" datesignatexte="2014-12-08" id="LEGIARTI000029914478" naturetexte="ARRETE" nortexte="INTD1425448A" num="1" numtexte="" sens="cible" typelien="ABROGE">ARRÊTÉ du 8 décembre 2014 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

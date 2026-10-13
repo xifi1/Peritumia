@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006617153</ID>
+<ANCIEN_ID>RDHCRXXXXXX004AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/71/LEGIARTI000006617153.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2001-08-03</DATE_DEBUT>
+<DATE_FIN>2015-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000211445" date_publi="1999-06-20" date_signature="1999-06-17" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="DECRET" nor="ECOF9800037D" num="99-508" num_parution_jo="0141">
+<TITRE_TXT c_titre_court="Décret n° 99-508 du 17 juin 1999" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000211445">Décret n° 99-508 du 17 juin 1999 pris pour l'application de l'article 45 de la loi de finances pour 1999 (n° 98-1266 du 30 décembre 1998) instituant une taxe générale sur les activités polluantes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°99-508 du 17 juin 1999" debut="2001-08-03" fin="2999-01-01" id_txt="LEGITEXT000005628084">Décret n°99-508 du 17 juin 1999 pris pour l'application des articles 266 sexies à 266 duodecies du code des douanes instituant une taxe générale sur les activités polluantes</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°99-508 du 17 juin 1999" debut="1999-06-20" fin="2999-01-01" id_txt="LEGITEXT000038172948">Décret n°99-508 du 17 juin 1999 pris pour l'application des articles 266 sexies à 266 duodecies du code des douanes instituant une taxe générale sur les activités polluantes</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-06-20" etat="MODIFIE" fin="2001-08-03" id="LEGIARTI000006617152" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2001-08-03" etat="ABROGE" fin="2015-01-01" id="LEGIARTI000006617153" num="4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La masse maximale au décollage de chaque type d'aéronef mentionnée au 3 de l'article 266 octies du code des douanes est celle qui est constatée par arrêté du ministre chargé des transports.<br/>
+<br/>   Les coefficients de modulation mentionnés au 3 de l'article 266 octies du code des douanes sont définis en annexe III au présent décret. Ils prennent en compte l'heure de décollage exprimée en heure locale et le groupe acoustique de l'aéronef concerné défini par un arrêté pris en application de l'article R. 133-2 du code de l'aviation civile.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000211445" datesignatexte="1999-06-17" id="JORFTEXT000000211445" naturetexte="DECRET" nortexte="ECOF9800037D" num="" numtexte="99-508" sens="source" typelien="CITATION">Décret n° 99-508 du 17 juin 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000000214697" datesignatexte="2001-07-31" id="LEGIARTI000006617271" naturetexte="DECRET" nortexte="ECOD0170014D" num="1" numtexte="2001-705" sens="source" typelien="MODIFICATION">Décret n°2001-705 du 31 juillet 2001 - art. 1 () JORF 3 août 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000000415651" datesignatexte="2004-01-16" id="LEGIARTI000006227995" naturetexte="ARRETE" nortexte="EQUA0301750A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 16 janvier 2004 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000030000122" datesignatexte="2014-12-29" id="LEGIARTI000030046783" naturetexte="DECRET" nortexte="DEVR1409660D" num="3" numtexte="2014-1666" sens="cible" typelien="ABROGE">DÉCRET n°2014-1666 du 29 décembre 2014 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGIARTI000006615194" naturetexte="CODE" nortexte="" num="266 octies" numtexte="" sens="source" typelien="CITATION">Code des douanes - art. 266 octies</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGITEXT000006071570" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code des douanes 266 sexies à 266 duodecies</LIEN>
+<LIEN cidtexte="LEGITEXT000006074234" datesignatexte="2999-01-01" id="LEGIARTI000006844511" naturetexte="CODE" nortexte="" num="R133-2" numtexte="" sens="source" typelien="CITATION">Code de l'aviation civile - art. R133-2</LIEN>
+</LIENS>
+</ARTICLE>

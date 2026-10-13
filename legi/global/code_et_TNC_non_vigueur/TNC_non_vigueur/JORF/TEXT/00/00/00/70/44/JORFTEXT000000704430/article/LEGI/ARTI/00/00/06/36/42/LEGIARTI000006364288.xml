@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006364288</ID>
+<ANCIEN_ID>MREAAXXXXXX035AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/36/42/LEGIARTI000006364288.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>35</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1986-01-08</DATE_DEBUT>
+<DATE_FIN>1991-05-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000704430" date_publi="1982-03-03" date_signature="1982-03-02" ministere="" nature="LOI" nor="" num="82-214" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°82-214 du 2 mars 1982" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000704430">Loi n°82-214 du 2 mars 1982 PORTANT STATUT PARTICULIER DE LA REGION CORSE (ORGANISATION ADMINISTRATIVE)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°82-214 du 2 mars 1982" debut="1982-03-03" fin="1991-05-14" id_txt="LEGITEXT000006068737">Loi n°82-214 du 2 mars 1982 portant statut particulier de la région de Corse :  organisation administrative.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1982-03-03" fin="1991-05-14" id="LEGISCTA000006086169">De l'exécutif.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-03-03" etat="MODIFIE" fin="1986-01-08" id="LEGIARTI000006364287" num="35" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-08" etat="ABROGE" fin="1991-05-14" id="LEGIARTI000006364288" num="35" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sont placés sous l'autorité du président de l'assemblée les services qui relevaient précédemment de l'établissement public régional de Corse, et notamment ceux transférés à celui-ci par application des dispositions de l'article 73 de la loi n° 82-213 du 2 mars 1982 relative aux droits et libertés des communes, des départements et des régions.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880039" datesignatexte="1982-03-02" id="JORFARTI000001102679" naturetexte="LOI" nortexte="" num="73" numtexte="82-213" sens="source" typelien="CITATION">Loi n°82-213 du 2 mars 1982 - art. 73, v. init.</LIEN>
+<LIEN cidtexte="JORFTEXT000000512456" datesignatexte="1986-01-06" id="LEGIARTI000006274954" naturetexte="LOI" nortexte="" num="12" numtexte="86-16" sens="source" typelien="MODIFICATION">Loi n°86-16 du 6 janvier 1986 - art. 12 () JORF 8 janvier 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000512456" datesignatexte="1986-01-06" id="LEGIARTI000006364524" naturetexte="LOI" nortexte="" num="32" numtexte="86-16" sens="source" typelien="SPEC_APPLI">Loi n°86-16 du 6 janvier 1986 - art. 32 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000536085" datesignatexte="1991-05-13" id="JORFTEXT000000536085" naturetexte="LOI" nortexte="INTX9000167L" num="" numtexte="91-428" sens="source" typelien="SPEC_APPLI">Loi 91-428 1991-05-13 art. 87 : abrogation de la loi 82-214 à la date de la première réunion de l'Assemblée de Corse suivant son prochain renouvellement</LIEN>
+<LIEN cidtexte="JORFTEXT000000536085" datesignatexte="1991-05-13" id="LEGIARTI000006385806" naturetexte="LOI" nortexte="INTX9000167L" num="87" numtexte="91-428" sens="source" typelien="ABROGATION">Loi n°91-428 du 13 mai 1991 - art. 87 (V) JORF 14 mai 1991</LIEN>
+</LIENS>
+</ARTICLE>

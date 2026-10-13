@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033892369</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/89/23/LEGIARTI000033892369.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2017-01-20</DATE_DEBUT>
+<DATE_FIN>2021-06-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000033227440" date_publi="2016-10-13" date_signature="2016-09-01" ministere="Ministère de l'économie et des finances" nature="ARRETE" nor="ECFE1626313A" num="" num_parution_jo="0239">
+<TITRE_TXT c_titre_court="Arrêté du 1er septembre 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000033227440">Arrêté du 1er septembre 2016 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel de gestion du fichier des contrats de capitalisation et d'assurance vie dénommé Ficovie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er septembre 2016" debut="2016-10-14" fin="2999-01-01" id_txt="LEGITEXT000033230201">Arrêté du 1er septembre 2016 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel de gestion du fichier des contrats de capitalisation et d'assurance vie dénommé Ficovie</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-10-14" etat="MODIFIE" fin="2017-01-20" id="LEGIARTI000033230212" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-01-20" etat="MODIFIE" fin="2021-06-20" id="LEGIARTI000033892369" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-06-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000043682728" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000033227450" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Les données à caractère personnel relatives traitées sont les suivantes :</p>
+<p>1° Les données d'identification :</p>
+<p>- de l'organisme : nom ou raison sociale et domiciliation ;</p>
+<p>- des souscripteurs : nom, prénoms, date et lieu de naissance, sexe, date de décès, numéro SPI et numéro ITIP pour les personnes physiques, raison sociale, adresse du siège et numéro SIREN ou numéro RNA pour les personnes morales ;</p>
+<p>- de l'assuré : nom, prénoms, date et lieu de naissance, sexe, date de décès, domicile, numéro SPI et numéro ITIP ;</p>
+<p>- des ayants droit en cas de décès du souscripteur n'entraînant pas le dénouement du contrat : nom, prénoms, date et lieu de naissance, sexe et domicile ;</p>
+<p>- des bénéficiaires en cas de dénouement du contrat ou placement par décès de l'assuré : nom, prénoms, date et lieu de naissance, sexe, domicile, numéro SPI et numéro ITIP pour les personnes physiques, raison sociale, adresse du siège et numéro SIREN ou numéro RNA pour les personnes morales ;</p>
+<p>2° Les données relatives au contrat ou placement : nature, date de souscription, référence ou numéro de police, en cas de dénouement date et cause du dénouement et, s'agissant des contrats d'assurance vie, leur caractère rachetable ou non rachetable ;</p>
+<p>3° Les données à déclarer en application du II de l'article 1649 ter du code général des impôts :</p>
+<p>- pour les contrats de capitalisation, quelle que soit leur date de souscription, le montant cumulé des primes versées au 1er janvier de l'année de la déclaration et la valeur de rachat à cette même date, lorsque cette valeur ou ce montant est supérieur ou égal à 7 500 €. Les montants des éventuels capitaux garantis à la même date, y compris sous forme de rente, peuvent, le cas échéant, être déclarés s'ils sont supérieurs ou égaux à ce montant ;</p>
+<p>- pour les contrats d'assurance vie rachetables, quelle que soit leur date de souscription, la valeur de rachat au 1er janvier de l'année de la déclaration, lorsque cette valeur est supérieure ou égale à 7 500 €. Les montants des éventuels capitaux garantis à cette même date, y compris sous forme de rente, peuvent, le cas échéant, être déclarés s'ils sont supérieurs ou égaux à ce montant ;</p>
+<p>- pour les contrats d'assurance vie non rachetables souscrits depuis le 20 novembre 1991, le montant cumulé des primes versées entre le soixante-dixième anniversaire du souscripteur et le 1er janvier de l'année de la déclaration, lorsque ce montant est supérieur ou égal à 7 500 € ;</p>
+<p>4° En cas de dénouement du contrat d'assurance vie par décès de l'assuré, les données prévues aux articles 292 B et 306-0 F de l'annexe II au code général des impôts ainsi que celles prévues au II de l'article 370 C de cette même annexe ;</p>
+<p>5° En cas de versement à la Caisse des dépôts et consignations de sommes, la date et le montant des sommes versées.</p>
+<p>II. - Les interrogations et les actions effectuées par les utilisateurs font l'objet d'une journalisation qui se traduit par la conservation, pour chaque connexion, des éléments d'identification de l'auteur, des références et de la nature des actions effectuées ainsi que des date et heure.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">292 B</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">306-0 F</LIEN>
+<LIEN cidtexte="JORFTEXT000033890838" datesignatexte="2017-01-05" id="LEGIARTI000033891425" naturetexte="ARRETE" nortexte="ECFE1700955A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 5 janvier 2017 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000033890838" datesignatexte="2017-01-05" id="LEGIARTI000033891427" naturetexte="ARRETE" nortexte="ECFE1700955A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 5 janvier 2017 - art. 2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">II de l'article 1649 ter du code général des impôts</LIEN>
+</LIENS>
+</ARTICLE>

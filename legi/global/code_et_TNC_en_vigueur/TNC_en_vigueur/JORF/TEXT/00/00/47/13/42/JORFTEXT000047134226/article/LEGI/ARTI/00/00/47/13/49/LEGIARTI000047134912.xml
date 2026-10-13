@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047134912</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/13/49/LEGIARTI000047134912.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>9</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-02-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047134226" date_publi="2023-02-15" date_signature="2023-02-01" ministere="Ministère de la transition énergétique" nature="ARRETE" nor="ENER2227619A" num="" num_parution_jo="0039">
+<TITRE_TXT c_titre_court="Arrêté du 1er février 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047134226">Arrêté du 1er février 2023 relatif aux critères d'intrants, de durabilité et de réductions des émissions de gaz à effet de serre pour la production de biométhane</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er février 2023" debut="2023-02-16" fin="2999-01-01" id_txt="LEGITEXT000047134881">Arrêté du 1er février 2023 relatif aux critères d'intrants, de durabilité et de réductions des émissions de gaz à effet de serre pour la production de biométhane</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-02-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047134912" num="9" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047134259" num="9" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour l'application de l'article L. 281-2 et L. 283-1 du code de l'énergie, les émissions de gaz à effet de serre résultant de la production et de l'utilisation de biométhane sont calculées de l'une des manières suivantes :<br/>1° En utilisant une valeur par défaut pour les émissions globales de gaz à effet de serre associées à la filière de production de biométhane lorsque celle-ci est fixée dans la partie A de l'annexe VI de la directive 2018/2001 et lorsque la valeur el, calculée conformément au point 7 de la partie B de l'annexe VI de la directive 2018/2001 est égale ou inférieure à zéro ;<br/>2° En utilisant une valeur calculée correspondant à la somme des facteurs de la formule visée au point 1 de la partie B de l'annexe VI, de la directive 2018/2001, où les valeurs par défaut détaillées mentionnées au point C de l'annexe VI de la directive 2018/2001 peuvent être utilisées pour certains facteurs, et les valeurs réelles calculées conformément à la méthodologie définie à la partie B de l'annexe VI de la directive 2018/2001 pour tous les autres facteurs ;<br/>3° En utilisant la valeur réelle calculée selon la méthode définie à la partie B de l'annexe VI de la directive 2018/2001.<br/>Pour l'application des paragraphes ii et iii, les valeurs d'émissions de gaz à effet de serre pour la culture mentionnées dans l'annexe 1 de l'arrêté (NOR : ENER2227617A) peuvent être utilisées en tant que valeurs réelles.<br/>Pour l'application des points 2° et 3°, l'organisme chargé de la durabilité défini à l'article R. 281-9 du code de l'énergie peut demander, pour valider la valeur calculée, une analyse critique par un organisme extérieur expert choisi par l'exploitant en accord avec l'administration aux frais de l'exploitant. S'il juge que cette analyse ne permet pas de valider la valeur calculée, la valeur par défaut sera utilisée.<br/>Les émissions de gaz à effet de serre résultants du transport et la distribution du biométhane par des réseaux gaziers sont égales à 0.<br/>Pour du biométhane injecté dans un réseau de gaz naturel, les émissions de gaz à effet de serre résultants de son utilisation sont égales à 0.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000043211176" naturetexte="CODE" nortexte="" num="L281-2" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L281-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000043211210" naturetexte="CODE" nortexte="" num="L283-1" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L283-1 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">article R. 281-9 du code de l'énergie</LIEN>
+</LIENS>
+</ARTICLE>

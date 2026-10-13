@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000030461659</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/30/46/16/LEGIARTI000030461659.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L324-1-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073984" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des assurances" debut="1976-07-11" fin="2999-01-01" id_txt="LEGITEXT000006073984">Code des assurances</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006107964">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-16" fin="2999-01-01" id="LEGISCTA000006128455">Livre III : Les entreprises.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006142837">Titre II : Régime administratif.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006157686">Chapitre IV : Transfert de portefeuille</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-07-21" fin="2999-01-01" id="LEGISCTA000006174434">Section I : Règles générales.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-07-01" etat="MODIFIE" fin="2010-05-08" id="LEGIARTI000006798346" num="L324-1-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-05-08" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000022274874" num="L324-1-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000030461659" num="L324-1-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application des dispositions de l'article L. 324-1, les mutuelles et unions mentionnées à l'article L. 211-8 du code de la mutualité et les institutions de prévoyance ou unions mentionnées à l'article L. 931-4 du code de la sécurité sociale sont assimilées à des entreprises d'assurance agréées conformément aux dispositions de l'article L. 321-1.</p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+
+
+<LIEN cidtexte="JORFTEXT000030430065" datesignatexte="2015-04-02" id="LEGIARTI000030431484" naturetexte="ORDONNANCE" nortexte="FCPX1431022R" num="3" numtexte="2015-378" sens="cible" typelien="MODIFIE">ORDONNANCE n°2015-378 du 2 avril 2015 - art. 3</LIEN>
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006745555" naturetexte="CODE" nortexte="" num="L931-4" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L931-4 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006796919" naturetexte="CODE" nortexte="" num="L321-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L321-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000006798341" naturetexte="CODE" nortexte="" num="L324-1" numtexte="" sens="source" typelien="CITATION">Code des assurances - art. L324-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000006792231" naturetexte="CODE" nortexte="" num="L211-8" numtexte="" sens="source" typelien="CITATION">Code de la mutualité - art. L211-8 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000041446127</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/41/44/61/LEGIARTI000041446127.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>20</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2024-06-09</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000215063" date_publi="2000-03-25" date_signature="2000-03-22" ministere="MINISTERE DE L'EDUCATION NATIONALE, DE LA RECHERCHE ET DE LA TECHNOLOGIE" nature="DECRET" nor="MENS0000403D" num="2000-271" num_parution_jo="0072">
+<TITRE_TXT c_titre_court="Décret n° 2000-271 du 22 mars 2000" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000215063">Décret n° 2000-271 du 22 mars 2000 portant organisation des écoles nationales d'ingénieurs</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2000-271 du 22 mars 2000" debut="2000-03-25" fin="2024-06-09" id_txt="LEGITEXT000005629248">Décret n°2000-271 du 22 mars 2000 portant organisation des écoles nationales d'ingénieurs</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-03-25" fin="2024-06-09" id="LEGISCTA000006091140">TITRE III : Répartition des compétences.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-03-25" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006443402" num="20" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2024-06-09" id="LEGIARTI000041446127" num="20" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sous réserve des dispositions de l'article 28 ci-dessous, les délibérations du conseil d'administration sont exécutoires dans un délai de quinze jours suivant la réception des procès-verbaux par le recteur de région académique, à moins que celui-ci n'en ait autorisé l'exécution immédiate. Dans ce délai, le recteur de région académique peut s'opposer à l'exécution d'une délibération et demander au conseil de délibérer à nouveau. Il peut procéder à l'annulation d'une délibération qui lui paraîtrait irrégulière dans le délai d'un mois à compter de la date à laquelle il a signalé son opposition. Si aucune décision n'intervient dans ce délai, l'opposition est levée de plein droit.</p>
+<p>En cas de difficulté grave dans le fonctionnement des organes statutaires ou de défaut d'exercice de leurs responsabilités, le ministre chargé de l'enseignement supérieur peut prendre, à titre exceptionnel, toutes dispositions imposées par les circonstances ; il consulte le Conseil national de l'enseignement supérieur et de la recherche ou, en cas d'urgence, l'informe dès que possible. Dans ces mêmes cas, le recteur de région académique a qualité pour prendre, à titre provisoire, les mesures conservatoires nécessaires après avoir consulté le directeur de l'école.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000215063" datesignatexte="2000-03-22" id="LEGIARTI000006443411" naturetexte="DECRET" nortexte="MENS0000403D" num="28" numtexte="2000-271" sens="source" typelien="CITATION">Décret n° 2000-271 du 22 mars 2000 - art. 28</LIEN>
+<LIEN cidtexte="JORFTEXT000039700476" datesignatexte="2019-12-30" id="LEGIARTI000041425154" naturetexte="DECRET" nortexte="MENG1931813D" num="24" numtexte="2019-1558" sens="cible" typelien="CITATION">Décret n°2019-1558 du 30 décembre 2019 - art. 24</LIEN>
+<LIEN cidtexte="JORFTEXT000039700476" datesignatexte="2019-12-30" id="LEGIARTI000041425154" naturetexte="DECRET" nortexte="MENG1931813D" num="24" numtexte="2019-1558" sens="cible" typelien="MODIFIE">Décret n°2019-1558 du 30 décembre 2019 - art. 24</LIEN>
+<LIEN cidtexte="JORFTEXT000049675304" datesignatexte="2024-06-07" id="LEGIARTI000049679862" naturetexte="DECRET" nortexte="ESRS2408923D" num="10" numtexte="2024-522" sens="cible" typelien="ABROGE">Décret n°2024-522 du 7 juin 2024 - art. 10</LIEN>
+</LIENS>
+</ARTICLE>

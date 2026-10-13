@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038861311</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/86/13/LEGIARTI000038861311.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2023-11-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000872801" date_publi="1988-04-21" date_signature="1988-04-19" ministere="" nature="DECRET" nor="RESK8800498D" num="88-384" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°88-384 du 19 avril 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000872801">Décret n°88-384 du 19 avril 1988 portant organisation de l'Observatoire de la Côte d'Azur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°88-384 du 19 avril 1988" debut="1988-04-21" fin="2023-11-10" id_txt="LEGITEXT000006066563">Décret n°88-384 du 19 avril 1988 portant organisation de l'Observatoire de la Côte d'Azur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-04-21" fin="2023-11-10" id="LEGISCTA000006090780">TITRE II : ORGANISATION ADMINISTRATIVE.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-04-21" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006437753" num="13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2023-11-10" id="LEGIARTI000038861311" num="13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont électeurs et éligibles dans le collège correspondant à leur catégorie les personnels ingénieurs, administratifs, techniques, ouvriers et de service affectés à une unité de l'observatoire ainsi que les personnels permanents mis à sa disposition et y assurant au moins un mi-temps.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000872801" datesignatexte="1988-04-19" id="LEGIARTI000006437773" naturetexte="DECRET" nortexte="RESK8800498D" num="31" numtexte="88-384" sens="cible" typelien="CITATION">Décret n°88-384 du 19 avril 1988 - art. 31 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000038821787" datesignatexte="2019-07-25" id="LEGIARTI000038823939" naturetexte="DECRET" nortexte="ESRS1916948D" num="5" numtexte="2019-785" sens="cible" typelien="MODIFIE">Décret n°2019-785 du 25 juillet 2019 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000048376251" datesignatexte="2023-11-07" id="LEGIARTI000048377493" naturetexte="DECRET" nortexte="ESRS2303411D" num="28" numtexte="2023-1029" sens="cible" typelien="ABROGE">Décret n°2023-1029 du 7 novembre 2023 - art. 28</LIEN>
+</LIENS>
+</ARTICLE>

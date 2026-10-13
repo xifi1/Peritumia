@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000029100847</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/29/10/08/LEGITEXT000029100847.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000029099615</CID>
+<NUM>2014-625</NUM>
+<NUM_PARUTION>0139</NUM_PARUTION>
+<NUM_SEQUENCE>34</NUM_SEQUENCE>
+<NOR>AGRS1326615D</NOR>
+<DATE_PUBLI>2014-06-18</DATE_PUBLI>
+<DATE_TEXTE>2014-06-16</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-04-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR>
+<VERSION_A_VENIR>2026-01-01</VERSION_A_VENIR>
+</VERSIONS_A_VENIR>
+<ORIGINE_PUBLI>JORF n°0139 du 18 juin 2014</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000029099615" num="2014-625"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2014-06-19" fin="2999-01-01" id="LEGITEXT000029100847" num="2014-625"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000029099635" debut="2014-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029100867" niv="1" url="/LEGI/SCTA/00/00/29/10/08/LEGISCTA000029100867.xml">Chapitre Ier : Echelonnements indiciaires applicables à certains emplois du ministère de l’agriculture, de l’agroalimentaire et de la forêt </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029099636" debut="2014-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029100868" niv="1" url="/LEGI/SCTA/00/00/29/10/08/LEGISCTA000029100868.xml">Chapitre II : Echelonnement indiciaire applicable au corps de l’inspection générale de l’agriculture</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029099637" debut="2014-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029100869" niv="1" url="/LEGI/SCTA/00/00/29/10/08/LEGISCTA000029100869.xml">Chapitre III : Echelonnements indiciaires applicables à certains corps de la filière technique du ministère de l’agriculture, de l’agroalimentaire et de la forêt</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029099638" debut="2014-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029100870" niv="1" url="/LEGI/SCTA/00/00/29/10/08/LEGISCTA000029100870.xml">Chapitre IV : Echelonnements indiciaires applicables à certains corps enseignants et d’éducation du ministère de l’agriculture, de l’agroalimentaire et de la forêt</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000029099639" debut="2014-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000029100871" niv="1" url="/LEGI/SCTA/00/00/29/10/08/LEGISCTA000029100871.xml">Chapitre V : Echelonnements indiciaires applicables à certains corps de la filière de formation et de recherche du ministère de l’agriculture, de l’agroalimentaire et de la forêt</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

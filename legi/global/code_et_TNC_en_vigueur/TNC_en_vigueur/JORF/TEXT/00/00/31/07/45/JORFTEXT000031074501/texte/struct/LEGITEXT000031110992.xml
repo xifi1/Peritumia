@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000031110992</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/31/11/09/LEGITEXT000031110992.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000031074501</CID>
+<NUM>2015-1043</NUM>
+<NUM_PARUTION>0193</NUM_PARUTION>
+<NUM_SEQUENCE>34</NUM_SEQUENCE>
+<NOR>RDFF1515081D</NOR>
+<DATE_PUBLI>2015-08-22</DATE_PUBLI>
+<DATE_TEXTE>2015-08-20</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2015-08-23</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0193 du 22 août 2015</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI>14791</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>14792</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000031074501" num="2015-1043"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2015-08-23" fin="2999-01-01" id="LEGITEXT000031110992" num="2015-1043"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000031074512" debut="2015-08-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031111003" niv="1" url="/LEGI/SCTA/00/00/31/11/10/LEGISCTA000031111003.xml">Chapitre Ier : Mesures d'accompagnement des fonctionnaires occupant certains emplois fonctionnels du niveau de la catégorie A de direction, d'encadrement ou d'expertise au sein des services de l'Etat en région et des agences régionales de santé, concernés par la nouvelle organisation des services déconcentrés de l'Etat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031074513" debut="2015-08-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031111004" niv="1" url="/LEGI/SCTA/00/00/31/11/10/LEGISCTA000031111004.xml">Chapitre II : Mesures d'accompagnement des chargés de mission auprès des secrétaires généraux pour les affaires régionales, des délégués régionaux aux droits des femmes et à l'égalité et des délégués régionaux à la recherche et à la technologie concernés par la nouvelle organisation des services déconcentrés de l'Etat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000031074514" debut="2015-08-23" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031111005" niv="1" url="/LEGI/SCTA/00/00/31/11/10/LEGISCTA000031111005.xml">Chapitre III : Mesures d'accompagnement des fonctionnaires occupant un emploi donnant droit au bénéfice d'une nouvelle bonification indiciaire au sein des services de l'Etat en région et des agences régionales de santé concernés par la nouvelle organisation des services déconcentrés de l'Etat</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

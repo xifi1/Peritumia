@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006775277</ID>
+<ANCIEN_ID>AGAXXXXXXXX5X00034AAXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/77/52/LEGIARTI000006775277.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>34</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-07-08</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006073422" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des caisses d'épargne" debut="1952-07-01" fin="2005-08-25" id_txt="LEGITEXT000006073422">Code des caisses d'épargne</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-07-01" fin="2005-08-25" id="LEGISCTA000006107320">Titre II : Dispositions spéciales à la Caisse nationale d'épargne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-07-01" fin="2005-08-25" id="LEGISCTA000006127911">Chapitre II : Gestion et contrôle de la Caisse nationale d'épargne.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1952-07-01" etat="MODIFIE" fin="1990-07-08" id="LEGIARTI000006775276" num="34" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-07-08" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006775277" num="34" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La Caisse nationale d'épargne possède un fonds de réserve et de garantie constitué et géré dans des conditions fixées par décret en Conseil d'Etat.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000716493" datesignatexte="1990-07-02" id="LEGIARTI000006421016" naturetexte="LOI" nortexte="PTTX9000053L" num="42" numtexte="90-568" sens="source" typelien="MODIFICATION">Loi n°90-568 du 2 juillet 1990 - art. 42 () JORF 8 juillet 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000543428" datesignatexte="1993-03-29" id="LEGIARTI000006930879" naturetexte="DECRET" nortexte="ECOT9326067D" num="1" numtexte="93-735" sens="cible" typelien="CITATION">Décret n°93-735 du 29 mars 1993 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000543428" datesignatexte="1993-03-29" id="LEGIARTI000006930883" naturetexte="DECRET" nortexte="ECOT9326067D" num="5" numtexte="93-735" sens="cible" typelien="CITATION">Décret n°93-735 du 29 mars 1993 - art. 5 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="ABROGATION">Ordonnance 2000-1223 2000-12-14 art. 4 JORF 16 décembre 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006656992" naturetexte="CODE" nortexte="" num="L518-28" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L518-28 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073422" datesignatexte="2999-01-01" id="LEGIARTI000006775288" naturetexte="CODE" nortexte="" num="35" numtexte="" sens="cible" typelien="CITATION">Code des caisses d'épargne - art. 35 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073422" datesignatexte="2999-01-01" id="LEGIARTI000006775310" naturetexte="CODE" nortexte="" num="35-2" numtexte="" sens="cible" typelien="CITATION">Code des caisses d'épargne - art. 35-2 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006514884</ID>
+<ANCIEN_ID>PKXXXXXXXXX3X036D00A0XAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/51/48/LEGIARTI000006514884.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D36</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1959-03-02</DATE_DEBUT>
+<DATE_FIN>2006-03-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095534">Partie réglementaire - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006120178">Livre Ier : De l'exercice de l'action publique et de l'instruction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006137354">Titre III : Des juridictions d'instruction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006150953">Chapitre Ier : Du juge d'instruction : juridiction d'instruction du premier degré</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006166132">Section 8 : Des commissions rogatoires</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1959-03-02" etat="MODIFIE" fin="2006-03-31" id="LEGIARTI000006514884" num="D36" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-03-31" etat="ABROGE" fin="2019-05-26" id="LEGIARTI000006514885" num="D36" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>S'il y a urgence, la commission rogatoire peut être diffusée par tous moyens, et notamment par la voie télégraphique, conformément à l'article 155, alinéa 2, du Code de procédure pénale.</p>
+<p>Le télégramme ou le message doit préciser les mentions essentielles de l'original, et spécialement la nature de l'inculpation, le nom et la qualité du magistrat mandant.</p>
+<p>Il porte également, le cas échéant, l'indication des autorités qui en ont assuré la transmission ainsi que le numéro d'enregistrement.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000300726" datesignatexte="1958-12-23" id="JORFTEXT000000300726" naturetexte="DECRET" nortexte="" num="" numtexte="58-1304" sens="source" typelien="CODIFICATION">Décret 58-1304 1958-12-23</LIEN>
+<LIEN cidtexte="JORFTEXT000000300726" datesignatexte="1958-12-23" id="JORFTEXT000000300726" naturetexte="DECRET" nortexte="" num="" numtexte="58-1304" sens="source" typelien="SPEC_APPLI">Décret 58-1304 1958-12-23 art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575360" naturetexte="CODE" nortexte="" num="151" numtexte="" sens="source" typelien="TXT_SOURCE">CODE DE PROCEDURE PENALE - art. 151 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575723" naturetexte="CODE" nortexte="" num="152" numtexte="" sens="source" typelien="TXT_SOURCE">CODE DE PROCEDURE PENALE - art. 152 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575730" naturetexte="CODE" nortexte="" num="153" numtexte="" sens="source" typelien="TXT_SOURCE">CODE DE PROCEDURE PENALE - art. 153 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575736" naturetexte="CODE" nortexte="" num="154" numtexte="" sens="source" typelien="TXT_SOURCE">CODE DE PROCEDURE PENALE - art. 154 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575743" naturetexte="CODE" nortexte="" num="155" numtexte="" sens="source" typelien="TXT_SOURCE">CODE DE PROCEDURE PENALE - art. 155 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGITEXT000006071154" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale 155 al. 2</LIEN>
+</LIENS>
+</ARTICLE>

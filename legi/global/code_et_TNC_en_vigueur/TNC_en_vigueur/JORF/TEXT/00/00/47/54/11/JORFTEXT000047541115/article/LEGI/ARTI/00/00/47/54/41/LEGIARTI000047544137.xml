@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047544137</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/54/41/LEGIARTI000047544137.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2023-05-14</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000047541115" date_publi="2023-05-13" date_signature="2023-04-26" ministere="Ministère du travail, du plein emploi et de l'insertion" nature="ARRETE" nor="MTRD2310491A" num="" num_parution_jo="0111">
+<TITRE_TXT c_titre_court="Arrêté du 26 avril 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000047541115">Arrêté du 26 avril 2023 relatif au titre professionnel de technicien supérieur systèmes et réseaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 avril 2023" debut="2023-05-14" fin="2999-01-01" id_txt="LEGITEXT000047544125">Arrêté du 26 avril 2023 relatif au titre professionnel de technicien supérieur systèmes et réseaux</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2023-05-14" fin="2999-01-01" id="LEGISCTA000047544130">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-05-14" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047544137" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000047541127" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE <br/>INFORMATIONS REQUISES POUR L'INSCRIPTION DU TITRE PROFESSIONNEL AU RÉPERTOIRE NATIONAL DES CERTIFICATIONS PROFESSIONNELLES </p>
+<p>
+<br/>Intitulé : <br/>Titre professionnel : Technicien supérieur systèmes et réseaux. <br/>Niveau : 5. <br/>Codes NSF : 326p, 326u, 326r. <br/>Résumé du référentiel d'emploi : <br/>Dans le respect des procédures et des consignes, le technicien supérieur systèmes et réseaux participe à la mise en service et au maintien en condition opérationnelle de l'infrastructure informatique. Il intervient sur les systèmes et les réseaux, sur les éléments matériels et logiciels qui composent l'infrastructure, afin d'offrir aux utilisateurs et aux clients le niveau de service attendu par l'entreprise. Il adopte systématiquement une démarche structurée de résolution de problème. Il met en place une veille informatique afin de se tenir au courant des évolutions techniques et d'actualiser ses compétences en continu. <br/>Le technicien systèmes et réseaux assure le support aux utilisateurs. Il reçoit les demandes, il peut être amené à questionner directement l'utilisateur, en prenant en compte d'éventuelles situations de handicap. Il reformule sa demande pour comprendre et analyser le problème et pour trouver une solution. Il transmet aux utilisateurs des consignes orales ou écrites et les sensibilise aux règles de sécurité, dans un langage adapté à leur niveau de compréhension. <br/>Le technicien assure l'exploitation quotidienne des serveurs et du réseau IP : il suit les journaux d'événements et les mises à jour, il surveille les indicateurs d'utilisation. Il effectue les modifications courantes concernant les comptes utilisateurs, les droits et les autorisations selon les prescriptions des administrateurs système. <br/>A partir du signalement d'un dysfonctionnement, le technicien analyse le problème et utilise les outils à sa disposition ou contacte le support technique des fournisseurs afin qu'ils réalisent les actions nécessaires pour rétablir le niveau de service. Il exploite les solutions de virtualisation, d'accès distants et de sécurisation, conformément aux contrats de service et à la charte de sécurité de l'entreprise. Le technicien systèmes et réseaux exploite et maintien des serveurs dans une infrastructure virtualisée. Il exploite et maintient les applications communes de l'entreprise, notamment la messagerie et les applications bureautiques en ligne. Le technicien systèmes et réseaux participe à la mise en œuvre et exploite des solutions d'interconnexion des sites distants de l'entreprise et de sécurisation des accès à internet. Il configure, surveille et sécurise les accès distants des utilisateurs nomades. <br/>Il communique en anglais, au niveau B1 (utilisateur indépendant) du cadre européen commun de référence pour les langues (CECRL) pour l'expression et la compréhension écrite, et au niveau A2 (utilisateur élémentaire) pour l'expression et la compréhension orale. <br/>Le technicien intervient sur les différents éléments de l'infrastructure, locale (on premise) ou distante (Cloud public ou privé) : serveurs physiques et virtuels, applications communes (bureautique et messagerie) souvent en ligne, réseau local et connexions au réseaux distants. <br/>Le technicien travaille dans le respect des procédures et des consignes, seul ou en équipe, sous la responsabilité d'un responsable technique ou d'un administrateur d'infrastructure. Il est en contact avec les utilisateurs, le responsable technique ou le superviseur du centre de services, les administrateurs de l'infrastructure informatique, les fournisseurs et les sous-traitants. <br/>L'activité s'exerce au sein d'une entreprise de services numériques (ESN) en infogérance sur site ou hors site, ou de la direction des systèmes d'information (DSI) d'une entreprise. <br/>Des astreintes, le travail en horaires décalés ou les jours non ouvrés sont possibles. <br/>Capacités attestées et descriptif des composantes de la certification : <br/>1. Exploiter les éléments de l'infrastructure et assurer le support aux utilisateurs <br/>Assurer le support utilisateur en centre de services. <br/>Exploiter des serveurs Windows et un domaine ActiveDirectory. <br/>Exploiter des serveurs Linux. <br/>Exploiter un réseau IP. <br/>2. Maintenir l'infrastructure et contribuer à son évolution et à sa sécurisation <br/>Maintenir des serveurs dans une infrastructure virtualisée. <br/>Automatiser des tâches à l'aide de scripts. <br/>Maintenir et sécuriser les accès à internet et les interconnexions des réseaux. <br/>Mettre en place, assurer et tester les sauvegardes et les restaurations des éléments de l'infrastructure. <br/>Exploiter et maintenir les services de déploiement des postes de travail. <br/>Secteurs d'activités et types d'emploi accessibles par le détenteur du titre : <br/>Entreprise de services numériques (ESN) <br/>DSI des entreprises <br/>Collectivités territoriales <br/>PME <br/>Structures hospitalières <br/>Technicien systèmes et réseau <br/>Technicien support <br/>Technicien d'exploitation <br/>Technicien informatique <br/>Codes ROME : <br/>I1401 Maintenance informatique et bureautique <br/>M1810 Production et exploitation de systèmes d'information <br/>Réglementation de l'activité : <br/>Néant. <br/>Autorité responsable de la certification : <br/>Ministère chargé de l'emploi. <br/>Bases légales et réglementaires : <br/>
+Code de l'éducation, notamment les articles L. 335-5, L. 335-6 et R. 338-1 et suivants. <br/>
+Arrêté du 22 décembre 2015 relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi. <br/>
+Arrêté du 21 juillet 2016 portant règlement général des sessions d'examen pour l'obtention du titre professionnel du ministère chargé de l'emploi.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031733810" datesignatexte="2015-12-22" id="JORFTEXT000031733810" naturetexte="ARRETE" nortexte="ETSD1530457A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 22 décembre 2015 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000032939185" datesignatexte="2016-07-21" id="JORFTEXT000032939185" naturetexte="ARRETE" nortexte="ETSD1611386A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 21 juillet 2016 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGITEXT000006071191" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'éducation (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524828" naturetexte="CODE" nortexte="" num="L335-5" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L335-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524831" naturetexte="CODE" nortexte="" num="L335-6" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. L335-6 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006526954" naturetexte="CODE" nortexte="" num="R338-1" numtexte="" sens="source" typelien="CITATION">Code de l'éducation - art. R338-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

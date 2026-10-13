@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006817665</ID>
+<ANCIEN_ID>UBAXXXXXXXX2X212R05AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/76/LEGIARTI000006817665.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*212-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1976-04-01</DATE_DEBUT>
+<DATE_FIN>1987-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-04-01" fin="1987-06-01" id="LEGISCTA000006128580">Droit de préemption</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1987-06-01" id="LEGISCTA000006143376">Zones d'aménagement différé</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-13" etat="MODIFIE" fin="1976-04-01" id="LEGIARTI000006817664" num="R*212-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-04-01" etat="MODIFIE" fin="1987-06-01" id="LEGIARTI000006817665" num="R*212-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1987-06-01" etat="ABROGE" fin="1992-09-11" id="LEGIARTI000006817666" num="R212-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1992-09-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006817667" num="R212-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>        Le directeur départemental de l'équipement est tenu de délivrer, sans frais, à tout propriétaire d'immeuble ou à son mandataire, dans le mois qui suit la demande, un certificat établi sur papier libre en double exemplaire précisant si cet immeuble est compris ou non à l'intérieur du périmètre de la zone d'aménagement différé ainsi que, dans l'affirmative, la date de l'acte créant cette zone ou prolongeant la durée d'exercice du droit de préemption en application de l'article L. 212-10 (alinéa 2).<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000673019" datesignatexte="1962-11-07" id="JORFTEXT000000673019" naturetexte="DECRET" nortexte="" num="" numtexte="62-1300" sens="source" typelien="CONCORDANCE">Décret 62-1300 1962-11-07 ART. 13-4</LIEN>
+<LIEN cidtexte="JORFTEXT000000517578" datesignatexte="1987-04-22" id="LEGIARTI000006821645" naturetexte="DECRET" nortexte="EQUU8700009D" num="5" numtexte="87-284" sens="source" typelien="SPEC_APPLI">Décret n°87-284 du 22 avril 1987 - art. 5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006817688" naturetexte="CODE" nortexte="" num="R*213-2" numtexte="" sens="cible" typelien="CITATION">Code de l'urbanisme - art. R*213-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006818988" naturetexte="CODE" nortexte="" num="R*410-17" numtexte="" sens="cible" typelien="CITATION">Code de l'urbanisme - art. R*410-17 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGITEXT000006074075" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme L212-10 AL. 2</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1023 1973-11-08</LIEN>
+</LIENS>
+</ARTICLE>

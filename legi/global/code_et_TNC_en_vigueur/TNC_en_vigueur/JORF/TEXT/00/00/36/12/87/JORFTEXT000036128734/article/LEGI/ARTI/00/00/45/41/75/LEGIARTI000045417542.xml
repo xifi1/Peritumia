@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045417542</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/41/75/LEGIARTI000045417542.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2022-03-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036128734" date_publi="2017-12-03" date_signature="2017-11-30" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER1706923A" num="" num_parution_jo="0282">
+<TITRE_TXT c_titre_court="Arrêté du 30 novembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036128734">Arrêté du 30 novembre 2017 relatif à la prise en charge des coûts de raccordements aux réseaux publics d'électricité, en application de l'article L. 341-2 du code de l'énergie</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 novembre 2017" debut="2017-12-04" fin="2999-01-01" id_txt="LEGITEXT000036133484">Arrêté du 30 novembre 2017 relatif à la prise en charge des coûts de raccordements aux réseaux publics d'électricité, en application de l'article L. 341-2 du code de l'énergie</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-12-04" etat="MODIFIE" fin="2019-03-29" id="LEGIARTI000036133496" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2019-03-29" etat="TRANSFERE" fin="2022-03-27" id="LEGIARTI000038339328" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000045417542" num="4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036128743" num="4" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Se reporter aux conditions d’application prévues à l’article 5 de l'arrêté du 22 mars 2022 (NOR : TRER2208867A).</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les régions et territoires, où aucun schéma de raccordement au réseau des énergies renouvelables mentionné à l'article L. 321-7 ou L. 361-1 du code de l'énergie n'a été approuvé, les taux de réfaction tarifaire r et s, mentionnés à l'article 4 de l'arrêté du 28 août 2007, applicables aux coûts de raccordement des installations des producteurs d'électricité à partir de sources d'énergie renouvelable sont déterminés par le barème suivant : </p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>Puissance de l'installation (P en MW) </th>
+<th>
+<br/>Taux de réfaction r et s </th>
+</tr>
+<tr>
+<td align="center">
+<br/>P ≤ 500 kW </td>
+<td align="center">
+<br/>r = s = 60 % </td>
+</tr>
+<tr>
+<td align="center">
+<br/>500 kW &lt; P ≤ 1MW </td>
+<td align="center">
+<br/>r = s = 40 % </td>
+</tr>
+<tr>
+<td align="center">
+<br/>1 MW &lt; P ≤ 5MW </td>
+<td align="center">
+<br/>r = s = 40 %-(P-1) x 10 % </td>
+</tr>
+<tr>
+<td align="center">
+<br/>P &gt; 5 MW </td>
+<td align="center">
+<br/>r = s = 0</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036128734" datesignatexte="2017-11-30" id="LEGIARTI000045417558" naturetexte="ARRETE" nortexte="TRER1706923A" num="3" numtexte="" sens="source" typelien="CONCORDE">Arrêté du 30 novembre 2017 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000036128734" datesignatexte="2017-11-30" id="LEGIARTI000041922009" naturetexte="ARRETE" nortexte="TRER1706923A" num="5" numtexte="" sens="cible" typelien="CONCORDE">Arrêté du 30 novembre 2017 - art. 5 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000045410554" datesignatexte="2022-03-22" id="LEGIARTI000045414742" naturetexte="ARRETE" nortexte="TRER2208867A" num="2" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 mars 2022 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000045410554" datesignatexte="2022-03-22" id="LEGIARTI000045414744" naturetexte="ARRETE" nortexte="TRER2208867A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 22 mars 2022 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986460" naturetexte="CODE" nortexte="" num="L321-7" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L321-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031058277" naturetexte="CODE" nortexte="" num="L361-1" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L361-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

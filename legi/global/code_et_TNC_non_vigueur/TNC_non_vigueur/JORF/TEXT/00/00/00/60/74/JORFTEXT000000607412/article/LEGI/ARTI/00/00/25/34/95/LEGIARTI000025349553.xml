@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025349553</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/34/95/LEGIARTI000025349553.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe IV</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-09-29</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000607412" date_publi="2006-09-28" date_signature="2006-09-15" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0611882A" num="" num_parution_jo="0225">
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000607412">Arrêté du 15 septembre 2006 relatif aux méthodes et procédures applicables au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 15 septembre 2006" debut="2006-09-29" fin="2021-07-01" id_txt="LEGITEXT000025349531">Arrêté du 15 septembre 2006 relatif aux méthodes et procédures applicables au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2006-09-29" fin="2021-07-01" id="LEGISCTA000025349546">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-09-29" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000025349553" num="Annexe IV" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>CAHIER DES CHARGES DES MÉTHODES DE CALCUL CONVENTIONNEL<br/>
+<br/>1. Généralités<br/>
+<br/>1.1. Objet du document</p>
+<p align="left">
+<br/>L'objet de ce document est de définir des conventions unifiées pour le calcul des consommations d'énergie finales en secteur résidentiel pour les bâtiments existants.<br/>
+<br/>Les consommations visées sont les suivantes :<br/>
+<br/>1. Consommations de chauffage hors auxiliaires.<br/>
+<br/>2. Consommations d'ECS hors auxiliaires.<br/>
+<br/>3. Consommations de refroidissement hors auxiliaires.<br/>
+<br/>Commentaire : les conventions de calcul pour l'énergie primaire et le contenu CO2 sont définis dans les textes réglementaires et les facteurs de conversion PCS PCI ci-après :</p>
+<p align="center">
+<br/>1.2. Facteur de conversion PCS PCI</p>
+<p align="left">
+<br/>Gaz naturel : consommation PCS = 1,11 consommation PCI.<br/>
+<br/>GPL : consommation PCS = 1,09 consommation PCI.<br/>
+<br/>Fioul : consommation PCS = 1,07 consommation PCI.<br/>
+<br/>Charbon : consommation PCS = 1,04 consommation PCI.</p>
+<p align="center">
+<br/>2. Méthodes annuelles<br/>
+<br/>2.1. Données climatiques</p>
+<p align="left">
+<br/>Elles sont données par département et tiennent compte de l'altitude.<br/>
+<br/>Les degrés-heures sont égaux à la somme, pour toutes les heures de la saison de chauffage pendant laquelle la température extérieure est inférieure à 18 °C, de la différence entre 18 °C et la température extérieure. Ils prennent en compte une inoccupation d'une semaine par an pendant la période de chauffe ainsi qu'un réduit des températures à 16 °C pendant la nuit de 22 heures à 6 heures.<br/>
+<br/>Les degrés-heures annuels se déterminent de la façon suivante :<br/>
+<br/>DHcor = (Dhref + ((Nref / C2) + 5) x dN)/1000<br/>
+<br/>Si C4 = - ; C2 = 340 sinon C2 = 400<br/>
+<br/>dN = C3 x altitude (m).<br/>
+<br/>Les données Dhref, Nref, C2, C3, C4 sont précisées par département dans les tableaux pages suivantes.</p>
+<p align="center">
+<br/>2.2. Conventions comportementales<br/>
+<br/>2.2.1. Coefficient d'intermittence</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>Io = 0.85.<br/>
+<br/>G = déperditions par les parois + déperditions par renouvellement d'air / volume du logement.<br/>
+<br/>G : W/m³.K.</p>
+<p align="center">
+<br/>2.2.2. Besoins d'ECS</p>
+<p align="left">
+<br/>Pour SH 27 m² : Qecs = 17.7 x SH<br/>
+<br/>Pour SH 27 m² : Qecs = 470.9 x Ln (SH) - 1 075<br/>
+<br/>Qecs en litre d'eau à 40 °C par m² habitable et par semaine.</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>Les zones climatiques H1, H2 et H3 sont définies dans le tableau précédent.<br/>
+<br/>Becs = 1.163 x Qecs x (40 - Tef) x 48 / 1000<br/>
+<br/>Becs en kWh/m² habitable par an.</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>2.2.3. Débits de renouvellement d'air</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>2.2.4. Apport internes et solaires récupérés</p>
+<p align="left">
+<br/>Le taux de couverture d'apports gratuits est défini de la façon suivante :</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>Zone climatique : les localités situées à plus de 800 mètres d'altitude sont en zone H1 lorsque leur département est indiqué comme étant en zone H2 et en zone H2 lorsque leur département est indiqué comme étant en zone H3. Valeurs de Hx au § 2.1.<br/>
+<br/>Inertie moyenne : m = 2.9.<br/>
+<br/>Inertie lourde : m = 3.6.<br/>
+<br/>Pour déterminer l'inertie du bâtiment, se reporter au fascicule Th-I des règles Th-bat.<br/>
+<br/>Avec X =</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>Sse : 0.045 si vitrage sud dégagé / 0.028 dans les autres cas.</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>Sse : 0.030 si vitrage sud dégagé / 0.023 dans les autres cas.<br/>
+<br/>Vitrage sud dégagé :<br/>
+<br/>1. Les parois vitrées orientées du sud-est au sud-ouest ont une surface totale au moins égale au neuvième de la surface habitable de l'appartement ;<br/>
+<br/>2. Pour ces parois, les obstacles sont  vus  sous un angle inférieur à 15°.<br/>
+<br/>E = Pref x Nref/1 000 (selon méthode DEL.2), par département - Ensoleillement (kWh/m²).</p>
+<p align="center">
+<br/>2.3. Calculs des consommations de chauffage</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>avec :<br/>
+<br/>Bch = GV x (1 - F) x Dhcor.<br/>
+<br/>GV = déperditions par les parois + déperditions par renouvellement d'air.<br/>
+<br/>Déperditions par les parois : W/K.<br/>
+<br/>Déperditions par renouvellement d'air : W/K déterminées à partir de 2.2.3.<br/>
+<br/>Si chauffage solaire :</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>2.4. Efficacité des systèmes<br/>
+<br/>2.4.1. Chauffage</p>
+<p align="left">
+<br/>Rd =  rendement  de distribution ; Rg =  rendement  de génération.<br/>
+<br/>Re =  rendement  d'émission ; Rr =  rendement  de régulation.<br/>
+<br/>Les rendements sont indiqués sur PCS.<br/>
+<br/>Les rendements de génération sont définis en valeurs sur PCS.<br/>
+<br/>Maison individuelle :<br/>
+<br/>
+</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>
+<br/>
+<br/>Immeuble collectif :</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>Pour les chaudières (*) :<br/>
+<br/>Si Bch &lt; 2000, Corch = 1.7 - 6 x 10-4 x Bch.<br/>
+<br/>Si 2000 &lt; Bch &lt; 6000, Corch = 0.75 - 1.25 x 10-4 x Bch,<br/>
+<br/>sinon, Corch = 0.<br/>
+<br/>Si programmateur Pg = 0.97, sinon Pg = 1.<br/>
+<br/>
+</p>
+<p>
+
+</p>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>2.4.2. Eau chaude sanitaire</p>
+<p align="left">
+<br/>Rs = rendement de stockage ; Rd = rendement de distribution.<br/>
+<br/>Rg = rendement de génération.<br/>
+<br/>Les rendements sont indiqués sur PCS.<br/>
+<br/>Maison individuelle :<br/>
+<br/>
+</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+<br/>
+<br/>
+<br/>Immeuble collectif :</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>En ECS collective, pour une boucle isolée, remplacer Rd par 0,75.</p>
+<p align="center">
+<br/>2.4.3. Refroidissement</p>
+<p align="left">
+<br/>Cclim = Rclim x Sclim.<br/>
+<br/>Calcul de Cclim.<br/>
+<br/>Maison individuelle :<br/>
+<br/>Calcul de Rclim :</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>Climatisation (rafraîchissement) individuelle en immeuble collectif :<br/>
+<br/>Cclim = Rclim x Sclim x CORclim<br/>
+<br/>Calcul de Rclim :</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="center">
+<br/>2.4.4. Energie solaire<br/>
+<br/>2.4.4.1. Energie solaire thermique</p>
+<p align="left">
+<br/>Facteur de couverture solaire par défaut (Fecs) :</p>
+<p align="center">
+<br/>ECS solaire en maison individuelle</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>ECS solaire en immeuble collectif</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>Chauffage et ECS solaire<br/>
+<br/>(maison individuelle uniquement)</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p>
+
+</p>
+<p align="center">
+<br/>Vous pouvez consulter le tableau dans le JO<br/>
+<br/>n° 225 du 28/09/2006 texte numéro 11</p>
+<br/>
+<p align="left">
+<br/>
+</p>
+<p align="center">
+<br/>2.4.4.2. Energie solaire photovoltaïque</p>
+<p align="left">
+<br/>Production d'électricité par des capteurs photovoltaïques (Ppv) :<br/>
+<br/>Ppv = 100 x Scapteurs (kWh/an).</p>
+<p align="center">
+<br/>3. Méthodes horaires<br/>
+<br/>3.1. Données climatiques</p>
+<p align="left">
+<br/>Pour chaque zone climatique, les données sont constituées d'une année météorologique complète sur une base horaire. Les données sont les suivantes :<br/>
+<br/>IDn : rayonnement direct normal exprimé en W/m².<br/>
+<br/>Idf : rayonnement diffus horizontal exprimé en W/m².<br/>
+<br/>uei : température extérieure exprimée en °C.<br/>
+<br/>Teiciel : température du ciel exprimée en °C.<br/>
+<br/>wei : humidité spécifique de l'air exprimée en kg/kgas.<br/>
+<br/>Ve : vitesse du vent exprimée en ms-¹.<br/>
+<br/>ucw : température d'eau froide exprimée en °C.<br/>
+<br/>Les fichiers contenant les données météorologiques annuelles de référence au pas horaire sont disponibles au CSTB sous l'intitulé  données météorologiques de référence Th-CE 2005 .<br/>
+<br/>Le zonage et les corrections d'altitude sont celles de la méthode de calcul Th-CE 2005.</p>
+<p align="center">
+<br/>3.2. Conventions comportementales<br/>
+<br/>3.2.1. Températures de consigne</p>
+<p align="left">
+<br/>Les températures de consigne sont celles des ThC 2005. Si des vacances sont prises en compte, on considère une semaine de vacance pendant la saison de chauffe, début février, et deux semaines en été, fin juillet-début août.<br/>
+<br/>Le point de consigne est corrigé par la formule suivante :</p>
+<p align="center">
+<br/>dTcfd = - max(0,0.5 (Depshon - 1))</p>
+<p align="left">
+<br/>avec :<br/>
+<br/>dTcfd (valeur négative en K) correction de température de consigne pour les bâtiments anciens peu isolés.<br/>
+<br/>Depshon : déperditions statiques (parois et ventilation) en W/(K.m²SHON).</p>
+<p align="center">
+<br/>3.2.2. Besoins d'ECS</p>
+<p align="left">
+<br/>Le volume d'eau mitigée pour une heure donnée, en fonction de l'usage (résidentiel...) correspond à la valeur donnée dans les règles Th-CE 2005, chapitre 10.</p>
+<p align="center">
+<br/>3.2.3. Détermination des saisons de chauffage et de refroidissement</p>
+<p align="left">
+<br/>Elles sont calculées si besoin est conformément au paragraphe 6.4 de la méthode de calcul Th-CE 2005.</p>
+<p align="center">
+<br/>3.2.4. Utilisation de la ventilation et de l'ouverture des fenêtres</p>
+<p align="left">
+<br/>S'ils sont utilisés, les scénarios d'utilisation des systèmes mécaniques sont ceux de la méthode Th-CE 2005. Sinon, les valeurs de la méthode annuelle sont considérées.</p>
+<p align="center">
+<br/>3.2.5. Consommation d'énergie et appports internes<br/>
+<br/>pour les autres usages</p>
+<p align="left">
+<br/>Les apports internes d'éclairage peuvent être soit calculés conformément à la méthode Th-CE 2005, soit être pris conventionnellement égaux à 2 W/m² de 7 heures à 9 heures et de 20 heures à 22 heures, hors périodes de vacances.<br/>
+<br/>Les autres apports internes sont ceux de la méthode Th-CE 2005, paragraphes 6.3, et pris nuls pendant les vacances tels que définis au paragraphe point de consigne.</p>
+<p align="center">
+<br/>3.3. Calcul des consommations de chauffage</p>
+<p align="left">
+<br/>Les consommations de chauffage sont calculées à partir des besoins de chauffage et par application de rendements de distribution et de génération. Les rendements d'émission peuvent être pris en compte soit par un rendement, soit par une variation de température (dans ce dernier cas, l'impact est pris en compte dans les besoins).<br/>
+<br/>Les besoins de chauffage sont calculés sur un pas de temps horaire. La méthode de calcul doit prendre en compte entre autres les apports solaires par les baies et les parois opaques, l'impact des apports internes et d'éclairage, les déperditions et l'inertie du bâtiment.<br/>
+<br/>Les besoins de chauffage calculés selon la zone climatique peuvent être corrigés pour un département donné au prorata des valeurs Dhref du paragraphe 2.1 Données climatiques.</p>
+<p align="center">
+<br/>3.4. Efficacité des systèmes<br/>
+<br/>3.4.1. Chauffage<br/>
+<br/>3.4.1.1. Rendement d'émission et de régulation</p>
+<p align="left">
+<br/>L'approche rendement se fait en appliquant les valeurs de la méthode annuelle.<br/>
+<br/>L'approche variation de température se fait conformément aux règles Th-CE 2005.</p>
+<p align="center">
+<br/>3.4.1.2. Rendement de distribution</p>
+<p align="left">
+<br/>On applique les valeurs de la méthode annuelle.</p>
+<p align="center">
+<br/>3.4.1.3. Rendement de génération</p>
+<p align="left">
+<br/>On applique les valeurs de la méthode annuelle.</p>
+<p align="center">
+<br/>3.4.2. Eau chaude sanitaire<br/>
+<br/>3.4.2.1. Rendement de distribution</p>
+<p align="left">
+<br/>On applique les valeurs de la méthode annuelle.</p>
+<p align="center">
+<br/>3.4.2.2. Rendement de génération</p>
+<p align="left">
+<br/>On applique les valeurs de la méthode annuelle.</p>
+<p align="center">
+<br/>3.4.3. Refroidissement</p>
+<p align="left">
+<br/>On applique un rendement global (émission distribution génération) de 1,5.</p>
+<p align="center">
+<br/>3.4.4. Energie solaire<br/>
+<br/>3.4.4.1. Energie solaire thermique</p>
+<p align="left">
+<br/>On applique le calcul défini dans la méthode annuelle ou un calcul par simulation avec un pas de temps horaire.</p>
+<p align="center">
+<br/>3.4.4.2. Energie solaire photovoltaïque</p>
+<p align="left">
+<br/>On applique le calcul défini dans la méthode annuelle ou un calcul par simulation avec un pas de temps horaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043353381" datesignatexte="2021-03-31" id="LEGIARTI000043356288" naturetexte="ARRETE" nortexte="LOGL2106175A" num="5" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 mars 2021 - art. 5 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

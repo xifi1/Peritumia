@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006274456</ID>
+<ANCIEN_ID>FAEDBXXXXXX010AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/44/LEGIARTI000006274456.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>1986-01-01</DATE_DEBUT>
+<DATE_FIN>2007-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000878230" date_publi="1985-12-31" date_signature="1985-12-30" ministere="" nature="LOI" nor="" num="85-1403" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°85-1403 du 30 décembre 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000878230">Loi n°85-1403 du 30 décembre 1985 DE FINANCES POUR 1986</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 85-1403 du 30 décembre 1985" debut="1986-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068883">Loi n° 85-1403 du 30 décembre 1985 de finances pour 1986 (1)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1986-01-01" etat="PERIME" fin="2007-09-01" id="LEGIARTI000006274456" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002280760" num="10" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le prélèvement institué par l'article 25 de la loi de finances pour 1985 (n° 84-1208 du 29 décembre 1984) est reconduit pour 1986 ; à cette fin, les années 1983, 1984 et 1985 mentionnées à cet article sont respectivement remplacées par les années 1984, 1985 et 1986.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880778" datesignatexte="1984-12-29" id="LEGIARTI000006274242" naturetexte="LOI" nortexte="" num="25" numtexte="84-1208" sens="cible" typelien="MODIFICATION">Loi n°84-1208 du 29 décembre 1984 - art. 25 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000880778" datesignatexte="1984-12-29" id="JORFTEXT000000880778" naturetexte="LOI" nortexte="" num="" numtexte="84-1208" sens="source" typelien="CITATION">Loi 84-1208 1984-12-29 art. 25 finances pour 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000000878230" datesignatexte="1985-12-30" id="JORFTEXT000000878230" naturetexte="LOI" nortexte="" num="" numtexte="85-1403" sens="source" typelien="CREATION">Loi 85-1403 1985-12-30 Finances pour 1986 JORF 31 décembre 1985 en vigueur le 1er janvier 1986</LIEN>
+</LIENS>
+</ARTICLE>

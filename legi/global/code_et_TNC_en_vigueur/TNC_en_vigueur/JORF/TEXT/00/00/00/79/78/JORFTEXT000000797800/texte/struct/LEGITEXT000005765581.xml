@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005765581</ID>
+<ANCIEN_ID>FAFAT</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/76/55/LEGITEXT000005765581.xml</URL>
+<NATURE>ORDONNANCE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000797800</CID>
+<NUM>2004-281</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>ECOX0400020R</NOR>
+<DATE_PUBLI>2004-03-27</DATE_PUBLI>
+<DATE_TEXTE>2004-03-25</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2004-03-27</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000797800" num="2004-281"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2004-03-27" fin="2999-01-01" id="LEGITEXT000005765581" num="2004-281"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006084686" debut="2004-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084686" niv="1" url="/LEGI/SCTA/00/00/06/08/46/LEGISCTA000006084686.xml">Chapitre Ier : Abrogation et adaptation de dispositions fiscales devenues sans objet ou obsolètes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084687" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006084687" niv="1" url="/LEGI/SCTA/00/00/06/08/46/LEGISCTA000006084687.xml">Chapitre II : Elargissement des possibilités et assouplissement des modalités d'option pour des régimes fiscaux spécifiques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084688" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006084688" niv="1" url="/LEGI/SCTA/00/00/06/08/46/LEGISCTA000006084688.xml">Chapitre III : Simplification des formalités de déclaration ou de paiement de certains impôts</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084689" debut="2004-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006084689" niv="1" url="/LEGI/SCTA/00/00/06/08/46/LEGISCTA000006084689.xml">Chapitre IV : Amélioration des relations avec les contribuables et clarification de la formulation d'actes administratifs relatifs à l'assiette ou au recouvrement de l'impôt.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006084690" debut="2999-01-01" etat="" fin="2999-01-01" id="LEGISCTA000006084690" niv="1" url="/LEGI/SCTA/00/00/06/08/46/LEGISCTA000006084690.xml">Chapitre V : Dispositions relatives aux délégués du Médiateur de la République</LIEN_SECTION_TA>
+<LIEN_ART debut="2004-03-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006323261" num="31" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

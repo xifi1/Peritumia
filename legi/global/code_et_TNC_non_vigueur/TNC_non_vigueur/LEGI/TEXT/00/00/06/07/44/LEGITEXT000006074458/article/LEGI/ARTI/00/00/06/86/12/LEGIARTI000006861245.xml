@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006861245</ID>
+<ANCIEN_ID>UPIFHXXXXXX007AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/12/LEGIARTI000006861245.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1973-02-24</DATE_DEBUT>
+<DATE_FIN>1996-12-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074458" date_publi="2999-01-01" date_signature="1973-02-12" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 12 février 1973" debut="1973-02-24" fin="1996-12-01" id_txt="LEGITEXT000006074458">Arrêté du 12 février 1973 relatif aux appareils destinés à mesurer la teneur en oxydes de carbone du gaz d'échappement des moteurs</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-02-24" fin="1996-12-01" id="LEGISCTA000006110098">Construction</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-02-24" fin="1996-12-01" id="LEGISCTA000006130054">Dispositif de sécurité</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1973-02-24" etat="ABROGE" fin="1996-12-01" id="LEGIARTI000006861245" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>7.1. Insensibilité des instruments aux variations des caractéristiques du courant électrique :<br/>
+<br/>   Dans les limites des erreurs maximales fixées à l'article 9 du présent arrêté, les instruments doivent être insensibles à des variations de plus ou moins 10 % de la tension électrique nominale prévue et de plus ou moins 3 % de sa fréquence.<br/>
+7.2. Sécurité sur le dispositif de mise à zéro et de réglage du point de contrôle.<br/>
+<br/>   L'accès du dispositif de réglage du zéro et de celui du point de contrôle doit nécessiter une manoeuvre préalable ou l'emploi d'un outil.<br/>
+7.3. Sécurité sur les autres dispositifs de réglage :<br/>
+<br/>   Les dispositifs de réglage autres que ceux du zéro et de la valeur de référence ne doivent pas être accessibles aux usagers.<br/>
+7.4. Insensibilité aux autres gaz :<br/>
+<br/>   Dans les limites des erreurs maximales tolérées fixées à l'article 9 du présent arrêté, les instruments de mesure doivent être insensibles aux composants tels qu'ils se présentent dans les gaz d'échappement.<br/>
+7.5. Insensibilité aux variations du débit de gaz :<br/>
+<br/>   Dans les limites des erreurs maximales tolérées fixées à l'article 9 du présent arrêté, les instruments de mesure doivent être insensibles à des variations de plus ou moins 50 % du débit annoncé par le constructeur.<br/>
+7.6. Dispositif de réglage de la mise à zéro et du point de contrôle :<br/>
+<br/>   Si les résultats des essais d'approbation nécessitent une limitation de l'étendue du réglage de la mise à zéro et du point de contrôle, les limites en seront précisées dans la décision d'approbation du modèle.<br/>
+7.7. Influence du temps de mise sous tension :<br/>
+<br/>   La décision d'approbation fixe le temps pendant lequel l'appareil doit rester sous tension avant qu'il soit susceptible d'être utilisé sans réglage préalable.<br/>
+<br/>   Ce temps doit être inscrit de façon visible en caractères indélébiles sur la face portant le cadran de l'appareil.<br/>
+7.8. Insensibilité aux variations de température :<br/>
+<br/>   Les appareils doivent pouvoir fonctionner pour des températures ambiantes comprises entre 5 degrés C et 40 degrés C.<br/>
+<br/>   Entre ces deux limites, le résultat du mesurage ne doit pas différer de celui obtenu à une température de 20 degrés C (plus ou moins 2 degrés C de plus de 0,2 % pour le monoxyde de carbone et de plus de 0,4 % pour le dioxyde de carbone, la vérification s'effectuant conformément à l'article 12 du présent arrêté.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1973-02-13 ART. 9, ART. 12</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-11-22 art. 22 JORF 1er décembre 1996</LIEN>
+<LIEN cidtexte="JORFTEXT000000879368" datesignatexte="1972-03-06" id="LEGIARTI000006853134" naturetexte="DECRET" nortexte="" num="4" numtexte="72-212" sens="source" typelien="TXT_SOURCE">Décret n°72-212 du 6 mars 1972 - art. 4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

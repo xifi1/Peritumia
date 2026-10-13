@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006060606</ID>
+<ANCIEN_ID>ACHCK</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/06/LEGITEXT000006060606.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000691513</CID>
+<NUM>51-194</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1951-02-22</DATE_PUBLI>
+<DATE_TEXTE>1951-02-17</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2007-03-27</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000691513" num="51-194"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1951-02-22" fin="2007-03-27" id="LEGITEXT000006060606" num="51-194"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006093700" debut="1951-02-22" etat="ABROGE" fin="2007-03-27" id="LEGISCTA000006093700" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093700.xml">Chapitre I : Formalités de l'inscription du privilège lorsque l'acquéreur du bien grevé n'est pas commerçant.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093703" debut="1951-02-22" etat="ABROGE" fin="2007-03-27" id="LEGISCTA000006093703" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093703.xml">Chapitre II : Formalités de l'inscription du privilège lorsque l'acquéreur du bien grevé est commerçant.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093707" debut="1951-02-22" etat="ABROGE" fin="1994-10-22" id="LEGISCTA000006093707" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093707.xml">Chapitre III : Formalités de l'inscription de la mesure d'inaliénabilité temporaire des biens mobiliers d'équipement appartenant à une entreprise en redressement judiciaire, soumise à un plan de continuation.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006093713" debut="1994-10-22" etat="ABROGE" fin="2007-03-27" id="LEGISCTA000006093713" niv="1" url="/LEGI/SCTA/00/00/06/09/37/LEGISCTA000006093713.xml">Chapitre III : Formalités de l'inscription de la mesure d'inaliénabilité temporaire des biens mobiliers d'équipement appartenant à une entreprise en redressement judiciaire, soumise à un plan de redressement.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

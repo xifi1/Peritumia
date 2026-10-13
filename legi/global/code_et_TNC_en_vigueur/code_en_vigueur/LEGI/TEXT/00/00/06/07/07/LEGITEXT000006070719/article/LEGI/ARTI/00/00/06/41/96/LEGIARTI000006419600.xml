@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006419600</ID>
+<ANCIEN_ID>PCAXXXXXXXX2X712R04AXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/41/96/LEGIARTI000006419600.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R712-4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2001-07-13</DATE_DEBUT>
+<DATE_FIN>2010-06-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006089698">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-03-21" fin="2011-04-01" id="LEGISCTA000006117621">Livre VII : Dispositions applicables dans les territoires d'outre-mer, en Nouvelle-Calédonie et à Mayotte.</TITRE_TM>
+<TITRE_TM debut="2011-04-01" fin="2999-01-01" id="LEGISCTA000023795688">Livre VII : Dispositions relatives à l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-07-13" fin="2999-01-01" id="LEGISCTA000006136083">Titre Ier : Dispositions applicables dans les territoires d'outre-mer et en Nouvelle-Calédonie</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-07-13" fin="2999-01-01" id="LEGISCTA000006149949">Chapitre II : Adaptation du livre Ier</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-05-30" etat="MODIFIE" fin="1999-03-21" id="LEGIARTI000006419598" num="R712-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-03-21" etat="MODIFIE" fin="2001-07-13" id="LEGIARTI000006419599" num="R712-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-07-13" etat="MODIFIE" fin="2010-06-21" id="LEGIARTI000006419600" num="R712-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-06-21" etat="MODIFIE" fin="2021-12-24" id="LEGIARTI000022377004" num="R712-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-12-24" etat="ABROGE" fin="2022-05-01" id="LEGIARTI000044618675" num="R712-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   La deuxième phrase du premier alinéa de l'article R. 131-13 est rédigée comme suit :<br/>
+<br/>   " Il consulte, lorsqu'ils existent, les organismes ou services locaux de prévention de la délinquance qui ont trois mois pour donner leur avis. "<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000193176" datesignatexte="1996-03-28" id="JORFTEXT000000193176" naturetexte="ORDONNANCE" nortexte="JUSX9500191R" num="" numtexte="96-267" sens="source" typelien="CODIFICATION">Ordonnance 96-267 1996-03-28</LIEN>
+<LIEN cidtexte="JORFTEXT000000407771" datesignatexte="2001-07-11" id="LEGIARTI000006386587" naturetexte="LOI" nortexte="INTX0000187L" num="75" numtexte="2001-616" sens="source" typelien="MODIFICATION">Loi n°2001-616 du 11 juillet 2001 - art. 75 (V) JORF 13 juillet 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000044617780" naturetexte="CODE" nortexte="" num="D712-9" numtexte="" sens="cible" typelien="CITATION">Code pénal - art. D712-9 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006419363" naturetexte="CODE" nortexte="" num="R131-13" numtexte="" sens="source" typelien="CITATION">Code pénal - art. R131-13 (M)</LIEN>
+</LIENS>
+</ARTICLE>

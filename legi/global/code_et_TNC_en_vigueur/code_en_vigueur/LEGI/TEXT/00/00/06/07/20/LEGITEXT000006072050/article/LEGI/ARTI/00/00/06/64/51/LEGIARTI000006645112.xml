@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006645112</ID>
+<ANCIEN_ID>SAAXXXXXXXX3X773D04AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/51/LEGIARTI000006645112.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D773-4</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>1978-04-01</DATE_DEBUT>
+<DATE_FIN>1993-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-08-04" fin="2999-01-01" id="LEGISCTA000006101374">Partie réglementaire ancienne - Décrets simples</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006123863">Livre VII : Dispositions particulières à certaines professions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-12-07" fin="2008-05-01" id="LEGISCTA000018518683">Titre VII : Concierges et employés d'immeubles à usage d'habitation, employés de maison</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-04-01" fin="1993-01-01" id="LEGISCTA000006153929">Chapitre III : Assistantes maternelles</TITRE_TM>
+<TM>
+<TITRE_TM debut="1978-04-01" fin="1993-01-01" id="LEGISCTA000006169912">Section 2 : Dispositions spéciales aux assistantes maternelles employées par des personnes morales de droit privé.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1978-04-01" etat="PERIME" fin="1993-01-01" id="LEGIARTI000006645112" num="D773-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1976-12-07" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018518672" num="D773-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>    Le montant minimal de l'indemnité de licenciement prévue à l'article L. 773-15 est égal, par année d'ancienneté, à deux dixièmes de la moyenne mensuelle des sommes que l'intéressée a perçues au cours des six derniers mois.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000338113" datesignatexte="1978-03-29" id="LEGIARTI000006664878" naturetexte="DECRET" nortexte="" num="2" numtexte="78-473" sens="cible" typelien="CITATION">Décret n°78-473 du 29 mars 1978 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006650765" naturetexte="CODE" nortexte="" num="L773-15" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L773-15 (M)</LIEN>
+</LIENS>
+</ARTICLE>

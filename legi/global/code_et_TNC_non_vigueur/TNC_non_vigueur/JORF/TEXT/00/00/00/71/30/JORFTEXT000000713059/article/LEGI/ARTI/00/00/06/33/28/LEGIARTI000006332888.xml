@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006332888</ID>
+<ANCIEN_ID>FBIQUXXXXXX001AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/33/28/LEGIARTI000006332888.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1997-11-07</DATE_DEBUT>
+<DATE_FIN>2003-02-06</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000713059" date_publi="1994-05-08" date_signature="1994-05-04" ministere="MINISTERE DE L'ECONOMIE" nature="ARRETE" nor="ECOM9400180A" num="" num_parution_jo="0107">
+<TITRE_TXT c_titre_court="Arrêté du 4 mai 1994" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000713059">Arrêté du 4 mai 1994 pris pour l'application de l'article 55 du code des    marchés publics, modifié par le décret no 94-334 du 27 avril 1994</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 4 mai 1994" debut="1997-11-07" fin="2003-02-06" id_txt="LEGITEXT000005615766">Arrêté du 4 mai 1994 pris pour l'application de l'article 55 du code des marchés publics, modifié par le décret n° 94-334 du 27 avril 1994 et de l'article 8 du décret n° 97-638 du 31 mai 1997 pris pour l'application de la loi n° 97-210 du 11 mars 1997 relative au renforcement de la lutte contre le travail illégal.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-05-08" etat="MODIFIE" fin="1997-11-07" id="LEGIARTI000006332887" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1997-11-07" etat="ABROGE" fin="2003-02-06" id="LEGIARTI000006332888" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les impôts et taxes donnant lieu à la délivrance du certificat prévu à l'article 55 du code des marchés publics et à l'article 8 du décret n° 97-638 du 31 mai 1997 pris pour l'application de la loi n° 97-210 du 11 mars 1997 relative au renforcement de la lutte contre le travail illégal sont :<br/>
+<br/>   l'impôt sur le revenu ;<br/>
+<br/>   l'impôt sur les sociétés ;<br/>
+<br/>   la taxe sur la valeur ajoutée.<br/>
+<br/>   Le certificat attestant la souscription des déclarations correspondant aux impôts susvisés est délivré par les services fiscaux chargés de les recevoir.<br/>
+<br/>   Les certificats attestant le paiement sont délivrés par :<br/>
+<br/>   les comptables du Trésor pour l'impôt sur le revenu et l'impôt sur les sociétés ;<br/>
+<br/>   les comptables des impôts pour la taxe sur la valeur ajoutée.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Arrêté 1997-10-30 art. 1 JORF 7 novembre 1997</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2003-01-31 art. 5 JORF 6 février 2003</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Code des marchés publics 55</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des marchés publics 55</LIEN>
+<LIEN cidtexte="JORFTEXT000000730103" datesignatexte="1994-04-27" id="JORFTEXT000000730103" naturetexte="DECRET" nortexte="ECOM9300461D" num="" numtexte="94-334" sens="source" typelien="TXT_SOURCE">Décret 94-334 1994-04-27</LIEN>
+<LIEN cidtexte="JORFTEXT000000565041" datesignatexte="1997-03-11" id="JORFTEXT000000565041" naturetexte="LOI" nortexte="TASX9600116L" num="" numtexte="97-210" sens="source" typelien="CITATION">Loi 97-210 1997-03-11</LIEN>
+<LIEN cidtexte="JORFTEXT000000383083" datesignatexte="1997-05-31" id="LEGIARTI000006660361" naturetexte="DECRET" nortexte="TASL9710761D" num="8" numtexte="97-638" sens="source" typelien="CITATION">Décret n°97-638 du 31 mai 1997 - art. 8 (V)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006580745</ID>
+<ANCIEN_ID>RAA0XXXXXXX1021AAXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/58/07/LEGIARTI000006580745.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1021</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-02-11</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006098255">Livre VII : Dispositions sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2999-01-01" id="LEGISCTA000006121386">Titre II : Mutualité sociale agricole</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-06-22" id="LEGISCTA000006138271">Chapitre Ier : Elections composition et fonctionnement des assemblées générales et des conseils d'administration.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1955-04-19" etat="MODIFIE" fin="1984-01-03" id="LEGIARTI000006580743" num="1021" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-01-03" etat="MODIFIE" fin="1994-02-11" id="LEGIARTI000006580744" num="1021" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-02-11" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006580745" num="1021" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Les caisses de mutualité sociale agricole supportent, sur leur budget de fonctionnement, les dépenses administratives afférentes aux opérations électorales prévues au présent chapitre.<br/>
+<br/>   Elles remboursent aux délégués à l'assemblée générale les frais engagés pour l'exercice de leur mandat dans des conditions fixées par décret.<br/>
+<br/>   Toutefois, la Caisse centrale de la mutualité sociale agricole supporte, sur son propre budget de fonctionnement, les dépenses administratives afférentes aux opérations électorales prévues à l'article 1011 ainsi que les frais engagés par les délégués à l'assemblée générale centrale pour l'exercice de leur mandat dans les conditions fixées par le décret visé à l'alinéa précédent.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000006585297" naturetexte="CODE" nortexte="" num="L723-26" numtexte="" sens="cible" typelien="CONCORDANCE">Code rural - art. L723-26 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code rural 1011</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code rural L723-26</LIEN>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1949-06-08 art. 21</LIEN>
+<LIEN cidtexte="JORFTEXT000000165175" datesignatexte="1994-02-10" id="LEGIARTI000006848388" naturetexte="LOI" nortexte="AGRX9300158L" num="31" numtexte="94-114" sens="source" typelien="MODIFICATION">Loi n°94-114 du 10 février 1994 - art. 31 () JORF 11 février 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000583733" datesignatexte="2000-06-15" id="LEGIARTI000006601338" naturetexte="ORDONNANCE" nortexte="AGRX0000054R" num="6" numtexte="2000-550" sens="source" typelien="ABROGATION">Rapport - art. 6 (V) JORF 22 juin 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+</LIENS>
+</ARTICLE>

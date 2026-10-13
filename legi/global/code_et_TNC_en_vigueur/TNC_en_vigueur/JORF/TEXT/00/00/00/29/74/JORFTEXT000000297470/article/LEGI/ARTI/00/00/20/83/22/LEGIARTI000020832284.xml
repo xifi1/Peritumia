@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020832284</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/83/22/LEGIARTI000020832284.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-07-10</DATE_DEBUT>
+<DATE_FIN>2020-02-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000297470" date_publi="1988-03-20" date_signature="1988-03-18" ministere="" nature="ARRETE" nor="ECOP8800068A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 18 mars 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000297470">Arrêté du 18 mars 1988 RELATIF AUX INDEMNITES SUSCEPTIBLES D'ETRE ALLOUEES AUX MEMBRES ET AUX RAPPORTEURS OCCASIONNELS DU CONSEIL DE LA CONCURRENCE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 18 mars 1988" debut="2020-02-29" fin="2999-01-01" id_txt="LEGITEXT000041668786">Arrêté du 18 mars 1988 relatif aux indemnités susceptibles d'être allouées aux rapporteurs occasionnels du Conseil de la concurrence</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 18 mars 1988" debut="1987-01-01" fin="2020-02-29" id_txt="LEGITEXT000019798522">Arrêté du 18 mars 1988 relatif aux indemnités susceptibles d'être allouées aux membres et aux rapporteurs occasionnels du Conseil de la concurrence </TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-01-01" etat="MODIFIE" fin="2009-07-10" id="LEGIARTI000019798544" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-07-10" etat="ABROGE" fin="2020-02-29" id="LEGIARTI000020832284" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le montant de l'indemnité de base prévue à l'article 1er du décret du 18 mars 1988 susvisé, en faveur des membres de l'Autorité de la concurrence, est fixé à 250 euros. <br/>
+<br/>Le nombre maximum de séances pour lesquelles un même membre perçoit une rémunération est fixé à cinquante par an. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684683" datesignatexte="1988-03-18" id="LEGIARTI000006455872" naturetexte="DECRET" nortexte="ECOP8800067D" num="1" numtexte="88-262" sens="source" typelien="CITATION">Décret n°88-262 du 18 mars 1988 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000020830577" datesignatexte="2009-07-07" id="LEGIARTI000020831376" naturetexte="ARRETE" nortexte="ECEC0911536A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 7 juillet 2009 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000041654414" datesignatexte="2020-02-27" id="LEGIARTI000041660172" naturetexte="ARRETE" nortexte="CPAF2001270A" num="7" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 février 2020 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

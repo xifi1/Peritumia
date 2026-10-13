@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000022891928</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/22/89/19/LEGIARTI000022891928.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>847-5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2010-12-01</DATE_DEBUT>
+<DATE_FIN>2017-05-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2017-07-01" id="LEGISCTA000006117252">Titre II : Dispositions particulières au tribunal d'instance et à la juridiction de proximité.</TITRE_TM>
+<TITRE_TM debut="2017-07-01" fin="2020-01-01" id="LEGISCTA000034565649">Titre II : Dispositions particulières au tribunal d'instance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2020-01-01" id="LEGISCTA000006135920">Sous-titre Ier : La procédure ordinaire.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-09-15" fin="2010-12-01" id="LEGISCTA000006149794">Chapitre II : La procédure sur assignation à toutes fins.</TITRE_TM>
+<TITRE_TM debut="2010-12-01" fin="2020-01-01" id="LEGISCTA000022890079">Chapitre II : La procédure aux fins de jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-12-01" fin="2020-01-01" id="LEGISCTA000022891926">Section II : Le déroulement de l'instance</TITRE_TM>
+<TM>
+<TITRE_TM debut="2010-12-01" fin="2017-07-01" id="LEGISCTA000022891934">Sous-section III : Des renvois de compétence</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-09-15" etat="MODIFIE" fin="2010-12-01" id="LEGIARTI000006411431" num="847-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-12-01" etat="MODIFIE" fin="2017-05-11" id="LEGIARTI000022891928" num="847-5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-05-11" etat="ABROGE" fin="2017-07-01" id="LEGIARTI000034757117" num="847-5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le juge de proximité renvoie toutes les exceptions d'incompétence au juge d'instance. Sa décision peut revêtir la forme d'une simple mention au dossier.<br/>
+<br/>   Le juge de proximité peut toujours relever d'office son incompétence ainsi que le tribunal d'instance au profit du juge de proximité.<br/>
+<br/>   Le juge d'instance statue sans recours si sa décision concerne seulement sa propre compétence et la compétence des juges de proximité de son ressort.<br/>
+<br/>   Les articles 96 et 97 sont applicables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000022876459" datesignatexte="2010-10-01" id="LEGIARTI000022877465" naturetexte="DECRET" nortexte="JUSC0902163D" num="6" numtexte="2010-1165" sens="cible" typelien="MODIFIE">Décret n°2010-1165
+ du 1er octobre 2010 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000024654783" naturetexte="CODE" nortexte="" num="R142-2" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. R142-2 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000006412587" naturetexte="CODE" nortexte="" num="1425-1" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1425-1 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Nouveau code de procédure civile 96, 97</LIEN>
+</LIENS>
+</ARTICLE>

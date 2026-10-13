@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006426808</ID>
+<ANCIEN_ID>PCHQTXXXXXX0099AXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/68/LEGIARTI000006426808.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-03-19</DATE_DEBUT>
+<DATE_FIN>2007-04-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000576197" date_publi="1999-03-19" date_signature="1999-03-17" ministere="Premier ministre" nature="DECRET" nor="PRMX9903477D" num="99-200" num_parution_jo="0066">
+<TITRE_TXT c_titre_court="Décret n°99-200 du 17 mars 1999" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000576197">Décret no 99-200 du 17 mars 1999 définissant les catégories de moyens et de prestations de cryptologie dispensées de toute formalité préalable</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°99-200 du 17 mars 1999" debut="1999-03-19" fin="2007-04-27" id_txt="LEGITEXT000005627660">Décret n°99-200 du 17 mars 1999 définissant les catégories de moyens et de prestations de cryptologie dispensées de toute formalité préalable</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1999-03-19" fin="2007-04-27" id="LEGISCTA000006090033">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-03-19" etat="ABROGE" fin="2007-04-27" id="LEGIARTI000006426808" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>   NOTA : Décret 2007-663 du 2 mai 2007 art. 22 : Les décrets n° 98-101 du 24 février 1998, n° 98-102 du 24 février 1998, n° 99-199 du 17 mars 1999 et n° 99-200 du 17 mars 1999 sont abrogés.<br/>
+ Toutefois, les déclarations souscrites avant la date d'entrée en vigueur du présent décret demeurent régies par les dispositions du décret n° 98-101 du 24 février 1998.<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+ MOYENS OU PRESTATIONS<br/>
+ OPÉRATIONS ( )<br/>
+ dispensées de toutes formalités préalables<br/>
+<br/>
+<br/>
+<br/> 1. Matériels ou logiciels offrant un service de confidentialité mis en oeuvre par un algorithme dont la clef est d'une longueur inférieure ou égale à 40 bits.<br/>
+ U, I <br/>
+<br/> 2. Matériels ou logiciels offrant un service de confidentialité mis en oeuvre par un algorithme dont la clef est d'une longueur supérieure à 40 bits et inférieure ou égale à 128 bits, à condition, soit que lesdits matériels ou logiciels aient préalablement fait l'objet d'une déclaration par leur producteur, un fournisseur ou un importateur, soit que lesdits matériels ou logiciels soient exclusivement destinés à l'usage privé d'une personne physique.<br/>
+ U, I <br/>
+<br/> 3. Equipements conçus ou modifiés pour utiliser la cryptologie faisant appel à des techniques analogiques tels que :<br/>
+ U, E, I <br/>
+<br/>      a) Equipements utilisant des techniques de mélange de bandes " fixes " ne dépassant pas 8 bandes et où les changements de transposition ne s'effectuent pas plus d'une fois toutes les secondes ; <br/>
+<br/>      b) Equipements utilisant des techniques de mélange de bandes " fixes " dépassant 8 bandes et où les changements de transposition ne s'effectuent pas plus d'une fois toutes les dix secondes ; <br/>
+<br/>      c) Equipements utilisant l'inversion à fréquence " fixe " et où les changements de transposition ne s'effectuent pas plus d'une fois toutes les secondes ; <br/>
+<br/>      d) Equipements de fac-similé ; <br/>
+<br/>      e) Equipements de radiodiffusion pour audience restreinte ; <br/>
+<br/>      f) Equipements de télévision civile. <br/>
+<br/> 4. Cartes à microprocesseur personnalisées ou leurs composants spécialement conçus, incapables de chiffrer le trafic de messages ou les données fournies par l'utilisateur ou leur prestation de gestion de clef associée.<br/>
+ F, U, E, I <br/>
+<br/> 5. Equipements de réception de télévision de type grand public, sans capacité de chiffrement numérique et où le déchiffrement numérique est limité aux fonctions vidéo, audio ou de gestion.<br/>
+ F, U, E, I <br/>
+<br/> 6. Radiotéléphones portatifs ou mobiles destinés à l'usage civil qui ne sont pas en mesure de procéder au chiffrement de bout en bout.<br/>
+ F, U, E, I <br/>
+<br/> 7. Equipements autonomes de lecture de disques vidéo numériques, de type grand public, sans capacité de chiffrement, où le déchiffrement est limité aux informations vidéo, audio, informatiques et de gestion.<br/>
+ F, U, E, I <br/>
+<br/> 8. Moyens matériels ou logiciels spécialement conçus pour assurer la protection des logiciels contre la copie ou l'utilisation illicite, dont les fonctions de déchiffrement ne sont pas accessibles à l'utilisateur.<br/>
+ F, U, E, I <br/>
+<br/> 9. Equipements de contrôle d'accès, tels que machines automatiques de distribution de billets, imprimantes libre-service de relevés de compte ou terminaux de points de vente, protégeant les mots de passe, numéros d'identification personnels ou autres données similaires empêchant l'accès non autorisé à des installations, mais ne permettant pas le chiffrement des fichiers ou des textes, sauf lorsqu'il est directement lié à la protection des mots de passe ou des numéros d'identification personnels.<br/>
+ F, U, E, I <br/>
+ 10. Moyens ou prestations conçus pour protéger des mots de passe, des codes d'identification personnels ou des données d'authentification similaires, utilisés pour contrôler l'accès à des données, à des ressources, à des services ou à des locaux, sous réserve qu'ils ne permettent de chiffrer que les fichiers de mots de passe ou de codes d'identification et les informations nécessaires au contrôle d'accès.<br/>
+ U, E, I <br/>
+ 11. Moyens ou prestations conçus pour élaborer ou protéger une procédure de signature, une valeur de contrôle cryptographique, un code d'authentification de message ou une information similaire, pour vérifier la source des données, prouver la remise des données au destinataire, ou bien détecter les altérations ou modifications subreptices portant atteinte à l'intégrité des données, sous réserve qu'ils ne permettent de chiffrer que les informations nécessaires à l'authentification ou au contrôle d'intégrité des données concernées.<br/>
+ U, E, I <br/>
+ 12. Systèmes de gestion de facturation inclus dans les dispositifs de relevés de compteurs dont les fonctions de chiffrement sont directement liées au comptage.<br/>
+ F, U, E, I <br/>
+ 13. Equipements dotés de moyens de cryptologie lorsqu'ils accompagnent les personnalités étrangères sur invitation officielle de l'Etat.<br/>
+ U, E, I <br/>
+ 14. Stations de base de radiocommunications cellulaires commerciales civiles présentant toutes les caractéristiques suivantes :<br/>
+ F, U, I <br/>
+<br/>      a) Limitées au raccordement de radiotéléphones qui ne permettent pas d'appliquer des techniques cryptographiques au trafic de messages entre terminaux mobiles, sauf sur les liens directs entre radiotéléphones et stations de bases (connues sous le nom d'interface radio) ; <br/>
+<br/>      b) Et ne permettant pas d'appliquer des techniques cryptographiques au trafic de messages sauf sur l'interface radio. <br/>
+<br/>   ( ) F : fourniture ; U : utilisation ; E : exportation ; I :<br/>
+ importation.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000646995" datesignatexte="2007-05-02" id="LEGIARTI000006428329" naturetexte="DECRET" nortexte="PRMD0751412D" num="22" numtexte="2007-663" sens="source" typelien="ABROGATION">Décret n°2007-663 du 2 mai 2007 - art. 22 (V) JORF 4 mai 2007</LIEN>
+</LIENS>
+</ARTICLE>

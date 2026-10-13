@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006465547</ID>
+<ANCIEN_ID>PGAXXXXXXXX1X060L00AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/46/55/LEGIARTI000006465547.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L60</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1962-03-14</DATE_DEBUT>
+<DATE_FIN>1991-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092423">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-01-01" id="LEGISCTA000006118603">LIVRE II : Le service des télécommunications</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-01-01" id="LEGISCTA000006136624">TITRE III : Servitudes radioélectriques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="1991-01-01" id="LEGISCTA000006150643">CHAPITRE II : Servitudes de protection des centres de réception radioélectriques contre les perturbations électromagnétiques.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1962-03-14" etat="MODIFIE" fin="1991-01-01" id="LEGIARTI000006465547" num="L60" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1991-01-01" etat="MODIFIE_MORT_NE" fin="1990-12-30" id="LEGIARTI000006465548" num="L60" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-12-30" etat="MODIFIE" fin="1996-07-27" id="LEGIARTI000006465549" num="L60" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1996-07-27" etat="ABROGE" fin="2004-07-10" id="LEGIARTI000006465550" num="L60" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sur l'ensemble du territoire, y compris les zones de servitudes, la mise en exploitation de toute installation électrique figurant sur la liste dressée par arrêté interministériel, est subordonnée à une autorisation préalable. Cette autorisation intervient suivant la procédure prévue à la deuxième partie du présent code et aux articles 4 ou 14 de la loi du 15 juin 1906.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code des postes, télégraphes et téléphones L112</LIEN>
+<LIEN cidtexte="JORFTEXT000000692907" datesignatexte="1949-06-09" id="JORFTEXT000000692907" naturetexte="LOI" nortexte="" num="" numtexte="49-759" sens="source" typelien="CONCORDANCE">Loi 49-759 1949-06-09 art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070762" datesignatexte="1962-03-12" id="LEGITEXT000006070762" naturetexte="DECRET" nortexte="" num="" numtexte="62-273" sens="source" typelien="CODIFICATION">Décret 62-273 1962-03-12</LIEN>
+<LIEN cidtexte="LEGITEXT000006070762" datesignatexte="1962-03-12" id="LEGITEXT000006070762" naturetexte="DECRET" nortexte="" num="" numtexte="62-273" sens="source" typelien="CREATION">Décret 62-273 1962-03-12 JORF 14 mars 1962 rectificatif JORF 30 mars 1962</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006466939" naturetexte="CODE" nortexte="" num="R*34" numtexte="" sens="cible" typelien="CITATION">Code des postes et des communications électronique - art. R*34 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Loi 1906-06-15 art. 4 et 14</LIEN>
+</LIENS>
+</ARTICLE>

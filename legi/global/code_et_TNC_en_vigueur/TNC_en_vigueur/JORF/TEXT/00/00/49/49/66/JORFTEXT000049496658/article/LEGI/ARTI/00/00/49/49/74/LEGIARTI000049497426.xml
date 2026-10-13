@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000049497426</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/49/49/74/LEGIARTI000049497426.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-05-04</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000049496658" date_publi="2024-05-03" date_signature="2024-04-22" ministere="Ministère de la transition écologique et de la cohésion des territoires" nature="ARRETE" nor="TREM2410859A" num="" num_parution_jo="0103">
+<TITRE_TXT c_titre_court="Arrêté du 22 avril 2024" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000049496658">Arrêté du 22 avril 2024 transposant les mesures de conservation et de gestion de l'Accord relatif aux pêches dans le Sud de l'océan Indien</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 avril 2024" debut="2024-05-04" fin="2999-01-01" id_txt="LEGITEXT000049497364">Arrêté du 22 avril 2024 transposant les mesures de conservation et de gestion de l'Accord relatif aux pêches dans le Sud de l'océan Indien</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2024-05-04" fin="2999-01-01" id="LEGISCTA000049497374">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-05-04" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049497426" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000049496700" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE IV<br/>SYSTÈME AUTOMATIQUE DE SURVEILLANCE DES NAVIRES PAR SATELLITE (VMS)</p>
+<p>
+<br/>1° Chaque armateur s'assure que ses navires de pêche sont équipés d'un dispositif de surveillance des navires par satellite (VMS) déclarant en permanence leur position.<br/>Le dispositif VMS des navires communique automatiquement au CNSP, au moins toutes les heures, les données suivantes :</p>
+<p>
+<br/>i) Identification du navire de pêche (nom - indicatif d'appel - immatriculation) ;<br/>ii) Position géographique actuelle (latitude et longitude) du navire, l'erreur de position devant être inférieure à 500 m pour un intervalle de confiance à 99 % ; et<br/>iii) Date et heure (exprimée en UTC) de la lecture de ladite position du navire.</p>
+<p>
+<br/>2° Ce dispositif VMS doit être conforme à l'arrêté du 10 janvier 2012 du ministre de l'agriculture, de l'alimentation, de la pêche, de la ruralité et de l'aménagement du territoire, fixant les règles d'emport et d'utilisation des équipements d'enregistrement et de communication électronique des données relatives aux activités de pêche à bord des navires sous pavillon français ainsi que des navires sous pavillon étranger qui se trouvent dans les eaux sous juridiction française.<br/>3° Les capitaines et armateurs veillent à ce que leur VMS soit opérationnel à tout moment. Ils s'assurent que :</p>
+<p>
+<br/>i) Les relevés et messages VMS ne sont pas altérés de quelque manière que ce soit ;</p>
+<p>
+<br/>ii) Rien ne gêne les antennes connectées au dispositif de surveillance par satellite ;</p>
+<p>
+<br/>iii) L'alimentation électrique du dispositif de surveillance par satellite n'est pas interrompue de quelque manière que ce soit, et</p>
+<p>
+<br/>iv) Le dispositif VMS n'est pas retiré du navire.</p>
+<p>
+<br/>4° En cas de panne technique ou de défaillance du VMS, le capitaine ou l'armateur du navire doit communiquer toutes les quatre heures au CNSP (cnsp-vms-ers@developpement-durable.gouv.fr), à compter de l'heure à laquelle la panne ou la défaillance a été détectée, la position géographique à jour du navire par tout moyen écrit (e-mail, fac-similé, télex). En cas d'avarie technique, le capitaine ou l'armateur du navire communiquera également ces données au CROSS Réunion.<br/>5° Les navires dont le VMS est défectueux doivent entreprendre immédiatement les démarches nécessaires pour faire réparer ou remplacer le dispositif dès que possible et, en tout cas, dans les deux mois. Si dans ces délais le navire rentre au port, il ne sera pas autorisé à appareiller tant qu'il n'aura pas fait procéder à la réparation ou au remplacement de l'instrument défectueux.<br/>6° Si, pendant 12 heures, un manque est constaté dans la transmission des données VMS, ou s'il y a des raisons de douter de la véracité de la transmission des données, le CNSP en avisera au plus tôt la DG AMPA, l'administration des TAAF, le CROSS Réunion ainsi que l'armateur. Si cette situation se produit plus de deux fois pendant une période d'un an, la DG AMPA fera examiner et vérifier le dispositif aux frais de l'armateur concerné afin d'établir si l'équipement a été manipulé à des fins frauduleuses.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000025193618" datesignatexte="2012-01-10" id="JORFTEXT000025193618" naturetexte="ARRETE" nortexte="AGRM1131385A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 10 janvier 2012</LIEN>
+</LIENS>
+</ARTICLE>

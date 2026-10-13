@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044180376</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/18/03/LEGIARTI000044180376.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7 bis</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2021-10-11</DATE_DEBUT>
+<DATE_FIN>2021-10-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000043575801" date_publi="2021-06-02" date_signature="2021-06-01" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAZ2116944A" num="" num_parution_jo="0126">
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000043575801">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1 juin 2021" debut="2022-08-01" fin="2999-01-01" id_txt="LEGITEXT000046118188">Arrêté du 1er juin 2021 relatif aux mesures d'organisation et de fonctionnement du système de santé maintenues en matière de lutte contre la covid 19</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 1er juin 2021" debut="2021-06-02" fin="2022-08-01" id_txt="LEGITEXT000043577203">Arrêté du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-06-02" fin="2999-01-01" id="LEGISCTA000043577223">Chapitre 3 : Dispositions concernant les établissements de santé</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-10-11" etat="ABROGE" fin="2021-10-15" id="LEGIARTI000044180376" num="7 bis" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-11-30" etat="ABROGE" fin="2022-04-01" id="LEGIARTI000044385798" num="7 bis" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les établissements de santé mentionnés à l'article L. 162-22-6 du code de la sécurité sociale et les hôpitaux des armées mentionnés à l'article L. 6147-7 du code de la santé publique qui mettent en œuvre les dispositions du II quinquies de l'article 29 bénéficient d'une rémunération maximale de 4,20 € par prélèvement réalisé par autotest de détection antigénique du virus SARS-CoV-2 sur prélèvement nasal et d'une rémunération de 2,70 € pour la saisie des résultats correspondants et des autres informations requises dans le système d'information national de dépistage, dénommé “ SI-DEP ”.<br/>
+<br/>
+ L'enregistrement des données dans le système d'information national de dépistage, dénommé “ SI-DEP ”, le jour de l'examen de dépistage conditionne le versement des rémunérations mentionnées à l'alinéa précédent.<br/>
+<br/>
+ Le montant de la dotation perçue au titre des deux rémunérations susmentionnées est calculé sur la base des données transmises à l'Agence technique de l'information sur l'hospitalisation (ATIH) via FICHSUP par les établissements de santé.<br/>
+<br/>
+ Les rémunérations prévues par le présent article sont exclusives de celle mentionnée à la dernière phrase du IX de l'article 29.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044178885" datesignatexte="2021-10-09" id="LEGIARTI000044180336" naturetexte="ARRETE" nortexte="SSAZ2130379A" num="1" numtexte="" sens="cible" typelien="CREE">Arrêté du 9 octobre 2021 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000044206592" datesignatexte="2021-10-14" id="LEGIARTI000044207563" naturetexte="ARRETE" nortexte="SSAZ2131168A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 14 octobre 2021 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006691091" naturetexte="CODE" nortexte="" num="L6147-7" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L6147-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740658" naturetexte="CODE" nortexte="" num="L162-22-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-22-6</LIEN>
+</LIENS>
+</ARTICLE>

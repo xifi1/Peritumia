@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024777769</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/77/77/LEGIARTI000024777769.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>92</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-11-11</DATE_DEBUT>
+<DATE_FIN>2016-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000702914" date_publi="1967-11-04" date_signature="1967-10-27" ministere="" nature="DECRET" nor="" num="67-967" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 67-967 du 27 octobre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000702914">Décret n° 67-967 du 27 octobre 1967 portant statut des navires et autres bâtiments de mer</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°67-967 du 27 octobre 1967" debut="1968-02-04" fin="2999-01-01" id_txt="LEGITEXT000006061498">Décret n°67-967 du 27 octobre 1967 relatif au statut des navires et autres bâtiments de mer</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-11-11" fin="2016-12-30" id="LEGISCTA000024776694">Chapitre VIII : Obligations d'assurance générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1968-02-04" etat="TRANSFERE" fin="2011-11-11" id="LEGIARTI000006879770" num="92" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-11-11" etat="ABROGE" fin="2016-12-30" id="LEGIARTI000024777769" num="92" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le propriétaire ou l'exploitant d'un navire ayant fait l'objet d'une mesure d'expulsion d'un port français en application de l'article L. 5123-5 du code des transports doit, pour obtenir la levée de la mesure de refus d'accès consécutive à cette expulsion, transmettre à l'autorité qui a prononcé l'expulsion un certificat d'assurance conforme aux dispositions de l'article L. 5123-1 de ce code. </p>
+<br/>
+<p>La décision de lever un refus d'accès est notifiée dans les mêmes conditions que l'expulsion qui l'a motivé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000702914" datesignatexte="1967-10-27" id="LEGIARTI000024777735" naturetexte="DECRET" nortexte="" num="97" numtexte="67-967" sens="source" typelien="CONCORDE">Décret n°67-967 du 27 octobre 1967 - art. 97 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000334066" datesignatexte="1968-09-24" id="LEGIARTI000006867347" naturetexte="DECRET" nortexte="" num="2" numtexte="68-845" sens="cible" typelien="CITATION">Décret n°68-845 du 24 septembre 1968 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000024772858" datesignatexte="2011-11-09" id="LEGIARTI000024773440" naturetexte="DECRET" nortexte="TRAT1116468D" num="1" numtexte="2011-1485" sens="cible" typelien="MODIFIE">Décret n°2011-1485
+ du 9 novembre 2011 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033740739" datesignatexte="2016-12-28" id="LEGIARTI000033742104" naturetexte="DECRET" nortexte="DEVK1525391D" num="4" numtexte="2016-1893" sens="cible" typelien="ABROGE">Décret n°2016-1893 du 28 décembre 2016 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000033744127" naturetexte="CODE" nortexte="" num="R5123-5" numtexte="" sens="cible" typelien="CONCORDANCE">Code des transports - art. R5123-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000024148841" naturetexte="CODE" nortexte="" num="L5123-1" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L5123-1</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000024148853" naturetexte="CODE" nortexte="" num="L5123-5" numtexte="" sens="source" typelien="CITATION">Code des transports - art. L5123-5</LIEN>
+</LIENS>
+</ARTICLE>

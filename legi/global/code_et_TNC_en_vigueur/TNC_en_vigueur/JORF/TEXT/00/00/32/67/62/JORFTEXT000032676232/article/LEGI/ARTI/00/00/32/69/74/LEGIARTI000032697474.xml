@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032697474</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/69/74/LEGIARTI000032697474.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe XII</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-06-12</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032676232" date_publi="2016-06-11" date_signature="2016-06-09" ministere="Ministère de l'économie, de l'industrie et du numérique" nature="ARRETE" nor="EINI1610894A" num="" num_parution_jo="0135">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032676232">Arrêté du 9 juin 2016 fixant les modalités d'application du titre II du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2016" debut="2016-06-12" fin="2999-01-01" id_txt="LEGITEXT000032697377">Arrêté du 9 juin 2016 fixant les modalités d'application du titre II du décret n° 2001-387 du 3 mai 2001 relatif au contrôle des instruments de mesure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-06-12" fin="2999-01-01" id="LEGISCTA000032697404">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-06-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032697474" num="Annexe XII" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032676330" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">ANALYSEURS DE GAZ D'ÉCHAPPEMENT (MI-010)</p>
+<p>
+<br/>
+Les exigences pertinentes de l'annexe I, les exigences spécifiques de la présente annexe et les procédures d'évaluation de la conformité énumérées dans la présente annexe s'appliquent aux analyseurs de gaz d'échappement définis ci-dessous, destinés à l'inspection et l'entretien professionnel de véhicules à moteur en service.<br/>
+<br/>
+DÉFINITIONS</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<td align="justify">
+<br/>
+			Analyseur de gaz d'échappement</td>
+<td align="justify">
+<br/>
+			Instrument de mesure servant à déterminer les titres volumiques en certains composants des gaz d'échappement d'un véhicule à moteur à allumage par étincelle au niveau d'humidité de l'échantillon analysé.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Gaz mesurés et paramètre calculé</td>
+<td align="justify">
+<br/>
+			Les composants de gaz mesurés sont : le monoxyde de carbone (CO), le dioxyde de carbone (CO2), l'oxygène (O2) et les hydrocarbures (HC).<br/>
+<br/>
+			La teneur en hydrocarbures doit être exprimée en équivalent de n-hexane (C6H14), mesurée à l'aide de techniques d'absorption dans le proche infrarouge.<br/>
+<br/>
+			Les titres volumiques des composants de gaz sont exprimées en pour cent (% vol) pour CO, CO2 et O2 et en parties par million (ppm vol) pour HC.<br/>
+<br/>
+			En outre, un analyseur de gaz d'échappement calcule le paramètre lambda à partir des titres volumiques des composants du gaz d'échappement.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+			Lambda (λ)</td>
+<td align="justify">
+<br/>
+			Paramètre sans dimension, représentatif de l'efficacité de combustion d'un moteur en termes de rapport air/carburant dans les gaz d'échappement. Il est déterminé à l'aide d'une formule normalisée de référence.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+EXIGENCES SPÉCIFIQUES<br/>
+<br/>
+1. Classes d'instrument<br/>
+<br/>
+Deux classes, 0 et I, sont définies pour les analyseurs de gaz d'échappement. Les étendues de mesure minimales pertinentes pour ces classes sont indiquées au tableau 1.</p>
+<p>
+<br/>
+Tableau 1<br/>
+<br/>
+Classes et étendues de mesure</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Paramètre</th>
+<th>
+<br/>
+			Classes 0 et I</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en CO</td>
+<td align="center">
+<br/>
+			de 0 à 5 % vol</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en CO2</td>
+<td align="center">
+<br/>
+			de 0 à 16 % vol</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en HC</td>
+<td align="center">
+<br/>
+			de 0 à 2 000 ppm vol</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en O2</td>
+<td align="center">
+<br/>
+			de 0 à 21 % vol</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			λ</td>
+<td align="center">
+<br/>
+			de 0,8 à 1,2</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+2. Conditions assignées de fonctionnement<br/>
+<br/>
+Les valeurs des conditions assignées de fonctionnement sont spécifiées par le fabricant comme suit :<br/>
+<br/>
+2.1. Pour les grandeurs d'influence climatiques et mécaniques :<br/>
+<br/>
+- l'étendue de température d'au moins 35 °C pour l'environnement climatique ;<br/>
+<br/>
+- la classe d'environnement mécanique applicable est la classe M1.<br/>
+<br/>
+2.2. Pour les grandeurs d'influence d'énergie électrique :<br/>
+<br/>
+- l'étendue de tension et de fréquence pour l'alimentation en courant alternatif ;<br/>
+<br/>
+- les limites de l'alimentation en courant continu.<br/>
+<br/>
+2.3. Pour la pression ambiante : les valeurs minimale et maximale respectant, pour les deux classes, les conditions : pmin ≤ 860 hPa ; pmax ≥ 1060 hPa.<br/>
+<br/>
+3. Erreurs maximales tolérées (EMT)<br/>
+<br/>
+3.1. Pour chacun des titres mesurés, les erreurs maximales tolérées dans les conditions assignées de fonctionnement, conformément à l'exigence du point 1.1 de l'annexe I, correspondent à la plus grande, en valeur absolue, des deux valeurs indiquées au tableau 2. Les valeurs exprimées en % vol ou en ppm vol correspondent aux grandeurs mesurées et les valeurs en pour cent correspondent à des pourcentages de la valeur vraie.</p>
+<p>
+<br/>
+Tableau 2<br/>
+<br/>
+EMT</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>
+			Mesurande</th>
+<th>
+<br/>
+			Classe 0</th>
+<th>
+<br/>
+			Classe I</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en CO</td>
+<td align="center">
+<br/>
+			± 0,03 % vol</td>
+<td align="center">
+<br/>
+			± 0,06 % vol</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">
+<br/>
+			± 5 %</td>
+<td align="center">
+<br/>
+			± 5 %</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en CO2</td>
+<td align="center">
+<br/>
+			± 0,5 % vol</td>
+<td align="center">
+<br/>
+			± 0,5 % vol</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">
+<br/>
+			± 5 %</td>
+<td align="center">
+<br/>
+			± 5 %</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en HC</td>
+<td align="center">
+<br/>
+			± 10 ppm vol</td>
+<td align="center">
+<br/>
+			± 12 ppm vol</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">
+<br/>
+			± 5 %</td>
+<td align="center">
+<br/>
+			± 5 %</td>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			titre volumique en O2</td>
+<td align="center">
+<br/>
+			± 0,1 % vol</td>
+<td align="center">
+<br/>
+			± 0,1 % vol</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="center">
+<br/>
+			± 5 %</td>
+<td align="center">
+<br/>
+			± 5 %</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+3.2. Les EMT pour le calcul de lambda sont égales à 0,3 %, en plus ou en moins. La valeur conventionnellement vraie est calculée selon la formule définie au point 5.3.7.3 du règlement 83 de la Commission économique pour l'Europe des Nations unies (CEE-ONU)3<br/>
+<br/>
+À cette fin, les valeurs indiquées par l'instrument sont utilisées pour les calculs.<br/>
+<br/>
+Effet toléré de perturbations<br/>
+<br/>
+4. Pour chacun des titres volumiques mesurés par l'instrument, la variation critique est égale à la valeur absolue de l'EMT pour le paramètre concerné.<br/>
+<br/>
+5. L'effet d'une perturbation électromagnétique doit être tel que :<br/>
+<br/>
+- la variation du résultat du mesurage ne dépasse pas la variation critique définie au point 4 de la présente annexe, ou<br/>
+<br/>
+- le résultat du mesurage est indiqué de telle manière qu'il ne puisse pas être considéré comme un résultat valide.<br/>
+<br/>
+Autres exigences<br/>
+<br/>
+6. La résolution doit être égale aux valeurs indiquées au tableau 3 ou meilleure d'un ordre de grandeur.</p>
+<p>
+<br/>
+Tableau 3<br/>
+<br/>
+Résolution</p>
+<br/>
+
+<table border="1">
+<tbody>
+<tr>
+<th> </th>
+<th>
+<br/>
+			CO</th>
+<th>
+<br/>
+			CO2</th>
+<th>
+<br/>
+			O2</th>
+<th>
+<br/>
+			HC</th>
+</tr>
+<tr>
+<td align="center">
+<br/>
+			Classe 0 et I</td>
+<td align="center">
+<br/>
+			0,01 % vol</td>
+<td align="center">
+<br/>
+			0,1 % vol</td>
+<td align="center">
+<br/>
+			(1)</td>
+<td align="center">
+<br/>
+			1 ppm vol</td>
+</tr>
+<tr>
+<td align="justify" colspan="5">
+<br/>
+			(1) 0,01 % vol pour les valeurs mesurées inférieures ou égales à 4 % vol, sinon 0,1 % vol.</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>
+La valeur lambda doit être affichée avec une résolution de 0,001.<br/>
+<br/>
+7. L'écart-type de 20 mesurages ne doit pas être supérieur à un tiers de la valeur absolue de l'EMT pour chaque titre volumique de gaz applicable.<br/>
+<br/>
+8. Pour les mesurandes CO, CO2 et HC, l'instrument, y compris le système spécifique de circulation du gaz, doit indiquer 95 % de la valeur finale déterminée avec des gaz pour étalonnage dans les 15 secondes qui suivent un changement à partir d'un gaz à teneur zéro, par exemple l'air frais.<br/>
+<br/>
+Pour le mesurande O2, l'instrument utilisé dans des conditions similaires doit indiquer une valeur s'écartant de moins de 0,1 % vol de zéro dans les 60 secondes qui suivent le passage de l'air frais à un gaz sans oxygène.<br/>
+<br/>
+9. Les composants des gaz d'échappement autres que les composants dont les valeurs sont mesurées ne doivent pas affecter les résultats du mesurage de plus de la moitié de la valeur absolue des EMT lorsque ces composants sont présents dans les quantités maximales suivantes :<br/>
+<br/>
+6 % vol CO,<br/>
+<br/>
+16 % vol CO2,<br/>
+<br/>
+10 % vol O2,<br/>
+<br/>
+5 % vol H2,<br/>
+<br/>
+0,3 % vol NO,<br/>
+<br/>
+2000 ppm vol HC (comme n-hexane),<br/>
+<br/>
+vapeur d'eau jusqu'à saturation.<br/>
+<br/>
+10. Un analyseur de gaz d'échappement doit avoir un dispositif d'ajustage permettant la remise à zéro, l'étalonnage au moyen d'un gaz et l'ajustage interne. La remise à zéro et les ajustages internes doivent être automatiques.<br/>
+<br/>
+11. Dans le cas d'un dispositif d'ajustage automatique ou semi-automatique, l'instrument doit être incapable de réaliser une mesure tant que les ajustages n'ont pas été effectués.<br/>
+<br/>
+12. Un analyseur de gaz d'échappement doit détecter les résidus d'hydrocarbures dans le système de circulation des gaz. Il doit être impossible d'effectuer un mesurage si les résidus d'hydrocarbures présents avant tout mesurage dépassent 20 ppm vol.<br/>
+<br/>
+13. Un analyseur de gaz d'échappement doit avoir un dispositif mettant automatiquement en évidence tout dysfonctionnement du capteur du canal de mesure d'oxygène dû à son usure ou à une rupture de la ligne de connexion.<br/>
+<br/>
+14. Lorsque l'analyseur de gaz d'échappement est capable de traiter différents carburants (par exemple, essence ou GPL), il doit être possible de sélectionner les coefficients adéquats pour le calcul de lambda, sans ambiguïté concernant le choix de la formule adéquate.<br/>
+<br/>
+EVALUATION DE LA CONFORMITÉ<br/>
+<br/>
+Les procédures d'évaluation de la conformité parmi lesquelles le fabricant peut choisir sont :<br/>
+<br/>
+B + F ou B + D ou H1.</p>
+<p>
+<br/>
+3 JO L. 42 du 15.2.2012, p. 1.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005788261</ID>
+<ANCIEN_ID>MVHD2</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/78/82/LEGITEXT000005788261.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000438902</CID>
+<NUM>2004-565</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>SANS0420922D</NOR>
+<DATE_PUBLI>2004-06-19</DATE_PUBLI>
+<DATE_TEXTE>2004-06-17</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2022-04-07</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000438902" num="2004-565"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2004-06-19" fin="2999-01-01" id="LEGITEXT000005788261" num="2004-565"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006088226" debut="2004-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006088226" niv="1" url="/LEGI/SCTA/00/00/06/08/82/LEGISCTA000006088226.xml">Chapitre Ier : Dispositions portant application des articles 12 et 13 modifiés de la loi du 14 novembre 1996 : Exonération de cotisations patronales de sécurité sociale, du versement de transport et des cotisations au Fonds national d'aide au logement pour les entreprises implantées dans les zones franches urbaines.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006088227" debut="2004-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006088227" niv="1" url="/LEGI/SCTA/00/00/06/08/82/LEGISCTA000006088227.xml">Chapitre II : Dispositions portant application de l'article 12-1 de la loi du 14 novembre 1996 : exonération de cotisations patronales de sécurité sociale, du versement de transport et des cotisations au Fonds national d'aide au logement pour les associations implantées dans une zone de redynamisation urbaine ou dans une zone franche urbaine.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006088228" debut="2004-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006088228" niv="1" url="/LEGI/SCTA/00/00/06/08/82/LEGISCTA000006088228.xml">Chapitre III : Dispositions portant application des articles 14 de la loi n° 96-987 du 14 novembre 1996 et 146 de la loi de finances pour 2002 (n° 2001-1275 du 28 décembre 2001).</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006088229" debut="2004-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006088229" niv="1" url="/LEGI/SCTA/00/00/06/08/82/LEGISCTA000006088229.xml">Chapitre IV : Dispositions finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="2004-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006401265" num="24" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

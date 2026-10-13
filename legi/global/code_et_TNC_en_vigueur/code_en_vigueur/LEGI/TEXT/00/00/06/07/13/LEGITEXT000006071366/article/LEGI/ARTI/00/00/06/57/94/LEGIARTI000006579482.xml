@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006579482</ID>
+<ANCIEN_ID>RAA0XXXXXXX0122AAXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/57/94/LEGIARTI000006579482.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>122</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1995-02-03</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071366" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code rural ancien" debut="1955-04-19" fin="2999-01-01" id_txt="LEGITEXT000006071366">Code rural (ancien)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-09-21" id="LEGISCTA000006098247">Livre Ier : Régime du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1955-04-19" fin="2000-09-21" id="LEGISCTA000006121349">Titre III : Des cours d'eaux non domaniaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-12-18" fin="2000-09-21" id="LEGISCTA000006138190">Chapitre III : Curages, élargissements et redressements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-12-18" fin="2000-09-21" id="LEGISCTA000006152079">Section 3 : Dispositions communes.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1964-12-18" etat="MODIFIE" fin="1995-02-03" id="LEGIARTI000006579481" num="122" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1995-02-03" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006579482" num="122" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Si les travaux de curage, d'entretien, d'élargissement, de régularisation et de redressement intéressent la salubrité publique, l'acte qui les ordonne peut, après avis du conseil général et des conseils municipaux intéressés, mettre une partie de la dépense à la charge des communes dont le territoire est assaini.<br/>
+<br/>   Dans ce cas, le même acte détermine quelles sont les communes intéressées et fixe la part que chacune d'elles doit supporter dans la dépense.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507528" datesignatexte="1955-04-16" id="JORFTEXT000000507528" naturetexte="DECRET" nortexte="" num="" numtexte="55-433" sens="source" typelien="CODIFICATION">Décret 55-433 1955-04-16</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1898-04-08 art. 28</LIEN>
+<LIEN cidtexte="JORFTEXT000000551804" datesignatexte="1995-02-02" id="JORFTEXT000000551804" naturetexte="LOI" nortexte="ENVX9400049L" num="" numtexte="95-101" sens="source" typelien="MODIFICATION">Loi 95-101 1995-02-02 art. 23 I, X, XII JORF 3 février 1995</LIEN>
+<LIEN cidtexte="JORFTEXT000000551804" datesignatexte="1995-02-02" id="LEGIARTI000006848439" naturetexte="LOI" nortexte="ENVX9400049L" num="23" numtexte="95-101" sens="source" typelien="MODIFICATION">Loi n°95-101 du 2 février 1995 - art. 23 () JORF 3 février 1995</LIEN>
+<LIEN cidtexte="JORFTEXT000000401865" datesignatexte="2000-09-18" id="LEGIARTI000006849354" naturetexte="ORDONNANCE" nortexte="ATEX0000087R" num="5" numtexte="2000-914" sens="source" typelien="ABROGATION">Ordonnance n°2000-914 du 18 septembre 2000 - art. 5 (V) JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000422094" datesignatexte="2003-07-02" id="JORFTEXT000000422094" naturetexte="LOI" nortexte="FPPX0300014L" num="" numtexte="2003-591" sens="source" typelien="CODIFICATION">Loi 2003-591 2003-07-02 art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006833184" naturetexte="CODE" nortexte="" num="L215-22" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'environnement - art. L215-22 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074261" datesignatexte="1898-04-08" id="LEGIARTI000006848184" naturetexte="LOI" nortexte="" num="28" numtexte="" sens="cible" typelien="CONCORDE">Loi n°1898-04-08 du 8 avril 1898 - art. 28 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006833184" naturetexte="CODE" nortexte="" num="L215-22" numtexte="" sens="source" typelien="CONCORDE">Code de l'environnement - art. L215-22 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

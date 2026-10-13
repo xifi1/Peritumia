@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033201000</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/20/10/LEGIARTI000033201000.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2016-03-19</DATE_DEBUT>
+<DATE_FIN>2016-11-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031424688" date_publi="2015-11-06" date_signature="2015-11-05" ministere="Premier ministre" nature="DECRET" nor="PRMX1520483D" num="2015-1404" num_parution_jo="0258">
+<TITRE_TXT c_titre_court="DÉCRET n°2015-1404 du 5 novembre 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031424688">Décret n° 2015-1404 du 5 novembre 2015 relatif au droit des usagers de saisir l'administration par voie électronique</TITRE_TXT>
+<TITRE_TXT c_titre_court="DÉCRET n°2015-1404 du 5 novembre 2015" debut="2015-11-07" fin="2016-11-07" id_txt="LEGITEXT000031430605">Décret n° 2015-1404 du 5 novembre 2015 relatif au droit des usagers de saisir l'administration par voie électronique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-11-07" etat="MODIFIE" fin="2016-03-19" id="LEGIARTI000031430618" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2016-03-19" etat="ABROGE" fin="2016-11-07" id="LEGIARTI000033201000" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031424699" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-L'accusé de réception électronique prévu aux articles L. 112-11 et L. 112-12 du code des relations entre le public et l'administration comporte les mentions suivantes : </p>
+<p>1° La date de réception de l'envoi électronique effectué par l'usager ; </p>
+<p>2° La désignation, l'adresse postale et, le cas échéant, électronique ainsi que le numéro de téléphone du service chargé du dossier. </p>
+<p>II.-S'il s'agit d'une demande, l'accusé de réception indique en outre si la demande est susceptible de donner lieu à une décision implicite d'acceptation ou à une décision implicite de rejet ainsi que la date à laquelle, à défaut d'une décision expresse, et sous réserve que la demande soit complète, celle-ci sera réputée acceptée ou rejetée. <br/>
+<br/>Dans le premier cas, l'accusé de réception mentionne la possibilité offerte au demandeur de se voir délivrer l'attestation prévue à l'article L. 232-3 du même code. Dans le second cas, il mentionne les délais et les voies de recours à l'encontre de la décision.<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032242493" datesignatexte="2016-03-17" id="LEGIARTI000032252832" naturetexte="DECRET" nortexte="PRMX1604380D" num="2" numtexte="2016-308" sens="source" typelien="MODIFICATION">Décret n° 2016-308 du 17 mars 2016 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033283792" datesignatexte="2016-10-20" id="LEGIARTI000033286708" naturetexte="DECRET" nortexte="PRMX1622071D" num="3" numtexte="2016-1411" sens="cible" typelien="ABROGE">Décret n°2016-1411 du 20 octobre 2016 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000031366350" datesignatexte="2999-01-01" id="LEGIARTI000031367358" naturetexte="CODE" nortexte="" num="L112-11" numtexte="" sens="source" typelien="CITATION">Code des relations entre le public et l'administration - art. L112-11</LIEN>
+<LIEN cidtexte="LEGITEXT000031366350" datesignatexte="2999-01-01" id="LEGIARTI000031367635" naturetexte="CODE" nortexte="" num="L232-3" numtexte="" sens="source" typelien="CITATION">Code des relations entre le public et l'administration - art. L232-3</LIEN>
+</LIENS>
+</ARTICLE>

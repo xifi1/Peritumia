@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006505706</ID>
+<ANCIEN_ID>ADEBCXXXXXX008AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/50/57/LEGIARTI000006505706.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>8</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1990-03-01</DATE_DEBUT>
+<DATE_FIN>1992-07-14</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886461" date_publi="1978-01-11" date_signature="1978-01-10" ministere="" nature="LOI" nor="" num="78-22" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°78-22 du 10 janvier 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886461">Loi n°78-22 du 10 janvier 1978 RELATIVE A L'INFORMATION ET A LA PROTECTION DES CONSOMMATEURS DANS LE DOMAINE DE CERTAINES OPERATIONS DE CREDIT</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°78-22 du 10 janvier 1978" debut="1978-07-01" fin="1993-07-27" id_txt="LEGITEXT000006068626">Loi n°78-22 du 10 janvier 1978 relative à l'information et à la protection des consommateurs dans le domaine de certaines opérations de crédit</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1978-07-01" etat="MODIFIE" fin="1990-03-01" id="LEGIARTI000006505705" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-03-01" etat="MODIFIE" fin="1992-07-14" id="LEGIARTI000006505706" num="8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1992-07-14" etat="ABROGE" fin="1993-07-27" id="LEGIARTI000006505707" num="8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'exécution des obligations du débiteur peut être, notamment en cas de licenciement, suspendue par ordonnance du juge d'instance, dans les conditions prévues à l'article 1244 du code civil. L'ordonnance peut décider que, durant le délai de grâce, les sommes dues ne produiront point intérêt.<br/>
+<br/>   En outre, le juge peut déterminer dans son ordonnance les modalités de paiement des sommes qui seront exigibles au terme du délai de suspension, sans que le dernier versement puisse excéder de plus de deux ans le terme initialement prévu pour le remboursement du prêt ; il peut cependant surseoir à statuer sur ces modalités jusqu'au terme du délai de suspension.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000343019" datesignatexte="1989-12-31" id="LEGIARTI000006502445" naturetexte="LOI" nortexte="ECOX8900100L" num="13" numtexte="89-1010" sens="source" typelien="MODIFICATION">Loi n°89-1010 du 31 décembre 1989 - art. 13 () JORF 2 janvier 1990 en vigueur le 1er mars 1990</LIEN>
+<LIEN cidtexte="JORFTEXT000000343019" datesignatexte="1989-12-31" id="LEGIARTI000006502487" naturetexte="LOI" nortexte="ECOX8900100L" num="24" numtexte="89-1010" sens="source" typelien="MODIFICATION">Loi n°89-1010 du 31 décembre 1989 - art. 24 () JORF 2 janvier 1990 en vigueur le 1er mars 1990</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032236873" naturetexte="CODE" nortexte="" num="L313-12" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la consommation - art. L313-12 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000006292519" naturetexte="CODE" nortexte="" num="L313-12" numtexte="" sens="source" typelien="CONCORDE">Code de la consommation - art. L313-12 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006437193" naturetexte="CODE" nortexte="" num="1244" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1244 (M)</LIEN>
+</LIENS>
+</ARTICLE>

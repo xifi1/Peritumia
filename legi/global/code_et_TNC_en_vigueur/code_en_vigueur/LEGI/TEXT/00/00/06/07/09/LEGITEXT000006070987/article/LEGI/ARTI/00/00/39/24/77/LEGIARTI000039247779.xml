@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000039247779</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/39/24/77/LEGIARTI000039247779.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L34-8-6</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2019-10-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070987" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des postes et des communications électroniques" debut="1962-03-14" fin="2999-01-01" id_txt="LEGITEXT000006070987">Code des postes et des communications électroniques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1962-03-14" fin="2999-01-01" id="LEGISCTA000006092423">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-07-27" fin="2999-01-01" id="LEGISCTA000006118605">LIVRE II : Les communications électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="1996-07-27" fin="2999-01-01" id="LEGISCTA000006136631">TITRE Ier : Dispositions générales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-06-22" fin="2999-01-01" id="LEGISCTA000006150659">Chapitre II : Régime juridique.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-06-22" fin="2999-01-01" id="LEGISCTA000006165903">Section 4 : Interconnexion et accès au réseau.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-12-30" etat="MODIFIE" fin="2017-03-02" id="LEGIARTI000033725558" num="L34-8-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-03-02" etat="MODIFIE" fin="2019-10-20" id="LEGIARTI000034110358" num="L34-8-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-10-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039247779" num="L34-8-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sans préjudice de l'article L. 34-8-2-1, dans les zones de montagne au sens de la loi n° 85-30 du 9 janvier 1985 relative au développement et à la protection de la montagne et dans les collectivités régies par l'article 73 de la Constitution, les exploitants de réseaux radioélectriques font droit aux demandes raisonnables d'accès aux infrastructures physiques d'une installation radioélectrique, à son alimentation en énergie et au lien de transmission utilisé pour raccorder cette installation, émanant d'autres exploitants de réseaux radioélectriques.</p>
+<p>L'accès est fourni dans des conditions équitables et raisonnables. Lorsque l'accès demandé par un opérateur nécessite un aménagement des installations, les coûts induits sont pris en charge par l'opérateur en demande. Tout refus d'accès est motivé.</p>
+<p>L'accès fait l'objet d'une convention entre les exploitants de réseaux concernés. Cette convention détermine les conditions techniques et financières de l'accès. Elle est communiquée, à sa demande, à l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse.</p>
+<p>Les différends relatifs aux demandes raisonnables d'accès mentionnées au premier alinéa du présent article et à la conclusion ou à l'exécution de la convention prévue au présent article sont soumis à l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse conformément à l'article L. 36-8.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000571356" datesignatexte="1958-10-04" id="LEGIARTI000006527580" naturetexte="CONSTITUTION" nortexte="" num="73" numtexte="" sens="source" typelien="CITATION">Constitution du 4 octobre 1958 - art. 73</LIEN>
+<LIEN cidtexte="JORFTEXT000000317293" datesignatexte="1985-01-09" id="JORFTEXT000000317293" naturetexte="LOI" nortexte="" num="" numtexte="85-30" sens="source" typelien="CITATION">LOI n° 85-30 du 9 janvier 1985</LIEN>
+<LIEN cidtexte="JORFTEXT000039241255" datesignatexte="2019-10-18" id="LEGIARTI000039242947" naturetexte="LOI" nortexte="MICE1906427L" num="3" numtexte="2019-1063" sens="cible" typelien="MODIFIE">LOI n°2019-1063 du 18 octobre 2019 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000032469763" naturetexte="CODE" nortexte="" num="L34-8-2-1" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L34-8-2-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070987" datesignatexte="2999-01-01" id="LEGIARTI000006465853" naturetexte="CODE" nortexte="" num="L36-8" numtexte="" sens="source" typelien="CITATION">Code des postes et des communications électroniques - art. L36-8</LIEN>
+</LIENS>
+</ARTICLE>

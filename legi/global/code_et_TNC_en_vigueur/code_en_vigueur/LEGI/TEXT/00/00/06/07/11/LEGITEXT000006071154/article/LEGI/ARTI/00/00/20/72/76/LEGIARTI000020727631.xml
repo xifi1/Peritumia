@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020727631</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/72/76/LEGIARTI000020727631.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A37-14</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2009-06-12</DATE_DEBUT>
+<DATE_FIN>2011-08-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-12-24" fin="2999-01-01" id="LEGISCTA000006095533">Partie Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-11-07" fin="2999-01-01" id="LEGISCTA000006120171">Livre II : Des juridictions de jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-11-07" fin="2999-01-01" id="LEGISCTA000006137344">Titre III : Du jugement des contraventions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1999-11-07" fin="2999-01-01" id="LEGISCTA000006150941">Chapitre II bis : De la procédure de l'amende forfaitaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-06-12" fin="2011-08-01" id="LEGISCTA000020727646">Section 4 : Dispositions spécifiques applicables en cas de constatation ne permettant pas l'édition immédiate de l'avis de contravention et en cas d'utilisation d'un appareil électronique sécurisé</TITRE_TM>
+<TITRE_TM debut="2011-08-01" fin="2999-01-01" id="LEGISCTA000024072715">Section 4 : Dispositions applicables aux contraventions non forfaitisées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-06-12" fin="2011-08-01" id="LEGISCTA000020727634">Paragraphe 2 : Dispositions relatives aux appareils électroniques sécurisés permettant la réalisation d'un procès-verbal dématérialisé</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-06-12" etat="MODIFIE" fin="2011-08-01" id="LEGIARTI000020727631" num="A37-14" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-08-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024079446" num="A37-14" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'appareil électronique sécurisé permettant de dresser le procès-verbal de constatation de la contravention en ayant recours à une signature manuscrite conservée sous forme numérique, prévu par le II de l'article R. 49-1, doit répondre aux caractéristiques techniques suivantes :</p>
+<p>-l'appareil ne peut être utilisé qu'avec une carte électronique d'identification personnelle à chaque agent verbalisateur, et après authentification de ce dernier par un code personnel ;</p>
+<p>-les informations conservées dans la mémoire de l'appareil sont chiffrées dès que l'agent valide leur enregistrement, et elles ne peuvent faire l'objet de modification après cette validation ;</p>
+<p>-chaque procès-verbal de constatation de contravention fait l'objet d'une signature manuscrite de l'agent apposée à l'aide d'un stylet sur l'écran tactile de l'appareil et qui est ensuite conservée sous forme numérique ;</p>
+<p>-le contrevenant a la possibilité de signer le procès-verbal selon les mêmes modalités, sur une page écran qui lui présente un résumé non modifiable des informations concernant la contravention relevée à son encontre, informations dont il reconnaît ainsi avoir eu connaissance.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000020723618" datesignatexte="2009-06-02" id="LEGIARTI000020724802" naturetexte="ARRETE" nortexte="JUSD0909315A" num="9" numtexte="" sens="cible" typelien="CREE">Arrêté du 2 juin 2009 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000020727621" naturetexte="CODE" nortexte="" num="A37-10" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. A37-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000020727627" naturetexte="CODE" nortexte="" num="A37-15" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. A37-15 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006517399" naturetexte="CODE" nortexte="" num="R49-1" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. R49-1</LIEN>
+</LIENS>
+</ARTICLE>

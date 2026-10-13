@@ -1,0 +1,2505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000050672764</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/50/67/27/LEGIARTI000050672764.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-11-29</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000048571794" date_publi="2023-12-16" date_signature="2023-11-28" ministere="Ministère de l'économie, des finances et de la souveraineté industrielle et numérique" nature="ARRETE" nor="ECOI2312658A" num="" num_parution_jo="0291">
+<TITRE_TXT c_titre_court="Arrêté du 28 novembre 2023" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000048571794">Arrêté du 28 novembre 2023 définissant une liste complémentaire de nouvelles zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif de couverture ciblée pour l'année 2023</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 novembre 2023" debut="2023-12-17" fin="2999-01-01" id_txt="LEGITEXT000048577979">Arrêté du 28 novembre 2023 définissant une liste complémentaire de nouvelles zones à couvrir par les opérateurs de radiocommunications mobiles au titre du dispositif de couverture ciblée pour l'année 2023</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2023-12-17" fin="2999-01-01" id="LEGISCTA000048577982">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-12-17" etat="MODIFIE" fin="2024-11-29" id="LEGIARTI000048577986" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-11-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050672764" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000048571801" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>ANNEXE</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>NUMÉRO<br/>
+			DE ZONE</th>
+<th>RÉGION</th>
+<th>DÉPARTEMENT</th>
+<th>IDENTIFIANT<br/>
+			DE LA ZONE</th>
+<th>NOM DE LA ZONE/<br/>
+			COMMUNES</th>
+<th>OPÉRATEURS</th>
+<th>POINTS D'INTÉRÊT<br/>
+			À COUVRIR</th>
+<th>X (RGF93/Lambert-93 - ESPG : 2154)</th>
+<th>Y (RGF93/Lambert-93 - ESPG : 2154)</th>
+<th>IDENTIFIANT<br/>
+			DU SITE</th>
+<th>NOMBRE<br/>
+			DE SITES</th>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_01-01</td>
+<td align="left" rowspan="5">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="5">Ain</td>
+<td align="left" rowspan="5">2022_LOT4_ZN_01_02</td>
+<td align="left" rowspan="5">BRESSE-VALLONS, MARBOZ, ATTIGNAT</td>
+<td align="left" rowspan="5">ORANGE</td>
+<td align="left">Les grandes Couhardes</td>
+<td align="left">872065</td>
+<td align="left">6580015</td>
+<td align="left" rowspan="5">2022_LOT4_ZN_01_02_S1</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Barlaton</td>
+<td align="left">871919</td>
+<td align="left">6580824</td>
+</tr>
+<tr>
+<td align="left">Le Tempetay</td>
+<td align="left">871513</td>
+<td align="left">6581034</td>
+</tr>
+<tr>
+<td align="left">Jalamonde</td>
+<td align="left">869715</td>
+<td align="left">6580266</td>
+</tr>
+<tr>
+<td align="left">Bavay</td>
+<td align="left">869017</td>
+<td align="left">6581659</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_03-01</td>
+<td align="left" rowspan="3">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="3">Allier</td>
+<td align="left" rowspan="3">2023_LOT1_ZN_03_02</td>
+<td align="left" rowspan="3">TREBAN</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Mairie le Bourg</td>
+<td align="left">713500</td>
+<td align="left">6589402</td>
+<td align="left" rowspan="3">2023_LOT1_ZN_03_02_S1</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Le Pied de Marc</td>
+<td align="left">712841</td>
+<td align="left">6588984</td>
+</tr>
+<tr>
+<td align="left">Les Chazeaux</td>
+<td align="left">714614</td>
+<td align="left">6589245</td>
+</tr>
+<tr>
+<td align="left">2023_bis_07-01</td>
+<td align="left">Auvergne-Rhône-Alpes</td>
+<td align="left">Ardèche</td>
+<td align="left">2022_LOT4_ZN_07_05</td>
+<td align="left">SAINT-LAURENT-SOUS-COIRON</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Village</td>
+<td align="left">817471</td>
+<td align="left">6394246</td>
+<td align="left">2022_LOT4_ZN_07_05_S3</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_07-02</td>
+<td align="left" rowspan="2">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="2">Ardèche</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_07_08</td>
+<td align="left" rowspan="2">POURCHERES</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Croix de l'Ay</td>
+<td align="left">820518</td>
+<td align="left">6405473</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_07_08_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Plataret</td>
+<td align="left">819937</td>
+<td align="left">6404934</td>
+</tr>
+<tr>
+<td align="left">2023_bis_07-03</td>
+<td align="left">Auvergne-Rhône-Alpes</td>
+<td align="left">Ardèche</td>
+<td align="left">2022_LOT4_ZN_07_09</td>
+<td align="left">ROCHESSAUVE</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Le Château</td>
+<td align="left">828156</td>
+<td align="left">6400293</td>
+<td align="left">2022_LOT4_ZN_07_09_S2</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_07-04</td>
+<td align="left" rowspan="4">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="4">Ardèche</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_07_05</td>
+<td align="left" rowspan="4">BEAULIEU</td>
+<td align="left" rowspan="4">FREE MOBILE/ORANGE</td>
+<td align="left">Les Laurents</td>
+<td align="left">800859</td>
+<td align="left">6364152</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_07_05_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Chazalis</td>
+<td align="left">798728</td>
+<td align="left">6364804</td>
+</tr>
+<tr>
+<td align="left">Bec de Jun</td>
+<td align="left">800572</td>
+<td align="left">6363047</td>
+</tr>
+<tr>
+<td align="left">Pléoux</td>
+<td align="left">797842</td>
+<td align="left">6362379</td>
+</tr>
+<tr>
+<td align="left">2023_bis_07-05</td>
+<td align="left">Auvergne-Rhône-Alpes</td>
+<td align="left">Ardèche</td>
+<td align="left">2023_LOT1_ZN_07_01</td>
+<td align="left">BEAULIEU</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Les Divols</td>
+<td align="left">799189</td>
+<td align="left">6361225</td>
+<td align="left">2023_LOT1_ZN_07_01_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_07-06</td>
+<td align="left" rowspan="2">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="2">Ardèche</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_07_01</td>
+<td align="left" rowspan="2">VIVIERS</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/SFR</td>
+<td align="left">Valmont</td>
+<td align="left">834212</td>
+<td align="left">6375265</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_07_01_S2</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Avenue de la Gare</td>
+<td align="left">834194</td>
+<td align="left">6376407</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_15-01</td>
+<td align="left" rowspan="3">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="3">Cantal</td>
+<td align="left" rowspan="3">2020_LOT1_ZN_15_008</td>
+<td align="left" rowspan="3">Cheylade/Apchon</td>
+<td align="left" rowspan="3">ORANGE</td>
+<td align="left">Point 1 - Cheylade</td>
+<td align="left">679740</td>
+<td align="left">6460570</td>
+<td align="left" rowspan="3">2020_LOT1_ZN_15_008_S2_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Point 2 - Apchon</td>
+<td align="left">677900</td>
+<td align="left">6461019</td>
+</tr>
+<tr>
+<td align="left">Point 3 - Apchon</td>
+<td align="left">678569</td>
+<td align="left">6460597</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_26-01</td>
+<td align="left" rowspan="2">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="2">Drôme</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_26_01</td>
+<td align="left" rowspan="2">Moras-en-Valloire</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">856615</td>
+<td align="left">6466625</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_26_01_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">856010</td>
+<td align="left">6467084</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_26-02</td>
+<td align="left" rowspan="2">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="2">Drôme</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_26_06</td>
+<td align="left" rowspan="2">Bézaudun-sur-Bîne</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Centre Bourg</td>
+<td align="left">871837</td>
+<td align="left">6390931</td>
+<td align="left">2022_LOT3_ZN_26_06_S1</td>
+<td align="left" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 2</td>
+<td align="left">871820</td>
+<td align="left">6393625</td>
+<td align="left">2022_LOT3_ZN_26_06_S2</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_26-04</td>
+<td align="left" rowspan="2">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="2">Drôme</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_26_02</td>
+<td align="left" rowspan="2">Echevis</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Centre Bourg</td>
+<td align="left">887783</td>
+<td align="left">6439541</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_26_02_S3</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Paillette</td>
+<td align="left">888587</td>
+<td align="left">6438422</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_26-05</td>
+<td align="left" rowspan="2">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="2">Drôme</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_26_02</td>
+<td align="left" rowspan="2">Epinouze</td>
+<td align="left" rowspan="2">FREE MOBILE/ORANGE</td>
+<td align="left">Point 1</td>
+<td align="left">851743</td>
+<td align="left">6468818</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_26_02_S3</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">849695</td>
+<td align="left">6469614</td>
+</tr>
+<tr>
+<td align="left">2023_bis_38-01</td>
+<td align="left">Auvergne-Rhône-Alpes</td>
+<td align="left">Isère</td>
+<td align="left">2022_LOT1_ZN_38_01</td>
+<td align="left">Choranche</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 3</td>
+<td align="left">892790</td>
+<td align="left">6444933</td>
+<td align="left">2022_LOT1_ZN_38_01_S2_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_63-01</td>
+<td align="left" rowspan="4">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="4">Puy-de-Dôme</td>
+<td align="left" rowspan="4">2019_LOT3_ZN_63_008</td>
+<td align="left" rowspan="4">THIOLIERE - BERTIGNAT</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">THIOLIERE - MAIRIE</td>
+<td align="left">753850</td>
+<td align="left">6498660</td>
+<td align="left" rowspan="4">2019_LOT3_ZN_63_008_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">THIOLIERES - MARLIANGUE</td>
+<td align="left">753507</td>
+<td align="left">6497594</td>
+</tr>
+<tr>
+<td align="left">THIOLIERES - Les Allées</td>
+<td align="left">754905</td>
+<td align="left">6497473</td>
+</tr>
+<tr>
+<td align="left">THIOLIERES - Moulin Rouge</td>
+<td align="left">754567</td>
+<td align="left">6498470</td>
+</tr>
+<tr>
+<td align="left">2023_bis_69-01</td>
+<td align="left">Auvergne-Rhône-Alpes</td>
+<td align="left">Rhône</td>
+<td align="left">2021_LOT4_ZN_69_07</td>
+<td align="left">Savigny</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/SFR</td>
+<td align="left">Centre</td>
+<td align="left">822370</td>
+<td align="left">6525362</td>
+<td align="left">2021_LOT4_ZN_69_07_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_73-01</td>
+<td align="left" rowspan="3">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="3">Savoie</td>
+<td align="left" rowspan="3">2020_LOT3_ZN_73_02</td>
+<td align="left" rowspan="3">Jongieux - Lucey</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Jongieux le Haut</td>
+<td align="left">917913</td>
+<td align="left">6518655</td>
+<td align="left" rowspan="3">2020_LOT3_ZN_73_02_S1_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Barcontian</td>
+<td align="left">917229</td>
+<td align="left">6519885</td>
+</tr>
+<tr>
+<td align="left">Lucey Chef lieu</td>
+<td align="left">916692</td>
+<td align="left">6520746</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_73-02</td>
+<td align="left" rowspan="2">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="2">Savoie</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_73_02</td>
+<td align="left" rowspan="2">Yenne / Saint-Paul</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Merceries</td>
+<td align="left">915490</td>
+<td align="left">6512236</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_73_02_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">La Guillière</td>
+<td align="left">915984</td>
+<td align="left">6511710</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_73-03</td>
+<td align="left" rowspan="5">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="5">Savoie</td>
+<td align="left" rowspan="5">2022_LOT2_ZN_73_08</td>
+<td align="left" rowspan="5">Conjux</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Port-Plage</td>
+<td align="left">919065</td>
+<td align="left">6525325</td>
+<td align="left" rowspan="5">2022_LOT2_ZN_73_08_S1_bis</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Port-Plage 2</td>
+<td align="left">918876</td>
+<td align="left">6525662</td>
+</tr>
+<tr>
+<td align="left">Semelaz</td>
+<td align="left">918584</td>
+<td align="left">6525615</td>
+</tr>
+<tr>
+<td align="left">Eculas</td>
+<td align="left">918889</td>
+<td align="left">6524984</td>
+</tr>
+<tr>
+<td align="left">Evangile</td>
+<td align="left">919254</td>
+<td align="left">6524601</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_74-01</td>
+<td align="left" rowspan="5">Auvergne-Rhône-Alpes</td>
+<td align="left" rowspan="5">Haute-Savoie</td>
+<td align="left" rowspan="5">2023_LOT1_ZN_74_14</td>
+<td align="left" rowspan="5">BONNEVILLE/SAINT-PIERRE-EN-FAUCIGNY</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">962096</td>
+<td align="left">6554681</td>
+<td align="left" rowspan="5">2023_LOT1_ZN_74_14_S1</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">962377</td>
+<td align="left">6555015</td>
+</tr>
+<tr>
+<td align="left">Point 3</td>
+<td align="left">962305</td>
+<td align="left">6555188</td>
+</tr>
+<tr>
+<td align="left">Point 4</td>
+<td align="left">962258</td>
+<td align="left">6554928</td>
+</tr>
+<tr>
+<td align="left">Point 5</td>
+<td align="left">962105</td>
+<td align="left">6555008</td>
+</tr>
+<tr>
+<td align="left">2023_bis_39-01</td>
+<td align="left">Bourgogne-Franche-Comté</td>
+<td align="left">Jura</td>
+<td align="left">2021_LOT2_ZN_39_05</td>
+<td align="left">Supt</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">ONF</td>
+<td align="left">925399</td>
+<td align="left">6642992</td>
+<td align="left">2021_LOT2_ZN_39_05_S2_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_22-01</td>
+<td align="left" rowspan="4">Bretagne</td>
+<td align="left" rowspan="4">Côtes-d'Armor</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_22_01</td>
+<td align="left" rowspan="4">BULAT-PESTIVIEN 1 / 2</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Bourg</td>
+<td align="left">232270</td>
+<td align="left">6833025</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_22_01_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Pestivien</td>
+<td align="left">232581</td>
+<td align="left">6833972</td>
+</tr>
+<tr>
+<td align="left">Crec'h Aliou</td>
+<td align="left">232215</td>
+<td align="left">6834456</td>
+</tr>
+<tr>
+<td align="left">Porz an Goff</td>
+<td align="left">232627</td>
+<td align="left">6833763</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_22-02</td>
+<td align="left" rowspan="3">Bretagne</td>
+<td align="left" rowspan="3">Côtes-d'Armor</td>
+<td align="left" rowspan="3">2019_LOT3_ZN_22_002</td>
+<td align="left" rowspan="3">Lanfains</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/SFR</td>
+<td align="left">Rozieux</td>
+<td align="left">264406</td>
+<td align="left">6822110</td>
+<td align="left" rowspan="3">2019_LOT3_ZN_22_002_S2</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">La Salle</td>
+<td align="left">263902</td>
+<td align="left">6821783</td>
+</tr>
+<tr>
+<td align="left">Le Bourg</td>
+<td align="left">262284</td>
+<td align="left">6822106</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_29-01</td>
+<td align="left" rowspan="4">Bretagne</td>
+<td align="left" rowspan="4">Finistère</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_29_16</td>
+<td align="left" rowspan="4">Kersaint-Plabennec</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Kerivin</td>
+<td align="left">155417</td>
+<td align="left">6844925</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_29_16_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Route de l'échangeur</td>
+<td align="left">155778</td>
+<td align="left">6844108</td>
+</tr>
+<tr>
+<td align="left">Route de Plabennec</td>
+<td align="left">155750</td>
+<td align="left">6844494</td>
+</tr>
+<tr>
+<td align="left">Rue Park Treller</td>
+<td align="left">155283</td>
+<td align="left">6844686</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_29-02</td>
+<td align="left" rowspan="5">Bretagne</td>
+<td align="left" rowspan="5">Finistère</td>
+<td align="left" rowspan="5">2021_LOT3_ZN_29_06</td>
+<td align="left" rowspan="5">LE CLOITRE PLEYBEN</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">189925</td>
+<td align="left">6818773</td>
+<td align="left" rowspan="5">2021_LOT3_ZN_29_06_S1_bis</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">189126</td>
+<td align="left">6818648</td>
+</tr>
+<tr>
+<td align="left">Point 3</td>
+<td align="left">188435</td>
+<td align="left">6818716</td>
+</tr>
+<tr>
+<td align="left">Point 4</td>
+<td align="left">190000</td>
+<td align="left">6818790</td>
+</tr>
+<tr>
+<td align="left">Point 5</td>
+<td align="left">189124</td>
+<td align="left">6818630</td>
+</tr>
+<tr>
+<td align="left">2023_bis_28-01</td>
+<td align="left">Centre-Val de Loire</td>
+<td align="left">Eure-et-Loir</td>
+<td align="left">2022_LOT3_ZN_28_03</td>
+<td align="left">Voise</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Bourg</td>
+<td align="left">604374</td>
+<td align="left">6811863</td>
+<td align="left">2022_LOT3_ZN_28_03_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">2023_bis_28-02</td>
+<td align="left">Centre-Val de Loire</td>
+<td align="left">Eure-et-Loir</td>
+<td align="left">2022_LOT1_ZN_28_03</td>
+<td align="left">La Saucelle</td>
+<td align="left">ORANGE</td>
+<td align="left">Point1</td>
+<td align="left">556197</td>
+<td align="left">6837971</td>
+<td align="left">2022_LOT1_ZN_28_03_S1_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_36-01</td>
+<td align="left" rowspan="3">Centre-Val de Loire</td>
+<td align="left" rowspan="3">Indre</td>
+<td align="left" rowspan="3">2021_LOT1_ZN_36_05</td>
+<td align="left" rowspan="3">MÂRON</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Mâron</td>
+<td align="left">613640</td>
+<td align="left">6634690</td>
+<td align="left" rowspan="3">2021_LOT1_ZN_36_05_S1_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Le Petit Villemongin</td>
+<td align="left">614479</td>
+<td align="left">6632500</td>
+</tr>
+<tr>
+<td align="left">Le Grand Villemongin</td>
+<td align="left">614550</td>
+<td align="left">6632930</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_37-01</td>
+<td align="left" rowspan="3">Centre-Val de Loire</td>
+<td align="left" rowspan="3">Indre-et-Loire</td>
+<td align="left" rowspan="3">2021_LOT1_ZN_37_01</td>
+<td align="left" rowspan="3">SAINT-ETIENNE-DE-CHIGNY</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Vieux Bourg</td>
+<td align="left">513354</td>
+<td align="left">6701204</td>
+<td align="left" rowspan="3">2021_LOT1_ZN_37_01_S1_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Beauvais</td>
+<td align="left">513298</td>
+<td align="left">6702565</td>
+</tr>
+<tr>
+<td align="left">Moulin Bluteau</td>
+<td align="left">513730</td>
+<td align="left">6702323</td>
+</tr>
+<tr>
+<td align="left">2023_bis_37-02</td>
+<td align="left">Centre-Val de Loire</td>
+<td align="left">Indre-et-Loire</td>
+<td align="left">2021_LOT3_ZN_37_05</td>
+<td align="left">NOUZILLY</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">L'Orfrasière (INRA)</td>
+<td align="left">532705</td>
+<td align="left">6718533</td>
+<td align="left">2021_LOT3_ZN_37_05_S1_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_37-03</td>
+<td align="left" rowspan="4">Centre-Val de Loire</td>
+<td align="left" rowspan="4">Indre-et-Loire</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_37_11</td>
+<td align="left" rowspan="4">VERNEUIL-SUR-INDRE</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Mairie</td>
+<td align="left">551347</td>
+<td align="left">6663664</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_37_11_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">La Chalopinière</td>
+<td align="left">551971</td>
+<td align="left">6663949</td>
+</tr>
+<tr>
+<td align="left">Le Pontou</td>
+<td align="left">551256</td>
+<td align="left">6662700</td>
+</tr>
+<tr>
+<td align="left">La fosse caillou</td>
+<td align="left">550833</td>
+<td align="left">6662420</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_2A-01</td>
+<td align="left" rowspan="2">Corse</td>
+<td align="left" rowspan="2">Corse-du-Sud</td>
+<td align="left" rowspan="2">2019_LOT2_ZN_2A_028</td>
+<td align="left" rowspan="2">A Grossa1</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Vittata RD21</td>
+<td align="left">1192297</td>
+<td align="left">6075049</td>
+<td align="left">2019_LOT2_ZN_2A_028_S1_bis</td>
+<td align="left" rowspan="2">2</td>
+</tr>
+<tr>
+<td align="left">Bilia</td>
+<td align="left">1193096</td>
+<td align="left">6076624</td>
+<td align="left">2019_LOT2_ZN_2A_028_S2_bis</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_2A-02</td>
+<td align="left" rowspan="2">Corse</td>
+<td align="left" rowspan="2">Corse-du-Sud</td>
+<td align="left" rowspan="2">2022_LOT2_ZN_2A_04</td>
+<td align="left" rowspan="2">Sotta</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Cancaraccia</td>
+<td align="left">1216257</td>
+<td align="left">6066746</td>
+<td align="left" rowspan="2">2022_LOT2_ZN_2A_04_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Cuo</td>
+<td align="left">1216431</td>
+<td align="left">6067133</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_2A-03</td>
+<td align="left" rowspan="2">Corse</td>
+<td align="left" rowspan="2">Corse-du-Sud</td>
+<td align="left" rowspan="2">2023_LOT1_ZN_2A_06</td>
+<td align="left" rowspan="2">Azzana</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Vignamajo</td>
+<td align="left">1191411</td>
+<td align="left">6130792</td>
+<td align="left" rowspan="2">2023_LOT1_ZN_2A_06_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Valle Majo</td>
+<td align="left">1191990</td>
+<td align="left">6130870</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_2A-03</td>
+<td align="left" rowspan="2">Corse</td>
+<td align="left" rowspan="2">Corse-du-Sud</td>
+<td align="left" rowspan="2">2023_LOT1_ZN_2A_02</td>
+<td align="left" rowspan="2">Auddè/Aullène</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Canali</td>
+<td align="left">1206414</td>
+<td align="left">6100616</td>
+<td align="left" rowspan="2">2023_LOT1_ZN_2A_02_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Col de la Vaccia</td>
+<td align="left">1206122</td>
+<td align="left">6099810</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_2B-01</td>
+<td align="left" rowspan="4">Corse</td>
+<td align="left" rowspan="4">Haute-Corse</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_2B_02</td>
+<td align="left" rowspan="4">Olcani</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Lainosa</td>
+<td align="left">1221112</td>
+<td align="left">6211075</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_2B_02_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Chapelle</td>
+<td align="left">1221376</td>
+<td align="left">6210900</td>
+</tr>
+<tr>
+<td align="left">Olcani</td>
+<td align="left">1221329</td>
+<td align="left">6211046</td>
+</tr>
+<tr>
+<td align="left">Heli</td>
+<td align="left">1221184</td>
+<td align="left">6210577</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_08-01</td>
+<td align="left" rowspan="5">Grand Est</td>
+<td align="left" rowspan="5">Ardennes</td>
+<td align="left" rowspan="5">2022_LOT3_ZN_08_03</td>
+<td align="left" rowspan="5">Saint Morel</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point1</td>
+<td align="left">822472</td>
+<td align="left">6916002</td>
+<td align="left" rowspan="5">2022_LOT3_ZN_08_03_S1</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Point2</td>
+<td align="left">823535</td>
+<td align="left">6916616</td>
+</tr>
+<tr>
+<td align="left">Point3</td>
+<td align="left">822706</td>
+<td align="left">6916717</td>
+</tr>
+<tr>
+<td align="left">Point4</td>
+<td align="left">822681</td>
+<td align="left">6917432</td>
+</tr>
+<tr>
+<td align="left">Point5</td>
+<td align="left">824256</td>
+<td align="left">6916597</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_08-02</td>
+<td align="left" rowspan="4">Grand Est</td>
+<td align="left" rowspan="4">Ardennes</td>
+<td align="left" rowspan="4">2022_LOT1_ZN_08_12</td>
+<td align="left" rowspan="4">HANNOGNE-SAINT-MARTIN</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">832388</td>
+<td align="left">6953755</td>
+<td align="left" rowspan="4">2022_LOT1_ZN_08_12_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">832154</td>
+<td align="left">6954236</td>
+</tr>
+<tr>
+<td align="left">Point 3</td>
+<td align="left">831367</td>
+<td align="left">6954483</td>
+</tr>
+<tr>
+<td align="left">Point 4</td>
+<td align="left">832254</td>
+<td align="left">6954763</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_54-01</td>
+<td align="left" rowspan="4">Grand Est</td>
+<td align="left" rowspan="4">Meurthe-et-Moselle</td>
+<td align="left" rowspan="4">2021_LOT2_ZN_54_08</td>
+<td align="left" rowspan="4">ANTHELUPT</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="left">951720</td>
+<td align="left">6839508</td>
+<td align="left" rowspan="4">2021_LOT2_ZN_54_08_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">951199</td>
+<td align="left">6839403</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">951407</td>
+<td align="left">6840160</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">951943</td>
+<td align="left">6840052</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_67-01</td>
+<td align="left" rowspan="3">Grand Est</td>
+<td align="left" rowspan="3">Bas-Rhin</td>
+<td align="left" rowspan="3">2022_LOT4_ZN_67_01</td>
+<td align="left" rowspan="3">EBERSHEIM</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="left">1033933</td>
+<td align="left">6809677</td>
+<td align="left" rowspan="3">2022_LOT4_ZN_67_01_S1</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">1033182</td>
+<td align="left">6809756</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">1033225</td>
+<td align="left">6810347</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_68-01</td>
+<td align="left" rowspan="2">Grand Est</td>
+<td align="left" rowspan="2">Haut-Rhin</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_68_01</td>
+<td align="left" rowspan="2">Storckensohn</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Gite de la cascade</td>
+<td align="left">995065</td>
+<td align="left">6759592</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_68_01_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Milieu</td>
+<td align="left">994920</td>
+<td align="left">6759013</td>
+</tr>
+<tr>
+<td align="left">2023_bis_68-02</td>
+<td align="left">Grand Est</td>
+<td align="left">Haut-Rhin</td>
+<td align="left">2022_LOT4_ZN_68_09</td>
+<td align="left">Le Bonhomme</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Fanrupt</td>
+<td align="left">1006512</td>
+<td align="left">6795090</td>
+<td align="left">2022_LOT4_ZN_68_09_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">2023_bis_68-03</td>
+<td align="left">Grand Est</td>
+<td align="left">Haut-Rhin</td>
+<td align="left">2023_LOT1_ZN_68_01</td>
+<td align="left">Stosswihr</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">D417 Col de la Schlucht Point 4</td>
+<td align="left">1000678</td>
+<td align="left">6781293</td>
+<td align="left">2023_LOT1_ZN_68_01_S4</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">2023_bis_68-05</td>
+<td align="left">Grand Est</td>
+<td align="left">Haut-Rhin</td>
+<td align="left">2023_LOT2_ZN_68_04</td>
+<td align="left">Metzeral</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="left">997139</td>
+<td align="left">6773503</td>
+<td align="left">2023_LOT2_ZN_68_04_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_88-01</td>
+<td align="left" rowspan="4">Grand Est</td>
+<td align="left" rowspan="4">Vosges</td>
+<td align="left" rowspan="4">2020_LOT3_ZN_88_02</td>
+<td align="left" rowspan="4">BAUDRICOURT</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Sous le Moulin</td>
+<td align="left">925963</td>
+<td align="left">6805582</td>
+<td align="left" rowspan="4">2020_LOT3_ZN_88_02_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">La Basse Fourcelle</td>
+<td align="left">926137</td>
+<td align="left">6806127</td>
+</tr>
+<tr>
+<td align="left">Eglise</td>
+<td align="left">926333</td>
+<td align="left">6805810</td>
+</tr>
+<tr>
+<td align="left">ZA Aéroport</td>
+<td align="left">926616</td>
+<td align="left">6806627</td>
+</tr>
+<tr>
+<td align="left">2023_bis_59-01</td>
+<td align="left">Hauts-de-France</td>
+<td align="left">Nord</td>
+<td align="left">2021_LOT2_ZN_59_07</td>
+<td align="left">LOCQUIGNOL</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Preux-au-Bois / La Rue du Bois</td>
+<td align="left">747633</td>
+<td align="left">7007510</td>
+<td align="left">2021_LOT2_ZN_59_07_S4_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">2023_bis_59-03</td>
+<td align="left">Hauts-de-France</td>
+<td align="left">Nord</td>
+<td align="left">2022_LOT2_ZN_59_01</td>
+<td align="left">ANOR</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">779005</td>
+<td align="left">6986719</td>
+<td align="left">2022_LOT2_ZN_59_01_S3_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_60-01</td>
+<td align="left" rowspan="5">Hauts-de-France</td>
+<td align="left" rowspan="5">Oise</td>
+<td align="left" rowspan="5">2022_LOT4_ZN_60_06</td>
+<td align="left" rowspan="5">VILLEMBRAY</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">D1</td>
+<td align="left">617749</td>
+<td align="left">6931358</td>
+<td align="left" rowspan="5">2022_LOT4_ZN_60_06_S1</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Prêtres</td>
+<td align="left">618094</td>
+<td align="left">6931795</td>
+</tr>
+<tr>
+<td align="left">Eglise</td>
+<td align="left">618235</td>
+<td align="left">6931560</td>
+</tr>
+<tr>
+<td align="left">Bois</td>
+<td align="left">618262</td>
+<td align="left">6931059</td>
+</tr>
+<tr>
+<td align="left">Le Mehet</td>
+<td align="left">618055</td>
+<td align="left">6930727</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_60-02</td>
+<td align="left" rowspan="5">Hauts-de-France</td>
+<td align="left" rowspan="5">Oise</td>
+<td align="left" rowspan="5">2022_LOT4_ZN_60_07</td>
+<td align="left" rowspan="5">VILLEMBRAY</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Plaines</td>
+<td align="left">617885</td>
+<td align="left">6932630</td>
+<td align="left" rowspan="5">2022_LOT4_ZN_60_07_S1</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Lanlu</td>
+<td align="left">617855</td>
+<td align="left">6932745</td>
+</tr>
+<tr>
+<td align="left">Montperthui</td>
+<td align="left">617984</td>
+<td align="left">6933217</td>
+</tr>
+<tr>
+<td align="left">Bois</td>
+<td align="left">618226</td>
+<td align="left">6933143</td>
+</tr>
+<tr>
+<td align="left">Corbeaux</td>
+<td align="left">618626</td>
+<td align="left">6932844</td>
+</tr>
+<tr>
+<td align="left" rowspan="6">2023_bis_60-03</td>
+<td align="left" rowspan="6">Hauts-de-France</td>
+<td align="left" rowspan="6">Oise</td>
+<td align="left" rowspan="6">2022_LOT4_ZN_60_02_S1</td>
+<td align="left" rowspan="6">Thury-en-Valois</td>
+<td align="left" rowspan="6">FREE MOBILE/ORANGE</td>
+<td align="left">Tour de Ville</td>
+<td align="left">701335</td>
+<td align="left">6895198</td>
+<td align="left" rowspan="6">2022_LOT4_ZN_60_02_S1</td>
+<td align="left" rowspan="6">1</td>
+</tr>
+<tr>
+<td align="left">Paris</td>
+<td align="left">701717</td>
+<td align="left">6895630</td>
+</tr>
+<tr>
+<td align="left">Villeneuve</td>
+<td align="left">702221</td>
+<td align="left">6895262</td>
+</tr>
+<tr>
+<td align="left">Château</td>
+<td align="left">701579</td>
+<td align="left">6894955</td>
+</tr>
+<tr>
+<td align="left">Grange au bois 1</td>
+<td align="left">703270</td>
+<td align="left">6894270</td>
+</tr>
+<tr>
+<td align="left">Grange au bois 2</td>
+<td align="left">703268</td>
+<td align="left">6894476</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_60-04</td>
+<td align="left" rowspan="4">Hauts-de-France</td>
+<td align="left" rowspan="4">Oise</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_60_03</td>
+<td align="left" rowspan="4">Thury-en-Valois</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Collinance 1</td>
+<td align="left">702663</td>
+<td align="left">6893182</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_60_03_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Collinance 2</td>
+<td align="left">702439</td>
+<td align="left">6893128</td>
+</tr>
+<tr>
+<td align="left">Collinance 3</td>
+<td align="left">702162</td>
+<td align="left">6893292</td>
+</tr>
+<tr>
+<td align="left">Moulin</td>
+<td align="left">701207</td>
+<td align="left">6893670</td>
+</tr>
+<tr>
+<td align="left">2023_bis_62-01</td>
+<td align="left">Hauts-de-France</td>
+<td align="left">Pas-de-Calais</td>
+<td align="left">2020_LOT1_ZN_62_001</td>
+<td align="left">BONNINGUES-LES-ARDRES</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">RD225</td>
+<td align="left">631750</td>
+<td align="left">7075643</td>
+<td align="left">2020_LOT1_ZN_62_001_S2_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_62-02</td>
+<td align="left" rowspan="2">Hauts-de-France</td>
+<td align="left" rowspan="2">Pas-de-Calais</td>
+<td align="left" rowspan="2">2021_LOT1_ZN_62_05</td>
+<td align="left" rowspan="2">ALETTE</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Alette_Roue de Preures</td>
+<td align="left">618977</td>
+<td align="left">7049878</td>
+<td align="left" rowspan="2">2021_LOT1_ZN_62_05_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Alette_Route_d'Hucqueliers</td>
+<td align="left">618887</td>
+<td align="left">7048744</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_77-01</td>
+<td align="left" rowspan="2">Île-de-France</td>
+<td align="left" rowspan="2">Seine-et-Marne</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_77_05</td>
+<td align="left" rowspan="2">LE PLESSIS-AUX-BOIS / LE PLESSIS-L'ÉVÈQUE</td>
+<td align="left" rowspan="2">ORANGE</td>
+<td align="left">LE PLESSIS-AUX-BOIS</td>
+<td align="left">683265</td>
+<td align="left">6878177</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_77_05_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">LE PLESSIS-L'ÉVÈQUE</td>
+<td align="left">684214</td>
+<td align="left">6878714</td>
+</tr>
+<tr>
+<td align="left">2023_bis_77-02</td>
+<td align="left">Île-de-France</td>
+<td align="left">Seine-et-Marne</td>
+<td align="left">2022_LOT2_ZN_77_01</td>
+<td align="left">NANTEAU-SUR-ESSONNE</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="left">656807</td>
+<td align="left">6801990</td>
+<td align="left">2022_LOT2_ZN_77_01_S1_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_78-01</td>
+<td align="left" rowspan="2">Île-de-France</td>
+<td align="left" rowspan="2">Yvelines</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_78_02</td>
+<td align="left" rowspan="2">Notre-Dame-de-la-Mer</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Port-Villez</td>
+<td align="left">591691</td>
+<td align="left">6884778</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_78_02_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Port-Villez</td>
+<td align="left">591403</td>
+<td align="left">6884810</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_78-02</td>
+<td align="left" rowspan="3">Île-de-France</td>
+<td align="left" rowspan="3">Yvelines</td>
+<td align="left" rowspan="3">ZN_78_001</td>
+<td align="left" rowspan="3">Raizeux</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">603444</td>
+<td align="left">6836742</td>
+<td align="left" rowspan="3">Site_ZN_78_001_S1_ter</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">602957</td>
+<td align="left">6836985</td>
+</tr>
+<tr>
+<td align="left">Point 3</td>
+<td align="left">602657</td>
+<td align="left">6836741</td>
+</tr>
+<tr>
+<td align="left">2023_bis_91-01</td>
+<td align="left">Île-de-France</td>
+<td align="left">Essonne</td>
+<td align="left">2021_LOT3_ZN_91_02</td>
+<td align="left">MORIGNY-CHAMPIGNY</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/SFR</td>
+<td align="left"/>
+<td align="left">640253</td>
+<td align="left">6817173</td>
+<td align="left">2021_LOT3_ZN_91_02_S1_ter</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">2023_bis_91-02</td>
+<td align="left">Île-de-France</td>
+<td align="left">Essonne</td>
+<td align="left">2022_LOT3_ZN_91_03</td>
+<td align="left">Etampes - Valnay</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Centre de loisir Valnay</td>
+<td align="left">634545</td>
+<td align="left">6814411</td>
+<td align="left">2022_LOT3_ZN_91_03_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_95-01</td>
+<td align="left" rowspan="2">Île-de-France</td>
+<td align="left" rowspan="2">Val d'Oise</td>
+<td align="left" rowspan="2">ZN_95_004</td>
+<td align="left" rowspan="2">Viennes-en-Arthies (95656), Saint-Cyr-en-Arthies (95543)</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left"/>
+<td align="left">607370</td>
+<td align="left">6885825</td>
+<td align="left" rowspan="2">Site_ZN_95_004_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left">608088</td>
+<td align="left">6885378</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_14-01</td>
+<td align="left" rowspan="2">Normandie</td>
+<td align="left" rowspan="2">Calvados</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_14_04</td>
+<td align="left" rowspan="2">Saint-Martin-de-Bienfaite-la-Cressonière</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Saint Maur</td>
+<td align="left">505133</td>
+<td align="left">6884507</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_14_04_S3_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Eglise</td>
+<td align="left">506985</td>
+<td align="left">6884057</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_14-02</td>
+<td align="left" rowspan="5">Normandie</td>
+<td align="left" rowspan="5">Calvados</td>
+<td align="left" rowspan="5">2023_LOT2_ZN_14_02</td>
+<td align="left" rowspan="5">VALDALIERE (BURCY)</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Burcy</td>
+<td align="left">421 175</td>
+<td align="left">6 869 784</td>
+<td align="left" rowspan="5">2023_LOT2_ZN_14_02_S2</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Burcy centre</td>
+<td align="left">421 307</td>
+<td align="left">6 869 532</td>
+</tr>
+<tr>
+<td align="left">2</td>
+<td align="left">420 892</td>
+<td align="left">6 869 713</td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">421 064</td>
+<td align="left">6 869 797</td>
+</tr>
+<tr>
+<td align="left">4</td>
+<td align="left">421 054</td>
+<td align="left">6 870 032</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_27-01</td>
+<td align="left" rowspan="4">Normandie</td>
+<td align="left" rowspan="4">Eure</td>
+<td align="left" rowspan="4">2021_LOT2_ZN_27_01</td>
+<td align="left" rowspan="4">Bémécourt</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Chemin des Vallées</td>
+<td align="left">543445</td>
+<td align="left">6861499</td>
+<td align="left" rowspan="4">2021_LOT2_ZN_27_01_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">CB</td>
+<td align="left">544043</td>
+<td align="left">6862472</td>
+</tr>
+<tr>
+<td align="left">Ouest</td>
+<td align="left">542186</td>
+<td align="left">6862134</td>
+</tr>
+<tr>
+<td align="left">POI4</td>
+<td align="left">543931</td>
+<td align="left">6863788</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_61-01</td>
+<td align="left" rowspan="5">Normandie</td>
+<td align="left" rowspan="5">Orne</td>
+<td align="left" rowspan="5">2021_LOT3_ZN_61_05</td>
+<td align="left" rowspan="5">Aunou-sur-Orne</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Fresneaux</td>
+<td align="left">496007</td>
+<td align="left">6839666</td>
+<td align="left" rowspan="5">2021_LOT3_ZN_61_05_S1_bis</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Eglise</td>
+<td align="left">495872</td>
+<td align="left">6838120</td>
+</tr>
+<tr>
+<td align="left">Sur les Près d'Aunou</td>
+<td align="left">496189</td>
+<td align="left">6837984</td>
+</tr>
+<tr>
+<td align="left">Loisir</td>
+<td align="left">496374</td>
+<td align="left">6837012</td>
+</tr>
+<tr>
+<td align="left">Monthioux</td>
+<td align="left">497344</td>
+<td align="left">6838666</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_76-01</td>
+<td align="left" rowspan="4">Normandie</td>
+<td align="left" rowspan="4">Seine-Maritime</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_76_05</td>
+<td align="left" rowspan="4">Grumesnil</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/SFR</td>
+<td align="left">rue tracia-sud</td>
+<td align="left">603654</td>
+<td align="left">6947351</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_76_05_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Est</td>
+<td align="left">605901</td>
+<td align="left">6947509</td>
+</tr>
+<tr>
+<td align="left">Centre bourg</td>
+<td align="left">605237</td>
+<td align="left">6946440</td>
+</tr>
+<tr>
+<td align="left">Chemin des planquettes</td>
+<td align="left">605577</td>
+<td align="left">6948407</td>
+</tr>
+<tr>
+<td align="left">2023_bis_19-01</td>
+<td align="left">Nouvelle-Aquitaine</td>
+<td align="left">Corrèze</td>
+<td align="left">2022_LOT4_ZN_19_04</td>
+<td align="left">SAINT SULPICE LES BOIS</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">La Rigaude</td>
+<td align="left">632096</td>
+<td align="left">6501361</td>
+<td align="left">2022_LOT4_ZN_19_04_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_23-01</td>
+<td align="left" rowspan="2">Nouvelle-Aquitaine</td>
+<td align="left" rowspan="2">Creuse</td>
+<td align="left" rowspan="2">2022_LOT1_ZN_23_25</td>
+<td align="left" rowspan="2">Chéniers</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Écomusée de la Tuilerie de Pouligny</td>
+<td align="left">609797</td>
+<td align="left">6580907</td>
+<td align="left" rowspan="2">2022_LOT1_ZN_23_25_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Chaumont</td>
+<td align="left">611040</td>
+<td align="left">6581150</td>
+</tr>
+<tr>
+<td align="left">2023_bis_24-01</td>
+<td align="left">Nouvelle-Aquitaine</td>
+<td align="left">Dordogne</td>
+<td align="left">2021_LOT1_ZN_24_05</td>
+<td align="left">POMPORT</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Mairie</td>
+<td align="left">495800</td>
+<td align="left">6412300</td>
+<td align="left">2021_LOT1_ZN_24_05_S2_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_40-01</td>
+<td align="left" rowspan="5">Nouvelle-Aquitaine</td>
+<td align="left" rowspan="5">Landes</td>
+<td align="left" rowspan="5">2021_LOT4_ZN_40_03</td>
+<td align="left" rowspan="5">Aurice</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/ORANGE/SFR</td>
+<td align="left">P1</td>
+<td align="left">411537</td>
+<td align="left">6308519</td>
+<td align="left" rowspan="5">2021_LOT4_ZN_40_03_S1_bis</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">P2</td>
+<td align="left">410408</td>
+<td align="left">6309211</td>
+</tr>
+<tr>
+<td align="left">P3</td>
+<td align="left">409553</td>
+<td align="left">6308997</td>
+</tr>
+<tr>
+<td align="left">P4</td>
+<td align="left">410080</td>
+<td align="left">6308004</td>
+</tr>
+<tr>
+<td align="left">P5</td>
+<td align="left">409111</td>
+<td align="left">6308360</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_40-02</td>
+<td align="left" rowspan="2">Nouvelle-Aquitaine</td>
+<td align="left" rowspan="2">Landes</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_40_05</td>
+<td align="left" rowspan="2">Parentis-en-Born</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">P1</td>
+<td align="left">380085</td>
+<td align="left">6365001</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_40_05_S2_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">P2 (LUCATS)</td>
+<td align="left">379095</td>
+<td align="left">6365082</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_64-02</td>
+<td align="left" rowspan="2">Nouvelle-Aquitaine</td>
+<td align="left" rowspan="2">Pyrénées-Atlantiques</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_64_03</td>
+<td align="left" rowspan="2">Larrau</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">POI 3</td>
+<td align="left">380334</td>
+<td align="left">6222806</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_64_05_S2</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">POI 4</td>
+<td align="left">380301</td>
+<td align="left">6222327</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_64-03</td>
+<td align="left" rowspan="3">Nouvelle-Aquitaine</td>
+<td align="left" rowspan="3">Pyrénées-Atlantiques</td>
+<td align="left" rowspan="3">2021_LOT4_ZN_64_08</td>
+<td align="left" rowspan="3">Bilhères-en-Ossau / Bielle</td>
+<td align="left" rowspan="3">Bouygues Telecom/Free Mobile/Orange/SFR</td>
+<td align="left">Abreuvoir La Técouère</td>
+<td align="left">415918</td>
+<td align="left">6224643</td>
+<td align="left" rowspan="3">2021_LOT4_ZN_64_08_S2</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Plateau</td>
+<td align="left">417174</td>
+<td align="left">6224635</td>
+</tr>
+<tr>
+<td align="left">Bergerie Baymouras</td>
+<td align="left">417600</td>
+<td align="left">6223566</td>
+</tr>
+<tr>
+<td align="left">2023_bis_64-04</td>
+<td align="left">Nouvelle-Aquitaine</td>
+<td align="left">Pyrénées-Atlantiques</td>
+<td align="left">2022_LOT4_ZN_64_01</td>
+<td align="left">Hélette</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Zone artisanale</td>
+<td align="left">353745</td>
+<td align="left">6254529</td>
+<td align="left">2022_LOT4_ZN_64_01_S1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_64-05</td>
+<td align="left" rowspan="2">Nouvelle-Aquitaine</td>
+<td align="left" rowspan="2">Pyrénées-Atlantiques</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_64_08</td>
+<td align="left" rowspan="2">Bétracq / Monpezat</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Bétracq église</td>
+<td align="left">452961</td>
+<td align="left">6273089</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_64_08_S2</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Bétracq Condotta</td>
+<td align="left">452630</td>
+<td align="left">6274543</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_79-01</td>
+<td align="left" rowspan="3">Nouvelle-Aquitaine</td>
+<td align="left" rowspan="3">Deux-Sèvres</td>
+<td align="left" rowspan="3">2022_LOT4_ZN_79_12_S1</td>
+<td align="left" rowspan="3">Saint-Laurs</td>
+<td align="left" rowspan="3">Bouygues Telecom/Free Mobile/Orange/SFR</td>
+<td align="left">rue de la mairie</td>
+<td align="left">425158</td>
+<td align="left">6609315</td>
+<td align="left" rowspan="3">2022_LOT4_ZN_79_12_S1</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">rue de l ‘Eglise</td>
+<td align="left">426063</td>
+<td align="left">6608560</td>
+</tr>
+<tr>
+<td align="left">rte des Vivandières</td>
+<td align="left">425434</td>
+<td align="left">6608682</td>
+</tr>
+<tr>
+<td align="left">2023_bis_87-01</td>
+<td align="left">Nouvelle-Aquitaine</td>
+<td align="left">Haute-Vienne</td>
+<td align="left">2021_LOT1_ZN_87_02</td>
+<td align="left">St-Hilaire-la-Treille</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">La Chapelle</td>
+<td align="left">568043</td>
+<td align="left">6574056</td>
+<td align="left">2021_LOT1_ZN_87_02_S2_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_11-01</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Aude</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_11_03</td>
+<td align="left" rowspan="4">RODOME</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Tennis</td>
+<td align="left">624152</td>
+<td align="left">6189321</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_11_03_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Foirail</td>
+<td align="left">623919</td>
+<td align="left">6189351</td>
+</tr>
+<tr>
+<td align="left">Munez</td>
+<td align="left">624362</td>
+<td align="left">6189923</td>
+</tr>
+<tr>
+<td align="left">Romanis</td>
+<td align="left">624566</td>
+<td align="left">6189906</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_12-01</td>
+<td align="left" rowspan="3">Occitanie</td>
+<td align="left" rowspan="3">Aveyron</td>
+<td align="left" rowspan="3">2021_LOT1_ZN_12_05</td>
+<td align="left" rowspan="3">Sainte-Croix</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Marin</td>
+<td align="left">616651</td>
+<td align="left">6367744</td>
+<td align="left" rowspan="3">2021_LOT1_ZN_12_05_S2_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Ginouilhac</td>
+<td align="left">616159</td>
+<td align="left">6367080</td>
+</tr>
+<tr>
+<td align="left">Jammes</td>
+<td align="left">615179</td>
+<td align="left">6366047</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_30-02</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Gard</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_30_04</td>
+<td align="left" rowspan="4">Molières/Cèze</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ ORANGE/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">790605</td>
+<td align="left">6350979</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_30_04_S2</td>
+<td align="left" rowspan="4">2</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">790487</td>
+<td align="left">6351604</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">POI 3</td>
+<td align="left">790340</td>
+<td align="left">6352292</td>
+<td align="left" rowspan="2">2022_LOT3_ZN_30_04_S3</td>
+</tr>
+<tr>
+<td align="left">POI 4</td>
+<td align="left">791294</td>
+<td align="left">6353139</td>
+</tr>
+<tr>
+<td align="left">2023_bis_30-05</td>
+<td align="left">Occitanie</td>
+<td align="left">Gard</td>
+<td align="left">2021_LOT3_ZN_30_02</td>
+<td align="left">REVENS</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Village et hameau des Gardies</td>
+<td align="left">722951</td>
+<td align="left">6330525</td>
+<td align="left">2021_LOT3_ZN_30_02_S2_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_30-03</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Gard</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_30_09</td>
+<td align="left" rowspan="4">DOMAZAN</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/ORANGE/SFR</td>
+<td align="left">Centre et hameau St Sylvestre</td>
+<td align="left">832528</td>
+<td align="left">6315941</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_30_09_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Centre et hameau St Sylvestre</td>
+<td align="left">832519</td>
+<td align="left">6315728</td>
+</tr>
+<tr>
+<td align="left">Centre et hameau St Sylvestre</td>
+<td align="left">832833</td>
+<td align="left">6315858</td>
+</tr>
+<tr>
+<td align="left">Centre et hameau St Sylvestre</td>
+<td align="left">832131</td>
+<td align="left">6316139</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_30-04</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Gard</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_30_01</td>
+<td align="left" rowspan="4">Peyrolles</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point 1</td>
+<td align="left">766623</td>
+<td align="left">6335270</td>
+<td align="left" rowspan="4">2021_LOT3_ZN_30_01_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Point 2</td>
+<td align="left">766574</td>
+<td align="left">6334843</td>
+</tr>
+<tr>
+<td align="left">Point 3</td>
+<td align="left">765207</td>
+<td align="left">6335501</td>
+</tr>
+<tr>
+<td align="left">Point 5</td>
+<td align="left">766354</td>
+<td align="left">6335161</td>
+</tr>
+<tr>
+<td align="left">2023_bis_30-05</td>
+<td align="left">Occitanie</td>
+<td align="left">Gard</td>
+<td align="left">2022_AM_30_01</td>
+<td align="left">Goudargues</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/SFR</td>
+<td align="left">POI1</td>
+<td align="left">817102</td>
+<td align="left">6347417</td>
+<td align="left">2022_AM_30_01_S1_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_31-01</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Haute-Garonne</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_31_05</td>
+<td align="left" rowspan="4">Marliac</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ ORANGE/SFR</td>
+<td align="left">Magalassou</td>
+<td align="left">577665</td>
+<td align="left">6237413</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_31_05_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Bentenac</td>
+<td align="left">576490</td>
+<td align="left">6237917</td>
+</tr>
+<tr>
+<td align="left">Marliac</td>
+<td align="left">576006</td>
+<td align="left">6237664</td>
+</tr>
+<tr>
+<td align="left">Campels</td>
+<td align="left">574772</td>
+<td align="left">6237564</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_31-02</td>
+<td align="left" rowspan="2">Occitanie</td>
+<td align="left" rowspan="2">Haute-Garonne</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_31_04</td>
+<td align="left" rowspan="2">Montbernard</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Montbernard</td>
+<td align="left">519226</td>
+<td align="left">6247321</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_31_04_S2</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Vierge</td>
+<td align="left">518766</td>
+<td align="left">6248184</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_32-01</td>
+<td align="left" rowspan="3">Occitanie</td>
+<td align="left" rowspan="3">Gers</td>
+<td align="left" rowspan="3">2022_LOT1_ZN_32_05</td>
+<td align="left" rowspan="3">Lauraet</td>
+<td align="left" rowspan="3">Bouygues Telecom/Free Mobile/Orange/SFR</td>
+<td align="left">Bordeneuve</td>
+<td align="left">480506</td>
+<td align="left">6317178</td>
+<td align="left" rowspan="3">2022_LOT1_ZN_32_05_S2_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Meras</td>
+<td align="left">480106</td>
+<td align="left">6318183</td>
+</tr>
+<tr>
+<td align="left">La barriere</td>
+<td align="left">481618</td>
+<td align="left">6317500</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_46-01</td>
+<td align="left" rowspan="3">Occitanie</td>
+<td align="left" rowspan="3">Lot</td>
+<td align="left" rowspan="3">2020_LOT2_ZN_46_05</td>
+<td align="left" rowspan="3">Bannes</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Vargues</td>
+<td align="left">615476</td>
+<td align="left">6413385</td>
+<td align="left" rowspan="3">2020_LOT2_ZN_46_05_S1_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Cances</td>
+<td align="left">614692</td>
+<td align="left">6414381</td>
+</tr>
+<tr>
+<td align="left">Lasbourines</td>
+<td align="left">612919</td>
+<td align="left">6413837</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_46-02</td>
+<td align="left" rowspan="2">Occitanie</td>
+<td align="left" rowspan="2">Lot</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_46_01</td>
+<td align="left" rowspan="2">MONTCUQ-EN-QUERCY- BLANC</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">bourg Sainte-Croix</td>
+<td align="left">553850</td>
+<td align="left">6361761</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_46_01_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Lebreil - bourg</td>
+<td align="left">553875</td>
+<td align="left">6359875</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_65-01</td>
+<td align="left" rowspan="3">Occitanie</td>
+<td align="left" rowspan="3">Hautes-Pyrénées</td>
+<td align="left" rowspan="3">2022_LOT4_ZN_65_01</td>
+<td align="left" rowspan="3">Oueilloux</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Costes</td>
+<td align="left">470078</td>
+<td align="left">6234358</td>
+<td align="left" rowspan="3">2022_LOT4_ZN_65_01_S1</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Hayau</td>
+<td align="left">469681</td>
+<td align="left">6233797</td>
+</tr>
+<tr>
+<td align="left">Village</td>
+<td align="left">470408</td>
+<td align="left">6233821</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_65-02</td>
+<td align="left" rowspan="5">Occitanie</td>
+<td align="left" rowspan="5">Hautes-Pyrénées</td>
+<td align="left" rowspan="5">2021_LOT4_ZN_65_01</td>
+<td align="left" rowspan="5">BERNADETS DESSUS</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Camparces</td>
+<td align="left">480143</td>
+<td align="left">6237364</td>
+<td align="left" rowspan="5">2021_LOT4_ZN_65_01_S1</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">HORGUES</td>
+<td align="left">480983</td>
+<td align="left">6237757</td>
+</tr>
+<tr>
+<td align="left">Bernadets</td>
+<td align="left">480998</td>
+<td align="left">6238970</td>
+</tr>
+<tr>
+<td align="left">Bourdalès</td>
+<td align="left">480143</td>
+<td align="left">6238942</td>
+</tr>
+<tr>
+<td align="left">Puyannes</td>
+<td align="left">481446</td>
+<td align="left">6239433</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_65-03</td>
+<td align="left" rowspan="3">Occitanie</td>
+<td align="left" rowspan="3">Hautes-Pyrénées</td>
+<td align="left" rowspan="3">2020_LOT1_ZN_65_008</td>
+<td align="left" rowspan="3">ORIGNAC</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Réservoir</td>
+<td align="left">469339</td>
+<td align="left">6228981</td>
+<td align="left" rowspan="3">2020_LOT1_ZN_65_008_S2</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Lartigou</td>
+<td align="left">469801</td>
+<td align="left">6229237</td>
+</tr>
+<tr>
+<td align="left">Croix</td>
+<td align="left">469528</td>
+<td align="left">6228340</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_66-01</td>
+<td align="left" rowspan="2">Occitanie</td>
+<td align="left" rowspan="2">Pyrénées-Orientales</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_66_08</td>
+<td align="left" rowspan="2">Montner</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Village</td>
+<td align="left">673531</td>
+<td align="left">6183325</td>
+<td align="left" rowspan="2">2022_LOT4_ZN_66_08_S1</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Station Pompage</td>
+<td align="left">674145</td>
+<td align="left">6183028</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_66-02</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Pyrénées-Orientales</td>
+<td align="left" rowspan="4">2020_LOT1_ZN_66_007</td>
+<td align="left" rowspan="4">BAILLESTAVY</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">1 - Mas de la Coume</td>
+<td align="left">659505</td>
+<td align="left">6163431</td>
+<td align="left" rowspan="4">2020_LOT1_ZN_66_007_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">2 - D13</td>
+<td align="left">661127</td>
+<td align="left">6162577</td>
+</tr>
+<tr>
+<td align="left">3 - Maison Bleue</td>
+<td align="left">661025</td>
+<td align="left">6162876</td>
+</tr>
+<tr>
+<td align="left">4 - Gîte</td>
+<td align="left">660850</td>
+<td align="left">6162884</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_66-03</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Pyrénées-Orientales</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_66_05</td>
+<td align="left" rowspan="4">CAUDIES DE CONFLENT</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Coma</td>
+<td align="left">631051</td>
+<td align="left">6163460</td>
+<td align="left" rowspan="4">2022_LOT4_ZN_66_05_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Commune</td>
+<td align="left">631015</td>
+<td align="left">6163283</td>
+</tr>
+<tr>
+<td align="left">Lac</td>
+<td align="left">630454</td>
+<td align="left">6162851</td>
+</tr>
+<tr>
+<td align="left">Serra d'en Feix</td>
+<td align="left">631179</td>
+<td align="left">6162912</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_81-01</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Tarn</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_81_03</td>
+<td align="left" rowspan="4">MILHARS</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Aussevaysse 1</td>
+<td align="left">611752</td>
+<td align="left">6335956</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_81_03_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Aussevaysse 2</td>
+<td align="left">611929</td>
+<td align="left">6336055</td>
+</tr>
+<tr>
+<td align="left">Aussevaysse 3</td>
+<td align="left">612191</td>
+<td align="left">6336118</td>
+</tr>
+<tr>
+<td align="left">Notre-Dame</td>
+<td align="left">612164</td>
+<td align="left">6335653</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_81-02</td>
+<td align="left" rowspan="3">Occitanie</td>
+<td align="left" rowspan="3">Tarn</td>
+<td align="left" rowspan="3">2023_LOT1_ZN_81_14</td>
+<td align="left" rowspan="3">Montirat</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">La Borié de Lézan</td>
+<td align="left">629296</td>
+<td align="left">6342784</td>
+<td align="left" rowspan="3">2023_LOT1_ZN_81_14_S1</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Le Group</td>
+<td align="left">629708</td>
+<td align="left">6341992</td>
+</tr>
+<tr>
+<td align="left">Coutille</td>
+<td align="left">629352</td>
+<td align="left">6341026</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_81-03</td>
+<td align="left" rowspan="3">Occitanie</td>
+<td align="left" rowspan="3">Tarn</td>
+<td align="left" rowspan="3">2022_LOT1_ZN_81_06</td>
+<td align="left" rowspan="3">Verdalle</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Rivière de Sant 1</td>
+<td align="left">632927</td>
+<td align="left">6264772</td>
+<td align="left" rowspan="3">2022_LOT1_ZN_81_06_S1</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Rivière de Sant 2</td>
+<td align="left">632819</td>
+<td align="left">6265025</td>
+</tr>
+<tr>
+<td align="left">Rivière de Sant 3</td>
+<td align="left">632647</td>
+<td align="left">6265251</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_81-04</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Tarn</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_81_12</td>
+<td align="left" rowspan="4">Sémalens</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">POI1</td>
+<td align="left">626359</td>
+<td align="left">6277128</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_81_12_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">POI 2</td>
+<td align="left">626759</td>
+<td align="left">6277140</td>
+</tr>
+<tr>
+<td align="left">POI 3</td>
+<td align="left">626533</td>
+<td align="left">6277583</td>
+</tr>
+<tr>
+<td align="left">POI 4</td>
+<td align="left">626724</td>
+<td align="left">6277412</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_81-05</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Tarn</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_81_04</td>
+<td align="left" rowspan="4">Massals</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Village 1</td>
+<td align="left">661675</td>
+<td align="left">6305985</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_81_04_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Village 2</td>
+<td align="left">661739</td>
+<td align="left">6305865</td>
+</tr>
+<tr>
+<td align="left">Village 3</td>
+<td align="left">661575</td>
+<td align="left">6305624</td>
+</tr>
+<tr>
+<td align="left">Village 4</td>
+<td align="left">661921</td>
+<td align="left">6305933</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_81-06</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Tarn</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_81_08</td>
+<td align="left" rowspan="4">SAINT-JULIEN-DU-PUY</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Baort 1</td>
+<td align="left">623815</td>
+<td align="left">6296121</td>
+<td align="left" rowspan="4">2023_LOT1_ZN_81_08_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">Batot 2</td>
+<td align="left">624051</td>
+<td align="left">6296142</td>
+</tr>
+<tr>
+<td align="left">Les Martyrs 1</td>
+<td align="left">624196</td>
+<td align="left">6296465</td>
+</tr>
+<tr>
+<td align="left">Les Martyrs 2</td>
+<td align="left">624638</td>
+<td align="left">6296026</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_81-07</td>
+<td align="left" rowspan="4">Occitanie</td>
+<td align="left" rowspan="4">Tarn</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_81_05_S1</td>
+<td align="left" rowspan="4">Jouqueviel</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">La Gourrifié 1</td>
+<td align="left">632102</td>
+<td align="left">6342784</td>
+<td align="left" rowspan="4">2022_LOT3_ZN_81_05_S1</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">La Garouffié 2</td>
+<td align="left">632240</td>
+<td align="left">6342732</td>
+</tr>
+<tr>
+<td align="left">Lengroup 1</td>
+<td align="left">632448</td>
+<td align="left">6343170</td>
+</tr>
+<tr>
+<td align="left">Lengroup 2</td>
+<td align="left">632523</td>
+<td align="left">6343278</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_82-01</td>
+<td align="left" rowspan="2">Occitanie</td>
+<td align="left" rowspan="2">Tarn-Et-Garonne</td>
+<td align="left" rowspan="2">2020_LOT3_ZN_82_05</td>
+<td align="left" rowspan="2">VAREN</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/ORANGE/SFR</td>
+<td align="left">ArnacBourg</td>
+<td align="left">608740</td>
+<td align="left">6340215</td>
+<td align="left" rowspan="2">2020_LOT3_ZN_82_05_S1_ter</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Lexos Le Bas</td>
+<td align="left">610356</td>
+<td align="left">6338488</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">2023_bis_49-01</td>
+<td align="left" rowspan="5">Pays de la Loire</td>
+<td align="left" rowspan="5">Maine-et-Loire</td>
+<td align="left" rowspan="5">2021_LOT1_ZN_49_05</td>
+<td align="left" rowspan="5">SAINT-GEORGES-DES-7-VOIES</td>
+<td align="left" rowspan="5">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point1</td>
+<td align="left">451616</td>
+<td align="left">6699209</td>
+<td align="left" rowspan="5">2021_LOT1_ZN_49_05_S1_bis</td>
+<td align="left" rowspan="5">1</td>
+</tr>
+<tr>
+<td align="left">Point2</td>
+<td align="left">452101</td>
+<td align="left">6699378</td>
+</tr>
+<tr>
+<td align="left">Point3</td>
+<td align="left">452182</td>
+<td align="left">6699613</td>
+</tr>
+<tr>
+<td align="left">Point4</td>
+<td align="left">450796</td>
+<td align="left">6701043</td>
+</tr>
+<tr>
+<td align="left">Point5</td>
+<td align="left">450965</td>
+<td align="left">6698765</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_49-02</td>
+<td align="left" rowspan="2">Pays de la Loire</td>
+<td align="left" rowspan="2">Maine-et-Loire</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_49_08</td>
+<td align="left" rowspan="2">CHAUDEFONDS-SUR-LAYON</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Point1</td>
+<td align="left">418777</td>
+<td align="left">6698735</td>
+<td align="left" rowspan="2">2021_LOT3_ZN_49_08_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Point2</td>
+<td align="left">420078</td>
+<td align="left">6698210</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">2023_bis_72-01</td>
+<td align="left" rowspan="4">Pays de la Loire</td>
+<td align="left" rowspan="4">Sarthe</td>
+<td align="left" rowspan="4">2021_LOT2_ZN_72_08</td>
+<td align="left" rowspan="4">Saint-Mars-De-Locquenay</td>
+<td align="left" rowspan="4">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">1 all. De la plante - la Goiverie</td>
+<td align="left">513245</td>
+<td align="left">6761749</td>
+<td align="left" rowspan="4">2021_LOT2_ZN_72_08_S1_bis</td>
+<td align="left" rowspan="4">1</td>
+</tr>
+<tr>
+<td align="left">3 Les Perrées</td>
+<td align="left">514963</td>
+<td align="left">6762048</td>
+</tr>
+<tr>
+<td align="left">Feumusson</td>
+<td align="left">512189</td>
+<td align="left">6761580</td>
+</tr>
+<tr>
+<td align="left">La pelouse-Vaudoire</td>
+<td align="left">512097</td>
+<td align="left">6761246</td>
+</tr>
+<tr>
+<td align="left">2023_bis_04-01</td>
+<td align="left">Provence-Alpes-Côte d'Azur</td>
+<td align="left">Alpes-de-Haute-Provence</td>
+<td align="left">2021_LOT2_ZN_04_02</td>
+<td align="left">ESPARRON DE VERDON</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Albiosc</td>
+<td align="left">942820</td>
+<td align="left">6298247</td>
+<td align="left">2021_LOT2_ZN_04_02_S1_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">2023_bis_04-02</td>
+<td align="left" rowspan="3">Provence-Alpes-Côte d'Azur</td>
+<td align="left" rowspan="3">Alpes-de-Haute-Provence</td>
+<td align="left" rowspan="3">2020_LOT3_ZN_04_02</td>
+<td align="left" rowspan="3">SAINT MICHEL L'OBSERVATOIRE</td>
+<td align="left" rowspan="3">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Plein soleil</td>
+<td align="left">918263</td>
+<td align="left">6315468</td>
+<td align="left" rowspan="3">2020_LOT3_ZN_04_02_S2_bis</td>
+<td align="left" rowspan="3">1</td>
+</tr>
+<tr>
+<td align="left">Centre bourg</td>
+<td align="left">918094</td>
+<td align="left">6316131</td>
+</tr>
+<tr>
+<td align="left">Lincel</td>
+<td align="left">917427</td>
+<td align="left">6314250</td>
+</tr>
+<tr>
+<td align="left">2023_bis_05-01</td>
+<td align="left">Provence-Alpes-Côte d'Azur</td>
+<td align="left">Hautes-Alpes</td>
+<td align="left">2019_LOT3_ZN_05_001</td>
+<td align="left">CERVIERES</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ ORANGE/SFR</td>
+<td align="left">Plaine du Bourget</td>
+<td align="left">997321</td>
+<td align="left">6427000</td>
+<td align="left">2019_LOT3_ZN_05_001_S1_ter</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_05-02</td>
+<td align="left" rowspan="2">Provence-Alpes-Côte d'Azur</td>
+<td align="left" rowspan="2">Hautes-Alpes</td>
+<td align="left" rowspan="2">2022_LOT2_ZN_05_04</td>
+<td align="left" rowspan="2">LA GRAVE</td>
+<td align="left" rowspan="2">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">les Hieres</td>
+<td align="left">960896</td>
+<td align="left">6445360</td>
+<td align="left" rowspan="2">2022_LOT2_ZN_05_04_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">Nouvelle caserne des pompiers</td>
+<td align="left">960847</td>
+<td align="left">6444180</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">2023_bis_13-01</td>
+<td align="left" rowspan="2">Provence-Alpes-Côte d'Azur</td>
+<td align="left" rowspan="2">Bouches-du-Rhône</td>
+<td align="left" rowspan="2">2020_LOT3_ZN_13_04</td>
+<td align="left" rowspan="2">MAS BLANC DES ALPILLES</td>
+<td align="left" rowspan="2">ORANGE</td>
+<td align="left">La Massane</td>
+<td align="left">842480</td>
+<td align="left">6301228</td>
+<td align="left" rowspan="2">2020_LOT3_ZN_13_04_S1_bis</td>
+<td align="left" rowspan="2">1</td>
+</tr>
+<tr>
+<td align="left">La Massane</td>
+<td align="left">843183</td>
+<td align="left">6301125</td>
+</tr>
+<tr>
+<td align="left">2023_bis_83-01</td>
+<td align="left">Provence-Alpes-Côte d'Azur</td>
+<td align="left">Var</td>
+<td align="left">83095</td>
+<td align="left">Pontevès</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">POI 4</td>
+<td align="left">947502</td>
+<td align="left">6276428</td>
+<td align="left">2020_AM_83_01_S2_bis</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">2023_bis_83-02</td>
+<td align="left">Provence-Alpes-Côte d'Azur</td>
+<td align="left">Var</td>
+<td align="left">2022_LOT2_ZN_83_02</td>
+<td align="left">Le Thoronet</td>
+<td align="left">BOUYGUES TELECOM/FREE MOBILE/ORANGE/SFR</td>
+<td align="left">Abbaye du Thoronet</td>
+<td align="left">964184</td>
+<td align="left">6267830</td>
+<td align="left">2022_LOT2_ZN_83_02_S1_bis</td>
+<td align="left">1</td>
+</tr>
+</tbody>
+</table>
+
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000050667916" datesignatexte="2024-11-20" id="LEGIARTI000050669313" naturetexte="ARRETE" nortexte="ECOI2428576A" num="16" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 20 novembre 2024 - art. 16</LIEN>
+</LIENS>
+</ARTICLE>

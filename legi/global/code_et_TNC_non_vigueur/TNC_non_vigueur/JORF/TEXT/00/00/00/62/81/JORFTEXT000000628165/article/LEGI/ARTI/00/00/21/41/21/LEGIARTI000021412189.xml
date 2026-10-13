@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021412189</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/41/21/LEGIARTI000021412189.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2006-08-24</DATE_DEBUT>
+<DATE_FIN>2010-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000628165" date_publi="2005-01-14" date_signature="2004-12-31" ministere="MINISTERE DES SOLIDARITES, DE LA SANTE ET DE LA FAMILLE" nature="ARRETE" nor="SANH0520003A" num="" num_parution_jo="0011">
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000628165">Arrêté du 31 décembre 2004 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité d'hospitalisation à domicile et à la transmission d'informations issues de ce traitement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2004" debut="2005-01-15" fin="2017-03-01" id_txt="LEGITEXT000021412135">Arrêté du 31 décembre 2004 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité d'hospitalisation à domicile et à la transmission d'informations issues de ce traitement</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-15" etat="MODIFIE" fin="2006-08-24" id="LEGIARTI000021412138" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-08-24" etat="MODIFIE" fin="2010-03-01" id="LEGIARTI000021412189" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-03-01" etat="ABROGE" fin="2017-03-01" id="LEGIARTI000021414220" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001675628" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Il est constitué, sous la responsabilité du médecin visé à l'article 4, des fichiers de résumés anonymes par sous-séquence (RAPSS). Produits par un programme informatique propriété de l'Etat, les RAPSS comportent une clé de chaînage des séjours du patient, construite par l'anonymisation irréversible du numéro de sécurité sociale, du sexe et de la date de naissance, ainsi que de l'ensemble des informations du RPSS à l'exception :</p>
+<p align="left">
+<br/>  - du numéro d'identification permanent du patient (NIPP) ;</p>
+<p align="left">
+<br/>  - du numéro du séjour en HAD, remplacé par le numéro séquentiel de séjour en HAD ;</p>
+<p align="left">
+<br/>  - de la date de naissance, remplacée par l'âge calculé à la date d'entrée en année et en jours (pour les enfants de moins de un an à cette date) ;</p>
+<p align="left">
+<br/>  - du code postal de résidence ou du lieu des soins, remplacé par un code géographique attribué selon une liste convenue au niveau national, en accord avec la CNIL ;</p>
+<p align="left">
+<br/>  - des dates de début de séjour, de début de séquence et de début de sous-séquence ;</p>
+<p align="left">
+<br/>  - des dates de fin de séjour, de fin de séquence et de fin de sous-séquence.</p>
+<p align="left">
+<br/>  Les variables suivantes sont ajoutées dans le RAPSS :</p>
+<p align="left"> </p>
+<p align="left">- le résultat du groupage du RPSS ;</p>
+<p align="left">
+<br/>  - le délai entre la date de début de séquence et la date d'entrée dans le séjour ;</p>
+<p align="left">
+<br/>  - le délai entre la date de début de sous-séquence et la date de début de séquence ;</p>
+<p align="left">
+<br/>  - le nombre de journées du séjour ;</p>
+<p align="left">
+<br/>  - le nombre de journées de la séquence ;</p>
+<p align="left">
+<br/>  - le nombre de journées de la sous-séquence ;</p>
+<p align="left">
+<br/>  - le mois et l'année de fin de sous-séquence.<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000637014" datesignatexte="2006-08-08" id="JORFARTI000001686475" naturetexte="ARRETE" nortexte="SANH0623237A" num="1" numtexte="" sens="source" typelien="MODIFICATION">Arrêté du 8 août 2006 - art. 1, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

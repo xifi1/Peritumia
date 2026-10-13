@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006828829</ID>
+<ANCIEN_ID>UCICRXXXXXX017AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/88/LEGIARTI000006828829.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe VI</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1981-01-21</DATE_DEBUT>
+<DATE_FIN>1996-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074158" date_publi="2999-01-01" date_signature="1978-03-21" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 21 mars 1978" debut="1978-04-06" fin="1996-07-01" id_txt="LEGITEXT000006074158">Arrêté du 21 mars 1978 relatif aux caractéristiques techniques et aux prix des logements-foyers à usage locatif bénéficiant de prêts aidés par l'Etat.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-04-06" fin="1996-07-01" id="LEGISCTA000006108299">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-01-21" fin="1996-07-01" id="LEGISCTA000006128851">Prix de référence Bâtiment et honoraires.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1981-01-21" etat="ABROGE" fin="1996-07-01" id="LEGIARTI000006828829" num="Annexe VI" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   Coefficient de qualité<br/>
+    Le coefficient de qualité d dépend du niveau de la qualité de l'isolation acoustique des logements.<br/>
+    d = 0 pour les opérations dont les marchés de travaux n'imposent aucune prescription relative à l'attribution du label Confort acoustique à la réception des ouvrages et pour lesquelles aucune prescription d'isolement contre les bruits de l'espace extérieur n'est imposée.<br/>
+    d = 0,01 pour les opérations dont les marchés de travaux n'imposent aucune prescription relative à l'attribution du label Confort acoustique à la réception des ouvrages mais pour lesquelles un isolement de 30 dB (A) contre les bruits de l'espace extérieur est exigé en application de l'arrêté du 6 octobre 1978.<br/>
+    d = 0,03 pour les opérations dont les marchés de travaux n'imposent aucune prescription relative à l'attribution du label Confort acoustique à la réception des ouvrages mais pour lesquelles un isolement de 35 dB (A) ou de 42 dB (A) contre les bruits de l'espace extérieur est exigé en application de l'arrêté du 6 octobre 1978.<br/>
+    d = 0,003 u + 0,0015 (u - 5) + 0,003 (u - 15) pour les opérations dont les marchés de travaux imposent en matière d'isolation acoustique des prescriptions particulières se référant à l'arrêté du 10 février 1972.<br/>
+    u est le nombre de points alloués aux logements, en application de l'article 14 de l'arrêté du 10 février 1972 concernant l'attribution aux bâtiments d'habitation du label Confort acoustique.<br/>
+    Seules les valeurs positives des termes (u - 5) et (u - 15) doivent être considérées pour le calcul de d ; la valeur du coefficient d prise en compte lors de la décision favorable d'octroi du prêt est modifiée si, à la réception des ouvrages, l'organisme chargé des contrôles de l'isolation acoustique constate un niveau de qualité de cette isolation différent de celui prévu au dossier de marché de travaux.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1972-02-10 art. 14</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1978-10-06</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1996-06-10 art. 18 JORF 20 juin 1996 en vigueur le 1er juillet 1996</LIEN>
+</LIENS>
+</ARTICLE>

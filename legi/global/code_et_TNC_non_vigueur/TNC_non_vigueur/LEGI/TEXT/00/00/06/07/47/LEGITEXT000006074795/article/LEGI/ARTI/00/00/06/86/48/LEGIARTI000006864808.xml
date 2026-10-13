@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006864808</ID>
+<ANCIEN_ID>UPIWUXXXXXX013AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/86/48/LEGIARTI000006864808.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe I</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1986-01-26</DATE_DEBUT>
+<DATE_FIN>1997-06-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074795" date_publi="2999-01-01" date_signature="1986-01-02" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 2 janvier 1986" debut="1986-01-26" fin="1997-06-03" id_txt="LEGITEXT000006074795">Arrêté du 2 janvier 1986 relatif à la limitation du niveau sonore des bruits aériens émis par les grues à tour</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-26" fin="1997-06-03" id="LEGISCTA000006110367">Annexes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-26" fin="1997-06-03" id="LEGISCTA000006130345">Méthode de mesure du bruit aérien émis par les grues à tour</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-26" etat="ABROGE" fin="1997-06-03" id="LEGIARTI000006864804" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-26" etat="ABROGE" fin="1997-06-03" id="LEGIARTI000006864805" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-26" etat="ABROGE" fin="1997-06-03" id="LEGIARTI000006864808" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-26" etat="ABROGE" fin="1997-06-03" id="LEGIARTI000006864807" num="Annexe I" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1986-01-26" etat="ABROGE" fin="1997-06-03" id="LEGIARTI000006864806" num="Annexe I" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   8. Exploitation des résultats<br/>
+<br/>   Pour l'application des dispositions prévues par la présente directive, est retenu comme niveau de puissance acoustique d'une grue à tour le niveau le plus élevé de ceux calculés conformément au point 7.2, à la suite des essais à vide et en charge prévus au point 6.2.<br/>
+<br/>   8.1.1. Niveau moyen en un point de mesure.<br/>
+<br/>   Le niveau moyen en un point de mesure i est donné par :<br/>
+<br/>   Lpi = 10 log10 1 / tr + tf (trX10o,1 Lli + tf 10o,1 L2i)<br/>
+ ou<br/>
+ tf - donné au point 7.2 ;<br/>
+ tr - donné au point 7.2 ;<br/>
+ L1i = niveau de pression acoustique au point de mesure i pendant le    temps tr comme indiqué au point 7.2 ;<br/>
+ L2i = niveau de pression acoustique au point de mesure i pendant le temps de freinage tf comme indiqué au point 7.2.<br/>
+<br/>   8.2. N'est pas pris en considération.<br/>
+<br/>   8.3. Calcul de l'aire S de la surface de mesure :<br/>
+<br/>   a) Surface de mesure hémisphérique.<br/>
+<br/>   L'aire S de la surface de mesure exprimée en mètres carrés est égale à :<br/>
+<br/>   S = 2 pi r2<br/>
+<br/>   Nota :<br/>
+<br/>   Le niveau surfacique :<br/>
+<br/>   10 Log10 S / So<br/>
+<br/>   est égal à :<br/>
+<br/>   - 20 dB pour r = 4 mètres ;<br/>
+<br/>   - 28 dB pour r = 10 mètres.<br/>
+<br/>   b) Surface de mesure sphérique :<br/>
+<br/>   L'aire S de la surface de mesure exprimée en mètres carrés est égale à :<br/>
+<br/>   S = 4 pi r2<br/>
+<br/>   = 200 m2<br/>
+<br/>   Nota :<br/>
+<br/>   Le niveau surfacique :<br/>
+<br/>   10 log10 S / So<br/>
+<br/>   est égal à 23 dB.<br/>
+<br/>   8.6.2. Compte tenu du point 6.3 de l'annexe I de l'arrêté du 3 juillet 1979, la constante C n'est pas à prendre en considération et K2 = 0.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1997-05-12 art. 6 JORF 3 juin 1997</LIEN>
+<LIEN cidtexte="JORFTEXT000000500110" datesignatexte="1969-04-18" id="LEGIARTI000006854022" naturetexte="DECRET" nortexte="" num="1" numtexte="69-380" sens="source" typelien="TXT_SOURCE">Décret n°69-380 du 18 avril 1969 - art. 1 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006277064</ID>
+<ANCIEN_ID>ANICIXXXXXX010AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/70/LEGIARTI000006277064.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1978-11-22</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000326202" date_publi="1978-11-22" date_signature="1978-10-20" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 20 octobre 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000326202">Arrêté du 20 octobre 1978 APPLICATION DU DECRET 78-166 DU 31 JANVIER 1978 RELATIF AU CONTROLE METROLOGIQUE DE CERTAINS PREEMBALLAGES (PRESCRIPTIONS GENERALES, INSCRIPTIONS ET MARQUAGE, PRESCRIPTION POUR L'APPOSITION DU SIGNE CEE, MODALITES DE CONTROLE DE L'ADMINISTRATION)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 octobre 1978" debut="1978-11-22" fin="2999-01-01" id_txt="LEGITEXT000006069378">Arrêté du 20 octobre 1978 portant application du décret n° 78-166 du 31 janvier 1978 relatif au contrôle métrologique de certains préemballages</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1978-11-22" fin="2999-01-01" id="LEGISCTA000026944801">Titre III : Modalités du contrôle de l'administration</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1978-11-22" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006277064" num="10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Contrôle de la moyenne des contenus effectifs des péemballages d'un lot. </p>
+<p>10.1. Cas des lots d'effectif supérieur ou égal à 100 :</p>
+<p>Un lot de préemballages est accepté pour constrôle si la moyenne /x des contenus effectifs xi des n préemballages de l'échantillon est supérieure ou égale à la valeur :</p>
+<p>(formule non reproduite)</p>
+<p>Dans cette formule, on désigne par :</p>
+<p>QN Quantité nominale des préemballages ;</p>
+<p>n Nombre de préemballages de l'échantillon pour ce contrôle ;</p>
+<p>s Estimation de l'écart type des contenus effectifs du lot ;</p>
+<p>t (1 - alpha) Fractile d'ordre 0,995 de la variable de Student pour v = n - 1 degrés de liberté.</p>
+<p>Les critères d'acceptation des lots pour le contrôle de la moyenne sont donnés dans le tableau ci-après, en fonction de la taille des lots et de la nature du contrôle destructif ou non destructif).</p>
+<p>Contrôle non destructif :</p>
+<br/>
+<table border="1">
+<tbody>
+<tr>
+<td align="center" rowspan="2">Effectif du lot <br/>
+</td>
+<td align="center" rowspan="2">Effectif de l'échantillon <br/>
+</td>
+<td align="center" colspan="2">Critères <br/>
+</td>
+</tr>
+<tr>
+<td align="center"> Acceptation</td>
+<td align="center">Rejet</td>
+</tr>
+<tr>
+<td> 100 à 500 inclus.</td>
+<td align="center"> 30</td>
+<td> /x ≥ à QN - 0,503 s</td>
+<td> /x &lt; QN - 0,503 s</td>
+</tr>
+<tr>
+<td> supérieur à 500</td>
+<td align="center"> 50</td>
+<td> /x ≥ QN - 0,379 s</td>
+<td>  /x &lt; QN - 0,379 s</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<p>Contrôle destructif :</p>
+<table border="1">
+<tbody>
+<tr>
+<td align="center" rowspan="2">Effectif du lot <br/>
+</td>
+<td align="center" rowspan="2">Effectif de l'échantillon <br/>
+</td>
+<td align="center" colspan="2">Critères <br/>
+</td>
+</tr>
+<tr>
+<td align="center"> Acceptation</td>
+<td align="center">Rejet</td>
+</tr>
+<tr>
+<td> quel que soit l'effectif, supérieur ou égal à 100.</td>
+<td align="center"> 20</td>
+<td> /x ≥ QN - 0,640 s</td>
+<td> /x &lt; QN - 0,640 s</td>
+</tr>
+</tbody>
+</table>
+<br/>
+<br/>
+<p>10.2. Cas des lots d'effectif inférieur à 100, soumis à un contrôle non destructif :</p>
+<p>Dans ce cas le contrôle est effectué à 100 p. 100.</p>
+<p>Un lot est accepté pour ce contrôle si la moyenne des contenus effectifs de tous les préemballages du lot est supérieure ou égale à la valeur de la quantité nominale.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000519436" datesignatexte="1978-01-31" id="JORFTEXT000000519436" naturetexte="DECRET" nortexte="" num="" numtexte="78-166" sens="source" typelien="TXT_SOURCE">Décret 78-166 1978-01-31</LIEN>
+</LIENS>
+</ARTICLE>

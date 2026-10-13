@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006814083</ID>
+<ANCIEN_ID>UBAXXXXXXXX4X490A01AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/40/LEGIARTI000006814083.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A490-1</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>1993-11-19</DATE_DEBUT>
+<DATE_FIN>1993-11-19</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1977-01-03" fin="2999-01-01" id="LEGISCTA000006107991">Partie réglementaire - Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="1977-01-18" fin="2007-10-01" id="LEGISCTA000006128548">LIVRE IV : Règles relatives à l'acte de construire et à divers modes d'utilisation du sol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1993-11-19" fin="1993-11-19" id="LEGISCTA000006143255">TITRE IX : Dispositions communes au titre III du livre Ier, au chapitre V du titre Ier du livre III et aux titres I à IV et VI du présent livre.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="1993-11-19" etat="MODIFIE_MORT_NE" fin="1993-11-19" id="LEGIARTI000006814083" num="A490-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1984-05-04" etat="ABROGE" fin="2007-10-01" id="LEGIARTI000006814084" num="A490-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le maire affecte aux demandes d'autorisations et actes relatifs à l'occupation du sol un numéro d'enregistrement de treize caractères dont la structure est la suivante :<br/>
+<br/>   Le numéro de code géographique I.N.S.E.E. du département (trois caractères) ;<br/>
+<br/>   Le numéro de code géographique I.N.S.E.E. de la commune (trois caractères) ;<br/>
+<br/>   Les deux derniers chiffres du millésime de l'année de dépôt de la demande (deux caractères) ;<br/>
+<br/>   Le numéro de dossier composé de cinq caractères ; le premier (de ces cinq caractères) est réservé au service instructeur ; les quatre autres (caractères) sont utilisés pour une numérotation en continu.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000515331" datesignatexte="1977-01-03" id="JORFTEXT000000515331" naturetexte="DECRET" nortexte="" num="" numtexte="77-38" sens="source" typelien="CODIFICATION">Décret 77-38 1977-01-03 JORF 18 JANVIER 1977</LIEN>
+</LIENS>
+</ARTICLE>

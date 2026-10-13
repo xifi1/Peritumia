@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000030840070</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/30/84/00/LEGITEXT000030840070.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000030838427</CID>
+<NUM>2015-815</NUM>
+<NUM_PARUTION>0154</NUM_PARUTION>
+<NUM_SEQUENCE>16</NUM_SEQUENCE>
+<NOR>EINI1510022D</NOR>
+<DATE_PUBLI>2015-07-05</DATE_PUBLI>
+<DATE_TEXTE>2015-07-03</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2019-04-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>11343</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>11344</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000030838427" num="2015-815"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2015-07-06" fin="2999-01-01" id="LEGITEXT000030840070" num="2015-815"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2015-07-06" etat="MODIFIE" fin="2016-04-01" id="LEGIARTI000030840114" num="1" origine="LEGI"/>
+<LIEN_ART debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031968063" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000030838440" debut="2015-07-06" etat="MODIFIE" fin="2016-04-01" id="LEGISCTA000030840081" niv="1" url="/LEGI/SCTA/00/00/30/84/00/LEGISCTA000030840081.xml">Chapitre Ier : Procédure applicable aux contrats de revitalisation artisanale et commerciale soumis au droit européen des concessions</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030838440" debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000031968061" niv="1" url="/LEGI/SCTA/00/00/31/96/80/LEGISCTA000031968061.xml">Chapitre Ier : Procédure applicable aux contrats de revitalisation artisanale et commerciale transférant un risque d'exploitation</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030838441" debut="2015-07-06" etat="MODIFIE" fin="2016-04-01" id="LEGISCTA000030840082" niv="1" url="/LEGI/SCTA/00/00/30/84/00/LEGISCTA000030840082.xml">Chapitre II : Procédure applicable aux contrats de revitalisation artisanale et commerciale soumis au droit européen des marchés publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030838441" debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032308877" niv="1" url="/LEGI/SCTA/00/00/32/30/88/LEGISCTA000032308877.xml">Chapitre II : Procédure applicable aux contrats de revitalisation artisanale et commerciale qui présentent les caractéristiques des marchés publics</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030838442" debut="2015-07-06" etat="MODIFIE" fin="2016-04-01" id="LEGISCTA000030840083" niv="1" url="/LEGI/SCTA/00/00/30/84/00/LEGISCTA000030840083.xml">Chapitre III : Procédure relative aux autres contrats de revitalisation artisanale et commerciale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000030838442" debut="2016-04-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000032308824" niv="1" url="/LEGI/SCTA/00/00/32/30/88/LEGISCTA000032308824.xml">Chapitre III : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

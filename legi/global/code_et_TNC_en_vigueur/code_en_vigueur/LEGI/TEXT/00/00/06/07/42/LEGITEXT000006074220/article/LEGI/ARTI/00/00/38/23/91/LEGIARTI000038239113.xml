@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038239113</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/23/91/LEGIARTI000038239113.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R593-31</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2019-04-01</DATE_DEBUT>
+<DATE_FIN>2025-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006129034">Livre V : Prévention des pollutions, des risques et des nuisances</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-03-12" fin="2999-01-01" id="LEGISCTA000032184340">Titre IX : La sécurité nucléaire et les installations nucléaires de base&#13;
+</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-03-12" fin="2019-04-01" id="LEGISCTA000032184622">Chapitre III : Installations nucléaires de base</TITRE_TM>
+<TITRE_TM debut="2019-04-01" fin="2999-01-01" id="LEGISCTA000038246337">Chapitre III : Installations nucléaires de base</TITRE_TM>
+<TM>
+<TITRE_TM debut="2019-04-01" fin="2999-01-01" id="LEGISCTA000038239107">Section 5 : Mise en service d'une installation nucléaire de base&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-04-01" etat="MODIFIE" fin="2025-01-01" id="LEGIARTI000038239113" num="R593-31" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000050813017" num="R593-31" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le plan d'urgence interne mentionné au II de l'article L. 593-6 définit, sur la base de l'étude de dimensionnement figurant dans le rapport de sûreté, les mesures d'organisation, les méthodes d'intervention et les moyens nécessaires que l'exploitant met en œuvre en cas d'incident ou d'accident pour limiter les conséquences sur le personnel, le public et l'environnement et préserver ou rétablir la sûreté de l'installation. </p>
+<p>Si un plan particulier d'intervention a été établi en application de la section 2 du chapitre Ier du titre IV du livre VII du code de la sécurité intérieure, le plan d'urgence interne précise les modalités de mise en œuvre des mesures incombant à l'exploitant en application du plan particulier d'intervention. </p>
+<p>A l'initiative de l'exploitant ou à la demande de l'Autorité de sûreté nucléaire, le plan d'urgence interne peut être commun à plusieurs installations nucléaires de base voisines ayant le même exploitant. Le cas échéant, il vaut plan d'opération interne au titre de l'article R. 181-54 pour les installations classées pour la protection de l'environnement situées dans le périmètre de l'installation nucléaire de base.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038232601" datesignatexte="2019-03-14" id="LEGIARTI000038235784" naturetexte="DECRET" nortexte="TREP1804022D" num="2" numtexte="2019-190" sens="cible" typelien="CREE">Décret n°2019-190 du 14 mars 2019 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000025109686" naturetexte="CODE" nortexte="" num="L593-6" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L593-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033929099" naturetexte="CODE" nortexte="" num="R181-54" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R181-54 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000050813026" naturetexte="CODE" nortexte="" num="R593-30" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R593-30 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGITEXT000025503132" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la sécurité intérieure (V)</LIEN>
+</LIENS>
+</ARTICLE>

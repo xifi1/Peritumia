@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028480518</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/48/05/LEGIARTI000028480518.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-01-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000278594" date_publi="2007-07-11" date_signature="2007-06-27" ministere="MINISTERE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE" nature="ARRETE" nor="BCFR0750735A" num="" num_parution_jo="0159">
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000278594">Arrêté du 27 juin 2007 portant application de l'article D. 1617-23 du code général des collectivités territoriales relatif à la dématérialisation des opérations en comptabilité publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 27 juin 2007" debut="2007-07-11" fin="2999-01-01" id_txt="LEGITEXT000006056568">Arrêté du 27 juin 2007 portant application de l'article D. 1617-23 du code général des collectivités territoriales relatif à la dématérialisation des opérations en comptabilité publique.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-07-11" etat="MODIFIE" fin="2011-08-13" id="LEGIARTI000006266082" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-08-13" etat="MODIFIE" fin="2013-05-24" id="LEGIARTI000024475900" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-05-24" etat="MODIFIE" fin="2014-01-19" id="LEGIARTI000027439466" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-01-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000028480518" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002080617" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Conformément à l'article 51 du décret n° 2012-1246 du 7 novembre 2012relatif à la gestion budgétaire et comptable publique, le présent arrêté définit les conditions de la dématérialisation des comptes des collectivités territoriales, de leurs groupements, de leurs établissements publics et des établissements publics de santé ainsi que des pièces budgétaires, comptables (mandats de dépenses, titres de recettes et bordereaux les récapitulant) et justificatives intégrées à ces comptes. </p>
+<p>Les organismes publics précités, lorsqu'ils effectuent par voie ou sous forme électronique la transmission de tout ou partie des pièces mentionnées aux articles D. 1617-19, D. 1617-21 et D. 1617-23 du code général des collectivités territoriales, recourent à l'une des modalités de transmission fixées par le présent arrêté. </p>
+<p>Ces modalités informatiques sont détaillées par la convention-cadre nationale de dématérialisation des documents de la chaîne comptable et financière des collectivités et établissements publics locaux versions 1.3 et suivantes, prise en application de la charte nationale partenariale de dématérialisation, qui sont publiées sur internet à l'adresse électronique suivante : <br/>
+<br/>
+ http :// www. collectivites-locales. gouv. fr/ dematerialisation-chaine-comptable-et-financiere-0 html
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000026597003" datesignatexte="2012-11-07" id="JORFARTI000026597197" naturetexte="DECRET" nortexte="EFIX1205948D" num="51" numtexte="2012-1246" sens="source" typelien="CITATION">Décret n° 2012-1246 du 7 novembre 2012 - art. 51</LIEN>
+<LIEN cidtexte="JORFTEXT000028479066" datesignatexte="2014-01-06" id="LEGIARTI000028480169" naturetexte="ARRETE" nortexte="BUDE1400574A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 6 janvier 2014 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006395697" naturetexte="CODE" nortexte="" num="D1617-19" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. D1617-19</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006395703" naturetexte="CODE" nortexte="" num="D1617-21" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. D1617-21</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006395135" naturetexte="CODE" nortexte="" num="D1617-23" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. D1617-23</LIEN>
+</LIENS>
+</ARTICLE>

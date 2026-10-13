@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033825238</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/82/52/LEGIARTI000033825238.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R231-16</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-12-31</DATE_DEBUT>
+<DATE_FIN>2024-06-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000025503132" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité intérieure" debut="2012-05-01" fin="2999-01-01" id_txt="LEGITEXT000025503132">Code de la sécurité intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287679">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287394">LIVRE II : ORDRE ET SÉCURITÉ PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287319">TITRE III : TRAITEMENTS AUTOMATISÉS DE DONNÉES  PERSONNELLES ET ENQUÊTES ADMINISTRATIVES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2016-12-31" id="LEGISCTA000028287317">Chapitre Ier : Système d'information Schengen</TITRE_TM>
+<TITRE_TM debut="2016-12-31" fin="2024-06-29" id="LEGISCTA000033825156">Chapitre Ier : Système d'information Schengen de deuxième génération (SIS II)</TITRE_TM>
+<TITRE_TM debut="2024-06-29" fin="2999-01-01" id="LEGISCTA000049822481">Chapitre Ier : Système d'information Schengen (SIS)</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2016-12-31" id="LEGISCTA000028287298">Section 3 : Bureau national chargé de la gestion opérationnelle de la partie nationale du système d'information Schengen dénommé " Sirene "</TITRE_TM>
+<TITRE_TM debut="2016-12-31" fin="2024-06-29" id="LEGISCTA000033825226">Section 3 : L'office N-SIS II et le bureau national Sirene</TITRE_TM>
+<TITRE_TM debut="2024-06-29" fin="2999-01-01" id="LEGISCTA000049822412">Section 3 : L'office N-SIS et le bureau Sirene</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2016-12-31" id="LEGIARTI000028285178" num="R231-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-12-31" etat="MODIFIE" fin="2024-06-29" id="LEGIARTI000033825238" num="R231-16" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-06-29" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000049822406" num="R231-16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le bureau national Sirene est autorisé à enregistrer et conserver dans le cadre du traitement automatisé dénommé " Gestion électronique de documents " (GED), en tant qu'éléments de signalement, des informations concernant des signes physiques qui peuvent faire apparaître, directement ou indirectement, des données relevant du I de l'article 8 de la loi du 6 janvier 1978 précitée, lorsque celles-ci constituent des éléments déterminants pour l'identification des personnes qui sont enregistrées dans le système d'information Schengen de deuxième génération (SIS II).</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528072" naturetexte="LOI" nortexte="" num="8" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000000590637" datesignatexte="2001-07-31" id="LEGIARTI000006549717" naturetexte="DECRET" nortexte="INTD0100204D" num="1" numtexte="2001-732" sens="source" typelien="CONCORDANCE">Décret n°2001-732 du 31 juillet 2001 - art. 1 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000028276865" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n°2013-1113 du 4 décembre 2013 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000033736248" datesignatexte="2016-12-28" id="LEGIARTI000033821659" naturetexte="DECRET" nortexte="INTD1631196D" num="21" numtexte="2016-1956" sens="cible" typelien="MODIFIE">Décret n°2016-1956 du 28 décembre 2016 - art. 21</LIEN>
+</LIENS>
+</ARTICLE>

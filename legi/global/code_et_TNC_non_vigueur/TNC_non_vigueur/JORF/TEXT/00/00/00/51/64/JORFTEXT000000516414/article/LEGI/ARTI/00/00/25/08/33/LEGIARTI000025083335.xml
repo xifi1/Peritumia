@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025083335</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/08/33/LEGIARTI000025083335.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-09-25</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000516414" date_publi="1985-06-02" date_signature="1985-05-30" ministere="" nature="DECRET" nor="" num="85-565" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°85-565 du 30 mai 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000516414">Décret n°85-565 du 30 mai 1985 RELATIF AUX COMITES TECHNIQUES PARITAIRES (CTP) DES COLLECTIVITES TERRITORIALES ET DE LEURS ETABLISSEMENTS PUBLICS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-565 du 30 mai 1985" debut="2014-09-25" fin="2023-01-01" id_txt="LEGITEXT000025083236">Décret n°85-565 du 30 mai 1985 relatif aux comités techniques des collectivités territoriales et de leurs établissements publics</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-565 du 30 mai 1985" debut="1985-06-02" fin="2014-09-25" id_txt="LEGITEXT000006065031">Décret n°85-565 du 30 mai 1985 relatif aux comités techniques paritaires des collectivités territoriales et de leurs établissements publics</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-06-02" fin="2023-01-01" id="LEGISCTA000006086410">CHAPITRE II : Elections.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-06-02" etat="MODIFIE" fin="2001-01-18" id="LEGIARTI000006368739" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-18" etat="MODIFIE" fin="2014-09-25" id="LEGIARTI000006368740" num="17" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-09-25" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000025083335" num="17" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le dépouillement des bulletins est assuré par le ou les bureaux de vote. Lorsque des bureaux de vote secondaires ont été institués, ils transmettent les résultats au bureau central. </p>
+<br/>
+<p>Le vote par correspondance est dépouillé par le bureau central de vote.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="JORFTEXT000025047312" datesignatexte="2011-12-27" id="LEGIARTI000025078576" naturetexte="DECRET" nortexte="COTB1110584D" num="29" numtexte="2011-2010" sens="cible" typelien="MODIFIE">Décret n°2011-2010 du 27 décembre 2011 - art. 29</LIEN>
+<LIEN cidtexte="JORFTEXT000043492190" datesignatexte="2021-05-10" id="LEGIARTI000043493338" naturetexte="DECRET" nortexte="TERB2035564D" num="102" numtexte="2021-571" sens="cible" typelien="ABROGE">Décret n°2021-571 du 10 mai 2021 - art. 102</LIEN>
+</LIENS>
+</ARTICLE>

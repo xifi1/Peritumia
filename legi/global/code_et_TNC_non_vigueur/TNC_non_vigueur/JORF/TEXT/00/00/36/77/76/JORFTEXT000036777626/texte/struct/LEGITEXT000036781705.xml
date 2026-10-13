@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000036781705</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/36/78/17/LEGITEXT000036781705.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036777626</CID>
+<NUM/>
+<NUM_PARUTION>0082</NUM_PARUTION>
+<NUM_SEQUENCE>25</NUM_SEQUENCE>
+<NOR>SPOR1807289A</NOR>
+<DATE_PUBLI>2018-04-08</DATE_PUBLI>
+<DATE_TEXTE>2018-03-27</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2020-12-27</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0082 du 8 avril 2018</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036777626" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2018-04-09" fin="2020-12-27" id="LEGITEXT000036781705" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000036777629" debut="2018-04-09" etat="ABROGE" fin="2020-12-27" id="LEGISCTA000036781708" niv="1" url="/LEGI/SCTA/00/00/36/78/17/LEGISCTA000036781708.xml">Chapitre Ier : Dispositions relatives à la composition de la commission de sélection</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036777630" debut="2018-04-09" etat="ABROGE" fin="2020-12-27" id="LEGISCTA000036781709" niv="1" url="/LEGI/SCTA/00/00/36/78/17/LEGISCTA000036781709.xml">Chapitre II : Dispositions relatives au fonctionnement de la commission de sélection pour les nominations prononcées au titre du 2° au 5° du I de l'article 5 et au titre de l'article 6 du décret du 10 janvier 2002 susvisé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036777631" debut="2018-04-09" etat="ABROGE" fin="2020-12-27" id="LEGISCTA000036781710" niv="1" url="/LEGI/SCTA/00/00/36/78/17/LEGISCTA000036781710.xml">Chapitre III : Dispositions relatives au fonctionnement de la commission de sélection pour les intégrations prononcées au titre de l'article 8 du décret du 10 janvier 2002 susvisé</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036777632" debut="2018-04-09" etat="ABROGE" fin="2020-12-27" id="LEGISCTA000036781711" niv="1" url="/LEGI/SCTA/00/00/36/78/17/LEGISCTA000036781711.xml">Chapitre IV : Dispositions communes</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032937647</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/93/76/LEGIARTI000032937647.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>341-4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2016-07-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021826223">Livre III : Règles d'approbation des équipements marins</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-27" fin="2017-04-07" id="LEGISCTA000032937567">Division 341 : Systèmes de visualisation des cartes marine</TITRE_TM>
+<TITRE_TM debut="2017-04-07" fin="2999-01-01" id="LEGISCTA000034419587">Division 341 : Systèmes de visualisation des cartes électroniques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-27" fin="2999-01-01" id="LEGISCTA000032937627">Chapitre 2 : Exigences relatives à l'équipement et a son installation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000032937647" num="341-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>(1) Cf. publication S-66 de l'Organisation hydrographique internationale (OHI). </p>
+<br/>
+<p>(2) Cf. appendice 4 des "Normes de fonctionnement révisées des systèmes de visualisation des cartes électroniques et d'information (ECDIS)"-résolution MSC 232 (82) de l'Organisation maritime internationale.</p>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Exigences fonctionnelles. </p>
+<p>Les systèmes de visualisation des cartes électroniques doivent satisfaire aux exigences suivantes : </p>
+<p>A. - Cartes : </p>
+<p>Seules sont autorisées les cartes électroniques de navigation officielles (1) (Electronic Navigational Charts-ENC). </p>
+<p>A défaut d'ENC disponibles aux échelles adaptées à la navigation dans la zone considérée, les cartes RASTER officielles sont autorisées. </p>
+<p>Le logiciel doit être à jour pour permettre la lecture de toutes données cartographiques telles que publiées, sous la responsabilité de la compagnie. </p>
+<p>Les données du voyage suivantes sont enregistrées :</p>
+<br/>
+<p>- la position ;</p>
+<p>- le cap ;</p>
+<p>- la vitesse ; et</p>
+<p>- l'heure. </p>
+<br/>
+<p>Les données sont enregistrées selon les périodicités suivantes :</p>
+<br/>
+<p>- les données couvrant les 12 dernières heures sont enregistrées avec une périodicité d'enregistrement d'une minute ;</p>
+<p>- les données relatives au voyage, antérieures aux 12 dernières heures, sont enregistrées avec une périodicité maximum de 4 heures. </p>
+<br/>
+<p>L'équipement permet l'affichage des métadonnées de la carte utilisée. </p>
+<p>B. - Echelles : </p>
+<p>Les systèmes de visualisation des cartes électroniques doivent signaler :</p>
+<br/>
+<p>- si une ENC, d'une échelle plus grande que celle actuellement utilisée, existe pour la zone considérée ;</p>
+<p>- si l'affichage des données se fait à plus grande échelle que celle de la carte utilisée ;</p>
+<p>- si aucune ENC n'est disponible pour la zone considérée. </p>
+<br/>
+<p>C. - Affichages d'autres renseignements de navigation : </p>
+<p>Les affichages d'informations additionnelles sont autorisés à condition :</p>
+<br/>
+<p>- de ne dégrader ni la qualité ni la lecture des données cartographiques ;</p>
+<p>- d'être clairement distingués des données cartographiques ;</p>
+<p>- d'être aisément supprimables par l'opérateur en une seule manipulation. </p>
+<br/>
+<p>D. - Outils de navigation : </p>
+<p>Les systèmes de visualisation des cartes électroniques sont dotés des outils de calcul suivants :</p>
+<br/>
+<p>- calcul de distance et de gisement entre deux positions géographiques ;</p>
+<p>- calcul de position depuis une position, une distance et un azimut ;</p>
+<p>- calcul orthodromique de la distance et de la route fond. </p>
+<br/>
+<p>E. - Mode d'affichage : </p>
+<p>Les systèmes de visualisation des cartes électroniques affichent les données selon un mode "nord en haut, tête en haut". </p>
+<p>F. - Préparation de la route : </p>
+<p>Les systèmes de visualisation des cartes électroniques offrent les possibilités suivantes de préparation du voyage :</p>
+<br/>
+<p>- création, modification et effacement de points de cheminement ou de points de virage (waypoints) ;</p>
+<p>- indication et signalisation des dangers lorsque la route croise ces derniers dans une limite de distance ou de temps qu'il appartient à l'utilisateur de définir. </p>
+<br/>
+<p>Le délai d'avertissement est fixé par l'utilisateur afin de lui permettre de gérer la situation par anticipation dans les cas suivants :</p>
+<br/>
+<p>- si la route prévue franchit l'isobathe de sécurité ;</p>
+<p>- si la route prévue traverse l'une des zones où l'Organisation maritime internationale considère que des conditions particulières doivent s'appliquer (2), à savoir :</p>
+<p>- une zone de séparation du trafic ;</p>
+<p>- une zone de navigation côtière ;</p>
+<p>- une zone réglementée ;</p>
+<p>- une zone de prudence ;</p>
+<p>- une zone de forage au large ;</p>
+<p>- une zone à éviter ;</p>
+<p>- une zone à éviter définie par l'utilisateur ;</p>
+<p>- une zone d'exercices militaires ;</p>
+<p>- une zone d'amerrissage d'hydravions ;</p>
+<p>- un axe de passage de sous-marins ;</p>
+<p>- une zone de mouillage ;</p>
+<p>- une exploitation marine/aquaculture ;</p>
+<p>- une zone maritime particulièrement vulnérable (PSSA). </p>
+<br/>
+<p>G. - Surveillance de la route : </p>
+<p>Les systèmes de visualisation des cartes électroniques doivent faciliter la surveillance de la route par l'émission des alarmes suivantes :</p>
+<br/>
+<p>- alarme de franchissement de l'isobathe de sécurité ;</p>
+<p>- alarme ou indication des zones où l'Organisation maritime internationale considère que des conditions particulières doivent s'appliquer (2) ;</p>
+<p>- alarme d'écart de route ;</p>
+<p>- alarme de panne du système de géolocalisation ;</p>
+<p>- alarme de système géodésique différent ;</p>
+<p>- alarme signalant l'approche d'un point critique lorsque la route croise des dangers-il appartient au capitaine de définir l'isobathe de sécurité ou la limite de distance ou de temps lui permettant d'anticiper la situation. </p>
+<br/>
+<p>H. - Alarmes &amp; amp ; indicateurs : </p>
+<p>Les systèmes de visualisation des cartes électroniques doivent être pourvus des indicateurs et des alarmes permettant de signaler tout dysfonctionnement du matériel. </p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032932844" datesignatexte="2016-07-11" id="LEGIARTI000032934303" naturetexte="ARRETE" nortexte="DEVT1619024A" num="7" numtexte="" sens="cible" typelien="CREE">Arrêté du 11 juillet 2016 - art. 7</LIEN>
+</LIENS>
+</ARTICLE>

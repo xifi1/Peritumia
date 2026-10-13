@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000020246187</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/20/24/61/LEGIARTI000020246187.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe III</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2009-02-12</DATE_DEBUT>
+<DATE_FIN>2021-03-07</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000020237531" date_publi="2009-02-11" date_signature="2009-01-30" ministere="Ministère de l'économie, de l'industrie et de l'emploi" nature="ARRETE" nor="ECEI0823439A" num="" num_parution_jo="0035">
+<TITRE_TXT c_titre_court="Arrêté du 30 janvier 2009" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000020237531">Arrêté du 30 janvier 2009 précisant les conditions d'utilisation en Nouvelle-Calédonie, en Polynésie française, à Wallis et Futuna et dans les Terres australes et antarctiques françaises des installations de radioamateurs</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 janvier 2009" debut="2009-02-12" fin="2021-03-07" id_txt="LEGITEXT000020246088">Arrêté du 30 janvier 2009 précisant les conditions d'utilisation en Nouvelle-Calédonie, en Polynésie française, à Wallis et Futuna et dans les Terres australes et antarctiques françaises des installations de radioamateurs</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-02-12" fin="2021-03-07" id="LEGISCTA000020246096">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2009-02-12" etat="ABROGE" fin="2021-03-07" id="LEGIARTI000020246187" num="Annexe III" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p align="center">
+<br/>
+<strong>CARACTÉRISTIQUES TECHNIQUES À RESPECTER LORS DE L'UTILISATION D'UNE INSTALLATION DE RADIOAMATEUR</strong>
+</p>
+<br/>
+<p>
+<br/>Stabilité des émetteurs</p>
+<p>
+<br/>La fréquence émise doit être connue et repérée avec une précision de ± 1 kHz pour les fréquences inférieures à 30 MHz, ou de ± 1.10-4 pour les fréquences supérieures à 30 MHz. La précision sera au moins équivalente pour les fréquences supérieures à 1 260 MHz, selon l'état de la technique du moment.<br/>
+<br/>La stabilité des fréquences émises doit être telle que la dérive en fréquence ne doit pas excéder 5.10-5 de la valeur initiale au cours d'une période de fonctionnement continu de dix minutes, après trente minutes de mise sous tension ininterrompue. En limite de bande, il doit être tenu compte de la largeur de bande transmise.</p>
+<p>
+<br/>Bande occupée</p>
+<p>
+<br/>Dans toutes les bandes de fréquences attribuées pour le fonctionnement des installations de radioamateurs, et pour toutes les classes d'émissions autorisées, précisées respectivement dans les annexes 1 et 2, la largeur de bande transmise ne doit pas excéder celle nécessaire à une réception convenable. Dans ce but, pour toutes les modulations, l'excursion de fréquence ne doit pas dépasser ± 3 kHz pour les fréquences inférieures à 30 MHz, et ± 7,5 kHz pour les fréquences supérieures à 30 MHz. La bande occupée par l'émission ne doit en aucun cas sortir des limites de la bande de fréquences autorisée.</p>
+<p>
+<br/>Rayonnements non essentiels</p>
+<p>
+<br/>Le niveau relatif des rayonnements non essentiels admissible au-dessus de 40 MHz, mesuré à l'entrée de la ligne d'alimentation de l'antenne, est :<br/>
+<br/>- d'au moins - 50 dB pour les émetteurs de puissance inférieure ou égale à 25 W ;<br/>
+<br/>- d'au moins - 60 dB pour les émetteurs de puissance supérieure à 25 W.<br/>
+<br/>Le filtrage de l'alimentation de l'émetteur est obligatoire lorsque cette alimentation provient du réseau de distribution électrique ; en particulier, les tensions perturbatrices réinjectées dans le réseau mesurées aux bornes d'un réseau fictif en  V  d'impédance de 50 ohms, ne doivent pas dépasser :<br/>
+<br/>2 mV pour des fréquences perturbatrices entre 0,15 MHz et 0,5 MHz ;<br/>
+<br/>1 mV pour des fréquences perturbatrices entre 0,5 MHz et 30 MHz.<br/>
+<br/>Pour la mesure de ces valeurs, l'émetteur est connecté sur charge non rayonnante et il n'est pas tenu compte de l'émission fondamentale.</p>
+<p>
+<br/>Transmissions de signaux<br/>
+<br/>par stations répétitrices de toutes natures</p>
+<p>
+<br/>Les stations répétitrices de toutes natures sont soumises aux conditions complémentaires suivantes. Les transmissions se font uniquement dans les classes d'émissions autorisées par la présente décision. Le routage des messages doit faire apparaître les indicatifs à toutes les étapes de la transmission. Les stations répétitrices doivent transmettre leur indicatif en début et fin de transmission. Les dispositions des protocoles ou logiciels informatiques utilisés doivent être conformes à la présente décision. Un dispositif d'arrêt d'urgence de toute station automatique doit être prévu.<br/>
+<br/>Les émissions de balises de fréquences sont effectuées dans les classes d'émissions A1A, F1A ou F2A.</p>
+<p>
+<br/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000043220263" datesignatexte="2021-03-02" id="LEGIARTI000043222599" naturetexte="ARRETE" nortexte="ECOI2101798A" num="8" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 2 mars 2021 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

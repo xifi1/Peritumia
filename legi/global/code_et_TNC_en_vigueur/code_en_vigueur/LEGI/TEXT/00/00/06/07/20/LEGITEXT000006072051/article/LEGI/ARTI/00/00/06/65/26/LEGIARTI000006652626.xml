@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006652626</ID>
+<ANCIEN_ID>SBAXXXXXXXX5X12300AAXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/26/LEGIARTI000006652626.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>123</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1926-12-15</DATE_DEBUT>
+<DATE_FIN>1959-11-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072051" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail maritime" debut="1926-02-15" fin="2999-01-01" id_txt="LEGITEXT000006072051">Code du travail maritime</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1926-12-15" fin="1959-11-25" id="LEGISCTA000006101386">Titre 7 : Litiges entre armateurs et marins</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-12-15" etat="MODIFIE" fin="1959-11-25" id="LEGIARTI000006652626" num="123" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1998-06-27" etat="ABROGE" fin="2006-01-06" id="LEGIARTI000006652627" num="123" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>Dispositions abrogées.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Décret 59-1137 1959-11-20 ART. 1 : abroge et remplace le titre 7 par des dispositions réglementaires</LIEN>
+<LIEN cidtexte="JORFTEXT000018999905" datesignatexte="1959-11-20" id="LEGIARTI000006662212" naturetexte="DECRET" nortexte="" num="1" numtexte="59-1337" sens="source" typelien="ABROGATION">Décret n°59-1337 du 20 novembre 1959 - art. 1 (Ab) JORF 25 novembre 1959</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 1926-12-13 JORF 15 décembre 1926</LIEN>
+</LIENS>
+</ARTICLE>

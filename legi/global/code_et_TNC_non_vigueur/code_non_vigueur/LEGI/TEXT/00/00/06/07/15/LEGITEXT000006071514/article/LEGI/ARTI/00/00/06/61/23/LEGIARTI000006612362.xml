@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006612362</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X222R09BXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/23/LEGIARTI000006612362.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R222-9-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-07-14</DATE_DEBUT>
+<DATE_FIN>2012-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121949">Livre II : Bois et forêts des particuliers.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138721">Titre II : Organisation et gestion de la forêt privée</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-10-03" fin="2012-07-01" id="LEGISCTA000006152912">Chapitre II : Schémas régionaux de gestion sylvicole des forêts privées et documents de gestion.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-10-03" fin="2012-07-01" id="LEGISCTA000006168928">Section 2 : Plans simples de gestion</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-10-03" fin="2012-07-01" id="LEGISCTA000006184079">Sous-section 2 : Agrément.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-02-07" etat="MODIFIE" fin="2003-10-03" id="LEGIARTI000006612360" num="R222-9-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-10-03" etat="MODIFIE" fin="2006-07-14" id="LEGIARTI000006612361" num="R*222-9-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-07-14" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006612362" num="R222-9-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   En cas de mutation à titre gratuit ou onéreux d'une forêt ayant un plan simple de gestion agréé, le nouveau propriétaire en informe le centre régional de la propriété forestière. Lorsque la forêt fait l'objet de l'engagement fiscal mentionné à l'article R. 222-10, le centre informe la direction départementale de l'agriculture et de la forêt du changement de propriétaire.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret n° 79-114 du 25 janvier 1979</LIEN>
+<LIEN cidtexte="JORFTEXT000000609862" datesignatexte="2006-07-12" id="LEGIARTI000006253082" naturetexte="DECRET" nortexte="AGRF0601025D" num="12" numtexte="2006-871" sens="source" typelien="MODIFICATION">Décret n°2006-871 du 12 juillet 2006 - art. 12 () JORF 14 juillet 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000026120331" datesignatexte="2012-06-29" id="LEGIARTI000026124107" naturetexte="DECRET" nortexte="AGRS1202581D" num="6" numtexte="2012-836" sens="cible" typelien="ABROGE">Décret n°2012-836
+ du 29 juin 2012 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000026128980" naturetexte="CODE" nortexte="" num="R312-11" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier (nouveau) - art. R312-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612363" naturetexte="CODE" nortexte="" num="R222-10" numtexte="" sens="source" typelien="CITATION">Code forestier - art. R222-10</LIEN>
+</LIENS>
+</ARTICLE>

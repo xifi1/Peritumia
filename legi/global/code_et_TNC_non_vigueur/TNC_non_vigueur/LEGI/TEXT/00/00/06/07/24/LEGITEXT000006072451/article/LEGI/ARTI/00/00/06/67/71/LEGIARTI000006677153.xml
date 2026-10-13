@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006677153</ID>
+<ANCIEN_ID>SHICNXXXXXXA16AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/67/71/LEGIARTI000006677153.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>16</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1974-08-28</DATE_DEBUT>
+<DATE_FIN>1985-08-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072451" date_publi="2999-01-01" date_signature="1974-07-24" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 24 juillet 1974" debut="1974-08-28" fin="1985-08-02" id_txt="LEGITEXT000006072451">Arrêté du 24 juillet 1974 fixant, par voie de dispositions générales, des mesures de prévention relatives aux téléphériques de service susceptibles de transporter des personnes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1974-08-28" fin="1985-08-02" id="LEGISCTA000006102777">CHAPITRE 2 : CONDITIONS TECHNIQUES DE CONSTRUCTION</TITRE_TM>
+<TM>
+<TITRE_TM debut="1974-08-28" fin="1985-08-02" id="LEGISCTA000006124823">Sécurité des câbles</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1974-08-28" etat="ABROGE" fin="1985-08-02" id="LEGIARTI000006677153" num="16" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>   On appelle sécurité d'un câble le rapport de sa charge de rupture effective à la traction maximale qu'il est appelé à supporter en service.<br/>
+    Tous les câbles destinés à la construction d'un téléphérique de service susceptible de transporter des personnes doivent être soumis à un essai de rupture par traction.<br/>
+    Pour l'exploitation courante, les sécurités sont au moins égales aux valeurs suivantes :<br/>
+<br/>
+    1° Câbles porteurs : 3,15.<br/>
+<br/>
+    2° Câbles tracteurs :<br/>
+    a) Pour les téléphériques qui sont munis des dispositifs complémentaires prescrits à l'article 22 ci-après et dont le chariot est entraîné par un ou deux câbles tracteurs : 4 pour le tracteur ou l'ensemble des deux tracteurs ;<br/>
+    b) Pour les téléphériques qui ne sont pas munis des dispositifs complémentaires mentionnés à l'article 22 ci-après et dont le chariot est entraîné par trois câbles tracteurs : 4,50 pour l'ensemble des trois tracteurs ;<br/>
+    c) Pour les téléphériques qui ne sont pas munis des dispositifs complémentaires mentionnés à l'article 22 ci-après et dont le chariot est entraîné par un ou deux câbles tracteurs : 5 pour le tracteur ou l'ensemble des deux tracteurs.<br/>
+<br/>
+    3° Câbles de freinage, d'agrippement et de secours : 3,15.<br/>
+<br/>
+    4° Câbles de tension : 6.<br/>
+<br/>
+    Ce taux peut être modifié en fonction des diamètres d'enroulement du câble.<br/>
+    La sécurité minimale de 3,15 imposée ci-dessus aux câbles de freinage, d'agrippement et de secours s'entend compte tenu des effets dynamiques qui peuvent résulter de la soudaineté de l'application des tractions supplémentaires auxquelles ils sont soumis lors de leur entrée en jeu. Pour l'évaluation de ces effets dynamiques, le surcroît de traction à prendre en compte, tel qu'il est appelé à s'exercer après disparition des effets dynamiques, doit être doublé.<br/>
+    Compte tenu desdits effets, la sécurité des câbles d'agrippement et de secours doit rester au moins égale à 1,5.<br/>
+    La sécurité de 3,15 imposée ci-dessus aux câbles porteurs s'entend compte tenu des efforts que peuvent exercer sur ces câbles les freins de chariot quant il en existe. Mais il n'est pas nécessaire dans ce cas, de majorer ces efforts, comme cela est prévu plus haut, pour tenir compte des effets dynamiques qui prennent naissance du fait de leur application.<br/>
+    Tous les câbles porteurs ou tracteurs doivent être mis en tension à l'aide de contrepoids. Toutefois, il peut être admis que des câbles porteurs soient à double ancrage, mais alors les calculs de l'installation doivent justifier de leur traction compte tenu de tous les éléments à faire intervenir (allongement du câble et variations de température notamment) et il doit être procédé sur le câble en service, aussi fréquemment qu'il est nécessaire, à des mesures de flèches ou de traction permettant de contrôler les résultats de calcul.<br/>
+   Les calculs de l'installation doivent, dans tous les cas, justifier de l'adhérence du câble tracteur ou des câbles tracteurs sur la poulie motrice.<br/>
+    Si l'on désigne par T et t la tension de câble tracteur de part et d'autre de la poulie d'entraînement, T étant la plus élevé des deux tensions,<br/>
+               T<br/>
+    le rapport - doit, dans toutes les circonstances de<br/>
+               t<br/>
+ l'installation, satisfaire à la condition suivante :<br/>
+     T<br/>
+     - inférieur ou égal à e 0,9 f alpha<br/>
+     t<br/>
+    Dans cette formule, e est la base des logarithmes naturels, alpha est l'angle d'enroulement exprime en radians, f est la valeur minimale, telle qu'elle résulte de l'expérience acquise et compte tenu de l'influence du graissage ainsi que des conditions atmosphériques, du coefficient de frottement du métal du câble tracteur sur la surface de gorge de la poulie.<br/>
+    En principe, les valeurs ci-après de f peuvent être admises sans justifications particulières :<br/>
+<br/>
+    Poulie sans garniture : 0,10 ;<br/>
+    Poulie avec ganiture :  0,15.<br/>
+<br/>
+    Des coefficients de frottement plus élevés peuvent être adoptés, sur justifications convenables, s'il est fait usage de garnitures spéciales.<br/>
+<br/>
+    Alinéa 1 - On appelle sécurité d'un câble le rapport de sa charge de rupture à la traction maximale qu'il est appelé à supporter en service. La charge de rupture se définit comme il suit :<br/>
+    Tous les câbles destinés à la construction d'un téléphérique de service susceptible de transporter des personnes doivent être soumis à un essai de rupture par traction, effectué sur un tronçon prélevé à l'une des extrémités du câble et ayant une longueur suffisante pour que la distance entre attaches soit supérieure à 50 d (d étant le diamètre du câble) et, de toute façon, au moins égale à un mètre.<br/>
+    La mise en tension du câble doit se faire progressivement sans que l'accroissement en charge rapporté à la section nominale du câble (voir art. 19 et 20), c'est-à-dire à la section droite de ses fils métalliques constitutifs autres que ceux entrant dans la constitution d'une âme en textile métal, excède 0,50 daN par millimètre carré et par seconde. La charge de rupture du câble est la force exercée sur lui immédiatement avant la rupture du tronçon.<br/>
+<br/>
+    Alinéa 9 - Par justifications particulières, exigées dans le cas de câbles porteurs à double ancrage, il faut entendre un calcul, complété par plusieurs essais avec mesures de flèches, exécutés au moins deux fois par an, avec différence de température de 20 degrés.<br/>
+    En ce qui concerne le calcul, l'attention doit être appelée sur l'influence des effets dynamiques, étant donné les vitesses admises, et sur celle de la température sur la variation de la longueur du câble (cas des basses températures) (voir art. 3).<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1974-07-24 annexe ART. 51</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1974-07-24 art. 19, art. 20, art. 22, art. 3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1985-06-25 ART. 1 JORF 2 AOUT 1985</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1985-06-25 ART. 2 : Les présentes dispositions demeurent applicables aux téléphériques existant, durant une période de deux ans à compter de la publication du présent arrêté</LIEN>
+</LIENS>
+</ARTICLE>

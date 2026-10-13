@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031277641</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/27/76/LEGIARTI000031277641.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2017-07-01</DATE_DEBUT>
+<DATE_FIN>2022-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000031276723" date_publi="2015-10-07" date_signature="2015-08-31" ministere="Ministère du logement, de l'égalité des territoires et de la ruralité" nature="ARRETE" nor="ETLL1515423A" num="" num_parution_jo="0232">
+<TITRE_TXT c_titre_court="ARRÊTÉ du 31 août 2015" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000031276723">Arrêté du 31 août 2015 relatif à la vérification par tierce partie indépendante des déclarations environnementales des produits de construction, des produits de décoration et des équipements électriques, électroniques et de génie climatique destinés à un usage dans les ouvrages de bâtiment</TITRE_TXT>
+<TITRE_TXT c_titre_court="ARRÊTÉ du 31 août 2015" debut="2017-07-01" fin="2022-01-01" id_txt="LEGITEXT000031277633">Arrêté du 31 août 2015 relatif à la vérification par tierce partie indépendante des déclarations environnementales des produits de construction, des produits de décoration et des équipements électriques, électroniques et de génie climatique destinés à un usage dans les ouvrages de bâtiment</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2017-07-01" etat="ABROGE" fin="2022-01-01" id="LEGIARTI000031277641" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000031276727" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>La déclaration environnementale mentionnée à l'article R. 214-27 du code de la consommation fait l'objet d'une vérification par tierce partie indépendante mentionnée à l'article R. 214-31 du code de la consommation portant sur :</p>
+<p>
+<br/>-les informations générales relevant du déclarant et de la déclaration environnementale ;<br/>-l'unité fonctionnelle et la durée de vie du produit ;<br/>-la description du produit ;<br/>-les périmètres objet de l'analyse du cycle de vie (les frontières du système et le critère de coupure délimitant les flux pris en compte dans l'analyse du cycle de vie) ;<br/>-la collecte et la sélection des données pour l'inventaire du cycle de vie ;<br/>-le développement de scenarii pour les différentes étapes du cycle de vie du produit ;<br/>-les allocations des flux et matières opérées par le déclarant dans la déclaration environnementale ;<br/>-la modélisation du cycle de vie du produit ;<br/>-les paramètres de l'inventaire et l'évaluation des aspects environnementaux du cycle de vie pour le calcul des indicateurs ;<br/>-la présentation et l'interprétation des résultats de l'analyse du cycle de vie ;<br/>-la documentation des informations environnementales additionnelles ;<br/>-la représentativité géographique, technologique et temporelle des données environnementales relatives au produit mis sur le marché français ;<br/>-dans le cas de la déclaration collective mentionnée à l'article 10 de l'arrêté du 23 décembre 2013 et à l'article 9 de l'arrêté du 31 août susvisé, le cadre de validité.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028398569" datesignatexte="2013-12-23" id="JORFARTI000028398587" naturetexte="ARRETE" nortexte="ETLL1331233A" num="10" numtexte="" sens="source" typelien="CITATION">Arrêté du 23 décembre 2013 - art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000031276694" datesignatexte="2015-08-31" id="JORFARTI000031276709" naturetexte="ARRETE" nortexte="ETLL1515422A" num="9" numtexte="" sens="source" typelien="CITATION">ARRÊTÉ du 31 août 2015 - art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000044525687" datesignatexte="2021-12-14" id="LEGIARTI000044537334" naturetexte="ARRETE" nortexte="LOGL2113188A" num="9" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 14 décembre 2021 - art. 9</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000028414427" naturetexte="CODE" nortexte="" num="R214-27" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. R214-27</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000028414435" naturetexte="CODE" nortexte="" num="R214-31" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. R214-31</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024098481</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/09/84/LEGIARTI000024098481.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2012-01-01</DATE_DEBUT>
+<DATE_FIN>2019-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024095776" date_publi="2011-05-31" date_signature="2011-05-19" ministere="Ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat" nature="ARRETE" nor="BCRE1106037A" num="" num_parution_jo="0126">
+<TITRE_TXT c_titre_court="Arrêté du 19 mai 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024095776">Arrêté du 19 mai 2011 fixant les règles d'organisation générale, la nature et le programme des épreuves des concours spéciaux pour le recrutement de contrôleurs des finances publiques de 2e classe affectés au traitement de l'information en qualité de programmeur</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 mai 2011" debut="2012-01-01" fin="2999-01-01" id_txt="LEGITEXT000024098475">Arrêté du 19 mai 2011 fixant les règles d'organisation générale, la nature et le programme des épreuves des concours spéciaux pour le recrutement de contrôleurs des finances publiques de 2e classe affectés au traitement de l'information en qualité de programmeur</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2012-01-01" fin="2999-01-01" id="LEGISCTA000024098480">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-01" etat="MODIFIE" fin="2019-01-01" id="LEGIARTI000024098481" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036549049" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024095791" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br clear="none"/>
+</p>
+<p>Epreuve orale d'admission du concours interne</p>
+<p>
+<br clear="none"/>MODÈLE DE DOSSIER DE PRÉSENTATION SOUS FORME DE FICHE<br clear="none"/>
+</p>
+<p>
+<br clear="none"/>Vous pouvez consulter le modèle dans le JO<br clear="none"/>n° 126 du 31/05/2011 texte numéro 32<br clear="none"/>
+</p>
+<br/>
+<p>
+http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&amp;dateJO=20110531&amp;numTexte=32&amp;pageDebut=&amp;pageFin=</p>
+<p>
+<br clear="none"/>
+</p>
+<p>PROGRAMME DE L'ÉPREUVE ÉCRITE D'ADMISSIBILITÉ N° 2<br clear="none"/>DU CONCOURS EXTERNE DE CONTRÔLEUR PROGRAMMEUR DES FINANCES PUBLIQUES<br clear="none"/>Epreuve informatique<br clear="none"/>I. - Connaissances de base<br clear="none"/>
+</p>
+<p>L'information :<br clear="none"/>Représentation de l'information :<br clear="none"/>― notion de bit, caractère, mot ;<br clear="none"/>― les systèmes de numération ;<br clear="none"/>― les opérations élémentaires ;<br clear="none"/>― la représentation alphanumérique ;<br clear="none"/>― les codages.<br clear="none"/>Les supports de l'information (caractéristiques, utilisation) :<br clear="none"/>― les imprimés et leur conception ;<br clear="none"/>― les cartes mémoires (SSD, par exemple) ;<br clear="none"/>― les bandes magnétiques ;<br clear="none"/>― les disques magnétiques et supports à mémoire flash.<br clear="none"/>Autres supports.<br clear="none"/>Le matériel :<br clear="none"/>Les mémoires :<br clear="none"/>― les différents types de mémoire ;<br clear="none"/>― les principes de fonctionnement ;<br clear="none"/>― les classifications.<br clear="none"/>Les organes de traitement :<br clear="none"/>― les circuits logiques ;<br clear="none"/>― les organes de calcul ;<br clear="none"/>― les organes de commande ;<br clear="none"/>― les bus.<br clear="none"/>Les unités périphériques :<br clear="none"/>― les canaux ;<br clear="none"/>― les unités d'entrée et de sortie ;<br clear="none"/>― les unités de stockage d'information.<br clear="none"/>Les différents types de machine :<br clear="none"/>― les serveurs<br clear="none"/>― les terminaux (PC fixes, portables, tablettes, minitablettes, smartphones...).<br clear="none"/>Notions sur les réseaux de transmission de données.<br clear="none"/>Logiciel (système d'exploitation) :<br clear="none"/>― notions générales ;<br clear="none"/>― mono et multiprogrammation ;<br clear="none"/>― multitraitement ;<br clear="none"/>― langage de commande.<br clear="none"/>
+</p>
+<p>II. - Programmation<br clear="none"/>
+</p>
+<p>Connaissance approfondie d'un langage évolué.<br clear="none"/>Organisation des travaux de programmation :<br clear="none"/>― méthodes. Programmation structurée. Programmation interactive ;<br clear="none"/>― algorithmes. Modes de représentations. Pseudo-codes ;<br clear="none"/>― compilation ;<br clear="none"/>― essais. Mise au point ;<br clear="none"/>― maintenance des programmes ;<br clear="none"/>― bibliothèques de programmes ;<br clear="none"/>― outils d'aide à la programmation, dictionnaire de données.<br clear="none"/>Les structures de données, leurs destinations, les modes d'accès :<br clear="none"/>― fichiers :<br clear="none"/>― séquentiels ;<br clear="none"/>― séquentiel indexé ;<br clear="none"/>― tables ;<br clear="none"/>― recherche séquentielle ;<br clear="none"/>― dichotomie ;<br clear="none"/>― bases de données.<br clear="none"/>Les dossiers :<br clear="none"/>― dossier de programmation ;<br clear="none"/>― établissement ;<br clear="none"/>― tenue à jour ;<br clear="none"/>― dossier d'exploitation ;<br clear="none"/>― principaux traitements :<br clear="none"/>― contrôles ;<br clear="none"/>― mises à jour ;<br clear="none"/>― états (avec rupture) ;<br clear="none"/>― tris (appel).<br clear="none"/>
+</p>
+<p>III. - Notions générales sur le droit de l'informatique<br clear="none"/>PROGRAMME DES OPTIONS DE L'ÉPREUVE ÉCRITE D'ADMISSIBILITÉ N° 3<br clear="none"/>DU CONCOURS EXTERNE DE CONTRÔLEUR PROGRAMMEUR DES FINANCES PUBLIQUES<br clear="none"/>1. Mathématiques<br clear="none"/>I. - Algèbre<br clear="none"/>
+</p>
+<p>Résolution d'équations et d'inéquations du premier et du second degré.<br clear="none"/>Résolution de systèmes d'équations linéaires à deux ou trois inconnues. Résolution de systèmes d'inéquations linéaires à deux inconnues.<br clear="none"/>
+</p>
+<p>II. - Fonctions numériques<br clear="none"/>
+</p>
+<p>Généralités : continuité, dérivabilité de la somme, de la différence, du produit ou du quotient des fonctions usuelles.<br clear="none"/>Limites : opérations, compositions, comparaisons. Croissances comparées. Comportement asymptotique.<br clear="none"/>Composition des fonctions.<br clear="none"/>Nombre dérivé d'une fonction en un point. Sens de variation d'une fonction à partir de l'étude de sa dérivée.<br clear="none"/>Intégration, primitives, valeur moyenne d'une fonction sur un intervalle, calculs d'aires.<br clear="none"/>Propriétés de l'intégrale (linéarité, positivité, ordre, relation de Chasles).<br clear="none"/>Représentations graphiques.<br clear="none"/>Liste des fonctions usuelles : polynômes, exponentielles, logarithmes, fonctions circulaires, sommes, différences, quotients, produits et composition de ces fonctions.<br clear="none"/>
+</p>
+<p>III. - Statistiques et probabilités<br clear="none"/>
+</p>
+<p>Dénombrement : arrangements, permutations, combinaisons.<br clear="none"/>Description statistique d'un échantillon ou d'une population. Représentations graphiques.<br clear="none"/>Nuage de points associé à une série statistique à deux variables numériques.<br clear="none"/>Ajustement affine par moindres carrés.<br clear="none"/>Calculs de probabilités.<br clear="none"/>Conditionnement et indépendance. Formule des probabilités totales.<br clear="none"/>Lois de probabilités discrètes. Cas particuliers : loi de Bernoulli, loi binomiale. Espérance, variance, écart-type.<br clear="none"/>Modélisation d'expériences indépendantes (dés, pièces, urnes...).<br clear="none"/>
+</p>
+<p>IV. - Suites numériques<br clear="none"/>
+</p>
+<p>Suites monotones, majorées, minorées, bornées, convergentes. Limites : opérations.<br clear="none"/>Suites arithmétiques, suites géométriques. Somme des n premiers termes.<br clear="none"/>Suites vérifiant une relation de récurrence du type :<br clear="none"/>
+</p>
+<p>u(n + 1) = au(n) + b ou u(n + 2) = au(n + 1) + bu(n)<br clear="none"/>V. - Géométrie dans l'espace<br clear="none"/>
+</p>
+<p>Equations cartésiennes de plans ou droites de l'espace.<br clear="none"/>Calcul vectoriel : somme, produit scalaire, produit vectoriel, relation de Chasles.<br clear="none"/>Vecteurs colinéaires, vecteurs coplanaires.<br clear="none"/>Distance entre deux points.<br clear="none"/>
+</p>
+<p>2. Comptabilité privée<br clear="none"/>I. - Introduction<br clear="none"/>
+</p>
+<p>Règles de base de la comptabilité (notamment structure et problématique comptable, réglementation, obligations générales).<br clear="none"/>Les besoins en information pour la gestion de l'entreprise.<br clear="none"/>La gestion dans l'entreprise : comptabilité et informatique de gestion.<br clear="none"/>
+</p>
+<p>II. - Les traitements en comptabilité générale<br clear="none"/>
+</p>
+<p>Les opérations commerciales (notamment TVA ; réductions ; frais de port ; emballages consignés).<br clear="none"/>Les opérations de trésorerie.<br clear="none"/>Les opérations d'acquisition et de cession d'immobilisations corporelles et incorporelles.<br clear="none"/>Les opérations financières.<br clear="none"/>Les rémunérations du personnel.<br clear="none"/>Les opérations avec l'Etat et organismes divers.<br clear="none"/>Les opérations de fin d'exercice (notamment amortissements ; dépréciations et provisions ; régularisation des sorties d'actif ; variations des stocks ; produits à recevoir et constatés d'avance ; charges à payer ou constatées d'avance).<br clear="none"/>Etablissement des balances (balance avant inventaire, après inventaire avant et après détermination du résultat).<br clear="none"/>Le résultat et l'imposition des bénéfices.<br clear="none"/>Les documents de synthèse.<br clear="none"/>Les opérations postérieures à la clôture de l'exercice (notamment le paiement de l'impôt sur les sociétés et l'affectation des résultats des entreprises).<br clear="none"/>
+</p>
+<p>III. - L'analyse fonctionnelle des documents de synthèse<br clear="none"/>
+</p>
+<p>Analyse du compte de résultat :<br clear="none"/>― soldes intermédiaires de gestion ;<br clear="none"/>― capacité d'autofinancement ;<br clear="none"/>― ratios.<br clear="none"/>Analyse du bilan :<br clear="none"/>― élaboration du bilan fonctionnel ;<br clear="none"/>― ratios.<br clear="none"/>Tableau de financement.<br clear="none"/>
+</p>
+<p>IV. - Le calcul et l'analyse des coûts<br clear="none"/>
+</p>
+<p>La diversité des coûts.<br clear="none"/>Les coûts complets.<br clear="none"/>Les coûts partiels et leur utilisation.<br clear="none"/>
+</p>
+<p>V. - La gestion prévisionnelle<br clear="none"/>
+</p>
+<p>La diversité des budgets.<br clear="none"/>Le plan d'investissement et de financement.<br clear="none"/>Le budget de trésorerie.<br clear="none"/>Le bilan et le compte de résultats prévisionnels.<br clear="none"/>
+</p>
+<p>3. Eléments d'économie<br clear="none"/>I. - Accumulation du capital, organisation du travail<br clear="none"/>et croissance économique<br clear="none"/>
+</p>
+<p>Croissance, capital et progrès technique : sources, limites de la croissance économique ; accumulation du capital, progrès technique et croissance ; monnaie et financement de l'économie ; fluctuations économiques ; politiques de régulations économiques.<br clear="none"/>Travail et emploi : organisation du travail et croissance ; croissance, progrès technique et emploi.<br clear="none"/>
+</p>
+<p>II. - Inégalités, conflits et cohésion sociale : la dynamique sociale<br clear="none"/>
+</p>
+<p>Stratification sociale et inégalités : notions et dynamique de la stratification sociale ; professions et catégories socioprofessionnelles ; enjeux et déterminants de la mobilité sociale ; idéal démocratique et inégalités.<br clear="none"/>Conflits et mobilisation sociale : mutations du travail et conflits sociaux ; diversification des objets et formes de l'action collective ; changement social.<br clear="none"/>Intégration et solidarité : cohésion sociale et instances d'intégration ; contrôle social ; protection sociale et solidarités collectives.<br clear="none"/>
+</p>
+<p>III. - Les enjeux de l'ouverture internationale<br clear="none"/>
+</p>
+<p>Internationalisation des échanges et mondialisation : commerce international, croissance et développement ; système monétaire et financier international ; stratégies internationales des entreprises ; mondialisation, évolutions sociales et culturelles et régulation.<br clear="none"/>Intégration européenne et politiques économiques et sociales : Union européenne et dynamique de l'intégration régionale ; nouveaux cadres de l'action publique.<br clear="none"/>
+</p>
+<p>IV. - Techniques quantitatives élémentaires<br clear="none"/>
+</p>
+<p>Taux de croissance, coefficient multiplicateur, indices, coefficients budgétaires, élasticités et propensions, valeur/volume, nominal/réel, moyennes arithmétique et géométrique, dispersion, disparité, concentration (courbe de Lorentz), productivité et coûts de production, représentations graphiques (diagramme circulaire, histogramme, pyramide des âges...), graphiques arithmétiques et semi-logarithmiques.<br clear="none"/>
+</p>
+<p>4. Bases juridiques<br clear="none"/>I. - Sources du droit et principes généraux du droit public<br clear="none"/>
+</p>
+<p>La création du droit :<br clear="none"/>― le pouvoir d'élaborer la règle de droit ;<br clear="none"/>― la diversité des sources de droit et leur caractère évolutif ;<br clear="none"/>― la hiérarchie des sources de droit et leur complémentarité.<br clear="none"/>L'Etat et le droit, notions et principes fondateurs :<br clear="none"/>― l'Etat ;<br clear="none"/>― la séparation des pouvoirs ;<br clear="none"/>― la classification des régimes politiques, les institutions publiques (l'organisation constitutionnelle et l'organisation administrative) ;<br clear="none"/>― la Constitution de la Ve République.<br clear="none"/>
+</p>
+<p>II. - Droit civil<br clear="none"/>A. - Introduction à l'étude du droit civil<br clear="none"/>
+</p>
+<p>Les personnes (les droits patrimoniaux et extrapatrimoniaux).<br clear="none"/>Les incapacités.<br clear="none"/>Les biens.<br clear="none"/>La famille.<br clear="none"/>
+</p>
+<p>B. - Droit des obligations<br clear="none"/>
+</p>
+<p>Les obligations : actes et faits juridiques, contrats.<br clear="none"/>La responsabilité civile.<br clear="none"/>
+</p>
+<p>III. - Droit des entreprises<br clear="none"/>A. - Droit commercial<br clear="none"/>
+</p>
+<p>Introduction historique.<br clear="none"/>Le commerçant et son environnement (les actes de commerce, le commerçant, le fonds de commerce).<br clear="none"/>Les sociétés (règles communes, règles spécifiques).<br clear="none"/>
+</p>
+<p>B. - Les effets de commerce<br clear="none"/>
+</p>
+<p>Les instruments de crédit et instruments de paiement.<br clear="none"/>
+</p>
+<p>C. - L'entreprise et le marché<br clear="none"/>
+</p>
+<p>Le droit de la concurrence (notions générales).<br clear="none"/>Le droit de la consommation et la protection du consommateur.<br clear="none"/>
+</p>
+<p>D. - La fiscalité et l'entreprise<br clear="none"/>
+</p>
+<p>Principes généraux de la fiscalité.<br clear="none"/>L'imposition des bénéfices (entreprises individuelles et sociétés).<br clear="none"/>La taxe sur la valeur ajoutée.<br clear="none"/>
+</p>
+<p>PROGRAMME DE L'ÉPREUVE ÉCRITE D'ADMISSIBILITÉ N° 2<br clear="none"/>DU CONCOURS INTERNE DE CONTRÔLEUR PROGRAMMEUR DES FINANCES PUBLIQUES<br clear="none"/>Epreuve informatique<br clear="none"/>I. - Connaissances de base<br clear="none"/>
+</p>
+<p>L'information :<br clear="none"/>Représentation de l'information :<br clear="none"/>― notion de bit, caractère, mot ;<br clear="none"/>― les systèmes de numération ;<br clear="none"/>― les opérations élémentaires ;<br clear="none"/>― la représentation alphanumérique ;<br clear="none"/>― les codages.<br clear="none"/>Les supports de l'information (caractéristiques, utilisation) :<br clear="none"/>― les imprimés et leur conception ;<br clear="none"/>― les cartes mémoires (SSD, par exemple) ;<br clear="none"/>― les bandes magnétiques ;<br clear="none"/>― les disques magnétiques et supports à mémoire flash.<br clear="none"/>Autres supports.<br clear="none"/>Le matériel :<br clear="none"/>Les mémoires :<br clear="none"/>― les différents types de mémoire ;<br clear="none"/>― les principes de fonctionnement ;<br clear="none"/>― les classifications.<br clear="none"/>Les organes de traitement :<br clear="none"/>― les circuits logiques ;<br clear="none"/>― les organes de calcul ;<br clear="none"/>― les organes de commande ;<br clear="none"/>― les bus.<br clear="none"/>Les unités périphériques :<br clear="none"/>― les canaux ;<br clear="none"/>― les unités d'entrée et de sortie ;<br clear="none"/>― les unités de stockage d'information.<br clear="none"/>Les différents types de machine :<br clear="none"/>― les serveurs ;<br clear="none"/>― les terminaux (PC fixes, portables, tablettes, minitablettes, smartphones...).<br clear="none"/>Notions sur les réseaux de transmission de données.<br clear="none"/>Logiciel (système d'exploitation) :<br clear="none"/>― notions générales ;<br clear="none"/>― mono et multiprogrammation ;<br clear="none"/>― multitraitement ;<br clear="none"/>― langage de commande.<br clear="none"/>
+</p>
+<p>II. - Programmation<br clear="none"/>
+</p>
+<p>Connaissance approfondie d'un langage évolué.<br clear="none"/>Organisation des travaux de programmation :<br clear="none"/>― méthodes. Programmation structurée. Programmation interactive ;<br clear="none"/>― algorithmes. Modes de représentations. Pseudo-codes ;<br clear="none"/>― compilation ;<br clear="none"/>― essais. Mise au point ;<br clear="none"/>― maintenance des programmes ;<br clear="none"/>― bibliothèques de programmes ;<br clear="none"/>― outils d'aide à la programmation, dictionnaire de données.<br clear="none"/>Les structures de données, leurs destinations, les modes d'accès :<br clear="none"/>― fichiers :<br clear="none"/>― séquentiels ;<br clear="none"/>― séquentiel indexé ;<br clear="none"/>― tables ;<br clear="none"/>― recherche séquentielle ;<br clear="none"/>― dichotomie ;<br clear="none"/>― bases de données.<br clear="none"/>Les dossiers :<br clear="none"/>― le dossier de programmation ;<br clear="none"/>― établissement ;<br clear="none"/>― tenue à jour ;<br clear="none"/>― le dossier d'exploitation ;<br clear="none"/>― les principaux traitements :<br clear="none"/>― contrôles ;<br clear="none"/>― mises à jour ;<br clear="none"/>― états (avec rupture) ;<br clear="none"/>― tris (appel).<br clear="none"/>
+</p>
+<p>III. - Notions générales sur le droit de l'informatique<br clear="none"/>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024095776" datesignatexte="2011-05-19" id="JORFTEXT000024095776" naturetexte="ARRETE" nortexte="BCRE1106037A" num="" numtexte="" sens="source" typelien="CITATION">Arrêté du 19 mai 2011, v. init.</LIEN>
+</LIENS>
+</ARTICLE>

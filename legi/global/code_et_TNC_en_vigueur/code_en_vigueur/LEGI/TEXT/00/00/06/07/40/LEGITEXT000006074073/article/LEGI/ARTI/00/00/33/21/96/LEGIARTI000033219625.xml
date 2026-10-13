@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033219625</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/21/96/LEGIARTI000033219625.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L324-2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-10-09</DATE_DEBUT>
+<DATE_FIN>2019-12-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074073" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du tourisme." debut="2005-01-01" fin="2999-01-01" id_txt="LEGITEXT000006074073">Code du tourisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2999-01-01" id="LEGISCTA000017631888">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2999-01-01" id="LEGISCTA000006107989">LIVRE III : ÉQUIPEMENTS ET AMÉNAGEMENTS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-01-01" fin="2999-01-01" id="LEGISCTA000006128531">TITRE II : HÉBERGEMENTS AUTRES QU'HÔTELS ET TERRAINS DE CAMPING</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-04-15" fin="2999-01-01" id="LEGISCTA000006143189">Chapitre 4 : Meublés de tourisme et chambres d'hôtes</TITRE_TM>
+<TM>
+<TITRE_TM debut="2006-04-15" fin="2999-01-01" id="LEGISCTA000006158462">Section 1 : Meublés de tourisme</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-01-01" etat="MODIFIE" fin="2006-04-15" id="LEGIARTI000006813151" num="L324-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-04-15" etat="MODIFIE" fin="2016-10-09" id="LEGIARTI000006813152" num="L324-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-10-09" etat="MODIFIE" fin="2019-12-29" id="LEGIARTI000033219625" num="L324-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2019-12-29" etat="ABROGE_DIFF" fin="2026-05-20" id="LEGIARTI000041411382" num="L324-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-05-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000050623373" num="L324-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Toute offre ou contrat de location saisonnière doit revêtir la forme écrite et contenir l'indication du prix demandé ainsi qu'un état descriptif des lieux.</p>
+<p>Toute offre de location mentionnée au II de l'article L. 324-1-1 contient le numéro de déclaration mentionné à cet article.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000691977" datesignatexte="1965-11-29" id="JORFTEXT000000691977" naturetexte="LOI" nortexte="" num="" numtexte="65-997" sens="source" typelien="CONCORDANCE">Loi 65-997 1965-11-29 art. 58-1, III</LIEN>
+<LIEN cidtexte="JORFTEXT000000419170" datesignatexte="2004-12-20" id="JORFTEXT000000419170" naturetexte="ORDONNANCE" nortexte="EQUX0400134R" num="" numtexte="2004-1391" sens="source" typelien="CODIFICATION">Ordonnance n° 2004-1391 du 20 décembre 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000033202746" datesignatexte="2016-10-07" id="LEGIARTI000033205192" naturetexte="LOI" nortexte="ECFI1524250L" num="51" numtexte="2016-1321" sens="cible" typelien="MODIFIE">LOI n°2016-1321 du 7 octobre 2016 - art. 51</LIEN>
+<LIEN cidtexte="JORFTEXT000042665780" datesignatexte="2020-12-14" id="LEGITEXT000042666286" naturetexte="DECRET" nortexte="LOGL2022332D" num="" numtexte="2020-1585" sens="cible" typelien="CITATION">Décret n°2020-1585 du 14 décembre 2020 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074073" datesignatexte="2999-01-01" id="LEGIARTI000042667476" naturetexte="CODE" nortexte="" num="D324-1-3" numtexte="" sens="cible" typelien="CITATION">Code du tourisme. - art. D324-1-3 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074073" datesignatexte="2999-01-01" id="LEGIARTI000050650350" naturetexte="CODE" nortexte="" num="L324-2-1" numtexte="" sens="cible" typelien="CITATION">Code du tourisme. - art. L324-2-1 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

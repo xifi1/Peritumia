@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042567531</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/56/75/LEGIARTI000042567531.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>73</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-11-27</DATE_DEBUT>
+<DATE_FIN>2022-03-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000512459" date_publi="1986-01-11" date_signature="1986-01-09" ministere="" nature="LOI" nor="" num="86-33" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 86-33 du 9 janvier 1986" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000512459">LOI n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 86-33 du 9 janvier 1986" debut="1986-01-11" fin="2999-01-01" id_txt="LEGITEXT000006068965">Loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1986-01-11" fin="2021-01-01" id="LEGISCTA000006103458">Chapitre 5 : Notation, avancement, reclassement</TITRE_TM>
+<TITRE_TM debut="2021-01-01" fin="2999-01-01" id="LEGISCTA000038922778">Chapitre 5 : Evaluation de la valeur professionnelle, avancement, reclassement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1986-01-11" fin="2022-03-01" id="LEGISCTA000006125426">Section 3 : Reclassement pour raison de santé</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-01-11" etat="MODIFIE" fin="2020-11-27" id="LEGIARTI000006695982" num="73" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-11-27" etat="ABROGE" fin="2022-03-01" id="LEGIARTI000042567531" num="73" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il peut être procédé dans un corps, cadre d'emplois ou emploi de niveau équivalent ou inférieur au reclassement des fonctionnaires mentionnés à l'article 71 par la voie du détachement. Dès qu'il s'est écoulé une période d'un an, les fonctionnaires détachés dans ces conditions peuvent demander leur intégration dans le corps, cadre d'emplois ou emploi de détachement. Leur ancienneté est déterminée selon les modalités prévues par l'article 72.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="JORFTEXT000000512459" naturetexte="LOI" nortexte="" num="" numtexte="86-33" sens="source" typelien="CITATION">LOI n° 86-33 du 9 janvier 1986</LIEN>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="LEGIARTI000006695981" naturetexte="LOI" nortexte="" num="72" numtexte="86-33" sens="source" typelien="CITATION">LOI n° 86-33 du 9 janvier 1986 - art. 72</LIEN>
+<LIEN cidtexte="JORFTEXT000042565176" datesignatexte="2020-11-25" id="LEGIARTI000042565872" naturetexte="ORDONNANCE" nortexte="TFPF2013339R" num="10" numtexte="2020-1447" sens="cible" typelien="MODIFIE">Ordonnance n°2020-1447 du 25 novembre 2020 - art. 10</LIEN>
+<LIEN cidtexte="JORFTEXT000044411525" datesignatexte="2021-11-24" id="LEGIARTI000044415246" naturetexte="ORDONNANCE" nortexte="TFPF2121004R" num="3" numtexte="2021-1574" sens="cible" typelien="ABROGE">Ordonnance n°2021-1574 du 24 novembre 2021 - art. 3</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000044424466" naturetexte="CODE" nortexte="" num="L826-11" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. L826-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000044416551" datesignatexte="2999-01-01" id="LEGIARTI000044424483" naturetexte="CODE" nortexte="" num="L826-4" numtexte="" sens="cible" typelien="CONCORDANCE">Code général de la fonction publique - art. L826-4 (V)</LIEN>
+</LIENS>
+</ARTICLE>

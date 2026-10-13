@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038331361</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/33/13/LEGIARTI000038331361.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE 1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-04-01</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000835166" date_publi="1973-11-27" date_signature="1973-11-23" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1973" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000835166">Arrêté du 23 novembre 1973 CONDITIONS D'UTILISATION DE L'AERODROME DE TOUSSUS-LE-NOBLE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1973" debut="1973-11-27" fin="2021-07-01" id_txt="LEGITEXT000006075112">Arrêté du 23 novembre 1973 fixant les conditions d'utilisation de l'aérodrome de Toussus-le-Noble</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-27" fin="2021-07-01" id="LEGISCTA000006112497">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-27" etat="MODIFIE" fin="2019-04-01" id="LEGIARTI000006892494" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-04-01" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000038331361" num="ANNEXE 1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Contrôle de l'exposition globale au bruit</p>
+<p>Le contrôle du bruit autour de l'aérodrome de Toussus-le-Noble est effectué en cinq points : Châteaufort (agglomération), Villiers-le-Bacle (agglomération), Magny-les-Hameaux (agglomération), Les Loges-en-Josas (château des Côtes) et Jouy-en-Josas (parc des sports du domaine H.E.C.).</p>
+<p>En chacun de ces points le niveau de bruit au sol s'exprime par un indice appelé indice isopsophique (N), selon la méthode recommandée par la commission de l'environnement du secrétariat général à l'aviation civile.</p>
+<p>Cet indice représente en un point donné l'exposition globale au bruit des avions au cours d'une journée moyenne ; il s'obtient en faisant la somme logarithmique des niveaux de pression acoustique mesurée en décibels D pendant une journée moyenne.</p>
+<p>Dans le cas de Toussus-le-Noble, un enregistrement graphique des niveaux de pression acoustique mesurée en décibels D doit être réalisé chaque année, pendant dix jours, en chacun des cinq points de mesure ; cet enregistrement permet de calculer l'indice isopsophique correspondant à la formule suivante :</p>
+<p>(Formule non reproduite ; voir JORF du 27 novembre 1973)</p>
+<p>où</p>
+<p>N représente l'indice isopsophique ;</p>
+<p>Ni représente le niveau de bruit du passage de l'avion i mesuré en décibels D ;</p>
+<p>P représente le nombre d'avions qui intéressent le point de mesure pendant la période de dix jours,</p>
+<p>et dans laquelle</p>
+<p>A</p>
+<p>10 log - est un terme correctif destiné à tenir compte des Am variations aléatoires journalières du trafic :</p>
+<p>A est le trafic journalier moyen de l'année en cours établi en se basant sur les statistiques officielles ;</p>
+<p>Am est le trafic journalier moyen de la période de dix jours considérée.</p>
+<p>Pour tenir compte de l'influence des sens d'utilisation de piste, la période de dix jours sera choisie aussi représentative que possible de l'utilisation moyenne.</p>
+<p>Les mesures sont effectuées par l'Aéroport de Paris à l'aide d'un appareillage fourni par cet établissement et agréé par le ministère des transports et devant répondre aux normes ISO en vigueur.</p>
+<p>Les mesures sont faites une fois par an pour chacun des cinq points de contrôle ; une seconde série de mesures peut être faite chaque année, lorsque les circonstances l'exigent.</p>
+<p>Pour déterminer la situation témoin, deux séries de mesures seront effectuées dans les douze mois qui suivent la publication de cet arrêté. En chaque point, l'indice témoin sera retenu en faisant la moyenne énergétique des deux indices isopsophiques ainsi mesurés.</p>
+<p>Pour tenir compte du manque de précision des mesures, résultant en particulier de la variation des conditions atmosphériques, un indice pour une année donnée n'est considéré comme significativement différent de l'indice retenu, pour la situation témoin, que lorsqu'il dépasse cette valeur de plus de quatre points d'indice et cela au cours de deux séries de mesures.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038272951" datesignatexte="2019-03-20" id="LEGIARTI000038280816" naturetexte="ARRETE" nortexte="TRAA1903316A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 20 mars 2019 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043679298" datesignatexte="2021-06-11" id="LEGIARTI000043682304" naturetexte="ARRETE" nortexte="TRAA2115677A" num="4" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 11 juin 2021 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

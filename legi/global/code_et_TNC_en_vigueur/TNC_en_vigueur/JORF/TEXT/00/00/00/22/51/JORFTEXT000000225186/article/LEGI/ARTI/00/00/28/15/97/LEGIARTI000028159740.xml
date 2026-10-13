@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028159740</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/15/97/LEGIARTI000028159740.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2013-11-07</DATE_DEBUT>
+<DATE_FIN>2014-03-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000225186" date_publi="2002-05-03" date_signature="2002-04-05" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOL0200031A" num="" num_parution_jo="0103">
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000225186">Arrêté du 5 avril 2002 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé « accès au dossier fiscal des particuliers (ADONIS) »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2002" debut="2009-04-01" fin="2999-01-01" id_txt="LEGITEXT000020469729">Arrêté du 5 avril 2002 portant création par la direction générale des finances publiques d'un traitement automatisé d'informations nominatives dénommé « accès au dossier fiscal des particuliers (ADONIS) »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 5 avril 2002" debut="2002-05-04" fin="2009-04-01" id_txt="LEGITEXT000020462975">Arrêté du 5 avril 2002 portant création par la direction générale des impôts d'un traitement automatisé d'informations nominatives dénommé « accès au dossier fiscal des particuliers (ADONIS) »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-05-04" etat="MODIFIE" fin="2009-04-01" id="LEGIARTI000020462985" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-04-01" etat="MODIFIE" fin="2012-10-19" id="LEGIARTI000020469719" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-10-19" etat="MODIFIE" fin="2013-11-07" id="LEGIARTI000026511208" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-11-07" etat="MODIFIE" fin="2014-03-12" id="LEGIARTI000028159740" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-03-12" etat="MODIFIE" fin="2016-10-15" id="LEGIARTI000028712306" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-10-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033241299" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002012940" num="7" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">I.-Les agents de la direction générale des finances publiques visés à l'article 2 sont destinataires des informations visées au I de l'article 3 en fonction de profils d'habilitation permettant d'accéder au niveau national, interrégional ou départemental de la base. </p>
+<br/>
+<p>Ces profils sont définis à raison des fonctions exercées et des compétences géographiques des agents. </p>
+<br/>
+<p>L'habilitation départementale ou interrégionale couvre les dossiers comportant au moins une occurrence fiscale, respectivement dans le département ou l'interrégion. </p>
+<br/>
+<p>Sont également destinataires des informations visées au I de l'article 3 les agents habilités de la cellule de renseignement financier nationale, en application des dispositions de l'article L. 561-27 du code monétaire et financier. </p>
+<br/>
+<p>II.-Les destinataires des données visées au II de l'article 3 sont les chefs de service pour les données de connexions concernant leurs collaborateurs et les responsables de sécurité du système d'information. </p>
+<br/>
+<p>III.-Un fichier de personnes physiques remplissant une condition de revenu fiscal de référence par part fiscale avec leur civilité, noms, prénoms, date de naissance et adresse ainsi que le nombre de personnes du foyer contribuable à l'impôt sur le revenu est communiqué chaque année aux fournisseurs d'électricité ou de gaz naturel, ou, le cas échéant, à l'organisme désigné à cet effet par ces fournisseurs aux fins d'identifier les personnes susceptibles de bénéficier d'un tarif social de l'énergie, en application des articles L. 337-3 et L. 445-5 du code de l'énergie.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028157059" datesignatexte="2013-10-30" id="LEGIARTI000028158024" naturetexte="ARRETE" nortexte="BUDE1327166A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 octobre 2013 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000020190729" naturetexte="CODE" nortexte="" num="L561-27" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L561-27</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023986686" naturetexte="CODE" nortexte="" num="L337-3" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L337-3</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023987091" naturetexte="CODE" nortexte="" num="L445-5" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L445-5</LIEN>
+</LIENS>
+</ARTICLE>

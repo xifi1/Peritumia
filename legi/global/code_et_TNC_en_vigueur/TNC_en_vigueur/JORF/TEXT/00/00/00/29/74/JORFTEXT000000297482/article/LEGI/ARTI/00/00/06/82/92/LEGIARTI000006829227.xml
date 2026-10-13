@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006829227</ID>
+<ANCIEN_ID>UCIEPXXXXXX006AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/82/92/LEGIARTI000006829227.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>1988-04-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000297482" date_publi="1988-04-15" date_signature="1988-04-13" ministere="" nature="ARRETE" nor="INDH8700886A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 13 avril 1988" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000297482">Arrêté du 13 avril 1988 RELATIF AUX EQUIPEMENTS ET AUX CARACTERISTIQUES THERMIQUES DANS LES BATIMENTS A USAGE INDUSTRIEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 13 avril 1988" debut="1988-04-15" fin="2999-01-01" id_txt="LEGITEXT000006058219">Arrêté du 13 avril 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments à usage industriel</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-04-15" fin="2999-01-01" id="LEGISCTA000006108335">CHAPITRE Ier : Isolation thermique.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="1988-04-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006829227" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le coefficient G1 d'un bâtiment ou d'une partie de bâtiment " chauffé ", auquel s'applique le présent chapitre, ne doit pas dépasser la valeur donnée par la formule :</p>
+<br/>
+<p>a (A1V) + b (A2V) + c (PV) + d (A3V) + e</p>
+<br/>
+<p>dans laquelle</p>
+<p>A1 et A2 sont les surfaces des parois opaques en contact avec l'extérieur ou les locaux " non chauffés ", y compris celles sous comble et sur vide sanitaire, mais non compris celles sur terre-plein et enterrées. A1 correspond aux parois verticales ou faisant avec le plan horizontal un angle supérieur à 60°. A2 correspond aux parois horizontales ou faisant avec le plan horizontal un angle inférieur ou égal à 60° ;</p>
+<p>P est le pourtour extérieur des locaux " chauffés ", sur terre-plein ou enterrés ;</p>
+<p>A3 est la surface des parois transparentes ou translucides en contact avec l'extérieur ou les locaux " non chauffés " ;</p>
+<p>V est le volume intérieur " chauffé " ;</p>
+<p>a, b, c, d et e sont des coefficients dont les valeurs sont données dans les tableaux ci-dessous en fonction de la catégorie du bâtiment ou de la partie du bâtiment considérée, du type de chauffage et de la zone climatique où ce bâtiment est construit.</p>
+<p>Locaux de catégorie D</p>
+<br/>
+<table>
+<tbody>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: TYPE DE CHAUFFAGE :</td>
+</tr>
+<tr>
+<td>: I :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: (1) : H1 : H2 : H3 :</td>
+</tr>
+<tr>
+<td>:--------:--------------------:</td>
+</tr>
+<tr>
+<td>: a : 1,00 : 1,05 : 1,15 :</td>
+</tr>
+<tr>
+<td>: b : 0,40 : 0,45 : 0,50 :</td>
+</tr>
+<tr>
+<td>: c : 1,30 : 1,30 : 1,40 :</td>
+</tr>
+<tr>
+<td>: d : 1,80 : 2,40 : 3,10 :</td>
+</tr>
+<tr>
+<td>: e : 0,12 : 0,12 : 0,12 :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: TYPE DE CHAUFFAGE :</td>
+</tr>
+<tr>
+<td>: II :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: (1) : H1 : H2 : H3 :</td>
+</tr>
+<tr>
+<td>:--------:--------------------:</td>
+</tr>
+<tr>
+<td>: a : 1,15 : 1,25 : 1,35 :</td>
+</tr>
+<tr>
+<td>: b : 0,45 : 0,50 : 0,60 :</td>
+</tr>
+<tr>
+<td>: c : 1,40 : 1,50 : 1,50 :</td>
+</tr>
+<tr>
+<td>: d : 3,10 : 3,90 : 4,70 :</td>
+</tr>
+<tr>
+<td>: e : 0,12 : 0,12 : 0,12 :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+</tbody>
+</table>
+<p>(1) Zone climatique. Locaux de catégorie C</p>
+<br/>
+<table>
+<tbody>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: TYPE DE CHAUFFAGE :</td>
+</tr>
+<tr>
+<td>: I :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: (1) : H1 : H2 : H3 :</td>
+</tr>
+<tr>
+<td>:--------:--------------------:</td>
+</tr>
+<tr>
+<td>: a : 0,90 : 0,95 : 1,00 :</td>
+</tr>
+<tr>
+<td>: b : 0,40 : 0,40 : 0,45 :</td>
+</tr>
+<tr>
+<td>: c : 1,30 : 1,30 : 1,30 :</td>
+</tr>
+<tr>
+<td>: d : 1,20 : 1,40 : 1,60 :</td>
+</tr>
+<tr>
+<td>: e : 0,08 : 0,08 : 0,08 :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: TYPE DE CHAUFFAGE :</td>
+</tr>
+<tr>
+<td>: II :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+<tr>
+<td>: (1) : H1 : H2 : H3 :</td>
+</tr>
+<tr>
+<td>:--------:--------------------:</td>
+</tr>
+<tr>
+<td>: a : 0,95 : 1,00 : 1,05 :</td>
+</tr>
+<tr>
+<td>: b : 0,45 : 0,45 : 0,50 :</td>
+</tr>
+<tr>
+<td>: c : 1,30 : 1,30 : 1,30 :</td>
+</tr>
+<tr>
+<td>: d : 1,40 : 1,60 : 2,30 :</td>
+</tr>
+<tr>
+<td>: e : 0,08 : 0,08 : 0,08 :</td>
+</tr>
+<tr>
+<td>:-----------------------------:</td>
+</tr>
+</tbody>
+</table>
+<p>(1) Zone climatique.</p>
+<p>Une paroi est dite transparente ou translucide si son facteur de transmission lumineuse est égal ou supérieur à 0,2. Dans le cas contraire, elle est dite opaque.</p>
+<br/>
+<p>A1, A2 et P sont comptés de l'intérieur des locaux. A3 est compté en " tableau ", c'est-à-dire menuiserie comprise. P est exprimé en mètres, A1, A2 et A3 en mètres carrés et V en mètres cubes.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

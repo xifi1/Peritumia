@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018728761</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/72/87/LEGIARTI000018728761.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>22</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-04-26</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018697930" date_publi="2008-04-25" date_signature="2008-04-23" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVE0808736A" num="" num_parution_jo="0098">
+<TITRE_TXT c_titre_court="Arrêté du 23 avril 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000018697930">Arrêté du 23 avril 2008 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'électricité d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 avril 2008" debut="2008-04-26" fin="2020-06-26" id_txt="LEGITEXT000018728709">Arrêté du 23 avril 2008 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement au réseau public de transport d'électricité d'une installation de production d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-04-26" fin="2020-06-26" id="LEGISCTA000018728720"> Chapitre III : Fonctionnalités et performances  des installations de production</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-04-26" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000018728761" num="22" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000018697981" num="22" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. ― Toute installation de production doit être conçue de telle sorte que son couplage au réseau public de transport d'électricité soit possible lorsque, simultanément, la fréquence sur le réseau prend n'importe quelle valeur comprise entre 49 Hz à 51 Hz et la tension au point de livraison de l'installation prend n'importe quelle valeur dans une plage de tension d'amplitude de plus ou moins 12 % autour de la tension Un.<br/> II. ― Toute installation de production doit être dotée d'un dispositif permettant son couplage synchrone au réseau public de transport d'électricité dans des conditions d'écart dans les caractéristiques des tensions aux bornes de cette installation et au point de livraison qui ne doivent pas excéder les valeurs ci-après :<br/> Ecart maximal de fréquence : 0,1 Hz.<br/> Ecart maximal de tension : 10 % de Un.<br/> Ecart maximal de phase : 10°.<br/> Toutefois, le gestionnaire du réseau public de transport d'électricité peut accepter une dérogation aux dispositions du premier alinéa au vu des résultats de l'étude de raccordement qui démontrent que l'absence de mise en œuvre d'un tel dispositif n'est pas de nature à mettre en cause la sécurité et la sûreté du réseau public de transport d'électricité ni la qualité de son fonctionnement. Dans ce cas, l'installation de production doit être conçue de telle sorte que son couplage au réseau public de transport d'électricité soit possible sans qu'il en résulte un dépassement des limites admises pour les à-coups de tension définies à l'article 21.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+</LIENS>
+</ARTICLE>

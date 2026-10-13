@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045589516</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/58/95/LEGIARTI000045589516.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L113-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-04-15</DATE_DEBUT>
+<DATE_FIN>2022-11-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023501962" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code minier (nouveau)" debut="2011-03-01" fin="2999-01-01" id_txt="LEGITEXT000023501962">Code minier (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023503996">PARTIE LÉGISLATIVE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023504028">LIVRE IER : LE RÉGIME LÉGAL DES MINES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023504037">TITRE IER : CHAMP D'APPLICATION</TITRE_TM>
+<TM>
+<TITRE_TM debut="2021-08-25" fin="2022-11-12" id="LEGISCTA000043961791">Chapitre III : Politique nationale des ressources et des usages du sous-sol pour une gestion minière durable</TITRE_TM>
+<TITRE_TM debut="2022-11-12" fin="2999-01-01" id="LEGISCTA000046554635">Chapitre III : Politique nationale de gestion durable des ressources et des usages du sous-sol</TITRE_TM>
+<TITRE_TM debut="2022-04-15" fin="2022-11-12" id="LEGISCTA000046590595">Chapitre III : Politique nationale des des ressources et des usages du sous-sol pour une gestion minière durable</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-08-25" etat="MODIFIE" fin="2022-04-15" id="LEGIARTI000043961793" num="L113-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-04-15" etat="MODIFIE" fin="2022-11-12" id="LEGIARTI000045589516" num="L113-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-11-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046554797" num="L113-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Se reporter aux conditions d'application prévues à l'article 27 de l’ordonnance n° 2022-536 du 13 avril 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La politique nationale énoncée à l'article L. 100-4 est élaborée sur la base d'un recensement, réalisé puis mis à jour au moins tous les cinq ans dans des conditions fixées par voie règlementaire, des substances susceptibles d'être présentes dans le sous-sol. <br/>
+<br/>Le schéma départemental d'orientation minière défini à la section 1 du chapitre Ier du titre II du livre VI est compatible avec la politique nationale des ressources et des usages du sous-sol.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000045570540" datesignatexte="2022-04-13" id="LEGIARTI000045572461" naturetexte="ORDONNANCE" nortexte="TREL2205855R" num="4" numtexte="2022-536" sens="cible" typelien="MODIFIE">Ordonnance n°2022-536 du 13 avril 2022 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000043962453" naturetexte="CODE" nortexte="" num="L100-4" numtexte="" sens="source" typelien="CITATION">Code minier (nouveau) - art. L100-4 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000046554683" naturetexte="CODE" nortexte="" num="L312-5" numtexte="" sens="cible" typelien="CITATION">Code minier (nouveau) - art. L312-5 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000045580716" naturetexte="CODE" nortexte="" num="L621-1" numtexte="" sens="cible" typelien="CITATION">Code minier (nouveau) - art. L621-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

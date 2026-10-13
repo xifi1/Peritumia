@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000035991844</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/35/99/18/LEGIARTI000035991844.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-11-10</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000266122" date_publi="2006-06-08" date_signature="2006-05-22" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="BUDL0600073A" num="" num_parution_jo="0131">
+<TITRE_TXT c_titre_court="Arrêté du 22 mai 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000266122">Arrêté du 22 mai 2006 relatif à la mise en service par la direction générale des impôts d'un traitement automatisé de données personnelles dénommé « Télé@ctes »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 mai 2006" debut="2008-07-12" fin="2999-01-01" id_txt="LEGITEXT000019158990">Arrêté du 22 mai 2006 relatif à la mise en service par la   direction générale des finances publiques d'un traitement automatisé de données personnelles dénommé « Télé@ctes »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 mai 2006" debut="2006-06-09" fin="2008-07-12" id_txt="LEGITEXT000019156997">Arrêté du 22 mai 2006 relatif à la mise en service par la direction générale des impôts d'un traitement automatisé de données personnelles dénommé « Télé@ctes »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-06-09" etat="MODIFIE" fin="2008-07-12" id="LEGIARTI000019157000" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-07-12" etat="MODIFIE" fin="2012-05-09" id="LEGIARTI000019158997" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-09" etat="MODIFIE" fin="2017-11-10" id="LEGIARTI000025886668" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-11-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000035991844" num="3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001879068" num="3" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. - Les données à caractère personnel traitées sont :</p>
+<p>1. En ce qui concerne les agents habilités de la direction générale des finances publiques :</p>
+<p>- identifiant professionnel ;</p>
+<p>- nom et prénom usuels ;</p>
+<p>- grade ;</p>
+<p>- code SAGES ;</p>
+<p>- service d'affectation ;</p>
+<p>- type d'affectation, principale ou secondaire ;</p>
+<p>- profil utilisateur.</p>
+<p>2. En ce qui concerne tous les documents :</p>
+<p>- nom et titre du rédacteur ou requérant ;</p>
+<p>- adresse professionnelle de l'étude notariale ;</p>
+<p>- référence notariale de la formalité.</p>
+<p>Pour l'acte de vente, l'acte de vente rectificatif, le bordereau d'inscription, le bordereau rectificatif d'inscription, l'acte de mainlevée, la servitude, l'attestation immobilière après décès, l'avenant, la convention de rechargement, le renouvellement d'inscription, l'attestation rectificative :</p>
+<p>- date de l'acte ;</p>
+<p>- qualification juridique de l'acte ;</p>
+<p>- intitulé du dossier ;</p>
+<p>- référence usager ;</p>
+<p>- date extrême d'effet ;</p>
+<p>- caractère de charge ;</p>
+<p>- certificat d'identité des parties ;</p>
+<p>- certificat de conformité à la minute ;</p>
+<p>- référence et date du modèle 1 ;</p>
+<p>- référence de la demande de renseignement initiale (prorogation) ;</p>
+<p>- indicateur de transfert de propriété ;</p>
+<p>- indicateur d'occupation de l'immeuble cédé ;</p>
+<p>- indicateur du prix partiel (prix d'acquisition) ;</p>
+<p>- modalité de paiement.</p>
+<p>Pour la réquisition :</p>
+<p>- intitulé du dossier ;</p>
+<p>- référence usager ;</p>
+<p>- période de certification ;</p>
+<p>- libellé du dossier ;</p>
+<p>- coût de la demande ;</p>
+<p>- indicateur des frais de correspondance ;</p>
+<p>- référence de la réquisition initiale pour la réquisition complémentaire.</p>
+<p>Pour la déclaration de plus-value immobilière (PVI) et de taxe forfaitaire sur la première cession de terrains nus devenus constructibles (TFCTC) :</p>
+<p>-identifiant PVI ;<br/>
+-fondement de la taxation ;<br/>
+-formulaire PVI-TFCTC.</p>
+<p>3. En ce qui concerne les personnes parties à l'acte :</p>
+<p>Pour l'acte de vente, l'acte de vente rectificatif, le bordereau d'inscription, le bordereau rectificatif d'inscription, l'acte de mainlevée, la servitude, l'attestation immobilière après décès, l'avenant, la convention de rechargement, le renouvellement d'inscription, l'attestation rectificative et la réquisition :</p>
+<p>Identité personnes physiques et adresse :</p>
+<p>- nom patronymique, prénoms et civilité ;</p>
+<p>- profession (facultatif) ;</p>
+<p>- date de naissance ;</p>
+<p>- date de décès (facultatif) ;</p>
+<p>- commune et département de naissance ;</p>
+<p>- libellé de la commune de naissance ;</p>
+<p>- pays de naissance ;</p>
+<p>- qualité de la personne (disposant, bénéficiaire, créancier, débiteur, caution, propriétaire du fonds servant, propriétaire du fonds dominant) ;</p>
+<p>- nom patronymique du conjoint ;</p>
+<p>- liste des prénoms du conjoint ;</p>
+<p>- régime matrimonial ;</p>
+<p>- boîte postale ;</p>
+<p>- numéro de voie, extension de voie, type de voie et nom de la voie ;</p>
+<p>- nom du lieudit ;</p>
+<p>- complément d'adresse ;</p>
+<p>- code postal ;</p>
+<p>- libellé de la commune ;</p>
+<p>- libellé du pays.</p>
+<p>Identité personnes morales et adresse :</p>
+<p>- numéro SIREN ;</p>
+<p>- raison sociale ;</p>
+<p>- sigle de la société ;</p>
+<p>- catégorie et forme juridiques ;</p>
+<p>- associés de la personne morale ;</p>
+<p>- situation au regard du registre du commerce et des sociétés (société immatriculée ou non ou société en cours d'immatriculation) ;</p>
+<p>- date de dépôt de statuts ;</p>
+<p>- date de dissolution (facultatif) ;</p>
+<p>- qualité de la personne morale ;</p>
+<p>- boîte postale ;</p>
+<p>- numéro de voie, extension dans la voie, type de voie et nom de la voie ;</p>
+<p>- nom du lieudit ;</p>
+<p>- compléments d'adresse ;</p>
+<p>- code postal ;</p>
+<p>- ville du siège social ;</p>
+<p>- libellé du pays ;</p>
+<p>- lieu d'existence.</p>
+<p>Pour la déclaration de PVI et TFCTC :<br/>
+<br/>
+Identité des personnes physiques :</p>
+<p>- nom de famille, prénoms ;<br/>
+<br/>
+- qualité de la personne (cédant).</p>
+<p>Identité des personnes morales :</p>
+<p>- raison sociale.</p>
+<p>Pour les factures dématérialisées :</p>
+<p>Identité personnes physiques :</p>
+<p>- intitulé du dossier ;</p>
+<p>- nom et prénom de la personne physique (facultatif).</p>
+<p>Identité personnes morales :</p>
+<p>- dénomination de la personne morale dans l'intitulé du dossier (facultatif).</p>
+<p>Adresse du bureau des hypothèques qui émet la facture et de l'office notarial :</p>
+<p>- résidence ou bâtiment ;</p>
+<p>- numéro et libellé de la voie ;</p>
+<p>- lieudit ;</p>
+<p>- code postal et localité ;</p>
+<p>- numéros de téléphone et de télécopie ;</p>
+<p>- adresse de messagerie électronique du bureau des hypothèques.</p>
+<p>4. En ce qui concerne les mentions :</p>
+<p>Mentions communes à l'acte de vente, l'acte de vente rectificatif, au bordereau d'inscription, au bordereau rectificatif d'inscription, au renouvellement d'inscription, à l' avenant, à la convention de rechargement, la servitude, l'attestation immobilière après décès et l'attestation rectificative :</p>
+<p>- déclarations fiscales nécessaires à la liquidation et à l'assiette de tous salaires, impôts, droits et taxes ;</p>
+<p>- projet de liquidation des droits (article 255, annexe III du code général des impôts) ;</p>
+<p>- références des articles du code général des impôts correspondants aux régimes fiscaux concernés.</p>
+<p>Mentions spécifiques à chaque type d'acte :</p>
+<p>- référence de publication du titre constituant l'origine de propriété immédiate et prix d'acquisition ;</p>
+<p>- prix ou évaluation et modalités de paiement (prêt, comptant, hors la vue du notaire, rente viagère, inconnu).</p>
+<p>- pour le bordereau d'inscription, le bordereau rectificatif d'inscription, le renouvellement d'inscription :</p>
+<p>- immeuble grevé ;</p>
+<p>- créance garantie ;</p>
+<p>- montant du prêt, taux d'intérêt, montant des accessoires ;</p>
+<p>- date d'exigibilité ;</p>
+<p>- somme rechargeable (facultatif).</p>
+<p>Pour l'avenant :</p>
+<p>- somme rechargeable (facultatif).</p>
+<p>Pour la convention de rechargement :</p>
+<p>- créance garantie ;</p>
+<p>- montant du prêt, taux d'intérêt, montant des accessoires.</p>
+<p>Pour la servitude :</p>
+<p>- désignation de l'immeuble fonds servant ;</p>
+<p>- désignation de l'immeuble fonds dominant ;</p>
+<p>- prix ou évaluation du droit constitué par la servitude (facultatif) ;</p>
+<p>- modalités de paiement ;</p>
+<p>- prix d'acquisition.</p>
+<p>Pour l'acte de mainlevée :</p>
+<p>- la référence à l'inscription radiée.</p>
+<p>Pour l'attestation immobilière après décès :</p>
+<p>- dévolution successorale : droit réel immobilier revenant à chaque ayant droit sur les immeubles de la succession.</p>
+<p>Pour la facture dématérialisée :</p>
+<p>- ensemble des éléments permettant la liquidation de l'impôt à acquitter ou acquitté.</p>
+<p>5. En ce qui concerne le bien immobilier :</p>
+<p>- les références cadastrales ;</p>
+<p>- les données de la parcelle ;</p>
+<p>- les données de la subdivision fiscale ;</p>
+<p>- nature et descriptif des biens ;</p>
+<p>- les éléments d'évaluation ;</p>
+<p>- identifiant de l'immeuble ;</p>
+<p>- indicateur de déclaration ;</p>
+<p>- superficie et contenance.</p>
+<p>II. - Les données traitées relatives à la réponse du service de publicité foncière sont :</p>
+<p>Outre les données telles que transmises par le notaire :</p>
+<p>1. En ce qui concerne l'acte de vente, l'acte de vente rectificatif, l'inscription, le bordereau rectificatif d'inscription, l'acte de mainlevée, la servitude, l'attestation immobilière après décès, l'avenant, la convention de rechargement, le renouvellement d'inscription et l'attestation rectificative :</p>
+<p>- nom, prénom et grade de l'agent signataire de la réponse ;</p>
+<p>- nom, prénom et grade du délégataire avec transfert de responsabilité ;</p>
+<p>- date et lieu de dépôt ;</p>
+<p>- date et référence de publication ;</p>
+<p>- nom du service de publicité foncière ;</p>
+<p>- date de la validation par le responsable du service de publicité foncière de la réponse ;</p>
+<p>- base et taux d'imposition ;</p>
+<p>- droits perçus ;</p>
+<p>- si rejet, date du rejet, type de rejet (total ou partiel) et numéro de dépôt et causes de rejet ;</p>
+<p>- si régularisation, date de la régularisation et référence de l'acte de régularisation ;</p>
+<p>- si refus, date du refus, libellé de la cause de refus.</p>
+<p>2. En ce qui concerne la réquisition :</p>
+<p>- nom, prénom et grade de l'agent signataire de la réponse ;</p>
+<p>- nom, prénom et grade du délégataire avec transfert de responsabilité ;</p>
+<p>- numéro de dossier Fidji ;</p>
+<p>- date de dépôt ;</p>
+<p>- référence Fidji de la réquisition ;</p>
+<p>- référence Fidji de la réquisition initiale (si prorogation) ;</p>
+<p>- libellé de la conservation des hypothèques ;</p>
+<p>- libellé de la cause de refus ;</p>
+<p>- date de la validation par le conservateur de la réponse.</p>
+<p>III. - Les données relatives au paiement sont :</p>
+<p>- numéro CRPCEN (identifiant de l'étude) ;</p>
+<p>- nom de l'étude notariale ;</p>
+<p>- titre (forme juridique) ;</p>
+<p>- adresse mél, numéro de télécopie et numéro de téléphone de l'étude notariale ;</p>
+<p>- RIB de l'étude notariale ;</p>
+<p>- référence du virement ;</p>
+<p>- montant du virement déclaré ;</p>
+<p>- libellé du virement ;</p>
+<p>- numéro du compte client.</p>
+<p>IV. - Les documents joints en annexe de l'acte de vente sont :</p>
+<p>- les documents d'état civil relatifs aux parties à l'acte ;<br/>
+<br/>
+- les documents d'arpentage.  </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000035989105" datesignatexte="2017-10-10" id="LEGIARTI000035990018" naturetexte="ARRETE" nortexte="CPAE1728737A" num="3" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 10 octobre 2017 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044537194</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/53/71/LEGIARTI000044537194.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE III</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2022-11-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000044525628" date_publi="2021-12-21" date_signature="2021-12-14" ministere="Ministère de la transition écologique Logement" nature="ARRETE" nor="LOGL2113185A" num="" num_parution_jo="0296">
+<TITRE_TXT c_titre_court="Arrêté du 14 décembre 2021" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000044525628">Arrêté du 14 décembre 2021 relatif à la déclaration environnementale des produits destinés à un usage dans les ouvrages de bâtiment et à la déclaration environnementale des produits utilisée pour le calcul de la performance environnementale des bâtiments</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 14 décembre 2021" debut="2021-12-22" fin="2999-01-01" id_txt="LEGITEXT000044537145">Arrêté du 14 décembre 2021 relatif à la déclaration environnementale des produits destinés à un usage dans les ouvrages de bâtiment et à la déclaration environnementale des produits utilisée pour le calcul de la performance environnementale des bâtiments</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2021-12-22" fin="2999-01-01" id="LEGISCTA000044537158">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-01" etat="MODIFIE" fin="2022-11-01" id="LEGIARTI000044537194" num="ANNEXE III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-11-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046482630" num="ANNEXE III" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000044525685" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>CALCUL DES BÉNÉFICES ET CHARGES LIÉS À LA VALORISATION EN FIN DE VIE</p>
+<p>
+<br/>
+L'affichage d'une valeur positive traduit une charge nette et une valeur négative traduit un bénéfice net.</p>
+<p>
+<br/>
+1. Dans le cas d'une valorisation matière, pour un flux de déchet valorisé donné (et donc un matériau lambda donné), la formule suivante s'applique :</p>
+<p>
+<br/>
+ChargeNetRecycl = MSval (ISval - IVval) - MS (IS - IV),<br/>
+<br/>
+où<br/>
+<br/>
+MSval = masse (en kg) de matériau secondaire effectivement récupéré de la masse de stock collecté (part [s] lambda de matériau du flux "matériaux destinés au recyclage") ;<br/>
+<br/>
+IVval = inventaire (par kg) de production du matériau (ou du mélange) auquel le matériau secondaire lambda valorisé se substitue dans le système aval l'utilisant (il ne s'agit pas de l'inventaire de production du produit aval, mais de l'inventaire de production du matériau constitutif de ce produit aval) ;<br/>
+<br/>
+ISval = inventaire (par kg) de production de matériau secondaire prêt à l'emploi dans le système aval à partir du stock ;<br/>
+<br/>
+MS = masse (en kg) de matériau secondaire introduit dans le produit objet de la déclaration lors de sa fabrication (part [s] lambda de matériau du flux "utilisation de matière secondaire") ;<br/>
+<br/>
+IV = inventaire (par kg) de production du matériau vierge utilisé pour produire le produit objet de la déclaration en absence de valorisation matière du matériau ;<br/>
+<br/>
+IS = inventaire (par kg) de production du matériau secondaire prêt à l'emploi utilisé pour produire le produit objet de la déclaration.</p>
+<p>
+<br/>
+2. Dans le cas d'une valorisation énergétique, pour un flux de déchet valorisé donné, la formule suivante s'applique :</p>
+<p>
+<br/>
+ChargeNetValoNRJ = MSval (ISval - PCISval × REval × IVval),<br/>
+<br/>
+où<br/>
+<br/>
+MSval = masse (en kg) de matière secondaire effectivement récupérée de la masse de stock collecté (part [s] lambda de matériau du flux "matériaux destinés à la récupération d'énergie") ;<br/>
+<br/>
+IVval = inventaire (par kg) de production de l'énergie à laquelle l'énergie récupérée par la valorisation énergétique de la matière secondaire se substitue dans le système aval (il ne s'agit pas de l'inventaire de production du système aval auquel la matière secondaire va contribuer, mais de l'inventaire de production de l'énergie consommée par le système aval, exprimé en MJ fourni) ;<br/>
+<br/>
+ISval = inventaire (par kg) de la valorisation énergétique de la matière secondaire à partir du stock dont le flux de référence est la masse de matière secondaire valorisée ;<br/>
+<br/>
+PCISval = PCI (MJ/ kg) de la matière secondaire récupérée ;<br/>
+<br/>
+REval = rendement énergétique de l'installation de valorisation énergétique de la matière secondaire récupérée.<br/>
+<br/>
+Le bénéfice global pour le produit déclaré est ensuite obtenu en sommant l'ensemble des bénéfices calculés pour chacun des matériaux/flux.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

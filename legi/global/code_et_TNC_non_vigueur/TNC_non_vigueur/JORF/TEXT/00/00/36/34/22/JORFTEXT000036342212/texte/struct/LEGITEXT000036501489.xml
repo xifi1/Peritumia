@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000036501489</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/36/50/14/LEGITEXT000036501489.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036342212</CID>
+<NUM>2017-1888</NUM>
+<NUM_PARUTION>0305</NUM_PARUTION>
+<NUM_SEQUENCE>124</NUM_SEQUENCE>
+<NOR>CPAB1735113D</NOR>
+<DATE_PUBLI>2017-12-31</DATE_PUBLI>
+<DATE_TEXTE>2017-12-29</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2017-12-29</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0305 du 31 décembre 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036342212" num="2017-1888"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2018-01-01" fin="2017-12-29" id="LEGITEXT000036501489" num="2017-1888"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000036342221" debut="2018-01-01" etat="ABROGE" fin="2017-12-29" id="LEGISCTA000036501498" niv="1" url="/LEGI/SCTA/00/00/36/50/14/LEGISCTA000036501498.xml">Chapitre Ier : Modalités de liquidation et de recouvrement applicables aux opérateurs de jeux et de paris en ligne agréés par l'Autorité de régulation des jeux en ligne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036342222" debut="2018-01-01" etat="ABROGE" fin="2017-12-29" id="LEGISCTA000036501499" niv="1" url="/LEGI/SCTA/00/00/36/50/14/LEGISCTA000036501499.xml">Chapitre II : Modalités de liquidation et de recouvrement applicables à la personne morale titulaire de droits exclusifs en matière d'offre publique de jeux en ligne sur le fondement de l'article 136 de la loi du 31 mai 1933 portant fixation du budget général de l'exercice 1933</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036342223" debut="2018-01-01" etat="ABROGE" fin="2017-12-29" id="LEGISCTA000036501500" niv="1" url="/LEGI/SCTA/00/00/36/50/15/LEGISCTA000036501500.xml">Chapitre III : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

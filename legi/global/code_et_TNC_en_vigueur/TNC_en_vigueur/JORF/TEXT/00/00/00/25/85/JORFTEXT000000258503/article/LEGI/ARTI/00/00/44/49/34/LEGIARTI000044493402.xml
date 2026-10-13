@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044493402</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/49/34/LEGIARTI000044493402.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-12-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000258503" date_publi="2004-09-11" date_signature="2004-08-19" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0403561A" num="" num_parution_jo="0212">
+<TITRE_TXT c_titre_court="Arrêté du 19 août 2004" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000258503">Arrêté du 19 août 2004 relatif aux instruments de mesure de la distance entre véhicules ou ensembles de véhicules</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 19 août 2004" debut="2004-09-11" fin="2999-01-01" id_txt="LEGITEXT000005842844">Arrêté du 19 août 2004 relatif aux instruments de mesure de la distance entre véhicules ou ensembles de véhicules.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-09-11" fin="2999-01-01" id="LEGISCTA000006083653">TITRE II : EXIGENCES MÉTROLOGIQUES ET DE CONSTRUCTION.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-09-11" etat="MODIFIE" fin="2021-12-16" id="LEGIARTI000006278785" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-12-16" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044493402" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les conditions assignées de fonctionnement mentionnées ci-après, les instruments doivent fonctionner correctement c'est-à-dire présenter des affichages corrects et lisibles, respecter les erreurs maximales tolérées et, le cas échéant, pouvoir transmettre les données correctement.</p>
+<p>Sous l'effet des perturbations mentionnées ci-dessous, l'instrument doit également fonctionner correctement. Toutefois, il est admis que sous l'effet de la perturbation l'instrument ne délivre pas de résultat ou délivre un message d'erreur, sous réserve qu'après arrêt de la perturbation il retrouve un fonctionnement normal.</p>
+<p>Pour des instruments destinés à être installés dans un environnement plus perturbé que celui correspondant aux niveaux de sévérité ci-dessous, le fabricant peut demander que des niveaux plus sévères soient appliqués, les critères d'acceptation restant les mêmes.</p>
+<p>6.1. Température :</p>
+<p>L'intervalle de fonctionnement en température s'étend de - 10 °C à + 55 °C. Toutefois, un intervalle réduit comprenant au moins la plage allant de - 10 °C à + 40 °C peut être spécifié par le fabricant avec des restrictions d'utilisation ou de maîtrise de l'environnement de l'instrument et un marquage spécifique sur celui-ci. De telles restrictions doivent également être rappelées dans la notice destinée aux utilisateurs.</p>
+<p>L'instrument doit supporter l'effet de la condensation lors d'un passage, sans palier, de la température la plus basse de l'intervalle de fonctionnement en température à une température d'environ 20 °C avec une humidité ambiante de 80 %.</p>
+<p>6.2. Humidité :</p>
+<p>L'intervalle de fonctionnement en humidité relative s'étend de 10 % à 90 %.</p>
+<p>6.3. Aspersion :</p>
+<p>Les instruments destinés à être utilisés en bord de chaussée doivent supporter un essai d'aspersion à l'issue duquel ils doivent retrouver un fonctionnement normal et être exempts de trace d'eau à l'intérieur du boîtier. Un instrument satisfaisant le niveau IPX5 de la norme NF EN 60529 est présumé respecter cette exigence. Cet essai ne s'applique pas aux instruments destinés à être installés exclusivement à l'abri dans un véhicule ou dans une cabine étanche.</p>
+<p>6.4. Alimentation :</p>
+<p>6.4.1. Pour les instruments alimentés par le secteur, la tension d'alimentation est comprise dans la plage spécifiée par le fabricant qui doit aller au minimum de - 15 % à + 10 % de la tension électrique nominale prévue.<br/>
+6.4.2. Pour les instruments alimentés par batterie en principal ou en secours, la tension d'alimentation est comprise dans une plage spécifiée par le fabricant. De plus, en dehors de ces limites, tant que les instruments délivrent des indications, ils doivent fonctionner correctement.</p>
+<p>6.5. En matière de compatibilité électromagnétique, l'instrument doit supporter :</p>
+<p>- des microcoupures de l'alimentation ;</p>
+<p>- des réductions de l'alimentation ;</p>
+<p>- des transitoires sur les lignes d'alimentation et de signal ;</p>
+<p>- des ondes de choc sur les lignes d'alimentation et de signal ;</p>
+<p>- des décharges électrostatiques ;</p>
+<p>- des champs électromagnétiques rayonnés aux fréquences radioélectriques ;</p>
+<p>- des champs électromagnétiques aux fréquences radioélectriques induisant des perturbations conduites sur les lignes d'alimentation et de signal.</p>
+<p>Sauf spécification plus sévère demandée par le fabricant pour des installations particulières, le niveau de sévérité correspond à l'environnement résidentiel, commercial et industriel léger.</p>
+<p>Les instruments alimentés par la batterie d'un véhicule doivent supporter les perturbations complémentaires suivantes :</p>
+<p>- baisse de tension d'alimentation causée par l'amorçage des circuits de démarrage du moteur ;</p>
+<p>- transitoires de perte de charge se produisant lorsqu'une batterie déchargée est déconnectée alors que le moteur tourne.</p>
+<p>6.6. Chocs et vibrations :</p>
+<p>Les instruments doivent être solidement construits. Ils doivent supporter des essais de choc. Les instruments destinés à être installés dans un véhicule doivent de plus être soumis à des essais de vibrations. La classe de sévérité de l'essai correspond à celle applicable aux instruments soumis à des chocs ou vibrations de niveau non négligeable ou élevé.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044487918" datesignatexte="2021-12-13" id="LEGIARTI000044492237" naturetexte="ARRETE" nortexte="ECOI2137062A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 13 décembre 2021 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021685603</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/68/56/LEGIARTI000021685603.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2010-01-15</DATE_DEBUT>
+<DATE_FIN>2014-12-27</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000517614" date_publi="1989-09-02" date_signature="1989-09-01" ministere="" nature="DECRET" nor="SPSH8901731D" num="89-611" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 89-611 du 1 septembre 1989" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000517614">Décret n° 89-611 du 1 septembre 1989 portant statut particulier des sages-femmes de la fonction publique hospitalière</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°89-611 du 1 septembre 1989" debut="1989-01-01" fin="2014-12-27" id_txt="LEGITEXT000006067230">Décret n°89-611 du 1 septembre 1989 portant statut particulier des sages-femmes de la fonction publique hospitalière</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-01-01" etat="MODIFIE" fin="1990-10-27" id="LEGIARTI000006706115" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-10-27" etat="MODIFIE" fin="2010-01-15" id="LEGIARTI000006706116" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2010-01-15" etat="ABROGE" fin="2014-12-27" id="LEGIARTI000021685603" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le présent décret s'applique aux sages-femmes mentionnées aux articles L. 4111-1 à L. 4111-4 et L. 4151-1 du code de la santé publique en fonctions dans les établissements mentionnés à l'article 2 de la loi du 9 janvier 1986 susvisée qui constituent un corps classé en catégorie A.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="LEGIARTI000006695785" naturetexte="LOI" nortexte="" num="2" numtexte="86-33" sens="source" typelien="CITATION">LOI n° 86-33 du 9 janvier 1986 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000021674244" datesignatexte="2010-01-12" id="LEGIARTI000021674783" naturetexte="DECRET" nortexte="SASH0911787D" num="1" numtexte="2010-45" sens="cible" typelien="MODIFIE">Décret n°2010-45
+ du 12 janvier 2010 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000029958604" datesignatexte="2014-12-23" id="LEGIARTI000029987917" naturetexte="DECRET" nortexte="AFSH1416812D" num="34" numtexte="2014-1585" sens="cible" typelien="ABROGE">DÉCRET n°2014-1585 du 23 décembre 2014 - art. 34</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006688646" naturetexte="CODE" nortexte="" num="L4111-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L4111-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006688926" naturetexte="CODE" nortexte="" num="L4151-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L4151-1</LIEN>
+</LIENS>
+</ARTICLE>

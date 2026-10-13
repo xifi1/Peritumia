@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000005633366</ID>
+<ANCIEN_ID>RLILM</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/05/63/33/LEGITEXT000005633366.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000415655</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR>AGRG0201995A</NOR>
+<DATE_PUBLI>2002-09-17</DATE_PUBLI>
+<DATE_TEXTE>2002-08-27</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2013-07-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000415655" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2002-09-17" fin="2999-01-01" id="LEGITEXT000005633366" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006101153" debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101153" niv="1" url="/LEGI/SCTA/00/00/06/10/11/LEGISCTA000006101153.xml">Chapitre Ier : Dispositions générales.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101154" debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101154" niv="1" url="/LEGI/SCTA/00/00/06/10/11/LEGISCTA000006101154.xml">Chapitre II : Tarifs de rémunération par l'Etat des vétérinaires sanitaires chargés des opérations de police sanitaire de la brucellose des suidés dans les exploitations suspectes.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101155" debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101155" niv="1" url="/LEGI/SCTA/00/00/06/10/11/LEGISCTA000006101155.xml">Chapitre III : Tarifs de rémunération par l'Etat des vétérinaires sanitaires chargés des opérations d'assainissement des exploitations infectées de brucellose des suidés.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101156" debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101156" niv="1" url="/LEGI/SCTA/00/00/06/10/11/LEGISCTA000006101156.xml">Chapitre IV : Participation de l'Etat aux opérations de décontamination des locaux au terme de l'assainissement des exploitations infectées de brucellose des suidés.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101157" debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101157" niv="1" url="/LEGI/SCTA/00/00/06/10/11/LEGISCTA000006101157.xml">Chapitre V : Indemnisation de l'Etat pour l'abattage de suidés suspects, infectés ou contaminés par la brucellose.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101158" debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101158" niv="1" url="/LEGI/SCTA/00/00/06/10/11/LEGISCTA000006101158.xml">Chapitre VI : Rémunération par l'Etat des laboratoires agréés chargés de l'exécution des épreuves de recherche de la brucellose des suidés.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006101159" debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000006101159" niv="1" url="/LEGI/SCTA/00/00/06/10/11/LEGISCTA000006101159.xml">Chapitre VII : Dispositions finales.</LIEN_SECTION_TA>
+<LIEN_ART debut="2002-09-17" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006642731" num="16" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

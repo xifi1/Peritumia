@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000027799401</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/27/79/94/LEGIARTI000027799401.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R212-71</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-07-31</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074067" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la mutualité" debut="1985-07-26" fin="2999-01-01" id_txt="LEGITEXT000006074067">Code de la mutualité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006107979">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006128453">Livre II : Mutuelles et unions pratiquant des opérations d'assurance et de capitalisation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-11-25" fin="2999-01-01" id="LEGISCTA000006142819">Titre Ier : Règles de fonctionnement applicables aux mutuelles et unions pratiquant des opérations d'assurance et de capitalisation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-03-16" fin="2999-01-01" id="LEGISCTA000006157526">Chapitre II : Fonctionnement.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-03-26" fin="2016-01-01" id="LEGISCTA000006174310">Section 7 : Instruments financiers à terme.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-03-26" etat="MODIFIE" fin="2013-07-31" id="LEGIARTI000006796144" num="R212-71" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-07-31" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000027799401" num="R212-71" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>   Une mutuelle ou union peut utiliser un instrument financier à terme en anticipation de placement si sont remplies durant toute l'opération les conditions suivantes :</p>
+<br/>
+<p>   a) La mutuelle ou union détient ou recevra avant la date d'échéance ou d'exercice de cet instrument un montant de liquidités au moins égal au montant notionnel de l'instrument. Lorsque l'instrument financier à terme n'emporte pour la mutuelle ou union aucune obligation financière exigible à la date d'exercice ou ultérieurement, les liquidités peuvent être à recevoir de façon probable ;</p>
+<br/>
+<p>   b) L'opération a pour objet de diminuer l'aléa des conditions de placement futur, en adéquation avec les engagements de la mutuelle ou union.</p>
+<br/>
+<p>   Sont assimilées à des liquidités détenues les actions des sociétés d'investissement à capital variable et parts de fonds communs de placement mentionnés aux 3° et 8° de l'article R. 212-31 et classés dans la catégorie des OPCVM et des FIA  monétaires.</p>
+<br/>
+<p>   Lorsque les liquidités sont à recevoir à une échéance supérieure à un an, les créances découlant de l'opération à terme doivent être intégralement garanties dans les conditions prévues à l'article R. 212-81.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la mutualité (nouveau) R212-31, R212-81</LIEN>
+<LIEN cidtexte="JORFTEXT000027769564" datesignatexte="2013-07-25" id="LEGIARTI000027772186" naturetexte="DECRET" nortexte="EFIT1312508D" num="28" numtexte="2013-687" sens="cible" typelien="MODIFIE">Décret n°2013-687
+ du 25 juillet 2013 - art. 28</LIEN>
+<LIEN cidtexte="JORFTEXT000030559751" datesignatexte="2015-05-07" id="LEGIARTI000030561283" naturetexte="DECRET" nortexte="FCPT1502022D" num="13" numtexte="2015-513" sens="source" typelien="ABROGATION">DÉCRET n°2015-513 du 7 mai 2015 - art. 13</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000030284113" naturetexte="CODE" nortexte="" num="R212-31" numtexte="" sens="cible" typelien="CITATION">Code de la mutualité - art. R212-31 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000029924255" naturetexte="CODE" nortexte="" num="R212-52" numtexte="" sens="cible" typelien="CITATION">Code de la mutualité - art. R212-52 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000029924268" naturetexte="CODE" nortexte="" num="R212-53" numtexte="" sens="cible" typelien="CITATION">Code de la mutualité - art. R212-53 (V)</LIEN>
+</LIENS>
+</ARTICLE>

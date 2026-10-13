@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006832723</ID>
+<ANCIEN_ID>UCIUQXXXXXX019AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/83/27/LEGIARTI000006832723.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>19</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2007-05-17</DATE_DEBUT>
+<DATE_FIN>2018-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822199" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751906A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822199">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2999-01-01" id_txt="LEGITEXT000006056467">Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2999-01-01" id="LEGISCTA000006108609">Chapitre III : Chauffage.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006832723" num="19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034310701" num="19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans les cas d'impossibilités techniques visées aux articles 17 et 18, les chaudières installées ou remplacées doivent satisfaire simultanément aux prescriptions suivantes :</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="643">
+<tbody>
+<tr>
+<td valign="top" width="353"/>
+<td width="144">
+<p align="center">20 ≤ PUISSANCE</p>
+<p align="center">nominale P<sub>n</sub> ≤ 400 kW</p>
+</td>
+<td width="146">
+<p align="center">PUISSANCE</p>
+<p align="center">nominale P<sub>n</sub> &gt; 400 kW</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="353">
+<p>Rendement minimal PCI à pleine charge, en pourcentage, pour une température moyenne de l'eau dans la chaudière de 70 <sup>o</sup>C.</p>
+</td>
+<td width="144">
+<p align="center">84 + 2.logP<sub>n</sub>
+</p>
+</td>
+<td width="146">
+<p align="center">89,2</p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="353">
+<p>Rendement minimal PCI à 30 % de charge, en pourcentage, pour une température moyenne de l'eau dans la chaudière de 50 <sup>o</sup>C.</p>
+</td>
+<td width="144">
+<p align="center">83 + 2.logP<sub>n</sub>
+</p>
+</td>
+<td width="146">
+<p align="center">88,2</p>
+</td>
+</tr>
+</tbody>
+</table>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2007-05-03 art. 17, art. 18</LIEN>
+</LIENS>
+</ARTICLE>

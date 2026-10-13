@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025579931</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/57/99/LEGIARTI000025579931.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>10</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-03-16</DATE_DEBUT>
+<DATE_FIN>2021-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000822038" date_publi="2007-05-17" date_signature="2007-05-03" ministere="MINISTERE DE L'EMPLOI, DE LA COHESION SOCIALE ET DU LOGEMENT" nature="ARRETE" nor="SOCU0751057A" num="" num_parution_jo="0114">
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000822038">Arrêté du 3 mai 2007 relatif au diagnostic de performance énergétique pour les bâtiments existants à usage principal d'habitation proposés à la location en France métropolitaine</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 3 mai 2007" debut="2007-05-17" fin="2021-07-01" id_txt="LEGITEXT000006056466">Arrêté du 3 mai 2007 relatif au diagnostic de performance énergétique pour les bâtiments existants à usage principal d'habitation proposés à la location en France métropolitaine.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-05-17" fin="2021-07-01" id="LEGISCTA000006108602">Chapitre III : Diagnostic de performance énergétique d'un lot pourvu d'un chauffage individuel, situé dans un bâtiment à usage d'habitation et pour lequel n'a pas été réalisé un diagnostic à l'immeuble.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-05-17" etat="MODIFIE" fin="2012-03-16" id="LEGIARTI000006832690" num="10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-03-16" etat="ABROGE" fin="2021-07-01" id="LEGIARTI000025579931" num="10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le diagnostic de performance énergétique est établi, suivant les choix opérés, selon le modèle 6. A (méthode conventionnelle) ou le modèle 6. B (relevés de consommation) indiqués en annexe 6. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 2007-05-03 annexe 6, art. 6, art. 9</LIEN>
+<LIEN cidtexte="JORFTEXT000025509969" datesignatexte="2012-02-08" id="LEGIARTI000025517839" naturetexte="ARRETE" nortexte="DEVL1202651A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 8 février 2012 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000043353421" datesignatexte="2021-03-31" id="LEGIARTI000043354941" naturetexte="ARRETE" nortexte="LOGL2107220A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 31 mars 2021 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

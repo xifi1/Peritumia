@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006315043</ID>
+<ANCIEN_ID>AAFADXXXXXX002AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/50/LEGIARTI000006315043.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1989-06-15</DATE_DEBUT>
+<DATE_FIN>2000-09-21</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000339915" date_publi="1967-09-28" date_signature="1967-09-23" ministere="" nature="ORDONNANCE" nor="" num="67-821" num_parution_jo="">
+<TITRE_TXT c_titre_court="Ordonnance n°67-821 du 23 septembre 1967" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000339915">Ordonnance n°67-821 du 23 septembre 1967 SUR LES GROUPEMENTS D'INTERET ECONOMIQUE (CREATION,BUT,COMPOSITION,DISSOLUTION)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Ordonnance n° 67-821 du 23 septembre 1967" debut="1967-09-28" fin="2999-01-01" id_txt="LEGITEXT000006069290">Ordonnance n° 67-821 du 23 septembre 1967 sur les groupements d'intérêt économique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1967-09-28" etat="MODIFIE" fin="1989-06-15" id="LEGIARTI000006315042" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1989-06-15" etat="ABROGE" fin="2000-09-21" id="LEGIARTI000006315043" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le groupement d'intérêt économique peut être constitué sans capital.<br/>
+<br/>   Les droits de ses membres ne peuvent être représentés par des titres négociables. Toute clause contraire est réputée non écrite.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000321871" datesignatexte="1989-06-13" id="JORFTEXT000000321871" naturetexte="LOI" nortexte="JUSX8800150L" num="" numtexte="89-377" sens="source" typelien="SPEC_APPLI">Loi 89-377 1989-06-13 art. 25 *champ d'application*</LIEN>
+<LIEN cidtexte="JORFTEXT000000321871" datesignatexte="1989-06-13" id="LEGIARTI000006314289" naturetexte="LOI" nortexte="JUSX8800150L" num="16" numtexte="89-377" sens="source" typelien="MODIFICATION">Loi n°89-377 du 13 juin 1989 - art. 16 () JORF 15 juin 1989</LIEN>
+<LIEN cidtexte="JORFTEXT000000219662" datesignatexte="2000-09-18" id="JORFTEXT000000219662" naturetexte="ORDONNANCE" nortexte="JUSX0000038R" num="" numtexte="2000-912" sens="source" typelien="ABROGATION">Ordonnance 2000-912 2000-09-18 art. 4 JORF 21 septembre 2000</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006230966" naturetexte="CODE" nortexte="" num="L251-3" numtexte="" sens="cible" typelien="CONCORDANCE">Code de commerce. - art. L251-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000006230966" naturetexte="CODE" nortexte="" num="L251-3" numtexte="" sens="source" typelien="CONCORDE">Code de commerce. - art. L251-3 (V)</LIEN>
+</LIENS>
+</ARTICLE>

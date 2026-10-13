@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000019526669</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/19/52/66/LEGIARTI000019526669.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-11-01</DATE_DEBUT>
+<DATE_FIN>2023-03-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000423653" date_publi="2006-12-28" date_signature="2006-12-22" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOP0600644A" num="" num_parution_jo="0300">
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 2006" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000423653">Arrêté du 22 décembre 2006 fixant le taux des indemnités forfaitaires de déplacement prévues au décret n° 2006-1682 du 22 décembre 2006</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 2006" debut="2006-11-01" fin="2023-03-02" id_txt="LEGITEXT000019526668">Arrêté du 22 décembre 2006 fixant le taux des indemnités forfaitaires de déplacement prévues au décret n° 2006-1682 du 22 décembre 2006</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-11-01" etat="ABROGE" fin="2023-03-02" id="LEGIARTI000019526669" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000002446293" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Le taux des indemnités forfaitaires de déplacement attribuées en application de l'article 2 du décret du 22 décembre 2006 susvisé est fixé à 29, 27 euros.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000791068" datesignatexte="2006-12-22" id="JORFARTI000001664553" naturetexte="DECRET" nortexte="ECOP0600641D" num="2" numtexte="2006-1682" sens="source" typelien="CITATION">Décret n°2006-1682 du 22 décembre 2006 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000047241451" datesignatexte="2023-02-27" id="LEGIARTI000047242693" naturetexte="ARRETE" nortexte="ECOP2304206A" num="1" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 27 février 2023 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

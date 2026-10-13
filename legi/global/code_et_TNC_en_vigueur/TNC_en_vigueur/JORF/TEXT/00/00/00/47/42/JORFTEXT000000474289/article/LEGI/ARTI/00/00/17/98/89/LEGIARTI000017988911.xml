@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000017988911</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/17/98/89/LEGIARTI000017988911.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-01-16</DATE_DEBUT>
+<DATE_FIN>2009-04-15</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000474289" date_publi="1987-05-10" date_signature="1987-04-28" ministere="" nature="ARRETE" nor="BUDL8700040A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 28 avril 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000474289">Arrêté du 28 avril 1987 RELATIF A LA CREATION D'UN TRAITEMENT AUTOMATISE DE SIMPLIFICATION DE LA GESTION DES INFORMATIONS DE RECOUPEMENT (SIR)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 28 avril 1987" debut="1987-05-10" fin="2999-01-01" id_txt="LEGITEXT000006057471">Arrêté du 28 avril 1987 relatif à la création d'un traitement informatisé de simplification de la gestion des informations de recoupement.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-05-10" etat="MODIFIE" fin="1995-04-28" id="LEGIARTI000006328379" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-01-07" etat="MODIFIE" fin="2005-05-05" id="LEGIARTI000006328380" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-05-05" etat="MODIFIE" fin="2005-08-11" id="LEGIARTI000006328381" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-08-11" etat="MODIFIE" fin="2008-01-16" id="LEGIARTI000006328382" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-01-16" etat="MODIFIE" fin="2009-04-15" id="LEGIARTI000017988911" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-04-15" etat="MODIFIE" fin="2010-03-18" id="LEGIARTI000020242470" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2010-03-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000021983466" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les traitements informatisés :</p>
+<p>F.I.P. (fichier des contribuables à l'impôt sur le revenu et à la taxe d'habitation) ;</p>
+<p>T.D.S. (transfert des données sociales) ;</p>
+<p>T.D.R.C.M. (transfert des données concernant les revenus de capitaux mobiliers) ;</p>
+<p>Cartes grises (transfert des données concernant l'immatriculation de véhicules) ;</p>
+<p>Bateaux de plaisance (transfert des données concernant les certificats de francisation des bateaux de plaisance),</p>
+<p>I.R. (impôt sur le revenu) ;</p>
+<p>S.P.I. (simplification des procédures d'imposition),</p>
+<p>fournissent au traitement S.I.R. les informations nominatives nécessaires à sa constitution et à sa mise à jour.</p>
+<p>Le traitement S.I.R. fournit à l'application "tiers déclarants et gestion de la taxe sur les salaires", gérée par les centres départementaux d'assiette, des listes, sur support magnétique, de tiers déclarants, à des fins de gestion et de contrôle de leurs dossiers.</p>
+<p>L'application SIR communique à la Base nationale de données patrimoniales-BNDP les données permettant de déterminer la compétence géographique des agents habilités.</p>
+<p>L'application SIR communique au traitement automatisé relatif à la redevance de l'audiovisuel les coordonnées des tiers détenteurs.</p>
+<p>L'application SIR communique au traitement Synfonie les données issues des déclarations des honoraires versés et perçus ainsi que des rémunérations versées à l'étranger.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000017871894" datesignatexte="2007-12-13" id="LEGIARTI000017981879" naturetexte="ARRETE" nortexte="BCFL0774615A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 13 décembre 2007 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

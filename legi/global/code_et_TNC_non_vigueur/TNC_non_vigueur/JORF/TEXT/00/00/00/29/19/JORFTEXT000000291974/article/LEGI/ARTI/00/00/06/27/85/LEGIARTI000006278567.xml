@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006278567</ID>
+<ANCIEN_ID>ANIHQXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/85/LEGIARTI000006278567.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>1980-09-20</DATE_DEBUT>
+<DATE_FIN>2006-05-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000291974" date_publi="1980-09-20" date_signature="1980-08-21" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 21 août 1980" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000291974">Arrêté du 21 août 1980 CONSTRUCTION,APPROBATION DE MODELE,INSTALLATION ET VERIFICATION PRIMITIVE DES TAXIMETRES</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 août 1980" debut="1980-09-20" fin="2006-05-25" id_txt="LEGITEXT000006069413">Arrêté du 21 août 1980 relatif à la construction, à l'approbation de modèles, à l'installation et à la vérification primitive des taximètres</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1980-09-20" fin="2006-05-25" id="LEGISCTA000006083617">Titre Ier : Dispositions générales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1980-09-20" etat="PERIME" fin="2006-05-25" id="LEGIARTI000006278567" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  Arrête 2006-04-28 art. 18 : <br/>
+<br/>L'abrogation a lieu sans préjudice de l'article 22 du décret n° 2006-447 du 12 avril 2006.<br/>
+<br/>L'arrêté est abrogé en tant qu'il concerne le dispositif avant installation dans le véhicule.<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'indication d'un taximètre dépend, abstraction faite de la position tarifaire, de la constante k de l'instrument et d'un coefficient caractéristique w du véhicule sur lequel l'instrument est installé. Ce coefficient w est fonction de la circonférence effective u des roues du véhicule et du rapport de transmission du nombre de tours des roues au nombre de tours de la pièce prévue sur le véhicule pour son raccordement au taximètre.<br/>
+<br/>   Les termes spéciaux utilisés dans le présent arrêté sont définis comme suit :<br/>
+<br/>   1° Constante k du taximètre.<br/>
+<br/>   La constante k d'un taximètre est une grandeur caractéristique indiquant la nature et le nombre des signaux que l'instrument doit recevoir pour fournir une indication correspondant à une distance parcourue de 1 kilomètre.<br/>
+<br/>   Cette constante k est exprimée :<br/>
+<br/>   a) En "tours par kilomètre" (tr/km),<br/>
+<br/>   ou<br/>
+<br/>   b) En "impulsions par kilomètres" (imp/km),<br/>
+ si l'information relative à la distance parcourue par le véhicule est introduite dans le taximètre sous la forme d'un nombre de tours de son axe de commande (axe moteur à l'entrée de l'instrument) ou sous la forme de signaux électriques.<br/>
+<br/>   Selon la construction de l'instrument, la constante k peut être invariable ou réglable graduellement.<br/>
+<br/>   2° Coefficient caractéristique w du véhicule.<br/>
+<br/>   Le coefficient caractéristique w d'un véhicule est une grandeur indiquant l'espèce et le nombre des signaux destinés à l'entraînement du taximètre pour une distance parcourue de 1 kilomètre ; cette grandeur est émise par la pièce correspondante prévue sur le véhicule pour son raccordement au taximètre.<br/>
+<br/>   Ce coefficient w est exprimé :<br/>
+<br/>   a) En "tours par kilomètre" (tr/km),<br/>
+<br/>   ou<br/>
+<br/>   b) En "impulsions par kilomètres" (imp/km),<br/>
+ suivant que l'information relative à la distance parcourue par le véhicule apparaît sous la forme d'un nombre de tours de la pièce commandant le taximètre ou sous la forme de signaux électriques.<br/>
+<br/>   Ce coefficient varie en fonction de plusieurs facteurs, notamment l'usure et la pression des pneumatiques, la charge du véhicule, les conditions de son déplacement ; il doit être déterminé dans les conditions normales d'essai du véhicule définies à l'article 4 du présent arrêté.<br/>
+<br/>   3° Circonférence effective u des roues.<br/>
+<br/>   La circonférence effective u de la roue du véhicule qui entraîne directement ou indirectement le taximètre est la distance parcourue par le véhicule lors d'une rotation complète de cette roue. Lorsque deux roues entraînent en commun le taximètre, la circonférence effective est la moyenne des circonférences effectives de chacune des deux roues. Elle s'exprime en millimètres.<br/>
+<br/>   La circonférence effective u est en corrélation avec le coefficient caractéristique w du véhicule : pour cette raison, la circonférence u, s'il est nécessaire de la connaître, doit aussi être déterminée dans les conditions prévues à l'article 4 du présent arrêté.<br/>
+<br/>   4° Dispositif adaptateur.<br/>
+<br/>   Le dispositif adaptateur est destiné à adapter, s'il y a lieu, le coefficient caractéristique w du véhicule à la constante k du taximètre.<br/>
+<br/>   5° Vitesse de changement d'entraînement.<br/>
+<br/>   La vitesse de changement d'entraînement est la vitesse à laquelle l'entraînement du dispositif indicateur du taximètre passe de la base temps à la base distance parcourue ou réciproquement.<br/>
+<br/>   Elle s'obtient en divisant le tarif "temps" par le tarif "distance".<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1980-09-20 art. 4</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="PEREMPTION">Arrêté 2006-04-28 art. 18 JORF 24 mai 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000000681304" datesignatexte="1978-03-13" id="JORFTEXT000000681304" naturetexte="DECRET" nortexte="" num="" numtexte="78-363" sens="source" typelien="TXT_SOURCE">Décret 78-363 1978-03-13</LIEN>
+</LIENS>
+</ARTICLE>

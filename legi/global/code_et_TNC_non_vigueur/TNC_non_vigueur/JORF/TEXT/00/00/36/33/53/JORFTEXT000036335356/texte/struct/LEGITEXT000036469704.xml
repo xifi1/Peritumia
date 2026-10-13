@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000036469704</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/36/46/97/LEGITEXT000036469704.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036335356</CID>
+<NUM/>
+<NUM_PARUTION>0304</NUM_PARUTION>
+<NUM_SEQUENCE>54</NUM_SEQUENCE>
+<NOR>ARMD1736199A</NOR>
+<DATE_PUBLI>2017-12-30</DATE_PUBLI>
+<DATE_TEXTE>2017-12-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2021-08-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036335356" num=""/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2017-12-31" fin="2021-08-01" id="LEGITEXT000036469704" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="2017-12-31" etat="ABROGE" fin="2021-08-01" id="LEGIARTI000036469755" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="JORFSCTA000036335395" debut="2017-12-31" etat="MODIFIE" fin="2020-07-01" id="LEGISCTA000036469750" niv="1" url="/LEGI/SCTA/00/00/36/46/97/LEGISCTA000036469750.xml">Chapitre IER : Délégations consenties aux directeurs des centres ministériels de gestion, au chef du service parisien de soutien de l'administration centrale et au directeur de la caisse nationale militaire de sécurité sociale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036335395" debut="2020-07-01" etat="ABROGE" fin="2021-08-01" id="LEGISCTA000042065975" niv="1" url="/LEGI/SCTA/00/00/42/06/59/LEGISCTA000042065975.xml">Chapitre Ier : Délégations consenties aux directeurs des centres ministériels de gestion et au directeur de la caisse nationale militaire de sécurité sociale</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036335396" debut="2017-12-31" etat="ABROGE" fin="2021-08-01" id="LEGISCTA000036469751" niv="1" url="/LEGI/SCTA/00/00/36/46/97/LEGISCTA000036469751.xml">Chapitre II : Délégations consenties exclusivement aux directeurs des centres ministériels de gestion</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036335397" debut="2017-12-31" etat="ABROGE" fin="2021-08-01" id="LEGISCTA000036469752" niv="1" url="/LEGI/SCTA/00/00/36/46/97/LEGISCTA000036469752.xml">Chapitre III : Délégations consenties aux autorités mentionnées aux 3° bis, 4° et 5° de l'article 2 du décret n° 2011-1864 du 12 décembre 2011</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036335398" debut="2017-12-31" etat="ABROGE" fin="2021-08-01" id="LEGISCTA000036469753" niv="1" url="/LEGI/SCTA/00/00/36/46/97/LEGISCTA000036469753.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036335399" debut="2017-12-31" etat="ABROGE" fin="2021-08-01" id="LEGISCTA000036469754" niv="1" url="/LEGI/SCTA/00/00/36/46/97/LEGISCTA000036469754.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

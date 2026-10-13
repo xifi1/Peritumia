@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033437484</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/43/74/LEGIARTI000033437484.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L77-10-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-11-20</DATE_DEBUT>
+<DATE_FIN>2019-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-31" fin="2999-01-01" id="LEGISCTA000006091521">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118214">Livre VII : Le jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006136462">Titre VII : Dispositions spéciales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-11-20" fin="2999-01-01" id="LEGISCTA000033437482">Chapitre X : L'action de groupe &#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-11-20" etat="MODIFIE" fin="2019-06-01" id="LEGIARTI000033437484" num="L77-10-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-01" etat="MODIFIE" fin="2025-05-03" id="LEGIARTI000037825310" num="L77-10-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-05-03" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000051560180" num="L77-10-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Sous réserve des dispositions particulières prévues pour chacune de ces actions, le présent chapitre est applicable aux actions suivantes engagées devant le juge administratif : </p>
+<p>1° L'action ouverte sur le fondement de la loi n° 2008-496 du 27 mai 2008 portant diverses dispositions d'adaptation au droit communautaire dans le domaine de la lutte contre les discriminations ; </p>
+<p>2° L'action ouverte sur le fondement du chapitre XI du présent titre ; </p>
+<p>3° L'action ouverte sur le fondement de l'article L. 142-3-1 du code de l'environnement ; </p>
+<p>4° L'action ouverte sur le fondement du chapitre III du titre IV du livre Ier de la première partie du code de la santé publique ; </p>
+<p>5° L'action ouverte sur le fondement de l'article 43 ter de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000033438548" naturetexte="LOI" nortexte="" num="43 ter" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978 - art. 43 ter (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000018877783" datesignatexte="2008-05-27" id="JORFTEXT000018877783" naturetexte="LOI" nortexte="MTSX0769280L" num="" numtexte="2008-496" sens="source" typelien="CITATION">LOI n° 2008-496 du 27 mai 2008 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000033418805" datesignatexte="2016-11-18" id="LEGIARTI000033423894" naturetexte="LOI" nortexte="JUSX1515639L" num="85" numtexte="2016-1547" sens="cible" typelien="CREE">LOI n°2016-1547 du 18 novembre 2016 - art. 85</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGISCTA000033438087" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de justice administrative -  Chapitre XI : Action de groupe relative à une d... (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGISCTA000031925533" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de la santé publique -  Chapitre III : Action de groupe (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000033438125" naturetexte="CODE" nortexte="" num="L142-3-1" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. L142-3-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

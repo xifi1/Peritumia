@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037090228</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/09/02/LEGIARTI000037090228.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>63</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2018-05-25</DATE_DEBUT>
+<DATE_FIN>2019-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886460" date_publi="1978-01-07" date_signature="1978-01-06" ministere="" nature="LOI" nor="" num="78-17" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 78-17 du 6 janvier 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886460">LOI n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 78-17 du 6 janvier 1978" debut="1978-01-07" fin="2999-01-01" id_txt="LEGITEXT000006068624">Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-08-07" fin="2016-01-28" id="LEGISCTA000006095893">Chapitre IX : Traitements de données à caractère personnel ayant pour fin la recherche dans le domaine de la santé.</TITRE_TM>
+<TITRE_TM debut="2016-01-28" fin="2018-05-25" id="LEGISCTA000031932064">Chapitre IX : Traitements de données à caractère personnel  à des fins de recherche, d'étude ou d'évaluation dans le domaine de la santé.</TITRE_TM>
+<TITRE_TM debut="2018-05-25" fin="2019-06-01" id="LEGISCTA000037090299">Chapitre IX : Traitements de données à caractère personnel dans le domaine de la santé</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-05-25" fin="2019-06-01" id="LEGISCTA000037088372">Section 2 : Dispositions particulières relatives aux traitements à des fins de recherche, d'étude ou d'évaluation dans le domaine de la santé&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-08-07" etat="ABROGE" fin="2016-01-28" id="LEGIARTI000006528202" num="63" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-05-25" etat="MODIFIE" fin="2019-06-01" id="LEGIARTI000037090228" num="63" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-06-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000037823072" num="63" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas où la recherche nécessite l'examen des caractéristiques génétiques, le consentement éclairé et exprès des personnes concernées doit être obtenu préalablement à la mise en œuvre du traitement de données. Le présent article n'est pas applicable aux recherches réalisées en application de l'article L. 1131-1-1 du code de la santé publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000037090052" naturetexte="LOI" nortexte="" num="15" numtexte="78-17" sens="cible" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 - art. 15 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528159" naturetexte="LOI" nortexte="" num="40-12" numtexte="78-17" sens="cible" typelien="CONCORDE">Loi n°78-17 du 6 janvier 1978 - art. 40-12 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528159" naturetexte="LOI" nortexte="" num="40-12" numtexte="78-17" sens="source" typelien="CONCORDANCE">Loi n°78-17 du 6 janvier 1978 - art. 40-12 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000037085952" datesignatexte="2018-06-20" id="LEGIARTI000037086790" naturetexte="LOI" nortexte="JUSC1732261L" num="16" numtexte="2018-493" sens="cible" typelien="MODIFIE">LOI n°2018-493 du 20 juin 2018 - art. 16</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000025444723" naturetexte="CODE" nortexte="" num="L1131-1-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1131-1-1</LIEN>
+</LIENS>
+</ARTICLE>

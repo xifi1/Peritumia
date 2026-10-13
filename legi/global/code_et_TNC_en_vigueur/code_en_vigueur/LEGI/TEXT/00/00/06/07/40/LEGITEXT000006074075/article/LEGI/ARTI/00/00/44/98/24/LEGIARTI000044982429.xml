@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000044982429</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/44/98/24/LEGIARTI000044982429.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L331-20-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2022-01-01</DATE_DEBUT>
+<DATE_FIN>2022-09-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-03-27" fin="2999-01-01" id="LEGISCTA000006107992">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="2999-01-01" id="LEGISCTA000006128562">Livre III : Aménagement foncier</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="2999-01-01" id="LEGISCTA000006143299">Titre III : Dispositions financières</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="2000-12-14" id="LEGISCTA000006158590">Chapitre I : Fonds national d'aménagement foncier et d'urbanisme (FNAFU).</TITRE_TM>
+<TITRE_TM debut="2011-01-01" fin="2999-01-01" id="LEGISCTA000023409584"> Chapitre Ier : Fiscalité de l'aménagement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-01-01" fin="2999-01-01" id="LEGISCTA000023368653">Section 1 : Taxe d'aménagement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-08-12" fin="2999-01-01" id="LEGISCTA000037309950">Sous-section 6 bis : Procédure de rescrit </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-08-12" etat="MODIFIE" fin="2020-12-31" id="LEGIARTI000037310182" num="L331-20-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-12-31" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000042913967" num="L331-20-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2022-01-01" etat="ABROGE" fin="2022-09-01" id="LEGIARTI000044982429" num="L331-20-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au B du III de l'article 112 de la loi n° 2021-1900 du 30 décembre 2021, les présentes dispositions entrent en vigueur le 1er janvier 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour chaque projet supérieur à 50 000 m2 de surface taxable, lorsqu'un redevable de bonne foi, avant le dépôt de la demande d'autorisation mentionnée à l'article L. 331-6 et à partir d'une présentation écrite, précise et complète de la situation de fait, a demandé à l'administration de l'Etat chargée de l'urbanisme de prendre formellement position sur l'application à sa situation des règles de droit prévues par la présente section, l'administration répond de manière motivée dans un délai de trois mois. La réponse est opposable par le demandeur à l'administration qui l'a émise jusqu'à ce que survienne un changement de fait ou de droit qui en affecte la validité ou jusqu'à ce que l'administration notifie au demandeur une modification de son appréciation. Le redevable ne peut présenter qu'une seule demande pour son projet.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000044637640" datesignatexte="2021-12-30" id="LEGIARTI000044794598" naturetexte="LOI" nortexte="ECOX2126830L" num="112" numtexte="2021-1900" sens="cible" typelien="MODIFIE">LOI n°2021-1900 du 30 décembre 2021 - art. 112 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000045911487" datesignatexte="2022-06-14" id="LEGIARTI000045912287" naturetexte="ORDONNANCE" nortexte="ECOE2206797R" num="8" numtexte="2022-883" sens="cible" typelien="ABROGE">Ordonnance n°2022-883 du 14 juin 2022 - art. 8</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006815596" naturetexte="CODE" nortexte="" num="L331-6" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. L331-6 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000037877150" naturetexte="CODE" nortexte="" num="R331-11-1" numtexte="" sens="cible" typelien="CITATION">Code de l'urbanisme - art. R331-11-1 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

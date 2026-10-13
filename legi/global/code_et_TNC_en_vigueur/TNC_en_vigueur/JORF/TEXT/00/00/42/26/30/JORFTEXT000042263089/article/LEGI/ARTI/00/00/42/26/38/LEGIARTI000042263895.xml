@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042263895</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/26/38/LEGIARTI000042263895.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-08-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042263089" date_publi="2020-08-26" date_signature="2020-08-21" ministere="Ministère de la mer" nature="ARRETE" nor="MERM2022315A" num="" num_parution_jo="0208">
+<TITRE_TXT c_titre_court="Arrêté du 21 août 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042263089">Arrêté du 21 août 2020 portant approbation d'une délibération du Comité national des pêches maritimes et des élevages marins relative aux conditions d'exercice de la pêche à la coquille Saint-Jacques</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 21 août 2020" debut="2020-08-27" fin="2999-01-01" id_txt="LEGITEXT000042263855">Arrêté du 21 août 2020 portant approbation d'une délibération du Comité national des pêches maritimes et des élevages marins relative aux conditions d'exercice de la pêche à la coquille Saint-Jacques</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-08-27" fin="2999-01-01" id="LEGISCTA000042263865">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-08-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042263895" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042263131" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Annexe 5<br/>Format du fichier des licences coquille Saint-Jacques</p>
+<p>
+<br/>Le fichier est à transmettre sous format Excel. Une seule ligne par navire doit être créée. Les informations minimales contenues dans ce fichier doivent indiquer pour chaque navire les données suivantes. Ces données seront les colonnes du fichier.</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>Donnée</th>
+<th>
+<br/>Contenu</th>
+<th>
+<br/>Remarques</th>
+</tr>
+<tr>
+<td align="justify">
+<br/>CRPMEM de rattachement</td>
+<td align="justify">
+<br/>Format : CRPMEM Région<br/>Ex : CRPMEM Normandie</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">
+<br/>Type d'autorisation</td>
+<td align="justify">
+<br/>AEP ou ANP</td>
+<td align="justify">
+<br/>La licence « coquille Saint-Jacques » a valeur d'autorisation européenne de pêche (ex-PPS) pour les navires concernés par les critères établis par le règlement CE 1627/94 du Conseil du 27 juin 1994, à savoir, les navires d'une longueur hors tout égale ou supérieure à 10 mètres et les navires d'une longueur hors tout inférieure à 10 mètres qui sont susceptibles de pêcher hors des eaux territoriales françaises.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Immatriculation fichier flotte européen</td>
+<td align="justify">
+<br/>FRA000 suivi des 6 chiffres sans espace</td>
+<td align="justify" rowspan="8">
+<br/>Ces informations doivent correspondre aux informations du fichier flotte communautaire. En cas d'erreur identifiée au fichier flotte communautaire, merci de le signaler dans les meilleurs délais aux services des affaires maritimes compétents.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Quartier maritime</td>
+<td align="justify">
+<br/>Ex : BL</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Immatriculation externe</td>
+<td align="justify">
+<br/>Sans espace</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Nom du navire</td>
+<td align="justify">
+<br/>Format texte</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>LHT (m)</td>
+<td align="justify">
+<br/>Longueur hors tout en mètres</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Puissance (kW)</td>
+<td align="justify">
+<br/>Format chiffre</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Jauge (GT)</td>
+<td align="justify">
+<br/>Format chiffre</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Nom et Prénom armateur</td>
+<td align="justify">
+<br/>Nom et Prénom de l'armateur ou de la société d'armement du navire. En cas de co-exploitation, indiquer le nom du co-exploitant majoritaire ou désigné.</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>Numéro de cotisant CPO</td>
+<td align="justify">
+<br/>Numéro indiqué dans le dernier appel à cotisation (sous la rubrique « identification du redevable »)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">
+<br/>Engin de pêche</td>
+<td align="justify">
+<br/>Engin de pêche utilisé pour la pêche concernée par la licence (drague ou plongée)</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">
+<br/>Zone CIEM IV</td>
+<td align="justify">
+<br/>1 si le navire bénéficie d'un accès dans la zone ; 0 sinon</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">
+<br/>Zone CIEM VII</td>
+<td align="justify">
+<br/>1 si le navire bénéficie d'un accès dans la zone ; 0 sinon</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="justify">
+<br/>Zone CIEM VIII</td>
+<td align="justify">
+<br/>1 si le navire bénéficie d'un accès dans la zone ; 0 sinon</td>
+<td align="left"/>
+</tr>
+</table>
+
+</div>
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

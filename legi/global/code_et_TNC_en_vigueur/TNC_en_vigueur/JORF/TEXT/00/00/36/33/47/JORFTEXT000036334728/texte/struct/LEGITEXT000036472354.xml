@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000036472354</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/36/47/23/LEGITEXT000036472354.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000036334728</CID>
+<NUM/>
+<NUM_PARUTION>0304</NUM_PARUTION>
+<NUM_SEQUENCE>23</NUM_SEQUENCE>
+<NOR>INTA1735695A</NOR>
+<DATE_PUBLI>2017-12-30</DATE_PUBLI>
+<DATE_TEXTE>2017-12-28</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0304 du 30 décembre 2017</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000036334728" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2017-12-31" fin="2999-01-01" id="LEGITEXT000036472354" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000036334767" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036472402" niv="1" url="/LEGI/SCTA/00/00/36/47/24/LEGISCTA000036472402.xml">Chapitre Ier : Dispositions générales</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334768" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036472403" niv="1" url="/LEGI/SCTA/00/00/36/47/24/LEGISCTA000036472403.xml">Chapitre II : Délégation de pouvoir pour les personnels des services techniques et des systèmes d'information et de communication hors Île-de-France et outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334769" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036472404" niv="1" url="/LEGI/SCTA/00/00/36/47/24/LEGISCTA000036472404.xml">Chapitre III : Délégation de pouvoir pour les personnels des services techniques et des systèmes d'information et de communication en Île-de-France</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334770" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036472405" niv="1" url="/LEGI/SCTA/00/00/36/47/24/LEGISCTA000036472405.xml">Chapitre IV : Délégation de pouvoir pour les personnels des services techniques et des systèmes d'information et de communication en outre-mer</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334771" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036472406" niv="1" url="/LEGI/SCTA/00/00/36/47/24/LEGISCTA000036472406.xml">Chapitre V : Dispositions spécifiques à certains personnels et services</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000036334772" debut="2017-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000036472407" niv="1" url="/LEGI/SCTA/00/00/36/47/24/LEGISCTA000036472407.xml">Chapitre VI : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

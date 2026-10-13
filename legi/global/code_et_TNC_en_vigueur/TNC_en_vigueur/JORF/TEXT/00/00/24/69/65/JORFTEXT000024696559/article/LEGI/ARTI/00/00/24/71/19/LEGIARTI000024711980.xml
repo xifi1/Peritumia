@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024711980</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/71/19/LEGIARTI000024711980.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe III</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2011-10-24</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024696559" date_publi="2011-10-23" date_signature="2011-09-12" ministere="Ministère du travail, de l'emploi et de la santé" nature="ARRETE" nor="ETST1119510A" num="" num_parution_jo="0247">
+<TITRE_TXT c_titre_court="Arrêté du 12 septembre 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024696559">Arrêté du 12 septembre 2011 fixant les règles de détermination des distances d'isolement relatives aux chantiers de dépollution pyrotechnique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 12 septembre 2011" debut="2011-10-24" fin="2999-01-01" id_txt="LEGITEXT000024699136">Arrêté du 12 septembre 2011 fixant les règles de détermination des distances d'isolement relatives aux chantiers de dépollution pyrotechnique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-10-24" fin="2999-01-01" id="LEGISCTA000024699142">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-10-24" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000024711980" num="Annexe III" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">CALCUL DE LA PROBABILITÉ D'EXPOSITION À UN ÉVÉNEMENT PYROTECHNIQUE</p>
+<p>La classe de probabilité d'exposition PEj d'un siège exposé est définie comme le produit du taux de présence G dans les ZE par la probabilité intrinsèque Pi de l'événement.</p>
+<p>PEj = Γ x Pi<br/>1. Evaluation du taux de présence Γ dans les ZE</p>
+<p>L'évaluation de Γ est conduite différemment selon que l'on considère les zones de présence de travailleurs (ti) ou les installations avoisinantes au chantier (ai, bi et ci).<br/>1.1. Zones de présence de travailleurs (ti) :<br/>Les travailleurs sont généralement situés dans les ZE les plus dangereuses : on considère le nombre de jours d'activité pyrotechnique pour un type d'opération définie dans l'annexe II pour l'ensemble des munitions du chantier, sans distinction d'opérateur.</p>
+<p align="center">Γ = durée totale de l'opération type pyrotechnique exprimée<br/>en jours/durée du chantier exprimée en jours</p>
+<p align="left"> </p>
+<p>1.2. Installations avoisinantes (ai, bi, ci) :<br/>Les installations avoisinantes au chantier sont spécifiques de ce chantier : on considère le nombre de jours d'activité pyrotechnique générant des zones d'effets externes ou, à défaut, la durée du chantier en nombre de jours.<br/>Γ= durée totale de l'opération type pyrotechnique exprimée en jours/(n × 365 jours),<br/>avec n = durée du chantier arrondie à la valeur entière supérieure en termes d'années (on retient n = 1 si le chantier dure six mois, on retient n = 2 si le chantier dure quinze mois, etc.).</p>
+<p>2. Probabilité d'exposition à un événement pyrotechnique (PEj)</p>
+<p>La valeur maximum que peut prendre PE détermine sa classe de probabilité j.<br/>On considère que la valeur maximum de PE est égale à la valeur maximum de Pi multipliée par Γ.<br/>En pratique, un changement de classe de probabilité implique donc une valeur de Γ &lt; 0,1.<br/>Limitations :<br/>Aucun déclassement n'est possible pour la classe de probabilité P5 (c'est-à-dire si la probabilité intrinsèque est P5, la probabilité d'exposition est PE5).<br/>Le déclassement pour PE est limité à une décade.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

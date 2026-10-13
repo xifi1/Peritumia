@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006682662</ID>
+<ANCIEN_ID>SMHACXXXXXX001AAXXXXXXAC</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/68/26/LEGIARTI000006682662.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-01-01</DATE_DEBUT>
+<DATE_FIN>2004-10-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000492230" date_publi="1954-09-10" date_signature="1954-09-02" ministere="" nature="DECRET" nor="" num="54-883" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n° 54-883 du 2 septembre 1954" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000492230">Décret n° 54-883 du 2 septembre 1954 portant règlement d'administration publique pour l'application de l'ensemble des dispositions du décret n° 53-1186 du 29 novembre 1953 relatif à la réforme des lois d'assistance</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°54-883 du 2 septembre 1954" debut="1954-09-10" fin="2999-01-01" id_txt="LEGITEXT000006060705">Décret n°54-883 du 2 septembre 1954 portant règlement d'administration publique pour l'application de l'ensemble des dispositions du décret n° 53-1186 du 29 novembre 1953 relatif à la réforme des lois d'assistance.</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1954-09-10" fin="2004-10-26" id="LEGISCTA000006103200">Titre 1 : Dispositions communes aux différentes formes d'aide sociale</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1954-09-10" etat="MODIFIE" fin="1993-03-28" id="LEGIARTI000006682660" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-03-28" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006682661" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-01" etat="ABROGE" fin="2004-10-26" id="LEGIARTI000006682662" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>    Sous réserve des dispositions prévues à l'article 41 relatives à l'aide médicale, pour l'évaluation des ressources des postulants, les biens non productifs de revenu, à l'exclusion des meubles d'usage courant, sont considérés comme procurant un revenu égal à la rente viagère que servirait la Caisse nationale d'assurances sur la vie contre le versement à capital aliéné, à la date d'admission à l'aide sociale de l'intéressé, d'une somme représentant la valeur de ces biens.<br/>
+<br/>   L'Administration de l'enregistrement et des domaines est appelée à contrôler la valeur de ces biens, notamment lorsqu'il s'agit d'une admission à une aide de longue durée et que cette valeur est susceptible de dépasser 760 euros.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507984" datesignatexte="1953-11-29" id="JORFTEXT000000507984" naturetexte="DECRET" nortexte="" num="" numtexte="53-1186" sens="source" typelien="TXT_ASSOCIE">Décret 53-1186 1953-11-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000328185" datesignatexte="1964-04-20" id="LEGIARTI000006683126" naturetexte="DECRET" nortexte="" num="7" numtexte="64-355" sens="cible" typelien="CITATION">Décret n°64-355 du 20 avril 1964 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000405612" datesignatexte="2001-04-30" id="LEGIARTI000006780099" naturetexte="DECRET" nortexte="MESS0120747D" num="2" numtexte="2001-384" sens="source" typelien="MODIFICATION">Décret n°2001-384 du 30 avril 2001 - art. 2 () JORF 5 mai 2001 en vigueur le 1er janvier 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000441044" datesignatexte="2004-10-21" id="LEGIARTI000006235407" naturetexte="DECRET" nortexte="SOCA0422170D" num="4" numtexte="2004-1136" sens="source" typelien="ABROGATION">Décret n°2004-1136 du 21 octobre 2004 - art. 4 (V) JORF 26 octobre 2004</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006905072" naturetexte="CODE" nortexte="" num="R132-1" numtexte="" sens="source" typelien="CONCORDE">Code de l'action sociale et des familles - art. R132-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

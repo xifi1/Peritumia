@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006064627</ID>
+<ANCIEN_ID>PUHZY</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/06/46/LEGITEXT000006064627.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000000507683</CID>
+<NUM>84-914</NUM>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>1984-10-14</DATE_PUBLI>
+<DATE_TEXTE>1984-10-10</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2023-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000000507683" num="84-914"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1984-10-14" fin="2023-01-01" id="LEGITEXT000006064627" num="84-914"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_ART debut="1996-07-10" etat="MODIFIE" fin="2011-11-01" id="LEGIARTI000006572029" num="1" origine="LEGI"/>
+<LIEN_ART debut="2011-11-01" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000024471804" num="1" origine="LEGI"/>
+<LIEN_SECTION_TA cid="LEGISCTA000006098095" debut="1990-09-16" etat="MODIFIE" fin="2011-11-01" id="LEGISCTA000006098095" niv="1" url="/LEGI/SCTA/00/00/06/09/80/LEGISCTA000006098095.xml">TITRE Ier : Commissions administratives paritaires des corps des professeurs agrégés, des professeurs certifiés, des chargés d'enseignement, des adjoints d'enseignement, des professeurs d'éducation physique et sportive, des chargés d'enseignement d'éducation physique et sportive.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006098095" debut="2011-11-01" etat="MODIFIE" fin="2018-08-03" id="LEGISCTA000024471807" niv="1" url="/LEGI/SCTA/00/00/24/47/18/LEGISCTA000024471807.xml">TITRE Ier : Commissions administratives paritaires des corps des professeurs agrégés, des professeurs certifiés, des adjoints d'enseignement, des professeurs d'éducation physique et sportive, des chargés d'enseignement d'éducation physique et sportive, des professeurs de lycée professionnel</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006098095" debut="2018-08-03" etat="ABROGE" fin="2023-01-01" id="LEGISCTA000037275793" niv="1" url="/LEGI/SCTA/00/00/37/27/57/LEGISCTA000037275793.xml">TITRE Ier : Commissions administratives paritaires des corps des professeurs de chaires supérieures des établissements classiques, modernes et techniques, des professeurs agrégés, des professeurs certifiés, des adjoints d'enseignement, des professeurs d'éducation physique et sportive, des chargés d'enseignement d'éducation physique et sportive, des professeurs de lycée professionnel</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006098096" debut="1984-10-14" etat="ABROGE" fin="1985-05-24" id="LEGISCTA000006098096" niv="1" url="/LEGI/SCTA/00/00/06/09/80/LEGISCTA000006098096.xml">TITRE II : Commissions administratives paritaires des adjoints d'enseignement.</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000006098097" debut="1984-10-14" etat="ABROGE" fin="2023-01-01" id="LEGISCTA000006098097" niv="1" url="/LEGI/SCTA/00/00/06/09/80/LEGISCTA000006098097.xml">TITRE III : Dispositions diverses.</LIEN_SECTION_TA>
+<LIEN_ART debut="1984-10-14" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000006572028" num="14" origine="LEGI"/>
+</STRUCT>
+
+</TEXTELR>

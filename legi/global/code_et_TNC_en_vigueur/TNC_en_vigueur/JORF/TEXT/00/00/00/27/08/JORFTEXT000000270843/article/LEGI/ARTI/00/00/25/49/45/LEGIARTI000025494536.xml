@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000025494536</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/25/49/45/LEGIARTI000025494536.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-03-14</DATE_DEBUT>
+<DATE_FIN>2018-05-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000270843" date_publi="2007-02-14" date_signature="2007-02-07" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE INDUSTRIE" nature="ARRETE" nor="INDI0709941A" num="" num_parution_jo="0038">
+<TITRE_TXT c_titre_court="Arrêté du 7 février 2007" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000270843">Arrêté du 7 février 2007  relatif aux profils et aux droits unitaires de stockage</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 février 2007" debut="2007-02-14" fin="2999-01-01" id_txt="LEGITEXT000006055455">Arrêté du 7 février 2007 relatif aux profils et aux droits unitaires de stockage</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2007-02-14" fin="2999-01-01" id="LEGISCTA000006100474">Chapitre Ier : Profils et droits unitaires de stockage.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-02-14" etat="MODIFIE" fin="2008-02-14" id="LEGIARTI000006635626" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-02-14" etat="MODIFIE" fin="2009-01-25" id="LEGIARTI000018128910" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-25" etat="MODIFIE" fin="2011-03-16" id="LEGIARTI000020151821" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-16" etat="MODIFIE" fin="2012-03-14" id="LEGIARTI000023713529" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-03-14" etat="ABROGE" fin="2018-05-25" id="LEGIARTI000025494536" num="6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les droits de stockage des clients industriels autorisés, en application des dispositions du décret n° 2004-250 du 19 mars 2004 susvisé, à exercer l'activité de fourniture de gaz naturel en vue de réaliser, aux points d'échanges de gaz du territoire français, des opérations occasionnelles d'achat et de vente de gaz naturel, sont attribués à l'expéditeur tiers auquel ils ont cédé le droit d'usage de leurs capacités de livraison. Cet expéditeur doit être titulaire d'une autorisation de fourniture de gaz naturel.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000248517" datesignatexte="2004-03-19" id="JORFTEXT000000248517" naturetexte="DECRET" nortexte="INDI0402493D" num="" numtexte="2004-250" sens="source" typelien="CITATION">Décret n° 2004-250 du 19 mars 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000025491510" datesignatexte="2012-02-23" id="LEGIARTI000025492728" naturetexte="ARRETE" nortexte="INDR1206244A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 23 février 2012 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000036936721" datesignatexte="2018-05-09" id="LEGIARTI000036937774" naturetexte="ARRETE" nortexte="TRER1813543A" num="4" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 mai 2018 - art. 4</LIEN>
+</LIENS>
+</ARTICLE>

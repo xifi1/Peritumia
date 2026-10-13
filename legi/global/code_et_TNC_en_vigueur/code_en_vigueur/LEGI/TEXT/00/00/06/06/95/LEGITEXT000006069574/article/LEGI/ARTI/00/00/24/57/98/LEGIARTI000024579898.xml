@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024579898</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/57/98/LEGIARTI000024579898.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>433</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2012-01-01</DATE_DEBUT>
+<DATE_FIN>2023-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069574" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, annexe III, CGIANIII." debut="1950-04-30" fin="2999-01-01" id_txt="LEGITEXT000006069574">Code général des impôts, annexe III</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1950-04-30" fin="2999-01-01" id="LEGISCTA000006084199">Livre II : Recouvrement de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-05-07" fin="2999-01-01" id="LEGISCTA000006114443">Chapitre III : Dégrèvements et restitutions d'impôts</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-05-07" fin="2999-01-01" id="LEGISCTA000006133775">Section II : Juridiction gracieuse</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-05-07" fin="2012-01-01" id="LEGISCTA000006146893">C : Demandes des comptables du Trésor chargés du recouvrement des impôts directs</TITRE_TM>
+<TITRE_TM debut="2012-01-01" fin="2012-03-19" id="LEGISCTA000024579911">C : Demandes des comptables de la direction générale des finances publiques chargés du recouvrement des impôts et assimilés</TITRE_TM>
+<TITRE_TM debut="2012-03-19" fin="2999-01-01" id="LEGISCTA000025544842">C : Propositions des comptables secondaires de la direction générale des finances publiques chargés du recouvrement des créances de nature fiscale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1950-04-30" fin="2012-01-01" id="LEGISCTA000006162350">2 : Sursis de versement et décharges de responsabilité</TITRE_TM>
+<TITRE_TM debut="2012-01-01" fin="2999-01-01" id="LEGISCTA000024579909">2 : Dispense de versement, remise gracieuse et constatation de la force majeure</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1950-04-30" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000006299793" num="433" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2012-01-01" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000024579898" num="433" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les comptables secondaires peuvent demander la remise gracieuse des sommes mises à leur charge dans les conditions prévues au second alinéa de l'article 432. Cette demande a un effet suspensif de paiement jusqu'à la date de notification de la décision.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000024577907" datesignatexte="2011-09-20" id="LEGIARTI000024578404" naturetexte="DECRET" nortexte="BCRE1111064D" num="1" numtexte="2011-1138" sens="cible" typelien="MODIFIE">Décret n°2011-1138
+ du 20 septembre 2011 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000046778725" datesignatexte="2022-12-22" id="LEGIARTI000046781730" naturetexte="DECRET" nortexte="ECOX2230363D" num="13" numtexte="2022-1605" sens="cible" typelien="ABROGE">Décret n°2022-1605 du 22 décembre 2022 - art. 13</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000024579900" naturetexte="CODE" nortexte="" num="432" numtexte="" sens="source" typelien="CITATION">Code général des impôts, annexe 3, CGIAN3. - art. 432 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

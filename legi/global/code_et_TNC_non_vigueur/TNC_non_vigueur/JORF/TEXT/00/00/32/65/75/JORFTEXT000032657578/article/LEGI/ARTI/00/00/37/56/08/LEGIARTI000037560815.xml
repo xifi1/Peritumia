@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037560815</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/56/08/LEGIARTI000037560815.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-10-31</DATE_DEBUT>
+<DATE_FIN>2022-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000032657578" date_publi="2016-06-08" date_signature="2016-05-31" ministere="Ministère de l'agriculture, de l'agroalimentaire et de la forêt" nature="ARRETE" nor="AGRG1614721A" num="" num_parution_jo="0132">
+<TITRE_TXT c_titre_court="Arrêté du 31 mai 2016" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000032657578">Arrêté du 31 mai 2016 fixant des mesures de prévention, de surveillance et de lutte contre la rhinotrachéite infectieuse bovine (IBR)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 mai 2016" debut="2016-07-01" fin="2022-05-01" id_txt="LEGITEXT000032659373">Arrêté du 31 mai 2016 fixant des mesures de prévention, de surveillance et de lutte contre la rhinotrachéite infectieuse bovine (IBR)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2022-05-01" id="LEGISCTA000032659378">Chapitre Ier : Dispositions générales</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE" fin="2018-10-31" id="LEGIARTI000032659385" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-10-31" etat="ABROGE" fin="2022-05-01" id="LEGIARTI000037560815" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000032657595" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les épreuves de diagnostic et de dépistage sérologique de l'IBR visées à cet arrêté ne peuvent être effectuées que par les seuls laboratoires agréés à cet effet par le ministre chargé de l'agriculture et conformément aux méthodes officielles :</p>
+<p>- sérologie ELISA ;</p>
+<p>- toute autre méthode approuvée par instruction du ministre chargé de l'agriculture après avis du laboratoire national de référence.</p>
+<p>La liste des laboratoires agréés pour la réalisation d'épreuves de diagnostic et de dépistage est établie et régulièrement mise à jour par instruction du ministre chargé de l'agriculture.</p>
+<p>Les laboratoires sont tenus de mettre à disposition tout résultat d'analyse d'IBR au préfet et au maître d'œuvre. Tout résultat non négatif doit être notifié sans délai, conformément à l'article D. 201-7 du code rural et de la pêche maritime, et fera l'objet d'une transmission sans délai au maître d'œuvre désigné et au vétérinaire sanitaire de l'exploitation.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000037538956" datesignatexte="2018-10-25" id="LEGIARTI000037554534" naturetexte="ARRETE" nortexte="AGRG1829403A" num="4" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 25 octobre 2018 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000044319474" datesignatexte="2021-11-05" id="LEGIARTI000044321142" naturetexte="ARRETE" nortexte="AGRG2133295A" num="23" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 5 novembre 2021 - art. 23</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000026119047" naturetexte="CODE" nortexte="" num="D201-7" numtexte="" sens="source" typelien="CITATION">Code rural - art. D201-7</LIEN>
+</LIENS>
+</ARTICLE>

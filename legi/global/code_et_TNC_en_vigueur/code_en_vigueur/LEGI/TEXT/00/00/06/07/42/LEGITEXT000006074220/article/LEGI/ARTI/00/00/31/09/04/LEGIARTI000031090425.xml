@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031090425</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/09/04/LEGIARTI000031090425.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R543-140</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2015-10-01</DATE_DEBUT>
+<DATE_FIN>2023-03-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074220" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'environnement" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000006074220">Code de l'environnement</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-08-07" fin="2999-01-01" id="LEGISCTA000006108631">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006129034">Livre V : Prévention des pollutions, des risques et des nuisances</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006143787">Titre IV : Déchets</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2999-01-01" id="LEGISCTA000006159433">Chapitre III : Dispositions propres à certaines catégories de produits et de déchets (R)</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2011-07-12" id="LEGISCTA000006176999">Section 8 : Pneumatiques usagés</TITRE_TM>
+<TITRE_TM debut="2011-07-12" fin="2023-03-05" id="LEGISCTA000024357669">Section 8 : Déchets de pneumatiques</TITRE_TM>
+<TITRE_TM debut="2023-03-05" fin="2999-01-01" id="LEGISCTA000047265555">Section 8 : Pneumatiques</TITRE_TM>
+<TM>
+<TITRE_TM debut="2007-10-16" fin="2011-07-12" id="LEGISCTA000006188998">Sous-section 1 : Elimination des pneumatiques usagés</TITRE_TM>
+<TITRE_TM debut="2011-07-12" fin="2999-01-01" id="LEGISCTA000024357660">Sous-section 1 : Gestion des déchets de pneumatiques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-10-16" etat="MODIFIE" fin="2011-07-12" id="LEGIARTI000006839377" num="R543-140" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-07-12" etat="MODIFIE" fin="2015-10-01" id="LEGIARTI000024357657" num="R543-140" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-10-01" etat="MODIFIE" fin="2023-03-05" id="LEGIARTI000031090425" num="R543-140" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-03-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000047265539" num="R543-140" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Tout déchet de pneumatique collecté doit être traité selon les modes suivants, en privilégiant, par ordre :</p>
+<p>1° La préparation en vue de la réutilisation ;</p>
+<p>2° Le recyclage ;</p>
+<p>3° Les autres modes de valorisation, y compris la valorisation énergétique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000825108" datesignatexte="2007-10-12" id="JORFTEXT000000825108" naturetexte="DECRET" nortexte="DEVG0750611D" num="" numtexte="2007-1467" sens="source" typelien="CODIFICATION">Décret n° 2007-1467 du 12 octobre 2007</LIEN>
+<LIEN cidtexte="JORFTEXT000031056680" datesignatexte="2015-08-18" id="LEGIARTI000031080720" naturetexte="DECRET" nortexte="DEVP1417025D" num="4" numtexte="2015-1003" sens="cible" typelien="MODIFIE">DÉCRET n°2015-1003 du 18 août 2015 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000031090447" naturetexte="CODE" nortexte="" num="R543-147" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R543-147 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000023529714" naturetexte="CODE" nortexte="" num="R543-158-1" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. R543-158-1 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

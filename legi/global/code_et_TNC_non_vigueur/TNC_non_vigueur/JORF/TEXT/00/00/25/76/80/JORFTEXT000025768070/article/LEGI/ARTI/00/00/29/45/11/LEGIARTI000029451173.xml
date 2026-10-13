@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029451173</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/45/11/LEGIARTI000029451173.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2014-09-14</DATE_DEBUT>
+<DATE_FIN>2019-01-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000025768070" date_publi="2012-05-02" date_signature="2012-04-20" ministere="Ministère du travail, de l'emploi et de la santé" nature="ARRETE" nor="ETSP1207185A" num="" num_parution_jo="0103">
+<TITRE_TXT c_titre_court="Arrêté du 20 avril 2012" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000025768070">Arrêté du 20 avril 2012 fixant le montant des indemnités susceptibles d'être allouées aux membres du collège d'experts chargé d'instruire les demandes des victimes du benfluorex</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 20 avril 2012" debut="2012-05-03" fin="2019-01-18" id_txt="LEGITEXT000025775986">Arrêté du 20 avril 2012 fixant le montant des indemnités susceptibles d'être allouées aux membres du collège d'experts chargé d'instruire les demandes des victimes du benfluorex</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-03" etat="MODIFIE" fin="2014-09-14" id="LEGIARTI000025775988" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-09-14" etat="ABROGE" fin="2019-01-18" id="LEGIARTI000029451173" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000025768072" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le montant de l'indemnité prévue à l'article R. 1142-63-4 du code de la santé publique pour les membres du collège d'experts mentionné à l'article L. 1142-24-4 du même code est fixé ainsi qu'il suit : </p>
+<p>1° Pour le président, à 1 800 euros par mois ou, si un troisième suppléant n'a pas été nommé, à 3 600 euros ; </p>
+<p>2° Pour les présidents adjoints, à 300 euros par demi-journée de séance effectivement présidée, dans la limite d'une indemnité globale de 1 800 euros par mois ; </p>
+<p>3° Pour les membres titulaires et suppléants, à 230 euros par demi-journée de séance à laquelle ils ont effectivement pris part.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029447062" datesignatexte="2014-09-04" id="LEGIARTI000029449547" naturetexte="ARRETE" nortexte="AFSP1410349A" num="1" numtexte="" sens="cible" typelien="MODIFIE">ARRÊTÉ du 4 septembre 2014 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000038015453" datesignatexte="2019-01-11" id="LEGIARTI000038195123" naturetexte="ARRETE" nortexte="SSAP1900235A" num="4" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 11 janvier 2019 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000024418009" naturetexte="CODE" nortexte="" num="L1142-24-4" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1142-24-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000024436862" naturetexte="CODE" nortexte="" num="R1142-63-4" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R1142-63-4</LIEN>
+</LIENS>
+</ARTICLE>

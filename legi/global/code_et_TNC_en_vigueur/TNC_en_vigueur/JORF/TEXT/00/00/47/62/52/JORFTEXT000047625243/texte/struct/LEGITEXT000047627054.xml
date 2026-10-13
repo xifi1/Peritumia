@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000047627054</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/47/62/70/LEGITEXT000047627054.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000047625243</CID>
+<NUM>2023-432</NUM>
+<NUM_PARUTION>0128</NUM_PARUTION>
+<NUM_SEQUENCE>3</NUM_SEQUENCE>
+<NOR>IOMD2308763D</NOR>
+<DATE_PUBLI>2023-06-04</DATE_PUBLI>
+<DATE_TEXTE>2023-06-03</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2024-03-21</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0128 du 4 juin 2023</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000047625243" num="2023-432"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2023-06-05" fin="2999-01-01" id="LEGITEXT000047627054" num="2023-432"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000047625253" debut="2023-06-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000047627064" niv="1" url="/LEGI/SCTA/00/00/47/62/70/LEGISCTA000047627064.xml">Chapitre Ier : Modalités d'application de l'article 6-1-1 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000047625254" debut="2023-06-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000047627065" niv="1" url="/LEGI/SCTA/00/00/47/62/70/LEGISCTA000047627065.xml">Chapitre II : Modalités d'application de l'article 6-1-5 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000047625255" debut="2023-06-05" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000047627066" niv="1" url="/LEGI/SCTA/00/00/47/62/70/LEGISCTA000047627066.xml">Chapitre III : Dispositions modifiant le décret n° 2015-125 du 5 février 2015 relatif au blocage des sites provoquant à des actes de terrorisme ou en faisant l'apologie et des sites diffusant des images et représentations de mineurs à caractère pornographique</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

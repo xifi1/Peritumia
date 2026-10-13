@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000051470374</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/51/47/03/LEGIARTI000051470374.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2002-01-19</DATE_DEBUT>
+<DATE_FIN>2025-04-17</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000397787" date_publi="2002-01-18" date_signature="2001-12-31" ministere="MINISTERE DE LA DEFENSE" nature="ARRETE" nor="DEFM0201010A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000397787">Arrêté du 31 décembre 2001 relatif à la mise en oeuvre d'un traitement automatisé d'informations nominatives de contrôle et de gestion des accès</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 décembre 2001" debut="2002-01-19" fin="2025-04-17" id_txt="LEGITEXT000051470372">Arrêté du 31 décembre 2001 relatif à la mise en oeuvre d'un traitement automatisé d'informations nominatives de contrôle et de gestion des accès</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2002-01-19" etat="ABROGE" fin="2025-04-17" id="LEGIARTI000051470374" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001433935" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Les catégories d'informations enregistrées sont celles relatives :<br/> - aux personnels (nom [patronymique, marital ou d'usage], prénoms, sexe, nationalité, date et lieu de naissance, photographie, adresse personnelle, situation militaire ou professionnelle [matricule, grade, fonction, service ou affectation, habilitation type et date], données d'identification du porteur autorisé à accéder à certaines zones, droits ouverts, mouvements et localisation sur sites) ;<br/> - aux visiteurs (nom [patronymique, marital ou d'usage], prénom usuel, sexe, nationalité, date et lieu de naissance, adresse personnelle, fonction ou entreprise, mise en garde, niveau d'habilitation, droits ouverts, horaire de début et de fin de visite, personne visitée) ;<br/> - au déplacement des personnes (numéro et catégorie du badge, date d'établissement, période de validité, mouvements et incidents constatés) ;<br/> - à l'identification des véhicules (marques et types, numéro minéralogique, titulaire de l'autorisation d'accès, parcage autorisé, référence de l'autorisation, fin de validité).<br/> La durée de conservation des informations nominatives ainsi enregistrées est d'une année au maximum après la date de péremption de l'autorisation d'accès, à l'exception de la mise en garde qui est conservée jusqu'à sa levée.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000051469349" datesignatexte="2025-04-14" id="LEGIARTI000051470348" naturetexte="DECRET" nortexte="ARMD2503679D" num="3" numtexte="2025-344" sens="cible" typelien="ABROGE">Décret n°2025-344 du 14 avril 2025 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

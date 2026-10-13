@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006859446</ID>
+<ANCIEN_ID>UPIACXXXXXX017AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/85/94/LEGIARTI000006859446.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>17</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1975-07-31</DATE_DEBUT>
+<DATE_FIN>2000-03-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074336" date_publi="2999-01-01" date_signature="1975-06-20" ministere="" nature="ARRETE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 20 juin 1975" debut="1975-07-31" fin="2000-03-13" id_txt="LEGITEXT000006074336">Arrêté du 20 juin 1975 relatif à l'équipement et à l'exploitation des installations thermiques en vue de réduire la pollution atmosphérique et d'économiser l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1975-07-31" fin="2000-03-13" id="LEGISCTA000006109912">Equipement et installation</TITRE_TM>
+<TM>
+<TITRE_TM debut="1975-07-31" fin="2000-03-13" id="LEGISCTA000006129672">Cheminées</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1975-07-31" etat="ABROGE" fin="2000-03-13" id="LEGIARTI000006859446" num="17" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>       Les obstacles naturels ou artificiels de nature à perturber la dispersion des gaz de combustion sont ceux qui à la fois sont situés à une distance horizontale inférieure à 10 (hp + hs) de chaque conduit de fumée, qui ont une largeur supérieure à 2 mètres et qui sont vus de la cheminée considérée sous un angle supérieur à 15 degrés.<br/>
+<br/>       Dans le cas des chaufferies situées sous un immeuble ou accolées à un immeuble, cet immeuble doit être considéré comme un obstacle.<br/>
+<br/>       Soit hi l'altitude (en mètres) d'un point d'un obstacle situé à la distance horizontale d du conduit de fumée, et soit Hi défini comme suit :<br/>
+<br/>       Si d est inférieur ou égal à 2 (hs + hp), Hi = hi + hs ;<br/>
+<br/>       Si d est compris entre 2 (hs + hp) et 10 (hs + hp),        HI =  5/4  (hi + hs)  (1 - d/10(hs + hp))        Ho est la plus grande des valeurs Hi calculées pour tous les points de tous les obstacles définis au premier alinéa du présent article.<br/>
+<br/>       Toutefois, les obstacles suivants ne sont pas soumis à la même règle :<br/>
+<br/>       1. Dans le cas des chaufferies comprenant des appareils d'une puissance totale comprise entre 75 et 150 thermies-heure, si le conduit de fumée débouche sur un toit en pente, l'obstacle constitué par le faîte du toit sera pris en compte de la façon suivante :<br/>
+<br/>       Si le toit a une pente supérieure ou égale à 0,15 Hi est l'altitude du toit augmentée de 1,20 mètre.<br/>
+<br/>       2. Lorsque l'obstacle est un immeuble de grande hauteur au sens du décret n. 67-1063 du 15 novembre 1967, une étude particulière doit être entreprise pour déterminer la hauteur Hi résultant de la prise en compte de cet obstacle.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 2000-02-07 art. 1 JORF 15 février 2000 en vigueur le 13 mars 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000000677355" datesignatexte="1967-11-15" id="JORFTEXT000000677355" naturetexte="DECRET" nortexte="" num="" numtexte="67-1063" sens="source" typelien="CITATION">Décret 67-1063 1967-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000511226" datesignatexte="1974-05-13" id="LEGIARTI000006852072" naturetexte="DECRET" nortexte="" num="9" numtexte="74-415" sens="source" typelien="TXT_SOURCE">Décret n°74-415 du 13 mai 1974 - art. 9 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

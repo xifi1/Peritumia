@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023519654</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/51/96/LEGIARTI000023519654.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>34</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2011-03-01</DATE_DEBUT>
+<DATE_FIN>2016-12-10</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000317510" date_publi="1968-12-31" date_signature="1968-12-30" ministere="" nature="LOI" nor="" num="68-1181" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 68-1181 du 30 décembre 1968" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000317510">LOI n° 68-1181 du 30 décembre 1968 relative à l'exploitation du plateau continental et à l'exploitation de ses ressources naturelles</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 68-1181 du 30 décembre 1968" debut="1968-12-31" fin="2016-12-10" id_txt="LEGITEXT000006068316">Loi n° 68-1181 du 30 décembre 1968 relative à l'exploration du plateau continental et à l'exploitation de ses ressources naturelles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1968-12-31" fin="2016-12-10" id="LEGISCTA000006099738">Titre VI : Dispositions finales.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1968-12-31" etat="MODIFIE" fin="2011-03-01" id="LEGIARTI000006624402" num="34" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2011-03-01" etat="ABROGE" fin="2016-12-10" id="LEGIARTI000023519654" num="34" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le centre national pour l'exploitation des océans aura accès aux documents ou renseignements d'ordre géologique, hydrologique ou minier et visés à l'article L. 412-1 du code minier ; il pourra en outre se faire remettre tous documents ou renseignements d'ordre biologique. </p>
+<br/>
+<p>Les agents du CNEXO ayant accès à ces documents ou renseignements sont astreints au secret professionnel dans des conditions qui seront définies par décret.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023478661" datesignatexte="2011-01-20" id="LEGIARTI000023481391" naturetexte="ORDONNANCE" nortexte="INDI1009820R" num="14" numtexte="2011-91" sens="cible" typelien="MODIFIE">Ordonnance n°2011-91
+ du 20 janvier 2011 - art. 14</LIEN>
+
+<LIEN cidtexte="JORFTEXT000033553233" datesignatexte="2016-12-08" id="LEGIARTI000033553932" naturetexte="ORDONNANCE" nortexte="DEVT1624716R" num="57" numtexte="2016-1687" sens="cible" typelien="ABROGE">Ordonnance n°2016-1687 du 8 décembre 2016 - art. 57</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023505831" naturetexte="CODE" nortexte="" num="L412-6" numtexte="" sens="cible" typelien="CITATION">Code minier (nouveau) - art. L412-6 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023505821" naturetexte="CODE" nortexte="" num="L412-1" numtexte="" sens="source" typelien="CITATION">Code minier (nouveau) - art. L412-1</LIEN>
+</LIENS>
+</ARTICLE>

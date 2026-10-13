@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000033459356</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/33/45/93/LEGIARTI000033459356.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>242</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-11-20</DATE_DEBUT>
+<DATE_FIN>2020-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071154" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure pénale" debut="1958-04-08" fin="2999-01-01" id_txt="LEGITEXT000006071154">Code de procédure pénale</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1958-04-08" fin="2999-01-01" id="LEGISCTA000006098229">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2999-01-01" id="LEGISCTA000006121325">Livre II : Des juridictions de jugement</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2023-01-01" id="LEGISCTA000006138092">Titre Ier : De la cour d'assises</TITRE_TM>
+<TITRE_TM debut="2023-01-01" fin="2999-01-01" id="LEGISCTA000044568358">Titre Ier : De la cour d'assises et de la cour criminelle départementale</TITRE_TM>
+<TM>
+<TITRE_TM debut="1959-03-02" fin="2023-01-01" id="LEGISCTA000006151890">Chapitre III : De la composition de la cour d'assises</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1967-07-13" etat="MODIFIE" fin="2016-11-20" id="LEGIARTI000006576051" num="242" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-11-20" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000033459356" num="242" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2023-01-01" id="LEGIARTI000039279484" num="242" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000044569359" num="242" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La cour d'assises est, à l'audience, assistée d'un greffier.</p>
+<p>A Paris et dans les départements où siège une cour d'appel, les fonctions du greffe sont exercées par un directeur des services de greffe judiciaires ou un greffier de la cour d'appel.</p>
+<p>Dans les autres départements, elles le sont par un directeur des services de greffe judiciaires ou un greffier du tribunal de grande instance.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000339261" datesignatexte="1958-12-23" id="JORFTEXT000000339261" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="58-1296" sens="source" typelien="CODIFICATION">Ordonnance n° 58-1296 du 23 décembre 1958</LIEN>
+<LIEN cidtexte="JORFTEXT000033418805" datesignatexte="2016-11-18" id="LEGIARTI000033423828" naturetexte="LOI" nortexte="JUSX1515639L" num="16" numtexte="2016-1547" sens="cible" typelien="MODIFIE">LOI n°2016-1547 du 18 novembre 2016 - art. 16</LIEN>
+<LIEN cidtexte="LEGITEXT000006071164" datesignatexte="2999-01-01" id="LEGIARTI000006518983" naturetexte="CODE" nortexte="" num="L881-3" numtexte="" sens="cible" typelien="CITATION">CODE DE L'ORGANISATION JUDICIAIRE. - art. L881-3 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071164" datesignatexte="2999-01-01" id="LEGIARTI000006518983" naturetexte="CODE" nortexte="" num="L881-3" numtexte="" sens="cible" typelien="CONCORDANCE">CODE DE L'ORGANISATION JUDICIAIRE. - art. L881-3 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000024964614" naturetexte="CODE" nortexte="" num="234-1" numtexte="" sens="cible" typelien="CITATION">Code de procédure pénale - art. 234-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

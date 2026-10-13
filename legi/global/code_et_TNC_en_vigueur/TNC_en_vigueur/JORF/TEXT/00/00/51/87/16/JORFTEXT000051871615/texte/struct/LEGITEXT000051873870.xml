@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000051873870</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/51/87/38/LEGITEXT000051873870.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000051871615</CID>
+<NUM/>
+<NUM_PARUTION>0159</NUM_PARUTION>
+<NUM_SEQUENCE>10</NUM_SEQUENCE>
+<NOR>MENS2515192A</NOR>
+<DATE_PUBLI>2025-07-10</DATE_PUBLI>
+<DATE_TEXTE>2025-06-30</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-07-11</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI>JORF n°0159 du 10 juillet 2025</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000051871615" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2025-07-11" fin="2999-01-01" id="LEGITEXT000051873870" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000051871625" debut="2025-07-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000051873880" niv="1" url="/LEGI/SCTA/00/00/51/87/38/LEGISCTA000051873880.xml">Chapitre I : Création de l'Institut d'administration des entreprises de l'université d'Evry-Val d'Essonne</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000051871626" debut="2025-07-11" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000051873881" niv="1" url="/LEGI/SCTA/00/00/51/87/38/LEGISCTA000051873881.xml">Chapitre II : Modification de l'arrêté du 25 septembre 2013 modifié relatif aux instituts et écoles internes et regroupements de composantes des établissements publics à caractère scientifique, culturel et professionnel relevant du ministre chargé de l'enseignement supérieur</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

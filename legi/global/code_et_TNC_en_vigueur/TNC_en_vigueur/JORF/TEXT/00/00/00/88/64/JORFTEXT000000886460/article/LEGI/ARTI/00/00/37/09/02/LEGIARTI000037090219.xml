@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000037090219</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/37/09/02/LEGIARTI000037090219.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>65</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2018-05-25</DATE_DEBUT>
+<DATE_FIN>2019-06-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886460" date_publi="1978-01-07" date_signature="1978-01-06" ministere="" nature="LOI" nor="" num="78-17" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 78-17 du 6 janvier 1978" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886460">LOI n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 78-17 du 6 janvier 1978" debut="1978-01-07" fin="2999-01-01" id_txt="LEGITEXT000006068624">Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-08-07" fin="2016-01-28" id="LEGISCTA000006095893">Chapitre IX : Traitements de données à caractère personnel ayant pour fin la recherche dans le domaine de la santé.</TITRE_TM>
+<TITRE_TM debut="2016-01-28" fin="2018-05-25" id="LEGISCTA000031932064">Chapitre IX : Traitements de données à caractère personnel  à des fins de recherche, d'étude ou d'évaluation dans le domaine de la santé.</TITRE_TM>
+<TITRE_TM debut="2018-05-25" fin="2019-06-01" id="LEGISCTA000037090299">Chapitre IX : Traitements de données à caractère personnel dans le domaine de la santé</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-05-25" fin="2019-06-01" id="LEGISCTA000037088372">Section 2 : Dispositions particulières relatives aux traitements à des fins de recherche, d'étude ou d'évaluation dans le domaine de la santé&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-08-07" etat="ABROGE" fin="2016-01-28" id="LEGIARTI000006528204" num="65" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-05-25" etat="MODIFIE" fin="2019-06-01" id="LEGIARTI000037090219" num="65" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-01" etat="MODIFIE" fin="2019-06-02" id="LEGIARTI000037823060" num="65" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-02" etat="MODIFIE" fin="2019-07-27" id="LEGIARTI000038886923" num="65" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-07-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000038888757" num="65" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le respect des missions et des pouvoirs de la Commission nationale de l'informatique et des libertés et aux fins de renforcer la bonne application des règles de sécurité et de protection des données, un comité d'audit du système national des données de santé est institué. Ce comité d'audit définit une stratégie d'audit puis une programmation, dont il informe la commission. Il fait réaliser des audits sur l'ensemble des systèmes réunissant, organisant ou mettant à disposition tout ou partie des données du système national des données de santé à des fins de recherche, d'étude ou d'évaluation ainsi que sur les systèmes composant le système national des données de santé.</p>
+<p> Le comité d'audit comprend des représentants des services des ministères chargés de la santé, de la sécurité sociale et de la solidarité, de la Caisse nationale d'assurance maladie, responsable du traitement du système national des données de santé, des autres producteurs de données du système national des données de santé, de l'Institut national des données de santé, ainsi qu'une personne représentant les acteurs privés du domaine de la santé. Des personnalités qualifiées peuvent y être désignées. Le président de la Commission nationale de l'informatique et des libertés, ou son représentant, y assiste en tant qu'observateur.</p>
+<p> Les audits, dont le contenu est défini par le comité d'audit, sont réalisés par des prestataires sélectionnés selon des critères et modalités permettant de disposer de garanties attestant de leur compétence en matière d'audit de systèmes d'information et de leur indépendance à l'égard de l'entité auditée.</p>
+<p> Le prestataire retenu soumet au président du comité d'audit la liste des personnes en charge de chaque audit et les informations permettant de garantir leurs compétences et leur indépendance.</p>
+<p> Les missions d'audit s'exercent sur pièces et sur place. La procédure suivie inclut une phase contradictoire. La communication des données médicales individuelles ne peut se faire que sous l'autorité et en présence d'un médecin, s'agissant des informations qui figurent dans un traitement nécessaire aux fins de la médecine préventive, de la recherche médicale, des diagnostics médicaux, de l'administration de soins ou de traitements, ou de la gestion de service de santé.</p>
+<p> Pour chaque mission diligentée, des échanges ont lieu, si nécessaire, entre les personnes en charge des audits, le président du comité d'audit, le responsable du traitement mentionné au II de l'article L. 1461-1 du code de la santé publique et le président de la Commission nationale de l'informatique et des libertés.</p>
+<p> Si le comité d'audit a connaissance d'informations de nature à révéler des manquements graves en amont ou au cours d'un audit ou en cas d'opposition ou d'obstruction à l'audit, un signalement est adressé sans délai par le président du comité d'audit au président de la Commission nationale de l'informatique et des libertés.</p>
+<p> Chaque mission diligentée établit un rapport relevant notamment les anomalies constatées et les manquements aux règles applicables aux systèmes d'information audités.</p>
+<p> Si la mission constate, à l'issue de l'audit, de graves manquements, elle en informe sans délai le président du comité d'audit, qui informe sans délai le président de la Commission nationale de l'informatique et des libertés et le responsable du traitement mentionné au II de l'article L. 1461-1 du code de la santé publique.</p>
+<p> En cas d'urgence, le directeur général de la Caisse nationale d'assurance maladie peut suspendre temporairement l'accès au système national des données de santé avant le terme de l'audit s'il dispose d'éléments suffisamment préoccupants concernant des manquements graves aux règles précitées. Il doit en informer immédiatement le président du comité et le président de la commission. Le rétablissement de l'accès ne peut se faire qu'avec l'accord de ce dernier au regard des mesures correctives prises par l'entité auditée. Ces dispositions sont sans préjudice des prérogatives propres de la Commission nationale de l'informatique et des libertés.</p>
+<p> Le rapport définitif de chaque mission est transmis au comité d'audit, au président de la Commission nationale de l'informatique et des libertés et au responsable du traitement audité.</p>
+<p> Un décret en Conseil d'Etat, pris après avis de la Commission nationale de l'informatique et des libertés, précise la composition du comité et définit ses règles de fonctionnement ainsi que les modalités de l'audit.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000037090052" naturetexte="LOI" nortexte="" num="15" numtexte="78-17" sens="cible" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 - art. 15 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000037823055" naturetexte="LOI" nortexte="" num="66" numtexte="78-17" sens="cible" typelien="CITATION">Loi n° 78-17 du 6 janvier 1978 - art. 66 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528161" naturetexte="LOI" nortexte="" num="40-14" numtexte="78-17" sens="cible" typelien="CONCORDE">Loi n°78-17 du 6 janvier 1978 - art. 40-14 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGIARTI000006528161" naturetexte="LOI" nortexte="" num="40-14" numtexte="78-17" sens="source" typelien="CONCORDANCE">Loi n°78-17 du 6 janvier 1978 - art. 40-14 (T)</LIEN>
+<LIEN cidtexte="JORFTEXT000000241445" datesignatexte="2005-10-20" id="LEGIARTI000037280568" naturetexte="DECRET" nortexte="JUSC0520586D" num="32-1" numtexte="2005-1309" sens="cible" typelien="CITATION">Décret n°2005-1309 du 20 octobre 2005 - art. 32-1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000241445" datesignatexte="2005-10-20" id="LEGIARTI000006551705" naturetexte="DECRET" nortexte="JUSC0520586D" num="41" numtexte="2005-1309" sens="cible" typelien="CITATION">Décret n°2005-1309 du 20 octobre 2005 - art. 41 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000037085952" datesignatexte="2018-06-20" id="LEGIARTI000037086790" naturetexte="LOI" nortexte="JUSC1732261L" num="16" numtexte="2018-493" sens="cible" typelien="MODIFIE">LOI n°2018-493 du 20 juin 2018 - art. 16</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000031923882" naturetexte="CODE" nortexte="" num="L1461-1" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L1461-1</LIEN>
+</LIENS>
+</ARTICLE>

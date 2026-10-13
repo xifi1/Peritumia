@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006799709</ID>
+<ANCIEN_ID>SXXXXXXXXXX5094R0000XXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/97/LEGIARTI000006799709.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R5094</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1956-11-28</DATE_DEBUT>
+<DATE_FIN>2000-03-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072665" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la santé publique" debut="1953-10-07" fin="2999-01-01" id_txt="LEGITEXT000006072665">Code de la santé publique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006107982">Partie réglementaire ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006128471">Livre 5 : Pharmacie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-07" fin="2999-01-01" id="LEGISCTA000006142899">Titre 2 : Dispositions particulières aux divers modes d'exercice de la pharmacie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-27" fin="2999-01-01" id="LEGISCTA000006157760">Chapitre 1 : Conditions d'exercice de la pharmacie d'officine</TITRE_TM>
+<TM>
+<TITRE_TM debut="1953-10-27" fin="2999-01-01" id="LEGISCTA000006174521">Section 1 : Des officines de pharmacie</TITRE_TM>
+<TM>
+<TITRE_TM debut="1956-11-28" fin="2000-03-23" id="LEGISCTA000006187118">Paragraphe 4 : Remèdes secrets</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1956-11-28" etat="MODIFIE" fin="2000-03-23" id="LEGIARTI000006799709" num="R5094" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2000-03-23" etat="ABROGE" fin="2004-08-08" id="LEGIARTI000006799710" num="R5094" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Est considéré comme remède secret tout médicament simple ou composé détenu en vue de la vente, mis en vente ou vendu alors qu'une ou plusieurs des mentions suivantes ont été omises sur un des éléments de son conditionnement :<br/>
+<br/>   a) Le nom et l'adresse du pharmacien, sauf sur les ampoules médicamenteuses dont les dimensions ne permettent pas cette inscription et qui doivent être délivrées au public dans une boîte portant elle-même les indications requises ;<br/>
+<br/>   b) Le nom et la dose de chacune des substances actives contenues dans le produit préparé.<br/>
+<br/>   Ces deux dernières indications définies aux articles R. 5095 et R. 5096 peuvent être remplacées ainsi qu'il suit :<br/>
+<br/>   - S'il figure à la pharmacopée française, ou au formulaire prévu à l'article R. 5006, par le nom attribué au médicament dans ces recueils, suivi s'il y a lieu de la référence de l'édition ;<br/>
+<br/>   - Si le produit terminé a une composition peu définie, par l'application du nom et des qualités des matières premières employées pour sa préparation ainsi que des procédés opératoires suivis, la référence et la description de ces derniers devant être suffisamment précises pour permettre, en les reproduisant, l'obtention d'un remède de composition identique à celui en cause.<br/>
+<br/>   En aucun cas, sauf en ce qui concerne les préparations magistrales, un numéro d'inscription au registre d'ordonnances ne peut remplacer les mentions visées au b, ci-dessus.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000503843" datesignatexte="1953-10-05" id="JORFTEXT000000503843" naturetexte="DECRET" nortexte="" num="" numtexte="53-1001" sens="source" typelien="CODIFICATION">Décret 53-1001 1953-10-05 (Décret de codification)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799061" naturetexte="CODE" nortexte="" num="R5006" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5006 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799711" naturetexte="CODE" nortexte="" num="R5095" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5095 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799713" naturetexte="CODE" nortexte="" num="R5096" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. R5096 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799716" naturetexte="CODE" nortexte="" num="R5098" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R5098 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006799722" naturetexte="CODE" nortexte="" num="R5098-1" numtexte="" sens="cible" typelien="CITATION">Code de la santé publique - art. R5098-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006915241" naturetexte="CODE" nortexte="" num="R5125-57" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la santé publique - art. R5125-57 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000006915241" naturetexte="CODE" nortexte="" num="R5125-57" numtexte="" sens="source" typelien="CONCORDE">Code de la santé publique - art. R5125-57 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Loi 58-356 1958-04-03 (Loi de validation)</LIEN>
+</LIENS>
+</ARTICLE>

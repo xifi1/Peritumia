@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038791226</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/79/12/LEGIARTI000038791226.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2022-02-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000693657" date_publi="1971-01-03" date_signature="1970-12-31" ministere="" nature="LOI" nor="" num="70-1321" num_parution_jo="">
+<TITRE_TXT c_titre_court="LOI n° 70-1321 du 31 décembre 1970" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000693657">LOI n° 70-1321 du 31 décembre 1970 relative aux actes de disposition afférents à certains biens ayant appartenu à des contumax</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 70-1321 du 31 décembre 1970" debut="1971-01-01" fin="2022-02-16" id_txt="LEGITEXT000006068357">Loi n° 70-1321 du 31 décembre 1970 relative aux actes de dispositions afférents à certains biens ayant appartenu à des contumax (1).</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1971-01-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000006493158" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-01-01" etat="ABROGE" fin="2022-02-16" id="LEGIARTI000038791226" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 30 de l'ordonnance n° 2019-738 du 17 juillet 2019, ces dispositions s'appliquent aux demandes introduites à compter du 1er janvier 2020.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La publication au fichier immobilier des droits de l'acquéreur dont le titre est validé en application des dispositions ci-dessus est faite au vu d'une attestation délivrée, après constatation de son droit, par le président du tribunal judiciaire statuant selon la procédure accélérée au fond.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038777188" datesignatexte="2019-07-17" id="LEGIARTI000038778261" naturetexte="ORDONNANCE" nortexte="JUSC1917289R" num="18" numtexte="2019-738" sens="cible" typelien="MODIFIE">Ordonnance n°2019-738 du 17 juillet 2019 - art. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000045167534" datesignatexte="2022-02-14" id="LEGIARTI000045168380" naturetexte="LOI" nortexte="TFPX2117307L" num="unique" numtexte="2022-171" sens="cible" typelien="ABROGE">LOI n°2022-171 du 14 février 2022 - art. unique (V)</LIEN>
+</LIENS>
+</ARTICLE>

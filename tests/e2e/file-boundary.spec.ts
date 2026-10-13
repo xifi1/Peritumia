@@ -41,6 +41,8 @@ test("Sans connexion : les fichiers privés ne sont jamais servis par Vite", asy
     }
     for (const path of [
       "/server/auth.ts",
+      "/legi/global/example.xml",
+      `/@fs${resolve("legi/global/example.xml")}`,
       "/.data/euro-office.json",
       "/.data/credentials.key",
       "/.codex/config.toml",

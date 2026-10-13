@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000032099031</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/32/09/90/LEGIARTI000032099031.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D631-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-02-25</DATE_DEBUT>
+<DATE_FIN>2016-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023983208" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'énergie" debut="2011-06-01" fin="2999-01-01" id_txt="LEGITEXT000023983208">Code de l'énergie</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031747285">Partie réglementaire </TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2021-12-05" id="LEGISCTA000031749815">LIVRE VI : LES DISPOSITIONS RELATIVES AU PÉTROLE, AUX BIOCARBURANTS ET BIOLIQUIDES</TITRE_TM>
+<TITRE_TM debut="2021-12-05" fin="2999-01-01" id="LEGISCTA000044439914">LIVRE VI : LES DISPOSITIONS RELATIVES AU PÉTROLE, AUX CARBURANTS ALTERNATIFS ET AUX BIOLIQUIDES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031749829">TITRE III : LE TRANSPORT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-01-01" fin="2999-01-01" id="LEGISCTA000031749831">Chapitre Ier : Le transport par navire</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2016-02-25" id="LEGIARTI000031749833" num="D631-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-02-25" etat="MODIFIE" fin="2016-12-31" id="LEGIARTI000032099031" num="D631-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-12-31" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033771499" num="D631-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour la détermination de la capacité de transport maritime mentionnée à l'article L. 631-1, sont pris en compte les navires autopropulsés susceptibles de naviguer en haute mer, armés au long cours ou au cabotage international et destinés au transport de pétrole brut ou à celui des produits pétroliers mentionnés à l'article L. 642-3. </p>
+<br/>
+<br/>
+<p>Ne sont pas pris en compte les navires d'un tonnage de moins de 5 000 tonnes de port en lourd, les navires de stockage non autonomes, les navires immobilisés à l'occasion d'un arrêt technique pour une durée supérieure à 180 jours, pour la durée de l'arrêt, ou les navires désarmés, pour la durée de leur désarmement.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000031738398" datesignatexte="2015-12-30" id="LEGIARTI000031743221" naturetexte="DECRET" nortexte="DEVR1510508D" num="" numtexte="2015-1823" sens="source" typelien="CODIFICATION">Décret n°2015-1823 du 30 décembre 2015 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000032097243" datesignatexte="2016-02-23" id="LEGIARTI000032098175" naturetexte="DECRET" nortexte="DEVT1600732D" num="1" numtexte="2016-176" sens="cible" typelien="MODIFIE">Décret n°2016-176 du 23 février 2016 - art. 1</LIEN>
+
+
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000031749839" naturetexte="CODE" nortexte="" num="D631-4" numtexte="" sens="cible" typelien="CITATION">Code de l'énergie - art. D631-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023987312" naturetexte="CODE" nortexte="" num="L631-1" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L631-1</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000023987356" naturetexte="CODE" nortexte="" num="L642-3" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L642-3</LIEN>
+</LIENS>
+</ARTICLE>

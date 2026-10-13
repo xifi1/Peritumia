@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018727525</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/72/75/LEGIARTI000018727525.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>21</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2008-04-26</DATE_DEBUT>
+<DATE_FIN>2020-06-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000018698004" date_publi="2008-04-25" date_signature="2008-04-23" ministere="Ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire" nature="ARRETE" nor="DEVE0808815A" num="" num_parution_jo="0098">
+<TITRE_TXT c_titre_court="Arrêté du 23 avril 2008" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000018698004">Arrêté du 23 avril 2008 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'électricité en basse tension ou en moyenne tension d'une installation de production d'énergie électrique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 avril 2008" debut="2008-04-26" fin="2020-06-26" id_txt="LEGITEXT000018727501">Arrêté du 23 avril 2008 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement à un réseau public de distribution d'électricité en basse tension ou en moyenne tension d'une installation de production d'énergie électrique</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-04-26" fin="2020-06-26" id="LEGISCTA000018727513"> Chapitre III   Prescriptions techniques particulières applicables aux installations de production situées dans une zone du territoire non interconnectée au réseau métropolitain continental</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2008-04-26" etat="ABROGE" fin="2020-06-26" id="LEGIARTI000018727525" num="21" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000018698028" num="21" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Toute installation de production visée par les dispositions du I de l'article 19, à l'exception de celles mettant en œuvre de l'énergie fatale telles les fermes éoliennes, les installations photovoltaïques, les centrales hydrauliques « fil de l'eau », doit, par conception, disposer d'une capacité de réglage de la puissance active d'une amplitude correspondant au moins à 20 % de la puissance Pmax et être équipée d'un régulateur qui ajuste la puissance fournie en fonction de l'écart entre la valeur réelle de la fréquence et sa valeur de consigne. Les performances de ce régulateur sont spécifiées dans la documentation technique de référence du gestionnaire du réseau public de distribution d'électricité et précisées dans la convention de raccordement.<br/> Toute installation de production visée par les dispositions de l'alinéa précédent doit maintenir en permanence à la disposition du gestionnaire du réseau public de distribution d'électricité une marge de puissance active, dite « réserve primaire », en plus ou en moins, correspondant à 10 % de la puissance Pmax.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042032189" datesignatexte="2020-06-09" id="LEGIARTI000042037139" naturetexte="ARRETE" nortexte="TRER2007744A" num="155" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 9 juin 2020 - art. 155</LIEN>
+</LIENS>
+</ARTICLE>

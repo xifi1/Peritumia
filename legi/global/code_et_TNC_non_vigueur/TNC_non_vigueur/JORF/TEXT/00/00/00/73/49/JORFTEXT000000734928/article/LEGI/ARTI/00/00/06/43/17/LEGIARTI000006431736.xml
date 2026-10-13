@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006431736</ID>
+<ANCIEN_ID>PCIXWXXXXXXA00AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/43/17/LEGIARTI000006431736.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>ANNEXE</NUM>
+
+<ETAT>PERIME</ETAT>
+
+<DATE_DEBUT>1995-01-22</DATE_DEBUT>
+<DATE_FIN>2004-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000734928" date_publi="1995-01-22" date_signature="1994-12-22" ministere="MINISTERE DE L'INDUSTRIE, DES POSTES ET TELECOMMUNICATIONS ET DU TOURISME" nature="ARRETE" nor="INDP9401517A" num="" num_parution_jo="0019">
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 1994" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000734928">Arrêté du 22 décembre 1994 portant autorisation d'établissement et    d'exploitation d'un réseau indépendant de radiolocalisation de mobiles    terrestres à usage partagé</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 22 décembre 1994" debut="1995-01-22" fin="2004-12-31" id_txt="LEGITEXT000005617574">Arrêté du 22 décembre 1994 portant autorisation d'établissement et d'exploitation d'un réseau indépendant de radiolocalisation de mobiles terrestres à usage partagé</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1995-01-22" fin="2004-12-31" id="LEGISCTA000006090348">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="PERIME">
+<LIEN_ART debut="1995-01-22" etat="PERIME" fin="2004-12-31" id="LEGIARTI000006431736" num="ANNEXE" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  Le présent cahier des charges a été modifié par l'avenant n° 1 annexé à l'arrêté du 26 novembre 1996 publié au JORF du 14 décembre 1996.<br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>CAHIER DES CHARGES RELATIF À L'AUTORISATION D'ÉTABLISSEMENT ET D'EXPLOITATION D'UN RÉSEAU INDÉPENDANT DE RADIOLOCALISATION DE MOBILES TERRESTRES À USAGE PARTAGÉ<br/>
+ Zone : France (métropole)<br/>
+ Titulaire de l'autorisation : Consortium français de localisation<br/>
+ Préambule<br/>
+<br/>      Dans le présent cahier des charges, il est fait usage de termes qui sont entendus de la manière suivante :<br/>
+<br/>   L'exploitant (ou permissionnaire) : il s'agit du Consortium français de localisation, autorisé par le ministre de l'industrie, des postes et télécommunications et du commerce extérieur (arrêté du 22 décembre 1994) à établir et exploiter un réseau indépendant radioélectrique à usage partagé destiné au service de radiolocalisation de mobiles terrestres.<br/>
+<br/>   Le réseau : il s'agit du réseau que l'exploitant est autorisé à établir et exploiter ; il est multisite (chaque site ou relais étant pourvu d'équipements émetteurs-récepteurs, dont le nombre total caractérise la taille du réseau). Le terme générique " réseau " englobe aussi bien le " réseau support " de l'exploitant, composé de stations radioélectriques asservies entre elles, que les unités de réception et concentration de données, commutation, gestion et de connexion (LS, FH) que les équipements mobiles des clients qui y sont raccordés. Pour ce réseau, le système utilisé est dénommé Syletrack.<br/>
+<br/>   Le service : il s'agit du service que l'exploitant est autorisé à offrir à des tiers utilisateurs dans le cadre de son autorisation, consistant en la localisation d'équipements terminaux radioélectriques privés (fixes, mobiles et portatifs) détenus par ces tiers utilisateurs et à transmettre les données relatives à la radiolocalisation des mobiles.<br/>
+<br/>   Les sociétés de commercialisation de service : il s'agit des sociétés qui peuvent proposer des contrats d'abonnement au service de l'exploitant, ce dernier conservant la responsabilité de la fourniture du service à ses abonnés.<br/>
+<br/>   Le client (ou utilisateur final) : il s'agit d'une des personnes (morales en règle générale) qui souscrivent directement auprès de l'exploitant ou par l'intermédiaire de sociétés de commercialisation de service un abonnement au service proposé.<br/>
+<br/>   La flotte (ou groupe fermé d'abonnés) : il s'agit de l'ensemble d'équipements terminaux radioélectriques mobiles ou portatifs et fixes d'un même client.<br/>
+<br/>   Le mobile : il s'agit d'une installation radioélectrique privée (mobile ou portative) appartenant à la flotte d'un client.<br/>
+<br/>   Le cahier des clauses techniques particulières (C.C.T.P.) : il s'agit d'un document qui précise, pour le réseau de l'exploitant et les services qu'il offre, un certain nombre de points techniques spécifiques. Ce document fera l'objet d'une mise à jour au moins annuelle tout au long de la période d'autorisation. Son plan figure en annexe I au présent cahier des charges.<br/>
+ CHAPITRE Ier<br/>
+ Conditions de l'autorisation<br/>
+ I. - 1. Durée de l'autorisation et prolongation éventuelle<br/>
+<br/>      La présente autorisation est délivrée jusqu'au 31 décembre 2004.<br/>
+<br/>   Si l'exploitant souhaite voir prolonger cette autorisation, il devra en faire la demande au ministre chargé des télécommunications avant le 31 décembre 2003. Une réponse motivée lui sera fournie au plus tard six mois avant la date d'expiration prévue de l'autorisation.<br/>
+<br/>   Si l'exploitant souhaite, par sa propre volonté, mettre fin à l'autorisation avant son terme, il devra en avertir le directeur général des postes et télécommunications un an avant la date souhaitée pour l'arrêt de l'exploitation.<br/>
+ I. - 2. Caractère intuitu personae de l'autorisation<br/>
+<br/>      La présente autorisation est personnelle à son titulaire et ne peut être transférée à un tiers.<br/>
+<br/>   Toute modification ultérieure apportée à la composition du capital de l'exploitant est communiquée au ministre chargé des télécommunications. En cas de modification substantielle du capital ou des droits de vote, l'exploitant sollicite, un mois au préalable, une autorisation du ministre chargé des télécommunications. La demande est réputée tacitement acceptée à défaut de réponse dans un délai d'un mois.<br/>
+ I. - 3. Commercialisation du service<br/>
+<br/>      L'exploitant définit sa politique de commercialisation et fixe librement le prix des services offerts dans le respect des conditions d'une concurrence loyale.<br/>
+<br/>   L'exploitant doit publier ses tarifs et ses conditions générales d'offre de service.<br/>
+<br/>   L'exploitant peut, s'il le souhaite, faire appel contractuellement à des sociétés de commercialisation de son service. Dans ses relations contractuelles avec ces sociétés, il veille au respect de leurs engagements au regard :<br/>
+<br/>   - de l'égalité d'accès et de traitement ;<br/>
+<br/>   - de la structure tarifaire éditée par l'exploitant ;<br/>
+<br/>   - du respect des informations nominatives détenues sur les usagers.<br/>
+<br/>   La liste des sociétés de commercialisation de service que l'exploitant a autorisé à commercialiser son service ainsi que le contrat qui le lie à ces sociétés sont portés au C.C.T.P.<br/>
+ I. - 4. Relations avec l'administration<br/>
+<br/>      Sauf cas particuliers prévus par le code des postes et télécommunications, et notamment par les articles L. 93 et L. 96, l'administration ne connaît pas les clients de l'exploitant.<br/>
+<br/>   L'exploitant est seul responsable vis-à-vis de l'administration du bon fonctionnement de son réseau et du respect des obligations liées à l'autorisation dont il bénéficie. Il est notamment tenu pour responsable des perturbations radioélectriques éventuellement occasionnées par les stations raccordées sur son réseau. Il a la possibilité de lui-même faire appel aux services de contrôle de l'administration dans des conditions précisées au C.C.T.P.<br/>
+<br/>   L'exploitant doit fournir périodiquement à l'administration des éléments chiffrés relatifs à l'exploitation de son réseau.<br/>
+<br/>   La définition des éléments à fournir et leur périodicité sont précisées au cahier des clauses techniques particulières.<br/>
+ I. - 5. Relations avec les clients<br/>
+<br/>      L'exploitant doit notamment rappeler dans ses conditions générales d'offre de service les obligations qui s'imposent aux clients du fait de la législation et de la réglementation en vigueur, concernant notamment l'accès des services de contrôle de l'administration aux équipements leur permettant de vérifier le respect des conditions techniques d'établissement et d'exploitation des réseaux indépendants radioélectriques à usage partagé. Ces conditions techniques doivent être clairement indiquées aux clients.<br/>
+<br/>   Il appartient à l'exploitant de délivrer, pour chacun des matériels radioélectriques des clients raccordés à son réseau, un document justifiant leur appartenance au réseau, aux fins de contrôle de l'application des conditions d'autorisation du réseau, et notamment de l'article 3 de l'arrêté du 22 décembre 1994.<br/>
+ CHAPITRE II<br/>
+ Caractéristiques des services offerts<br/>
+ II. - 1. Définition<br/>
+<br/>      Dans la zone de couverture du système, l'exploitant offre à ses clients munis de terminaux radioélectriques privés (mobiles et portatifs) un service de localisation de flottes de terminaux.<br/>
+<br/>   Le titulaire peut offrir plusieurs types de services, dérivés du service standard décrit ci-dessus (zone de couverture maximale permise par le réseau, accessibilité 24 heures sur 24) sur la base de restrictions géographiques (par exemple, service " mono-site ", service à couverture régionale,...) ou temporelles (par exemple, service " nuit ",) notamment. Dans ce cahier des charges, le terme " service " employé sans autre précision doit être compris comme " service standard ".<br/>
+ II. - 2. Qualité<br/>
+<br/>      Les modalités de calcul de la qualité de service sont précisées au cahier des clauses techniques particulières.<br/>
+ II. - 3. Permanence et continuité<br/>
+<br/>      Le service est réputé permanent.<br/>
+<br/>   L'exploitant doit prendre les dispositions nécessaires pour que cette permanence soit assurée et que les défaillances du système dégradant la qualité du service pour l'ensemble ou une partie de ses clients soient éliminées dans les délais les plus brefs.<br/>
+<br/>   Les modalités de continuité du service liées à la maintenance du réseau sont précisées au cahier des clauses techniques particulières.<br/>
+<br/>   Les clients devront être parfaitement informés des périodes pendant lesquelles le service peut être suspendu pour des raisons techniques.<br/>
+ II. - 4. Zone de couverture<br/>
+<br/>      La zone de couverture du service est nationale. Toutefois, des restrictions liées notamment aux contraintes imposées par la coordination des fréquences en zones frontalières et par l'utilisation de systèmes dans cette bande de fréquences, exploités par des utilisateurs désignés par le comité de coordination des télécommunications, peuvent exister. Elles sont précisées au cahier des clauses techniques particulières.<br/>
+ CHAPITRE III<br/>
+ Obligations particulières de l'exploitant<br/>
+ III. - 1. Accessibilité à tous et égalité de traitement<br/>
+<br/>      Le service est ouvert à tous ceux qui en font la demande, lesquels doivent être traités de manière égale et non discriminatoire. A cette fin, l'exploitant organise son réseau de manière à pouvoir satisfaire dans des délais convenables toute demande située dans la zone de couverture.<br/>
+ III. - 2. Neutralité et discrétion<br/>
+<br/>      L'exploitant garantit que son service est neutre vis-à-vis du contenu des informations transmises sur son réseau.<br/>
+<br/>   L'exploitant est soumis aux dispositions des articles L. 41 et L. 42 du code des postes et télécommunications.<br/>
+<br/>   L'exploitant prend les mesures propres à assurer le secret des informations qu'il peut être amené à détenir sur la localisation des équipements terminaux radioélectriques mobiles ou portatifs de ses clients.<br/>
+<br/>   L'exploitant prend les mesures propres à assurer la protection et la confidentialité des informations nominatives qu'il détient ou qu'il traite dans le respect des dispositions de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.<br/>
+<br/>   L'exploitant n'est pas autorisé à utiliser, de quelque façon que ce soit, le fichier nominatif des abonnés à son réseau à d'autres fins que l'exploitation du service.<br/>
+ III. - 3. Conditions particulières d'établissement<br/>
+ et d'exploitation du service<br/>
+<br/>      Les équipements radioélectriques du réseau de l'exploitant et les équipements terminaux (fixes, mobiles et portatifs) composant les flottes des clients qui y sont raccordés sont des installations radioélectriques telles que définies dans le code des postes et télécommunications.<br/>
+ III. - 4. Cryptologie<br/>
+<br/>      Conformément à l'article 28 de la loi n° 90-1170 du 29 décembre 1990 sur la réglementation des télécommunications, au décret n° 92-1358 du 28 décembre 1992 et aux textes pris pour son application, l'exploitant se conforme aux dispositions relatives à la fourniture, l'exportation ou l'utilisation de moyens ou de prestations de cryptologie. Dans ce cadre, il effectue les déclarations préalables ou, le cas échéant, demande l'autorisation préalable du Premier ministre.<br/>
+ III. - 5. Contributions pour l'établissement<br/>
+ et l'exploitation du réseau<br/>
+<br/>      L'exploitant titulaire de l'autorisation doit s'acquitter des taxes et redevances relatives à l'ensemble des équipements radioélectriques de son réseau, selon les dispositions réglementaires en vigueur. Les clients de l'exploitant ne sont pas soumis à ces contributions.<br/>
+ III. - 6. Défense nationale et sécurité publique<br/>
+<br/>      En cas de nécessité, l'exploitant se conforme aux dispositions prescrites par les autorités judiciaires, militaires ou de police, ainsi que par le ministre chargé des télécommunications.<br/>
+<br/>   Le cas échéant, le service peut être partiellement ou entièrement interrompu sur ordre de l'autorité publique imposant la suspension des émissions radioélectriques dans les conditions fixées par la législation et la réglementation en vigueur, et notamment l'ordonnance n° 59-147 du 7 janvier 1959 portant organisation de la défense et le décret n° 64-800 du 29 juillet 1964.<br/>
+ CHAPITRE IV<br/>
+ Caractéristiques générales du réseau<br/>
+<br/>      L'exploitant est propriétaire du réseau qu'il établit, à l'exception des liaisons fixes qu'il est amené à mettre en place dans le cadre de l'établissement de son réseau.<br/>
+ IV. - 1. Principe du fonctionnement général<br/>
+ du système Syletrack<br/>
+<br/>      Le réseau de l'exploitant s'appuie sur le système Syletrack.<br/>
+<br/>   Le principe général de fonctionnement du système Syletrack est fondé sur l'analyse des signaux radioélectriques émis puis reçus par des balises synchronisées entre elles et des mobiles équipés d'émetteurs-récepteurs évoluant dans la zone de couverture radioélectrique du réseau constitué.<br/>
+<br/>   Les balises sont synchronisées (par une balise maîtresse) et émettent les unes après les autres selon un code de localisation particulier.<br/>
+<br/>   Les mobiles équipés sont synchronisés avec les balises et, après réception des émissions des codes de localisation, calculent leur position (principe hyperbolique) et transmettent leurs données de radiolocalisation aux récepteurs appropriés.<br/>
+<br/>   Les fréquences de fonctionnement, la présentation technique des différents signaux et des canaux nécessaires aux rapatriements des données de radiolocalisation des mobiles sont jointes en annexe II au présent cahier des charges.<br/>
+IV. - 2. Conditions techniques générales<br/>
+<br/>      Le réseau utilise un protocole dédié à l'application particulière pour lequel l'exploitant est autorisé. Les installations radioélectriques d'infrastructure et les équipements terminaux doivent fonctionner conformément à ce protocole d'échange (interface air) que l'exploitant rendra public, ainsi que ses éventuelles modifications ultérieures.<br/>
+<br/>   L'exploitant garantit que l'accès au protocole et à ses eventuelles modifications sont assurés, sous sa responsabilité, de manière non discriminatoire, à toute personne qui en fait la demande.<br/>
+<br/>   La description du protocole ainsi que ses modifications sont communiquées par l'exploitant, au directeur général des postes et télécommunications du ministère chargé des télécommunications.<br/>
+<br/>   Toutes modifications des conditions initiales doivent faire l'objet d'une demande d'accord préalable auprès de l'administration, enregistrée le cas échéant au cahier des clauses techniques particulières.<br/>
+ IV. - 3. Conditions techniques particulières<br/>
+<br/>      Un cahier des clauses techniques particulières (C.C.T.P.) précise certains points particuliers liés à l'établissement et à l'exploitation du réseau de l'exploitant.<br/>
+<br/>   Il est mis à jour au moins une fois par an durant la période d'autorisation.<br/>
+IV. - 4. Installations d'infrastructure et équipements terminaux<br/>
+<br/>      Les installations d'infrastructure et les équipements terminaux doivent fonctionner conformément à un protocole d'échange (interface air) que l'exploitant rendra public ainsi que ses éventuelles modifications ultérieures.<br/>
+<br/>   Avant d'être connectés au réseau de l'exploitant, les équipements terminaux doivent être conformes aux spécifications applicables et définies par le directeur général des postes et télécommunications du ministère chargé des télécommunications et doivent être agréés.<br/>
+<br/>   A titre exceptionnel, et jusqu'à publication de ces spécifications, le titulaire de l'autorisation pourra installer, exploiter et raccorder à son réseau les équipements terminaux radioélectriques d'un type reconnu conforme à la spécification annexée au cahier des clauses techniques particulières.<br/>
+<br/>   Les équipements terminaux radioélectriques connectés au réseau de l'exploitant devront porter une référence au présent arrêté, autorisant le réseau.<br/>
+<br/>   Les équipements terminaux radioélectriques qui n'auraient pas reçu l'agrément devront être remplacés par des modèles agréés.<br/>
+ CHAPITRE V<br/>
+ Contrôle et sanctions<br/>
+ V. - 1. Contrôle<br/>
+<br/>      Le ministre chargé des postes et télécommunications se réserve le droit d'exercer un contrôle sur le respect des conditions de l'autorisation. Ce contrôle s'effectue dans le respect du principe général du secret en matière industrielle et commerciale.<br/>
+<br/>   Les modalités pratiques du contrôle sont précisées au cahier des clauses techniques particulières.<br/>
+ V. - 2. Sanctions particulières<br/>
+<br/>      En cas d'inobservation des conditions de l'autorisation, et au cas notamment où des installations radioélectriques nécessaires à l'exploitation du service autorisé ne sont pas mises en service selon le calendrier prévu au cahier des clauses techniques particulières, le ministre chargé des postes et télécommunications peut modifier les conditions de l'autorisation, notamment la zone de couverture du réseau autorisé.<br/>
+<br/>   Aucune des sanctions prises par le ministre en vertu du présent chapitre n'ouvre droit à indemnité au bénéfice de l'exploitant.<br/>
+ A N N E X E   I<br/>
+ PLAN DU CAHIER DES CLAUSES<br/>
+ TECHNIQUES PARTICULIÈRES<br/>
+ Sommaire<br/>
+<br/>      1. Formulaire récapitulatif :<br/>
+<br/>      1.1. Renseignements administratifs.<br/>
+<br/>      1.2. Renseignements techniques.<br/>
+<br/>      1.3. Fréquences.<br/>
+<br/>   2. Modalités de contrôle :<br/>
+<br/>      2.1. Contrôle technique des installations.<br/>
+<br/>      2.2. Contrôle administratif.<br/>
+<br/>   3. Brouillages et gênes.<br/>
+<br/>   4. Modifications techniques, infractions :<br/>
+<br/>      4.1. Modifications des éléments techniques.<br/>
+<br/>      4.2. Infractions.<br/>
+<br/>   5. Eléments chiffrés à fournir :<br/>
+<br/>      5.1. Statistiques techniques et commerciales.<br/>
+<br/>      5.2. Eléments économiques.<br/>
+<br/>   6. Divers :<br/>
+<br/>      6.1. Procédure pour modification du cahier des clauses techniques particulières.<br/>
+<br/>      6.2. Rendez-vous particulier fin 1995.<br/>
+<br/>      6.3. Continuité du service.<br/>
+<br/>   7. Annexes :<br/>
+<br/>      Cartes décrivant la zone de service.<br/>
+<br/>      Cartes d'emplacement des relais et des bases.<br/>
+<br/>      Exemple d'attestation de licence.<br/>
+<br/>      Descriptif technique de fonctionnement du réseau.<br/>
+ANNEXE   II<br/>
+ I. - Fréquences et principe de fonctionnement<br/>
+<br/>      Le réseau fonctionne dans la bande 430-434 MHz.<br/>
+<br/>   Les balises composant le réseau sont synchronisées et émettent les unes après les autres, selon un code de localisation particulier.<br/>
+<br/>   Les mobiles sont synchronisés avec les balises et, après réception des émissions des codes de localisation, calculent leur position.<br/>
+<br/>   Le réseau est composé de deux sous-ensembles synchronisés entre eux, correspondant à la couverture des aéroports parisiens et au réseau général.<br/>
+<br/>   La précision nécessaire aux besoins exprimés pour la couverture des aéroports parisiens correspond à l'exploitation de signaux radioélectriques suivant un format de 30 créneaux temporels élémentaires de durée 200 ms.<br/>
+<br/>   Les besoins exprimés pour la couverture du réseau général correspondent à l'exploitation de signaux radioélectriques suivant un format de 60 créneaux temporels élémentaires de durée 400 ms.<br/>
+<br/>   Le nombre de formats est limité à 300. L'ensemble s'appelle une trame.<br/>
+ II. - Caractéristiques radioélectriques des signaux<br/>
+ 1. Les balises<br/>
+ A. - Créneau de synchronisation des émissions balises<br/>
+<br/>      Les deux sous-ensembles sont synchronisés par une balise maîtresse commune.<br/>
+<br/>   Les signaux de synchronisation sont des porteuses pures correspondant respectivement :<br/>
+<br/>   - pour la couverture des aéroports parisiens, aux fréquences correspondant à 431,991 440 MHz et 432,056 517 MHz ;<br/>
+<br/>   - pour le réseau général, aux fréquences correspondant à 431,941 381 MHz et 432,056 517 MHz.<br/>
+<br/>   La puissance émise est de 3,2 W. La stabilité de fréquence est de f ù 20 Hz (&lt; 4 x 10-8).<br/>
+<br/>   Le spectre de raies généré par le créneau de synchronisation présente une largueur de ù 82 Hz à - 18 dB pour un format de 30 créneaux et - 20 dB pour un format de 60 créneaux.<br/>
+<br/>   Equipement émetteur : balise maîtresse, balise relais de synchronisation émetteur de synchronisation de trame ;<br/>
+<br/>   Modulation : impulsion de signal non modulé de durée 5,33 ms ;<br/>
+<br/>   Fréquence : synthétiseur réglable par pas de 2,5 kHz sur F0 ù 1,9 MHz, précision &lt; 5.10-8 ;<br/>
+<br/>   Bande : 1 kHz ;<br/>
+<br/>   Puissance : 3,2 watts ;<br/>
+<br/>   Périodicité : 200 ms.<br/>
+ B. - Le signal de localisation<br/>
+<br/>      Le signal de localisation est émis par toutes les balises, une fois par format dans les créneaux qui lui sont affectés. Le code de localisation est un code pseudo-aléatoire à 127 éléments en modulation B.P.S.K. (modulation de phase à 180°) répété 80 fois par créneau d'émission (5,33 ms). Chaque élément du code est de durée 0,52 ,s.<br/>
+<br/>   La puissance moyenne est 3,2 W. Toutefois, cette puissance pourra être adaptée à des configurations particulières locales après accord du directeur général des postes et télécommunications. La fréquence centrale utilisée est 431,991 440 MHz.<br/>
+<br/>   Le spectre d'émission a la forme  K sin2 U (Gauss)<br/>
+<br/>
+ K sin2 U (Gauss)<br/>
+<br/>   Le spectre d'émission a la forme<br/>
+ U2<br/>
+<br/>   U = p x f/F ;<br/>
+<br/>   f = fréquence de la raie dont l'amplitude est recherchée ;<br/>
+<br/>   F = fréquence de l'horloge bits (1,9 MHz).<br/>
+<br/>   Il s'agit d'un spectre de raies correspondant à F0 ù 1,9 MHz. La fréquence centrale est émise avec une puissance inférieure ou égale à 10 mW (crête). L'espacement entre raies secondaires est de 15 kHz. Elles sont atténuées de 20 dB par rapport à la puissance moyenne.<br/>
+<br/>   Equipement émetteur : toutes les balises ;<br/>
+<br/>   Mobile : impulsion de signal de durée 5,33 ms, modulation B.P.S.K., horloge bits 1,9 MHz, organisé en 80 blocs de 127 bits, horloge blocs 15 kHz ;<br/>
+<br/>   Fréquence : synthétiseur réglable par pas de 2,5 kHz sur F0 ù 250 kHz, précision &lt; 5.10-8 ;<br/>
+<br/>   Bande : 3,8 MHz à - 23 dBm ;<br/>
+<br/>   Puissance : 3,2 watts ;<br/>
+<br/>   Périodicité : 200 ms (ou 400 ms).<br/>
+ 2. Les mobiles<br/>
+<br/>      Equipement émetteur : mobile ;<br/>
+<br/>   Modulation : impulsion de signal de durée 6 ms modulation S.M.S.K. horloge bits 15 kHz ;<br/>
+<br/>   Fréquence : synthétiseur réglable par pas de 45 kHz sur F0 ù 1,9 MHz, précision &lt; 5.10-8 ;<br/>
+<br/>   Bande : 30 kHz ;<br/>
+<br/>   Puissance : 1 ou 5 watts ;<br/>
+<br/>   Périodicité : 1 à 60 secondes.<br/>
+ III. - Les canaux de rapatriement des données de localisation<br/>
+ III. - 1. La montée en charge du réseau<br/>
+<br/>      Le calendrier prévisionnel de mise à disposition des canaux de télémesures pour le rapatriement des données vers les sites du réseau est précisé au cahier des clauses techniques particulières. Ces canaux choisis parmi les canaux du tableau suivant seront assignés au fur et à mesure de la montée en charge du réseau parmi les canaux suivants.<br/>
+ III. - 2. Les canaux de télémesure<br/>
+<br/>      Les canaux de télémesure sont numérotés de la façon suivante. Tous les canaux ne sont pas utilisables. Les restrictions sont indiquées au paragraphe III-3 ci-après.<br/>
+NUMÉRO DES CANAUX<br/>
+ FRÉQUENCE<br/>
+ (kHz)<br/>
+<br/>
+<br/>
+ Canal 540<br/>
+ 430 234,075 <br/>
+ Canal 541<br/>
+ 430 279,041 <br/>
+ Canal 542<br/>
+ 430 324,006 <br/>
+ Canal 543<br/>
+ 430 368,972 <br/>
+ Canal 544<br/>
+ 430 413,938 <br/>
+ Canal 545<br/>
+ 430 458,903 <br/>
+ Canal 546<br/>
+ 430 503,869 <br/>
+ Canal 547<br/>
+ 430 548,834 <br/>
+ Canal 548<br/>
+ 430 593,800 <br/>
+ Canal 549<br/>
+ 430 638,731 <br/>
+ Canal 550<br/>
+ 430 683,731 <br/>
+ Canal 551<br/>
+ 430 728,697 <br/>
+ Canal 552<br/>
+ 430 773,662 <br/>
+ Canal 553<br/>
+ 430 818,628 <br/>
+ Canal 554<br/>
+ 430 863,594 <br/>
+Canal 555<br/>
+ 430 908,559 <br/>
+ Canal 556<br/>
+ 430 953,525 <br/>
+ Canal 557<br/>
+ 430 998,490 <br/>
+ Canal 558<br/>
+ 431 043,456 <br/>
+ Canal 559<br/>
+ 431 088,421 <br/>
+ Canal 560<br/>
+ 431 133,387 <br/>
+ Canal 561<br/>
+ 431 178,353 <br/>
+ Canal 562<br/>
+ 431 223,318 <br/>
+ Canal 563<br/>
+ 431 268,284 <br/>
+Canal 564<br/>
+ 431 313,249 <br/>
+ Canal 565<br/>
+ 431 358,215 <br/>
+ Canal 566<br/>
+ 431 403,181 <br/>
+ Canal 567<br/>
+ 431 448,146 <br/>
+ Canal 568<br/>
+ 431 493,112 <br/>
+ Canal 569<br/>
+ 431 538,077 <br/>
+ Canal 570<br/>
+ 431 583,043 <br/>
+ Canal 571<br/>
+ 431 628,009 <br/>
+ Canal 572<br/>
+ 431 672,974 <br/>
+ Canal 573<br/>
+ 431 717,940 <br/>
+ Canal 574<br/>
+ 431 762,905 <br/>
+ Canal 575<br/>
+ 431 807,871 <br/>
+ Canal 576<br/>
+ 431 852,837 <br/>
+ Canal 577<br/>
+ 431 897,802 <br/>
+ Canal 578<br/>
+ 431 942,768 <br/>
+ Canal 579<br/>
+ 431 987,733 <br/>
+ Canal 580<br/>
+ 432 032,699 <br/>
+ Canal 581<br/>
+ 432 077,665 <br/>
+Canal 582<br/>
+ 432 122,630 <br/>
+ Canal 583<br/>
+ 432 167,596 <br/>
+ Canal 584<br/>
+ 432 212,561 <br/>
+ Canal 585<br/>
+ 432 257,527 <br/>
+ Canal 586<br/>
+ 432 302,493 <br/>
+ Canal 587<br/>
+ 432 347,458 <br/>
+ Canal 588<br/>
+ 432 392,424 <br/>
+ Canal 589<br/>
+ 432 437,389 <br/>
+ Canal 590<br/>
+ 432 482,355 <br/>
+Canal 591<br/>
+ 432 527,321 <br/>
+ Canal 592<br/>
+ 432 572,286 <br/>
+ Canal 593<br/>
+ 432 617,252 <br/>
+ Canal 594<br/>
+ 432 662,217 <br/>
+ Canal 595<br/>
+ 432 707,183 <br/>
+ Canal 596<br/>
+ 432 752,149 <br/>
+ Canal 597<br/>
+ 432 797,114 <br/>
+ Canal 598<br/>
+ 432 842,080 <br/>
+ Canal 599<br/>
+ 432 887,045 <br/>
+ Canal 600<br/>
+ 432 932,011 <br/>
+ Canal 601<br/>
+ 432 976,977 <br/>
+ Canal 602<br/>
+ 433 021,942 <br/>
+ Canal 603<br/>
+ 433 066,908 <br/>
+ Canal 604<br/>
+ 433 111,873 <br/>
+ Canal 605<br/>
+ 433 156,839 <br/>
+ Canal 606<br/>
+433 201,805 <br/>
+ Canal 607<br/>
+ 433 246,770 <br/>
+ Canal 608<br/>
+ 433 291,736 <br/>
+ Canal 609<br/>
+ 433 336,701 <br/>
+ Canal 610<br/>
+ 433 381,667 <br/>
+ Canal 611<br/>
+ 433 426,633 <br/>
+ Canal 612<br/>
+ 433 471,598 <br/>
+ Canal 613<br/>
+ 433 516,564 <br/>
+ Canal 614<br/>
+ 433 561,529 <br/>
+ Canal 615<br/>
+ 433 606,495 <br/>
+ Canal 616<br/>
+ 433 651,460 <br/>
+ Canal 617<br/>
+ 433 696,426 <br/>
+Canal 618<br/>
+ 433 741,392 <br/>
+ Canal 619<br/>
+ 433 786,357 <br/>
+ Canal 620<br/>
+ 433 831,323 <br/>
+<br/>
+ III. - 3. Restriction d'utilisation des canaux<br/>
+ de rapatriement des données de localisation<br/>
+<br/>      La bande de fréquences 433,5-434,79 MHz (fréquence centrale 433,92 MHz) est utilisable pour les applications industrielles, scientifiques et médicales (I.S.M.). Des appareils de faible puissance et de faible portée peuvent également fonctionner dans cette bande conformément aux conditions fixées par la spécification technique S.P./D.G.P.T./A.T.A.S./24, sous réserve de ne pas provoquer de gênes au système de radiolocalisation.<br/>
+<br/>   La bande de fréquences comprise entre le canal 601 (432 976,977 kHz) et le canal 620 inclus (433 831,323 kHz) n'est pas utilisée pour le rapatriement des informations de localisation du système Syletrack.<br/>
+ IV. - Canaux de rapatriement des données<br/>
+ de localisation réservés aux zones aéroportuaires<br/>
+<br/>      Les canaux 562, 564, 566, 568, 570, 576, 588 sont réservés au rapatriement des données de localisation sur les zones aéroportuaires de Roissy - Charles-de-Gaulle, Orly et Le Bourget.<br/>
+V. - Niveau de désensibilisation du système Syletrack<br/>
+<br/>      Les balises et terminaux peuvent accepter un partage avec d'autres utilisateurs de la bande de fréquences 430-434 MHz dans la mesure où le niveau du signal respecte les conditions de protection des stations de réception indiquées ci-après (voir fig. 1 et fig. 2).<br/>
+ CLICHÉ<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Arrêté 1994-12-22 art. 3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des postes et télécommunications L41, L42</LIEN>
+<LIEN cidtexte="JORFTEXT000000705509" datesignatexte="1959-01-07" id="JORFTEXT000000705509" naturetexte="ORDONNANCE" nortexte="" num="" numtexte="59-147" sens="source" typelien="CITATION">Ordonnance 59-147 1959-01-07</LIEN>
+<LIEN cidtexte="JORFTEXT000000852622" datesignatexte="1964-07-29" id="JORFTEXT000000852622" naturetexte="DECRET" nortexte="" num="" numtexte="64-800" sens="source" typelien="CITATION">Décret 64-800 1964-07-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="JORFTEXT000000886460" naturetexte="LOI" nortexte="" num="" numtexte="78-17" sens="source" typelien="CITATION">Loi 78-17 1978-01-06</LIEN>
+<LIEN cidtexte="JORFTEXT000000533747" datesignatexte="1990-12-29" id="JORFTEXT000000533747" naturetexte="LOI" nortexte="PTTX9000123L" num="" numtexte="90-1170" sens="source" typelien="CITATION">Loi 90-1170 1990-12-29 art. 28</LIEN>
+<LIEN cidtexte="JORFTEXT000000543201" datesignatexte="1992-12-28" id="JORFTEXT000000543201" naturetexte="DECRET" nortexte="PRMX9210465D" num="" numtexte="92-1358" sens="source" typelien="CITATION">Décret 92-1358 1992-12-28</LIEN>
+</LIENS>
+</ARTICLE>

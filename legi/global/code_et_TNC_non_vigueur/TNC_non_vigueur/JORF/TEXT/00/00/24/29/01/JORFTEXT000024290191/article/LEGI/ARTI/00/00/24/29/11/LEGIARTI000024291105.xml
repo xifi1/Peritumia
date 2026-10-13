@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000024291105</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/24/29/11/LEGIARTI000024291105.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2011-07-04</DATE_DEBUT>
+<DATE_FIN>2012-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000024290191" date_publi="2011-07-03" date_signature="2011-06-30" ministere="Ministère du travail, de l'emploi et de la santé" nature="ARRETE" nor="ETSH1032982A" num="" num_parution_jo="0153">
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000024290191">Arrêté du 30 juin 2011 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2011" debut="2014-12-29" fin="2017-03-01" id_txt="LEGITEXT000030112626">Arrêté du 30 juin 2011 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 juin 2011" debut="2011-07-04" fin="2014-12-29" id_txt="LEGITEXT000024291095">Arrêté du 30 juin 2011 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins de suite et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-07-04" etat="MODIFIE" fin="2012-01-01" id="LEGIARTI000024291105" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-01-01" etat="MODIFIE" fin="2013-04-28" id="LEGIARTI000025129213" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-04-28" etat="MODIFIE" fin="2014-12-29" id="LEGIARTI000027378286" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-12-29" etat="ABROGE" fin="2017-03-01" id="LEGIARTI000030112638" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000024290205" num="5" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>I. ― Il est constitué, sous la responsabilité du médecin mentionné à l'article 4, des fichiers de RHA, de SSRHA et, le cas échéant, de FICHCOMPA. Les SSRHA présentent des informations complémentaires de celles fournies par les RHA et fournissent une image synthétique du déroulement de chaque hospitalisation. Produits par un programme informatique, propriété de l'Etat, les RHA comportent une clé de chaînage des séjours du patient, construite par l'anonymisation irréversible du numéro de sécurité sociale, du sexe et de la date de naissance, ainsi que l'ensemble des informations du RHS, à l'exception :<br/> a) Du numéro administratif de séjour ;<br/> b) Du numéro de séjour SSR, remplacé par un numéro séquentiel de séjour ;<br/> c) Du numéro d'unité médicale (seul figure, dans les SSRHA, le nombre d'unités médicales fréquentées au cours du séjour) ;<br/> d) De la date de naissance, remplacée par l'âge exprimé en années et calculé au lundi de la semaine observée ;<br/> e) Du code postal, remplacé par un code géographique de résidence ;<br/> f) Des dates d'entrée et de sortie, remplacées dans le RHA par la spécification d'une semaine de début de séjour SSR (oui/non), d'une semaine de fin de séjour SSR (oui/non), de l'antériorité dans l'unité médicale du séjour SSR lors de la semaine considérée et d'un indicateur établi à partir des dates d'entrée ou de sortie permettant d'ordonner les séjours d'un même patient dans un établissement ;<br/> g) Du numéro de la semaine, remplacé, dans le RHA, par le mois et l'année ;<br/> h) De la date d'intervention chirurgicale, remplacée par le nombre de jours entre la date de l'intervention chirurgicale et le lundi de la semaine couverte par le RHS.<br/> Le programme générateur des RHA met en œuvre le groupage en GMD et ajoute, à chaque RHA, les informations relatives au résultat du groupage.<br/> II. ― Les établissements de santé mentionnés aux d et e de l'article L. 162-22-6 du code de la sécurité sociale constituent des fichiers de RSFA élaborés sous la responsabilité du médecin mentionné à l'article 4, et dont le contenu est indiqué dans l'annexe II du présent arrêté. Les informations contenues dans ce résumé sont extraites du bordereau de facturation transmis aux organismes de l'assurance maladie.<br/> III. ― Le directeur et le président de la commission médicale ou de la conférence médicale de l'établissement sont destinataires de statistiques, agrégées par unité médicale et pour l'ensemble de la structure ou, sur leur demande et dans les conditions prévues au chapitre V ter de la loi du 6 janvier 1978 susvisée, de fichiers de RHS, de RHA, de SSRHA ou d'extraits de données issues de ces fichiers.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000886460" datesignatexte="1978-01-06" id="LEGISCTA000006095888" naturetexte="LOI" nortexte="" num="" numtexte="78-17" sens="source" typelien="CITATION">LOI n° 78-17 du 6 janvier 1978</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006740658" naturetexte="CODE" nortexte="" num="L162-22-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité sociale. - art. L162-22-6</LIEN>
+</LIENS>
+</ARTICLE>

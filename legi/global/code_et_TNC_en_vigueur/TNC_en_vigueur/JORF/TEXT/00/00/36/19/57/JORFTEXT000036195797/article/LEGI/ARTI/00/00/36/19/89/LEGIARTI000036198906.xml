@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036198906</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/19/89/LEGIARTI000036198906.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-12-15</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000036195797" date_publi="2017-12-14" date_signature="2017-12-11" ministere="Ministère de la justice" nature="ARRETE" nor="JUST1732421A" num="" num_parution_jo="0291">
+<TITRE_TXT c_titre_court="Arrêté du 11 décembre 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000036195797">Arrêté du 11 décembre 2017 portant création d'un traitement de données à caractère personnel relatif aux défèrements et extractions judiciaires dénommé « TDEX »</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 11 décembre 2017" debut="2017-12-15" fin="2999-01-01" id_txt="LEGITEXT000036198900">Arrêté du 11 décembre 2017 portant création d'un traitement de données à caractère personnel relatif aux défèrements et extractions judiciaires dénommé « TDEX »</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-12-15" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000036198906" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000036195803" num="2" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les catégories d'informations et de données à caractère personnel pouvant être enregistrées dans le traitement sont :<br/>1. Concernant la personne faisant l'objet d'un défèrement ou d'une extraction judiciaire :</p>
+<p>
+<br/>- identité : nom, prénoms, date et lieu de naissance, âge, sexe, filiation ;<br/>- situation familiale ;<br/>- langue parlée pour mobiliser un interprète ;<br/>- adresse postale, coordonnées téléphoniques ;<br/>- identité et coordonnées des personnes à prévenir prévues par l'article 63-2 du code de procédure pénale.</p>
+<p>
+<br/>2. Concernant les faits, infractions, condamnations et mesures de sûreté :<br/>Pour les personnes faisant l'objet d'un défèrement :</p>
+<p>
+<br/>- informations en rapport avec les services d'enquête : nom et coordonnées du service d'enquête saisi, durée de la garde-à-vue, date et heure de la levée de la garde-à-vue, lieu de déroulement de la garde-à-vue, dossier de la procédure d'enquête, numéro de procès-verbal ;<br/>- informations relatives aux infractions : nature des faits, qualification juridique de l'infraction, orientation décidée par le ministère public, numéro de parquet ;<br/>- avis et diligences à accomplir auprès des intervenants, notamment de la Caisse primaire d'assurance maladie, de l'Agent judiciaire de l'Etat, de l'enquêteur de personnalité, du représentant légal, de la ou des victimes, du service éducatif ;<br/>- informations relatives à la retenue dans des locaux de la juridiction spécialement aménagés : date et heure d'arrivée, numéro de cellule, liste des effets personnels remis à l'arrivée, exercice des droits prévus à l'article 803-3 alinéa 4 du code de procédure pénale (heure des repas, avis d'une personne visée par l'article 63-2, examen par un médecin, entretien avec un avocat, heure et nature des mouvements, date et heure de départ, destination) ;<br/>- nom et qualité du magistrat à l'initiative du défèrement.</p>
+<p>
+<br/>Pour les personnes faisant l'objet d'une extraction judiciaire :</p>
+<p>
+<br/>- situation pénale : prévenu ou condamné, date de fin de peine ;<br/>- lieu de détention ;<br/>- qualité de l'escorte (pénitentiaire, police, gendarmerie) ;<br/>- nom et qualité du magistrat requérant (date de la réquisition).</p>
+<p>
+<br/>3. Concernant les victimes :</p>
+<p>
+<br/>- nom, prénoms, date de naissance, adresse postale, coordonnées téléphoniques.</p>
+<p>
+<br/>4. Concernant les avocats :</p>
+<p>
+<br/>- nom, prénoms, coordonnées professionnelles.</p>
+<p>
+<br/>5. Concernant les interprètes :</p>
+<p>
+<br/>- nom, prénom, coordonnées professionnelles.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006575076" naturetexte="CODE" nortexte="" num="63-2" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 63-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000006578396" naturetexte="CODE" nortexte="" num="803-3" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 803-3 (M)</LIEN>
+</LIENS>
+</ARTICLE>

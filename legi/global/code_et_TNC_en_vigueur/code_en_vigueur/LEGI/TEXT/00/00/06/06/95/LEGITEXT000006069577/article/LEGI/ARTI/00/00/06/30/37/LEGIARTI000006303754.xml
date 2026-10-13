@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006303754</ID>
+<ANCIEN_ID>FAAACGIXXXX0226ABXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/37/LEGIARTI000006303754.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>226 A</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-08-18</DATE_DEBUT>
+<DATE_FIN>1997-04-11</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006084232">Livre premier : Assiette et liquidation de l'impôt</TITRE_TM>
+<TM>
+<TITRE_TM debut="1952-02-14" fin="2999-01-01" id="LEGISCTA000006114494">Première Partie : Impôts d'État</TITRE_TM>
+<TM>
+<TITRE_TM debut="1954-08-05" fin="2999-01-01" id="LEGISCTA000006133844">Titre premier : Impôts directs et taxes assimilées</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2999-01-01" id="LEGISCTA000006147020">Chapitre III : Taxes diverses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="2014-01-01" id="LEGISCTA000006162538">Section I : Taxe d'apprentissage</TITRE_TM>
+<TITRE_TM debut="2014-01-01" fin="2020-07-28" id="LEGISCTA000028448814">Section I : Contribution supplémentaire à l'apprentissage</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-01-01" etat="MODIFIE" fin="1993-08-18" id="LEGIARTI000006303753" num="226 A" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-08-18" etat="ABROGE" fin="1997-04-11" id="LEGIARTI000006303754" num="226 A" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Une fraction de la taxe d'apprentissage, dont le montant est fixé par décret en Conseil d'Etat (1), fait l'objet par l'employeur assujetti, avant le 1er mars, d'un versement à un fonds national destiné à assurer une compensation forfaitaire, d'une part, des salaires versés par les employeurs définis à l'article L. 118-6 du code du travail et qui correspond au temps passé par les apprentis dans un centre de formation d'apprentis et, d'autre part, des coûts de formation des apprentis en entreprise.<br/>
+<br/>
+<br/>   (1) Annexe II art. 140 JA.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGIAN2 140 JA</LIEN>
+<LIEN cidtexte="JORFTEXT000000545997" datesignatexte="1993-09-24" id="JORFTEXT000000545997" naturetexte="DECRET" nortexte="BUDF9300032D" num="" numtexte="93-1127" sens="source" typelien="CODIFICATION">Décret 93-1127 1993-09-24</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 11 avril 1997</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">Edition du 18 août 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000711603" datesignatexte="1993-01-27" id="LEGIARTI000006757784" naturetexte="LOI" nortexte="SPSX9200178L" num="79" numtexte="93-121" sens="source" typelien="MODIFICATION">Loi n°93-121 du 27 janvier 1993 - art. 79 () JORF 30 janvier 1993</LIEN>
+<LIEN cidtexte="JORFTEXT000000730849" datesignatexte="1996-05-06" id="LEGIARTI000006658270" naturetexte="LOI" nortexte="TASX9500181L" num="7" numtexte="96-376" sens="source" typelien="ABROGATION">Loi n°96-376 du 6 mai 1996 - art. 7 (V) JORF 7 mai 1997</LIEN>
+<LIEN cidtexte="JORFTEXT000000566799" datesignatexte="1997-05-28" id="JORFTEXT000000566799" naturetexte="DECRET" nortexte="BUDF9700021D" num="" numtexte="97-661" sens="source" typelien="CODIFICATION">Décret 97-661 1997-05-28</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646668" naturetexte="CODE" nortexte="" num="L118-6" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L118-6 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000021312089</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/21/31/20/LEGIARTI000021312089.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>222-5.13</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1988-02-28</DATE_DEBUT>
+<DATE_FIN>2018-01-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000841523" date_publi="1988-02-27" date_signature="1987-11-23" ministere="" nature="ARRETE" nor="MERR8700184A" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000841523">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="2021-10-10" fin="2999-01-01" id_txt="LEGITEXT000044189635">Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 23 novembre 1987" debut="1988-02-28" fin="2021-10-10" id_txt="LEGITEXT000021086401">Arrêté du 23 novembre 1987 relatif à la sécurité des navires</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021086612">REGLEMENT GENERAL.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021104525">Livre II : Dispositions techniques relatives aux navires </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2999-01-01" id="LEGISCTA000021311729">Division 222 : Navires de charge de jauge brute inférieure à 500  </TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-02-28" fin="2018-01-05" id="LEGISCTA000021311749">Chapitre 222-5 : Installations électriques</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1988-02-28" etat="ABROGE" fin="2018-01-05" id="LEGIARTI000021312089" num="222-5.13" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Dispositions diverses</p>
+<p align="left">1. L'éclairage des locaux de l'appareil moteur est réparti sur deux départs distincts au moins du tableau principal. Toutefois, l'un de ces départs peut être pris au tableau de la source de secours.</p>
+<p align="left">2. Les feux de navigation sont reliés séparément à un tableau affecté à ce seul service et alimenté directement par le tableau principal ; un inverseur placé à l'arrivée du tableau des feux doit permettre d'alimenter également ce dernier par un autre circuit pouvant être issu d'un tableau divisionnaire ou du tableau de secours.</p>
+<p align="left">3. Tout appareil à gouverner électrique ou électrohydraulique constitué de deux ensembles, disposés de manière à pouvoir fonctionner indépendamment l'un de l'autre, doit être alimenté par deux câbles issus du tableau principal. Toutefois, il peut être admis que l'un des circuits alimente également d'autres appareils pourvu que ceux-ci ne fonctionnent pas à la mer ; les réglages des protections doivent éventuellement pouvoir être modifiés pour permettre le fonctionnement des moteurs de barre dans les conditions prévues ci-après.</p>
+<p align="left">Chacun de ces circuits a une section suffisante pour alimenter tous les moteurs qui peuvent être branchés et qui doivent fonctionner simultanément pour permettre de satisfaire aux conditions prescrites pour l'appareil à gouverner de secours. Ces circuits, sur toute leur longueur, doivent être aussi écartés que possible l'un de l'autre. Les circuits directement issus d'un tableau principal n'alimentent pas d'autres appareils.</p>
+<p align="left">Les moteurs actionnant l'appareil à gouverner et les circuits correspondants ne doivent être protégés que contre les courts-circuits ; lorsqu'il s'agit de moteurs à induction, la protection doit agir en cas de rotor bloqué. Les moteurs doivent être cependant munis de dispositifs signalant l'existence de surcharges dangereuses pour la bonne tenue en service du matériel.</p>
+<p align="left">Des indicateurs de marche, arrêt, surcharge des moteurs électriques de l'appareil à gouverner doivent être disposés à la timonerie.</p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+<p align="left"> </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000036375839" datesignatexte="2017-12-18" id="LEGIARTI000036500864" naturetexte="ARRETE" nortexte="TRAT1732754A" num="3" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 18 décembre 2017 - art. 3</LIEN>
+</LIENS>
+</ARTICLE>

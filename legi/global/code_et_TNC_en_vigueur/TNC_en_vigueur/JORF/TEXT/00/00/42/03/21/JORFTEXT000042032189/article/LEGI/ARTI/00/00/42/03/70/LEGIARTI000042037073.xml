@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042037073</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/03/70/LEGIARTI000042037073.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>98</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2020-06-26</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042032189" date_publi="2020-06-25" date_signature="2020-06-09" ministere="Ministère de la transition écologique et solidaire" nature="ARRETE" nor="TRER2007744A" num="" num_parution_jo="0156">
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042032189">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 9 juin 2020" debut="2020-06-26" fin="2999-01-01" id_txt="LEGITEXT000042036812">Arrêté du 9 juin 2020 relatif aux prescriptions techniques de conception et de fonctionnement pour le raccordement aux réseaux d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359359">Titre II : PRESCRIPTIONS TECHNIQUES APPLICABLES AU RACCORDEMENT AU RÉSEAU PUBLIC DES SYSTÈMES EN COURANT CONTINU À HAUTE TENSION ET DES PARCS NON SYNCHRONES DE GÉNÉRATEURS RACCORDÉS EN COURANT CONTINU</TITRE_TM>
+<TM>
+<TITRE_TM debut="2020-06-26" fin="2999-01-01" id="LEGISCTA000046359366">Chapitre unique : Dispositions applicables aux utilisateurs soumis aux codes de réseaux européens</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-06-26" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042037073" num="98" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042032335" num="98" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour la mise en œuvre des exigences des articles 19 et 23 du règlement UE n° 2016/1447, un système à haute tension en courant continu doit être capable d'injecter rapidement du courant de défaut réactif à un point de raccordement du réseau de transport en cas de défaut symétrique ou dissymétrique. La station de conversion doit être capable d'injecter une contribution additionnelle de courant réactif au point de raccordement pendant la période des défauts ou écroulement de tension.<br/>
+<br/>
+Lors d'une variation de tension directe, l'injection de courant direct doit respecter les caractéristiques suivantes :</p>
+<br/>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<br/>
+<p>Les paramètres ont les correspondances suivantes :<br/>
+<br/>
+U1 (pu) : composante directe de la tension efficace phase-phase au point de raccordement<br/>
+<br/>
+ΔIq1 (pu) : courant réactif additionnel direct (ΔIq1) qui doit être fourni par la station de conversion en cas de défaut, en complément du courant réactif injecté via le réglage primaire de tension U+λQ<br/>
+<br/>
+DB1- et DB1+ : paramètres de la bande-morte<br/>
+<br/>
+ΔIq1+ et ΔIq1- : valeurs maximum capacitive et inductive de ΔIq1<br/>
+<br/>
+∆U1+ et ∆U1- : variations de tension pour lesquelles ΔIq1 atteint ΔIq1+ et ΔIq1-<br/>
+<br/>
+Ces paramètres sont ajustables par pas de 0,01 pu suivant une demande du gestionnaire du réseau de transport.<br/>
+<br/>
+Lors d'une variation de tension inverse, l'injection de courant inverse doit respecter les caractéristiques suivantes :</p>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<p>Les paramètres ont les correspondances suivantes :<br/>
+<br/>
+U2 (pu) : composante inverse de la tension efficace phase-phase au point de raccordement<br/>
+<br/>
+Iq2 (pu) : courant réactif inductif inverse fourni par la station en cas de présence de tension inverse au point de raccordement<br/>
+<br/>
+DB2 : bande-morte<br/>
+<br/>
+Iq2- : valeur maximum inductive de Iq2<br/>
+<br/>
+∆U2+ : variation de tension pour laquelle Iq2 atteint Iq2-<br/>
+<br/>
+La valeur totale du courant réactif, prenant en compte les composantes directe et inverse du courant réactif additionnel, ne doit pas être limitée à une valeur inférieure au courant maximal de la liaison, mesuré côté convertisseur du transformateur, avant l'occurrence du défaut.<br/>
+<br/>
+La dynamique de cette injection doit être caractérisée par :</p>
+<p>- temps de montée à 90 % de la totalité de l'injection de courant attendue en 30 ms ; et<br/>
+<br/>
+- temps d'établissement à +/- 5 % de la totalité de l'injection de courant attendue en 60 ms.</p>
+<p>Ces temps n'incluent ni les temps de mesure ni les temps de calcul dont l'ensemble doit être inférieur à 10 ms.<br/>
+<br/>
+Quand la station de conversion à haute tension en courant continu fournit une injection rapide de courant réactif additionnelle :</p>
+<p>- la priorité est donnée au courant réactif ;<br/>
+<br/>
+- la puissance active de la liaison peut être réduite pour respecter la contrainte de courant maximal de la liaison ;<br/>
+<br/>
+- Les limites de puissances réactives énoncées précédemment ne sont pas applicables.</p>
+<p>Cette injection rapide de courant de défaut est additionnelle au courant réactif associé au réglage de la puissance réactive, conformément aux dispositions de l'article 22 du règlement UE n° 2016/1447.<br/>
+<br/>
+Le gabarit de surtension pour les défauts symétriques et dissymétriques est le suivant :</p>
+<p>
+<br/>
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<p>En cas de blocage entre 1.35 pu et 1.45 pu, la station de conversion devra se débloquer en moins de 20 ms quand tension de réseau est rétablie à une valeur inférieure à 1.35 pu.<br/>
+<br/>
+Après déblocage, l'injection de courant réactif supplémentaire devra fonctionner avec un retard maximal de 50 millisecondes.<br/>
+<br/>
+Pour la mise en œuvre des exigences de l'article 26 du règlement UE n° 2016/1447, pour tout défaut qui ne provoque pas de déconnexion du système à haute tension en courant continu, la station de conversion doit rétablir 90 % du niveau de puissance avant l'apparition du défaut en moins de 150 millisecondes et se stabiliser à ± 5 % de cette valeur en moins de 200 millisecondes à partir du moment où la tension du réseau est revenue à un niveau permettant cet échange de puissance, comme indiqué sur la figure ci-après.</p>
+<br/>
+<p>Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible à l'adresse suivante :  Légifrance - Publications officielles - Journal officiel - JORF n° 0156 du 25/06/2020 (legifrance.gouv.fr)
+</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

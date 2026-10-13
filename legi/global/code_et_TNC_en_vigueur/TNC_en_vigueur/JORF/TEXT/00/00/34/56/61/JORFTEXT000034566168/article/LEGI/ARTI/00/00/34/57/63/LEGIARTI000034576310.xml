@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034576310</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/57/63/LEGIARTI000034576310.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-05-05</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000034566168" date_publi="2017-05-04" date_signature="2017-05-02" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVL1710916A" num="" num_parution_jo="0105">
+<TITRE_TXT c_titre_court="Arrêté du 2 mai 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000034566168">Arrêté du 2 mai 2017 fixant les caractéristiques et exigences techniques des dispositifs de partage des positions visant à éviter les collisions des navires avec les cétacés dans les aires marines protégées Pelagos (Méditerranée) et Agoa (Antilles)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 2 mai 2017" debut="2017-05-05" fin="2999-01-01" id_txt="LEGITEXT000034576300">Arrêté du 2 mai 2017 fixant les caractéristiques et exigences techniques des dispositifs de partage des positions visant à éviter les collisions des navires avec les cétacés dans les aires marines protégées Pelagos (Méditerranée) et Agoa (Antilles)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-05-05" fin="2999-01-01" id="LEGISCTA000034576305">Annexe</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-05-05" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034576310" num="" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000034566178" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>ANNEXE 1<br/>PROTOCOLE D'ÉCHANGE</p>
+<p>
+<br/>1) Principes généraux.<br/>Le service de déclaration d'une observation de cétacé se matérialise sous la forme d'une adresse Web mise à disposition sous le protocole HTTPS.<br/>Les messages sont échangés au format XML, comme mentionné au 4.<br/>2) Description des données échangées :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th>
+<br/>DESCRIPTION DE LA DONNÉE</th>
+<th>
+<br/>FORMAT DE LA DONNÉE</th>
+</tr>
+<tr>
+<td align="left">
+<br/>Identifiant du gestionnaire du système tiers</td>
+<td align="left">
+<br/>Chaîne de caractère</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Authentification gestionnaire du système tiers</td>
+<td align="left">
+<br/>Chaîne de caractère</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Version du protocole utilisé</td>
+<td align="left">
+<br/>Entier numérique</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Position de l'observation, en Longitude et latitude</td>
+<td align="left">
+<br/>Exprimés en degrés décimaux, positifs vers le nord et l'Est<br/>Latitude de -90 à 90<br/>Longitude de -180 à 180<br/>Exemple<br/>Longitude = 5.9333300<br/>Latitude = 43.1166700</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Date et heure de l'observation</td>
+<td align="left">
+<br/>Format AAAA-MM-JJ T HH : MM : SS<br/>Exprimées en UTC</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Caractéristique de l'observation (décrit ce qui est observé)</td>
+<td align="left">
+<br/>Chaîne de caractère<br/>Liste des valeurs autorisées communiquées selon les modalités définies au 3)<br/>Exemples :<br/>Petit cétacé<br/>Grand cétacé<br/>Epave</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Espèce observée</td>
+<td align="left">
+<br/>Chaîne de caractère<br/>Liste des valeurs autorisées communiquées selon les modalités définies au 3)<br/>Exemples :<br/>TursiopsTruncatus<br/>BalaenopteraMusculus<br/>Container</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Description brève</td>
+<td align="left">
+<br/>Champ texte libre d'une longueur maximum de 30 caractères</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Description longue</td>
+<td align="left">
+<br/>Champs texte libre d'une longueur maximum de 500 caractères.</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Nombre d'éléments observés</td>
+<td align="left">
+<br/>Entier numérique</td>
+</tr>
+<tr>
+<td align="left">
+<br/>Pointeur « animal décédé »</td>
+<td align="left">
+<br/>Bouléen vrai/faux</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>3) Liste de valeurs autorisées.<br/>La liste de valeurs autorisées employées pour la description des observations et des espèces observées est mise à disposition du gestionnaire d'un système tiers par l'administration.<br/>4) Format XML et protocole d'échange.<br/>Le protocole d'échange, le format des fichiers XML et les schémas XML et fichiers XSD correspondants sont mis à disposition du gestionnaire d'un système tiers par l'administration.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

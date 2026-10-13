@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031180320</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/18/03/LEGIARTI000031180320.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R222-15</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-09-18</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070933" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de justice administrative" debut="2000-12-31" fin="2999-01-01" id_txt="LEGITEXT000006070933">Code de justice administrative</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006091522">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006118218">Livre II : Les tribunaux administratifs et les cours administratives d'appel</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006136471">Titre II : Organisation et fonctionnement</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006150428">Chapitre II : Fonctionnement des tribunaux administratifs et des cours administratives d'appel</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006165690">Section 2 : Fonctionnement des tribunaux administratifs</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2003-06-25" id="LEGIARTI000006449647" num="R222-15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-06-25" etat="MODIFIE" fin="2015-09-18" id="LEGIARTI000006449648" num="R222-15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-09-18" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031180320" num="R222-15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ce montant est déterminé par la valeur totale des sommes demandées dans la requête introductive d'instance. Les demandes d'intérêts et celles qui sont présentées en application des dispositions de l'article L. 761-1 sont sans effet sur la détermination de ce montant. </p>
+<br/>
+<p>Le magistrat n'est compétent pour statuer en application du 10° de l'article R. 222-13 que si aucune demande accessoire, incidente ou reconventionnelle n'est supérieure au taux de sa compétence. </p>
+<br/>
+<p>Lorsque des indemnités sont demandées, dans une même requête, par plusieurs demandeurs ou contre plusieurs défendeurs, la compétence de ce magistrat est déterminée par la plus élevée d'entre elles.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000398940" datesignatexte="2000-05-04" id="JORFTEXT000000398940" naturetexte="DECRET" nortexte="JUSX0000039D" num="" numtexte="2000-389" sens="source" typelien="CODIFICATION">Décret n° 2000-389 du 4 mai 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000031177391" datesignatexte="2015-09-15" id="LEGIARTI000031178174" naturetexte="DECRET" nortexte="JUSC1507809D" num="10" numtexte="2015-1145" sens="cible" typelien="MODIFIE">DÉCRET n°2015-1145 du 15 septembre 2015 - art. 10</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006449380" naturetexte="CODE" nortexte="" num="L761-1" numtexte="" sens="source" typelien="CITATION">Code de justice administrative - art. L761-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000027849742" naturetexte="CODE" nortexte="" num="R811-1" numtexte="" sens="cible" typelien="CITATION">Code de justice administrative - art. R811-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070933" datesignatexte="2999-01-01" id="LEGIARTI000006449642" naturetexte="CODE" nortexte="" num="R222-13" numtexte="" sens="cible" typelien="CITATION">Code de justice administrative. - art. R222-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071344" datesignatexte="2999-01-01" id="LEGIARTI000006561018" naturetexte="CODE" nortexte="" num="R17-2" numtexte="" sens="source" typelien="CONCORDANCE">Code des tribunaux administratifs et des cours adm - art. R17-2 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

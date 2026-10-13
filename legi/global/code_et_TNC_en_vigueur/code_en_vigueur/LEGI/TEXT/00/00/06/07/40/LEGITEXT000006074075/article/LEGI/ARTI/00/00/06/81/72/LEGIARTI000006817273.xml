@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006817273</ID>
+<ANCIEN_ID>UBAXXXXXXXX2X124R01AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/81/72/LEGIARTI000006817273.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R*124-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1973-11-13</DATE_DEBUT>
+<DATE_FIN>1975-06-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074075" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'urbanisme" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006074075">Code de l'urbanisme</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006107993">Partie réglementaire - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1988-04-30" id="LEGISCTA000006128575">Règles générales d'aménagement et d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1987-10-31" id="LEGISCTA000006143358">Prévisions et règles d'urbanisme</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-13" fin="1986-04-01" id="LEGISCTA000006158718">Dispositions transitoires relatives aux projets d'aménagement et aux plans d'urbanisme</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-13" etat="MODIFIE" fin="1975-06-04" id="LEGIARTI000006817273" num="R*124-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1975-06-04" etat="ABROGE" fin="1998-10-13" id="LEGIARTI000006817274" num="R*124-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-03-28" etat="MODIFIE" fin="2007-02-01" id="LEGIARTI000006817275" num="R*124-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2007-02-01" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006817276" num="R*124-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>        Les groupements d'urbanisme constitués en application de l'article 7 du décret n. 58-1463 du 31 décembre 1958 pourront être modifiés dans les formes prévues à l'article R. 123-3.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000856023" datesignatexte="1958-12-31" id="JORFTEXT000000856023" naturetexte="DECRET" nortexte="" num="" numtexte="58-1463" sens="source" typelien="CITATION">Décret 58-1463 1958-12-31 ART. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000000850009" datesignatexte="1970-10-28" id="JORFTEXT000000850009" naturetexte="DECRET" nortexte="" num="" numtexte="70-1016" sens="source" typelien="CONCORDANCE">Décret 70-1016 1970-10-28 ART. 35 AL. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000025690954" naturetexte="CODE" nortexte="" num="R*710-1" numtexte="" sens="cible" typelien="CITATION">Code de l'urbanisme - art. R*710-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000031720419" naturetexte="CODE" nortexte="" num="R161-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'urbanisme - art. R161-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000031720393" naturetexte="CODE" nortexte="" num="R162-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'urbanisme - art. R162-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGITEXT000006074075" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme R123-3</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1023 1973-11-08</LIEN>
+</LIENS>
+</ARTICLE>

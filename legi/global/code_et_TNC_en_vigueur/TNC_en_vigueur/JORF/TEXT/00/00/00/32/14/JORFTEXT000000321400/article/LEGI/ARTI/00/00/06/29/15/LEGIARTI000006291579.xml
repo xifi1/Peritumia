@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006291579</ID>
+<ANCIEN_ID>AAEAXXXXXXX005AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/29/15/LEGIARTI000006291579.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1994-01-05</DATE_DEBUT>
+<DATE_FIN>2001-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000321400" date_publi="1971-01-01" date_signature="1970-12-31" ministere="" nature="LOI" nor="" num="70-1300" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°70-1300 du 31 décembre 1970" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000321400">Loi n°70-1300 du 31 décembre 1970 FIXANT LE REGIME APPLICABLE AUX SOCIETES CIVILES AUTORISEES A FAIRE PUBLIQUEMENT APPEL A L'EPARGNE</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 70-1300 du 31 décembre 1970" debut="1971-01-01" fin="2999-01-01" id_txt="LEGITEXT000006068353">Loi n° 70-1300 du 31 décembre 1970 fixant le régime applicable aux sociétés civiles autorisées à faire publiquement appel à l'épargne</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1971-01-01" etat="MODIFIE" fin="1994-01-05" id="LEGIARTI000006291578" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1994-01-05" etat="ABROGE" fin="2001-01-01" id="LEGIARTI000006291579" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le projet de statut constitutif d'une société autorisée à faire publiquement appel à l'épargne en vertu de l'alinéa 2 de l'article 1er est établi et signé par un ou plusieurs fondateurs.<br/>
+<br/>   Le capital initial doit être intégralement souscrit.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000321400" datesignatexte="1970-12-31" id="JORFTEXT000000321400" naturetexte="LOI" nortexte="" num="" numtexte="70-1300" sens="source" typelien="SPEC_APPLI">Loi 70-1300 1970-12-31 art. 38 *champ d'application territoriale - Mayotte - TOM*</LIEN>
+<LIEN cidtexte="JORFTEXT000000321400" datesignatexte="1970-12-31" id="LEGIARTI000006291563" naturetexte="LOI" nortexte="" num="1" numtexte="70-1300" sens="source" typelien="CITATION">Loi n°70-1300 du 31 décembre 1970 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000335461" datesignatexte="1971-07-01" id="LEGIARTI000006334853" naturetexte="DECRET" nortexte="" num="2" numtexte="71-524" sens="cible" typelien="CITATION">Décret n°71-524 du 1 juillet 1971 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000361988" datesignatexte="1993-12-31" id="JORFTEXT000000361988" naturetexte="LOI" nortexte="ECOX9300149L" num="" numtexte="93-1444" sens="source" typelien="MODIFICATION">Loi 93-1444 1993-12-31 art. 23 I JORF 5 janvier 1994</LIEN>
+<LIEN cidtexte="JORFTEXT000000574488" datesignatexte="2999-01-01" id="JORFTEXT000000574488" naturetexte="RAPPORT" nortexte="ECOX0000098P" num="" numtexte="2000-1223" sens="source" typelien="ABROGATION">Ordonnance 2000-1223 2000-12-14 art. 4 JORF 16 décembre 2000 en vigueur le 1er janvier 2001</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006650349" naturetexte="CODE" nortexte="" num="L214-52" numtexte="" sens="cible" typelien="CONCORDANCE">Code monétaire et financier - art. L214-52 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006650349" naturetexte="CODE" nortexte="" num="L214-52" numtexte="" sens="source" typelien="CONCORDE">Code monétaire et financier - art. L214-52 (V)</LIEN>
+</LIENS>
+</ARTICLE>

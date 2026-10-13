@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006272594</ID>
+<ANCIEN_ID>PEEAIXXXXXX001AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/25/LEGIARTI000006272594.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1951-01-13</DATE_DEBUT>
+<DATE_FIN>2000-06-22</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000886638" date_publi="1951-01-13" date_signature="1951-01-11" ministere="" nature="LOI" nor="" num="51-46" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°51-46 du 11 janvier 1951" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000886638">Loi n°51-46 du 11 janvier 1951 DITE DEIXONNE RELATIVE A L'ENSEIGNEMENT DES LANGUES ET DIALECTES LOCAUX</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n°51-46 du 11 janvier 1951" debut="1951-01-13" fin="2000-06-22" id_txt="LEGITEXT000006068094">Loi n°51-46 du 11 janvier 1951 relative à l'enseignement des langues et dialectes locaux *Loi Dexonne*.</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1951-01-13" etat="ABROGE" fin="2000-06-22" id="LEGIARTI000006272594" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000001691721" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le conseil supérieur de l'éducation nationale sera chargé, dans le cadre et dès la promulgation de la présente loi, de rechercher les meilleurs moyens de favoriser l'étude des langues et dialectes locaux dans les régions où ils sont en usage.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000583540" datesignatexte="2000-06-15" id="LEGIARTI000006435990" naturetexte="ORDONNANCE" nortexte="MENX0000033R" num="7" numtexte="2000-549" sens="source" typelien="ABROGATION">Ordonnance n° 2000-549 du 15 juin 2000 - art. 7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524765" naturetexte="CODE" nortexte="" num="L312-10" numtexte="" sens="cible" typelien="CONCORDANCE">Code de l'éducation - art. L312-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524764" naturetexte="CODE" nortexte="" num="L312-10" numtexte="" sens="source" typelien="CONCORDE">Code de l'éducation - art. L312-10 (M)</LIEN>
+</LIENS>
+</ARTICLE>

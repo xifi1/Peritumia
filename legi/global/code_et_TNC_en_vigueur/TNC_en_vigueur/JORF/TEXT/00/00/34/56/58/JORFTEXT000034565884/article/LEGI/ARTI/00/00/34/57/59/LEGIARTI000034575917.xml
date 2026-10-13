@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034575917</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/57/59/LEGIARTI000034575917.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>13</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2018-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000034565884" date_publi="2017-05-04" date_signature="2017-05-02" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="DECRET" nor="DEVT1611508D" num="2017-694" num_parution_jo="0105">
+<TITRE_TXT c_titre_court="Décret n°2017-694 du 2 mai 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000034565884">Décret n° 2017-694 du 2 mai 2017 relatif à la protection des travailleurs intervenant sur les systèmes de transport ferroviaire ou guidé et de chemins de fer à crémaillère ou contribuant à leur exploitation</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°2017-694 du 2 mai 2017" debut="2018-01-01" fin="2999-01-01" id_txt="LEGITEXT000034575819">Décret n° 2017-694 du 2 mai 2017 relatif à la protection des travailleurs intervenant sur les systèmes de transport ferroviaire ou guidé et de chemins de fer à crémaillère ou contribuant à leur exploitation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000034575855">Chapitre III : Prévention des risques engendrés par la traction électrique, les équipements électriques des véhicules et les installations techniques et de sécurité de transport ferroviaire ou guidé</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-01-01" fin="2999-01-01" id="LEGISCTA000034575842">Section 1 : Champ d'application et définitions</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034575917" num="13" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000034565962" num="13" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Pour l'application des dispositions du présent chapitre on entend par :<br/>1° « Annexes des installations de traction électrique » :<br/>a) Les postes ou parties de postes alimentés par une installation de traction électrique et assurant dans le cadre de l'exploitation de ces installations les fonctions de mise en parallèle, de sectionnement ou de sous-sectionnement ;<br/>b) Les postes ou parties de postes alimentés par une installation de traction électrique et assurant l'alimentation en énergie électrique d'installations de préconditionnement et d'essai des véhicules de transport ferroviaire ou guidé en stationnement, ainsi que celles, autres que de traction électrique, jusqu'à l'appareil d'interruption ou de protection situé immédiatement en amont de l'installation alimentée ;<br/>c) Les postes de préconditionnement alimentés par une source autre que de traction électrique, ceci à partir de l'appareil d'interruption situé immédiatement en amont de l'installation de préconditionnement alimentée ;<br/>2° « Canalisations électriques isolées », l'ensemble constitué par un ou plusieurs conducteurs électriques isolés et par les éléments assurant leur fixation et leur protection mécanique ; ces canalisations sont apparentes lorsqu'elles sont établies en élévation ou au niveau du sol et que l'enveloppe isolante ou la protection mécanique, telle que caniveaux, goulottes, est visible et sont enterrées lorsqu'elles sont établies au-dessous du niveau du sol, placées en pleine terre et que l'enveloppe extérieure est en contact direct avec le terrain ;<br/>3° « Circuit de retour du courant de traction », l'ensemble des conducteurs électriques, tels que rails, câbles et barres, utilisés pour assurer le retour du courant de traction depuis un véhicule de transport ferroviaire ou guidé ou un équipement jusqu'à la source d'alimentation ;<br/>4° « Domaines de tension », les domaines suivants :</p>
+<div>
+<div align="center">
+
+<table border="1">
+<tr>
+<th colspan="2" rowspan="2"/>
+<th colspan="2">
+<br/>VALEUR DE LA TENSION NOMINALE « UN » EXPRIMÉE EN VOLTS</th>
+</tr>
+<tr>
+<th>
+<br/>En courant alternatif</th>
+<th>
+<br/>En courant continu lisse</th>
+</tr>
+<tr>
+<td align="justify" colspan="2" valign="middle">
+<br/>Très basse tension (domaine TBT)</td>
+<td align="center" valign="middle">
+<br/>Un 50</td>
+<td align="center" valign="middle">
+<br/>Un 120</td>
+</tr>
+<tr>
+<td align="justify" colspan="2" valign="middle">
+<br/>Basse tension (domaine BT)</td>
+<td align="center" valign="middle">
+<br/>50 &lt; Un 1 000</td>
+<td align="center" valign="middle">
+<br/>120 &lt; Un 1 500</td>
+</tr>
+<tr>
+<td align="justify" rowspan="2" valign="middle">
+<br/>Haute tension (domaine HT)</td>
+<td align="justify" valign="middle">
+<br/>domaine HTA</td>
+<td align="center" valign="middle">
+<br/>1 000 &lt; Un 50 000</td>
+<td align="center" valign="middle">
+<br/>1 500 &lt; Un 75 000</td>
+</tr>
+<tr>
+<td align="justify" valign="middle">
+<br/>domaine HTB</td>
+<td align="center" valign="middle">
+<br/>Un &gt; 50 000</td>
+<td align="center" valign="middle">
+<br/>Un &gt; 75 000</td>
+</tr>
+</table>
+
+</div>
+</div>
+<p>
+<br/>5° « Dispositif enclenché », le dispositif mécanique ou électrique matérialisant physiquement l'ordre et les conditions de réalisation d'une procédure de sécurité ;<br/>6° « Entreprise exploitante », toute entreprise responsable de la gestion des installations ou des équipements électriques ferroviaires ou guidés mentionnés à l'article 11 et ayant fait l'objet d'un agrément de sécurité ou d'un certificat de sécurité respectivement prévus par les articles 19 et 20 du décret du 19 octobre 2006 susvisé ou d'une autorisation prévue aux articles 28 et 29 de ce même décret, ou de l'approbation du règlement de sécurité de l'exploitation prévue par l'article 23 du décret du 30 mars 2017 susvisé et l'avis conforme du préfet sur le dossier d'autorisation de mise en exploitation en application de l'article R. 472-18 du code de l'urbanisme ;<br/>7° « Equipement électrique d'un véhicule de transport ferroviaire ou guidé », l'équipement électrique d'un véhicule moteur ou remorqué relevant de la norme NF EN 50153 ;<br/>8° « Installations de traction électrique », les ouvrages d'alimentation depuis le poste ou la station génératrice à partir de l'appareil d'interruption ou de séparation jusqu'à la caténaire, la ligne aérienne ou le rail de contact, la caténaire, la ligne aérienne ou le rail de contact, les feeders, les rails de roulement ou de guidage et les conducteurs de retour du courant de traction ;<br/>9° « Installations techniques et de sécurité de transport ferroviaire ou guidé », les installations de signalisation et de transmission, y compris les dispositifs permettant leur commande et leur contrôle, les installations de commande et de contrôle des appareils de voie et les matériels d'enclenchements, détecteurs et automatismes nécessaires à la sécurité de la circulation de véhicules de transport ferroviaire ou guidé, y compris ceux relatifs aux passages à niveau ; ces installations comprennent, en outre, leur alimentation spécifiquement dédiée jusqu'au premier appareil inclus de séparation ou de protection ;<br/>10° « Matériel électrique », le constituant d'une installation ou d'un équipement électrique ;<br/>11° « Partie active dangereuse », une partie d'installation ou d'équipement comportant des conducteurs ou des pièces nues sous tension présentant un risque de choc électrique ;<br/>12° « Tension d'alimentation », la tension d'une installation ou d'un équipement raccordé à sa source d'alimentation ;<br/>13° « Zone à risques électriques ferroviaires ou guidés » :<br/>a) Les locaux, emplacements de travail et espaces réservés à la production, la conversion ou la distribution de l'électricité et ceux où la présence de parties actives accessibles résulte d'une nécessité technique inhérente aux principes mêmes de fonctionnement des matériels, installations et équipements électriques ferroviaires ou guidés ou de chemins de fer à crémaillère ;<br/>b) Les conducteurs nus sous tension tels que la caténaire, la ligne aérienne ou le rail de contact, les feeders ;<br/>c) Les pièces nues sous tension des véhicules de transport ferroviaire ou guidé telles que la ligne de toiture, les pantographes, les frotteurs, les perches de contact, les tresses ;<br/>d) Les équipements électriques des véhicules et les installations techniques et de sécurité de transport ferroviaire ou guidé ;<br/>14° « Zone de service électrique fermée », tout local ou emplacement renfermant des installations et des équipements électriques ferroviaires ou guidés comportant des pièces nues sous tension, rendues et maintenues inaccessibles par des capots ou panneaux ou mises hors d'atteinte par clôture.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000788918" datesignatexte="2006-10-19" id="LEGIARTI000006885025" naturetexte="DECRET" nortexte="EQUX0600135D" num="19" numtexte="2006-1279" sens="source" typelien="CITATION">Décret n°2006-1279 du 19 octobre 2006 - art. 19</LIEN>
+<LIEN cidtexte="JORFTEXT000000788918" datesignatexte="2006-10-19" id="LEGIARTI000006885026" naturetexte="DECRET" nortexte="EQUX0600135D" num="20" numtexte="2006-1279" sens="source" typelien="CITATION">Décret n°2006-1279 du 19 octobre 2006 - art. 20</LIEN>
+<LIEN cidtexte="JORFTEXT000034315240" datesignatexte="2017-03-30" id="JORFARTI000034315427" naturetexte="DECRET" nortexte="DEVT1609684D" num="23" numtexte="2017-440" sens="source" typelien="CITATION">Décret n°2017-440 du 30 mars 2017 - art. 23</LIEN>
+<LIEN cidtexte="LEGITEXT000006074075" datesignatexte="2999-01-01" id="LEGIARTI000006820205" naturetexte="CODE" nortexte="" num="R472-18" numtexte="" sens="source" typelien="CITATION">Code de l'urbanisme - art. R472-18</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006276075</ID>
+<ANCIEN_ID>ARECAXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/27/60/LEGIARTI000006276075.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2006-01-01</DATE_DEBUT>
+<DATE_FIN>2004-12-31</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000410733" date_publi="2002-03-05" date_signature="2002-03-04" ministere="" nature="LOI" nor="JUSX0105254L" num="2002-306" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°2002-306 du 4 mars 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000410733">LOI n° 2002-306 du 4 mars 2002 portant réforme de la loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, dans ses dispositions relatives à la publicité foncière (1)</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 2002-306 du 4 mars 2002" debut="2002-03-05" fin="2999-01-01" id_txt="LEGITEXT000005632382">Loi n° 2002-306 du 4 mars 2002 portant réforme de la loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, dans ses dispositions relatives à la publicité foncière (1)</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2006-01-01" etat="MODIFIE_MORT_NE" fin="2004-12-31" id="LEGIARTI000006276075" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-12-31" etat="MODIFIE" fin="2009-03-28" id="LEGIARTI000006276076" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-03-28" etat="MODIFIE" fin="2019-03-25" id="LEGIARTI000020466287" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-03-25" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000038314940" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000039280994" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Il est créé un établissement public de l'Etat qui est chargé :<br/>
+<br/>   1° D'assurer ou de faire assurer l'exploitation et la maintenance des systèmes destinés à supporter le livre foncier informatisé ;<br/>
+<br/>   2° D'assurer le contrôle des opérations visées au 1°, en conformité avec les prescriptions de l'article 1316-1 du code civil.<br/>
+<br/>   A compter de sa création, l'établissement public est substitué au groupement d'intérêt public créé en application de la loi n° 94-342 du 29 avril 1994 relative à l'informatisation du livre foncier des départements du Bas-Rhin, du Haut-Rhin et de la Moselle dans l'ensemble de ses droits et obligations.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000729997" datesignatexte="1994-04-29" id="JORFTEXT000000729997" naturetexte="LOI" nortexte="JUSX9300203L" num="" numtexte="94-342" sens="source" typelien="CITATION">Loi 94-342 1994-04-29</LIEN>
+<LIEN cidtexte="JORFTEXT000000410733" datesignatexte="2002-03-04" id="JORFTEXT000000410733" naturetexte="LOI" nortexte="JUSX0105254L" num="" numtexte="2002-306" sens="source" typelien="SPEC_APPLI">Loi 2002-306 2002-03-04 art. 8 II</LIEN>
+<LIEN cidtexte="LEGITEXT000006070721" datesignatexte="2999-01-01" id="LEGIARTI000006437813" naturetexte="CODE" nortexte="" num="1316-1" numtexte="" sens="source" typelien="CITATION">Code civil - art. 1316-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

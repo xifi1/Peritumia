@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042240103</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/24/01/LEGIARTI000042240103.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2020-08-16</DATE_DEBUT>
+<DATE_FIN>2020-09-18</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000042106459" date_publi="2020-07-11" date_signature="2020-07-10" ministere="Ministère des solidarités et de la santé" nature="ARRETE" nor="SSAZ2018120A" num="" num_parution_jo="0170">
+<TITRE_TXT c_titre_court="Arrêté du 10 juillet 2020" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000042106459">Arrêté du 10 juillet 2020 identifiant les zones de circulation de l'infection du virus SARS-CoV-2</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 juillet 2020" debut="2020-07-11" fin="2021-06-09" id_txt="LEGITEXT000042107124">Arrêté du 10 juillet 2020 identifiant les zones de circulation de l'infection du virus SARS-CoV-2</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-07-11" etat="MODIFIE" fin="2020-07-19" id="LEGIARTI000042107127" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-07-19" etat="MODIFIE" fin="2020-08-16" id="LEGIARTI000042126901" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-08-16" etat="MODIFIE" fin="2020-09-18" id="LEGIARTI000042240103" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-09-18" etat="MODIFIE" fin="2020-11-08" id="LEGIARTI000042341421" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-11-08" etat="MODIFIE" fin="2021-02-01" id="LEGIARTI000042507830" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-02-01" etat="MODIFIE" fin="2021-04-24" id="LEGIARTI000043085697" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2021-04-24" etat="ABROGE" fin="2021-06-09" id="LEGIARTI000043413588" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000042106462" num="1" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application du II de l'article L. 3131-15 du code de la santé publique, y compris en tant que l'article 1er de la loi du 9 juillet 2020 susvisée y renvoie, constituent une zone de circulation de l'infection du virus SARS-CoV-2 l'ensemble des pays du monde à l'exception :<br/>
+1° De la France, sauf la Guyane et Mayotte ;<br/>
+2° Des autres Etats membres de l'Union européenne ;<br/>
+3° Des Etats suivants :</p>
+<p>- Andorre ;<br/>
+- Australie ;<br/>
+- Canada ;<br/>
+- Corée du sud ;<br/>
+- Géorgie ;<br/>
+- Islande ;<br/>
+- Japon ;<br/>
+- Lichtenstein ;<br/>
+- Monaco ;<br/>
+- Norvège ;<br/>
+- Nouvelle-Zélande ;<br/>
+- Royaume-Uni ;<br/>
+- Rwanda ;<br/>
+- Saint-Marin ;<br/>
+- Saint-Siège ;<br/>
+- Suisse ;<br/>
+- Thaïlande ;<br/>
+- Tunisie ;<br/>
+- Uruguay.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042101318" datesignatexte="2020-07-09" id="JORFARTI000042101319" naturetexte="LOI" nortexte="PRMX2013758L" num="1" numtexte="2020-856" sens="source" typelien="CITATION">LOI n°2020-856 du 9 juillet 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042238365" datesignatexte="2020-08-14" id="LEGIARTI000042239692" naturetexte="ARRETE" nortexte="SSAZ2021982A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 14 août 2020 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072665" datesignatexte="2999-01-01" id="LEGIARTI000041747466" naturetexte="CODE" nortexte="" num="L3131-15" numtexte="" sens="source" typelien="CITATION">Code de la santé publique - art. L3131-15</LIEN>
+</LIENS>
+</ARTICLE>

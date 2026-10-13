@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000034488233</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/34/48/82/LEGIARTI000034488233.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe II</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2017-04-27</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000034485050" date_publi="2017-04-26" date_signature="2017-04-24" ministere="Ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat" nature="ARRETE" nor="DEVP1634272A" num="" num_parution_jo="0098">
+<TITRE_TXT c_titre_court="Arrêté du 24 avril 2017" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000034485050">Arrêté du 24 avril 2017 relatif aux prescriptions générales applicables aux installations relevant du régime de l'enregistrement au titre de la rubrique n° 2230 de la nomenclature des installations classées pour la protection de l'environnement</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 24 avril 2017" debut="2017-04-27" fin="2999-01-01" id_txt="LEGITEXT000034488169">Arrêté du 24 avril 2017 relatif aux prescriptions générales applicables aux installations relevant du régime de l'enregistrement au titre de la rubrique n° 2230 de la nomenclature des installations classées pour la protection de l'environnement </TITRE_TXT>
+<TM>
+<TITRE_TM debut="2017-04-27" fin="2999-01-01" id="LEGISCTA000034488210">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2017-04-27" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000034488233" num="Annexe II" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000034485119" num="" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="center">RÈGLES DE CALCUL DES HAUTEURS DE CHEMINÉE</p>
+<p>On calcule d'abord la quantité s = k q/c<sub>m</sub> pour chacun des principaux polluants où :<br/>
+k est un coefficient qui vaut 340 pour les polluants gazeux et 680 pour les poussières ;<br/>
+q est le débit théorique instantané maximal du polluant considéré émis à la cheminée exprimé en kilogrammes par heure ;<br/>
+c<sub>m</sub> est la concentration maximale du polluant considérée comme admissible au niveau du sol du fait de l'installation exprimée en milligrammes par mètre cube normal ;<br/>
+c<sub>m</sub> est égale à c<sub>r</sub>-c<sub>o</sub> où c<sub>r</sub> est une valeur de référence donnée par le tableau ci-dessous et où c<sub>o</sub> est la moyenne annuelle de la concentration mesurée au lieu considéré.</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>Polluant</th>
+<th>Valeur de c<sub>r</sub>
+</th>
+</tr>
+<tr>
+<td align="justify">Oxydes de soufre</td>
+<td align="center">0,15</td>
+</tr>
+<tr>
+<td align="justify">Oxydes d'azote</td>
+<td align="center">0,14</td>
+</tr>
+<tr>
+<td align="justify">Poussières</td>
+<td align="center">0,15</td>
+</tr>
+<tr>
+<td align="justify">Acide chlorhydrique</td>
+<td align="center">0,05</td>
+</tr>
+<tr>
+<td align="justify">Composés organiques<br/>
+			-visés au a) du 7° de l'article 50<br/>
+			-visés au c) du 7° de l'article 50</td>
+<td align="center">1<br/>
+			0,05</td>
+</tr>
+<tr>
+<td align="justify">Plomb</td>
+<td align="center">0,0005</td>
+</tr>
+<tr>
+<td align="justify">Cadmium</td>
+<td align="center">0,0005</td>
+</tr>
+</tbody>
+</table>
+
+<p>En l'absence de mesures de la pollution, co peut être prise forfaitairement de la manière suivante :</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th> </th>
+<th>OXYDES DE SOUFRE</th>
+<th>OXYDES D'AZOTE</th>
+<th>POUSSIÈRES</th>
+</tr>
+<tr>
+<td align="justify">Zone peu polluée</td>
+<td align="center">0,01</td>
+<td align="center">0,01</td>
+<td align="center">0,01</td>
+</tr>
+<tr>
+<td align="justify">Zone moyennement urbanisée ou moyennement industrialisée</td>
+<td align="center">0,04</td>
+<td align="center">0,05</td>
+<td align="center">0,04</td>
+</tr>
+<tr>
+<td align="justify">Zone très urbanisée ou très industrialisée</td>
+<td align="center">0,07</td>
+<td align="center">0,10</td>
+<td align="center">0,08</td>
+</tr>
+</tbody>
+</table>
+
+<p>Pour les autres polluants, en l'absence de mesure, co peut être négligée.<br/>
+Il est déterminé ensuite s qui est égal à la plus grande des valeurs de s calculées pour chacun des principaux polluants.<br/>
+La hauteur de la cheminée, exprimée en mètres, doit être au moins égale à la valeur hp ainsi calculée :<br/>
+hp = S<sup>1/2</sup> (R.DT) <sup>-1/6</sup> où<br/>
+s est défini plus haut ;<br/>
+R est le débit de gaz exprimé en mètres cubes par heure et compté à la température effective d'éjection des gaz ;<br/>
+DT est la différence exprimée en kelvin entre la température au débouché de la cheminée et la température moyenne annuelle de l'air ambiant. Si + T est inférieure à 50 kelvins on adopte la valeur de 50 pour le calcul.<br/>
+Si une installation est équipée de plusieurs cheminées ou s'il existe dans son voisinage d'autres rejets des mêmes polluants à l'atmosphère, le calcul de la hauteur de la cheminée considérée est effectué comme suit :<br/>
+Deux cheminées i et j, de hauteurs respectivement h<sub>i</sub> et h<sub>j</sub> sont considérées comme dépendantes si les trois conditions suivantes sont simultanément remplies :</p>
+<p>- la distance entre les axes des deux cheminées est inférieure à la somme : (h<sub>i</sub> + h<sub>j</sub> + 10) (en mètres) ;<br/>
+- h<sub>i</sub> est supérieure à la moitié de h<sub>j</sub> ;<br/>
+- h<sub>j</sub> est supérieure à la moitié de h<sub>i</sub>.</p>
+<p>On détermine ainsi l'ensemble des cheminées dépendantes de la cheminée considérée dont la hauteur est au moins égale à la valeur de h<sub>p</sub> calculée pour le débit massique total de polluant considérée et le débit volumique total des gaz émis par l'ensemble de ces cheminées.<br/>
+S'il y a dans le voisinage des obstacles naturels ou artificiels de nature à perturber la dispersion des gaz, la hauteur de la cheminée doit être corrigée comme suit :</p>
+<p>- on calcule la valeur h<sub>p</sub> en tenant compte des autres rejets lorsqu'il y en a ;<br/>
+- on considère comme obstacles les structures et les immeubles, et notamment celui abritant l'installation étudiée, remplissant simultanément les conditions suivantes :<br/>
+- ils sont situés à une distance horizontale (exprimée en mètres) inférieure à 10 h<sub>p</sub> + 50 de l'axe de la cheminée considérée ;<br/>
+- ils ont une largeur supérieure à 2 mètres ;<br/>
+- ils sont vus de la cheminée considérée sous un angle supérieur à 15° dans le plan horizontal ;<br/>
+- soit hi l'altitude (exprimée en mètres et prise par rapport au niveau moyen du sol à l'endroit de la cheminée considérée) d'un point d'un obstacle situé à une distance horizontale di (exprimée en mètres) de l'axe de la cheminée considérée, et soit H<sub>i</sub> défini comme suit :<br/>
+- si d<sub>i</sub> est inférieure ou égale à 2 h<sub>p</sub> + 10, H<sub>i</sub> = h<sub>i</sub> + 5 ;<br/>
+- si d<sub>i</sub> est comprise entre 2 h<sub>p</sub> + 10 et 10 h<sub>p</sub> + 50, H<sub>i</sub> = 5/4 (h<sub>i</sub> + 5) (1-d<sub>i</sub>/ (10 h<sub>p</sub> + 50)) ;<br/>
+- soit H<sub>p</sub> la plus grande des valeurs H<sub>i</sub> calculées pour tous les points de tous les obstacles définis ci-dessus ;<br/>
+- la hauteur de la cheminée doit être supérieure ou égale à la plus grande des valeurs H<sub>p</sub> et h<sub>p</sub>.</p>
+<p>La vitesse d'éjection des gaz en marche continue maximale est au moins égale à 8 m/s si le débit d'émission de la cheminée considérée dépasse 5 000 m<sup>3</sup>/h, 5 m/s si ce débit est inférieur ou égal à 5 000 m<sup>3</sup>/h.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS/>
+</ARTICLE>

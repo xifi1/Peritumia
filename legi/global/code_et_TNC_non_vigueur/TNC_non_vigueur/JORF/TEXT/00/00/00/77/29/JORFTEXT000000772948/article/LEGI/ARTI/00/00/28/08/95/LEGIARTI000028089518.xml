@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000028089518</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/28/08/95/LEGIARTI000028089518.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>Annexe 2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2013-10-19</DATE_DEBUT>
+<DATE_FIN>2016-11-16</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000772948" date_publi="2001-08-31" date_signature="2001-07-31" ministere="MINISTERE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE" nature="ARRETE" nor="ECOI0100389A" num="" num_parution_jo="0201">
+<TITRE_TXT c_titre_court="Arrêté du 31 juillet 2001" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000772948">Arrêté du 31 juillet 2001 fixant les conditions d'achat de l'électricité produite par les installations de cogénération d'électricité et de chaleur valorisée telles que visées à l'article 3 du décret no 2000-1196 du 6 décembre 2000 fixant par catégorie d'installations les limites de puissance des installations pouvant bénéficier de l'obligation d'achat d'électricité</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 31 juillet 2001" debut="2001-09-01" fin="2016-11-16" id_txt="LEGITEXT000024642161">Arrêté du 31 juillet 2001 fixant les conditions d'achat de l'électricité produite par les installations de cogénération d'électricité et de chaleur valorisée telles que visées à l'article 3 du décret n° 2000-1196 du 6 décembre 2000 fixant par catégorie d'installations les limites de puissance des installations pouvant bénéficier de l'obligation d'achat d'électricité</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-09-01" fin="2016-11-16" id="LEGISCTA000024642224">Annexes</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-09-01" etat="MODIFIE" fin="2013-10-19" id="LEGIARTI000024642227" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2013-10-19" etat="ABROGE" fin="2016-11-16" id="LEGIARTI000028089518" num="Annexe 2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>RÉMUNÉRATION PROPORTIONNELLE À LA PUISSANCE GARANTIE APPLICABLE AUX INSTALLATIONS DONT LA DATE DE DEMANDE DE CONTRAT EST ANTÉRIEURE AU 19 OCTOBRE 2013 <br/>
+<br/>1° L'acheteur verse à la fin de chaque mois d'hiver M, pour la mise à disposition par le producteur de la puissance électrique garantie stipulée dans le contrat, une prime fixe. Le montant de cette prime fixe est calculé comme ci-après. Les modalités de versement sont précisées au 5°. <br/>
+<br/>La prime fixe annuelle PF est égale à : <br/>
+<br/>PF = PGH × { TB × F (DM) + AG × Ndispo + CD × Ndem } <br/>
+<br/>Formule dans laquelle : <br/>
+<br/>- PGH est la puissance électrique garantie par le producteur en hiver, figurant dans le contrat ; <br/>
+<br/>- TB est le taux de base annuel de la prime fixe défini au 2° de la présente annexe ; <br/>
+<br/>- AG est le montant annuel des frais fixes liés à la fourniture en gaz naturel, dont la valeur figure au 4° de la présente annexe ; <br/>
+<br/>- Ndispo est le nombre de mois d'hiver où l'installation est mise à disposition du système électrique ; <br/>
+<br/>- Ndem est un nombre de démarrages défini comme suit : <br/>
+<br/>- lorsque l'installation fonctionne en mode continu semaine pleine , Ndem est égal à zéro ; <br/>
+<br/>- lorsque l'installation fonctionne en mode continu jours ouvrés , Ndem est égal au nombre de démarrages prévus pendant la période d'hiver résultant de l'application de ce mode de fonctionnement. Ce nombre est défini avant chaque période d'hiver en considérant les premiers démarrages des lundis et des lendemains de jours fériés suivis d'un jour ouvré ; <br/>
+<br/>- lorsque l'installation est dans le mode mise à disposition du système électrique , Ndem est égal au nombre de premiers démarrages effectifs de l'installation en réponse à un appel de l'acheteur ; <br/>
+<br/>- CD est le versement fixe correspondant aux démarrages définis ci-dessus. Sa valeur figure au 4° de la présente annexe ; <br/>
+<br/>- F (DM) est le coefficient suivant : </p>
+<br/>
+
+<table border="1" width="680">
+<tbody>
+<tr>
+<td align="center">
+<p align="left">
+<br/>Si DM &lt; 0,90 </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>F (DM) = 0,95 - (0,90 - DM) × 1,5 </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>Avec F (DM) ≥ 0 </p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">
+<br/>Si 0,90 ≤ DM &lt; 0,95 </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>F (DM) = 1 - (0,95 - DM) </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>
+<br/>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">
+<br/>Si DM = 0,95 </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>F (DM) = 1 </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>
+<br/>
+</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">
+<br/>Si DM &gt; 0,95 </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>F (DM) = 1 + (DM - 0,95) x 0,5 </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>Avec F (DM) ≤ 1,025 </p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+<br/>- DM est la disponibilité moyenne calculée selon les modalités du 3° ci-dessous ; <br/>
+<br/>Cette prime fixe annuelle ne peut être négative. </p>
+<br/>
+<p>
+<br/>2° Valeurs du taux de base annuel </p>
+<p>
+<br/>
+</p>
+
+<table border="1" width="680">
+<tbody>
+<tr>
+<td colspan="2">
+<p align="center">TAUX DE BASE ANNUEL DE LA PRIME FIXE TB (€/ kW) </p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">
+<br/>HTA et BT <br/>
+<br/>(moyenne et basse tensions) </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>144,94 - 1,71 × (0,001 × PGH - 5) avec PGH exprimé en kW <br/>
+<br/>(avec 136,39 ≤ TB ≤ 153,49) </p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">
+<br/>HTB <br/>
+<br/>(haute tension) </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>144,94 - 1,71 × (0,001 × PGH - 5) <br/>
+<br/>(avec 132,97 ≤ TB ≤ 136,39) </p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<p align="left">
+<br/>225 kV </p>
+</td>
+<td align="center">
+<p align="left">
+<br/>85,11 </p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<br/>
+<br/>Ces valeurs sont indexées en application des articles 4 et 9.</p>
+<p>
+<br/>3° Disponibilité <br/>
+<br/>La disponibilité effective en hiver (DE) est définie comme le rapport de l'énergie effectivement livrée pendant les périodes d'appel sous une puissance électrique instantanée inférieure ou égale à 1,075 fois la puissance électrique garantie PGH, sur l'énergie qu'aurait livrée l'installation si elle avait fonctionné sous la puissance électrique garantie en permanence pendant la période d'appel. <br/>
+<br/>L'énergie produite par l'installation de cogénération en dehors des périodes d'appel n'est pas comptabilisée dans le calcul de la disponibilité effective. <br/>
+<br/>Pour les installations dans le mode continu semaine pleine ou le mode continu jours ouvrés , la disponibilité moyenne DM est égale à la disponibilité effective DE. <br/>
+<br/>1. Cas particulier pour le mode mise à disposition du système électrique : <br/>
+<br/>Dans le cas où le producteur a choisi le mode mise à disposition du système électrique et si l'installation utilise des turbines, le producteur peut opter pour une correction de la disponibilité effective en fonction de la température extérieure moyenne constatée sur les périodes d'appel, selon les modalités ci-après. Si la température extérieure Tm, calculée en moyenne sur les périodes d'appel, dépasse 5° C, la disponibilité effective DE est corrigée en appliquant le coefficient multiplicatif suivant : <br/>
+<br/>KTm = 100/ (- 0,67 × Tm + 103,35). <br/>
+<br/>La disponibilité moyenne (DM) est calculée en pondérant la disponibilité effective DE, éventuellement corrigée selon les dispositions ci-dessus, par la disponibilité de référence (0,95) appliquée sur une période d'appel de référence (Hr), selon la formule suivante : <br/>
+<br/>DM = (DE × H + 0,95 × (Hr - H))/ Hr si H ≤ Hr. <br/>
+<br/>DM = DE si H &gt; Hr. <br/>
+<br/>Formules dans lesquelles : <br/>
+<br/>- H est le nombre d'heures correspondant aux périodes d'appel ; <br/>
+<br/>- Hr = (N/5 × Ho) - Hi ; <br/>
+<br/>- Hi est le nombre d'heures d'indisponibilité programmée de l'installation, plafonné à 300 heures ; <br/>
+<br/>- Ho = 1 440 heures ; <br/>
+<br/>- N est le nombre de mois où l'installation est dans le mode mise à disposition du système électrique . </p>
+<p>
+<br/>4° Versements fixes </p>
+<p>
+<br/>
+</p>
+
+<table border="1" width="680">
+<tbody>
+<tr>
+<td>
+<p align="center">VERSEMENT FIXE CD <br/>(démarrage) <br/>(c €/ kW de PGH)</p>
+</td>
+<td>
+<p align="center">MONTANT REPRÉSENTATIF DES FRAIS FIXES <br/>liés à la fourniture en gaz naturel <br/>AG (€/ kW de PGH) </p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br/>7,62 <br/>
+</td>
+<td align="center">
+<br/>1,83 <br/>
+</td>
+</tr>
+</tbody>
+</table>
+
+<br/>
+<p>
+<br/>5° Modalité de versement </p>
+<p>
+<br/>La prime est versée mensuellement selon les modalités suivantes : <br/>
+<br/>- la prime fixe mensuelle PFM, mois de mars excepté, est égale à : PFM = PGH × TBM × 0,95 ; <br/>
+<br/>- la prime fixe du mois de mars PFMmars est égale à : PFMmars = PF - 4 × (PGH × TBM × 0,95), <br/>
+<br/>formules dans lesquelles TBM est le taux de base de la prime fixe mensuelle, égal au cinquième du taux de base annuel TB défini ci-dessus. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000028081219" datesignatexte="2013-10-11" id="LEGIARTI000028082149" naturetexte="ARRETE" nortexte="DEVR1325451A" num="" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 11 octobre 2013 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000033385467" datesignatexte="2016-11-03" id="LEGIARTI000033387069" naturetexte="ARRETE" nortexte="DEVR1626513A" num="16" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 3 novembre 2016 - art. 16 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

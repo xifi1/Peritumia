@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006429804</ID>
+<ANCIEN_ID>PCILCXXXXXX002AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/42/98/LEGIARTI000006429804.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1990-03-07</DATE_DEBUT>
+<DATE_FIN>1991-11-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000667262" date_publi="1990-03-07" date_signature="1990-02-26" ministere="" nature="ARRETE" nor="PTTT9000210A" num="" num_parution_jo="0056">
+<TITRE_TXT c_titre_court="Arrêté du 26 février 1990" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000667262">Arrêté du 26 février 1990 PORTANT OUVERTURE ET TARIFICATION DES SERVICES D'ACHEMINEMENT,DE REROUTAGE,ET DE REROUTAGE A PARTIR DE MINITEL GUIDE DES SERVICES,DU SERVICE D'ACCES TELETEL</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 26 février 1990" debut="1990-03-07" fin="1991-11-23" id_txt="LEGITEXT000006059412">Arrêté du 26 février 1990 portant ouverture et tarification des services d'acheminement, de reroutage et de reroutage à partir de Minitel Guide des services, du service d'accès Télétel</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1990-03-07" etat="ABROGE" fin="1991-11-23" id="LEGIARTI000006429804" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le service d'acheminement permet à un service Télétel de mieux gérer son trafic en l'orientant ou en le répartissant sur plusieurs serveurs, ou sur plusieurs accès d'un même serveur, correspondant à des adresses Transpac différentes.<br/>
+<br/>   Il consiste à associer à un même code d'accès Télétel non plus une mais plusieurs adresses Transpac du ou des serveurs où le service télétel est hébergé.<br/>
+<br/>   Ces adresses Transpac peuvent être différentes ou regroupées différemment selon la région administrative de l'appel.<br/>
+<br/>   En un lieu géographique donné peuvent être associées jusqu'à huit adresses Transpac par code d'accès Télétel. Ces adresses peuvent être réparties entre un groupe d'acheminement principal et un groupe d'acheminement secondaire, après avis conforme de l'administration. L'acheminement est défini par l'association d'adresses Transpac dans le groupe principal et dans le groupe secondaire en un lieu géographique donné.<br/>
+<br/>   Les conditions techniques de mise à disposition du service sont précisées dans le contrat signé entre le serveur et l'administration.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="ABROGATION">Arrêté 1991-10-31 art. 1 JORF 23 novembre 1991</LIEN>
+</LIENS>
+</ARTICLE>

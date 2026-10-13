@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000026584065</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/26/58/40/LEGIARTI000026584065.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2013-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000236168" date_publi="2003-04-16" date_signature="2002-12-30" ministere="MINISTERE DE L'ECOLOGIE ET DU DEVELOPPEMENT DURABLE" nature="ARRETE" nor="DEVP0320005A" num="" num_parution_jo="0090">
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2002" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000236168">Arrêté du 30 décembre 2002  relatif au stockage de déchets dangereux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 30 décembre 2002" debut="2003-04-16" fin="2999-01-01" id_txt="LEGITEXT000005634259">Arrêté du 30 décembre 2002 relatif au stockage de déchets dangereux </TITRE_TXT>
+<TM>
+<TITRE_TM debut="2003-04-16" fin="2999-01-01" id="LEGISCTA000006111401">TITRE Ier : ADMISSION DES DECHETS DANGEREUX</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-04-16" fin="2999-01-01" id="LEGISCTA000006131139">Chapitre II : Déchets interdits.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-16" etat="MODIFIE" fin="2013-03-01" id="LEGIARTI000006877163" num="7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2013-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000026584065" num="7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Sont interdits :</p>
+<p>-tout déchet dont les caractéristiques ne répondent pas aux critères d'admission correspondants ;</p>
+<p>-tout déchet dont la teneur en PCB, tel que défini dans le décret n° 2001-63 du 18 janvier 2001, dépasse 50 ppm en masse ;</p>
+<p>-tout déchet liquide ou dont la siccité est inférieure à 30 %, à l'exception des déchets de mercure métallique faisant l'objet d'un stockage spécifique ;</p>
+<p>-les déchets qui, dans les conditions de mise en décharge, sont explosibles, corrosifs, comburants, facilement inflammables ou inflammables, conformément aux définitions fixée à l'article R. 541-8 du code de l'environnement ;</p>
+<p>-tout déchet présentant l'une au moins des caractéristiques suivantes :</p>
+<p>-chaud (température supérieure à 60 °C) ;</p>
+<p>-radioactif, c'est-à-dire qui contient un ou plusieurs radionucléides dont l'activité ou la concentration ne peut être négligée du point de vue de la radioprotection ;</p>
+<p>-non pelletable ;</p>
+<p>-pulvérulent non préalablement conditionné ou traité en vue de prévenir une dispersion ;</p>
+<p>-fermentescible ;</p>
+<p>-à risque infectieux tel que défini dans le décret n° 97-1048 du 6 novembre 1997 relatif à l'élimination des déchets d'activités de soins à risques infectieux et assimilés et des pièces anatomiques et modifiant le code de la santé publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000569702" datesignatexte="1997-11-06" id="JORFTEXT000000569702" naturetexte="DECRET" nortexte="MESP9722279D" num="" numtexte="97-1048" sens="source" typelien="CITATION">Décret n°97-1048 du 6 novembre 1997</LIEN>
+<LIEN cidtexte="JORFTEXT000000587241" datesignatexte="2001-01-18" id="JORFTEXT000000587241" naturetexte="DECRET" nortexte="ATEP0080077D" num="" numtexte="2001-63" sens="source" typelien="CITATION">Décret n°2001-63 du 18 janvier 2001</LIEN>
+<LIEN cidtexte="JORFTEXT000026582010" datesignatexte="2012-10-10" id="LEGIARTI000026582552" naturetexte="ARRETE" nortexte="DEVP1236557A" num="1" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 10 octobre 2012 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000006839071" naturetexte="CODE" nortexte="" num="R541-8" numtexte="" sens="source" typelien="CITATION">Code de l'environnement - art. R541-8</LIEN>
+</LIENS>
+</ARTICLE>

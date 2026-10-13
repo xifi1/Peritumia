@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000006074413</ID>
+<ANCIEN_ID>UPIDJ</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/06/07/44/LEGITEXT000006074413.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>LEGITEXT000006074413</CID>
+<NUM/>
+<NUM_PARUTION/>
+<NUM_SEQUENCE>0</NUM_SEQUENCE>
+<NOR/>
+<DATE_PUBLI>2999-01-01</DATE_PUBLI>
+<DATE_TEXTE>1972-11-09</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2019-10-20</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI>0</PAGE_DEB_PUBLI>
+<PAGE_FIN_PUBLI>0</PAGE_FIN_PUBLI>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="1972-12-31" fin="2019-10-20" id="LEGITEXT000006074413" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000006110017" debut="1972-12-31" etat="ABROGE" fin="2019-10-20" id="LEGISCTA000006110017" niv="1" url="/LEGI/SCTA/00/00/06/11/00/LEGISCTA000006110017.xml">Règles particulières de construction des moteurs Diesel des engins mobiles appelés à circuler temporairement en zones de type 1 ou de type 2 *définies à l'article 110 des règles d'aménagement et d'exploitation des dépôts d'hydrocarbures liquéfiés de 2ème classe sans transvasement d'une capacité au plus égale à 70 mètres cubes annexées à l'arrêté du 9 novembre 1972*.</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

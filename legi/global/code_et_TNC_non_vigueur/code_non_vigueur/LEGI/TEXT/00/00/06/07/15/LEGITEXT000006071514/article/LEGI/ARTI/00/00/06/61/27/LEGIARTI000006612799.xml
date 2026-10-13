@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006612799</ID>
+<ANCIEN_ID>RBAXXXXXXXX2X321R25AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/61/27/LEGIARTI000006612799.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R321-25</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2006-07-14</DATE_DEBUT>
+<DATE_FIN>2012-07-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071514" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code forestier" debut="1979-02-07" fin="2012-07-01" id_txt="LEGITEXT000006071514">Code forestier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006099186">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006121952">Livre III : Conservation et police des bois et forêts en général.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006138726">Titre II : Défense et lutte contre les incendies.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006152933">Chapitre Ier : Mesures d'aménagement, d'équipement et de lutte.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-02-07" fin="2012-07-01" id="LEGISCTA000006168946">Section 2 : Dispositions particulières à certains massifs forestiers.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-05-02" fin="2012-07-01" id="LEGISCTA000006184061">Sous-section 1 : Plan de protection des forêts contre les incendies</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-05-02" fin="2012-07-01" id="LEGISCTA000006193860">Paragraphe 2 : Elaboration et révision du plan.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-05-02" etat="MODIFIE" fin="2006-07-14" id="LEGIARTI000006612798" num="R*321-25" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-07-14" etat="ABROGE" fin="2012-07-01" id="LEGIARTI000006612799" num="R321-25" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le plan peut être modifié avant la fin de sa validité selon la procédure décrite aux articles R. 321-20 à R. 321-24.<br/>
+<br/>   Au terme de la période de sept ans mentionnée à l'article R. 321-24, un nouveau plan est élaboré. Le rapport de présentation mentionné à l'article R. 321-17 est complété par une évaluation du plan précédemment en vigueur.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000880704" datesignatexte="1979-01-25" id="JORFTEXT000000880704" naturetexte="DECRET" nortexte="" num="" numtexte="79-114" sens="source" typelien="CODIFICATION">Décret 79-114 1979-01-25</LIEN>
+<LIEN cidtexte="JORFTEXT000000609862" datesignatexte="2006-07-12" id="LEGIARTI000006253082" naturetexte="DECRET" nortexte="AGRF0601025D" num="12" numtexte="2006-871" sens="source" typelien="MODIFICATION">Décret n°2006-871 du 12 juillet 2006 - art. 12 () JORF 14 juillet 2006</LIEN>
+<LIEN cidtexte="JORFTEXT000026120331" datesignatexte="2012-06-29" id="LEGIARTI000026124107" naturetexte="DECRET" nortexte="AGRS1202581D" num="6" numtexte="2012-836" sens="cible" typelien="ABROGE">Décret n°2012-836
+ du 29 juin 2012 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGITEXT000006071514" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code forestier</LIEN>
+<LIEN cidtexte="LEGITEXT000025244092" datesignatexte="2999-01-01" id="LEGIARTI000026127554" naturetexte="CODE" nortexte="" num="R133-11" numtexte="" sens="cible" typelien="CONCORDANCE">Code forestier (nouveau) - art. R133-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071514" datesignatexte="2999-01-01" id="LEGIARTI000006612771" naturetexte="CODE" nortexte="" num="R321-17" numtexte="" sens="source" typelien="CITATION">Code forestier - art. R321-17</LIEN>
+</LIENS>
+</ARTICLE>

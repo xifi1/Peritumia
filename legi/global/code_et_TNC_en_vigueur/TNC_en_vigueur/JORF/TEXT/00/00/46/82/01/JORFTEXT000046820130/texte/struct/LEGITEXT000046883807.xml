@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000046883807</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/46/88/38/LEGITEXT000046883807.xml</URL>
+<NATURE>ARRETE</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000046820130</CID>
+<NUM/>
+<NUM_PARUTION>0300</NUM_PARUTION>
+<NUM_SEQUENCE>5</NUM_SEQUENCE>
+<NOR>ECOE2233871A</NOR>
+<DATE_PUBLI>2022-12-28</DATE_PUBLI>
+<DATE_TEXTE>2022-12-13</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2025-01-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR>
+<VERSION_A_VENIR>2026-01-01</VERSION_A_VENIR>
+<VERSION_A_VENIR>2027-01-01</VERSION_A_VENIR>
+<VERSION_A_VENIR>2028-01-01</VERSION_A_VENIR>
+<VERSION_A_VENIR>2029-01-01</VERSION_A_VENIR>
+<VERSION_A_VENIR>2030-01-01</VERSION_A_VENIR>
+</VERSIONS_A_VENIR>
+<ORIGINE_PUBLI>JORF n°0300 du 28 décembre 2022</ORIGINE_PUBLI>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000046820130" num=""/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_TXT debut="2023-01-01" fin="2999-01-01" id="LEGITEXT000046890209" num=""/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_TXT debut="2022-12-29" fin="2023-01-01" id="LEGITEXT000046883807" num=""/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="LEGISCTA000046887525" debut="2023-01-01" etat="ABROGE" fin="2025-01-01" id="LEGISCTA000046887525" niv="1" url="/LEGI/SCTA/00/00/46/88/75/LEGISCTA000046887525.xml">Chapitre 0-I : Actualisation triennale des seuils de chiffre d'affaires du régime simplifié de déclaration&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046820137" debut="2022-12-29" etat="MODIFIE" fin="2023-01-01" id="LEGISCTA000046883812" niv="1" url="/LEGI/SCTA/00/00/46/88/38/LEGISCTA000046883812.xml">Chapitre Ier : Tarif normal de la fraction d'accise sur les énergies perçue sur les gaz naturels à usage combustible</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046820137" debut="2023-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046890207" niv="1" url="/LEGI/SCTA/00/00/46/89/02/LEGISCTA000046890207.xml">Chapitre Ier : Tarifs de l'accise sur les énergies</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046820138" debut="2022-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046883813" niv="1" url="/LEGI/SCTA/00/00/46/88/38/LEGISCTA000046883813.xml">Chapitre II : Tarifs de l'accise sur les alcools et de la cotisation sur les boissons alcooliques</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000048897870" debut="2024-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000048897870" niv="1" url="/LEGI/SCTA/00/00/48/89/78/LEGISCTA000048897870.xml">Chapitre II bis-0 : Tarifs et minima de perception de la fraction d'accise sur les tabacs exigible en métropole </LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000046888439" debut="2023-01-01" etat="ABROGE" fin="2025-01-01" id="LEGISCTA000046888439" niv="1" url="/LEGI/SCTA/00/00/46/88/84/LEGISCTA000046888439.xml">Chapitre II bis : Tarif unitaire de la taxe sur la distance parcourue sur le réseau autoroutier concédé&#13;
+</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046820139" debut="2022-12-29" etat="ABROGE" fin="2025-01-01" id="LEGISCTA000046883814" niv="1" url="/LEGI/SCTA/00/00/46/88/38/LEGISCTA000046883814.xml">Chapitre III : Tarifs des taxes sur le transport aérien de passagers et de marchandises</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046820139" debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050932000" niv="1" url="/LEGI/SCTA/00/00/50/93/20/LEGISCTA000050932000.xml">Chapitre III : Plafonds des tarifs de la taxe relative aux produits phytopharmaceutiques, à leurs adjuvants, aux matières fertilisantes et aux supports de culture</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000048897916" debut="2024-01-01" etat="ABROGE" fin="2025-01-01" id="LEGISCTA000048897916" niv="1" url="/LEGI/SCTA/00/00/48/89/79/LEGISCTA000048897916.xml">Chapitre III bis : Limite du montant de la taxe sur le transport maritime de passagers à destination d'espaces naturels protégés</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000050419806" debut="2025-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000050427475" niv="1" url="/LEGI/SCTA/00/00/50/42/74/LEGISCTA000050427475.xml">Chapitre III ter : Majoration du tarif de la taxe générale sur les activités polluantes pour les déchets stockés en dépassement de l'objectif annuel de réduction de moitié des mises en décharge par rapport à 2010</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000046820140" debut="2022-12-29" etat="VIGUEUR" fin="2999-01-01" id="LEGISCTA000046883815" niv="1" url="/LEGI/SCTA/00/00/46/88/38/LEGISCTA000046883815.xml">Chapitre IV : Dispositions finales</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

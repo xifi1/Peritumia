@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006353700</ID>
+<ANCIEN_ID>MEAXXXXXXXX1X293L01AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/35/37/LEGIARTI000006353700.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L293-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1991-05-14</DATE_DEBUT>
+<DATE_FIN>1999-01-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070239" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code électoral" debut="1964-10-28" fin="2999-01-01" id_txt="LEGITEXT000006070239">Code électoral</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006085760">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1964-10-28" fin="2999-01-01" id="LEGISCTA000006115457">Livre II : Election des sénateurs des départements</TITRE_TM>
+<TM>
+<TITRE_TM debut="1991-05-14" fin="2999-01-01" id="LEGISCTA000006134761">Titre III bis : Désignation des délégués de l'Assemblée de Corse</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-05-14" etat="MODIFIE" fin="1999-01-20" id="LEGIARTI000006353700" num="L293-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1999-01-20" etat="MODIFIE" fin="2003-04-12" id="LEGIARTI000006353701" num="L293-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-12" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000006353702" num="L293-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2018-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033465015" num="L293-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Le décret convoquant les électeurs sénatoriaux fixe le jour auquel devront être désignés les délégués de l'Assemblée de Corse. Un intervalle de quinze jours au moins doit séparer cette élection de celle des sénateurs. Le jour fixé ne peut être celui prévu à l'article L. 283.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000684037" datesignatexte="1962-11-06" id="LEGIARTI000044248785" naturetexte="LOI" nortexte="" num="3" numtexte="62-1292" sens="cible" typelien="CITATION">Loi n° 62-1292 du 6 novembre 1962 - art. 3 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000670066" datesignatexte="1964-10-27" id="JORFTEXT000000670066" naturetexte="DECRET" nortexte="" num="" numtexte="64-1086" sens="source" typelien="CODIFICATION">Décret 64-1086 1964-10-27 JORF 28 OCTOBRE 1964</LIEN>
+<LIEN cidtexte="JORFTEXT000000536085" datesignatexte="1991-05-13" id="JORFTEXT000000536085" naturetexte="LOI" nortexte="INTX9000167L" num="" numtexte="91-428" sens="source" typelien="SPEC_APPLI">Loi 91-428 1991-05-13 art. 87</LIEN>
+<LIEN cidtexte="JORFTEXT000000536085" datesignatexte="1991-05-13" id="LEGIARTI000006385717" naturetexte="LOI" nortexte="INTX9000167L" num="14" numtexte="91-428" sens="source" typelien="CREATION">Loi n°91-428 du 13 mai 1991 - art. 14 () JORF 14 mai 1991</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353669" naturetexte="CODE" nortexte="" num="L283" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L283 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353703" naturetexte="CODE" nortexte="" num="L293-2" numtexte="" sens="cible" typelien="CITATION">Code électoral - art. L293-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006354809" naturetexte="CODE" nortexte="" num="R148-1" numtexte="" sens="cible" typelien="CITATION">Code électoral - art. R148-1 (V)</LIEN>
+</LIENS>
+</ARTICLE>

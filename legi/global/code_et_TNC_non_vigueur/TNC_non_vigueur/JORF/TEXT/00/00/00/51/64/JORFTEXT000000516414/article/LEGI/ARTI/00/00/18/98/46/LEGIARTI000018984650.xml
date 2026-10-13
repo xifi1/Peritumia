@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000018984650</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/18/98/46/LEGIARTI000018984650.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2008-06-01</DATE_DEBUT>
+<DATE_FIN>2014-09-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000516414" date_publi="1985-06-02" date_signature="1985-05-30" ministere="" nature="DECRET" nor="" num="85-565" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret n°85-565 du 30 mai 1985" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000516414">Décret n°85-565 du 30 mai 1985 RELATIF AUX COMITES TECHNIQUES PARITAIRES (CTP) DES COLLECTIVITES TERRITORIALES ET DE LEURS ETABLISSEMENTS PUBLICS</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-565 du 30 mai 1985" debut="2014-09-25" fin="2023-01-01" id_txt="LEGITEXT000025083236">Décret n°85-565 du 30 mai 1985 relatif aux comités techniques des collectivités territoriales et de leurs établissements publics</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret n°85-565 du 30 mai 1985" debut="1985-06-02" fin="2014-09-25" id_txt="LEGITEXT000006065031">Décret n°85-565 du 30 mai 1985 relatif aux comités techniques paritaires des collectivités territoriales et de leurs établissements publics</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1985-06-02" fin="2023-01-01" id="LEGISCTA000006086409">CHAPITRE I : Composition</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-06-02" etat="MODIFIE" fin="2001-01-18" id="LEGIARTI000006368703" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-18" etat="MODIFIE" fin="2008-06-01" id="LEGIARTI000006368704" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-06-01" etat="MODIFIE" fin="2014-09-25" id="LEGIARTI000018984650" num="5" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2014-09-25" etat="ABROGE" fin="2023-01-01" id="LEGIARTI000025083272" num="5" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Il est obligatoirement mis fin au mandat des représentants du personnel et des membres représentant les collectivités territoriales et les établissements choisis parmi les agents de ces collectivités et établissements lorsqu'ils cessent leurs fonctions par suite de démission, de mise en congé de longue maladie ou de longue durée, de mise en disponibilité ou pour toute autre cause que l'avancement, ou lorsqu'ils n'exercent plus leurs fonctions dans le ressort territorial du comité technique paritaire. Sont également remplacés dans les mêmes conditions les agents frappés d'une sanction disciplinaire du troisième groupe, à moins qu'ils n'aient été amnistiés ou relevés de leur peine dans les conditions indiquées à l'article 89 de la loi précitée du 26 janvier 1984, et les agents frappés d'une des incapacités prononcées par les articles L. 5 et L. 7 du code électoral.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366960" naturetexte="LOI" nortexte="" num="89" numtexte="84-53" sens="source" typelien="CITATION">LOI n° 84-53 du 26 janvier 1984 - art. 89</LIEN>
+<LIEN cidtexte="JORFTEXT000000700869" datesignatexte="1985-06-10" id="LEGIARTI000006368874" naturetexte="DECRET" nortexte="" num="33" numtexte="85-603" sens="cible" typelien="CITATION">Décret n°85-603 du 10 juin 1985 - art. 33 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000700869" datesignatexte="1985-06-10" id="LEGIARTI000033505887" naturetexte="DECRET" nortexte="" num="34" numtexte="85-603" sens="cible" typelien="CITATION">Décret n°85-603 du 10 juin 1985 - art. 34 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000018885014" datesignatexte="2008-05-29" id="LEGIARTI000018887594" naturetexte="DECRET" nortexte="IOCB0773412D" num="14" numtexte="2008-506" sens="cible" typelien="MODIFIE">Décret n°2008-506 du 29 mai 2008 - art. 14</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353021" naturetexte="CODE" nortexte="" num="L5" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L5</LIEN>
+<LIEN cidtexte="LEGITEXT000006070239" datesignatexte="2999-01-01" id="LEGIARTI000006353029" naturetexte="CODE" nortexte="" num="L7" numtexte="" sens="source" typelien="CITATION">Code électoral - art. L7</LIEN>
+</LIENS>
+</ARTICLE>

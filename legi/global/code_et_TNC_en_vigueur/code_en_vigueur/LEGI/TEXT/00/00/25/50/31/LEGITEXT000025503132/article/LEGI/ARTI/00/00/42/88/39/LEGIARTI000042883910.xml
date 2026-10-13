@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042883910</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/88/39/LEGIARTI000042883910.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R232-11-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2020-12-31</DATE_DEBUT>
+<DATE_FIN>2023-07-02</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000025503132" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la sécurité intérieure" debut="2012-05-01" fin="2999-01-01" id_txt="LEGITEXT000025503132">Code de la sécurité intérieure</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287679">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287394">LIVRE II : ORDRE ET SÉCURITÉ PUBLICS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287319">TITRE III : TRAITEMENTS AUTOMATISÉS DE DONNÉES  PERSONNELLES ET ENQUÊTES ADMINISTRATIVES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287293">Chapitre II : Traitements automatisés de données recueillies  à l'occasion de déplacements internationaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2014-01-01" fin="2999-01-01" id="LEGISCTA000028287282">Section 3 : Traitement automatisé de données personnelles dénommé " PARAFE "</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-03-30" etat="MODIFIE" fin="2020-12-31" id="LEGIARTI000038292622" num="R232-11-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2020-12-31" etat="ABROGE" fin="2023-07-02" id="LEGIARTI000042883910" num="R232-11-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>
+<p>Les mineurs mentionnés au deuxième alinéa de l'article R. 232-6 ne sont autorisés à utiliser les sas PARAFE que pour l'entrée sur le territoire.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000042759812" datesignatexte="2020-12-29" id="LEGIARTI000042870662" naturetexte="DECRET" nortexte="INTD2026342D" num="7" numtexte="2020-1735" sens="cible" typelien="MODIFIE">Décret n°2020-1735 du 29 décembre 2020 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000047772901" datesignatexte="2023-06-30" id="LEGIARTI000047775725" naturetexte="DECRET" nortexte="IOMD2311531D" num="6" numtexte="2023-544" sens="cible" typelien="ABROGE">Décret n°2023-544 du 30 juin 2023 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000028285208" naturetexte="CODE" nortexte="" num="R232-11" numtexte="" sens="source" typelien="CITATION">Code de la sécurité intérieure - art. R232-11</LIEN>
+<LIEN cidtexte="LEGITEXT000025503132" datesignatexte="2999-01-01" id="LEGIARTI000028285198" naturetexte="CODE" nortexte="" num="R232-6" numtexte="" sens="source" typelien="CITATION">Code de la sécurité intérieure - art. R232-6</LIEN>
+</LIENS>
+</ARTICLE>

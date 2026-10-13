@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000038436946</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/38/43/69/LEGIARTI000038436946.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>6</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2019-05-03</DATE_DEBUT>
+<DATE_FIN>2021-04-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000023386706" date_publi="2011-01-08" date_signature="2011-01-07" ministere="Ministère de l'économie, des finances et de l'industrie" nature="ARRETE" nor="EFIP1027335A" num="" num_parution_jo="0006">
+<TITRE_TXT c_titre_court="Arrêté du 7 janvier 2011" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000023386706">Arrêté du 7 janvier 2011 portant organisation du service à compétence nationale TRACFIN</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 7 janvier 2011" debut="2011-01-09" fin="2021-04-03" id_txt="LEGITEXT000023447602">Arrêté du 7 janvier 2011 portant organisation du service à compétence nationale TRACFIN</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-01-09" etat="MODIFIE" fin="2019-05-03" id="LEGIARTI000023447615" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2019-05-03" etat="ABROGE" fin="2021-04-03" id="LEGIARTI000038436946" num="6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="">
+<LIEN_ART debut="2999-01-01" etat="" fin="2999-01-01" id="JORFARTI000023386721" num="6" origine="JORF"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I. ― Le conseiller juridique mentionné à l'article D. 561-34 du code monétaire et financier exerce, au sein du service TRACFIN, une fonction de conseil et d'expertise et participe à l'élaboration et au suivi de textes juridiques relevant du champ de compétence du service. <br/>Il assiste les personnels du service dans le traitement des informations susceptibles de revêtir une qualification pénale et assure les relations avec les autorités judiciaires. <br/>Il formule en toute indépendance l'avis prévu au second alinéa du II de l'article D. 561-34 du même code. <br/>II. ― (abrogé)</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000038431532" datesignatexte="2019-04-30" id="LEGIARTI000038433772" naturetexte="ARRETE" nortexte="CPAP1901292A" num="5" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 30 avril 2019 - art. 5</LIEN>
+<LIEN cidtexte="JORFTEXT000043317408" datesignatexte="2021-04-01" id="LEGIARTI000043323175" naturetexte="ARRETE" nortexte="ECOP2100641A" num="2" numtexte="" sens="cible" typelien="ABROGE">Arrêté du 1er avril 2021 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000036821692" naturetexte="CODE" nortexte="" num="D561-34" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. D561-34</LIEN>
+</LIENS>
+</ARTICLE>

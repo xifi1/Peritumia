@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031325593</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/32/55/LEGIARTI000031325593.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L1621-3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2015-10-16</DATE_DEBUT>
+<DATE_FIN>2019-12-13</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071307" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la défense." debut="2004-12-21" fin="2999-01-01" id_txt="LEGITEXT000006071307">Code de la défense</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006096399">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2999-01-01" id="LEGISCTA000006120655">PARTIE 1 : PRINCIPES GÉNÉRAUX DE LA DÉFENSE.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006137704">LIVRE VI : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006151478">TITRE II : DISPOSITIONS PARTICULIÈRES À SAINT-PIERRE-ET-MIQUELON</TITRE_TM>
+<TM>
+<TITRE_TM debut="2004-12-21" fin="2019-12-13" id="LEGISCTA000006166905">Chapitre unique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-12-21" etat="MODIFIE" fin="2015-10-16" id="LEGIARTI000006539755" num="L1621-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2015-10-16" etat="ABROGE" fin="2019-12-13" id="LEGIARTI000031325593" num="L1621-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les règles relatives à la constitution et à la conservation des stocks stratégiques pétroliers sont définies, dans la collectivité territoriale de Saint-Pierre-et-Miquelon, par                                                 l'article L. 671-1 du code de l'énergie.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000238564" datesignatexte="2004-12-20" id="JORFTEXT000000238564" naturetexte="ORDONNANCE" nortexte="DEFX0400190R" num="" numtexte="2004-1374" sens="source" typelien="CODIFICATION">Ordonnance n° 2004-1374 du 20 décembre 2004</LIEN>
+<LIEN cidtexte="JORFTEXT000000419821" datesignatexte="2005-12-12" id="JORFARTI000001076340" naturetexte="LOI" nortexte="DEFX0500016L" num="1" numtexte="2005-1550" sens="source" typelien="CODIFICATION">Loi n°2005-1550 du 12 décembre 2005 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000031311177" datesignatexte="2015-10-14" id="LEGIARTI000031314706" naturetexte="LOI" nortexte="OMEX1505701L" num="58" numtexte="2015-1268" sens="cible" typelien="MODIFIE">LOI n°2015-1268 du 14 octobre 2015 - art. 58</LIEN>
+<LIEN cidtexte="JORFTEXT000039481160" datesignatexte="2019-12-11" id="LEGIARTI000039483202" naturetexte="ORDONNANCE" nortexte="ARMD1919018R" num="4" numtexte="2019-1335" sens="cible" typelien="ABROGE">Ordonnance n°2019-1335 du 11 décembre 2019 - art. 4</LIEN>
+<LIEN cidtexte="LEGITEXT000006071307" datesignatexte="2999-01-01" id="LEGIARTI000039483776" naturetexte="CODE" nortexte="" num="L6242-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code de la défense. - art. L6242-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023983208" datesignatexte="2999-01-01" id="LEGIARTI000024563886" naturetexte="CODE" nortexte="" num="L671-1" numtexte="" sens="source" typelien="CITATION">Code de l'énergie - art. L671-1</LIEN>
+</LIENS>
+</ARTICLE>

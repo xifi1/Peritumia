@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000045589893</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/45/58/98/LEGIARTI000045589893.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L143-8</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2022-04-15</DATE_DEBUT>
+<DATE_FIN>2022-11-12</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000023501962" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code minier (nouveau)" debut="2011-03-01" fin="2999-01-01" id_txt="LEGITEXT000023501962">Code minier (nouveau)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023503996">PARTIE LÉGISLATIVE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023504028">LIVRE IER : LE RÉGIME LÉGAL DES MINES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023504545">TITRE IV : DISPOSITIONS RELATIVES AUX TITRES MINIERS  ET AUX AUTORISATIONS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023504654">Chapitre III : Mutation et amodiation des titres </TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023504656">Section 1 : Mutation </TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-03-01" fin="2999-01-01" id="LEGISCTA000023504687">Sous-section 2 : Mutation des titres de géothermie </TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-03-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000023504689" num="L143-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2020-01-01" etat="TRANSFERE" fin="2022-04-15" id="LEGIARTI000038849216" num="L143-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-04-15" etat="MODIFIE" fin="2022-11-12" id="LEGIARTI000045589893" num="L143-8" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2022-11-12" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000046554831" num="L143-8" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Se reporter aux conditions d'application prévues au II de l'article 27 de l’ordonnance n° 2022-536 du 13 avril 2022.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>L'amodiation d'une concession de mines peut être autorisée sans mise en concurrence, ni enquête publique.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000023478661" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n° 2011-91 du 20 janvier 2011 - art. Annexe</LIEN>
+<LIEN cidtexte="JORFTEXT000045570540" datesignatexte="2022-04-13" id="LEGIARTI000045572441" naturetexte="ORDONNANCE" nortexte="TREL2205855R" num="16" numtexte="2022-536" sens="cible" typelien="MODIFIE">Ordonnance n°2022-536 du 13 avril 2022 - art. 16</LIEN>
+<LIEN cidtexte="LEGITEXT000006074220" datesignatexte="2999-01-01" id="LEGIARTI000046554706" naturetexte="CODE" nortexte="" num="L229-45" numtexte="" sens="cible" typelien="CITATION">Code de l'environnement - art. L229-45 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000045589888" naturetexte="CODE" nortexte="" num="L143-11" numtexte="" sens="cible" typelien="CITATION">Code minier (nouveau) - art. L143-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000045589937" naturetexte="CODE" nortexte="" num="L143-7" numtexte="" sens="source" typelien="CONCORDE">Code minier (nouveau) - art. L143-7 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000023501962" datesignatexte="2999-01-01" id="LEGIARTI000023504697" naturetexte="CODE" nortexte="" num="L143-9" numtexte="" sens="cible" typelien="CONCORDE">Code minier (nouveau) - art. L143-9 (T)</LIEN>
+</LIENS>
+</ARTICLE>

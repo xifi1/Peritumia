@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEXTELR>
+<META>
+<META_COMMUN>
+<ID>LEGITEXT000032524595</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>texte/struct/LEGI/TEXT/00/00/32/52/45/LEGITEXT000032524595.xml</URL>
+<NATURE>DECRET</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_TEXTE_CHRONICLE>
+<CID>JORFTEXT000032520478</CID>
+<NUM>2016-584</NUM>
+<NUM_PARUTION>0111</NUM_PARUTION>
+<NUM_SEQUENCE>34</NUM_SEQUENCE>
+<NOR>RDFF1604220D</NOR>
+<DATE_PUBLI>2016-05-13</DATE_PUBLI>
+<DATE_TEXTE>2016-05-11</DATE_TEXTE>
+<DERNIERE_MODIFICATION>2019-02-01</DERNIERE_MODIFICATION>
+<VERSIONS_A_VENIR/>
+<ORIGINE_PUBLI/>
+<PAGE_DEB_PUBLI/>
+<PAGE_FIN_PUBLI/>
+</META_TEXTE_CHRONICLE>
+</META_SPEC>
+</META>
+<VERSIONS>
+<VERSION etat="">
+<LIEN_TXT debut="2999-01-01" fin="2999-01-01" id="JORFTEXT000032520478" num="2016-584"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_TXT debut="2016-01-01" fin="2019-02-01" id="LEGITEXT000032524595" num="2016-584"/>
+</VERSION>
+</VERSIONS>
+<STRUCT>
+<LIEN_SECTION_TA cid="JORFSCTA000032520489" debut="2017-01-01" etat="ABROGE" fin="2019-02-01" id="LEGISCTA000032524609" niv="1" url="/LEGI/SCTA/00/00/32/52/46/LEGISCTA000032524609.xml">Chapitre Ier : Dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B de la fonction publique de l'Etat à caractère socio-éducatif</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520490" debut="2016-01-01" etat="ABROGE" fin="2019-02-01" id="LEGISCTA000032524610" niv="1" url="/LEGI/SCTA/00/00/32/52/46/LEGISCTA000032524610.xml">Chapitre II : Dispositions modifiant le décret n° 2012-1098 du 28 septembre 2012 portant statut particulier du corps interministériel des assistants de service social des administrations de l'Etat</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520491" debut="2016-01-01" etat="ABROGE" fin="2019-02-01" id="LEGISCTA000032524611" niv="1" url="/LEGI/SCTA/00/00/32/52/46/LEGISCTA000032524611.xml">Chapitre III : Dispositions modifiant le décret n° 2015-802 du 1er juillet 2015 portant statut particulier du corps des éducateurs spécialisés des instituts nationaux de jeunes sourds et de l'Institut national des jeunes aveugles</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520492" debut="2016-01-01" etat="ABROGE" fin="2019-02-01" id="LEGISCTA000032524612" niv="1" url="/LEGI/SCTA/00/00/32/52/46/LEGISCTA000032524612.xml">Chapitre IV : Dispositions modifiant le décret n° 92-344 du 27 mars 1992 portant statut particulier du corps des éducateurs de la protection judiciaire de la jeunesse</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="JORFSCTA000032520493" debut="2017-01-01" etat="ABROGE" fin="2019-02-01" id="LEGISCTA000032524613" niv="1" url="/LEGI/SCTA/00/00/32/52/46/LEGISCTA000032524613.xml">Chapitre V : Dispositions transitoires et finales communes</LIEN_SECTION_TA>
+<LIEN_SECTION_TA cid="LEGISCTA000032595141" debut="2017-01-01" etat="ABROGE" fin="2019-02-01" id="LEGISCTA000032595141" niv="1" url="/LEGI/SCTA/00/00/32/59/51/LEGISCTA000032595141.xml">Annexe</LIEN_SECTION_TA>
+</STRUCT>
+
+</TEXTELR>

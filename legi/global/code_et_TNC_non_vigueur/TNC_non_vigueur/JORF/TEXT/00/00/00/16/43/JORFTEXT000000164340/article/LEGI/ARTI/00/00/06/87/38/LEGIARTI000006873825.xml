@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006873825</ID>
+<ANCIEN_ID>UQIRDXXXXXX003AAXXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/87/38/LEGIARTI000006873825.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1993-06-22</DATE_DEBUT>
+<DATE_FIN>2008-07-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000164340" date_publi="1993-06-22" date_signature="1993-05-10" ministere="" nature="ARRETE" nor="ENVP9320201A" num="" num_parution_jo="142">
+<TITRE_TXT c_titre_court="Arrêté du 10 mai 1993" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000164340">Arrêté du 10 mai 1993 relatif au stockage de gaz inflammables liquéfiés sous pression</TITRE_TXT>
+<TITRE_TXT c_titre_court="Arrêté du 10 mai 1993" debut="1993-06-22" fin="2008-07-29" id_txt="LEGITEXT000006082271">Arrêté du 10 mai 1993 relatif au stockage de gaz inflammables liquéfiés sous pression</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1993-06-22" fin="2008-07-29" id="LEGISCTA000006111169">TITRE II : PRÉVENTION DES FUITES DE GAZ.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1993-06-22" etat="ABROGE" fin="2008-07-29" id="LEGIARTI000006873825" num="3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>      Le suremplissage est prévenu par un contrôle du niveau de la surface libre de la phase liquide.<br/>
+<br/>   Ce niveau est mesuré en continu. Le résultat de la mesure est mis à la disposition du préposé à l'exploitation en temps réel.<br/>
+<br/>   L'exploitant fixe au minimum les deux seuils de sécurité suivants :<br/>
+<br/>   - un seuil " haut " correspondant à la limite de remplissage en exploitation, laquelle ne peut excéder 90 p. 100 du volume du réservoir ;<br/>
+<br/>   - un seuil " très haut " correspondant au remplissage maximal de sécurité, lequel ne peut excéder 95 p. 100 du volume du réservoir.<br/>
+<br/>   Le franchissement du niveau " très haut " est détecté par deux systèmes distincts et redondants dont l'un peut être le système servant à la mesure en continu du niveau et/ou à la détection du niveau haut. La défaillance de tout élément de transmission et de traitement du signal constituant un mode de défaillance commun entraîne la mise en sécurité.<br/>
+<br/>   Par des dispositifs d'asservissement appropriés, le franchissement du niveau " haut " entraîne, éventuellement après temporisation, l'arrêt automatique de l'approvisionnement du réservoir et l'information du préposé à l'exploitation. Le franchissement du niveau " très haut " actionne, outre les mesures précitées, les organes de fermeture des canalisations d'approvisionnement du réservoir, de mise en sécurité de l'installation et l'alarme du personnel concerné.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="SPEC_APPLI">Arrêté 1993-05-10 art. 14</LIEN>
+<LIEN cidtexte="JORFTEXT000000518520" datesignatexte="1977-09-21" id="JORFTEXT000000518520" naturetexte="DECRET" nortexte="" num="" numtexte="77-1133" sens="source" typelien="TXT_SOURCE">Décret 77-1133 1977-09-21</LIEN>
+<LIEN cidtexte="JORFTEXT000018008144" datesignatexte="2008-01-02" id="LEGIARTI000018009085" naturetexte="ARRETE" nortexte="DEVP0773312A" num="15" numtexte="" sens="source" typelien="ABROGATION">Arrêté du 2 janvier 2008 - art. 15 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="TXT_SOURCE">Loi 76-663 1976-07-1976</LIEN>
+</LIENS>
+</ARTICLE>

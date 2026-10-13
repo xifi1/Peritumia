@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006528491</ID>
+<ANCIEN_ID>PPEBJXXXXXX015AAXXXXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/52/84/LEGIARTI000006528491.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>15</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>1999-03-21</DATE_DEBUT>
+<DATE_FIN>2016-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000874489" date_publi="1988-01-01" date_signature="1987-12-31" ministere="" nature="LOI" nor="JUST8700055L" num="87-1127" num_parution_jo="">
+<TITRE_TXT c_titre_court="Loi n°87-1127 du 31 décembre 1987" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000874489">Loi n° 87-1127 du 31 décembre 1987 portant réforme du contentieux administratif</TITRE_TXT>
+<TITRE_TXT c_titre_court="Loi n° 87-1127 du 31 décembre 1987" debut="1988-01-01" fin="2016-01-01" id_txt="LEGITEXT000006068986">Loi n° 87-1127 du 31 décembre 1987 portant réforme du contentieux administratif (1)</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1988-01-01" fin="2016-01-01" id="LEGISCTA000006095922">CHAPITRE IV : Dispositions diverses.</TITRE_TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-01-01" etat="MODIFIE" fin="1999-03-21" id="LEGIARTI000006528490" num="15" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1999-03-21" etat="ABROGE" fin="2016-01-01" id="LEGIARTI000006528491" num="15" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les dispositions de la présente loi sont applicables à la Nouvelle-Calédonie et au territoire de la Polynésie française.</p>
+<br/>
+<p>Dans l'article 125 de la loi n° 84-821 du 6 septembre 1984 portant statut du territoire de la Nouvelle-Calédonie, les mots : " devant le Conseil d'Etat " sont supprimés.</p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000878217" datesignatexte="1984-09-06" id="JORFTEXT000000878217" naturetexte="LOI" nortexte="" num="" numtexte="84-821" sens="source" typelien="CITATION">Loi n°84-821 du 6 septembre 1984</LIEN>
+<LIEN cidtexte="JORFTEXT000000393606" datesignatexte="1999-03-19" id="LEGIARTI000006386099" naturetexte="LOI" nortexte="INTX9800159L" num="222" numtexte="99-209" sens="source" typelien="MODIFICATION">Loi n°99-209 du 19 mars 1999 - art. 222 () JORF 21 mars 1999</LIEN>
+<LIEN cidtexte="JORFTEXT000020612596" datesignatexte="2009-05-14" id="LEGIARTI000020625224" naturetexte="ORDONNANCE" nortexte="IOCX0824145R" num="18" numtexte="2009-536" sens="source" typelien="MODIFICATION">Ordonnance n°2009-536 du 14 mai 2009 - art. 18</LIEN>
+<LIEN cidtexte="JORFTEXT000031360943" datesignatexte="2015-10-23" id="LEGIARTI000031365130" naturetexte="ORDONNANCE" nortexte="PRMX1516009R" num="6" numtexte="2015-1341" sens="cible" typelien="ABROGE">ORDONNANCE n°2015-1341 du 23 octobre 2015 - art. 6</LIEN>
+</LIENS>
+</ARTICLE>

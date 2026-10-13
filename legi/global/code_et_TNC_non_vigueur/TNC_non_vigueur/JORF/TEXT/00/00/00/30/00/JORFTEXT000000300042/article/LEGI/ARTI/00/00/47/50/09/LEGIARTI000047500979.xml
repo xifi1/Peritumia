@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047500979</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/50/09/LEGIARTI000047500979.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1929-09-06</DATE_DEBUT>
+<DATE_FIN>1961-02-25</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="JORFTEXT000000300042" date_publi="1926-04-22" date_signature="1926-04-02" ministere="" nature="DECRET" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="2999-01-01" fin="2999-01-01" id_txt="JORFTEXT000000300042">Décret du 2 avril 1926 portant règlement sur les appareils à pression de vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+<TITRE_TXT c_titre_court="Décret du 2 avril 1926" debut="1926-04-22" fin="2016-07-19" id_txt="LEGITEXT000006062479">Décret du 2 avril 1926 portant règlement sur les appareils à vapeur autres que ceux placés à bord des bateaux</TITRE_TXT>
+</TEXTE>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1926-04-22" etat="MODIFIE" fin="1929-09-06" id="LEGIARTI000047499639" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1929-09-06" etat="MODIFIE" fin="1961-02-25" id="LEGIARTI000047500979" num="2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1961-02-25" etat="ABROGE" fin="2016-07-19" id="LEGIARTI000006271839" num="2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le choix des matériaux employés à la construction et à la réparation des appareils à vapeur, leur mise en œuvre, la constitution des assemblages, la détermination des dimensions et épaisseurs sont laissés à l’appréciation du constructeur ou du réparateur sous sa responsabilité, réserve faite des dispositions suivantes : </p>
+<p>1° L’emploi de la fonte, pour les générateurs de vapeur, n’est permis que dans les cas spécifiés à l’article 3 du présent décret ; </p>
+<p>2° L’emploi de la soudure, tant dans la construction que dans la réparation des appareils à vapeur, peut être subordonné à des conditions fixées par des arrêtés du ministre des travaux publics, après avis de la commission centrale des machines à vapeur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000006271834" naturetexte="DECRET" nortexte="" num="1-2" numtexte="" sens="cible" typelien="CITATION">Décret du 2 avril 1926 - art. 1-2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000300042" datesignatexte="1926-04-02" id="LEGIARTI000006271841" naturetexte="DECRET" nortexte="" num="3" numtexte="" sens="source" typelien="CITATION">Décret du 2 avril 1926 - art. 3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000298365" datesignatexte="1929-08-25" id="JORFTEXT000000298365" naturetexte="DECRET" nortexte="" num="" numtexte="" sens="source" typelien="MODIFICATION">Décret du 25 août 1929, v. init. - Art. 1</LIEN>
+</LIENS>
+</ARTICLE>
