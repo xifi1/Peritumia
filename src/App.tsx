@@ -1,3 +1,5 @@
+import LegiBrowser from "./LegiBrowser";
+import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
 import AccountSettings from "./AccountSettings";
 import Onboarding from "./Onboarding";
@@ -175,6 +177,9 @@ export default function App({
   const readOnly = identity.workspace.role === "reader";
   const canManage = identity.workspace.role === "admin";
   const [page, setPage] = useState<Page>("home");
+  const legiLoad = useRef(0);
+  const [sourceMode, setSourceMode] = useState<"local" | "openlegi">("local");
+  const [legiArticles, setLegiArticles] = useState<LegiArticle[]>([]);
   const [onboarding, setOnboarding] = useState<OnboardingProgress>();
   const [state, setState] = useState<State>(empty);
   const [status, setStatus] = useState<Status>();
@@ -342,6 +347,8 @@ export default function App({
     setTask(t);
     setMessages([]);
     setConversationId(undefined);
+    legiLoad.current++;
+    setLegiArticles([]);
     setPrompt("");
     setMatterId(mid);
     setPieceIds(
@@ -357,6 +364,8 @@ export default function App({
     setTemporary(!temporary);
     setMessages([]);
     setConversationId(undefined);
+    legiLoad.current++;
+    setLegiArticles([]);
     setTempPieces([]);
     setPieceIds([]);
     setPrompt("");
@@ -375,6 +384,20 @@ export default function App({
     setMessages(c.messages);
     setTask(tasks.find((t) => t.title === c.task) || tasks[0]);
     setConversationId(c.id);
+    setLegiArticles([]);
+    const generation = ++legiLoad.current;
+    void Promise.allSettled(
+      (c.legiIds || []).map((id) => api<LegiArticle>(`/legi/articles/${id}`)),
+    ).then((results) => {
+      if (generation !== legiLoad.current) return;
+      setLegiArticles(
+        results.flatMap((r) => (r.status === "fulfilled" ? [r.value] : [])),
+      );
+      if (results.some((r) => r.status === "rejected"))
+        setNotice(
+          "Certaines sources LEGI de cette conversation ne sont plus disponibles dans l’index.",
+        );
+    });
     setMatterId(c.matterId);
     setPieceIds(
       c.pieceIds ??
@@ -394,6 +417,8 @@ export default function App({
     setGuided(value.guided);
     setMessages([]);
     setConversationId(undefined);
+    legiLoad.current++;
+    setLegiArticles([]);
     setTempPieces(value.temporaryPieces);
     setPieceIds(
       value.workflow.documentIds.filter(
@@ -477,6 +502,7 @@ export default function App({
           conversationId:
             editorText !== undefined || fresh ? undefined : conversationId,
           pieceIds: editorText !== undefined ? [] : pieceIds,
+          legiIds: legiArticles.map((a) => a.id),
           temporaryPieces: editorText !== undefined ? [] : tempPieces,
           editorText,
           workflow: submittedWorkflow,
@@ -899,6 +925,25 @@ export default function App({
   function composer(home = false) {
     return (
       <div className={`composer ${home ? "home-composer" : ""}`}>
+        {legiArticles.length > 0 && (
+          <div
+            className="legi-selected"
+            aria-label="Sources LEGI sélectionnées"
+          >
+            <span>Sources LEGI ({legiArticles.length}/10)</span>
+            {legiArticles.map((a) => (
+              <button
+                key={a.id}
+                title="Retirer cette source"
+                onClick={() =>
+                  setLegiArticles((old) => old.filter((v) => v.id !== a.id))
+                }
+              >
+                {a.title} · art. {a.num} ×
+              </button>
+            ))}
+          </div>
+        )}
         <form
           onSubmit={(e) => {
             e.preventDefault();
@@ -2044,130 +2089,183 @@ export default function App({
                 <span className="eyebrow">LE DROIT À LA SOURCE</span>
                 <h1>Sources juridiques</h1>
                 <p>
-                  Interrogez directement Openlegi. Aucune clé IA n’est
-                  nécessaire.
+                  Consultez la bibliothèque LEGI locale ou interrogez Openlegi.
+                  Aucune clé IA n’est nécessaire.
                 </p>
               </div>
               <span
                 className={`status-badge ${status?.openlegi.connected ? "connected" : ""}`}
               >
                 <span />
-                {status?.openlegi.connected
-                  ? "Openlegi connecté"
-                  : status?.openlegi.configured
-                    ? "Connexion à vérifier"
-                    : "Connexion personnelle requise"}
+                {sourceMode === "local"
+                  ? "LEGI · bibliothèque locale"
+                  : status?.openlegi.connected
+                    ? "Openlegi connecté"
+                    : status?.openlegi.configured
+                      ? "Connexion à vérifier"
+                      : "Connexion personnelle requise"}
               </span>
             </div>
-            {!status?.openlegi.configured && (
-              <div className="sources-connection-prompt">
-                <div>
-                  <h2>Connectez votre compte Openlegi</h2>
-                  <p>
-                    Chaque utilisateur ajoute sa propre connexion MCP. Aucun
-                    accès partagé n’est fourni par Peritumia.
-                  </p>
-                </div>
-                <button
-                  className="primary"
-                  onClick={() => {
-                    setSettingsTab("data");
-                    navigate("settings");
-                  }}
-                >
-                  Configurer Openlegi
-                </button>
-              </div>
+            <div className="source-tabs" aria-label="Source documentaire">
+              <button
+                aria-pressed={sourceMode === "local"}
+                onClick={() => setSourceMode("local")}
+              >
+                Bibliothèque LEGI locale
+              </button>
+              <button
+                aria-pressed={sourceMode === "openlegi"}
+                onClick={() => setSourceMode("openlegi")}
+              >
+                Openlegi en ligne
+              </button>
+            </div>
+            {legiArticles.length > 0 && (
+              <button
+                className="secondary"
+                onClick={() => navigate("assistant")}
+              >
+                Continuer avec l’assistant · {legiArticles.length} source(s)
+                LEGI
+              </button>
             )}
-            <form className="source-search" onSubmit={searchSources}>
-              <div className="source-filters">
-                <label>
-                  Fonds documentaire
-                  <select
-                    value={sourceKind}
-                    onChange={(e) => setSourceKind(e.target.value)}
-                  >
-                    <option value="code">Codes juridiques</option>
-                    <option value="judicial">Jurisprudence judiciaire</option>
-                    <option value="administrative">
-                      Jurisprudence administrative
-                    </option>
-                    <option value="collective">Conventions collectives</option>
-                    <option value="jorf">Journal officiel</option>
-                  </select>
-                </label>
-                {sourceKind === "code" && (
-                  <label>
-                    Code
-                    <input
-                      aria-label="Nom du code"
-                      value={sourceCode}
-                      onChange={(e) => setSourceCode(e.target.value)}
-                      list="codes"
-                    />
-                    <datalist id="codes">
-                      {[
-                        "Code civil",
-                        "Code du travail",
-                        "Code de procédure civile",
-                        "Code pénal",
-                        "Code de commerce",
-                        "Code de justice administrative",
-                      ].map((c) => (
-                        <option key={c}>{c}</option>
-                      ))}
-                    </datalist>
-                  </label>
-                )}
-              </div>
-              <div className="source-query">
-                <MagnifyingGlass size={21} />
-                <input
-                  aria-label="Recherche Openlegi"
-                  placeholder="Une notion juridique, une expression, des mots-clés…"
-                  value={sourceQuery}
-                  onChange={(e) => setSourceQuery(e.target.value)}
-                />
-                <button
-                  className="primary"
-                  disabled={
-                    searching ||
-                    !sourceQuery.trim() ||
-                    !status?.openlegi.configured
-                  }
-                >
-                  Rechercher
-                  <ArrowRight size={16} />
-                </button>
-              </div>
-            </form>
-            {searching ? (
-              <Busy text="Consultation des sources officielles via Openlegi…" />
-            ) : sourceResult ? (
-              <section className="source-results">
-                <div className="section-heading">
-                  <h2>Résultats Openlegi</h2>
-                  <span className="subtle-label">
-                    RÉSULTATS BRUTS · NON SYNTHÉTISÉS PAR IA
-                  </span>
-                </div>
-                <Sources sources={sourceResult.sources} />
-                <pre>{sourceResult.text}</pre>
-              </section>
+            {sourceMode === "local" ? (
+              <LegiBrowser
+                readOnly={readOnly}
+                selectedIds={legiArticles.map((a) => a.id)}
+                onSelect={(a) =>
+                  setLegiArticles((old) =>
+                    old.some((v) => v.id === a.id)
+                      ? old
+                      : [...old, a].slice(0, 10),
+                  )
+                }
+                onCreate={(a) =>
+                  void createDraft(
+                    legiCitation(a),
+                    `Citation — ${a.title}, article ${a.num}`,
+                    matterId,
+                  )
+                }
+              />
             ) : (
-              <div className="sources-intro">
-                <BookOpen size={43} weight="thin" />
-                <h2>Des références que vous pouvez consulter.</h2>
-                <p>
-                  Codes, décisions et textes officiels. Les résultats conservent
-                  les métadonnées et les liens transmis par Openlegi.
-                </p>
-                <div>
-                  <span>Codes & textes</span>
-                  <span>Jurisprudence</span>
-                  <span>Conventions collectives</span>
-                </div>
-              </div>
+              <>
+                {!status?.openlegi.configured && (
+                  <div className="sources-connection-prompt">
+                    <div>
+                      <h2>Connectez votre compte Openlegi</h2>
+                      <p>
+                        Chaque utilisateur ajoute sa propre connexion MCP. Aucun
+                        accès partagé n’est fourni par Peritumia.
+                      </p>
+                    </div>
+                    <button
+                      className="primary"
+                      onClick={() => {
+                        setSettingsTab("data");
+                        navigate("settings");
+                      }}
+                    >
+                      Configurer Openlegi
+                    </button>
+                  </div>
+                )}
+                <form className="source-search" onSubmit={searchSources}>
+                  <div className="source-filters">
+                    <label>
+                      Fonds documentaire
+                      <select
+                        value={sourceKind}
+                        onChange={(e) => setSourceKind(e.target.value)}
+                      >
+                        <option value="code">Codes juridiques</option>
+                        <option value="judicial">
+                          Jurisprudence judiciaire
+                        </option>
+                        <option value="administrative">
+                          Jurisprudence administrative
+                        </option>
+                        <option value="collective">
+                          Conventions collectives
+                        </option>
+                        <option value="jorf">Journal officiel</option>
+                      </select>
+                    </label>
+                    {sourceKind === "code" && (
+                      <label>
+                        Code
+                        <input
+                          aria-label="Nom du code"
+                          value={sourceCode}
+                          onChange={(e) => setSourceCode(e.target.value)}
+                          list="codes"
+                        />
+                        <datalist id="codes">
+                          {[
+                            "Code civil",
+                            "Code du travail",
+                            "Code de procédure civile",
+                            "Code pénal",
+                            "Code de commerce",
+                            "Code de justice administrative",
+                          ].map((c) => (
+                            <option key={c}>{c}</option>
+                          ))}
+                        </datalist>
+                      </label>
+                    )}
+                  </div>
+                  <div className="source-query">
+                    <MagnifyingGlass size={21} />
+                    <input
+                      aria-label="Recherche Openlegi"
+                      placeholder="Une notion juridique, une expression, des mots-clés…"
+                      value={sourceQuery}
+                      onChange={(e) => setSourceQuery(e.target.value)}
+                    />
+                    <button
+                      className="primary"
+                      disabled={
+                        searching ||
+                        !sourceQuery.trim() ||
+                        !status?.openlegi.configured
+                      }
+                    >
+                      Rechercher
+                      <ArrowRight size={16} />
+                    </button>
+                  </div>
+                </form>
+                {searching ? (
+                  <Busy text="Consultation des sources officielles via Openlegi…" />
+                ) : sourceResult ? (
+                  <section className="source-results">
+                    <div className="section-heading">
+                      <h2>Résultats Openlegi</h2>
+                      <span className="subtle-label">
+                        RÉSULTATS BRUTS · NON SYNTHÉTISÉS PAR IA
+                      </span>
+                    </div>
+                    <Sources sources={sourceResult.sources} />
+                    <pre>{sourceResult.text}</pre>
+                  </section>
+                ) : (
+                  <div className="sources-intro">
+                    <BookOpen size={43} weight="thin" />
+                    <h2>Des références que vous pouvez consulter.</h2>
+                    <p>
+                      Codes, décisions et textes officiels. Les résultats
+                      conservent les métadonnées et les liens transmis par
+                      Openlegi.
+                    </p>
+                    <div>
+                      <span>Codes & textes</span>
+                      <span>Jurisprudence</span>
+                      <span>Conventions collectives</span>
+                    </div>
+                  </div>
+                )}
+              </>
             )}
           </div>
         )}

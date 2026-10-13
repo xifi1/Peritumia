@@ -137,6 +137,9 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     await member
       .getByRole("button", { name: "Sources juridiques", exact: true })
       .click();
+    await member
+      .getByRole("button", { name: "Openlegi en ligne", exact: true })
+      .click();
     await member.getByLabel("Recherche Openlegi").fill("contrat");
     await member
       .getByRole("button", { name: "Rechercher", exact: true })

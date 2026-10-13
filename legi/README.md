@@ -18,14 +18,17 @@ originales (environ 9,51 Go).
   dans cet export.
 - `global/eli/` : arborescence des identifiants ELI.
 
-La date d'export n'est pas documentée dans les fichiers fournis. Les dates et
+La date d’export communiquée est le 13 juillet 2025 (`2025-07-13`). Les dates et
 états juridiques doivent être lus dans les métadonnées de chaque version ; le
 contenu n'est pas synchronisé automatiquement avec Légifrance.
 
-Ce corpus est conservé comme données de référence. Il n'est pas encore importé
-dans la base applicative ni utilisé par la recherche Openlegi. Vite ne le
-surveille pas et ne le sert pas par HTTP ; les envois Vercel et le contexte de
-construction Docker l'excluent.
+Ce corpus est utilisé par la bibliothèque LEGI locale de Peritumia, en complément
+d’Openlegi. `npm run legi:import` construit un index de recherche distinct dans
+`.data/legi.sqlite` : consultation, filtres temporels, citations et outils IA.
+Les XML originaux ne sont pas modifiés. Vite ne les surveille pas et ne les sert
+pas par HTTP ; les envois Vercel et le contexte de construction Docker les
+excluent. Voir la section « Bibliothèque LEGI locale » du README principal pour
+l’import, les limites et le montage de l’index dans Docker.
 
 L'import XML du commit `0e0e0cabd9d1d407df973aff9263f7d31479df7c` a été vérifié
 fichier par fichier et soumis à un contrôle Gitleaks complet, sans secret détecté.

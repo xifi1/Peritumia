@@ -1,3 +1,5 @@
+import LegiBrowser from "./LegiBrowser";
+import { legiCitation } from "../shared/legi";
 import { useEffect, useRef, useState } from "react";
 import {
   FloppyDisk,
@@ -12,7 +14,7 @@ import {
 } from "@phosphor-icons/react";
 import type { Draft, Matter } from "./types";
 import { api } from "./api";
-import { Busy, Markdown } from "./components";
+import { Busy, Markdown, Modal } from "./components";
 import { markdownHtml } from "./markdown";
 
 type Office = {
@@ -86,6 +88,7 @@ export default function Editor({
       localStorage.setItem("pt.editor.assistantHidden", String(next));
     } catch {}
   }
+  const [legiOpen, setLegiOpen] = useState(false);
   const [instruction, setInstruction] = useState("");
   const [selection, setSelection] = useState("");
   const [loading, setLoading] = useState(true);
@@ -435,6 +438,32 @@ export default function Editor({
           Sélectionnez un passage dans Euro-Office ou travaillez sur le document
           entier.
         </p>
+        <button
+          className="secondary"
+          disabled={readOnly || !bridgeReady || !!working}
+          onClick={() => setLegiOpen(true)}
+        >
+          <Quotes size={17} /> Citer un article LEGI
+        </button>
+        {legiOpen && (
+          <Modal
+            wide
+            title="Insérer une citation LEGI"
+            onClose={() => setLegiOpen(false)}
+          >
+            <LegiBrowser
+              onInsert={async (a) => {
+                setWorking("Insertion de la citation…");
+                try {
+                  await call("append", markdownHtml(legiCitation(a)));
+                  onChange(live.current.draft);
+                } finally {
+                  setWorking("");
+                }
+              }}
+            />
+          </Modal>
+        )}
         {selection && (
           <div className="selection">
             <Quotes size={17} />

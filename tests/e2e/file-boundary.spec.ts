@@ -21,6 +21,19 @@ test("Sans connexion : les fichiers privés ne sont jamais servis par Vite", asy
         ).status(),
       )
       .toBe(401);
+    for (const path of [
+      "/api/legi/status",
+      "/api/legi/texts",
+      "/api/legi/articles/LEGIARTI000000000001",
+    ]) {
+      expect(
+        (
+          await request.get(path, {
+            headers: { "x-peritumia-client": "local" },
+          })
+        ).status(),
+      ).toBe(401);
+    }
     for (const prefix of [
       `/.data/${name}`,
       `/@fs${file}`,

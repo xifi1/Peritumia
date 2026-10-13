@@ -41,7 +41,11 @@ export type PieceReference = {
   originalName?: string;
   pages: number[];
 };
-export type Source = { title: string; url: string };
+export type Source = {
+  title: string;
+  url: string;
+  origin?: "legi" | "openlegi";
+};
 export type Message = {
   role: "user" | "assistant";
   content: string;
@@ -58,6 +62,7 @@ export type Conversation = {
   task: string;
   workflow?: WorkflowRun;
   pieceIds?: string[];
+  legiIds?: string[];
   guided?: boolean;
   messages: Message[];
   updatedAt: string;
@@ -72,6 +77,7 @@ export type Status = {
   credentialScope: "personal" | "team";
   canManageCredentials: boolean;
   openlegi: OpenlegiStatus;
+  legi?: import("../shared/legi").LegiStatus;
   keys: Record<Provider, { personal: boolean; team: boolean }>;
   connections?: Partial<Record<Provider, { baseUrl: string; hasKey: boolean }>>;
   localOnly: boolean;

@@ -17,9 +17,12 @@ const privateFiles: Plugin = {
         return;
       }
       if (
-        /(?:^|\/)(?:\.data|\.codex|\.git|backups|server|legi|test-results|playwright-report)(?:\/|$)/i.test(
+        (/(?:^|\/)(?:\.data|\.codex|\.git|backups|server|legi|test-results|playwright-report)(?:\/|$)/i.test(
           path,
-        ) ||
+        ) &&
+          !/^\/api\/legi\/(?:status|texts|search|articles\/LEGIARTI\d{12})$/.test(
+            path,
+          )) ||
         /(?:^|\/)(?:\.env(?:\.[^/]*)?|\.npmrc|\.yarnrc\.yml)$/.test(path) ||
         /\.(?:sqlite(?:-[^/]*)?|db(?:-[^/]*)?|key|pem|crt|p12|pfx|cer|der|log)$/i.test(
           path,

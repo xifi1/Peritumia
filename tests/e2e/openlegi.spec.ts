@@ -24,6 +24,9 @@ test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et sup
     await page
       .getByRole("button", { name: "Sources juridiques", exact: true })
       .click();
+    await page
+      .getByRole("button", { name: "Openlegi en ligne", exact: true })
+      .click();
     await expect(
       page.getByRole("heading", { name: "Connectez votre compte Openlegi" }),
     ).toBeVisible();
@@ -50,6 +53,9 @@ test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et sup
     await page
       .getByRole("button", { name: "Sources juridiques", exact: true })
       .click();
+    await page
+      .getByRole("button", { name: "Openlegi en ligne", exact: true })
+      .click();
     await page.getByLabel("Recherche Openlegi").fill("contrat");
     await page.getByRole("button", { name: "Rechercher", exact: true }).click();
     await expect(page.locator(".source-results")).toContainText(
@@ -63,6 +69,9 @@ test("Openlegi personnel : saisie, import JSON, isolation des navigateurs et sup
       .click();
     await other
       .getByRole("button", { name: "Sources juridiques", exact: true })
+      .click();
+    await other
+      .getByRole("button", { name: "Openlegi en ligne", exact: true })
       .click();
     await expect(
       other.getByRole("heading", { name: "Connectez votre compte Openlegi" }),

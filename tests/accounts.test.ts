@@ -128,7 +128,9 @@ test(
           stdio: "ignore",
         },
       );
-      for (let i = 0; i < 100; i++) {
+      // Importing a large local corpus can contend for disk during API restarts.
+      // Poll readiness for up to 30 seconds, without delaying a healthy start.
+      for (let i = 0; i < 600; i++) {
         try {
           if ((await request({}, "/auth/me")).status === 401) return;
         } catch {}

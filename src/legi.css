@@ -1,0 +1,204 @@
+.source-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+.source-tabs button {
+  padding: 10px 18px;
+  border: 1px solid var(--border, #ddd);
+  border-radius: 8px;
+}
+.source-tabs button[aria-pressed="true"],
+.legi-active {
+  background: #edf1e8;
+  color: #354634;
+}
+.legi-warning {
+  background: #f7f2e8;
+  border-left: 3px solid #ad8e54;
+  padding: 12px 16px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.legi-stats,
+.legi-meta {
+  color: #62675f;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.legi-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-top: 24px;
+}
+.legi-browser h2 {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+.legi-catalog {
+  border-right: 1px solid #ddd;
+  padding-right: 16px;
+  max-height: 850px;
+  overflow: auto;
+}
+.legi-catalog form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.legi-browser label {
+  display: grid;
+  gap: 7px;
+  font-size: 12px;
+  color: #53594f;
+}
+.legi-browser input,
+.legi-browser select,
+.legi-detail textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #d9ddd4;
+  border-radius: 6px;
+  background: #fff;
+  color: #252b24;
+}
+.legi-catalog > button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  padding: 12px 8px;
+  border-bottom: 1px solid #e8e9e3;
+  overflow-wrap: anywhere;
+}
+.legi-catalog small {
+  display: block;
+  margin-top: 5px;
+  color: #6d736a;
+  font-size: 10px;
+}
+.legi-search {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.legi-query {
+  grid-column: 1/-1;
+}
+.legi-result {
+  border-top: 1px solid #dce0d5;
+  padding: 18px 0;
+}
+.legi-result p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+.legi-result small {
+  display: block;
+  color: #787e71;
+  margin: 8px 0;
+}
+.legi-result > button:last-child {
+  font-size: 12px;
+  text-decoration: underline;
+}
+.legi-title {
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.legi-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0;
+  font-size: 12px;
+}
+.legi-pagination button {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+.legi-detail {
+  padding: 20px;
+  overflow-wrap: anywhere;
+}
+.legi-detail h3 {
+  margin: 24px 0 12px;
+}
+.legi-body {
+  white-space: pre-wrap;
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 20px 0;
+}
+.legi-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+.legi-actions button {
+  padding: 10px 14px;
+  border: 1px solid #bdc7b0;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.legi-detail details {
+  margin-top: 20px;
+}
+.legi-detail summary {
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.legi-versions {
+  display: grid;
+  gap: 7px;
+}
+.legi-versions button {
+  text-align: left;
+  padding: 10px;
+  background: #f4f5f0;
+  font-size: 12px;
+}
+.legi-selected {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid #e0e3da;
+}
+.legi-selected button {
+  font-size: 11px;
+  padding: 5px 8px;
+  background: #edf1e8;
+  border-radius: 5px;
+}
+.legi-reader-modal {
+  width: min(1150px, 95vw);
+}
+@media (max-width: 800px) {
+  .legi-layout {
+    grid-template-columns: 1fr;
+  }
+  .legi-catalog {
+    border-right: 0;
+    max-height: 260px;
+    border-bottom: 1px solid #ddd;
+    padding: 0 0 15px;
+  }
+  .legi-search {
+    grid-template-columns: 1fr;
+  }
+  .legi-detail {
+    padding: 12px;
+  }
+  .legi-actions {
+    flex-direction: column;
+  }
+}
