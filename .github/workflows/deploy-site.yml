@@ -123,5 +123,5 @@ jobs:
             echo 'A newer main commit exists; keeping this deployment unpromoted.'
             exit 0
           fi
-          vercel promote "$DEPLOYMENT_URL" --yes
+          node scripts/promote-vercel-site.mjs "$RUNNER_TEMP/vercel-deployment.json"
           printf 'Published commit %s: %s\n' "$DEPLOY_SHA" "$DEPLOYMENT_URL" >> "$GITHUB_STEP_SUMMARY"
