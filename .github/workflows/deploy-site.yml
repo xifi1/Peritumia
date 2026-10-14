@@ -95,8 +95,10 @@ jobs:
           url=$(node --input-type=module - "$RUNNER_TEMP/vercel-deployment.json" <<'JS'
           import { readFileSync } from 'node:fs';
           const result = JSON.parse(readFileSync(process.argv[2], 'utf8'));
-          if (result.status !== 'ok' || result.deployment?.readyState !== 'READY') process.exit(1);
-          const value = result.deployment.url;
+          // --json returns a flat deployment in CI and an envelope in agent mode.
+          const deployment = result.deployment ?? result;
+          if ((result.status && result.status !== 'ok') || deployment.readyState !== 'READY' || deployment.error) process.exit(1);
+          const value = deployment.url;
           const url = new URL(value);
           if (url.protocol !== 'https:' || url.origin !== value || !url.hostname.endsWith('.vercel.app')) process.exit(1);
           console.log(value);
