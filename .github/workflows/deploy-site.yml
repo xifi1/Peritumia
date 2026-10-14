@@ -1,0 +1,125 @@
+name: Deploy public site
+
+on:
+  workflow_run:
+    workflows: [CI]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vercel-production
+  cancel-in-progress: false
+
+env:
+  VERCEL_ORG_ID: team_izWEYRlK46hRwrN9LKSc7EuG
+  VERCEL_PROJECT_ID: prj_y2sE7CNbGZfUKahRJ8YZ7GfyC9Oo
+  VERCEL_CLI_VERSION: 64.0.2
+  DEPLOY_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+jobs:
+  deploy:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: Production
+      url: ${{ steps.deploy.outputs.url }}
+    steps:
+      - name: Check deployment credential
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          if [ -z "$VERCEL_TOKEN" ]; then
+            echo '::error::Add VERCEL_TOKEN to the Production environment secrets, then rerun this workflow.'
+            exit 1
+          fi
+      - name: Check that this is still the latest main commit
+        id: current
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [ "$latest" = "$DEPLOY_SHA" ]; then
+            echo 'deploy=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.current.outputs.deploy == 'true'
+        with:
+          ref: ${{ env.DEPLOY_SHA }}
+          persist-credentials: false
+          sparse-checkout: |
+            /*
+            !/legi/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        if: steps.current.outputs.deploy == 'true'
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install and verify the public site
+        if: steps.current.outputs.deploy == 'true'
+        run: |
+          test ! -e legi
+          npm ci
+          npm run licenses:check
+          npm install --global "vercel@$VERCEL_CLI_VERSION"
+          npx playwright install --with-deps chromium
+          npm run test:site
+      - name: Load production project settings
+        if: steps.current.outputs.deploy == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: vercel pull --yes --environment=production
+      - name: Build the production artifact
+        if: steps.current.outputs.deploy == 'true'
+        run: |
+          vercel build --prod
+          test -f .vercel/output/static/index.html
+          test ! -e .vercel/output/functions
+          test ! -e .vercel/output/static/legi
+      - name: Stage the prebuilt production deployment
+        id: deploy
+        if: steps.current.outputs.deploy == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          vercel deploy --prebuilt --prod --skip-domain --yes --json > "$RUNNER_TEMP/vercel-deployment.json"
+          url=$(node --input-type=module - "$RUNNER_TEMP/vercel-deployment.json" <<'JS'
+          import { readFileSync } from 'node:fs';
+          const result = JSON.parse(readFileSync(process.argv[2], 'utf8'));
+          if (result.status !== 'ok' || result.deployment?.readyState !== 'READY') process.exit(1);
+          const value = result.deployment.url;
+          const url = new URL(value);
+          if (url.protocol !== 'https:' || url.origin !== value || !url.hostname.endsWith('.vercel.app')) process.exit(1);
+          console.log(value);
+          JS
+          )
+          printf 'url=%s\n' "$url" >> "$GITHUB_OUTPUT"
+      - name: Verify deployed routes and static assets
+        if: steps.current.outputs.deploy == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          DEPLOYMENT_URL: ${{ steps.deploy.outputs.url }}
+        run: node scripts/verify-vercel-site.mjs
+      - name: Promote the verified deployment
+        if: steps.current.outputs.deploy == 'true'
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYMENT_URL: ${{ steps.deploy.outputs.url }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [ "$latest" != "$DEPLOY_SHA" ]; then
+            echo 'A newer main commit exists; keeping this deployment unpromoted.'
+            exit 0
+          fi
+          vercel promote "$DEPLOYMENT_URL" --yes
+          printf 'Published commit %s: %s\n' "$DEPLOY_SHA" "$DEPLOYMENT_URL" >> "$GITHUB_STEP_SUMMARY"

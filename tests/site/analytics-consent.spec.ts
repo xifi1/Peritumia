@@ -83,11 +83,10 @@ test("Analytics : consentement expiré, mobile et stockage indisponible", async 
   });
   await expect(banner).toBeVisible();
   expect(scripts).toBe(0);
-  expect(
-    await page.evaluate(
-      () => document.documentElement.scrollWidth <= innerWidth,
-    ),
-  ).toBe(true);
+  await page.evaluate(() => document.fonts.ready);
+  await expect.poll(() => page.evaluate(
+    () => document.documentElement.scrollWidth <= innerWidth,
+  )).toBe(true);
   await page.screenshot({ path: "test-results/consent-mobile.png" });
   await page.evaluate(() => {
     Storage.prototype.setItem = () => {
