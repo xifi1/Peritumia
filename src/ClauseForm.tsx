@@ -45,6 +45,7 @@ export default function ClauseForm({
         if (valid) onSave(form);
       }}
     >
+      <h3>{source ? "Réviser la clause" : "Nouvelle clause"}</h3>
       {!source && !selection && (
         <label>
           Point de départ

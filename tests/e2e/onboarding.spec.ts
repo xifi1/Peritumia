@@ -25,7 +25,7 @@ test("Premiers pas : reprise persistante, mobile et premier document sans IA", a
   await page.getByRole("button", { name: "Reprendre plus tard" }).click();
   await page.reload();
   await expect(
-    page.getByRole("heading", { name: "Votre expertise, augmentée." }),
+    page.getByRole("heading", { name: "Votre espace de travail" }),
   ).toBeVisible();
   await page
     .getByRole("button", { name: "Reprendre la configuration" })
@@ -82,7 +82,7 @@ test("Premiers pas : reprise persistante, mobile et premier document sans IA", a
   expect(calls).toBe(0);
   await page.reload();
   await expect(
-    page.getByRole("heading", { name: "Votre expertise, augmentée." }),
+    page.getByRole("heading", { name: "Votre espace de travail" }),
   ).toBeVisible();
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.getByRole("button", { name: "Paramètres", exact: true }).click();

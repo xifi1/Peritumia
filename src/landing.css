@@ -2,13 +2,13 @@
    Editorial identity: Libre Caslon Display / DM Sans, warm monochrome, quiet motion.
    Design variance 4 / motion intensity 3 / visual density 3. */
 .lp {
-  --lp-bg: #faf9f6;
-  --lp-text: #252522;
-  --lp-muted: #63635d;
-  --lp-line: #d9d8d0;
-  --lp-tint: #efeee9;
-  --lp-button: #252522;
-  --lp-button-text: #faf9f6;
+  --lp-bg: var(--surface);
+  --lp-text: var(--ink);
+  --lp-muted: var(--muted);
+  --lp-line: var(--line);
+  --lp-tint: var(--soft);
+  --lp-button: var(--lp-text);
+  --lp-button-text: var(--lp-bg);
   background: var(--lp-bg);
   color: var(--lp-text);
   font-size: 16px;

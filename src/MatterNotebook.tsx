@@ -119,7 +119,10 @@ export default function MatterNotebook({
   }
   function item(n: MatterNote) {
     return (
-      <article className="matter-note" key={n.id}>
+      <article
+        className={`matter-note ${n.kind === "fact" ? "timeline-fact" : "handover-point"}`}
+        key={n.id}
+      >
         <small>
           {n.kind === "fact"
             ? [
@@ -185,8 +188,14 @@ export default function MatterNotebook({
   }
   const timeline = tab === "timeline";
   return (
-    <section className="matter-notebook" aria-label="Suivi du dossier">
+    <section
+      id="dossier-suivi"
+      className="matter-notebook"
+      tabIndex={-1}
+      aria-label="Suivi du dossier"
+    >
       <div className="section-heading piece-heading">
+        <h2>{timeline ? "Chronologie du dossier" : "Points de passation"}</h2>
         <div
           className="workflow-tabs"
           role="group"
@@ -228,7 +237,6 @@ export default function MatterNotebook({
         <p role="status">Chargement du suivi…</p>
       ) : error ? null : timeline ? (
         <>
-          <h2>Chronologie du dossier</h2>
           {facts.length ? (
             facts.map(item)
           ) : (
@@ -239,7 +247,6 @@ export default function MatterNotebook({
         </>
       ) : (
         <>
-          <h2>Points de passation</h2>
           <label className="note-filter">
             Afficher les points
             <select

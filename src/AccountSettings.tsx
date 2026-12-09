@@ -65,6 +65,7 @@ export default function AccountSettings({
           Espace actif
           <select
             disabled={busy}
+            aria-describedby="account-workspace-help"
             value={identity.workspace.id}
             onChange={(e) =>
               void act(async () =>
@@ -88,7 +89,7 @@ export default function AccountSettings({
             ? "Les connexions IA et Openlegi sont celles du cabinet. Elles sont administrées pour tous ses membres."
             : "Cet espace utilise exclusivement vos propres clés API et votre connexion Openlegi."}
         </p>
-        <p className="field-help">
+        <p className="field-help" id="account-workspace-help">
           Changer d’espace ferme le document ouvert. Enregistrez vos
           modifications au préalable.
         </p>

@@ -48,7 +48,7 @@ export default function TeamTemplateEditor({
       }}
     >
       <form
-        className="piece-form"
+        className="piece-form team-template-editor"
         onSubmit={async (e) => {
           e.preventDefault();
           setBusy(true);
@@ -70,46 +70,78 @@ export default function TeamTemplateEditor({
           }
         }}
       >
-        <label>
-          Trame à adapter
-          <select value={source.id} onChange={(e) => select(e.target.value)}>
-            <optgroup label="Trames de départ">
-              {sources
-                .filter((t) => !("revision" in t))
-                .map((t) => (
-                  <option key={t.id} value={t.id}>
-                    {t.title}
-                  </option>
-                ))}
-            </optgroup>
-            {latest.length > 0 && (
-              <optgroup label="Réviser un modèle publié">
-                {latest.map((t) => (
-                  <option key={t.id} value={t.id}>
-                    {t.title} · v{t.revision}
-                  </option>
-                ))}
+        <div className="template-source">
+          <label>
+            Trame à adapter
+            <select
+              disabled={busy}
+              value={source.id}
+              onChange={(e) => select(e.target.value)}
+            >
+              <optgroup label="Trames de départ">
+                {sources
+                  .filter((t) => !("revision" in t))
+                  .map((t) => (
+                    <option key={t.id} value={t.id}>
+                      {t.title}
+                    </option>
+                  ))}
               </optgroup>
-            )}
-          </select>
-        </label>
-        <label>
-          Nom du modèle
-          <input
-            value={title}
-            required
-            maxLength={180}
-            onChange={(e) => setTitle(e.target.value)}
-          />
-        </label>
-        <h3>Champs de préparation</h3>
+              {latest.length > 0 && (
+                <optgroup label="Réviser un modèle publié">
+                  {latest.map((t) => (
+                    <option key={t.id} value={t.id}>
+                      {t.title} · v{t.revision}
+                    </option>
+                  ))}
+                </optgroup>
+              )}
+            </select>
+          </label>
+          <label>
+            Nom du modèle
+            <input
+              value={title}
+              disabled={busy}
+              required
+              maxLength={180}
+              onChange={(e) => setTitle(e.target.value)}
+            />
+          </label>
+        </div>
+        <nav
+          className="template-editor-nav"
+          aria-label="Accès rapide aux parties du modèle"
+        >
+          <button
+            type="button"
+            className="text-button"
+            onClick={() =>
+              document.getElementById("template-fields-heading")?.focus()
+            }
+          >
+            Champs ({fields.length})
+          </button>
+          <button
+            type="button"
+            className="text-button"
+            onClick={() =>
+              document.getElementById("template-sections-heading")?.focus()
+            }
+          >
+            Rubriques ({sections.length})
+          </button>
+        </nav>
+        <h3 id="template-fields-heading" tabIndex={-1}>
+          Champs de préparation
+        </h3>
         {fields.map((f, i) => {
           const change = (patch: Partial<typeof f>) =>
             setFields((old) =>
               old.map((v, j) => (j === i ? { ...v, ...patch } : v)),
             );
           return (
-            <fieldset key={f.id} className="template-field">
+            <fieldset key={f.id} className="template-field" disabled={busy}>
               <legend>Champ {i + 1}</legend>
               <label>
                 Libellé
@@ -150,7 +182,7 @@ export default function TeamTemplateEditor({
         <button
           type="button"
           className="secondary"
-          disabled={fields.length >= 15}
+          disabled={busy || fields.length >= 15}
           onClick={() =>
             setFields([
               ...fields,
@@ -165,9 +197,11 @@ export default function TeamTemplateEditor({
         >
           Ajouter un champ
         </button>
-        <h3>Rubriques du plan</h3>
+        <h3 id="template-sections-heading" tabIndex={-1}>
+          Rubriques du plan
+        </h3>
         {sections.map((s, i) => (
-          <fieldset key={i} className="template-field">
+          <fieldset key={i} className="template-field" disabled={busy}>
             <legend>Rubrique {i + 1}</legend>
             <label>
               Titre de rubrique
@@ -212,7 +246,7 @@ export default function TeamTemplateEditor({
         <button
           type="button"
           className="secondary"
-          disabled={sections.length >= 30}
+          disabled={busy || sections.length >= 30}
           onClick={() =>
             setSections([...sections, { title: "", instruction: "" }])
           }
@@ -221,6 +255,9 @@ export default function TeamTemplateEditor({
         </button>
         {error && <p role="alert">{error}</p>}
         <div className="modal-footer">
+          <span className="template-publication-note">
+            Visible par les membres du cabinet après publication.
+          </span>
           <button
             type="button"
             className="secondary"

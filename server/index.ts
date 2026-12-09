@@ -1,5 +1,6 @@
 import { matterNotesApi } from "./matter-notes";
 import { listClauses, changeClause } from "./clauses";
+import { assembleContract } from "./contract-assembly";
 import { teamTemplates, publishTemplate } from "./team-templates";
 import { pieceRegister } from "./piece-register";
 import { legiApi, legiTools, callLegiTool } from "./legi-api";
@@ -237,6 +238,9 @@ app.delete("/api/matters/:id", (req, res) => {
     if (d.matterId === id) invalidateOffice(d.id);
   deleteMatter(id);
   res.json({ ok: true });
+});
+app.post("/api/drafts/assemble", async (req, res) => {
+  res.status(201).json(await assembleContract(req.body));
 });
 app.post("/api/drafts", (req, res) => {
   currentAccess(true);

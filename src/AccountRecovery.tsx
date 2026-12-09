@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { api } from "./api";
+import AccountLayout from "./AccountLayout";
 export type RecoveryAction = "forgot" | "verification" | "reset" | "verify";
 export default function AccountRecovery({
   action,
@@ -53,84 +54,76 @@ export default function AccountRecovery({
     }
   }
   return (
-    <main className="auth-screen">
-      <a className="auth-brand" href="/">
-        Peritumia
-      </a>
-      <section className="auth-card">
-        <span className="eyebrow">ACCÈS À VOTRE INSTALLATION</span>
-        <h1>{title}</h1>
-        <p>
-          {confirm
-            ? "Le lien est personnel et ne peut être utilisé qu’une fois."
-            : "Indiquez l’adresse associée à votre compte sur cette installation."}
+    <AccountLayout
+      title={title}
+      description={
+        confirm
+          ? "Le lien est personnel et ne peut être utilisé qu’une fois."
+          : "Indiquez l’adresse associée à votre compte sur cette installation."
+      }
+    >
+      {error && (
+        <p className="account-error" role="alert">
+          {error}
         </p>
-        {error && (
-          <p className="account-error" role="alert">
-            {error}
-          </p>
+      )}
+      {notice && <p role="status">{notice}</p>}
+      <form onSubmit={submit}>
+        {!confirm && (
+          <label>
+            Adresse e-mail
+            <input
+              name="email"
+              type="email"
+              autoComplete="email"
+              required
+              maxLength={254}
+            />
+          </label>
         )}
-        {notice && <p role="status">{notice}</p>}
-        <form onSubmit={submit}>
-          {!confirm && (
+        {action === "reset" && (
+          <>
             <label>
-              Adresse e-mail
+              Nouveau mot de passe
               <input
-                name="email"
-                type="email"
-                autoComplete="email"
+                name="password"
+                type="password"
+                autoComplete="new-password"
                 required
-                maxLength={254}
+                minLength={12}
+                maxLength={128}
+                aria-describedby="reset-password-help"
               />
             </label>
-          )}
-          {action === "reset" && (
-            <>
-              <label>
-                Nouveau mot de passe
-                <input
-                  name="password"
-                  type="password"
-                  autoComplete="new-password"
-                  required
-                  minLength={12}
-                  maxLength={128}
-                />
-              </label>
-              <label>
-                Confirmer le mot de passe
-                <input
-                  name="confirmPassword"
-                  type="password"
-                  autoComplete="new-password"
-                  required
-                  minLength={12}
-                  maxLength={128}
-                />
-              </label>
-              <p className="field-help">
-                Au moins 12 caractères. Toutes vos sessions seront fermées.
-              </p>
-            </>
-          )}
-          <button className="primary" disabled={busy}>
-            {busy
-              ? "Patientez…"
-              : action === "reset"
-                ? "Enregistrer le nouveau mot de passe"
-                : action === "verify"
-                  ? "Confirmer mon adresse e-mail"
-                  : "Envoyer le lien"}
-          </button>
-        </form>
-        <button
-          className="text-button"
-          disabled={busy}
-          onClick={() => onBack()}
-        >
-          Retour à la connexion
+            <label>
+              Confirmer le mot de passe
+              <input
+                name="confirmPassword"
+                type="password"
+                autoComplete="new-password"
+                required
+                minLength={12}
+                maxLength={128}
+              />
+            </label>
+            <p className="field-help" id="reset-password-help">
+              Au moins 12 caractères. Toutes vos sessions seront fermées.
+            </p>
+          </>
+        )}
+        <button className="primary" disabled={busy}>
+          {busy
+            ? "Patientez…"
+            : action === "reset"
+              ? "Enregistrer le nouveau mot de passe"
+              : action === "verify"
+                ? "Confirmer mon adresse e-mail"
+                : "Envoyer le lien"}
         </button>
-      </section>
-    </main>
+      </form>
+      <button className="text-button" disabled={busy} onClick={() => onBack()}>
+        Retour à la connexion
+      </button>
+    </AccountLayout>
   );
 }

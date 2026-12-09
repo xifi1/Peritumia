@@ -1,3 +1,4 @@
+import "./matter-document-journeys.css";
 import { useRef, useState } from "react";
 import { Files, Paperclip, PencilSimple, Trash } from "@phosphor-icons/react";
 import { api } from "./api";
@@ -174,16 +175,22 @@ export default function MatterPieces({
     }
   }
   return (
-    <section aria-label="Pièces du dossier">
+    <section
+      id="dossier-pieces"
+      className="matter-pieces"
+      tabIndex={-1}
+      aria-label="Pièces du dossier"
+    >
       <div className="section-heading piece-heading">
         <h2>Pièces du dossier</h2>
         <div className="matter-work-actions">
           <button
-            className="text-button"
-            disabled={!pieces.length || exporting}
-            onClick={() => void download()}
+            className="secondary"
+            disabled={readOnly || uploading}
+            onClick={onImport}
           >
-            Exporter le bordereau Word
+            <Paperclip size={16} />
+            Importer des pièces
           </button>
           <button
             className="secondary"
@@ -193,12 +200,11 @@ export default function MatterPieces({
             Vérifier un PDF
           </button>
           <button
-            className="secondary"
-            disabled={readOnly || uploading}
-            onClick={onImport}
+            className="text-button"
+            disabled={!pieces.length || exporting}
+            onClick={() => void download()}
           >
-            <Paperclip size={16} />
-            Importer des pièces
+            Exporter le bordereau Word
           </button>
         </div>
       </div>
@@ -254,7 +260,9 @@ export default function MatterPieces({
               <small>
                 {p.label && p.label !== p.name && p.name + " · "}
                 {p.date && p.date.split("-").reverse().join("/") + " · "}
-                {p.pages.length} page(s) / bloc(s)
+                {p.pages.length}{" "}
+                {p.name.toLowerCase().endsWith(".pdf") ? "page" : "bloc"}
+                {p.pages.length > 1 ? "s" : ""}
                 {p.pages.some((page) => page.ocr) && " · OCR"} ·{" "}
                 {(p.size / 1024).toFixed(0)} Ko
               </small>
@@ -281,15 +289,12 @@ export default function MatterPieces({
       {!pieces.length && (
         <div className="drop-zone">
           <Files size={31} weight="thin" />
-          <strong>Donnez du contexte à votre dossier</strong>
-          <p>PDF, Word, TXT ou MD · 20 Mo par fichier et 150 pages par PDF</p>
-          <button
-            className="text-button"
-            disabled={readOnly || uploading}
-            onClick={onImport}
-          >
-            Parcourir les fichiers
-          </button>
+          <strong>Aucune pièce dans ce dossier</strong>
+          <p>
+            {readOnly
+              ? "Les pièces importées dans ce dossier apparaîtront ici."
+              : "PDF, Word, TXT ou MD · 20 Mo par fichier et 150 pages par PDF"}
+          </p>
         </div>
       )}
       {editing && (

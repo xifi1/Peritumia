@@ -8,7 +8,7 @@
   margin: auto;
   padding: 22px;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: var(--radius);
   background: var(--paper, #faf9f6);
   color: var(--ink);
   box-shadow: 0 8px 40px #0002;
@@ -38,6 +38,7 @@
   gap: 10px;
 }
 .analytics-consent-actions button {
+  min-height: 44px;
   border: 1px solid var(--ink);
   background: transparent;
   color: inherit;
@@ -47,6 +48,13 @@
     500 14px "DM Sans",
     sans-serif;
   cursor: pointer;
+}
+@media (prefers-color-scheme: dark) {
+  .analytics-consent {
+    --paper: #252722;
+    --ink: #f0efe9;
+    --line: #42443e;
+  }
 }
 .analytics-consent a,
 .analytics-choice {

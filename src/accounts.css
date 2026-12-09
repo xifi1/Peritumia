@@ -1,31 +1,58 @@
 .auth-screen {
   min-height: 100dvh;
-  background: #f8f7f3;
-  color: #292823;
-  padding: clamp(24px, 5vw, 72px);
+  padding: 0 clamp(20px, 4vw, 64px) 48px;
+  color: var(--ink);
+  background: var(--surface);
+}
+.auth-screen[role="status"] {
+  display: grid;
+  place-items: center;
+}
+.auth-masthead {
+  min-height: 80px;
+  max-width: 1480px;
+  margin: auto;
+  border-bottom: 1px solid var(--line);
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 30px;
+  justify-content: space-between;
+  gap: 16px;
 }
 .auth-brand {
-  font:
-    46px "Libre Caslon Display",
-    serif;
-  color: inherit;
-  text-decoration: none;
+  font: 40px/1 var(--serif);
+  letter-spacing: -1.5px;
+}
+.auth-masthead a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 12px;
+  text-underline-offset: 4px;
+}
+.auth-layout {
+  max-width: 1060px;
+  margin: clamp(60px, 11vh, 132px) auto 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: clamp(40px, 7vw, 108px);
+  align-items: start;
+}
+.auth-intro h1 {
+  font: 400 clamp(50px, 5vw, 76px)/1.04 var(--serif);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.auth-intro p {
+  max-width: 38ch;
+  margin-top: 20px;
+  color: #63635d;
+  font-size: 16px;
 }
 .auth-card {
-  width: 100%;
-  max-width: 480px;
-  background: #fffefa;
-  border: 1px solid #dedbd1;
-  padding: clamp(24px, 4vw, 44px);
-}
-.auth-card h1 {
-  font-size: 42px;
-  margin: 14px 0;
+  min-width: 0;
+  border-left: 1px solid var(--line);
+  padding-left: clamp(28px, 4vw, 62px);
+  overflow-wrap: anywhere;
 }
 .auth-card form,
 .account-settings form {
@@ -39,11 +66,53 @@
 .auth-card select {
   width: 100%;
 }
-.auth-card button {
-  margin-top: 12px;
-}
 .auth-card .primary {
   width: 100%;
+  min-height: 44px;
+  margin-top: 4px;
+  font-size: 14px;
+}
+.auth-card input,
+.auth-card select {
+  min-height: 44px;
+  font-size: 16px;
+}
+.auth-card label {
+  font-size: 14px;
+}
+.auth-card > p,
+.auth-card > button {
+  margin-bottom: 16px;
+}
+.auth-options {
+  display: grid;
+  justify-items: start;
+  margin-top: 14px;
+}
+.auth-card > .text-button {
+  display: block;
+  margin-top: 14px;
+}
+.auth-card .text-button {
+  text-underline-offset: 4px;
+  min-height: 40px;
+  text-align: left;
+}
+.auth-card .field-help,
+.auth-footnote {
+  color: #63635d;
+  font-size: 13px;
+}
+.auth-footnote {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 18px;
+}
+.auth-card .auth-invitation,
+.auth-card [role="status"] {
+  border-left: 2px solid var(--ink);
+  background: var(--soft);
+  padding: 12px 16px;
 }
 .text-button {
   background: none;
@@ -127,15 +196,162 @@
   display: grid;
   gap: 8px;
 }
-.auth-card .eyebrow {
-  letter-spacing: 0.12em;
-  font-size: 11px;
+.account-settings .settings-panel > label {
+  max-width: 38rem;
+  margin-block: 20px 10px;
 }
-@media (max-width: 600px) {
-  .auth-screen {
-    padding: 20px;
+.account-settings .settings-panel > p + button {
+  margin-top: 16px;
+}
+.account-settings .settings-panel h3 {
+  margin-top: 24px;
+}
+.account-settings .settings-panel .account-member > div {
+  min-width: min(160px, 100%);
+}
+.account-settings .settings-panel > p {
+  overflow-wrap: anywhere;
+}
+.account-settings .settings-panel > p + form {
+  margin-top: 16px;
+}
+.account-settings form button {
+  justify-self: start;
+}
+.settings-page .settings-panel h2,
+.onboarding-page .settings-panel h2 {
+  color: var(--ink);
+}
+.settings-page .settings-panel,
+.onboarding-page .settings-panel {
+  background: var(--paper);
+}
+.settings-page .page-heading p,
+.onboarding-page .page-heading p,
+.sources-page .page-heading p,
+.settings-page .settings-panel > p,
+.onboarding-page .settings-panel > p {
+  color: #63635d;
+  font-size: 14px;
+}
+.openlegi-settings .connection-row {
+  background: var(--soft);
+  border-color: var(--line);
+  color: var(--ink);
+}
+.openlegi-settings .connection-row strong {
+  color: var(--ink);
+}
+.openlegi-settings :is(.field-help, .field-help small) {
+  color: #63635d;
+}
+.settings-page .page-heading {
+  align-items: flex-end;
+}
+.settings-page .settings-tabs {
+  flex-wrap: wrap;
+  gap: 0 clamp(16px, 3vw, 36px);
+}
+.settings-page .settings-tabs > button {
+  min-height: 44px;
+  padding: 10px 0;
+  text-align: left;
+  font-size: 14px;
+  color: #63635d;
+}
+.settings-page .settings-tabs button[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.openlegi-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 16px;
+}
+.openlegi-heading .text-button {
+  text-underline-offset: 4px;
+  padding: 4px 0 12px;
+}
+.openlegi-settings .connection-row {
+  min-width: 0;
+}
+.openlegi-settings small,
+.openlegi-settings .field-help {
+  color: #63635d;
+  font-size: 13px;
+}
+.openlegi-settings .openlegi-import-button:focus-within {
+  outline-color: var(--ink);
+}
+.settings-page .data-facts > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .auth-masthead {
+    min-height: 66px;
   }
-  .auth-card h1 {
+  .auth-brand {
     font-size: 34px;
+  }
+  .auth-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 36px;
+    max-width: 460px;
+  }
+  .auth-intro h1 {
+    font-size: clamp(40px, 9.5vw, 52px);
+  }
+  .auth-intro p {
+    margin-top: 12px;
+  }
+  .auth-card {
+    border: 0;
+    border-top: 1px solid var(--line);
+    padding: 24px 0 0;
+  }
+  .settings-page .page-heading {
+    flex-direction: column;
+    align-items: start;
+    gap: 14px;
+  }
+  .settings-page .settings-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+  .settings-page .settings-tabs > button {
+    justify-content: flex-start;
+    white-space: normal;
+    align-items: flex-start;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .settings-page .settings-tabs > button svg {
+    display: none;
+  }
+  .openlegi-settings .connection-row {
+    flex-wrap: wrap;
+  }
+  .openlegi-settings .connection-row > div {
+    min-width: 0;
+  }
+  .openlegi-settings .connection-row button {
+    white-space: normal;
+  }
+  .settings-page .account-member > select {
+    max-width: 100%;
+  }
+  .settings-page
+    label
+    :is(input:not([type="checkbox"], [type="radio"], [type="file"]), select),
+  .onboarding-page
+    label
+    :is(input:not([type="checkbox"], [type="radio"], [type="file"]), select),
+  .sources-page label :is(input, select) {
+    font-size: 16px;
   }
 }

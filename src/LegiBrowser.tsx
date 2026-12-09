@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { api } from "./api";
 import { Busy, Modal } from "./components";
 import {
@@ -31,6 +31,8 @@ export default function LegiBrowser({
   const [query, setQuery] = useState("");
   const [textQuery, setTextQuery] = useState("");
   const [texts, setTexts] = useState<Results<TextItem>>();
+  const [catalogOpen, setCatalogOpen] = useState(false);
+  const catalogPanelId = useId();
   const [selectedText, setSelectedText] = useState<TextItem>();
   const [nature, setNature] = useState("all");
   const [state, setState] = useState("all");
@@ -131,7 +133,7 @@ export default function LegiBrowser({
       ) : (
         <p className="legi-stats">
           {status.ready
-            ? `${status.articles?.toLocaleString("fr-FR")} articles · ${status.texts?.toLocaleString("fr-FR")} textes · Index créé le ${new Date(status.indexedAt!).toLocaleString("fr-FR")}`
+            ? `${status.articles?.toLocaleString("fr-FR")} article${(status.articles ?? 0) > 1 ? "s" : ""} · ${status.texts?.toLocaleString("fr-FR")} texte${(status.texts ?? 0) > 1 ? "s" : ""} · Index créé le ${new Date(status.indexedAt!).toLocaleString("fr-FR")}`
             : "Corpus en attente d’indexation."}
         </p>
       )}
@@ -148,17 +150,35 @@ export default function LegiBrowser({
         </p>
       )}
       {status && !status.ready && (
-        <p>
-          Pour préparer la bibliothèque, exécutez{" "}
-          <code>npm run legi:import</code> sur le serveur contenant le
-          répertoire <code>legi</code>. Cette page se mettra à jour
-          automatiquement.
-        </p>
+        <div className="legi-import-help">
+          <h2>Préparer la bibliothèque locale</h2>
+          <p>
+            Exécutez <code>npm run legi:import</code> sur le serveur contenant
+            le répertoire <code>legi</code>. Cette page se mettra à jour
+            automatiquement.
+          </p>
+        </div>
       )}
       {status?.ready && (
         <>
           <div className="legi-layout">
-            <aside className="legi-catalog" aria-label="Catalogue des textes">
+            <button
+              type="button"
+              className="secondary legi-catalog-toggle"
+              aria-expanded={catalogOpen}
+              aria-controls={catalogPanelId}
+              onClick={() => setCatalogOpen(!catalogOpen)}
+            >
+              {catalogOpen
+                ? "Fermer le catalogue des textes"
+                : "Parcourir les textes"}
+            </button>
+            <aside
+              className="legi-catalog"
+              data-open={catalogOpen}
+              id={catalogPanelId}
+              aria-label="Catalogue des textes"
+            >
               <h2>Parcourir les textes</h2>
               <form
                 onSubmit={(e) => {
@@ -178,8 +198,10 @@ export default function LegiBrowser({
               </form>
               <button
                 className={!selectedText ? "legi-active" : ""}
+                aria-pressed={!selectedText}
                 onClick={() => {
                   setSelectedText(undefined);
+                  setCatalogOpen(false);
                   void search(0, { query, nature, state, at: at || undefined });
                 }}
               >
@@ -188,9 +210,11 @@ export default function LegiBrowser({
               {texts?.items.map((t) => (
                 <button
                   className={selectedText?.id === t.id ? "legi-active" : ""}
+                  aria-pressed={selectedText?.id === t.id}
                   key={t.id}
                   onClick={() => {
                     setSelectedText(t);
+                    setCatalogOpen(false);
                     setNature("all");
                     void search(0, {
                       query,

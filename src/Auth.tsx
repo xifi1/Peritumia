@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import App from "./App";
+import AccountLayout from "./AccountLayout";
 import AccountRecovery, { type RecoveryAction } from "./AccountRecovery";
 import { api } from "./api";
 import type { Identity } from "./types";
@@ -176,154 +177,175 @@ export default function Auth() {
       />
     );
   return (
-    <main className="auth-screen">
-      <a className="auth-brand" href="/">
-        Peritumia
-      </a>
-      <section className="auth-card">
-        <span className="eyebrow">VOTRE ESPACE JURIDIQUE</span>
-        <h1>
-          {identity
-            ? "Rejoindre le cabinet"
-            : register
-              ? "Créer votre compte"
-              : "Bienvenue"}
-        </h1>
-        {invite && (
-          <p>
-            Invitation à rejoindre <strong>{invite.workspaceName}</strong> pour{" "}
-            {invite.email}.
-          </p>
-        )}
-        {notice && <p role="status">{notice}</p>}
-        {error && (
-          <p className="account-error" role="alert">
-            {error}
-          </p>
-        )}
-        {identity ? (
-          <>
-            <p>Vous êtes connecté avec {identity.user.email}.</p>
-            <button
-              className="primary"
-              disabled={busy || !invite}
-              onClick={async () => {
-                setBusy(true);
-                setError("");
-                try {
-                  setIdentity(
-                    await api("/account/invitations/accept", { token }),
-                  );
-                  consumed();
-                } catch (e: any) {
-                  setError(e.message);
-                } finally {
-                  setBusy(false);
-                }
-              }}
-            >
-              Accepter l’invitation
-            </button>
-            <button className="secondary" onClick={() => void logout()}>
-              Changer de compte
-            </button>
-            <button className="text-button" onClick={consumed}>
-              Revenir à mon espace
-            </button>
-          </>
-        ) : (
-          <>
-            <p>
-              {register
-                ? "Un compte individuel ou un espace commun pour votre cabinet."
-                : "Connectez-vous pour retrouver vos dossiers et vos connexions."}
-            </p>
-            <form onSubmit={submit}>
-              {register && (
-                <label>
-                  Nom complet
-                  <input
-                    name="name"
-                    required
-                    autoComplete="name"
-                    maxLength={100}
-                  />
-                </label>
-              )}
+    <AccountLayout
+      title={
+        identity
+          ? "Rejoindre le cabinet"
+          : register
+            ? "Créer votre compte"
+            : token
+              ? "Rejoindre le cabinet"
+              : "Bienvenue"
+      }
+      description={
+        identity
+          ? "Acceptez l’invitation pour accéder aux dossiers partagés du cabinet."
+          : register
+            ? token
+              ? "Créez votre compte pour rejoindre le cabinet qui vous invite."
+              : "Créez un espace individuel ou un espace commun pour votre cabinet."
+            : token
+              ? "Connectez-vous ou créez un compte avec l’adresse indiquée dans votre invitation."
+              : "Connectez-vous pour retrouver vos dossiers et vos connexions."
+      }
+    >
+      {invite && (
+        <p className="auth-invitation">
+          Invitation à rejoindre <strong>{invite.workspaceName}</strong> pour{" "}
+          {invite.email}.
+        </p>
+      )}
+      {notice && <p role="status">{notice}</p>}
+      {error && (
+        <p className="account-error" role="alert">
+          {error}
+        </p>
+      )}
+      {identity ? (
+        <>
+          <p>Vous êtes connecté avec {identity.user.email}.</p>
+          <button
+            className="primary"
+            disabled={busy || !invite}
+            onClick={async () => {
+              setBusy(true);
+              setError("");
+              try {
+                setIdentity(
+                  await api("/account/invitations/accept", { token }),
+                );
+                consumed();
+              } catch (e: any) {
+                setError(e.message);
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            Accepter l’invitation
+          </button>
+          <button className="secondary" onClick={() => void logout()}>
+            Changer de compte
+          </button>
+          <button className="text-button" onClick={consumed}>
+            Revenir à mon espace
+          </button>
+        </>
+      ) : (
+        <>
+          <form onSubmit={submit}>
+            {register && (
               <label>
-                Adresse e-mail
+                Nom complet
                 <input
-                  name="email"
-                  type="email"
+                  name="name"
                   required
-                  autoComplete="username"
-                  defaultValue={invite?.email}
-                  key={invite?.email || "email"}
+                  autoComplete="name"
+                  maxLength={100}
                 />
               </label>
+            )}
+            <label>
+              Adresse e-mail
+              <input
+                name="email"
+                type="email"
+                required
+                autoComplete="username"
+                defaultValue={invite?.email}
+                key={invite?.email || "email"}
+              />
+            </label>
+            <label>
+              Mot de passe
+              <input
+                name="password"
+                type="password"
+                required
+                minLength={register ? 12 : 1}
+                maxLength={128}
+                aria-describedby={register ? "auth-password-help" : undefined}
+                autoComplete={register ? "new-password" : "current-password"}
+              />
+            </label>
+            {register && (
+              <p className="field-help" id="auth-password-help">
+                Au moins 12 caractères.
+              </p>
+            )}
+            {register && !token && (
+              <>
+                <label>
+                  Type de compte
+                  <select
+                    value={kind}
+                    onChange={(e) => setKind(e.target.value)}
+                  >
+                    <option value="individual">Individuel</option>
+                    <option value="team">Cabinet / équipe</option>
+                  </select>
+                </label>
+                {kind === "team" && (
+                  <label>
+                    Nom du cabinet
+                    <input name="workspaceName" required maxLength={120} />
+                  </label>
+                )}
+              </>
+            )}
+            {register && firstAccount && serverMode && (
               <label>
-                Mot de passe
+                Code d’installation
                 <input
-                  name="password"
+                  name="setupToken"
                   type="password"
                   required
-                  minLength={register ? 12 : 1}
-                  maxLength={128}
-                  autoComplete={register ? "new-password" : "current-password"}
+                  autoComplete="off"
+                  maxLength={256}
                 />
+                <span className="field-help">
+                  Fourni par l’administrateur qui a installé le serveur.
+                </span>
               </label>
-              {register && (
-                <p className="field-help">Au moins 12 caractères.</p>
-              )}
-              {register && !token && (
-                <>
-                  <label>
-                    Type de compte
-                    <select
-                      value={kind}
-                      onChange={(e) => setKind(e.target.value)}
-                    >
-                      <option value="individual">Individuel</option>
-                      <option value="team">Cabinet / équipe</option>
-                    </select>
-                  </label>
-                  {kind === "team" && (
-                    <label>
-                      Nom du cabinet
-                      <input name="workspaceName" required maxLength={120} />
-                    </label>
-                  )}
-                </>
-              )}
-              {register && firstAccount && serverMode && (
-                <label>
-                  Code d’installation
-                  <input
-                    name="setupToken"
-                    type="password"
-                    required
-                    autoComplete="off"
-                    maxLength={256}
-                  />
-                  <span className="field-help">
-                    Fourni par l’administrateur qui a installé le serveur.
-                  </span>
-                </label>
-              )}
-              {register && firstAccount && (
-                <p className="field-help">
-                  Premier compte : les données existantes du pilote seront
-                  reprises dans votre espace personnel privé.
-                </p>
-              )}
-              <button className="primary" disabled={busy}>
-                {busy
-                  ? "Patientez…"
-                  : register
-                    ? "Créer mon compte"
-                    : "Se connecter"}
+            )}
+            {register && firstAccount && (
+              <p className="field-help">
+                Premier compte : les données existantes du pilote seront
+                reprises dans votre espace personnel privé.
+              </p>
+            )}
+            <button className="primary" disabled={busy}>
+              {busy
+                ? "Patientez…"
+                : register
+                  ? "Créer mon compte"
+                  : "Se connecter"}
+            </button>
+          </form>
+          <div className="auth-options">
+            {token && (
+              <button
+                className="text-button"
+                onClick={() => {
+                  consumed();
+                  setRegister(false);
+                  setError("");
+                  setNotice("");
+                }}
+              >
+                Continuer sans cette invitation
               </button>
-            </form>
+            )}
             {(!serverMode || firstAccount || token || register) && (
               <button
                 className="text-button"
@@ -356,13 +378,13 @@ export default function Auth() {
                 </button>
               </>
             )}
-          </>
-        )}
-        <p className="field-help">
-          Vos identifiants de connexion sont propres à cette installation
-          Peritumia.
-        </p>
-      </section>
-    </main>
+          </div>
+        </>
+      )}
+      <p className="auth-footnote">
+        Vos identifiants de connexion sont propres à cette installation
+        Peritumia.
+      </p>
+    </AccountLayout>
   );
 }

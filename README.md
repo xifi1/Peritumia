@@ -138,6 +138,14 @@ Dans **Mes documents**, ouvrez **Historique** sur la carte du document ou depuis
 
 Dans un espace de cabinet, un administrateur ouvre **Modèles juridiques → Gérer les modèles du cabinet**, choisit une trame de rédaction, adapte ses champs et ses rubriques, puis publie. Les éditeurs du cabinet retrouvent la dernière publication dans leur bibliothèque. Chaque travail garde la version du modèle avec laquelle il a commencé, y compris si un autre membre publie une révision pendant la préparation. Le bouton **Créer une trame Word** fonctionne sans IA.
 
+### Assembler un contrat de prestation avec le clausier
+
+Dans **Modèles juridiques**, ouvrez **Contrat de prestation de services** ou une version du cabinet dérivée de ce modèle. Choisissez **Assembler avec le clausier**, puis une variante publiée pour chaque rubrique souhaitée parmi **Recette**, **Facturation** et **Réversibilité**. Si le catalogue est vide, un administrateur peut publier une première variante depuis le clausier d’un document Word.
+
+Renseignez la fiche et les champs des clauses. Si deux variantes utilisent `{{Contact de projet}}`, la même saisie alimente les deux passages. Un champ portant le libellé exact d’une question de la fiche en reprend directement la réponse.
+
+**Créer le contrat Word** enregistre le projet dans **Mes documents** et le rattache au dossier choisi, le cas échéant. Chaque passage conserve la révision sélectionnée. Pour examiner une publication ultérieure, ouvrez **Clausier → Dans ce document** dans Euro-Office. Le Word initial reste téléchargeable depuis l’historique. L’assemblage fonctionne sans IA.
+
 ## Comptes et cabinets
 
 - À `/app`, créer un compte individuel ou un cabinet. Chaque compte possède aussi un espace personnel privé. Le premier compte reprend les anciennes données du pilote dans cet espace personnel ; une sauvegarde SQLite est créée avant la migration, dans `.data/before-accounts-*.sqlite`.

@@ -58,7 +58,7 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     await page.getByRole("button", { name: "Créer mon compte" }).click();
     await page.getByRole("button", { name: "Reprendre plus tard" }).click();
     await expect(
-      page.getByRole("heading", { name: "Votre expertise, augmentée." }),
+      page.getByRole("heading", { name: "Votre espace de travail" }),
     ).toBeVisible();
     await page.getByRole("button", { name: "Paramètres", exact: true }).click();
     await page
@@ -106,7 +106,7 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     // The read-only banner is also visible during onboarding. Wait for the
     // completed save and return home before opening a menu that onClose closes.
     await expect(
-      member.getByRole("heading", { name: "Votre expertise, augmentée." }),
+      member.getByRole("heading", { name: "Votre espace de travail" }),
     ).toBeVisible();
     await expect(
       member.getByText("Lecture seule · Vous pouvez consulter", {
@@ -116,7 +116,7 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
     await expect(member).toHaveURL(/\/app$/);
     await member.getByRole("button", { name: "Ouvrir le menu" }).click();
     await expect(
-      member.getByRole("button", { name: "Nouveau travail", exact: true }),
+      member.getByRole("button", { name: "Nouvelle recherche", exact: true }),
     ).toBeDisabled();
     await member
       .getByRole("button", { name: "Paramètres", exact: true })

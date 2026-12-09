@@ -20,9 +20,11 @@ import {
 } from "../shared/matter-notes";
 import PieceViewer from "./PieceViewer";
 import DocumentHistory from "./DocumentHistory";
+import { documentText } from "./DocumentText";
 import MatterPieces from "./MatterPieces";
 import MatterWorkList from "./MatterWorkList";
 import WorkflowLibrary from "./WorkflowLibrary";
+import type { ContractAssemblyRequest } from "../shared/contract-assembly";
 import {
   findWorkflow,
   workflowBrief,
@@ -185,6 +187,9 @@ export default function App({
   const readOnly = identity.workspace.role === "reader";
   const canManage = identity.workspace.role === "admin";
   const [page, setPage] = useState<Page>("home");
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [page]);
   const legiLoad = useRef(0);
   const [sourceMode, setSourceMode] = useState<"local" | "openlegi">("local");
   const [legiArticles, setLegiArticles] = useState<LegiArticle[]>([]);
@@ -243,7 +248,24 @@ export default function App({
   const [draft, setDraft] = useState<Draft>();
   const [editorAnswer, setEditorAnswer] = useState("");
   const [dirty, setDirty] = useState(false);
-  const [mobile, setMobile] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
+  const closeMenuButton = useRef<HTMLButtonElement>(null);
+  const mainContent = useRef<HTMLElement>(null);
+  const matterSearchRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (!menuOpen) return;
+    closeMenuButton.current?.focus();
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [menuOpen]);
+  function closeMenu() {
+    setMenuOpen(false);
+    requestAnimationFrame(() => menuButton.current?.focus());
+  }
   const [settingsTab, setSettingsTab] = useState("ai");
   const [keyInput, setKeyInput] = useState("");
   const [baseUrlInput, setBaseUrlInput] = useState("");
@@ -349,7 +371,11 @@ export default function App({
       return;
     }
     setPage(p);
-    setMobile(false);
+    setMenuOpen(false);
+    if (menuOpen)
+      requestAnimationFrame(() =>
+        mainContent.current?.focus({ preventScroll: true }),
+      );
     setError("");
   }
   function newSession(t = tasks[0], mid = "") {
@@ -578,6 +604,14 @@ export default function App({
       if (fileInput.current) fileInput.current.value = "";
     }
   }
+  function confirmDraftReplacement() {
+    return (
+      !dirty ||
+      window.confirm(
+        "Le document en cours contient des modifications non enregistrées. Les abandonner pour ouvrir un autre document ?",
+      )
+    );
+  }
   async function createDraft(
     content = "",
     title = "Nouveau document",
@@ -588,13 +622,7 @@ export default function App({
       setNotice("Votre rôle ne permet pas de créer un document.");
       return false;
     }
-    if (
-      dirty &&
-      !window.confirm(
-        "Le document en cours contient des modifications non enregistrées. Les abandonner pour ouvrir un autre document ?",
-      )
-    )
-      return false;
+    if (!confirmDraftReplacement()) return false;
     if (dirty && draft) {
       try {
         await api(`/office/drafts/${draft.id}/discard`, {});
@@ -643,21 +671,27 @@ export default function App({
       setError((e as Error).message);
     }
   }
-  async function openDraft(d: Draft) {
-    if (
-      dirty &&
-      draft?.id !== d.id &&
-      !window.confirm(
-        "Abandonner les modifications non enregistrées du document en cours ?",
-      )
-    )
-      return;
+  async function assembleContract(request: ContractAssemblyRequest) {
+    if (readOnly)
+      throw new Error("Votre rôle ne permet pas de créer un document.");
+    if (!confirmDraftReplacement())
+      throw new Error("Création annulée. Votre préparation est conservée.");
+    const saved = await api<Draft>("/drafts/assemble", request);
+    setState((old) => ({ ...old, drafts: [saved, ...old.drafts] }));
+    if (!(await openDraft(saved, true)))
+      setNotice(
+        "Le contrat a été enregistré. Vous le retrouverez dans Documents.",
+      );
+  }
+  async function openDraft(d: Draft, confirmed = false) {
+    if (!confirmed && draft?.id !== d.id && !confirmDraftReplacement())
+      return false;
     if (dirty && draft && draft.id !== d.id) {
       try {
         await api(`/office/drafts/${draft.id}/discard`, {});
       } catch (e) {
         setError((e as Error).message);
-        return;
+        return false;
       }
     }
     if (!dirty || draft?.id !== d.id) {
@@ -667,6 +701,7 @@ export default function App({
       setEditorAnswer("");
     }
     navigate("editor");
+    return true;
   }
   async function createMatter(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -975,6 +1010,7 @@ export default function App({
           }}
         >
           <textarea
+            id={home ? undefined : "assistant-request"}
             aria-label="Votre demande juridique"
             disabled={readOnly}
             placeholder={
@@ -985,7 +1021,11 @@ export default function App({
             value={prompt}
             onChange={(e) => setPrompt(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === "Enter" && !e.shiftKey) {
+              if (
+                e.key === "Enter" &&
+                !e.shiftKey &&
+                !e.nativeEvent.isComposing
+              ) {
                 e.preventDefault();
                 if (!busy && !uploading) void send(prompt, undefined, home);
               }
@@ -1052,6 +1092,8 @@ export default function App({
                 type="button"
                 disabled={!!busy || uploading}
                 className={`temporary-button ${temporary ? "active" : ""}`}
+                aria-pressed={temporary}
+                title="Activer ou désactiver la session temporaire"
                 onClick={switchTemporary}
               >
                 <ClockCounterClockwise size={15} />
@@ -1083,6 +1125,11 @@ export default function App({
   }
   return (
     <div className="app-shell">
+      {!menuOpen && (
+        <a className="workspace-skip" href="#workspace-main">
+          Aller au contenu
+        </a>
+      )}
       <input
         type="file"
         ref={fileInput}
@@ -1091,13 +1138,46 @@ export default function App({
         accept=".pdf,.docx,.txt,.md"
         onChange={(e) => void handleUpload(e.target.files)}
       />
-      {mobile && (
-        <div className="sidebar-scrim" onClick={() => setMobile(false)} />
+      {menuOpen && (
+        <div className="sidebar-scrim" onClick={closeMenu} aria-hidden="true" />
       )}
       <aside
+        id="workspace-menu"
+        role={menuOpen ? "dialog" : undefined}
+        aria-modal={menuOpen || undefined}
         aria-label="Navigation de l’espace de travail"
-        className={`sidebar ${mobile ? "open" : ""}`}
+        className={`sidebar ${menuOpen ? "open" : ""}`}
+        onKeyDown={(event) => {
+          if (!menuOpen) return;
+          if (event.key === "Escape") {
+            event.preventDefault();
+            closeMenu();
+          } else if (event.key === "Tab") {
+            const buttons = event.currentTarget.querySelectorAll<HTMLElement>(
+              "button:not(:disabled), a[href]",
+            );
+            const first = buttons[0],
+              last = buttons[buttons.length - 1];
+            if (
+              (event.shiftKey && event.target === first) ||
+              (!event.shiftKey && event.target === last)
+            ) {
+              event.preventDefault();
+              (event.shiftKey ? last : first).focus();
+            }
+          }
+        }}
       >
+        {menuOpen && (
+          <button
+            ref={closeMenuButton}
+            className="sidebar-close"
+            aria-label="Fermer le menu"
+            onClick={closeMenu}
+          >
+            <X size={20} />
+          </button>
+        )}
         <button
           className="brand"
           aria-label="Peritumia"
@@ -1109,7 +1189,9 @@ export default function App({
           <span className="brand-name">Peritumia</span>
         </button>
         <div className="workspace-label">
-          <span className="workspace-avatar">P</span>
+          <span className="workspace-avatar" aria-hidden="true">
+            {scope === "team" ? <Buildings size={17} /> : <House size={17} />}
+          </span>
           <div>
             {identity.workspace.name}
             <small>
@@ -1124,14 +1206,13 @@ export default function App({
         </div>
         <button
           className="new-work"
-          aria-label="Nouveau travail"
-          title="Nouveau travail"
+          aria-label="Nouvelle recherche"
+          title="Nouvelle recherche"
           disabled={readOnly || !!busy}
           onClick={() => newSession()}
         >
           <Plus size={18} />
-          <span className="nav-text">Nouveau travail</span>
-          <span className="new-work-arrow">↗</span>
+          <span className="nav-text">Nouvelle recherche</span>
         </button>
         <nav aria-label="Navigation principale">
           <span className="nav-label">ESPACE DE TRAVAIL</span>
@@ -1151,6 +1232,9 @@ export default function App({
               title={n.label}
               className={page === n.id ? "active" : ""}
               aria-current={page === n.id ? "page" : undefined}
+              disabled={
+                readOnly && (n.id === "assistant" || n.id === "templates")
+              }
               onClick={() => {
                 if (n.id === "matters") setSelectedMatter("");
                 navigate(n.id);
@@ -1164,28 +1248,22 @@ export default function App({
             </button>
           ))}
         </nav>
-        <div className="sidebar-history">
-          <span className="nav-label">TRAVAUX RÉCENTS</span>
-          {state.conversations.slice(0, 4).map((c) => (
-            <button key={c.id} onClick={() => loadConversation(c)}>
-              <ChatsCircle size={15} />
-              <span>{c.title}</span>
-            </button>
-          ))}
-          {!state.conversations.length && (
-            <p>Vos conversations conservées apparaîtront ici.</p>
-          )}
-        </div>
-        <div className="sidebar-bottom">
-          <div className="local-note">
-            <ShieldCheck size={20} />
-            <div>
-              Vos connexions IA<small>Avec vos propres clés API</small>
-            </div>
+        {state.conversations.length > 0 && (
+          <div className="sidebar-history">
+            <span className="nav-label">CONVERSATIONS RÉCENTES</span>
+            {state.conversations.slice(0, 4).map((c) => (
+              <button key={c.id} onClick={() => loadConversation(c)}>
+                <ChatsCircle size={15} />
+                <span>{c.title}</span>
+              </button>
+            ))}
           </div>
+        )}
+        <div className="sidebar-bottom">
           <button
             aria-label="Paramètres"
             title="Paramètres"
+            aria-current={page === "settings" ? "page" : undefined}
             className={`settings-link ${page === "settings" ? "active" : ""}`}
             onClick={() => navigate("settings")}
           >
@@ -1211,29 +1289,36 @@ export default function App({
               navigate("settings");
             }}
           >
-            <div className="profile-avatar">P</div>
+            <div className="profile-avatar" aria-hidden="true">
+              {identity.user.name.trim().slice(0, 1)}
+            </div>
             <div>
               {identity.user.name}
               <small>{identity.user.email}</small>
             </div>
-            <span className="test-badge">TEST</span>
           </button>
         </div>
       </aside>
       <main
+        id="workspace-main"
+        ref={mainContent}
+        tabIndex={-1}
+        inert={menuOpen}
         className={`main ${page === "editor" ? "editor-page" : page === "assistant" ? "assistant-main" : ""}`}
       >
         <header className="topbar">
           <div className="breadcrumb">
             <button
-              className="mobile-menu icon-button"
+              ref={menuButton}
+              className="workspace-menu-trigger"
               aria-label="Ouvrir le menu"
-              onClick={() => setMobile(true)}
+              aria-controls="workspace-menu"
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen(true)}
             >
-              <SidebarSimple size={22} />
+              <SidebarSimple size={19} /> Menu
             </button>
-            <span>Espace de travail</span>
-            <span className="slash">/</span>
+            <span className="workspace-divider" aria-hidden="true" />
             <strong>{pageTitles[page]}</strong>
           </div>
           <div className="topbar-actions">
@@ -1242,16 +1327,20 @@ export default function App({
               onClick={() => {
                 setSelectedMatter("");
                 navigate("matters");
+                requestAnimationFrame(() => matterSearchRef.current?.focus());
               }}
             >
               <MagnifyingGlass size={17} />
               <span>Rechercher un dossier</span>
             </button>
             <span className="top-divider" />
-            <span className="local-pill">
-              <span />
-              Mode test
-            </span>
+            <button
+              className="workspace-wordmark"
+              aria-label="Peritumia, revenir à l’accueil"
+              onClick={() => navigate("home")}
+            >
+              Peritumia <small>Pilote</small>
+            </button>
           </div>
         </header>
         {readOnly && (
@@ -1317,86 +1406,69 @@ export default function App({
           <div className="home-content">
             <div className="home-intro">
               <div>
-                <div className="eyebrow">L’ESPACE DE VOTRE PRATIQUE</div>
-                <h1>
-                  Votre expertise,
-                  <br />
-                  augmentée.
-                </h1>
-              </div>
-              <div className="intro-context">
-                <p>
-                  Un même espace pour vos recherches, vos dossiers et vos écrits
-                  juridiques.
+                <h1>Votre espace de travail</h1>
+                <p className="home-introduction">
+                  {readOnly
+                    ? "Retrouvez les dossiers et les documents partagés par le cabinet."
+                    : "Posez une question à l’assistant ou partez d’un modèle pour préparer un document."}
                 </p>
-                <span>
-                  <BookOpen size={14} />
-                  Droit français · Sources Openlegi
-                </span>
-              </div>
-            </div>
-            {onboarding?.status !== "completed" && (
-              <div className="setup-invitation">
-                <div>
-                  <strong>Bienvenue dans votre espace</strong>
-                  <p>Connectez vos services et créez votre premier document.</p>
-                </div>
-                <button
-                  className="secondary"
-                  onClick={() => void resumeSetup()}
-                >
-                  Reprendre la configuration
-                </button>
-              </div>
-            )}
-            {composer(true)}
-            <div className="composer-caption">
-              <ShieldCheck size={14} />
-              <span>
-                {temporary
-                  ? "Session temporaire · aucun nouvel échange conservé"
-                  : "Espace local · configurez une connexion IA pour obtenir des réponses"}
-              </span>
-              <button
-                onClick={() => {
-                  setSettingsTab("ai");
-                  navigate("settings");
-                }}
-              >
-                Configurer mon IA
-                <ArrowRight size={13} />
-              </button>
-            </div>
-            <div className="section-heading">
-              <div>
-                <h2>Vos outils juridiques</h2>
-                <p>De la recherche au document final.</p>
               </div>
               <button
-                className="text-button"
-                onClick={() => navigate("templates")}
+                className="primary"
+                onClick={() => navigate(readOnly ? "documents" : "templates")}
               >
-                Parcourir les modèles <ArrowRight size={15} />
+                {readOnly ? <FileText size={17} /> : <Files size={17} />}
+                {readOnly ? "Consulter les documents" : "Parcourir les modèles"}
               </button>
             </div>
-            <div className="tool-grid">
-              {tasks.map((t) => (
-                <button
-                  className="tool-card"
-                  key={t.id}
-                  onClick={() => newSession(t)}
-                >
-                  <span className="tool-icon">
-                    <t.icon size={23} weight="regular" />
+            {!readOnly && (
+              <>
+                {composer(true)}
+                <div className="composer-caption">
+                  <span>
+                    {temporary
+                      ? "Session temporaire"
+                      : keyConfigured && model
+                        ? `IA sélectionnée · ${names[provider]} · ${model}`
+                        : keyConfigured
+                          ? "Choisissez un modèle IA pour envoyer votre demande."
+                          : "Une connexion IA est nécessaire pour envoyer votre demande."}
                   </span>
-                  <div className="tool-copy">
-                    <h3>{t.title}</h3>
-                    <p>{t.description}</p>
-                  </div>
-                  <ArrowUpRight className="tool-arrow" size={18} />
-                </button>
-              ))}
-            </div>
+                  {(!keyConfigured || !model) && (
+                    <button
+                      onClick={() => {
+                        setSettingsTab("ai");
+                        navigate("settings");
+                      }}
+                    >
+                      {canManage ? "Configurer mon IA" : "Voir la connexion IA"}
+                      <ArrowRight size={14} />
+                    </button>
+                  )}
+                </div>
+                <div className="section-heading">
+                  <h2>Choisir un parcours</h2>
+                </div>
+                <div className="tool-grid">
+                  {tasks.map((t) => (
+                    <button
+                      className="tool-card"
+                      key={t.id}
+                      onClick={() => newSession(t)}
+                    >
+                      <span className="tool-icon">
+                        <t.icon size={23} weight="regular" />
+                      </span>
+                      <div className="tool-copy">
+                        <h3>{t.title}</h3>
+                        <p>{t.description}</p>
+                      </div>
+                      <ArrowUpRight className="tool-arrow" size={18} />
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
             <div className="home-bottom">
               <section className="recent-section">
                 <div className="section-heading compact">
@@ -1408,7 +1480,7 @@ export default function App({
                       navigate("matters");
                     }}
                   >
-                    Tout voir
+                    Voir les dossiers
                     <ArrowRight size={14} />
                   </button>
                 </div>
@@ -1438,31 +1510,39 @@ export default function App({
                   <div className="first-matter">
                     <FolderOpen size={27} weight="light" />
                     <div>
-                      <strong>Votre premier dossier commence ici.</strong>
-                      <p>Rassemblez les pièces, les échanges et les actes.</p>
+                      <strong>
+                        {readOnly
+                          ? "Aucun dossier partagé"
+                          : "Aucun dossier pour le moment"}
+                      </strong>
+                      <p>
+                        {readOnly
+                          ? "Les dossiers partagés par le cabinet apparaîtront ici."
+                          : "Réunissez les pièces et les travaux d’un même client."}
+                      </p>
                     </div>
-                    <button
-                      aria-label="Créer mon premier dossier"
-                      disabled={readOnly}
-                      onClick={() => setModal("matter")}
-                    >
-                      <Plus size={19} />
-                    </button>
+                    {!readOnly && (
+                      <button
+                        className="secondary"
+                        onClick={() => setModal("matter")}
+                      >
+                        <Plus size={16} /> Créer un dossier
+                      </button>
+                    )}
                   </div>
                 )}
               </section>
               <section className="openlegi-card">
                 <div className="openlegi-heading">
                   <BookOpen size={21} />
-                  <span>À la source du droit.</span>
+                  <span>Sources juridiques</span>
                   <span
                     className={`connection-dot ${status?.openlegi.connected ? "ready" : ""}`}
                   />
                 </div>
                 <p>
-                  Les sources officielles Légifrance,
-                  <br />
-                  accessibles grâce à Openlegi.
+                  Consultez la bibliothèque LEGI locale ou recherchez une
+                  référence en ligne avec Openlegi.
                 </p>
                 <button onClick={() => navigate("sources")}>
                   Explorer les sources
@@ -1477,10 +1557,20 @@ export default function App({
                 </small>
               </section>
             </div>
-            <footer className="page-footer">
-              <span>Peritumia</span>
-              <span>Environnement local · version de test</span>
-            </footer>
+            {onboarding && onboarding.status !== "completed" && (
+              <div className="setup-invitation home-setup">
+                <div>
+                  <strong>Configuration de l’espace</strong>
+                  <p>Reprenez les premiers pas là où vous les avez laissés.</p>
+                </div>
+                <button
+                  className="secondary"
+                  onClick={() => void resumeSetup()}
+                >
+                  Reprendre la configuration
+                </button>
+              </div>
+            )}
           </div>
         )}
         {page === "templates" && (
@@ -1503,6 +1593,7 @@ export default function App({
             defaultMatterId={selectedMatter || matterId}
             disabled={!!busy || uploading}
             onPrepare={prepareWork}
+            onAssemble={assembleContract}
             onImport={async (file, mid, temp) => {
               const piece = await uploadPiece(file, mid, temp);
               if (!temp) await refresh();
@@ -1532,8 +1623,10 @@ export default function App({
             <div className="assistant-scroll">
               <div className="assistant-top">
                 <div>
-                  <span className="eyebrow">ATELIER JURIDIQUE</span>
-                  <h1>{workflowTemplate?.title || task.title}</h1>
+                  <h1>
+                    {workflowTemplate?.title ||
+                      (messages.length ? task.title : "Assistant juridique")}
+                  </h1>
                 </div>
                 <button
                   className="secondary"
@@ -1545,8 +1638,30 @@ export default function App({
                 </button>
               </div>
               <div className="session-options">
-                <label>
-                  <FolderOpen size={16} />
+                {!workflow && !messages.length && (
+                  <label className="assistant-option">
+                    <span>Mission</span>
+                    <select
+                      aria-label="Mission juridique"
+                      disabled={!!busy}
+                      value={task.id}
+                      onChange={(e) => {
+                        const next = tasks.find(
+                          (item) => item.id === e.target.value,
+                        );
+                        if (next) setTask(next);
+                      }}
+                    >
+                      {tasks.map((item) => (
+                        <option key={item.id} value={item.id}>
+                          {item.title}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                )}
+                <label className="assistant-option">
+                  <span>Dossier</span>
                   <select
                     aria-label="Dossier de la conversation"
                     disabled={!!busy || messages.length > 0}
@@ -1571,9 +1686,14 @@ export default function App({
                     ))}
                   </select>
                 </label>
-                <div className="segmented">
+                <div
+                  className="segmented"
+                  role="group"
+                  aria-label="Mode de réponse"
+                >
                   <button
                     className={!guided ? "selected" : ""}
+                    aria-pressed={!guided}
                     onClick={() => setGuided(false)}
                     disabled={!!busy}
                   >
@@ -1581,6 +1701,7 @@ export default function App({
                   </button>
                   <button
                     className={guided ? "selected" : ""}
+                    aria-pressed={guided}
                     onClick={() => setGuided(true)}
                     disabled={!!busy}
                   >
@@ -1593,20 +1714,23 @@ export default function App({
                   onClick={() => setModal("pieces")}
                 >
                   <Paperclip size={15} />
-                  {attached.length} pièce{attached.length > 1 ? "s" : ""}
+                  Pièces ({attached.length})
                 </button>
               </div>
               {workflow && workflowTemplate && (
                 <div className="workflow-context">
                   <div>
-                    <span className="eyebrow">FICHE DE PRÉPARATION</span>
-                    <strong>{workflowTemplate.title}</strong>
+                    <strong>Fiche de préparation</strong>
                     <span>
                       {guided
                         ? workflow.planApproved
                           ? "Plan validé · production"
-                          : "Plan à valider"
-                        : "Premier projet"}
+                          : messages.some((m) => m.role === "assistant")
+                            ? "Plan à valider"
+                            : "Plan à préparer"
+                        : workflowTemplate.kind === "analysis"
+                          ? "Analyse directe"
+                          : "Premier projet"}
                     </span>
                   </div>
                   <details>
@@ -1637,42 +1761,73 @@ export default function App({
               <div className="conversation">
                 {!messages.length && (
                   <div className="conversation-welcome">
-                    <span className="welcome-icon">
-                      <task.icon size={36} weight="light" />
-                    </span>
-                    <h2>
-                      {guided
-                        ? "Construisons votre raisonnement."
-                        : "Par où commençons-nous ?"}
-                    </h2>
+                    <h2>{workflow ? "Relire la demande" : task.title}</h2>
                     <p>
-                      {guided
-                        ? "L’assistant précise les faits, propose un plan et attend votre validation avant la rédaction."
-                        : task.description}
+                      {workflow
+                        ? "Votre demande reprend la fiche et les pièces sélectionnées. Vous pouvez la modifier avant l’envoi."
+                        : guided
+                          ? "Décrivez votre situation. L’assistant précise les faits et vous propose un plan à valider."
+                          : task.description}
                     </p>
-                    <div className="starter-prompts">
-                      {(task.id === "research"
-                        ? [
-                            "Identifier les textes applicables à ma situation",
-                            "Rechercher une jurisprudence sur une question précise",
-                          ]
-                        : [
-                            "Commencer à partir de mes pièces",
-                            "M’aider à structurer mon travail",
-                          ]
-                      ).map((s) => (
-                        <button key={s} onClick={() => setPrompt(s)}>
-                          {s}
-                          <ArrowUpRight size={16} />
-                        </button>
-                      ))}
-                    </div>
+                    {!workflow && (
+                      <div
+                        className="starter-prompts"
+                        role="group"
+                        aria-label="Exemples de demandes"
+                      >
+                        {(
+                          {
+                            research: [
+                              "Identifier les textes applicables à ma situation",
+                              "Rechercher une jurisprudence sur une question précise",
+                            ],
+                            analysis: [
+                              "Repérer les clauses à négocier pour mon client",
+                              "Comparer les obligations dans deux versions du contrat",
+                            ],
+                            contract: [
+                              "Préparer le plan d’un contrat de prestation",
+                              "Rédiger les obligations des parties à partir de mes notes",
+                            ],
+                            procedure: [
+                              "Préparer un projet d’assignation à partir des faits",
+                              "Organiser les demandes et les pièces de mon acte",
+                            ],
+                            response: [
+                              "Recenser les arguments des conclusions adverses",
+                              "Préparer une réponse à chaque moyen soulevé",
+                            ],
+                            summary: [
+                              "Établir la chronologie des faits et des pièces",
+                              "Résumer les points établis et ceux à vérifier",
+                            ],
+                          }[task.id] || []
+                        ).map((s) => (
+                          <button
+                            key={s}
+                            onClick={() => {
+                              setPrompt(s);
+                              document
+                                .getElementById("assistant-request")
+                                ?.focus();
+                            }}
+                          >
+                            {s}
+                            <ArrowUpRight size={16} />
+                          </button>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 )}
                 {messages.map((m, i) => (
                   <article className={`message ${m.role}`} key={i}>
-                    <div className="message-avatar">
-                      {m.role === "user" ? "MO" : <Scales size={18} />}
+                    <div className="message-avatar" aria-hidden="true">
+                      {m.role === "user" ? (
+                        identity.user.name.trim().slice(0, 1)
+                      ) : (
+                        <Scales size={18} />
+                      )}
                     </div>
                     <div className="message-body">
                       <span className="message-author">
@@ -1766,39 +1921,64 @@ export default function App({
               {composer()}
               <p className="input-hint">
                 {temporary
-                  ? "Session temporaire : échanges et nouveaux imports non enregistrés."
-                  : "Les échanges sont conservés localement après chaque réponse."}{" "}
-                Les projets doivent être relus.
+                  ? "Session temporaire · les échanges et nouveaux imports ne sont pas enregistrés."
+                  : "Les échanges sont enregistrés après chaque réponse."}{" "}
+                {status && (!keyConfigured || !model) && (
+                  <button
+                    type="button"
+                    className="text-button"
+                    onClick={() => {
+                      setSettingsTab("ai");
+                      navigate("settings");
+                    }}
+                  >
+                    Configurer l’IA pour envoyer
+                  </button>
+                )}
               </p>
             </div>
           </div>
         )}
         {page === "matters" && (
-          <div className="standard-content">
+          <div className="standard-content matter-journey">
+            {currentMatter && (
+              <button
+                className="text-button matter-back"
+                onClick={() => setSelectedMatter("")}
+              >
+                ← Tous les dossiers
+              </button>
+            )}
             <div className="page-heading">
               <div>
-                <span className="eyebrow">VOTRE PRATIQUE, ORGANISÉE</span>
                 <h1>{currentMatter ? currentMatter.title : "Mes dossiers"}</h1>
-                <p>
-                  {currentMatter
-                    ? `${currentMatter.reference} · ${currentMatter.client} · ${currentMatter.area}`
-                    : "Les pièces, les analyses et les actes. Au même endroit."}
-                </p>
+                {currentMatter && (
+                  <p>
+                    {[
+                      currentMatter.reference,
+                      currentMatter.client,
+                      currentMatter.area,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </p>
+                )}
               </div>
-              <button
-                className="primary"
-                disabled={readOnly}
-                onClick={() =>
-                  currentMatter
-                    ? newSession(tasks[0], currentMatter.id)
-                    : setModal("matter")
-                }
-              >
-                <Plus size={17} />
-                {currentMatter
-                  ? "Travailler sur ce dossier"
-                  : "Nouveau dossier"}
-              </button>
+              {!readOnly && (
+                <button
+                  className="primary"
+                  onClick={() =>
+                    currentMatter
+                      ? newSession(tasks[0], currentMatter.id)
+                      : setModal("matter")
+                  }
+                >
+                  <Plus size={17} />
+                  {currentMatter
+                    ? "Travailler sur ce dossier"
+                    : "Nouveau dossier"}
+                </button>
+              )}
             </div>
             {!currentMatter ? (
               <>
@@ -1806,8 +1986,9 @@ export default function App({
                   <label className="search-input">
                     <MagnifyingGlass size={18} />
                     <input
+                      ref={matterSearchRef}
                       aria-label="Rechercher un dossier"
-                      placeholder="Rechercher par client, titre ou matière…"
+                      placeholder="Référence, client, titre ou matière…"
                       value={filter}
                       onChange={(e) => setFilter(e.target.value)}
                     />
@@ -1819,24 +2000,22 @@ export default function App({
                 </div>
                 {!state.matters.length ? (
                   <Empty
-                    title="Ouvrez votre premier dossier"
-                    description="Un dossier rassemble le contexte client, les pièces et tous les travaux associés."
-                    action={
-                      <button
-                        className="primary"
-                        disabled={readOnly}
-                        onClick={() => setModal("matter")}
-                      >
-                        <Plus size={16} />
-                        Créer un dossier
-                      </button>
+                    title={
+                      readOnly
+                        ? "Aucun dossier partagé"
+                        : "Aucun dossier pour le moment"
+                    }
+                    description={
+                      readOnly
+                        ? "Les dossiers partagés par le cabinet apparaîtront ici."
+                        : "Un dossier réunit les pièces, la chronologie et les travaux relatifs à une affaire."
                     }
                   />
                 ) : (
                   <div className="matter-list">
                     {state.matters
                       .filter((m) =>
-                        `${m.title} ${m.client} ${m.area}`
+                        `${m.reference} ${m.title} ${m.client} ${m.area}`
                           .toLowerCase()
                           .includes(filter.toLowerCase()),
                       )
@@ -1870,7 +2049,7 @@ export default function App({
                       ))}
                     {state.matters.length > 0 &&
                       !state.matters.some((m) =>
-                        `${m.title} ${m.client} ${m.area}`
+                        `${m.reference} ${m.title} ${m.client} ${m.area}`
                           .toLowerCase()
                           .includes(filter.toLowerCase()),
                       ) && (
@@ -1884,12 +2063,6 @@ export default function App({
               </>
             ) : (
               <>
-                <button
-                  className="text-button back-button"
-                  onClick={() => setSelectedMatter("")}
-                >
-                  ← Tous les dossiers
-                </button>
                 <div className="matter-info">
                   <span>
                     <LockSimple size={16} />
@@ -1897,7 +2070,6 @@ export default function App({
                       ? "Privé"
                       : "Partagé avec le cabinet"}
                   </span>
-                  <span>Accès limité aux membres autorisés de cet espace</span>
                   <button
                     className="danger-text"
                     disabled={readOnly}
@@ -1913,6 +2085,11 @@ export default function App({
                     Supprimer le dossier
                   </button>
                 </div>
+                <nav aria-label="Dans ce dossier" className="matter-jumps">
+                  <a href="#dossier-pieces">Pièces</a>
+                  <a href="#dossier-suivi">Suivi du dossier</a>
+                  <a href="#dossier-travaux">Travaux</a>
+                </nav>
                 <MatterPieces
                   key={`pieces-${currentMatter.id}`}
                   matter={currentMatter}
@@ -1960,6 +2137,7 @@ export default function App({
                 />
                 <MatterWorkList
                   custom={state.teamTemplates}
+                  readOnly={readOnly}
                   key={currentMatter.id}
                   drafts={state.drafts.filter(
                     (d) => d.matterId === currentMatter.id,
@@ -1979,21 +2157,17 @@ export default function App({
           </div>
         )}
         {page === "documents" && (
-          <div className="standard-content">
+          <div className="standard-content document-journey">
             <div className="page-heading">
               <div>
-                <span className="eyebrow">DE L’IDÉE À L’ACTE</span>
                 <h1>Mes documents</h1>
-                <p>Rédigez, affinez et exportez vos projets.</p>
               </div>
-              <button
-                className="primary"
-                disabled={readOnly}
-                onClick={() => void createDraft()}
-              >
-                <Plus size={17} />
-                Nouveau document
-              </button>
+              {!readOnly && (
+                <button className="primary" onClick={() => void createDraft()}>
+                  <Plus size={17} />
+                  Nouveau document
+                </button>
+              )}
             </div>
             {dirty && draft && (
               <button
@@ -2006,36 +2180,34 @@ export default function App({
               </button>
             )}
             {state.drafts.length ? (
-              <div className="document-grid">
+              <div className="document-register">
                 {state.drafts.map((d) => (
                   <div className="document-card" key={d.id}>
                     <button
                       className="document-preview"
+                      aria-label={`Ouvrir ${d.title}`}
                       onClick={() => {
                         openDraft(d);
                       }}
                     >
+                      <FileText size={24} weight="light" aria-hidden="true" />
                       <div>
-                        <FileText size={30} weight="thin" />
-                        <span>DOCUMENT DE TRAVAIL</span>
                         <h3>{d.title}</h3>
                         <p className="document-excerpt">
-                          {d.html
-                            .replace(/<[^>]*>/g, " ")
-                            .replace(/&nbsp;/g, " ")
-                            .trim() ||
-                            "Votre document est prêt pour la rédaction."}
+                          {documentText(d.html.slice(0, 2500)).slice(0, 180) ||
+                            "Document vide"}
                         </p>
                       </div>
                     </button>
                     <div className="document-card-footer">
                       <div>
-                        <strong>{d.title}</strong>
-                        <small>
+                        <span>
                           {state.matters.find((m) => m.id === d.matterId)
-                            ?.title || "Sans dossier"}{" "}
-                          · {formatDate(d.updatedAt)}
-                        </small>
+                            ?.title || "Sans dossier"}
+                        </span>
+                        <time dateTime={d.updatedAt}>
+                          {formatDate(d.updatedAt)}
+                        </time>
                       </div>
                       <button
                         className="icon-button"
@@ -2065,17 +2237,15 @@ export default function App({
               </div>
             ) : (
               <Empty
-                title="Votre prochain acte commence ici"
-                description="Créez un document libre ou ouvrez une réponse de l’assistant dans l’éditeur."
-                action={
-                  <button
-                    className="primary"
-                    disabled={readOnly}
-                    onClick={() => void createDraft()}
-                  >
-                    <PenNib size={17} />
-                    Commencer à rédiger
-                  </button>
+                title={
+                  readOnly
+                    ? "Aucun document partagé"
+                    : "Aucun document pour le moment"
+                }
+                description={
+                  readOnly
+                    ? "Les documents des dossiers partagés apparaîtront ici."
+                    : "Les actes rédigés dans l’éditeur ou préparés à partir d’un modèle apparaîtront ici avec leur historique."
                 }
               />
             )}
@@ -2084,7 +2254,13 @@ export default function App({
         {draft && (
           <div hidden={page !== "editor"}>
             <div className="draft-banner">
-              <span>
+              <button
+                className="text-button editor-back"
+                onClick={() => navigate("documents")}
+              >
+                ← Mes documents
+              </button>
+              <span role="status">
                 {dirty
                   ? "Modifications non enregistrées"
                   : "Document enregistré"}
@@ -2119,27 +2295,30 @@ export default function App({
           <div className="standard-content sources-page">
             <div className="page-heading">
               <div>
-                <span className="eyebrow">LE DROIT À LA SOURCE</span>
                 <h1>Sources juridiques</h1>
                 <p>
                   Consultez la bibliothèque LEGI locale ou interrogez Openlegi.
                   Aucune clé IA n’est nécessaire.
                 </p>
               </div>
-              <span
-                className={`status-badge ${status?.openlegi.connected ? "connected" : ""}`}
-              >
-                <span />
-                {sourceMode === "local"
-                  ? "LEGI · bibliothèque locale"
-                  : status?.openlegi.connected
+              {sourceMode === "openlegi" && (
+                <span className="status-badge">
+                  <span />
+                  {status?.openlegi.connected
                     ? "Openlegi connecté"
                     : status?.openlegi.configured
                       ? "Connexion à vérifier"
-                      : "Connexion personnelle requise"}
-              </span>
+                      : scope === "team"
+                        ? "Connexion du cabinet requise"
+                        : "Connexion personnelle requise"}
+                </span>
+              )}
             </div>
-            <div className="source-tabs" aria-label="Source documentaire">
+            <div
+              className="source-tabs"
+              role="group"
+              aria-label="Source documentaire"
+            >
               <button
                 aria-pressed={sourceMode === "local"}
                 onClick={() => setSourceMode("local")}
@@ -2186,10 +2365,17 @@ export default function App({
                 {!status?.openlegi.configured && (
                   <div className="sources-connection-prompt">
                     <div>
-                      <h2>Connectez votre compte Openlegi</h2>
+                      <h2>
+                        {scope === "team"
+                          ? "Connexion Openlegi du cabinet"
+                          : "Connectez votre compte Openlegi"}
+                      </h2>
                       <p>
-                        Chaque utilisateur ajoute sa propre connexion MCP. Aucun
-                        accès partagé n’est fourni par Peritumia.
+                        {scope === "team"
+                          ? canManage
+                            ? "Configurez la connexion du cabinet pour permettre aux membres de consulter les sources en ligne."
+                            : "Demandez à un administrateur du cabinet de configurer l’accès aux sources en ligne."
+                          : "Ajoutez la connexion MCP fournie avec votre accès Openlegi pour interroger les sources en ligne."}
                       </p>
                     </div>
                     <button
@@ -2199,7 +2385,9 @@ export default function App({
                         navigate("settings");
                       }}
                     >
-                      Configurer Openlegi
+                      {canManage
+                        ? "Configurer Openlegi"
+                        : "Consulter les paramètres"}
                     </button>
                   </div>
                 )}
@@ -2276,27 +2464,19 @@ export default function App({
                     <div className="section-heading">
                       <h2>Résultats Openlegi</h2>
                       <span className="subtle-label">
-                        RÉSULTATS BRUTS · NON SYNTHÉTISÉS PAR IA
+                        Réponse originale d’Openlegi
                       </span>
                     </div>
                     <Sources sources={sourceResult.sources} />
                     <pre>{sourceResult.text}</pre>
                   </section>
                 ) : (
-                  <div className="sources-intro">
-                    <BookOpen size={43} weight="thin" />
-                    <h2>Des références que vous pouvez consulter.</h2>
-                    <p>
-                      Codes, décisions et textes officiels. Les résultats
-                      conservent les métadonnées et les liens transmis par
-                      Openlegi.
+                  status?.openlegi.configured && (
+                    <p className="source-search-help">
+                      Choisissez un fonds documentaire et recherchez un terme
+                      pour consulter les textes et leurs références.
                     </p>
-                    <div>
-                      <span>Codes & textes</span>
-                      <span>Jurisprudence</span>
-                      <span>Conventions collectives</span>
-                    </div>
-                  </div>
+                  )
                 )}
               </>
             )}
@@ -2306,18 +2486,21 @@ export default function App({
           <div className="standard-content settings-page">
             <div className="page-heading">
               <div>
-                <span className="eyebrow">VOTRE ESPACE, VOS CHOIX</span>
                 <h1>Paramètres</h1>
-                <p>Connectez vos services et adaptez votre environnement.</p>
-                <button
-                  className="secondary"
-                  onClick={() => void resumeSetup()}
-                >
-                  Assistant de configuration
-                </button>
+                <p>
+                  Gérez vos connexions, votre compte et les accès de votre
+                  équipe.
+                </p>
               </div>
+              <button className="secondary" onClick={() => void resumeSetup()}>
+                Assistant de configuration
+              </button>
             </div>
-            <div className="settings-tabs">
+            <div
+              className="settings-tabs"
+              role="group"
+              aria-label="Rubriques des paramètres"
+            >
               {[
                 { id: "ai", name: "Connexions IA", icon: Key },
                 { id: "data", name: "Données & Openlegi", icon: ShieldCheck },
@@ -2326,6 +2509,7 @@ export default function App({
                 <button
                   key={t.id}
                   className={settingsTab === t.id ? "active" : ""}
+                  aria-pressed={settingsTab === t.id}
                   onClick={() => setSettingsTab(t.id)}
                 >
                   <t.icon size={17} />
@@ -2337,6 +2521,10 @@ export default function App({
             {settingsTab === "data" && (
               <>
                 <OpenlegiSettings
+                  onSources={() => {
+                    setSourceMode("openlegi");
+                    navigate("sources");
+                  }}
                   canManage={canManage}
                   team={scope === "team"}
                   status={status?.openlegi}

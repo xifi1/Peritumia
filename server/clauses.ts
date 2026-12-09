@@ -25,6 +25,28 @@ export function listClauses(): Clause[] {
     .map(({ data, ...row }) => ({ ...row, ...JSON.parse(String(data)) }));
 }
 
+export function publishedClause(id: string, revision: number): Clause {
+  const row = db
+    .prepare(
+      "SELECT stamp,data FROM clauses WHERE workspace_id=? AND id=? AND revision=? AND status='published'",
+    )
+    .get(currentAccess().workspaceId, id, revision);
+  if (!row)
+    throw Object.assign(
+      new Error(
+        "Cette version publiée est introuvable dans le clausier de cet espace.",
+      ),
+      { status: 404 },
+    );
+  return {
+    ...JSON.parse(String(row.data)),
+    id,
+    revision,
+    status: "published",
+    stamp: String(row.stamp),
+  };
+}
+
 const field = (max: number) => z.string().trim().min(1).max(max);
 const content = z.object({
   title: field(160),

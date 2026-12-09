@@ -5,9 +5,7 @@ test("Navigation réduite : survol, clavier et menu mobile", async ({
   page,
 }) => {
   await page.goto("/app");
-  const sidebar = page.getByRole("complementary", {
-    name: "Navigation de l’espace de travail",
-  });
+  const sidebar = page.locator("#workspace-menu");
   await page.mouse.move(600, 300);
   await expect.poll(async () => (await sidebar.boundingBox())!.width).toBe(64);
   const mainLeft = (await page.locator("main").boundingBox())!.x;
@@ -28,13 +26,30 @@ test("Navigation réduite : survol, clavier et menu mobile", async ({
     .getByRole("button", { name: "Vue d’ensemble", exact: true })
     .click();
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  const trigger = page.getByRole("button", { name: "Ouvrir le menu" });
+  await trigger.click();
+  await expect(
+    page.getByRole("dialog", { name: "Navigation de l’espace de travail" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Fermer le menu" }),
+  ).toBeFocused();
+  await page.keyboard.press("Shift+Tab");
+  await expect(page.getByRole("button", { name: "Mon compte" })).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(trigger).toBeFocused();
+  await trigger.click();
   await expect(sidebar).toBeInViewport();
   await page
     .getByRole("button", { name: "Assistant juridique", exact: true })
     .click();
   await expect(page.getByLabel("Votre demande juridique")).toBeInViewport();
   await expect(sidebar).not.toBeInViewport();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.getByRole("button", { name: "Rechercher un dossier" }).click();
+  await expect(
+    page.getByRole("textbox", { name: "Rechercher un dossier" }),
+  ).toBeFocused();
 });
 
 test("Euro-Office : masquer l’assistant agrandit le document sans réinitialisation", async ({

@@ -1,4 +1,10 @@
 import TeamTemplateEditor from "./TeamTemplateEditor";
+import "./workflow-journeys.css";
+import ContractAssemblyForm from "./ContractAssemblyForm";
+import {
+  supportsAssembly,
+  type ContractAssemblyRequest,
+} from "../shared/contract-assembly";
 import { useState, type FormEvent } from "react";
 import {
   ArrowRight,
@@ -28,6 +34,7 @@ type Props = {
   disabled: boolean;
   onPrepare: (value: PreparedWorkflow) => void;
   onOutline: (value: PreparedWorkflow) => Promise<void>;
+  onAssemble: (request: ContractAssemblyRequest) => Promise<void>;
   onImport: (
     file: File,
     matterId: string,
@@ -45,39 +52,35 @@ export default function WorkflowLibrary(props: Props) {
       families.set(t.family, t);
   const latest = [...families.values()];
   const catalog = [...latest, ...workflowTemplates];
+  const searchText = (text: string) =>
+    text
+      .toLocaleLowerCase("fr")
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "");
+  const term = searchText(query.trim());
   const visible = catalog.filter(
     (t) =>
       (category === "Tous" || t.category === category) &&
-      `${t.title} ${t.description}`
-        .toLocaleLowerCase("fr")
-        .normalize("NFD")
-        .replace(/\p{Diacritic}/gu, "")
-        .includes(
-          query
-            .toLocaleLowerCase("fr")
-            .normalize("NFD")
-            .replace(/\p{Diacritic}/gu, ""),
-        ),
+      searchText(
+        `${t.title} ${t.description} ${t.output} ${t.category}`,
+      ).includes(term),
   );
   return (
     <div className="standard-content workflow-library">
       <div className="page-heading">
         <div>
-          <span className="eyebrow">UNE MÉTHODE POUR CHAQUE MISSION</span>
           <h1>Modèles juridiques</h1>
           <p>
-            Cadrez votre travail, réunissez vos pièces et passez à la rédaction.
+            Choisissez un modèle pour rédiger un acte, comparer des contrats ou
+            analyser un dossier.
           </p>
         </div>
-        <span className="workflow-count">
-          {catalog.length} parcours · Droit français
-        </span>
+        {props.manageTemplates && (
+          <button className="secondary" onClick={() => setEditing(true)}>
+            Gérer les modèles du cabinet
+          </button>
+        )}
       </div>
-      {props.manageTemplates && (
-        <button className="secondary" onClick={() => setEditing(true)}>
-          Gérer les modèles du cabinet
-        </button>
-      )}
       {editing && (
         <TeamTemplateEditor
           latest={latest}
@@ -108,34 +111,34 @@ export default function WorkflowLibrary(props: Props) {
           <MagnifyingGlass size={18} />
           <input
             aria-label="Rechercher un modèle"
+            type="search"
             placeholder="Rechercher un modèle…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </label>
       </div>
+      <p className="workflow-count" role="status">
+        {visible.length} modèle{visible.length > 1 ? "s" : ""}
+        {visible.length !== catalog.length && ` sur ${catalog.length}`}
+      </p>
       <div className="workflow-list">
-        {visible.map((t, i) => (
+        {visible.map((t) => (
           <button
             className="workflow-item"
             key={t.id}
             disabled={props.disabled}
             onClick={() => setSelected(t)}
           >
-            <span className="workflow-number">
-              {String(i + 1).padStart(2, "0")}
-            </span>
             <div className="workflow-copy">
               <span className="eyebrow">
-                {latest.some((v) => v.id === t.id) &&
-                  `Cabinet · v${latest.find((v) => v.id === t.id)!.revision} · `}
+                {"revision" in t && `Cabinet · v${t.revision} · `}
                 {t.category} · {t.kind === "draft" ? "Rédaction" : "Analyse"}
               </span>
               <h2>{t.title}</h2>
               <p>{t.description}</p>
             </div>
             <div className="workflow-result">
-              <span>À L’ISSUE DU PARCOURS</span>
               <p>{t.output}</p>
               <small>
                 {t.minDocuments
@@ -164,14 +167,6 @@ export default function WorkflowLibrary(props: Props) {
           }
         />
       )}
-      <div className="workflow-library-note">
-        <BookOpen size={20} />
-        <p>
-          Les formulaires organisent les faits et le résultat attendu. Les
-          références juridiques sont recherchées avec Openlegi lors du travail
-          avec l’IA.
-        </p>
-      </div>
       {selected && (
         <Preparation
           key={selected.id}
@@ -194,6 +189,7 @@ function Preparation({
   const [temporaryPieces, setTemporaryPieces] = useState<Piece[]>([]);
   const [temporary, setTemporary] = useState(false);
   const [guided, setGuided] = useState(true);
+  const [assembly, setAssembly] = useState(false);
   const [working, setWorking] = useState("");
   const [error, setError] = useState("");
   const candidates = [...props.pieces, ...temporaryPieces].filter(
@@ -268,40 +264,34 @@ function Preparation({
       setWorking("");
     }
   }
-  return (
-    <Modal
-      title={template.title}
-      onClose={() => {
-        if (!working) onClose();
-      }}
-      wide
-    >
-      <form className="workflow-preparation" onSubmit={submit}>
-        <div className="workflow-form-main">
-          <p className="workflow-description">{template.description}</p>
-          <label>
-            Dossier de travail
-            <select
-              value={matterId}
-              onChange={(e) => {
-                setMatterId(e.target.value);
-                setDocumentIds([]);
-              }}
-              disabled={!!working}
-            >
-              <option value="">Travail sans dossier</option>
-              {props.matters.map((m) => (
-                <option value={m.id} key={m.id}>
-                  {m.title}
-                </option>
-              ))}
-            </select>
-          </label>
-          <div className="workflow-fields">
-            {template.fields.map((f) => (
+  function renderFields(clauseFieldNames = new Set<string>()) {
+    return (
+      <>
+        <label>
+          Dossier de travail
+          <select
+            value={matterId}
+            onChange={(e) => {
+              setMatterId(e.target.value);
+              setDocumentIds([]);
+            }}
+            disabled={!!working}
+          >
+            <option value="">Travail sans dossier</option>
+            {props.matters.map((m) => (
+              <option value={m.id} key={m.id}>
+                {m.title}
+              </option>
+            ))}
+          </select>
+        </label>
+        <div className="workflow-fields">
+          {template.fields.map((f) => {
+            const required = f.required || clauseFieldNames.has(f.label.trim());
+            return (
               <label key={f.id}>
                 {f.label}
-                {f.required && (
+                {required && (
                   <span className="required-mark" aria-hidden="true">
                     {" "}
                     *
@@ -309,7 +299,7 @@ function Preparation({
                 )}
                 {f.multiline ? (
                   <textarea
-                    required={f.required}
+                    required={required}
                     maxLength={10000}
                     placeholder={f.placeholder}
                     value={answers[f.id] || ""}
@@ -321,7 +311,7 @@ function Preparation({
                   />
                 ) : (
                   <input
-                    required={f.required}
+                    required={required}
                     maxLength={10000}
                     placeholder={f.placeholder}
                     value={answers[f.id] || ""}
@@ -332,12 +322,104 @@ function Preparation({
                   />
                 )}
               </label>
-            ))}
+            );
+          })}
+        </div>
+      </>
+    );
+  }
+  if (assembly)
+    return (
+      <ContractAssemblyForm
+        template={template}
+        answers={answers}
+        matterId={matterId}
+        renderFields={renderFields}
+        working={working}
+        disabled={props.disabled}
+        onBack={() => setAssembly(false)}
+        onClose={onClose}
+        onSubmit={async (request) => {
+          setWorking("Création du contrat Word…");
+          try {
+            await props.onAssemble(request);
+            onClose();
+          } finally {
+            setWorking("");
+          }
+        }}
+      />
+    );
+  return (
+    <Modal
+      title={template.title}
+      onClose={() => {
+        if (!working) onClose();
+      }}
+      wide
+    >
+      <form className="workflow-preparation workflow-sheet" onSubmit={submit}>
+        <div className="workflow-form-main">
+          <p className="workflow-required-note">
+            Les champs marqués d’un astérisque sont obligatoires.
+          </p>
+          {supportsAssembly(template) && (
+            <div className="workflow-assembly-entry">
+              <button
+                type="button"
+                className="text-button"
+                disabled={!!working || temporary}
+                onClick={() => {
+                  setError("");
+                  setAssembly(true);
+                }}
+              >
+                <BookOpen size={16} />
+                Assembler avec le clausier
+              </button>
+              <p className="field-help">
+                {temporary
+                  ? "Désactivez la session temporaire pour enregistrer un contrat assemblé."
+                  : "Choisissez les clauses publiées à intégrer au contrat Word."}
+              </p>
+            </div>
+          )}
+          {renderFields()}
+          <div className="workflow-storage">
+            <label className="workflow-temporary">
+              <input
+                type="checkbox"
+                checked={temporary}
+                aria-describedby="workflow-storage-help"
+                onChange={(e) => {
+                  setTemporary(e.target.checked);
+                  setDocumentIds((old) =>
+                    comparison
+                      ? old.map((id) =>
+                          temporaryPieces.some((p) => p.id === id) ? "" : id,
+                        )
+                      : old.filter(
+                          (id) => !temporaryPieces.some((p) => p.id === id),
+                        ),
+                  );
+                  setTemporaryPieces([]);
+                }}
+                disabled={!!working}
+              />
+              <span>Session temporaire</span>
+            </label>
+            <p className="field-help" id="workflow-storage-help">
+              {temporary
+                ? "Nouveaux imports et échanges non enregistrés. Une trame Word reste temporaire jusqu’à son enregistrement explicite."
+                : "Les imports et les réponses seront conservés localement."}
+            </p>
           </div>
           <fieldset className="workflow-attachments">
             <legend>
               <Paperclip size={16} />
-              Pièces de travail
+              {template.minDocuments
+                ? `Pièces de travail · ${template.minDocuments} au minimum`
+                : "Pièces de travail · facultatives"}
             </legend>
             {comparison ? (
               <div className="workflow-version-fields">
@@ -421,15 +503,18 @@ function Preparation({
           </fieldset>
         </div>
         <aside className="workflow-preview">
-          <span className="eyebrow">VOTRE LIVRABLE</span>
+          <span className="eyebrow">Livrable attendu</span>
           <h3>{template.output}</h3>
-          <ol>
-            {template.sections.map((s, i) => (
-              <li key={i}>{s.title}</li>
-            ))}
-          </ol>
+          <details className="workflow-plan">
+            <summary>Consulter le plan du modèle</summary>
+            <ol>
+              {template.sections.map((s, i) => (
+                <li key={i}>{s.title}</li>
+              ))}
+            </ol>
+          </details>
           <fieldset className="workflow-mode">
-            <legend>Déroulement</legend>
+            <legend>Travail avec l’assistant</legend>
             <label>
               <input
                 type="radio"
@@ -452,44 +537,13 @@ function Preparation({
                 disabled={!!working}
               />
               <span>
-                Produire un premier projet
+                {template.kind === "draft"
+                  ? "Produire un premier projet"
+                  : "Lancer directement l’analyse"}
                 <small>Les informations absentes restent à compléter.</small>
               </span>
             </label>
           </fieldset>
-          <label className="workflow-temporary">
-            <input
-              type="checkbox"
-              checked={temporary}
-              onChange={(e) => {
-                setTemporary(e.target.checked);
-                setDocumentIds((old) =>
-                  comparison
-                    ? old.map((id) =>
-                        temporaryPieces.some((p) => p.id === id) ? "" : id,
-                      )
-                    : old.filter(
-                        (id) => !temporaryPieces.some((p) => p.id === id),
-                      ),
-                );
-                setTemporaryPieces([]);
-              }}
-              disabled={!!working}
-            />
-            <span>Session temporaire</span>
-          </label>
-          <p className="field-help">
-            {temporary
-              ? "Nouveaux imports et échanges non enregistrés. Une trame Word reste temporaire jusqu’à son enregistrement explicite."
-              : "Les imports et les réponses seront conservés localement."}
-          </p>
-          {template.kind === "draft" && (
-            <p className="workflow-outline-note">
-              <FileText size={17} />
-              Vous pouvez aussi créer une trame à compléter dans Euro-Office,
-              sans utiliser d’IA.
-            </p>
-          )}
         </aside>
         <div className="workflow-form-footer">
           {error && (
@@ -498,21 +552,15 @@ function Preparation({
             </p>
           )}
           {working && <Busy text={working} />}
-          <span className="workflow-required-note">
-            * Champs nécessaires à la préparation
-          </span>
+          <p className="workflow-required-note">
+            {template.kind === "draft"
+              ? "La trame Word reprend vos réponses et le plan. L’assistant ouvre une demande que vous pourrez relire avant l’envoi."
+              : "Vous pourrez relire la demande dans l’assistant avant de l’envoyer."}
+          </p>
           <div>
-            <button
-              type="button"
-              className="secondary"
-              disabled={!!working}
-              onClick={onClose}
-            >
-              Annuler
-            </button>
             {template.kind === "draft" && (
               <button
-                className="secondary"
+                className="primary"
                 type="submit"
                 value="outline"
                 disabled={!!working || props.disabled}
@@ -522,13 +570,21 @@ function Preparation({
               </button>
             )}
             <button
-              className="primary"
+              className={template.kind === "draft" ? "secondary" : "primary"}
               type="submit"
               value="ai"
               disabled={!!working || props.disabled}
             >
               <Sparkle size={16} />
               Préparer avec l’IA
+            </button>
+            <button
+              type="button"
+              className="text-button"
+              disabled={!!working}
+              onClick={onClose}
+            >
+              Annuler
             </button>
           </div>
         </div>

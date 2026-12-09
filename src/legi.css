@@ -1,31 +1,71 @@
-.source-tabs {
+.sources-page .source-tabs {
   display: flex;
-  gap: 10px;
-  margin: 20px 0;
-  flex-wrap: wrap;
+  gap: clamp(12px, 3vw, 36px);
+  margin: 16px 0 28px;
+  border-bottom: 1px solid var(--line);
 }
-.source-tabs button {
-  padding: 10px 18px;
-  border: 1px solid var(--border, #ddd);
-  border-radius: 8px;
+.sources-page .source-tabs button {
+  min-height: 44px;
+  padding: 8px 0 12px;
+  color: #63635d;
+  border-bottom: 2px solid transparent;
+  text-align: left;
 }
-.source-tabs button[aria-pressed="true"],
+.sources-page .source-tabs button[aria-pressed="true"] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+  font-weight: 600;
+}
 .legi-active {
-  background: #edf1e8;
-  color: #354634;
+  background: var(--soft);
+  color: var(--ink);
+  font-weight: 600;
 }
 .legi-warning {
-  background: #f7f2e8;
-  border-left: 3px solid #ad8e54;
+  background: var(--soft);
+  border-left: 2px solid var(--line-strong);
   padding: 12px 16px;
   font-size: 13px;
   line-height: 1.65;
 }
 .legi-stats,
 .legi-meta {
-  color: #62675f;
-  font-size: 12px;
+  color: #63635d;
+  font-size: 13px;
   line-height: 1.6;
+}
+.legi-stats {
+  margin-top: 12px;
+}
+.legi-import-help {
+  margin-top: 30px;
+  max-width: 62ch;
+}
+.legi-import-help code {
+  background: var(--soft);
+  padding: 1px 5px;
+}
+.sources-page .source-search-help {
+  max-width: 62ch;
+  color: #63635d;
+}
+.sources-page .status-badge {
+  border-color: var(--line);
+  background: var(--soft);
+  color: var(--ink);
+}
+.sources-page .source-results pre {
+  color: var(--ink);
+}
+.sources-page .source-search {
+  color: var(--ink);
+  background: var(--paper);
+}
+.sources-page .source-query {
+  color: var(--ink);
+}
+.legi-layout .legi-catalog-toggle {
+  display: none;
 }
 .legi-layout {
   display: grid;
@@ -39,7 +79,7 @@
   margin-bottom: 18px;
 }
 .legi-catalog {
-  border-right: 1px solid #ddd;
+  border-right: 1px solid var(--line);
   padding-right: 16px;
   max-height: 850px;
   overflow: auto;
@@ -52,8 +92,8 @@
 .legi-browser label {
   display: grid;
   gap: 7px;
-  font-size: 12px;
-  color: #53594f;
+  font-size: 13px;
+  color: var(--ink);
 }
 .legi-browser input,
 .legi-browser select,
@@ -61,24 +101,24 @@
   width: 100%;
   min-width: 0;
   padding: 10px;
-  border: 1px solid #d9ddd4;
-  border-radius: 6px;
-  background: #fff;
-  color: #252b24;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
 }
 .legi-catalog > button {
   display: block;
   text-align: left;
   width: 100%;
   padding: 12px 8px;
-  border-bottom: 1px solid #e8e9e3;
+  border-bottom: 1px solid var(--line);
   overflow-wrap: anywhere;
 }
 .legi-catalog small {
   display: block;
   margin-top: 5px;
-  color: #6d736a;
-  font-size: 10px;
+  color: #63635d;
+  font-size: 12px;
 }
 .legi-search {
   display: grid;
@@ -90,7 +130,7 @@
   grid-column: 1/-1;
 }
 .legi-result {
-  border-top: 1px solid #dce0d5;
+  border-top: 1px solid var(--line);
   padding: 18px 0;
 }
 .legi-result p {
@@ -99,8 +139,14 @@
 }
 .legi-result small {
   display: block;
-  color: #787e71;
+  color: #63635d;
   margin: 8px 0;
+}
+.legi-result > button {
+  padding: 6px 0;
+}
+.legi-result > button:last-child {
+  min-height: 40px;
 }
 .legi-result > button:last-child {
   font-size: 12px;
@@ -121,8 +167,8 @@
 }
 .legi-pagination button {
   padding: 8px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
 }
 .legi-detail {
   padding: 20px;
@@ -145,8 +191,8 @@
 }
 .legi-actions button {
   padding: 10px 14px;
-  border: 1px solid #bdc7b0;
-  border-radius: 6px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
   font-size: 12px;
 }
 .legi-detail details {
@@ -163,7 +209,7 @@
 .legi-versions button {
   text-align: left;
   padding: 10px;
-  background: #f4f5f0;
+  background: var(--soft);
   font-size: 12px;
 }
 .legi-selected {
@@ -171,12 +217,12 @@
   flex-wrap: wrap;
   gap: 8px;
   padding: 12px;
-  border-bottom: 1px solid #e0e3da;
+  border-bottom: 1px solid var(--line);
 }
 .legi-selected button {
   font-size: 11px;
   padding: 5px 8px;
-  background: #edf1e8;
+  background: var(--soft);
   border-radius: 5px;
 }
 .legi-reader-modal {
@@ -188,9 +234,16 @@
   }
   .legi-catalog {
     border-right: 0;
-    max-height: 260px;
-    border-bottom: 1px solid #ddd;
+    max-height: 52dvh;
+    border-bottom: 1px solid var(--line);
     padding: 0 0 15px;
+  }
+  .legi-catalog[data-open="false"] {
+    display: none;
+  }
+  .legi-layout .legi-catalog-toggle {
+    display: inline-flex;
+    justify-self: start;
   }
   .legi-search {
     grid-template-columns: 1fr;

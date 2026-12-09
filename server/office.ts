@@ -13,8 +13,12 @@ import { z } from "zod";
 import { parseDocument, DomUtils } from "htmlparser2";
 import {
   Document,
+  BuilderElement,
+  FileChild,
+  NumberValueElement,
   Packer,
   Paragraph,
+  StringValueElement,
   TextRun,
   HeadingLevel,
   Table,
@@ -132,8 +136,30 @@ function ownedSession(id: string, write = false) {
     throw failure("Document introuvable.", 404);
   return s;
 }
+// A block-level content control exposes its paragraphs and revision tag to the Office plugin.
+class WordClause extends FileChild {
+  constructor(id: number, tag: string, title: string, paragraphs: Paragraph[]) {
+    super("w:sdt");
+    this.root.push(
+      new BuilderElement({
+        name: "w:sdtPr",
+        children: [
+          new StringValueElement("w:alias", title),
+          new NumberValueElement("w:id", id),
+          new StringValueElement("w:tag", tag),
+          new BuilderElement({ name: "w:richText" }),
+        ],
+      }),
+      new BuilderElement({ name: "w:sdtContent", children: paragraphs }),
+    );
+  }
+}
+
 // Existing drafts contain basic HTML. Convert it once; subsequent editing preserves the original DOCX binary.
-export async function htmlToWord(html: string) {
+export async function htmlToWord(
+  html: string,
+  clauseTitles?: ReadonlyMap<string, string>,
+) {
   const dom = parseDocument(html);
   const runs = (node: any, bold = false, italic = false): TextRun[] => {
     if (node.type === "text")
@@ -148,9 +174,16 @@ export async function htmlToWord(html: string) {
       ),
     );
   };
-  const paragraphs: (Paragraph | Table)[] = [];
+  const paragraphs: FileChild[] = [];
   for (const el of dom.children as any[]) {
-    if (el.name === "table") {
+    const tag = el.attribs?.["data-peritumia-clause"];
+    const title = clauseTitles?.get(tag);
+    if (el.name === "div" && title) {
+      const lines = el.children
+        .filter((child: any) => child.name === "p")
+        .map((child: any) => new Paragraph({ children: runs(child) }));
+      paragraphs.push(new WordClause(paragraphs.length + 1, tag, title, lines));
+    } else if (el.name === "table") {
       const rows = DomUtils.findAll(
         (node: any) => node.name === "tr",
         el.children || [],

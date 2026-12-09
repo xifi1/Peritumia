@@ -115,9 +115,11 @@ export default function Onboarding({
     <div className="standard-content onboarding-page">
       <div className="page-heading">
         <div>
-          <span className="eyebrow">BIENVENUE DANS PERITUMIA</span>
           <h1>Vos premiers pas</h1>
-          <p>Un espace à votre mesure, prêt pour votre premier travail.</p>
+          <p>
+            Choisissez votre espace, configurez vos accès et ouvrez votre
+            premier document.
+          </p>
         </div>
         <button
           className="text-button"
@@ -133,6 +135,23 @@ export default function Onboarding({
         </button>
       </div>
       <nav aria-label="Étapes de configuration" className="setup-steps">
+        <label className="setup-step-picker">
+          Étape de configuration
+          <select
+            value={progress.step}
+            disabled={locked}
+            onChange={(event) => {
+              const next = Number(event.target.value);
+              void act(() => save(next));
+            }}
+          >
+            {steps.map((label, index) => (
+              <option value={index} key={label}>
+                {index + 1} sur {steps.length} · {label}
+              </option>
+            ))}
+          </select>
+        </label>
         {steps.map((label, index) => (
           <button
             key={label}
@@ -149,8 +168,11 @@ export default function Onboarding({
         {steps[progress.step]}
       </h2>
       <p className="field-help">
-        Étape {progress.step + 1} sur 5 · Vous pouvez passer une étape et
-        revenir à tout moment depuis les paramètres.
+        <span className="setup-step-count">
+          Étape {progress.step + 1} sur {steps.length}.{" "}
+        </span>
+        Vous pouvez passer une étape et reprendre le parcours dans les
+        paramètres.
       </p>
       {error && (
         <p role="alert" className="account-error">

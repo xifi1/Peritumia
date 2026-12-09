@@ -6,6 +6,7 @@ import {
   clauseFields,
   clauseTag,
   fillClause,
+  latestPublishedClauses,
   type Clause,
   type ClauseText,
   type DocumentClause,
@@ -97,13 +98,7 @@ export default function ClauseLibrary({
     setQuery("");
     setFilter({ family: "", contract: "", party: "" });
   }
-  const published = new Map<string, Clause>();
-  for (const row of rows)
-    if (
-      row.status === "published" &&
-      (!published.has(row.id) || published.get(row.id)!.revision < row.revision)
-    )
-      published.set(row.id, row);
+  const published = latestPublishedClauses(rows);
   const catalogue =
     tab === "Brouillons"
       ? rows.filter((c) => c.status === "draft")
@@ -180,7 +175,7 @@ export default function ClauseLibrary({
       <fieldset className="clausier" disabled={busy}>
         {view.kind === "browse" && (
           <>
-            <nav className="clause-actions" aria-label="Rubriques du clausier">
+            <nav className="clause-tabs" aria-label="Rubriques du clausier">
               {(
                 [
                   "Publications",
@@ -190,7 +185,6 @@ export default function ClauseLibrary({
               ).map((t) => (
                 <button
                   key={t}
-                  className={tab === t ? "primary" : "secondary"}
                   aria-pressed={tab === t}
                   disabled={t === "Dans ce document" && !connected}
                   onClick={() => void run(() => browse(t))}
@@ -199,37 +193,49 @@ export default function ClauseLibrary({
                 </button>
               ))}
             </nav>
+            {!connected && (
+              <p className="clause-connection">
+                Connectez Euro-Office pour consulter les clauses insérées dans
+                le document.
+              </p>
+            )}
             {tab !== "Dans ce document" && (
               <>
-                <label>
-                  Rechercher une clause
-                  <input
-                    type="search"
-                    placeholder="Titre ou texte de la variante"
-                    value={query}
-                    onChange={(e) => setQuery(e.target.value)}
-                  />
-                </label>
-                <div className="clause-fields">
-                  {(Object.keys(filter) as (keyof typeof filter)[]).map((k) => (
-                    <label key={k}>
-                      {filters[k]}
-                      <select
-                        value={filter[k]}
-                        onChange={(e) =>
-                          setFilter({ ...filter, [k]: e.target.value })
-                        }
-                      >
-                        <option value="">Toutes les options</option>
-                        {[...new Set(catalogue.map((c) => c[k]))]
-                          .sort()
-                          .map((v) => (
-                            <option key={v}>{v}</option>
-                          ))}
-                      </select>
+                {catalogue.length > 0 && (
+                  <>
+                    <label>
+                      Rechercher une clause
+                      <input
+                        type="search"
+                        placeholder="Titre ou texte de la variante"
+                        value={query}
+                        onChange={(e) => setQuery(e.target.value)}
+                      />
                     </label>
-                  ))}
-                </div>
+                    <div className="clause-fields">
+                      {(Object.keys(filter) as (keyof typeof filter)[]).map(
+                        (k) => (
+                          <label key={k}>
+                            {filters[k]}
+                            <select
+                              value={filter[k]}
+                              onChange={(e) =>
+                                setFilter({ ...filter, [k]: e.target.value })
+                              }
+                            >
+                              <option value="">Toutes les options</option>
+                              {[...new Set(catalogue.map((c) => c[k]))]
+                                .sort()
+                                .map((v) => (
+                                  <option key={v}>{v}</option>
+                                ))}
+                            </select>
+                          </label>
+                        ),
+                      )}
+                    </div>
+                  </>
+                )}
                 {canWrite && (
                   <div className="clause-actions">
                     <button className="secondary" onClick={() => edit()}>

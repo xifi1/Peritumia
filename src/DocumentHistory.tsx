@@ -248,7 +248,7 @@ export default function DocumentHistory({
         {working && <Busy text={working} />}
         <div className="modal-footer">
           <button
-            className="secondary"
+            className="primary"
             disabled={!!working || preview?.id !== selected}
             onClick={() => void download()}
           >
@@ -256,7 +256,7 @@ export default function DocumentHistory({
             Télécharger cette version
           </button>
           <button
-            className="primary"
+            className="secondary"
             disabled={
               readOnly ||
               !!working ||

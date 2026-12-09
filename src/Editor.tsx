@@ -1,3 +1,4 @@
+import { documentText } from "./DocumentText";
 import ClauseLibrary, { type InsertClause } from "./ClauseLibrary";
 import type { DocumentClause } from "../shared/clauses";
 import LegiBrowser from "./LegiBrowser";
@@ -354,9 +355,7 @@ export default function Editor({
           </select>
         </div>
         <div className="editor-toolbar">
-          <span className="office-label">
-            Euro-Office <span>•</span> Document Word
-          </span>
+          <span className="office-label">Document Word</span>
           <div className="grow" />
           <button
             title="Clausier"
@@ -435,6 +434,21 @@ export default function Editor({
         )}
         <div className="office-surface">
           <div className="office-frame" ref={holder} />
+          {!loading && !ready && error && (
+            <section
+              className="office-fallback"
+              aria-label="Aperçu en lecture seule"
+            >
+              <h2>Aperçu en lecture seule</h2>
+              <p>{documentText(draft.html) || "Ce document est vide."}</p>
+              {historyAvailable && (
+                <button className="secondary" onClick={onHistory}>
+                  <ClockCounterClockwise size={16} /> Consulter les versions
+                  enregistrées
+                </button>
+              )}
+            </section>
+          )}
           {(loading || working) && (
             <div className="office-overlay">
               <Busy text={working || "Ouverture dans Euro-Office…"} />
@@ -443,9 +457,12 @@ export default function Editor({
         </div>
         <div className="editor-status">
           <span>
-            {ready ? "Euro-Office connecté" : "Connexion à Euro-Office"}
+            {ready
+              ? "Euro-Office connecté"
+              : error
+                ? "Euro-Office indisponible"
+                : "Connexion à Euro-Office"}
           </span>
-          <span>Projet à relire · Enregistrer pour conserver</span>
         </div>
       </section>
       {clausesOpen && (
@@ -582,7 +599,13 @@ export default function Editor({
             <ArrowUp size={16} />
             Envoyer
           </button>
-          {!bridgeReady && <small>Connexion de l’assistant à l’éditeur…</small>}
+          {!bridgeReady && (
+            <small>
+              {error && !ready
+                ? "L’assistant nécessite une connexion à Euro-Office."
+                : "Connexion de l’assistant à l’éditeur…"}
+            </small>
+          )}
         </form>
       </aside>
     </div>

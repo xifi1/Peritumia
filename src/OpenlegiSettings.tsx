@@ -13,11 +13,13 @@ export default function OpenlegiSettings({
   onChange,
   canManage,
   team,
+  onSources,
 }: {
   status?: OpenlegiStatus;
   canManage: boolean;
   team: boolean;
   onChange: (status: OpenlegiStatus) => void;
+  onSources?: () => void;
 }) {
   const [url, setUrl] = useState("");
   const [token, setToken] = useState("");
@@ -109,9 +111,21 @@ export default function OpenlegiSettings({
       className="settings-panel openlegi-settings"
       aria-labelledby="openlegi-settings-title"
     >
-      <h2 id="openlegi-settings-title">
-        {team ? "Connexion Openlegi du cabinet" : "Votre connexion Openlegi"}
-      </h2>
+      <header className="openlegi-heading">
+        <h2 id="openlegi-settings-title">
+          {team ? "Connexion Openlegi du cabinet" : "Votre connexion Openlegi"}
+        </h2>
+        {onSources && (
+          <button
+            className="text-button"
+            type="button"
+            disabled={busy}
+            onClick={onSources}
+          >
+            Consulter les sources
+          </button>
+        )}
+      </header>
       <p>
         {team
           ? "Tous les membres utilisent la connexion configurée par l’administrateur du cabinet."
@@ -185,9 +199,8 @@ export default function OpenlegiSettings({
                   />
                 </label>
                 <label>
-                  Token Openlegi{" "}
-                  <span className="field-help">
-                    (si votre connexion en nécessite un)
+                  <span>
+                    Token Openlegi <small>(facultatif)</small>
                   </span>
                   <input
                     type="password"

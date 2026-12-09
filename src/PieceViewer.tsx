@@ -21,6 +21,8 @@ export default function PieceViewer({
   const [number, setNumber] = useState(
     initialPage ?? piece.pages[0]?.number ?? 1,
   );
+  const isPdf = piece.name.toLowerCase().endsWith(".pdf");
+  const unit = isPdf ? "Page" : "Bloc";
   const index = piece.pages.findIndex((p) => p.number === number);
   const page = piece.pages[index];
   const passage = useRef<HTMLPreElement>(null);
@@ -74,10 +76,9 @@ export default function PieceViewer({
           <p>Fichier source · {piece.name}</p>
         )}
         <p className="field-help">
-          Texte extrait · vérifiez les passages OCR avec l’original. Pour
-          Word/TXT/MD, les blocs ne représentent pas la pagination originale. Le
-          lien localise une référence ; il ne valide pas l’interprétation de
-          l’IA.
+          {isPdf
+            ? "Le texte est présenté page par page. Vérifiez les passages reconnus par OCR sur le PDF original."
+            : "Le texte extrait est réparti en blocs. La pagination du fichier source peut différer."}
         </p>
         <div className="piece-page-controls">
           <button
@@ -89,7 +90,7 @@ export default function PieceViewer({
             <CaretLeft size={16} />
           </button>
           <label>
-            Page / bloc
+            {unit}
             <select
               aria-label="Page ou bloc de la pièce"
               value={number}
@@ -111,12 +112,12 @@ export default function PieceViewer({
           >
             <CaretRight size={16} />
           </button>
-          <span>{piece.pages.length} page(s) / bloc(s)</span>
+          <span>sur {piece.pages.length}</span>
         </div>
         {page ? (
           <section className="selected-piece-page">
             <h3>
-              Page / bloc {page.number}
+              {unit} {page.number}
               {page.ocr && <span>OCR</span>}
             </h3>
             <pre ref={passage} tabIndex={0} aria-label="Texte du passage">

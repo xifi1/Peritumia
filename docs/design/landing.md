@@ -4,13 +4,15 @@
 
 Page éditoriale pour les professionnels du droit français, dans la continuité de l’identité de l’application : Libre Caslon Display, DM Sans, monochrome chaud, contrastes nets et mouvement discret. Inspiration de la composition Harvey, contenu et réalisation propres à Peritumia. Aucun logo client, témoignage, résultat chiffré ou garantie de conformité inventé.
 
+La vitrine et l’application partagent leur palette claire dans `src/base.css`. Dans l’espace de travail, Libre Caslon Display identifie le document ou le parcours ouvert. Les commandes et les champs utilisent DM Sans. Sur mobile, le menu se ferme avec son bouton ou avec Échap et rend le focus à la commande qui l’a ouvert.
+
 Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/2e23b7a5-3438-48b3-ae2c-0b8e468e15a5 (Harvey, hero avec grand titre à gauche, texte/action à droite et aperçu produit en dessous).
 
 ## Navigation et contenu
 
 - `/` : landing page sans appel API ni chargement des dossiers.
 - `/app` : pilote existant dans une installation locale, importé à la demande ; liens natifs pour préserver retour navigateur et rechargement. Sur Vercel, le mode `public-site` exclut ce module, remplace le lien par « Installer Peritumia » et redirige `/app` vers `/#installation`. La FAQ précise que le site public ne propose pas de comptes en ligne.
-- `/demo` présente les six modifications du contrat fictif de qualification, avec les extraits A/B et un parcours guidé sans compte ni appel API.
+- `/demo` présente les six modifications du contrat fictif de qualification, avec les extraits A/B et un parcours guidé sans compte ni appel API. La dernière étape donne accès à l’installation sur le site public et à l’application sur une instance déjà installée.
 - Les onglets présentent les usages réels ; les images sont des captures du produit, pas une démonstration IA interactive.
 - Menu mobile avec fermeture au clic et Échap, onglets navigables aux flèches/Début/Fin, FAQ native `details`, lien d’évitement.
 - Thèmes clair et sombre selon le système ; transitions supprimées en mode mouvement réduit.

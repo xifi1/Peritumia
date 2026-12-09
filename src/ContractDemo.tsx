@@ -96,6 +96,7 @@ export function ComparisonPreview() {
 }
 
 export default function ContractDemo() {
+  const publicSite = import.meta.env.MODE === "public-site";
   const [index, setIndex] = useState(0);
   const change = changes[index];
   const heading = useRef<HTMLHeadingElement>(null);
@@ -211,8 +212,8 @@ export default function ContractDemo() {
                   Clause suivante <ArrowRight size={16} aria-hidden="true" />
                 </button>
               ) : (
-                <a className="lp-button" href="/#installation">
-                  Installer Peritumia{" "}
+                <a className="lp-button" href={publicSite ? "/#installation" : "/app"}>
+                  {publicSite ? "Installer Peritumia" : "Ouvrir l’application"}{" "}
                   <ArrowUpRight size={16} aria-hidden="true" />
                 </a>
               )}

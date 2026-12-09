@@ -1,6 +1,6 @@
 # Feuille de route Peritumia
 
-Revue du 9 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
+Revue du 10 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
 
 ## 1. Pilote local — réalisé
 
@@ -119,3 +119,8 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 - [x] Transmettre une question, un justificatif manquant ou une réserve sur une version Word. Suivre les points ouverts, traités et les faits sans justificatif disponible.
 - [x] Préparer la [séance pilote](docs/essai-passation.md) sur facture fictive avec annexe scannée et grille d’observation.
 - [ ] Observer la séance avec un professionnel et prioriser les corrections d’après ses erreurs, ses hésitations et le temps mesuré.
+
+### Cinquième lot — assemblage du contrat de prestation
+
+- [x] Choisir les variantes publiées de recette, facturation et réversibilité depuis le modèle de prestation de services ou une adaptation du cabinet.
+- [x] Saisir une seule fois les champs communs et créer un Word sans IA. Chaque clause garde sa révision pour la relecture dans Euro-Office. [Parcours d’assemblage](README.md#assembler-un-contrat-de-prestation-avec-le-clausier)

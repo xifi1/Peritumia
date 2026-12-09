@@ -12,6 +12,7 @@ try {
   const page = await browser.newPage({
     viewport: { width: 1440, height: 960 },
     deviceScaleFactor: 1,
+    reducedMotion: "reduce",
   });
   await page.route("**/api/**", async (route) => {
     const path = new URL(route.request().url()).pathname;
@@ -36,7 +37,7 @@ try {
     `${process.env.LANDING_CAPTURE_URL || "http://127.0.0.1:5173"}/app`,
   );
   await page
-    .getByRole("heading", { name: "Votre expertise, augmentée." })
+    .getByRole("heading", { name: "Votre espace de travail" })
     .waitFor();
   await page.evaluate(() => document.fonts.ready);
   await mkdir("public/landing", { recursive: true });

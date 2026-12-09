@@ -10,6 +10,7 @@ import { findWorkflow, type TeamTemplate } from "../shared/workflows";
 export default function MatterWorkList({
   drafts,
   custom,
+  readOnly,
   conversations,
   onDraft,
   onConversation,
@@ -18,6 +19,7 @@ export default function MatterWorkList({
 }: {
   drafts: Draft[];
   custom?: TeamTemplate[];
+  readOnly: boolean;
   conversations: Conversation[];
   onDraft: (draft: Draft) => void;
   onConversation: (conversation: Conversation) => void;
@@ -58,13 +60,13 @@ export default function MatterWorkList({
     )
     .sort((a, b) => b.date.localeCompare(a.date));
   return (
-    <section className="matter-work">
+    <section id="dossier-travaux" className="matter-work" tabIndex={-1}>
       <div className="section-heading">
         <div>
           <h2>Travaux du dossier</h2>
           <p>
-            {drafts.length} document(s) · {conversations.length} analyse(s) ou
-            recherche(s)
+            {drafts.length} document{drafts.length > 1 ? "s" : ""} ·{" "}
+            {conversations.length} échange{conversations.length > 1 ? "s" : ""}
           </p>
         </div>
         <div className="matter-work-actions">
@@ -72,7 +74,7 @@ export default function MatterWorkList({
             Choisir un modèle
             <ArrowUpRight size={16} />
           </button>
-          <button className="secondary" onClick={onCreate}>
+          <button className="secondary" onClick={onCreate} disabled={readOnly}>
             <Plus size={16} />
             Nouveau document
           </button>

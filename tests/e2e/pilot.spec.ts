@@ -39,7 +39,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
     await page.goto("/app");
     await expect(
       page.getByRole("heading", {
-        name: "Votre expertise, augmentée.",
+        name: "Votre espace de travail",
       }),
     ).toBeVisible();
     await page
@@ -139,7 +139,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
       .click();
     await page
       .getByRole("button", {
-        name: /DOCUMENT DE TRAVAIL Note de démonstration/,
+        name: "Ouvrir Note de démonstration",
       })
       .click();
     await expect(
@@ -162,7 +162,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
       "Proposition simulée pour vérifier l’insertion.",
     );
     await page.screenshot({
-      path: ".data/euro-office-verified.png",
+      path: "test-results/euro-office-verified.png",
       fullPage: true,
     });
     // Apply an actual selection through Euro-Office's public plugin API (the editor uses a canvas).
@@ -196,7 +196,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
       ),
     ).toBeTruthy();
     await page.screenshot({
-      path: ".data/euro-office-mobile.png",
+      path: "test-results/euro-office-mobile.png",
       fullPage: true,
       animations: "disabled",
     });
@@ -264,7 +264,10 @@ test("IA non configurée: indication honnête, et interface mobile utilisable", 
   await expect(
     page.getByRole("button", { name: "Temporaire", exact: true }),
   ).toBeVisible();
-  await page.screenshot({ path: ".data/mobile-test.png", fullPage: true });
+  await page.screenshot({
+    path: "test-results/mobile-test.png",
+    fullPage: true,
+  });
 });
 test("Les clés sont configurées par compte et ne sont jamais renvoyées", async ({
   request,

@@ -3,23 +3,23 @@
    expressive serif headings and compact, typographic product controls. */
 :root {
   font-family: "DM Sans", Arial, sans-serif;
-  color: #232321;
+  color: var(--ink);
   background: #faf9f6;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   font-size: 14px;
-  --ink: #232321;
-  --muted: #73736c;
-  --line: #e1dfd8;
+  --ink: #252522;
+  --muted: #63635d;
+  --line: #d9d8d0;
   --line-strong: #c9c6bc;
   --surface: #faf9f6;
   --paper: #fff;
-  --soft: #f1f0eb;
+  --soft: #efeee9;
   --sidebar: #191918;
   --sidebar-width: 238px;
   --serif: "Libre Caslon Display", Georgia, serif;
-  --radius: 5px;
+  --radius: 3px;
 }
 * {
   box-sizing: border-box;
