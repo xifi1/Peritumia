@@ -1,5 +1,21 @@
 # Revue avant publication open source
 
+## Préparation du 9 décembre 2026
+
+Le périmètre retenu est la publication des sources du pilote. Le dépôt GitHub est privé à la date de cette revue. Les [notes du pilote](../notes-pilote.md) décrivent les fonctions testées, les essais métier restant à mener et les conditions d’installation.
+
+| Vérification | Résultat observé |
+| --- | --- |
+| CI sur `main` | `tests` et `secrets` réussis au commit `e9c96864e2f4`. Le contrôle Gitleaks porte sur l’historique récupéré par la CI, avec l’exception documentée pour l’import XML immuable. [Exécution GitHub](https://github.com/xifi1/Peritumia/actions/runs/48194451428) · [Périmètre du corpus](../../legi/README.md) |
+| Licences et provenance | `npm run licenses:check` valide les 437 entrées npm et l’empreinte de la source Office. Les notices identifient la DILA et l’export LEGI du 13 juillet 2025. Les réserves sur les images précompilées figurent ci-dessous. |
+| Contenu GitHub | Huit branches distantes, six pull requests créées par des robots, aucun artefact Actions ni release recensé. Gitleaks n’a signalé aucun secret dans les titres, descriptions et commentaires examinés. L’adresse d’auteur reste visible dans l’historique Git. |
+| Journaux Actions | Gitleaks a contrôlé le texte des journaux de 45 exécutions. Huit archives ne contenaient pas de journal texte et une archive était indisponible lors du contrôle. Aucune alerte dans les textes analysés. |
+| Installation depuis GitHub | Clonage partiel testé avec un compte autorisé. Les sources de l’application, les scripts et le fichier Compose sont disponibles sans télécharger les XML du corpus. [Commandes d’installation](../../README.md#lancer) |
+
+Au moment de l’ouverture, vérifier les changements intervenus depuis cette revue, y compris les journaux et artefacts récents. La protection de `main` reste à configurer. Après la bascule, vérifier l’accès au dépôt et aux guides sans connexion, puis actualiser les mentions d’accès dans le README, le guide d’installation, la vitrine et sa page de licence. Le parcours navigateur de la vitrine vérifie également ces mentions.
+
+## Revue historique du 1er octobre 2026
+
 Date : **1er octobre 2026**. Périmètre : dépôt au commit `990e941` et modifications de préparation présentes dans l’arbre de travail. Le dépôt est toujours privé ; cette revue ne le publie pas et ne vaut pas certification juridique ou audit de sécurité exhaustif.
 
 **Addendum du 1er octobre 2026 :** après cette revue, l’auteur a choisi **AGPL-3.0-only** pour les nouvelles versions du code original. Voir [NOTICE](../../NOTICE) et [le guide de licence](licensing.md). Les mentions ISC et les comptes de dépendances ci-dessous décrivent l’état historique examiné ; les composants tiers et leurs mentions additionnelles ne sont pas relicenciés. L’inventaire courant reste celui de `third-party/npm-inventory.json`.

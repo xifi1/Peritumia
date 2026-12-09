@@ -6,6 +6,16 @@ Première version de test locale d’un espace de travail IA pour les profession
 
 L’installation recommandée utilise **Docker et Docker Compose**, sans installer Node.js sur votre machine (macOS, Linux, ou Windows via WSL2). Prévoir 6 Go de RAM pour Docker et 15 Go d’espace libre.
 
+Pour essayer le pilote avec Euro-Office, récupérez les sources en laissant de côté le corpus juridique facultatif de 9,51 Go. Le dépôt privé nécessite un compte GitHub autorisé.
+
+```sh
+git clone --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
+cd Peritumia
+git sparse-checkout set --no-cone '/*' '!/legi/global/'
+```
+
+Démarrez ensuite les deux services depuis le dossier `Peritumia`.
+
 ```sh
 ./scripts/peritumia.sh init
 ./scripts/peritumia.sh up
@@ -213,6 +223,7 @@ Les connexions personnelles Openlegi sont testées avec un serveur MCP simulé :
 
 ## Contribuer et préparer la publication
 
+- [Notes du pilote 0.1.0](docs/notes-pilote.md), périmètre fonctionnel et validations.
 - [Guide de contribution](CONTRIBUTING.md) et modèles GitHub pour les bugs et pull requests.
 - [Signalement privé des vulnérabilités](SECURITY.md) : admin@peritumia.fr.
 - [Licences et attributions](THIRD_PARTY_NOTICES.md), inventaire reproductible avec `npm run licenses:check` et notices générées à chaque build.
@@ -234,6 +245,8 @@ La CI GitHub vérifie les builds, tests, licences, dépendances et secrets sur c
 Documentation utilisée : [OpenAI Responses et outils](https://developers.openai.com/api/docs/guides/function-calling), [Anthropic Messages](https://platform.claude.com/docs/en/api/messages/create), [Mistral Chat](https://docs.mistral.ai/api/endpoint/chat), [client MCP TypeScript](https://ts.sdk.modelcontextprotocol.io/client).
 
 ### Bibliothèque LEGI locale
+
+Si vous avez suivi le clonage léger ci-dessus, lancez `git sparse-checkout disable` depuis le dépôt pour récupérer le corpus avant de construire l’index. Prévoyez l’espace du corpus en plus de celui de l’index.
 
 Le répertoire `legi/` peut compléter Openlegi. Il contient les XML de référence ;
 la recherche utilise un index SQLite/FTS5 distinct des données des dossiers.

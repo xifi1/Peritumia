@@ -15,8 +15,9 @@ Ne joignez jamais de dossier client, contrat réel, clé API, token, cookie, fic
 Utilisez Node.js 24 LTS, npm et OpenSSL (certificats temporaires des tests SMTP). La CI utilise Linux ; Chrome est utilisé par défaut sur macOS, Chromium de Playwright sur Linux.
 
 ```sh
-git clone https://github.com/xifi1/Peritumia.git
+git clone --filter=blob:none --sparse https://github.com/xifi1/Peritumia.git
 cd Peritumia
+git sparse-checkout set --no-cone '/*' '!/legi/global/'
 npm ci
 npm run dev
 ```

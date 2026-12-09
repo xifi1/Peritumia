@@ -69,7 +69,7 @@ Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La
 - [x] Guide de contribution, procédure de sécurité, formulaires GitHub et CI avec tests, licences, dépendances et secrets.
 - [x] CI exécutée sur GitHub. Le passage examiné a réussi les travaux Docker et de détection de secrets. L’audit npm a interrompu le travail qui enchaîne compilation et tests. [Exécution vérifiée](https://github.com/xifi1/Peritumia/actions/runs/47905183457)
 - [x] Corriger localement les dépendances signalées. Le 9 décembre 2026, après installation propre sous Node 24, l’audit npm est passé de douze dépendances signalées à zéro. L’inventaire des licences a été régénéré. Les 53 tests unitaires et d’intégration, 30 parcours navigateur de l’application et 5 de la vitrine ont réussi. Le profil de cabinet sous Linux a également validé HTTPS, SMTP et Euro-Office.
-- [ ] Obtenir un passage complet de la CI GitHub sur `main` après intégration du [correctif des dépendances](https://github.com/xifi1/Peritumia/commit/f7892f7d741ea2cd88a7e86aa9eca33f0668242e).
+- [x] Après intégration du correctif des dépendances, les travaux `tests` et `secrets` de la CI GitHub ont réussi sur `main` au commit `e9c96864e2f4`. Le travail Docker est réservé aux exécutions planifiées ou manuelles. [Résultats sur GitHub](https://github.com/xifi1/Peritumia/actions/runs/48194451428)
 - [ ] Protéger `main` avec les contrôles requis après ce passage.
 - [x] Exemples de configuration sans secrets ni données de dossiers, génération automatique du secret Docker.
 - [x] Contrôle des secrets dans l’historique accessible et revue du contenu publiable ; rapport et limites documentés.
@@ -84,7 +84,8 @@ Les accès aux fournisseurs IA et aux autres services externes restent soumis à
 - [x] Guides d’exploitation, de sauvegarde, de restauration et de dépannage pour l’installation locale et le serveur de cabinet. La recette sur l’hébergeur retenu reste suivie au lot 4. [Installation locale](docs/installation.md) · [Serveur de cabinet](docs/serveur-cabinet.md)
 - [x] Pipeline de publication de la vitrine statique sur Vercel. Le déploiement de l’espace de travail du cabinet relève du lot 4. [Workflow du site public](.github/workflows/deploy-site.yml)
 - [x] Informations de confidentialité, consentement Analytics et description des flux vers les services externes (`docs/privacy.md`).
-- [ ] Première version publique documentée, notes de version et suivi des contributions.
+- [x] [Notes du pilote 0.1.0](docs/notes-pilote.md), procédure d’installation et guide de contribution disponibles pour préparer l’ouverture.
+- [ ] Ouvrir le dépôt au public sur décision du mainteneur, actualiser les mentions d’accès sur la vitrine et suivre les premières contributions.
 
 ## 7. Améliorations métier
 

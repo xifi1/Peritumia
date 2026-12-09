@@ -37,6 +37,10 @@ uniquement les fichiers `legi/global/*.xml` de ce commit immuable (sous-dossiers
 compris). Le code applicatif et toute modification XML ultérieure restent
 contrôlés avec les règles Gitleaks par défaut.
 
-La licence AGPL-3.0-only du code original de Peritumia ne constitue pas une
-relicence de ces données tierces. Les métadonnées et mentions d'origine restent
-conservées.
+## Source et réutilisation
+
+La Direction de l’information légale et administrative (DILA) publie le jeu
+« LEGI : Codes, lois et règlements consolidés » sous Licence Ouverte.
+Pour citer la copie incluse ici, indiquez la DILA et la date d’export
+communiquée, le 13 juillet 2025. Les métadonnées d’origine sont conservées.
+[Fiche officielle du jeu et conditions de réutilisation](https://www.data.gouv.fr/datasets/legi-codes-lois-et-reglements-consolides)

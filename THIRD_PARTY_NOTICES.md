@@ -4,7 +4,7 @@ La licence AGPL-3.0-only de [LICENSE](LICENSE), précisée dans [NOTICE](NOTICE)
 
 ## Dépendances npm et polices
 
-L’inventaire exhaustif des **435 entrées** du verrou, y compris les outils de développement et variantes de plateforme, se trouve dans [third-party/npm-inventory.json](third-party/npm-inventory.json). Les notices des paquets réellement installés sont rassemblées au build dans `/third-party-notices.txt`, sans charger un service distant.
+L’[inventaire des licences npm](third-party/npm-inventory.json) couvre le verrou, y compris les outils de développement et les variantes de plateforme. Les notices des paquets réellement installés sont rassemblées au build dans `/third-party-notices.txt`, sans charger un service distant.
 
 - MIT, MIT-0, ISC, BSD-2-Clause, BSD-3-Clause, Apache-2.0, 0BSD et BlueOak-1.0.0 : conserver les notices applicables ; consulter les textes fournis par chaque paquet.
 - `@fontsource/dm-sans` et `@fontsource/libre-caslon-display` : SIL Open Font License 1.1, textes et copyrights conservés dans les notices. Les polices sont servies localement, sans modification ni vente isolée.
@@ -15,6 +15,10 @@ L’inventaire exhaustif des **435 entrées** du verrou, y compris les outils de
 - `duck@0.1.12` : métadonnée « BSD » précisée en BSD-2-Clause après lecture des deux clauses du fichier livré.
 
 Certaines archives npm n’ont pas de fichier autonome : variantes natives d’esbuild/canvas/rolldown, brotli, dfa, fontkit, hash.js, isarray et tr46. Le générateur conserve leurs métadonnées d’attribution et la section de licence du README lorsqu’elle existe ; il ne fabrique pas de notice manquante. Voir les réserves de redistribution dans [la revue de publication](docs/legal/open-source-review.md). Les licences embarquées dans les binaires natifs et les dépendances système ne sont pas déduites de la seule métadonnée npm.
+
+## Données juridiques LEGI
+
+La DILA diffuse le corpus LEGI sous Licence Ouverte. L’export inclus dans le dépôt est daté du 13 juillet 2025. [Provenance du corpus et lien vers le producteur](legi/README.md#source-et-réutilisation)
 
 ## Bootstrap du plugin bureautique
 
@@ -40,4 +44,4 @@ Les captures de la landing montrent des données fictives de Peritumia. Le visue
 
 OpenAI, Anthropic, Mistral, Openlegi et Vercel sont des services externes. La licence du dépôt ne concède aucun accès à leurs API et ne remplace pas leurs conditions de service.
 
-Le mode serveur utilise Caddy 2.11.4, sous Apache-2.0, via son image officielle épinglée dans `compose.server.yaml` ([source](https://github.com/caddyserver/caddy/tree/v2.11.4), [licence](https://github.com/caddyserver/caddy/blob/v2.11.4/LICENSE)). Nodemailer 10.0.13 est sous MIT-0 ; son texte est inclus dans les notices npm générées. Les licences des composants inclus dans l’image Caddy restent applicables.
+Le mode serveur utilise Caddy 2.11.4, sous Apache-2.0, via son image officielle épinglée dans `compose.server.yaml` ([source](https://github.com/caddyserver/caddy/tree/v2.11.4), [licence](https://github.com/caddyserver/caddy/blob/v2.11.4/LICENSE)). Nodemailer est sous licence MIT-0. Son texte est inclus dans les notices npm générées. Les licences des composants inclus dans l’image Caddy restent applicables.

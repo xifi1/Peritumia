@@ -14,7 +14,7 @@ Pour un domaine de cabinet avec HTTPS, invitations par e-mail et récupération 
 
 ## Première installation
 
-Récupérez les sources, ouvrez un terminal dans le répertoire du projet puis lancez :
+Suivez les [commandes de clonage du README](../README.md#lancer) pour récupérer l’application et Euro-Office sans télécharger le corpus LEGI. Depuis le répertoire du projet, lancez les commandes suivantes.
 
 ```sh
 ./scripts/peritumia.sh init
