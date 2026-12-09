@@ -31,6 +31,7 @@ import {
   workflowOutline,
   type WorkflowRun,
   type PreparedWorkflow,
+  type WorkflowTemplate,
 } from "../shared/workflows";
 import {
   useEffect,
@@ -88,6 +89,7 @@ import type {
   Provider,
   State,
   Status,
+  TemporaryTemplateWord,
 } from "./types";
 import { Busy, Empty, Markdown, Modal, Sources } from "./components";
 import { markdownHtml } from "./markdown";
@@ -246,6 +248,11 @@ export default function App({
     label: string;
   }>();
   const [draft, setDraft] = useState<Draft>();
+  const temporaryWord = useRef<TemporaryTemplateWord | null>(null);
+  useEffect(() => {
+    if (temporaryWord.current?.draftId !== draft?.id)
+      temporaryWord.current = null;
+  }, [draft?.id]);
   const [editorAnswer, setEditorAnswer] = useState("");
   const [dirty, setDirty] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -662,6 +669,7 @@ export default function App({
     }
   }
   async function officeDraftSaved(d: Draft) {
+    temporaryWord.current = null;
     setDraft(d);
     setDirty(false);
     setNotice("Document Euro-Office enregistré sur cette machine.");
@@ -670,6 +678,69 @@ export default function App({
     } catch (e) {
       setError((e as Error).message);
     }
+  }
+  async function openTemplateWord(
+    template: WorkflowTemplate,
+    answers: WorkflowRun["answers"],
+    mid: string,
+    isTemporary: boolean,
+    contentHtml?: string,
+  ) {
+    if (!confirmDraftReplacement()) throw new Error("Création annulée.");
+    const path = `/team-templates/${template.id}/render`;
+    const request = {
+      answers,
+      matterId: mid,
+      temporary: isTemporary,
+      contentHtml,
+    };
+    if (isTemporary) {
+      const rendered = await api<{ base64: string; html: string }>(
+        path,
+        request,
+      );
+      const pending = {
+        id: crypto.randomUUID(),
+        title: contentHtml ? template.title : template.title + " — trame",
+        html: rendered.html,
+        matterId: mid,
+        updatedAt: new Date().toISOString(),
+      };
+      if (
+        !(await openDraft(pending, true, {
+          draftId: pending.id,
+          source: { templateId: template.id, answers, contentHtml },
+          base64: rendered.base64,
+        }))
+      )
+        throw new Error("Le document temporaire n’a pas pu être ouvert.");
+      return;
+    }
+    const saved = await api<Draft>(path, request);
+    setState((old) => ({ ...old, drafts: [saved, ...old.drafts] }));
+    if (!(await openDraft(saved, true)))
+      setNotice("Le document Word est disponible dans Mes documents.");
+  }
+
+  async function openAssistantResponse(content: string) {
+    if (workflow && workflowTemplate?.wordFile) {
+      try {
+        await openTemplateWord(
+          workflowTemplate,
+          workflow.answers,
+          matterId,
+          temporary,
+          markdownHtml(content),
+        );
+      } catch (e) {
+        setError((e as Error).message);
+      }
+    } else
+      await createDraft(
+        content,
+        workflowTemplate?.title || task.title,
+        matterId,
+      );
   }
   async function assembleContract(request: ContractAssemblyRequest) {
     if (readOnly)
@@ -683,7 +754,11 @@ export default function App({
         "Le contrat a été enregistré. Vous le retrouverez dans Documents.",
       );
   }
-  async function openDraft(d: Draft, confirmed = false) {
+  async function openDraft(
+    d: Draft,
+    confirmed = false,
+    native?: TemporaryTemplateWord,
+  ) {
     if (!confirmed && draft?.id !== d.id && !confirmDraftReplacement())
       return false;
     if (dirty && draft && draft.id !== d.id) {
@@ -696,8 +771,9 @@ export default function App({
     }
     if (!dirty || draft?.id !== d.id) {
       draftVersion.current++;
+      temporaryWord.current = native ?? null;
       setDraft(d);
-      setDirty(false);
+      setDirty(Boolean(native));
       setEditorAnswer("");
     }
     navigate("editor");
@@ -1577,7 +1653,7 @@ export default function App({
           <WorkflowLibrary
             custom={state.teamTemplates ?? []}
             manageTemplates={canManage && identity.workspace.kind === "team"}
-            onPublish={(template) =>
+            onPublish={(template) => {
               setState((old) => ({
                 ...old,
                 teamTemplates: [
@@ -1586,8 +1662,11 @@ export default function App({
                     (t) => t.id !== template.id,
                   ),
                 ],
-              }))
-            }
+              }));
+              setNotice(
+                `Modèle publié dans le cabinet · ${template.title} (v${template.revision}).`,
+              );
+            }}
             matters={state.matters}
             pieces={state.pieces}
             defaultMatterId={selectedMatter || matterId}
@@ -1600,14 +1679,23 @@ export default function App({
               return piece;
             }}
             onOutline={async (value) => {
-              const title = findWorkflow(
+              const template = findWorkflow(
                 value.workflow.templateId,
                 state.teamTemplates,
-              )!.title;
+              )!;
+              if (template.wordFile) {
+                await openTemplateWord(
+                  template,
+                  value.workflow.answers,
+                  value.matterId,
+                  value.temporary,
+                );
+                return;
+              }
               if (
                 !(await createDraft(
                   workflowOutline(value.workflow, state.teamTemplates),
-                  `${title} — trame`,
+                  `${template.title} — trame`,
                   value.matterId,
                   value.temporary,
                 ))
@@ -1876,11 +1964,7 @@ export default function App({
                           </button>
                           <button
                             onClick={() =>
-                              void createDraft(
-                                m.content,
-                                workflowTemplate?.title || task.title,
-                                matterId,
-                              )
+                              void openAssistantResponse(m.content)
                             }
                           >
                             <PenNib size={14} />
@@ -2277,6 +2361,11 @@ export default function App({
                 onHistory={() => setHistoryDraft(draft)}
                 historyAvailable={state.drafts.some((d) => d.id === draft.id)}
                 draft={draft}
+                temporaryWord={
+                  temporaryWord.current?.draftId === draft.id
+                    ? temporaryWord.current
+                    : undefined
+                }
                 matters={state.matters}
                 onChange={(d) => {
                   draftVersion.current++;

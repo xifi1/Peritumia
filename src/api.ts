@@ -30,7 +30,7 @@ export async function api<T = any>(
   }
   return result;
 }
-async function uploadForm<T>(
+export async function uploadForm<T>(
   path: string,
   file: File,
   fields: Record<string, string>,

@@ -18,14 +18,18 @@ import {
 } from "../shared/clauses";
 import {
   findWorkflow,
+  invalidWordCharacter,
   missingFields,
+  workflowSectionText,
   type WorkflowTemplate,
 } from "../shared/workflows";
 import { currentAccess } from "./access";
 import { publishedClause } from "./clauses";
 import { htmlToWord } from "./office";
 import { get, saveDraft } from "./store";
-import { teamTemplates } from "./team-templates";
+import { getTemplateWordFile, teamTemplates } from "./team-templates";
+import { renderWordTemplate } from "./word-template-file";
+import { wordPreviewHtml } from "./team-template-render";
 
 const requestSchema = z.strictObject({
   templateId: z.string().min(1).max(80),
@@ -57,9 +61,6 @@ const sectionForSlot: Record<AssemblySlotId, string> = {
   facturation: "Prix, durée et paiement",
   reversibilite: "Fin du contrat et différends",
 };
-// XML 1.0 admits tabs, line breaks and supplementary Unicode characters.
-const invalidWordCharacter =
-  /[\u0000-\u0008\u000b\u000c\u000e-\u001f\ud800-\udfff\ufffe\uffff]/u;
 
 function escapeHtml(text: string) {
   return text
@@ -75,12 +76,14 @@ function outline(
   values: Map<string, string>,
 ) {
   const title = escapeHtml(template.title);
-  const html = [
-    `<h1>${title}</h1>`,
-    "<p><em>Trame de travail à compléter et à relire.</em></p>",
-    "<h2>Fiche de préparation</h2>",
-  ];
-  for (const field of template.fields) {
+  const html = template.wordFile
+    ? []
+    : [
+        `<h1>${title}</h1>`,
+        "<p><em>Trame de travail à compléter et à relire.</em></p>",
+        "<h2>Fiche de préparation</h2>",
+      ];
+  for (const field of template.wordFile ? [] : template.fields) {
     html.push(`<p><strong>${escapeHtml(field.label)}</strong></p>`);
     const answer = request.answers[field.id]?.trim() || "[À COMPLÉTER]";
     html.push(`<p>${escapeHtml(answer).replace(/\r\n?|\n/g, "<br>")}</p>`);
@@ -113,11 +116,20 @@ function outline(
 
   for (const [index, section] of template.sections.entries()) {
     html.push(`<h2>${index + 1}. ${escapeHtml(section.title)}</h2>`);
-    html.push(`<p><em>${escapeHtml(section.instruction)}</em></p>`);
+    if (section.instruction)
+      html.push(`<p><em>${escapeHtml(section.instruction)}</em></p>`);
     const slots = assemblySlots.filter(
       (slot) => slotSections.get(slot.id) === index,
     );
-    if (!slots.length) html.push("<p>[À COMPLÉTER]</p>");
+    if (section.body || !slots.length) {
+      const text = workflowSectionText(
+        section,
+        template.fields,
+        request.answers,
+      );
+      for (const paragraph of text.split(/\r\n?|\n/))
+        html.push(`<p>${escapeHtml(paragraph)}</p>`);
+    }
     for (const slot of slots) appendSlot(slot);
   }
   // Cabinet models may rename or remove the base sections.
@@ -193,12 +205,23 @@ export async function assembleContract(input: unknown) {
     throw fail(
       "La trame contient un caractère incompatible avec Word. Vérifiez le texte copié dans la fiche, le modèle et les clauses choisies.",
     );
-  const buffer = await htmlToWord(html, titles);
+  let buffer = await htmlToWord(html, titles);
+  let preview = html;
+  if (template.wordFile) {
+    const original = getTemplateWordFile(template.id);
+    if (!original)
+      throw fail("Le fichier Word de cette version est introuvable.", 404);
+    buffer = await renderWordTemplate(original, values, buffer);
+    preview = await wordPreviewHtml(buffer);
+  }
+  currentAccess(true);
+  if (request.matterId && !get("matters", request.matterId))
+    throw fail("Dossier introuvable.", 404);
   const draft = {
     id: randomUUID(),
     matterId: request.matterId,
     title: `${template.title} — trame assemblée`,
-    html,
+    html: preview,
     updatedAt: new Date().toISOString(),
   };
   saveDraft(draft, buffer);

@@ -16,7 +16,7 @@ import {
   SidebarSimple,
   ClockCounterClockwise,
 } from "@phosphor-icons/react";
-import type { Draft, Matter, Role } from "./types";
+import type { Draft, Matter, Role, TemporaryTemplateWord } from "./types";
 import { api } from "./api";
 import { Busy, Markdown, Modal } from "./components";
 import { markdownHtml } from "./markdown";
@@ -57,6 +57,7 @@ function loadOffice(url: string) {
 
 export default function Editor({
   draft,
+  temporaryWord,
   readOnly = false,
   role,
   matters,
@@ -69,6 +70,7 @@ export default function Editor({
   historyAvailable,
 }: {
   draft: Draft;
+  temporaryWord?: TemporaryTemplateWord;
   readOnly?: boolean;
   role: Role;
   matters: Matter[];
@@ -123,8 +125,8 @@ export default function Editor({
     draft: Draft;
     timer: ReturnType<typeof setTimeout>;
   } | null>(null);
-  const live = useRef({ draft, onChange, onSaved, onAsk });
-  live.current = { draft, onChange, onSaved, onAsk };
+  const live = useRef({ draft, temporaryWord, onChange, onSaved, onAsk });
+  live.current = { draft, temporaryWord, onChange, onSaved, onAsk };
 
   useEffect(() => {
     let cancelled = false;
@@ -157,6 +159,7 @@ export default function Editor({
     async function start() {
       const data = await api<Office>("/office/sessions", {
         draft: live.current.draft,
+        templateSource: live.current.temporaryWord?.source,
         origin: window.location.origin,
       });
       if (cancelled) return;
@@ -441,6 +444,18 @@ export default function Editor({
             >
               <h2>Aperçu en lecture seule</h2>
               <p>{documentText(draft.html) || "Ce document est vide."}</p>
+              {temporaryWord && (
+                <a
+                  className="secondary"
+                  download={draft.title + ".docx"}
+                  href={
+                    "data:application/vnd.openxmlformats-officedocument.wordprocessingml.document;base64," +
+                    temporaryWord.base64
+                  }
+                >
+                  <DownloadSimple size={16} /> Télécharger la trame Word
+                </a>
+              )}
               {historyAvailable && (
                 <button className="secondary" onClick={onHistory}>
                   <ClockCounterClockwise size={16} /> Consulter les versions

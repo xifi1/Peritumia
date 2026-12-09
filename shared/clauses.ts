@@ -29,15 +29,13 @@ export function latestPublishedClauses(clauses: Clause[]) {
 }
 
 const fieldPattern = /\{\{([^{}\r\n]{1,60})\}\}/g;
-export function clauseFields(body: string) {
-  return [
-    ...new Set(Array.from(body.matchAll(fieldPattern), (m) => m[1].trim())),
-  ];
+export function clauseFields(body: string, pattern = fieldPattern) {
+  return [...new Set(Array.from(body.matchAll(pattern), (m) => m[1].trim()))];
 }
-export function validClauseFields(body: string) {
+export function validClauseFields(body: string, pattern = fieldPattern) {
   return (
-    !/[{}]/.test(body.replace(fieldPattern, "")) &&
-    clauseFields(body).every(Boolean)
+    !/[{}]/.test(body.replace(pattern, "")) &&
+    clauseFields(body, pattern).every(Boolean)
   );
 }
 export function fillClause(
@@ -45,20 +43,33 @@ export function fillClause(
   values: Map<string, string>,
   maxLength = Infinity,
 ) {
+  return substituteFields(
+    body,
+    fieldPattern,
+    (name) => values.get(name)?.trim() || "",
+    maxLength,
+    "Le texte de la clause remplie dépasse la taille admise.",
+  );
+}
+
+export function substituteFields(
+  body: string,
+  pattern: RegExp,
+  valueFor: (name: string) => string,
+  maxLength: number,
+  tooLong: string,
+) {
   const parts: string[] = [];
   let end = 0;
   let length = 0;
   function append(text: string) {
     length += text.length;
-    if (length > maxLength)
-      throw new Error(
-        "Le texte de la clause remplie dépasse la taille admise.",
-      );
+    if (length > maxLength) throw new Error(tooLong);
     parts.push(text);
   }
-  for (const match of body.matchAll(fieldPattern)) {
+  for (const match of body.matchAll(pattern)) {
     append(body.slice(end, match.index));
-    append(values.get(match[1].trim())?.trim() || "");
+    append(valueFor(match[1].trim()));
     end = match.index + match[0].length;
   }
   append(body.slice(end));

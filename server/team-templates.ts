@@ -1,13 +1,110 @@
 import { z } from "zod";
+import { createHash } from "node:crypto";
 import { db } from "./store";
 import { currentAccess, requireAdmin } from "./access";
-import { findWorkflow, type TeamTemplate } from "../shared/workflows";
+import { inspectWordTemplate } from "./word-template-file";
+import {
+  findWorkflow,
+  invalidWordCharacter,
+  workflowSectionError,
+  type TeamTemplate,
+} from "../shared/workflows";
 
 db.exec(`CREATE TABLE IF NOT EXISTS team_templates (
   workspace_id TEXT NOT NULL REFERENCES workspaces(id) ON DELETE CASCADE,
   family TEXT NOT NULL, revision INTEGER NOT NULL, data TEXT NOT NULL,
   PRIMARY KEY(workspace_id,family,revision)
 )`);
+db.exec(`CREATE TABLE IF NOT EXISTS team_word_files (
+  workspace_id TEXT NOT NULL REFERENCES workspaces(id) ON DELETE CASCADE,
+  digest TEXT NOT NULL, content BLOB NOT NULL,
+  PRIMARY KEY(workspace_id,digest)
+);
+CREATE TABLE IF NOT EXISTS team_template_files (
+  workspace_id TEXT NOT NULL, family TEXT NOT NULL, revision INTEGER NOT NULL,
+  digest TEXT NOT NULL, PRIMARY KEY(workspace_id,family,revision),
+  FOREIGN KEY(workspace_id,family,revision) REFERENCES team_templates(workspace_id,family,revision) ON DELETE CASCADE,
+  FOREIGN KEY(workspace_id,digest) REFERENCES team_word_files(workspace_id,digest) ON DELETE CASCADE
+)`);
+
+function revisionKey(id: string) {
+  const [family, revision] = id.split(".");
+  return [currentAccess().workspaceId, family, Number(revision)] as const;
+}
+
+export function getTeamTemplate(id: string): TeamTemplate | undefined {
+  const row = db
+    .prepare(
+      "SELECT data FROM team_templates WHERE workspace_id=? AND family=? AND revision=?",
+    )
+    .get(...revisionKey(id));
+  if (!row) return;
+  const template = JSON.parse(String(row.data)) as TeamTemplate;
+  return template.id === id ? template : undefined;
+}
+
+export function getTemplateWordFile(id: string): Buffer | undefined {
+  if (!getTeamTemplate(id)?.wordFile) return;
+  const row = db
+    .prepare(
+      `SELECT content FROM team_template_files
+    JOIN team_word_files USING(workspace_id,digest)
+    WHERE workspace_id=? AND family=? AND revision=?`,
+    )
+    .get(...revisionKey(id));
+  if (!row)
+    throw new Error("Le fichier Word de cette publication est indisponible.");
+  return Buffer.from(row.content as Uint8Array);
+}
+
+export function requireTemplateAdmin() {
+  const { workspaceId } = requireAdmin();
+  if (
+    db.prepare("SELECT kind FROM workspaces WHERE id=?").get(workspaceId)
+      ?.kind !== "team"
+  )
+    throw Object.assign(new Error("Choisissez un espace de cabinet."), {
+      status: 403,
+    });
+  return workspaceId;
+}
+
+export const maxTemplateBytes = 10 * 1024 * 1024;
+export async function inspectTemplateUpload(name: string, buffer: Buffer) {
+  requireTemplateAdmin();
+  if (
+    !/\.(docx|dotx)$/i.test(name) ||
+    /[\x00-\x1f/\\]/.test(name) ||
+    name.length > 255
+  )
+    throw new Error(
+      "Choisissez un fichier Word .docx ou .dotx avec un nom valide.",
+    );
+  if (buffer.length > maxTemplateBytes)
+    throw new Error("Le modèle Word dépasse 10 Mo.");
+  const inspected = await inspectWordTemplate(buffer);
+  requireTemplateAdmin();
+  if (
+    inspected.fields.length > 15 ||
+    inspected.fields.some((f) => f.length > 180)
+  )
+    throw new Error(
+      "Le fichier Word peut référencer jusqu’à 15 champs de 180 caractères chacun.",
+    );
+  if (
+    new Set(
+      inspected.fields.map((f) => f.normalize("NFC").toLocaleLowerCase("fr")),
+    ).size !== inspected.fields.length
+  )
+    throw new Error(
+      "Utilisez la même casse pour chaque occurrence d’un champ dans le fichier Word.",
+    );
+  return {
+    meta: { name, ...inspected },
+    buffer,
+    digest: createHash("sha256").update(buffer).digest("hex"),
+  };
+}
 
 export function teamTemplates(): TeamTemplate[] {
   return db
@@ -19,11 +116,20 @@ export function teamTemplates(): TeamTemplate[] {
 }
 
 const text = (max: number) => z.string().trim().min(1).max(max);
+const customTasks = {
+  Contentieux: "procedure",
+  Contrats: "contract",
+  Conseil: "research",
+};
 const schema = z.object({
   family: z.uuid(),
-  baseId: text(80),
+  baseId: text(80).nullable(),
   previousId: text(80).optional(),
   title: text(180),
+  category: z.enum(["Contentieux", "Contrats", "Conseil"]).optional(),
+  description: text(800).optional(),
+  output: text(300).optional(),
+  removeWordFile: z.boolean().optional(),
   fields: z
     .array(
       z.object({
@@ -39,63 +145,140 @@ const schema = z.object({
         multiline: z.boolean().optional(),
       }),
     )
-    .min(1)
     .max(15),
   sections: z
-    .array(z.object({ title: text(180), instruction: text(1500) }))
-    .min(1)
+    .array(
+      z.object({
+        title: text(180),
+        instruction: z.string().trim().max(1500),
+        body: z.string().trim().max(6000).optional(),
+      }),
+    )
     .max(30),
 });
-export function publishTemplate(input: unknown) {
-  requireAdmin();
-  const ws = currentAccess().workspaceId;
-  if (
-    db.prepare("SELECT kind FROM workspaces WHERE id=?").get(ws)?.kind !==
-    "team"
-  )
-    throw Object.assign(new Error("Choisissez un espace de cabinet."), {
-      status: 403,
-    });
+export function publishTemplate(
+  input: unknown,
+  upload?: Awaited<ReturnType<typeof inspectTemplateUpload>>,
+) {
+  const ws = requireTemplateAdmin();
   const data = schema.parse(input);
-  const base = findWorkflow(data.baseId);
+  if (upload && data.removeWordFile)
+    throw new Error("Choisissez de remplacer ou de retirer le fichier Word.");
   if (
-    !base ||
-    base.kind !== "draft" ||
+    [data.title, ...data.fields.map((field) => field.label)].some((value) =>
+      invalidWordCharacter.test(value),
+    )
+  )
+    throw new Error(
+      "Un titre ou un libellé du modèle contient un caractère incompatible avec Word.",
+    );
+  const base = data.baseId === null ? undefined : findWorkflow(data.baseId);
+  if (data.baseId !== null && base?.kind !== "draft")
+    throw new Error("Choisissez une trame de rédaction existante.");
+  if (
     new Set(data.fields.map((f) => f.id)).size !== data.fields.length ||
     new Set(
       data.fields.map((f) => f.label.normalize("NFC").toLocaleLowerCase("fr")),
     ).size !== data.fields.length
   )
     throw new Error(
-      "Choisissez une trame de rédaction et donnez à chaque champ un libellé et un identifiant distincts.",
+      "Donnez à chaque champ un libellé et un identifiant distincts.",
     );
+  for (const [index, section] of data.sections.entries()) {
+    if (
+      invalidWordCharacter.test(
+        section.title + section.instruction + (section.body ?? ""),
+      )
+    )
+      throw new Error(
+        `Rubrique ${index + 1} : le texte contient un caractère incompatible avec Word.`,
+      );
+    if (!section.body && !section.instruction)
+      throw new Error(
+        `Rubrique ${index + 1} : indiquez une consigne ou un texte type.`,
+      );
+    const error = workflowSectionError(section, data.fields);
+    if (error) throw new Error(`Rubrique ${index + 1} : ${error}`);
+  }
   db.exec("BEGIN IMMEDIATE");
   try {
-    const versions = teamTemplates();
-    const previous = versions.find((t) => t.id === data.previousId);
-    if (data.previousId && (!previous || previous.baseId !== base.id))
-      throw Object.assign(new Error("Modèle du cabinet introuvable."), {
-        status: 404,
-      });
-    if (previous && previous.family !== data.family)
+    const previous = data.previousId
+      ? getTeamTemplate(data.previousId)
+      : undefined;
+    if (
+      data.previousId &&
+      (!previous ||
+        previous.baseId !== data.baseId ||
+        previous.family !== data.family)
+    )
       throw Object.assign(new Error("Modèle du cabinet introuvable."), {
         status: 404,
       });
     const family = data.family;
     const revision = (previous?.revision ?? 0) + 1;
+    const wordFile =
+      upload?.meta ?? (data.removeWordFile ? undefined : previous?.wordFile);
+    if (!wordFile && (!data.fields.length || !data.sections.length))
+      throw new Error(
+        "Ajoutez au moins un champ et une rubrique au modèle sans fichier Word.",
+      );
+    if (wordFile) {
+      const labels = new Set(data.fields.map((f) => f.label.normalize("NFC")));
+      const missing = wordFile.fields.filter(
+        (name) => !labels.has(name.normalize("NFC")),
+      );
+      if (missing.length)
+        throw new Error(
+          `La fiche doit contenir les champs du fichier Word : ${missing.join(", ")}.`,
+        );
+      if (labels.has("Contenu"))
+        throw new Error(
+          "Le nom « Contenu » est réservé aux rubriques du document Word.",
+        );
+    }
+    const source = previous ?? base;
+    const category = data.category ?? source?.category;
+    const description = data.description ?? source?.description;
+    const output = data.output ?? source?.output;
+    if (!category || !description || !output)
+      throw new Error(
+        "Renseignez la catégorie, la description et le livrable du modèle.",
+      );
     const template: TeamTemplate = {
-      ...base,
+      ...source,
+      category,
+      kind: "draft",
+      taskId: base?.taskId ?? customTasks[category],
+      minDocuments: base?.minDocuments ?? 0,
+      description,
+      output,
       title: data.title,
       fields: data.fields,
       sections: data.sections,
       id: family + "." + revision,
       family,
       revision,
-      baseId: base.id,
+      baseId: data.baseId,
     };
-    const published = versions.find((t) => t.id === template.id);
+    if (wordFile) template.wordFile = wordFile;
+    else delete template.wordFile;
+    const digestFor = (id: string) =>
+      db
+        .prepare(
+          "SELECT digest FROM team_template_files WHERE workspace_id=? AND family=? AND revision=?",
+        )
+        .get(...revisionKey(id))?.digest as string | undefined;
+    const digest =
+      upload?.digest ??
+      (wordFile && previous ? digestFor(previous.id) : undefined);
+    if (wordFile && !digest)
+      throw new Error("Le fichier Word de cette publication est indisponible.");
+    const published = getTeamTemplate(template.id);
     if (published) {
-      if (JSON.stringify(published) !== JSON.stringify(template))
+      if (
+        JSON.stringify(published) !== JSON.stringify(template) ||
+        digestFor(published.id) !== digest
+      )
         throw Object.assign(
           new Error("Une autre version a été publiée. Rechargez les modèles."),
           { status: 409 },
@@ -109,6 +292,19 @@ export function publishTemplate(input: unknown) {
       revision,
       JSON.stringify(template),
     );
+    if (upload)
+      db.prepare("INSERT OR IGNORE INTO team_word_files VALUES(?,?,?)").run(
+        ws,
+        upload.digest,
+        upload.buffer,
+      );
+    if (digest)
+      db.prepare("INSERT INTO team_template_files VALUES(?,?,?,?)").run(
+        ws,
+        family,
+        revision,
+        digest,
+      );
     db.exec("COMMIT");
     return template;
   } catch (error) {

@@ -1,9 +1,21 @@
+import { clauseFields, substituteFields, validClauseFields } from "./clauses";
+
 export type WorkflowField = {
   id: string;
   label: string;
   placeholder: string;
   required?: boolean;
   multiline?: boolean;
+};
+export type WorkflowSection = {
+  title: string;
+  instruction: string;
+  body?: string;
+};
+export type TemplateWordFile = {
+  name: string;
+  fields: string[];
+  contentMarker: boolean;
 };
 export type WorkflowTemplate = {
   id: string;
@@ -16,12 +28,13 @@ export type WorkflowTemplate = {
   minDocuments: number;
   maxDocuments?: number;
   fields: WorkflowField[];
-  sections: { title: string; instruction: string }[];
+  sections: WorkflowSection[];
+  wordFile?: TemplateWordFile;
 };
 export type TeamTemplate = WorkflowTemplate & {
   family: string;
   revision: number;
-  baseId: string;
+  baseId: string | null;
 };
 export type WorkflowRun = {
   templateId: string;
@@ -501,8 +514,52 @@ export function missingFields(
     .filter((f) => f.required && !answers[f.id]?.trim())
     .map((f) => f.label);
 }
+const workflowFieldPattern = /\{\{([^{}\r\n]+)\}\}/g;
+const missingValue = "[À COMPLÉTER]";
+export const invalidWordCharacter =
+  /[\u0000-\u0008\u000b\u000c\u000e-\u001f\ud800-\udfff\ufffe\uffff]/u;
+
+export function workflowSectionError(
+  section: WorkflowSection,
+  fields: WorkflowField[],
+) {
+  const body = section.body ?? "";
+  if (!validClauseFields(body, workflowFieldPattern))
+    return "Insérez les champs sous la forme {{Libellé du champ}}.";
+  const labels = new Set(fields.map((f) => f.label.trim().normalize("NFC")));
+  const unknown = clauseFields(body, workflowFieldPattern).find(
+    (label) => !labels.has(label.normalize("NFC")),
+  );
+  if (unknown) return `Le champ « ${unknown} » est absent de la fiche.`;
+}
+
+export function workflowSectionText(
+  section: WorkflowSection,
+  fields: WorkflowField[],
+  answers: Record<string, string>,
+) {
+  if (!section.body?.trim()) return missingValue;
+  const values = new Map(
+    fields.map((f) => [f.label.trim().normalize("NFC"), answers[f.id]?.trim()]),
+  );
+  return substituteFields(
+    section.body,
+    workflowFieldPattern,
+    (label) => values.get(label.normalize("NFC")) || missingValue,
+    100_000,
+    `Le texte de la rubrique « ${section.title} » dépasse 100 000 caractères une fois les réponses insérées.`,
+  );
+}
+
 function literal(value: string) {
-  return value.replace(/[\\`*_{}\[\]<>#+!|~-]/g, "\\$&");
+  return (
+    value
+      .replace(/[\\`*_{}\[\]<>#+!|~&=.)-]/g, "\\$&")
+      // Keep an indented paragraph literal when Markdown is converted into Word.
+      .replace(/^[ \t]+/gm, (indent) =>
+        indent.replaceAll(" ", "&#32;").replaceAll("\t", "&#9;"),
+      )
+  );
 }
 export function workflowBrief(
   run: WorkflowRun,
@@ -521,5 +578,36 @@ export function workflowOutline(
   custom: WorkflowTemplate[] = [],
 ) {
   const template = findWorkflow(run.templateId, custom)!;
-  return `# ${literal(template.title)}\n\n*Trame de travail à compléter — aucune recherche juridique ni génération IA effectuée.*\n\n## Fiche de préparation\n\n${workflowBrief(run, custom)}\n\n${template.sections.map((s, i) => `## ${i + 1}. ${literal(s.title)}\n\n[À COMPLÉTER]\n\n*${literal(s.instruction)}*`).join("\n\n")}`;
+  const parts = [
+    `# ${literal(template.title)}`,
+    "*Trame de travail à compléter — aucune recherche juridique ni génération IA effectuée.*",
+    "## Fiche de préparation",
+    workflowBrief(run, custom),
+  ];
+  let length = parts.join("\n\n").length;
+  for (const [i, section] of template.sections.entries()) {
+    const body = section.body
+      ? workflowSectionText(section, template.fields, run.answers)
+          .split(/\r\n?|\n/)
+          .map(literal)
+          .join("\n\n")
+      : missingValue;
+    const heading = `## ${i + 1}. ${literal(section.title)}`;
+    const instruction = section.instruction
+      ? `\n\n*${literal(section.instruction)}*`
+      : "";
+    const block = `${heading}\n\n${body}${instruction}`;
+    length += 2 + block.length;
+    if (length > 800_000)
+      throw new Error(
+        "La trame remplie dépasse 800 000 caractères. Raccourcissez les réponses ou le texte des rubriques.",
+      );
+    parts.push(block);
+  }
+  const result = parts.join("\n\n");
+  if (invalidWordCharacter.test(result))
+    throw new Error(
+      "La trame contient un caractère incompatible avec Word. Vérifiez le texte du modèle et de ses réponses.",
+    );
+  return result;
 }

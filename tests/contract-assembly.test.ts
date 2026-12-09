@@ -5,6 +5,7 @@ import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import JSZip from "jszip";
+import { Document, Packer, Paragraph } from "docx";
 import mammoth from "mammoth";
 import { runWithAccess, type Role } from "../server/access";
 import { clauseExamples } from "../shared/clause-examples";
@@ -23,7 +24,8 @@ test("Assemblage du modèle de prestation et des publications du cabinet", async
   });
   const { changeClause } = await import("../server/clauses");
   const { assembleContract } = await import("../server/contract-assembly");
-  const { publishTemplate } = await import("../server/team-templates");
+  const { publishTemplate, inspectTemplateUpload } =
+    await import("../server/team-templates");
   const workspace = randomUUID(),
     other = randomUUID();
   function act<T>(role: Role, fn: () => T, workspaceId = workspace) {
@@ -159,6 +161,7 @@ test("Assemblage du modèle de prestation et des publications du cabinet", async
             {
               title: "Conditions du cabinet",
               instruction: "Vérifier le périmètre.",
+              body: "Pour {{Parties et qualité}}.\nRéférence : <mission>.",
             },
           ],
         }),
@@ -168,7 +171,7 @@ test("Assemblage du modèle de prestation et des publications du cabinet", async
       );
       assert.match(
         draft.html,
-        /Conditions du cabinet.*Vérifier le périmètre.*Clauses de prestation.*Recette.*Facturation.*Réversibilité/s,
+        /Conditions du cabinet.*Vérifier le périmètre.*<p>Pour Client &lt;A&gt;\.<\/p><p>Référence : &lt;mission&gt;\.<\/p>.*Clauses de prestation.*Recette.*Facturation.*Réversibilité/s,
       );
       assert.equal(draft.matterId, "");
       await assert.rejects(
@@ -187,6 +190,52 @@ test("Assemblage du modèle de prestation et des publications du cabinet", async
     },
   );
 
+  await t.test(
+    "Assemble les clauses révisées dans le papier à en-tête du cabinet",
+    async () => {
+      const source = await Packer.toBuffer(
+        new Document({
+          sections: [
+            {
+              children: [
+                new Paragraph("Mandat de {{Parties et qualité}}"),
+                new Paragraph("{{Contenu}}"),
+                new Paragraph("Cachet du cabinet"),
+              ],
+            },
+          ],
+        }),
+      );
+      const upload = await act("admin", () =>
+        inspectTemplateUpload("Prestation.docx", source),
+      );
+      const template = act("admin", () =>
+        publishTemplate(
+          {
+            family: randomUUID(),
+            baseId: base.id,
+            title: "Contrat du cabinet",
+            fields: base.fields,
+            sections: base.sections,
+          },
+          upload,
+        ),
+      );
+      const draft = await act("editor", () =>
+        assembleContract({ ...request, templateId: template.id }),
+      );
+      const office = act("reader", () =>
+        get<{ base64: string }>("office", "office:" + draft.id),
+      )!;
+      const zip = await JSZip.loadAsync(Buffer.from(office.base64, "base64"));
+      const xml = await zip.file("word/document.xml")!.async("string");
+      assert.ok(xml.indexOf("Mandat de Client &lt;A&gt;") >= 0);
+      const clause = xml.indexOf("pt-clause:" + receiptId + ":1");
+      assert.ok(clause > xml.indexOf("Mandat de Client"));
+      assert.ok(clause < xml.indexOf("Cachet du cabinet"));
+      assert.doesNotMatch(xml, /Fiche de préparation|\{\{Contenu\}\}/);
+    },
+  );
   await t.test(
     "Refuse les sélections ou champs invalides et protège les dossiers et publications de chaque espace",
     async () => {

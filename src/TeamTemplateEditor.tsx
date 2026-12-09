@@ -1,272 +1,929 @@
-import { useState } from "react";
-import { api } from "./api";
-import { Modal } from "./components";
+import { useEffect, useId, useRef, useState } from "react";
 import {
+  ArrowDown,
+  ArrowUp,
+  Eye,
+  PencilSimple,
+  Plus,
+} from "@phosphor-icons/react";
+import { api, uploadForm } from "./api";
+import { Markdown, Modal } from "./components";
+import TemplateWordFile from "./TemplateWordFile";
+import {
+  workflowOutline,
+  workflowSectionError,
+  workflowSectionText,
   workflowTemplates,
   type TeamTemplate,
+  type WorkflowField,
   type WorkflowTemplate,
 } from "../shared/workflows";
 
+type Section = WorkflowTemplate["sections"][number];
+type WordFile = NonNullable<WorkflowTemplate["wordFile"]>;
+type EditorMode = "create" | "manage";
+
+function emptyField(): WorkflowField {
+  return {
+    id: "f" + crypto.randomUUID(),
+    label: "",
+    placeholder: "",
+    multiline: true,
+  };
+}
+
+function editableTemplate(source?: WorkflowTemplate, revision = false) {
+  const fields = source?.fields ?? [emptyField()];
+  return {
+    family: crypto.randomUUID(),
+    title: source ? source.title + (revision ? "" : " — cabinet") : "",
+    category: source?.category ?? "Conseil",
+    description: source?.description ?? "",
+    output: source?.output ?? "",
+    wordFile: source?.wordFile,
+    fields,
+    boundLabels: Object.fromEntries(fields.map((f) => [f.id, f.label.trim()])),
+    sections: (source?.sections ?? [{ title: "", instruction: "" }]).map(
+      (section) => ({ ...section, editorKey: crypto.randomUUID() }),
+    ),
+  };
+}
+type Draft = ReturnType<typeof editableTemplate>;
+
+function distinctLabels(fields: WorkflowField[]) {
+  const keys = fields.map((f) =>
+    f.label.trim().normalize("NFC").toLocaleLowerCase("fr"),
+  );
+  return fields.map(
+    (_, i) => keys.indexOf(keys[i]) === keys.lastIndexOf(keys[i]),
+  );
+}
+
+const tokenPattern = /\{\{([^{}\r\n]+)\}\}/g;
+const uninsertable = /[{}\r\n]/;
+
+function bindFields(draft: Draft, fields: WorkflowField[]): Partial<Draft> {
+  const distinct = distinctLabels(fields);
+  if (fields.some((f, i) => !distinct[i] || !f.label.trim())) return { fields };
+
+  const replacements = new Map<string, string>();
+  const boundLabels = { ...draft.boundLabels };
+  for (const field of fields) {
+    const next = field.label.trim();
+    const previous = boundLabels[field.id];
+    // An uninsertable label still names a preparation field. Keep its former
+    // binding until its text tokens have been corrected.
+    if (
+      previous &&
+      previous !== next &&
+      uninsertable.test(next) &&
+      draft.sections.some((s) =>
+        Array.from((s.body ?? "").matchAll(tokenPattern)).some(
+          (m) => m[1].trim().normalize("NFC") === previous.normalize("NFC"),
+        ),
+      )
+    )
+      return { fields };
+    if (previous && previous !== next)
+      replacements.set(previous.normalize("NFC"), next);
+    boundLabels[field.id] = next;
+  }
+
+  // Resolve the complete set in one pass so swapping two field names
+  // preserves both bindings. Never substitute into an already rewritten token.
+  const sections = !replacements.size
+    ? draft.sections
+    : draft.sections.map((s) => {
+        if (!s.body) return s;
+        const body = s.body.replace(tokenPattern, (original, label: string) => {
+          const replacement = replacements.get(label.trim().normalize("NFC"));
+          return replacement === undefined
+            ? original
+            : "{{" + replacement + "}}";
+        });
+        return body === s.body ? s : { ...s, body };
+      });
+  return { fields, boundLabels, sections };
+}
+
+function SectionEditor({
+  section,
+  fields,
+  options,
+  index,
+  count,
+  allowEmpty,
+  onChange,
+  onMove,
+  onRemove,
+  disabled,
+}: {
+  section: Section;
+  fields: WorkflowField[];
+  options: WorkflowField[];
+  index: number;
+  count: number;
+  allowEmpty: boolean;
+  onChange: (patch: Partial<Section>) => void;
+  onMove: (direction: -1 | 1) => void;
+  onRemove: () => void;
+  disabled: boolean;
+}) {
+  const textarea = useRef<HTMLTextAreaElement>(null);
+  const [picked, setPicked] = useState("");
+  const [insertionError, setInsertionError] = useState("");
+  const bodyErrorId = useId();
+  const bodyError =
+    (section.body?.length ?? 0) > 6000
+      ? "Le texte de la rubrique est limité à 6 000 caractères."
+      : workflowSectionError(section, fields);
+  useEffect(() => {
+    textarea.current?.setCustomValidity(bodyError ?? "");
+  }, [bodyError]);
+  const field = options.find((f) => f.id === picked) ?? options[0];
+  const body = section.body ?? "";
+  function insertField() {
+    const input = textarea.current;
+    if (!field || !input) return;
+    const token = "{{" + field.label.trim() + "}}";
+    const start = input.selectionStart;
+    const end = input.selectionEnd;
+    if (body.length - (end - start) + token.length > input.maxLength) {
+      setInsertionError(
+        "Le texte de la rubrique est limité à 6 000 caractères.",
+      );
+      return;
+    }
+    setInsertionError("");
+    input.setRangeText(token, start, end, "end");
+    onChange({ body: input.value });
+    input.focus();
+  }
+  return (
+    <fieldset className="template-field" disabled={disabled}>
+      <legend>Rubrique {index + 1}</legend>
+      <label>
+        Titre de rubrique
+        <input
+          required
+          maxLength={180}
+          value={section.title}
+          onChange={(e) => onChange({ title: e.target.value })}
+        />
+      </label>
+      <label>
+        Texte de la rubrique
+        <textarea
+          ref={textarea}
+          maxLength={6000}
+          rows={4}
+          value={body}
+          placeholder="Rédigez le passage à reprendre dans le document."
+          aria-invalid={Boolean(bodyError)}
+          aria-describedby={
+            bodyError || insertionError ? bodyErrorId : undefined
+          }
+          onChange={(e) => {
+            setInsertionError("");
+            onChange({ body: e.target.value });
+          }}
+        />
+      </label>
+      {(bodyError || insertionError) && (
+        <p className="workflow-error" id={bodyErrorId}>
+          {bodyError || insertionError}
+        </p>
+      )}
+      {options.length > 0 && (
+        <div className="template-insertion">
+          <label>
+            Champ à insérer
+            <select
+              value={field.id}
+              onChange={(e) => setPicked(e.target.value)}
+            >
+              {options.map((f) => (
+                <option key={f.id} value={f.id}>
+                  {f.label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <button type="button" className="secondary" onClick={insertField}>
+            <Plus size={15} aria-hidden /> Insérer le champ
+          </button>
+        </div>
+      )}
+      <label>
+        Consigne
+        <textarea
+          required={!body.trim()}
+          maxLength={1500}
+          rows={2}
+          value={section.instruction}
+          placeholder="Indiquez au rédacteur ce qu’il doit compléter ou vérifier."
+          onChange={(e) => onChange({ instruction: e.target.value })}
+        />
+      </label>
+      <div className="template-row-actions">
+        <button
+          type="button"
+          className="text-button"
+          disabled={index === 0}
+          aria-label={`Monter la rubrique ${index + 1}`}
+          onClick={() => onMove(-1)}
+        >
+          <ArrowUp size={15} aria-hidden />
+          Monter
+        </button>
+        <button
+          type="button"
+          className="text-button"
+          disabled={index === count - 1}
+          aria-label={`Descendre la rubrique ${index + 1}`}
+          onClick={() => onMove(1)}
+        >
+          <ArrowDown size={15} aria-hidden />
+          Descendre
+        </button>
+        <button
+          type="button"
+          className="text-button"
+          disabled={count === 1 && !allowEmpty}
+          onClick={onRemove}
+        >
+          Retirer la rubrique {index + 1}
+        </button>
+      </div>
+    </fieldset>
+  );
+}
+
+function TemplatePreview({
+  draft,
+  answers,
+  setAnswer,
+  file,
+  revisionId,
+}: {
+  draft: Draft;
+  answers: Record<string, string>;
+  setAnswer: (id: string, value: string) => void;
+  file?: File;
+  revisionId?: string;
+}) {
+  const template: WorkflowTemplate = {
+    ...draft,
+    id: "template-preview",
+    title: draft.title.trim() || "Modèle sans titre",
+    taskId: "research",
+    kind: "draft",
+    minDocuments: 0,
+  };
+  let text = "";
+  let wordSections: string[] = [];
+  let error = "";
+  try {
+    if (draft.wordFile) {
+      wordSections = draft.sections.map((s) =>
+        workflowSectionText(s, draft.fields, answers),
+      );
+    } else
+      text = workflowOutline(
+        {
+          templateId: template.id,
+          answers,
+          documentIds: [],
+          planApproved: false,
+        },
+        [template],
+      );
+  } catch (e) {
+    error = (e as Error).message;
+  }
+  return (
+    <div className="template-preview-layout">
+      {draft.fields.length > 0 && (
+        <fieldset className="template-field template-preview-answers">
+          <legend>Réponses d’essai</legend>
+          <p>Ces réponses servent uniquement à l’aperçu.</p>
+          {draft.fields.map((f, index) => {
+            const Input = f.multiline ? "textarea" : "input";
+            return (
+              <label key={f.id}>
+                {f.label || `Champ ${index + 1}`}
+                <Input
+                  placeholder={f.placeholder}
+                  value={answers[f.id] ?? ""}
+                  maxLength={10000}
+                  onChange={(e) => setAnswer(f.id, e.target.value)}
+                />
+              </label>
+            );
+          })}
+        </fieldset>
+      )}
+      <section
+        className="template-preview-document"
+        aria-label={
+          draft.wordFile
+            ? "Aperçu du contenu à insérer"
+            : "Aperçu de la trame Word"
+        }
+      >
+        {draft.wordFile && (
+          <>
+            <TemplateWordFile
+              info={draft.wordFile}
+              file={file}
+              revisionId={revisionId}
+              busy={false}
+            />
+            <p>
+              Ouvrez le fichier source pour consulter la mise en page. Le
+              document généré reprendra vos réponses aux emplacements prévus
+              dans Word.
+            </p>
+          </>
+        )}
+        {error ? (
+          <p role="alert">{error}</p>
+        ) : draft.wordFile ? (
+          draft.sections.map((s, i) => (
+            <div key={s.editorKey} className="template-section-preview">
+              <h3>{s.title}</h3>
+              <p>{wordSections[i]}</p>
+              {s.instruction && <em>{s.instruction}</em>}
+            </div>
+          ))
+        ) : (
+          <Markdown text={text} />
+        )}
+      </section>
+    </div>
+  );
+}
+
 export default function TeamTemplateEditor({
+  initialMode,
   latest,
   onPublished,
   onClose,
 }: {
+  initialMode: EditorMode;
   latest: TeamTemplate[];
   onPublished: (t: TeamTemplate) => void;
   onClose: () => void;
 }) {
-  const sources = [
-    ...workflowTemplates.filter((t) => t.kind === "draft"),
-    ...latest,
-  ];
-  const [source, setSource] = useState<WorkflowTemplate>(sources[0]);
-  const [title, setTitle] = useState(source.title + " — cabinet");
-  const [fields, setFields] = useState(source.fields);
-  const [sections, setSections] = useState(source.sections);
-  const [newFamily, setNewFamily] = useState(() => crypto.randomUUID());
-  const [busy, setBusy] = useState(false);
+  const builtIns = workflowTemplates.filter((t) => t.kind === "draft");
+  const [source, setSource] = useState<
+    WorkflowTemplate | TeamTemplate | undefined
+  >(initialMode === "manage" ? builtIns[0] : undefined);
+  const [draft, setDraft] = useState(() => editableTemplate(source));
+  const [newFile, setNewFile] = useState<File>();
+  const [inspecting, setInspecting] = useState(false);
+  const [publishing, setPublishing] = useState(false);
+  const busy = publishing || inspecting;
   const [error, setError] = useState("");
-  const previous = latest.find((t) => t.id === source.id);
-  function select(id: string) {
-    const t = sources.find((item) => item.id === id)!;
-    setNewFamily(crypto.randomUUID());
-    setSource(t);
-    setFields(t.fields);
-    setSections(t.sections);
-    setError("");
-    setTitle(
-      latest.some((item) => item.id === id) ? t.title : t.title + " — cabinet",
+  const [preview, setPreview] = useState(false);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [ready, setReady] = useState(false);
+  const form = useRef<HTMLFormElement>(null);
+  const previewButton = useRef<HTMLButtonElement>(null);
+  const [dirty, setDirty] = useState(false);
+  useEffect(() => {
+    if (!dirty) return;
+    const prevent = (event: BeforeUnloadEvent) => event.preventDefault();
+    window.addEventListener("beforeunload", prevent);
+    return () => window.removeEventListener("beforeunload", prevent);
+  }, [dirty]);
+  function confirmDiscard() {
+    return (
+      !dirty ||
+      window.confirm("Abandonner les modifications apportées à ce modèle ?")
     );
+  }
+  function close() {
+    if (!busy && confirmDiscard()) onClose();
+  }
+  const previous = source && "family" in source ? source : undefined;
+  const revisions =
+    previous && !latest.some((t) => t.id === previous.id)
+      ? [previous, ...latest]
+      : latest;
+  function select(id: string) {
+    if (!confirmDiscard()) return;
+    setDirty(false);
+    const next =
+      revisions.find((t) => t.id === id) ??
+      builtIns.find((item) => item.id === id);
+    setSource(next);
+    setDraft(editableTemplate(next, Boolean(next && "family" in next)));
+    setNewFile(undefined);
+    setError("");
+    setAnswers({});
+  }
+  function update(patch: Partial<Draft>) {
+    setDraft((old) => ({ ...old, ...patch }));
+    setDirty(true);
+    setError("");
+  }
+  async function importWordFile(file: File) {
+    if (!/\.(docx|dotx)$/i.test(file.name))
+      throw new Error("Choisissez un document DOCX ou un modèle DOTX.");
+    if (file.size > 10 * 1024 * 1024)
+      throw new Error("Le fichier Word dépasse la limite de 10 Mo.");
+    setInspecting(true);
+    try {
+      const info = await uploadForm<WordFile>(
+        "/api/team-templates/inspect",
+        file,
+        {},
+      );
+      const fields = draft.fields.filter(
+        (f) => f.label.trim() || f.placeholder.trim() || f.required,
+      );
+      for (const label of info.fields) {
+        const key = label.trim().normalize("NFC").toLocaleLowerCase("fr");
+        const index = fields.findIndex(
+          (f) =>
+            f.label.trim().normalize("NFC").toLocaleLowerCase("fr") === key,
+        );
+        if (index >= 0) fields[index] = { ...fields[index], label };
+        else
+          fields.push({
+            ...emptyField(),
+            label,
+            required: true,
+            multiline: false,
+          });
+      }
+      if (fields.length > 15)
+        throw new Error(
+          "Le fichier et la fiche réunissent plus de 15 champs. Retirez les champs inutilisés ou adaptez le document Word.",
+        );
+      const sections = draft.sections.filter(
+        (s) => s.title.trim() || s.instruction.trim() || s.body?.trim(),
+      );
+      const title =
+        info.name
+          .replace(/\.(docx|dotx)$/i, "")
+          .trim()
+          .slice(0, 180) || "Document du cabinet";
+      update({
+        sections,
+        ...bindFields({ ...draft, sections }, fields),
+        title: draft.title.trim() ? draft.title : title,
+        output: draft.output.trim() ? draft.output : title,
+        description: draft.description.trim()
+          ? draft.description
+          : `Préparer le document « ${title} » du cabinet.`,
+        wordFile: info,
+      });
+      setNewFile(file);
+    } finally {
+      setInspecting(false);
+    }
+  }
+  function removeWordFile() {
+    setNewFile(undefined);
+    update({
+      wordFile: undefined,
+      fields: draft.fields.length ? draft.fields : [emptyField()],
+      sections: draft.sections.length
+        ? draft.sections
+        : [
+            {
+              editorKey: crypto.randomUUID(),
+              title: "",
+              instruction: "",
+            },
+          ],
+    });
+  }
+  const distinct = distinctLabels(draft.fields);
+  const wordLabels = new Set(
+    draft.wordFile?.fields.map((label) => label.trim().normalize("NFC")),
+  );
+  const wordFieldIds = new Set(
+    draft.fields
+      .filter((f) => wordLabels.has(draft.boundLabels[f.id]?.normalize("NFC")))
+      .map((f) => f.id),
+  );
+  const labelErrors = draft.fields.map((f, i) => {
+    if (!distinct[i] && f.label.trim()) return "Ce libellé est déjà utilisé.";
+    if (
+      uninsertable.test(f.label) &&
+      draft.boundLabels[f.id] !== f.label.trim()
+    )
+      return "Choisissez un libellé sans accolades pour conserver ses références dans le texte.";
+    return "";
+  });
+  const unresolvedFields = draft.fields.some(
+    (f) => (draft.boundLabels[f.id] ?? "") !== f.label.trim(),
+  );
+  const bindingError =
+    labelErrors.find(Boolean) ||
+    (unresolvedFields
+      ? "Terminez la saisie des libellés pour retrouver les champs dans le texte."
+      : "");
+  const options = draft.fields.filter(
+    (f, i) =>
+      f.label.trim() &&
+      distinct[i] &&
+      !uninsertable.test(f.label) &&
+      draft.boundLabels[f.id] === f.label.trim(),
+  );
+  function changeField(index: number, patch: Partial<WorkflowField>) {
+    const fields = draft.fields.map((f, i) =>
+      i === index ? { ...f, ...patch } : f,
+    );
+    update(patch.label === undefined ? { fields } : bindFields(draft, fields));
+  }
+  function changeSections(sections: Draft["sections"]) {
+    update({ sections, ...bindFields({ ...draft, sections }, draft.fields) });
+  }
+  function moveSection(index: number, direction: -1 | 1) {
+    const sections = [...draft.sections];
+    const dest = index + direction;
+    [sections[index], sections[dest]] = [sections[dest], sections[index]];
+    update({ sections });
+  }
+  async function publish() {
+    if (busy || (preview && !ready)) return;
+    if (bindingError) return setError(bindingError);
+    setPublishing(true);
+    setError("");
+    try {
+      const template = {
+        family: previous?.family ?? draft.family,
+        baseId: previous ? previous.baseId : (source?.id ?? null),
+        previousId: previous?.id,
+        title: draft.title,
+        category: draft.category,
+        description: draft.description,
+        output: draft.output,
+        fields: draft.fields,
+        sections: draft.sections.map(({ editorKey, ...s }) => s),
+        ...(previous?.wordFile && !draft.wordFile && { removeWordFile: true }),
+      };
+      const saved = newFile
+        ? await uploadForm<TeamTemplate>("/api/team-templates", newFile, {
+            template: JSON.stringify(template),
+          })
+        : await api<TeamTemplate>("/team-templates", template);
+      onPublished(saved);
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setPublishing(false);
+    }
   }
   return (
     <Modal
-      title="Publier un modèle du cabinet"
+      title={
+        initialMode === "create"
+          ? "Créer un modèle du cabinet"
+          : "Publier un modèle du cabinet"
+      }
       wide
-      onClose={() => {
-        if (!busy) onClose();
-      }}
+      onClose={close}
     >
       <form
+        ref={form}
         className="piece-form team-template-editor"
-        onSubmit={async (e) => {
+        onSubmit={(e) => {
           e.preventDefault();
-          setBusy(true);
-          setError("");
-          try {
-            const saved = await api<TeamTemplate>("/team-templates", {
-              family: previous?.family ?? newFamily,
-              baseId: previous?.baseId ?? source.id,
-              previousId: previous?.id,
-              title,
-              fields,
-              sections,
-            });
-            onPublished(saved);
-          } catch (err) {
-            setError((err as Error).message);
-          } finally {
-            setBusy(false);
-          }
+          if (!preview) void publish();
         }}
       >
-        <div className="template-source">
-          <label>
-            Trame à adapter
-            <select
-              disabled={busy}
-              value={source.id}
-              onChange={(e) => select(e.target.value)}
-            >
-              <optgroup label="Trames de départ">
-                {sources
-                  .filter((t) => !("revision" in t))
-                  .map((t) => (
-                    <option key={t.id} value={t.id}>
-                      {t.title}
-                    </option>
-                  ))}
-              </optgroup>
-              {latest.length > 0 && (
-                <optgroup label="Réviser un modèle publié">
-                  {latest.map((t) => (
-                    <option key={t.id} value={t.id}>
-                      {t.title} · v{t.revision}
-                    </option>
-                  ))}
-                </optgroup>
-              )}
-            </select>
-          </label>
-          <label>
-            Nom du modèle
-            <input
-              value={title}
-              disabled={busy}
-              required
-              maxLength={180}
-              onChange={(e) => setTitle(e.target.value)}
-            />
-          </label>
-        </div>
         <nav
           className="template-editor-nav"
           aria-label="Accès rapide aux parties du modèle"
         >
-          <button
-            type="button"
-            className="text-button"
-            onClick={() =>
-              document.getElementById("template-fields-heading")?.focus()
-            }
-          >
-            Champs ({fields.length})
-          </button>
-          <button
-            type="button"
-            className="text-button"
-            onClick={() =>
-              document.getElementById("template-sections-heading")?.focus()
-            }
-          >
-            Rubriques ({sections.length})
-          </button>
-        </nav>
-        <h3 id="template-fields-heading" tabIndex={-1}>
-          Champs de préparation
-        </h3>
-        {fields.map((f, i) => {
-          const change = (patch: Partial<typeof f>) =>
-            setFields((old) =>
-              old.map((v, j) => (j === i ? { ...v, ...patch } : v)),
-            );
-          return (
-            <fieldset key={f.id} className="template-field" disabled={busy}>
-              <legend>Champ {i + 1}</legend>
-              <label>
-                Libellé
-                <input
-                  required
-                  maxLength={180}
-                  value={f.label}
-                  onChange={(e) => change({ label: e.target.value })}
-                />
-              </label>
-              <label>
-                Indication de saisie
-                <input
-                  maxLength={800}
-                  value={f.placeholder}
-                  onChange={(e) => change({ placeholder: e.target.value })}
-                />
-              </label>
-              <label className="template-check">
-                <input
-                  type="checkbox"
-                  checked={!!f.required}
-                  onChange={(e) => change({ required: e.target.checked })}
-                />
-                Champ obligatoire
-              </label>
+          {!preview && (
+            <>
               <button
                 type="button"
                 className="text-button"
-                disabled={fields.length === 1}
-                onClick={() => setFields(fields.filter((_, j) => j !== i))}
+                onClick={() =>
+                  document.getElementById("template-fields-heading")?.focus()
+                }
               >
-                Retirer le champ {i + 1}
+                Champs ({draft.fields.length})
               </button>
-            </fieldset>
-          );
-        })}
-        <button
-          type="button"
-          className="secondary"
-          disabled={busy || fields.length >= 15}
-          onClick={() =>
-            setFields([
-              ...fields,
-              {
-                id: "f" + crypto.randomUUID(),
-                label: "",
-                placeholder: "",
-                multiline: true,
-              },
-            ])
-          }
-        >
-          Ajouter un champ
-        </button>
-        <h3 id="template-sections-heading" tabIndex={-1}>
-          Rubriques du plan
-        </h3>
-        {sections.map((s, i) => (
-          <fieldset key={i} className="template-field" disabled={busy}>
-            <legend>Rubrique {i + 1}</legend>
-            <label>
-              Titre de rubrique
-              <input
-                required
-                maxLength={180}
-                value={s.title}
-                onChange={(e) =>
-                  setSections(
-                    sections.map((v, j) =>
-                      j === i ? { ...v, title: e.target.value } : v,
-                    ),
-                  )
+              <button
+                type="button"
+                className="text-button"
+                onClick={() =>
+                  document.getElementById("template-sections-heading")?.focus()
                 }
-              />
-            </label>
-            <label>
-              Consigne
-              <textarea
-                required
-                maxLength={1500}
-                value={s.instruction}
-                onChange={(e) =>
-                  setSections(
-                    sections.map((v, j) =>
-                      j === i ? { ...v, instruction: e.target.value } : v,
-                    ),
-                  )
-                }
-              />
-            </label>
+              >
+                Rubriques ({draft.sections.length})
+              </button>
+            </>
+          )}
+          <button
+            ref={previewButton}
+            type="button"
+            className="secondary template-preview-toggle"
+            disabled={busy}
+            onClick={() => {
+              if (!preview)
+                setReady(
+                  !bindingError && Boolean(form.current?.checkValidity()),
+                );
+              setPreview(!preview);
+              requestAnimationFrame(() => previewButton.current?.focus());
+            }}
+          >
+            {preview ? (
+              <PencilSimple size={16} aria-hidden />
+            ) : (
+              <Eye size={16} aria-hidden />
+            )}
+            {preview ? "Modifier le modèle" : "Aperçu du modèle"}
+          </button>
+        </nav>
+        {preview ? (
+          bindingError ? (
+            <p className="workflow-error" role="alert">
+              {bindingError}
+            </p>
+          ) : (
+            <TemplatePreview
+              draft={draft}
+              answers={answers}
+              file={newFile}
+              revisionId={previous?.id}
+              setAnswer={(id, value) =>
+                setAnswers((old) => ({ ...old, [id]: value }))
+              }
+            />
+          )
+        ) : (
+          <>
+            {initialMode === "manage" && (
+              <label>
+                Trame à adapter
+                <select
+                  disabled={busy}
+                  value={source?.id}
+                  onChange={(e) => select(e.target.value)}
+                >
+                  <optgroup label="Trames de départ">
+                    {builtIns.map((t) => (
+                      <option key={t.id} value={t.id}>
+                        {t.title}
+                      </option>
+                    ))}
+                  </optgroup>
+                  {revisions.length > 0 && (
+                    <optgroup label="Réviser un modèle publié">
+                      {revisions.map((t) => (
+                        <option key={t.id} value={t.id}>
+                          {t.title} · v{t.revision}
+                        </option>
+                      ))}
+                    </optgroup>
+                  )}
+                </select>
+              </label>
+            )}
+            <TemplateWordFile
+              key={draft.family}
+              info={draft.wordFile}
+              file={newFile}
+              revisionId={previous?.id}
+              busy={busy}
+              onChoose={importWordFile}
+              onRemove={removeWordFile}
+            />
+            {inspecting && <p role="status">Lecture du fichier Word…</p>}
+            <div className="template-source">
+              <label>
+                Nom du modèle
+                <input
+                  value={draft.title}
+                  disabled={busy}
+                  required
+                  maxLength={180}
+                  onChange={(e) => update({ title: e.target.value })}
+                />
+              </label>
+              <label>
+                Catégorie
+                <select
+                  value={draft.category}
+                  disabled={busy}
+                  onChange={(e) =>
+                    update({
+                      category: e.target.value as WorkflowTemplate["category"],
+                    })
+                  }
+                >
+                  {["Contentieux", "Contrats", "Conseil"].map((item) => (
+                    <option key={item}>{item}</option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Description
+                <textarea
+                  value={draft.description}
+                  disabled={busy}
+                  required
+                  maxLength={800}
+                  placeholder="Quand utiliser ce modèle ?"
+                  rows={2}
+                  onChange={(e) => update({ description: e.target.value })}
+                />
+              </label>
+              <label>
+                Livrable attendu
+                <input
+                  value={draft.output}
+                  disabled={busy}
+                  required
+                  maxLength={300}
+                  placeholder="Ex. Lettre de mission"
+                  onChange={(e) => update({ output: e.target.value })}
+                />
+              </label>
+            </div>
+            <h3 id="template-fields-heading" tabIndex={-1}>
+              Champs de préparation
+            </h3>
+            {draft.fields.map((f, i) => (
+              <fieldset key={f.id} className="template-field" disabled={busy}>
+                <legend>Champ {i + 1}</legend>
+                <div className="template-source">
+                  <label>
+                    Libellé
+                    <input
+                      required
+                      maxLength={180}
+                      value={f.label}
+                      readOnly={wordFieldIds.has(f.id)}
+                      aria-invalid={Boolean(labelErrors[i])}
+                      aria-describedby={
+                        labelErrors[i] ? f.id + "-label-error" : undefined
+                      }
+                      ref={(input) => {
+                        input?.setCustomValidity(labelErrors[i]);
+                      }}
+                      onChange={(e) =>
+                        changeField(i, { label: e.target.value })
+                      }
+                    />
+                    {wordFieldIds.has(f.id) && (
+                      <small className="template-file-hint">
+                        Libellé repris du fichier Word.
+                      </small>
+                    )}
+                  </label>
+                  {labelErrors[i] && (
+                    <p className="workflow-error" id={f.id + "-label-error"}>
+                      {labelErrors[i]}
+                    </p>
+                  )}
+                  <label>
+                    Indication de saisie
+                    <input
+                      maxLength={800}
+                      value={f.placeholder}
+                      onChange={(e) =>
+                        changeField(i, { placeholder: e.target.value })
+                      }
+                    />
+                  </label>
+                </div>
+                <div className="template-row-actions">
+                  <label className="template-check">
+                    <input
+                      type="checkbox"
+                      checked={!!f.required}
+                      onChange={(e) =>
+                        changeField(i, { required: e.target.checked })
+                      }
+                    />
+                    Champ obligatoire
+                  </label>
+                  <label className="template-check">
+                    <input
+                      type="checkbox"
+                      checked={!!f.multiline}
+                      onChange={(e) =>
+                        changeField(i, { multiline: e.target.checked })
+                      }
+                    />
+                    Réponse sur plusieurs lignes
+                  </label>
+                  <button
+                    type="button"
+                    className="text-button"
+                    disabled={
+                      wordFieldIds.has(f.id) ||
+                      (!draft.wordFile && draft.fields.length === 1)
+                    }
+                    onClick={() =>
+                      update(
+                        bindFields(
+                          draft,
+                          draft.fields.filter((_, j) => j !== i),
+                        ),
+                      )
+                    }
+                  >
+                    Retirer le champ {i + 1}
+                  </button>
+                </div>
+              </fieldset>
+            ))}
             <button
               type="button"
-              className="text-button"
-              disabled={sections.length === 1}
-              onClick={() => setSections(sections.filter((_, j) => j !== i))}
+              className="secondary"
+              disabled={busy || draft.fields.length >= 15}
+              onClick={() =>
+                update({ fields: [...draft.fields, emptyField()] })
+              }
             >
-              Retirer la rubrique {i + 1}
+              <Plus size={15} aria-hidden />
+              Ajouter un champ
             </button>
-          </fieldset>
-        ))}
-        <button
-          type="button"
-          className="secondary"
-          disabled={busy || sections.length >= 30}
-          onClick={() =>
-            setSections([...sections, { title: "", instruction: "" }])
-          }
-        >
-          Ajouter une rubrique
-        </button>
-        {error && <p role="alert">{error}</p>}
+            <h3 id="template-sections-heading" tabIndex={-1}>
+              Rubriques du plan
+            </h3>
+            {draft.sections.map((section, i) => (
+              <SectionEditor
+                key={section.editorKey}
+                section={section}
+                fields={draft.fields}
+                options={options}
+                index={i}
+                count={draft.sections.length}
+                allowEmpty={Boolean(draft.wordFile)}
+                disabled={busy}
+                onChange={(patch) =>
+                  changeSections(
+                    draft.sections.map((s, j) =>
+                      i === j ? { ...s, ...patch } : s,
+                    ),
+                  )
+                }
+                onMove={(direction) => moveSection(i, direction)}
+                onRemove={() =>
+                  changeSections(draft.sections.filter((_, j) => j !== i))
+                }
+              />
+            ))}
+            <button
+              type="button"
+              className="secondary"
+              disabled={busy || draft.sections.length >= 30}
+              onClick={() =>
+                update({
+                  sections: [
+                    ...draft.sections,
+                    {
+                      editorKey: crypto.randomUUID(),
+                      title: "",
+                      instruction: "",
+                    },
+                  ],
+                })
+              }
+            >
+              <Plus size={15} aria-hidden />
+              Ajouter une rubrique
+            </button>
+          </>
+        )}
+        {error && (
+          <p role="alert" className="workflow-error">
+            {error}
+          </p>
+        )}
         <div className="modal-footer">
           <span className="template-publication-note">
-            Visible par les membres du cabinet après publication.
+            {preview && !ready
+              ? "Complétez la fiche du modèle pour le publier."
+              : "Visible par les membres du cabinet après publication."}
           </span>
           <button
             type="button"
             className="secondary"
             disabled={busy}
-            onClick={onClose}
+            onClick={close}
           >
             Annuler
           </button>
-          <button className="primary" disabled={busy}>
+          <button
+            className="primary"
+            type={preview ? "button" : "submit"}
+            onClick={preview ? publish : undefined}
+            disabled={busy || (preview && !ready)}
+          >
             Publier la version {(previous?.revision ?? 0) + 1}
           </button>
         </div>

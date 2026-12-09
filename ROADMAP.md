@@ -124,3 +124,9 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 
 - [x] Choisir les variantes publiées de recette, facturation et réversibilité depuis le modèle de prestation de services ou une adaptation du cabinet.
 - [x] Saisir une seule fois les champs communs et créer un Word sans IA. Chaque clause garde sa révision pour la relecture dans Euro-Office. [Parcours d’assemblage](README.md#assembler-un-contrat-de-prestation-avec-le-clausier)
+
+### Sixième lot — créateur de modèles de rédaction
+
+- [x] Créer un modèle vierge dans le cabinet, définir ses champs et ses rubriques, et insérer les réponses dans le texte du document.
+- [x] Essayer le modèle avec des valeurs fictives, publier une version, puis l’utiliser sur un dossier pour générer une trame Word sans IA. [Guide du créateur](README.md#créer-un-modèle-de-rédaction)
+- [x] Importer un fichier DOCX ou DOTX avec l’identité du cabinet. Les documents produits conservent le logo, les mentions et la mise en page de la version utilisée. [Importer le papier à en-tête](README.md#importer-le-papier-à-en-tête-du-cabinet)

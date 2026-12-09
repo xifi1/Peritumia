@@ -12,6 +12,7 @@ import {
   FileText,
   MagnifyingGlass,
   Paperclip,
+  Plus,
   Sparkle,
 } from "@phosphor-icons/react";
 import {
@@ -45,7 +46,7 @@ export default function WorkflowLibrary(props: Props) {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Tous");
   const [selected, setSelected] = useState<WorkflowTemplate>();
-  const [editing, setEditing] = useState(false);
+  const [editing, setEditing] = useState<"create" | "manage" | null>(null);
   const families = new Map<string, TeamTemplate>();
   for (const t of props.custom)
     if ((families.get(t.family)?.revision ?? 0) < t.revision)
@@ -76,18 +77,27 @@ export default function WorkflowLibrary(props: Props) {
           </p>
         </div>
         {props.manageTemplates && (
-          <button className="secondary" onClick={() => setEditing(true)}>
-            Gérer les modèles du cabinet
-          </button>
+          <div className="button-row">
+            <button className="primary" onClick={() => setEditing("create")}>
+              <Plus size={16} aria-hidden="true" />
+              Créer un modèle
+            </button>
+            <button className="secondary" onClick={() => setEditing("manage")}>
+              Gérer les modèles du cabinet
+            </button>
+          </div>
         )}
       </div>
       {editing && (
         <TeamTemplateEditor
+          initialMode={editing}
           latest={latest}
-          onClose={() => setEditing(false)}
+          onClose={() => setEditing(null)}
           onPublished={(t) => {
             props.onPublish(t);
-            setEditing(false);
+            setQuery("");
+            setCategory("Tous");
+            setEditing(null);
           }}
         />
       )}
@@ -360,9 +370,16 @@ function Preparation({
     >
       <form className="workflow-preparation workflow-sheet" onSubmit={submit}>
         <div className="workflow-form-main">
-          <p className="workflow-required-note">
-            Les champs marqués d’un astérisque sont obligatoires.
-          </p>
+          {template.wordFile && (
+            <p className="workflow-required-note">
+              Document Word du cabinet · {template.wordFile.name}
+            </p>
+          )}
+          {template.fields.some((f) => f.required) && (
+            <p className="workflow-required-note">
+              Les champs marqués d’un astérisque sont obligatoires.
+            </p>
+          )}
           {supportsAssembly(template) && (
             <div className="workflow-assembly-entry">
               <button
@@ -505,14 +522,16 @@ function Preparation({
         <aside className="workflow-preview">
           <span className="eyebrow">Livrable attendu</span>
           <h3>{template.output}</h3>
-          <details className="workflow-plan">
-            <summary>Consulter le plan du modèle</summary>
-            <ol>
-              {template.sections.map((s, i) => (
-                <li key={i}>{s.title}</li>
-              ))}
-            </ol>
-          </details>
+          {template.sections.length > 0 && (
+            <details className="workflow-plan">
+              <summary>Consulter le plan du modèle</summary>
+              <ol>
+                {template.sections.map((s, i) => (
+                  <li key={i}>{s.title}</li>
+                ))}
+              </ol>
+            </details>
+          )}
           <fieldset className="workflow-mode">
             <legend>Travail avec l’assistant</legend>
             <label>
@@ -553,9 +572,11 @@ function Preparation({
           )}
           {working && <Busy text={working} />}
           <p className="workflow-required-note">
-            {template.kind === "draft"
-              ? "La trame Word reprend vos réponses et le plan. L’assistant ouvre une demande que vous pourrez relire avant l’envoi."
-              : "Vous pourrez relire la demande dans l’assistant avant de l’envoyer."}
+            {template.wordFile
+              ? "Le document Word reprend le fichier du cabinet et les réponses de cette fiche."
+              : template.kind === "draft"
+                ? "La trame Word reprend vos réponses et le plan. L’assistant ouvre une demande que vous pourrez relire avant l’envoi."
+                : "Vous pourrez relire la demande dans l’assistant avant de l’envoyer."}
           </p>
           <div>
             {template.kind === "draft" && (

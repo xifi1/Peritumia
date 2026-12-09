@@ -8,13 +8,14 @@ import { join } from "node:path";
 import { createServer } from "node:http";
 import { randomUUID } from "node:crypto";
 import jwt from "jsonwebtoken";
-import { Document, Packer, Paragraph } from "docx";
+import { Document, Header, Packer, Paragraph } from "docx";
+import JSZip from "jszip";
 import mammoth from "mammoth";
 
 test(
   "Euro-Office: Word natif, sauvegarde explicite, temporaire, JWT, SSRF et suppression",
   { timeout: 30000 },
-  async () => {
+  async (t) => {
     const dir = mkdtempSync(join(tmpdir(), "peritumia-office-"));
     const secret = "test-only-secret-for-isolated-office-integration";
     const buffer = await Packer.toBuffer(
@@ -27,6 +28,7 @@ test(
       }),
     );
     let downloads = 0;
+    let cabinetWord: Buffer | undefined;
     let releaseSlow: (() => void) | undefined;
     let slowStarted: (() => void) | undefined;
     const started = new Promise<void>((resolve) => {
@@ -39,6 +41,8 @@ test(
         return;
       }
       if (req.url === "/healthcheck") return void res.end("true");
+      if (req.url?.endsWith("/cabinet.docx") && cabinetWord)
+        return void res.end(cabinetWord);
       if (req.url?.endsWith("/test.docx")) {
         downloads++;
         return void res.end(buffer);
@@ -368,6 +372,119 @@ test(
           })
         ).status,
         410,
+      );
+      await t.test(
+        "Une trame Word du cabinet reste native en session temporaire jusqu’à son enregistrement",
+        async () => {
+          const team = await request("/account/teams", {
+            name: "Cabinet des Rives",
+          });
+          assert.ok(team.ok, await team.text());
+          const original = await Packer.toBuffer(
+            new Document({
+              sections: [
+                {
+                  headers: {
+                    default: new Header({
+                      children: [
+                        new Paragraph("Cabinet des Rives — Correspondance"),
+                      ],
+                    }),
+                  },
+                  children: [new Paragraph("Mission pour {{Client}}.")],
+                },
+              ],
+            }),
+          );
+          const form = new FormData();
+          form.append(
+            "file",
+            new Blob([Uint8Array.from(original)]),
+            "Mission.docx",
+          );
+          form.append(
+            "template",
+            JSON.stringify({
+              family: randomUUID(),
+              baseId: null,
+              title: "Mission",
+              category: "Conseil",
+              description: "Mission du cabinet",
+              output: "Lettre",
+              fields: [
+                {
+                  id: "client",
+                  label: "Client",
+                  placeholder: "",
+                  required: true,
+                },
+              ],
+              sections: [],
+            }),
+          );
+          const publication = await fetch(base + "/api/team-templates", {
+            method: "POST",
+            headers: { Cookie: cookie, "x-peritumia-client": "local" },
+            body: form,
+          });
+          const template = await publication.json();
+          assert.ok(publication.ok, template.error);
+          const working = {
+            id: randomUUID(),
+            title: "Lettre temporaire",
+            matterId: "",
+            html: "",
+            updatedAt: new Date().toISOString(),
+          };
+          const sessionResponse = await request("/office/sessions", {
+            draft: working,
+            origin: base,
+            templateSource: {
+              templateId: template.id,
+              answers: { client: "Atelier Boréal" },
+            },
+          });
+          const session = await sessionResponse.json();
+          assert.ok(sessionResponse.ok, session.error);
+          const file = await fetch(session.config.document.url);
+          assert.ok(file.ok);
+          cabinetWord = Buffer.from(await file.arrayBuffer());
+          assert.match(
+            (await mammoth.extractRawText({ buffer: cabinetWord })).value,
+            /Mission pour Atelier Boréal\./,
+          );
+          const zip = await JSZip.loadAsync(cabinetWord);
+          const header = zip.file(/^word\/header\d+\.xml$/)[0];
+          assert.ok(header);
+          assert.match(
+            await header.async("text"),
+            /Cabinet des Rives — Correspondance/,
+          );
+          assert.equal((await state()).drafts.length, 0);
+          assert.equal(
+            (await request(`/office/drafts/${working.id}/versions`)).status,
+            404,
+          );
+          const result = await request(
+            `/office/sessions/${session.sessionId}/save`,
+            {
+              draft: working,
+              url: `http://127.0.0.1:3410/cache/files/data/${session.config.document.key}_1/cabinet.docx`,
+            },
+          );
+          assert.ok(result.ok, await result.text());
+          const history = await (
+            await request(`/office/drafts/${working.id}/versions`)
+          ).json();
+          assert.equal(history.length, 1);
+          const savedFile = await request(
+            `/office/drafts/${working.id}/versions/${history[0].id}/docx`,
+          );
+          assert.deepEqual(
+            Buffer.from(await savedFile.arrayBuffer()),
+            cabinetWord,
+          );
+        },
       );
     } finally {
       child.kill();

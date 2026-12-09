@@ -136,7 +136,21 @@ Dans **Mes documents**, ouvrez **Historique** sur la carte du document ou depuis
 
 **Consigner une relecture** associe à la version choisie une référence, la date retenue pour le dossier et la conclusion du relecteur. Pour un identifiant LEGI cité, Peritumia conserve le texte de la version de l’article, sa note et la date d’export du corpus local. Le relecteur peut préciser la date de son contrôle sur la source officielle ou saisir une autre référence avec son lien. L’application enregistre l’auteur et l’heure de la relecture. Le lecteur d’un dossier partagé peut consulter les relectures et comparer ses versions.
 
-Dans un espace de cabinet, un administrateur ouvre **Modèles juridiques → Gérer les modèles du cabinet**, choisit une trame de rédaction, adapte ses champs et ses rubriques, puis publie. Les éditeurs du cabinet retrouvent la dernière publication dans leur bibliothèque. Chaque travail garde la version du modèle avec laquelle il a commencé, y compris si un autre membre publie une révision pendant la préparation. Le bouton **Créer une trame Word** fonctionne sans IA.
+### Créer un modèle de rédaction
+
+Dans un espace de cabinet, un administrateur ouvre **Modèles juridiques → Créer un modèle**. Donnez un nom au modèle, choisissez sa catégorie et précisez son usage et le livrable attendu. Ajoutez les champs que la personne chargée du dossier devra renseigner, puis organisez les rubriques du document.
+
+Par exemple, pour une lettre de mission, créez un champ **Nom du client**. Dans le texte d’une rubrique, écrivez « À l’attention de », puis utilisez **Insérer le champ** pour ajouter le nom à cet endroit. Dans **Aperçu du modèle**, essayez une valeur fictive pour vérifier le rendu avant de publier.
+
+Les éditeurs du cabinet retrouvent le modèle publié dans **Modèles juridiques**. Ils remplissent la fiche et choisissent **Créer une trame Word** pour obtenir le texte personnalisé sans IA. Pour adapter une trame existante ou réviser une publication, utilisez **Gérer les modèles du cabinet**. Chaque travail conserve la version avec laquelle il a commencé.
+
+### Importer le papier à en-tête du cabinet
+
+Dans **Modèles juridiques → Créer un modèle**, choisissez **Importer un fichier Word** et sélectionnez un document **DOCX** ou un modèle **DOTX** de 10 Mo maximum. Vous pouvez publier directement un papier à en-tête. Les copies Word conservent le logo incorporé, les coordonnées, les mentions, les en-têtes et pieds de page du fichier d’origine.
+
+Pour personnaliser le document, écrivez par exemple `{{Destinataire}}` aux endroits à remplir avant l’import. Peritumia crée le champ correspondant dans la fiche. Une seule saisie alimente toutes ses occurrences, y compris dans un tableau ou un en-tête. Pour choisir où insérer les rubriques du créateur, placez `{{Contenu}}` seul dans un paragraphe du corps, par exemple entre la formule d’appel et la signature. Sans ce repère, les rubriques sont ajoutées à la fin.
+
+Après publication, ouvrez le modèle, renseignez la fiche et choisissez **Créer une trame Word**. Si vous préparez le texte avec l’assistant, **Ouvrir dans l’éditeur** place la réponse dans le même papier à en-tête. L’historique permet de télécharger le DOCX enregistré. **Gérer les modèles du cabinet** permet de remplacer le fichier pour une nouvelle version.
 
 ### Assembler un contrat de prestation avec le clausier
 

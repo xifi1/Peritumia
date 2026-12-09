@@ -30,6 +30,13 @@ export type Draft = {
   html: string;
   updatedAt: string;
 };
+export type TemporaryTemplateWord = {
+  draftId: string;
+  source: Pick<WorkflowRun, "templateId" | "answers"> & {
+    contentHtml?: string;
+  };
+  base64: string;
+};
 export type DraftVersion = {
   id: string;
   draftId: string;

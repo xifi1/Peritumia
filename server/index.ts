@@ -1,7 +1,8 @@
 import { matterNotesApi } from "./matter-notes";
 import { listClauses, changeClause } from "./clauses";
 import { assembleContract } from "./contract-assembly";
-import { teamTemplates, publishTemplate } from "./team-templates";
+import { teamTemplates } from "./team-templates";
+import { teamTemplateApi } from "./team-template-api";
 import { pieceRegister } from "./piece-register";
 import { legiApi, legiTools, callLegiTool } from "./legi-api";
 import { legiStatus, requireLegi, legiId } from "./legi-index";
@@ -191,9 +192,7 @@ app.post("/api/models", async (req, res) => {
 app.get("/api/clauses", (_req, res) => res.json(listClauses()));
 app.post("/api/clauses/drafts", (req, res) => res.json(changeClause(req.body, false)));
 app.post("/api/clauses/publish", (req, res) => res.json(changeClause(req.body, true)));
-app.post("/api/team-templates", (req, res) =>
-  res.status(201).json(publishTemplate(req.body)),
-);
+app.use("/api/team-templates", teamTemplateApi);
 app.get("/api/state", (_req, res) =>
   res.json({
     teamTemplates: teamTemplates(),

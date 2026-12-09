@@ -39,6 +39,7 @@ import {
 } from "./store";
 import type { Draft } from "../src/types";
 import { allowedOrigins } from "./runtime";
+import { workflowSchema } from "./workflows";
 import { officeDownloadUrl } from "./office-urls";
 export { officeDownloadUrl } from "./office-urls";
 
@@ -341,8 +342,15 @@ officeApi.get("/status", async (_req, res) => {
 officeApi.post("/sessions", async (req, res) => {
   const access = currentAccess();
   const c = configured();
-  const { draft, origin } = z
-    .object({ draft: draftSchema, origin: z.string().url() })
+  const { draft, origin, templateSource } = z
+    .object({
+      draft: draftSchema,
+      origin: z.string().url(),
+      templateSource: workflowSchema
+        .pick({ templateId: true, answers: true })
+        .extend({ contentHtml: z.string().min(1).max(1_000_000).optional() })
+        .optional(),
+    })
     .parse(req.body);
   if (!allowedOrigins.has(origin)) throw failure("Origine non autorisée.", 403);
   try {
@@ -381,9 +389,17 @@ officeApi.post("/sessions", async (req, res) => {
         const epoch = epochs.get(draft.id) ?? 0;
         const head = draftVersions(draft.id)[0]?.id;
         const binary = get<{ base64: string }>("office", `office:${draft.id}`);
-        const buffer = binary
-          ? Buffer.from(binary.base64, "base64")
-          : await htmlToWord(stored?.html || draft.html);
+        let buffer: Buffer;
+        if (binary) buffer = Buffer.from(binary.base64, "base64");
+        else if (!stored && templateSource) {
+          const { renderTemplateWordBuffer } =
+            await import("./team-template-render");
+          buffer = await renderTemplateWordBuffer(
+            templateSource.templateId,
+            templateSource.answers,
+            templateSource.contentHtml,
+          );
+        } else buffer = await htmlToWord(stored?.html || draft.html);
         if (
           (epochs.get(draft.id) ?? 0) !== epoch ||
           head !== draftVersions(draft.id)[0]?.id
