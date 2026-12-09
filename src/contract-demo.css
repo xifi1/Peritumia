@@ -1,0 +1,231 @@
+.comparison-preview {
+  position: relative;
+  width: min(100%, 790px);
+  color: var(--lp-text);
+  background: var(--lp-bg);
+  border-radius: 4px;
+  box-shadow: 0 8px 45px #1b201e38;
+}
+.preview-toolbar,
+.preview-toolbar span,
+.demo-controls,
+.demo-controls button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.preview-toolbar {
+  justify-content: space-between;
+  padding: 12px 22px;
+  border-bottom: 1px solid var(--lp-line);
+  font-size: 13px;
+}
+.preview-sheet {
+  padding: clamp(20px, 4vw, 52px);
+}
+.lp .preview-sheet .lp-eyebrow {
+  margin-bottom: 10px;
+}
+.lp .preview-sheet h2 {
+  font-size: clamp(28px, 3.6vw, 48px);
+}
+.preview-prices,
+.demo-excerpts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--lp-line);
+}
+.preview-prices {
+  margin-top: 28px;
+}
+.preview-prices > div {
+  padding: 18px 0 0;
+}
+.preview-prices strong {
+  font: 400 clamp(25px, 3.8vw, 56px)/1.2 var(--serif);
+  white-space: nowrap;
+}
+.preview-prices p,
+.preview-prices small,
+.demo-date {
+  color: var(--lp-muted);
+  font-size: 12px;
+}
+.demo .lp-header {
+  border-bottom: 1px solid var(--lp-line);
+}
+.demo-main {
+  width: min(90%, 1190px);
+  margin: 0 auto;
+  padding: 56px 0 80px;
+}
+.demo-intro .lp-eyebrow {
+  margin-bottom: 14px;
+}
+.demo-intro > p:last-child {
+  color: var(--lp-muted);
+  max-width: 640px;
+  margin: 18px 0 36px;
+}
+.demo-workspace {
+  display: grid;
+  grid-template-columns: minmax(185px, 0.7fr) minmax(0, 2.4fr);
+  border: 1px solid var(--lp-line);
+  border-radius: 4px;
+}
+.demo-index {
+  padding: 25px 18px;
+  background: var(--lp-tint);
+}
+.lp .demo-index h2,
+.lp .demo-excerpts h3 {
+  line-height: 1.5;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.demo-index h2 {
+  margin: 0 8px 18px;
+}
+.demo-index ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.demo-index li + li {
+  margin-top: 3px;
+}
+.demo-index button {
+  width: 100%;
+  text-align: left;
+  padding: 12px 10px;
+  font-size: 14px;
+  border-left: 2px solid transparent;
+}
+.demo-index button span {
+  color: var(--lp-muted);
+  margin-right: 6px;
+}
+.demo-index button[aria-pressed="true"] {
+  border-left-color: var(--lp-text);
+  background: var(--lp-bg);
+  font-weight: 600;
+}
+.demo-index button:hover {
+  background: var(--lp-bg);
+}
+.demo-index select {
+  display: none;
+}
+.demo-reader {
+  padding: clamp(22px, 3.5vw, 54px);
+}
+.lp .demo-reader h2 {
+  margin: 12px 0 28px;
+  font-size: clamp(32px, 3.3vw, 48px);
+}
+.demo-excerpts article {
+  padding: 20px 16px 16px 0;
+}
+.demo-excerpts article + article {
+  border-left: 1px solid var(--lp-line);
+  padding-left: 22px;
+}
+.demo-excerpts blockquote,
+.demo-absent {
+  margin: 18px 0 0;
+  font: 400 24px/1.45 var(--serif);
+}
+.demo-excerpts mark {
+  background: var(--lp-tint);
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--lp-muted);
+  text-underline-offset: 4px;
+}
+.lp .demo-absent {
+  color: var(--lp-muted);
+  line-height: 1.6;
+  font-family: inherit;
+  font-size: 15px;
+  font-style: italic;
+}
+.demo-controls {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--lp-line);
+  margin-top: 16px;
+  padding-top: 20px;
+}
+.demo-controls button {
+  min-height: 44px;
+  font-size: 14px;
+}
+.demo-controls button:disabled {
+  opacity: 0.6;
+}
+@media (max-width: 767px) {
+  .preview-sheet {
+    padding: 20px 16px;
+  }
+  .preview-prices {
+    gap: 8px;
+    margin-top: 15px;
+  }
+  .preview-prices small {
+    font-size: 10px;
+  }
+  .preview-prices p {
+    font-size: 11px;
+  }
+  .demo-main {
+    width: 90%;
+    padding: 32px 0 50px;
+  }
+  .demo-intro > p:last-child {
+    margin-bottom: 24px;
+  }
+  .demo-workspace {
+    display: block;
+  }
+  .demo-index {
+    padding: 16px;
+  }
+  .demo-index h2 {
+    margin: 0 0 8px;
+  }
+  .demo-index ol {
+    display: none;
+  }
+  .demo-index select {
+    display: block;
+    width: 100%;
+    color: var(--lp-text);
+    background: var(--lp-bg);
+    border-color: var(--lp-line);
+  }
+  .demo-reader {
+    padding: 18px 16px;
+  }
+  .demo-excerpts {
+    grid-template-columns: 1fr;
+  }
+  .demo-excerpts article + article {
+    border-left: none;
+    border-top: 1px solid var(--lp-line);
+    padding-left: 0;
+  }
+  .demo-excerpts blockquote {
+    margin-top: 8px;
+    font-size: 22px;
+  }
+  .demo-controls {
+    gap: 4px;
+  }
+  .demo-controls .lp-button {
+    gap: 5px;
+    padding: 10px;
+    font-size: 13px;
+  }
+}

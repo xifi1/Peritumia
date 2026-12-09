@@ -12,6 +12,7 @@ import {
 } from "@phosphor-icons/react";
 import "./landing.css";
 import SiteFooter from "./SiteFooter";
+import { ComparisonPreview } from "./ContractDemo";
 
 const repositoryUrl = "https://github.com/xifi1/Peritumia";
 const publicSite = import.meta.env.MODE === "public-site";
@@ -190,6 +191,9 @@ function ProductTour() {
 }
 
 export default function Landing() {
+  const [installation, setInstallation] = useState<"local" | "server" | null>(
+    null,
+  );
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
   useEffect(() => {
@@ -267,12 +271,17 @@ export default function Landing() {
                 serveur de votre cabinet pour rechercher, analyser et rédiger.
                 Vos accès, l’IA de votre choix.
               </p>
-              <a href="#installation" className="lp-button">
-                Préparer l’installation{" "}
-                <ArrowUpRight size={18} aria-hidden="true" />
-              </a>
+              <div className="lp-hero-actions">
+                <a href="/demo" className="lp-button">
+                  Explorer le dossier démo{" "}
+                  <ArrowRight size={18} aria-hidden="true" />
+                </a>
+                <a href="#installation" className="lp-text-link">
+                  Installer Peritumia
+                </a>
+              </div>
               <span className="lp-hero-note">
-                Installation locale ou serveur · Code source sur GitHub
+                Dossier fictif en accès libre, sans compte.
               </span>
             </div>
           </div>
@@ -287,16 +296,7 @@ export default function Landing() {
               height="1024"
               fetchPriority="high"
             />
-            <img
-              className="lp-product"
-              src="/landing/workspace.webp"
-              srcSet="/landing/workspace-720.webp 720w, /landing/workspace.webp 1440w"
-              sizes="(max-width: 767px) 82vw, 77vw"
-              alt="L’espace de travail Peritumia : une demande juridique et six outils de recherche, d’analyse et de rédaction."
-              width="1440"
-              height="960"
-              fetchPriority="high"
-            />
+            <ComparisonPreview />
           </div>
         </section>
 
@@ -405,10 +405,8 @@ export default function Landing() {
               <p className="lp-eyebrow">Prendre en main le projet</p>
               <h2 id="install-title">Installez votre espace de travail.</h2>
               <p className="lp-intro">
-                Choisissez votre environnement. Les deux modes regroupent
-                l’application et Euro-Office avec Docker Compose. Prévoyez au
-                moins 6 Go de RAM et 15 Go d’espace libre, à adapter à vos
-                dossiers.
+                Choisissez où vous souhaitez utiliser Peritumia pour afficher
+                les prérequis, les commandes et le guide correspondant.
               </p>
             </div>
             <aside
@@ -426,56 +424,87 @@ export default function Landing() {
               </a>
             </aside>
           </div>
-          <div className="lp-install-options">
-            <article aria-labelledby="local-install-title">
-              <p className="lp-eyebrow">Sur votre ordinateur</p>
-              <h3 id="local-install-title">Découvrir à votre rythme.</h3>
+          <fieldset className="lp-install-choice">
+            <legend>Où souhaitez-vous installer Peritumia ?</legend>
+            <div>
+              <label>
+                <input
+                  type="radio"
+                  name="installation"
+                  checked={installation === "local"}
+                  onChange={() => setInstallation("local")}
+                />
+                Sur mon ordinateur
+              </label>
+              <label>
+                <input
+                  type="radio"
+                  name="installation"
+                  checked={installation === "server"}
+                  onChange={() => setInstallation("server")}
+                />
+                Sur le serveur du cabinet
+              </label>
+            </div>
+          </fieldset>
+          {installation && (
+            <div className="lp-install-options">
               <p>
-                Récupérez le dépôt, puis lancez ces commandes depuis son
-                dossier. L’accès reste limité à votre machine. Sur Windows,
-                utilisez WSL2.
+                Prévoyez Docker avec Docker Compose, au moins 6 Go de RAM et 15
+                Go d’espace libre pour Peritumia et Euro-Office.
               </p>
-              <pre aria-label="Commandes d’installation">
-                <code>{`./scripts/peritumia.sh init
+              {installation === "local" ? (
+                <article aria-labelledby="local-install-title">
+                  <h3 id="local-install-title">Découvrir à votre rythme.</h3>
+                  <p>
+                    Récupérez le dépôt, puis lancez ces commandes depuis son
+                    dossier. L’accès reste limité à votre machine. Sur Windows,
+                    utilisez WSL2.
+                  </p>
+                  <pre aria-label="Commandes d’installation">
+                    <code>{`./scripts/peritumia.sh init
 ./scripts/peritumia.sh up`}</code>
-              </pre>
-              <p className="lp-install-address">
-                Ouvrez <code>http://127.0.0.1:8090/app</code>.
-              </p>
-              <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
-                Guide d’installation locale
-                <ArrowUpRight size={17} aria-hidden="true" />
-              </a>
-            </article>
-            <article aria-labelledby="server-install-title">
-              <p className="lp-eyebrow">Sur le serveur du cabinet</p>
-              <h3 id="server-install-title">Réunir votre équipe.</h3>
-              <p>
-                Préparez un serveur Linux, deux sous-domaines et votre service
-                SMTP. Initialisez la configuration avec la commande suivante.
-              </p>
-              <pre aria-label="Initialisation du serveur">
-                <code>./scripts/peritumia-server.sh init</code>
-              </pre>
-              <p>
-                Renseignez vos domaines et votre messagerie dans le fichier
-                privé
-                <code> .env.server</code>, puis vérifiez et démarrez les
-                services.
-              </p>
-              <pre aria-label="Vérification et démarrage du serveur">
-                <code>{`./scripts/peritumia-server.sh check
+                  </pre>
+                  <p className="lp-install-address">
+                    Ouvrez <code>http://127.0.0.1:8090/app</code>.
+                  </p>
+                  <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
+                    Guide d’installation locale
+                    <ArrowUpRight size={17} aria-hidden="true" />
+                  </a>
+                </article>
+              ) : (
+                <article aria-labelledby="server-install-title">
+                  <h3 id="server-install-title">Réunir votre équipe.</h3>
+                  <p>
+                    Préparez un serveur Linux, deux sous-domaines et votre
+                    service SMTP. Initialisez la configuration avec la commande
+                    suivante.
+                  </p>
+                  <pre aria-label="Initialisation du serveur">
+                    <code>./scripts/peritumia-server.sh init</code>
+                  </pre>
+                  <p>
+                    Renseignez vos domaines et votre messagerie dans le fichier
+                    privé
+                    <code> .env.server</code>, puis vérifiez et démarrez les
+                    services.
+                  </p>
+                  <pre aria-label="Vérification et démarrage du serveur">
+                    <code>{`./scripts/peritumia-server.sh check
 ./scripts/peritumia-server.sh up`}</code>
-              </pre>
-              <a
-                className="lp-text-link"
-                href={`${repositoryUrl}/blob/main/docs/serveur-cabinet.md`}
-              >
-                Guide serveur
-                <ArrowUpRight size={17} aria-hidden="true" />
-              </a>
-            </article>
-          </div>
+                  </pre>
+                  <a
+                    className="lp-text-link"
+                    href={`${repositoryUrl}/blob/main/docs/serveur-cabinet.md`}
+                  >
+                    Guide serveur
+                    <ArrowUpRight size={17} aria-hidden="true" />
+                  </a>
+                </article>
+              )}
+            </div>
+          )}
           <h3 className="lp-onboarding-title">
             Vos premiers pas, accompagnés.
           </h3>

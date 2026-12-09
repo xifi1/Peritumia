@@ -6,6 +6,8 @@
   "outputDirectory": "dist-site",
   "installCommand": "npm ci",
   "rewrites": [
+    { "source": "/demo", "destination": "/index.html" },
+    { "source": "/demo/", "destination": "/index.html" },
     { "source": "/mentions-legales", "destination": "/index.html" },
     { "source": "/mentions-legales/", "destination": "/index.html" },
     { "source": "/confidentialite", "destination": "/index.html" },

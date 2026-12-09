@@ -31,7 +31,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   });
   await page
     .locator(".lp-hero-aside")
-    .getByRole("link", { name: "Préparer l’installation" })
+    .getByRole("link", { name: "Installer Peritumia" })
     .click();
   await expect(page).toHaveURL(/#installation$/);
   await expect(
@@ -43,6 +43,7 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   await expect(
     page.getByRole("link", { name: "Dépôt GitHub" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
+  await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
   await expect(
     page.getByRole("link", { name: "Guide d’installation locale" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");

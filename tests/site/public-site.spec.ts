@@ -20,6 +20,7 @@ test("Site public : installation sans compte ni appel API", async ({
   ).toHaveCount(0);
   await expect(page.locator('a[href="/app"]')).toHaveCount(0);
   await page
+    .getByRole("navigation", { name: "Navigation du site" })
     .getByRole("link", { name: "Installer Peritumia", exact: true })
     .click();
   await expect(page).toHaveURL(/#installation$/);
@@ -149,4 +150,82 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "dans votre environnement.",
   );
+});
+
+test("Démo publique : six clauses, sources du dossier et choix d’installation", async ({
+  page,
+}) => {
+  const { readFile } = await import("node:fs/promises");
+  const sources = await Promise.all(
+    ["a", "b"].map((version) =>
+      readFile(
+        `tests/fixtures/qualification/03-comparaison/version-${version}.md`,
+        "utf8",
+      ),
+    ),
+  );
+  const apiRequests: string[] = [];
+  page.on("request", (req) => {
+    if (new URL(req.url()).pathname.startsWith("/api/"))
+      apiRequests.push(req.url());
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Refuser", exact: true }).click();
+  await page
+    .getByRole("link", { name: "Explorer le dossier démo", exact: true })
+    .click();
+  await expect(page).toHaveURL(/\/demo$/);
+  await expect(page).toHaveTitle("Démo de comparaison de contrats | Peritumia");
+  const clauses = [
+    "Prix",
+    "Paiement",
+    "Assistance",
+    "Responsabilité",
+    "Fin du contrat",
+    "Réversibilité",
+  ];
+  for (const [i, clause] of clauses.entries()) {
+    await expect(
+      page.getByRole("button", { name: `${i + 1}. ${clause}`, exact: true }),
+    ).toHaveAttribute("aria-pressed", "true");
+    const extracts = page.locator("#comparison article");
+    for (const [v, source] of sources.entries()) {
+      const excerpt = source
+        .split(`## ${i + 1}. ${clause}\n`)[1]
+        ?.split("\n")[0];
+      if (excerpt) {
+        await expect(extracts.nth(v).locator("blockquote")).toHaveText(excerpt);
+      } else {
+        expect([i, v]).toEqual([5, 1]);
+        await expect(extracts.nth(v)).toContainText("Clause absente");
+      }
+    }
+    if (i < clauses.length - 1)
+      await page.getByRole("button", { name: "Clause suivante" }).click();
+  }
+  await page.getByRole("button", { name: "Précédente" }).click();
+  await expect(page.locator("#comparison")).toContainText("Le préavis");
+  await page.getByRole("button", { name: "4. Responsabilité" }).click();
+  await expect(page.locator("#comparison")).toContainText("1 440 euros");
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 844 });
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
+  await page.setViewportSize({ width: 320, height: 750 });
+  await page.goto("/demo/");
+  await page.reload();
+  await page.getByLabel("Clause à comparer").selectOption("5");
+  await page.getByRole("link", { name: "Installer Peritumia" }).click();
+  await expect(page).toHaveURL(/\/#installation$/);
+  await expect(page.getByLabel("Commandes d’installation")).toHaveCount(0);
+  await page.getByRole("radio", { name: "Sur le serveur du cabinet" }).check();
+  await expect(page.getByLabel("Initialisation du serveur")).toBeVisible();
+  await page.getByRole("radio", { name: "Sur mon ordinateur" }).check();
+  await expect(page.getByLabel("Commandes d’installation")).toBeVisible();
+  await expect(page.getByLabel("Initialisation du serveur")).toHaveCount(0);
+  expect(apiRequests).toEqual([]);
 });

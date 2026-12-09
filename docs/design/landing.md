@@ -10,16 +10,17 @@ Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/
 
 - `/` : landing page sans appel API ni chargement des dossiers.
 - `/app` : pilote existant dans une installation locale, importé à la demande ; liens natifs pour préserver retour navigateur et rechargement. Sur Vercel, le mode `public-site` exclut ce module, remplace le lien par « Installer Peritumia » et redirige `/app` vers `/#installation`. La FAQ précise que le site public ne propose pas de comptes en ligne.
+- `/demo` présente les six modifications du contrat fictif de qualification, avec les extraits A/B et un parcours guidé sans compte ni appel API.
 - Les onglets présentent les usages réels ; les images sont des captures du produit, pas une démonstration IA interactive.
 - Menu mobile avec fermeture au clic et Échap, onglets navigables aux flèches/Début/Fin, FAQ native `details`, lien d’évitement.
 - Thèmes clair et sombre selon le système ; transitions supprimées en mode mouvement réduit.
-- Le premier écran présente le projet open source à installer dans son propre environnement. Le CTA principal mène à `#installation` : prérequis, récupération des sources, commandes de démarrage et configuration des services. L’accès à `/app` reste disponible pour une installation existante.
+- Le premier écran présente le projet open source à installer dans son propre environnement. Le bouton principal et l’aperçu du prix annuel ouvrent le dossier démo. Le lien « Installer Peritumia » mène au choix ordinateur ou serveur, qui affiche les prérequis et commandes du parcours choisi. L’accès à `/app` reste disponible pour une installation existante.
 - La section d’installation donne accès au dépôt GitHub public, au guide local et au guide serveur. Elle indique la licence AGPL-3.0-only du code original.
 - Les connexions individuelles et celles du cabinet sont distinguées. Le stockage local ne masque pas les transmissions aux fournisseurs IA et à Openlegi. Le stade pilote local, les coûts externes et la nécessité de relecture sont précisés.
 
 ## Footer et pages légales
 
-Footer compact sans grand mot-symbole, avec trois liens : Mentions légales, Confidentialité, Licence open source. Le même composant est présent sur chaque page légale, avec indication de la page courante. Les liens natifs permettent le retour navigateur et le rechargement. Les réécritures Vercel concernent uniquement ces trois routes (avec ou sans barre finale), sans règle générale qui masquerait une erreur sur `/api`.
+Footer compact sans grand mot-symbole, avec trois liens : Mentions légales, Confidentialité, Licence open source. Le même composant est présent sur chaque page légale, avec indication de la page courante. Les liens natifs permettent le retour navigateur et le rechargement. Les réécritures Vercel concernent la démo et ces trois routes (avec ou sans barre finale), sans règle générale qui masquerait une erreur sur `/api`.
 
 La licence AGPL-3.0-only est affichée depuis le fichier `LICENSE` du dépôt. La notice de confidentialité reflète la distinction site public / installation locale et signale les points non encore validés ; voir `docs/legal/publication.md`.
 
