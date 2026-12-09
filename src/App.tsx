@@ -13,6 +13,7 @@ import {
 import OpenlegiSettings from "./OpenlegiSettings";
 import PieceViewer from "./PieceViewer";
 import DocumentHistory from "./DocumentHistory";
+import MatterPieces from "./MatterPieces";
 import MatterWorkList from "./MatterWorkList";
 import WorkflowLibrary from "./WorkflowLibrary";
 import {
@@ -409,7 +410,10 @@ export default function App({
     navigate("assistant");
   }
   function prepareWork(value: PreparedWorkflow) {
-    const template = findWorkflow(value.workflow.templateId)!;
+    const template = findWorkflow(
+      value.workflow.templateId,
+      state.teamTemplates,
+    )!;
     setWorkflow(value.workflow);
     setTask(tasks.find((t) => t.id === template.taskId) || tasks[0]);
     setMatterId(value.matterId);
@@ -722,7 +726,8 @@ export default function App({
     ...state.pieces.filter((p) => pieceIds.includes(p.id)),
     ...tempPieces,
   ];
-  const workflowTemplate = workflow && findWorkflow(workflow.templateId);
+  const workflowTemplate =
+    workflow && findWorkflow(workflow.templateId, state.teamTemplates);
   const pageTitles: Record<Page, string> = {
     setup: "Premiers pas",
     home: "Vue d’ensemble",
@@ -1461,6 +1466,19 @@ export default function App({
         )}
         {page === "templates" && (
           <WorkflowLibrary
+            custom={state.teamTemplates ?? []}
+            manageTemplates={canManage && identity.workspace.kind === "team"}
+            onPublish={(template) =>
+              setState((old) => ({
+                ...old,
+                teamTemplates: [
+                  template,
+                  ...(old.teamTemplates ?? []).filter(
+                    (t) => t.id !== template.id,
+                  ),
+                ],
+              }))
+            }
             matters={state.matters}
             pieces={state.pieces}
             defaultMatterId={selectedMatter || matterId}
@@ -1472,10 +1490,13 @@ export default function App({
               return piece;
             }}
             onOutline={async (value) => {
-              const title = findWorkflow(value.workflow.templateId)!.title;
+              const title = findWorkflow(
+                value.workflow.templateId,
+                state.teamTemplates,
+              )!.title;
               if (
                 !(await createDraft(
-                  workflowOutline(value.workflow),
+                  workflowOutline(value.workflow, state.teamTemplates),
                   `${title} — trame`,
                   value.matterId,
                   value.temporary,
@@ -1571,7 +1592,9 @@ export default function App({
                   </div>
                   <details>
                     <summary>Consulter les faits et les pièces</summary>
-                    <Markdown text={workflowBrief(workflow)} />
+                    <Markdown
+                      text={workflowBrief(workflow, state.teamTemplates)}
+                    />
                     <ol>
                       {[
                         ...workflow.documentIds.filter((id) =>
@@ -1871,71 +1894,35 @@ export default function App({
                     Supprimer le dossier
                   </button>
                 </div>
-                <div className="section-heading">
-                  <h2>Pièces du dossier</h2>
-                  <button
-                    className="secondary"
-                    disabled={readOnly || uploading}
-                    onClick={() => importFiles(currentMatter.id, false, false)}
-                  >
-                    <Paperclip size={16} />
-                    Importer des pièces
-                  </button>
-                </div>
-                <div className="pieces-list">
-                  {state.pieces
-                    .filter((p) => p.matterId === currentMatter.id)
-                    .map((p) => (
-                      <div className="piece-row" key={p.id}>
-                        <FileText size={22} />
-                        <button onClick={() => openPiece(p)}>
-                          <strong>{p.name}</strong>
-                          <small>
-                            {p.pages.length} page{p.pages.length > 1 ? "s" : ""}{" "}
-                            extraite{p.pages.length > 1 ? "s" : ""}
-                            {p.pages.some((x) => x.ocr) ? " · OCR" : ""} ·{" "}
-                            {(p.size / 1024).toFixed(0)} Ko
-                          </small>
-                        </button>
-                        <button
-                          className="icon-button"
-                          aria-label={`Supprimer ${p.name}`}
-                          disabled={readOnly}
-                          onClick={() =>
-                            setDeleting({
-                              kind: "pieces",
-                              id: p.id,
-                              label: p.name,
-                            })
-                          }
-                        >
-                          <Trash size={17} />
-                        </button>
-                      </div>
-                    ))}
-                  {!state.pieces.some(
+                <MatterPieces
+                  key={`pieces-${currentMatter.id}`}
+                  matter={currentMatter}
+                  pieces={state.pieces.filter(
                     (p) => p.matterId === currentMatter.id,
-                  ) && (
-                    <div className="drop-zone">
-                      <Files size={31} weight="thin" />
-                      <strong>Donnez du contexte à votre dossier</strong>
-                      <p>
-                        PDF, Word, TXT · 20 Mo et 150 pages maximum par fichier
-                      </p>
-                      <button
-                        className="text-button"
-                        disabled={readOnly || uploading}
-                        onClick={() =>
-                          importFiles(currentMatter.id, false, false)
-                        }
-                      >
-                        Parcourir les fichiers
-                        <ArrowRight size={15} />
-                      </button>
-                    </div>
                   )}
-                </div>
+                  readOnly={readOnly}
+                  uploading={uploading}
+                  onImport={() => importFiles(currentMatter.id, false, false)}
+                  onOpen={openPiece}
+                  onDelete={(p) =>
+                    setDeleting({
+                      kind: "pieces",
+                      id: p.id,
+                      label: p.label || p.name,
+                    })
+                  }
+                  onChange={(piece) =>
+                    setState((old) => ({
+                      ...old,
+                      pieces: [
+                        piece,
+                        ...old.pieces.filter((p) => p.id !== piece.id),
+                      ],
+                    }))
+                  }
+                />
                 <MatterWorkList
+                  custom={state.teamTemplates}
                   key={currentMatter.id}
                   drafts={state.drafts.filter(
                     (d) => d.matterId === currentMatter.id,
@@ -2013,6 +2000,14 @@ export default function App({
                           · {formatDate(d.updatedAt)}
                         </small>
                       </div>
+                      <button
+                        className="icon-button"
+                        aria-label={`Historique de ${d.title}`}
+                        title="Historique du document"
+                        onClick={() => setHistoryDraft(d)}
+                      >
+                        <ClockCounterClockwise size={17} />
+                      </button>
                       <button
                         className="icon-button"
                         aria-label={`Supprimer ${d.title}`}

@@ -1,3 +1,5 @@
+import { teamTemplates, publishTemplate } from "./team-templates";
+import { pieceRegister } from "./piece-register";
 import { legiApi, legiTools, callLegiTool } from "./legi-api";
 import { legiStatus, requireLegi, legiId } from "./legi-index";
 import { legiWarning, legiReference } from "../shared/legi";
@@ -14,7 +16,15 @@ import { z } from "zod";
 import { randomUUID } from "node:crypto";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
-import { list, get, put, remove, deleteMatter, saveDraft } from "./store";
+import {
+  list,
+  get,
+  put,
+  remove,
+  deleteMatter,
+  saveDraft,
+  saveImportedPiece,
+} from "./store";
 import { authApi, accountApi, requireAuth } from "./auth";
 import { currentAccess, requireAdmin } from "./access";
 import {
@@ -27,7 +37,7 @@ import {
 } from "./credentials";
 import { db } from "./store";
 import { generateTurn, appendResults, providerRequest } from "./providers";
-import { extractDocument, selectContext } from "./documents";
+import { extractDocument, selectContext, previewPdfPage } from "./documents";
 import { officeApi, officeBridge, invalidateOffice } from "./office";
 import type {
   Matter,
@@ -174,8 +184,12 @@ app.post("/api/models", async (req, res) => {
       .sort((a: any, b: any) => a.id.localeCompare(b.id)),
   });
 });
+app.post("/api/team-templates", (req, res) =>
+  res.status(201).json(publishTemplate(req.body)),
+);
 app.get("/api/state", (_req, res) =>
   res.json({
+    teamTemplates: teamTemplates(),
     matters: list<Matter>("matters"),
     pieces: list<Piece>("pieces"),
     drafts: list<Draft>("drafts"),
@@ -250,7 +264,7 @@ const upload = multer({
 });
 let importing = false;
 app.post(
-  "/api/import",
+  ["/api/import", "/api/import/page"],
   (req, _res, next) => {
     currentAccess(true);
     next();
@@ -271,7 +285,29 @@ app.post(
       const name = Buffer.from(req.file.originalname, "latin1").toString(
         "utf8",
       );
-      const pages = await extractDocument(req.file.buffer, name);
+      if (req.path.endsWith("/page")) {
+        if (!name.toLowerCase().endsWith(".pdf"))
+          throw fail("Choisissez un PDF.");
+        const number = z.coerce
+          .number()
+          .int()
+          .min(1)
+          .max(150)
+          .parse(req.body.page);
+        const preview = await previewPdfPage(
+          req.file.buffer,
+          number,
+          req.body.ocr === "true",
+        );
+        currentAccess(true);
+        requireMatter(mid);
+        return void res.json(preview);
+      }
+      const ocrPages = z
+        .array(z.coerce.number().int().min(1).max(150))
+        .max(150)
+        .parse(req.body.ocrPages ? String(req.body.ocrPages).split(",") : []);
+      const pages = await extractDocument(req.file.buffer, name, ocrPages);
       if (!pages.some((p) => p.text.trim()))
         throw fail("Aucun texte exploitable détecté dans ce document.");
       const piece = {
@@ -283,13 +319,46 @@ app.post(
         createdAt: now(),
       };
       currentAccess(true);
-      if (!temporary) put("pieces", piece);
-      res.json(piece);
+      requireMatter(mid);
+      res.json(temporary ? piece : saveImportedPiece(piece));
     } finally {
       importing = false;
     }
   },
 );
+app.patch("/api/pieces/:id", (req, res) => {
+  currentAccess(true);
+  const piece = get<Piece>("pieces", uuid.parse(req.params.id));
+  if (!piece?.matterId) throw fail("Pièce introuvable.", 404);
+  const metadata = z.object({
+    label: z.string().trim().min(1).max(240),
+    date: z.union([z.iso.date(), z.literal("")]),
+  });
+  const { expected, ...changes } = metadata
+    .extend({ expected: metadata.extend({ label: z.string() }) })
+    .parse(req.body);
+  if (
+    expected.label !== (piece.label || piece.name) ||
+    expected.date !== (piece.date || "")
+  )
+    throw fail(
+      "Cette pièce a été modifiée. Rechargez la page avant de réessayer.",
+      409,
+    );
+  const updated = { ...piece, ...changes };
+  put("pieces", updated);
+  res.json(updated);
+});
+app.get("/api/matters/:id/piece-register.docx", async (req, res) => {
+  const id = uuid.parse(req.params.id);
+  const matter = get<Matter>("matters", id);
+  if (!matter) throw fail("Dossier introuvable.", 404);
+  const pieces = list<Piece>("pieces").filter((piece) => piece.matterId === id);
+  if (!pieces.length) throw fail("Le dossier ne contient aucune pièce.");
+  const buffer = await pieceRegister(matter, pieces);
+  requireMatter(id);
+  res.attachment(`bordereau-${matter.reference}.docx`).send(buffer);
+});
 app.delete("/api/pieces/:id", (req, res) => {
   remove("pieces", uuid.parse(req.params.id));
   res.json({ ok: true });
@@ -426,6 +495,7 @@ app.post("/api/chat", async (req, res) => {
         [...stored, ...b.temporaryPieces],
         b.messages,
         b.guided,
+        teamTemplates(),
       )
     : undefined;
   const context = workflow

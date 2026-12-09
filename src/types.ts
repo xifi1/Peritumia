@@ -16,6 +16,9 @@ export type Piece = {
   id: string;
   matterId: string;
   name: string;
+  number?: number;
+  label?: string;
+  date?: string;
   pages: { number: number; text: string; ocr?: boolean }[];
   createdAt: string;
   size: number;
@@ -68,6 +71,7 @@ export type Conversation = {
   updatedAt: string;
 };
 export type State = {
+  teamTemplates?: import("../shared/workflows").TeamTemplate[];
   matters: Matter[];
   pieces: Piece[];
   drafts: Draft[];

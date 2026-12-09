@@ -17,8 +17,11 @@ export default function PieceViewer({
   const index = piece.pages.findIndex((p) => p.number === number);
   const page = piece.pages[index];
   return (
-    <Modal title={piece.name} wide onClose={onClose}>
+    <Modal title={piece.label || piece.name} wide onClose={onClose}>
       <div className="piece-view">
+        {piece.label && piece.label !== piece.name && (
+          <p>Fichier source · {piece.name}</p>
+        )}
         <p className="field-help">
           Texte extrait · vérifiez les passages OCR avec l’original. Pour
           Word/TXT/MD, les blocs ne représentent pas la pagination originale. Le

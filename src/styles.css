@@ -4148,3 +4148,25 @@ label select {
   .sources-connection-prompt { align-items: flex-start; flex-direction: column; padding: 18px; }
   .openlegi-form-actions { align-items: stretch; flex-direction: column; }
 }
+
+.piece-heading { flex-wrap: wrap; gap: 12px; }
+.piece-form, .piece-form label { display: grid; gap: 8px; }
+.piece-form { gap: 16px; }
+.pdf-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0; }
+.pdf-comparison section { min-width: 0; }
+.pdf-comparison img { display: block; width: 100%; border: 1px solid var(--line); }
+.pdf-comparison pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 55vh; overflow-y: auto; }
+@media (max-width: 650px) {
+  .pdf-comparison { grid-template-columns: minmax(0, 1fr); }
+}
+
+.version-tools { border-top: 1px solid var(--line); margin-top: 18px; padding: 14px 0; overflow-wrap: anywhere; }
+.version-tools h3 { margin: 0 0 12px; }
+.version-tools label, .template-field { display: grid; gap: 7px; }
+.version-tools pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.version-change, .source-review, .template-field { margin: 10px 0; padding: 12px; border: 1px solid var(--line); }
+.version-change ins { text-decoration: none; background: #e4efdf; color: #23391e; }
+.version-change del { background: #f8e6e2; color: #5a2923; }
+.template-field { min-width: 0; }
+.template-field .template-check { display: flex; align-items: center; }
+.template-check input { width: auto; }

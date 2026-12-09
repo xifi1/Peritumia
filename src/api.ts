@@ -1,3 +1,4 @@
+import type { Piece } from "./types";
 export async function api<T = any>(
   path: string,
   body?: unknown,
@@ -29,23 +30,57 @@ export async function api<T = any>(
   }
   return result;
 }
-export async function uploadPiece(
+async function uploadForm<T>(
+  path: string,
   file: File,
-  matterId: string,
-  temporary: boolean,
-) {
+  fields: Record<string, string>,
+  signal?: AbortSignal,
+): Promise<T> {
   const form = new FormData();
   form.append("file", file);
-  form.append("matterId", matterId);
-  form.append("temporary", String(temporary));
-  const response = await fetch("/api/import", {
+  for (const [key, value] of Object.entries(fields)) form.append(key, value);
+  const response = await fetch(path, {
     method: "POST",
     headers: { "x-peritumia-client": "local" },
     body: form,
+    signal,
   });
   const result = await response.json();
   if (!response.ok) throw new Error(result.error);
   return result;
+}
+export function uploadPiece(
+  file: File,
+  matterId: string,
+  temporary: boolean,
+  ocrPages: number[] = [],
+) {
+  return uploadForm<Piece>("/api/import", file, {
+    matterId,
+    temporary: String(temporary),
+    ocrPages: ocrPages.join(","),
+  });
+}
+export type PdfPagePreview = {
+  number: number;
+  total: number;
+  image: string;
+  text: string;
+  ocr: boolean;
+};
+export function previewPdfPage(
+  file: File,
+  matterId: string,
+  page: number,
+  ocr: boolean,
+  signal: AbortSignal,
+) {
+  return uploadForm<PdfPagePreview>(
+    "/api/import/page",
+    file,
+    { matterId, page: String(page), ocr: String(ocr) },
+    signal,
+  );
 }
 export async function chat(
   body: unknown,

@@ -1,3 +1,6 @@
+import SourceReviewPanel from "./SourceReviewPanel";
+import VersionComparison from "./VersionComparison";
+import type { VersionPreview } from "../shared/source-reviews";
 import { useEffect, useState } from "react";
 import { ArrowCounterClockwise, DownloadSimple } from "@phosphor-icons/react";
 import { api } from "./api";
@@ -23,11 +26,7 @@ export default function DocumentHistory({
 }) {
   const [versions, setVersions] = useState<DraftVersion[]>([]);
   const [selected, setSelected] = useState("");
-  const [preview, setPreview] = useState<{
-    id: string;
-    title: string;
-    text: string;
-  }>();
+  const [preview, setPreview] = useState<VersionPreview>();
   const [loading, setLoading] = useState(true);
   const [working, setWorking] = useState("");
   const [error, setError] = useState("");
@@ -64,7 +63,7 @@ export default function DocumentHistory({
     let cancelled = false;
     setPreview(undefined);
     setError("");
-    api<{ id: string; title: string; text: string }>(`${base}/${selected}`)
+    api<VersionPreview>(`${base}/${selected}`)
       .then((value) => {
         if (!cancelled) setPreview(value);
       })
@@ -176,6 +175,22 @@ export default function DocumentHistory({
                 !error && <Busy text="Chargement de l’aperçu…" />
               )}
             </div>
+          </div>
+        )}
+        {preview && preview.id === selected && (
+          <div key={selected}>
+            {versions.length > 1 && (
+              <VersionComparison
+                base={base}
+                selected={preview}
+                versions={versions}
+              />
+            )}
+            <SourceReviewPanel
+              preview={preview}
+              base={base}
+              readOnly={readOnly}
+            />
           </div>
         )}
         {error && (

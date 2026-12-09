@@ -1,3 +1,8 @@
+import {
+  citedArticles,
+  reviewsForVersion,
+  recordReview,
+} from "./source-reviews";
 import express from "express";
 import { currentAccess, runWithAccess, type Access } from "./access";
 import { existsSync, readFileSync } from "node:fs";
@@ -507,7 +512,22 @@ officeApi.get("/drafts/:id/versions/:versionId", (req, res) => {
     parseDocument(version.draft.html.replace(/<\/(p|h[1-6]|li|tr)>/gi, "$&\n"))
       .children,
   );
-  res.json({ id: version.id, title: version.title, text });
+  res.json({
+    id: version.id,
+    title: version.title,
+    text,
+    citedArticles: citedArticles(version.draft.html),
+    reviews: reviewsForVersion(id, version.id),
+  });
+});
+officeApi.post("/drafts/:id/versions/:versionId/reviews", (req, res) => {
+  res.json(
+    recordReview(
+      z.uuid().parse(req.params.id),
+      z.uuid().parse(req.params.versionId),
+      req.body,
+    ),
+  );
 });
 officeApi.get("/drafts/:id/versions/:versionId/docx", async (req, res) => {
   const id = z.string().uuid().parse(req.params.id);

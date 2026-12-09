@@ -104,6 +104,22 @@ La prévisualisation Vite ne reproduit pas les redirections Vercel. Après dépl
 - Éditeur Euro-Office intégré en français : mise en page Word, tableaux, commentaires, suivi des modifications, export DOCX/PDF. Assistant sur une sélection ou le document, avec insertion explicite à la fin. Les anciens brouillons HTML sont convertis à l’ouverture ; les fichiers DOCX sont ensuite conservés dans leur format natif.
 - Interface adaptée aux ordinateurs et mobiles, polices hébergées localement.
 
+### Préparer les pièces d’un dossier
+
+Dans **Mes dossiers**, ouvrez le dossier puis **Importer des pièces**. Chaque pièce conservée dans ce dossier reçoit un numéro stable. Les anciennes pièces sont numérotées dans leur ordre d’import. Le bouton **Modifier la pièce** permet de saisir son libellé et sa date. Le nom de fichier et les liens des citations historiques sont conservés.
+
+Le champ **Rechercher dans les pièces** retrouve un libellé, un numéro ou une expression dans le texte extrait. Un résultat ouvre la page du PDF ou le bloc Word, TXT ou Markdown correspondant. **Exporter le bordereau Word** produit la liste du dossier dans l’ordre des numéros, avec les dates renseignées et les noms de fichier. Un lecteur peut consulter les pièces partagées et télécharger ce bordereau.
+
+Pour une facture ou un acte dont certains passages sont scannés, choisissez **Vérifier un PDF**. Sélectionnez une page, comparez son image au texte extrait et utilisez **Relancer l’OCR sur cette page** si nécessaire. **Importer le PDF** applique ces choix. **Annuler** ferme l’aperçu sans créer de pièce. L’image de la page sert à la vérification pendant l’import. Peritumia conserve ensuite le texte et les métadonnées.
+
+### Relire un document et publier une trame de cabinet
+
+Dans **Mes documents**, ouvrez **Historique** sur la carte du document ou depuis la barre d’outils de l’éditeur. Sélectionnez la version à examiner, puis une **Version de référence**. Les passages avant et après apparaissent dans le sens indiqué. Cette comparaison porte sur le texte des paragraphes. La mise en page reste consultable dans le fichier Word de chaque version.
+
+**Consigner une relecture** associe à la version choisie une référence, la date retenue pour le dossier et la conclusion du relecteur. Pour un identifiant LEGI cité, Peritumia conserve le texte de la version de l’article, sa note et la date d’export du corpus local. Le relecteur peut préciser la date de son contrôle sur la source officielle ou saisir une autre référence avec son lien. L’application enregistre l’auteur et l’heure de la relecture. Le lecteur d’un dossier partagé peut consulter les relectures et comparer ses versions.
+
+Dans un espace de cabinet, un administrateur ouvre **Modèles juridiques → Gérer les modèles du cabinet**, choisit une trame de rédaction, adapte ses champs et ses rubriques, puis publie. Les éditeurs du cabinet retrouvent la dernière publication dans leur bibliothèque. Chaque travail garde la version du modèle avec laquelle il a commencé, y compris si un autre membre publie une révision pendant la préparation. Le bouton **Créer une trame Word** fonctionne sans IA.
+
 ## Comptes et cabinets
 
 - À `/app`, créer un compte individuel ou un cabinet. Chaque compte possède aussi un espace personnel privé. Le premier compte reprend les anciennes données du pilote dans cet espace personnel ; une sauvegarde SQLite est créée avant la migration, dans `.data/before-accounts-*.sqlite`.
@@ -158,7 +174,7 @@ L’absence de connexion dans l’espace actif désactive la recherche directe. 
 
 Ce pilote dispose de comptes authentifiés et d’espaces isolés, mais reste limité à la boucle locale. Les essais se font avec plusieurs profils de navigateur sur la même installation. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Les documents SQLite ne sont pas chiffrés au repos ; les clés IA et identifiants Openlegi le sont. Le dossier de données utilise des permissions locales restrictives. Le chiffrement disque relève de la machine hôte.
 
-Les pièces importées sont traitées en mémoire puis abandonnées : seul le texte extrait et ses métadonnées sont conservés. Les documents rédigés et explicitement enregistrés dans Euro-Office sont, eux, conservés en DOCX dans SQLite avec un aperçu HTML. Garder les originaux ailleurs. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; les PDF contenant à la fois du texte et des images ne bénéficient pas d’une reconnaissance complète des images. Les caches OCR ne contiennent que les modèles de langue.
+Les pièces importées sont traitées en mémoire puis abandonnées : seul le texte extrait et ses métadonnées sont conservés. Les documents rédigés et explicitement enregistrés dans Euro-Office sont, eux, conservés en DOCX dans SQLite avec un aperçu HTML. Garder les originaux ailleurs. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
 
 L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-delà, une sélection lexicale de pages est effectuée et **l’analyse partielle est signalée**. Il ne s’agit pas encore d’une recherche sémantique exhaustive sur de grands dossiers. Les originaux et les renvois doivent être vérifiés. Les réponses IA sont des projets, pas des documents juridiquement validés.
 

@@ -18,6 +18,11 @@ export type WorkflowTemplate = {
   fields: WorkflowField[];
   sections: { title: string; instruction: string }[];
 };
+export type TeamTemplate = WorkflowTemplate & {
+  family: string;
+  revision: number;
+  baseId: string;
+};
 export type WorkflowRun = {
   templateId: string;
   answers: Record<string, string>;
@@ -486,8 +491,8 @@ export const workflowTemplates: WorkflowTemplate[] = [
     ],
   },
 ];
-export const findWorkflow = (id: string) =>
-  workflowTemplates.find((t) => t.id === id);
+export const findWorkflow = (id: string, custom: WorkflowTemplate[] = []) =>
+  workflowTemplates.find((t) => t.id === id) ?? custom.find((t) => t.id === id);
 export function missingFields(
   template: WorkflowTemplate,
   answers: Record<string, string>,
@@ -499,16 +504,22 @@ export function missingFields(
 function literal(value: string) {
   return value.replace(/[\\`*_{}\[\]<>#+!|~-]/g, "\\$&");
 }
-export function workflowBrief(run: WorkflowRun) {
-  const template = findWorkflow(run.templateId)!;
+export function workflowBrief(
+  run: WorkflowRun,
+  custom: WorkflowTemplate[] = [],
+) {
+  const template = findWorkflow(run.templateId, custom)!;
   return template.fields
     .map(
       (f) =>
-        `**${f.label}**\n${literal(run.answers[f.id]?.trim() || "[À COMPLÉTER]")}`,
+        `**${literal(f.label)}**\n${literal(run.answers[f.id]?.trim() || "[À COMPLÉTER]")}`,
     )
     .join("\n\n");
 }
-export function workflowOutline(run: WorkflowRun) {
-  const template = findWorkflow(run.templateId)!;
-  return `# ${template.title}\n\n*Trame de travail à compléter — aucune recherche juridique ni génération IA effectuée.*\n\n## Fiche de préparation\n\n${workflowBrief(run)}\n\n${template.sections.map((s, i) => `## ${i + 1}. ${s.title}\n\n[À COMPLÉTER]\n\n*${s.instruction}*`).join("\n\n")}`;
+export function workflowOutline(
+  run: WorkflowRun,
+  custom: WorkflowTemplate[] = [],
+) {
+  const template = findWorkflow(run.templateId, custom)!;
+  return `# ${literal(template.title)}\n\n*Trame de travail à compléter — aucune recherche juridique ni génération IA effectuée.*\n\n## Fiche de préparation\n\n${workflowBrief(run, custom)}\n\n${template.sections.map((s, i) => `## ${i + 1}. ${literal(s.title)}\n\n[À COMPLÉTER]\n\n*${literal(s.instruction)}*`).join("\n\n")}`;
 }

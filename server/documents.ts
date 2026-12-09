@@ -1,17 +1,9 @@
+import type { PDFPageProxy } from "pdfjs-dist/types/src/display/api";
 import mammoth from "mammoth";
 import { createWorker } from "tesseract.js";
 import { createCanvas } from "@napi-rs/canvas";
 import { dataDir } from "./store";
-export async function extractDocument(buffer: Buffer, name: string) {
-  const extension = name.toLowerCase().split(".").pop();
-  if (extension === "txt" || extension === "md")
-    return [{ number: 1, text: buffer.toString("utf8") }];
-  if (extension === "docx")
-    return [
-      { number: 1, text: (await mammoth.extractRawText({ buffer })).value },
-    ];
-  if (extension !== "pdf")
-    throw new Error("Formats acceptés : PDF, DOCX, TXT et MD.");
+async function openPdf(buffer: Buffer) {
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
   const loading = pdfjs.getDocument({
     data: new Uint8Array(buffer),
@@ -24,34 +16,92 @@ export async function extractDocument(buffer: Buffer, name: string) {
       "Limite du pilote : 150 pages par fichier. Divisez ce document.",
     );
   }
-  const pages: { number: number; text: string; ocr?: boolean }[] = [];
-  let worker: Awaited<ReturnType<typeof createWorker>> | undefined;
+  return { pdf, loading };
+}
+
+async function nativeText(page: PDFPageProxy) {
+  const content = await page.getTextContent();
+  return content.items
+    .map((item) => ("str" in item ? item.str + (item.hasEOL ? "\n" : " ") : ""))
+    .join("");
+}
+
+async function renderPage(page: PDFPageProxy) {
+  const viewport = page.getViewport({ scale: 1.6 });
+  if (viewport.width * viewport.height > 22000000)
+    throw new Error("Une page dépasse la taille maximale de traitement OCR.");
+  const canvas = createCanvas(
+    Math.ceil(viewport.width),
+    Math.ceil(viewport.height),
+  );
+  await page.render({
+    canvas: canvas as any,
+    canvasContext: canvas.getContext("2d") as any,
+    viewport,
+  }).promise;
+  return canvas.toBuffer("image/png");
+}
+
+const startOcr = () => createWorker("fra+eng", 1, { cachePath: dataDir });
+
+export async function previewPdfPage(
+  buffer: Buffer,
+  number: number,
+  forceOcr: boolean,
+) {
+  const { pdf, loading } = await openPdf(buffer);
+  let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
   try {
+    if (number > pdf.numPages) throw new Error("Page introuvable.");
+    const page = await pdf.getPage(number);
+    const image = await renderPage(page);
+    let text = await nativeText(page);
+    const ocr = forceOcr || text.trim().length < 30;
+    if (ocr) {
+      worker = await startOcr();
+      text = (await worker.recognize(image)).data.text;
+    }
+    return {
+      number,
+      total: pdf.numPages,
+      text,
+      ocr,
+      image: image.toString("base64"),
+    };
+  } finally {
+    await worker?.terminate();
+    await loading.destroy();
+  }
+}
+
+export async function extractDocument(
+  buffer: Buffer,
+  name: string,
+  ocrPages: number[] = [],
+) {
+  const extension = name.toLowerCase().split(".").pop();
+  if (extension === "txt" || extension === "md")
+    return [{ number: 1, text: buffer.toString("utf8") }];
+  if (extension === "docx")
+    return [
+      { number: 1, text: (await mammoth.extractRawText({ buffer })).value },
+    ];
+  if (extension !== "pdf")
+    throw new Error("Formats acceptés : PDF, DOCX, TXT et MD.");
+  const { pdf, loading } = await openPdf(buffer);
+  const pages: { number: number; text: string; ocr?: boolean }[] = [];
+  let worker: Awaited<ReturnType<typeof startOcr>> | undefined;
+  try {
+    if (ocrPages.some((number) => number > pdf.numPages))
+      throw new Error("Page OCR introuvable.");
     for (let i = 1; i <= pdf.numPages; i++) {
       const page = await pdf.getPage(i);
-      const content = await page.getTextContent();
-      let text = content.items
-        .map((x: any) => (x.str ? x.str + (x.hasEOL ? "\n" : " ") : ""))
-        .join("");
-      let ocr = false;
-      if (text.trim().length < 30) {
-        worker ||= await createWorker("fra+eng", 1, { cachePath: dataDir });
-        const viewport = page.getViewport({ scale: 1.6 });
-        if (viewport.width * viewport.height > 22000000)
-          throw new Error(
-            "Une page dépasse la taille maximale de traitement OCR.",
-          );
-        const canvas = createCanvas(
-          Math.ceil(viewport.width),
-          Math.ceil(viewport.height),
-        );
-        await page.render({
-          canvas: canvas as any,
-          canvasContext: canvas.getContext("2d") as any,
-          viewport,
-        }).promise;
-        text = (await worker.recognize(canvas.toBuffer("image/png"))).data.text;
-        ocr = true;
+      let text = await nativeText(page);
+      const ocr = ocrPages.includes(i) || text.trim().length < 30;
+      if (ocr) {
+        const image = await renderPage(page);
+        worker ||= await startOcr();
+        text = (await worker.recognize(image)).data.text;
       }
       pages.push({ number: i, text, ocr });
       page.cleanup();

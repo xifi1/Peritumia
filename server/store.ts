@@ -1,6 +1,6 @@
 import { currentAccess } from "./access";
 import { randomUUID, createHash } from "node:crypto";
-import type { Draft, DraftVersion } from "../src/types";
+import type { Draft, DraftVersion, Piece } from "../src/types";
 import { DatabaseSync } from "node:sqlite";
 import { mkdirSync, chmodSync } from "node:fs";
 import { resolve } from "node:path";
@@ -31,6 +31,29 @@ if (
     "ALTER TABLE records ADD COLUMN workspace_id TEXT; ALTER TABLE records ADD COLUMN owner_id TEXT; CREATE INDEX IF NOT EXISTS records_workspace ON records(workspace_id,kind)",
   );
 }
+// Keep the high-water mark after a piece is removed. Legacy imports receive
+// numbers in their original insertion order, including unclaimed pilot data.
+db.exec(`
+  BEGIN IMMEDIATE;
+  CREATE TABLE IF NOT EXISTS piece_sequences (
+    matter_id TEXT PRIMARY KEY REFERENCES records(id) ON DELETE CASCADE,
+    last_number INTEGER NOT NULL
+  );
+  CREATE TEMP TABLE unnumbered_pieces AS
+    SELECT p.id, m.id AS matter_id,
+      COALESCE(s.last_number, 0) + ROW_NUMBER() OVER (PARTITION BY m.id ORDER BY p.rowid) AS number
+    FROM records p
+    JOIN records m ON m.kind='matters' AND m.id=json_extract(p.data,'$.matterId')
+      AND m.workspace_id IS p.workspace_id
+    LEFT JOIN piece_sequences s ON s.matter_id=m.id
+    WHERE p.kind='pieces' AND json_extract(p.data,'$.number') IS NULL;
+  UPDATE records SET data=json_set(data,'$.number',u.number)
+    FROM unnumbered_pieces u WHERE records.id=u.id;
+  INSERT INTO piece_sequences SELECT matter_id, MAX(number) FROM unnumbered_pieces GROUP BY matter_id
+    ON CONFLICT(matter_id) DO UPDATE SET last_number=excluded.last_number;
+  DROP TABLE unnumbered_pieces;
+  COMMIT;
+`);
 const recordKinds = new Set([
   "matters",
   "pieces",
@@ -140,6 +163,34 @@ export function put(kind: string, data: { id: string }) {
     owner,
   );
   return data;
+}
+export function saveImportedPiece(piece: Piece): Piece {
+  if (!piece.matterId) {
+    put("pieces", piece);
+    return piece;
+  }
+  currentAccess(true);
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    if (!get("matters", piece.matterId))
+      throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
+    const sequence = db
+      .prepare(
+        `
+      INSERT INTO piece_sequences(matter_id,last_number) VALUES(?,1)
+      ON CONFLICT(matter_id) DO UPDATE SET last_number=last_number+1
+      RETURNING last_number
+    `,
+      )
+      .get(piece.matterId)!;
+    const numbered = { ...piece, number: Number(sequence.last_number) };
+    put("pieces", numbered);
+    db.exec("COMMIT");
+    return numbered;
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
 }
 export function remove(kind: string, id: string) {
   const access = currentAccess(true);

@@ -6,9 +6,10 @@ import {
   Plus,
 } from "@phosphor-icons/react";
 import type { Conversation, Draft } from "./types";
-import { findWorkflow } from "../shared/workflows";
+import { findWorkflow, type TeamTemplate } from "../shared/workflows";
 export default function MatterWorkList({
   drafts,
+  custom,
   conversations,
   onDraft,
   onConversation,
@@ -16,6 +17,7 @@ export default function MatterWorkList({
   onModel,
 }: {
   drafts: Draft[];
+  custom?: TeamTemplate[];
   conversations: Conversation[];
   onDraft: (draft: Draft) => void;
   onConversation: (conversation: Conversation) => void;
@@ -44,7 +46,7 @@ export default function MatterWorkList({
       date: c.updatedAt,
       kind: "Analyses et recherches",
       detail: c.workflow
-        ? findWorkflow(c.workflow.templateId)?.title || c.task
+        ? findWorkflow(c.workflow.templateId, custom)?.title || c.task
         : c.task,
       open: () => onConversation(c),
     })),

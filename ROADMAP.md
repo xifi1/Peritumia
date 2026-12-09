@@ -1,6 +1,6 @@
 # Feuille de route Peritumia
 
-Cette feuille de route reprend les besoins exprimés et l’état vérifié du dépôt au 1er octobre 2026. Priorité confirmée par l’utilisateur : fonctions métier, modèles, rédaction et analyse juridique. Orientation confirmée : diffusion open source et auto-hébergement, sans abonnement à Peritumia. Les lots suivants restent à planifier.
+Revue du 9 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
 
 ## 1. Pilote local — réalisé
 
@@ -8,6 +8,8 @@ Cette feuille de route reprend les besoins exprimés et l’état vérifié du d
 - [x] Six parcours de travail juridique et dossiers clients.
 - [x] Openlegi MCP : connexion par espace individuel ou cabinet, saisie/import JSON, recherche, suppression et stockage chiffré.
 - [x] Connexions OpenAI, Anthropic et Mistral avec les clés de l’utilisateur.
+- [x] Connexions Ollama et Open WebUI configurables par espace, avec test de connexion et choix du modèle. [Guide des connexions IA](docs/connexions-ia.md)
+- [x] Bibliothèque LEGI locale avec recherche à une date donnée, consultation des versions, sélection pour l’assistant et citation dans Word. Le corpus intégré correspond à l’export du 13 juillet 2025. [Fonctionnement de la bibliothèque](README.md#bibliothèque-legi-locale)
 - [x] Import de pièces, extraction et OCR local.
 - [x] Conversations conservées ou temporaires.
 - [x] Euro-Office : édition Word, assistance sur une sélection, exports DOCX/PDF.
@@ -23,6 +25,7 @@ Cette feuille de route reprend les besoins exprimés et l’état vérifié du d
 - [x] Historique, aperçu, téléchargement Word et restauration ; protection contre les sauvegardes obsolètes.
 - [x] Travaux du dossier regroupés, recherchables et filtrables.
 - [x] Quatre dossiers fictifs et sept pièces pour qualifier recherche, analyse, comparaison et acte ; contrôles techniques sans IA et grilles de relecture (`docs/qualification-metier.md`).
+- Contrôle du 9 décembre 2026. Les quatre dossiers sont passés avec `npm run test:metier`, ainsi que le contrôle d’absence de sortie réseau. La qualité des productions IA reste à qualifier.
 - [ ] Campagne réelle OpenAI, Anthropic et Mistral : différée à la demande de l’utilisateur, sans appel ni dépense IA pour le moment.
 - [ ] Essais représentatifs relus par un professionnel du droit français.
 
@@ -64,7 +67,10 @@ Décisions à prendre avant provisionnement : fournisseur, budget et domaine. La
 - [x] Installation locale Docker Compose, configuration initiale, mises à jour, sauvegarde et restauration documentées dans `docs/installation.md`.
 - [x] Parcours d’installation sur volumes vierges et restauration dans un second projet Docker, avec édition Word/PDF et accès chiffré conservé (`docs/installation-validation.md`).
 - [x] Guide de contribution, procédure de sécurité, formulaires GitHub et CI avec tests, licences, dépendances et secrets.
-- [ ] Premier passage de la nouvelle CI sur GitHub et protection de branche.
+- [x] CI exécutée sur GitHub. Le passage examiné a réussi les travaux Docker et de détection de secrets. L’audit npm a interrompu le travail qui enchaîne compilation et tests. [Exécution vérifiée](https://github.com/xifi1/Peritumia/actions/runs/47905183457)
+- [x] Corriger localement les dépendances signalées. Le 9 décembre 2026, après installation propre sous Node 24, l’audit npm est passé de douze dépendances signalées à zéro. L’inventaire des licences a été régénéré. Les 53 tests unitaires et d’intégration, 30 parcours navigateur de l’application et 5 de la vitrine ont réussi. Le profil de cabinet sous Linux a également validé HTTPS, SMTP et Euro-Office.
+- [ ] Obtenir un passage complet de la CI GitHub sur `main` après intégration du [correctif des dépendances](https://github.com/xifi1/Peritumia/commit/f7892f7d741ea2cd88a7e86aa9eca33f0668242e).
+- [ ] Protéger `main` avec les contrôles requis après ce passage.
 - [x] Exemples de configuration sans secrets ni données de dossiers, génération automatique du secret Docker.
 - [x] Contrôle des secrets dans l’historique accessible et revue du contenu publiable ; rapport et limites documentés.
 
@@ -73,7 +79,26 @@ Les accès aux fournisseurs IA et aux autres services externes restent soumis à
 ## 6. Publication et retours de la communauté
 
 - [ ] Retour des utilisateurs pilotes et corrections prioritaires.
-- [ ] Revue des accès et de l’isolation avant toute utilisation à plusieurs.
-- [ ] Documentation d’exploitation, sauvegarde, restauration et dépannage.
+- [x] Revue des droits applicatifs et tests d’isolation entre comptes, rôles et espaces. [Rapport et périmètre](docs/security/access-control.md)
+- [ ] Rejouer les parcours d’accès avec plusieurs profils sur l’installation de cabinet retenue avant les essais à distance du lot 4.
+- [x] Guides d’exploitation, de sauvegarde, de restauration et de dépannage pour l’installation locale et le serveur de cabinet. La recette sur l’hébergeur retenu reste suivie au lot 4. [Installation locale](docs/installation.md) · [Serveur de cabinet](docs/serveur-cabinet.md)
+- [x] Pipeline de publication de la vitrine statique sur Vercel. Le déploiement de l’espace de travail du cabinet relève du lot 4. [Workflow du site public](.github/workflows/deploy-site.yml)
 - [x] Informations de confidentialité, consentement Analytics et description des flux vers les services externes (`docs/privacy.md`).
 - [ ] Première version publique documentée, notes de version et suivi des contributions.
+
+## 7. Améliorations métier
+
+### Premier lot livré — préparer et vérifier les pièces d’un dossier
+
+- [x] **Bordereau de pièces.** Numérotation stable par dossier, libellé modifiable, date facultative et export Word. Les anciennes pièces reçoivent un numéro à la migration. Changer le libellé préserve les citations existantes.
+- [x] **Recherche dans les pièces.** La recherche porte sur les noms, numéros, libellés et textes extraits du dossier ouvert. Chaque résultat de contenu ouvre la page ou le bloc correspondant.
+- [x] **Vérification de l’OCR.** Le bouton **Vérifier un PDF** permet de comparer l’image de la page et son texte, puis de relancer l’OCR sur les pages choisies avant de confirmer l’import.
+- [x] **Qualification technique.** Un essai Chrome vérifie la reconnaissance d’un montant scanné, sa recherche sur mobile en présence de fichiers homonymes, le contenu de l’export Word et la réouverture d’une citation après changement de libellé. Les tests de comptes couvrent la migration, les droits du lecteur et les accès entre espaces. [Parcours navigateur](tests/e2e/pieces.spec.ts) · [Contrôles des accès](tests/accounts.test.ts)
+
+### Deuxième lot livré — relire et réutiliser le travail du cabinet
+
+- [x] **Relecture des sources.** Depuis l’historique, consigner sur une version précise la référence, la date retenue pour le dossier, la date éventuelle du contrôle officiel et la conclusion signée par le compte connecté. Pour un article LEGI cité, conserver le texte de la version revue et la date de l’export local.
+- [x] **Comparaison de deux versions Word enregistrées.** Choisir une version de référence et consulter les paragraphes ajoutés, retirés ou modifiés, y compris avec le rôle lecteur. La comparaison fonctionne sans IA depuis la liste des documents et l’éditeur.
+- [x] **Modèles propres au cabinet.** Les administrateurs peuvent adapter les champs et les rubriques d’une trame, puis publier une révision. Les fiches et les plans en cours restent liés à la publication d’origine. La génération Word sans IA et l’isolation de deux cabinets sont couvertes par les [tests navigateur](tests/e2e/cabinet-work.spec.ts).
+
+Pour évaluer le premier lot, reprendre le dossier fictif d’assignation et y joindre un PDF mixte de test. Demander à un pilote de retrouver le montant facturé, de vérifier sa transcription, puis de produire le bordereau. Relever le temps nécessaire et les erreurs de pièce ou de page avant et après le lot.

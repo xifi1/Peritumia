@@ -4,6 +4,7 @@ import {
   findWorkflow,
   missingFields,
   type WorkflowRun,
+  type WorkflowTemplate,
 } from "../shared/workflows";
 export const workflowSchema = z.object({
   templateId: z.string().max(80),
@@ -25,8 +26,9 @@ export function prepareWorkflow(
   documents: Document[],
   history: { role: string }[],
   guided: boolean,
+  custom: WorkflowTemplate[] = [],
 ) {
-  const template = findWorkflow(run.templateId);
+  const template = findWorkflow(run.templateId, custom);
   if (!template) throw fail("Modèle de travail introuvable.");
   if (
     Object.keys(run.answers).some(

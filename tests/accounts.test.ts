@@ -71,6 +71,28 @@ test(
         updatedAt: new Date().toISOString(),
       }),
     );
+    const legacyMatter = randomUUID();
+    const legacyPiece = randomUUID();
+    const insertLegacy = seed.prepare("INSERT INTO records VALUES(?,?,?)");
+    insertLegacy.run(
+      "matters",
+      legacyMatter,
+      JSON.stringify({
+        id: legacyMatter,
+        title: "Dossier pilote",
+        visibility: "private",
+      }),
+    );
+    insertLegacy.run(
+      "pieces",
+      legacyPiece,
+      JSON.stringify({
+        id: legacyPiece,
+        matterId: legacyMatter,
+        name: "ancienne.txt",
+        pages: [{ number: 1, text: "Ancien contenu" }],
+      }),
+    );
     seed.close();
     let child: ChildProcess;
     type Client = { cookie?: string };
@@ -219,6 +241,12 @@ test(
         status: "active",
       });
       assert.equal((await state(a)).drafts[0].id, legacyId);
+      assert.equal(
+        (await state(a)).pieces.find(
+          (p: { id: string }) => p.id === legacyPiece,
+        ).number,
+        1,
+      );
       await request(a, "/keys", {
         provider: "openai",
         key: "personal-test-key",
@@ -538,6 +566,27 @@ test(
         })
       ).json();
       assert.ok(piece.id);
+      assert.equal(piece.number, 1);
+      const registerPath = `/matters/${shared.id}/piece-register.docx`;
+      assert.equal((await request(reader, registerPath)).status, 200);
+      assert.equal((await request(outside, registerPath)).status, 404);
+      const editPiece = {
+        label: "Justificatif",
+        date: "",
+        expected: { label: piece.name, date: "" },
+      };
+      for (const [client, status] of [
+        [reader, 403],
+        [outside, 404],
+        [b, 200],
+        [b, 409],
+      ] as const) {
+        assert.equal(
+          (await request(client, `/pieces/${piece.id}`, editPiece, "PATCH"))
+            .status,
+          status,
+        );
+      }
       assert.equal((await state(reader)).drafts[0].id, draft.id);
       assert.equal(
         (await state(a)).drafts.some((d: any) => d.id === loose.id),
@@ -557,6 +606,38 @@ test(
         await request(reader, `/office/drafts/${draft.id}/versions`)
       ).data;
       assert.equal(versions.length, 1);
+      const reviewPath = `/office/drafts/${draft.id}/versions/${versions[0].id}`;
+      const review = {
+        id: randomUUID(),
+        source: {
+          kind: "other",
+          reference: "Arrêt fictif",
+          url: "https://example.test/decision/1",
+        },
+        applicableDate: "2022-01-01",
+        officialCheckDate: "",
+        conclusion: "Portée à préciser.",
+      };
+      for (const [client, status] of [
+        [reader, 403],
+        [outside, 404],
+        [b, 200],
+        [b, 200],
+      ] as const) {
+        assert.equal(
+          (await request(client, reviewPath + "/reviews", review)).status,
+          status,
+        );
+      }
+      const viewed = (await request(reader, reviewPath)).data;
+      assert.equal(viewed.reviews.length, 1);
+      assert.equal(viewed.reviews[0].conclusion, review.conclusion);
+      assert.equal(viewed.reviews[0].reviewerId, bob.user.id);
+      for (const client of [reader, b])
+        assert.equal(
+          (await request(client, "/team-templates", {})).status,
+          403,
+        );
       const download = await request(
         reader,
         `/office/drafts/${draft.id}/versions/${versions[0].id}/docx`,

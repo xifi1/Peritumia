@@ -1,3 +1,4 @@
+import TeamTemplateEditor from "./TeamTemplateEditor";
 import { useState, type FormEvent } from "react";
 import {
   ArrowRight,
@@ -10,6 +11,7 @@ import {
 import {
   workflowTemplates,
   missingFields,
+  type TeamTemplate,
   type PreparedWorkflow,
   type WorkflowTemplate,
 } from "../shared/workflows";
@@ -17,6 +19,9 @@ import { Busy, Empty, Modal } from "./components";
 import type { Matter, Piece } from "./types";
 
 type Props = {
+  custom: TeamTemplate[];
+  manageTemplates: boolean;
+  onPublish: (template: TeamTemplate) => void;
   matters: Matter[];
   pieces: Piece[];
   defaultMatterId: string;
@@ -33,7 +38,14 @@ export default function WorkflowLibrary(props: Props) {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Tous");
   const [selected, setSelected] = useState<WorkflowTemplate>();
-  const visible = workflowTemplates.filter(
+  const [editing, setEditing] = useState(false);
+  const families = new Map<string, TeamTemplate>();
+  for (const t of props.custom)
+    if ((families.get(t.family)?.revision ?? 0) < t.revision)
+      families.set(t.family, t);
+  const latest = [...families.values()];
+  const catalog = [...latest, ...workflowTemplates];
+  const visible = catalog.filter(
     (t) =>
       (category === "Tous" || t.category === category) &&
       `${t.title} ${t.description}`
@@ -58,9 +70,24 @@ export default function WorkflowLibrary(props: Props) {
           </p>
         </div>
         <span className="workflow-count">
-          {workflowTemplates.length} parcours · Droit français
+          {catalog.length} parcours · Droit français
         </span>
       </div>
+      {props.manageTemplates && (
+        <button className="secondary" onClick={() => setEditing(true)}>
+          Gérer les modèles du cabinet
+        </button>
+      )}
+      {editing && (
+        <TeamTemplateEditor
+          latest={latest}
+          onClose={() => setEditing(false)}
+          onPublished={(t) => {
+            props.onPublish(t);
+            setEditing(false);
+          }}
+        />
+      )}
       <div className="workflow-filters">
         <div
           className="workflow-tabs"
@@ -100,6 +127,8 @@ export default function WorkflowLibrary(props: Props) {
             </span>
             <div className="workflow-copy">
               <span className="eyebrow">
+                {latest.some((v) => v.id === t.id) &&
+                  `Cabinet · v${latest.find((v) => v.id === t.id)!.revision} · `}
                 {t.category} · {t.kind === "draft" ? "Rédaction" : "Analyse"}
               </span>
               <h2>{t.title}</h2>
@@ -395,8 +424,8 @@ function Preparation({
           <span className="eyebrow">VOTRE LIVRABLE</span>
           <h3>{template.output}</h3>
           <ol>
-            {template.sections.map((s) => (
-              <li key={s.title}>{s.title}</li>
+            {template.sections.map((s, i) => (
+              <li key={i}>{s.title}</li>
             ))}
           </ol>
           <fieldset className="workflow-mode">
