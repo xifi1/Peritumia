@@ -111,6 +111,8 @@ La prévisualisation Vite ne reproduit pas les redirections Vercel. Après dépl
 - Comptes individuels et cabinets, invitations par lien, rôles administrateur/éditeur/lecteur. Clés IA et connexion Openlegi propres à chaque espace, chiffrées côté serveur. Aucun secret dans localStorage ; seuls le fournisseur et le nom du modèle peuvent y être conservés.
 - Sessions temporaires : pas de sauvegarde de la conversation ni des nouveaux imports. L’éditeur peut explicitement enregistrer un document issu d’une session temporaire.
 - Import PDF, DOCX, TXT, Markdown. Extraction des PDF page par page ; OCR local français/anglais des pages sans texte. 20 Mo et 150 pages maximum par fichier, import séquentiel.
+- Dans un document Word, ouvrir **Clausier**. Un rédacteur peut reprendre une sélection ou adapter l’un des dix exemples de prestation de services, saisir une note d’usage et remplacer les données du dossier par des champs comme `{{Délai}}`. Un administrateur publie la variante depuis **Brouillons**. Les publications et leurs révisions sont propres à chaque espace.
+- Dans **Publications**, rechercher une formulation, filtrer par famille, contrat ou partie représentée et compléter les champs avant l’insertion. **Dans ce document** permet de comparer une clause insérée avec sa dernière publication et de choisir son remplacement. Enregistrer le document pour conserver le texte et sa référence dans le DOCX.
 - Éditeur Euro-Office intégré en français : mise en page Word, tableaux, commentaires, suivi des modifications, export DOCX/PDF. Assistant sur une sélection ou le document, avec insertion explicite à la fin. Les anciens brouillons HTML sont convertis à l’ouverture ; les fichiers DOCX sont ensuite conservés dans leur format natif.
 - Interface adaptée aux ordinateurs et mobiles, polices hébergées localement.
 
@@ -121,6 +123,12 @@ Dans **Mes dossiers**, ouvrez le dossier puis **Importer des pièces**. Chaque p
 Le champ **Rechercher dans les pièces** retrouve un libellé, un numéro ou une expression dans le texte extrait. Un résultat ouvre la page du PDF ou le bloc Word, TXT ou Markdown correspondant. **Exporter le bordereau Word** produit la liste du dossier dans l’ordre des numéros, avec les dates renseignées et les noms de fichier. Un lecteur peut consulter les pièces partagées et télécharger ce bordereau.
 
 Pour une facture ou un acte dont certains passages sont scannés, choisissez **Vérifier un PDF**. Sélectionnez une page, comparez son image au texte extrait et utilisez **Relancer l’OCR sur cette page** si nécessaire. **Importer le PDF** applique ces choix. **Annuler** ferme l’aperçu sans créer de pièce. L’image de la page sert à la vérification pendant l’import. Peritumia conserve ensuite le texte et les métadonnées.
+
+### Chronologie et passation
+
+Dans une pièce du dossier, sélectionner quelques mots du texte extrait puis **Ajouter à la chronologie**. Renseigner la date si elle est connue et qualifier le fait. Le lien du fait rouvre le passage surligné, même après un changement de libellé de la pièce. On peut aussi consigner un fait sans pièce et lui rattacher un passage plus tard.
+
+**À vérifier** regroupe les questions, réserves et justificatifs manquants du dossier. Depuis l’historique Word, **Ajouter une réserve sur cette version** conserve un lien vers la version relue. Les membres autorisés peuvent consulter les points de passation, et les rédacteurs les traiter ou les rouvrir. Une pièce supprimée laisse son extrait dans la note avec une indication de source indisponible. [Essai sur dossier fictif](docs/essai-passation.md)
 
 ### Relire un document et publier une trame de cabinet
 

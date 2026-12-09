@@ -11,10 +11,12 @@ export default function SourceReviewPanel({
   preview,
   base,
   readOnly,
+  onReserve,
 }: {
   preview: VersionPreview;
   base: string;
   readOnly: boolean;
+  onReserve?: (text: string) => void;
 }) {
   const [reviews, setReviews] = useState(preview.reviews);
   const [editing, setEditing] = useState(false);
@@ -62,6 +64,14 @@ export default function SourceReviewPanel({
             {review.reviewer} ·{" "}
             {new Date(review.reviewedAt).toLocaleString("fr-FR")}
           </small>
+          {onReserve && (
+            <button
+              className="text-button"
+              onClick={() => onReserve(review.conclusion)}
+            >
+              Transmettre cette réserve au dossier
+            </button>
+          )}
           {review.article && (
             <details>
               <summary>Relire la version de l’article conservée</summary>
@@ -77,6 +87,11 @@ export default function SourceReviewPanel({
           </a>
         </article>
       ))}
+      {onReserve && (
+        <button className="secondary" onClick={() => onReserve("")}>
+          Ajouter une réserve sur cette version
+        </button>
+      )}
       {!readOnly && !editing && (
         <button className="secondary" onClick={() => setEditing(true)}>
           Consigner une relecture

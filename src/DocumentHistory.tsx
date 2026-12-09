@@ -15,12 +15,16 @@ export default function DocumentHistory({
   draft,
   readOnly = false,
   dirty,
+  initialVersion,
+  onReserve,
   onClose,
   onRestored,
 }: {
   draft: Draft;
   readOnly?: boolean;
   dirty: boolean;
+  initialVersion?: string;
+  onReserve?: (versionId: string, text: string) => void;
   onClose: () => void;
   onRestored: (draft: Draft) => void;
 }) {
@@ -45,7 +49,9 @@ export default function DocumentHistory({
       .then((list) => {
         if (!cancelled) {
           setVersions(list);
-          setSelected(list[0]?.id || "");
+          if (initialVersion && !list.some((v) => v.id === initialVersion))
+            setError("La version demandée est indisponible.");
+          else setSelected(initialVersion ?? list[0]?.id ?? "");
         }
       })
       .catch((e) => {
@@ -57,7 +63,7 @@ export default function DocumentHistory({
     return () => {
       cancelled = true;
     };
-  }, [base]);
+  }, [base, initialVersion]);
   useEffect(() => {
     if (!selected) return;
     let cancelled = false;
@@ -187,6 +193,9 @@ export default function DocumentHistory({
               />
             )}
             <SourceReviewPanel
+              onReserve={
+                onReserve ? (text) => onReserve(preview.id, text) : undefined
+              }
               preview={preview}
               base={base}
               readOnly={readOnly}

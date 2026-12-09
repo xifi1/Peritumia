@@ -1,3 +1,5 @@
+import ClauseLibrary, { type InsertClause } from "./ClauseLibrary";
+import type { DocumentClause } from "../shared/clauses";
 import LegiBrowser from "./LegiBrowser";
 import { legiCitation } from "../shared/legi";
 import { useEffect, useRef, useState } from "react";
@@ -9,10 +11,11 @@ import {
   ArrowClockwise,
   FilePdf,
   Quotes,
+  Books,
   SidebarSimple,
   ClockCounterClockwise,
 } from "@phosphor-icons/react";
-import type { Draft, Matter } from "./types";
+import type { Draft, Matter, Role } from "./types";
 import { api } from "./api";
 import { Busy, Markdown, Modal } from "./components";
 import { markdownHtml } from "./markdown";
@@ -54,6 +57,7 @@ function loadOffice(url: string) {
 export default function Editor({
   draft,
   readOnly = false,
+  role,
   matters,
   onChange,
   onSaved,
@@ -65,6 +69,7 @@ export default function Editor({
 }: {
   draft: Draft;
   readOnly?: boolean;
+  role: Role;
   matters: Matter[];
   onChange: (d: Draft) => void;
   onSaved: (d: Draft) => void;
@@ -88,6 +93,7 @@ export default function Editor({
       localStorage.setItem("pt.editor.assistantHidden", String(next));
     } catch {}
   }
+  const [clausesOpen, setClausesOpen] = useState(false);
   const [legiOpen, setLegiOpen] = useState(false);
   const [instruction, setInstruction] = useState("");
   const [selection, setSelection] = useState("");
@@ -258,7 +264,16 @@ export default function Editor({
     };
   }, [draft.id, retry]);
 
-  function call(command: "read" | "append", html?: string): Promise<any> {
+  function call(
+    command:
+      | "read"
+      | "append"
+      | "clauseSelection"
+      | "insertClause"
+      | "documentClauses",
+    html?: string,
+    clause?: InsertClause,
+  ): Promise<any> {
     if (!plugin.current || !office.current)
       return Promise.reject(
         new Error(
@@ -275,7 +290,7 @@ export default function Editor({
       }, 12000);
       pending.current.set(id, { resolve, reject, timer });
       plugin.current!.postMessage(
-        { channel: office.current!.channel, id, command, html },
+        { channel: office.current!.channel, id, command, html, clause },
         window.location.origin,
       );
     });
@@ -343,6 +358,15 @@ export default function Editor({
             Euro-Office <span>•</span> Document Word
           </span>
           <div className="grow" />
+          <button
+            title="Clausier"
+            aria-label="Clausier"
+            disabled={!!working}
+            onClick={() => setClausesOpen(true)}
+          >
+            <Books />
+            <span>Clausier</span>
+          </button>
           <button
             className="assistant-toggle"
             aria-label={
@@ -424,6 +448,32 @@ export default function Editor({
           <span>Projet à relire · Enregistrer pour conserver</span>
         </div>
       </section>
+      {clausesOpen && (
+        <ClauseLibrary
+          role={role}
+          connected={ready && bridgeReady}
+          onClose={() => setClausesOpen(false)}
+          readSelection={() => call("clauseSelection")}
+          readDocument={async () => {
+            const controls = await call("documentClauses");
+            if (!Array.isArray(controls))
+              throw new Error(
+                "Lecture des clauses impossible. Rouvrez le document.",
+              );
+            return controls as DocumentClause[];
+          }}
+          insert={async (clause) => {
+            if (
+              readOnly ||
+              (await call("insertClause", undefined, clause)) !== true
+            )
+              throw new Error(
+                "Le passage n’a pas pu être inséré. Vérifiez le document et sa sélection.",
+              );
+            onChange(live.current.draft);
+          }}
+        />
+      )}
       <aside
         id="writing-assistant"
         aria-label="Assistant de rédaction"

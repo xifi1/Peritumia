@@ -21,7 +21,7 @@
     "prebuild": "npm run licenses:notices",
     "prebuild:site": "npm run licenses:notices",
     "predev": "npm run licenses:notices",
-    "test:e2e:ci": "playwright test tests/e2e/custom-providers.spec.ts tests/e2e/accounts.spec.ts tests/e2e/assistant-layout.spec.ts tests/e2e/file-boundary.spec.ts tests/e2e/landing.spec.ts tests/e2e/onboarding.spec.ts tests/e2e/pieces.spec.ts tests/e2e/openlegi.spec.ts tests/e2e/qualification.spec.ts tests/e2e/workflows.spec.ts",
+    "test:e2e:ci": "playwright test tests/e2e/matter-notes.spec.ts tests/e2e/clauses.spec.ts tests/e2e/custom-providers.spec.ts tests/e2e/accounts.spec.ts tests/e2e/assistant-layout.spec.ts tests/e2e/file-boundary.spec.ts tests/e2e/landing.spec.ts tests/e2e/onboarding.spec.ts tests/e2e/pieces.spec.ts tests/e2e/openlegi.spec.ts tests/e2e/qualification.spec.ts tests/e2e/workflows.spec.ts",
     "test:server": "tsx scripts/test-server.ts",
     "legi:import": "node --import tsx server/legi-import.ts",
     "test:legi": "node --import tsx --test tests/legi.test.ts && PERITUMIA_TEST_LEGI=1 playwright test tests/e2e/legi.spec.ts tests/e2e/cabinet-work.spec.ts"

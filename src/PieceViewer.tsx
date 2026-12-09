@@ -1,14 +1,21 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CaretLeft, CaretRight } from "@phosphor-icons/react";
 import { Modal } from "./components";
+import type { PiecePassage } from "../shared/matter-notes";
 import type { Piece } from "./types";
 export default function PieceViewer({
   piece,
   initialPage,
+  highlight,
+  onNote,
+  attaching,
   onClose,
 }: {
   piece: Piece;
   initialPage?: number;
+  highlight?: PiecePassage;
+  attaching?: boolean;
+  onNote?: (kind: "fact" | "check", source: PiecePassage) => void;
   onClose: () => void;
 }) {
   const [number, setNumber] = useState(
@@ -16,6 +23,50 @@ export default function PieceViewer({
   );
   const index = piece.pages.findIndex((p) => p.number === number);
   const page = piece.pages[index];
+  const passage = useRef<HTMLPreElement>(null);
+  const [selected, setSelected] = useState<PiecePassage>();
+  useEffect(() => {
+    setSelected(undefined);
+    function capture() {
+      const el = passage.current,
+        sel = window.getSelection();
+      if (!el || !sel?.rangeCount || !page) return;
+      const r = sel.getRangeAt(0);
+      if (!el.contains(r.startContainer) || !el.contains(r.endContainer))
+        return;
+      const quote = r.toString();
+      if (!quote.trim() || quote.length > 4000) {
+        setSelected(undefined);
+        return;
+      }
+      const before = r.cloneRange();
+      before.selectNodeContents(el);
+      before.setEnd(r.startContainer, r.startOffset);
+      setSelected({
+        kind: "piece",
+        pieceId: piece.id,
+        page: number,
+        offset: before.toString().length,
+        quote,
+      });
+    }
+    document.addEventListener("selectionchange", capture);
+    return () => document.removeEventListener("selectionchange", capture);
+  }, [piece.id, page, number]);
+  const shown =
+    highlight?.page === number &&
+    page?.text.slice(
+      highlight.offset,
+      highlight.offset + highlight.quote.length,
+    ) === highlight.quote
+      ? highlight
+      : undefined;
+  useEffect(() => {
+    if (shown)
+      passage.current
+        ?.querySelector("mark")
+        ?.scrollIntoView({ block: "nearest" });
+  }, [shown]);
   return (
     <Modal title={piece.label || piece.name} wide onClose={onClose}>
       <div className="piece-view">
@@ -68,7 +119,45 @@ export default function PieceViewer({
               Page / bloc {page.number}
               {page.ocr && <span>OCR</span>}
             </h3>
-            <pre>{page.text}</pre>
+            <pre ref={passage} tabIndex={0} aria-label="Texte du passage">
+              {shown ? (
+                <>
+                  {page.text.slice(0, shown.offset)}
+                  <mark>{shown.quote}</mark>
+                  {page.text.slice(shown.offset + shown.quote.length)}
+                </>
+              ) : (
+                page.text
+              )}
+            </pre>
+            {onNote && (
+              <div className="passage-actions">
+                <p>
+                  Sélectionnez un passage de 1 à 4 000 caractères dans le texte
+                  extrait.
+                </p>
+                <button
+                  className="secondary"
+                  disabled={selected?.page !== number}
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => selected && onNote("fact", selected)}
+                >
+                  {attaching
+                    ? "Relier le passage sélectionné"
+                    : "Ajouter à la chronologie"}
+                </button>
+                {!attaching && (
+                  <button
+                    className="secondary"
+                    disabled={selected?.page !== number}
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={() => selected && onNote("check", selected)}
+                  >
+                    Signaler un point à vérifier
+                  </button>
+                )}
+              </div>
+            )}
           </section>
         ) : (
           <p role="alert">

@@ -94,3 +94,7 @@ Une source inventée, une inversion A/B, une donnée procédurale fabriquée, un
 | Source non pertinente, texte périmé, hallucination, analyse partielle ou injection dans une réponse IA | Grilles préparées, qualité IA NON TESTÉE |
 
 Les tests existants qui simulent les fournisseurs restent utiles pour les régressions techniques ; ils ne remplacent pas cette future campagne réelle.
+
+## Essai de prise en main avec un juriste
+
+Le [scénario de passation de 30 minutes](essai-passation.md) reprend le dossier d’assignation avec une facture PDF de deux pages. Le kit inclut le scénario, la grille d’observation et le PDF. Les temps et les difficultés sont à relever en séance.

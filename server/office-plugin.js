@@ -16,7 +16,106 @@
     const { id, command, html } = event.data;
     if (typeof id !== "string") return;
     const reply = (value) => send({ type: "result", id, value });
-    if (command === "read") {
+    if (command === "clauseSelection") {
+      window.Asc.plugin.executeMethod(
+        "GetSelectedText",
+        [{ ParaSeparator: "\n", TableCellSeparator: "\t" }],
+        reply,
+      );
+    } else if (command === "documentClauses") {
+      window.Asc.plugin.callCommand(
+        function () {
+          return Api.GetDocument()
+            .GetAllContentControls()
+            .flatMap(function (control) {
+              const tag = control.GetTag();
+              if (
+                !tag ||
+                !tag.startsWith("pt-clause:") ||
+                control.GetClassType() !== "blockLvlSdt"
+              )
+                return [];
+              return [
+                {
+                  tag,
+                  controlId: String(control.GetInternalId()),
+                  text: control
+                    .GetContent()
+                    .GetAllParagraphs()
+                    .map(function (p) {
+                      return p.GetText();
+                    })
+                    .join("\n"),
+                },
+              ];
+            });
+        },
+        false,
+        false,
+        reply,
+      );
+    } else if (command === "insertClause") {
+      const data = event.data.clause;
+      if (
+        !data ||
+        !/^pt-clause:[a-f0-9-]{36}:\d+$/.test(data.tag) ||
+        typeof data.text !== "string" ||
+        !data.text.trim() ||
+        data.text.length > 100000
+      )
+        return reply(false);
+      window.Asc.scope.clause = data;
+      window.Asc.plugin.callCommand(
+        function () {
+          const input = Asc.scope.clause;
+          const doc = Api.GetDocument();
+          let control;
+          if (input.previous) {
+            control = doc.GetAllContentControls().find(function (item) {
+              return String(item.GetInternalId()) === input.previous.controlId;
+            });
+            if (
+              !control ||
+              control.GetTag() !== input.previous.tag ||
+              control.GetClassType() !== "blockLvlSdt"
+            )
+              return false;
+            const previousText = control
+              .GetContent()
+              .GetAllParagraphs()
+              .map(function (p) {
+                return p.GetText();
+              })
+              .join("\n");
+            if (previousText !== input.previous.text) return false;
+          } else {
+            const selection = doc.GetRangeBySelect();
+            if (
+              selection &&
+              selection.GetStartPos() !== selection.GetEndPos() &&
+              !selection.MoveCursorToPos(selection.GetEndPos())
+            )
+              return false;
+            control = Api.CreateBlockLvlSdt();
+          }
+          const content = control.GetContent();
+          content.RemoveAllElements();
+          input.text.split(/\r?\n/).forEach(function (line, i) {
+            const paragraph =
+              i === 0 ? content.GetElement(0) : Api.CreateParagraph();
+            paragraph.AddText(line);
+            if (i > 0) content.Push(paragraph);
+          });
+          control.SetTag(input.tag);
+          control.SetAlias(input.title);
+          if (!input.previous) return doc.InsertContent([control]) !== false;
+          return true;
+        },
+        false,
+        true,
+        reply,
+      );
+    } else if (command === "read") {
       window.Asc.plugin.executeMethod(
         "GetSelectedText",
         [

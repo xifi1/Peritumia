@@ -29,11 +29,22 @@ for (const scenario of cases) {
       { mode: 0o600 },
     );
 }
+copyFileSync(
+  join(source, "04-acte", "facture-et-suivi.pdf"),
+  join(target, "04-acte", "facture-et-suivi.pdf"),
+);
+if (!existsSync(join(target, "ESSAI-PASSATION.md"))) {
+  const guide = readFileSync(
+    resolve("docs/essai-passation.md"),
+    "utf8",
+  ).replaceAll("../tests/fixtures/qualification/", "");
+  writeFileSync(join(target, "ESSAI-PASSATION.md"), guide, { mode: 0o600 });
+}
 writeFileSync(
   join(target, "LIRE-AVANT.md"),
   "# Kit de qualification Peritumia\n\nQuatre dossiers fictifs, sans clé, sans connexion à configurer et sans appel IA. Importer uniquement les pièces listées dans chaque dossier ; FICHE-ET-GRILLE.md est le corrigé de contrôle et ne doit pas être fourni au modèle. Les fichiers Markdown correspondent chacun au bloc p. 1, pas à une pagination originale.\n\nLa préparation conserve les grilles existantes, mais Playwright peut effacer test-results : copier ce kit ailleurs avant de le remplir. Consulter docs/qualification-metier.md pour le protocole et les limites.\n",
   { mode: 0o600 },
 );
 console.log(
-  `Kit préparé : ${target}\n4 dossiers, 7 pièces fictives, aucun appel IA ni accès aux données de l’application.`,
+  `Kit préparé : ${target}\n4 dossiers, 7 pièces de qualification et une facture PDF pour l’essai de passation, aucun appel IA ni accès aux données de l’application.`,
 );

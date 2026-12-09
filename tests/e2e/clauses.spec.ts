@@ -1,0 +1,151 @@
+import { test, expect, type Page } from "./fixtures";
+import mammoth from "mammoth";
+const headers = { "x-peritumia-client": "local" };
+
+async function openDraft(page: Page) {
+  await page.goto("/app");
+  await page
+    .getByRole("button", { name: "Mes documents", exact: true })
+    .click();
+  await page
+    .locator(".document-preview")
+    .filter({ hasText: "Contrat du clausier" })
+    .click();
+}
+async function seed(page: Page) {
+  const request = page.context().request;
+  const response = await request.post("/api/drafts", {
+    headers,
+    data: {
+      title: "Contrat du clausier",
+      matterId: "",
+      html: "<p>Contrat de prestation</p><p>Ouverture</p><p>Fin du contrat</p>",
+    },
+  });
+  expect(response.ok()).toBe(true);
+  await openDraft(page);
+}
+
+test("Créer, relire et publier une variante de réversibilité sans IA", async ({
+  page,
+}) => {
+  await seed(page);
+  await page.getByRole("button", { name: "Clausier", exact: true }).click();
+  const dialog = page.getByRole("dialog");
+  await dialog.getByRole("button", { name: "Nouvelle clause" }).click();
+  await dialog
+    .getByLabel("Point de départ")
+    .selectOption("Réversibilité · restitution simple");
+  await dialog
+    .getByRole("button", { name: "Enregistrer le brouillon" })
+    .click();
+  await expect(
+    dialog.getByText("Brouillon enregistré pour relecture."),
+  ).toBeVisible();
+  await dialog.getByRole("button", { name: "Publier la version 1" }).click();
+  await expect(
+    dialog.getByText("Version publiée dans cet espace."),
+  ).toBeVisible();
+  await dialog.getByLabel("Rechercher une clause").fill("reversibilite");
+  await dialog.getByLabel("Partie représentée").selectOption("Client");
+  await expect(
+    dialog.getByRole("heading", { name: "Réversibilité · restitution simple" }),
+  ).toBeVisible();
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(
+    await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
+  ).toBe(true);
+});
+
+test("Word conserve la clause au curseur, sa version et la mise à jour choisie", async ({
+  page,
+}) => {
+  test.skip(
+    process.env.CLAUSE_OFFICE_TEST !== "1",
+    "Serveur Euro-Office de test requis.",
+  );
+  test.setTimeout(180000);
+  await seed(page);
+  await expect(
+    page.getByText("Euro-Office connecté", { exact: true }),
+  ).toBeVisible({ timeout: 90000 });
+  const editor = page.frameLocator(".office-frame iframe").locator("#area_id");
+  await editor.focus();
+  await page.keyboard.press("Control+Home");
+  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("Home");
+  await page.keyboard.press("Shift+End");
+  const open = () =>
+    page.getByRole("button", { name: "Clausier", exact: true }).click();
+  await open();
+  const dialog = page.getByRole("dialog");
+  const take = dialog.getByRole("button", {
+    name: "Reprendre la sélection Word",
+  });
+  await expect(take).toBeEnabled({ timeout: 30000 });
+  await take.click();
+  await expect(dialog.getByLabel("Texte de la clause")).toHaveValue(
+    /Ouverture/,
+  );
+  await dialog
+    .getByLabel("Titre de la variante")
+    .fill("Passage de réversibilité");
+  await dialog.getByLabel("Famille", { exact: true }).fill("Réversibilité");
+  await dialog.getByLabel("Type de contrat").fill("Prestation");
+  await dialog.getByLabel("Partie représentée").fill("Client");
+  await dialog.getByLabel("Quand l’utiliser").fill("Reprise autonome");
+  await dialog
+    .getByLabel("Texte de la clause")
+    .fill("Restitution en {{Format}}.\nTransmission sécurisée.");
+  await dialog
+    .getByRole("button", { name: "Enregistrer le brouillon" })
+    .click();
+  await dialog.getByRole("button", { name: "Publier la version 1" }).click();
+  await dialog.getByRole("button", { name: "Fermer", exact: true }).click();
+  // Inserting after a selected passage must preserve the passage.
+  await open();
+  await dialog.getByRole("button", { name: "Préparer l’insertion" }).click();
+  const insert = dialog.getByRole("button", { name: "Insérer au curseur" });
+  await expect(insert).toBeDisabled();
+  await dialog.getByLabel("Format", { exact: true }).fill("CSV");
+  await insert.click();
+  await expect(dialog).toHaveCount(0);
+  await page.getByRole("button", { name: "Enregistrer", exact: true }).click();
+  await expect(
+    page.getByText("Document enregistré", { exact: true }),
+  ).toBeVisible({ timeout: 60000 });
+  await openDraft(page);
+  await open();
+  await dialog.getByRole("button", { name: "Dans ce document" }).click();
+  await expect(dialog.getByText("Version insérée · v1")).toBeVisible();
+  await expect(dialog.locator(".clause-text")).toContainText(
+    "Restitution en CSV.",
+  );
+  await dialog
+    .getByRole("button", { name: "Publications", exact: true })
+    .click();
+  await dialog.getByRole("button", { name: "Réviser", exact: true }).click();
+  await dialog
+    .getByLabel("Texte de la clause")
+    .fill("Restitution chiffrée en {{Format}}.");
+  await dialog
+    .getByRole("button", { name: "Enregistrer le brouillon" })
+    .click();
+  await dialog.getByRole("button", { name: "Publier la version 2" }).click();
+  await dialog.getByRole("button", { name: "Dans ce document" }).click();
+  await dialog.getByText("Comparer avec la version 2").click();
+  await expect(dialog.getByText("Formulation publiée en v1")).toBeVisible();
+  await dialog.getByRole("button", { name: "Préparer la mise à jour" }).click();
+  await dialog.getByLabel("Format", { exact: true }).fill("JSON");
+  await dialog.getByRole("button", { name: "Remplacer ce passage" }).click();
+  await expect(dialog).toHaveCount(0);
+  const downloading = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Exporter en Word" }).click();
+  const word = await mammoth.extractRawText({
+    path: (await (await downloading).path())!,
+  });
+  expect(word.value).toMatch(
+    /Contrat de prestation[\s\S]*Ouverture[\s\S]*Restitution chiffrée en JSON\.[\s\S]*Fin du contrat/,
+  );
+  expect(word.value).not.toContain("CSV");
+});

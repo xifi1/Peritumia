@@ -104,3 +104,18 @@ Les accès aux fournisseurs IA et aux autres services externes restent soumis à
 - [x] **Modèles propres au cabinet.** Les administrateurs peuvent adapter les champs et les rubriques d’une trame, puis publier une révision. Les fiches et les plans en cours restent liés à la publication d’origine. La génération Word sans IA et l’isolation de deux cabinets sont couvertes par les [tests navigateur](tests/e2e/cabinet-work.spec.ts).
 
 Pour évaluer le premier lot, reprendre le dossier fictif d’assignation et y joindre un PDF mixte de test. Demander à un pilote de retrouver le montant facturé, de vérifier sa transcription, puis de produire le bordereau. Relever le temps nécessaire et les erreurs de pièce ou de page avant et après le lot.
+
+### Troisième lot livré — clausier de rédaction
+
+- [x] Reprendre un passage Word ou adapter un exemple de prestation de services, renseigner ses conditions d’usage et soumettre un brouillon dans l’espace de travail.
+- [x] Publier une révision avec le rôle administrateur, rechercher une variante et compléter ses champs avant de l’insérer au curseur.
+- [x] Retrouver la révision dans le document enregistré, comparer les formulations puis remplacer le passage choisi. Le [parcours navigateur](tests/e2e/clauses.spec.ts) couvre la sélection, la réouverture et l’export dans Euro-Office. Les [tests du clausier](tests/clauses.test.ts) vérifient les rôles, les révisions concurrentes et l’isolation des espaces.
+
+Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et faire relire leurs notes d’usage avant publication.
+
+### Quatrième lot — chronologie et passation du dossier
+
+- [x] Consigner et qualifier un fait depuis un extrait de pièce, le dater si la date est connue et retrouver le passage précis.
+- [x] Transmettre une question, un justificatif manquant ou une réserve sur une version Word. Suivre les points ouverts, traités et les faits sans justificatif disponible.
+- [x] Préparer la [séance pilote](docs/essai-passation.md) sur facture fictive avec annexe scannée et grille d’observation.
+- [ ] Observer la séance avec un professionnel et prioriser les corrections d’après ses erreurs, ses hésitations et le temps mesuré.

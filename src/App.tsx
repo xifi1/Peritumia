@@ -11,6 +11,13 @@ import {
   defaultProviderUrls,
 } from "../shared/providers";
 import OpenlegiSettings from "./OpenlegiSettings";
+import MatterNotebook from "./MatterNotebook";
+import MatterNoteForm, { type NoteEditor } from "./MatterNoteForm";
+import {
+  newMatterNote,
+  type MatterNote,
+  type PiecePassage,
+} from "../shared/matter-notes";
 import PieceViewer from "./PieceViewer";
 import DocumentHistory from "./DocumentHistory";
 import MatterPieces from "./MatterPieces";
@@ -212,7 +219,19 @@ export default function App({
   const [piecePage, setPiecePage] = useState<number>();
   const [historyDraft, setHistoryDraft] = useState<Draft>();
   const [editorRevision, setEditorRevision] = useState(0);
-  function openPiece(piece: Piece, page?: number) {
+  const [noteEditor, setNoteEditor] = useState<NoteEditor>();
+  const [notebookRevision, setNotebookRevision] = useState(0);
+  const [highlight, setHighlight] = useState<PiecePassage>();
+  const [attaching, setAttaching] = useState<MatterNote>();
+  const [historyVersion, setHistoryVersion] = useState<string>();
+  function openPiece(
+    piece: Piece,
+    page?: number,
+    source?: PiecePassage,
+    note?: MatterNote,
+  ) {
+    setHighlight(source);
+    setAttaching(note);
     setPiecePage(page);
     setPieceView(piece);
   }
@@ -1921,6 +1940,24 @@ export default function App({
                     }))
                   }
                 />
+                <MatterNotebook
+                  key={"notes-" + currentMatter.id}
+                  matterId={currentMatter.id}
+                  pieces={state.pieces.filter(
+                    (p) => p.matterId === currentMatter.id,
+                  )}
+                  drafts={state.drafts.filter(
+                    (d) => d.matterId === currentMatter.id,
+                  )}
+                  refreshKey={notebookRevision}
+                  readOnly={readOnly}
+                  onEdit={setNoteEditor}
+                  onPiece={openPiece}
+                  onVersion={(d, id) => {
+                    setHistoryVersion(id);
+                    setHistoryDraft(d);
+                  }}
+                />
                 <MatterWorkList
                   custom={state.teamTemplates}
                   key={currentMatter.id}
@@ -2058,6 +2095,7 @@ export default function App({
             </div>
             <Suspense fallback={<Busy text="Ouverture de l’éditeur…" />}>
               <Editor
+                role={identity.workspace.role}
                 readOnly={readOnly}
                 key={`${draft.id}:${editorRevision}`}
                 onHistory={() => setHistoryDraft(draft)}
@@ -2488,6 +2526,24 @@ export default function App({
           key={`${pieceView.id}:${piecePage}`}
           piece={pieceView}
           initialPage={piecePage}
+          highlight={highlight}
+          attaching={!!attaching}
+          onNote={
+            readOnly ||
+            !pieceView.matterId ||
+            !state.pieces.some((p) => p.id === pieceView.id)
+              ? undefined
+              : (kind, source) => {
+                  const content = attaching
+                    ? { ...attaching, source }
+                    : newMatterNote(kind, source);
+                  setNoteEditor({
+                    matterId: pieceView.matterId,
+                    original: attaching,
+                    content,
+                  });
+                }
+          }
           onClose={() => setPieceView(undefined)}
         />
       )}
@@ -2495,8 +2551,31 @@ export default function App({
         <DocumentHistory
           readOnly={readOnly}
           draft={historyDraft}
+          initialVersion={historyVersion}
+          onReserve={
+            historyDraft.matterId && !readOnly
+              ? (versionId, text) =>
+                  setNoteEditor({
+                    matterId: historyDraft.matterId,
+                    content: {
+                      kind: "check",
+                      category: "Réserve de relecture",
+                      text,
+                      resolved: false,
+                      source: {
+                        kind: "version",
+                        draftId: historyDraft.id,
+                        versionId,
+                      },
+                    },
+                  })
+              : undefined
+          }
           dirty={dirty && draft?.id === historyDraft.id}
-          onClose={() => setHistoryDraft(undefined)}
+          onClose={() => {
+            setHistoryDraft(undefined);
+            setHistoryVersion(undefined);
+          }}
           onRestored={(restored) => {
             setDraft(restored);
             setDirty(false);
@@ -2506,6 +2585,26 @@ export default function App({
               "Version restaurée. L’état précédent reste disponible dans l’historique.",
             );
             void refresh().catch((e) => setError(e.message));
+          }}
+        />
+      )}
+      {noteEditor && (
+        <MatterNoteForm
+          editor={noteEditor}
+          onClose={() => {
+            setNoteEditor(undefined);
+            setNotebookRevision((n) => n + 1);
+          }}
+          onSaved={() => {
+            setNoteEditor(undefined);
+            setPieceView(undefined);
+            setAttaching(undefined);
+            setNotebookRevision((n) => n + 1);
+            setNotice(
+              noteEditor.content.kind === "fact"
+                ? "Fait enregistré dans la chronologie."
+                : "Point enregistré dans À vérifier.",
+            );
           }}
         />
       )}

@@ -4170,3 +4170,29 @@ label select {
 .template-field { min-width: 0; }
 .template-field .template-check { display: flex; align-items: center; }
 .template-check input { width: auto; }
+
+.clausier { display: grid; min-width: 0; gap: 16px; margin: 0; padding: 22px clamp(14px, 4vw, 29px); border: 0; }
+.clausier label { display: grid; min-width: 0; gap: 6px; }
+.clausier input, .clausier select, .clausier textarea { width: 100%; min-width: 0; }
+.clausier h3 { font-family: var(--serif); font-size: 23px; }
+.clause-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.clause-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px,100%),1fr)); gap: 12px; }
+.clause-item { display: grid; min-width: 0; gap: 10px; padding: 16px 0 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.clause-item small, .clausier small { color: var(--muted); }
+.clause-item summary { cursor: pointer; }
+.clause-text { margin: 8px 0; padding: 12px; background: var(--soft); white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.matter-notebook { margin: 30px 0; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.matter-notebook h2 { font: 26px/1.2 var(--serif); margin: 12px 0; }
+.matter-note { display: grid; justify-items: start; gap: 8px; border-top: 1px solid var(--line); padding: 16px 0; overflow-wrap: anywhere; }
+.matter-note h3 { font-size: 16px; white-space: pre-wrap; }
+.note-form { padding: 20px; }
+.note-quote { white-space: pre-wrap; overflow-wrap: anywhere; border-left: 3px solid var(--line); margin: 4px 0; padding: 6px 12px; }
+.note-quote footer, .matter-note small { color: var(--muted); }
+.note-filter, .matter-note label { display: grid; gap: 6px; max-width: 100%; }
+.note-filter { width: fit-content; margin: 12px 0; }
+.matter-note .matter-work-actions, .passage-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; max-width: 100%; }
+.matter-note select { min-width: 0; max-width: 100%; }
+.passage-actions { margin-top: 16px; }
+.passage-actions p { width: 100%; }
+.selected-piece-page mark { background-color: #f3dfa0; }

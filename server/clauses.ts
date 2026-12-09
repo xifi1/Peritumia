@@ -1,0 +1,90 @@
+import { randomUUID } from "node:crypto";
+import { z } from "zod";
+import { currentAccess, requireAdmin } from "./access";
+import { db } from "./store";
+import {
+  validClauseFields,
+  type Clause,
+  type ClauseText,
+} from "../shared/clauses";
+
+db.exec(`CREATE TABLE IF NOT EXISTS clauses (
+  workspace_id TEXT NOT NULL REFERENCES workspaces(id) ON DELETE CASCADE,
+  id TEXT NOT NULL, revision INTEGER NOT NULL, status TEXT NOT NULL,
+  stamp TEXT NOT NULL, data TEXT NOT NULL,
+  PRIMARY KEY(workspace_id,id,revision)
+)`);
+
+export function listClauses(): Clause[] {
+  const { workspaceId, role } = currentAccess();
+  return db
+    .prepare(
+      "SELECT id,revision,status,stamp,data FROM clauses WHERE workspace_id=? AND (status='published' OR ? != 'reader') ORDER BY revision DESC, id",
+    )
+    .all(workspaceId, role)
+    .map(({ data, ...row }) => ({ ...row, ...JSON.parse(String(data)) }));
+}
+
+const field = (max: number) => z.string().trim().min(1).max(max);
+const content = z.object({
+  title: field(160),
+  family: field(120),
+  contract: field(120),
+  party: field(120),
+  guidance: field(2500),
+  body: field(16000).refine(
+    validClauseFields,
+    "Vérifiez les champs entre doubles accolades.",
+  ),
+});
+const edit = z.object({ id: z.uuid(), expected: z.uuid().nullable(), content });
+const publish = z.object({ id: z.uuid(), expected: z.uuid() });
+
+export function changeClause(input: unknown, publishing: boolean): Clause {
+  const { workspaceId } = publishing ? requireAdmin() : currentAccess(true);
+  const request = publishing ? publish.parse(input) : edit.parse(input);
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    const row = db
+      .prepare(
+        "SELECT * FROM clauses WHERE workspace_id=? AND id=? ORDER BY revision DESC LIMIT 1",
+      )
+      .get(workspaceId, request.id);
+    if (
+      (row?.stamp ?? null) !== request.expected ||
+      (publishing && row?.status !== "draft")
+    )
+      throw Object.assign(
+        new Error(
+          "Cette clause a changé. Rechargez le clausier avant de poursuivre.",
+        ),
+        { status: 409 },
+      );
+    const data: ClauseText =
+      "content" in request
+        ? (request.content as ClauseText)
+        : JSON.parse(String(row!.data));
+    const revision =
+      row?.status === "draft"
+        ? Number(row.revision)
+        : Number(row?.revision ?? 0) + 1;
+    const status = publishing ? "published" : "draft";
+    const stamp = randomUUID();
+    db.prepare(
+      `INSERT INTO clauses VALUES(?,?,?,?,?,?) ON CONFLICT(workspace_id,id,revision)
+      DO UPDATE SET status=excluded.status,stamp=excluded.stamp,data=excluded.data WHERE clauses.status='draft'`,
+    ).run(
+      workspaceId,
+      request.id,
+      revision,
+      status,
+      stamp,
+      JSON.stringify(data),
+    );
+    db.exec("COMMIT");
+    return { ...data, id: request.id, revision, status, stamp };
+  } catch (e) {
+    db.exec("ROLLBACK");
+    throw e;
+  }
+}

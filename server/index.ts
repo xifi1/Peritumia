@@ -1,3 +1,5 @@
+import { matterNotesApi } from "./matter-notes";
+import { listClauses, changeClause } from "./clauses";
 import { teamTemplates, publishTemplate } from "./team-templates";
 import { pieceRegister } from "./piece-register";
 import { legiApi, legiTools, callLegiTool } from "./legi-api";
@@ -89,6 +91,7 @@ app.use("/api/auth", authApi);
 app.use("/api", requireAuth);
 app.use("/api/account", accountApi);
 app.use("/api/office", officeApi);
+app.use("/api/matters", matterNotesApi);
 app.use("/api/legi", legiApi);
 const providers = z.enum(providerIds);
 const now = () => new Date().toISOString();
@@ -184,6 +187,9 @@ app.post("/api/models", async (req, res) => {
       .sort((a: any, b: any) => a.id.localeCompare(b.id)),
   });
 });
+app.get("/api/clauses", (_req, res) => res.json(listClauses()));
+app.post("/api/clauses/drafts", (req, res) => res.json(changeClause(req.body, false)));
+app.post("/api/clauses/publish", (req, res) => res.json(changeClause(req.body, true)));
 app.post("/api/team-templates", (req, res) =>
   res.status(201).json(publishTemplate(req.body)),
 );
