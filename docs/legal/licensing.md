@@ -14,7 +14,7 @@ L’utilisation commerciale reste permise. Les documents clients, comptes, clés
 
 ## Sources de la version diffusée
 
-Le choix d’une licence n’ouvre pas le dépôt GitHub. Tant que celui-ci reste privé, son URL ne suffit pas à fournir les sources à des destinataires sans accès.
+Le [dépôt public de Peritumia](https://github.com/xifi1/Peritumia) donne accès aux sources et à leur historique. Pour retrouver les sources d’une version, sélectionnez le commit correspondant.
 
 Avant toute nouvelle diffusion de versions compilées, y compris le JavaScript du site public, préparer un accès aux sources correspondantes conformément à l’article 6. Pour une version modifiée avec interaction par réseau, proposer également un accès gratuit, visible et effectif aux sources aux utilisateurs concernés conformément à l’article 13. Cet accès peut être servi par l’exploitant ; il doit correspondre à la version effectivement utilisée, pas simplement à une branche susceptible de changer.
 

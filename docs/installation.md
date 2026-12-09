@@ -9,7 +9,7 @@ Pour un domaine de cabinet avec HTTPS, invitations par e-mail et récupération 
 - Docker Engine ou Docker Desktop, avec Docker Compose v2 ou supérieur. Le script accepte aussi la commande autonome `docker-compose`.
 - macOS, Linux, ou Windows avec Docker Desktop et un terminal **WSL2**. Les scripts s’exécutent dans un shell POSIX, pas directement dans PowerShell.
 - Prévoir **6 Go de RAM pour Docker** et **15 Go d’espace libre**, davantage pour les documents et sauvegardes. Euro-Office seul demande au moins 4 Go de RAM ; sa première initialisation peut prendre plusieurs minutes.
-- Accès aux sources du dépôt (encore privé), à Docker Hub, GHCR et npm pendant la construction. Node.js et npm sont fournis par l’image : aucune installation de Node sur l’hôte n’est nécessaire.
+- Accès aux sources du dépôt public, à Docker Hub, GHCR et npm pendant la construction. Node.js et npm sont fournis par l’image : aucune installation de Node sur l’hôte n’est nécessaire.
 - Images compatibles Linux AMD64 et ARM64. La validation locale est décrite dans le rapport de test, sans prétendre couvrir tous les systèmes.
 
 ## Première installation

@@ -63,7 +63,7 @@ const uses = [
 const questions = [
   [
     "Quel est le modèle de Peritumia ?",
-    "Peritumia est un projet destiné à être distribué en open source et installé dans votre propre environnement. Le dépôt est encore privé : la publication du code est en préparation. Le code original est sous licence AGPL-3.0-only. Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les services externes restent à votre charge.",
+    "Peritumia est un projet open source que vous pouvez installer dans votre propre environnement. Le code original est sous licence AGPL-3.0-only. Aucun abonnement à Peritumia n’est prévu. L’infrastructure et les services externes restent à votre charge.",
   ],
   [
     "À qui s’adresse Peritumia ?",
@@ -82,7 +82,7 @@ const questions = [
     (publicSite
       ? "Ce site présente le projet et les étapes d’installation ; il ne propose pas de compte en ligne. "
       : "Cette installation donne accès à l’application en mode test. ") +
-      "Si vous avez accès au dépôt, vous pouvez l’installer avec Docker et Docker Compose, sans installer Node.js. Deux modes sont disponibles : sur votre ordinateur ou sur un serveur de cabinet avec vos domaines, HTTPS et votre messagerie. Le projet reste en phase de test.",
+      "Vous pouvez installer Peritumia avec Docker et Docker Compose, sans installer Node.js. Deux modes sont disponibles : sur votre ordinateur ou sur un serveur de cabinet avec vos domaines, HTTPS et votre messagerie. Le projet reste en phase de test.",
   ],
   [
     "Que faut-il prévoir pour un serveur de cabinet ?",
@@ -272,7 +272,7 @@ export default function Landing() {
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
               <span className="lp-hero-note">
-                Installation locale ou serveur · Code en cours de publication
+                Installation locale ou serveur · Code source sur GitHub
               </span>
             </div>
           </div>
@@ -415,14 +415,13 @@ export default function Landing() {
               className="lp-release-note"
               aria-label="Disponibilité du code"
             >
-              <h3>Publication en préparation</h3>
+              <h3>Accéder au code source</h3>
               <p>
-                Le dépôt est encore privé. Les étapes ci-dessous s’adressent aux
-                personnes qui y ont accès, en attendant la publication du code
-                sous licence AGPL-3.0-only.
+                Le dépôt public contient les sources de Peritumia et les scripts
+                d’installation. Le code original est sous licence AGPL-3.0-only.
               </p>
               <a className="lp-text-link" href={repositoryUrl}>
-                Dépôt GitHub (accès requis)
+                Dépôt GitHub
                 <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </aside>
@@ -444,7 +443,7 @@ export default function Landing() {
                 Ouvrez <code>http://127.0.0.1:8090/app</code>.
               </p>
               <a className="lp-text-link" href={`${repositoryUrl}#lancer`}>
-                Guide du dépôt (accès requis)
+                Guide d’installation locale
                 <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </article>
@@ -472,7 +471,7 @@ export default function Landing() {
                 className="lp-text-link"
                 href={`${repositoryUrl}/blob/main/docs/serveur-cabinet.md`}
               >
-                Guide serveur (accès requis)
+                Guide serveur
                 <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </article>

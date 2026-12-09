@@ -39,12 +39,12 @@ test("Landing : présentation sans données privées, onglets et accès au pilot
   ).toBeInViewport();
   await expect(
     page.getByRole("complementary", { name: "Disponibilité du code" }),
-  ).toContainText("Le dépôt est encore privé");
+  ).toContainText("Le dépôt public contient les sources de Peritumia");
   await expect(
-    page.getByRole("link", { name: "Dépôt GitHub (accès requis)" }),
+    page.getByRole("link", { name: "Dépôt GitHub" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia");
   await expect(
-    page.getByRole("link", { name: "Guide du dépôt (accès requis)" }),
+    page.getByRole("link", { name: "Guide d’installation locale" }),
   ).toHaveAttribute("href", "https://github.com/xifi1/Peritumia#lancer");
   await expect(page.getByLabel("Commandes d’installation")).toContainText(
     "./scripts/peritumia.sh up",

@@ -85,7 +85,8 @@ Les accès aux fournisseurs IA et aux autres services externes restent soumis à
 - [x] Pipeline de publication de la vitrine statique sur Vercel. Le déploiement de l’espace de travail du cabinet relève du lot 4. [Workflow du site public](.github/workflows/deploy-site.yml)
 - [x] Informations de confidentialité, consentement Analytics et description des flux vers les services externes (`docs/privacy.md`).
 - [x] [Notes du pilote 0.1.0](docs/notes-pilote.md), procédure d’installation et guide de contribution disponibles pour préparer l’ouverture.
-- [ ] Ouvrir le dépôt au public sur décision du mainteneur, actualiser les mentions d’accès sur la vitrine et suivre les premières contributions.
+- [x] Ouvrir le [dépôt GitHub](https://github.com/xifi1/Peritumia) au public et actualiser les mentions d’accès sur la vitrine.
+- [ ] Suivre les premières contributions de la communauté.
 
 ## 7. Améliorations métier
 

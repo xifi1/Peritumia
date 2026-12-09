@@ -14,7 +14,7 @@ Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/
 - Menu mobile avec fermeture au clic et Échap, onglets navigables aux flèches/Début/Fin, FAQ native `details`, lien d’évitement.
 - Thèmes clair et sombre selon le système ; transitions supprimées en mode mouvement réduit.
 - Le premier écran présente le projet open source à installer dans son propre environnement. Le CTA principal mène à `#installation` : prérequis, récupération des sources, commandes de démarrage et configuration des services. L’accès à `/app` reste disponible pour une installation existante.
-- Le dépôt étant encore privé au moment de cette mise à jour, la publication du code sous licence AGPL-3.0-only est indiquée en préparation ; les liens GitHub et README sont explicitement marqués « accès requis ». À actualiser lorsque le dépôt sera publié.
+- La section d’installation donne accès au dépôt GitHub public, au guide local et au guide serveur. Elle indique la licence AGPL-3.0-only du code original.
 - Les connexions individuelles et celles du cabinet sont distinguées. Le stockage local ne masque pas les transmissions aux fournisseurs IA et à Openlegi. Le stade pilote local, les coûts externes et la nécessité de relecture sont précisés.
 
 ## Footer et pages légales

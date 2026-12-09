@@ -279,8 +279,8 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
             <a href="https://github.com/xifi1/Peritumia">
               dépôt Peritumia sur GitHub
             </a>{" "}
-            est actuellement privé. Son accès nécessite une autorisation en
-            attendant sa publication.
+            donne accès aux sources, à leur historique et aux guides
+            d’installation.
           </p>
           <p>
             Pour distribuer ou exploiter une version modifiée, fournissez aux

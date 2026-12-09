@@ -1,12 +1,12 @@
 # Peritumia
 
-Première version de test locale d’un espace de travail IA pour les professionnels du droit français, destiné à une diffusion open source et à l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu ; les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
+Première version de test locale d’un espace de travail IA pour les professionnels du droit français, publié en open source et conçu pour l’auto-hébergement. Aucun abonnement à Peritumia n’est prévu ; les coûts éventuels d’infrastructure et des services externes, notamment les API IA, restent à la charge de l’utilisateur.
 
 ## Lancer
 
 L’installation recommandée utilise **Docker et Docker Compose**, sans installer Node.js sur votre machine (macOS, Linux, ou Windows via WSL2). Prévoir 6 Go de RAM pour Docker et 15 Go d’espace libre.
 
-Pour essayer le pilote avec Euro-Office, récupérez les sources en laissant de côté le corpus juridique facultatif de 9,51 Go. Le dépôt privé nécessite un compte GitHub autorisé.
+Pour essayer le pilote avec Euro-Office, récupérez les sources en laissant de côté le corpus juridique facultatif de 9,51 Go.
 
 ```sh
 git clone --filter=blob:none --sparse --depth=1 https://github.com/xifi1/Peritumia.git
@@ -58,7 +58,7 @@ Pour exécuter la version compilée hors Docker : `npm run build`, puis `npm sta
 
 ## Landing page
 
-La page `/` présente le projet open source à installer dans son propre environnement, les usages, les fournisseurs IA et les conditions du pilote. Son action principale mène aux prérequis et aux étapes d’installation locale ; les liens vers le dépôt et son guide précisent que l’accès est encore restreint, en attendant la publication du code sous licence AGPL-3.0-only. L’espace de travail reste accessible à `/app`, y compris après rechargement. La landing page ne charge aucune donnée de dossier et n’appelle pas l’API. Elle comprend un menu mobile, des onglets accessibles au clavier, une FAQ et les thèmes clair/sombre selon les préférences du système.
+La page `/` présente le projet open source à installer dans son propre environnement, les usages, les fournisseurs IA et les conditions du pilote. Son action principale mène aux prérequis et aux étapes d’installation locale et donne accès au dépôt public ainsi qu’à son guide. L’espace de travail reste accessible à `/app`, y compris après rechargement. La landing page ne charge aucune donnée de dossier et n’appelle pas l’API. Elle comprend un menu mobile, des onglets accessibles au clavier, une FAQ et les thèmes clair/sombre selon les préférences du système.
 
 Les captures du produit sont générées avec `node scripts/capture-landing.mjs` lorsque le serveur de développement est lancé. Ce script intercepte toutes les requêtes API et utilise un espace vide, sans lire ni publier les données locales. Les références visuelles et la provenance des assets sont décrites dans `docs/design/landing.md`.
 
@@ -229,7 +229,7 @@ Les connexions personnelles Openlegi sont testées avec un serveur MCP simulé :
 - [Licences et attributions](THIRD_PARTY_NOTICES.md), inventaire reproductible avec `npm run licenses:check` et notices générées à chaque build.
 - [Revue de publication](docs/legal/open-source-review.md) : périmètre des scans, confidentialité et réserves à traiter avant redistribution de binaires.
 
-La CI GitHub vérifie les builds, tests, licences, dépendances et secrets sur chaque pull request et poussée sur `main`. Le test Docker complet tourne chaque semaine et sur lancement manuel. Aucun secret IA/Openlegi réel n’est nécessaire. Le dépôt reste privé jusqu’à sa publication explicite.
+La CI GitHub vérifie les builds, tests, licences, dépendances et secrets sur chaque pull request et poussée sur `main`. Le test Docker complet tourne chaque semaine et sur lancement manuel. Aucun secret IA/Openlegi réel n’est nécessaire.
 
 ## Structure
 
