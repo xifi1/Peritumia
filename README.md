@@ -130,6 +130,26 @@ Dans une pièce du dossier, sélectionner quelques mots du texte extrait puis **
 
 **À vérifier** regroupe les questions, réserves et justificatifs manquants du dossier. Depuis l’historique Word, **Ajouter une réserve sur cette version** conserve un lien vers la version relue. Les membres autorisés peuvent consulter les points de passation, et les rédacteurs les traiter ou les rouvrir. Une pièce supprimée laisse son extrait dans la note avec une indication de source indisponible. [Essai sur dossier fictif](docs/essai-passation.md)
 
+### Premier contact et choix de stratégie
+
+Dans **Mes dossiers → Premiers contacts et conflits**, enregistrez une consultation même si elle ne donne lieu à aucun mandat. Indiquez les parties, leurs rôles et les autres noms utilisés. **Nouveau dossier** rapproche les noms saisis des contacts antérieurs et des parties aux dossiers de l’espace. Un avocat peut consigner un homonyme ou une décision motivée. Lorsqu’un rapprochement concerne un dossier privé d’un confrère, son détenteur traite la demande de vérification. Il peut répondre sans communiquer le dossier.
+
+Dans un dossier, **Premier rendez-vous → Comparer les options** permet de saisir l’objectif du client, de choisir les voies pertinentes et de renseigner les coûts et les délais estimés par l’avocat. Enregistrez l’option retenue, ou laissez le choix en réflexion, puis indiquez la prochaine démarche. **Télécharger la fiche client (PDF)** produit une page prête à remettre au client.
+
+### Remettre un dossier ou préparer les pièces pour Télérecours
+
+Dans **Remises et dépôts → Préparer la remise**, choisissez le client ou le confrère successeur, la date et les fichiers à communiquer. Indiquez les originaux papier remis. Lorsqu’une pièce importée dispose d’une empreinte mais que son fichier manque, rattachez l’original depuis la sélection. Peritumia vérifie son empreinte. Les originaux des échanges e-Barreau sont disponibles dans leur dossier. Une remise enregistrée conserve la sélection et son inventaire Word. Son historique permet de télécharger le même lot et de rattacher l’accusé de réception.
+
+**Préparer un dépôt Télérecours** permet de sélectionner et numéroter les copies, de vérifier leurs noms, leur format et leur taille, puis de télécharger un ZIP avec l’inventaire. Décompressez-le pour déposer les fichiers depuis votre compte Télérecours. [Consignes de Télérecours sur les pièces](https://www.telerecours.fr/faq/verser-des-pieces/)
+
+### Contrôler le contenu envoyé au fournisseur IA
+
+L’assistant et le volet de rédaction ouvrent un aperçu avant l’envoi. Relisez la demande, l’historique, les passages du document en cours et les extraits retenus. Vous pouvez retirer un passage ou remplacer un nom à travers les différentes sections. Vérifiez le contenu final, puis confirmez. Si vous masquez ou modifiez le contenu, les recherches complémentaires sont désactivées pour cet envoi. Après réception, vous pouvez rétablir les noms dans le projet de courrier.
+
+### Suivre une mission d’aide juridictionnelle
+
+Dans le dossier, **Aide juridictionnelle → Ajouter une mission** conserve la référence de la décision, l’état de l’attestation de fin de mission, la correction demandée, la transmission à la CARPA et le paiement. Pour préparer une relance, renseignez son destinataire et sa date. Dans **Mes dossiers → Aide juridictionnelle**, la vue transversale rassemble les relances en retard et celles prévues d’ici dimanche dans les dossiers accessibles. **Toutes les missions** inclut les paiements reçus.
+
 ### Suivre les pièces attendues et informer le client
 
 Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant de publier la révision. Dans **Mes dossiers → Suivi client**, reprenez cette liste ou ajoutez un justificatif à la main. Indiquez qui doit le fournir, marquez-le comme reçu à son arrivée et rattachez le fichier du dossier. Réappliquer la liste conserve l’état des pièces déjà suivies.
@@ -232,11 +252,11 @@ L’absence de connexion dans l’espace actif désactive la recherche directe. 
 
 Ce pilote dispose de comptes authentifiés et d’espaces isolés, mais reste limité à la boucle locale. Les essais se font avec plusieurs profils de navigateur sur la même installation. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Les documents SQLite ne sont pas chiffrés au repos ; les clés IA et identifiants Openlegi le sont. Le dossier de données utilise des permissions locales restrictives. Le chiffrement disque relève de la machine hôte.
 
-Pour un import ordinaire, Peritumia conserve le texte extrait, les métadonnées et une empreinte du fichier. Gardez les originaux de ces pièces séparément. Pour un échange classé depuis un ZIP e-Barreau, SQLite conserve aussi le message et tous ses fichiers originaux. Les documents enregistrés dans Euro-Office sont conservés en DOCX dans SQLite avec un aperçu HTML. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
+Pour un import ordinaire, Peritumia conserve le texte extrait, les métadonnées et une empreinte du fichier. Gardez les originaux de ces pièces séparément ou rattachez-les depuis **Remises et dépôts**. Le rattachement et les remises archivées conservent les fichiers correspondants dans SQLite. Pour un échange classé depuis un ZIP e-Barreau, SQLite conserve aussi le message et tous ses fichiers originaux. Les documents enregistrés dans Euro-Office sont conservés en DOCX dans SQLite avec un aperçu HTML. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
 
 L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-delà, une sélection lexicale de pages est effectuée et **l’analyse partielle est signalée**. Il ne s’agit pas encore d’une recherche sémantique exhaustive sur de grands dossiers. Les originaux et les renvois doivent être vérifiés. Les réponses IA sont des projets, pas des documents juridiquement validés.
 
-Les demandes, l’historique de conversation et les extraits sélectionnés sont transmis au fournisseur IA choisi ; les requêtes juridiques sont transmises à Openlegi. Le mode temporaire concerne la conservation par Peritumia, sans promesse sur la politique de conservation des fournisseurs. Le processus peut encore attendre une réponse distante après une annulation côté navigateur ; aucune nouvelle étape n’est lancée après détection de la déconnexion.
+Après confirmation dans l’assistant, la demande, l’historique et les extraits dans leur version relue sont transmis au fournisseur IA choisi. Les recherches complémentaires autorisées peuvent adresser des requêtes juridiques à Openlegi. Le mode temporaire concerne la conservation par Peritumia, sans promesse sur la politique de conservation des fournisseurs. Le processus peut encore attendre une réponse distante après une annulation côté navigateur ; aucune nouvelle étape n’est lancée après détection de la déconnexion.
 
 Le domaine, l’hébergement et la localisation sont choisis par l’exploitant. Le mode serveur ajoute HTTPS, la récupération et la vérification d’adresse par e-mail ; le MFA, le SSO et la collaboration simultanée restent à préparer. En mode local sans SMTP, les invitations sont des liens à transmettre manuellement. En mode serveur, elles sont envoyées par e-mail. La publication open source et l’auto-hébergement sont suivis dans `ROADMAP.md`.
 

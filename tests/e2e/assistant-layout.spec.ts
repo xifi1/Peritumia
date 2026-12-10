@@ -127,6 +127,22 @@ test("Fiche longue, pièces et erreur : aucune commande repoussée sous l’écr
       },
     }),
   );
+  await page.route("**/api/chat/preview", (route) =>
+    route.fulfill({
+      json: {
+        digest: "0".repeat(64),
+        hasTools: false,
+        blocks: [
+          {
+            id: "message-0",
+            role: "user",
+            label: "Demande à envoyer",
+            text: "Compléter la note",
+          },
+        ],
+      },
+    }),
+  );
   await page.route("**/api/chat", (route) =>
     route.fulfill({
       status: 400,
@@ -158,6 +174,7 @@ test("Fiche longue, pièces et erreur : aucune commande repoussée sous l’écr
   await page
     .getByRole("button", { name: "Envoyer la demande", exact: true })
     .click();
+  await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
   await expect(page.getByRole("alert")).toContainText("Erreur simulée");
   await fitsViewport(page);
 });

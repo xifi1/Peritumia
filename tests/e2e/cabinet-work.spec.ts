@@ -200,6 +200,7 @@ async function checkLetterhead(
   await page
     .getByRole("button", { name: "Envoyer la demande", exact: true })
     .click();
+  await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
   await page
     .getByRole("button", { name: "Ouvrir dans l’éditeur", exact: true })
     .click();

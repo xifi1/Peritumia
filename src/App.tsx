@@ -2,6 +2,8 @@ import LegiBrowser from "./LegiBrowser";
 import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
 import AccountSettings from "./AccountSettings";
+import { IntakeEditor, IntakePanel } from "./Intake";
+import type { IntakeSummary } from "../shared/intake";
 import Onboarding from "./Onboarding";
 import type { Identity, OnboardingProgress } from "./types";
 import {
@@ -14,6 +16,9 @@ import OpenlegiSettings from "./OpenlegiSettings";
 import MatterNotebook from "./MatterNotebook";
 import ClientFollowup from "./ClientFollowup";
 import MatterFees from "./MatterFees";
+import { LegalAid } from "./LegalAid";
+import ResolutionSheetPanel from "./ResolutionSheet";
+import MatterDelivery from "./MatterDelivery";
 import { DeadlinePanel, DeadlineReminders } from "./Deadlines";
 import MatterNoteForm, { type NoteEditor } from "./MatterNoteForm";
 import {
@@ -95,6 +100,14 @@ import type {
   TemporaryTemplateWord,
 } from "./types";
 import { Busy, Empty, Markdown, Modal, Sources } from "./components";
+import ChatReviewDialog from "./ChatReviewDialog";
+import {
+  nameSubstitution,
+  type Alias,
+  type ChatPreview,
+  type ChatReview,
+  type PassageEdit,
+} from "../shared/chat-review";
 import { markdownHtml } from "./markdown";
 const Editor = lazy(() => import("./Editor"));
 
@@ -225,6 +238,7 @@ export default function App({
   const [error, setError] = useState("");
   const [filter, setFilter] = useState("");
   const [modal, setModal] = useState<"matter" | "pieces" | null>(null);
+  const [openingContact, setOpeningContact] = useState<IntakeSummary>();
   const [pieceView, setPieceView] = useState<Piece>();
   const [piecePage, setPiecePage] = useState<number>();
   const [historyDraft, setHistoryDraft] = useState<Draft>();
@@ -257,6 +271,16 @@ export default function App({
       temporaryWord.current = null;
   }, [draft?.id]);
   const [editorAnswer, setEditorAnswer] = useState("");
+  const [editorAliases, setEditorAliases] = useState<Alias[]>([]);
+  const [editorEdits, setEditorEdits] = useState<PassageEdit[]>([]);
+  const [chatReview, setChatReview] = useState<{
+    preview: ChatPreview;
+    aliases: Alias[];
+    passages: PassageEdit[];
+    destination: string;
+    client?: string;
+    finish: (value?: ChatReview) => void;
+  }>();
   const [dirty, setDirty] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
@@ -495,7 +519,7 @@ export default function App({
     fresh = false,
     override?: WorkflowRun,
   ) {
-    if (readOnly || !text.trim() || busy) return;
+    if (readOnly || !text.trim() || busy || abort.current) return;
     if (!status?.keys[provider]?.[scope] || !model) {
       setNotice(
         "Configurez votre connexion IA et choisissez un modèle pour commencer.",
@@ -533,45 +557,83 @@ export default function App({
           ],
         }
       : undefined;
-    if (fresh) {
-      setTask(tasks[0]);
-      setWorkflow(undefined);
-    } else if (editorText === undefined) setWorkflow(submittedWorkflow);
-    if (editorText === undefined) {
-      setMessages(history);
-      setPrompt("");
-      setPage("assistant");
-    }
+    const request = {
+      provider,
+      model,
+      scope,
+      messages: history.map(({ role, content }) => ({ role, content })),
+      task:
+        editorText !== undefined
+          ? "Amélioration d’un document juridique"
+          : fresh
+            ? tasks[0].title
+            : task.title,
+      guided: editorText !== undefined ? false : guided,
+      temporary: editorText !== undefined ? true : temporary,
+      matterId: editorText !== undefined ? draft?.matterId || "" : matterId,
+      conversationId:
+        editorText !== undefined || fresh ? undefined : conversationId,
+      pieceIds: editorText !== undefined ? [] : pieceIds,
+      legiIds: legiArticles.map((a) => a.id),
+      temporaryPieces: editorText !== undefined ? [] : tempPieces,
+      editorText,
+      workflow: submittedWorkflow,
+    };
     try {
-      await chat(
-        {
-          provider,
-          model,
-          scope,
-          messages: history,
-          task:
+      const preview = await api<ChatPreview>(
+        "/chat/preview",
+        request,
+        "POST",
+        controller.signal,
+      );
+      if (controller.signal.aborted) return;
+      const previous = fresh
+        ? undefined
+        : [...messages].reverse().find((m) => m.role === "assistant");
+      const review = await new Promise<ChatReview | undefined>((resolve) => {
+        function cancel() {
+          resolve(undefined);
+        }
+        controller.signal.addEventListener("abort", cancel, { once: true });
+        setChatReview({
+          preview,
+          aliases:
             editorText !== undefined
-              ? "Amélioration d’un document juridique"
-              : fresh
-                ? tasks[0].title
-                : task.title,
-          guided: editorText !== undefined ? false : guided,
-          temporary: editorText !== undefined ? true : temporary,
-          matterId: editorText !== undefined ? draft?.matterId || "" : matterId,
-          conversationId:
-            editorText !== undefined || fresh ? undefined : conversationId,
-          pieceIds: editorText !== undefined ? [] : pieceIds,
-          legiIds: legiArticles.map((a) => a.id),
-          temporaryPieces: editorText !== undefined ? [] : tempPieces,
-          editorText,
-          workflow: submittedWorkflow,
-        },
+              ? editorAliases
+              : previous?.privateAliases || [],
+          passages:
+            editorText !== undefined
+              ? editorEdits
+              : previous?.privateEdits || [],
+          destination: names[provider] + " · " + model,
+          client: state.matters.find((m) => m.id === request.matterId)?.client,
+          finish: (value) => {
+            controller.signal.removeEventListener("abort", cancel);
+            resolve(value);
+          },
+        });
+      });
+      setChatReview(undefined);
+      if (!review || controller.signal.aborted) return;
+      if (fresh) {
+        setTask(tasks[0]);
+        setWorkflow(undefined);
+      } else if (editorText === undefined) setWorkflow(submittedWorkflow);
+      if (editorText === undefined) {
+        setMessages(history);
+        setPrompt("");
+        setPage("assistant");
+      }
+      await chat(
+        { ...request, review },
         (event) => {
           if (event.type === "status") setBusy(event.text);
           if (event.type === "done") {
-            if (editorText !== undefined)
+            if (editorText !== undefined) {
               setEditorAnswer(event.message.content);
-            else {
+              setEditorAliases(review.aliases);
+              setEditorEdits(event.message.privateEdits || []);
+            } else {
               setMessages([...history, event.message]);
               setConversationId(event.conversationId);
               if (!temporary) void refresh();
@@ -651,6 +713,8 @@ export default function App({
       });
       setDirty(true);
       setEditorAnswer("");
+      setEditorAliases([]);
+      setEditorEdits([]);
       navigate("editor");
       return true;
     }
@@ -663,6 +727,8 @@ export default function App({
       setDraft(d);
       setDirty(false);
       setEditorAnswer("");
+      setEditorAliases([]);
+      setEditorEdits([]);
       await refresh();
       navigate("editor");
       return true;
@@ -778,23 +844,19 @@ export default function App({
       setDraft(d);
       setDirty(Boolean(native));
       setEditorAnswer("");
+      setEditorAliases([]);
+      setEditorEdits([]);
     }
     navigate("editor");
     return true;
   }
-  async function createMatter(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const f = new FormData(e.currentTarget);
-    try {
-      const m = await api<Matter>("/matters", Object.fromEntries(f));
-      await refresh();
-      setModal(null);
-      setSelectedMatter(m.id);
-      navigate("matters");
-      setNotice("Dossier créé.");
-    } catch (e) {
-      setError((e as Error).message);
-    }
+  async function afterMatterCreation(m: Matter) {
+    setModal(null);
+    setOpeningContact(undefined);
+    await refresh();
+    setSelectedMatter(m.id);
+    navigate("matters");
+    setNotice("Dossier créé.");
   }
   async function saveKey() {
     setSettingsBusy(true);
@@ -1204,6 +1266,17 @@ export default function App({
   }
   return (
     <div className="app-shell">
+      {chatReview && (
+        <ChatReviewDialog
+          preview={chatReview.preview}
+          destination={chatReview.destination}
+          initialAliases={chatReview.aliases}
+          initialPassages={chatReview.passages}
+          client={chatReview.client}
+          onClose={() => chatReview.finish()}
+          onConfirm={chatReview.finish}
+        />
+      )}
       {!menuOpen && (
         <a className="workspace-skip" href="#workspace-main">
           Aller au contenu
@@ -1486,6 +1559,8 @@ export default function App({
               setDirty(false);
               setTemporary(false);
               setEditorAnswer("");
+              setEditorAliases([]);
+              setEditorEdits([]);
               void refresh().catch((e) => setError(e.message));
               navigate("editor");
             }}
@@ -1984,6 +2059,20 @@ export default function App({
                             <PenNib size={14} />
                             Ouvrir dans l’éditeur
                           </button>
+                          {!!m.privateAliases?.length && (
+                            <button
+                              onClick={() =>
+                                void openAssistantResponse(
+                                  nameSubstitution(
+                                    m.privateAliases!,
+                                    true,
+                                  )(m.content),
+                                )
+                              }
+                            >
+                              <PenNib size={14} /> Ouvrir avec les noms rétablis
+                            </button>
+                          )}
                         </div>
                       )}
                     </div>
@@ -2078,6 +2167,17 @@ export default function App({
                 </button>
               )}
             </div>
+            {!readOnly && (
+              <IntakePanel
+                key={currentMatter?.id ?? "registry"}
+                matter={currentMatter}
+                team={scope === "team"}
+                onCreate={(file) => {
+                  setOpeningContact(file);
+                  setModal("matter");
+                }}
+              />
+            )}
             {!currentMatter ? (
               <>
                 <div className="list-controls">
@@ -2169,6 +2269,11 @@ export default function App({
                   onPiece={openPiece}
                   onMatter={setSelectedMatter}
                 />
+                <LegalAid
+                  matters={state.matters}
+                  readOnly={readOnly}
+                  onMatter={setSelectedMatter}
+                />
               </>
             ) : (
               <>
@@ -2196,10 +2301,13 @@ export default function App({
                 </div>
                 <nav aria-label="Dans ce dossier" className="matter-jumps">
                   <a href="#dossier-pieces">Pièces</a>
+                  <a href="#dossier-remises">Remise et Télérecours</a>
                   <a href="#dossier-suivi">Chronologie et passation</a>
                   <a href="#dossier-client">Suivi client</a>
+                  <a href="#dossier-options">Premier rendez-vous</a>
                   <a href="#dossier-echeances">Échéances</a>
                   <a href="#dossier-honoraires">Honoraires</a>
+                  <a href="#dossier-aide">Aide juridictionnelle</a>
                   <a href="#dossier-travaux">Travaux</a>
                 </nav>
                 <MatterPieces
@@ -2229,6 +2337,14 @@ export default function App({
                     }))
                   }
                 />
+                <MatterDelivery
+                  key={"delivery-" + currentMatter.id}
+                  matterId={currentMatter.id}
+                  pieces={state.pieces.filter(
+                    (p) => p.matterId === currentMatter.id,
+                  )}
+                  readOnly={readOnly}
+                />
                 <MatterNotebook
                   key={"notes-" + currentMatter.id}
                   matterId={currentMatter.id}
@@ -2257,6 +2373,11 @@ export default function App({
                   readOnly={readOnly}
                   refreshKey={notebookRevision}
                 />
+                <ResolutionSheetPanel
+                  key={"options-" + currentMatter.id}
+                  matterId={currentMatter.id}
+                  readOnly={readOnly}
+                />
                 <DeadlinePanel
                   key={"dates-" + currentMatter.id}
                   matter={currentMatter}
@@ -2267,6 +2388,12 @@ export default function App({
                 <MatterFees
                   key={"fees-" + currentMatter.id}
                   matter={currentMatter}
+                  readOnly={readOnly}
+                />
+                <LegalAid
+                  key={"aid-" + currentMatter.id}
+                  matters={state.matters}
+                  matterId={currentMatter.id}
                   readOnly={readOnly}
                 />
                 <MatterWorkList
@@ -2426,6 +2553,14 @@ export default function App({
                 onAsk={(q, t) => void send(q, t)}
                 busy={busy}
                 answer={editorAnswer}
+                onRestoreNames={
+                  editorAliases.length
+                    ? () =>
+                        setEditorAnswer(
+                          nameSubstitution(editorAliases, true)(editorAnswer),
+                        )
+                    : undefined
+                }
               />
             </Suspense>
           </div>
@@ -2724,74 +2859,16 @@ export default function App({
         )}
       </main>
       {modal === "matter" && (
-        <Modal title="Nouveau dossier" onClose={() => setModal(null)}>
-          <form onSubmit={createMatter} className="modal-form">
-            <p>
-              Créez un espace pour le contexte client, les pièces et les
-              travaux.
-            </p>
-            <label>
-              Intitulé du dossier
-              <input
-                name="title"
-                autoFocus
-                required
-                maxLength={200}
-                placeholder="Ex. Litige commercial — Société Martin"
-              />
-            </label>
-            <label>
-              Client ou organisation
-              <input
-                name="client"
-                required
-                maxLength={200}
-                placeholder="Nom du client"
-              />
-            </label>
-            <div className="form-grid">
-              <label>
-                Matière
-                <select name="area">
-                  {[
-                    "Droit civil",
-                    "Droit commercial",
-                    "Droit social",
-                    "Droit pénal",
-                    "Droit administratif",
-                    "Droit immobilier",
-                    "Droit de la famille",
-                    "Autre",
-                  ].map((a) => (
-                    <option key={a}>{a}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                Organisation prévue
-                <select name="visibility">
-                  <option value="private">Privé</option>
-                  {scope === "team" && (
-                    <option value="team">Partagé avec le cabinet</option>
-                  )}
-                </select>
-              </label>
-            </div>
-            <div className="modal-footer">
-              <button
-                type="button"
-                className="secondary"
-                onClick={() => setModal(null)}
-              >
-                Annuler
-              </button>
-              <button className="primary">
-                Créer le dossier
-                <ArrowRight size={16} />
-              </button>
-            </div>
-          </form>
-        </Modal>
+        <IntakeEditor
+          mode="matter"
+          team={scope === "team"}
+          file={openingContact}
+          onClose={() => {
+            setModal(null);
+            setOpeningContact(undefined);
+          }}
+          onMatter={afterMatterCreation}
+        />
       )}
       {modal === "pieces" && (
         <Modal title="Pièces de la conversation" onClose={() => setModal(null)}>
@@ -2907,6 +2984,8 @@ export default function App({
             setDraft(restored);
             setDirty(false);
             setEditorAnswer("");
+            setEditorAliases([]);
+            setEditorEdits([]);
             setEditorRevision((n) => n + 1);
             setNotice(
               "Version restaurée. L’état précédent reste disponible dans l’historique.",

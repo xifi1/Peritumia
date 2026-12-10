@@ -63,6 +63,8 @@ export type Message = {
   content: string;
   sources?: Source[];
   pieceReferences?: PieceReference[];
+  privateEdits?: import("../shared/chat-review").PassageEdit[];
+  privateAliases?: import("../shared/chat-review").Alias[];
   tools?: string[];
   provider?: Provider;
   model?: string;

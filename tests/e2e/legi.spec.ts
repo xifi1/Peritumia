@@ -202,9 +202,18 @@ test("LEGI : outils IA locaux sans Openlegi, sources retenues et contexte sélec
       pieceIds: [],
       legiIds: ["LEGIARTI000000000002"],
     };
-    const response = await request.post("/api/chat", {
+    const preview = await request.post("/api/chat/preview", {
       headers,
       data: payload,
+    });
+    expect(preview.ok()).toBe(true);
+    const { digest } = await preview.json();
+    const response = await request.post("/api/chat", {
+      headers,
+      data: {
+        ...payload,
+        review: { digest, aliases: [], edits: {}, research: true },
+      },
     });
     expect(response.ok()).toBe(true);
     const events = (await response.text())

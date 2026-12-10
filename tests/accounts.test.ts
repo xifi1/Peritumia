@@ -488,6 +488,19 @@ test(
         (await request(outside, "/status")).data.openlegi.configured,
         false,
       );
+      async function sendReviewed(client: Client, body: object) {
+        const p = await request(client, "/chat/preview", body);
+        assert.equal(p.status, 200);
+        return request(client, "/chat", {
+          ...body,
+          review: {
+            digest: p.data.digest,
+            aliases: [],
+            edits: {},
+            research: true,
+          },
+        });
+      }
       const chat = {
         provider: "openai",
         scope: "personal",
@@ -500,13 +513,19 @@ test(
         messages: [{ role: "user", content: "question" }],
         temporary: false,
       };
+      for (const path of ["/chat/preview", "/chat"]) {
+        assert.equal(
+          (await request(reader, path, { ...chat, temporary: true })).status,
+          403,
+        );
+      }
       assert.match(
-        (await request(b, "/chat", chat)).text,
+        (await sendReviewed(b, chat)).text,
         /Source simulée du Cabinet/,
         "Forged personal scope still uses cabinet MCP",
       );
       for (const provider of ["ollama", "openwebui"] as const) {
-        const result = await request(b, "/chat", {
+        const result = await sendReviewed(b, {
           ...chat,
           provider,
           model: "local-test-model",

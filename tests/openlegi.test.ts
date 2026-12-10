@@ -83,7 +83,7 @@ test("Connexions MCP : remplacement atomique, annulation, redirections et fermet
   const mock = await mockOpenlegi();
   mock.labels.set("test-a", "Compte A");
   mock.labels.set("test-b", "Compte B");
-  const value = {openlegi:createPersonalOpenlegi()};
+  const value = { openlegi: createPersonalOpenlegi() };
   const config = (token: string, path = "/mcp") => ({
     url: mock.url.replace("/mcp", path),
     token,
@@ -295,6 +295,19 @@ test(
         (await request(a, "/openlegi/search", { query: "preuve" })).json().text,
         /Compte A/,
       );
+      async function sendReviewed(client: Client, body: object) {
+        const p = await request(client, "/chat/preview", body);
+        assert.equal(p.status, 200);
+        return request(client, "/chat", {
+          ...body,
+          review: {
+            digest: p.json().digest,
+            aliases: [],
+            edits: {},
+            research: true,
+          },
+        });
+      }
       const chatBody = {
         provider: "openai",
         model: "personal-openlegi-test",
@@ -312,12 +325,44 @@ test(
         key: "fake-ai-key",
       });
       assert.match(
-        (await request(a, "/chat", chatBody)).text,
+        (await sendReviewed(a, chatBody)).text,
         /Source simulée du Compte A/,
+      );
+      const sensitive = {
+        ...chatBody,
+        model: "privacy-review-test",
+        messages: [{ role: "user", content: "Note pour Élodie Durand" }],
+      };
+      const count = mock.requests.length;
+      const preview = (await request(a, "/chat/preview", sensitive)).json();
+      assert.equal(preview.hasTools, true);
+      assert.equal(
+        mock.requests.length,
+        count,
+        "Preview contacts no legal provider",
+      );
+      const protectedTurn = await request(a, "/chat", {
+        ...sensitive,
+        review: {
+          digest: preview.digest,
+          edits: {},
+          aliases: [{ original: "E\u0301lodie Durand", alias: "Cliente A" }],
+          research: true,
+        },
+      });
+      const result = JSON.parse(protectedTurn.text.trim().split("\n").at(-1)!);
+      assert.equal(result.type, "done");
+      const transmitted = JSON.parse(result.message.content.split("\n\n")[0]);
+      assert.equal(transmitted.tools, undefined);
+      assert.equal(transmitted.history[0].content, "Note pour ⟦Cliente A⟧");
+      assert.equal(
+        mock.requests.length,
+        count,
+        "No complementary search can reintroduce a removed name",
       );
       await request(b, "/keys", { provider: "openai", key: "fake-ai-key-b" });
       assert.match(
-        (await request(b, "/chat", chatBody)).text,
+        (await sendReviewed(b, chatBody)).text,
         /Source simulée du Compte B/,
       );
       await request(a, "/openlegi/config", undefined, "DELETE");
@@ -330,7 +375,7 @@ test(
         400,
       );
       assert.match(
-        (await request(a, "/chat", chatBody)).text,
+        (await sendReviewed(a, chatBody)).text,
         /Aucun outil Openlegi personnel/,
       );
       assert.match(

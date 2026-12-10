@@ -129,7 +129,7 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 
 - [x] Créer un modèle vierge dans le cabinet, définir ses champs et ses rubriques, et insérer les réponses dans le texte du document.
 - [x] Essayer le modèle avec des valeurs fictives, publier une version, puis l’utiliser sur un dossier pour générer une trame Word sans IA. [Guide du créateur](README.md#créer-un-modèle-de-rédaction)
-- [x] Importer un fichier DOCX ou DOTX avec l’identité du cabinet. Les documents produits conservent le logo, les mentions et la mise en page de la version utilisée. [Importer le papier à en-tête](README.md#importer-le-papier-à-en-tête-du-cabinet)
+- [x] Importer un fichier DOCX ou DOTX avec l’identité du cabinet. Les documents produits conservent le logo, les mentions et la mise en page de la version utilisée. [Importer le papier à en-tête](README.md#importer-votre-papier-à-en-tête)
 
 ### Septième lot — suivi du cabinet et relecture avant communication
 
@@ -139,3 +139,12 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 - [x] Confirmer une échéance sur sa pièce source, l’attribuer, la retrouver dans l’échéancier et la traiter depuis le dossier.
 - [x] Classer un ZIP e-Barreau, conserver les originaux et sélectionner les pièces à ajouter au bordereau.
 - [x] Éditer un relevé des diligences, provisions et travaux supplémentaires avec la référence de l’accord du client.
+
+### Huitième lot — du premier contact à la remise du dossier
+
+- [x] Vérifier les parties et les consultations antérieures à l’ouverture du dossier et consigner les décisions de l’avocat.
+- [x] Préparer une fiche client d’une page sur les options amiables et contentieuses, le choix du client et la prochaine démarche.
+- [x] Prévisualiser les données de l’assistant, retirer des passages, pseudonymiser les noms et les rétablir dans le projet de courrier.
+- [x] Suivre les attestations, les transmissions à la CARPA, les paiements et les relances des missions d’aide juridictionnelle.
+- [x] Préparer une remise au client ou au confrère successeur avec originaux vérifiés, inventaire et accusé.
+- [x] Exporter les copies numérotées et l’inventaire à déposer par l’avocat dans Télérecours.

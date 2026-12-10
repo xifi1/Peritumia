@@ -25,6 +25,27 @@ globalThis.fetch = async (input, init) => {
     const body = JSON.parse(init?.body as string);
     if (body.store !== false)
       throw new Error("Test: provider storage must be disabled");
+    if (body.model === "privacy-review-test") {
+      // Return the actual provider payload for an equality check in the isolated API test.
+      return Response.json({
+        status: "completed",
+        output: [
+          {
+            type: "message",
+            content: [
+              {
+                type: "output_text",
+                text: JSON.stringify({
+                  system: body.instructions,
+                  history: body.input,
+                  tools: body.tools,
+                }),
+              },
+            ],
+          },
+        ],
+      });
+    }
     if (body.model === "workflow-test") {
       assert.match(body.instructions, /PARCOURS MÉTIER : Note juridique/);
       assert.match(body.instructions, /Fiche \(JSON\)/);

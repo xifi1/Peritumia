@@ -103,6 +103,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
       page.getByRole("button", { name: "Envoyer", exact: true }),
     ).toBeEnabled();
     await page.getByRole("button", { name: "Envoyer", exact: true }).click();
+    await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
     await expect(
       page.getByText("Proposition simulée pour vérifier l’insertion.", {
         exact: true,
@@ -152,6 +153,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
       page.getByRole("button", { name: "Envoyer", exact: true }),
     ).toBeEnabled();
     await page.getByRole("button", { name: "Envoyer", exact: true }).click();
+    await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
     await expect(
       page.getByText("Proposition simulée pour vérifier l’insertion.", {
         exact: true,
@@ -185,6 +187,7 @@ test("Dossier, import, éditeur, export et persistance", async ({
       .fill("Clarifier uniquement la sélection");
     const selectionRequest = page.waitForRequest("**/api/chat");
     await page.getByRole("button", { name: "Envoyer", exact: true }).click();
+    await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
     expect((await selectionRequest).postDataJSON().editorText).toBe("Premier");
     await page.setViewportSize({ width: 390, height: 844 });
     await expect(

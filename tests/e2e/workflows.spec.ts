@@ -150,6 +150,7 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
   await page
     .getByRole("button", { name: "Envoyer la demande", exact: true })
     .click();
+  await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
   await expect(
     page.getByRole("button", { name: "Valider le plan et lancer l’analyse" }),
   ).toBeVisible();
@@ -159,6 +160,7 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
   await page
     .getByRole("button", { name: "Valider le plan et lancer l’analyse" })
     .click();
+  await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
   await expect(
     page.getByRole("cell", { name: "Hausse à négocier" }),
   ).toBeVisible();
@@ -177,4 +179,75 @@ test("Comparaison temporaire : imports A/B, validation puis rédaction, aucun st
     .click();
   await expect(page.locator(".workflow-context")).toHaveCount(0);
   await expect(page.getByLabel("Votre demande juridique")).toHaveValue("");
+});
+
+test("Relire une demande, masquer un nom et le rétablir dans le brouillon", async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    localStorage.setItem("pt.model.openai", "test-model"),
+  );
+  await page.route("**/api/status", async (route) => {
+    const response = await route.fetch();
+    const json = await response.json();
+    json.keys.openai.personal = true;
+    await route.fulfill({ response, json });
+  });
+  let calls = 0;
+  await page.route("**/api/chat", async (route) => {
+    calls++;
+    const { review } = route.request().postDataJSON();
+    expect(review.aliases).toEqual([
+      { original: "Anne Durand", alias: "Client A" },
+    ]);
+    await route.fulfill({
+      contentType: "application/x-ndjson",
+      body:
+        JSON.stringify({
+          type: "done",
+          message: {
+            role: "assistant",
+            content: "Bonjour ⟦Client A⟧.",
+            privateAliases: review.aliases,
+          },
+        }) + "\n",
+    });
+  });
+  await page.goto("/app");
+  const prompt = page.getByLabel("Votre demande juridique");
+  const question = "Préparer une lettre pour Anne Durand.";
+  await prompt.fill(question);
+  const send = page.getByRole("button", { name: "Envoyer la demande" });
+  await send.click();
+  const dialog = page.getByRole("dialog", {
+    name: "Relire avant l’envoi à l’IA",
+  });
+  await expect(dialog).toBeVisible();
+  expect(calls).toBe(0);
+  await dialog.getByRole("button", { name: "Revenir sans envoyer" }).click();
+  await expect(prompt).toHaveValue(question);
+  expect(calls).toBe(0);
+  await send.click();
+  await dialog.getByLabel("Texte à masquer").fill("Anne Durand");
+  await dialog.getByLabel("Pseudonyme", { exact: true }).fill("Client A");
+  await dialog.getByRole("button", { name: "Appliquer partout" }).click();
+  await expect(
+    dialog
+      .getByText("Préparer une lettre pour ⟦Client A⟧.", { exact: true })
+      .first(),
+  ).toBeVisible();
+  await dialog.getByRole("button", { name: "Confirmer l’envoi" }).click();
+  await page
+    .getByRole("button", { name: "Ouvrir avec les noms rétablis" })
+    .click();
+  await expect(page.getByLabel("Titre du document")).toBeVisible();
+  const state = await (
+    await page.context().request.get("/api/state", { headers })
+  ).json();
+  expect(
+    state.drafts.some((d: { html: string }) =>
+      d.html.includes("Bonjour Anne Durand."),
+    ),
+  ).toBe(true);
+  expect(calls).toBe(1);
 });

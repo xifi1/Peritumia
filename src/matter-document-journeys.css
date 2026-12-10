@@ -615,3 +615,38 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+.practice-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0.75rem 0;
+}
+.practice-filter select {
+  max-width: 100%;
+}
+.practice-options {
+  padding-inline-start: 1.2rem;
+}
+.practice-options li {
+  margin: 0.75rem 0;
+  overflow-wrap: anywhere;
+}
+.practice-options li p {
+  margin: 0.25rem 0;
+}
+.practice-choices {
+  display: flex;
+  gap: 0.75rem 1.25rem;
+  flex-wrap: wrap;
+}
+.modal-form .practice-choices label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4rem;
+}
+.practice-choices input[type="checkbox"] {
+  width: auto;
+}

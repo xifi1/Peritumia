@@ -1,0 +1,70 @@
+.chat-review {
+  padding: clamp(1rem, 3vw, 1.8rem);
+  display: grid;
+  gap: 0.9rem;
+}
+.chat-review p {
+  margin: 0;
+}
+.chat-review fieldset {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  min-width: 0;
+}
+.chat-review legend,
+.chat-review summary {
+  font-weight: 600;
+}
+.review-alias-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.55rem;
+}
+.review-alias-inputs label {
+  flex: 1 1 9rem;
+  min-width: 0;
+}
+.chat-review details {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  min-width: 0;
+}
+.chat-review summary {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.chat-review pre {
+  font: inherit;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow: auto;
+  max-height: 16rem;
+}
+.review-alias,
+.review-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+.review-alias {
+  margin-top: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.review-actions {
+  justify-content: flex-end;
+}
+.chat-review .review-option {
+  flex-direction: row;
+  display: flex;
+  align-items: start;
+  gap: 0.55rem;
+}
+.chat-review .review-option input {
+  width: auto;
+}

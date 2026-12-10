@@ -139,7 +139,11 @@ export async function extractDocument(
   }
 }
 export function selectContext(
-  pieces: { name: string; pages: { number: number; text: string }[] }[],
+  pieces: {
+    id?: string;
+    name: string;
+    pages: { number: number; text: string }[];
+  }[],
   question: string,
   budget = 90000,
 ) {
@@ -147,6 +151,7 @@ export function selectContext(
     question.toLocaleLowerCase("fr").match(/[\p{L}\p{N}]{4,}/gu) || [];
   const all = pieces.flatMap((p) =>
     p.pages.map((page) => ({
+      id: p.id,
       name: p.name,
       ...page,
       score: words.reduce(
@@ -164,10 +169,15 @@ export function selectContext(
     if (remaining < 200) break;
     const text = p.text.slice(0, remaining);
     remaining -= text.length + 80;
-    selected.push(`[Pièce : ${p.name} — page ${p.number}]\n${text}`);
+    selected.push({
+      id: p.id,
+      page: p.number,
+      text: `[Pièce : ${p.name} — page ${p.number}]\n${text}`,
+    });
   }
   return {
-    text: selected.join("\n\n"),
+    text: selected.map((item) => item.text).join("\n\n"),
+    excerpts: selected,
     partial: total > budget,
     pagesIncluded: selected.length,
     pagesTotal: all.length,

@@ -1,0 +1,572 @@
+import { createHash, randomUUID } from "node:crypto";
+import { Router } from "express";
+import { z } from "zod";
+import { db, get, put } from "./store";
+import { currentAccess } from "./access";
+import type { Matter } from "../src/types";
+import {
+  initialParty,
+  partyRoles,
+  type IntakeParty,
+  type IntakeSummary,
+  type IntakeMatch,
+  type IntakeDetails,
+  type IntakeRegistry,
+  type DecisionKind,
+} from "../shared/intake";
+
+db.exec(`
+CREATE TABLE IF NOT EXISTS intake_files (
+  id TEXT PRIMARY KEY, workspace_id TEXT NOT NULL, owner_id TEXT NOT NULL,
+  matter_id TEXT UNIQUE REFERENCES records(id) ON DELETE CASCADE,
+  parties TEXT NOT NULL, revision INTEGER NOT NULL, created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS intake_workspace ON intake_files(workspace_id);
+CREATE TABLE IF NOT EXISTS intake_decisions (
+  id TEXT PRIMARY KEY, file_id TEXT NOT NULL REFERENCES intake_files(id) ON DELETE CASCADE,
+  author TEXT NOT NULL, revision INTEGER NOT NULL, outcome TEXT NOT NULL, note TEXT NOT NULL, source_key TEXT NOT NULL, at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS intake_decision_file ON intake_decisions(file_id);
+CREATE TABLE IF NOT EXISTS intake_referrals (
+  id TEXT PRIMARY KEY, file_id TEXT NOT NULL REFERENCES intake_files(id) ON DELETE CASCADE,
+  revision INTEGER NOT NULL, requester TEXT NOT NULL, recipient TEXT NOT NULL, source_key TEXT NOT NULL,
+  name TEXT NOT NULL, outcome TEXT NOT NULL DEFAULT '',
+  UNIQUE(file_id, revision, requester, recipient, source_key, name)
+);
+CREATE TABLE IF NOT EXISTS intake_referral_queries (
+  referral_id TEXT PRIMARY KEY REFERENCES intake_referrals(id) ON DELETE CASCADE, name TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS intake_decision_matches (
+  decision_id TEXT PRIMARY KEY REFERENCES intake_decisions(id) ON DELETE CASCADE, label TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS intake_referral_recipient ON intake_referrals(recipient, outcome);
+`);
+const name = z.string().trim().min(1).max(200);
+const partiesSchema = z
+  .array(
+    z.object({
+      name,
+      role: z.enum(partyRoles),
+      aliases: z.array(name).max(12),
+    }),
+  )
+  .min(1)
+  .max(30);
+const changes = z.object({
+  parties: partiesSchema,
+  expected: z.number().int().nonnegative(),
+});
+const fail = (message: string, status = 400) =>
+  Object.assign(new Error(message), { status });
+const missing = () => fail("Fiche introuvable.", 404);
+function transaction<T>(work: () => T) {
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    const result = work();
+    db.exec("COMMIT");
+    return result;
+  } catch (e) {
+    db.exec("ROLLBACK");
+    throw e;
+  }
+}
+type Source = {
+  key: string;
+  title: string;
+  parties: IntakeParty[];
+  owner: string;
+  shared: boolean;
+};
+type SqlRow = Record<string, unknown>;
+function summary(row: SqlRow): IntakeSummary {
+  return {
+    id: String(row.id),
+    matterId: row.matter_id ? String(row.matter_id) : null,
+    parties: JSON.parse(String(row.parties)),
+    revision: Number(row.revision),
+    createdAt: String(row.created_at),
+  };
+}
+function matterRow(id: string) {
+  const matter = get<Matter>("matters", id);
+  if (!matter) throw fail("Dossier introuvable.", 404);
+  return matter;
+}
+function findFile(id: string) {
+  const a = currentAccess();
+  const r = db
+    .prepare("SELECT * FROM intake_files WHERE id=? AND workspace_id=?")
+    .get(id, a.workspaceId);
+  if (
+    !r ||
+    (r.matter_id
+      ? !get("matters", String(r.matter_id))
+      : r.owner_id !== a.userId)
+  )
+    throw missing();
+  return r;
+}
+function sources(): Source[] {
+  const a = currentAccess();
+  const matters = db
+    .prepare(
+      `SELECT r.id,r.owner_id,r.data,f.parties FROM records r
+    LEFT JOIN intake_files f ON f.matter_id=r.id AND f.workspace_id=r.workspace_id
+    WHERE r.workspace_id=? AND r.kind='matters'`,
+    )
+    .all(a.workspaceId);
+  const contacts = db
+    .prepare(
+      "SELECT * FROM intake_files WHERE workspace_id=? AND matter_id IS NULL",
+    )
+    .all(a.workspaceId);
+  return [
+    ...matters.map((r) => {
+      const m: Matter = JSON.parse(String(r.data));
+      return {
+        key: "matter/" + r.id,
+        title: m.title,
+        parties: r.parties
+          ? (JSON.parse(String(r.parties)) as IntakeParty[])
+          : [initialParty(m.client)],
+        owner: String(r.owner_id),
+        shared: m.visibility === "team",
+      };
+    }),
+    ...contacts.map((r) => {
+      const f = summary(r);
+      return {
+        key: "contact/" + f.id,
+        title: "Premier contact · " + f.parties[0].name,
+        parties: f.parties,
+        owner: String(r.owner_id),
+        shared: false,
+      };
+    }),
+  ];
+}
+// Handle accents, punctuation and reversed surname/given name. Exact normalized names or
+// explicit aliases are required, so a private referral cannot be triggered with a prefix.
+function normalized(name: string) {
+  return (
+    name
+      .normalize("NFKD")
+      .toLowerCase()
+      .replace(/\p{M}/gu, "")
+      .replace(/œ/g, "oe")
+      .replace(/æ/g, "ae")
+      .match(/[\p{L}\p{N}]+/gu) ?? []
+  )
+    .sort()
+    .join(" ");
+}
+function findMatches(parties: IntakeParty[], exclude?: string) {
+  const queries = parties.map((p) => ({
+    p,
+    keys: new Set([p.name, ...p.aliases].map(normalized).filter(Boolean)),
+  }));
+  const result: {
+    source: Source;
+    party: IntakeParty;
+    query: IntakeParty;
+    key: string;
+  }[] = [];
+  for (const source of sources()) {
+    if (source.key === exclude) continue;
+    for (const party of source.parties) {
+      const names = [party.name, ...party.aliases].map(normalized);
+      for (const { p: query, keys } of queries) {
+        if (!names.some((n) => keys.has(n))) continue;
+        const pair = createHash("sha256")
+          .update(
+            JSON.stringify([party.name, party.role, query.name, query.role]),
+          )
+          .digest("hex");
+        result.push({ source, party, query, key: source.key + "#" + pair });
+      }
+    }
+  }
+  return result;
+}
+type Found = ReturnType<typeof findMatches>;
+function visibleMatches(found: Found): IntakeMatch[] {
+  const a = currentAccess();
+  const matches = new Map<string, IntakeMatch>();
+  for (const { source, party, query, key } of found) {
+    if (source.shared || source.owner === a.userId)
+      matches.set(key, {
+        key,
+        source: source.title,
+        party: party.name,
+        role: party.role,
+        query: query.name,
+      });
+  }
+  return [...matches.values()];
+}
+function ownKey(file: IntakeSummary) {
+  return file.matterId ? "matter/" + file.matterId : "contact/" + file.id;
+}
+function routePrivate(file: IntakeSummary) {
+  const a = currentAccess(true);
+  for (const { source, party, query, key } of findMatches(
+    file.parties,
+    ownKey(file),
+  )) {
+    if (source.shared || source.owner === a.userId) continue;
+    const id = randomUUID();
+    const inserted = db
+      .prepare(
+        `INSERT OR IGNORE INTO intake_referrals(id,file_id,revision,requester,recipient,source_key,name)
+      VALUES(?,?,?,?,?,?,?)`,
+      )
+      .run(id, file.id, file.revision, a.userId, source.owner, key, party.name);
+    if (inserted.changes)
+      db.prepare("INSERT INTO intake_referral_queries VALUES(?,?)").run(
+        id,
+        query.name,
+      );
+  }
+}
+function createFile(
+  id: string,
+  parties: IntakeParty[],
+  matterId: string | null,
+) {
+  const a = currentAccess(true);
+  // Avoid duplicate contacts on a retry with the same client-generated ID.
+  const existing = db.prepare("SELECT * FROM intake_files WHERE id=?").get(id);
+  if (existing) {
+    if (
+      existing.workspace_id !== a.workspaceId ||
+      existing.owner_id !== a.userId ||
+      existing.matter_id !== matterId ||
+      existing.parties !== JSON.stringify(parties)
+    )
+      throw fail("La fiche a déjà été enregistrée.", 409);
+    return summary(existing);
+  }
+  db.prepare("INSERT INTO intake_files VALUES(?,?,?,?,?,1,?)").run(
+    id,
+    a.workspaceId,
+    a.userId,
+    matterId,
+    JSON.stringify(parties),
+    new Date().toISOString(),
+  );
+  const file = summary(findFile(id));
+  routePrivate(file);
+  return file;
+}
+function ensureClient(parties: IntakeParty[], client: string) {
+  if (!parties.some((p) => p.role === "client" && p.name === client))
+    throw fail("Le client du dossier doit figurer parmi les parties.");
+  return parties;
+}
+export function saveOpening(matter: Matter, intake: unknown) {
+  const options = z
+    .object({
+      parties: partiesSchema.optional(),
+      contactId: z.uuid().optional(),
+      reviewed: z.array(z.string().max(150)).optional(),
+      expected: z.number().int().positive().optional(),
+    })
+    .parse(intake ?? {});
+  return transaction(() => {
+    const a = currentAccess(true);
+    const parties = ensureClient(
+      options.parties ?? [initialParty(matter.client)],
+      matter.client,
+    );
+    if (options.reviewed) {
+      const matches = visibleMatches(
+        findMatches(
+          parties,
+          options.contactId ? "contact/" + options.contactId : undefined,
+        ),
+      );
+      if (
+        JSON.stringify(matches.map((m) => m.key).sort()) !==
+        JSON.stringify([...options.reviewed].sort())
+      )
+        throw fail(
+          "Les rapprochements ont changé. Vérifiez de nouveau les noms avant de créer le dossier.",
+          409,
+        );
+    }
+    if (options.contactId) {
+      const old = findFile(options.contactId);
+      if (
+        old.owner_id !== a.userId ||
+        old.matter_id ||
+        old.revision !== options.expected
+      )
+        throw fail("Cette fiche a évolué. Rouvrez le premier contact.", 409);
+      put("matters", matter);
+      db.prepare(
+        "UPDATE intake_files SET matter_id=?, parties=?, revision=revision+? WHERE id=?",
+      ).run(
+        matter.id,
+        JSON.stringify(parties),
+        Number(old.parties !== JSON.stringify(parties)),
+        old.id,
+      );
+      // A pending request stays with the holder when a consultation becomes a private matter.
+      const prefix = "contact/" + old.id + "#";
+      db.prepare(
+        `UPDATE intake_referrals SET source_key=? || substr(source_key,?)
+        WHERE substr(source_key,1,?)=? AND recipient=? AND outcome=''`,
+      ).run(
+        "matter/" + matter.id + "#",
+        prefix.length + 1,
+        prefix.length,
+        prefix,
+        a.userId,
+      );
+      routePrivate(summary(findFile(String(old.id))));
+    } else {
+      put("matters", matter);
+      createFile(randomUUID(), parties, matter.id);
+    }
+    return matter;
+  });
+}
+export function newContact(input: unknown) {
+  const b = z.object({ id: z.uuid(), parties: partiesSchema }).parse(input);
+  return transaction(() => createFile(b.id, b.parties, null));
+}
+export function previewIntake(input: unknown) {
+  currentAccess(true);
+  const b = z
+    .object({
+      parties: partiesSchema,
+      fileId: z.uuid().optional(),
+      matterId: z.uuid().optional(),
+    })
+    .parse(input);
+  let exclude: string | undefined;
+  if (b.fileId) exclude = ownKey(summary(findFile(b.fileId)));
+  else if (b.matterId) exclude = "matter/" + matterRow(b.matterId).id;
+  return visibleMatches(findMatches(b.parties, exclude));
+}
+export function saveParties(id: string, input: unknown) {
+  const b = changes.parse(input);
+  return transaction(() => {
+    currentAccess(true);
+    const old = summary(findFile(id));
+    if (old.matterId) ensureClient(b.parties, matterRow(old.matterId).client);
+    if (b.expected !== old.revision)
+      throw fail("La fiche a changé. Rechargez-la.", 409);
+    if (JSON.stringify(old.parties) !== JSON.stringify(b.parties))
+      db.prepare(
+        "UPDATE intake_files SET parties=?, revision=revision+1 WHERE id=?",
+      ).run(JSON.stringify(b.parties), id);
+    const file = summary(findFile(id));
+    routePrivate(file);
+    return file;
+  });
+}
+function displayName(id: string) {
+  return String(
+    db.prepare("SELECT name FROM users WHERE id=?").get(id)?.name || "Confrère",
+  );
+}
+function replies(fileId?: string): IntakeRegistry["replies"] {
+  const a = currentAccess(true);
+  const rows = db
+    .prepare(
+      `SELECT r.*, f.matter_id, f.parties, q.name AS requested_name FROM intake_referrals r JOIN intake_files f ON f.id=r.file_id LEFT JOIN intake_referral_queries q ON q.referral_id=r.id
+    WHERE f.workspace_id=? AND r.requester=? AND r.outcome<>'' AND (? IS NULL OR r.file_id=?) ORDER BY r.rowid DESC`,
+    )
+    .all(a.workspaceId, a.userId, fileId ?? null, fileId ?? null);
+  return rows
+    .filter((r) => !r.matter_id || get("matters", String(r.matter_id)))
+    .map((r) => ({
+      id: String(r.id),
+      fileId: String(r.file_id),
+      matterId: r.matter_id ? String(r.matter_id) : null,
+      label: String(
+        r.requested_name ||
+          (JSON.parse(String(r.parties)) as IntakeParty[])[0].name,
+      ),
+      colleague: displayName(String(r.recipient)),
+      outcome: r.outcome as "clear" | "discuss",
+    }));
+}
+export function intakeDetails(id: string): IntakeDetails {
+  currentAccess(true);
+  const file = summary(findFile(id));
+  const matches = visibleMatches(findMatches(file.parties, ownKey(file)));
+  const decisions = db
+    .prepare(
+      "SELECT d.*, m.label FROM intake_decisions d LEFT JOIN intake_decision_matches m ON m.decision_id=d.id WHERE d.file_id=? AND d.author=? ORDER BY d.rowid DESC",
+    )
+    .all(id, currentAccess().userId)
+    .map((r) => ({
+      id: String(r.id),
+      at: String(r.at),
+      outcome: r.outcome as DecisionKind,
+      note: String(r.note),
+      source: String(r.label || ""),
+      revision: Number(r.revision),
+    }));
+  return { ...file, matches, decisions, replies: replies(id) };
+}
+export function matterIntake(id: string) {
+  currentAccess(true);
+  const m = matterRow(id);
+  const row = db
+    .prepare("SELECT id FROM intake_files WHERE matter_id=?")
+    .get(m.id);
+  return row ? intakeDetails(String(row.id)) : null;
+}
+export function reviewLegacy(id: string, input: unknown) {
+  const b = changes.parse(input);
+  return transaction(() => {
+    currentAccess(true);
+    const m = matterRow(id);
+    if (
+      b.expected !== 0 ||
+      db.prepare("SELECT id FROM intake_files WHERE matter_id=?").get(id)
+    )
+      throw fail("Cette fiche existe déjà. Rechargez-la.", 409);
+    return createFile(randomUUID(), ensureClient(b.parties, m.client), id);
+  });
+}
+export function recordDecision(id: string, input: unknown) {
+  const b = z
+    .object({
+      id: z.uuid(),
+      expected: z.number().int().positive(),
+      outcome: z.enum(["homonym", "cleared", "discuss", "declined"]),
+      source: z.string().max(150).default(""),
+      note: z.string().trim().max(1200),
+    })
+    .parse(input);
+  return transaction(() => {
+    const a = currentAccess(true);
+    const file = summary(findFile(id));
+    if (file.revision !== b.expected)
+      throw fail("Les parties ont changé. Reprenez le contrôle.", 409);
+    const match = b.source
+      ? visibleMatches(findMatches(file.parties, ownKey(file))).find(
+          (m) => m.key === b.source,
+        )
+      : undefined;
+    if (b.source && !match) throw fail("Rapprochement introuvable.", 404);
+    if (b.outcome === "homonym" && !b.source)
+      throw fail("Choisissez le rapprochement concerné.");
+    const old = db
+      .prepare("SELECT * FROM intake_decisions WHERE id=?")
+      .get(b.id);
+    if (old) {
+      if (
+        old.file_id !== id ||
+        old.author !== a.userId ||
+        old.revision !== file.revision ||
+        old.outcome !== b.outcome ||
+        old.source_key !== b.source ||
+        old.note !== b.note
+      )
+        throw fail("Cette décision a déjà été enregistrée.", 409);
+    } else {
+      db.prepare("INSERT INTO intake_decisions VALUES(?,?,?,?,?,?,?,?)").run(
+        b.id,
+        id,
+        a.userId,
+        file.revision,
+        b.outcome,
+        b.note,
+        b.source,
+        new Date().toISOString(),
+      );
+      if (match)
+        db.prepare("INSERT INTO intake_decision_matches VALUES(?,?)").run(
+          b.id,
+          match.query + " / " + match.party + " · " + match.source,
+        );
+    }
+    return intakeDetails(id);
+  });
+}
+function pendingRequests() {
+  const a = currentAccess(true);
+  const owned = new Map(
+    sources()
+      .filter((s) => !s.shared && s.owner === a.userId)
+      .map((s) => [s.key, s]),
+  );
+  const rows = db
+    .prepare(
+      `SELECT r.* FROM intake_referrals r JOIN intake_files f ON f.id=r.file_id AND f.revision=r.revision
+    WHERE f.workspace_id=? AND r.recipient=? AND r.outcome='' ORDER BY r.rowid DESC`,
+    )
+    .all(a.workspaceId, a.userId);
+  return rows.flatMap((r) => {
+    const source = owned.get(String(r.source_key).split("#")[0]);
+    return source && source.parties.some((p) => p.name === r.name)
+      ? [
+          {
+            id: String(r.id),
+            source: source.title,
+            name: String(r.name),
+            requester: displayName(String(r.requester)),
+          },
+        ]
+      : [];
+  });
+}
+export function intakeRegistry(): IntakeRegistry {
+  const a = currentAccess(true);
+  return {
+    contacts: db
+      .prepare(
+        "SELECT * FROM intake_files WHERE workspace_id=? AND owner_id=? AND matter_id IS NULL ORDER BY rowid DESC",
+      )
+      .all(a.workspaceId, a.userId)
+      .map(summary),
+    requests: pendingRequests(),
+    replies: replies(),
+  };
+}
+export function replyToReferral(id: string, input: unknown) {
+  const { outcome } = z
+    .object({ outcome: z.enum(["clear", "discuss"]) })
+    .parse(input);
+  return transaction(() => {
+    if (!pendingRequests().some((r) => r.id === id)) throw missing();
+    db.prepare("UPDATE intake_referrals SET outcome=? WHERE id=?").run(
+      outcome,
+      id,
+    );
+    return intakeRegistry();
+  });
+}
+
+export const intakeApi = Router();
+intakeApi.get("/pending", (_req, res) =>
+  res.json({ count: pendingRequests().length }),
+);
+intakeApi.get("/", (_req, res) => res.json(intakeRegistry()));
+intakeApi.post("/preview", (req, res) => res.json(previewIntake(req.body)));
+intakeApi.post("/contacts", (req, res) =>
+  res.status(201).json(newContact(req.body)),
+);
+intakeApi.get("/files/:id", (req, res) =>
+  res.json(intakeDetails(req.params.id)),
+);
+intakeApi.post("/files/:id/parties", (req, res) =>
+  res.json(saveParties(req.params.id, req.body)),
+);
+intakeApi.post("/files/:id/decisions", (req, res) =>
+  res.json(recordDecision(req.params.id, req.body)),
+);
+intakeApi.get("/matters/:id", (req, res) =>
+  res.json(matterIntake(req.params.id)),
+);
+intakeApi.post("/matters/:id", (req, res) =>
+  res.json(reviewLegacy(req.params.id, req.body)),
+);
+intakeApi.post("/requests/:id", (req, res) =>
+  res.json(replyToReferral(req.params.id, req.body)),
+);

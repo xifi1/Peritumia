@@ -69,6 +69,7 @@ export default function Editor({
   onAsk,
   busy,
   answer,
+  onRestoreNames,
   onHistory,
   historyAvailable,
 }: {
@@ -82,6 +83,7 @@ export default function Editor({
   onAsk: (question: string, text: string) => void;
   busy: string;
   answer: string;
+  onRestoreNames?: () => void;
   onHistory: () => void;
   historyAvailable: boolean;
 }) {
@@ -640,6 +642,15 @@ export default function Editor({
         {answer && (
           <div className="writing-answer">
             <Markdown text={answer} />
+            {onRestoreNames && (
+              <button
+                type="button"
+                className="text-button"
+                onClick={onRestoreNames}
+              >
+                Rétablir les noms dans la proposition
+              </button>
+            )}
             <button
               className="secondary"
               disabled={readOnly || !bridgeReady || !!working}

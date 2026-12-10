@@ -1,0 +1,57 @@
+.intake-actions {
+  margin-block: 0.8rem;
+}
+.intake-actions > .secondary {
+  width: fit-content;
+}
+.intake-party-fields {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  padding: 1rem;
+}
+.intake-party-fields legend {
+  padding-inline: 0.35rem;
+  font-weight: 600;
+}
+.intake-person {
+  display: grid;
+  gap: 0.65rem;
+  margin-bottom: 0.9rem;
+}
+.intake-person + .intake-person {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+.intake-form {
+  overflow-wrap: anywhere;
+}
+.intake-form h3,
+.intake-form p,
+.intake-form ul {
+  margin-block: 0;
+}
+
+.intake-form,
+.intake-registry,
+.intake-form > form {
+  display: grid;
+  gap: 1rem;
+}
+.intake-form > form {
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.intake-form > label,
+.intake-form > form > label,
+.intake-form .modal-footer {
+  margin: 0;
+}
+.intake-form button,
+.intake-registry button {
+  justify-self: start;
+}
+.intake-registry > h3,
+.intake-registry > p {
+  margin: 0;
+}

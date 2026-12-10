@@ -103,6 +103,7 @@ export function selectWorkflowContext(
   );
   return {
     text: contexts.map((context) => context.text).join("\n\n"),
+    excerpts: contexts.flatMap((context) => context.excerpts),
     partial: contexts.some((context) => context.partial),
     pagesIncluded: contexts.reduce(
       (total, context) => total + context.pagesIncluded,

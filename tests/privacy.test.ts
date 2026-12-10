@@ -1,5 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import {
+  providerContent,
+  reviewedBlocks,
+  type ChatPreview,
+} from "../shared/chat-review";
 import { spawn } from "node:child_process";
 import { mkdtempSync, rmSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -101,7 +106,89 @@ test(
           planApproved: false,
         },
       };
-      const saved = await request("/chat", body);
+      const reviewBody = {
+        ...body,
+        model: "privacy-review-test",
+        temporary: true,
+        messages: [
+          { role: "user", content: "HISTORIQUE À SUPPRIMER" },
+          { role: "assistant", content: "Pièce de Louis Dupuis" },
+          { role: "user", content: "DOSSIER LOUIS DUPUIS" },
+        ],
+        workflow: {
+          ...body.workflow,
+          documentIds: [...body.workflow.documentIds],
+          answers: { question: "Louis Dupuis", facts: "Mandat Louis Dupuis" },
+        },
+        temporaryPieces: [
+          {
+            id: crypto.randomUUID(),
+            name: "Louis Dupuis.txt",
+            pages: [{ number: 1, text: "Dossier de Louis Dupuis." }],
+          },
+        ],
+        editorText: "Courrier pour Louis Dupuis",
+      };
+      reviewBody.workflow.documentIds.push(reviewBody.temporaryPieces[0].id);
+      const reviewResponse = await request("/chat/preview", reviewBody);
+      assert.equal(reviewResponse.status, 200);
+      const preview: ChatPreview = await reviewResponse.json();
+      assert.equal(JSON.stringify(preview).includes(fakeKey), false);
+      assert.ok(
+        preview.blocks.some(
+          (b) =>
+            b.id.startsWith("piece-") && b.text.includes("Louis Dupuis.txt"),
+        ),
+      );
+      const review = {
+        digest: preview.digest,
+        edits: { "message-0": "" },
+        aliases: [{ original: "Louis Dupuis", alias: "Client A" }],
+        research: true,
+      };
+      const expected = providerContent(
+        reviewedBlocks(preview.blocks, review),
+        false,
+      );
+      assert.doesNotMatch(
+        JSON.stringify(expected),
+        /Louis Dupuis|HISTORIQUE À SUPPRIMER/i,
+      );
+      const outdated = await request("/chat", {
+        ...reviewBody,
+        editorText: "Une autre version",
+        review,
+      });
+      assert.equal(outdated.status, 409);
+      const protectedResponse = await request("/chat", {
+        ...reviewBody,
+        review,
+      });
+      assert.equal(protectedResponse.status, 200);
+      const reply = (await protectedResponse.text())
+        .trim()
+        .split("\n")
+        .map((line) => JSON.parse(line))
+        .at(-1);
+      assert.equal(reply.type, "done");
+      assert.deepEqual(reply.message.privateAliases, review.aliases);
+      assert.deepEqual(
+        JSON.parse(reply.message.content.split("\n\n")[0]),
+        expected,
+      );
+      assert.equal(
+        (await (await request("/state")).json()).conversations.length,
+        0,
+      );
+      assert.equal((await request("/chat", body)).status, 428);
+      async function sendReviewed(data: object) {
+        const { digest } = await (await request("/chat/preview", data)).json();
+        return request("/chat", {
+          ...data,
+          review: { digest, aliases: [], edits: {}, research: false },
+        });
+      }
+      const saved = await sendReviewed(body);
       const events = (await saved.text())
         .trim()
         .split("\n")
@@ -117,7 +204,7 @@ test(
       assert.deepEqual(references, [
         { id: piece.id, name: "preuve.txt", pages: [1] },
       ]);
-      const approved = await request("/chat", {
+      const approved = await sendReviewed({
         ...body,
         conversationId: events.at(-1).conversationId,
         messages: [
@@ -149,7 +236,7 @@ test(
       });
       assert.equal(invalid.status, 400);
       assert.match((await invalid.json()).error, /Complétez/);
-      const temp = await request("/chat", {
+      const temp = await sendReviewed({
         ...body,
         temporary: true,
         workflow: {
