@@ -1,7 +1,8 @@
 import { randomUUID } from "node:crypto";
 import type { Provider } from "../src/types";
-import { customProvider } from "../shared/providers";
+import { customProvider, type OpenAIAuthMode } from "../shared/providers";
 import { validateProviderUrl } from "./provider-endpoints";
+import { chatGPTPlanError, readChatGPTPlanStream } from "./chatgpt-plan";
 export type ToolDef = { name: string; description?: string; inputSchema: any };
 export type Turn = {
   text: string;
@@ -20,13 +21,18 @@ export async function providerRequest(
   path: string,
   body?: unknown,
   baseUrl?: string,
+  authMode?: OpenAIAuthMode,
 ) {
+  if (authMode === "oauth" && provider !== "openai")
+    throw new Error("La connexion ChatGPT est réservée à OpenAI.");
   const base = customProvider(provider)
     ? validateProviderUrl(provider, baseUrl || "")
     : bases[provider];
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
   };
+  if (authMode === "oauth" && path === "/responses")
+    headers.Accept = "text/event-stream";
   if (provider === "anthropic") {
     headers["x-api-key"] = key;
     headers["anthropic-version"] = "2023-06-01";
@@ -46,6 +52,10 @@ export async function providerRequest(
     );
   }
   if (!response.ok) {
+    if (authMode === "oauth") {
+      const problem = await response.json().catch(() => undefined);
+      throw chatGPTPlanError(problem?.error?.code, response.status);
+    }
     const messages: Record<number, string> = {
       401: "Clé API invalide.",
       403: "Ce compte n’a pas accès au modèle demandé.",
@@ -58,13 +68,59 @@ export async function providerRequest(
         `Le fournisseur IA a renvoyé une erreur (${response.status}).`,
     );
   }
+  if (authMode === "oauth" && path === "/responses")
+    return readChatGPTPlanStream(response);
   try {
     return await response.json();
   } catch {
+    if (authMode === "oauth")
+      throw new Error(
+        "ChatGPT n’a pas renvoyé un catalogue de modèles lisible.",
+      );
     throw new Error(
       "Réponse IA incompatible : une réponse JSON est attendue. Pour Open WebUI, désactivez le streaming forcé du modèle.",
     );
   }
+}
+export async function listProviderModels(
+  provider: Provider,
+  key: string,
+  baseUrl?: string,
+  authMode?: OpenAIAuthMode,
+): Promise<{ id: string; name: string }[]> {
+  const data = await providerRequest(
+    provider,
+    key,
+    "/models",
+    undefined,
+    baseUrl,
+    authMode,
+  );
+  const plan = authMode === "oauth";
+  const catalog = plan ? data?.models : data?.data;
+  if (!Array.isArray(catalog))
+    throw new Error(
+      "Le serveur IA n’a pas renvoyé une liste de modèles compatible.",
+    );
+  if (plan)
+    return catalog
+      .filter((m) => m?.visibility === "list" && typeof m.slug === "string")
+      .map((m) => ({
+        id: m.slug,
+        name: typeof m.display_name === "string" ? m.display_name : m.slug,
+      }));
+  return catalog
+    .filter((m) => typeof m?.id === "string")
+    .map((m) => ({
+      id: m.id,
+      name:
+        typeof m.display_name === "string"
+          ? m.display_name
+          : typeof m.name === "string"
+            ? m.name
+            : m.id,
+    }))
+    .sort((a, b) => a.id.localeCompare(b.id));
 }
 export async function generateTurn(
   provider: Provider,
@@ -74,26 +130,48 @@ export async function generateTurn(
   history: any[],
   tools: ToolDef[],
   baseUrl?: string,
+  authMode?: OpenAIAuthMode,
 ): Promise<Turn> {
+  if (authMode === "oauth" && provider !== "openai")
+    throw new Error("La connexion ChatGPT est réservée à OpenAI.");
   if (provider === "openai") {
-    const r = await providerRequest(provider, key, "/responses", {
-      model,
-      instructions: system,
-      input: history,
-      store: false,
-      max_output_tokens: 7000,
-      ...(tools.length
-        ? {
-            tools: tools.map((t) => ({
-              type: "function",
-              name: t.name,
-              description: t.description,
-              parameters: t.inputSchema,
-              strict: false,
-            })),
-          }
-        : {}),
-    });
+    const plan = authMode === "oauth";
+    const functions = tools.map((t) => ({
+      type: "function",
+      name: t.name,
+      description: t.description,
+      parameters: t.inputSchema,
+      strict: false,
+    }));
+    const r = await providerRequest(
+      provider,
+      key,
+      "/responses",
+      {
+        model,
+        instructions: system,
+        input: history,
+        store: false,
+        ...(plan ? { stream: true } : { max_output_tokens: 7000 }),
+        ...(tools.length
+          ? {
+              tools: plan
+                ? [
+                    {
+                      type: "namespace",
+                      name: "peritumia",
+                      description:
+                        "Recherche juridique dans les sources autorisées.",
+                      tools: functions,
+                    },
+                  ]
+                : functions,
+            }
+          : {}),
+      },
+      undefined,
+      authMode,
+    );
     return {
       text: (r.output || [])
         .filter((p: any) => p.type === "message")
@@ -103,11 +181,23 @@ export async function generateTurn(
         .join("\n"),
       calls: (r.output || [])
         .filter((p: any) => p.type === "function_call")
-        .map((p: any) => ({
-          id: p.call_id,
-          name: p.name,
-          arguments: JSON.parse(p.arguments),
-        })),
+        .map((p: any) => {
+          try {
+            const args = JSON.parse(p.arguments);
+            if (
+              !args ||
+              typeof args !== "object" ||
+              Array.isArray(args) ||
+              typeof p.name !== "string" ||
+              typeof p.call_id !== "string" ||
+              (plan && p.namespace && p.namespace !== "peritumia")
+            )
+              throw new Error();
+            return { id: p.call_id, name: p.name, arguments: args };
+          } catch {
+            throw new Error("OpenAI a renvoyé un appel d’outil invalide.");
+          }
+        }),
       raw: r.output || [],
       truncated: r.status === "incomplete",
     };

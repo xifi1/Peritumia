@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
 import { z } from "zod";
 import { currentAccess } from "./access";
-import { getProviderConnection, openlegiStatus } from "./credentials";
+import { openlegiStatus } from "./credentials";
+import { selectConnection } from "./ai-connection";
 import { selectContext } from "./documents";
 import { legiStatus, requireLegi, legiId } from "./legi-index";
 import { get } from "./store";
@@ -12,7 +13,7 @@ import {
   workflowSchema,
 } from "./workflows";
 import { legiReference, legiWarning } from "../shared/legi";
-import { providerIds } from "../shared/providers";
+import { openaiAuthModes, providerIds } from "../shared/providers";
 import {
   allowsResearch,
   aliasError,
@@ -34,6 +35,8 @@ const messageSchema = z.object({
 });
 const chatSchema = z.object({
   provider: providers,
+  openaiAuthMode: z.enum(openaiAuthModes).default("apiKey"),
+  openaiAccountId: z.uuid().optional(),
   model: z.string().trim().min(1).max(150),
   scope: z.enum(["personal", "team"]).optional(),
   messages: z.array(messageSchema).min(1).max(60),
@@ -101,7 +104,11 @@ export function prepareChat(input: unknown) {
     );
   const localAvailable = legiStatus().ready;
   const openlegiConfigured = openlegiStatus().configured;
-  const connection = getProviderConnection(b.provider);
+  const connection = selectConnection(
+    b.provider,
+    b.openaiAuthMode,
+    b.openaiAccountId,
+  );
   const stored = b.pieceIds
     .map((id) => get<Piece>("pieces", id))
     .filter((p): p is Piece => !!p);
@@ -181,7 +188,10 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
         .digest("hex");
   }
   const { workspaceId, userId, sessionId } = currentAccess();
-  const baseUrl = connection?.baseUrl;
+  const destination =
+    connection?.authMode === "oauth"
+      ? connection.accountId
+      : connection?.connection.baseUrl;
   const hasTools = localAvailable || openlegiConfigured;
   // Rebuild this snapshot under the current identity at confirmation. No case data is cached.
   const digest = createHash("sha256")
@@ -191,7 +201,7 @@ ${context.partial ? "ATTENTION : seuls des extraits sélectionnés sont fournis.
         userId,
         sessionId,
         b,
-        baseUrl,
+        destination,
         hasTools,
         blocks,
       ]),

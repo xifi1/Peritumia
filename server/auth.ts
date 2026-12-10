@@ -43,6 +43,17 @@ db.exec(`CREATE TABLE IF NOT EXISTS onboarding(
   status TEXT NOT NULL DEFAULT 'active',
   PRIMARY KEY(user_id,workspace_id)
 );`);
+// Removing a member or their write access also removes the credentials they
+// linked in this workspace, atomically with the membership change.
+db.exec(`CREATE TRIGGER IF NOT EXISTS remove_member_credentials AFTER DELETE ON memberships
+  BEGIN
+    DELETE FROM credentials WHERE workspace_id=OLD.workspace_id AND kind GLOB ('member:' || OLD.user_id || ':*');
+  END;
+  CREATE TRIGGER IF NOT EXISTS remove_reader_credentials AFTER UPDATE OF role ON memberships
+  WHEN NEW.role='reader' AND OLD.role!='reader'
+  BEGIN
+    DELETE FROM credentials WHERE workspace_id=OLD.workspace_id AND kind GLOB ('member:' || OLD.user_id || ':*');
+  END;`);
 if (
   !(db.prepare("PRAGMA table_info(users)").all() as { name: string }[]).some(
     (c) => c.name === "email_verified_at",

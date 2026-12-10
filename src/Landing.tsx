@@ -72,7 +72,7 @@ const questions = [
   ],
   [
     "Faut-il un abonnement à une IA ?",
-    "Un compte individuel utilise ses propres clés API et sa connexion Openlegi. Dans un cabinet, un administrateur configure les accès communs pour les membres. Les fournisseurs IA compatibles sont OpenAI, Anthropic, Mistral, Ollama et Open WebUI. Ollama local peut fonctionner sans clé API. Un abonnement à une application de chat ne fournit pas nécessairement un accès API. Les services IA distants peuvent facturer les consommations ; les modèles locaux utilisent les ressources de votre machine. La recherche Openlegi nécessite votre propre connexion MCP, mais pas de clé IA. La création de trames Word ne nécessite aucune clé IA.",
+    "Avec une clé API OpenAI, le projet associé est facturé selon les tokens consommés. Sur une installation locale, vous pouvez aussi connecter votre compte ChatGPT par OAuth pour utiliser le quota ou les crédits de votre forfait éligible. Dans un cabinet, un administrateur configure les clés partagées. Peritumia prend aussi en charge Anthropic, Mistral, Ollama et Open WebUI. Ollama local peut fonctionner sans clé API. La recherche Openlegi nécessite votre propre connexion MCP. Vous pouvez créer des trames Word sans connexion IA.",
   ],
   [
     "Comment sont traités les documents ?",
@@ -333,8 +333,9 @@ export default function Landing() {
         >
           <h2 id="providers-title">Votre IA. Votre choix.</h2>
           <p className="lp-intro">
-            Connectez les clés de votre espace individuel ou de votre cabinet.
-            Choisissez le fournisseur qui convient à votre pratique.
+            Utilisez les clés de votre espace individuel ou de votre cabinet.
+            Sur une installation locale, vous pouvez aussi connecter votre
+            compte ChatGPT pour utiliser votre forfait.
           </p>
           <ul aria-label="Fournisseurs IA compatibles">
             <li>OpenAI</li>

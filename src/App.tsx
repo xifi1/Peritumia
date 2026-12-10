@@ -11,8 +11,10 @@ import {
   providerIds,
   customProvider,
   defaultProviderUrls,
+  type OpenAIAuthMode,
 } from "../shared/providers";
 import OpenlegiSettings from "./OpenlegiSettings";
+import { ChatGPTConnection, ChatGPTUsageLink } from "./ChatGPTConnection";
 import MatterNotebook from "./MatterNotebook";
 import ClientFollowup from "./ClientFollowup";
 import MatterFees from "./MatterFees";
@@ -43,6 +45,7 @@ import {
 } from "../shared/workflows";
 import {
   useEffect,
+  useCallback,
   useRef,
   useState,
   lazy,
@@ -97,6 +100,7 @@ import type {
   Provider,
   State,
   Status,
+  OpenAIOAuthStatus,
   TemporaryTemplateWord,
 } from "./types";
 import { Busy, Empty, Markdown, Modal, Sources } from "./components";
@@ -230,8 +234,51 @@ export default function App({
       ? (getPreference("pt.provider", "openai") as Provider)
       : "openai",
   );
-  const [model, setModel] = useState(getPreference("pt.model.openai", ""));
+  const accountPreference = `${identity.user.id}.${identity.workspace.id}`;
+  const authModeKey = `pt.auth.openai.${accountPreference}`;
+  const [openaiAuthMode, setOpenaiAuthMode] = useState<OpenAIAuthMode>(() =>
+    getPreference(authModeKey, "apiKey") === "oauth" ? "oauth" : "apiKey",
+  );
+  const usesChatGPT = provider === "openai" && openaiAuthMode === "oauth";
+  const openaiRequest =
+    provider === "openai"
+      ? {
+          openaiAuthMode,
+          ...(usesChatGPT && {
+            openaiAccountId: status?.openaiOAuth?.accountId,
+          }),
+        }
+      : {};
+  const modelKey = usesChatGPT
+    ? `pt.model.openai.oauth.${accountPreference}.${status?.openaiOAuth?.accountId || "disconnected"}`
+    : `pt.model.${provider}`;
+  const [model, setModel] = useState(() => getPreference(modelKey, ""));
   const scope = identity.workspace.kind === "team" ? "team" : "personal";
+  const connectionConfigured = usesChatGPT
+    ? !!status?.openaiOAuth?.available &&
+      !!status.openaiOAuth.connected &&
+      !readOnly
+    : !!status?.keys[provider]?.[scope];
+  const [showPlanWelcome, setShowPlanWelcome] = useState(false);
+  const planWelcomeKey = `pt.chatgpt.welcome.${identity.user.id}`;
+  useEffect(() => {
+    if (
+      usesChatGPT &&
+      status?.openaiOAuth?.connected &&
+      !readOnly &&
+      !getPreference(planWelcomeKey, "")
+    ) {
+      setShowPlanWelcome(true);
+      try {
+        localStorage.setItem(planWelcomeKey, "1");
+      } catch {}
+    }
+  }, [usesChatGPT, status?.openaiOAuth?.connected, planWelcomeKey, readOnly]);
+  const updateOpenAIOAuth = useCallback((openaiOAuth: OpenAIOAuthStatus) => {
+    setStatus((previous) =>
+      previous ? { ...previous, openaiOAuth } : previous,
+    );
+  }, []);
   const [busy, setBusy] = useState("");
   const [uploading, setUploading] = useState(false);
   const [notice, setNotice] = useState("");
@@ -370,13 +417,20 @@ export default function App({
     bottom.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, busy]);
   useEffect(() => {
-    setModel(getPreference(`pt.model.${provider}`, ""));
+    setModel(getPreference(modelKey, ""));
     setModels([]);
     setKeyInput("");
     try {
       localStorage.setItem("pt.provider", provider);
     } catch {}
-  }, [provider]);
+  }, [provider, modelKey]);
+  function chooseOpenAIAuthMode(value: OpenAIAuthMode) {
+    setOpenaiAuthMode(value);
+    setError("");
+    try {
+      localStorage.setItem(authModeKey, value);
+    } catch {}
+  }
   async function resumeSetup() {
     if (dirty) {
       setNotice(
@@ -520,7 +574,7 @@ export default function App({
     override?: WorkflowRun,
   ) {
     if (readOnly || !text.trim() || busy || abort.current) return;
-    if (!status?.keys[provider]?.[scope] || !model) {
+    if (!connectionConfigured || !model) {
       setNotice(
         "Configurez votre connexion IA et choisissez un modèle pour commencer.",
       );
@@ -559,6 +613,7 @@ export default function App({
       : undefined;
     const request = {
       provider,
+      ...openaiRequest,
       model,
       scope,
       messages: history.map(({ role, content }) => ({ role, content })),
@@ -605,7 +660,13 @@ export default function App({
             editorText !== undefined
               ? editorEdits
               : previous?.privateEdits || [],
-          destination: names[provider] + " · " + model,
+          destination: [
+            names[provider],
+            ...(provider === "openai"
+              ? [usesChatGPT ? "Forfait ChatGPT" : "Clé API"]
+              : []),
+            model,
+          ].join(" · "),
           client: state.matters.find((m) => m.id === request.matterId)?.client,
           finish: (value) => {
             controller.signal.removeEventListener("abort", cancel);
@@ -645,7 +706,10 @@ export default function App({
     } catch (e) {
       if (e instanceof Error && e.name === "AbortError")
         setNotice("Demande arrêtée.");
-      else setError(e instanceof Error ? e.message : "La demande a échoué.");
+      else {
+        setError(e instanceof Error ? e.message : "La demande a échoué.");
+        if (usesChatGPT) void refreshStatus().catch(() => {});
+      }
     } finally {
       setBusy("");
       abort.current = undefined;
@@ -884,13 +948,18 @@ export default function App({
     setSettingsBusy(true);
     setError("");
     try {
-      const r = await api("/models", { provider, scope });
+      const r = await api("/models", {
+        provider,
+        scope,
+        ...openaiRequest,
+      });
       setModels(r.models);
       setNotice(
         "Connexion validée. Choisissez un modèle de texte dans la liste.",
       );
     } catch (e) {
       setError((e as Error).message);
+      if (usesChatGPT) void refreshStatus().catch(() => {});
     } finally {
       setSettingsBusy(false);
     }
@@ -934,15 +1003,15 @@ export default function App({
     settings: "Paramètres",
     editor: "Atelier de rédaction",
   };
-  const keyConfigured = status?.keys[provider]?.[scope];
+  const keyConfigured = !!status?.keys[provider]?.[scope];
   const aiSettings = (
     <>
       <div className="settings-intro">
         <h2>Votre IA, à votre adresse.</h2>
         <p>
           Connectez un fournisseur IA, votre serveur Ollama ou votre instance
-          Open WebUI. L’espace personnel utilise ses propres accès ; le cabinet
-          partage ceux configurés par son administrateur.
+          Open WebUI. Les membres d’un cabinet peuvent utiliser les accès
+          partagés par leur administrateur.
         </p>
       </div>
       <div className="provider-grid">
@@ -968,9 +1037,13 @@ export default function App({
             </span>
             <strong>{names[p]}</strong>
             <span>
-              {status?.keys[p]?.personal || status?.keys[p]?.team
-                ? "Connexion configurée"
-                : "À connecter"}
+              {p === "openai" && openaiAuthMode === "oauth"
+                ? status?.openaiOAuth?.available && status.openaiOAuth.connected
+                  ? "Compte ChatGPT connecté"
+                  : "À connecter"
+                : status?.keys[p]?.[scope]
+                  ? "Connexion configurée"
+                  : "À connecter"}
             </span>
             {provider === p && <CheckCircle size={19} weight="fill" />}
           </button>
@@ -978,79 +1051,120 @@ export default function App({
       </div>
       <section className="settings-panel">
         <h3>Connexion {names[provider]}</h3>
-        <p>
-          {scope === "team"
-            ? "Connexion partagée avec tous les membres du cabinet."
-            : "Connexion propre à votre espace personnel."}
-        </p>
-        {canManage ? (
+        {provider === "openai" && (
+          <fieldset
+            className="openai-methods"
+            disabled={settingsBusy || !!busy}
+          >
+            <legend>Comment souhaitez-vous utiliser OpenAI ?</legend>
+            <div className="setup-choices">
+              <label>
+                <input
+                  type="radio"
+                  name="openai-method"
+                  checked={openaiAuthMode === "apiKey"}
+                  onChange={() => chooseOpenAIAuthMode("apiKey")}
+                />
+                <strong>Clé API OpenAI</strong>
+                <span>Facturation des tokens sur le projet API.</span>
+              </label>
+              <label>
+                <input
+                  type="radio"
+                  name="openai-method"
+                  checked={openaiAuthMode === "oauth"}
+                  onChange={() => chooseOpenAIAuthMode("oauth")}
+                />
+                <strong>Forfait ChatGPT (OAuth)</strong>
+                <span>Utilisation du quota de votre compte personnel.</span>
+              </label>
+            </div>
+          </fieldset>
+        )}
+        {usesChatGPT ? (
+          <ChatGPTConnection
+            status={status?.openaiOAuth}
+            readOnly={readOnly}
+            disabled={settingsBusy || !!busy}
+            onChange={updateOpenAIOAuth}
+          />
+        ) : (
           <>
-            {isCustomProvider && (
+            <p>
+              {scope === "team"
+                ? "Connexion partagée avec tous les membres du cabinet."
+                : "Connexion propre à votre espace personnel."}
+            </p>
+            {canManage ? (
               <>
+                {isCustomProvider && (
+                  <>
+                    <label>
+                      URL de l’API
+                      <input
+                        type="url"
+                        autoComplete="off"
+                        disabled={settingsBusy}
+                        value={baseUrlInput}
+                        onChange={(e) => setBaseUrlInput(e.target.value)}
+                        placeholder={
+                          provider === "ollama"
+                            ? defaultProviderUrls.ollama
+                            : defaultProviderUrls.openwebui
+                        }
+                      />
+                    </label>
+                    <p className="field-help">
+                      {provider === "ollama"
+                        ? "Ollama local : http://localhost:11434/v1, sans clé. Ollama Cloud : https://ollama.com/v1, avec votre clé."
+                        : "Indiquez l’adresse d’Open WebUI suivie de /api. Créez votre clé dans Settings → Account ; les clés API doivent être activées par son administrateur."}{" "}
+                      L’adresse est contactée depuis le serveur Peritumia. Dans
+                      Docker, localhost désigne le conteneur.
+                    </p>
+                  </>
+                )}
                 <label>
-                  URL de l’API
+                  {provider === "ollama"
+                    ? "Clé API (facultative en local)"
+                    : "Clé API"}
                   <input
-                    type="url"
                     autoComplete="off"
+                    type="password"
                     disabled={settingsBusy}
-                    value={baseUrlInput}
-                    onChange={(e) => setBaseUrlInput(e.target.value)}
                     placeholder={
-                      provider === "ollama"
-                        ? defaultProviderUrls.ollama
-                        : defaultProviderUrls.openwebui
+                      (
+                        isCustomProvider
+                          ? status?.connections?.[provider]?.hasKey
+                          : keyConfigured
+                      )
+                        ? "Une clé est configurée · saisir pour remplacer"
+                        : "Saisissez votre clé API"
                     }
+                    value={keyInput}
+                    onChange={(e) => setKeyInput(e.target.value)}
                   />
                 </label>
                 <p className="field-help">
-                  {provider === "ollama"
-                    ? "Ollama local : http://localhost:11434/v1, sans clé. Ollama Cloud : https://ollama.com/v1, avec votre clé."
-                    : "Indiquez l’adresse d’Open WebUI suivie de /api. Créez votre clé dans Settings → Account ; les clés API doivent être activées par son administrateur."}{" "}
-                  L’adresse est contactée depuis le serveur Peritumia. Dans
-                  Docker, localhost désigne le conteneur.
+                  <LockSimple size={14} /> La clé est chiffrée sur le serveur.
+                  Elle n’est jamais renvoyée au navigateur.
                 </p>
+                {isCustomProvider && keyConfigured && (
+                  <p className="field-help">
+                    Laissez la clé vide pour conserver celle enregistrée à cette
+                    adresse. Pour utiliser Ollama sans clé après une connexion
+                    authentifiée, retirez la connexion puis recréez-la.
+                  </p>
+                )}
               </>
-            )}
-            <label>
-              {provider === "ollama"
-                ? "Clé API (facultative en local)"
-                : "Clé API"}
-              <input
-                autoComplete="off"
-                type="password"
-                disabled={settingsBusy}
-                placeholder={
-                  (
-                    isCustomProvider
-                      ? status?.connections?.[provider]?.hasKey
-                      : keyConfigured
-                  )
-                    ? "Une clé est configurée · saisir pour remplacer"
-                    : "Saisissez votre clé API"
-                }
-                value={keyInput}
-                onChange={(e) => setKeyInput(e.target.value)}
-              />
-            </label>
-            <p className="field-help">
-              <LockSimple size={14} /> La clé est chiffrée sur le serveur. Elle
-              n’est jamais renvoyée au navigateur.
-            </p>
-            {isCustomProvider && keyConfigured && (
+            ) : (
               <p className="field-help">
-                Laissez la clé vide pour conserver celle enregistrée à cette
-                adresse. Pour utiliser Ollama sans clé après une connexion
-                authentifiée, retirez la connexion puis recréez-la.
+                Les accès sont gérés par l’administrateur du cabinet.
               </p>
             )}
           </>
-        ) : (
-          <p className="field-help">
-            Les accès sont gérés par l’administrateur du cabinet.
-          </p>
         )}
         <div className="button-row">
-          {canManage && (
+          {!usesChatGPT && canManage && (
             <button
               className="primary"
               disabled={
@@ -1066,12 +1180,16 @@ export default function App({
           )}
           <button
             className="secondary"
-            disabled={!keyConfigured || settingsBusy}
+            disabled={
+              !connectionConfigured ||
+              settingsBusy ||
+              (usesChatGPT && status?.openaiOAuth?.pending)
+            }
             onClick={() => void fetchModels()}
           >
             Tester et lister les modèles
           </button>
-          {canManage && keyConfigured && (
+          {!usesChatGPT && canManage && keyConfigured && (
             <button
               className="danger-text"
               disabled={settingsBusy}
@@ -1098,10 +1216,11 @@ export default function App({
             list="available-models"
             placeholder="Choisissez ou saisissez l’identifiant du modèle"
             value={model}
+            disabled={usesChatGPT && !connectionConfigured}
             onChange={(e) => {
               setModel(e.target.value);
               try {
-                localStorage.setItem(`pt.model.${provider}`, e.target.value);
+                localStorage.setItem(modelKey, e.target.value);
               } catch {}
             }}
           />
@@ -1211,7 +1330,7 @@ export default function App({
                 aria-label="Fournisseur IA"
                 value={provider}
                 onChange={(e) => setProvider(e.target.value as Provider)}
-                disabled={!!busy}
+                disabled={!!busy || settingsBusy}
               >
                 {providerIds.map((p) => (
                   <option key={p} value={p}>
@@ -1220,9 +1339,9 @@ export default function App({
                 ))}
               </select>
               <span
-                className={`connection-dot ${keyConfigured ? "ready" : ""}`}
+                className={`connection-dot ${connectionConfigured ? "ready" : ""}`}
                 title={
-                  keyConfigured
+                  connectionConfigured
                     ? "Connexion configurée"
                     : "Connexion à configurer"
                 }
@@ -1261,11 +1380,40 @@ export default function App({
             </div>
           </div>
         </form>
+        {usesChatGPT && connectionConfigured && (
+          <p className="chatgpt-usage">
+            Forfait ChatGPT utilisé <ChatGPTUsageLink />
+          </p>
+        )}
       </div>
     );
   }
   return (
     <div className="app-shell">
+      {showPlanWelcome && (
+        <Modal
+          title="Votre forfait ChatGPT est connecté"
+          onClose={() => setShowPlanWelcome(false)}
+        >
+          <div className="chatgpt-welcome">
+            <p>
+              Les demandes envoyées avec ce mode utilisent le quota ou les
+              crédits de votre compte ChatGPT. Vous pouvez suivre leur
+              consommation dans les réglages de ChatGPT.
+            </p>
+            <div className="button-row">
+              <button
+                type="button"
+                className="primary"
+                onClick={() => setShowPlanWelcome(false)}
+              >
+                Compris
+              </button>
+              <ChatGPTUsageLink />
+            </div>
+          </div>
+        </Modal>
+      )}
       {chatReview && (
         <ChatReviewDialog
           preview={chatReview.preview}
@@ -1526,7 +1674,15 @@ export default function App({
         {error && (
           <div className="error-banner" role="alert">
             <WarningCircle size={19} />
-            <span>{error}</span>
+            <span>
+              {error}
+              {usesChatGPT && /limite d’usage ChatGPT/i.test(error) && (
+                <>
+                  {" "}
+                  <ChatGPTUsageLink />
+                </>
+              )}
+            </span>
             <button
               className="icon-button"
               aria-label="Fermer l’erreur"
@@ -1592,13 +1748,13 @@ export default function App({
                   <span>
                     {temporary
                       ? "Session temporaire"
-                      : keyConfigured && model
+                      : connectionConfigured && model
                         ? `IA sélectionnée · ${names[provider]} · ${model}`
-                        : keyConfigured
+                        : connectionConfigured
                           ? "Choisissez un modèle IA pour envoyer votre demande."
                           : "Une connexion IA est nécessaire pour envoyer votre demande."}
                   </span>
-                  {(!keyConfigured || !model) && (
+                  {(!connectionConfigured || !model) && (
                     <button
                       onClick={() => {
                         setSettingsTab("ai");
@@ -2110,7 +2266,7 @@ export default function App({
                 {temporary
                   ? "Session temporaire · les échanges et nouveaux imports ne sont pas enregistrés."
                   : "Les échanges sont enregistrés après chaque réponse."}{" "}
-                {status && (!keyConfigured || !model) && (
+                {status && (!connectionConfigured || !model) && (
                   <button
                     type="button"
                     className="text-button"

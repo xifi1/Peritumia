@@ -35,6 +35,11 @@ import {
   saveImportedPiece,
 } from "./store";
 import { authApi, accountApi, requireAuth } from "./auth";
+import {
+  openaiOAuthApi,
+  openaiOAuthCallback,
+  openaiOAuthStatus,
+} from "./openai-oauth";
 import { currentAccess, requireAdmin } from "./access";
 import {
   getProviderConnection,
@@ -45,7 +50,12 @@ import {
   removeOpenlegi,
 } from "./credentials";
 import { db } from "./store";
-import { generateTurn, appendResults, providerRequest } from "./providers";
+import { generateTurn, appendResults, listProviderModels } from "./providers";
+import {
+  selectConnection,
+  resolveConnection,
+  checkConnectionAfterRequest,
+} from "./ai-connection";
 import { extractDocument, previewPdfPage } from "./documents";
 import { officeApi, officeBridge, invalidateOffice } from "./office";
 import type {
@@ -57,7 +67,11 @@ import type {
   Message,
   Source,
 } from "../src/types";
-import { providerIds, customProvider } from "../shared/providers";
+import {
+  providerIds,
+  customProvider,
+  openaiAuthModes,
+} from "../shared/providers";
 
 const app = express();
 app.disable("x-powered-by");
@@ -69,7 +83,13 @@ app.use((req, res, next) => {
   if (serverMode && req.path === "/healthz") return next();
   if (serverMode && !req.secure)
     return void res.status(403).json({ error: "HTTPS requis." });
-  if (!allowedHosts.has(req.headers.host || ""))
+  const host = req.headers.host || "";
+  // OpenAI requires the numeric loopback address even when PUBLIC_APP_URL uses localhost.
+  const localOAuthCallback =
+    !serverMode &&
+    req.path === "/auth/callback" &&
+    allowedHosts.has(host.replace(/^127\.0\.0\.1(?=:|$)/, "localhost"));
+  if (!allowedHosts.has(host) && !localOAuthCallback)
     return void res.status(403).json({ error: "Hôte non autorisé." });
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.setHeader("Referrer-Policy", "no-referrer");
@@ -95,7 +115,9 @@ app.get("/healthz", (_req, res) => {
   res.json({ ready: true });
 });
 app.use("/api/auth", authApi);
+app.get("/auth/callback", openaiOAuthCallback);
 app.use("/api", requireAuth);
+app.use("/api/openai/oauth", openaiOAuthApi);
 app.use("/api/account", accountApi);
 app.use("/api/office", officeApi);
 app.use("/api/matters", matterNotesApi);
@@ -128,6 +150,7 @@ app.get("/api/status", (_req, res) => {
     legi: legiStatus(),
     credentialScope: workspace.kind === "team" ? "team" : "personal",
     canManageCredentials: access.role === "admin",
+    openaiOAuth: openaiOAuthStatus(),
     keys: Object.fromEntries(
       providerIds.map((p) => [
         p,
@@ -170,36 +193,34 @@ app.post("/api/keys", (req, res) => {
   res.json({ ok: true });
 });
 app.post("/api/models", async (req, res) => {
-  const b = z.object({ provider: providers }).parse(req.body);
-  const connection = getProviderConnection(b.provider);
-  if (!connection)
-    throw fail("La connexion IA de cet espace n’est pas configurée.");
-  const data = await providerRequest(
+  const b = z
+    .object({
+      provider: providers,
+      openaiAuthMode: z.enum(openaiAuthModes).default("apiKey"),
+      openaiAccountId: z.uuid().optional(),
+    })
+    .parse(req.body);
+  const connection = selectConnection(
     b.provider,
-    connection.key,
-    "/models",
-    undefined,
-    connection.baseUrl,
+    b.openaiAuthMode,
+    b.openaiAccountId,
+  );
+  if (!connection)
+    throw fail(
+      b.openaiAuthMode === "oauth"
+        ? "Connectez votre compte ChatGPT dans Paramètres → Connexions IA."
+        : "La connexion IA de cet espace n’est pas configurée.",
+    );
+  const { key, baseUrl } = await resolveConnection(connection);
+  const models = await listProviderModels(
+    b.provider,
+    key,
+    baseUrl,
+    connection.authMode,
   );
   currentAccess();
-  if (!Array.isArray(data?.data))
-    throw fail(
-      "Le serveur IA n’a pas renvoyé une liste de modèles compatible.",
-    );
-  res.json({
-    models: data.data
-      .filter((m: any) => typeof m?.id === "string")
-      .map((m: any) => ({
-        id: m.id,
-        name:
-          typeof m.display_name === "string"
-            ? m.display_name
-            : typeof m.name === "string"
-              ? m.name
-              : m.id,
-      }))
-      .sort((a: any, b: any) => a.id.localeCompare(b.id)),
-  });
+  checkConnectionAfterRequest(connection);
+  res.json({ models });
 });
 app.get("/api/clauses", (_req, res) => res.json(listClauses()));
 app.post("/api/clauses/drafts", (req, res) =>
@@ -548,17 +569,20 @@ app.post("/api/chat", async (req, res) => {
     });
     for (let step = 0; step < 7; step++) {
       if (res.destroyed) return;
+      const { key, baseUrl } = await resolveConnection(connection);
       authorizeChat(b);
       const turn = await generateTurn(
         b.provider,
-        connection.key,
+        key,
         b.model,
         system,
         history,
         step < 6 ? tools : [],
-        connection.baseUrl,
+        baseUrl,
+        connection.authMode,
       );
       authorizeChat(b);
+      checkConnectionAfterRequest(connection);
       if (!turn.calls.length) {
         if (!turn.text)
           throw fail(

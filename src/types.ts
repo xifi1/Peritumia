@@ -88,10 +88,21 @@ export type State = {
   drafts: Draft[];
   conversations: Conversation[];
 };
+export type OpenAIOAuthStatus = {
+  available: boolean;
+  connected: boolean;
+  pending: boolean;
+  registered?: boolean;
+  accountId?: string;
+  email?: string;
+  error?: string;
+  unavailableReason?: string;
+};
 export type Status = {
   credentialScope: "personal" | "team";
   canManageCredentials: boolean;
   openlegi: OpenlegiStatus;
+  openaiOAuth?: OpenAIOAuthStatus;
   legi?: import("../shared/legi").LegiStatus;
   keys: Record<Provider, { personal: boolean; team: boolean }>;
   connections?: Partial<Record<Provider, { baseUrl: string; hasKey: boolean }>>;

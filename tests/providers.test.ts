@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   generateTurn,
   appendResults,
+  listProviderModels,
   providerRequest,
 } from "../server/providers";
 const tool = {
@@ -149,6 +150,208 @@ test("Les erreurs fournisseur ne renvoient jamais le corps distant ni une clé",
   } finally {
     globalThis.fetch = original;
   }
+});
+
+function eventsResponse(...events: unknown[]) {
+  const bytes = new TextEncoder().encode(
+    events.map((event) => `data: ${JSON.stringify(event)}\r\n\r\n`).join(""),
+  );
+  return new Response(
+    new ReadableStream({
+      start(controller) {
+        // Split lines, CRLFs and UTF-8 characters across the network chunks.
+        for (let i = 0; i < bytes.length; i += 3)
+          controller.enqueue(bytes.subarray(i, i + 3));
+        controller.close();
+      },
+    }),
+    { headers: { "Content-Type": "text/event-stream" } },
+  );
+}
+
+test("ChatGPT OAuth utilise le catalogue du compte et conserve l’ordre et la visibilité", async (t) => {
+  const accountToken = "fake-account-token";
+  const mock = t.mock.method(
+    globalThis,
+    "fetch",
+    async (...[url, init]: Parameters<typeof fetch>) => {
+      assert.equal(url, "https://api.openai.com/v1/models");
+      assert.equal(init?.method, "GET");
+      assert.equal(
+        new Headers(init?.headers).get("authorization"),
+        `Bearer ${accountToken}`,
+      );
+      return Response.json({
+        models: [
+          { slug: "z", display_name: "Modèle recommandé", visibility: "list" },
+          { slug: "internal", visibility: "hide" },
+          { slug: "a", visibility: "list" },
+        ],
+      });
+    },
+  );
+  assert.deepEqual(
+    await listProviderModels("openai", accountToken, undefined, "oauth"),
+    [
+      { id: "z", name: "Modèle recommandé" },
+      { id: "a", name: "a" },
+    ],
+  );
+  await assert.rejects(
+    () =>
+      listProviderModels(
+        "ollama",
+        accountToken,
+        "http://localhost:9000",
+        "oauth",
+      ),
+    /réservée/,
+  );
+  assert.equal(mock.mock.callCount(), 1);
+});
+
+test("ChatGPT OAuth termine le flux, exécute un outil et envoie son résultat au tour suivant", async (t) => {
+  const output = {
+    type: "function_call",
+    namespace: "peritumia",
+    name: tool.name,
+    call_id: "call_plan",
+    arguments: '{"search":"contrat"}',
+  };
+  const history: any[] = [{ role: "user", content: "question" }];
+  const requests: any[] = [];
+  t.mock.method(
+    globalThis,
+    "fetch",
+    async (...[url, init]: Parameters<typeof fetch>) => {
+      assert.equal(url, "https://api.openai.com/v1/responses");
+      assert.equal(
+        new Headers(init?.headers).get("authorization"),
+        "Bearer plan-token",
+      );
+      requests.push(JSON.parse(String(init?.body)));
+      if (requests.length === 1)
+        return eventsResponse(
+          { type: "response.output_item.done", output_index: 0, item: output },
+          {
+            type: "response.completed",
+            response: { status: "completed", output: [] },
+          },
+        );
+      return eventsResponse(
+        { type: "response.output_text.delta", delta: "Réponse " },
+        { type: "response.output_text.delta", delta: "motivée." },
+        { type: "response.completed", response: { status: "completed" } },
+      );
+    },
+  );
+  const turn = await generateTurn(
+    "openai",
+    "plan-token",
+    "account-model",
+    "consignes",
+    history,
+    [tool],
+    undefined,
+    "oauth",
+  );
+  assert.deepEqual(requests[0], {
+    model: "account-model",
+    instructions: "consignes",
+    input: history,
+    store: false,
+    stream: true,
+    tools: [
+      {
+        type: "namespace",
+        name: "peritumia",
+        description: "Recherche juridique dans les sources autorisées.",
+        tools: [
+          {
+            type: "function",
+            name: tool.name,
+            description: tool.description,
+            parameters: tool.inputSchema,
+            strict: false,
+          },
+        ],
+      },
+    ],
+  });
+  assert.deepEqual(turn.calls, [
+    { id: "call_plan", name: tool.name, arguments: { search: "contrat" } },
+  ]);
+  appendResults("openai", history, turn, [
+    { id: "call_plan", name: tool.name, text: "article lu" },
+  ]);
+  const next = await generateTurn(
+    "openai",
+    "plan-token",
+    "account-model",
+    "consignes",
+    history,
+    [],
+    undefined,
+    "oauth",
+  );
+  assert.equal(next.text, "Réponse motivée.");
+  assert.deepEqual(requests[1].input, [
+    { role: "user", content: "question" },
+    output,
+    {
+      type: "function_call_output",
+      call_id: "call_plan",
+      output: "article lu",
+    },
+  ]);
+});
+
+test("ChatGPT OAuth interrompt les réponses incomplètes ou refusées sans appel supplémentaire", async (t) => {
+  const partial = {
+    type: "response.output_text.delta",
+    delta: "texte provisoire",
+  };
+  const denied = {
+    type: "response.failed",
+    response: {
+      error: {
+        code: "subscription_sharing_usage_limit_exceeded",
+        message: "private-message",
+      },
+    },
+  };
+  const cases: [Response, RegExp][] = [
+    [eventsResponse(partial), /interrompu/],
+    [eventsResponse(partial, { type: "response.incomplete" }), /interrompu/],
+    [eventsResponse(partial, denied), /limite d’usage ChatGPT/],
+    [
+      Response.json({ error: denied.response.error }, { status: 429 }),
+      /limite d’usage ChatGPT/,
+    ],
+    [
+      Response.json({ detail: "private-message" }, { status: 401 }),
+      /Reconnectez le compte/,
+    ],
+  ];
+  const mock = t.mock.method(globalThis, "fetch", async () => cases[0][0]);
+  for (const [response, expected] of cases) {
+    mock.mock.mockImplementation(async () => response);
+    await assert.rejects(
+      () =>
+        generateTurn(
+          "openai",
+          "plan-token",
+          "model",
+          "",
+          [],
+          [],
+          undefined,
+          "oauth",
+        ),
+      expected,
+    );
+  }
+  assert.equal(mock.mock.callCount(), cases.length);
 });
 
 test("Ollama et Open WebUI : URL, authentification, outils et troncature", async () => {

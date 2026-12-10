@@ -54,7 +54,9 @@ export default function Onboarding({
   const readOnly = identity.workspace.role === "reader";
   const scope = identity.workspace.kind === "team" ? "team" : "personal";
   const aiConfigured =
-    status && Object.values(status.keys).some((key) => key[scope]);
+    status &&
+    (status.openaiOAuth?.connected ||
+      Object.values(status.keys).some((key) => key[scope]));
   const locked = busy || connectionBusy;
   useEffect(() => {
     heading.current?.focus();
@@ -335,7 +337,7 @@ export default function Onboarding({
               <li>
                 IA :{" "}
                 {aiConfigured
-                  ? "clé enregistrée ; modèle à vérifier dans les réglages"
+                  ? "connexion enregistrée, modèle à vérifier dans les réglages"
                   : "à configurer"}
               </li>
               <li>

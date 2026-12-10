@@ -27,6 +27,7 @@ test(
       base = `http://127.0.0.1:${port}`;
     const pass = "accounts-test-password-123";
     const clockPath = join(dir, "test-clock");
+    const openaiTrace = join(dir, "openai-test-trace");
     writeFileSync(clockPath, "0");
     const mock = await mockOpenlegi();
     const customAI = await mockCustomAI();
@@ -145,6 +146,7 @@ test(
             ...process.env,
             DATA_DIR: dir,
             TEST_CLOCK: clockPath,
+            TEST_OPENAI_TRACE: openaiTrace,
             PORT: String(port),
           },
           stdio: "ignore",
@@ -513,6 +515,97 @@ test(
         messages: [{ role: "user", content: "question" }],
         temporary: false,
       };
+      // The editor can use their personal ChatGPT plan and the cabinet's API key
+      // for the same conversation model. Exercise the real session, callback,
+      // approval and inference routes together; only OpenAI is mocked.
+      async function connectPlan() {
+        const start = await fetch(base + "/api/openai/oauth/start", {
+          method: "POST",
+          headers: { "x-peritumia-client": "local", Cookie: b.cookie! },
+        });
+        assert.equal(start.status, 200);
+        const authorization = new URL((await start.json()).url);
+        const callback = new URL(
+          authorization.searchParams.get("redirect_uri")!,
+        );
+        assert.equal(callback.origin, base);
+        callback.search = new URLSearchParams({
+          state: authorization.searchParams.get("state")!,
+          client_id: "oaiapp_mock",
+          // The simulated issuer signs this nonce in its ID token.
+          code: authorization.searchParams.get("nonce")!,
+        }).toString();
+        const callbackCookie = start.headers
+          .getSetCookie()
+          .find((value) => value.startsWith("pt_openai_"));
+        assert.ok(callbackCookie);
+        const response = await fetch(callback, {
+          headers: { Cookie: callbackCookie.split(";")[0] },
+        });
+        assert.equal(response.status, 200, await response.text());
+      }
+      await connectPlan();
+      const billing = { ...chat, model: "billing-test", temporary: true };
+      const plan = { ...billing, openaiAuthMode: "oauth" };
+      const subscription = (await request(b, "/status")).data;
+      assert.equal(subscription.openaiOAuth.connected, true);
+      assert.equal(subscription.keys.openai.team, true);
+      for (const [member, status] of [
+        [a, 400],
+        [reader, 403],
+      ] as const) {
+        assert.equal(
+          (await request(member, "/status")).data.openaiOAuth.connected,
+          false,
+        );
+        assert.equal((await request(member, "/models", plan)).status, status);
+        assert.equal((await request(member, "/chat", plan)).status, status);
+      }
+      writeFileSync(openaiTrace, "");
+      assert.equal(
+        (await request(b, "/models", plan)).data.models[0].id,
+        "model-for-subscriber",
+      );
+      assert.equal(
+        (await request(b, "/models", billing)).data.models[0].id,
+        "test-cabinet-model",
+      );
+      assert.match((await sendReviewed(b, plan)).text, /Réponse du forfait/);
+      assert.match(
+        (await sendReviewed(b, billing)).text,
+        /Réponse de la clé cabinet/,
+      );
+      const limited = await sendReviewed(b, {
+        ...plan,
+        model: "limited-plan-test",
+      });
+      assert.match(limited.text, /limite d’usage ChatGPT/);
+      assert.doesNotMatch(limited.text, /"type":"done"/);
+      const { digest } = (await request(b, "/chat/preview", plan)).data;
+      const confirmed = { digest, aliases: [], edits: {}, research: false };
+      assert.equal(
+        (await request(b, "/chat", { ...billing, review: confirmed })).status,
+        409,
+      );
+      await connectPlan();
+      assert.equal(
+        (await request(b, "/chat", { ...plan, review: confirmed })).status,
+        409,
+      );
+      const staleTab = {
+        ...plan,
+        openaiAccountId: subscription.openaiOAuth.accountId,
+      };
+      for (const path of ["/models", "/chat/preview", "/chat"]) {
+        assert.equal((await request(b, path, staleTab)).status, 409);
+      }
+      assert.deepEqual(readFileSync(openaiTrace, "utf8").trim().split("\n"), [
+        "models forfait",
+        "models cabinet",
+        "responses forfait",
+        "responses cabinet",
+        "responses forfait",
+      ]);
       for (const path of ["/chat/preview", "/chat"]) {
         assert.equal(
           (await request(reader, path, { ...chat, temporary: true })).status,
@@ -865,12 +958,22 @@ test(
         { role: "reader" },
         "PATCH",
       );
+      assert.equal(
+        (await request(b, "/status")).data.openaiOAuth.connected,
+        false,
+      );
+      assert.equal((await request(b, "/models", plan)).status, 403);
       await request(
         a,
         `/account/members/${bob.user.id}`,
         { role: "editor" },
         "PATCH",
       );
+      assert.equal(
+        (await request(b, "/status")).data.openaiOAuth.connected,
+        false,
+      );
+      assert.equal((await request(b, "/models", plan)).status, 400);
       assert.equal(
         (await fetch(editorSession.config.document.url)).status,
         410,
@@ -1059,6 +1162,8 @@ test(
           pass,
           "personal-test-key",
           "cabinet-test-key",
+          "fake-chatgpt-access",
+          "mock-refresh-token",
           "cabinet-webui-fake-key",
           "personal-test-token",
           "cabinet-test-token",

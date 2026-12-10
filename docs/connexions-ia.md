@@ -1,6 +1,19 @@
-# Connecter Ollama ou Open WebUI
+# Connecter un fournisseur IA
 
-Les cinq choix IA sont disponibles dans **Paramètres → Connexions IA** et dans l’assistant de première utilisation : OpenAI, Anthropic, Mistral, Ollama et Open WebUI. Un compte individuel configure sa connexion ; dans un cabinet, seul l’administrateur configure les accès partagés. Les clés sont chiffrées dans la base du serveur et ne sont jamais renvoyées au navigateur.
+Ouvrez **Paramètres → Connexions IA** ou l’étape **Votre IA** des premiers pas. Dans un cabinet, l’administrateur configure les clés API partagées. Chaque membre habilité à écrire peut aussi connecter son propre compte ChatGPT sur une installation locale.
+
+## OpenAI
+
+| Mode | Quel compte est débité ? | Comment le connecter ? |
+| --- | --- | --- |
+| Clé API | Le projet OpenAI associé à la clé, selon les tokens consommés et les tarifs du modèle. | Choisissez le mode clé API et enregistrez la clé de votre espace. |
+| Compte ChatGPT (OAuth) | Le compte ChatGPT connecté, dans la limite de son forfait éligible ou de ses crédits disponibles. | Choisissez le mode compte ChatGPT, puis **Continuer avec ChatGPT**. Autorisez Peritumia à utiliser votre forfait dans la fenêtre OpenAI, puis revenez dans Peritumia. |
+
+Listez les modèles pour la connexion choisie, puis sélectionnez celui à utiliser. La clé API et le compte ChatGPT peuvent rester configurés ensemble. En cas de quota atteint, vous pouvez attendre son renouvellement ou changer vous-même de mode dans les paramètres. Peritumia utilise uniquement le mode choisi pour la demande.
+
+La connexion ChatGPT est personnelle dans chaque espace, y compris au sein d’un cabinet. Vous pouvez la déconnecter dans Peritumia et gérer son accès et sa consommation dans les paramètres de ChatGPT.
+
+La connexion OAuth proposée ici fonctionne quand le navigateur et l’installation Peritumia tournent sur la même machine, y compris avec Docker local. Elle utilise le retour sur `127.0.0.1` prévu par OpenAI pour les applications open source. En déploiement serveur HTTPS, la connexion OpenAI disponible est la clé API. OpenAI indique actuellement que les comptes ChatGPT Plus et Pro éligibles peuvent autoriser l’utilisation de leur forfait. [Disponibilité et conditions OpenAI](https://developers.openai.com/siwc/quickstart) · [Connexion des applications open source](https://developers.openai.com/siwc/token-sharing-open-source/sign-in)
 
 ## Ollama
 

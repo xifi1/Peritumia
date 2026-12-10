@@ -284,3 +284,186 @@ test("Premier document : contrôle et export depuis Euro-Office réel", async ({
   expect(text).toContain("Trame sans génération IA");
   expect(text).toContain("[À COMPLÉTER]");
 });
+
+test("OpenAI : choix du forfait personnel, envoi, déconnexion et reprise de la clé API", async ({
+  page,
+  context,
+}) => {
+  await register(context.request);
+  const accountId = "81d12678-60b2-4c97-83a3-4f2dc77d68d6";
+  let connected = false;
+  let pending = false;
+  let firstAttempt = true;
+  const billing: string[] = [];
+  const status = () => ({
+    available: true,
+    connected,
+    pending,
+    registered: connected,
+    ...(connected && {
+      email: "avocat@example.test",
+      accountId,
+    }),
+  });
+  await page.route("**/api/status", async (route) => {
+    const response = await route.fetch();
+    await route.fulfill({
+      json: { ...(await response.json()), openaiOAuth: status() },
+    });
+  });
+  await context.route("https://auth.openai.com/**", (route) => {
+    if (firstAttempt) {
+      const request = new URL(route.request().url());
+      const callback = new URL(request.searchParams.get("redirect_uri")!);
+      expect(callback.hostname).toBe("127.0.0.1");
+      expect(callback.pathname).toBe("/auth/callback");
+      callback.search = new URLSearchParams({
+        state: request.searchParams.get("state")!,
+        error: "access_denied",
+      }).toString();
+      return route.fulfill({
+        contentType: "text/html",
+        body: `<a href="${callback.href}">Refuser</a>`,
+      });
+    }
+    return route.fulfill({
+      contentType: "text/html",
+      body: "<title>Autorisation simulée</title>",
+    });
+  });
+  await page.route("**/api/openai/oauth/start", (route) => {
+    if (firstAttempt) return route.continue();
+    pending = true;
+    return route.fulfill({
+      json: {
+        url: "https://auth.openai.com/api/accounts/authorize?state=fictif",
+      },
+    });
+  });
+  await page.route("**/api/openai/oauth", (route) => {
+    if (firstAttempt) return route.continue();
+    if (route.request().method() === "DELETE") {
+      pending = connected = false;
+      return route.fulfill({ json: { revoked: true } });
+    }
+    pending = false;
+    connected = true;
+    return route.fulfill({ json: status() });
+  });
+  await page.route("**/api/models", (route) => {
+    const request = route.request().postDataJSON();
+    const mode = request.openaiAuthMode;
+    expect(request.openaiAccountId).toBe(
+      mode === "oauth" ? accountId : undefined,
+    );
+    billing.push("models-" + mode);
+    return route.fulfill({
+      json: { models: [{ id: mode + "-model", name: mode + "-model" }] },
+    });
+  });
+  await page.route("**/api/chat/preview", (route) => {
+    expect(route.request().postDataJSON().openaiAccountId).toBe(accountId);
+    billing.push("preview-" + route.request().postDataJSON().openaiAuthMode);
+    return route.fulfill({
+      json: {
+        hasTools: false,
+        digest: "fictif",
+        blocks: [
+          {
+            id: "question",
+            label: "Question",
+            role: "user",
+            text: "Demande fictive",
+          },
+        ],
+      },
+    });
+  });
+  await page.route("**/api/chat", (route) => {
+    expect(route.request().postDataJSON().openaiAccountId).toBe(accountId);
+    billing.push("chat-" + route.request().postDataJSON().openaiAuthMode);
+    return route.fulfill({
+      contentType: "application/x-ndjson",
+      body:
+        JSON.stringify({
+          type: "error",
+          error: "Une limite d’usage ChatGPT est atteinte.",
+        }) + "\n",
+    });
+  });
+
+  await page.goto("/app");
+  const settings = page.getByRole("button", {
+    name: "Paramètres",
+    exact: true,
+  });
+  await settings.click();
+  const apiMethod = page.getByRole("radio", { name: /Clé API OpenAI/ });
+  const planMethod = page.getByRole("radio", { name: /Forfait ChatGPT/ });
+  const models = page.getByRole("button", {
+    name: "Tester et lister les modèles",
+  });
+  const model = page.getByLabel("Modèle de texte");
+  expect(await apiMethod.isChecked()).toBe(true);
+  await page
+    .getByLabel("Clé API", { exact: true })
+    .fill("cle-de-test-sans-valeur");
+  await page.getByRole("button", { name: "Enregistrer la clé" }).click();
+  await models.click();
+  await model.fill("apiKey-model");
+  await planMethod.check();
+  await expect(model).toHaveValue("");
+  await expect(models).toBeDisabled();
+  await expect(page.getByLabel("Clé API", { exact: true })).toHaveCount(0);
+
+  const signIn = page.getByRole("button", { name: "Continuer avec ChatGPT" });
+  const popup = context.waitForEvent("page");
+  await signIn.click();
+  const authorizationPage = await popup;
+  await authorizationPage.getByRole("link", { name: "Refuser" }).click();
+  await expect(
+    authorizationPage.getByText(/la connexion a été refusée/i),
+  ).toBeVisible();
+  await expect(page.getByRole("alert")).toContainText(
+    /connexion a été refusée/i,
+  );
+  firstAttempt = false;
+  await signIn.click();
+  await page.getByRole("button", { name: "Compris" }).click();
+  await expect(
+    page.getByText("avocat@example.test", { exact: false }),
+  ).toBeVisible();
+  await models.click();
+  await model.fill("oauth-model");
+  await page.reload();
+  await expect(page.getByText("Forfait ChatGPT utilisé")).toBeVisible();
+  await page.getByLabel("Votre demande juridique").fill("Demande fictive");
+  await page.getByRole("button", { name: "Envoyer la demande" }).click();
+  await expect(page.getByRole("dialog")).toContainText(
+    "OpenAI · Forfait ChatGPT · oauth-model",
+  );
+  await page.getByRole("button", { name: "Confirmer l’envoi" }).click();
+  await expect(
+    page
+      .getByRole("alert")
+      .getByRole("link", { name: "Gérer mon utilisation ChatGPT" }),
+  ).toHaveAttribute("href", "https://chatgpt.com/settings/usage");
+  expect(billing).toEqual([
+    "models-apiKey",
+    "models-oauth",
+    "preview-oauth",
+    "chat-oauth",
+  ]);
+
+  await settings.click();
+  await expect(planMethod).toBeChecked();
+  await page
+    .getByRole("button", { name: "Déconnecter mon compte ChatGPT" })
+    .click();
+  await expect(signIn).toBeVisible();
+  await expect(models).toBeDisabled();
+  await expect(model).toHaveValue("");
+  await apiMethod.check();
+  await expect(models).toBeEnabled();
+  await expect(model).toHaveValue("apiKey-model");
+});

@@ -188,7 +188,7 @@ export const featureCatalog = [
       {
         title: "Choix du fournisseur IA",
         description:
-          "Connectez OpenAI, Anthropic, Mistral, Ollama ou Open WebUI avec les accès de votre espace et choisissez un modèle. Ollama peut utiliser un modèle installé sur votre machine.",
+          "Connectez OpenAI, Anthropic, Mistral, Ollama ou Open WebUI et choisissez un modèle. OpenAI accepte la clé API de votre espace ou, sur une installation locale, le forfait de votre compte ChatGPT éligible. Ollama peut utiliser un modèle installé sur votre machine.",
       },
       {
         title: "Relecture avant envoi et sessions temporaires",

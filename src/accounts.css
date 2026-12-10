@@ -355,3 +355,67 @@
     font-size: 16px;
   }
 }
+
+.openai-methods {
+  border: 0;
+  padding: 0;
+  margin: 0 0 20px;
+  min-width: 0;
+}
+.openai-methods legend {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+.openai-methods .setup-choices label {
+  display: grid;
+  padding: 16px;
+  margin: 0;
+}
+.openai-methods input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  min-height: 0;
+}
+.chatgpt-connection {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.chatgpt-connection .button-row {
+  margin: 0;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.chatgpt-signin {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  background: #101010;
+  color: #fff;
+  border-radius: 6px;
+  padding: 10px 16px;
+  min-height: 42px;
+  font-weight: 500;
+}
+.chatgpt-usage {
+  display: flex;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  padding: 8px 16px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+.chatgpt-usage a, .chatgpt-connection a, .chatgpt-welcome a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: inherit;
+}
+.chatgpt-welcome {
+  padding: 20px 24px;
+  line-height: 1.6;
+}

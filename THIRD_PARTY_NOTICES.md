@@ -44,4 +44,6 @@ Les captures de la landing montrent des données fictives de Peritumia. Le visue
 
 OpenAI, Anthropic, Mistral, Openlegi et Vercel sont des services externes. La licence du dépôt ne concède aucun accès à leurs API et ne remplace pas leurs conditions de service.
 
+Le bouton « Continuer avec ChatGPT » utilise le logo ChatGPT fourni par OpenAI pour identifier cette connexion. [Ressources de marque pour la connexion ChatGPT](https://developers.openai.com/siwc/ui-ux-guidelines)
+
 Le mode serveur utilise Caddy 2.11.4, sous Apache-2.0, via son image officielle épinglée dans `compose.server.yaml` ([source](https://github.com/caddyserver/caddy/tree/v2.11.4), [licence](https://github.com/caddyserver/caddy/blob/v2.11.4/LICENSE)). Nodemailer est sous licence MIT-0. Son texte est inclus dans les notices npm générées. Les licences des composants inclus dans l’image Caddy restent applicables.

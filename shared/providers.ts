@@ -6,6 +6,8 @@ export const providerIds = [
   "openwebui",
 ] as const;
 export type Provider = (typeof providerIds)[number];
+export const openaiAuthModes = ["apiKey", "oauth"] as const;
+export type OpenAIAuthMode = (typeof openaiAuthModes)[number];
 export const providerNames: Record<Provider, string> = {
   openai: "OpenAI",
   anthropic: "Anthropic",

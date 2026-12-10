@@ -67,6 +67,11 @@ export default defineConfig({
       ],
     },
     proxy: {
+      "/auth/callback": {
+        target: process.env.PERITUMIA_API_URL || "http://127.0.0.1:3001",
+        // OAuth validates the exact host and port opened by the browser.
+        changeOrigin: false,
+      },
       "/api": process.env.PERITUMIA_API_URL || "http://127.0.0.1:3001",
       "/office-bridge":
         process.env.PERITUMIA_API_URL || "http://127.0.0.1:3001",

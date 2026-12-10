@@ -63,7 +63,7 @@ test(
       return await new Promise<{ status: number; data: any; cookie?: string }>(
         (resolve, reject) => {
           const r = httpRequest(
-            `${base}/api${path.startsWith("/account/") ? path : "/auth" + path}`,
+            `${base}/api${path.startsWith("/account/") || path.startsWith("/openai/") ? path : "/auth" + path}`,
             {
               method: body === undefined ? "GET" : "POST",
               headers: {
@@ -169,6 +169,11 @@ test(
       assert.equal(logged.status, 200);
       assert.match(logged.cookie!, /Secure/);
       assert.match(logged.cookie!, /HttpOnly/);
+      const plan = await call(admin, "/openai/oauth");
+      assert.equal(plan.status, 200);
+      assert.equal(plan.data.available, false);
+      assert.match(plan.data.unavailableReason, /locale/);
+      assert.equal((await call(admin, "/openai/oauth/start", {})).status, 403);
       assert.equal(
         (
           await call({}, "/register", {

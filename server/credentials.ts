@@ -28,12 +28,8 @@ chmodSync(keyPath, 0o600);
 const key = readFileSync(keyPath);
 if (key.length !== 32)
   throw new Error("La clé de chiffrement locale est invalide.");
-function read<T>(workspace: string, kind: string): T | undefined {
-  const row = db
-    .prepare("SELECT sealed FROM credentials WHERE workspace_id=? AND kind=?")
-    .get(workspace, kind);
-  if (!row) return;
-  const [iv, tag, content] = String(row.sealed)
+function unseal<T>(workspace: string, kind: string, sealed: string): T {
+  const [iv, tag, content] = sealed
     .split(".")
     .map((s) => Buffer.from(s, "base64"));
   const cipher = createDecipheriv("aes-256-gcm", key, iv);
@@ -43,6 +39,28 @@ function read<T>(workspace: string, kind: string): T | undefined {
     Buffer.concat([cipher.update(content), cipher.final()]).toString(),
   );
 }
+function seal(workspace: string, kind: string, value: unknown) {
+  const iv = randomBytes(12),
+    cipher = createCipheriv("aes-256-gcm", key, iv);
+  cipher.setAAD(Buffer.from(`${workspace}:${kind}`));
+  const content = Buffer.concat([
+    cipher.update(JSON.stringify(value)),
+    cipher.final(),
+  ]);
+  return [iv, cipher.getAuthTag(), content]
+    .map((v) => v.toString("base64"))
+    .join(".");
+}
+function readSealed(workspace: string, kind: string) {
+  const row = db
+    .prepare("SELECT sealed FROM credentials WHERE workspace_id=? AND kind=?")
+    .get(workspace, kind);
+  return row ? String(row.sealed) : undefined;
+}
+function read<T>(workspace: string, kind: string): T | undefined {
+  const sealed = readSealed(workspace, kind);
+  return sealed ? unseal<T>(workspace, kind, sealed) : undefined;
+}
 function write(workspace: string, kind: string, value: unknown) {
   if (value === undefined) {
     db.prepare("DELETE FROM credentials WHERE workspace_id=? AND kind=?").run(
@@ -51,19 +69,41 @@ function write(workspace: string, kind: string, value: unknown) {
     );
     return;
   }
-  const iv = randomBytes(12),
-    cipher = createCipheriv("aes-256-gcm", key, iv);
-  cipher.setAAD(Buffer.from(`${workspace}:${kind}`));
-  const content = Buffer.concat([
-    cipher.update(JSON.stringify(value)),
-    cipher.final(),
-  ]);
-  const sealed = [iv, cipher.getAuthTag(), content]
-    .map((v) => v.toString("base64"))
-    .join(".");
   db.prepare(
     "INSERT INTO credentials VALUES(?,?,?) ON CONFLICT(workspace_id,kind) DO UPDATE SET sealed=excluded.sealed",
-  ).run(workspace, kind, sealed);
+  ).run(workspace, kind, seal(workspace, kind, value));
+}
+// The authenticated member and workspace are both part of the encrypted record's
+// identity, including in AES-GCM's authenticated data.
+export function readPersonalCredential<T>(kind: string) {
+  const { workspaceId, userId } = currentAccess();
+  return read<T>(workspaceId, `member:${userId}:${kind}`);
+}
+export function writePersonalCredential(kind: string, value: unknown) {
+  const { workspaceId, userId } = currentAccess(true);
+  write(workspaceId, `member:${userId}:${kind}`, value);
+}
+// A provider can rotate a refresh token while the initiating browser logs out.
+// Only this exact credential version may receive the replacement after I/O.
+export function personalCredentialForRotation<T>(kind: "openai-oauth") {
+  const { workspaceId, userId } = currentAccess(true);
+  const memberKind = `member:${userId}:${kind}`;
+  const sealed = readSealed(workspaceId, memberKind);
+  if (!sealed) return;
+  return {
+    value: unseal<T>(workspaceId, memberKind, sealed),
+    replace: (value: T) =>
+      db
+        .prepare(
+          "UPDATE credentials SET sealed=? WHERE workspace_id=? AND kind=? AND sealed=?",
+        )
+        .run(
+          seal(workspaceId, memberKind, value),
+          workspaceId,
+          memberKind,
+          sealed,
+        ),
+  };
 }
 export function getProviderConnection(
   provider: Provider,

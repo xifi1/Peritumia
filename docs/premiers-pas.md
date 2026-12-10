@@ -5,14 +5,14 @@ L’assistant s’ouvre lorsque l’utilisateur n’a pas encore différé ou te
 ## Les cinq étapes
 
 1. **Votre espace** : confirmez votre espace individuel, rejoignez un cabinet dont vous êtes déjà membre ou créez un nouveau cabinet. Une création conserve votre espace personnel. Pour rejoindre un autre cabinet, utilisez le lien d’invitation fourni par son administrateur.
-2. **Votre IA** : choisissez OpenAI, Anthropic, Mistral, Ollama ou Open WebUI, enregistrez votre connexion ([guide Ollama et Open WebUI](connexions-ia.md)) et utilisez **Tester et lister les modèles**. Sélectionnez ensuite un modèle de texte compatible avec les appels d’outils. Le test contacte le fournisseur pour lister les modèles ; il ne génère pas de texte et ne valide pas la qualité des réponses. La clé enregistrée reste chiffrée côté serveur.
+2. À l’étape **Votre IA**, choisissez votre fournisseur. Pour OpenAI en installation locale, choisissez la clé API de l’espace ou connectez votre compte ChatGPT pour utiliser son forfait éligible. Utilisez **Tester et lister les modèles**, puis sélectionnez un modèle de texte compatible avec les appels d’outils. Le test demande le catalogue au fournisseur sans générer de texte. [Guide des connexions IA](connexions-ia.md)
 3. **Openlegi** : saisissez l’URL et les identifiants de votre accès ou importez votre fichier de connexion MCP JSON. **Tester et enregistrer** vérifie l’accès avant de le conserver. Une connexion déjà enregistrée peut être vérifiée à nouveau.
 4. **Euro-Office** : lancez le contrôle. Il indique si le serveur d’édition est configuré et s’il répond à Peritumia. L’accès du navigateur, l’édition et les exports doivent ensuite être vérifiés en ouvrant un document. En cas d’indisponibilité, demandez à la personne qui héberge l’application de vérifier l’installation et réessayez.
 5. **Premier document** : donnez un titre à une trame de travail. Elle est enregistrée dans **Mes documents**, privée, sans dossier, puis ouverte dans l’éditeur. Elle ne nécessite ni IA ni connexion Openlegi. Si Euro-Office est indisponible, le document reste enregistré et pourra être édité une fois le service rétabli.
 
 ## Individuel, cabinet et rôles
 
-L’espace individuel utilise ses propres accès. Un cabinet utilise les accès communs administrés pour ses membres ; il ne reprend pas les clés de leur espace individuel. Les administrateurs peuvent modifier les connexions. Les éditeurs peuvent utiliser les accès partagés et créer leur premier document. Les lecteurs peuvent consulter les états et terminer la visite, mais ne voient ni saisie de clés ni bouton de création de document.
+L’espace individuel utilise ses propres accès. Dans un cabinet, les administrateurs gèrent les connexions partagées. Les éditeurs peuvent les utiliser et créer leur premier document. Sur une installation locale, les administrateurs et les éditeurs peuvent également relier un compte ChatGPT dont le quota leur est réservé dans l’espace actif. Les lecteurs peuvent consulter les états et terminer la visite.
 
 Changer d’espace ne copie ni les connexions ni les dossiers. Les mêmes contrôles d’accès côté serveur s’appliquent depuis l’assistant et depuis les paramètres.
 
