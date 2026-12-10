@@ -3,6 +3,7 @@ import ReactDOM from "react-dom/client";
 import { lazy, Suspense } from "react";
 import AnalyticsConsent from "./AnalyticsConsent";
 import Landing from "./Landing";
+import Features from "./Features";
 import ContractDemo from "./ContractDemo";
 import LegalPages, { getLegalPage } from "./LegalPages";
 const legalPage = getLegalPage(window.location.pathname);
@@ -11,7 +12,9 @@ const App =
   import.meta.env.MODE === "public-site" ? null : lazy(() => import("./Auth"));
 const isWorkspace = App && /^\/app(?:\/|$)/.test(window.location.pathname);
 const isDemo = /^\/demo\/?$/.test(window.location.pathname);
+const isFeatures = /^\/fonctionnalites\/?$/.test(window.location.pathname);
 if (isDemo) document.title = "Démo de comparaison de contrats | Peritumia";
+if (isFeatures) document.title = "Fonctionnalités | Peritumia";
 if (isWorkspace) document.title = "Peritumia — Espace juridique";
 import "@fontsource/dm-sans/latin-400.css";
 import "@fontsource/dm-sans/latin-500.css";
@@ -32,6 +35,8 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
       </Suspense>
     ) : isDemo ? (
       <ContractDemo />
+    ) : isFeatures ? (
+      <Features />
     ) : legalPage ? (
       <LegalPages page={legalPage} />
     ) : (

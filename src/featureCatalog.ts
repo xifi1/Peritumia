@@ -1,0 +1,200 @@
+export const featureCatalog = [
+  {
+    id: "dossiers",
+    title: "Dossiers et premiers contacts",
+    features: [
+      {
+        title: "Premiers contacts et conflits d’intérêts",
+        description:
+          "Gardez la trace d’une consultation, même sans mandat. À l’ouverture d’un dossier, vérifiez les noms des parties parmi les contacts antérieurs et consignez votre décision en cas de correspondance.",
+      },
+      {
+        title: "Fiche du premier rendez-vous",
+        description:
+          "Comparez les voies amiables et contentieuses avec le client. Remettez-lui une fiche PDF d’une page avec vos estimations de coût et de délai, son choix et la prochaine démarche.",
+      },
+      {
+        title: "Travaux du dossier",
+        description:
+          "Retrouvez les pièces, les conversations et les documents d’une affaire. Recherchez un travail par titre ou filtrez la liste pour reprendre une analyse, une recherche ou un document Word.",
+      },
+      {
+        title: "Chronologie et passation",
+        description:
+          "Datez les faits et reliez-les aux passages qui les étayent. Transmettez une question, un justificatif manquant ou une réserve sur une version Word et suivez son traitement.",
+      },
+    ],
+  },
+  {
+    id: "pieces",
+    title: "Pièces et bordereaux",
+    features: [
+      {
+        title: "Import et reconnaissance de texte",
+        description:
+          "Importez des PDF, des documents Word (DOCX), du texte ou du Markdown. Pour un scan, comparez l’image au texte reconnu et relancez l’OCR local sur la page choisie. Il prend en charge le français et l’anglais.",
+      },
+      {
+        title: "Recherche et bordereau Word",
+        description:
+          "Attribuez un libellé et une date aux pièces numérotées du dossier. Retrouvez une expression à la page correspondante et exportez le bordereau au format Word.",
+      },
+      {
+        title: "Classement des échanges e-Barreau",
+        description:
+          "Importez le ZIP d’un échange et choisissez les pièces jointes à inscrire au bordereau. Le message et ses fichiers originaux restent consultables dans le dossier.",
+      },
+      {
+        title: "Contrôle des pièces citées",
+        description:
+          "Avant l’export Word, repérez les renvois absents ou ambigus dans un acte. Le contrôle distingue les numéros du cabinet de ceux de la partie adverse.",
+      },
+    ],
+  },
+  {
+    id: "recherche",
+    title: "Recherche et analyse",
+    features: [
+      {
+        title: "Recherche juridique avec Openlegi",
+        description:
+          "Avec votre connexion Openlegi, recherchez des sources Légifrance sans clé IA. Dans l’assistant, suivez les étapes d’une recherche et ouvrez les références proposées.",
+      },
+      {
+        title: "Bibliothèque LEGI locale",
+        description:
+          "Après import du corpus, recherchez un article par mot-clé ou numéro et filtrez par date d’application dans cet export daté. Consultez ses versions, copiez sa citation ou retenez-le pour l’assistant ou un document.",
+      },
+      {
+        title: "Analyse et comparaison de contrats",
+        description:
+          "Soumettez un contrat à l’assistant pour préparer une matrice de risques. Pour comparer deux projets, désignez la version de référence et examinez les écarts relevés dans le texte.",
+      },
+      {
+        title: "Synthèse de dossier et citations",
+        description:
+          "Sélectionnez les pièces utiles pour préparer une synthèse avec l’IA. Depuis une citation reconnue, rouvrez la page ou le passage extrait pour vérifier le fait évoqué.",
+      },
+    ],
+  },
+  {
+    id: "redaction",
+    title: "Rédaction et relecture",
+    features: [
+      {
+        title: "Préparation d’un premier projet",
+        description:
+          "Préparez un contrat, un acte de procédure ou une réponse aux conclusions avec l’assistant. Demandez un projet direct ou validez d’abord un plan à partir de la fiche et des pièces choisies.",
+      },
+      {
+        title: "Éditeur Word intégré",
+        description:
+          "Dans Euro-Office, travaillez la mise en page, les tableaux, les commentaires et le suivi des modifications. Interrogez l’assistant sur une sélection ou sur le document, puis exportez en DOCX ou en PDF.",
+      },
+      {
+        title: "Historique et comparaison des versions",
+        description:
+          "Comparez les paragraphes de deux versions enregistrées, sans IA. Téléchargez une version Word ou restaurez-la tout en conservant les versions précédentes.",
+      },
+      {
+        title: "Relecture des sources",
+        description:
+          "Consignez sur la version relue la référence vérifiée, la date retenue et votre conclusion. Pour un article du corpus LEGI, conservez aussi le texte examiné et la date de l’export.",
+      },
+    ],
+  },
+  {
+    id: "modeles",
+    title: "Modèles et clausier",
+    features: [
+      {
+        title: "Neuf modèles juridiques",
+        description:
+          "Partez d’une assignation, de conclusions en défense, d’une réponse aux conclusions ou d’une mise en demeure. La bibliothèque couvre aussi le contrat de prestation, l’analyse des risques, la comparaison, la note juridique et la synthèse chronologique.",
+      },
+      {
+        title: "Modèles et papier à en-tête",
+        description:
+          "Composez une trame avec vos champs, rubriques et pièces attendues, ou importez un papier à en-tête DOCX ou DOTX. Testez et publiez le modèle pour générer des documents Word sans IA.",
+      },
+      {
+        title: "Clausier de rédaction",
+        description:
+          "Transformez une sélection Word ou un exemple en variante à publier dans votre espace. Insérez une clause publiée au curseur, complétez ses champs et comparez les révisions avant de remplacer le passage.",
+      },
+      {
+        title: "Assemblage d’un contrat de prestation",
+        description:
+          "Choisissez les clauses publiées de recette, de facturation et de réversibilité. Saisissez une seule fois les valeurs communes et générez sans IA un contrat Word qui garde la révision de chaque clause.",
+      },
+    ],
+  },
+  {
+    id: "suivi",
+    title: "Suivi du cabinet",
+    features: [
+      {
+        title: "Justificatifs et suivi client",
+        description:
+          "Pointez les justificatifs reçus et préparez une relance pour ceux qui manquent. Pour un point d’étape, choisissez les faits à communiquer, puis copiez le courriel ou téléchargez le courrier Word.",
+      },
+      {
+        title: "Échéancier et rappels",
+        description:
+          "Fixez une date depuis la pièce qui la justifie, désignez un responsable et programmez un rappel dans l’application. L’échéancier rassemble les dates des dossiers auxquels vous avez accès.",
+      },
+      {
+        title: "Honoraires et provisions",
+        description:
+          "Consignez la convention, les diligences, les provisions et les travaux supplémentaires acceptés. Exportez le relevé Word à joindre à la facture du client.",
+      },
+      {
+        title: "Aide juridictionnelle",
+        description:
+          "Suivez la décision, l’attestation de fin de mission, les corrections, la transmission à la CARPA et le paiement. Retrouvez les relances à faire sur l’ensemble de vos dossiers accessibles.",
+      },
+    ],
+  },
+  {
+    id: "remises",
+    title: "Remises et dépôts",
+    features: [
+      {
+        title: "Remise au client ou au confrère",
+        description:
+          "Choisissez les fichiers à remettre, rattachez les originaux grâce à leur empreinte et indiquez les documents papier transmis. Retrouvez le lot archivé avec son inventaire Word et joignez l’accusé de réception.",
+      },
+      {
+        title: "Préparation d’un dépôt Télérecours",
+        description:
+          "Numérotez les copies et vérifiez leurs noms, formats et tailles. Téléchargez l’archive avec son inventaire, puis déposez les fichiers depuis votre compte Télérecours.",
+      },
+    ],
+  },
+  {
+    id: "espaces",
+    title: "Espaces et connexions",
+    features: [
+      {
+        title: "Installation et premiers pas",
+        description:
+          "Installez Peritumia sur votre ordinateur ou sur le serveur du cabinet. L’assistant de démarrage vous guide jusqu’au premier document. Les guides expliquent comment sauvegarder et restaurer l’installation.",
+      },
+      {
+        title: "Espace personnel et cabinet",
+        description:
+          "Gardez un dossier privé ou partagez-le avec le cabinet. Invitez les membres avec un rôle d’administrateur, d’éditeur ou de lecteur. En mode serveur, les invitations et la récupération de compte passent par e-mail.",
+      },
+      {
+        title: "Choix du fournisseur IA",
+        description:
+          "Connectez OpenAI, Anthropic, Mistral, Ollama ou Open WebUI avec les accès de votre espace et choisissez un modèle. Ollama peut utiliser un modèle installé sur votre machine.",
+      },
+      {
+        title: "Relecture avant envoi et sessions temporaires",
+        description:
+          "Relisez les extraits destinés à l’IA, retirez un passage ou masquez un nom à rétablir dans le brouillon. Une session temporaire garde la conversation et les nouveaux imports hors de la base Peritumia.",
+      },
+    ],
+  },
+];

@@ -26,7 +26,10 @@ function request(path) {
 }
 try {
   let home;
-  for (const path of ['/', '/demo', '/demo/', '/mentions-legales', '/confidentialite', '/licence']) {
+  for (const path of [
+    '/', '/fonctionnalites', '/fonctionnalites/', '/demo', '/demo/',
+    '/mentions-legales', '/confidentialite', '/licence',
+  ]) {
     const response = request(path);
     assert.equal(response.status, 200, path);
     assert.match(response.body, /Peritumia/i, path);

@@ -51,6 +51,89 @@ test("Site public : installation sans compte ni appel API", async ({
   expect(errors).toEqual([]);
 });
 
+test("Catalogue public : accès depuis l’aperçu, sommaire et lien profond", async ({
+  page,
+}) => {
+  const apiRequests: string[] = [];
+  page.on("request", (request) => {
+    if (new URL(request.url()).pathname.startsWith("/api/"))
+      apiRequests.push(request.url());
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Refuser", exact: true }).click();
+  await page
+    .getByRole("main")
+    .getByRole("link", { name: "Voir toutes les fonctionnalités" })
+    .click();
+  await expect(page).toHaveURL(/\/fonctionnalites$/);
+  await expect(page).toHaveTitle("Fonctionnalités | Peritumia");
+  await expect(
+    page.getByRole("heading", {
+      name: "Les fonctionnalités de Peritumia",
+      level: 1,
+    }),
+  ).toBeVisible();
+  await expect(page.getByRole("main")).toContainText(/clausier/i);
+  const sections = page
+    .getByRole("navigation", { name: "Sommaire des fonctionnalités" })
+    .getByRole("link");
+  const anchors = await sections.evaluateAll((links) =>
+    links.map((link) => link.getAttribute("href")),
+  );
+  expect(anchors.length).toBeGreaterThan(1);
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  for (const [index, hash] of anchors.entries()) {
+    expect(hash).toMatch(/^#.+/);
+    await sections.nth(index).click();
+    await expect.poll(() => new URL(page.url()).hash).toBe(hash);
+    await expect(page.locator(":target")).toBeInViewport();
+    await expect(sections.nth(index)).toHaveAttribute(
+      "aria-current",
+      "location",
+    );
+  }
+  await page.goto("/");
+  const lastAnchor = anchors.at(-1)!;
+  const lastSection = page.locator(lastAnchor);
+  await page.goto(`/fonctionnalites/${lastAnchor}`);
+  await expect(lastSection).toBeInViewport();
+  await page.reload();
+  await expect(page).toHaveTitle("Fonctionnalités | Peritumia");
+  await expect(lastSection).toBeInViewport();
+  await expect(page.locator('a[href="/app"]')).toHaveCount(0);
+  expect(apiRequests).toEqual([]);
+});
+
+test("Catalogue mobile : accès depuis la navigation et lecture à largeur réduite", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 750 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Refuser", exact: true }).click();
+  await page.getByRole("button", { name: "Ouvrir le menu" }).click();
+  await page
+    .getByRole("navigation", { name: "Navigation du site" })
+    .getByRole("link", { name: "Fonctionnalités", exact: true })
+    .click();
+  await expect(page).toHaveURL(/\/fonctionnalites$/);
+  await expect(
+    page.getByRole("heading", {
+      name: "Les fonctionnalités de Peritumia",
+      level: 1,
+    }),
+  ).toBeVisible();
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 844 });
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
+  await page.getByRole("main").locator('a[href="/demo"]').click();
+  await expect(page).toHaveTitle("Démo de comparaison de contrats | Peritumia");
+});
+
 test("Vercel : anciennes routes app redirigées, API et fichiers privés absents", async ({
   request,
   page,

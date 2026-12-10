@@ -1,16 +1,16 @@
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useRef, useState, type KeyboardEvent } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
   Plus,
-  List,
-  X,
   Check,
   BookOpen,
   Files,
   PenNib,
 } from "@phosphor-icons/react";
 import "./landing.css";
+import SiteHeader from "./SiteHeader";
+import { useInitialAnchor } from "./useInitialAnchor";
 import SiteFooter from "./SiteFooter";
 import { ComparisonPreview } from "./ContractDemo";
 
@@ -125,11 +125,19 @@ function ProductTour() {
       id="fonctionnalites"
       aria-labelledby="tour-title"
     >
-      <h2 id="tour-title">Tout le fil de votre travail.</h2>
-      <p className="lp-intro">
-        Une question, des pièces, un document à produire. Un seul espace pour
-        avancer.
-      </p>
+      <div className="lp-tour-heading">
+        <div>
+          <h2 id="tour-title">Tout le fil de votre travail.</h2>
+          <p className="lp-intro">
+            Une question, des pièces, un document à produire. Un seul espace
+            pour avancer.
+          </p>
+        </div>
+        <a className="lp-text-link" href="/fonctionnalites">
+          Voir toutes les fonctionnalités{" "}
+          <ArrowRight size={17} aria-hidden="true" />
+        </a>
+      </div>
       <div
         className="lp-tabs"
         role="tablist"
@@ -194,67 +202,13 @@ export default function Landing() {
   const [installation, setInstallation] = useState<"local" | "server" | null>(
     null,
   );
-  const [menuOpen, setMenuOpen] = useState(false);
-  const menuButton = useRef<HTMLButtonElement>(null);
-  useEffect(() => {
-    const hash = window.location.hash;
-    if (!hash) return;
-    let active = true;
-    // Direct links and Vercel redirects arrive before React mounts the anchor.
-    // Wait for fonts as well, so the section's final position is available.
-    void document.fonts.ready.then(() => {
-      if (active && window.location.hash === hash)
-        document.getElementById(hash.slice(1))?.scrollIntoView();
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
+  useInitialAnchor();
   return (
-    <div
-      className="lp"
-      onKeyDown={(event) => {
-        if (event.key === "Escape" && menuOpen) {
-          setMenuOpen(false);
-          menuButton.current?.focus();
-        }
-      }}
-    >
+    <div className="lp">
       <a className="lp-skip" href="#contenu">
         Aller au contenu
       </a>
-      <header className="lp-header">
-        <a className="lp-wordmark" href="/" aria-label="Peritumia, accueil">
-          Peritumia
-        </a>
-        <button
-          ref={menuButton}
-          className="lp-menu-toggle"
-          aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
-          aria-expanded={menuOpen}
-          aria-controls="landing-navigation"
-          onClick={() => setMenuOpen(!menuOpen)}
-        >
-          {menuOpen ? <X size={24} /> : <List size={24} />}
-        </button>
-        <nav
-          className={`lp-nav${menuOpen ? " is-open" : ""}`}
-          id="landing-navigation"
-          aria-label="Navigation du site"
-          onClick={() => setMenuOpen(false)}
-        >
-          <a href="#fonctionnalites">La plateforme</a>
-          <a href="#installation">Installation</a>
-          <a href="#questions">Questions fréquentes</a>
-          <a
-            href={publicSite ? "#installation" : "/app"}
-            className="lp-button lp-nav-cta"
-          >
-            {publicSite ? "Installer Peritumia" : "Ouvrir l’application"}{" "}
-            <ArrowUpRight size={17} aria-hidden="true" />
-          </a>
-        </nav>
-      </header>
+      <SiteHeader />
 
       <main id="contenu">
         <section className="lp-hero" aria-labelledby="hero-title">
