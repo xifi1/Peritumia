@@ -1,4 +1,5 @@
 import TeamTemplateEditor from "./TeamTemplateEditor";
+import { api } from "./api";
 import "./workflow-journeys.css";
 import ContractAssemblyForm from "./ContractAssemblyForm";
 import {
@@ -202,6 +203,7 @@ function Preparation({
   const [assembly, setAssembly] = useState(false);
   const [working, setWorking] = useState("");
   const [error, setError] = useState("");
+  const [collectedFor, setCollectedFor] = useState("");
   const candidates = [...props.pieces, ...temporaryPieces].filter(
     (p) => !matterId || p.matterId === matterId,
   );
@@ -370,6 +372,44 @@ function Preparation({
     >
       <form className="workflow-preparation workflow-sheet" onSubmit={submit}>
         <div className="workflow-form-main">
+          {!!template.expectedPieces?.length && (
+            <details>
+              <summary>
+                Pièces attendues du modèle ({template.expectedPieces.length})
+              </summary>
+              <ul>
+                {template.expectedPieces.map((label) => (
+                  <li key={label}>{label}</li>
+                ))}
+              </ul>
+              {matterId && !temporary && (
+                <button
+                  type="button"
+                  className="secondary"
+                  disabled={!!working || collectedFor === matterId}
+                  onClick={async () => {
+                    setWorking("Ajout des justificatifs…");
+                    setError("");
+                    try {
+                      await api(
+                        "/matters/" + matterId + "/client/requests/apply",
+                        { templateId: template.id },
+                      );
+                      setCollectedFor(matterId);
+                    } catch (e) {
+                      setError((e as Error).message);
+                    } finally {
+                      setWorking("");
+                    }
+                  }}
+                >
+                  {collectedFor === matterId
+                    ? "Liste ajoutée au dossier"
+                    : "Suivre ces justificatifs dans le dossier"}
+                </button>
+              )}
+            </details>
+          )}
           {template.wordFile && (
             <p className="workflow-required-note">
               Document Word du cabinet · {template.wordFile.name}

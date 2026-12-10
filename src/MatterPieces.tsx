@@ -4,6 +4,7 @@ import { Files, Paperclip, PencilSimple, Trash } from "@phosphor-icons/react";
 import { api } from "./api";
 import { Modal } from "./components";
 import type { Matter, Piece } from "./types";
+import BarreauMessages from "./BarreauMessages";
 import PdfImportReview from "./PdfImportReview";
 
 function normalize(text: string) {
@@ -26,6 +27,10 @@ function PieceForm({
 }) {
   const [label, setLabel] = useState(piece.label || piece.name);
   const [date, setDate] = useState(piece.date || "");
+  const [opponent, setOpponent] = useState(!!piece.opponentNumber);
+  const [opponentNumber, setOpponentNumber] = useState(
+    String(piece.opponentNumber || piece.number || 1),
+  );
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   return (
@@ -47,9 +52,11 @@ function PieceForm({
                 {
                   label,
                   date,
+                  opponentNumber: opponent ? Number(opponentNumber) : null,
                   expected: {
                     label: piece.label || piece.name,
                     date: piece.date || "",
+                    opponentNumber: piece.opponentNumber ?? null,
                   },
                 },
                 "PATCH",
@@ -80,6 +87,29 @@ function PieceForm({
             onChange={(event) => setDate(event.target.value)}
           />
         </label>
+        <label>
+          Bordereau
+          <select
+            value={opponent ? "adverse" : "cabinet"}
+            onChange={(event) => setOpponent(event.target.value === "adverse")}
+          >
+            <option value="cabinet">Cabinet</option>
+            <option value="adverse">Partie adverse</option>
+          </select>
+        </label>
+        {opponent && (
+          <label>
+            Numéro sur le bordereau adverse
+            <input
+              required
+              type="number"
+              min="1"
+              max="999999"
+              value={opponentNumber}
+              onChange={(event) => setOpponentNumber(event.target.value)}
+            />
+          </label>
+        )}
         {error && <p role="alert">{error}</p>}
         <div className="modal-footer">
           <button
@@ -118,6 +148,8 @@ export default function MatterPieces({
   onDelete: (piece: Piece) => void;
   onChange: (piece: Piece) => void;
 }) {
+  const [messageHashes, setMessageHashes] = useState(new Set<string>());
+  const [focusHash, setFocusHash] = useState<{ hash: string }>();
   const [query, setQuery] = useState("");
   const [editing, setEditing] = useState<Piece>();
   const [file, setFile] = useState<File>();
@@ -201,7 +233,7 @@ export default function MatterPieces({
           </button>
           <button
             className="text-button"
-            disabled={!pieces.length || exporting}
+            disabled={!pieces.some((p) => !p.opponentNumber) || exporting}
             onClick={() => void download()}
           >
             Exporter le bordereau Word
@@ -259,7 +291,9 @@ export default function MatterPieces({
               <strong>{p.label || p.name}</strong>
               <small>
                 {p.label && p.label !== p.name && p.name + " · "}
+                {p.opponentNumber && `Pièce adverse n° ${p.opponentNumber} · `}
                 {p.date && p.date.split("-").reverse().join("/") + " · "}
+                {!p.pages.length && "Texte non extrait · "}
                 {p.pages.length}{" "}
                 {p.name.toLowerCase().endsWith(".pdf") ? "page" : "bloc"}
                 {p.pages.length > 1 ? "s" : ""}
@@ -267,6 +301,14 @@ export default function MatterPieces({
                 {(p.size / 1024).toFixed(0)} Ko
               </small>
             </button>
+            {p.contentHash && messageHashes.has(p.contentHash) && (
+              <button
+                className="text-button"
+                onClick={() => setFocusHash({ hash: p.contentHash! })}
+              >
+                Message d’origine
+              </button>
+            )}
             <button
               className="icon-button"
               disabled={readOnly}
@@ -297,6 +339,14 @@ export default function MatterPieces({
           </p>
         </div>
       )}
+      <BarreauMessages
+        matterId={matter.id}
+        readOnly={readOnly}
+        pieceCount={pieces.length}
+        onPiece={onChange}
+        focusHash={focusHash}
+        onSourceHashes={setMessageHashes}
+      />
       {editing && (
         <PieceForm
           piece={editing}

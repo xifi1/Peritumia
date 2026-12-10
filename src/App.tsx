@@ -12,6 +12,9 @@ import {
 } from "../shared/providers";
 import OpenlegiSettings from "./OpenlegiSettings";
 import MatterNotebook from "./MatterNotebook";
+import ClientFollowup from "./ClientFollowup";
+import MatterFees from "./MatterFees";
+import { DeadlinePanel, DeadlineReminders } from "./Deadlines";
 import MatterNoteForm, { type NoteEditor } from "./MatterNoteForm";
 import {
   newMatterNote,
@@ -1419,6 +1422,16 @@ export default function App({
             </button>
           </div>
         </header>
+        <DeadlineReminders
+          key={identity.workspace.id}
+          onMatter={(id) => {
+            setSelectedMatter(id);
+            navigate("matters");
+            requestAnimationFrame(() =>
+              document.getElementById("dossier-echeances")?.scrollIntoView(),
+            );
+          }}
+        />
         {readOnly && (
           <div className="read-only-notice">
             Lecture seule · Vous pouvez consulter et exporter les documents
@@ -2081,6 +2094,11 @@ export default function App({
                     {state.matters.length} dossier
                     {state.matters.length > 1 ? "s" : ""}
                   </span>
+                  {!!state.matters.length && (
+                    <a className="text-button" href="#dossier-echeances">
+                      Voir l’échéancier
+                    </a>
+                  )}
                 </div>
                 {!state.matters.length ? (
                   <Empty
@@ -2144,6 +2162,12 @@ export default function App({
                       )}
                   </div>
                 )}
+                <DeadlinePanel
+                  pieces={state.pieces}
+                  readOnly={readOnly}
+                  onPiece={openPiece}
+                  onMatter={setSelectedMatter}
+                />
               </>
             ) : (
               <>
@@ -2171,7 +2195,10 @@ export default function App({
                 </div>
                 <nav aria-label="Dans ce dossier" className="matter-jumps">
                   <a href="#dossier-pieces">Pièces</a>
-                  <a href="#dossier-suivi">Suivi du dossier</a>
+                  <a href="#dossier-suivi">Chronologie et passation</a>
+                  <a href="#dossier-client">Suivi client</a>
+                  <a href="#dossier-echeances">Échéances</a>
+                  <a href="#dossier-honoraires">Honoraires</a>
                   <a href="#dossier-travaux">Travaux</a>
                 </nav>
                 <MatterPieces
@@ -2218,6 +2245,28 @@ export default function App({
                     setHistoryVersion(id);
                     setHistoryDraft(d);
                   }}
+                />
+                <ClientFollowup
+                  key={"client-" + currentMatter.id}
+                  matter={currentMatter}
+                  pieces={state.pieces.filter(
+                    (p) => p.matterId === currentMatter.id,
+                  )}
+                  templates={state.teamTemplates ?? []}
+                  readOnly={readOnly}
+                  refreshKey={notebookRevision}
+                />
+                <DeadlinePanel
+                  key={"dates-" + currentMatter.id}
+                  matter={currentMatter}
+                  pieces={state.pieces}
+                  readOnly={readOnly}
+                  onPiece={openPiece}
+                />
+                <MatterFees
+                  key={"fees-" + currentMatter.id}
+                  matter={currentMatter}
+                  readOnly={readOnly}
                 />
                 <MatterWorkList
                   custom={state.teamTemplates}

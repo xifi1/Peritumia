@@ -26,6 +26,32 @@ async function nativeText(page: PDFPageProxy) {
     .join("");
 }
 
+// A short native-text preview lets the cabinet identify an attachment before
+// import. Scans are handled by the regular extraction workflow after selection.
+export async function previewAttachmentText(buffer: Buffer, name: string) {
+  if (!name.toLowerCase().endsWith(".pdf")) {
+    if (!/\.(?:docx|md|txt)$/i.test(name)) return "";
+    const pages = await extractDocument(buffer, name);
+    return pages[0]?.text.slice(0, 4000).trim() || "";
+  }
+  const { pdf, loading } = await openPdf(buffer);
+  try {
+    let excerpt = "";
+    for (
+      let i = 1;
+      i <= Math.min(pdf.numPages, 3) && excerpt.length < 4000;
+      i++
+    ) {
+      const page = await pdf.getPage(i);
+      excerpt += (await nativeText(page)) + "\n";
+      page.cleanup();
+    }
+    return excerpt.slice(0, 4000).trim();
+  } finally {
+    await loading.destroy();
+  }
+}
+
 async function renderPage(page: PDFPageProxy) {
   const viewport = page.getViewport({ scale: 1.6 });
   if (viewport.width * viewport.height > 22000000)

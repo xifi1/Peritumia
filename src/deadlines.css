@@ -1,0 +1,27 @@
+.deadline-form,
+.deadline-form label {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+.deadline-form {
+  gap: 16px;
+}
+.deadline-form select {
+  max-width: 100%;
+}
+.deadline-reminders {
+  padding: 10px clamp(16px, 4vw, 56px);
+  border-bottom: 1px solid var(--line);
+  background: var(--soft);
+  font-size: 14px;
+}
+.deadline-reminders summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.deadline-reminders button {
+  display: block;
+  margin-top: 6px;
+  text-align: left;
+}

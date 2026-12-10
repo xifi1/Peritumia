@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CaretLeft, CaretRight } from "@phosphor-icons/react";
 import { Modal } from "./components";
+import { DeadlineForm } from "./Deadlines";
 import type { PiecePassage } from "../shared/matter-notes";
 import type { Piece } from "./types";
 export default function PieceViewer({
@@ -27,6 +28,7 @@ export default function PieceViewer({
   const page = piece.pages[index];
   const passage = useRef<HTMLPreElement>(null);
   const [selected, setSelected] = useState<PiecePassage>();
+  const [deadlineOpen, setDeadlineOpen] = useState(false);
   useEffect(() => {
     setSelected(undefined);
     function capture() {
@@ -69,6 +71,15 @@ export default function PieceViewer({
         ?.querySelector("mark")
         ?.scrollIntoView({ block: "nearest" });
   }, [shown]);
+  if (deadlineOpen)
+    return (
+      <DeadlineForm
+        matterId={piece.matterId}
+        pieces={[piece]}
+        initialPage={page?.number}
+        onClose={() => setDeadlineOpen(false)}
+      />
+    );
   return (
     <Modal title={piece.label || piece.name} wide onClose={onClose}>
       <div className="piece-view">
@@ -164,6 +175,13 @@ export default function PieceViewer({
           <p role="alert">
             La page citée n’est pas disponible dans cette pièce.
           </p>
+        )}
+        {onNote && !attaching && (
+          <div className="passage-actions">
+            <button className="secondary" onClick={() => setDeadlineOpen(true)}>
+              Fixer une échéance depuis cette pièce
+            </button>
+          </div>
         )}
       </div>
     </Modal>

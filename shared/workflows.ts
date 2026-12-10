@@ -29,6 +29,7 @@ export type WorkflowTemplate = {
   maxDocuments?: number;
   fields: WorkflowField[];
   sections: WorkflowSection[];
+  expectedPieces?: string[];
   wordFile?: TemplateWordFile;
 };
 export type TeamTemplate = WorkflowTemplate & {

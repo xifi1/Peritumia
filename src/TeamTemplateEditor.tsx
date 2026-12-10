@@ -41,6 +41,7 @@ function editableTemplate(source?: WorkflowTemplate, revision = false) {
     description: source?.description ?? "",
     output: source?.output ?? "",
     wordFile: source?.wordFile,
+    checklist: (source?.expectedPieces ?? []).join("\n"),
     fields,
     boundLabels: Object.fromEntries(fields.map((f) => [f.id, f.label.trim()])),
     sections: (source?.sections ?? [{ title: "", instruction: "" }]).map(
@@ -564,6 +565,10 @@ export default function TeamTemplateEditor({
         description: draft.description,
         output: draft.output,
         fields: draft.fields,
+        expectedPieces: draft.checklist
+          .split("\n")
+          .map((label) => label.trim())
+          .filter(Boolean),
         sections: draft.sections.map(({ editorKey, ...s }) => s),
         ...(previous?.wordFile && !draft.wordFile && { removeWordFile: true }),
       };
@@ -751,6 +756,20 @@ export default function TeamTemplateEditor({
                 />
               </label>
             </div>
+            <label>
+              Pièces attendues du modèle
+              <textarea
+                value={draft.checklist}
+                disabled={busy}
+                rows={3}
+                maxLength={18100}
+                placeholder="Un justificatif par ligne"
+                onChange={(e) => update({ checklist: e.target.value })}
+              />
+              <small>
+                Cette liste peut être ajoutée au suivi d’un dossier.
+              </small>
+            </label>
             <h3 id="template-fields-heading" tabIndex={-1}>
               Champs de préparation
             </h3>

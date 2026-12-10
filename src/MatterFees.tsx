@@ -1,0 +1,408 @@
+import { useEffect, useState, type FormEvent } from "react";
+import { api } from "./api";
+import { Modal } from "./components";
+import { downloadBlob } from "./download";
+import type { Matter } from "./types";
+import {
+  feeDate,
+  feeInCents,
+  feeKinds,
+  feeLabels,
+  formatFee,
+  orderedFees,
+  totalProvisions,
+  type FeeEntry,
+  type FeeContent,
+  type FeeKind,
+  type FeeStatement,
+} from "../shared/matter-fees";
+
+type FeeForm =
+  | { kind: "mission"; scope: string; convention: string; terms: string }
+  | { kind: "entry"; entry: FeeEntry; amount: string };
+
+export default function MatterFees({
+  matter,
+  readOnly,
+}: {
+  matter: Matter;
+  readOnly: boolean;
+}) {
+  const [statement, setStatement] = useState<FeeStatement>();
+  const [form, setForm] = useState<FeeForm>();
+  const [busy, setBusy] = useState(false);
+  const [exporting, setExporting] = useState(false);
+  const [error, setError] = useState("");
+  const [conflict, setConflict] = useState(false);
+  const [reload, setReload] = useState(0);
+  const base = "/matters/" + matter.id + "/fees";
+  useEffect(() => {
+    let active = true;
+    setError("");
+    setConflict(false);
+    setStatement(undefined);
+    api<FeeStatement>(base)
+      .then((data) => {
+        if (active) setStatement(data);
+      })
+      .catch((e) => {
+        if (active) setError(e.message);
+      });
+    return () => {
+      active = false;
+    };
+  }, [base, reload]);
+
+  function editEntry(entry: FeeEntry) {
+    setError("");
+    setForm({
+      kind: "entry",
+      entry,
+      amount:
+        entry.cents === null
+          ? ""
+          : (entry.cents / 100).toFixed(2).replace(".", ","),
+    });
+  }
+  function changeEntry(changes: Partial<FeeEntry>) {
+    if (form?.kind === "entry")
+      setForm({ ...form, entry: { ...form.entry, ...changes } });
+  }
+  function close() {
+    if (busy) return;
+    setForm(undefined);
+    if (conflict) setReload((n) => n + 1);
+    else setError("");
+  }
+  async function save(e: FormEvent, removeEntry = false) {
+    e.preventDefault();
+    if (!form || !statement || busy || conflict) return;
+    setError("");
+    setBusy(true);
+    try {
+      const { revision, ...old } = statement;
+      let content: FeeContent;
+      if (form.kind === "mission") {
+        content = {
+          ...old,
+          scope: form.scope,
+          terms: form.terms,
+          convention: form.convention,
+        };
+      } else if (removeEntry) {
+        content = {
+          ...old,
+          entries: old.entries.filter((item) => item.id !== form.entry.id),
+        };
+      } else {
+        const cents = feeInCents(form.amount);
+        if (form.entry.kind === "advance" && (cents === null || cents <= 0))
+          throw new Error("Indiquez le montant de la provision reçue.");
+        const entry = {
+          ...form.entry,
+          cents,
+          approval: form.entry.kind === "agreed" ? form.entry.approval : "",
+        };
+        const entries = old.entries.filter((item) => item.id !== entry.id);
+        content = { ...old, entries: [...entries, entry] };
+      }
+      setStatement(
+        await api<FeeStatement>(base, { expected: revision, content }),
+      );
+      setForm(undefined);
+    } catch (e) {
+      setError((e as Error).message);
+      setConflict((e as { status?: number }).status === 409);
+    } finally {
+      setBusy(false);
+    }
+  }
+  const meaningful =
+    statement &&
+    (statement.scope ||
+      statement.terms ||
+      statement.convention ||
+      statement.entries.length > 0);
+  return (
+    <section
+      id="dossier-honoraires"
+      className="matter-notebook matter-fees"
+      aria-label="Honoraires du dossier"
+    >
+      <div className="section-heading piece-heading">
+        <h2>Honoraires du dossier</h2>
+        {meaningful && (
+          <button
+            type="button"
+            className="secondary"
+            disabled={exporting}
+            onClick={async () => {
+              setExporting(true);
+              setError("");
+              try {
+                const response = await fetch("/api" + base + ".docx", {
+                  headers: { "x-peritumia-client": "local" },
+                });
+                if (!response.ok)
+                  throw new Error(
+                    (await response.json()).error || "Export impossible.",
+                  );
+                downloadBlob(
+                  await response.blob(),
+                  "releve-honoraires-" + matter.reference + ".docx",
+                );
+              } catch (e) {
+                setError((e as Error).message);
+              } finally {
+                setExporting(false);
+              }
+            }}
+          >
+            Exporter le relevé Word
+          </button>
+        )}
+      </div>
+      {error && !form && (
+        <p role="alert">
+          {error}{" "}
+          <button
+            type="button"
+            className="text-button"
+            onClick={() => setReload((n) => n + 1)}
+          >
+            Actualiser
+          </button>
+        </p>
+      )}
+      {!statement && !error && <p role="status">Chargement du relevé…</p>}
+      {statement && (
+        <>
+          {!meaningful && <p>Aucune mission ni diligence renseignée.</p>}
+          {statement.scope && (
+            <p>
+              <strong>Mission convenue</strong>
+              <br />
+              {statement.scope}
+            </p>
+          )}
+          {statement.convention && <p>Convention · {statement.convention}</p>}
+          {statement.terms && (
+            <p>
+              <strong>Conditions d’honoraires</strong>
+              <br />
+              {statement.terms}
+            </p>
+          )}
+          {!readOnly && (
+            <div className="matter-work-actions">
+              <button
+                className="secondary"
+                onClick={() => {
+                  setError("");
+                  setForm({
+                    kind: "mission",
+                    scope: statement.scope,
+                    terms: statement.terms,
+                    convention: statement.convention,
+                  });
+                }}
+              >
+                Renseigner la mission
+              </button>
+              <button
+                className="secondary"
+                onClick={() => {
+                  const now = new Date();
+                  const date = [
+                    now.getFullYear(),
+                    String(now.getMonth() + 1).padStart(2, "0"),
+                    String(now.getDate()).padStart(2, "0"),
+                  ].join("-");
+                  editEntry({
+                    id: crypto.randomUUID(),
+                    kind: "service",
+                    date,
+                    label: "",
+                    cents: null,
+                    approval: "",
+                  });
+                }}
+              >
+                Ajouter une ligne au relevé
+              </button>
+            </div>
+          )}
+          {orderedFees(statement.entries).map((item) => (
+            <article className="matter-note" key={item.id}>
+              <small>
+                {feeDate(item.date)} · {feeLabels[item.kind]}
+              </small>
+              <h3>{item.label}</h3>
+              {item.cents !== null && <span>{formatFee(item.cents)} TTC</span>}
+              {item.approval && <p>Accord du client · {item.approval}</p>}
+              {!readOnly && (
+                <button
+                  className="text-button"
+                  aria-label={"Modifier " + item.label}
+                  onClick={() => editEntry(item)}
+                >
+                  Modifier
+                </button>
+              )}
+            </article>
+          ))}
+          {statement.entries.some((e) => e.kind === "advance") && (
+            <p>
+              <strong>Total des provisions reçues</strong> ·{" "}
+              {formatFee(totalProvisions(statement.entries))} TTC
+            </p>
+          )}
+        </>
+      )}
+      {form && (
+        <Modal
+          title={
+            form.kind === "mission"
+              ? "Mission et conditions d’honoraires"
+              : "Ligne du relevé d’honoraires"
+          }
+          onClose={close}
+        >
+          <form className="modal-form" onSubmit={save}>
+            {form.kind === "mission" ? (
+              <>
+                <label>
+                  Mission convenue
+                  <textarea
+                    maxLength={4000}
+                    value={form.scope}
+                    onChange={(e) =>
+                      setForm({ ...form, scope: e.target.value })
+                    }
+                  />
+                </label>
+                <label>
+                  Référence de la convention
+                  <input
+                    maxLength={400}
+                    value={form.convention}
+                    onChange={(e) =>
+                      setForm({ ...form, convention: e.target.value })
+                    }
+                  />
+                </label>
+                <label>
+                  Conditions d’honoraires
+                  <textarea
+                    maxLength={2000}
+                    value={form.terms}
+                    onChange={(e) =>
+                      setForm({ ...form, terms: e.target.value })
+                    }
+                  />
+                </label>
+              </>
+            ) : (
+              <>
+                <label>
+                  Nature de la ligne
+                  <select
+                    value={form.entry.kind}
+                    onChange={(e) =>
+                      changeEntry({ kind: e.target.value as FeeKind })
+                    }
+                  >
+                    {feeKinds.map((k) => (
+                      <option value={k} key={k}>
+                        {feeLabels[k]}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label>
+                  Date de la ligne
+                  <input
+                    type="date"
+                    required
+                    value={form.entry.date}
+                    onChange={(e) => changeEntry({ date: e.target.value })}
+                  />
+                </label>
+                <label>
+                  Libellé pour le client
+                  <textarea
+                    required
+                    maxLength={1000}
+                    value={form.entry.label}
+                    onChange={(e) => changeEntry({ label: e.target.value })}
+                  />
+                </label>
+                <label>
+                  Montant TTC en euros{" "}
+                  {form.entry.kind !== "advance" && "(facultatif)"}
+                  <input
+                    inputMode="decimal"
+                    maxLength={12}
+                    required={form.entry.kind === "advance"}
+                    value={form.amount}
+                    onChange={(e) =>
+                      setForm({ ...form, amount: e.target.value })
+                    }
+                  />
+                </label>
+                {form.entry.kind === "agreed" && (
+                  <label>
+                    Référence de l’accord du client
+                    <input
+                      required
+                      maxLength={400}
+                      placeholder="Courriel du 12 mars, avenant signé…"
+                      value={form.entry.approval}
+                      onChange={(e) =>
+                        changeEntry({ approval: e.target.value })
+                      }
+                    />
+                  </label>
+                )}
+              </>
+            )}
+            {error && <p role="alert">{error}</p>}
+            <div className="modal-footer">
+              {form.kind === "entry" &&
+                statement?.entries.some(
+                  (item) => item.id === form.entry.id,
+                ) && (
+                  <button
+                    type="button"
+                    className="danger-text"
+                    disabled={busy || conflict}
+                    onClick={(e) => {
+                      if (
+                        window.confirm(
+                          "Retirer cette ligne du relevé d’honoraires ?",
+                        )
+                      )
+                        void save(e, true);
+                    }}
+                  >
+                    Retirer la ligne
+                  </button>
+                )}
+              <button
+                type="button"
+                className="secondary"
+                disabled={busy}
+                onClick={close}
+              >
+                {conflict ? "Recharger le relevé" : "Annuler"}
+              </button>
+              <button className="primary" disabled={busy || conflict}>
+                Enregistrer
+              </button>
+            </div>
+          </form>
+        </Modal>
+      )}
+    </section>
+  );
+}

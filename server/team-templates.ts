@@ -130,6 +130,7 @@ const schema = z.object({
   description: text(800).optional(),
   output: text(300).optional(),
   removeWordFile: z.boolean().optional(),
+  expectedPieces: z.array(text(180)).max(100).optional(),
   fields: z
     .array(
       z.object({
@@ -260,6 +261,20 @@ export function publishTemplate(
       revision,
       baseId: data.baseId,
     };
+    if (data.expectedPieces) {
+      const keys = new Set(
+        data.expectedPieces.map((label) =>
+          label.normalize("NFC").toLocaleLowerCase("fr"),
+        ),
+      );
+      if (keys.size !== data.expectedPieces.length)
+        throw new Error(
+          "Chaque pièce attendue doit avoir un libellé distinct.",
+        );
+      if (data.expectedPieces.length)
+        template.expectedPieces = data.expectedPieces;
+      else delete template.expectedPieces;
+    }
     if (wordFile) template.wordFile = wordFile;
     else delete template.wordFile;
     const digestFor = (id: string) =>

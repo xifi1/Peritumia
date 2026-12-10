@@ -170,7 +170,7 @@ export function saveImportedPiece(piece: Piece): Piece {
     return piece;
   }
   currentAccess(true);
-  db.exec("BEGIN IMMEDIATE");
+  db.exec("SAVEPOINT import_piece");
   try {
     if (!get("matters", piece.matterId))
       throw Object.assign(new Error("Dossier introuvable."), { status: 404 });
@@ -185,10 +185,10 @@ export function saveImportedPiece(piece: Piece): Piece {
       .get(piece.matterId)!;
     const numbered = { ...piece, number: Number(sequence.last_number) };
     put("pieces", numbered);
-    db.exec("COMMIT");
+    db.exec("RELEASE import_piece");
     return numbered;
   } catch (error) {
-    db.exec("ROLLBACK");
+    db.exec("ROLLBACK TO import_piece; RELEASE import_piece");
     throw error;
   }
 }

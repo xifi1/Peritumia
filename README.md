@@ -130,6 +130,24 @@ Dans une pièce du dossier, sélectionner quelques mots du texte extrait puis **
 
 **À vérifier** regroupe les questions, réserves et justificatifs manquants du dossier. Depuis l’historique Word, **Ajouter une réserve sur cette version** conserve un lien vers la version relue. Les membres autorisés peuvent consulter les points de passation, et les rédacteurs les traiter ou les rouvrir. Une pièce supprimée laisse son extrait dans la note avec une indication de source indisponible. [Essai sur dossier fictif](docs/essai-passation.md)
 
+### Suivre les pièces attendues et informer le client
+
+Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant de publier la révision. Dans **Mes dossiers → Suivi client**, reprenez cette liste ou ajoutez un justificatif à la main. Indiquez qui doit le fournir, marquez-le comme reçu à son arrivée et rattachez le fichier du dossier. Réappliquer la liste conserve l’état des pièces déjà suivies.
+
+**Préparer une relance** reprend les éléments encore attendus de la personne choisie. **Préparer un point d’étape client** permet de choisir les faits à communiquer, d’indiquer les démarches accomplies, de reprendre une échéance confirmée et de préciser l’action attendue. Relisez le texte, puis copiez le courriel ou téléchargez le Word. Un modèle Word publié du cabinet peut fournir l’en-tête et le pied de page. Les notes de passation restent internes.
+
+### Classer un échange e-Barreau et contrôler les références d’un acte
+
+Dans les pièces du dossier, importez le **ZIP e-Barreau** téléchargé depuis la messagerie. Examinez son contenu et cochez les pièces jointes à inscrire au bordereau. Peritumia conserve dans le dossier le PDF du message et ses fichiers originaux, y compris les pièces jointes non cochées. Une nouvelle importation reconnaît les fichiers identiques. Pour les anciens imports sans empreinte, l’outil signale une correspondance possible par nom et taille. Si vous avez classé un échange par erreur, retirez-le depuis sa fiche. Les pièces numérotées restent au bordereau. Les fichiers originaux encore référencés par un autre échange restent disponibles.
+
+Dans **Modifier la pièce**, indiquez son numéro adverse si elle appartient à l’autre partie. Dans un acte rattaché au dossier, **Vérifier les pièces citées** compare les mentions numérotées avec le bordereau correspondant. « Pièce n° 4 » désigne une pièce du cabinet et « pièce adverse n° 4 » une pièce de l’adversaire. À l’export Word, un renvoi absent ou ambigu ouvre le passage à relire.
+
+### Suivre une échéance ou préparer un relevé d’honoraires
+
+Depuis la pièce, choisissez **Fixer une échéance depuis cette pièce**, confirmez la date, désignez le responsable et programmez son rappel. **Mes dossiers → Voir l’échéancier** rassemble les dates des dossiers accessibles. Le responsable voit son rappel dans l’application à partir du jour choisi et jusqu’au traitement de l’échéance.
+
+Dans **Honoraires du dossier**, renseignez la mission, la référence de la convention et les conditions convenues. Ajoutez les diligences, les provisions reçues et les travaux supplémentaires proposés. Quand le client donne son accord, passez la ligne en **Travail supplémentaire accepté** et indiquez la référence de l’accord. **Exporter le relevé Word** produit une annexe à remettre au client avec sa facture.
+
 ### Relire un document et publier une trame de cabinet
 
 Dans **Mes documents**, ouvrez **Historique** sur la carte du document ou depuis la barre d’outils de l’éditeur. Sélectionnez la version à examiner, puis une **Version de référence**. Les passages avant et après apparaissent dans le sens indiqué. Cette comparaison porte sur le texte des paragraphes. La mise en page reste consultable dans le fichier Word de chaque version.
@@ -214,7 +232,7 @@ L’absence de connexion dans l’espace actif désactive la recherche directe. 
 
 Ce pilote dispose de comptes authentifiés et d’espaces isolés, mais reste limité à la boucle locale. Les essais se font avec plusieurs profils de navigateur sur la même installation. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Les documents SQLite ne sont pas chiffrés au repos ; les clés IA et identifiants Openlegi le sont. Le dossier de données utilise des permissions locales restrictives. Le chiffrement disque relève de la machine hôte.
 
-Les pièces importées sont traitées en mémoire puis abandonnées : seul le texte extrait et ses métadonnées sont conservés. Les documents rédigés et explicitement enregistrés dans Euro-Office sont, eux, conservés en DOCX dans SQLite avec un aperçu HTML. Garder les originaux ailleurs. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
+Pour un import ordinaire, Peritumia conserve le texte extrait, les métadonnées et une empreinte du fichier. Gardez les originaux de ces pièces séparément. Pour un échange classé depuis un ZIP e-Barreau, SQLite conserve aussi le message et tous ses fichiers originaux. Les documents enregistrés dans Euro-Office sont conservés en DOCX dans SQLite avec un aperçu HTML. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
 
 L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-delà, une sélection lexicale de pages est effectuée et **l’analyse partielle est signalée**. Il ne s’agit pas encore d’une recherche sémantique exhaustive sur de grands dossiers. Les originaux et les renvois doivent être vérifiés. Les réponses IA sont des projets, pas des documents juridiquement validés.
 

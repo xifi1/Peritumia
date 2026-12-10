@@ -550,3 +550,68 @@
 :is(.matter-journey, .document-journey) .empty p {
   color: var(--muted);
 }
+
+.barreau-messages {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--border, #d6d4ce);
+  padding-top: 1rem;
+}
+.barreau-messages .section-heading {
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.barreau-messages h3 {
+  margin: 0;
+}
+.barreau-message {
+  padding: 0.65rem 0;
+  overflow-wrap: anywhere;
+}
+.barreau-message summary {
+  cursor: pointer;
+}
+.barreau-message li small,
+.barreau-files li small {
+  display: block;
+  color: var(--muted, #68675e);
+}
+.barreau-files {
+  list-style: none;
+  padding: 0;
+}
+.barreau-files li {
+  padding: 0.4rem 0;
+  overflow-wrap: anywhere;
+}
+.barreau-files label {
+  display: block;
+}
+.barreau-files input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.5rem;
+}
+.exhibit-check {
+  display: grid;
+  gap: 0.8rem;
+}
+.exhibit-check details {
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--border, #d6d4ce);
+}
+.exhibit-check summary {
+  cursor: pointer;
+}
+.exhibit-check blockquote {
+  margin: 0.5rem 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 12em;
+  overflow-y: auto;
+}
+
+.barreau-excerpt {
+  max-height: 12rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

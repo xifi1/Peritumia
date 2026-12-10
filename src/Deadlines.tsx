@@ -1,0 +1,478 @@
+import { useEffect, useState, type FormEvent } from "react";
+import { api } from "./api";
+import { Modal } from "./components";
+import type { Matter, Piece } from "./types";
+import type {
+  Deadline,
+  DeadlineInput,
+  DeadlineMembers,
+} from "../shared/deadlines";
+import "./deadlines.css";
+
+const changed = "peritumia-deadlines-changed";
+function today() {
+  const d = new Date();
+  return [
+    String(d.getFullYear()),
+    String(d.getMonth() + 1).padStart(2, "0"),
+    String(d.getDate()).padStart(2, "0"),
+  ].join("-");
+}
+const formatDate = (date: string) =>
+  new Intl.DateTimeFormat("fr-FR", {
+    dateStyle: "long",
+    timeZone: "UTC",
+  }).format(new Date(date + "T00:00:00Z"));
+
+function useDeadlines(path: string, reminders = false) {
+  const [rows, setRows] = useState<Deadline[]>([]);
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(true);
+  const [refresh, setRefresh] = useState(0);
+  useEffect(() => {
+    let active = true;
+    let latest = 0;
+    async function reload() {
+      const current = ++latest;
+      try {
+        const data = await api<Deadline[]>(
+          path + (reminders ? "?today=" + today() : ""),
+        );
+        if (active && current === latest) {
+          setRows(data);
+          setError("");
+        }
+      } catch (e) {
+        if (active && current === latest) {
+          setRows([]);
+          setError((e as Error).message);
+        }
+      } finally {
+        if (active && current === latest) setLoading(false);
+      }
+    }
+    function onReturn() {
+      if (document.visibilityState === "visible") void reload();
+    }
+    void reload();
+    const timer = reminders ? window.setInterval(onReturn, 60_000) : undefined;
+    window.addEventListener(changed, reload);
+    document.addEventListener("visibilitychange", onReturn);
+    return () => {
+      active = false;
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", onReturn);
+      window.removeEventListener(changed, reload);
+    };
+  }, [path, reminders, refresh]);
+  return { rows, loading, error, reload: () => setRefresh((n) => n + 1) };
+}
+
+async function save(
+  matterId: string,
+  id: string,
+  expected: number,
+  content: DeadlineInput,
+) {
+  await api("/matters/" + matterId + "/deadlines", { id, expected, content });
+  window.dispatchEvent(new Event(changed));
+}
+
+export function DeadlineForm({
+  matterId,
+  pieces,
+  initialPage,
+  original,
+  onClose,
+}: {
+  matterId: string;
+  pieces: Piece[];
+  initialPage?: number;
+  original?: Deadline;
+  onClose: () => void;
+}) {
+  const [id] = useState(() => original?.id || crypto.randomUUID());
+  const [title, setTitle] = useState(original?.title ?? "");
+  const [date, setDate] = useState(original?.dueDate ?? "");
+  const [pieceId, setPieceId] = useState(
+    original?.pieceId ?? (pieces.length === 1 ? pieces[0].id : ""),
+  );
+  const [page, setPage] = useState<number | null>(
+    original ? original.page : (initialPage ?? null),
+  );
+  const [members, setMembers] = useState<DeadlineMembers["members"]>([]);
+  const [responsible, setResponsible] = useState(original?.assigneeId ?? "");
+  const [days, setDays] = useState(
+    original ? String(original.reminderDays ?? "") : "1",
+  );
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const piece = pieces.find((p) => p.id === pieceId);
+  useEffect(() => {
+    let active = true;
+    api<DeadlineMembers>("/matters/" + matterId + "/deadlines/members")
+      .then((data) => {
+        if (!active) return;
+        setMembers(data.members);
+        setResponsible((value) => value || data.currentUserId);
+      })
+      .catch((e) => {
+        if (active) setError(e.message);
+      });
+    return () => {
+      active = false;
+    };
+  }, [matterId]);
+  async function submit(e: FormEvent) {
+    e.preventDefault();
+    if (busy) return;
+    setError("");
+    setBusy(true);
+    try {
+      await save(matterId, id, original?.revision ?? 0, {
+        title,
+        dueDate: date,
+        assigneeId: responsible,
+        pieceId,
+        page,
+        reminderDays: days === "" ? null : Number(days),
+        completed: original?.completed ?? false,
+      });
+      onClose();
+    } catch (cause) {
+      setError((cause as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <Modal
+      title={original ? "Modifier l’échéance" : "Nouvelle échéance"}
+      onClose={onClose}
+    >
+      <form className="note-form deadline-form" onSubmit={submit}>
+        <label>
+          Intitulé de l’échéance
+          <input
+            autoFocus
+            required
+            maxLength={240}
+            value={title}
+            onChange={(e) => setTitle(e.target.value)}
+          />
+        </label>
+        <label>
+          Pièce source
+          <select
+            required
+            value={pieceId}
+            onChange={(e) => {
+              setPieceId(e.target.value);
+              setPage(null);
+            }}
+          >
+            <option value="">Choisir une pièce du dossier</option>
+            {!piece && original && pieceId === original.pieceId && (
+              <option value={original.pieceId}>
+                {original.sourceLabel} · indisponible
+              </option>
+            )}
+            {pieces.map((p) => (
+              <option key={p.id} value={p.id}>
+                N° {p.number} · {p.label || p.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        {piece && (
+          <label>
+            Page ou bloc source
+            <select
+              value={page ?? ""}
+              onChange={(e) =>
+                setPage(e.target.value ? Number(e.target.value) : null)
+              }
+            >
+              <option value="">Pièce entière</option>
+              {piece.pages.map((p) => (
+                <option key={p.number} value={p.number}>
+                  {p.number}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+        <label>
+          Date vérifiée sur la pièce
+          <input
+            required
+            type="date"
+            min="1000-01-01"
+            max="9999-12-31"
+            value={date}
+            onChange={(e) => setDate(e.target.value)}
+          />
+        </label>
+        <label>
+          Responsable
+          <select
+            required
+            value={responsible}
+            onChange={(e) => setResponsible(e.target.value)}
+          >
+            <option value="">Choisir un responsable</option>
+            {members.map((m) => (
+              <option value={m.id} key={m.id}>
+                {m.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Rappel dans l’application
+          <select value={days} onChange={(e) => setDays(e.target.value)}>
+            <option value="">Sans rappel</option>
+            {[
+              0,
+              1,
+              2,
+              7,
+              14,
+              30,
+              ...(![0, 1, 2, 7, 14, 30].includes(Number(days)) && days !== ""
+                ? [Number(days)]
+                : []),
+            ].map((n) => (
+              <option value={n} key={n}>
+                {n === 0
+                  ? "Le jour même"
+                  : n === 1
+                    ? "La veille"
+                    : n + " jours avant"}
+              </option>
+            ))}
+          </select>
+        </label>
+        {error && <p role="alert">{error}</p>}
+        <div className="modal-footer">
+          <button type="button" className="secondary" onClick={onClose}>
+            Annuler
+          </button>
+          <button
+            type="submit"
+            className="primary"
+            disabled={busy || !members.some((m) => m.id === responsible)}
+          >
+            Confirmer l’échéance
+          </button>
+        </div>
+      </form>
+    </Modal>
+  );
+}
+
+type PanelProps = {
+  matter?: Matter;
+  pieces: Piece[];
+  readOnly: boolean;
+  onPiece: (p: Piece, page?: number) => void;
+  onMatter?: (id: string) => void;
+};
+export function DeadlinePanel({
+  matter,
+  pieces,
+  readOnly,
+  onPiece,
+  onMatter,
+}: PanelProps) {
+  const { rows, loading, error, reload } = useDeadlines(
+    matter ? "/matters/" + matter.id + "/deadlines" : "/deadlines",
+  );
+  const [edit, setEdit] = useState<Deadline | "new">();
+  const [done, setDone] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [failure, setFailure] = useState("");
+  const date = today();
+  const inMatter = matter
+    ? pieces.filter((p) => p.matterId === matter.id)
+    : pieces;
+  const visible = rows.filter((r) => r.completed === done);
+  async function toggle(row: Deadline) {
+    setBusy(true);
+    setFailure("");
+    try {
+      await save(row.matterId, row.id, row.revision, {
+        ...row,
+        completed: !row.completed,
+      });
+    } catch (e) {
+      setFailure((e as Error).message);
+      reload();
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <section
+      id="dossier-echeances"
+      className="matter-notebook"
+      aria-label={matter ? "Échéances du dossier" : "Échéancier de l’espace"}
+    >
+      <div className="section-heading piece-heading">
+        <h2>{matter ? "Échéances du dossier" : "Échéancier de l’espace"}</h2>
+        {matter && !readOnly && inMatter.length > 0 && (
+          <button className="secondary" onClick={() => setEdit("new")}>
+            Ajouter une échéance
+          </button>
+        )}
+      </div>
+      {matter && (done || rows.some((r) => r.completed)) && (
+        <label className="note-filter">
+          Afficher les échéances
+          <select
+            value={done ? "done" : "open"}
+            onChange={(e) => setDone(e.target.value === "done")}
+          >
+            <option value="open">À traiter</option>
+            <option value="done">Traitées</option>
+          </select>
+        </label>
+      )}
+      {(error || failure) && (
+        <p role="alert">
+          {error || failure}{" "}
+          <button
+            className="text-button"
+            onClick={() => {
+              setFailure("");
+              reload();
+            }}
+          >
+            Actualiser
+          </button>
+        </p>
+      )}
+      {loading ? (
+        <p role="status">Chargement des échéances…</p>
+      ) : (
+        !error &&
+        !visible.length && (
+          <p>
+            {done
+              ? "Aucune échéance traitée."
+              : matter && !inMatter.length && !readOnly
+                ? "Ajoutez une pièce au dossier pour y rattacher une échéance."
+                : "Aucune échéance à traiter."}
+          </p>
+        )
+      )}
+      {visible.map((r) => {
+        const source = inMatter.find(
+          (p) => p.id === r.pieceId && p.matterId === r.matterId,
+        );
+        return (
+          <article className="matter-note" key={r.matterId + r.id}>
+            <small>
+              {r.completed
+                ? "Traitée"
+                : r.dueDate < date
+                  ? "En retard"
+                  : r.dueDate === date
+                    ? "Aujourd’hui"
+                    : "À venir"}{" "}
+              · <time dateTime={r.dueDate}>{formatDate(r.dueDate)}</time> ·{" "}
+              {r.assigneeName}
+            </small>
+            <h3>{r.title}</h3>
+            {!matter && onMatter && (
+              <button
+                className="text-button"
+                onClick={() => onMatter(r.matterId)}
+              >
+                {r.matterTitle}
+              </button>
+            )}
+            {source ? (
+              <button
+                className="text-button"
+                onClick={() => onPiece(source, r.page ?? undefined)}
+              >
+                Ouvrir la source · {source.label || source.name}
+                {r.page !== null && " · page / bloc " + r.page}
+              </button>
+            ) : (
+              <small>{r.sourceLabel} · pièce source indisponible</small>
+            )}
+            {r.remindOn && (
+              <small>
+                Rappel pour {r.assigneeName} le {formatDate(r.remindOn)}
+              </small>
+            )}
+            {matter && !readOnly && (
+              <div className="matter-work-actions">
+                <button
+                  className="text-button"
+                  disabled={busy}
+                  onClick={() => setEdit(r)}
+                >
+                  Modifier l’échéance
+                </button>
+                <button
+                  className="secondary"
+                  disabled={busy}
+                  onClick={() => void toggle(r)}
+                >
+                  {r.completed
+                    ? "Rouvrir l’échéance"
+                    : "Marquer l’échéance comme traitée"}
+                </button>
+              </div>
+            )}
+          </article>
+        );
+      })}
+      {edit && matter && (
+        <DeadlineForm
+          matterId={matter.id}
+          pieces={inMatter}
+          original={edit === "new" ? undefined : edit}
+          onClose={() => setEdit(undefined)}
+        />
+      )}
+    </section>
+  );
+}
+
+export function DeadlineReminders({
+  onMatter,
+}: {
+  onMatter: (id: string) => void;
+}) {
+  const { rows, error, reload } = useDeadlines("/deadlines/reminders", true);
+  if (error)
+    return (
+      <div className="deadline-reminders">
+        Rappels indisponibles.{" "}
+        <button className="text-button" onClick={reload}>
+          Réessayer
+        </button>
+      </div>
+    );
+  if (!rows.length) return null;
+  return (
+    <aside className="deadline-reminders" aria-label="Rappels d’échéances">
+      <details>
+        <summary>Mes rappels d’échéances ({rows.length})</summary>
+        {rows.map((r) => (
+          <button
+            className="text-button"
+            key={r.matterId + r.id}
+            onClick={() => onMatter(r.matterId)}
+          >
+            {r.title} · {formatDate(r.dueDate)} · {r.matterTitle}
+          </button>
+        ))}
+      </details>
+    </aside>
+  );
+}

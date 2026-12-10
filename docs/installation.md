@@ -86,7 +86,7 @@ Le dossier produit contient :
 - `data.sha256` : une empreinte pour détecter une corruption accidentelle ;
 - `revision.txt` : la révision Git utilisée (ou `unknown` pour une archive de sources).
 
-**Cette sauvegarde n’est pas chiffrée** : elle contient la clé qui permet de déchiffrer les accès. Conservez-la dans un stockage chiffré, avec accès limité, et copiez-la hors de la machine. L’empreinte seule ne prouve pas l’authenticité d’une sauvegarde. Ne restaurez que vos sauvegardes de confiance. Les modèles OCR, journaux et caches Euro-Office sont recréés, pas archivés. Les pièces originales importées ne sont pas conservées par Peritumia : gardez-les séparément.
+**Cette sauvegarde n’est pas chiffrée** : elle contient la clé qui permet de déchiffrer les accès. Conservez-la dans un stockage chiffré, avec accès limité, et copiez-la hors de la machine. L’empreinte seule ne prouve pas l’authenticité d’une sauvegarde. Ne restaurez que vos sauvegardes de confiance. Les modèles OCR, journaux et caches Euro-Office sont recréés, pas archivés. Gardez séparément les originaux des pièces importées individuellement. La sauvegarde SQLite comprend le message et les fichiers originaux des échanges classés depuis un ZIP e-Barreau, les modèles Word publiés ainsi que les relevés, les échéances et le suivi client des dossiers.
 
 ## Restaurer dans une installation neuve
 

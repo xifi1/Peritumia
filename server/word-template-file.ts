@@ -632,3 +632,272 @@ export async function renderWordTemplate(
     writeXml(file.zip, filename, file.stories.get(filename)!);
   return file.zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" });
 }
+
+// Client correspondence starts from a fresh document. Only the active stationery
+// and its linked images may cross over from the cabinet's working document.
+export async function renderClientLetterhead(
+  source: Buffer,
+  values: ReadonlyMap<string, string>,
+  content: Buffer,
+) {
+  const file = await openPackage(source);
+  const target = await openPackage(content);
+  const section = (body: Element) =>
+    Array.from(body.childNodes).find(
+      (n) => n.nodeType === 1 && isWord(n as Element, "sectPr"),
+    ) as Element | undefined;
+  const from = section(file.body),
+    to = section(target.body);
+  if (!from || !to) throw unsupported();
+  const relPath = (name: string) =>
+    posix.join(posix.dirname(name), "_rels", posix.basename(name) + ".rels");
+  const readXml = async (zip: JSZip, name: string) => {
+    const part = zip.file(name);
+    if (!part) throw unsupported();
+    return parseXml(await part.async("nodebuffer"));
+  };
+  const relationshipNs =
+    "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
+  const mainRels = await readXml(file.zip, relPath(file.main));
+  const outRels = await readXml(target.zip, relPath(target.main));
+  const links = (doc: Document) =>
+    Array.from(doc.getElementsByTagNameNS(pkg, "Relationship"));
+  const newRelationship = nextId(
+    new Set(links(outRels).map((r) => r.getAttribute("Id")!)),
+    "rId",
+  );
+  const normalized = (el: Element) =>
+    parseXml(
+      Buffer.from(
+        serializer
+          .serializeToString(el)
+          .replaceAll(strictWord, word)
+          .replaceAll(
+            "http://purl.oclc.org/ooxml/officeDocument/relationships",
+            relationshipNs,
+          ),
+      ),
+    ).documentElement;
+  const override = (path: string, type: string) =>
+    partOverride(target, path, type);
+  const sourceType = (name: string) => {
+    const explicit = Array.from(
+      file.manifest.getElementsByTagNameNS(contentTypes, "Override"),
+    ).find((el) => el.getAttribute("PartName") === "/" + name);
+    const def = Array.from(
+      file.manifest.getElementsByTagNameNS(contentTypes, "Default"),
+    ).find(
+      (el) =>
+        el.getAttribute("Extension")?.toLowerCase() ===
+        posix.extname(name).slice(1).toLowerCase(),
+    );
+    return (explicit ?? def)?.getAttribute("ContentType");
+  };
+  const children = (el: Element) =>
+    Array.from(el.childNodes).filter((n): n is Element => n.nodeType === 1);
+  const enabled = (el: Element | undefined) =>
+    !!el &&
+    !["0", "false", "off"].includes(
+      el.getAttributeNS(el.namespaceURI, "val") ?? "",
+    );
+  const linkedPath = (link: Element) =>
+    posix
+      .resolve("/", posix.dirname(file.main), link.getAttribute("Target")!)
+      .slice(1);
+  const settingsLink = links(mainRels).find((link) =>
+    link.getAttribute("Type")?.endsWith("/settings"),
+  );
+  const settings = settingsLink
+    ? await readXml(file.zip, linkedPath(settingsLink))
+    : undefined;
+  const even = enabled(
+    settings &&
+      children(settings.documentElement).find((el) =>
+        isWord(el, "evenAndOddHeaders"),
+      ),
+  );
+  const firstPage = enabled(children(from).find((el) => isWord(el, "titlePg")));
+
+  // Word stores earlier section boundaries in paragraph properties. Omitted
+  // references inherit independently for each header/footer and page variant.
+  const effective = new Map<string, Element>();
+  const isReference = (el: Element) =>
+    isWord(el, "headerReference") || isWord(el, "footerReference");
+  for (const section of elements(file.body)) {
+    if (!isWord(section, "sectPr")) continue;
+    const parent = section.parentNode as Element;
+    if (
+      section !== from &&
+      !(
+        isWord(parent, "pPr") &&
+        parent.parentNode &&
+        isWord(parent.parentNode as Element, "p")
+      )
+    )
+      continue;
+    for (const ref of children(section).filter(isReference)) {
+      const variant = ref.getAttributeNS(ref.namespaceURI, "type");
+      if (
+        variant === "default" ||
+        (variant === "first" && firstPage) ||
+        (variant === "even" && even)
+      )
+        effective.set(ref.localName + "/" + variant, ref);
+    }
+  }
+  const active = new Map<Element, string>();
+  const activeStories = new Map([[file.main, file.stories.get(file.main)!]]);
+  for (const ref of effective.values()) {
+    const kind = isWord(ref, "headerReference") ? "header" : "footer";
+    const rId = Array.from(ref.attributes).find(
+      (a) => a.localName === "id",
+    )?.value;
+    const link = links(mainRels).find(
+      (r) =>
+        r.getAttribute("Id") === rId &&
+        r.getAttribute("Type")?.endsWith("/" + kind),
+    );
+    if (!link) throw unsupported();
+    const path = linkedPath(link);
+    const story = file.stories.get(path);
+    if (!story) throw unsupported();
+    active.set(ref, path);
+    activeStories.set(path, story);
+  }
+  // Keep fields belonging to the active stories only. A different section
+  // may refer to a previous client and should not enter the output package.
+  for (const n of Array.from(file.body.childNodes))
+    if (n !== from) file.body.removeChild(n);
+  const letterhead = { ...file, stories: activeStories };
+  const { fields } = inspectStories(letterhead);
+  for (const field of fields)
+    if (!values.get(field)?.trim())
+      throw new Error(`Renseignez le champ du papier à en-tête : ${field}.`);
+  inspectStories(letterhead, values);
+  let media = 0,
+    story = 0;
+  const layout = [
+    "headerReference",
+    "footerReference",
+    "pgSz",
+    "pgMar",
+    "titlePg",
+    "pgBorders",
+  ];
+  for (const n of Array.from(to.childNodes))
+    if (n.nodeType === 1 && layout.some((name) => isWord(n as Element, name)))
+      to.removeChild(n);
+  const first = to.firstChild;
+  for (const element of [
+    ...effective.values(),
+    ...children(from).filter((el) => !isReference(el)),
+  ]) {
+    if (!layout.some((name) => isWord(element, name))) continue;
+    const copy = to.ownerDocument!.importNode(normalized(element), true);
+    if (
+      isWord(element, "headerReference") ||
+      isWord(element, "footerReference")
+    ) {
+      const kind = isWord(element, "headerReference") ? "header" : "footer";
+      const path = active.get(element)!;
+      const root = normalized(activeStories.get(path)!.documentElement);
+      const used = new Set<string>();
+      for (const child of elements(root)) {
+        if (
+          [
+            "del",
+            "ins",
+            "moveFrom",
+            "moveTo",
+            "commentRangeStart",
+            "commentReference",
+            "vanish",
+            "dataBinding",
+          ].some((name) => isWord(child, name))
+        )
+          throw new Error(
+            "Acceptez les révisions et retirez les commentaires et le texte masqué des en-têtes et pieds de page.",
+          );
+        for (const attr of Array.from(child.attributes))
+          if (
+            attr.namespaceURI === relationshipNs ||
+            attr.localName === "relid"
+          )
+            used.add(attr.value);
+      }
+      const filename = `client-${kind}-${++story}.xml`;
+      const outPath = posix.join(posix.dirname(target.main), filename);
+      // Images linked from the old body, custom XML, comments and properties
+      // never enter the output package, even as unreferenced components.
+      if (used.size) {
+        const originalRels = await readXml(file.zip, relPath(path));
+        const newRels = new DOMImplementation().createDocument(
+          pkg,
+          "Relationships",
+          null,
+        );
+        for (const id of used) {
+          const r = links(originalRels).find(
+            (rel) => rel.getAttribute("Id") === id,
+          );
+          if (!r) throw unsupported();
+          const type = r.getAttribute("Type")?.split("/").pop();
+          const child = newRels.importNode(r, true);
+          child.setAttribute("Type", relationshipNs + "/" + type);
+          if (type === "image" && r.getAttribute("TargetMode") !== "External") {
+            const img = posix
+              .resolve("/", posix.dirname(path), r.getAttribute("Target")!)
+              .slice(1);
+            const mime = sourceType(img);
+            if (!file.zip.file(img) || !mime?.startsWith("image/"))
+              throw unsupported();
+            const fileName = `media/client-logo-${++media}${posix.extname(img)}`;
+            const fullPath = posix.join(posix.dirname(target.main), fileName);
+            target.zip.file(
+              fullPath,
+              await file.zip.file(img)!.async("nodebuffer"),
+            );
+            override(fullPath, mime);
+            child.setAttribute("Target", fileName);
+          } else if (
+            type !== "hyperlink" ||
+            r.getAttribute("TargetMode") !== "External"
+          )
+            throw new Error(
+              "Ce papier à en-tête contient un objet qui ne peut pas être repris dans le courrier.",
+            );
+          newRels.documentElement.appendChild(child);
+        }
+        writeXml(target.zip, relPath(outPath), newRels);
+      }
+      target.zip.file(outPath, serializer.serializeToString(root));
+      override(
+        outPath,
+        `application/vnd.openxmlformats-officedocument.wordprocessingml.${kind}+xml`,
+      );
+      const rel = outRels.createElementNS(pkg, "Relationship");
+      const fresh = newRelationship();
+      rel.setAttribute("Id", fresh);
+      rel.setAttribute("Target", filename);
+      rel.setAttribute("Type", relationshipNs + "/" + kind);
+      outRels.documentElement.appendChild(rel);
+      copy.setAttributeNS(relationshipNs, "r:id", fresh);
+    }
+    to.insertBefore(copy, first);
+  }
+  if (even) {
+    const settings = await readXml(target.zip, "word/settings.xml");
+    if (!settings.getElementsByTagNameNS(word, "evenAndOddHeaders").length)
+      settings.documentElement.appendChild(
+        settings.createElementNS(word, "w:evenAndOddHeaders"),
+      );
+    writeXml(target.zip, "word/settings.xml", settings);
+  }
+  writeXml(target.zip, relPath(target.main), outRels);
+  writeXml(target.zip, target.main, target.stories.get(target.main)!);
+  writeXml(target.zip, "[Content_Types].xml", target.manifest);
+  return target.zip.generateAsync({
+    type: "nodebuffer",
+    compression: "DEFLATE",
+  });
+}

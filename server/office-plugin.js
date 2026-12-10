@@ -16,7 +16,60 @@
     const { id, command, html } = event.data;
     if (typeof id !== "string") return;
     const reply = (value) => send({ type: "result", id, value });
-    if (command === "clauseSelection") {
+    if (command === "exhibitText") {
+      window.Asc.plugin.callCommand(
+        function () {
+          return Api.GetDocument()
+            .GetAllParagraphs()
+            .map(function (p) {
+              return p
+                .GetText()
+                .replace(/[\r\n]+$/, "")
+                .replace(/[\r\n]/g, " ");
+            })
+            .join("\n");
+        },
+        false,
+        false,
+        reply,
+      );
+    } else if (command === "locateExhibit") {
+      const o = event.data.occurrence;
+      if (
+        !o ||
+        !Number.isInteger(o.paragraphIndex) ||
+        !Number.isInteger(o.offset) ||
+        typeof o.reference !== "string" ||
+        typeof o.paragraph !== "string"
+      )
+        return reply(false);
+      window.Asc.scope.exhibit = o;
+      window.Asc.plugin.callCommand(
+        function () {
+          const o = Asc.scope.exhibit;
+          const paragraph =
+            Api.GetDocument().GetAllParagraphs()[o.paragraphIndex];
+          if (
+            !paragraph ||
+            paragraph
+              .GetText()
+              .replace(/[\r\n]/g, " ")
+              .trimEnd() !== o.paragraph.trimEnd()
+          )
+            return false;
+          const range = paragraph.GetRange(
+            o.offset,
+            o.offset + o.reference.length,
+          );
+          if (!range || range.GetText() !== o.reference) return false;
+          range.Select();
+          return true;
+        },
+        false,
+        false,
+        reply,
+      );
+    } else if (command === "clauseSelection") {
       window.Asc.plugin.executeMethod(
         "GetSelectedText",
         [{ ParaSeparator: "\n", TableCellSeparator: "\t" }],

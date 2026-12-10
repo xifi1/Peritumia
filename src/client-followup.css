@@ -1,0 +1,32 @@
+.client-collection-heading,
+.client-request-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+}
+.client-collection-heading h3 {
+  margin: 0.35rem 0;
+}
+.client-collection-heading span,
+.client-request-list small {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.client-request-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+}
+.client-request-list li {
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+}
+.client-request-list li > div:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.client-request-list small {
+  display: block;
+}

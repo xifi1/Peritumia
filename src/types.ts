@@ -17,6 +17,8 @@ export type Piece = {
   matterId: string;
   name: string;
   number?: number;
+  opponentNumber?: number | null;
+  contentHash?: string;
   label?: string;
   date?: string;
   pages: { number: number; text: string; ocr?: boolean }[];

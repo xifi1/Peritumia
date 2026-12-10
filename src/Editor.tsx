@@ -1,3 +1,6 @@
+import { downloadBlob } from "./download";
+import ExhibitCheck, { useExhibitCheck, wordText } from "./ExhibitCheck";
+import type { ExhibitOccurrence } from "../shared/exhibits";
 import { documentText } from "./DocumentText";
 import ClauseLibrary, { type InsertClause } from "./ClauseLibrary";
 import type { DocumentClause } from "../shared/clauses";
@@ -82,6 +85,7 @@ export default function Editor({
   onHistory: () => void;
   historyAvailable: boolean;
 }) {
+  const exhibit = useExhibitCheck();
   const [assistantHidden, setAssistantHidden] = useState(() => {
     try {
       return localStorage.getItem("pt.editor.assistantHidden") === "true";
@@ -219,12 +223,12 @@ export default function Editor({
                   throw new Error(
                     (await r.json()).error || "Export impossible.",
                   );
-                const url = URL.createObjectURL(await r.blob());
-                const a = document.createElement("a");
-                a.href = url;
-                a.download = `${job.draft.title}.${job.action}`;
-                a.click();
-                setTimeout(() => URL.revokeObjectURL(url), 30000);
+                const blob = await r.blob();
+                if (cancelled) return;
+                const name = job.draft.title + "." + job.action;
+                if (job.action === "docx")
+                  await exhibit.beforeDownload(blob, name, job.draft.matterId);
+                else downloadBlob(blob, name);
               }
             } catch (e) {
               if (!cancelled) setError((e as Error).message);
@@ -274,9 +278,12 @@ export default function Editor({
       | "append"
       | "clauseSelection"
       | "insertClause"
-      | "documentClauses",
+      | "documentClauses"
+      | "locateExhibit"
+      | "exhibitText",
     html?: string,
     clause?: InsertClause,
+    occurrence?: ExhibitOccurrence,
   ): Promise<any> {
     if (!plugin.current || !office.current)
       return Promise.reject(
@@ -294,7 +301,14 @@ export default function Editor({
       }, 12000);
       pending.current.set(id, { resolve, reject, timer });
       plugin.current!.postMessage(
-        { channel: office.current!.channel, id, command, html, clause },
+        {
+          channel: office.current!.channel,
+          id,
+          command,
+          html,
+          clause,
+          occurrence,
+        },
         window.location.origin,
       );
     });
@@ -316,6 +330,31 @@ export default function Editor({
     }, 90000);
     download.current = { action, draft: live.current.draft, timer };
     editor.current.downloadAs(action === "pdf" ? "pdf" : "docx");
+  }
+  async function temporaryBlob() {
+    const bytes = Uint8Array.from(
+      atob(live.current.temporaryWord!.base64),
+      (c) => c.charCodeAt(0),
+    );
+    return new Blob([bytes], {
+      type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    });
+  }
+  async function checkCurrent() {
+    setWorking("Vérification des pièces citées…");
+    setError("");
+    try {
+      const text = ready
+        ? await call("exhibitText")
+        : temporaryWord
+          ? await wordText(await temporaryBlob())
+          : documentText(draft.html);
+      await exhibit.inspect(text, draft.matterId);
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setWorking("");
+    }
   }
   async function ask() {
     setError("");
@@ -397,6 +436,15 @@ export default function Editor({
             <ClockCounterClockwise />
           </button>
           <button
+            title="Vérifier les pièces citées"
+            aria-label="Vérifier les pièces citées"
+            disabled={!draft.matterId || !!working || (ready && !bridgeReady)}
+            onClick={() => void checkCurrent()}
+          >
+            <Quotes />
+            <span>Vérifier les pièces</span>
+          </button>
+          <button
             title="Exporter en Word"
             aria-label="Exporter en Word"
             disabled={!ready || !!working}
@@ -447,11 +495,24 @@ export default function Editor({
               {temporaryWord && (
                 <a
                   className="secondary"
-                  download={draft.title + ".docx"}
-                  href={
-                    "data:application/vnd.openxmlformats-officedocument.wordprocessingml.document;base64," +
-                    temporaryWord.base64
-                  }
+                  href="#"
+                  aria-disabled={!!working}
+                  onClick={async (event) => {
+                    event.preventDefault();
+                    if (working) return;
+                    setWorking("Préparation du fichier Word…");
+                    try {
+                      await exhibit.beforeDownload(
+                        await temporaryBlob(),
+                        draft.title + ".docx",
+                        draft.matterId,
+                      );
+                    } catch (e) {
+                      setError((e as Error).message);
+                    } finally {
+                      setWorking("");
+                    }
+                  }}
                 >
                   <DownloadSimple size={16} /> Télécharger la trame Word
                 </a>
@@ -480,6 +541,17 @@ export default function Editor({
           </span>
         </div>
       </section>
+      {exhibit.review && (
+        <ExhibitCheck
+          review={exhibit.review}
+          close={exhibit.close}
+          onLocate={
+            bridgeReady
+              ? (o) => call("locateExhibit", undefined, undefined, o)
+              : undefined
+          }
+        />
+      )}
       {clausesOpen && (
         <ClauseLibrary
           role={role}

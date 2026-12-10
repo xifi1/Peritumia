@@ -1,3 +1,4 @@
+import ExhibitCheck, { useExhibitCheck } from "./ExhibitCheck";
 import SourceReviewPanel from "./SourceReviewPanel";
 import VersionComparison from "./VersionComparison";
 import type { VersionPreview } from "../shared/source-reviews";
@@ -28,6 +29,7 @@ export default function DocumentHistory({
   onClose: () => void;
   onRestored: (draft: Draft) => void;
 }) {
+  const exhibit = useExhibitCheck();
   const [versions, setVersions] = useState<DraftVersion[]>([]);
   const [selected, setSelected] = useState("");
   const [preview, setPreview] = useState<VersionPreview>();
@@ -107,12 +109,11 @@ export default function DocumentHistory({
         throw new Error(
           (await response.json()).error || "Téléchargement impossible.",
         );
-      const url = URL.createObjectURL(await response.blob());
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = `version-${versions.find((v) => v.id === selected)?.number}.docx`;
-      link.click();
-      setTimeout(() => URL.revokeObjectURL(url), 30000);
+      await exhibit.beforeDownload(
+        await response.blob(),
+        `version-${versions.find((v) => v.id === selected)?.number}.docx`,
+        draft.matterId,
+      );
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -127,6 +128,9 @@ export default function DocumentHistory({
         if (!working) onClose();
       }}
     >
+      {exhibit.review && (
+        <ExhibitCheck review={exhibit.review} close={exhibit.close} />
+      )}
       <div className="document-history">
         <p>
           <strong>{draft.title}</strong>

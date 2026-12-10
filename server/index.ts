@@ -1,4 +1,8 @@
 import { matterNotesApi } from "./matter-notes";
+import { feeApi } from "./matter-fees";
+import { clientFollowupApi } from "./client-followup";
+import { deadlineApi } from "./deadlines";
+import { exhibitApi } from "./exhibit-api";
 import { listClauses, changeClause } from "./clauses";
 import { assembleContract } from "./contract-assembly";
 import { teamTemplates } from "./team-templates";
@@ -17,7 +21,7 @@ import { allowedHosts, allowedOrigins, bindHost, serverMode } from "./runtime";
 import express from "express";
 import multer from "multer";
 import { z } from "zod";
-import { randomUUID } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import {
@@ -94,6 +98,10 @@ app.use("/api", requireAuth);
 app.use("/api/account", accountApi);
 app.use("/api/office", officeApi);
 app.use("/api/matters", matterNotesApi);
+app.use("/api/matters", feeApi);
+app.use("/api/matters", clientFollowupApi);
+app.use("/api/matters", exhibitApi);
+app.use("/api", deadlineApi);
 app.use("/api/legi", legiApi);
 const providers = z.enum(providerIds);
 const now = () => new Date().toISOString();
@@ -190,8 +198,12 @@ app.post("/api/models", async (req, res) => {
   });
 });
 app.get("/api/clauses", (_req, res) => res.json(listClauses()));
-app.post("/api/clauses/drafts", (req, res) => res.json(changeClause(req.body, false)));
-app.post("/api/clauses/publish", (req, res) => res.json(changeClause(req.body, true)));
+app.post("/api/clauses/drafts", (req, res) =>
+  res.json(changeClause(req.body, false)),
+);
+app.post("/api/clauses/publish", (req, res) =>
+  res.json(changeClause(req.body, true)),
+);
 app.use("/api/team-templates", teamTemplateApi);
 app.get("/api/state", (_req, res) =>
   res.json({
@@ -325,6 +337,7 @@ app.post(
         name,
         pages,
         size: req.file.size,
+        contentHash: createHash("sha256").update(req.file.buffer).digest("hex"),
         createdAt: now(),
       };
       currentAccess(true);
@@ -337,26 +350,48 @@ app.post(
 );
 app.patch("/api/pieces/:id", (req, res) => {
   currentAccess(true);
-  const piece = get<Piece>("pieces", uuid.parse(req.params.id));
-  if (!piece?.matterId) throw fail("Pièce introuvable.", 404);
   const metadata = z.object({
     label: z.string().trim().min(1).max(240),
     date: z.union([z.iso.date(), z.literal("")]),
+    opponentNumber: z.number().int().min(1).max(999999).nullable().optional(),
   });
   const { expected, ...changes } = metadata
     .extend({ expected: metadata.extend({ label: z.string() }) })
     .parse(req.body);
-  if (
-    expected.label !== (piece.label || piece.name) ||
-    expected.date !== (piece.date || "")
-  )
-    throw fail(
-      "Cette pièce a été modifiée. Rechargez la page avant de réessayer.",
-      409,
-    );
-  const updated = { ...piece, ...changes };
-  put("pieces", updated);
-  res.json(updated);
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    const piece = get<Piece>("pieces", uuid.parse(req.params.id));
+    if (!piece?.matterId) throw fail("Pièce introuvable.", 404);
+    if (
+      expected.label !== (piece.label || piece.name) ||
+      expected.date !== (piece.date || "") ||
+      (changes.opponentNumber !== undefined &&
+        (expected.opponentNumber ?? null) !== (piece.opponentNumber ?? null))
+    )
+      throw fail(
+        "Cette pièce a été modifiée. Rechargez la page avant de réessayer.",
+        409,
+      );
+    if (
+      changes.opponentNumber &&
+      db
+        .prepare(
+          "SELECT 1 FROM records WHERE kind='pieces' AND id != ? AND json_extract(data,'$.matterId')=? AND json_extract(data,'$.opponentNumber')=?",
+        )
+        .get(piece.id, piece.matterId, changes.opponentNumber)
+    )
+      throw fail(
+        "Ce numéro du bordereau adverse est déjà attribué à une autre pièce.",
+        409,
+      );
+    const updated = { ...piece, ...changes };
+    put("pieces", updated);
+    db.exec("COMMIT");
+    res.json(updated);
+  } catch (e) {
+    if (db.isTransaction) db.exec("ROLLBACK");
+    throw e;
+  }
 });
 app.get("/api/matters/:id/piece-register.docx", async (req, res) => {
   const id = uuid.parse(req.params.id);

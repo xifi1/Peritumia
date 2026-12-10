@@ -130,3 +130,12 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 - [x] Créer un modèle vierge dans le cabinet, définir ses champs et ses rubriques, et insérer les réponses dans le texte du document.
 - [x] Essayer le modèle avec des valeurs fictives, publier une version, puis l’utiliser sur un dossier pour générer une trame Word sans IA. [Guide du créateur](README.md#créer-un-modèle-de-rédaction)
 - [x] Importer un fichier DOCX ou DOTX avec l’identité du cabinet. Les documents produits conservent le logo, les mentions et la mise en page de la version utilisée. [Importer le papier à en-tête](README.md#importer-le-papier-à-en-tête-du-cabinet)
+
+### Septième lot — suivi du cabinet et relecture avant communication
+
+- [x] Générer un point d’étape client à partir de faits choisis, relire le courriel et exporter le courrier sur le papier à en-tête du cabinet.
+- [x] Suivre les justificatifs attendus par modèle et préparer une relance ciblée sur les pièces manquantes.
+- [x] Contrôler les mentions de pièces avant l’export Word en distinguant les numéros du cabinet et les numéros adverses.
+- [x] Confirmer une échéance sur sa pièce source, l’attribuer, la retrouver dans l’échéancier et la traiter depuis le dossier.
+- [x] Classer un ZIP e-Barreau, conserver les originaux et sélectionner les pièces à ajouter au bordereau.
+- [x] Éditer un relevé des diligences, provisions et travaux supplémentaires avec la référence de l’accord du client.

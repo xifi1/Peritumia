@@ -14,6 +14,7 @@ export function pieceRegister(matter: Matter, pieces: Piece[]) {
   const rows = [
     ["N°", "Libellé", "Date de la pièce", "Fichier source"],
     ...pieces
+      .filter((piece) => !piece.opponentNumber)
       .sort((a, b) => a.number! - b.number!)
       .map((piece) => [
         String(piece.number),
