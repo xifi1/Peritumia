@@ -1,12 +1,12 @@
 import express from "express";
 import multer from "multer";
+import { requireAdmin } from "./access";
 import {
   getTeamTemplate,
   getTemplateWordFile,
   inspectTemplateUpload,
   maxTemplateBytes,
   publishTemplate,
-  requireTemplateAdmin,
 } from "./team-templates";
 import { createTemplateWordDraft } from "./team-template-render";
 
@@ -23,7 +23,7 @@ const receive = multer({
 }).single("file");
 
 const adminUpload: express.RequestHandler = (req, res, next) => {
-  requireTemplateAdmin();
+  requireAdmin();
   receive(req, res, (error) => {
     if (error instanceof multer.MulterError && error.code === "LIMIT_FILE_SIZE")
       return next(

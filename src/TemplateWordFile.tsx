@@ -5,6 +5,7 @@ import type { WorkflowTemplate } from "../shared/workflows";
 type WordFile = NonNullable<WorkflowTemplate["wordFile"]>;
 
 export default function TemplateWordFile({
+  team,
   info,
   file,
   revisionId,
@@ -12,6 +13,7 @@ export default function TemplateWordFile({
   onChoose,
   onRemove,
 }: {
+  team: boolean;
   info?: WordFile;
   file?: File;
   revisionId?: string;
@@ -55,7 +57,9 @@ export default function TemplateWordFile({
       className="template-field template-word-file"
       disabled={busy || working}
     >
-      <legend>Document Word du cabinet</legend>
+      <legend>
+        {team ? "Document Word du cabinet" : "Document Word personnel"}
+      </legend>
       {info ? (
         <div className="template-file-details">
           <FileDoc size={24} aria-hidden />
@@ -76,7 +80,7 @@ export default function TemplateWordFile({
       ) : (
         <p>
           Reprenez votre papier à en-tête, ses logos, ses coordonnées et ses
-          mentions dans les documents du cabinet.
+          mentions dans vos documents.
         </p>
       )}
       {onChoose && (

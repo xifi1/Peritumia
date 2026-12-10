@@ -134,7 +134,7 @@ Dans une pièce du dossier, sélectionner quelques mots du texte extrait puis **
 
 Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant de publier la révision. Dans **Mes dossiers → Suivi client**, reprenez cette liste ou ajoutez un justificatif à la main. Indiquez qui doit le fournir, marquez-le comme reçu à son arrivée et rattachez le fichier du dossier. Réappliquer la liste conserve l’état des pièces déjà suivies.
 
-**Préparer une relance** reprend les éléments encore attendus de la personne choisie. **Préparer un point d’étape client** permet de choisir les faits à communiquer, d’indiquer les démarches accomplies, de reprendre une échéance confirmée et de préciser l’action attendue. Relisez le texte, puis copiez le courriel ou téléchargez le Word. Un modèle Word publié du cabinet peut fournir l’en-tête et le pied de page. Les notes de passation restent internes.
+**Préparer une relance** reprend les éléments encore attendus de la personne choisie. **Préparer un point d’étape client** permet de choisir les faits à communiquer, d’indiquer les démarches accomplies, de reprendre une échéance confirmée et de préciser l’action attendue. Relisez le texte, puis copiez le courriel ou téléchargez le Word. Un modèle Word publié dans l’espace actif peut fournir l’en-tête et le pied de page. Les notes de passation restent internes.
 
 ### Classer un échange e-Barreau et contrôler les références d’un acte
 
@@ -148,7 +148,7 @@ Depuis la pièce, choisissez **Fixer une échéance depuis cette pièce**, confi
 
 Dans **Honoraires du dossier**, renseignez la mission, la référence de la convention et les conditions convenues. Ajoutez les diligences, les provisions reçues et les travaux supplémentaires proposés. Quand le client donne son accord, passez la ligne en **Travail supplémentaire accepté** et indiquez la référence de l’accord. **Exporter le relevé Word** produit une annexe à remettre au client avec sa facture.
 
-### Relire un document et publier une trame de cabinet
+### Relire un document
 
 Dans **Mes documents**, ouvrez **Historique** sur la carte du document ou depuis la barre d’outils de l’éditeur. Sélectionnez la version à examiner, puis une **Version de référence**. Les passages avant et après apparaissent dans le sens indiqué. Cette comparaison porte sur le texte des paragraphes. La mise en page reste consultable dans le fichier Word de chaque version.
 
@@ -156,23 +156,23 @@ Dans **Mes documents**, ouvrez **Historique** sur la carte du document ou depuis
 
 ### Créer un modèle de rédaction
 
-Dans un espace de cabinet, un administrateur ouvre **Modèles juridiques → Créer un modèle**. Donnez un nom au modèle, choisissez sa catégorie et précisez son usage et le livrable attendu. Ajoutez les champs que la personne chargée du dossier devra renseigner, puis organisez les rubriques du document.
+Dans votre espace individuel, ouvrez **Modèles juridiques → Créer un modèle**. En cabinet, un administrateur peut suivre le même parcours pour publier un modèle à destination de l’équipe. Donnez un nom au modèle, choisissez sa catégorie et précisez son usage et le livrable attendu. Ajoutez les champs à renseigner, organisez les rubriques du document et indiquez les pièces attendues si le dossier en nécessite.
 
 Par exemple, pour une lettre de mission, créez un champ **Nom du client**. Dans le texte d’une rubrique, écrivez « À l’attention de », puis utilisez **Insérer le champ** pour ajouter le nom à cet endroit. Dans **Aperçu du modèle**, essayez une valeur fictive pour vérifier le rendu avant de publier.
 
-Les éditeurs du cabinet retrouvent le modèle publié dans **Modèles juridiques**. Ils remplissent la fiche et choisissent **Créer une trame Word** pour obtenir le texte personnalisé sans IA. Pour adapter une trame existante ou réviser une publication, utilisez **Gérer les modèles du cabinet**. Chaque travail conserve la version avec laquelle il a commencé.
+Le modèle publié apparaît dans **Modèles juridiques** de l’espace où vous l’avez créé. Les modèles de votre espace individuel restent privés, même si vous êtes aussi membre d’un cabinet. Remplissez la fiche et choisissez **Créer une trame Word** pour obtenir le texte personnalisé sans IA. Pour adapter une trame existante ou réviser une publication, ouvrez **Gérer mes modèles** en individuel ou **Gérer les modèles du cabinet** en cabinet. Chaque travail conserve la version avec laquelle il a commencé.
 
-### Importer le papier à en-tête du cabinet
+### Importer votre papier à en-tête
 
 Dans **Modèles juridiques → Créer un modèle**, choisissez **Importer un fichier Word** et sélectionnez un document **DOCX** ou un modèle **DOTX** de 10 Mo maximum. Vous pouvez publier directement un papier à en-tête. Les copies Word conservent le logo incorporé, les coordonnées, les mentions, les en-têtes et pieds de page du fichier d’origine.
 
 Pour personnaliser le document, écrivez par exemple `{{Destinataire}}` aux endroits à remplir avant l’import. Peritumia crée le champ correspondant dans la fiche. Une seule saisie alimente toutes ses occurrences, y compris dans un tableau ou un en-tête. Pour choisir où insérer les rubriques du créateur, placez `{{Contenu}}` seul dans un paragraphe du corps, par exemple entre la formule d’appel et la signature. Sans ce repère, les rubriques sont ajoutées à la fin.
 
-Après publication, ouvrez le modèle, renseignez la fiche et choisissez **Créer une trame Word**. Si vous préparez le texte avec l’assistant, **Ouvrir dans l’éditeur** place la réponse dans le même papier à en-tête. L’historique permet de télécharger le DOCX enregistré. **Gérer les modèles du cabinet** permet de remplacer le fichier pour une nouvelle version.
+Après publication, ouvrez le modèle, renseignez la fiche et choisissez **Créer une trame Word**. Si vous préparez le texte avec l’assistant, **Ouvrir dans l’éditeur** place la réponse dans le même papier à en-tête. L’historique permet de télécharger le DOCX enregistré. Pour remplacer le papier à en-tête, publiez une nouvelle version du modèle depuis son écran de gestion.
 
 ### Assembler un contrat de prestation avec le clausier
 
-Dans **Modèles juridiques**, ouvrez **Contrat de prestation de services** ou une version du cabinet dérivée de ce modèle. Choisissez **Assembler avec le clausier**, puis une variante publiée pour chaque rubrique souhaitée parmi **Recette**, **Facturation** et **Réversibilité**. Si le catalogue est vide, un administrateur peut publier une première variante depuis le clausier d’un document Word.
+Dans **Modèles juridiques**, ouvrez **Contrat de prestation de services** ou une version dérivée de ce modèle dans votre espace. Choisissez **Assembler avec le clausier**, puis une variante publiée pour chaque rubrique souhaitée parmi **Recette**, **Facturation** et **Réversibilité**. Si le catalogue est vide, vous pouvez publier une première variante depuis le clausier d’un document Word dans votre espace individuel ou en tant qu’administrateur du cabinet.
 
 Renseignez la fiche et les champs des clauses. Si deux variantes utilisent `{{Contact de projet}}`, la même saisie alimente les deux passages. Un champ portant le libellé exact d’une question de la fiche en reprend directement la réponse.
 

@@ -32,11 +32,16 @@ function emptyField(): WorkflowField {
   };
 }
 
-function editableTemplate(source?: WorkflowTemplate, revision = false) {
+function editableTemplate(
+  team: boolean,
+  source?: WorkflowTemplate,
+  revision = false,
+) {
   const fields = source?.fields ?? [emptyField()];
+  const suffix = team ? " — cabinet" : " — adaptation personnelle";
   return {
     family: crypto.randomUUID(),
-    title: source ? source.title + (revision ? "" : " — cabinet") : "",
+    title: source ? source.title + (revision ? "" : suffix) : "",
     category: source?.category ?? "Conseil",
     description: source?.description ?? "",
     output: source?.output ?? "",
@@ -262,12 +267,14 @@ function SectionEditor({
 
 function TemplatePreview({
   draft,
+  team,
   answers,
   setAnswer,
   file,
   revisionId,
 }: {
   draft: Draft;
+  team: boolean;
   answers: Record<string, string>;
   setAnswer: (id: string, value: string) => void;
   file?: File;
@@ -335,6 +342,7 @@ function TemplatePreview({
         {draft.wordFile && (
           <>
             <TemplateWordFile
+              team={team}
               info={draft.wordFile}
               file={file}
               revisionId={revisionId}
@@ -367,11 +375,13 @@ function TemplatePreview({
 
 export default function TeamTemplateEditor({
   initialMode,
+  team,
   latest,
   onPublished,
   onClose,
 }: {
   initialMode: EditorMode;
+  team: boolean;
   latest: TeamTemplate[];
   onPublished: (t: TeamTemplate) => void;
   onClose: () => void;
@@ -380,7 +390,7 @@ export default function TeamTemplateEditor({
   const [source, setSource] = useState<
     WorkflowTemplate | TeamTemplate | undefined
   >(initialMode === "manage" ? builtIns[0] : undefined);
-  const [draft, setDraft] = useState(() => editableTemplate(source));
+  const [draft, setDraft] = useState(() => editableTemplate(team, source));
   const [newFile, setNewFile] = useState<File>();
   const [inspecting, setInspecting] = useState(false);
   const [publishing, setPublishing] = useState(false);
@@ -419,7 +429,7 @@ export default function TeamTemplateEditor({
       revisions.find((t) => t.id === id) ??
       builtIns.find((item) => item.id === id);
     setSource(next);
-    setDraft(editableTemplate(next, Boolean(next && "family" in next)));
+    setDraft(editableTemplate(team, next, Boolean(next && "family" in next)));
     setNewFile(undefined);
     setError("");
     setAnswers({});
@@ -470,7 +480,7 @@ export default function TeamTemplateEditor({
         info.name
           .replace(/\.(docx|dotx)$/i, "")
           .trim()
-          .slice(0, 180) || "Document du cabinet";
+          .slice(0, 180) || "Document Word";
       update({
         sections,
         ...bindFields({ ...draft, sections }, fields),
@@ -478,7 +488,7 @@ export default function TeamTemplateEditor({
         output: draft.output.trim() ? draft.output : title,
         description: draft.description.trim()
           ? draft.description
-          : `Préparer le document « ${title} » du cabinet.`,
+          : `Préparer le document « ${title} ».`,
         wordFile: info,
       });
       setNewFile(file);
@@ -586,11 +596,7 @@ export default function TeamTemplateEditor({
   }
   return (
     <Modal
-      title={
-        initialMode === "create"
-          ? "Créer un modèle du cabinet"
-          : "Publier un modèle du cabinet"
-      }
+      title={`${initialMode === "create" ? "Créer" : "Publier"} un modèle ${team ? "du cabinet" : "personnel"}`}
       wide
       onClose={close}
     >
@@ -658,6 +664,7 @@ export default function TeamTemplateEditor({
           ) : (
             <TemplatePreview
               draft={draft}
+              team={team}
               answers={answers}
               file={newFile}
               revisionId={previous?.id}
@@ -697,6 +704,7 @@ export default function TeamTemplateEditor({
             )}
             <TemplateWordFile
               key={draft.family}
+              team={team}
               info={draft.wordFile}
               file={newFile}
               revisionId={previous?.id}
@@ -927,7 +935,9 @@ export default function TeamTemplateEditor({
           <span className="template-publication-note">
             {preview && !ready
               ? "Complétez la fiche du modèle pour le publier."
-              : "Visible par les membres du cabinet après publication."}
+              : team
+                ? "Visible par les membres du cabinet après publication."
+                : "Ce modèle sera disponible dans votre espace personnel."}
           </span>
           <button
             type="button"

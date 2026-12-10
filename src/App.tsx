@@ -1665,7 +1665,8 @@ export default function App({
         {page === "templates" && (
           <WorkflowLibrary
             custom={state.teamTemplates ?? []}
-            manageTemplates={canManage && identity.workspace.kind === "team"}
+            manageTemplates={canManage}
+            team={scope === "team"}
             onPublish={(template) => {
               setState((old) => ({
                 ...old,
@@ -1677,7 +1678,7 @@ export default function App({
                 ],
               }));
               setNotice(
-                `Modèle publié dans le cabinet · ${template.title} (v${template.revision}).`,
+                `Modèle publié dans ${scope === "team" ? "le cabinet" : "votre espace personnel"} · ${template.title} (v${template.revision}).`,
               );
             }}
             matters={state.matters}

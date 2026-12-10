@@ -199,7 +199,8 @@ export default function Onboarding({
                 />
                 <strong>Individuel</strong>
                 <span>
-                  Vos dossiers, vos clés IA et votre connexion Openlegi.
+                  Créez vos dossiers et vos modèles dans un espace privé.
+                  Configurez vos propres accès IA et Openlegi.
                 </span>
               </label>
               <label>
@@ -212,8 +213,8 @@ export default function Onboarding({
                 />
                 <strong>Cabinet / équipe</strong>
                 <span>
-                  Des accès IA et Openlegi configurés par les administrateurs
-                  pour les membres.
+                  Partagez des dossiers et des modèles avec votre équipe. Les
+                  administrateurs configurent les accès IA et Openlegi.
                 </span>
               </label>
             </div>

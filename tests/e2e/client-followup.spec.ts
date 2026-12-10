@@ -6,6 +6,104 @@ import JSZip from "jszip";
 import { test, expect } from "./fixtures";
 const headers = { "x-peritumia-client": "local" };
 
+test("Un avocat indépendant utilise sa liste de justificatifs et conserve son modèle dans son espace personnel", async ({
+  account,
+  context,
+  page,
+}) => {
+  const personal = account.identity.workspace;
+  expect(personal.kind).toBe("individual");
+  const matter = await context.request.post("/api/matters", {
+    headers,
+    data: {
+      title: "Dossier de succession",
+      client: "Client fictif",
+      area: "Civil",
+      visibility: "private",
+    },
+  });
+  expect(matter.ok()).toBe(true);
+
+  await page.goto("/app");
+  const library = page.getByRole("button", {
+    name: "Modèles juridiques",
+    exact: true,
+  });
+  await library.click();
+  await page
+    .getByRole("button", { name: "Créer un modèle", exact: true })
+    .click();
+  const modal = page.getByRole("dialog");
+  const title = "Collecte pour une succession";
+  await modal.getByLabel("Nom du modèle").fill(title);
+  await modal
+    .getByLabel("Description", { exact: true })
+    .fill("Préparer la succession.");
+  await modal.getByLabel("Livrable attendu").fill("Courrier au client");
+  await modal.getByLabel("Libellé", { exact: true }).fill("Destinataire");
+  await modal.getByLabel("Titre de rubrique").fill("Justificatifs à fournir");
+  await modal
+    .getByLabel("Consigne", { exact: true })
+    .fill("Préciser les pièces attendues.");
+  await modal
+    .getByLabel("Pièces attendues du modèle")
+    .fill("Acte de décès\nLivret de famille");
+  await modal.getByRole("button", { name: "Publier la version 1" }).click();
+  const published = page.getByRole("button", { name: new RegExp(title) });
+  await expect(published).toBeVisible();
+
+  await page.getByRole("button", { name: "Mes dossiers", exact: true }).click();
+  await page.getByRole("button", { name: /Dossier de succession/ }).click();
+  const followup = page.getByRole("region", { name: "Suivi client" });
+  await followup
+    .getByRole("button", { name: "Reprendre la liste d’un modèle" })
+    .click();
+  await modal
+    .getByLabel("Modèle de collecte")
+    .selectOption({ label: title + " · v1" });
+  await modal
+    .getByRole("button", { name: "Ajouter les pièces au suivi" })
+    .click();
+  await expect(followup.getByText("0 sur 2 reçues")).toBeVisible();
+  await expect(
+    followup.getByText("Acte de décès", { exact: true }),
+  ).toBeVisible();
+  await expect(
+    followup.getByText("Livret de famille", { exact: true }),
+  ).toBeVisible();
+
+  const profile = page.getByRole("button", { name: "Mon compte", exact: true });
+  await profile.click();
+  await page
+    .getByLabel("Nom du nouveau cabinet")
+    .fill("Cabinet des successions");
+  await page.getByRole("button", { name: "Créer le cabinet" }).click();
+  await page.getByRole("button", { name: "Reprendre plus tard" }).click();
+  const home = page.getByRole("heading", { name: "Votre espace de travail" });
+  await expect(home).toBeVisible();
+  await library.click();
+  await page.getByLabel("Rechercher un modèle").fill(title);
+  await expect(
+    page.getByText("Aucun modèle trouvé", { exact: true }),
+  ).toBeVisible();
+  await expect(published).toHaveCount(0);
+
+  await profile.click();
+  await page.getByLabel("Espace actif").selectOption(personal.id);
+  await expect(home).toBeVisible();
+  await library.click();
+  await expect(published).toBeVisible();
+  await page.getByRole("button", { name: "Gérer mes modèles" }).click();
+  await modal
+    .getByRole("combobox", { name: "Trame à adapter" })
+    .selectOption({ label: title + " · v1" });
+  await modal
+    .getByLabel("Pièces attendues du modèle")
+    .fill("Acte de décès\nLivret de famille\nTestament");
+  await modal.getByRole("button", { name: "Publier la version 2" }).click();
+  await expect(published).toContainText("Personnel · v2");
+});
+
 test("Un point d’étape sur papier à en-tête réclame seulement les deux justificatifs manquants et préserve la passation interne", async ({
   page,
   context,

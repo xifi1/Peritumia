@@ -57,21 +57,9 @@ export function getTemplateWordFile(id: string): Buffer | undefined {
   return Buffer.from(row.content as Uint8Array);
 }
 
-export function requireTemplateAdmin() {
-  const { workspaceId } = requireAdmin();
-  if (
-    db.prepare("SELECT kind FROM workspaces WHERE id=?").get(workspaceId)
-      ?.kind !== "team"
-  )
-    throw Object.assign(new Error("Choisissez un espace de cabinet."), {
-      status: 403,
-    });
-  return workspaceId;
-}
-
 export const maxTemplateBytes = 10 * 1024 * 1024;
 export async function inspectTemplateUpload(name: string, buffer: Buffer) {
-  requireTemplateAdmin();
+  requireAdmin();
   if (
     !/\.(docx|dotx)$/i.test(name) ||
     /[\x00-\x1f/\\]/.test(name) ||
@@ -83,7 +71,7 @@ export async function inspectTemplateUpload(name: string, buffer: Buffer) {
   if (buffer.length > maxTemplateBytes)
     throw new Error("Le modèle Word dépasse 10 Mo.");
   const inspected = await inspectWordTemplate(buffer);
-  requireTemplateAdmin();
+  requireAdmin();
   if (
     inspected.fields.length > 15 ||
     inspected.fields.some((f) => f.length > 180)
@@ -161,7 +149,7 @@ export function publishTemplate(
   input: unknown,
   upload?: Awaited<ReturnType<typeof inspectTemplateUpload>>,
 ) {
-  const ws = requireTemplateAdmin();
+  const { workspaceId } = requireAdmin();
   const data = schema.parse(input);
   if (upload && data.removeWordFile)
     throw new Error("Choisissez de remplacer ou de retirer le fichier Word.");
@@ -212,7 +200,7 @@ export function publishTemplate(
         previous.baseId !== data.baseId ||
         previous.family !== data.family)
     )
-      throw Object.assign(new Error("Modèle du cabinet introuvable."), {
+      throw Object.assign(new Error("Modèle introuvable dans cet espace."), {
         status: 404,
       });
     const family = data.family;
@@ -302,20 +290,20 @@ export function publishTemplate(
       return published;
     }
     db.prepare("INSERT INTO team_templates VALUES(?,?,?,?)").run(
-      ws,
+      workspaceId,
       family,
       revision,
       JSON.stringify(template),
     );
     if (upload)
       db.prepare("INSERT OR IGNORE INTO team_word_files VALUES(?,?,?)").run(
-        ws,
+        workspaceId,
         upload.digest,
         upload.buffer,
       );
     if (digest)
       db.prepare("INSERT INTO team_template_files VALUES(?,?,?,?)").run(
-        ws,
+        workspaceId,
         family,
         revision,
         digest,

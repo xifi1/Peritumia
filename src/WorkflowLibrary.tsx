@@ -29,6 +29,7 @@ import type { Matter, Piece } from "./types";
 type Props = {
   custom: TeamTemplate[];
   manageTemplates: boolean;
+  team: boolean;
   onPublish: (template: TeamTemplate) => void;
   matters: Matter[];
   pieces: Piece[];
@@ -84,7 +85,9 @@ export default function WorkflowLibrary(props: Props) {
               Créer un modèle
             </button>
             <button className="secondary" onClick={() => setEditing("manage")}>
-              Gérer les modèles du cabinet
+              {props.team
+                ? "Gérer les modèles du cabinet"
+                : "Gérer mes modèles"}
             </button>
           </div>
         )}
@@ -92,6 +95,7 @@ export default function WorkflowLibrary(props: Props) {
       {editing && (
         <TeamTemplateEditor
           initialMode={editing}
+          team={props.team}
           latest={latest}
           onClose={() => setEditing(null)}
           onPublished={(t) => {
@@ -143,7 +147,8 @@ export default function WorkflowLibrary(props: Props) {
           >
             <div className="workflow-copy">
               <span className="eyebrow">
-                {"revision" in t && `Cabinet · v${t.revision} · `}
+                {"revision" in t &&
+                  `${props.team ? "Cabinet" : "Personnel"} · v${t.revision} · `}
                 {t.category} · {t.kind === "draft" ? "Rédaction" : "Analyse"}
               </span>
               <h2>{t.title}</h2>
@@ -412,7 +417,10 @@ function Preparation({
           )}
           {template.wordFile && (
             <p className="workflow-required-note">
-              Document Word du cabinet · {template.wordFile.name}
+              {props.team
+                ? "Document Word du cabinet"
+                : "Document Word personnel"}{" "}
+              · {template.wordFile.name}
             </p>
           )}
           {template.fields.some((f) => f.required) && (
@@ -613,7 +621,7 @@ function Preparation({
           {working && <Busy text={working} />}
           <p className="workflow-required-note">
             {template.wordFile
-              ? "Le document Word reprend le fichier du cabinet et les réponses de cette fiche."
+              ? "Le document Word reprend le fichier importé et les réponses de cette fiche."
               : template.kind === "draft"
                 ? "La trame Word reprend vos réponses et le plan. L’assistant ouvre une demande que vous pourrez relire avant l’envoi."
                 : "Vous pourrez relire la demande dans l’assistant avant de l’envoyer."}

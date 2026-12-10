@@ -1,5 +1,5 @@
 import { test, expect, register } from "./fixtures";
-import type { APIRequestContext } from "@playwright/test";
+import type { APIRequestContext, Page } from "@playwright/test";
 import mammoth from "mammoth";
 import { createCanvas } from "@napi-rs/canvas";
 import {
@@ -15,23 +15,40 @@ import JSZip from "jszip";
 import { readFile } from "node:fs/promises";
 const headers = { "x-peritumia-client": "local" };
 
-test("Importer le papier à en-tête et retrouver le logo, les mentions et le destinataire dans le Word", async ({
-  page,
-  context,
-}, testInfo) => {
-  const api = context.request;
-  expect(
-    (
-      await api.post("/api/account/teams", {
-        headers,
-        data: { name: "Cabinet des Aulnes" },
-      })
-    ).ok(),
-  ).toBe(true);
-  await api.post("/api/account/onboarding", {
-    headers,
-    data: { step: 0, status: "deferred" },
+for (const scope of ["personal", "team"] as const) {
+  const space = scope === "personal" ? "Espace individuel" : "Cabinet";
+  test(`${space} : importer son papier à en-tête et retrouver le logo, les mentions et le destinataire dans le Word`, async ({
+    page,
+    context,
+  }) => {
+    const api = context.request;
+    if (scope === "team") {
+      expect(
+        (
+          await api.post("/api/account/teams", {
+            headers,
+            data: { name: "Cabinet des Aulnes" },
+          })
+        ).ok(),
+      ).toBe(true);
+      expect(
+        (
+          await api.post("/api/account/onboarding", {
+            headers,
+            data: { step: 0, status: "deferred" },
+          })
+        ).ok(),
+      ).toBe(true);
+    }
+    await checkLetterhead(page, api, scope);
   });
+}
+
+async function checkLetterhead(
+  page: Page,
+  api: APIRequestContext,
+  scope: "personal" | "team",
+) {
   const logo = createCanvas(120, 80);
   const pen = logo.getContext("2d");
   pen.fillStyle = "#24504a";
@@ -46,7 +63,7 @@ test("Importer le papier à en-tête et retrouver le logo, les mentions et le de
   await page.route("**/api/status", async (route) => {
     const response = await route.fetch();
     const json = await response.json();
-    json.keys.openai.team = true;
+    json.keys.openai[scope] = true;
     await route.fulfill({ response, json });
   });
   await page.route("**/api/chat", (route) =>
@@ -136,7 +153,10 @@ test("Importer le papier à en-tête et retrouver le logo, les mentions et le de
     .fill("Nous accompagnons {{Destinataire}}.");
   await modal.getByRole("button", { name: "Publier la version 1" }).click();
   const published = page.getByRole("button", {
-    name: /Cabinet · v1 .*Lettre du cabinet/,
+    name:
+      scope === "team"
+        ? /Cabinet · v1 .*Lettre du cabinet/
+        : /Personnel · v1 .*Lettre du cabinet/,
   });
   await published.click();
   await modal.getByLabel("Destinataire").fill("Atelier du Parc");
@@ -151,9 +171,7 @@ test("Importer le papier à en-tête et retrouver le logo, les mentions et le de
   await modal
     .getByRole("button", { name: "Télécharger cette version" })
     .click();
-  const generated = testInfo.outputPath("lettre-cabinet.docx");
-  await (await download).saveAs(generated);
-  const binary = await readFile(generated);
+  const binary = await readFile((await (await download).path())!);
   const archive = await JSZip.loadAsync(binary);
   expect(
     await archive.file(/word\/header\d+\.xml$/)[0].async("string"),
@@ -221,7 +239,7 @@ test("Importer le papier à en-tête et retrouver le logo, les mentions et le de
   ).value;
   expect(tempText).toContain("Nous accompagnons Trame éphémère.");
   expect((await state()).drafts).toEqual(saved.drafts);
-});
+}
 
 async function savedWordText(api: APIRequestContext, title: string) {
   const state = await (await api.get("/api/state", { headers })).json();

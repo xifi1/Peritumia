@@ -76,7 +76,7 @@ export function prepareWorkflow(
       throw fail(
         "Les textes types remplis dépassent 100 000 caractères. Raccourcissez-les avant l’envoi à l’assistant.",
       );
-    return `${heading}\nTexte type du cabinet à reprendre (JSON) : ${JSON.stringify(text)}`;
+    return `${heading}\nTexte type du modèle à reprendre (JSON) : ${JSON.stringify(text)}`;
   });
   const instructions = `PARCOURS MÉTIER : ${template.title}.
 Livrable attendu : ${template.output}.

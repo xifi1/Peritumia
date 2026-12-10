@@ -9,11 +9,11 @@ import JSZip from "jszip";
 import { DOMParser } from "@xmldom/xmldom";
 import { runWithAccess, type Role } from "../server/access";
 
-test("Fichiers Word privés et versionnés du cabinet", async (t) => {
+test("Fichiers Word privés et versionnés de chaque espace", async (t) => {
   const dir = mkdtempSync(join(tmpdir(), "peritumia-word-files-"));
   process.env.DATA_DIR = dir;
   await import("../server/auth");
-  const { db, list, draftVersions, getDraftVersion } =
+  const { db, get, list, draftVersions, getDraftVersion } =
     await import("../server/store");
   const {
     inspectTemplateUpload,
@@ -279,5 +279,56 @@ test("Fichiers Word privés et versionnés du cabinet", async (t) => {
   assert.deepEqual(
     act("reader", () => getTemplateWordFile(v4.id)),
     withFields.buffer,
+  );
+
+  await t.test(
+    "L’indépendant importe, révise et utilise son propre modèle Word",
+    async () => {
+      const workspaceId = randomUUID();
+      db.prepare("INSERT INTO workspaces VALUES(?,?,?)").run(
+        workspaceId,
+        "Espace personnel",
+        "individual",
+      );
+      const personal = <T>(fn: () => T) => act("admin", fn, workspaceId);
+      assert.deepEqual(personal(teamTemplates), []);
+      assert.equal(
+        personal(() => getTemplateWordFile(v1.id)),
+        undefined,
+      );
+      assert.throws(() => personal(() => publishTemplate(revision)), {
+        status: 404,
+      });
+
+      const upload = await personal(() =>
+        inspectTemplateUpload("Ma correspondance.docx", withFields.buffer),
+      );
+      const input = { ...model, title: "Ma correspondance", fields, sections };
+      const first = personal(() => publishTemplate(input, upload));
+      const second = personal(() =>
+        publishTemplate({ ...input, previousId: first.id }),
+      );
+      assert.equal(first.id, v1.id);
+      assert.equal(second.revision, 2);
+      assert.deepEqual(personal(teamTemplates), [second, first]);
+      assert.deepEqual(
+        personal(() => getTemplateWordFile(second.id)),
+        upload.buffer,
+      );
+      assert.deepEqual(
+        act("admin", () => getTemplateWordFile(second.id)),
+        a.buffer,
+      );
+      const draft = await personal(() =>
+        createTemplateWordDraft(second.id, req),
+      );
+      assert.ok("id" in draft && draft.id);
+      assert.match(draft.html, /Mission pour Atelier &amp; Associés/);
+      assert.equal(personal(() => list("drafts")).length, 1);
+      assert.equal(
+        act("admin", () => get("drafts", draft.id)),
+        undefined,
+      );
+    },
   );
 });
