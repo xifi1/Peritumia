@@ -15,7 +15,7 @@ import type { Piece } from "../src/types";
 import { currentAccess, requireAdmin } from "./access";
 import { documentRequestSignal, uploadAdmission } from "./document-upload";
 import { documentError } from "./document-zip";
-import "./client-followup";
+import { clientFollowup } from "./client-followup";
 import { extractDocument, checkDepositWord } from "./documents";
 import { attachOriginal } from "./matter-delivery";
 import { db, get, saveImportedPiece } from "./store";
@@ -556,13 +556,14 @@ clientDepositApi.post(
   "/:matter/client/submissions/:id/:receipt/accept",
   trackAcceptance,
   async (req, res) => {
+    const matterId = String(req.params.matter);
     await acceptDeposit(
-      String(req.params.matter),
+      matterId,
       String(req.params.id),
       String(req.params.receipt),
       documentRequestSignal(res),
     );
-    res.json({ ok: true });
+    res.json({ ok: true, followup: clientFollowup(matterId) });
   },
 );
 clientDepositApi.post(

@@ -1,4 +1,10 @@
-import { useEffect, useState, type FormEvent } from "react";
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import { api } from "./api";
 import { DepositMailbox, makeDepositLink } from "./ClientDeposits";
 import { Modal } from "./components";
@@ -55,29 +61,37 @@ export default function ClientFollowup({
   const [letter, setLetter] = useState<ClientLetter["kind"]>();
   const [showList, setShowList] = useState(false);
   const [model, setModel] = useState("");
+  const activeRead = useRef<AbortController | null>(null);
   const latest = latestTemplates(templates);
   const lists = [...latest, ...workflowTemplates].filter(
     (t) => t.expectedPieces?.length,
   );
+  const readFollowup = useCallback(async () => {
+    activeRead.current?.abort();
+    const read = new AbortController();
+    activeRead.current = read;
+    try {
+      const value = await api<FollowupData>(
+        path,
+        undefined,
+        undefined,
+        read.signal,
+      );
+      if (!read.signal.aborted) {
+        setData(value);
+        setError("");
+      }
+    } catch (e) {
+      if (!read.signal.aborted) throw e;
+    }
+  }, [path]);
   useEffect(() => {
-    let current = true;
-    api<FollowupData>(path)
-      .then((value) => {
-        if (current) {
-          setData(value);
-          setError("");
-        }
-      })
-      .catch((e) => {
-        if (current) {
-          setData(undefined);
-          setError(e.message);
-        }
-      });
-    return () => {
-      current = false;
-    };
-  }, [path, refreshKey, reload]);
+    void readFollowup().catch((e) => {
+      setData(undefined);
+      setError(e.message);
+    });
+    return () => activeRead.current?.abort();
+  }, [readFollowup, refreshKey, reload]);
   async function mutate(fn: () => Promise<unknown>) {
     setBusy(true);
     setError("");
@@ -85,7 +99,7 @@ export default function ClientFollowup({
       await fn();
       setEdit(undefined);
       setShowList(false);
-      setData(await api<FollowupData>(path));
+      await readFollowup();
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -246,10 +260,12 @@ export default function ClientFollowup({
           matterId={matter.id}
           readOnly={readOnly}
           refreshKey={reload}
-          onAccepted={async () => {
-            setReload((n) => n + 1);
-            await onPiecesChanged?.();
+          onAccepted={(followup) => {
+            activeRead.current?.abort();
+            setData(followup);
+            setError("");
           }}
+          onPiecesChanged={onPiecesChanged}
         />
       )}
       {edit && (

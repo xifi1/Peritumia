@@ -170,6 +170,14 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
     );
     await submit("Décompte", "Pages un et deux", "décompte-complet.txt");
     await mail.getByRole("button", { name: "Actualiser les dépôts" }).click();
+    // Both follow-up reads can fail after the server has committed an acceptance.
+    // The receipt count must be available from the successful write itself.
+    await page.route(`**/api/matters/${matter.id}/client`, (route) =>
+      route.fulfill({
+        status: 503,
+        json: { error: "Suivi momentanément indisponible." },
+      }),
+    );
     await page.route(
       "**/api/state",
       (route) =>
@@ -181,7 +189,11 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
     );
     await bill.getByRole("button", { name: "Accepter au dossier" }).click();
     await expect(followup.getByText("2 sur 3 reçues")).toBeVisible();
+    await expect(
+      followup.getByRole("button", { name: "Remettre en attente Décompte" }),
+    ).toBeVisible();
     await expect(mail.getByRole("alert")).toContainText("Pièce acceptée.");
+    await page.unroute(`**/api/matters/${matter.id}/client`);
     await mail.getByRole("button", { name: "Actualiser les dépôts" }).click();
     await expect(mail.getByRole("alert")).toHaveCount(0);
     admin.once("dialog", (dialog) => dialog.accept());

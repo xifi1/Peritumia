@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { depositLabels, type CabinetDeposit } from "../shared/client-deposits";
+import type { FollowupData } from "../shared/client-followup";
 import { api } from "./api";
 import { downloadBlob } from "./download";
 import "./client-deposits.css";
@@ -21,11 +22,13 @@ export function DepositMailbox({
   matterId,
   readOnly,
   onAccepted,
+  onPiecesChanged,
   refreshKey,
 }: {
   matterId: string;
   readOnly: boolean;
-  onAccepted: () => Promise<void>;
+  onAccepted: (data: FollowupData) => void;
+  onPiecesChanged?: () => void | Promise<void>;
   refreshKey: number;
 }) {
   const path = `/matters/${matterId}/client`;
@@ -65,6 +68,14 @@ export function DepositMailbox({
       setBusy(false);
     }
   }
+  async function refreshPieces() {
+    try {
+      await onPiecesChanged?.();
+      setRefreshError("");
+    } catch (e) {
+      setRefreshError((e as Error).message);
+    }
+  }
   return (
     <section className="deposit-mailbox" aria-label="Dépôts clients">
       <div className="client-collection-heading">
@@ -74,10 +85,7 @@ export function DepositMailbox({
           disabled={busy}
           onClick={() => {
             setRefresh((n) => n + 1);
-            if (refreshError)
-              void onAccepted()
-                .then(() => setRefreshError(""))
-                .catch((e) => setRefreshError(e.message));
+            if (refreshError) void refreshPieces();
           }}
         >
           Actualiser les dépôts
@@ -152,13 +160,11 @@ export function DepositMailbox({
                             disabled={busy}
                             onClick={() =>
                               void perform(async () => {
-                                await api(base + "/accept", {});
-                                try {
-                                  await onAccepted();
-                                  setRefreshError("");
-                                } catch (e) {
-                                  setRefreshError((e as Error).message);
-                                }
+                                const { followup } = await api<{
+                                  followup: FollowupData;
+                                }>(base + "/accept", {});
+                                onAccepted(followup);
+                                await refreshPieces();
                               })
                             }
                           >
