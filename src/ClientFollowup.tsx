@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
+import { DepositMailbox, makeDepositLink } from "./ClientDeposits";
 import { Modal } from "./components";
 import type { Matter, Piece } from "./types";
 import type {
@@ -7,7 +8,7 @@ import type {
   RequestedPiece,
   ClientLetter,
 } from "../shared/client-followup";
-import type { TeamTemplate } from "../shared/workflows";
+import { workflowTemplates, type TeamTemplate } from "../shared/workflows";
 import type { Deadline } from "../shared/deadlines";
 import "./client-followup.css";
 
@@ -17,6 +18,7 @@ type Props = {
   templates: TeamTemplate[];
   readOnly: boolean;
   refreshKey?: number;
+  onPiecesChanged?: () => void | Promise<void>;
 };
 
 const emptyRequest = (): RequestedPiece => ({
@@ -42,6 +44,7 @@ export default function ClientFollowup({
   templates,
   readOnly,
   refreshKey,
+  onPiecesChanged,
 }: Props) {
   const path = "/matters/" + matter.id + "/client";
   const [data, setData] = useState<FollowupData>();
@@ -53,7 +56,9 @@ export default function ClientFollowup({
   const [showList, setShowList] = useState(false);
   const [model, setModel] = useState("");
   const latest = latestTemplates(templates);
-  const lists = latest.filter((t) => t.expectedPieces?.length);
+  const lists = [...latest, ...workflowTemplates].filter(
+    (t) => t.expectedPieces?.length,
+  );
   useEffect(() => {
     let current = true;
     api<FollowupData>(path)
@@ -236,6 +241,17 @@ export default function ClientFollowup({
           </>
         )
       )}
+      {data && (
+        <DepositMailbox
+          matterId={matter.id}
+          readOnly={readOnly}
+          refreshKey={reload}
+          onAccepted={async () => {
+            setReload((n) => n + 1);
+            await onPiecesChanged?.();
+          }}
+        />
+      )}
       {edit && (
         <Modal
           title={
@@ -363,7 +379,8 @@ export default function ClientFollowup({
               <select value={model} onChange={(e) => setModel(e.target.value)}>
                 {lists.map((t) => (
                   <option value={t.id} key={t.id}>
-                    {t.title} · v{t.revision}
+                    {t.title}
+                    {"revision" in t ? ` · v${t.revision}` : ""}
                   </option>
                 ))}
               </select>
@@ -392,6 +409,7 @@ export default function ClientFollowup({
           data={data}
           kind={letter}
           templates={latest.filter((t) => t.wordFile)}
+          onLinkCreated={() => setReload((n) => n + 1)}
           onClose={() => setLetter(undefined)}
           onReload={() => {
             setLetter(undefined);
@@ -409,6 +427,7 @@ function LetterComposer({
   kind,
   templates,
   onClose,
+  onLinkCreated,
   onReload,
 }: {
   matter: Matter;
@@ -417,6 +436,7 @@ function LetterComposer({
   templates: TeamTemplate[];
   onClose: () => void;
   onReload: () => void;
+  onLinkCreated: () => void;
 }) {
   const path = "/matters/" + matter.id + "/client";
   const pending = data.requests.filter((r) => !r.received);
@@ -455,6 +475,8 @@ function LetterComposer({
     selection: ClientLetter;
     text: string;
   }>();
+  const [expiry, setExpiry] = useState(7);
+  const [includedLink, setIncludedLink] = useState(false);
   const [paper, setPaper] = useState("");
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [error, setError] = useState("");
@@ -701,6 +723,50 @@ function LetterComposer({
               }}
             />
           </label>
+          {kind === "reminder" && !includedLink && (
+            <div className="button-row">
+              <label>
+                Validité du lien de dépôt
+                <select
+                  value={expiry}
+                  onChange={(event) => setExpiry(Number(event.target.value))}
+                >
+                  {[1, 3, 7, 14, 30].map((days) => (
+                    <option value={days} key={days}>
+                      {days} jour{days > 1 ? "s" : ""}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <button
+                type="button"
+                className="secondary"
+                disabled={busy || stale}
+                onClick={() =>
+                  void execute(async () => {
+                    const link = await makeDepositLink(
+                      matter.id,
+                      review.selection.requests,
+                      expiry,
+                    );
+                    setReview({
+                      ...review,
+                      text:
+                        review.text +
+                        "\n\nDéposez vos justificatifs avant le " +
+                        new Date(link.expiresAt).toLocaleString("fr-FR") +
+                        " en ouvrant ce lien personnel :\n" +
+                        link.url,
+                    });
+                    setIncludedLink(true);
+                    onLinkCreated();
+                  })
+                }
+              >
+                Joindre un lien de dépôt
+              </button>
+            </div>
+          )}
           {!!templates.length && (
             <label>
               Papier à en-tête pour Word
@@ -763,6 +829,7 @@ function LetterComposer({
               disabled={busy}
               onClick={() => {
                 setReview(undefined);
+                setIncludedLink(false);
                 setError("");
                 setCopied(false);
               }}

@@ -57,9 +57,10 @@ function sectionsHtml(
       .split(/\r\n?|\n/)
       .map((p) => `<p>${escapeHtml(p)}</p>`)
       .join("");
-    const instruction = section.instruction
-      ? `<p><em>${escapeHtml(section.instruction)}</em></p>`
-      : "";
+    const instruction =
+      template.wordLayout !== "document" && section.instruction
+        ? `<p><em>${escapeHtml(section.instruction)}</em></p>`
+        : "";
     const block = `<h2>${index + 1}. ${escapeHtml(section.title)}</h2>${paragraphs}${instruction}`;
     length += block.length;
     if (length > 1_000_000)

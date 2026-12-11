@@ -1,0 +1,180 @@
+import { Router } from "express";
+import { z } from "zod";
+import type {
+  ApprovalHistory,
+  AssignedApproval,
+  VersionApproval,
+} from "../shared/version-approvals";
+import type { Draft, Matter } from "../src/types";
+import { currentAccess } from "./access";
+import { db, get, getDraftVersion } from "./store";
+
+db.exec(`CREATE TABLE IF NOT EXISTS version_approvals (
+  id TEXT PRIMARY KEY,
+  draftId TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+  versionId TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+  requesterId TEXT NOT NULL, requesterName TEXT NOT NULL,
+  reviewerId TEXT NOT NULL, reviewerName TEXT NOT NULL,
+  requestedAt TEXT NOT NULL, state TEXT NOT NULL,
+  decidedAt TEXT, comment TEXT NOT NULL DEFAULT ''
+);
+CREATE UNIQUE INDEX IF NOT EXISTS active_version_approval
+  ON version_approvals(versionId) WHERE state <> 'cancelled';
+CREATE INDEX IF NOT EXISTS approvals_by_draft ON version_approvals(draftId);
+CREATE INDEX IF NOT EXISTS approvals_for_reviewer ON version_approvals(reviewerId,state);`);
+
+const fail = (status: number, message: string) =>
+  Object.assign(new Error(message), { status });
+function sharedDraft(id: string) {
+  const draft = get<Draft>("drafts", id);
+  if (!draft) throw fail(404, "Document introuvable.");
+  return (
+    !!draft.matterId &&
+    get<Matter>("matters", draft.matterId)?.visibility === "team" &&
+    db
+      .prepare("SELECT kind FROM workspaces WHERE id=?")
+      .get(currentAccess().workspaceId)?.kind === "team"
+  );
+}
+function writableVersion(draftId: string, versionId: string) {
+  currentAccess(true);
+  if (!sharedDraft(draftId))
+    throw fail(
+      403,
+      "Le visa entre collègues nécessite un dossier partagé du cabinet.",
+    );
+  if (!getDraftVersion(draftId, versionId))
+    throw fail(404, "Version introuvable.");
+}
+function candidates() {
+  const access = currentAccess();
+  return db
+    .prepare(
+      `SELECT u.id,u.name FROM memberships m JOIN users u ON u.id=m.user_id
+    WHERE m.workspace_id=? AND m.user_id<>? AND m.role IN ('editor','admin') ORDER BY u.name,u.id`,
+    )
+    .all(access.workspaceId, access.userId) as { id: string; name: string }[];
+}
+export const approvalApi = Router();
+approvalApi.get("/drafts/:id/approvals", (req, res) => {
+  const draftId = z.uuid().parse(req.params.id);
+  const shared = !!sharedDraft(draftId);
+  const result: ApprovalHistory = {
+    shared,
+    candidates: shared && currentAccess().role !== "reader" ? candidates() : [],
+    requests: db
+      .prepare(
+        "SELECT * FROM version_approvals WHERE draftId=? ORDER BY rowid DESC",
+      )
+      .all(draftId) as VersionApproval[],
+  };
+  res.json(result);
+});
+approvalApi.get("/assigned-approvals", (_req, res) => {
+  const access = currentAccess();
+  const rows = db
+    .prepare(
+      `SELECT a.draftId,a.versionId,a.requesterName,
+      json_extract(v.data,'$.number') AS versionNumber,json_extract(v.data,'$.title') AS title
+    FROM version_approvals a JOIN records v ON v.id=a.versionId
+    WHERE v.workspace_id=? AND a.reviewerId=? AND a.state='pending' ORDER BY a.requestedAt`,
+    )
+    .all(access.workspaceId, access.userId) as AssignedApproval[];
+  res.json(
+    access.role === "reader"
+      ? []
+      : rows.filter(
+          (row) => get("drafts", row.draftId) && sharedDraft(row.draftId),
+        ),
+  );
+});
+approvalApi.post("/drafts/:id/versions/:version/approvals", (req, res) => {
+  const draftId = z.uuid().parse(req.params.id),
+    versionId = z.uuid().parse(req.params.version);
+  writableVersion(draftId, versionId);
+  const { id, reviewerId } = z
+    .object({ id: z.uuid(), reviewerId: z.uuid() })
+    .parse(req.body);
+  const requesterId = currentAccess().userId;
+  const reviewer = candidates().find((x) => x.id === reviewerId);
+  if (!reviewer)
+    throw fail(
+      400,
+      "Choisissez un autre membre autorisé à rédiger dans ce dossier.",
+    );
+  const existing = db
+    .prepare("SELECT * FROM version_approvals WHERE id=?")
+    .get(id);
+  if (
+    existing?.versionId === versionId &&
+    existing.requesterId === requesterId &&
+    existing.reviewerId === reviewerId
+  ) {
+    return void res.json(existing);
+  }
+  const requester = db
+    .prepare("SELECT name FROM users WHERE id=?")
+    .get(requesterId)!;
+  const created = db
+    .prepare(
+      `INSERT INTO version_approvals
+    (id,draftId,versionId,requesterId,requesterName,reviewerId,reviewerName,requestedAt,state)
+    VALUES(?,?,?,?,?,?,?,?,'pending') ON CONFLICT DO NOTHING RETURNING *`,
+    )
+    .get(
+      id,
+      draftId,
+      versionId,
+      requesterId,
+      requester.name,
+      reviewer.id,
+      reviewer.name,
+      new Date().toISOString(),
+    );
+  if (!created)
+    throw fail(
+      409,
+      "Un visa a déjà été demandé sur cette version. Rechargez son historique.",
+    );
+  res.status(201).json(created);
+});
+approvalApi.post(
+  "/drafts/:id/versions/:version/approvals/:requestId",
+  (req, res) => {
+    const draftId = z.uuid().parse(req.params.id),
+      versionId = z.uuid().parse(req.params.version);
+    writableVersion(draftId, versionId);
+    const requestId = z.uuid().parse(req.params.requestId);
+    const { state, comment } = z
+      .object({
+        state: z.enum(["approved", "corrections", "cancelled"]),
+        comment: z.string().trim().max(4000).default(""),
+      })
+      .parse(req.body);
+    const row = db
+      .prepare(
+        "SELECT * FROM version_approvals WHERE id=? AND draftId=? AND versionId=?",
+      )
+      .get(requestId, draftId, versionId);
+    if (!row) throw fail(404, "Demande de visa introuvable.");
+    const access = currentAccess(true);
+    if (
+      state === "cancelled"
+        ? access.userId !== row.requesterId && access.role !== "admin"
+        : access.userId !== row.reviewerId
+    )
+      throw fail(403, "Vous ne pouvez pas prendre cette décision sur ce visa.");
+    if (state === "corrections" && !comment)
+      throw fail(400, "Précisez la correction demandée.");
+    if (row.state === state && row.comment === comment)
+      return void res.json(row);
+    const changed = db
+      .prepare(
+        `UPDATE version_approvals SET state=?,comment=?,decidedAt=?
+    WHERE id=? AND state='pending' RETURNING *`,
+      )
+      .get(state, comment, new Date().toISOString(), requestId);
+    if (!changed) throw fail(409, "Cette demande de visa a déjà été traitée.");
+    res.json(changed);
+  },
+);

@@ -101,7 +101,7 @@ La prévisualisation Vite ne reproduit pas les redirections Vercel. Après dépl
 ## Fonctionnel dans cette version
 
 - Six parcours : recherche, analyse/comparaison contractuelle, rédaction de contrats, actes de procédure, réponse aux conclusions, synthèse de dossier.
-- Neuf modèles : assignation, conclusions en défense, réponse aux conclusions, mise en demeure, prestation de services, analyse des risques, comparaison de contrats, note juridique et synthèse chronologique. Fiches, sélection des pièces et étape du plan reprises avec les conversations conservées ; préparation temporaire en mémoire.
+- 45 modèles en contentieux, contrats et conseil. Les conversations conservées reprennent la fiche, les pièces sélectionnées et l’étape du plan. La préparation temporaire reste en mémoire.
 - Comparaison avec versions A (référence) et B explicitement choisies. Consignes de matrices de risques et tableaux d’écarts, conservés comme tableaux Word lors de l’ouverture dans Euro-Office. La comparaison IA ne constitue pas un diff exhaustif.
 - Dossiers, pièces extraites, conversations conservées et documents dans une base SQLite locale. Les travaux du dossier se recherchent par titre/type et se filtrent entre documents et analyses/recherches.
 - Citations de pièces au format `[nom du fichier, p. 2]` cliquables vers la page ou le bloc extrait. Les réponses nouvelles conservent les identifiants des pièces ; les références inconnues, ambiguës ou supprimées sont signalées. Les liens localisent le texte, sans certifier l’interprétation du modèle.
@@ -131,6 +131,12 @@ Dans une pièce du dossier, sélectionner quelques mots du texte extrait puis **
 
 **À vérifier** regroupe les questions, réserves et justificatifs manquants du dossier. Depuis l’historique Word, **Ajouter une réserve sur cette version** conserve un lien vers la version relue. Les membres autorisés peuvent consulter les points de passation, et les rédacteurs les traiter ou les rouvrir. Une pièce supprimée laisse son extrait dans la note avec une indication de source indisponible. [Essai sur dossier fictif](docs/essai-passation.md)
 
+### Répondre aux conclusions et suivre l’exécution d’une décision
+
+Dans **Mes dossiers → Conclusions adverses**, ouvrez un jeu de conclusions à partir de la pièce importée. Ajoutez un point par prétention ou moyen, sélectionnez son passage, puis renseignez la réponse, sa pièce d’appui et son état. Lors d’un nouveau jeu, les réponses précédentes sont reprises pour vérification. Rattachez chaque point conservé à son passage dans les nouvelles écritures. Les filtres **Arguments nouveaux** et **Points sans réponse** isolent les ajouts et les lignes encore vides. Vous pouvez aussi revenir au jeu précédent.
+
+Dans **Exécution des décisions**, sélectionnez le passage du dispositif et confirmez le débiteur, le bénéficiaire et la nature de chaque obligation. Pour une somme d’argent, enregistrez les versements pour actualiser le solde. Pour une obligation de faire, consignez les démarches puis son exécution. Chaque opération peut être reliée à sa pièce justificative.
+
 ### Premier contact et choix de stratégie
 
 Dans **Mes dossiers → Premiers contacts et conflits**, enregistrez une consultation même si elle ne donne lieu à aucun mandat. Indiquez les parties, leurs rôles et les autres noms utilisés. **Nouveau dossier** rapproche les noms saisis des contacts antérieurs et des parties aux dossiers de l’espace. Un avocat peut consigner un homonyme ou une décision motivée. Lorsqu’un rapprochement concerne un dossier privé d’un confrère, son détenteur traite la demande de vérification. Il peut répondre sans communiquer le dossier.
@@ -157,6 +163,8 @@ Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant
 
 **Préparer une relance** reprend les éléments encore attendus de la personne choisie. **Préparer un point d’étape client** permet de choisir les faits à communiquer, d’indiquer les démarches accomplies, de reprendre une échéance confirmée et de préciser l’action attendue. Relisez le texte, puis copiez le courriel ou téléchargez le Word. Un modèle Word publié dans l’espace actif peut fournir l’en-tête et le pied de page. Les notes de passation restent internes.
 
+Dans l’aperçu d’une **relance**, créez un lien de dépôt pour les justificatifs sélectionnés et choisissez sa durée. Transmettez le lien au destinataire. Il peut déposer un fichier par demande depuis son téléphone. Dans **Suivi client → Dépôts clients**, vérifiez chaque fichier, acceptez-le au dossier ou indiquez la correction à apporter. Une pièce acceptée rejoint le bordereau avec son original. Vous pouvez révoquer le lien. Pour un client à distance, utilisez l’adresse HTTPS de l’installation du cabinet.
+
 ### Classer un échange e-Barreau et contrôler les références d’un acte
 
 Dans les pièces du dossier, importez le **ZIP e-Barreau** téléchargé depuis la messagerie. Examinez son contenu et cochez les pièces jointes à inscrire au bordereau. Peritumia conserve dans le dossier le PDF du message et ses fichiers originaux, y compris les pièces jointes non cochées. Une nouvelle importation reconnaît les fichiers identiques. Pour les anciens imports sans empreinte, l’outil signale une correspondance possible par nom et taille. Si vous avez classé un échange par erreur, retirez-le depuis sa fiche. Les pièces numérotées restent au bordereau. Les fichiers originaux encore référencés par un autre échange restent disponibles.
@@ -174,6 +182,30 @@ Dans **Honoraires du dossier**, renseignez la mission, la référence de la conv
 Dans **Mes documents**, ouvrez **Historique** sur la carte du document ou depuis la barre d’outils de l’éditeur. Sélectionnez la version à examiner, puis une **Version de référence**. Les passages avant et après apparaissent dans le sens indiqué. Cette comparaison porte sur le texte des paragraphes. La mise en page reste consultable dans le fichier Word de chaque version.
 
 **Consigner une relecture** associe à la version choisie une référence, la date retenue pour le dossier et la conclusion du relecteur. Pour un identifiant LEGI cité, Peritumia conserve le texte de la version de l’article, sa note et la date d’export du corpus local. Le relecteur peut préciser la date de son contrôle sur la source officielle ou saisir une autre référence avec son lien. L’application enregistre l’auteur et l’heure de la relecture. Le lecteur d’un dossier partagé peut consulter les relectures et comparer ses versions.
+
+Dans un document d’un dossier partagé du cabinet, **Historique → Visa de la version** permet de soumettre la version sélectionnée à un autre rédacteur ou administrateur. Le relecteur la retrouve dans **Mes documents → Mes visas à traiter**, puis valide le bon à envoyer ou précise les corrections demandées. Chaque enregistrement qui crée une nouvelle version la place à son tour dans l’état **À relire**. Le visa précédent reste consultable sur le fichier approuvé.
+
+Depuis l’historique Word, ouvrez le **tableau de négociation** pour consigner la demande reçue, les instructions du client et la contre-proposition sur une clause. Vous pouvez partir d’une différence entre deux versions, suivre les points ouverts et choisir lesquels exporter. Le Word destiné à l’autre partie reprend l’intitulé de la clause, la demande reçue et la réponse proposée.
+
+Dans l’éditeur ou depuis l’historique, choisissez **Contrôler la cohérence de l’acte** pour repérer les renvois à des articles et annexes numérotés et les champs à compléter. Si des annexes sont jointes séparément, sélectionnez leurs fichiers pour tenir compte de leurs numéros. Dans l’éditeur, cliquez sur le signalement pour atteindre le passage. Dans une version archivée, le passage s’ouvre en lecture.
+
+### Utiliser les modèles de documents
+
+Dans **Modèles juridiques**, choisissez une catégorie ou recherchez le titre d’un modèle.
+
+| Catégorie | Usage | Modèles disponibles |
+| --- | --- | --- |
+| Contentieux | Préparer les écritures et les preuves | Projet d’assignation, conclusions en défense, réponse aux conclusions, demande de communication de pièces, dire à expert, note d’analyse d’un rapport d’expertise |
+| Contentieux | Préparer une audience et donner suite à la décision | Demande de renvoi d’audience, note de plaidoirie, compte rendu d’audience, demande de copie d’une décision, lettre de transmission d’une décision au client, lettre d’instructions au commissaire de justice |
+| Contentieux | Engager une démarche auprès d’un tiers | Mise en demeure, lettre de saisine d’un médiateur, recours gracieux contre une décision administrative, déclaration de créance |
+| Contrats | Négocier et conclure | Lettre d’intention de négocier, accord de confidentialité, contrat de prestation de services, contrat de sous-traitance de prestations, contrat de licence de logiciel, bon de commande |
+| Contrats | Suivre les prestations et leur terme | Annexe de niveaux de service, avenant au contrat, procès-verbal de recette, plan de réversibilité, notification de non-renouvellement d’un contrat |
+| Contrats | Analyser ou résoudre un différend | Analyse des risques contractuels, comparaison de deux contrats, accord d’échelonnement de paiement, protocole d’accord transactionnel |
+| Conseil | Accompagner un client | Lettre de mission, mandat spécial de représentation, compte rendu de rendez-vous client, lettre de fin de mission, note juridique, synthèse chronologique de dossier |
+| Conseil | Organiser la vie d’une société | Convocation à une assemblée générale de société, procès-verbal d’assemblée générale de société, délégation de signature, note d’audit préalable à une acquisition |
+| Conseil | Données personnelles, assurance et locaux | Demande d’accès aux données personnelles, réponse à une demande d’accès aux données personnelles, lettre de réclamation à un assureur, état des lieux de locaux professionnels |
+
+Pour remplir une trame Word, renseignez les champs obligatoires, puis choisissez **Créer une trame Word**. Vos réponses alimentent directement les rubriques du document. Les consignes de rédaction sont accessibles dans **Consulter le plan du modèle**. Les champs facultatifs laissés vides apparaissent dans le document sous la forme **[À COMPLÉTER]**. Pour personnaliser une trame réutilisable, ouvrez **Gérer mes modèles** ou **Gérer les modèles du cabinet**, puis choisissez-la comme point de départ.
 
 ### Créer un modèle de rédaction
 
@@ -279,6 +311,8 @@ npm run test:metier
 npx playwright test tests/e2e/qualification.spec.ts
 npm run qualification:prepare
 ```
+
+Sur les pull requests et les pushs sur `main`, GitHub Actions découvre automatiquement les tests de `tests/*.test.ts`, `tests/e2e/` et `tests/site/`. Les parcours de l’application tournent en deux groupes sur des bases temporaires, avec Euro-Office et le petit corpus LEGI de test. Pour afficher les parcours d’un groupe, lancez par exemple `npm run test:e2e:ci -- --list --shard=1/2`. Le contrôle du corpus LEGI complet reste optionnel et celui des redirections Vercel nécessite un site déployé.
 
 Le [guide de qualification métier](docs/qualification-metier.md) fournit quatre dossiers fictifs (recherche, analyse, comparaison, acte), sept pièces et des grilles de relecture. Le kit est généré dans `test-results/qualification-kit/` ; le copier ailleurs avant de l’annoter. Les essais réels OpenAI, Anthropic et Mistral sont différés ; les résultats techniques ne valident pas la qualité juridique des réponses.
 

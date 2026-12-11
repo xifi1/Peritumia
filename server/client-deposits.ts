@@ -1,0 +1,431 @@
+import { createHash, randomBytes, randomUUID } from "node:crypto";
+import { Router } from "express";
+import multer from "multer";
+import { z } from "zod";
+import {
+  depositMaxBytes,
+  type CabinetDeposit,
+  type DepositItem,
+  type DepositPortal,
+  type DepositStatus,
+} from "../shared/client-deposits";
+import type { Piece } from "../src/types";
+import { currentAccess } from "./access";
+import "./client-followup";
+import { extractDocument } from "./documents";
+import { validateDepositedWord } from "./word-template-file";
+import { attachOriginal } from "./matter-delivery";
+import { db, get, saveImportedPiece } from "./store";
+
+db.exec(`CREATE TABLE IF NOT EXISTS client_deposit_links (
+  id TEXT PRIMARY KEY, matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
+  token_hash TEXT NOT NULL UNIQUE, provider TEXT NOT NULL, expires_at TEXT NOT NULL,
+  revoked INTEGER NOT NULL DEFAULT 0, UNIQUE(id, matter_id)
+);
+CREATE TABLE IF NOT EXISTS client_deposit_items (
+  id TEXT PRIMARY KEY, link_id TEXT NOT NULL, matter_id TEXT NOT NULL, request_id TEXT NOT NULL,
+  request_revision INTEGER NOT NULL, label TEXT NOT NULL, state TEXT NOT NULL DEFAULT 'waiting',
+  receipt TEXT NOT NULL DEFAULT '', name TEXT NOT NULL DEFAULT '', size INTEGER NOT NULL DEFAULT 0,
+  message TEXT NOT NULL DEFAULT '', bytes BLOB,
+  FOREIGN KEY(link_id, matter_id) REFERENCES client_deposit_links(id,matter_id) ON DELETE CASCADE,
+  FOREIGN KEY(matter_id,request_id) REFERENCES client_piece_requests(matter_id,id) ON DELETE CASCADE,
+  UNIQUE(link_id, request_id)
+);
+CREATE UNIQUE INDEX IF NOT EXISTS client_deposit_one_pending
+  ON client_deposit_items(matter_id,request_id,request_revision) WHERE state='pending';
+CREATE TRIGGER IF NOT EXISTS close_changed_deposit_requests AFTER UPDATE OF revision ON client_piece_requests
+WHEN NEW.revision <> OLD.revision BEGIN
+  UPDATE client_deposit_items SET state='closed',bytes=NULL,name='',size=0,message='',receipt=''
+  WHERE matter_id=OLD.matter_id AND request_id=OLD.id AND request_revision=OLD.revision AND state IN ('waiting','redo','pending');
+END;`);
+
+const fail = (message: string, status = 400) =>
+  Object.assign(new Error(message), { status });
+const conflict = () =>
+  fail("Cette demande a changé. Actualisez la liste.", 409);
+const unavailable = () =>
+  fail("Ce lien de dépôt est indisponible ou a expiré.", 404);
+const digest = (data: string | Buffer) =>
+  createHash("sha256").update(data).digest("hex");
+function matter(id: string, write = false) {
+  currentAccess(write);
+  if (!get("matters", id)) throw fail("Dossier introuvable.", 404);
+}
+function transaction<T>(fn: () => T) {
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    const result = fn();
+    db.exec("COMMIT");
+    return result;
+  } catch (error) {
+    db.exec("ROLLBACK");
+    throw error;
+  }
+}
+const linkSchema = z.object({
+  days: z.number().int().min(1).max(30),
+  requests: z
+    .array(z.object({ id: z.uuid(), revision: z.number().int().positive() }))
+    .min(1)
+    .max(30)
+    .refine((rows) => new Set(rows.map((r) => r.id)).size === rows.length),
+});
+export function createDepositLink(matterId: string, input: unknown) {
+  const { days, requests } = linkSchema.parse(input);
+  return transaction(() => {
+    matter(matterId, true);
+    const read = db.prepare(
+      "SELECT provider,label FROM client_piece_requests WHERE matter_id=? AND id=? AND revision=? AND received=0",
+    );
+    const rows = requests.map((r) => {
+      const row = read.get(matterId, r.id, r.revision);
+      if (!row) throw conflict();
+      return { ...r, label: String(row.label), provider: String(row.provider) };
+    });
+    if (!rows.every((r) => r.provider === rows[0].provider))
+      throw fail("Choisissez un seul destinataire par lien.");
+    const id = randomUUID(),
+      token = randomBytes(32).toString("base64url");
+    const expiresAt = new Date(Date.now() + days * 86_400_000).toISOString();
+    db.prepare(
+      "INSERT INTO client_deposit_links(id,matter_id,token_hash,provider,expires_at) VALUES(?,?,?,?,?)",
+    ).run(id, matterId, digest(token), rows[0].provider, expiresAt);
+    const insert = db.prepare(
+      "INSERT INTO client_deposit_items(id,link_id,matter_id,request_id,request_revision,label) VALUES(?,?,?,?,?,?)",
+    );
+    for (const r of rows)
+      insert.run(randomUUID(), id, matterId, r.id, r.revision, r.label);
+    return { id, token, expiresAt };
+  });
+}
+function tokenLink(token: string) {
+  if (!/^[\w-]{43}$/.test(token)) throw unavailable();
+  const row = db
+    .prepare(
+      "SELECT id,expires_at FROM client_deposit_links WHERE token_hash=? AND revoked=0 AND expires_at>?",
+    )
+    .get(digest(token), new Date().toISOString());
+  if (!row) throw unavailable();
+  return { id: String(row.id), expiresAt: String(row.expires_at) };
+}
+// A changed or reassigned request can never expand the scope of an issued link.
+const itemQuery = `SELECT i.id, i.matter_id, i.request_id, i.request_revision, i.link_id, i.label, i.state AS stored_state,
+ CASE WHEN i.state='accepted' THEN 'accepted' WHEN r.revision<>i.request_revision OR r.received=1 THEN 'closed' ELSE i.state END AS state,
+ i.receipt, i.name, i.size, i.message FROM client_deposit_items i
+ JOIN client_piece_requests r ON r.matter_id=i.matter_id AND r.id=i.request_id`;
+function asItem(row: Record<string, unknown>): DepositItem {
+  return {
+    id: String(row.id),
+    label: String(row.label),
+    state: row.state as DepositStatus,
+    message: row.state === "redo" ? String(row.message) : "",
+  };
+}
+export function depositPortal(token: string): DepositPortal {
+  const link = tokenLink(token);
+  return {
+    expiresAt: link.expiresAt,
+    items: db
+      .prepare(itemQuery + " WHERE link_id=? ORDER BY i.rowid")
+      .all(link.id)
+      .map((row) => ({
+        ...asItem(row),
+        round: row.state === "redo" ? String(row.receipt) : "",
+      })),
+  };
+}
+export function cabinetDeposits(matterId: string): CabinetDeposit[] {
+  matter(matterId);
+  const links = db
+    .prepare(
+      "SELECT id,provider,expires_at,revoked FROM client_deposit_links WHERE matter_id=? ORDER BY rowid DESC",
+    )
+    .all(matterId);
+  const items = db
+    .prepare(itemQuery + " WHERE i.matter_id=? ORDER BY i.rowid")
+    .all(matterId);
+  return links.map((l) => ({
+    id: String(l.id),
+    provider: String(l.provider),
+    expiresAt: String(l.expires_at),
+    revoked: !!l.revoked,
+    items: items
+      .filter((i) => i.link_id === l.id)
+      .map((i) => ({
+        ...asItem(i),
+        name: String(i.name),
+        size: Number(i.size),
+        receipt: String(i.receipt),
+      })),
+  }));
+}
+export function revokeDepositLink(matterId: string, id: string) {
+  matter(matterId, true);
+  if (
+    !db
+      .prepare(
+        "UPDATE client_deposit_links SET revoked=1 WHERE id=? AND matter_id=?",
+      )
+      .run(id, matterId).changes
+  )
+    throw unavailable();
+}
+function uploadSlot(token: string, id: string) {
+  const link = tokenLink(token);
+  const row = db
+    .prepare(itemQuery + " WHERE i.id=? AND i.link_id=?")
+    .get(id, link.id);
+  if (!row) throw unavailable();
+  return row;
+}
+function checkFile(name: string, bytes: Buffer) {
+  const ext = name.toLowerCase().split(".").pop();
+  const supported =
+    ext === "pdf"
+      ? bytes.subarray(0, 5).toString() === "%PDF-"
+      : ext === "png"
+        ? bytes.subarray(0, 8).equals(Buffer.from("89504e470d0a1a0a", "hex"))
+        : ["jpg", "jpeg"].includes(ext ?? "")
+          ? bytes.subarray(0, 3).equals(Buffer.from("ffd8ff", "hex"))
+          : ext === "docx"
+            ? bytes.subarray(0, 4).equals(Buffer.from("504b0304", "hex"))
+            : ext === "txt" &&
+              !bytes.includes(0) &&
+              Buffer.from(bytes.toString("utf8")).equals(bytes);
+  if (!supported)
+    throw fail(
+      "Choisissez un document PDF, Word (.docx), texte UTF-8 ou une image JPEG ou PNG.",
+    );
+}
+export async function receiveDeposit(
+  token: string,
+  id: string,
+  attempt: string,
+  filename: string,
+  bytes: Buffer,
+  round = "",
+) {
+  z.uuid().parse(attempt);
+  const name = filename.split(/[\\/]/).at(-1)?.normalize("NFC").trim() || "";
+  if (!name || name.length > 240 || /[\u0000-\u001f\u007f]/.test(name))
+    throw fail("Nom de fichier invalide.");
+  if (!bytes.length || bytes.length > depositMaxBytes)
+    throw fail("Le fichier doit contenir entre un octet et 20 Mo.", 413);
+  checkFile(name, bytes);
+  if (/\.docx$/i.test(name)) {
+    try {
+      await validateDepositedWord(bytes);
+    } catch {
+      throw fail(
+        "Ce document Word est illisible, trop volumineux une fois décompressé ou contient un format non pris en charge.",
+      );
+    }
+  }
+  return transaction(() => {
+    const row = uploadSlot(token, id);
+    if (
+      row.receipt === attempt &&
+      (row.state === "pending" || row.state === "accepted")
+    )
+      return;
+    if (
+      (row.state !== "waiting" && row.state !== "redo") ||
+      row.receipt !== round ||
+      attempt === round
+    )
+      throw conflict();
+    if (
+      db
+        .prepare(
+          "SELECT 1 FROM client_deposit_items WHERE matter_id=? AND request_id=? AND request_revision=? AND state='pending'",
+        )
+        .get(row.matter_id, row.request_id, row.request_revision)
+    )
+      throw conflict();
+    db.prepare(
+      "UPDATE client_deposit_items SET state='pending',receipt=?,name=?,size=?,bytes=?,message='' WHERE id=?",
+    ).run(attempt, name, bytes.length, bytes, id);
+  });
+}
+function reviewItem(
+  matterId: string,
+  id: string,
+  receipt: string,
+  write: boolean,
+) {
+  matter(matterId, write);
+  const row = db
+    .prepare(itemQuery + " WHERE i.id=? AND i.matter_id=?")
+    .get(id, matterId);
+  if (!row || row.receipt !== receipt || !receipt) throw conflict();
+  return row;
+}
+export function reviewFile(matterId: string, id: string, receipt: string) {
+  const row = reviewItem(matterId, id, receipt, false);
+  if (row.state !== "pending") throw conflict();
+  const bytes = db
+    .prepare("SELECT bytes FROM client_deposit_items WHERE id=?")
+    .get(id)!.bytes;
+  return { name: String(row.name), bytes: Buffer.from(bytes as Uint8Array) };
+}
+export function requestDepositCopy(
+  matterId: string,
+  id: string,
+  receipt: string,
+  feedback: string,
+) {
+  const message = z.string().trim().min(1).max(500).parse(feedback);
+  transaction(() => {
+    const row = reviewItem(matterId, id, receipt, true);
+    if (row.state === "redo" && row.message === message) return;
+    if (row.state !== "pending") throw conflict();
+    db.prepare(
+      "UPDATE client_deposit_items SET state='redo',message=?,bytes=NULL WHERE id=?",
+    ).run(message, id);
+  });
+}
+export async function acceptDeposit(
+  matterId: string,
+  id: string,
+  receipt: string,
+) {
+  const row = reviewItem(matterId, id, receipt, true);
+  if (row.state === "accepted") return;
+  if (row.state !== "pending") throw conflict();
+  const file = reviewFile(matterId, id, receipt);
+  const hash = digest(file.bytes);
+  let pages: Piece["pages"] = [];
+  if (/\.(pdf|docx|txt)$/i.test(file.name)) {
+    try {
+      pages = await extractDocument(file.bytes, file.name);
+    } catch {
+      /* The original is available even when text extraction is unavailable. */
+    }
+  }
+  transaction(() => {
+    const current = reviewItem(matterId, id, receipt, true);
+    if (current.state === "accepted") return;
+    if (current.state !== "pending") throw conflict();
+    const previous = db
+      .prepare(
+        "SELECT id FROM records WHERE kind='pieces' AND workspace_id=? AND json_extract(data,'$.matterId')=? AND json_extract(data,'$.contentHash')=? AND json_extract(data,'$.opponentNumber') IS NULL LIMIT 1",
+      )
+      .get(currentAccess().workspaceId, matterId, hash);
+    const piece = previous
+      ? get<Piece>("pieces", String(previous.id))!
+      : saveImportedPiece({
+          id: randomUUID(),
+          matterId,
+          name: file.name,
+          label: String(current.label),
+          size: file.bytes.length,
+          createdAt: new Date().toISOString(),
+          contentHash: hash,
+          pages,
+        });
+    attachOriginal(matterId, piece.id, file.bytes);
+    db.prepare(
+      "UPDATE client_deposit_items SET state='accepted',bytes=NULL WHERE id=?",
+    ).run(id);
+    db.prepare(
+      "UPDATE client_piece_requests SET received=1,piece_id=?,revision=revision+1 WHERE matter_id=? AND id=?",
+    ).run(piece.id, matterId, current.request_id);
+  });
+}
+
+export const publicClientDepositApi = Router();
+const tokenOf = (header: string | undefined) =>
+  header?.match(/^Bearer ([\w-]{43})$/)?.[1] ?? "";
+publicClientDepositApi.get("/", (req, res) =>
+  res.json(depositPortal(tokenOf(req.get("Authorization")))),
+);
+const upload = multer({
+  storage: multer.memoryStorage(),
+  limits: { fileSize: depositMaxBytes, files: 1, fields: 0, parts: 2 },
+}).single("file");
+let activeUploads = 0;
+publicClientDepositApi.post("/:id", (req, res, next) => {
+  const token = tokenOf(req.get("Authorization"));
+  const attempt = z.uuid().parse(req.get("X-Deposit-Receipt"));
+  const round = req.get("X-Deposit-Round") || "";
+  const slot = uploadSlot(token, req.params.id);
+  if (
+    slot.receipt === attempt &&
+    (slot.state === "pending" || slot.state === "accepted")
+  )
+    return void res.json(depositPortal(token));
+  if (
+    (slot.state !== "waiting" && slot.state !== "redo") ||
+    slot.receipt !== round ||
+    attempt === round
+  )
+    throw conflict();
+  if (activeUploads >= 4)
+    throw fail(
+      "Plusieurs dépôts sont en cours. Réessayez dans un instant.",
+      429,
+    );
+  activeUploads++;
+  upload(req, res, async (err) => {
+    try {
+      if (err)
+        throw fail(
+          err.code === "LIMIT_FILE_SIZE"
+            ? "Le fichier dépasse 20 Mo."
+            : "Envoyez un seul fichier à la fois.",
+          413,
+        );
+      if (!req.file) throw fail("Choisissez un fichier.");
+      await receiveDeposit(
+        token,
+        String(req.params.id),
+        attempt,
+        Buffer.from(req.file.originalname, "latin1").toString("utf8"),
+        req.file.buffer,
+        round,
+      );
+      res.json(depositPortal(token));
+    } catch (error) {
+      next(error);
+    } finally {
+      activeUploads--;
+    }
+  });
+});
+export const clientDepositApi = Router();
+clientDepositApi.get("/:matter/client/deposits", (req, res) =>
+  res.json(cabinetDeposits(req.params.matter)),
+);
+clientDepositApi.post("/:matter/client/deposits", (req, res) =>
+  res.json(createDepositLink(req.params.matter, req.body)),
+);
+clientDepositApi.post("/:matter/client/deposits/:id/revoke", (req, res) => {
+  revokeDepositLink(req.params.matter, req.params.id);
+  res.json({ ok: true });
+});
+clientDepositApi.get(
+  "/:matter/client/submissions/:id/:receipt/file",
+  (req, res) => {
+    const f = reviewFile(req.params.matter, req.params.id, req.params.receipt);
+    res.attachment(f.name).type("application/octet-stream").send(f.bytes);
+  },
+);
+clientDepositApi.post(
+  "/:matter/client/submissions/:id/:receipt/accept",
+  async (req, res) => {
+    await acceptDeposit(req.params.matter, req.params.id, req.params.receipt);
+    res.json({ ok: true });
+  },
+);
+clientDepositApi.post(
+  "/:matter/client/submissions/:id/:receipt/redo",
+  (req, res) => {
+    requestDepositCopy(
+      req.params.matter,
+      req.params.id,
+      req.params.receipt,
+      req.body.message,
+    );
+    res.json({ ok: true });
+  },
+);

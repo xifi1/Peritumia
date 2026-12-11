@@ -1,4 +1,11 @@
-import ExhibitCheck, { useExhibitCheck } from "./ExhibitCheck";
+import ExhibitCheck, { useExhibitCheck, wordText } from "./ExhibitCheck";
+import ActConsistency from "./ActConsistency";
+import VersionApprovalPanel from "./VersionApprovalPanel";
+import {
+  approvalLabels,
+  type ApprovalHistory,
+} from "../shared/version-approvals";
+import type { Identity } from "./types";
 import SourceReviewPanel from "./SourceReviewPanel";
 import VersionComparison from "./VersionComparison";
 import type { VersionPreview } from "../shared/source-reviews";
@@ -14,6 +21,7 @@ const date = (value: string) =>
   }).format(new Date(value));
 export default function DocumentHistory({
   draft,
+  identity,
   readOnly = false,
   dirty,
   initialVersion,
@@ -22,6 +30,7 @@ export default function DocumentHistory({
   onRestored,
 }: {
   draft: Draft;
+  identity: Identity;
   readOnly?: boolean;
   dirty: boolean;
   initialVersion?: string;
@@ -30,6 +39,7 @@ export default function DocumentHistory({
   onRestored: (draft: Draft) => void;
 }) {
   const exhibit = useExhibitCheck();
+  const [actText, setActText] = useState<string>();
   const [versions, setVersions] = useState<DraftVersion[]>([]);
   const [selected, setSelected] = useState("");
   const [preview, setPreview] = useState<VersionPreview>();
@@ -38,6 +48,41 @@ export default function DocumentHistory({
   const [error, setError] = useState("");
   const [confirm, setConfirm] = useState(false);
   const base = `/office/drafts/${draft.id}/versions`;
+  const [approvals, setApprovals] = useState<ApprovalHistory>();
+  const [approvalError, setApprovalError] = useState("");
+  const [approvalRevision, setApprovalRevision] = useState(0);
+  function refreshApprovals() {
+    setApprovalRevision((revision) => revision + 1);
+  }
+  useEffect(() => {
+    if (identity.workspace.kind !== "team") return;
+    const controller = new AbortController();
+    window.addEventListener("focus", refreshApprovals);
+    api<ApprovalHistory>(
+      `/office/drafts/${draft.id}/approvals`,
+      undefined,
+      undefined,
+      controller.signal,
+    )
+      .then((result) => {
+        if (!controller.signal.aborted) {
+          setApprovals(result);
+          setApprovalError("");
+        }
+      })
+      .catch((e) => {
+        if (!controller.signal.aborted) setApprovalError(e.message);
+      });
+    return () => {
+      controller.abort();
+      window.removeEventListener("focus", refreshApprovals);
+    };
+  }, [
+    draft.id,
+    identity.workspace.id,
+    identity.workspace.kind,
+    approvalRevision,
+  ]);
   async function reload() {
     const list = await api<DraftVersion[]>(base);
     setVersions(list);
@@ -120,6 +165,29 @@ export default function DocumentHistory({
       setWorking("");
     }
   }
+  async function checkAct() {
+    setWorking("Lecture du document Word…");
+    setError("");
+    try {
+      const response = await fetch(`/api${base}/${selected}/docx`, {
+        headers: { "x-peritumia-client": "local" },
+      });
+      if (!response.ok)
+        throw new Error(
+          (await response.json()).error || "Lecture du document impossible.",
+        );
+      setActText(await wordText(await response.blob()));
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setWorking("");
+    }
+  }
+  const versionLabels = new Map(
+    approvals?.requests
+      .filter((r) => r.state !== "cancelled")
+      .map((r) => [r.versionId, approvalLabels[r.state]]),
+  );
   return (
     <Modal
       title="Historique du document"
@@ -130,6 +198,9 @@ export default function DocumentHistory({
     >
       {exhibit.review && (
         <ExhibitCheck review={exhibit.review} close={exhibit.close} />
+      )}
+      {actText !== undefined && (
+        <ActConsistency text={actText} onClose={() => setActText(undefined)} />
       )}
       <div className="document-history">
         <p>
@@ -164,6 +235,9 @@ export default function DocumentHistory({
                     {i === 0 ? " · actuelle" : ""}
                   </strong>
                   <span>{date(v.createdAt)}</span>
+                  {approvals?.shared && (
+                    <small>{versionLabels.get(v.id) || "À relire"}</small>
+                  )}
                   <small>
                     {v.restoredFrom ? "Restauration" : "Enregistrement"} ·{" "}
                     {v.title}
@@ -180,6 +254,13 @@ export default function DocumentHistory({
                     sa mise en page.
                   </p>
                   <pre>{preview.text || "Document vide."}</pre>
+                  <button
+                    className="secondary"
+                    disabled={!!working}
+                    onClick={() => void checkAct()}
+                  >
+                    Contrôler la cohérence de l’acte
+                  </button>
                 </>
               ) : (
                 !error && <Busy text="Chargement de l’aperçu…" />
@@ -189,11 +270,42 @@ export default function DocumentHistory({
         )}
         {preview && preview.id === selected && (
           <div key={selected}>
-            {versions.length > 1 && (
-              <VersionComparison
+            <VersionComparison
+              base={base}
+              selected={preview}
+              versions={versions}
+              readOnly={readOnly}
+            />
+            {approvalError && (
+              <p role="alert">
+                Chargement des visas impossible. {approvalError}{" "}
+                <button className="text-button" onClick={refreshApprovals}>
+                  Réessayer
+                </button>
+              </p>
+            )}
+            {approvals && (
+              <VersionApprovalPanel
+                history={approvals}
+                onRefresh={refreshApprovals}
+                version={versions.find((v) => v.id === selected)!}
                 base={base}
-                selected={preview}
-                versions={versions}
+                userId={identity.user.id}
+                readOnly={readOnly}
+                canAdmin={identity.workspace.role === "admin"}
+                onChange={(saved) => {
+                  refreshApprovals();
+                  setApprovals(
+                    (old) =>
+                      old && {
+                        ...old,
+                        requests: [
+                          saved,
+                          ...old.requests.filter((r) => r.id !== saved.id),
+                        ],
+                      },
+                  );
+                }}
               />
             )}
             <SourceReviewPanel

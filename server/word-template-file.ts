@@ -163,9 +163,10 @@ function validatePart(doc: Document, filename: string) {
   for (const remainder of fieldStack) checkInstruction(remainder.join(""));
 }
 
-async function openPackage(buffer: Buffer) {
-  if (!buffer.length || buffer.length > 10 * MiB)
-    throw new Error("Le fichier Word doit peser au plus 10 Mo.");
+async function openPackage(buffer: Buffer, forDeposit = false) {
+  const maxInputMiB = forDeposit ? 20 : 10;
+  if (!buffer.length || buffer.length > maxInputMiB * MiB)
+    throw new Error(`Le fichier Word doit peser au plus ${maxInputMiB} Mo.`);
   let zip: JSZip;
   try {
     zip = await JSZip.loadAsync(buffer);
@@ -186,9 +187,10 @@ async function openPackage(buffer: Buffer) {
     )
       throw unsupported();
     if (
-      /(?:^|\/)(?:vba[^/]*\.bin|activeX|embeddings|_xmlsignatures)(?:\/|$)/i.test(
+      /(?:^|\/)(?:vba[^/]*\.bin|activeX|embeddings)(?:\/|$)/i.test(
         entry.name,
-      )
+      ) ||
+      (!forDeposit && /(?:^|\/)_xmlsignatures(?:\/|$)/i.test(entry.name))
     )
       throw active();
     const isXml = /\.(?:xml|rels|svg)$/i.test(entry.name);
@@ -245,6 +247,11 @@ async function openPackage(buffer: Buffer) {
   )
     throw unsupported();
   return { zip, stories, main, body, manifest, mainType };
+}
+
+export async function validateDepositedWord(buffer: Buffer) {
+  const { mainType } = await openPackage(buffer, true);
+  if (mainType.getAttribute("ContentType") !== docType) throw unsupported();
 }
 
 type Package = Awaited<ReturnType<typeof openPackage>>;

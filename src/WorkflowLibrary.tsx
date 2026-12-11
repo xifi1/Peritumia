@@ -1,6 +1,5 @@
 import TeamTemplateEditor from "./TeamTemplateEditor";
 import { api } from "./api";
-import "./workflow-journeys.css";
 import ContractAssemblyForm from "./ContractAssemblyForm";
 import {
   supportsAssembly,
@@ -59,8 +58,10 @@ export default function WorkflowLibrary(props: Props) {
     text
       .toLocaleLowerCase("fr")
       .normalize("NFD")
-      .replace(/\p{Diacritic}/gu, "");
-  const term = searchText(query.trim());
+      .replace(/\p{Diacritic}/gu, "")
+      .replace(/[’'\p{Pd}\s]+/gu, " ")
+      .trim();
+  const term = searchText(query);
   const visible = catalog.filter(
     (t) =>
       (category === "Tous" || t.category === category) &&
@@ -575,7 +576,12 @@ function Preparation({
               <summary>Consulter le plan du modèle</summary>
               <ol>
                 {template.sections.map((s, i) => (
-                  <li key={i}>{s.title}</li>
+                  <li key={i}>
+                    {s.title}
+                    {template.wordLayout === "document" && s.instruction && (
+                      <p className="field-help">{s.instruction}</p>
+                    )}
+                  </li>
                 ))}
               </ol>
             </details>

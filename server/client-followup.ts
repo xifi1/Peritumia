@@ -6,7 +6,7 @@ import {
   type FollowupData,
   type RequestedPiece,
 } from "../shared/client-followup";
-import { invalidWordCharacter } from "../shared/workflows";
+import { findWorkflow, invalidWordCharacter } from "../shared/workflows";
 import type { Matter, Piece } from "../src/types";
 import { currentAccess } from "./access";
 import { matterNotes } from "./matter-notes";
@@ -171,7 +171,7 @@ export function saveRequest(matterId: string, input: unknown) {
 export function applyRequestTemplate(matterId: string, templateId: string) {
   return transaction(() => {
     requireMatter(matterId, true);
-    const template = getTeamTemplate(templateId);
+    const template = findWorkflow(templateId) ?? getTeamTemplate(templateId);
     if (!template?.expectedPieces?.length)
       throw fail("Aucune liste publiée pour ce modèle.", 404);
     const insert = db.prepare(

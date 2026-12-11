@@ -44,3 +44,48 @@ export const test = base.extend<{
 export { expect };
 
 export type { Page } from "@playwright/test";
+
+// These practice journeys need separate cabinet records but can use the same
+// member. Keep registration below the real per-IP limit on full-suite runs.
+export const cabinetTest = base.extend<
+  {},
+  { practitioner: { email: string; password: string } }
+>({
+  practitioner: [
+    async ({ playwright }, use, workerInfo) => {
+      const client = await playwright.request.newContext({
+        baseURL: workerInfo.project.use.baseURL,
+      });
+      try {
+        const account = await register(client);
+        await use({ email: account.email, password: account.password });
+      } finally {
+        await client.dispose();
+      }
+    },
+    { scope: "worker" },
+  ],
+  storageState: async ({ playwright, baseURL, practitioner }, use) => {
+    const client = await playwright.request.newContext({
+      baseURL,
+      storageState: { cookies: [], origins: [] },
+    });
+    const post = async (path: string, data: unknown) => {
+      const response = await client.post(path, {
+        headers: { "x-peritumia-client": "local" },
+        data,
+      });
+      expect(response.ok(), await response.text()).toBeTruthy();
+    };
+    try {
+      await post("/api/auth/login", practitioner);
+      await post("/api/account/teams", {
+        name: "Cabinet de test " + randomUUID(),
+      });
+      await post("/api/account/onboarding", { step: 0, status: "deferred" });
+      await use(await client.storageState());
+    } finally {
+      await client.dispose();
+    }
+  },
+});

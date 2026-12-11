@@ -1,6 +1,6 @@
 # Feuille de route Peritumia
 
-Revue du 10 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
+Revue du 11 décembre 2026. Les priorités exprimées sont les fonctions métier, les modèles, la rédaction et l’analyse juridique. Le projet vise la diffusion open source et l’auto-hébergement, sans abonnement à Peritumia. La section 7 suit la livraison des améliorations métier et leur évaluation auprès des utilisateurs pilotes.
 
 ## 1. Pilote local — réalisé
 
@@ -148,3 +148,18 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 - [x] Suivre les attestations, les transmissions à la CARPA, les paiements et les relances des missions d’aide juridictionnelle.
 - [x] Préparer une remise au client ou au confrère successeur avec originaux vérifiés, inventaire et accusé.
 - [x] Exporter les copies numérotées et l’inventaire à déposer par l’avocat dans Télérecours.
+
+### Neuvième lot — écritures, négociation et suivi de l’exécution
+
+- [x] Suivre chaque moyen ou prétention adverse, son passage, la réponse et sa pièce d’appui entre deux jeux de conclusions.
+- [x] Suivre les demandes et contre-propositions par clause, conserver les instructions internes et sélectionner les points à communiquer en Word.
+- [x] Repérer les renvois internes et annexes numérotés à vérifier ainsi que les champs restant à compléter.
+- [x] Joindre à une relance un dépôt client limité aux justificatifs sélectionnés, puis accepter chaque pièce ou demander une nouvelle copie.
+- [x] Adresser une demande de visa à un collègue sur une version Word précise et conserver sa décision dans l’historique.
+- [x] Relier les obligations d’une décision à son dispositif et suivre les paiements, les obligations de faire et les justificatifs.
+
+### Dixième lot — modèles de documents
+
+- [x] Ajouter six trames Word préremplies par la fiche, adaptables en cabinet et en espace individuel.
+- [x] Compléter le catalogue avec la demande de renvoi d’audience, la transmission d’une décision au client, le procès-verbal de recette, le protocole d’accord transactionnel, le mandat spécial de représentation et la lettre de fin de mission.
+- [x] Porter le catalogue à 45 modèles avec 24 trames supplémentaires pour les procédures, les contrats commerciaux et le conseil aux particuliers et aux entreprises. [Catalogue des documents](README.md#utiliser-les-modèles-de-documents)

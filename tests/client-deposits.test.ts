@@ -1,0 +1,221 @@
+import { Document, Paragraph, Packer } from "docx";
+import JSZip from "jszip";
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { randomUUID } from "node:crypto";
+import { mkdtempSync, rmSync } from "node:fs";
+import { join } from "node:path";
+import { tmpdir } from "node:os";
+import { runWithAccess, type Access } from "../server/access";
+
+test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation", async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "peritumia-depot-"));
+  process.env.DATA_DIR = dir;
+  await import("../server/auth");
+  const { db, put, list } = await import("../server/store");
+  const { saveRequest, clientFollowup } =
+    await import("../server/client-followup");
+  const {
+    createDepositLink,
+    depositPortal,
+    receiveDeposit,
+    reviewFile,
+    requestDepositCopy,
+    acceptDeposit,
+    cabinetDeposits,
+    revokeDepositLink,
+  } = await import("../server/client-deposits");
+  t.after(() => {
+    db.close();
+    rmSync(dir, { recursive: true, force: true });
+  });
+  const ws = randomUUID(),
+    other = randomUUID(),
+    matter = randomUUID();
+  const access: Access = {
+    userId: "owner",
+    role: "editor",
+    workspaceId: ws,
+    sessionId: "test",
+    validate: () => true,
+  };
+  for (const id of [ws, other])
+    db.prepare("INSERT INTO workspaces VALUES(?,?,?)").run(
+      id,
+      "Cabinet",
+      "team",
+    );
+  const run = <T>(fn: () => T) => runWithAccess(access, fn);
+  run(() =>
+    put("matters", {
+      id: matter,
+      visibility: "private",
+      title: "Dossier confidentiel",
+    } as any),
+  );
+  const [a, b, c] = run(() =>
+    ["Contrat", "Décompte", "Note personnelle"].map((label, i) =>
+      saveRequest(matter, {
+        id: randomUUID(),
+        expected: 0,
+        label,
+        provider: i === 2 ? "Tiers" : "Client",
+        received: false,
+        pieceId: null,
+      }),
+    ),
+  );
+  assert.throws(
+    () => run(() => createDepositLink(matter, { days: 7, requests: [a, c] })),
+    /destinataire/,
+  );
+  const link = run(() =>
+    createDepositLink(matter, { days: 7, requests: [a, b] }),
+  );
+  assert.throws(
+    () =>
+      runWithAccess({ ...access, role: "reader" }, () =>
+        createDepositLink(matter, { days: 7, requests: [a] }),
+      ),
+    /lecture seule/,
+  );
+  assert.throws(
+    () =>
+      runWithAccess({ ...access, workspaceId: other }, () =>
+        cabinetDeposits(matter),
+      ),
+    /introuvable/,
+  );
+  const portal = depositPortal(link.token);
+  assert.deepEqual(
+    portal.items.map((r) => r.label),
+    [a.label, b.label],
+  );
+  assert.doesNotMatch(
+    JSON.stringify(portal),
+    /Dossier confidentiel|Note personnelle|owner/,
+  );
+  assert.notEqual(
+    db.prepare("SELECT token_hash FROM client_deposit_links").get()!.token_hash,
+    link.token,
+  );
+  const [slot1, slot2] = portal.items;
+  const r1 = randomUUID(),
+    r2 = randomUUID(),
+    r3 = randomUUID();
+  const bytes = Buffer.from("Le décompte du mois de mai.", "utf8");
+  await receiveDeposit(
+    link.token,
+    slot1.id,
+    r1,
+    "copie.txt",
+    Buffer.from("Copie incomplète."),
+  );
+  await receiveDeposit(link.token, slot2.id, r2, "décompte.txt", bytes);
+  await receiveDeposit(link.token, slot2.id, r2, "décompte.txt", bytes);
+  assert.equal(run(() => list("pieces")).length, 0);
+  assert.deepEqual(run(() => reviewFile(matter, slot2.id, r2)).bytes, bytes);
+  assert.throws(
+    () =>
+      runWithAccess({ ...access, userId: "outsider" }, () =>
+        reviewFile(matter, slot2.id, r2),
+      ),
+    /introuvable/,
+  );
+  run(() =>
+    requestDepositCopy(matter, slot1.id, r1, "Merci de joindre la page 2."),
+  );
+  assert.equal(
+    depositPortal(link.token).items[0].message,
+    "Merci de joindre la page 2.",
+  );
+  assert.equal(depositPortal(link.token).items[1].state, "pending");
+  await receiveDeposit(
+    link.token,
+    slot1.id,
+    r3,
+    "contrat.txt",
+    Buffer.from("Pages 1 et 2."),
+    r1,
+  );
+  await assert.rejects(
+    run(() => acceptDeposit(matter, slot1.id, r1)),
+    /changé/,
+  );
+  await run(() =>
+    Promise.all([
+      acceptDeposit(matter, slot2.id, r2),
+      acceptDeposit(matter, slot2.id, r2),
+    ]),
+  );
+  assert.equal(run(() => list("pieces")).length, 1);
+  const accepted = run(() => clientFollowup(matter)).requests.find(
+    (r) => r.id === b.id,
+  )!;
+  assert.ok(accepted.received && accepted.pieceId);
+  assert.deepEqual(
+    Buffer.from(
+      db
+        .prepare("SELECT bytes FROM piece_originals WHERE piece_id=?")
+        .get(accepted.pieceId)!.bytes as Uint8Array,
+    ),
+    bytes,
+  );
+  assert.equal(depositPortal(link.token).items[1].state, "accepted");
+  run(() => revokeDepositLink(matter, link.id));
+  assert.throws(() => depositPortal(link.token), /indisponible/);
+  await run(() => acceptDeposit(matter, slot1.id, r3));
+  assert.equal(run(() => list("pieces")).length, 2);
+  const link2 = run(() =>
+    createDepositLink(matter, { days: 1, requests: [c] }),
+  );
+  const s = depositPortal(link2.token).items[0];
+  const arbitrary = new JSZip();
+  arbitrary.file("fichier.txt", "Autre document");
+  await assert.rejects(
+    receiveDeposit(
+      link2.token,
+      s.id,
+      randomUUID(),
+      "copie.docx",
+      await arbitrary.generateAsync({ type: "nodebuffer" }),
+    ),
+    /Word/,
+  );
+  const priorReceipt = randomUUID();
+  const doc = await Packer.toBuffer(
+    new Document({
+      sections: [{ children: [new Paragraph("Copie de la convention")] }],
+    }),
+  );
+  await receiveDeposit(link2.token, s.id, priorReceipt, "convention.docx", doc);
+  assert.deepEqual(
+    run(() => reviewFile(matter, s.id, priorReceipt)).bytes,
+    doc,
+  );
+  run(() =>
+    saveRequest(matter, {
+      ...c,
+      expected: c.revision,
+      provider: "Madame Martin",
+    }),
+  );
+  assert.equal(depositPortal(link2.token).items[0].state, "closed");
+  assert.equal(
+    db.prepare("SELECT bytes FROM client_deposit_items WHERE id=?").get(s.id)!
+      .bytes,
+    null,
+  );
+  assert.throws(
+    () => run(() => reviewFile(matter, s.id, priorReceipt)),
+    /changé/,
+  );
+  await assert.rejects(
+    receiveDeposit(link2.token, s.id, randomUUID(), "note.txt", bytes),
+    /changé/,
+  );
+  db.prepare(
+    "UPDATE client_deposit_links SET expires_at='2001-02-01' WHERE id=?",
+  ).run(link2.id);
+  assert.throws(() => depositPortal(link2.token), /expiré/);
+});

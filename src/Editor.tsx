@@ -1,5 +1,6 @@
 import { downloadBlob } from "./download";
 import ExhibitCheck, { useExhibitCheck, wordText } from "./ExhibitCheck";
+import ActConsistency from "./ActConsistency";
 import type { ExhibitOccurrence } from "../shared/exhibits";
 import { documentText } from "./DocumentText";
 import ClauseLibrary, { type InsertClause } from "./ClauseLibrary";
@@ -15,6 +16,7 @@ import {
   ArrowClockwise,
   FilePdf,
   Quotes,
+  ListChecks,
   Books,
   SidebarSimple,
   ClockCounterClockwise,
@@ -88,6 +90,7 @@ export default function Editor({
   historyAvailable: boolean;
 }) {
   const exhibit = useExhibitCheck();
+  const [actText, setActText] = useState<string>();
   const [assistantHidden, setAssistantHidden] = useState(() => {
     try {
       return localStorage.getItem("pt.editor.assistantHidden") === "true";
@@ -342,8 +345,12 @@ export default function Editor({
       type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     });
   }
-  async function checkCurrent() {
-    setWorking("Vérification des pièces citées…");
+  async function checkCurrent(kind: "exhibits" | "act" = "exhibits") {
+    setWorking(
+      kind === "act"
+        ? "Contrôle de cohérence de l’acte…"
+        : "Vérification des pièces citées…",
+    );
     setError("");
     try {
       const text = ready
@@ -351,7 +358,8 @@ export default function Editor({
         : temporaryWord
           ? await wordText(await temporaryBlob())
           : documentText(draft.html);
-      await exhibit.inspect(text, draft.matterId);
+      if (kind === "act") setActText(text);
+      else await exhibit.inspect(text, draft.matterId);
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -445,6 +453,14 @@ export default function Editor({
           >
             <Quotes />
             <span>Vérifier les pièces</span>
+          </button>
+          <button
+            title="Contrôler la cohérence de l’acte"
+            aria-label="Contrôler la cohérence de l’acte"
+            disabled={!!working || (ready && !bridgeReady)}
+            onClick={() => void checkCurrent("act")}
+          >
+            <ListChecks />
           </button>
           <button
             title="Exporter en Word"
@@ -547,6 +563,17 @@ export default function Editor({
         <ExhibitCheck
           review={exhibit.review}
           close={exhibit.close}
+          onLocate={
+            bridgeReady
+              ? (o) => call("locateExhibit", undefined, undefined, o)
+              : undefined
+          }
+        />
+      )}
+      {actText !== undefined && (
+        <ActConsistency
+          text={actText}
+          onClose={() => setActText(undefined)}
           onLocate={
             bridgeReady
               ? (o) => call("locateExhibit", undefined, undefined, o)

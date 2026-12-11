@@ -1,6 +1,7 @@
 import LegiBrowser from "./LegiBrowser";
 import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
+import "./workflow-journeys.css";
 import AccountSettings from "./AccountSettings";
 import { IntakeEditor, IntakePanel } from "./Intake";
 import type { IntakeSummary } from "../shared/intake";
@@ -29,11 +30,12 @@ import {
   type PiecePassage,
 } from "../shared/matter-notes";
 import PieceViewer from "./PieceViewer";
+import LitigationTools from "./LitigationTools";
+import { AssignedApprovals } from "./VersionApprovalPanel";
 import DocumentHistory from "./DocumentHistory";
 import { documentText } from "./DocumentText";
 import MatterPieces from "./MatterPieces";
 import MatterWorkList from "./MatterWorkList";
-import WorkflowLibrary from "./WorkflowLibrary";
 import type { ContractAssemblyRequest } from "../shared/contract-assembly";
 import {
   findWorkflow,
@@ -114,6 +116,7 @@ import {
 } from "../shared/chat-review";
 import { markdownHtml } from "./markdown";
 const Editor = lazy(() => import("./Editor"));
+const WorkflowLibrary = lazy(() => import("./WorkflowLibrary"));
 
 type Page =
   | "setup"
@@ -294,6 +297,7 @@ export default function App({
   const [notebookRevision, setNotebookRevision] = useState(0);
   const [highlight, setHighlight] = useState<PiecePassage>();
   const [attaching, setAttaching] = useState<MatterNote>();
+  const [approvalRevision, setApprovalRevision] = useState(0);
   const [historyVersion, setHistoryVersion] = useState<string>();
   function openPiece(
     piece: Piece,
@@ -1894,62 +1898,64 @@ export default function App({
           </div>
         )}
         {page === "templates" && (
-          <WorkflowLibrary
-            custom={state.teamTemplates ?? []}
-            manageTemplates={canManage}
-            team={scope === "team"}
-            onPublish={(template) => {
-              setState((old) => ({
-                ...old,
-                teamTemplates: [
-                  template,
-                  ...(old.teamTemplates ?? []).filter(
-                    (t) => t.id !== template.id,
-                  ),
-                ],
-              }));
-              setNotice(
-                `Modèle publié dans ${scope === "team" ? "le cabinet" : "votre espace personnel"} · ${template.title} (v${template.revision}).`,
-              );
-            }}
-            matters={state.matters}
-            pieces={state.pieces}
-            defaultMatterId={selectedMatter || matterId}
-            disabled={!!busy || uploading}
-            onPrepare={prepareWork}
-            onAssemble={assembleContract}
-            onImport={async (file, mid, temp) => {
-              const piece = await uploadPiece(file, mid, temp);
-              if (!temp) await refresh();
-              return piece;
-            }}
-            onOutline={async (value) => {
-              const template = findWorkflow(
-                value.workflow.templateId,
-                state.teamTemplates,
-              )!;
-              if (template.wordFile) {
-                await openTemplateWord(
-                  template,
-                  value.workflow.answers,
-                  value.matterId,
-                  value.temporary,
+          <Suspense fallback={<Busy text="Ouverture des modèles…" />}>
+            <WorkflowLibrary
+              custom={state.teamTemplates ?? []}
+              manageTemplates={canManage}
+              team={scope === "team"}
+              onPublish={(template) => {
+                setState((old) => ({
+                  ...old,
+                  teamTemplates: [
+                    template,
+                    ...(old.teamTemplates ?? []).filter(
+                      (t) => t.id !== template.id,
+                    ),
+                  ],
+                }));
+                setNotice(
+                  `Modèle publié dans ${scope === "team" ? "le cabinet" : "votre espace personnel"} · ${template.title} (v${template.revision}).`,
                 );
-                return;
-              }
-              if (
-                !(await createDraft(
-                  workflowOutline(value.workflow, state.teamTemplates),
-                  `${template.title} — trame`,
-                  value.matterId,
-                  value.temporary,
-                ))
-              )
-                throw new Error(
-                  "La trame n’a pas été ouverte. Votre préparation est conservée dans ce formulaire.",
-                );
-            }}
-          />
+              }}
+              matters={state.matters}
+              pieces={state.pieces}
+              defaultMatterId={selectedMatter || matterId}
+              disabled={!!busy || uploading}
+              onPrepare={prepareWork}
+              onAssemble={assembleContract}
+              onImport={async (file, mid, temp) => {
+                const piece = await uploadPiece(file, mid, temp);
+                if (!temp) await refresh();
+                return piece;
+              }}
+              onOutline={async (value) => {
+                const template = findWorkflow(
+                  value.workflow.templateId,
+                  state.teamTemplates,
+                )!;
+                if (template.wordFile) {
+                  await openTemplateWord(
+                    template,
+                    value.workflow.answers,
+                    value.matterId,
+                    value.temporary,
+                  );
+                  return;
+                }
+                if (
+                  !(await createDraft(
+                    workflowOutline(value.workflow, state.teamTemplates),
+                    `${template.title} — trame`,
+                    value.matterId,
+                    value.temporary,
+                  ))
+                )
+                  throw new Error(
+                    "La trame n’a pas été ouverte. Votre préparation est conservée dans ce formulaire.",
+                  );
+              }}
+            />
+          </Suspense>
         )}
         {page === "assistant" && (
           <div className="assistant-page">
@@ -2459,6 +2465,8 @@ export default function App({
                   <a href="#dossier-pieces">Pièces</a>
                   <a href="#dossier-remises">Remise et Télérecours</a>
                   <a href="#dossier-suivi">Chronologie et passation</a>
+                  <a href="#dossier-conclusions">Conclusions adverses</a>
+                  <a href="#dossier-execution">Exécution des décisions</a>
                   <a href="#dossier-client">Suivi client</a>
                   <a href="#dossier-options">Premier rendez-vous</a>
                   <a href="#dossier-echeances">Échéances</a>
@@ -2519,7 +2527,16 @@ export default function App({
                     setHistoryDraft(d);
                   }}
                 />
+                <LitigationTools
+                  key={"litigation-" + currentMatter.id}
+                  matterId={currentMatter.id}
+                  pieces={state.pieces.filter(
+                    (p) => p.matterId === currentMatter.id,
+                  )}
+                  readOnly={readOnly}
+                />
                 <ClientFollowup
+                  onPiecesChanged={refresh}
                   key={"client-" + currentMatter.id}
                   matter={currentMatter}
                   pieces={state.pieces.filter(
@@ -2595,6 +2612,25 @@ export default function App({
                 Reprendre « {draft.title} » — modifications non enregistrées
                 <ArrowRight size={16} />
               </button>
+            )}
+            {scope === "team" && !readOnly && (
+              <AssignedApprovals
+                revision={approvalRevision}
+                onOpen={async (request) => {
+                  try {
+                    const doc =
+                      state.drafts.find((d) => d.id === request.draftId) ||
+                      (await api<State>("/state")).drafts.find(
+                        (d) => d.id === request.draftId,
+                      );
+                    if (!doc) throw new Error("Ce document est indisponible.");
+                    setHistoryVersion(request.versionId);
+                    setHistoryDraft(doc);
+                  } catch (e) {
+                    setError((e as Error).message);
+                  }
+                }}
+              />
             )}
             {state.drafts.length ? (
               <div className="document-register">
@@ -3109,6 +3145,8 @@ export default function App({
       )}
       {historyDraft && (
         <DocumentHistory
+          key={historyDraft.id}
+          identity={identity}
           readOnly={readOnly}
           draft={historyDraft}
           initialVersion={historyVersion}
@@ -3135,6 +3173,7 @@ export default function App({
           onClose={() => {
             setHistoryDraft(undefined);
             setHistoryVersion(undefined);
+            setApprovalRevision((n) => n + 1);
           }}
           onRestored={(restored) => {
             setDraft(restored);

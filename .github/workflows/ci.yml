@@ -35,14 +35,65 @@ jobs:
       - run: npm run build
       - run: npm test
       - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e:ci
-      - run: npm run test:legi
-      - run: npm run test:site
+      - run: npm run test:site -- --forbid-only
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: failure()
         with:
-          name: fictional-browser-screenshots
+          name: public-site-screenshots
           path: test-results/**/*.png
+          retention-days: 3
+          if-no-files-found: ignore
+
+  browser:
+    name: Application journeys (${{ matrix.shard }}/2)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /*
+            !/legi/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Run Playwright with Euro-Office and the LEGI test corpus
+        shell: bash
+        env:
+          SHARD: ${{ matrix.shard }}
+          COMPOSE_FILE: compose.euro-office.yaml
+          COMPOSE_PROJECT_NAME: peritumia-ci
+          EURO_OFFICE_URL: http://127.0.0.1:8085
+          EURO_OFFICE_INTERNAL_URL: http://127.0.0.1:8085
+          BIND_HOST: 0.0.0.0
+        run: |
+          EURO_OFFICE_JWT_SECRET="$(openssl rand -hex 48)"
+          export EURO_OFFICE_JWT_SECRET
+          echo "::add-mask::$EURO_OFFICE_JWT_SECRET"
+          trap 'docker compose down --volumes' EXIT
+          docker compose up --detach --wait --wait-timeout 360 editor
+          test "$(curl --fail --silent --show-error --max-time 10 "$EURO_OFFICE_URL/healthcheck")" = true
+          # Euro-Office calls the test API on the runner through its bridge gateway.
+          gateway="$(docker network inspect "${COMPOSE_PROJECT_NAME}_default" --format '{{(index .IPAM.Config 0).Gateway}}')"
+          test -n "$gateway"
+          export EURO_OFFICE_CALLBACK_BASE="http://$gateway:3411"
+          npm run test:e2e:ci -- --shard="$SHARD/2"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: failure()
+        with:
+          name: application-journeys-${{ matrix.shard }}
+          path: |
+            test-results/**/*.png
+            test-results/**/error-context.md
           retention-days: 3
           if-no-files-found: ignore
 

@@ -1,0 +1,83 @@
+.act-consistency,
+.negotiation-board {
+  display: grid;
+  padding: clamp(16px, 3vw, 28px);
+  gap: 14px;
+  overflow-wrap: anywhere;
+}
+.act-consistency p,
+.negotiation-board p,
+.negotiation-board h3 {
+  margin: 0;
+}
+.act-consistency label,
+.negotiation-board label,
+.negotiation-board form {
+  display: grid;
+  gap: 8px;
+}
+.negotiation-board form {
+  gap: 14px;
+}
+.act-consistency input,
+.negotiation-board input,
+.negotiation-board textarea,
+.negotiation-board select {
+  width: 100%;
+  max-width: 100%;
+}
+.negotiation-board textarea {
+  min-height: 64px;
+}
+.negotiation-board article,
+.act-passage,
+.act-findings > li {
+  border: 1px solid var(--line);
+  padding: 14px;
+  border-radius: 6px;
+}
+.negotiation-board article,
+.act-findings > li,
+.act-passage {
+  display: grid;
+  gap: 8px;
+}
+.act-findings {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+.neg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.act-findings button,
+.neg-actions button {
+  justify-self: start;
+}
+.act-consistency summary {
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+.negotiation-board label.neg-check {
+  display: flex;
+  align-items: center;
+}
+.neg-check input {
+  width: auto;
+}
+.negotiation-board article p,
+.negotiation-board blockquote,
+.act-passage p {
+  white-space: pre-wrap;
+}
+.negotiation-board blockquote {
+  margin: 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--line);
+  max-height: 12em;
+  overflow-y: auto;
+}

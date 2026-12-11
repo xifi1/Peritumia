@@ -5,8 +5,14 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import mammoth from "mammoth";
+import { Document, Header, Packer, Paragraph } from "docx";
+import JSZip from "jszip";
 import { runWithAccess } from "../server/access";
-import { findWorkflow, workflowOutline } from "../shared/workflows";
+import {
+  findWorkflow,
+  workflowOutline,
+  workflowTemplates,
+} from "../shared/workflows";
 import { markdownHtml } from "../src/markdown";
 
 test("Créateur de modèles du cabinet", async (t) => {
@@ -64,6 +70,37 @@ test("Créateur de modèles du cabinet", async (t) => {
     documentIds: [],
     planApproved: false,
   };
+  await t.test(
+    "Chaque trame Word intégrée peut être adaptée et remplir le plan du cabinet",
+    () => {
+      for (const base of workflowTemplates.filter(
+        (t) => t.wordLayout === "document",
+      )) {
+        const adapted = publish({
+          ...base,
+          family: randomUUID(),
+          baseId: base.id,
+          title: base.title + " du cabinet",
+        });
+        assert.equal(adapted.wordLayout, "document");
+        assert.deepEqual(adapted.fields, base.fields);
+        assert.deepEqual(adapted.sections, base.sections);
+        const answers = Object.fromEntries(
+          base.fields.map((f) => [f.id, "Saisie du cabinet pour " + f.label]),
+        );
+        const { instructions } = prepareWorkflow(
+          { ...run, templateId: adapted.id, answers },
+          [],
+          [],
+          false,
+          [adapted],
+        );
+        assert.ok(instructions.includes(adapted.title));
+        for (const value of Object.values(answers))
+          assert.ok(instructions.includes(value), value);
+      }
+    },
+  );
   await t.test(
     "Publie une famille originale et reproduit son texte rempli dans le Word et l’assistant",
     async () => {
@@ -136,6 +173,97 @@ test("Créateur de modèles du cabinet", async (t) => {
         publish({ ...legacy, previousId: v2.id }).description,
         v2.description,
       );
+    },
+  );
+
+  await t.test(
+    "Une adaptation de compte rendu conserve son rendu client et le papier à en-tête lors d’une nouvelle publication",
+    async () => {
+      const { inspectTemplateUpload, getTeamTemplate } =
+        await import("../server/team-templates");
+      const { renderTemplateWordBuffer } =
+        await import("../server/team-template-render");
+      const base = findWorkflow("compte-rendu-rendez-vous")!;
+      const family = randomUUID();
+      const header = "Cabinet des Amandiers";
+      const letterhead = await Packer.toBuffer(
+        new Document({
+          sections: [
+            {
+              headers: {
+                default: new Header({ children: [new Paragraph(header)] }),
+              },
+              children: [new Paragraph("{{Contenu}}")],
+            },
+          ],
+        }),
+      );
+      const upload = await runWithAccess(access, () =>
+        inspectTemplateUpload("Correspondance du cabinet.docx", letterhead),
+      );
+      const adaptation = {
+        family,
+        baseId: base.id,
+        title: "Synthèse du rendez-vous",
+        fields: base.fields,
+        sections: base.sections,
+      };
+      const first = runWithAccess(access, () =>
+        publishTemplate(adaptation, upload),
+      );
+      const internal = "Consigne interne de relecture du cabinet.";
+      const latest = publish({
+        ...adaptation,
+        previousId: first.id,
+        sections: [
+          ...base.sections,
+          {
+            title: "Votre interlocuteur",
+            instruction: internal,
+            body: "Pour toute précision, vous pouvez vous adresser à {{Signataire du compte rendu}}.",
+          },
+        ],
+      });
+      const answers = Object.fromEntries(
+        base.fields.map((f) => [f.id, "Valeur fictive pour " + f.id]),
+      );
+      answers.recipient = "Madame Rivière";
+      answers.signatory = "Me Morel";
+      for (const [index, published] of [first, latest].entries()) {
+        const persisted = runWithAccess(access, () =>
+          getTeamTemplate(published.id),
+        )!;
+        assert.equal(persisted.revision, index + 1);
+        assert.equal(persisted.wordLayout, "document");
+        assert.equal(
+          persisted.wordFile?.name,
+          "Correspondance du cabinet.docx",
+        );
+        const bytes = await runWithAccess(access, () =>
+          renderTemplateWordBuffer(persisted.id, answers),
+        );
+        const { value } = await mammoth.extractRawText({ buffer: bytes });
+        assert.match(value, /À l’attention de Madame Rivière/);
+        assert.ok(
+          value.includes(
+            "Pour toute précision, vous pouvez vous adresser à Me Morel.",
+          ) ===
+            (index === 1),
+        );
+        assert.doesNotMatch(
+          value,
+          /Fiche de préparation|Trame de travail|À COMPLÉTER|\{\{/,
+        );
+        for (const section of persisted.sections)
+          assert.ok(!value.includes(section.instruction));
+        const zip = await JSZip.loadAsync(bytes);
+        const headerParts = await Promise.all(
+          zip
+            .file(/^word\/header\d+\.xml$/)
+            .map((part) => part.async("string")),
+        );
+        assert.ok(headerParts.some((part) => part.includes(header)));
+      }
     },
   );
 

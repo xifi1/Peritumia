@@ -1,3 +1,7 @@
+import { approvalApi } from "./version-approvals";
+import { litigationApi } from "./litigation";
+import { negotiationApi } from "./negotiations";
+import { clientDepositApi, publicClientDepositApi } from "./client-deposits";
 import { matterNotesApi } from "./matter-notes";
 import { saveOpening } from "./intake";
 import { feeApi } from "./matter-fees";
@@ -116,7 +120,12 @@ app.get("/healthz", (_req, res) => {
 });
 app.use("/api/auth", authApi);
 app.get("/auth/callback", openaiOAuthCallback);
+app.use("/api/client-deposits", publicClientDepositApi);
 app.use("/api", requireAuth);
+app.use("/api/office", approvalApi);
+app.use("/api/matters", litigationApi);
+app.use("/api", negotiationApi);
+app.use("/api/matters", clientDepositApi);
 app.use("/api/openai/oauth", openaiOAuthApi);
 app.use("/api/account", accountApi);
 app.use("/api/office", officeApi);

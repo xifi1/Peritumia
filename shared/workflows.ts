@@ -1,4 +1,10 @@
 import { clauseFields, substituteFields, validClauseFields } from "./clauses";
+import { contractDocumentTemplates } from "./contract-document-templates";
+import { litigationDocumentTemplates } from "./litigation-document-templates";
+import { advisoryDocumentTemplates } from "./advisory-document-templates";
+import { procedureDocumentTemplates } from "./procedure-document-templates";
+import { commercialDocumentTemplates } from "./commercial-document-templates";
+import { practiceDocumentTemplates } from "./practice-document-templates";
 
 export type WorkflowField = {
   id: string;
@@ -31,6 +37,7 @@ export type WorkflowTemplate = {
   sections: WorkflowSection[];
   expectedPieces?: string[];
   wordFile?: TemplateWordFile;
+  wordLayout?: "document";
 };
 export type TeamTemplate = WorkflowTemplate & {
   family: string;
@@ -504,6 +511,12 @@ export const workflowTemplates: WorkflowTemplate[] = [
       ),
     ],
   },
+  ...litigationDocumentTemplates,
+  ...contractDocumentTemplates,
+  ...advisoryDocumentTemplates,
+  ...procedureDocumentTemplates,
+  ...commercialDocumentTemplates,
+  ...practiceDocumentTemplates,
 ];
 export const findWorkflow = (id: string, custom: WorkflowTemplate[] = []) =>
   workflowTemplates.find((t) => t.id === id) ?? custom.find((t) => t.id === id);
@@ -579,12 +592,15 @@ export function workflowOutline(
   custom: WorkflowTemplate[] = [],
 ) {
   const template = findWorkflow(run.templateId, custom)!;
-  const parts = [
-    `# ${literal(template.title)}`,
-    "*Trame de travail à compléter — aucune recherche juridique ni génération IA effectuée.*",
-    "## Fiche de préparation",
-    workflowBrief(run, custom),
-  ];
+  const includePreparation = template.wordLayout !== "document";
+  const parts = [`# ${literal(template.title)}`];
+  if (includePreparation) {
+    parts.push(
+      "*Trame de travail à compléter — aucune recherche juridique ni génération IA effectuée.*",
+      "## Fiche de préparation",
+      workflowBrief(run, custom),
+    );
+  }
   let length = parts.join("\n\n").length;
   for (const [i, section] of template.sections.entries()) {
     const body = section.body
@@ -594,9 +610,10 @@ export function workflowOutline(
           .join("\n\n")
       : missingValue;
     const heading = `## ${i + 1}. ${literal(section.title)}`;
-    const instruction = section.instruction
-      ? `\n\n*${literal(section.instruction)}*`
-      : "";
+    const instruction =
+      includePreparation && section.instruction
+        ? `\n\n*${literal(section.instruction)}*`
+        : "";
     const block = `${heading}\n\n${body}${instruction}`;
     length += 2 + block.length;
     if (length > 800_000)

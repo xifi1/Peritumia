@@ -19,6 +19,11 @@ export const featureCatalog = [
           "Retrouvez les pièces, les conversations et les documents d’une affaire. Recherchez un travail par titre ou filtrez la liste pour reprendre une analyse, une recherche ou un document Word.",
       },
       {
+        title: "Réponse aux conclusions adverses",
+        description:
+          "Reliez chaque point adverse à son passage, à votre réponse et à une pièce d’appui. À réception de nouvelles écritures, retrouvez les points ajoutés et ceux qui restent à traiter.",
+      },
+      {
         title: "Chronologie et passation",
         description:
           "Datez les faits et reliez-les aux passages qui les étayent. Transmettez une question, un justificatif manquant ou une réserve sur une version Word et suivez son traitement.",
@@ -97,6 +102,21 @@ export const featureCatalog = [
           "Comparez les paragraphes de deux versions enregistrées, sans IA. Téléchargez une version Word ou restaurez-la tout en conservant les versions précédentes.",
       },
       {
+        title: "Négociation par clause",
+        description:
+          "Conservez les demandes reçues, les instructions du client et les contre-propositions au fil des versions. Choisissez les points à partager et exportez leur réponse en Word.",
+      },
+      {
+        title: "Contrôle de cohérence d’un acte",
+        description:
+          "Repérez les champs à compléter, les renvois à un article introuvable et les annexes numérotées à vérifier. Retrouvez le passage concerné dans l’éditeur.",
+      },
+      {
+        title: "Visa avant envoi",
+        description:
+          "Soumettez une version Word à un collègue du cabinet. Retrouvez son accord ou ses demandes de correction sur le fichier relu.",
+      },
+      {
         title: "Relecture des sources",
         description:
           "Consignez sur la version relue la référence vérifiée, la date retenue et votre conclusion. Pour un article du corpus LEGI, conservez aussi le texte examiné et la date de l’export.",
@@ -108,9 +128,9 @@ export const featureCatalog = [
     title: "Modèles et clausier",
     features: [
       {
-        title: "Neuf modèles juridiques",
+        title: "45 modèles juridiques",
         description:
-          "Partez d’une assignation, de conclusions en défense, d’une réponse aux conclusions ou d’une mise en demeure. La bibliothèque couvre aussi le contrat de prestation, l’analyse des risques, la comparaison, la note juridique et la synthèse chronologique.",
+          "Préparez une déclaration de créance, une note de plaidoirie ou un recours gracieux. La bibliothèque couvre aussi les contrats de sous-traitance et de licence, les assemblées générales et les demandes d’accès aux données personnelles.",
       },
       {
         title: "Modèles et papier à en-tête",
@@ -137,6 +157,16 @@ export const featureCatalog = [
         title: "Justificatifs et suivi client",
         description:
           "Pointez les justificatifs reçus et préparez une relance pour ceux qui manquent. Pour un point d’étape, choisissez les faits à communiquer, puis copiez le courriel ou téléchargez le courrier Word.",
+      },
+      {
+        title: "Dépôt des justificatifs par le client",
+        description:
+          "Joignez à une relance un lien temporaire pour les pièces demandées. Vérifiez les fichiers reçus, ajoutez-les au bordereau ou demandez une nouvelle copie.",
+      },
+      {
+        title: "Exécution des décisions",
+        description:
+          "Suivez chaque obligation du dispositif, les versements reçus, les documents à remettre et les justificatifs. Retrouvez le solde restant pour chaque obligation de payer.",
       },
       {
         title: "Échéancier et rappels",

@@ -1,0 +1,65 @@
+.client-deposit-page {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 5vw, 3rem) 4rem;
+  overflow-wrap: anywhere;
+}
+.client-deposit-page .deposit-brand {
+  font: 1.65rem var(--serif);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.client-deposit-page h1 {
+  font: 3rem/1.05 var(--serif);
+  margin: 2rem 0 1rem;
+}
+.deposit-public-items {
+  list-style: none;
+  padding: 0;
+}
+.deposit-public-items li,
+.deposit-link {
+  border-top: 1px solid var(--line);
+  padding: 1rem 0;
+}
+.deposit-public-items h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+.deposit-public-items form,
+.deposit-public-items label {
+  display: grid;
+  gap: 0.55rem;
+}
+.deposit-public-items form {
+  justify-items: start;
+}
+.deposit-public-items label {
+  width: 100%;
+}
+.deposit-public-items input {
+  width: 100%;
+}
+.deposit-public-items small {
+  color: var(--muted);
+}
+.client-deposit-page button {
+  min-height: 44px;
+  margin-top: 0.5rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  padding: 0.5rem 1rem;
+}
+.client-deposit-page .primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+.deposit-mailbox {
+  margin: 1.3rem 0;
+}
+.deposit-link .client-request-list li {
+  flex-wrap: wrap;
+}
+.deposit-link .piece-form {
+  flex-basis: 100%;
+}

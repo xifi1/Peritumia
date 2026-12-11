@@ -18,7 +18,7 @@ test("Bibliothèque mobile : filtres, fiche requise et trame Word sans IA", asyn
       .getByRole("button", { name: "Modèles juridiques", exact: true })
       .click();
     await page.getByRole("button", { name: "Contrats", exact: true }).click();
-    await expect(page.locator(".workflow-item")).toHaveCount(3);
+    await expect(page.locator(".workflow-item")).toHaveCount(15);
     await page.getByRole("button", { name: "Conseil", exact: true }).click();
     await page.getByLabel("Rechercher un modèle").fill("note juridique");
     await expect(page.locator(".workflow-item")).toHaveCount(1);

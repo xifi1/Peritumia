@@ -46,6 +46,7 @@ function editableTemplate(
     description: source?.description ?? "",
     output: source?.output ?? "",
     wordFile: source?.wordFile,
+    wordLayout: source?.wordLayout,
     checklist: (source?.expectedPieces ?? []).join("\n"),
     fields,
     boundLabels: Object.fromEntries(fields.map((f) => [f.id, f.label.trim()])),
@@ -362,7 +363,9 @@ function TemplatePreview({
             <div key={s.editorKey} className="template-section-preview">
               <h3>{s.title}</h3>
               <p>{wordSections[i]}</p>
-              {s.instruction && <em>{s.instruction}</em>}
+              {draft.wordLayout !== "document" && s.instruction && (
+                <em>{s.instruction}</em>
+              )}
             </div>
           ))
         ) : (

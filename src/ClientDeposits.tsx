@@ -1,0 +1,240 @@
+import { useEffect, useState } from "react";
+import { depositLabels, type CabinetDeposit } from "../shared/client-deposits";
+import { api } from "./api";
+import { downloadBlob } from "./download";
+import "./client-deposits.css";
+
+export async function makeDepositLink(
+  matterId: string,
+  requests: { id: string; revision: number }[],
+  days: number,
+) {
+  const result = await api<{ token: string; expiresAt: string }>(
+    `/matters/${matterId}/client/deposits`,
+    { requests, days },
+  );
+  const url = new URL("/depot", window.location.origin);
+  url.hash = result.token;
+  return { url: url.toString(), expiresAt: result.expiresAt };
+}
+export function DepositMailbox({
+  matterId,
+  readOnly,
+  onAccepted,
+  refreshKey,
+}: {
+  matterId: string;
+  readOnly: boolean;
+  onAccepted: () => Promise<void>;
+  refreshKey: number;
+}) {
+  const path = `/matters/${matterId}/client`;
+  const [rows, setRows] = useState<CabinetDeposit[]>([]);
+  const [refresh, setRefresh] = useState(0);
+  const [error, setError] = useState("");
+  const [refreshError, setRefreshError] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [redo, setRedo] = useState("");
+  const [message, setMessage] = useState("");
+  useEffect(() => {
+    let alive = true;
+    api<CabinetDeposit[]>(path + "/deposits")
+      .then((list) => {
+        if (alive) {
+          setRows(list);
+          setError("");
+        }
+      })
+      .catch((e) => {
+        if (alive) setError(e.message);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [path, refresh, refreshKey]);
+  async function perform(work: () => Promise<void>) {
+    setBusy(true);
+    setError("");
+    try {
+      await work();
+      setRefresh((n) => n + 1);
+      setRedo("");
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <section className="deposit-mailbox" aria-label="Dépôts clients">
+      <div className="client-collection-heading">
+        <h3>Dépôts clients</h3>
+        <button
+          className="text-button"
+          disabled={busy}
+          onClick={() => {
+            setRefresh((n) => n + 1);
+            if (refreshError)
+              void onAccepted()
+                .then(() => setRefreshError(""))
+                .catch((e) => setRefreshError(e.message));
+          }}
+        >
+          Actualiser les dépôts
+        </button>
+      </div>
+      {refreshError && (
+        <p role="alert" className="workflow-error">
+          Pièce acceptée. L’actualisation du dossier a échoué. {refreshError}
+        </p>
+      )}
+      {error && (
+        <p className="workflow-error" role="alert">
+          {error}
+        </p>
+      )}
+      {!rows.length && (
+        <p>
+          Aucun lien de dépôt créé. Vous pouvez en joindre un à une relance des
+          pièces attendues.
+        </p>
+      )}
+      {rows.map((l) => (
+        <div className="deposit-link" key={l.id}>
+          <div className="client-collection-heading">
+            <strong>{l.provider}</strong>
+            <span>
+              {l.revoked
+                ? "Lien révoqué"
+                : new Date(l.expiresAt).getTime() <= Date.now()
+                  ? "Lien expiré"
+                  : "Lien actif"}{" "}
+              · {new Date(l.expiresAt).toLocaleString("fr-FR")}
+            </span>
+          </div>
+          <ul className="client-request-list">
+            {l.items.map((i) => {
+              const base = path + "/submissions/" + i.id + "/" + i.receipt;
+              return (
+                <li key={i.id}>
+                  <div>
+                    <strong>{i.label}</strong>
+                    <small>
+                      {depositLabels[i.state]}
+                      {i.name && " · " + i.name}
+                    </small>
+                    {i.message && <p>{i.message}</p>}
+                  </div>
+                  {i.state === "pending" && (
+                    <div className="matter-work-actions">
+                      <button
+                        className="text-button"
+                        disabled={busy}
+                        onClick={() =>
+                          void perform(async () => {
+                            const r = await fetch("/api" + base + "/file", {
+                              headers: { "x-peritumia-client": "local" },
+                            });
+                            if (!r.ok)
+                              throw new Error(
+                                "Fichier indisponible. Actualisez les dépôts.",
+                              );
+                            downloadBlob(await r.blob(), i.name);
+                          })
+                        }
+                      >
+                        Télécharger pour vérification
+                      </button>
+                      {!readOnly && (
+                        <>
+                          <button
+                            className="secondary"
+                            disabled={busy}
+                            onClick={() =>
+                              void perform(async () => {
+                                await api(base + "/accept", {});
+                                try {
+                                  await onAccepted();
+                                  setRefreshError("");
+                                } catch (e) {
+                                  setRefreshError((e as Error).message);
+                                }
+                              })
+                            }
+                          >
+                            Accepter au dossier
+                          </button>
+                          <button
+                            className="text-button"
+                            disabled={busy}
+                            onClick={() => {
+                              setRedo(i.id);
+                              setMessage("");
+                            }}
+                          >
+                            Demander une nouvelle copie
+                          </button>
+                        </>
+                      )}
+                    </div>
+                  )}
+                  {redo === i.id && (
+                    <form
+                      className="piece-form"
+                      onSubmit={(event) => {
+                        event.preventDefault();
+                        void perform(async () => {
+                          await api(base + "/redo", { message });
+                        });
+                      }}
+                    >
+                      <label>
+                        Indication au client
+                        <textarea
+                          required
+                          maxLength={500}
+                          value={message}
+                          onChange={(event) => setMessage(event.target.value)}
+                        />
+                      </label>
+                      <div className="button-row">
+                        <button
+                          className="primary"
+                          disabled={busy || !message.trim()}
+                        >
+                          Confirmer la demande
+                        </button>
+                        <button
+                          type="button"
+                          className="text-button"
+                          onClick={() => setRedo("")}
+                        >
+                          Annuler
+                        </button>
+                      </div>
+                    </form>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          {!readOnly &&
+            !l.revoked &&
+            new Date(l.expiresAt).getTime() > Date.now() && (
+              <button
+                className="text-button"
+                disabled={busy}
+                onClick={() =>
+                  void perform(async () => {
+                    await api(path + "/deposits/" + l.id + "/revoke", {});
+                  })
+                }
+              >
+                Révoquer le lien
+              </button>
+            )}
+        </div>
+      ))}
+    </section>
+  );
+}
