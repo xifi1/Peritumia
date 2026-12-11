@@ -5,19 +5,32 @@
   "buildCommand": "npm run build:site",
   "outputDirectory": "dist-site",
   "installCommand": "npm ci",
-  "rewrites": [
-    { "source": "/fonctionnalites", "destination": "/index.html" },
-    { "source": "/fonctionnalites/", "destination": "/index.html" },
-    { "source": "/demo", "destination": "/index.html" },
-    { "source": "/demo/", "destination": "/index.html" },
-    { "source": "/mentions-legales", "destination": "/index.html" },
-    { "source": "/mentions-legales/", "destination": "/index.html" },
-    { "source": "/confidentialite", "destination": "/index.html" },
-    { "source": "/confidentialite/", "destination": "/index.html" },
-    { "source": "/licence", "destination": "/index.html" },
-    { "source": "/licence/", "destination": "/index.html" }
-  ],
+  "cleanUrls": true,
   "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "www.peritumia.fr" }],
+      "destination": "https://peritumia.fr/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "peritumia.eu" }],
+      "destination": "https://peritumia.fr/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "www.peritumia.eu" }],
+      "destination": "https://peritumia.fr/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "peritumia.vercel.app" }],
+      "destination": "https://peritumia.fr/:path",
+      "permanent": true
+    },
     {
       "source": "/app/",
       "destination": "/#installation",
@@ -27,6 +40,11 @@
       "source": "/app/:path*",
       "destination": "/#installation",
       "permanent": false
+    },
+    {
+      "source": "/:page(fonctionnalites|demo|mentions-legales|confidentialite|licence)/",
+      "destination": "/:page",
+      "permanent": true
     }
   ],
   "headers": [

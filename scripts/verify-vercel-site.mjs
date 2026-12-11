@@ -4,6 +4,7 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { chromium } from '@playwright/test';
+import { checkPublicHtml, checkRobots, checkSitemap, publicPages } from '../tests/helpers/site-indexing.ts';
 
 // Vercel's authenticated curl also works with deployment protection enabled.
 // Never print response headers: they may contain authentication cookies.
@@ -70,24 +71,39 @@ async function checkAnalytics(cachedResponses) {
 
 try {
   const cachedResponses = new Map();
-  for (const path of [
-    '/', '/fonctionnalites', '/fonctionnalites/', '/demo', '/demo/',
-    '/mentions-legales', '/confidentialite', '/licence',
-  ]) {
+  for (const page of publicPages) {
+    const { path } = page;
     const response = request(path);
     assert.equal(response.status, 200, path);
-    assert.match(response.body, /Peritumia/i, path);
+    checkPublicHtml(response.body, page);
     assert.match(response.headers, /x-content-type-options:\s*nosniff/i, path);
     if (path === '/') cachedResponses.set(path, response);
     console.log(`OK ${path}`);
   }
+  for (const [path, target] of [['/demo/', '/demo'], ['/demo.html', '/demo'], ['/index.html', '/']]) {
+    const response = request(path);
+    assert.equal(response.status, 308, path);
+    const location = response.headers.match(/^location:\s*([^\s]+)/im)?.[1];
+    assert.ok(location, path);
+    assert.equal(new URL(location, deployment).href, new URL(target, deployment).href);
+    console.log(`OK ${path} redirects to ${target}`);
+  }
+  const robots = request('/robots.txt');
+  assert.equal(robots.status, 200);
+  assert.match(robots.headers, /^content-type:\s*text\/plain\b/im);
+  checkRobots(robots.body);
+  const sitemap = request('/sitemap.xml');
+  assert.equal(sitemap.status, 200);
+  assert.match(sitemap.headers, /^content-type:\s*(?:application|text)\/xml\b/im);
+  checkSitemap(sitemap.body);
+  console.log('OK robots.txt and sitemap.xml');
   for (const path of ['/app', '/app/', '/app/dossier']) {
     const response = request(path);
     assert.equal(response.status, 307, path);
     assert.match(response.headers, /location:\s*(?:https:\/\/[^/\s]+)?\/#installation\s*$/im, path);
     console.log(`OK ${path} redirects to installation`);
   }
-  for (const path of ['/api/status', '/legi/README.md']) {
+  for (const path of ['/api/status', '/depot', '/legi/README.md', '/page-inconnue']) {
     assert.equal(request(path).status, 404, path);
     console.log(`OK ${path} is not published`);
   }

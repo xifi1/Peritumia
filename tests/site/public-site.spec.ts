@@ -134,7 +134,20 @@ test("Catalogue mobile : accès depuis la navigation et lecture à largeur rédu
   await expect(page).toHaveTitle("Démo de comparaison de contrats | Peritumia");
 });
 
-test("Vercel : anciennes routes app redirigées, API et fichiers privés absents", async ({
+test("Site public : routes inconnues, API et fichiers privés absents", async ({ request }) => {
+  for (const path of [
+    "/api/auth/me",
+    "/depot",
+    "/page-inconnue",
+    "/.data/peritumia.sqlite",
+    "/.env",
+    "/server/index.ts",
+  ]) {
+    expect((await request.get(path, { maxRedirects: 0 })).status(), path).toBe(404);
+  }
+});
+
+test("Vercel : anciennes routes app redirigées vers l’installation", async ({
   request,
   page,
 }) => {
@@ -146,14 +159,6 @@ test("Vercel : anciennes routes app redirigées, API et fichiers privés absents
     const response = await request.get(path, { maxRedirects: 0 });
     expect(response.status()).toBe(307);
     expect(response.headers().location).toBe("/#installation");
-  }
-  for (const path of [
-    "/api/auth/me",
-    "/.data/peritumia.sqlite",
-    "/.env",
-    "/server/index.ts",
-  ]) {
-    expect((await request.get(path)).status()).toBe(404);
   }
   await page.goto("/app");
   await expect(page).toHaveURL(/\/#installation$/);

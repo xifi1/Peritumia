@@ -50,10 +50,15 @@ export function filterAnalytics(
 }
 
 export default function AnalyticsConsent() {
-  const [choice, setChoice] = useState(readChoice);
-  const [open, setOpen] = useState(() => !readChoice());
+  const [choice, setChoice] = useState<Choice | null>(null);
+  const [open, setOpen] = useState(false);
   const [error, setError] = useState("");
   const title = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    const saved = readChoice();
+    setChoice(saved);
+    setOpen(!saved);
+  }, []);
   useEffect(() => {
     const show = () => {
       setOpen(true);

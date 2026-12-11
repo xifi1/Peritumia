@@ -1,13 +1,16 @@
-import { useEffect, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { ArrowLeft } from "@phosphor-icons/react";
 import SiteFooter from "./SiteFooter";
 import "./landing.css";
 import "./legal.css";
 import licenseText from "../LICENSE?raw";
 
-const pages: Record<string, { title: string; content: ReactNode }> = {
+type LegalPage = { title: string; description: string; content: ReactNode };
+export const legalPages: Record<string, LegalPage> = {
   "/mentions-legales": {
     title: "Mentions légales",
+    description:
+      "Retrouvez les coordonnées de l’éditeur et de l’hébergeur du site Peritumia, ainsi que les informations sur le projet open source.",
     content: (
       <>
         <section>
@@ -74,6 +77,8 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
   },
   "/confidentialite": {
     title: "Confidentialité",
+    description:
+      "Découvrez quelles données le site public Peritumia traite, comment gérer votre choix de mesure d’audience et comment exercer vos droits.",
     content: (
       <>
         <section>
@@ -208,6 +213,8 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
   },
   "/licence": {
     title: "Licence open source",
+    description:
+      "Consultez la licence GNU AGPLv3 de Peritumia, les conditions de réutilisation et de redistribution du logiciel et les notices des composants tiers.",
     content: (
       <>
         <section>
@@ -295,18 +302,13 @@ const pages: Record<string, { title: string; content: ReactNode }> = {
   },
 };
 
-export function getLegalPage(path: string) {
-  return pages[path.replace(/\/$/, "")];
-}
-
 export default function LegalPages({
   page,
+  path,
 }: {
-  page: NonNullable<ReturnType<typeof getLegalPage>>;
+  page: LegalPage;
+  path: string;
 }) {
-  useEffect(() => {
-    document.title = `${page.title} | Peritumia`;
-  }, [page.title]);
   return (
     <div className="lp lp-legal">
       <a className="lp-skip" href="#contenu">
@@ -338,7 +340,7 @@ export default function LegalPages({
         )}
         <div className="lp-legal-content">{page.content}</div>
       </main>
-      <SiteFooter />
+      <SiteFooter currentPage={path} />
     </div>
   );
 }

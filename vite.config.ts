@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
+import { prerenderSite } from "./scripts/prerender-site.tsx";
 // Reject private URLs before Vite's SPA fallback, even when the file is absent.
 // fs.deny below also enforces the rule on resolved filesystem/module paths.
 const privateFiles: Plugin = {
@@ -40,7 +41,7 @@ const privateFiles: Plugin = {
   },
 };
 export default defineConfig({
-  plugins: [privateFiles, react()],
+  plugins: [privateFiles, react(), prerenderSite],
   // The React SDK expects Create React App variables; Vite exposes VITE_*.
   define: process.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG
     ? {

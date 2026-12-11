@@ -6,7 +6,7 @@ export default defineConfig({
   webServer: process.env.SITE_TEST_URL
     ? undefined
     : {
-        command: `npm run build:site -- --outDir ${testBuild} && npx vite preview --host 127.0.0.1 --port 5176 --strictPort --outDir ${testBuild}`,
+        command: `npm run build:site -- --outDir ${testBuild} && npx vite preview --mode public-site --host 127.0.0.1 --port 5176 --strictPort --outDir ${testBuild}`,
         env: {
           VERCEL_OBSERVABILITY_CLIENT_CONFIG: JSON.stringify({
             analytics: {
@@ -18,7 +18,7 @@ export default defineConfig({
         },
         url: "http://127.0.0.1:5176",
         reuseExistingServer: false,
-        timeout: 60000,
+        timeout: 120000,
       },
   testDir: "./tests/site",
   workers: 1,

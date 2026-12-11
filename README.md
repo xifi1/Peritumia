@@ -70,6 +70,8 @@ Le [guide de licence et de diffusion](docs/legal/licensing.md) décrit le périm
 
 Le projet Vercel `peritumia` publie uniquement la présentation et les instructions d’installation. `vercel.json` sélectionne `npm run build:site` et le répertoire `dist-site`. Cette compilation exclut l’espace connecté et remplace les liens de connexion par un accès à l’installation. Les anciennes URL `/app` et `/app/...` redirigent temporairement vers `/#installation`. Les routes `/api/*` ne sont pas déployées et renvoient 404.
 
+Le domaine canonique est `https://peritumia.fr`. Les domaines `www.peritumia.fr`, `peritumia.eu`, `www.peritumia.eu` et `peritumia.vercel.app` redirigent vers le même chemin sur ce domaine. La compilation génère le contenu HTML, le titre, la description et l’URL canonique de chaque page à partir du catalogue de routes de `src/PublicPages.tsx`. Le sitemap est annoncé dans `robots.txt`. Après publication, son adresse à soumettre dans la propriété `peritumia.fr` de Google Search Console est `https://peritumia.fr/sitemap.xml`.
+
 Vercel fournit la configuration de Web Analytics à Vite pendant la compilation. Les clés IA, les accès Openlegi et les données de cabinet restent dans l’installation de l’utilisateur.
 
 Le workflow **Deploy public site** publie le commit de `main` après le succès de **CI**. Après les tests du site, `node scripts/stage-vercel-site.mjs <répertoire-vide>` y copie les sources publiques, les images publiées, les manifestes npm et la notice des dépendances générée par `npm run licenses:notices`. Vercel CLI envoie ce répertoire à Vercel, où Vite compile le site avec la configuration du nouveau déploiement. Le workflow vérifie les routes, les redirections et les ressources servies, puis attribue les domaines de production si le commit est toujours le dernier de `main`. Les déploiements Git directs sont désactivés dans `vercel.json`.
@@ -82,11 +84,11 @@ Les commandes `npm run dev` et `npm run build` restent celles de l’application
 
 ```sh
 npm run build:site
-npx vite preview --outDir dist-site --host 127.0.0.1 --port 5176
+npx vite preview --mode public-site --outDir dist-site --host 127.0.0.1 --port 5176
 npm run test:site
 ```
 
-La prévisualisation Vite ne reproduit pas les redirections Vercel. Après déploiement, `SITE_TEST_URL=https://peritumia.vercel.app npm run test:site` vérifie aussi les redirections, leur rechargement et l’absence d’API et de fichiers privés. Le déploiement du serveur complet demanderait un hébergement persistant et une configuration HTTPS dédiée ; cette configuration Vercel ne le remplace pas.
+La prévisualisation Vite permet de vérifier le HTML public et le sitemap. Après déploiement, `SITE_TEST_URL=https://peritumia.fr npm run test:site` vérifie aussi les redirections Vercel des anciennes routes de l’application, leur rechargement et l’absence d’API et de fichiers privés.
 
 ## Essayer
 
