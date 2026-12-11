@@ -1,6 +1,6 @@
 # Pages légales — préparation de publication
 
-Revue mise à jour le **1er octobre 2026**. Éditeur : Mert Ozgur, particulier ; contact public et données personnelles : **admin@peritumia.fr**. Licence AGPL-3.0-only du code original.
+La notice de confidentialité a été revue le **11 décembre 2026**. Mert Ozgur édite le site à titre personnel. Son adresse de contact pour les données personnelles est **admin@peritumia.fr**.
 
 ## Informations confirmées
 
@@ -11,7 +11,7 @@ Revue mise à jour le **1er octobre 2026**. Éditeur : Mert Ozgur, particulier ;
 
 ## Hébergement et conservation
 
-Une lecture de la configuration Vercel le 1er octobre 2026 confirme : plan **Pro**, Web Analytics activé pour le projet, aucune option Analytics Plus souscrite (quantité zéro), aucun drain configuré dans l’équipe. Aucun réglage Vercel n’a été modifié. Les réponses détaillées contenant des informations de compte restent hors du dépôt.
+La revue du 1er octobre 2026 a relevé un abonnement **Pro** sans option Web Analytics Plus. Le 11 décembre 2026, la configuration du projet confirme que Web Analytics est activé et que l’équipe utilise le plan Pro. La documentation publique de Vercel donne les fenêtres de consultation ci-dessous.
 
 | Élément | Durée ou critère documenté | Limite de cette information |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ Une lecture de la configuration Vercel le 1er octobre 2026 confirme : plan **Pro
 | Données techniques internes de l’hébergeur | Vercel indique une conservation nécessaire à ses obligations, à la sécurité, à ses finalités légitimes et aux litiges, suivie de suppression ou anonymisation | Pas de durée maximale universelle publiée. Une garantie spécifique doit être obtenue du fournisseur, pas déduite du tableau de bord. |
 | E-mails à l’éditeur | Un an | Politique à appliquer aussi aux copies de messagerie gérées par l’éditeur. |
 
-La page de confidentialité publie ces distinctions et le contact permettant d’exercer les droits. Les conditions et transferts Vercel sont liés depuis cette page. La notice doit être revue lors d’un changement de plan, d’option, de prestataire ou de traitement. Elle n’est pas une certification de conformité ; les flux de l’application auto-hébergée sont décrits séparément dans [docs/privacy.md](../privacy.md).
+La revue du 11 décembre 2026 a porté sur les informations à fournir selon la CNIL, les critères de conservation de Vercel, ses garanties de transfert et la documentation de Web Analytics. Les parcours de consentement et les pages mesurées figurent dans [le guide des flux de données](../privacy.md). La notice doit être revue lors d’un changement de plan, d’option, de prestataire ou de traitement.
 
 Sources consultées le 1er octobre 2026 :
 

@@ -47,14 +47,6 @@
 .lp-legal-content a {
   text-decoration: underline;
 }
-.lp-legal-notice {
-  margin-top: 32px;
-  padding: 18px 22px;
-  background: var(--lp-tint);
-  border-left: 2px solid var(--lp-line);
-  font-size: 14px;
-  line-height: 1.7;
-}
 .lp-license-disclosure {
   margin-top: 24px;
 }

@@ -5,10 +5,16 @@ import "./landing.css";
 import "./legal.css";
 import licenseText from "../LICENSE?raw";
 
-type LegalPage = { title: string; description: string; content: ReactNode };
+type LegalPage = {
+  title: string;
+  description: string;
+  updated: ReactNode;
+  content: ReactNode;
+};
 export const legalPages: Record<string, LegalPage> = {
   "/mentions-legales": {
     title: "Mentions légales",
+    updated: <time dateTime="2026-09-30">30 septembre 2026</time>,
     description:
       "Retrouvez les coordonnées de l’éditeur et de l’hébergeur du site Peritumia, ainsi que les informations sur le projet open source.",
     content: (
@@ -79,133 +85,140 @@ export const legalPages: Record<string, LegalPage> = {
     title: "Confidentialité",
     description:
       "Découvrez quelles données le site public Peritumia traite, comment gérer votre choix de mesure d’audience et comment exercer vos droits.",
+    updated: <time dateTime="2026-12-11">11 décembre 2026</time>,
     content: (
       <>
         <section>
-          <h2>Périmètre de cette page</h2>
+          <h2>Qui traite vos données ?</h2>
           <p>
-            Mert Ozgur est responsable des traitements décrits sur cette page,
-            qui concerne le site public Peritumia hébergé sur Vercel. Pour toute
-            question ou demande relative à vos données :{" "}
+            Mert Ozgur, éditeur de peritumia.fr, est responsable des traitements
+            liés à la visite du site et aux messages que vous lui adressez. Vous
+            pouvez lui écrire à{" "}
             <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>.
           </p>
           <p>
-            Le site ne comporte pas de formulaire de connexion, de newsletter ou
-            d’import de documents. Vos dossiers, clés API et accès Openlegi ne
-            sont pas demandés sur ce site.
+            Vous pouvez parcourir le site et essayer la démo sans créer de
+            compte. La démo utilise un contrat fictif. Le site public ne demande
+            ni pièce de dossier ni clé d’accès.
           </p>
         </section>
         <section>
-          <h2>Hébergement et navigation</h2>
+          <h2>Lorsque vous consultez le site</h2>
           <p>
-            Pour servir les pages et protéger son infrastructure, Vercel traite
-            des informations techniques liées aux requêtes, notamment l’adresse
-            IP et les caractéristiques du navigateur. Vercel est établi aux
-            États-Unis et utilise une infrastructure internationale.
+            Pour afficher une page, votre navigateur transmet à l’hébergeur
+            Vercel l’adresse IP de votre connexion, l’adresse de la page
+            demandée et des informations sur votre navigateur. L’éditeur
+            s’appuie sur son intérêt légitime à rendre le site accessible et à
+            le protéger contre les abus.
           </p>
           <p>
-            Les conditions de traitement et de transfert sont décrites dans l’
-            <a href="https://vercel.com/legal/dpa">
-              accord de traitement des données de Vercel
+            Pour ses propres journaux techniques, Vercel détermine la durée de
+            conservation selon ses besoins de sécurité, ses obligations légales
+            et contractuelles et le règlement des litiges.{" "}
+            <a href="https://vercel.com/legal/privacy-notice#how-we-retain-your-information">
+              Consulter les critères de conservation de Vercel
             </a>
-            . Le fonctionnement et la sécurité du site répondent à l’intérêt
-            légitime de l’éditeur de rendre le projet accessible et de prévenir
-            les abus.
+            .
+          </p>
+          <p>
+            Vercel et ses sous-traitants peuvent traiter ces données hors de
+            l’Espace économique européen, notamment aux États-Unis. Vercel
+            déclare adhérer au cadre de protection des données UE–États-Unis
+            pour les transferts qu’il couvre. Son accord prévoit aussi les
+            clauses contractuelles types de la Commission européenne pour les
+            transferts auxquels elles s’appliquent.{" "}
+            <a href="https://vercel.com/legal/privacy-notice#data-privacy-framework">
+              Cadre UE–États-Unis
+            </a>
+            {" · "}
+            <a href="https://vercel.com/legal/dpa">
+              Accord de traitement de Vercel
+            </a>
+            .
           </p>
         </section>
         <section>
           <h2>Mesure d’audience</h2>
           <p>
-            Avec votre consentement préalable, le site public utilise Vercel Web
-            Analytics pour mesurer sa fréquentation : pages consultées,
-            provenance des visites et informations générales sur le navigateur
-            et l’appareil. Aucun événement portant sur un dossier juridique
-            n’est configuré.
+            Avec votre accord, l’éditeur utilise Vercel Web Analytics pour
+            savoir quelles pages sont lues et améliorer le site. Seules les
+            visites de l’accueil et des trois pages légales sont comptées.
+            Vercel reçoit l’adresse de la page visitée sans ses paramètres ni
+            son fragment, ainsi que des informations sur la provenance de la
+            visite, le navigateur et le type d’appareil.
           </p>
           <p>
-            Selon Vercel, cet outil identifie les visites à partir d’une
-            empreinte de la requête, sans cookie tiers ; l’identifiant de
-            session est abandonné après 24 heures. Ce délai ne correspond pas à
-            la durée de conservation de toutes les statistiques.
+            Le site charge l’outil uniquement si vous choisissez « Accepter ».
+            Vous pouvez choisir « Refuser » et consulter toutes les pages. Votre
+            navigateur mémorise votre réponse pendant 180 jours. Pour la
+            modifier à tout moment, ouvrez « Choix de mesure d’audience » en bas
+            de page. Le retrait prend effet pour les visites suivantes.
           </p>
           <p>
+            Vercel distingue les visites au moyen d’un identifiant calculé à
+            partir de la requête, sans cookie tiers, et l’abandonne après 24
+            heures. Le forfait Pro de l’éditeur prévoit un historique standard
+            de 12 mois dans le tableau de bord.{" "}
             <a href="https://vercel.com/docs/analytics/privacy-policy">
-              Fonctionnement et confidentialité de Vercel Web Analytics
+              Données utilisées par Web Analytics
+            </a>
+            {" · "}
+            <a href="https://vercel.com/docs/analytics/limits-and-pricing">
+              Périodes de consultation
             </a>
             .
           </p>
+        </section>
+        <section>
+          <h2>Lorsque vous écrivez à l’éditeur</h2>
           <p>
-            La mesure d’audience vise à comprendre l’utilisation du site et à
-            améliorer sa présentation. Elle repose sur votre consentement.
-            Accepter ou refuser est possible sans empêcher la consultation du
-            site. Le choix est conservé 180 jours dans votre navigateur. Vous
-            pouvez le modifier ou le retirer via « Choix de mesure d’audience »
-            dans le pied de page. Aucun script Analytics n’est chargé avant
-            votre accord. Les paramètres de requête et fragments des URL sont
-            retirés des pages mesurées.
+            Si vous choisissez d’écrire, l’éditeur et son prestataire de
+            messagerie traitent votre adresse électronique et le contenu du
+            message. Pour les questions sur le projet, l’éditeur s’appuie sur
+            son intérêt légitime à vous répondre. Pour une demande d’exercice de
+            vos droits, il répond en vertu d’une obligation légale. Il conserve
+            les échanges pendant un an. Merci de réserver les pièces de dossier
+            au canal indiqué par votre cabinet.
           </p>
         </section>
         <section>
-          <h2>Contact et conservation</h2>
+          <h2>Comment exercer vos droits ?</h2>
           <p>
-            Si vous écrivez à l’éditeur, votre adresse e-mail et le contenu de
-            votre message servent à traiter votre demande, sur le fondement de
-            l’intérêt légitime à répondre aux sollicitations relatives au
-            projet. Ces échanges ne sont pas utilisés pour une prospection
-            commerciale.
+            Pour accéder à vos données, les faire rectifier ou effacer, ou
+            demander la limitation de leur traitement, écrivez à{" "}
+            <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>. Vous
+            pouvez aussi vous opposer, pour des raisons tenant à votre
+            situation, aux traitements fondés sur l’intérêt légitime. Le droit à
+            la portabilité s’applique aux données que vous avez fournies lorsque
+            leur traitement est automatisé et repose sur votre consentement.
           </p>
           <p>
-            Les échanges reçus par e-mail sont conservés un an. Le plan Vercel
-            Pro utilisé, sans option Analytics Plus, donne accès à une fenêtre
-            de statistiques de 12 mois, selon la{" "}
-            <a href="https://vercel.com/docs/analytics/limits-and-pricing">
-              documentation de Vercel
+            Vous pouvez également{" "}
+            <a href="https://www.cnil.fr/fr/plaintes">
+              adresser une réclamation à la CNIL
             </a>
-            . Cette fenêtre de consultation et les 24 heures de l’identifiant
-            Analytics ne constituent pas une garantie de suppression de
-            l’ensemble des données chez l’hébergeur.
+            .
+          </p>
+        </section>
+        <section>
+          <h2>Si votre demande concerne un dossier de cabinet</h2>
+          <p>
+            Adressez-vous directement au cabinet qui gère le dossier. Il choisit
+            où conserver les pièces et les sauvegardes, qui peut y accéder et
+            pendant combien de temps. La mesure d’audience du site public est
+            absente du logiciel installé.
           </p>
           <p>
-            Pour ses traitements techniques internes, Vercel détermine la durée
-            nécessaire à l’exécution de ses obligations contractuelles et
-            légales, à la sécurité et à la gestion des litiges, puis supprime ou
-            anonymise les données selon sa{" "}
-            <a href="https://vercel.com/legal/privacy-notice#how-we-retain-your-information">
-              politique de conservation
+            La consultation du corpus LEGI se fait sur l’installation. Une
+            recherche effectuée avec le connecteur Openlegi lui transmet les
+            termes de la requête. Si vous utilisez l’assistant IA, le service
+            sélectionné reçoit la demande et les extraits inclus. L’édition d’un
+            document Word transmet le document complet à l’instance Euro-Office
+            configurée.{" "}
+            <a href="https://github.com/xifi1/Peritumia/blob/main/docs/privacy.md">
+              Consulter le détail des données traitées par le logiciel
             </a>
-            . Une durée maximale unique pour tous ces traitements n’est pas
-            publiée par Vercel. Vous pouvez contacter l’éditeur pour toute
-            demande concernant leur conservation ou leur suppression.
-          </p>
-        </section>
-        <section>
-          <h2>Votre installation de Peritumia</h2>
-          <p>
-            Les versions locales ne chargent pas Vercel Analytics. La personne
-            ou l’organisation qui exploite une installation gère ses comptes,
-            ses données et ses sauvegardes. Les demandes IA et les extraits
-            utiles sont transmis au fournisseur configuré ; les recherches
-            juridiques sont transmises à Openlegi.
-          </p>
-          <p>
-            La politique de cette installation et celles des fournisseurs
-            choisis doivent être consultées pour ces traitements, distincts du
-            site de présentation.
-          </p>
-        </section>
-        <section>
-          <h2>Vos droits</h2>
-          <p>
-            Selon le traitement et les conditions applicables, vous pouvez
-            demander l’accès, la rectification, l’effacement ou la limitation du
-            traitement de vos données, ou exercer un droit d’opposition.
-            Adressez votre demande à{" "}
-            <a href="mailto:admin@peritumia.fr">admin@peritumia.fr</a>.
-          </p>
-          <p>
-            Vous pouvez également adresser une réclamation à la{" "}
-            <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>. Ne transmettez
-            pas de document juridique confidentiel dans un ticket public GitHub.
+            .
           </p>
         </section>
       </>
@@ -213,6 +226,7 @@ export const legalPages: Record<string, LegalPage> = {
   },
   "/licence": {
     title: "Licence open source",
+    updated: <time dateTime="2026-10-01">1er octobre 2026</time>,
     description:
       "Consultez la licence GNU AGPLv3 de Peritumia, les conditions de réutilisation et de redistribution du logiciel et les notices des composants tiers.",
     content: (
@@ -326,18 +340,7 @@ export default function LegalPages({
       <main className="lp-legal-main" id="contenu">
         <p className="lp-eyebrow">Informations sur le projet</p>
         <h1>{page.title}</h1>
-        <p className="lp-legal-date">
-          Mise à jour :{" "}
-          {page.title === "Licence open source"
-            ? "1er octobre 2026"
-            : "30 septembre 2026"}
-        </p>
-        {page.title === "Confidentialité" && (
-          <p className="lp-legal-notice">
-            Notice en cours de finalisation : les durées de conservation et le
-            régime applicable à la mesure d’audience restent à confirmer.
-          </p>
-        )}
+        <p className="lp-legal-date">Mise à jour le {page.updated}</p>
         <div className="lp-legal-content">{page.content}</div>
       </main>
       <SiteFooter currentPage={path} />

@@ -24,7 +24,7 @@ Référence consultée via le plugin Mobbin : https://mobbin.com/sites/sections/
 
 Footer compact sans grand mot-symbole, avec trois liens : Mentions légales, Confidentialité, Licence open source. Le même composant est présent sur chaque page légale, avec indication de la page courante. Les liens natifs permettent le retour navigateur et le rechargement. Les réécritures Vercel concernent la démo et ces trois routes (avec ou sans barre finale), sans règle générale qui masquerait une erreur sur `/api`.
 
-La licence AGPL-3.0-only est affichée depuis le fichier `LICENSE` du dépôt. La notice de confidentialité reflète la distinction site public / installation locale et signale les points non encore validés ; voir `docs/legal/publication.md`.
+La licence AGPL-3.0-only est affichée depuis le fichier `LICENSE` du dépôt. La notice de confidentialité précise comment retirer son consentement sur le site public et à qui s’adresser pour les données d’un dossier de cabinet. Les durées et leurs sources figurent dans [la revue de publication](../legal/publication.md).
 
 ## Assets
 

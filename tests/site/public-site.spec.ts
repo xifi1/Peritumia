@@ -212,6 +212,26 @@ test("Footer : pages légales accessibles et rechargeables sur mobile", async ({
         page.locator('main a[href="mailto:admin@peritumia.fr"]'),
       ).toBeVisible();
     }
+    if (path === "/confidentialite") {
+      const notice = page.getByRole("main");
+      await expect(notice.locator('time[datetime="2026-12-11"]')).toBeVisible();
+      await expect(notice).not.toContainText(/en cours de finalisation/i);
+      await expect(
+        notice.locator('a[href="mailto:admin@peritumia.fr"]').first(),
+      ).toBeVisible();
+      await expect(
+        notice.getByRole("link", { name: /réclamation à la CNIL/i }),
+      ).toHaveAttribute("href", "https://www.cnil.fr/fr/plaintes");
+      await page
+        .getByRole("contentinfo")
+        .getByRole("button", { name: "Choix de mesure d’audience" })
+        .click();
+      const choices = page.getByRole("region", {
+        name: "Choix de mesure d’audience",
+      });
+      await choices.getByRole("button", { name: "Refuser", exact: true }).click();
+      await expect(choices).toBeHidden();
+    }
     if (path === "/licence") {
       await expect(page.locator("main")).toContainText("AGPL-3.0-only");
       await expect(page.locator("main")).toContainText(
