@@ -1,32 +1,47 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 const key = "peritumia.analytics-consent.v1";
+
+async function mockAnalyticsScript(page: Page) {
+  let requests = 0;
+  // Vite serves application modules under /assets/. The SDK fetches its own
+  // script separately, at a path that can change between deployments.
+  await page.route((url) => !url.pathname.startsWith("/assets/"), (route) => {
+    if (route.request().resourceType() !== "script") return route.fallback();
+    requests++;
+    return route.fulfill({ contentType: "text/javascript", body: "/* simulated */" });
+  });
+  return () => requests;
+}
 
 test("Analytics : aucun chargement avant consentement, refus et retrait persistants", async ({
   page,
 }) => {
-  let scripts = 0;
-  await page.route("**/_vercel/insights/script.js", (route) => {
-    scripts++;
-    return route.fulfill({
-      contentType: "text/javascript",
-      body: "/* Endpoint Analytics simulé : aucun envoi externe pendant les tests. */",
-    });
-  });
+  const scriptRequests = await mockAnalyticsScript(page);
   await page.goto("/?test=donnee-a-exclure#installation");
   const banner = page.getByRole("region", {
     name: "Choix de mesure d’audience",
   });
   await expect(banner).toBeVisible();
-  expect(scripts).toBe(0);
+  expect(scriptRequests()).toBe(0);
   await banner.getByRole("button", { name: "Refuser", exact: true }).click();
   await page.reload();
   await expect(banner).toHaveCount(0);
-  expect(scripts).toBe(0);
+  expect(scriptRequests()).toBe(0);
   await page
     .getByRole("button", { name: "Choix de mesure d’audience", exact: true })
     .click();
   await banner.getByRole("button", { name: "Accepter", exact: true }).click();
-  await expect.poll(() => scripts).toBe(1);
+  await expect.poll(scriptRequests).toBe(1);
+  if (!process.env.SITE_TEST_URL) {
+    const script = page.locator('script[data-sdkn="@vercel/analytics/react"]');
+    await expect(script).toHaveAttribute("src", "/test-analytics/script.js");
+    await expect(script).toHaveAttribute(
+      "data-view-endpoint", "/test-analytics/view",
+    );
+    await expect(script).toHaveAttribute(
+      "data-event-endpoint", "/test-analytics/event",
+    );
+  }
   const sanitized = await page.evaluate(() => {
     const before = window.vaq?.find(
       (entry) => entry[0] === "beforeSend",
@@ -51,7 +66,7 @@ test("Analytics : aucun chargement avant consentement, refus et retrait persista
   await banner.getByRole("button", { name: "Refuser", exact: true }).click();
   await expect(banner).toHaveCount(0);
   await page.reload();
-  expect(scripts).toBe(1);
+  expect(scriptRequests()).toBe(1);
   expect(
     await page.evaluate(
       (key) => JSON.parse(localStorage.getItem(key)!).allowed,
@@ -63,11 +78,7 @@ test("Analytics : aucun chargement avant consentement, refus et retrait persista
 test("Analytics : consentement expiré, mobile et stockage indisponible", async ({
   page,
 }) => {
-  let scripts = 0;
-  await page.route("**/_vercel/insights/**", (route) => {
-    scripts++;
-    return route.abort();
-  });
+  const scriptRequests = await mockAnalyticsScript(page);
   await page.addInitScript(
     (key) =>
       localStorage.setItem(
@@ -82,7 +93,7 @@ test("Analytics : consentement expiré, mobile et stockage indisponible", async 
     name: "Choix de mesure d’audience",
   });
   await expect(banner).toBeVisible();
-  expect(scripts).toBe(0);
+  expect(scriptRequests()).toBe(0);
   await page.evaluate(() => document.fonts.ready);
   await expect.poll(() => page.evaluate(
     () => document.documentElement.scrollWidth <= innerWidth,
@@ -95,15 +106,13 @@ test("Analytics : consentement expiré, mobile et stockage indisponible", async 
   });
   await banner.getByRole("button", { name: "Accepter", exact: true }).click();
   await expect(banner.getByRole("alert")).toContainText("reste désactivée");
-  expect(scripts).toBe(0);
+  expect(scriptRequests()).toBe(0);
 });
 
 test("Analytics : le retrait bloque les envois même si le stockage devient indisponible", async ({
   page,
 }) => {
-  await page.route("**/_vercel/insights/script.js", (route) =>
-    route.fulfill({ contentType: "text/javascript", body: "/* simulated */" }),
-  );
+  await mockAnalyticsScript(page);
   await page.goto("/");
   await page.getByRole("button", { name: "Accepter", exact: true }).click();
   await expect

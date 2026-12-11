@@ -1,11 +1,21 @@
 import { defineConfig } from "@playwright/test";
 
+const testBuild = "node_modules/.cache/peritumia-site-test";
+
 export default defineConfig({
   webServer: process.env.SITE_TEST_URL
     ? undefined
     : {
-        command:
-          "npm run build:site && npx vite preview --host 127.0.0.1 --port 5176 --strictPort --outDir dist-site",
+        command: `npm run build:site -- --outDir ${testBuild} && npx vite preview --host 127.0.0.1 --port 5176 --strictPort --outDir ${testBuild}`,
+        env: {
+          VERCEL_OBSERVABILITY_CLIENT_CONFIG: JSON.stringify({
+            analytics: {
+              scriptSrc: "/test-analytics/script.js",
+              viewEndpoint: "/test-analytics/view",
+              eventEndpoint: "/test-analytics/event",
+            },
+          }),
+        },
         url: "http://127.0.0.1:5176",
         reuseExistingServer: false,
         timeout: 60000,

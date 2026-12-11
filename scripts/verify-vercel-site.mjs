@@ -3,6 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { chromium } from '@playwright/test';
 
 // Vercel's authenticated curl also works with deployment protection enabled.
 // Never print response headers: they may contain authentication cookies.
@@ -24,8 +25,51 @@ function request(path) {
     headers: readFileSync(join(dir, 'headers'), 'utf8'),
   };
 }
+
+async function checkAnalytics(cachedResponses) {
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ serviceWorkers: 'block' });
+    // Load the deployed application through authenticated GETs. Block telemetry
+    // and other network traffic so the check never contributes a page view.
+    await page.route('**/*', (route) => {
+      const req = route.request();
+      const url = new URL(req.url());
+      const path = url.pathname + url.search;
+      const isAppAsset = /^\/assets\/.+\.(?:js|css)$/.test(url.pathname);
+      if (req.method() !== 'GET' || url.origin !== deployment.origin ||
+          (path !== '/' && !isAppAsset)) {
+        return route.abort();
+      }
+      const res = cachedResponses.get(path) ?? request(path);
+      return route.fulfill({
+        status: res.status,
+        contentType: res.headers.match(/^content-type:\s*([^\r\n]+)/im)?.[1],
+        body: res.body,
+      });
+    });
+    await page.goto(deployment.origin);
+    const accept = page.getByRole('button', { name: 'Accepter', exact: true });
+    await accept.waitFor();
+    const script = page.locator('script[data-sdkn="@vercel/analytics/react"]');
+    assert.equal(await script.count(), 0, 'Analytics loaded before consent');
+    await accept.click();
+    await script.waitFor({ state: 'attached' });
+    const src = new URL(await script.evaluate((el) => el.src));
+    assert.equal(src.origin, deployment.origin, 'Expected a same-origin Analytics script');
+    assert.ok(!src.pathname.startsWith('//'), 'Invalid Analytics script path');
+    const res = request(src.pathname + src.search);
+    assert.equal(res.status, 200, 'Analytics script did not return HTTP 200');
+    assert.match(res.headers, /^content-type:\s*(?:text|application)\/(?:java|ecma)script\b/im, 'Expected Analytics JavaScript');
+    assert.ok(res.body.trim(), 'Empty Analytics script');
+    console.log('OK Analytics script available after consent');
+  } finally {
+    await browser.close();
+  }
+}
+
 try {
-  let home;
+  const cachedResponses = new Map();
   for (const path of [
     '/', '/fonctionnalites', '/fonctionnalites/', '/demo', '/demo/',
     '/mentions-legales', '/confidentialite', '/licence',
@@ -34,7 +78,7 @@ try {
     assert.equal(response.status, 200, path);
     assert.match(response.body, /Peritumia/i, path);
     assert.match(response.headers, /x-content-type-options:\s*nosniff/i, path);
-    if (path === '/') home = response.body;
+    if (path === '/') cachedResponses.set(path, response);
     console.log(`OK ${path}`);
   }
   for (const path of ['/app', '/app/', '/app/dossier']) {
@@ -47,12 +91,16 @@ try {
     assert.equal(request(path).status, 404, path);
     console.log(`OK ${path} is not published`);
   }
+  const home = cachedResponses.get('/').body;
   const assets = [...home.matchAll(/(?:src|href)="(\/assets\/[^"?#]+\.(?:js|css))"/g)];
   assert.ok(assets.length > 0, 'No bundled assets found');
   for (const [, path] of assets) {
-    assert.equal(request(path).status, 200, path);
+    const response = request(path);
+    assert.equal(response.status, 200, path);
+    cachedResponses.set(path, response);
     console.log(`OK ${path}`);
   }
+  await checkAnalytics(cachedResponses);
 } finally {
   rmSync(dir, { recursive: true, force: true });
 }

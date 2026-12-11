@@ -73,25 +73,19 @@ jobs:
           npm install --global "vercel@$VERCEL_CLI_VERSION"
           npx playwright install --with-deps chromium
           npm run test:site
-      - name: Load production project settings
-        if: steps.current.outputs.deploy == 'true'
-        env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-        run: vercel pull --yes --environment=production
-      - name: Build the production artifact
+      - name: Prepare public deployment sources
         if: steps.current.outputs.deploy == 'true'
         run: |
-          vercel build --prod
-          test -f .vercel/output/static/index.html
-          test ! -e .vercel/output/functions
-          test ! -e .vercel/output/static/legi
-      - name: Stage the prebuilt production deployment
+          mkdir "$RUNNER_TEMP/public-site"
+          node scripts/stage-vercel-site.mjs "$RUNNER_TEMP/public-site"
+      - name: Build on Vercel without assigning production domains
         id: deploy
         if: steps.current.outputs.deploy == 'true'
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: |
-          vercel deploy --prebuilt --prod --skip-domain --yes --json > "$RUNNER_TEMP/vercel-deployment.json"
+          vercel deploy --cwd "$RUNNER_TEMP/public-site" --prod --skip-domain --yes --json \
+            --meta "githubCommitSha=$DEPLOY_SHA" --meta "githubCommitRef=main" > "$RUNNER_TEMP/vercel-deployment.json"
           url=$(node --input-type=module - "$RUNNER_TEMP/vercel-deployment.json" <<'JS'
           import { readFileSync } from 'node:fs';
           const result = JSON.parse(readFileSync(process.argv[2], 'utf8'));

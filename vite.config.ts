@@ -41,6 +41,13 @@ const privateFiles: Plugin = {
 };
 export default defineConfig({
   plugins: [privateFiles, react()],
+  // The React SDK expects Create React App variables; Vite exposes VITE_*.
+  define: process.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG
+    ? {
+        "import.meta.env.VITE_VERCEL_OBSERVABILITY_CLIENT_CONFIG":
+          JSON.stringify(process.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG),
+      }
+    : {},
   // The LEGI corpus is reference data, outside the application's module graph.
   optimizeDeps: { entries: ["index.html"] },
   server: {

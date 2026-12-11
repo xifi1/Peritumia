@@ -109,6 +109,7 @@ export default function AnalyticsConsent() {
           <Analytics
             mode="production"
             debug={false}
+            configString={import.meta.env.VITE_VERCEL_OBSERVABILITY_CLIENT_CONFIG}
             beforeSend={filterAnalytics}
           />
         </Suspense>
