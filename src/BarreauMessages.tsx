@@ -1,10 +1,41 @@
 import { useEffect, useRef, useState } from "react";
 import { api, uploadForm } from "./api";
 import { Modal } from "./components";
-import type { BarreauMessage, MessageFile } from "../shared/exhibits";
+import type {
+  BarreauMessage,
+  EmailDetails,
+  MessageFile,
+} from "../shared/exhibits";
 import type { Piece } from "./types";
 
 import { downloadBlob } from "./download";
+
+function EmailPreview({ email }: { email: EmailDetails }) {
+  const date = email.date && new Date(email.date);
+  return (
+    <div className="email-preview">
+      {email.sender && (
+        <p>
+          <strong>De</strong> {email.sender}
+        </p>
+      )}
+      {email.recipients && (
+        <p>
+          <strong>À / Cc</strong> {email.recipients}
+        </p>
+      )}
+      {date && (
+        <p>
+          <strong>Date</strong>{" "}
+          {Number.isNaN(date.getTime())
+            ? email.date
+            : date.toLocaleString("fr-FR")}
+        </p>
+      )}
+      {email.excerpt && <p className="barreau-excerpt">{email.excerpt}</p>}
+    </div>
+  );
+}
 
 export default function BarreauMessages({
   matterId,
@@ -32,6 +63,7 @@ export default function BarreauMessages({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const input = useRef<HTMLInputElement>(null);
+  const emailInput = useRef<HTMLInputElement>(null);
   useEffect(() => {
     let active = true;
     api<BarreauMessage[]>(path)
@@ -167,21 +199,58 @@ export default function BarreauMessages({
     }
   }
   return (
-    <section className="barreau-messages" aria-label="Messages e-Barreau">
+    <section
+      className="barreau-messages"
+      aria-label="Courriels et messages e-Barreau"
+      onDragOver={(event) => {
+        if (!readOnly && event.dataTransfer.types.includes("Files"))
+          event.preventDefault();
+      }}
+      onDrop={(event) => {
+        event.preventDefault();
+        if (readOnly || busy || preview) return;
+        const files = event.dataTransfer.files;
+        if (files.length !== 1 || !/\.(eml|zip)$/i.test(files[0].name)) {
+          setError("Déposez un seul courriel .eml ou un ZIP e-Barreau.");
+          return;
+        }
+        void inspect(files[0]);
+      }}
+    >
       <div className="section-heading">
-        <h3>Messages e-Barreau</h3>
+        <h3>Courriels et messages e-Barreau</h3>
         {!readOnly && (
-          <button
-            className="secondary"
-            disabled={busy}
-            onClick={() => input.current?.click()}
-          >
-            {busy && !preview
-              ? "Lecture de l’archive…"
-              : "Importer un ZIP e-Barreau"}
-          </button>
+          <div className="email-import-actions">
+            <button
+              className="secondary"
+              disabled={busy}
+              onClick={() => emailInput.current?.click()}
+            >
+              Importer un courriel .eml
+            </button>
+            <button
+              className="secondary"
+              disabled={busy}
+              onClick={() => input.current?.click()}
+            >
+              Importer un ZIP e-Barreau
+            </button>
+          </div>
         )}
       </div>
+      {busy && !preview && <p role="status">Lecture du message…</p>}
+      <input
+        type="file"
+        ref={emailInput}
+        hidden
+        accept=".eml,message/rfc822"
+        aria-label="Fichier courriel .eml"
+        onChange={(event) => {
+          const picked = event.target.files?.[0];
+          event.target.value = "";
+          if (picked) void inspect(picked);
+        }}
+      />
       <input
         type="file"
         ref={input}
@@ -200,6 +269,7 @@ export default function BarreauMessages({
           <summary>
             {m.name} · {m.files.length - 1} pièce(s) jointe(s)
           </summary>
+          {m.email && <EmailPreview email={m.email} />}
           <ul>
             {m.files.map((f) => (
               <li key={f.path}>
@@ -271,7 +341,11 @@ export default function BarreauMessages({
       {preview && (
         <Modal
           wide
-          title="Classer un message e-Barreau"
+          title={
+            preview.email
+              ? "Classer un courriel"
+              : "Classer un message e-Barreau"
+          }
           onClose={() => {
             if (!busy && !reading) {
               setPreview(undefined);
@@ -283,6 +357,7 @@ export default function BarreauMessages({
             <p>
               <strong>{preview.name}</strong>
             </p>
+            {preview.email && <EmailPreview email={preview.email} />}
             <p>
               Le message et tous ses fichiers originaux seront conservés dans le
               dossier. Sélectionnez les pièces jointes à ajouter au bordereau.
@@ -306,7 +381,7 @@ export default function BarreauMessages({
                           )
                         }
                       />
-                      {f.path}
+                      {preview.email ? f.name : f.path}
                       {f.pieceId && (
                         <small>Déjà dans le dossier · N° {f.number}</small>
                       )}

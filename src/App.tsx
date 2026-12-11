@@ -1,4 +1,3 @@
-import LegiBrowser from "./LegiBrowser";
 import { legiCitation, type LegiArticle } from "../shared/legi";
 import "./styles.css";
 import "./workflow-journeys.css";
@@ -21,6 +20,8 @@ import ClientFollowup from "./ClientFollowup";
 import MatterFees from "./MatterFees";
 import { LegalAid } from "./LegalAid";
 import ResolutionSheetPanel from "./ResolutionSheet";
+import HearingBundle from "./HearingBundle";
+import SignedContracts from "./SignedContracts";
 import MatterDelivery from "./MatterDelivery";
 import { DeadlinePanel, DeadlineReminders } from "./Deadlines";
 import MatterNoteForm, { type NoteEditor } from "./MatterNoteForm";
@@ -115,6 +116,7 @@ import {
   type PassageEdit,
 } from "../shared/chat-review";
 import { markdownHtml } from "./markdown";
+const LegiBrowser = lazy(() => import("./LegiBrowser"));
 const Editor = lazy(() => import("./Editor"));
 const WorkflowLibrary = lazy(() => import("./WorkflowLibrary"));
 
@@ -2441,6 +2443,11 @@ export default function App({
                       )}
                   </div>
                 )}
+                <SignedContracts
+                  matters={state.matters}
+                  readOnly={readOnly}
+                  onMatter={setSelectedMatter}
+                />
                 <DeadlinePanel
                   pieces={state.pieces}
                   readOnly={readOnly}
@@ -2479,6 +2486,8 @@ export default function App({
                 </div>
                 <nav aria-label="Dans ce dossier" className="matter-jumps">
                   <a href="#dossier-pieces">Pièces</a>
+                  <a href="#dossier-audience">Dossier de plaidoirie</a>
+                  <a href="#dossier-contrats-signes">Contrats signés</a>
                   <a href="#dossier-remises">Remise et Télérecours</a>
                   <a href="#dossier-suivi">Chronologie et passation</a>
                   <a href="#dossier-conclusions">Conclusions adverses</a>
@@ -2516,6 +2525,11 @@ export default function App({
                       ],
                     }))
                   }
+                />
+                <HearingBundle
+                  key={"hearing-" + currentMatter.id}
+                  matter={currentMatter}
+                  readOnly={readOnly}
                 />
                 <MatterDelivery
                   key={"delivery-" + currentMatter.id}
@@ -2561,6 +2575,12 @@ export default function App({
                   templates={state.teamTemplates ?? []}
                   readOnly={readOnly}
                   refreshKey={notebookRevision}
+                />
+                <SignedContracts
+                  key={"contracts-" + currentMatter.id}
+                  matterId={currentMatter.id}
+                  matters={state.matters}
+                  readOnly={readOnly}
                 />
                 <ResolutionSheetPanel
                   key={"options-" + currentMatter.id}
@@ -2826,24 +2846,37 @@ export default function App({
               </button>
             )}
             {sourceMode === "local" ? (
-              <LegiBrowser
-                readOnly={readOnly}
-                selectedIds={legiArticles.map((a) => a.id)}
-                onSelect={(a) =>
-                  setLegiArticles((old) =>
-                    old.some((v) => v.id === a.id)
-                      ? old
-                      : [...old, a].slice(0, 10),
-                  )
-                }
-                onCreate={(a) =>
-                  void createDraft(
-                    legiCitation(a),
-                    `Citation — ${a.title}, article ${a.num}`,
-                    matterId,
-                  )
-                }
-              />
+              <Suspense
+                fallback={<Busy text="Ouverture de la bibliothèque LEGI…" />}
+              >
+                <LegiBrowser
+                  onOpenVersion={(id, version) => {
+                    const doc = state.drafts.find((d) => d.id === id);
+                    if (doc) {
+                      setHistoryVersion(version);
+                      setHistoryDraft(doc);
+                    } else {
+                      setError("Le document a changé. Rechargez votre espace.");
+                    }
+                  }}
+                  readOnly={readOnly}
+                  selectedIds={legiArticles.map((a) => a.id)}
+                  onSelect={(a) =>
+                    setLegiArticles((old) =>
+                      old.some((v) => v.id === a.id)
+                        ? old
+                        : [...old, a].slice(0, 10),
+                    )
+                  }
+                  onCreate={(a) =>
+                    void createDraft(
+                      legiCitation(a),
+                      `Citation — ${a.title}, article ${a.num}`,
+                      matterId,
+                    )
+                  }
+                />
+              </Suspense>
             ) : (
               <>
                 {!status?.openlegi.configured && (
@@ -3051,11 +3084,12 @@ export default function App({
                   </div>
                   <p className="field-help">
                     Un import ordinaire conserve le texte extrait, les
-                    métadonnées et l’empreinte du fichier. Gardez l’original
-                    ou rattachez-le au dossier. Le cabinet conserve aussi les
-                    fichiers des échanges e-Barreau classés et l’original de
-                    chaque justificatif accepté depuis un lien de dépôt.
-                    L’OCR s’exécute sur votre installation.
+                    métadonnées et l’empreinte du fichier. Gardez l’original ou
+                    rattachez-le au dossier. Le cabinet conserve aussi les
+                    courriels .eml classés, leurs pièces jointes, les fichiers
+                    des échanges e-Barreau et l’original de chaque justificatif
+                    accepté depuis un lien de dépôt. L’OCR s’exécute sur votre
+                    installation.
                   </p>
                 </section>
               </>

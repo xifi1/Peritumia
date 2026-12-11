@@ -1,5 +1,5 @@
 {
-  "lockSha256": "f67c7e58a6dbb6675257ee9c249e8f21c674cf4eda236f0ff0d6dccb58bd3129",
+  "lockSha256": "0978b88d6cd3a50556c41fb9fefef6892c1388b921c175856efea8403be58b1b",
   "packages": [
     {
       "path": "node_modules/@esbuild/aix-ppc64",
@@ -450,6 +450,26 @@
       "dev": true,
       "optional": false,
       "integrity": "sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg=="
+    },
+    {
+      "path": "node_modules/@pdf-lib/standard-fonts",
+      "name": "@pdf-lib/standard-fonts",
+      "version": "1.0.0",
+      "declaredLicense": "MIT",
+      "reviewedLicense": "MIT",
+      "dev": false,
+      "optional": false,
+      "integrity": "sha512-hU30BK9IUN/su0Mn9VdlVKsWBS6GyhVfqjwl1FjZN4TxP6cCw0jP2w7V3Hf5uX7M0AZJ16vey9yE0ny7Sa59ZA=="
+    },
+    {
+      "path": "node_modules/@pdf-lib/upng",
+      "name": "@pdf-lib/upng",
+      "version": "1.0.1",
+      "declaredLicense": "MIT",
+      "reviewedLicense": "MIT",
+      "dev": false,
+      "optional": false,
+      "integrity": "sha512-dQK2FUMQtowVP00mtIksrlZhdFXQZPC+taih1q4CvPZ5vqdxR/LKBaFg0oAfzd1GlHZXXSPdQfzQnt+ViGvEIQ=="
     },
     {
       "path": "node_modules/@phosphor-icons/react",
@@ -3312,6 +3332,26 @@
       "integrity": "sha512-qRcuIdP69NPm4qbACK+aDogI5CBDMi1jKe0ry5rSQJz8JVLsC7jV8XpiJjGRLLol3N+R5ihGYcrPLTno6pAdBA=="
     },
     {
+      "path": "node_modules/pdf-lib",
+      "name": "pdf-lib",
+      "version": "1.17.1",
+      "declaredLicense": "MIT",
+      "reviewedLicense": "MIT",
+      "dev": false,
+      "optional": false,
+      "integrity": "sha512-V/mpyJAoTsN4cnP31vc0wfNA1+p20evqqnap0KLoRUN0Yk/p3wN52DOEsL4oBFcLdb76hlpKPtzJIgo67j/XLw=="
+    },
+    {
+      "path": "node_modules/pdf-lib/node_modules/tslib",
+      "name": "tslib",
+      "version": "1.14.1",
+      "declaredLicense": "0BSD",
+      "reviewedLicense": "0BSD",
+      "dev": false,
+      "optional": false,
+      "integrity": "sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg=="
+    },
+    {
       "path": "node_modules/pdfjs-dist",
       "name": "pdfjs-dist",
       "version": "6.3.289",
@@ -3390,6 +3430,16 @@
       "dev": true,
       "optional": false,
       "integrity": "sha512-GdzJuUMc6ZSpxFJWVxtOH1bzYHym+TOnveqUjb+VJIbZWbZzyiRGFiKhbiielfpYbgMlhHVhsJ0FTazfuRFkMA=="
+    },
+    {
+      "path": "node_modules/postal-mime",
+      "name": "postal-mime",
+      "version": "4.2.1",
+      "declaredLicense": "MIT-0",
+      "reviewedLicense": "MIT-0",
+      "dev": false,
+      "optional": false,
+      "integrity": "sha512-uFQnu6TPJe5IGzj3ZIjzAYCk7qnVYM3KFvo0JpRFftJKtxJcUSMgTaWsIXDakTKfN71fUULhjNNVbNonim5f0Q=="
     },
     {
       "path": "node_modules/postcss",

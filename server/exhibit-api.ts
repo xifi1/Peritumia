@@ -12,7 +12,12 @@ import {
 import { admitDocumentUpload, documentRequestSignal } from "./document-upload";
 import { currentAccess } from "./access";
 import { db, get, saveImportedPiece } from "./store";
-import { extractDocument, previewAttachmentText } from "./documents";
+import {
+  extractDocument,
+  inspectEmailMessage,
+  previewAttachmentText,
+} from "./documents";
+import type { MessageArchive } from "./eml";
 import type { Piece } from "../src/types";
 import type { BarreauMessage, MessageFile } from "../shared/exhibits";
 
@@ -35,6 +40,11 @@ db.exec(`
   CREATE TABLE IF NOT EXISTS barreau_messages (
     matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
     id TEXT NOT NULL, name TEXT NOT NULL, PRIMARY KEY(matter_id,id)
+  );
+  CREATE TABLE IF NOT EXISTS message_email_details (
+    matter_id TEXT NOT NULL, message_id TEXT NOT NULL, details TEXT NOT NULL,
+    PRIMARY KEY (matter_id,message_id),
+    FOREIGN KEY (matter_id,message_id) REFERENCES barreau_messages(matter_id,id) ON DELETE CASCADE
   );
   CREATE TABLE IF NOT EXISTS barreau_archives (
     matter_id TEXT NOT NULL, message_id TEXT NOT NULL, sha256 TEXT NOT NULL,
@@ -73,13 +83,7 @@ function matterPieces(id: string): RegisteredPiece[] {
     )
     .all(currentAccess().workspaceId, id) as RegisteredPiece[];
 }
-type ArchiveFile = MessageFile & { bytes: Buffer };
-type Archive = {
-  id: string;
-  originalHash: string;
-  name: string;
-  files: ArchiveFile[];
-};
+type ArchiveFile = MessageArchive["files"][number];
 
 // ZIPs without a Unicode filename flag may use the original ZIP code page.
 const dosFilenameCharacters =
@@ -100,7 +104,7 @@ export async function inspectBarreauZip(
   buffer: Buffer,
   name: string,
   signal?: AbortSignal,
-): Promise<Archive> {
+): Promise<MessageArchive> {
   if (buffer.length > 20 * MiB || !name.toLowerCase().endsWith(".zip"))
     throw fail("Choisissez un export ZIP e-Barreau de 20 Mo au maximum.");
   const zip = await openCheckedZip(buffer, archiveZipLimits, decodeZipFilename);
@@ -183,7 +187,9 @@ export function storedBarreauMessages(matterId: string): BarreauMessage[] {
   const pieces = matterPieces(matterId);
   const messages = db
     .prepare(
-      "SELECT id,name FROM barreau_messages WHERE matter_id=? ORDER BY rowid DESC",
+      `SELECT m.id,m.name,e.details FROM barreau_messages m
+       LEFT JOIN message_email_details e ON e.matter_id=m.matter_id AND e.message_id=m.id
+       WHERE m.matter_id=? ORDER BY m.rowid DESC`,
     )
     .all(matterId);
   const attachments = db
@@ -192,29 +198,38 @@ export function storedBarreauMessages(matterId: string): BarreauMessage[] {
     FROM barreau_attachments a JOIN barreau_files f USING(matter_id,hash) WHERE a.matter_id=? ORDER BY a.rowid`,
     )
     .all(matterId);
-  return messages.map((m) => ({
-    id: String(m.id),
-    name: String(m.name),
-    files: attachments
-      .filter((a) => a.message_id === m.id)
-      .map((a) =>
-        describe(
-          {
-            path: String(a.path),
-            name: posix.basename(String(a.path)),
-            hash: String(a.hash),
-            body: !!a.body,
-            size: Number(a.size),
-          },
-          pieces,
+  return messages.map((m) => {
+    const email: BarreauMessage["email"] = m.details
+      ? JSON.parse(String(m.details))
+      : undefined;
+    return {
+      id: String(m.id),
+      name: String(m.name),
+      email,
+      files: attachments
+        .filter((a) => a.message_id === m.id)
+        .map((a) =>
+          describe(
+            {
+              path: String(a.path),
+              name:
+                a.body && email
+                  ? email.fileName
+                  : posix.basename(String(a.path)),
+              hash: String(a.hash),
+              body: !!a.body,
+              size: Number(a.size),
+            },
+            pieces,
+          ),
         ),
-      ),
-  }));
+    };
+  });
 }
 
 export async function importBarreauZip(
   matterId: string,
-  archive: Archive,
+  archive: MessageArchive,
   selected: string[],
   signal = AbortSignal.timeout(180_000),
 ): Promise<Piece[]> {
@@ -273,6 +288,11 @@ export async function importBarreauZip(
     db.prepare(
       "INSERT OR IGNORE INTO barreau_archives(matter_id,message_id,sha256) VALUES(?,?,?)",
     ).run(matterId, archive.id, archive.originalHash);
+    if (archive.email) {
+      db.prepare(
+        "INSERT OR IGNORE INTO message_email_details(matter_id,message_id,details) VALUES(?,?,?)",
+      ).run(matterId, archive.id, JSON.stringify(archive.email));
+    }
     const pieces = matterPieces(matterId);
     const added = new Map<string, Piece>();
     for (const f of archive.files) {
@@ -359,22 +379,24 @@ exhibitApi.post(
   admitDocumentUpload,
   receive,
   async (req, res) => {
-    if (!req.file) throw fail("Choisissez un export e-Barreau.");
+    if (!req.file)
+      throw fail("Choisissez un courriel .eml ou un export ZIP e-Barreau.");
     const mid = z.uuid().parse(req.params.id);
     const signal = documentRequestSignal(res);
     const given = req.file.originalname;
     const decoded = Buffer.from(given, "latin1").toString("utf8");
-    const archive = await inspectBarreauZip(
-      req.file.buffer,
-      decoded.includes("\uFFFD") ? given : decoded,
-      signal,
-    );
+    const name = decoded.includes("\uFFFD") ? given : decoded;
+    const inspect = /\.eml$/i.test(name)
+      ? inspectEmailMessage
+      : inspectBarreauZip;
+    const archive = await inspect(req.file.buffer, name, signal);
     requireMatter(mid, true);
     if (req.path.endsWith("/preview")) {
       const pieces = matterPieces(mid);
       res.json({
         id: archive.id,
         name: archive.name,
+        email: archive.email,
         files: archive.files.map((f) => describe(f, pieces)),
       });
     } else if (req.path.endsWith("/preview-file")) {

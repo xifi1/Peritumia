@@ -86,7 +86,7 @@ export function recordReview(
       id: a.id,
       content: a.content,
       nota: a.nota,
-      exportDate: legiExportDate,
+      exportDate: a.exportDate ?? legiExportDate,
     };
   } else {
     reference = data.source.reference;

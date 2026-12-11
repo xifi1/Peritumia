@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { api, uploadForm } from "./api";
 import { Modal } from "./components";
 import { downloadBlob } from "./download";
+import RedactPdf from "./RedactPdf";
 import type { Piece } from "./types";
 import {
   teleIssues,
@@ -54,6 +55,7 @@ function Preparation({
 }) {
   const [id] = useState(() => crypto.randomUUID());
   const [items, setItems] = useState<DeliverySelection[]>([]);
+  const [editingPdf, setEditingPdf] = useState<DeliverySource>();
   const [recipient, setRecipient] = useState("");
   const [kind, setKind] = useState<"client" | "successor">("client");
   const [date, setDate] = useState(localDate);
@@ -64,7 +66,19 @@ function Preparation({
     .split("\n")
     .map((line) => line.trim())
     .filter(Boolean);
-  const issues = filing ? teleIssues(items, sources) : [];
+  const issues = filing
+    ? teleIssues(items, sources)
+    : items.flatMap((item) =>
+        item.redaction &&
+        (item.redaction.recipient !== recipient.trim() ||
+          item.redaction.kind !== kind)
+          ? [
+              "Pièce n° " +
+                item.number +
+                " · relisez la copie expurgée pour ce destinataire.",
+            ]
+          : [],
+      );
   function change(item: DeliverySelection, patch: Partial<DeliverySelection>) {
     setItems((old) =>
       old.map((i) => (i.id === item.id ? { ...i, ...patch } : i)),
@@ -137,6 +151,33 @@ function Preparation({
     }
   }
   const visible = sources.filter((f) => !filing || f.kind === "piece");
+  if (editingPdf)
+    return (
+      <RedactPdf
+        base={base}
+        file={editingPdf}
+        recipient={recipient.trim()}
+        kind={kind}
+        previous={items.find((item) => item.id === editingPdf.id)?.redaction}
+        onClose={() => setEditingPdf(undefined)}
+        onAccept={(redaction) => {
+          const file = editingPdf;
+          const updated = {
+            id: file.id,
+            number: file.number || 1,
+            revision: file.revision,
+            label: file.label,
+            redaction,
+          };
+          setItems((old) =>
+            old.some((item) => item.id === file.id)
+              ? old.map((item) => (item.id === file.id ? updated : item))
+              : [...old, updated],
+          );
+          setEditingPdf(undefined);
+        }}
+      />
+    );
   return (
     <Modal
       title={
@@ -195,9 +236,8 @@ function Preparation({
           <legend>{filing ? "Pièces à déposer" : "Fichiers à remettre"}</legend>
           {visible.length > 0 && (
             <p>
-              Les copies gardent le contenu du fichier, y compris les
-              annotations et métadonnées. Vous pouvez vérifier chaque fichier
-              avant de le sélectionner.
+              Les originaux conservent leurs annotations et métadonnées. Vous
+              pouvez vérifier chaque fichier avant de le sélectionner.
             </p>
           )}
           {!visible.length && (
@@ -247,7 +287,7 @@ function Preparation({
                   </span>
                 </label>
                 {file.state === "barreau" && (
-                  <small>Original conservé avec le message e-Barreau.</small>
+                  <small>Original conservé avec le message classé.</small>
                 )}
                 {!missing && (
                   <button
@@ -259,6 +299,48 @@ function Preparation({
                     Télécharger pour vérification
                   </button>
                 )}
+                {!filing &&
+                  !missing &&
+                  file.kind === "piece" &&
+                  /\.pdf$/i.test(file.name) && (
+                    <div className="delivery-actions">
+                      <button
+                        type="button"
+                        className="text-button"
+                        disabled={!recipient.trim()}
+                        onClick={() => setEditingPdf(file)}
+                      >
+                        {selected?.redaction
+                          ? "Revoir les zones masquées"
+                          : "Préparer une copie expurgée"}
+                      </button>
+                      {!recipient.trim() && (
+                        <small>
+                          Indiquez le destinataire pour préparer une copie
+                          expurgée.
+                        </small>
+                      )}
+                      {selected?.redaction ? (
+                        <>
+                          <strong>
+                            Copie expurgée sélectionnée pour{" "}
+                            {selected.redaction.recipient}.
+                          </strong>
+                          <button
+                            type="button"
+                            className="text-button"
+                            onClick={() =>
+                              change(selected, { redaction: undefined })
+                            }
+                          >
+                            Remettre l’original à la place
+                          </button>
+                        </>
+                      ) : (
+                        selected && <small>Original sélectionné.</small>
+                      )}
+                    </div>
+                  )}
                 {file.state === "legacy" && (
                   <small>
                     Ancienne pièce sans empreinte. Réimportez son original pour

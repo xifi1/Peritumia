@@ -35,6 +35,15 @@ async function openPdf(buffer: Buffer) {
   return { pdf, loading };
 }
 
+export async function pdfPageCount(buffer: Buffer) {
+  const { pdf, loading } = await openPdf(buffer);
+  try {
+    return pdf.numPages;
+  } finally {
+    await loading.destroy();
+  }
+}
+
 async function nativeText(page: PDFPageProxy, remaining = maxText) {
   const reader = page.streamTextContent().getReader();
   const parts: string[] = [];

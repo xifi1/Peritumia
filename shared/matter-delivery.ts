@@ -1,3 +1,5 @@
+import type { ReviewedRedaction } from "./pdf-redaction";
+
 export type DeliverySource = {
   id: string;
   kind: "piece" | "document";
@@ -11,6 +13,7 @@ export type DeliverySource = {
 };
 
 export type DeliverySelection = {
+  redaction?: ReviewedRedaction;
   id: string;
   revision: string;
   number: number;

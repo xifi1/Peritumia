@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import type { SourceReview, VersionPreview } from "../shared/source-reviews";
 import { api } from "./api";
 import {
-  legiExportDate,
   legiReference,
   type LegiArticle,
 } from "../shared/legi";
@@ -173,7 +172,7 @@ export default function SourceReviewPanel({
               </a>
             </details>
           ) : (
-            <p>Export LEGI du {legiExportDate}</p>
+            <p>Lecture de la référence dans le corpus local…</p>
           )}
           <label>
             Date retenue pour le dossier

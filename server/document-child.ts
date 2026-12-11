@@ -1,15 +1,22 @@
 import {
   convertWord,
+  pdfPageCount,
   extractDocument,
   previewAttachmentText,
   previewPdfPage,
 } from "./document-processing";
+import type { RedactionArea } from "../shared/pdf-redaction";
 export type DocumentJob =
   | { kind: "extract"; name: string; ocrPages: number[] }
   | { kind: "preview-page"; page: number; ocr: boolean }
   | { kind: "preview-text"; name: string }
+  | { kind: "inspect-eml"; name: string }
   | { kind: "word"; html: boolean }
+  | { kind: "pdf-page-count" }
+  | { kind: "hearing-pdfs" }
   | { kind: "check-deposit" }
+  | { kind: "redaction-page"; page: number }
+  | { kind: "redacted-copy"; areas: RedactionArea[] }
   | { kind: "inspect-template" };
 export type DocumentReply =
   | { ok: true; value: unknown }
@@ -22,6 +29,19 @@ process.once(
     try {
       let value;
       switch (job.kind) {
+        case "redaction-page":
+          value = await (
+            await import("./pdf-redaction")
+          ).redactionPage(buffer, job.page);
+          break;
+        case "redacted-copy":
+          value = await (
+            await import("./pdf-redaction")
+          ).buildRedaction(buffer, job.areas);
+          break;
+        case "inspect-eml":
+          value = await (await import("./eml")).inspectEml(buffer, job.name);
+          break;
         case "extract":
           value = await extractDocument(buffer, job.name, job.ocrPages);
           break;
@@ -30,6 +50,14 @@ process.once(
           break;
         case "preview-text":
           value = await previewAttachmentText(buffer, job.name);
+          break;
+        case "pdf-page-count":
+          value = await pdfPageCount(buffer);
+          break;
+        case "hearing-pdfs":
+          value = await (
+            await import("./hearing-pdf")
+          ).combineHearingPdfs(buffer);
           break;
         case "check-deposit":
           await (

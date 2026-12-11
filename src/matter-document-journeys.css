@@ -560,6 +560,17 @@
   flex-wrap: wrap;
   gap: 0.6rem;
 }
+.email-import-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.email-preview {
+  overflow-wrap: anywhere;
+}
+.email-preview p {
+  margin-block: 0.4rem;
+}
 .barreau-messages h3 {
   margin: 0;
 }

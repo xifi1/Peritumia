@@ -255,3 +255,47 @@
     flex-direction: column;
   }
 }
+
+.legi-watch {
+  margin: 20px 0;
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+}
+.legi-watch h2 {
+  margin-bottom: 6px;
+}
+.watch-comparison {
+  display: grid;
+  gap: 16px;
+}
+.watch-comparison button {
+  justify-self: start;
+}
+.watch-comparison .watch-content {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 20rem;
+  overflow-y: auto;
+}
+
+.legi-watch-alert {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.watch-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+.watch-heading > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.watch-heading > button {
+  flex: 0 0 auto;
+}
+.legi-watch-alert > .watch-comparison {
+  margin-top: 18px;
+}

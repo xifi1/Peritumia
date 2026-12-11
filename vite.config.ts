@@ -3,6 +3,8 @@ import react from "@vitejs/plugin-react";
 import { prerenderSite } from "./scripts/prerender-site.tsx";
 // Reject private URLs before Vite's SPA fallback, even when the file is absent.
 // fs.deny below also enforces the rule on resolved filesystem/module paths.
+const watchUuid = "[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}";
+const watchRoute = new RegExp(`^/api/legi/watch(?:/${watchUuid}/${watchUuid}/[0-9a-f]{64})?$`);
 const privateFiles: Plugin = {
   name: "peritumia-private-files",
   configureServer(server) {
@@ -23,7 +25,7 @@ const privateFiles: Plugin = {
         ) &&
           !/^\/api\/legi\/(?:status|texts|search|articles\/LEGIARTI\d{12})$/.test(
             path,
-          )) ||
+          ) && !watchRoute.test(path)) ||
         /(?:^|\/)(?:\.env(?:\.[^/]*)?|\.npmrc|\.yarnrc\.yml)$/.test(path) ||
         /\.(?:sqlite(?:-[^/]*)?|db(?:-[^/]*)?|key|pem|crt|p12|pfx|cer|der|log)$/i.test(
           path,

@@ -45,9 +45,14 @@ export const featureCatalog = [
           "Attribuez un libellé et une date aux pièces numérotées du dossier. Retrouvez une expression à la page correspondante et exportez le bordereau au format Word.",
       },
       {
-        title: "Classement des échanges e-Barreau",
+        title: "Classement des courriels et échanges e-Barreau",
         description:
-          "Importez le ZIP d’un échange et choisissez les pièces jointes à inscrire au bordereau. Le message et ses fichiers originaux restent consultables dans le dossier.",
+          "Déposez un courriel .eml ou le ZIP d’un échange e-Barreau, puis choisissez les pièces jointes à inscrire au bordereau. Deux messages portant la même pièce conservent leurs originaux et partagent son numéro.",
+      },
+      {
+        title: "Dossier de plaidoirie",
+        description:
+          "Choisissez la version des écritures, renseignez le numéro de RG et sélectionnez les pièces communiquées. Téléchargez la page de garde, les écritures et les pièces dans l’ordre du bordereau.",
       },
       {
         title: "Contrôle des pièces citées",
@@ -69,6 +74,11 @@ export const featureCatalog = [
         title: "Bibliothèque LEGI locale",
         description:
           "Après import du corpus, recherchez un article par mot-clé ou numéro et filtrez par date d’application dans cet export daté. Consultez ses versions, copiez sa citation ou retenez-le pour l’assistant ou un document.",
+      },
+      {
+        title: "Veille sur les articles cités",
+        description:
+          "Après un nouvel import LEGI, retrouvez les documents concernés par une modification. Comparez les rédactions et consignez la version retenue pour les faits du dossier.",
       },
       {
         title: "Analyse et comparaison de contrats",
@@ -174,6 +184,11 @@ export const featureCatalog = [
           "Fixez une date depuis la pièce qui la justifie, désignez un responsable et programmez un rappel dans l’application. L’échéancier rassemble les dates des dossiers auxquels vous avez accès.",
       },
       {
+        title: "Contrats signés et préavis",
+        description:
+          "Reliez la date limite de préavis à la clause du contrat signé. Le portefeuille rassemble les décisions et notifications à traiter, avec leur responsable et leur justificatif.",
+      },
+      {
         title: "Honoraires et provisions",
         description:
           "Consignez la convention, les diligences, les provisions et les travaux supplémentaires acceptés. Exportez le relevé Word à joindre à la facture du client.",
@@ -193,6 +208,11 @@ export const featureCatalog = [
         title: "Remise au client ou au confrère",
         description:
           "Choisissez les fichiers à remettre, rattachez les originaux grâce à leur empreinte et indiquez les documents papier transmis. Retrouvez le lot archivé avec son inventaire Word et joignez l’accusé de réception.",
+      },
+      {
+        title: "Copies PDF expurgées",
+        description:
+          "Masquez les mentions à retirer d’une pièce, relisez la copie et sélectionnez-la pour la remise au destinataire. Le dossier conserve le PDF original.",
       },
       {
         title: "Préparation d’un dépôt Télérecours",

@@ -10,16 +10,19 @@ import {
   type LegiSummary,
 } from "../shared/legi";
 import "./legi.css";
+import LegiWatch from "./LegiWatch";
 type TextItem = { id: string; title: string; nature: string; state: string };
 type Results<T> = { items: T[]; hasMore: boolean; offset: number };
 export default function LegiBrowser({
   onSelect,
+  onOpenVersion,
   onCreate,
   onInsert,
   readOnly = false,
   selectedIds = [],
 }: {
   onSelect?: (a: LegiArticle) => void;
+  onOpenVersion?: (draftId: string, versionId: string) => void;
   onCreate?: (a: LegiArticle) => void;
   onInsert?: (a: LegiArticle) => Promise<void>;
   readOnly?: boolean;
@@ -68,10 +71,11 @@ export default function LegiBrowser({
   }, []);
   useEffect(() => {
     if (status?.ready) {
-      void catalog("", 0);
-      void search(0, {});
+      void catalog(textQuery, 0);
+      void search(0, lastSearch.current);
+      if (article) void open(article.id);
     }
-  }, [status?.ready]);
+  }, [status?.ready, status?.indexedAt]);
   async function catalog(q: string, offset: number) {
     const id = ++catalogId.current;
     try {
@@ -127,7 +131,7 @@ export default function LegiBrowser({
   }
   return (
     <section className="legi-browser" aria-label="Bibliothèque LEGI locale">
-      <p className="legi-warning">{legiWarning}</p>
+      <p className="legi-warning">{legiWarning(status?.exportDate)}</p>
       {!status ? (
         <Busy text="Lecture de l’index LEGI…" />
       ) : (
@@ -161,6 +165,7 @@ export default function LegiBrowser({
       )}
       {status?.ready && (
         <>
+          {onOpenVersion && <LegiWatch indexedAt={status.indexedAt} readOnly={readOnly} onOpen={onOpenVersion} />}
           <div className="legi-layout">
             <button
               type="button"
@@ -396,7 +401,7 @@ export default function LegiBrowser({
                     <p className="legi-body">{article.nota}</p>
                   </>
                 )}
-                <p className="legi-warning">{legiWarning}</p>
+                <p className="legi-warning">{legiWarning(article.exportDate)}</p>
                 <a href={article.url} target="_blank" rel="noopener noreferrer">
                   Consulter cette version sur Légifrance ↗
                 </a>

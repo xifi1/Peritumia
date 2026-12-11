@@ -2,6 +2,8 @@ import { Router } from "express";
 import multer from "multer";
 import { admitDocumentUpload } from "./document-upload";
 import { z } from "zod";
+import { areasSchema } from "./pdf-redaction";
+import { redactedCopy, redactionPage } from "./documents";
 import { createHash } from "node:crypto";
 import { Document, HeadingLevel, Packer, Paragraph } from "docx";
 import JSZip from "jszip";
@@ -44,6 +46,14 @@ const itemSchema = z.object({
   revision: z.string().max(200),
   label: z.string().trim().min(1).max(512),
   number: z.number().int().min(1).max(999999),
+  redaction: z
+    .object({
+      areas: areasSchema,
+      sha256: z.string().regex(/^[0-9a-f]{64}$/),
+      recipient: z.string().trim().min(1).max(240),
+      kind: z.enum(["client", "successor"]),
+    })
+    .optional(),
 });
 const itemsSchema = z
   .array(itemSchema)
@@ -149,7 +159,7 @@ export function attachOriginal(
   ).run(piece.id, buffer);
 }
 
-async function sourceBytes(matterId: string, file: DeliverySource) {
+export async function sourceBytes(matterId: string, file: DeliverySource) {
   if (file.kind === "piece") {
     const piece = get<Piece>("pieces", file.id);
     if (!piece || piece.matterId !== matterId)
@@ -263,7 +273,23 @@ async function makeBatch(
   let size = 0;
   for (const [index, file] of files.entries()) {
     const item = order[index];
-    const buffer = await sourceBytes(matterId, file);
+    let buffer = await sourceBytes(matterId, file);
+    if (item.redaction) {
+      if (
+        filing ||
+        !details ||
+        item.redaction.recipient !== details.recipient ||
+        item.redaction.kind !== details.kind
+      )
+        throw fail("Vérifiez la copie expurgée pour ce destinataire.", 409);
+      requireRedactable(file);
+      buffer = await redactedCopy(buffer, item.redaction.areas);
+      if (digest(buffer) !== item.redaction.sha256)
+        throw fail(
+          "La copie diffère du PDF relu. Générez-la et vérifiez-la à nouveau.",
+          409,
+        );
+    }
     size += buffer.length;
     if (size > batchLimit)
       throw fail(
@@ -273,9 +299,11 @@ async function makeBatch(
       ? teleName(item.number, item.label, file.name).name
       : String(index + 1).padStart(3, "0") +
         " " +
-        (safeFilePart(file.name).slice(-180) || "Document");
+        (item.redaction
+          ? `Pièce ${file.number} - copie expurgée.pdf`
+          : safeFilePart(file.name).slice(-180) || "Document");
     zip.file("Fichiers/" + name, buffer);
-    names.push(filing ? name : name + " — " + file.label);
+    names.push(filing || item.redaction ? name : name + " — " + file.label);
   }
   const heading = filing ? "Inventaire des pièces" : "Inventaire de remise";
   const subtitle = [record.reference, record.title];
@@ -397,6 +425,58 @@ export function attachReceipt(
 }
 
 export const matterDeliveryApi = Router();
+function requireRedactable(file: DeliverySource) {
+  if (file.kind !== "piece" || !/\.pdf$/i.test(file.name))
+    throw fail("Choisissez une pièce au format PDF.");
+}
+async function redactionInput(
+  matterId: string,
+  pieceId: string,
+  revision: string,
+) {
+  matter(matterId, true);
+  const file = deliverySources(matterId).find((f) => f.id === pieceId);
+  if (!file) throw fail("Pièce introuvable.", 404);
+  requireRedactable(file);
+  resolveSources(
+    [{ id: pieceId, revision, label: file.label, number: file.number || 1 }],
+    [file],
+  );
+  return sourceBytes(matterId, file);
+}
+matterDeliveryApi.get(
+  "/:id/delivery/pieces/:pieceId/redaction/page/:page",
+  async (req, res) => {
+    const bytes = await redactionInput(
+      req.params.id,
+      req.params.pieceId,
+      z.string().parse(req.query.revision),
+    );
+    const page = await redactionPage(
+      bytes,
+      z.coerce.number().int().min(1).max(150).parse(req.params.page),
+    );
+    matter(req.params.id, true);
+    res.json(page);
+  },
+);
+matterDeliveryApi.post(
+  "/:id/delivery/pieces/:pieceId/redaction",
+  async (req, res) => {
+    const bytes = await redactionInput(
+      req.params.id,
+      req.params.pieceId,
+      z.string().parse(req.body.revision),
+    );
+    const copy = await redactedCopy(bytes, areasSchema.parse(req.body.areas));
+    matter(req.params.id, true);
+    res
+      .set("X-Redaction-Sha256", digest(copy))
+      .attachment("Copie-expurgee.pdf")
+      .type("application/pdf")
+      .send(copy);
+  },
+);
 matterDeliveryApi.get("/:id/delivery/files/:fileId", async (req, res) => {
   const mid = req.params.id;
   const fileId = z.uuid().parse(req.params.fileId);

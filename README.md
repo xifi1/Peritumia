@@ -163,6 +163,20 @@ L’assistant et le volet de rédaction ouvrent un aperçu avant l’envoi. Reli
 
 Dans le dossier, **Aide juridictionnelle → Ajouter une mission** conserve la référence de la décision, l’état de l’attestation de fin de mission, la correction demandée, la transmission à la CARPA et le paiement. Pour préparer une relance, renseignez son destinataire et sa date. Dans **Mes dossiers → Aide juridictionnelle**, la vue transversale rassemble les relances en retard et celles prévues d’ici dimanche dans les dossiers accessibles. **Toutes les missions** inclut les paiements reçus.
 
+### Préparer un dossier de plaidoirie
+
+Dans **Mes dossiers → Dossier de plaidoirie → Préparer l’audience**, indiquez la juridiction, le numéro de RG et la toque si nécessaire. Choisissez une version des écritures et relisez son Word avant de la confirmer. Un visa en attente ou des corrections demandées bloquent cette version. Un membre en lecture seule peut exporter une version visée.
+
+Cochez les pièces communiquées. Rattachez les originaux manquants ou retirez les pièces que vous ne communiquez pas. L’archive réunit la page de garde PDF, le Word de la version retenue et le bordereau avec les pièces classées par numéro. Pour des PDF ordinaires et dans la limite de 24 Mo, vous pouvez réunir le bordereau et les pièces dans un PDF imprimable. Les formulaires PDF et les signatures se conservent dans l’option en fichiers séparés.
+
+### Suivre les contrats signés
+
+Dans **Mes dossiers → Contrats signés**, joignez le PDF signé, indiquez la page et le texte de la clause, la date limite de préavis, la date de reconduction et le responsable. Depuis la liste des dossiers, **Contrats signés** rassemble les décisions et les notifications à traiter. Une fois la notification envoyée, renseignez sa date et joignez le justificatif PDF. Le dossier conserve la clause, les dates et les octets du justificatif associés à cette notification.
+
+### Remettre une copie expurgée d’une pièce PDF
+
+Dans **Préparer la remise**, renseignez le destinataire, puis choisissez **Préparer une copie expurgée** sur une pièce PDF dont l’original est disponible. Délimitez les mentions à retirer, générez le PDF et vérifiez-le avant de sélectionner **Utiliser cette copie relue**. Les pages sont reconstruites en images sur l’installation du cabinet. La remise utilise les octets du PDF vérifié et conserve l’original dans le dossier.
+
 ### Suivre les pièces attendues et informer le client
 
 Dans le créateur de modèles, renseignez **Pièces attendues du modèle** avant de publier la révision. Dans **Mes dossiers → Suivi client**, reprenez cette liste ou ajoutez un justificatif à la main. Indiquez qui doit le fournir, marquez-le comme reçu à son arrivée et rattachez le fichier du dossier. Réappliquer la liste conserve l’état des pièces déjà suivies.
@@ -173,9 +187,11 @@ Dans l’aperçu d’une **relance**, créez un lien de dépôt pour les justifi
 
 Dans **Paramètres → Compte & équipe → Notice de confidentialité des dépôts**, un administrateur peut publier le nom du cabinet, le contact à joindre, la durée ou les critères de conservation et un lien facultatif vers la notice complète. L’aperçu montre ce que verra le client avant de choisir son fichier. Une modification publiée s’applique aussi aux liens déjà envoyés qui sont encore valides. Le cabinet organise la conservation et la suppression de ses fichiers selon la durée qu’il communique au client.
 
-### Classer un échange e-Barreau et contrôler les références d’un acte
+### Classer un courriel ou un échange e-Barreau et contrôler les références d’un acte
 
-Dans les pièces du dossier, importez le **ZIP e-Barreau** téléchargé depuis la messagerie. Examinez son contenu et cochez les pièces jointes à inscrire au bordereau. Peritumia conserve dans le dossier le PDF du message et ses fichiers originaux, y compris les pièces jointes non cochées. Une nouvelle importation reconnaît les fichiers identiques. Pour les anciens imports sans empreinte, l’outil signale une correspondance possible par nom et taille. Si vous avez classé un échange par erreur, retirez-le depuis sa fiche. Les pièces numérotées restent au bordereau. Les fichiers originaux encore référencés par un autre échange restent disponibles.
+Dans les pièces du dossier, déposez un fichier **.eml** dans la section **Courriels et messages e-Barreau**, ou choisissez **Importer un courriel .eml**. Vérifiez l’objet, les correspondants et l’aperçu en texte, puis choisissez les pièces jointes à numéroter. Le fichier .eml complet et les pièces jointes restent téléchargeables. Deux courriels distincts qui transmettent le même justificatif partagent son numéro dans le dossier. Un nouvel import du même courriel permet de sélectionner d’autres pièces. L’import accepte des messages de 20 Mo au maximum et s’effectue sur l’installation du cabinet.
+
+Pour un échange e-Barreau, importez le **ZIP e-Barreau** téléchargé depuis la messagerie. Examinez son contenu et cochez les pièces jointes à inscrire au bordereau. Peritumia conserve dans le dossier le PDF du message et ses fichiers originaux, y compris les pièces jointes non cochées. Une nouvelle importation reconnaît les fichiers identiques. Pour les anciens imports sans empreinte, l’outil signale une correspondance possible par nom et taille. Si vous avez classé un échange par erreur, retirez-le depuis sa fiche. Les pièces numérotées restent au bordereau. Les fichiers originaux encore référencés par un autre échange restent disponibles.
 
 Dans **Modifier la pièce**, indiquez son numéro adverse si elle appartient à l’autre partie. Dans un acte rattaché au dossier, **Vérifier les pièces citées** compare les mentions numérotées avec le bordereau correspondant. « Pièce n° 4 » désigne une pièce du cabinet et « pièce adverse n° 4 » une pièce de l’adversaire. À l’export Word, un renvoi absent ou ambigu ouvre le passage à relire.
 
@@ -293,7 +309,7 @@ L’absence de connexion dans l’espace actif désactive la recherche directe. 
 
 Ce pilote dispose de comptes authentifiés et d’espaces isolés, mais reste limité à la boucle locale. Les essais se font avec plusieurs profils de navigateur sur la même installation. Les accès API vérifient l’hôte, l’origine et un en-tête spécifique. Les documents SQLite ne sont pas chiffrés au repos ; les clés IA et identifiants Openlegi le sont. Le dossier de données utilise des permissions locales restrictives. Le chiffrement disque relève de la machine hôte.
 
-Pour un import ordinaire, Peritumia conserve le texte extrait, les métadonnées et une empreinte du fichier. Gardez les originaux de ces pièces séparément ou rattachez-les depuis **Remises et dépôts**. Le rattachement et les remises archivées conservent les fichiers correspondants dans SQLite. Pour un échange classé depuis un ZIP e-Barreau, SQLite conserve aussi le message et tous ses fichiers originaux. Les documents enregistrés dans Euro-Office sont conservés en DOCX dans SQLite avec un aperçu HTML. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
+Pour un import ordinaire, Peritumia conserve le texte extrait, les métadonnées et une empreinte du fichier. Gardez les originaux de ces pièces séparément ou rattachez-les depuis **Remises et dépôts**. Le rattachement et les remises archivées conservent les fichiers correspondants dans SQLite. Pour un échange classé depuis un courriel .eml ou un ZIP e-Barreau, SQLite conserve aussi le message et tous ses fichiers originaux. Les documents enregistrés dans Euro-Office sont conservés en DOCX dans SQLite avec un aperçu HTML. Pour DOCX/TXT/MD, le bloc « page 1 » ne correspond pas à une pagination originale. L’OCR peut comporter des erreurs ; l’import direct des PDF mixtes peut omettre le texte inclus dans les images. Le parcours **Vérifier un PDF** permet de demander la reconnaissance des pages concernées. Les caches OCR ne contiennent que les modèles de langue.
 
 L’analyse utilise au maximum 90 000 caractères de pièces par demande. Au-delà, une sélection lexicale de pages est effectuée et **l’analyse partielle est signalée**. Il ne s’agit pas encore d’une recherche sémantique exhaustive sur de grands dossiers. Les originaux et les renvois doivent être vérifiés. Les réponses IA sont des projets, pas des documents juridiquement validés.
 
@@ -376,6 +392,28 @@ versions, notes et références croisées présents dans chaque article sont
 conservés. Les doublons d’identifiant d’article sont dédupliqués.
 
 La reconstruction se fait dans un fichier temporaire, hors du serveur HTTP.
+Pour actualiser la bibliothèque, décompresser un **export complet** de la DILA,
+renseigner sa date de publication dans `LEGI_EXPORT_DATE` (obligatoire pour un
+répertoire externe) et remplacer l’index au même emplacement. Par
+exemple, pour un export daté du 15 octobre 2026 :
+
+```sh
+LEGI_ROOT=/chemin/vers/export-complet LEGI_EXPORT_DATE=2026-10-15 npm run legi:import
+```
+
+Pour consulter un export plus ancien que celui en service, choisir un fichier
+d’index distinct avec `LEGI_INDEX_PATH`.
+
+Le premier import établit le point de comparaison. Les imports suivants
+conservent les changements de rédaction, d’état, de dates et de versions liées.
+Dans **Sources juridiques → Bibliothèque LEGI locale → Veille des articles
+cités**, les membres retrouvent les changements concernant les documents de
+leurs dossiers, comparent les textes et consignent la version applicable,
+la date des faits et leur motif. Les décisions sont rattachées à la version
+consultée du document. La disparition d’un article de l’export est signalée
+comme une référence à vérifier. Les citations dans Word restent sous le contrôle
+du rédacteur.
+
 L’ancien index reste consultable et n’est remplacé qu’après les contrôles. Les
 erreurs XML empêchent la publication d’un nouvel index incomplet. La progression
 est affichée dans l’application. Après un arrêt forcé, vérifier que le PID indiqué
@@ -402,7 +440,7 @@ document ; enregistrer ensuite le document pour la conserver dans le fichier Wor
 L’état « VIGUEUR » désigne l’état dans cet export, pas une vérification en temps
 réel. Le filtre de date utilise `[DATE_DEBUT, DATE_FIN[` et exclut les versions
 « MORT_NE » ; les dates de fin `2999-01-01` sont des bornes techniques sans fin
-renseignée. La date d’export communiquée est le 13 juillet 2025 (`2025-07-13`). Aucune synchronisation automatique
+renseignée. La date d’export du corpus livré dans le dépôt est le 13 juillet 2025 (`2025-07-13`). Aucune synchronisation automatique
 n’est effectuée ; Openlegi et les liens Légifrance servent à compléter les
 vérifications. Une version référencée peut être absente de l’export.
 

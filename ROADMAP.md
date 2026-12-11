@@ -163,3 +163,11 @@ Pour le pilote, choisir les variantes effectivement utilisées par le cabinet et
 - [x] Ajouter six trames Word préremplies par la fiche, adaptables en cabinet et en espace individuel.
 - [x] Compléter le catalogue avec la demande de renvoi d’audience, la transmission d’une décision au client, le procès-verbal de recette, le protocole d’accord transactionnel, le mandat spécial de représentation et la lettre de fin de mission.
 - [x] Porter le catalogue à 45 modèles avec 24 trames supplémentaires pour les procédures, les contrats commerciaux et le conseil aux particuliers et aux entreprises. [Catalogue des documents](README.md#utiliser-les-modèles-de-documents)
+
+### Onzième lot — préparation d’audience, veille et suivi contractuel
+
+- [x] Classer un courriel .eml et ses pièces jointes en conservant le message original et les numéros existants.
+- [x] Préparer un dossier de plaidoirie avec la version choisie des écritures, la page de garde, le bordereau et les pièces communiquées.
+- [x] Comparer deux imports LEGI et consigner la version retenue d’un article cité dans un document.
+- [x] Suivre les clauses de préavis des contrats signés, les reconductions, les responsables et les justificatifs de notification.
+- [x] Préparer et relire une copie PDF expurgée pour un destinataire avant la remise.

@@ -122,7 +122,16 @@ export type MessageFile = {
   duplicatePath?: string;
 };
 
+export type EmailDetails = {
+  fileName: string;
+  sender: string;
+  recipients: string;
+  date: string;
+  excerpt: string;
+};
+
 export type BarreauMessage = {
+  email?: EmailDetails;
   id: string;
   name: string;
   files: MessageFile[];

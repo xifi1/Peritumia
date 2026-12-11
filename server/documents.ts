@@ -3,6 +3,7 @@ import { DocumentQueue } from "./document-queue";
 import { documentError } from "./document-zip";
 import type { DocumentJob, DocumentReply } from "./document-child";
 import type * as processing from "./document-processing";
+import type { RedactionArea } from "../shared/pdf-redaction";
 
 const queue = new DocumentQueue();
 function processDocument<T>(
@@ -96,6 +97,18 @@ export function previewPdfPage(
     signal,
   );
 }
+export function inspectEmailMessage(
+  buffer: Buffer,
+  name: string,
+  signal?: AbortSignal,
+) {
+  return processDocument<import("./eml").MessageArchive>(
+    { kind: "inspect-eml", name },
+    buffer,
+    signal,
+  );
+}
+
 export function previewAttachmentText(
   buffer: Buffer,
   name: string,
@@ -115,8 +128,21 @@ export function convertWordDocument(
   return processDocument<string>({ kind: "word", html }, buffer, signal);
 }
 
+export const pdfPageCount = (bytes: Buffer, signal?: AbortSignal) =>
+  processDocument<number>({ kind: "pdf-page-count" }, bytes, signal);
+
+export const combineHearingPdfs = (archive: Buffer, signal?: AbortSignal) =>
+  processDocument<Buffer>({ kind: "hearing-pdfs" }, archive, signal);
+
 export const checkDepositWord = (buffer: Buffer, signal?: AbortSignal) =>
   processDocument<void>({ kind: "check-deposit" }, buffer, signal);
+export const redactionPage = (buffer: Buffer, page: number) =>
+  processDocument<{ page: number; total: number; image: string }>(
+    { kind: "redaction-page", page },
+    buffer,
+  );
+export const redactedCopy = (buffer: Buffer, areas: RedactionArea[]) =>
+  processDocument<Buffer>({ kind: "redacted-copy", areas }, buffer);
 export const inspectUploadedTemplate = (buffer: Buffer, signal?: AbortSignal) =>
   processDocument<{ fields: string[]; contentMarker: boolean }>(
     { kind: "inspect-template" },

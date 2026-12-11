@@ -72,7 +72,7 @@ export function callLegiTool(name: string, args: Record<string, unknown>) {
   if (name === "rechercher_legi_local") {
     const search = localSearchArguments.parse(args);
     return JSON.stringify({
-      warning: legiWarning,
+      warning: legiWarning(requireLegi().status().exportDate),
       ...requireLegi().search({ ...search, limit: 5, offset: 0 }),
     });
   }
@@ -84,7 +84,7 @@ export function callLegiTool(name: string, args: Record<string, unknown>) {
         "Article trop volumineux pour le contexte IA ; consulter son texte intégral dans la bibliothèque LEGI.",
       );
     return JSON.stringify({
-      warning: legiWarning,
+      warning: legiWarning(article.exportDate),
       reference: legiReference(article),
       ...article,
     });

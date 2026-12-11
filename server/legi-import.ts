@@ -1,4 +1,7 @@
 import "dotenv/config";
+import { z } from "zod";
+import { legiExportDate } from "../shared/legi";
+import { compareLegiImport } from "./legi-changes";
 import { DatabaseSync } from "node:sqlite";
 import {
   closeSync,
@@ -12,14 +15,21 @@ import {
 import { dirname, join, resolve } from "node:path";
 import { readFile, readdir } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
-import { createLegiSchema, legiDbPath, numberKey } from "./legi-index";
+import {
+  createLegiSchema,
+  LegiIndex,
+  legiDbPath,
+  numberKey,
+} from "./legi-index";
 import { parseLegiText, parseLegiXml } from "./legi-xml";
 
 export async function importLegi(
   root: string,
   destination: string,
   report = console.log,
+  exportDate = process.env.LEGI_EXPORT_DATE || legiExportDate,
 ) {
+  z.iso.date().parse(exportDate);
   if (!existsSync(root)) throw new Error("Répertoire LEGI introuvable.");
   mkdirSync(dirname(destination), { recursive: true });
   const lock = `${destination}.lock`;
@@ -31,6 +41,25 @@ export async function importLegi(
     throw new Error(
       `Une indexation est déjà verrouillée (${lock}). Vérifiez le processus avant de supprimer un verrou abandonné.`,
     );
+  }
+  // Check under the same lock as publication. Leave any resumable build and its
+  // progress report intact when an operator accidentally selects an older export.
+  try {
+    if (existsSync(destination)) {
+      const current = new DatabaseSync(destination, { readOnly: true });
+      try {
+        const publishedDate = new LegiIndex(current).status().exportDate;
+        if (exportDate < publishedDate)
+          throw new Error(
+            `L’export du ${exportDate} est antérieur à celui de l’index en service (${publishedDate}). Choisissez un LEGI_INDEX_PATH distinct pour consulter cette archive.`,
+          );
+      } finally {
+        current.close();
+      }
+    }
+  } catch (error) {
+    rmSync(lock, { force: true });
+    throw error;
   }
   const temp = `${destination}.building`,
     progressPath = `${destination}.progress.json`;
@@ -58,11 +87,16 @@ export async function importLegi(
     if (!resume) {
       createLegiSchema(db);
       db.prepare("INSERT INTO meta VALUES('root',?)").run(resolve(root));
+      db.prepare("INSERT INTO meta VALUES('exportDate',?)").run(exportDate);
     } else if (
       db.prepare("SELECT value FROM meta WHERE key='root'").get()?.value !==
-      resolve(root)
+        resolve(root) ||
+      (db.prepare("SELECT value FROM meta WHERE key='exportDate'").get()
+        ?.value ?? legiExportDate) !== exportDate
     ) {
-      throw new Error("La reprise exige le même répertoire de corpus.");
+      throw new Error(
+        "La reprise exige le même répertoire et la même date d’export.",
+      );
     }
     if (resume && db.prepare("PRAGMA quick_check").get()!.quick_check !== "ok")
       throw new Error(
@@ -186,9 +220,13 @@ export async function importLegi(
     progress.texts = Number(
       db.prepare("SELECT count(*) n FROM texts").get()!.n,
     );
+    progress.phase = "Comparaison des versions avec le précédent corpus";
+    update();
+    compareLegiImport(db, destination, exportDate);
     const meta = db.prepare("INSERT OR REPLACE INTO meta VALUES(?,?)");
     for (const [key, value] of Object.entries({
       complete: "true",
+      exportDate,
       articles: String(progress.articles),
       texts: String(progress.texts),
       indexedAt: new Date().toISOString(),
@@ -220,10 +258,16 @@ if (
   process.argv[1] &&
   import.meta.url === pathToFileURL(resolve(process.argv[1])).href
 ) {
-  importLegi(resolve(process.env.LEGI_ROOT || "legi"), legiDbPath()).catch(
-    (e) => {
+  const root = resolve(process.env.LEGI_ROOT || "legi");
+  if (root !== resolve("legi") && !process.env.LEGI_EXPORT_DATE) {
+    console.error(
+      "Indiquez LEGI_EXPORT_DATE (AAAA-MM-JJ), date de publication du corpus fourni dans LEGI_ROOT.",
+    );
+    process.exitCode = 1;
+  } else {
+    importLegi(root, legiDbPath()).catch((e) => {
       console.error(e.message);
       process.exitCode = 1;
-    },
-  );
+    });
+  }
 }

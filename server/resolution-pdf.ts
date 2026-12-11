@@ -1,24 +1,11 @@
-import { createRequire } from "node:module";
-import { GlobalFonts, PDFDocument } from "@napi-rs/canvas";
+import "./pdf-fonts";
+import { PDFDocument } from "@napi-rs/canvas";
 import { feeDate } from "../shared/matter-fees";
 import {
   resolutionOptions,
   type ResolutionSheet,
 } from "../shared/matter-practice";
 import type { Matter } from "../src/types";
-
-const resolveFont = createRequire(import.meta.url).resolve;
-for (const [weight, family] of [
-  [400, "PeritumiaRegular"],
-  [600, "PeritumiaSemibold"],
-] as const) {
-  GlobalFonts.registerFromPath(
-    resolveFont(
-      `@fontsource/dm-sans/files/dm-sans-latin-${weight}-normal.woff2`,
-    ),
-    family,
-  );
-}
 
 export function resolutionPdf(matter: Matter, sheet: ResolutionSheet): Buffer {
   const title = "Options pour votre dossier";

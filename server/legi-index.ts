@@ -60,7 +60,7 @@ export class LegiIndex {
       articles: Number(meta.articles || 0),
       texts: Number(meta.texts || 0),
       indexedAt: meta.indexedAt,
-      exportDate: legiExportDate,
+      exportDate: meta.exportDate || legiExportDate,
     };
   }
   search(input: unknown) {
@@ -117,9 +117,11 @@ export class LegiIndex {
         `SELECT a.id,a.textId,a.title,a.num,a.nature,a.state,a.start,a.end,substr(a.content,1,320) excerpt FROM articles a ${browseIndex ? `INDEXED BY ${browseIndex}` : ""} ${join} ${where.length ? `WHERE ${where.join(" AND ")}` : ""} ORDER BY ${order} LIMIT ? OFFSET ?`,
       )
       .all(...args, q.limit + 1, q.offset);
+    const exportDate = this.status().exportDate;
     return {
       items: rows.slice(0, q.limit).map((r) => ({
         ...r,
+        exportDate,
         url: `https://www.legifrance.gouv.fr/${r.nature === "CODE" ? "codes" : "loda"}/article_lc/${r.id}`,
       })) as LegiSummary[],
       hasMore: rows.length > q.limit,
@@ -136,7 +138,7 @@ export class LegiIndex {
         new Error("Cette version n’est pas disponible dans le corpus indexé."),
         { status: 404 },
       );
-    return JSON.parse(String(row.detail));
+    return { ...JSON.parse(String(row.detail)), exportDate: this.status().exportDate };
   }
   texts(query = "", offset = 0) {
     const pattern = `%${query.replace(/[!%_]/g, "!$&")}%`;
