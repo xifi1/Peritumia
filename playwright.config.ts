@@ -2,7 +2,8 @@ import { defineConfig } from "@playwright/test";
 export default defineConfig({
   webServer: {
     command: "node scripts/start-test-server.mjs",
-    url: "http://127.0.0.1:5175",
+    // The proxy returns 401 on this route once both Vite and the API are ready.
+    url: "http://127.0.0.1:5175/api/auth/me",
     reuseExistingServer: false,
     timeout: 30000,
   },

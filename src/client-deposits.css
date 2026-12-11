@@ -13,6 +13,49 @@
   font: 3rem/1.05 var(--serif);
   margin: 2rem 0 1rem;
 }
+.deposit-privacy {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.deposit-privacy h2,
+.settings-panel .deposit-privacy h2 {
+  margin: 0 0 0.75rem;
+  font: 1.7rem/1.15 var(--serif);
+}
+.deposit-privacy p + p,
+.deposit-privacy dt:not(:first-child) {
+  margin-top: 0.75rem;
+}
+.deposit-privacy dl {
+  margin: 1rem 0 0;
+}
+.deposit-privacy dt {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.deposit-privacy dd {
+  margin: 0.2rem 0 0;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+.deposit-privacy a {
+  display: inline-block;
+  margin-top: 1rem;
+}
+.deposit-notice-preview summary {
+  cursor: pointer;
+  padding: 0.6rem 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.deposit-notice-preview .deposit-privacy {
+  margin: 0.5rem 0 0;
+  background: var(--surface);
+}
 .deposit-public-items {
   list-style: none;
   padding: 0;

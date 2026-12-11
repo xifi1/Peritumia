@@ -70,6 +70,57 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
     const items = mobile.getByRole("listitem");
     await expect(items).toHaveCount(2);
     await expect(mobile.getByText("Annexe privée")).toHaveCount(0);
+    const admin = await context.newPage();
+    await admin.goto("/app");
+    await admin
+      .getByRole("button", { name: "Paramètres", exact: true })
+      .click();
+    await admin.getByRole("button", { name: "Compte & équipe" }).click();
+    const settings = admin.getByRole("region", {
+      name: "Notice de confidentialité des dépôts",
+    });
+    const contact = "confidentialite@example.test";
+    const retention = "Conservation jusqu’à la clôture du dossier.";
+    const policyUrl = "https://cabinet.example.test/confidentialite";
+    await settings
+      .getByLabel("Nom du cabinet", { exact: true })
+      .fill("Cabinet Rivage");
+    await settings
+      .getByLabel("Contact pour les données personnelles")
+      .fill(contact);
+    await settings
+      .getByLabel("Durée ou critères de conservation")
+      .fill(retention);
+    await settings.getByLabel("Lien vers la notice complète").fill(policyUrl);
+    await settings.getByText("Aperçu côté client", { exact: true }).click();
+    await expect(settings.getByText(contact, { exact: true })).toBeVisible();
+    await mobile.reload();
+    const privacy = mobile.getByRole("region", {
+      name: "Vos données personnelles",
+    });
+    await expect(privacy).toContainText("la personne qui vous a envoyé ce lien");
+    await expect(mobile.getByText(contact, { exact: true })).toHaveCount(0);
+    await settings.getByRole("button", { name: "Publier la notice" }).click();
+    await expect(settings.getByRole("status")).toContainText(/publiée/i);
+
+    await mobile.reload();
+    await expect(privacy).toContainText("Cabinet Rivage");
+    await expect(privacy).toContainText(contact);
+    await expect(privacy).toContainText(retention);
+    await expect(
+      privacy.getByRole("link", { name: "Consulter la notice complète" }),
+    ).toHaveAttribute("href", policyUrl);
+    const beforeFile = await privacy.evaluate((section) => {
+      const file = document.querySelector('input[type="file"]');
+      return (
+        !!file &&
+        !!(
+          section.compareDocumentPosition(file) &
+          Node.DOCUMENT_POSITION_FOLLOWING
+        )
+      );
+    });
+    expect(beforeFile).toBe(true);
     expect(
       await mobile.evaluate(() => document.documentElement.scrollWidth),
     ).toBeLessThanOrEqual(375);
@@ -133,11 +184,18 @@ test("Du courrier de relance au dépôt mobile, puis à la vérification des ori
     await expect(mail.getByRole("alert")).toContainText("Pièce acceptée.");
     await mail.getByRole("button", { name: "Actualiser les dépôts" }).click();
     await expect(mail.getByRole("alert")).toHaveCount(0);
+    admin.once("dialog", (dialog) => dialog.accept());
+    await settings.getByRole("button", { name: "Retirer la notice" }).click();
+    await expect(settings.getByRole("status")).toContainText(/retirée/i);
+    await mobile.reload();
+    await expect(privacy).toContainText("la personne qui vous a envoyé ce lien");
+    await expect(privacy).not.toContainText(contact);
     await mail.getByRole("button", { name: "Révoquer le lien" }).click();
     await expect(mail).toContainText("Lien révoqué");
     await mobile.reload();
     await expect(mobile.getByRole("alert")).toContainText("indisponible");
     await expect(mobile.getByRole("listitem")).toHaveCount(0);
+    await expect(privacy).toHaveCount(0);
   } finally {
     await client.close();
   }

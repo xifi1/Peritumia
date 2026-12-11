@@ -152,6 +152,9 @@ test("Comptes : inscription, cabinet, invitation, accès partagés, lecteur et r
       .getByRole("button", { name: "Paramètres", exact: true })
       .click();
     await member.getByRole("button", { name: "Compte & équipe" }).click();
+    await expect(
+      member.getByRole("region", { name: "Notice de confidentialité des dépôts" }),
+    ).toHaveCount(0);
     for (const width of [390, 320]) {
       await member.setViewportSize({ width, height: 844 });
       expect(

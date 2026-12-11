@@ -3050,10 +3050,12 @@ export default function App({
                     </div>
                   </div>
                   <p className="field-help">
-                    Les pièces conservées sont stockées sous forme de texte
-                    extrait ; les fichiers originaux ne sont pas archivés par ce
-                    pilote. L’OCR est exécuté localement. Conservez vos
-                    originaux.
+                    Un import ordinaire conserve le texte extrait, les
+                    métadonnées et l’empreinte du fichier. Gardez l’original
+                    ou rattachez-le au dossier. Le cabinet conserve aussi les
+                    fichiers des échanges e-Barreau classés et l’original de
+                    chaque justificatif accepté depuis un lien de dépôt.
+                    L’OCR s’exécute sur votre installation.
                   </p>
                 </section>
               </>

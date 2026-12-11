@@ -2,7 +2,11 @@ import { approvalApi } from "./version-approvals";
 import { documentSharingApi } from "./document-sharing";
 import { litigationApi } from "./litigation";
 import { negotiationApi } from "./negotiations";
-import { clientDepositApi, publicClientDepositApi } from "./client-deposits";
+import {
+  clientDepositApi,
+  depositNoticeApi,
+  publicClientDepositApi,
+} from "./client-deposits";
 import { matterNotesApi } from "./matter-notes";
 import { saveOpening } from "./intake";
 import { feeApi } from "./matter-fees";
@@ -128,6 +132,7 @@ app.use("/api/auth", authApi);
 app.get("/auth/callback", openaiOAuthCallback);
 app.use("/api/client-deposits", publicClientDepositApi);
 app.use("/api", requireAuth);
+app.use("/api/account/deposit-notice", depositNoticeApi);
 app.use("/api/office", documentSharingApi);
 app.use("/api/office", approvalApi);
 app.use("/api/matters", litigationApi);

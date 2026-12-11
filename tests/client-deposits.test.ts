@@ -20,6 +20,8 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
   const {
     createDepositLink,
     depositPortal,
+    depositNoticeSettings,
+    updateDepositNotice,
     receiveDeposit,
     reviewFile,
     requestDepositCopy,
@@ -89,6 +91,110 @@ test("Collecte ciblée, dépôt privé, contrôle par le cabinet et révocation"
     /introuvable/,
   );
   const portal = depositPortal(link.token);
+  assert.equal(portal.privacyNotice, null);
+  await t.test(
+    "Notice publiée par le cabinet et disponible sur les liens déjà émis",
+    () => {
+      const asAdmin = <T,>(workspaceId: string, fn: () => T) =>
+        runWithAccess({ ...access, workspaceId, role: "admin" }, fn);
+      const notice = {
+        controllerName: "Cabinet de la Prairie",
+        contact: "Écrire au secrétariat, 10 rue des Exemples",
+        retention: "Les pièces sont conservées suivant la durée du mandat.",
+        policyUrl: "https://prairie.example.test/politique",
+      };
+      const initial = { expected: 0, notice };
+      assert.deepEqual(
+        run(() => depositNoticeSettings(ws)),
+        { revision: 0, notice: null },
+      );
+      for (const role of ["reader", "editor"] as const) {
+        assert.throws(
+          () =>
+            runWithAccess({ ...access, role }, () =>
+              updateDepositNotice(ws, initial),
+            ),
+          /administrateur/,
+        );
+      }
+      assert.throws(
+        () => asAdmin(other, () => updateDepositNotice(ws, initial)),
+        /introuvable/,
+      );
+      assert.throws(
+        () => asAdmin(other, () => depositNoticeSettings(ws)),
+        /introuvable/,
+      );
+      for (const invalidNotice of [
+        { ...notice, policyUrl: "/interne" },
+        { ...notice, policyUrl: "mailto:contact@example.test" },
+        { ...notice, policyUrl: "https://compte@prairie.example.test" },
+        { ...notice, contact: " " },
+        { ...notice, retention: " " },
+        { ...notice, controllerName: " " },
+      ]) {
+        assert.throws(() =>
+          asAdmin(ws, () =>
+            updateDepositNotice(ws, { ...initial, notice: invalidNotice }),
+          ),
+        );
+      }
+      const save = () => asAdmin(ws, () => updateDepositNotice(ws, initial));
+      assert.deepEqual(save(), { revision: 1, notice });
+      assert.deepEqual(save(), { revision: 1, notice });
+      assert.deepEqual(depositPortal(link.token).privacyNotice, notice);
+      assert.throws(() => depositPortal("invalide"), /indisponible/);
+      const otherMatter = randomUUID();
+      const otherLink = asAdmin(other, () => {
+        put("matters", {
+          id: otherMatter,
+          title: "Dossier distinct",
+          visibility: "private",
+        } as any);
+        const request = saveRequest(otherMatter, {
+          id: randomUUID(),
+          expected: 0,
+          label: "Autre demande",
+          provider: "Client",
+          received: false,
+          pieceId: null,
+        });
+        return createDepositLink(otherMatter, { days: 7, requests: [request] });
+      });
+      assert.equal(depositPortal(otherLink.token).privacyNotice, null);
+      const otherNotice = {
+        ...notice,
+        controllerName: "Cabinet du Parc",
+        policyUrl: "",
+      };
+      asAdmin(other, () =>
+        updateDepositNotice(other, { expected: 0, notice: otherNotice }),
+      );
+      assert.deepEqual(
+        depositPortal(otherLink.token).privacyNotice,
+        otherNotice,
+      );
+      assert.deepEqual(depositPortal(link.token).privacyNotice, notice);
+      assert.throws(
+        () =>
+          asAdmin(ws, () =>
+            updateDepositNotice(ws, { expected: 0, notice: null }),
+          ),
+        { status: 409 },
+      );
+      assert.deepEqual(
+        asAdmin(ws, () =>
+          updateDepositNotice(ws, { expected: 1, notice: null }),
+        ),
+        { revision: 2, notice: null },
+      );
+      assert.equal(depositPortal(link.token).privacyNotice, null);
+      assert.deepEqual(
+        depositPortal(otherLink.token).privacyNotice,
+        otherNotice,
+      );
+    },
+  );
   assert.deepEqual(
     portal.items.map((r) => r.label),
     [a.label, b.label],

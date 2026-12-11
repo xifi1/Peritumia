@@ -10,6 +10,8 @@ Vercel Analytics est réservé au build `public-site`. Son module et son script 
 
 Seules les pages `/`, `/mentions-legales`, `/confidentialite` et `/licence` peuvent produire une vue Analytics. Les paramètres et fragments d’URL sont retirés ; les événements personnalisés et chemins applicatifs sont rejetés. Le navigateur et Vercel peuvent néanmoins traiter des informations réseau, de provenance et d’appareil : cette protection n’est pas une promesse d’anonymat absolu.
 
+Le contrôle de publication vérifie que le script Analytics du déploiement se charge après acceptation. Un parcours mobile utilise un script de test qui émet une vue après l’accord. Le test intercepte cette requête, vérifie l’adresse de la page, puis contrôle qu’aucune autre vue ne part après le retrait. Ces essais n’ajoutent aucune visite aux statistiques.
+
 Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la durée confirmée par l’éditeur. Celui-ci a confirmé avoir communiqué son identité complète, son adresse et son téléphone à Vercel ; ces coordonnées privées ne sont pas copiées dans le dépôt. Les éléments de conservation Vercel et les sources sont suivis dans [la préparation légale](legal/publication.md).
 
 ## Installation personnelle ou cabinet
@@ -30,6 +32,7 @@ Les e-mails reçus à **admin@peritumia.fr** sont conservés **un an**, selon la
 | Préférences du navigateur | Fournisseur/modèle, interface | Stockage local jusqu’à suppression ; aucune clé IA ni token Openlegi. Les premiers pas sont mémorisés dans la base par utilisateur/espace. |
 | Journaux Docker | Hôte de l’exploitant | Rotation configurée en taille (3 fichiers de 10 Mo par service), pas en nombre de jours. Vérifier aussi le proxy, l’hôte et Euro-Office. |
 | Dépôt de justificatifs | Le destinataire du lien voit les demandes choisies, leur état et les éventuels messages de correction. Les fichiers sont reçus sur le serveur du cabinet. | Le serveur conserve une empreinte du jeton. L’expiration ou la révocation ferme l’accès public. Le cabinet peut encore traiter les fichiers reçus. Une acceptation conserve l’original avec la pièce du dossier. |
+| Notice du cabinet pour les dépôts | Un administrateur publie un nom, un contact, une durée ou des critères de conservation et, s’il le souhaite, une adresse de notice. Ces informations sont visibles avant la sélection du fichier sur les liens de dépôt valides du cabinet. | La mise à jour ou le retrait prend effet à la prochaine consultation du lien. Le texte de la notice informe sur la politique choisie par le cabinet. |
 | Instructions de négociation et visas | Le dossier conserve les positions internes et l’historique des versions. Le bon à envoyer désigne le relecteur et la version concernée. | L’export de négociation communique les champs de réponse sélectionnés. Les notes de mandat et de décision restent dans l’espace de travail. |
 | Sauvegardes | Emplacement choisi par l’exploitant | Archives contenant des données sensibles et la clé de chiffrement ; ni chiffrement de l’archive ni expiration automatique. Protection et purge à organiser. |
 

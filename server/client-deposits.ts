@@ -4,13 +4,15 @@ import multer from "multer";
 import { z } from "zod";
 import {
   depositMaxBytes,
+  isDepositPolicyUrl,
   type CabinetDeposit,
   type DepositItem,
+  type DepositNoticeSettings,
   type DepositPortal,
   type DepositStatus,
 } from "../shared/client-deposits";
 import type { Piece } from "../src/types";
-import { currentAccess } from "./access";
+import { currentAccess, requireAdmin } from "./access";
 import { documentRequestSignal, uploadAdmission } from "./document-upload";
 import { documentError } from "./document-zip";
 import "./client-followup";
@@ -18,7 +20,11 @@ import { extractDocument, checkDepositWord } from "./documents";
 import { attachOriginal } from "./matter-delivery";
 import { db, get, saveImportedPiece } from "./store";
 
-db.exec(`CREATE TABLE IF NOT EXISTS client_deposit_links (
+db.exec(`CREATE TABLE IF NOT EXISTS workspace_deposit_notices (
+  workspace_id TEXT PRIMARY KEY REFERENCES workspaces(id) ON DELETE CASCADE,
+  revision INTEGER NOT NULL, notice TEXT
+);
+CREATE TABLE IF NOT EXISTS client_deposit_links (
   id TEXT PRIMARY KEY, matter_id TEXT NOT NULL REFERENCES records(id) ON DELETE CASCADE,
   token_hash TEXT NOT NULL UNIQUE, provider TEXT NOT NULL, expires_at TEXT NOT NULL,
   revoked INTEGER NOT NULL DEFAULT 0, UNIQUE(id, matter_id)
@@ -63,6 +69,73 @@ function transaction<T>(fn: () => T) {
     throw error;
   }
 }
+const noticeUpdateSchema = z.object({
+  expected: z.number().int().nonnegative(),
+  notice: z
+    .object({
+      controllerName: z.string().trim().min(1).max(120),
+      contact: z.string().trim().min(1).max(300),
+      retention: z.string().trim().min(1).max(1500),
+      policyUrl: z
+        .string()
+        .trim()
+        .max(2048)
+        .refine((value) => !value || isDepositPolicyUrl(value))
+        .default(""),
+    })
+    .nullable(),
+});
+function requireNoticeWorkspace(workspaceId: string, write = false) {
+  const access = write ? requireAdmin() : currentAccess();
+  if (
+    access.workspaceId !== workspaceId ||
+    !db
+      .prepare("SELECT 1 FROM workspaces WHERE id=? AND kind='team'")
+      .get(workspaceId)
+  )
+    throw fail("Cabinet introuvable dans cet espace.", 404);
+}
+function readNotice(workspaceId: string): DepositNoticeSettings {
+  const row = db
+    .prepare(
+      "SELECT revision,notice FROM workspace_deposit_notices WHERE workspace_id=?",
+    )
+    .get(workspaceId);
+  return {
+    revision: Number(row?.revision ?? 0),
+    notice: row?.notice ? JSON.parse(String(row.notice)) : null,
+  };
+}
+export function depositNoticeSettings(workspaceId: string) {
+  requireNoticeWorkspace(workspaceId);
+  return readNotice(workspaceId);
+}
+export function updateDepositNotice(
+  workspaceId: string,
+  input: unknown,
+): DepositNoticeSettings {
+  requireNoticeWorkspace(workspaceId, true);
+  const { expected, notice } = noticeUpdateSchema.parse(input);
+  return transaction(() => {
+    const saved = readNotice(workspaceId);
+    if (
+      JSON.stringify(notice) === JSON.stringify(saved.notice) &&
+      (saved.revision === expected || saved.revision === expected + 1)
+    )
+      return saved;
+    if (saved.revision !== expected)
+      throw fail(
+        "La notice a changé. Rechargez la version publiée avant de la modifier.",
+        409,
+      );
+    const revision = saved.revision + 1;
+    db.prepare(
+      `INSERT INTO workspace_deposit_notices(workspace_id,revision,notice) VALUES(?,?,?)
+      ON CONFLICT(workspace_id) DO UPDATE SET revision=excluded.revision,notice=excluded.notice`,
+    ).run(workspaceId, revision, notice ? JSON.stringify(notice) : null);
+    return { revision, notice };
+  });
+}
 const linkSchema = z.object({
   days: z.number().int().min(1).max(30),
   requests: z
@@ -103,11 +176,17 @@ function tokenLink(token: string) {
   if (!/^[\w-]{43}$/.test(token)) throw unavailable();
   const row = db
     .prepare(
-      "SELECT id,expires_at FROM client_deposit_links WHERE token_hash=? AND revoked=0 AND expires_at>?",
+      `SELECT l.id,l.expires_at,m.workspace_id FROM client_deposit_links l
+       JOIN records m ON m.id=l.matter_id AND m.kind='matters'
+       WHERE l.token_hash=? AND l.revoked=0 AND l.expires_at>?`,
     )
     .get(digest(token), new Date().toISOString());
   if (!row) throw unavailable();
-  return { id: String(row.id), expiresAt: String(row.expires_at) };
+  return {
+    id: String(row.id),
+    expiresAt: String(row.expires_at),
+    workspaceId: String(row.workspace_id),
+  };
 }
 // A changed or reassigned request can never expand the scope of an issued link.
 const itemQuery = `SELECT i.id, i.matter_id, i.request_id, i.request_revision, i.link_id, i.label, i.state AS stored_state,
@@ -126,6 +205,7 @@ export function depositPortal(token: string): DepositPortal {
   const link = tokenLink(token);
   return {
     expiresAt: link.expiresAt,
+    privacyNotice: readNotice(link.workspaceId).notice,
     items: db
       .prepare(itemQuery + " WHERE link_id=? ORDER BY i.rowid")
       .all(link.id)
@@ -392,6 +472,13 @@ async function finishAcceptance(
 }
 
 export const publicClientDepositApi = Router();
+export const depositNoticeApi = Router();
+depositNoticeApi.get("/:workspace", (req, res) =>
+  res.json(depositNoticeSettings(req.params.workspace)),
+);
+depositNoticeApi.put("/:workspace", (req, res) =>
+  res.json(updateDepositNotice(req.params.workspace, req.body)),
+);
 const tokenOf = (header: string | undefined) =>
   header?.match(/^Bearer ([\w-]{43})$/)?.[1] ?? "";
 publicClientDepositApi.get("/", (req, res) =>

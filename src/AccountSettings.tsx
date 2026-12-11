@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { api } from "./api";
 import type { Identity, Role } from "./types";
+import DepositNoticeSettings from "./DepositNoticeSettings";
 const roles: Record<Role, string> = {
   admin: "Administrateur",
   editor: "Éditeur",
@@ -274,6 +275,13 @@ export default function AccountSettings({
             </>
           )}
         </section>
+      )}
+      {team && admin && (
+        <DepositNoticeSettings
+          key={identity.workspace.id}
+          workspaceId={identity.workspace.id}
+          workspaceName={identity.workspace.name}
+        />
       )}
       <section className="settings-panel">
         <h2>Créer un cabinet</h2>

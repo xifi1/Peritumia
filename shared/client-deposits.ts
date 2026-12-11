@@ -6,8 +6,28 @@ export type DepositItem = {
   state: DepositStatus;
   message: string;
 };
+export type DepositPrivacyNotice = {
+  controllerName: string;
+  contact: string;
+  retention: string;
+  policyUrl: string;
+};
+export type DepositNoticeSettings = {
+  revision: number;
+  notice: DepositPrivacyNotice | null;
+};
+export function isDepositPolicyUrl(value: string) {
+  if (!/^https?:\/\//i.test(value) || /[\s\\]/.test(value)) return false;
+  try {
+    const url = new URL(value);
+    return !url.username && !url.password;
+  } catch {
+    return false;
+  }
+}
 export type DepositPortal = {
   expiresAt: string;
+  privacyNotice: DepositPrivacyNotice | null;
   items: (DepositItem & { round: string })[];
 };
 export type CabinetDeposit = {

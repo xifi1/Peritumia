@@ -3,7 +3,8 @@ import { spawnSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { chromium } from '@playwright/test';
+import { chromium, expect } from '@playwright/test';
+import { checkMobileConsent, discoverAnalytics, observeAnalytics, sdkSelector } from '../tests/helpers/site-analytics.ts';
 import { checkPublicHtml, checkRobots, checkSitemap, publicPages } from '../tests/helpers/site-indexing.ts';
 
 // Vercel's authenticated curl also works with deployment protection enabled.
@@ -28,42 +29,52 @@ function request(path) {
 }
 
 async function checkAnalytics(cachedResponses) {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ executablePath: process.env.PLAYWRIGHT_CHROME });
   try {
-    const page = await browser.newPage({ serviceWorkers: 'block' });
-    // Load the deployed application through authenticated GETs. Block telemetry
-    // and other network traffic so the check never contributes a page view.
-    await page.route('**/*', (route) => {
-      const req = route.request();
-      const url = new URL(req.url());
-      const path = url.pathname + url.search;
-      const isAppAsset = /^\/assets\/.+\.(?:js|css)$/.test(url.pathname);
-      if (req.method() !== 'GET' || url.origin !== deployment.origin ||
-          (path !== '/' && !isAppAsset)) {
-        return route.abort();
-      }
-      const res = cachedResponses.get(path) ?? request(path);
-      return route.fulfill({
-        status: res.status,
-        contentType: res.headers.match(/^content-type:\s*([^\r\n]+)/im)?.[1],
-        body: res.body,
+    let loadedSdk;
+    async function openPage() {
+      const page = await browser.newPage({ serviceWorkers: 'block' });
+      await page.route('**/*', async (route) => {
+        const req = route.request();
+        const url = new URL(req.url());
+        const path = url.pathname + url.search;
+        const isAppAsset = /^\/assets\/.+\.(?:js|css)$/.test(url.pathname);
+        const html = cachedResponses.get(url.pathname);
+        // Keep all writes inside Playwright even if the SDK changes endpoints.
+        if (req.method() !== 'GET' || url.origin !== deployment.origin || url.pathname.startsWith('//')) return route.abort();
+        const taggedSdk = !html && !isAppAsset && req.resourceType() === 'script' &&
+          await page.locator(sdkSelector).evaluateAll((tags, href) => tags.some(el => el.src === href), url.href);
+        if (!html && !isAppAsset && !taggedSdk) return route.abort();
+        const res = html ?? request(path);
+        if (taggedSdk) {
+          assert.equal(res.status, 200, 'Analytics script did not return HTTP 200');
+          assert.match(res.headers, /^content-type:\s*(?:text|application)\/(?:java|ecma)script\b/im);
+          assert.ok(res.body.trim(), 'Empty Analytics script');
+        }
+        await route.fulfill({
+          status: res.status,
+          contentType: res.headers.match(/^content-type:\s*([^\r\n]+)/im)?.[1],
+          body: res.body,
+        });
+        if (taggedSdk) loadedSdk = url.href;
       });
-    });
-    await page.goto(deployment.origin);
-    const accept = page.getByRole('button', { name: 'Accepter', exact: true });
-    await accept.waitFor();
-    const script = page.locator('script[data-sdkn="@vercel/analytics/react"]');
-    assert.equal(await script.count(), 0, 'Analytics loaded before consent');
-    await accept.click();
-    await script.waitFor({ state: 'attached' });
-    const src = new URL(await script.evaluate((el) => el.src));
-    assert.equal(src.origin, deployment.origin, 'Expected a same-origin Analytics script');
-    assert.ok(!src.pathname.startsWith('//'), 'Invalid Analytics script path');
-    const res = request(src.pathname + src.search);
-    assert.equal(res.status, 200, 'Analytics script did not return HTTP 200');
-    assert.match(res.headers, /^content-type:\s*(?:text|application)\/(?:java|ecma)script\b/im, 'Expected Analytics JavaScript');
-    assert.ok(res.body.trim(), 'Empty Analytics script');
-    console.log('OK Analytics script available after consent');
+      return page;
+    }
+    const discovery = await openPage();
+    const endpoints = await discoverAnalytics(discovery, deployment.origin);
+    await expect.poll(() => loadedSdk).toBe(endpoints.scriptSrc);
+    await discovery.close();
+    for (const resource of Object.values(endpoints)) {
+      const url = new URL(resource);
+      assert.equal(url.origin, deployment.origin, 'Expected same-origin Analytics resources');
+      assert.ok(!url.pathname.startsWith('//'), 'Invalid Analytics resource path');
+    }
+    const page = await openPage();
+    // Automated visits do not reliably produce a provider page view. Exercise
+    // consent against the deployed endpoints with a deterministic client here.
+    const calls = await observeAnalytics(page, deployment.origin, endpoints);
+    await checkMobileConsent(page, deployment.origin, calls);
+    console.log('OK deployed Analytics script loaded after consent; mobile consent verified with a simulated, intercepted view');
   } finally {
     await browser.close();
   }
@@ -77,7 +88,7 @@ try {
     assert.equal(response.status, 200, path);
     checkPublicHtml(response.body, page);
     assert.match(response.headers, /x-content-type-options:\s*nosniff/i, path);
-    if (path === '/') cachedResponses.set(path, response);
+    cachedResponses.set(path, response);
     console.log(`OK ${path}`);
   }
   for (const [path, target] of [['/demo/', '/demo'], ['/demo.html', '/demo'], ['/index.html', '/']]) {

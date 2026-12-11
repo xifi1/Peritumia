@@ -11,6 +11,7 @@ import {
   depositMaxBytes,
   type DepositPortal,
 } from "../shared/client-deposits";
+import DepositNotice from "./DepositNotice";
 import "./client-deposits.css";
 
 const currentToken = () => window.location.hash.slice(1);
@@ -119,6 +120,7 @@ function DepositForm({ token }: { token: string }) {
             Le cabinet vous invite à transmettre les documents ci-dessous. Le
             lien expire le {new Date(data.expiresAt).toLocaleString("fr-FR")}.
           </p>
+          <DepositNotice notice={data.privacyNotice} />
           <ul className="deposit-public-items">
             {data.items.map((item) => (
               <li key={item.id}>
